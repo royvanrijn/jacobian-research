@@ -131,13 +131,16 @@ for unrestricted uniqueness at angles up to \(t\). No such
 comparison at \(t=10^{-90}\) is assumed. The unconditional
 endpoints are unchanged.
 
-The [oriented two-step comparison CY1–CY6](THREE_CELL_CYCLIC_TWO_STEP.md)
+The [oriented two-step comparison CY1–CY9](THREE_CELL_CYCLIC_TWO_STEP.md)
 is exact at the simplex and keeps the same labels at all three
 observations. Even optimizing one orientation per Gaussian
 ellipse and keeping all returns fails on balanced central
 relabelings. A position-dependent rule controls the discarded
-term by simplex score regret. Proving the sign in CY2 for
-actual worst witnesses remains open.
+term by simplex score regret. Sorting labels by the displacement
+gives a Gaussian rectangle formula for the reference. Every
+worst nonsimplex witness would have to satisfy the strict CY8
+bound for all balanced competitors at twice the angle. Ruling
+out that simultaneous shortfall remains open.
 
 ## The .920 checkpoint
 

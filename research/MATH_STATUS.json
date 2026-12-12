@@ -368771,7 +368771,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "f78142dfc0cabb7a450c59aba6f4f6b3739620cc2b0610325c54690b8a8705cb",
+            "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369396,8 +369396,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
-            "sha256": "fd794dea1fd0031f962f004e5ac6ce2c24f0bbb8e76d6b4b41f6a50e86db1074",
-            "locator": "CY1–CY6, cyclic comparison, failure of orientation per ellipse and score-relative bound"
+            "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
+            "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
           }
         ],
         "gap_kind": "mathematical",
@@ -374851,7 +374851,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "f78142dfc0cabb7a450c59aba6f4f6b3739620cc2b0610325c54690b8a8705cb",
+            "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375476,8 +375476,8 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
-            "sha256": "fd794dea1fd0031f962f004e5ac6ce2c24f0bbb8e76d6b4b41f6a50e86db1074",
-            "locator": "CY1–CY6, cyclic comparison, failure of orientation per ellipse and score-relative bound"
+            "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
+            "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
           }
         ],
         "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Seek automatic entry to the posterior degree test and control of the signed arm remainder at these angles. A value comparison on (t,2t] for t=10^-90 would also suffice for the upper end by WR10."
@@ -393014,13 +393014,13 @@
         "id": "PIS-THREE-CELL-CYCLIC-TWO-STEP",
         "kind": "claim",
         "title": "A cyclic two-step test with cancellation controlled by score regret",
-        "scope": "For a balanced planar partition, the oriented two-step functional CY1 uses three pairings of the same coloring. On every fixed angle in (0,pi/4) optimizing the sign per ellipse and even restoring all returns can lose order delta^2 on a balanced relabeling with deficit O(delta^3). For r>=.899 a position-dependent rule bounds the entire discarded term by 400 times simplex score regret. CY2 on a worst witness remains unproved.",
+        "scope": "For a balanced planar partition, the oriented two-step functional CY1 uses three pairings of the same coloring. On every fixed angle in (0,pi/4) optimizing the sign per ellipse and even restoring all returns can lose order delta^2 on a balanced relabeling with deficit O(delta^3). For r>=.899 sorting by the Gaussian displacement bounds the discarded term by 72 times simplex score regret and gives an explicit rectangle formula. CY8 is necessary at any worst nonsimplex witness. Exclusion by CY2 remains unproved.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
-            "sha256": "fd794dea1fd0031f962f004e5ac6ce2c24f0bbb8e76d6b4b41f6a50e86db1074",
-            "locator": "CY1–CY6, cyclic comparison, failure of orientation per ellipse and score-relative bound"
+            "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
+            "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
           }
         ],
         "topic": "moments",
@@ -620996,8 +620996,8 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
-          "sha256": "fd794dea1fd0031f962f004e5ac6ce2c24f0bbb8e76d6b4b41f6a50e86db1074",
-          "locator": "CY1–CY6, cyclic comparison, failure of orientation per ellipse and score-relative bound"
+          "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
+          "locator": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
         },
         "dependency_coverage": "partial"
       }
@@ -998869,7 +998869,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "f78142dfc0cabb7a450c59aba6f4f6b3739620cc2b0610325c54690b8a8705cb",
+          "sha256": "623087b8a82081c76b6148caad5f9fb92b4827c43804fdb4f52cfdd7815d150d",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1004029,7 +1004029,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md",
-          "sha256": "fd794dea1fd0031f962f004e5ac6ce2c24f0bbb8e76d6b4b41f6a50e86db1074",
+          "sha256": "dcfa119d8c2c4c7b3f14e7b52f2b6862339226baa894fda629f31aa7f6c314dc",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-CYCLIC-TWO-STEP"
@@ -1004044,7 +1004044,7 @@
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
           ],
           "statements": [],
-          "explanation": "CY1–CY6, cyclic comparison, failure of orientation per ellipse and score-relative bound"
+          "explanation": "CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula"
         }
       ]
     },

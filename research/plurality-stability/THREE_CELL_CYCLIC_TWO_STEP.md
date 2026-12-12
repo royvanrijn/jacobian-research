@@ -217,3 +217,102 @@ In particular on the annulus example the **whole** discarded
 term is \(O_t(\delta^3)\). The constant in (CY6) controls the size of the loss.
 The sign of (CY2) is undetermined. Proving (CY2) for actual worst witnesses
 or finding a different way to pay the residual remains open.
+
+## Sorting by the Gaussian displacement
+
+There is a simpler rule with an explicit reference distribution.
+It needs no ellipse fitting or knowledge of the center \(X\).
+Let \(\ell_i\) be the same linear scores as above. For almost
+every \(z\), let \(i,j,k\) be the labels in order of **increasing**
+\(\ell(z)\). Take \(\chi(z)\) to be the order of \((i,j,k)\),
+so \(\chi(z)\) is \(+1\) on the three cyclic permutations and
+\(-1\) on the others. Define
+\[
+ b_A(z)=\mathbb E_X q_A(rX-hz,X,rX+hz),\qquad
+ \lambda=h/r .
+\]
+Here the notation for \(q_A\) specifies the three observations.
+The function is odd, even for an arbitrary labeling. The
+displacement can be recovered from any pair of observations.
+Consequently \(b_A\) is accessible by linear tests on labeled
+**pair** laws, with no free three-point law.
+
+For the simplex one has
+\[
+ b_T(z)=\chi(z)
+ \int_0^{\lambda(\ell_j-\ell_i)(z)}
+ \int_0^{\lambda(\ell_k-\ell_j)(z)}
+                       \phi_{1/2}(u,v)\,dv\,du,                 \tag{CY7}
+\]
+where \(\phi_{1/2}\) is the joint standard normal density with
+correlation \(1/2\). Indeed the three reference labels maximize
+the affine lines
+\(\ell_l(X)+s\ell_l(z)\) successively at \(s=-\lambda,0,\lambda\).
+Maximizing slopes are nondecreasing. All labels occur precisely
+when \(j\) wins in the middle, \(i\) beats \(j\) on the left,
+and \(k\) beats \(j\) on the right, up to null sets. These are
+the stated rectangle conditions on
+\(u=(\ell_j-\ell_i)(X), v=(\ell_j-\ell_k)(X)\).
+Their covariance is \(1/2\) by the unit pair distances.
+In particular \(\int |b_T|\,d\gamma_2=W_T\).
+
+For any one candidate,
+\(\sup_{|\omega(z)|\le1} Q_\omega(A)=\int|b_A|\,d\gamma_2\).
+Every fixed sign gives a two-point test, and the displayed
+supremum is attained by signing the same conditional integral.
+In particular a worst nonsimplex witness satisfies, for every
+balanced planar competitor \(C\),
+\[
+ \int |b_A|\,d\gamma_2+
+       S_{\cos 2t}(C)-S_{\cos 2t}(A)
+                 < \alpha\int|b_T|\,d\gamma_2.                  \tag{CY8}
+\]
+This follows from (RR9) and the strictly positive return
+probability of that witness. Choosing the better of \(T,A\)
+and a priced assignment to the doubled-angle scores is allowed.
+No doubled-angle optimality assumption enters (CY8). The strict
+sign is a property of the whole assignment, including the
+common labeling of all conditional tests.
+
+There is also a direct formula for the loss before optimization.
+For \(l,m\in\{0,1,2\}\) put
+\(P^-_{lm}=\Pr\{\ell_{a_l}(Z)>\ell_{a_m}(Z)\}\).
+Then for the fixed sign \(\chi\)
+\[
+       B_\chi(A)=4P^-_{12}-2P^-_{02}\le 72 L_r(A;T)
+                              \qquad(r\ge .899).                 \tag{CY9}
+\]
+To see this, write \(d_{lm}=\operatorname{sgn}
+(\ell_{a_m}(Z)-\ell_{a_l}(Z))\). In the three-label order,
+\(d_{01}+d_{12}-d_{02}=\chi(Z)q_A\) on every triple.
+The reversal probabilities of the two short steps coincide
+by \(Z\mapsto-Z\). Take expectations and apply (CY1).
+In particular \(2P^-_{12}-P^-_{02}\) is nonnegative.
+
+On the event in \(P^-_{12}\),
+\[
+ 0<h(\ell_{a_1}-\ell_{a_2})(Z)\le r\Delta_1+\Delta_2 .
+\]
+Thus the left side is at most \(2r\Delta_1\) or at most
+\(2\Delta_2\). In the first case condition on \(X_1\).
+There are two possible other labels and each scalar projection
+of \(Z\) has unit variance. In the second case condition on
+\(X_2\). The conditional covariance of \(Z\) is \(r^2I\)
+and there are again two possible other labels. The probability
+bounds are \(4r\phi(0)\Delta_1/h\) and
+\(4\phi(0)\Delta_2/(rh)\), respectively, each capped at one.
+Both coefficients of \(\Delta_l/h\) are greater than one.
+Since the one-point marginals agree,
+\[
+ 4P^-_{12}\le16\phi(0)(r+1/r)\mathbb E\min(1,\Delta_1/h).
+\]
+Use the score-gap estimate in (CY6) and
+\(16\phi(0)(1+.899^{-2})/.2<72\). This proves (CY9),
+which also bounds the loss of the optimized displacement test.
+
+A sufficient contradiction in the remaining angle range would
+be to control the shortfall of \(\int |b_A|\) from the explicit
+rectangle integral by the gain of one allowed competitor at
+twice the angle. A pointwise comparison of the integrands
+has not been established. The ellipse obstruction in (CY5)
+does not apply directly, since \(Z\) varies with the phase.
