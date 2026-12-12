@@ -12,27 +12,33 @@
 \DeclareMathOperator{\sgn}{sgn}
 \DeclareMathOperator{\pv}{p.v.}
 
-\title[Planar fractional perimeter cones]{Classification of planar fractional perimeter cones}
+\title[Planar fractional perimeter]{Minimal cones and interior regularity for planar fractional perimeter}
 \author{Roy van Rijn}
 \subjclass[2020]{49Q20, 35R11}
-\keywords{fractional perimeter, minimal partitions, planar cones, triple junctions}
+\keywords{fractional perimeter, minimal partitions, triple junctions, interior regularity, epiperimetric inequality}
 \date{}
 \hypersetup{
-  pdftitle={Classification of planar fractional perimeter cones},
+  pdftitle={Minimal cones and interior regularity for planar fractional perimeter},
   pdfauthor={Roy van Rijn}
 }
 
 \pdftrailerid{}
+\raggedbottom
 
 \begin{document}
 \begin{abstract}
 For every $0<s<1$, the nonconstant locally minimizing cones for the
 equal-weight fractional perimeter in the plane are two complementary
 half-planes and the $120^\circ$ triple junction. This answers a conjecture
-of Cesaroni and Novaga. The main step excludes cones with several sectors
-carrying the same phase. We retreat a narrowest sector and use convexity
-of the angular interaction kernel to control the sum of the variations
-on its two faces. A taper turns the strict gain into a bounded competitor.
+of Cesaroni and Novaga. The cone proof excludes repeated phases by
+estimating both faces of a sector together. We also prove full interior
+regularity for finite planar minimizing partitions. The interface is
+smooth except at isolated triple points, where exactly three
+$C^{1,\alpha}$ arcs meet at $120^\circ$ and the labelled tangent is
+unique. The junction proof splits the spherical data of the weighted
+extension into a homogeneous part controlled by angular concavity and a
+zero-trace remainder that can be damped radially. The resulting
+extension energy excess decays as $O(r^s)$.
 \end{abstract}
 \maketitle
 
@@ -57,9 +63,10 @@ perimeter is the ordered cut
  K_s(z)=|z|^{-2-s}.
 \end{equation}
 This is the sum of the phase perimeters in \cite[(1)--(2)]{CN}.
-Local minimality means minimality of \eqref{eq:cut} in every ball
-among labellings agreeing with $U$ outside it, with no volume
-constraints. A cone is a labelling invariant under dilations about
+Local minimality in an open set $\Omega$ means minimality of
+\eqref{eq:cut} in every ball compactly contained in $\Omega$ among
+labellings agreeing with $U$ outside the ball, with no volume
+constraints. For global local minimality we take $\Omega=\R^2$. A cone is a labelling invariant under dilations about
 a vertex, which we take to be the origin.
 
 \begin{theorem}\label{thm:classification}
@@ -67,6 +74,24 @@ For each $0<s<1$, a nonconstant planar cone with finitely many labels
 locally minimizes the equal-weight fractional perimeter if and only if,
 up to rigid motion and relabelling, its nonempty phases are two
 complementary half-planes or three sectors of opening $120^\circ$.
+\end{theorem}
+
+For each phase let $E_i^\circ$ denote the open set of points of
+$\Omega$ with a neighbourhood on which $U=i$ almost everywhere.
+The interior interface is the union of their relative boundaries
+in $\Omega$.
+
+\begin{theorem}\label{thm:regularity}
+Let $0<s<1$ and let $U$ be a locally minimizing finite labelling in an
+open set $\Omega\subset\R^2$. The open phase representatives
+$E_i^\circ$ agree with the phases in $\Omega$ up to null sets. The
+interior interface is locally a smooth embedded curve except at a
+relatively closed, locally finite set of points. Near each exceptional
+point exactly three phases occur and the interface consists of three
+embedded $C^{1,\alpha}$ arcs, smooth away from their common endpoint.
+Their tangent rays make angles of $120^\circ$, and the labelled tangent
+partition is unique. The exponent $\alpha>0$ can be chosen to depend
+only on $s$.
 \end{theorem}
 
 A phase can occupy several sectors in the definition of a cone. The
@@ -85,12 +110,32 @@ old vertex, so homogeneity then gives a strict gain. This comparison
 uses only the label at each exterior direction and applies to any
 number of repeated sectors.
 
-The regularity theorem of Gabard and Millot gives the finite-sector
-reduction for arbitrary measurable minimizing cones with at least
-three phases \cite[Theorem~1.4]{GM}. The two-phase classification is
-due to Savin and Valdinoci \cite[Theorem~1]{SV}. We first prove
-necessity. For completeness, we give a proof of tripod minimality
+Gabard and Millot's partial regularity theorem gives the finite-sector
+reduction for minimizing cones with at least three phases
+\cite[Theorems~1.4 and 5.24]{GM}. The two-phase classification is due
+to Savin and Valdinoci \cite[Theorem~1]{SV}. We prove tripod minimality
 by fiber rearrangement and reflection.
+
+Cesaroni and Novaga proved smoothness off a discrete singular set
+for planar Dirichlet-minimizing clusters \cite[Theorem~2.6]{CN}.
+Theorem~\ref{thm:regularity} describes the interface at those singular
+points. The cone classification and the compactness theory of
+\cite{GM} force every singular blow-up to be a tripod.
+Compactness gives three separate arms on each small annulus, but
+the tangent tripod could a priori depend on the sequence of radii.
+We control the orientation by comparing fillings of a hemisphere.
+For the three labels along its equator, the homogeneous extension
+has energy at most that of the regular tripod. This is a concavity
+inequality for the energy of the three angular intervals. The
+remaining spherical data vanish on the equator and can be damped
+radially, improving the energy by a fixed fraction. The resulting
+decay controls the motion of the extensions across scales and gives
+H\"older continuity of the tangent of each arm up to the junction.
+Epiperimetric estimates also yield junction regularity for local
+harmonic maps into trees and spectral partitions
+\cite[Theorems~1.3, 1.6 and 1.7]{OV}, where the tangent maps have degree $3/2$.
+Here the filling uses degree-zero extensions and the simplex constraint
+on the flat trace.
 
 \section{Sector reduction and stationarity}
 
@@ -112,13 +157,14 @@ including their overall factor $1/2$. Our finite-cut labelling is
 therefore in their class $\mathcal A_m(B_2)$ and satisfies their
 minimality condition (1.26).
 
-Their theorem gives a smooth interface off a locally finite set.
+In dimension two their exceptional stratum is countable
+\cite[Theorem~5.24]{GM}, and the interface is smooth elsewhere.
 Take the open representatives, consisting of points with a
 neighbourhood on which the phase is full almost everywhere. These
 agree locally with the phases up to null sets. Their boundaries and
 the property of being smooth near an interface point are invariant
 under dilations. Any nonsmooth point on the unit circle would
-generate a segment of nonsmooth points within $B_2$, a contradiction.
+generate a segment of nonsmooth points within $B_2$, contradicting countability.
 The smooth interface is transverse to the unit circle because its
 tangent direction is radial. Thus the closed intersection with the
 circle is discrete and finite. Each sector between successive
@@ -215,9 +261,11 @@ Write $p_\pm=R(\cos\theta,\pm\sin\theta)$, so that
 \[
  R=(r^2+t^2+2rt\cos a)^{1/2},\qquad 0\le\theta\le a.
 \]
-Let $D(\theta)$ be the sum of the two discrepancies, reference
-potential minus actual potential, evaluated at the two unit vectors
-of arguments $\pm\theta$. Homogeneity and stationarity at $t=0$ give
+Let $D(\theta)$ be the sum of the two integrals over $S^c$ of the
+reference minus actual potential integrands, with the kernel evaluated
+at the unit vectors of arguments $\pm\theta$. The integrand difference
+vanishes near the evaluation directions where they meet $S^c$.
+Homogeneity and stationarity at $t=0$ give
 \begin{equation}\label{eq:discrepancy}
  d_+(t,r)+d_-(t,r)=2H r^{-s}-R^{-s}D(\theta),
  \qquad D(a)=2H .
@@ -394,7 +442,7 @@ $K_s$. For an integrable ball indicator kernel $K$, if two labellings
 agree off a bounded set, the relative difference of their cuts
 over all ordered pairs is absolutely convergent and equals the
 difference in any ball containing the changes. Extra labels can
-be merged into one of the reference labels, which decreases the
+be merged into one of the reference labels, which does not increase the
 cut. For the half-plane, the signed difference with sign given by
 the order of the normal coordinates bounds the absolute difference
 of the two binary indicators from below. It agrees with the cut
@@ -462,6 +510,350 @@ localized cut in the layer-cake representation of $K_s$. Integrating
 the ball-kernel inequalities gives the fractional comparison and
 completes the proof of Theorem~\ref{thm:classification}.
 
+\section{Three arcs on each small annulus}\label{sec:annuli}
+
+For the proof of Theorem~\ref{thm:regularity}, encode the label $i$ by a vertex $b_i$ of a centered
+regular simplex of side length one. The trace $u=\sum_i b_i\one_{E_i}$ has
+fractional quadratic energy proportional to the equal-weight perimeter.
+Use the Poisson extension $V$ of order $s/2$ on $\{z>0\}\subset\R^3$
+with weight $z^a$, where $a=1-s$. We use the squared-gradient energy
+without a normalizing constant. The convention for the fractional
+partition in Gabard and Millot is half our ordered cut, at their order $s/2$.
+The ratio of maximum to minimum off-diagonal tension is $1$. Their
+hypotheses apply on every interior ball. A single phase has no interface.
+If the label set has two elements, one may add an empty label before
+applying results formulated for at least three. Merging this label into one
+of the old ones does not increase the cut of any competitor.
+
+By \cite[Corollary~5.6]{GM} the open phase representatives agree with the
+phases almost everywhere. By \cite[Lemmas~5.11, 5.13 and 7.12]{GM} every vanishing sequence
+of radii at an interior point has a subsequence whose extension blow-ups
+converge strongly on bounded half-balls in the weighted $H^1$ norm to a
+degree-zero extension. The traces converge locally in $L^1$ to a minimizer
+in the unit disk. At each fixed positive height, local trace convergence,
+uniform boundedness and the integrable Poisson tail give convergence of
+the rescaled Poisson integrals. Hence each limiting extension is the
+Poisson extension of its tangent trace. Homogeneity and scaling give
+minimality under every bounded change by shrinking the support into the
+unit disk. At an interface
+point the limit is nonconstant by \cite[Remark~5.20]{GM}. If a tangent is a
+two-half-plane partition, its Poisson extension is translation invariant
+along the boundary line, so its spine has dimension one by \cite[Lemma~5.18]{GM}.
+The point belongs to the regular set of \cite[(5.30)]{GM}, and the proof of \cite[Theorem~1.4]{GM}
+makes its interface smooth. Thus at every
+singular point all tangent traces are tripods by Theorem~\ref{thm:classification}.
+
+Translate a singular point to the origin and use the fixed scaled annulus
+$1/4<|x|<4$. Along any subsequence converging to a tripod, take a ball of
+fixed small radius $d$ centered at a point of one of its rays in a compact
+subannulus. Use the radius $d$ small enough that the concentric ball of
+radius $4d$ meets just the two incident sectors. Their sizes and $d$ can
+be chosen uniformly along the compact portions of the rays. The other
+phases have masses tending to zero in the large ball. Non-infiltration
+from \cite[Proposition~7.1]{GM} removes them in the ball of radius
+$2d$. By \cite[Lemma~7.9]{GM}, for either remaining phase $E$ and every $F$
+agreeing with $E$ outside the ball $D$ of radius $d$, the single-set
+fractional perimeter satisfies
+\[
+ {\rm Per}_s(E;D)\le {\rm Per}_s(F;D)+\Lambda |E\mathbin{\triangle} F|,
+ \qquad \Lambda=\int_{|y|>d}|y|^{-2-s}\,dy .
+\]
+Indeed, for equal tensions the forcing term in their comparison is
+the potential of the union of the absent phases, which is bounded on
+$D$ by $\Lambda$. This is the scalar comparison of
+\cite[Definition~1.1]{DVV}. After scaling a concentric subball of
+radius $\rho<d$ to unit radius, its constant is $\rho^s\Lambda$.
+
+On the entire compact subannulus, strong extension convergence gives
+Hausdorff convergence of the interfaces by \cite[Corollary~5.10]{GM}.
+Thus in the rescaled subball the boundary lies in a slab of width
+tending to zero about the limiting line. This supplies the unit-ball
+slab condition in \cite[Theorem~1.4]{DVV} at fixed $\rho^s\Lambda$.
+The estimates in the proof via \cite[Theorem~2.18]{DVV}
+\cite[\S2.6, (2.79) and the ensuing normal estimate]{DVV} give uniform
+$C^{1,\beta}$ control on smaller patches for any fixed $0<\beta<s$.
+Here the single-graph conclusion can also be seen from those estimates.
+For a slab of width tending to zero, the normals approach the normal of
+the limiting line. Indeed, the uniform tangent-plane estimate, tested
+at a fixed small separation along the limiting line using Hausdorff
+convergence, bounds the tilt by a constant times that separation to
+the power $\beta$, plus a term tending to zero. Two boundary points
+on the same short vertical segment in a thinner cylinder would
+violate the same estimate, since their separation is at most the slab
+width. A boundary point exists on each such segment because the two
+faces of the cylinder have different labels, as follows from $L^1$
+convergence and the absence of boundary away from the slab. The resulting
+graphs converge in $C^1$ by the uniform $C^{1,\beta}$ bounds. At a
+point of one of these graphs the two incident phases have a half-plane
+tangent, so the regular-set argument above gives smoothness there.
+
+Cover the pieces of the three rays at radii in $[1/2,2]$ by finitely
+many such patches, extending them slightly beyond those radii. Away
+from the patches, interface convergence excludes any additional
+boundary. Transversality to the circles and the graph description imply
+that each circle of those radii meets the approximating interface in
+exactly three points, one near each ray. Each arm is a graph in the
+radial coordinate, with uniform $C^{1,\beta}$ bounds for its angle
+function on the rescaled interval $[1/2,2]$. Between the intersection
+points the three labels are those of the limiting tripod, in cyclic
+order. If the annular conclusions failed at arbitrarily small scales,
+extract a sequence at those scales and apply the above argument to
+its tripod limit. Thus they hold on every sufficiently small annulus.
+In particular, the circles about the original point all have
+three consecutive single arcs of distinct labels. On overlapping
+annuli each branch is identified by its pair of adjacent labels.
+This gives a punctured neighbourhood with three smooth radial graphs
+ending at the vertex and only three phases. It also isolates the
+singular point. The regular part of the interface is relatively open
+in the interface, which is relatively closed in $\Omega$. Hence the
+singular set is relatively closed and locally finite in $\Omega$.
+
+\section{The cone part of the spherical energy}\label{sec:angular}
+
+Put $d=2-s=1+a$ and $S=S^2_+$. For a spherical map $f$ abbreviate
+\[
+ A(f)=\int_S\omega_3^a|\nabla_Sf|^2\,d\omega,\qquad
+ M(f)=\int_S\omega_3^a |f|^2\,d\omega .
+\]
+Let $u_c$ be the degree-zero trace of a finite sector partition, and
+$w$ the restriction of its Poisson extension to $S$. The extension is
+degree zero by scaling of the Poisson kernel. The local energy is finite,
+since sectors have finite fractional perimeter on bounded sets for
+$s<1$. For example, the measure of points with a possible change of label
+under a displacement of length $t$ is $O(t)$ in a fixed ball for $0<t<1$
+by the strip estimate along the finitely many rays. Thus
+$A(w)$ is finite and the normalized energy of the extension in a
+half-ball equals $A(w)/d$. The extension equation shows that $w$ is
+orthogonal in $A$ to every weighted $H^1(S)$ map of zero equatorial
+trace. To see this, multiply such a test function by a smooth radial
+cutoff supported in an annulus and use the extension equation with
+zero flat trace. The radial part vanishes by homogeneity.
+
+We also have an angular formula for $A(w)$. In the weak
+Dirichlet-to-Neumann identity \cite[\S2.2]{GM} use a test extension
+$\eta(|X|)w(X/|X|)$ for a smooth compact radial cutoff $\eta$ supported
+away from zero. Its trace is $u_c(x)\eta(|x|)$. The weighted bulk pairing
+is $A(w)\int_0^\infty\eta(r)r^{1-s}\,dr$. On the boundary the common
+norm of the simplex vertices gives the identity
+\[
+ (u_c(x)-u_c(y))\cdot
+ (\eta(|x|)u_c(x)-\eta(|y|)u_c(y))
+ =\tfrac12(\eta(|x|)+\eta(|y|))|u_c(x)-u_c(y)|^2.
+\]
+The weak formula extends to this compactly supported Sobolev test by
+the trace identity. The symmetric pairing is absolutely convergent,
+by boundedness and the sector strip estimate. Radial integration
+therefore gives
+\[
+ A(w)=c_s\int_0^{2\pi}\int_0^{2\pi}
+         k(\varphi-\theta)|u_c(e^{i\theta})-u_c(e^{i\varphi})|^2
+             \,d\varphi\,d\theta,
+\]
+with a positive constant $c_s$ and the $2\pi$-periodic kernel of
+Lemma~\ref{lem:convex}. The kernel is even,
+positive away from multiples of $2\pi$, and $O_s(|t|^{-1-s})$ at
+zero. For the last bound split $\rho$ into $[1/2,2]$ and its
+complement and use
+$1+\rho^2-2\rho\cos t=(1-\rho)^2+2\rho(1-\cos t)$.
+
+If the equatorial trace has three distinct labels on single intervals of
+lengths $\ell_i$, the formula is $A(w)=c_s\sum_i J(\ell_i)$ with
+\[
+ J(\ell)=\int_0^\ell\int_\ell^{2\pi} k(y-x)\,dy\,dx .
+\]
+The function $J$ is concave. For the bounded continuous truncation
+$k_N=\min(k,N)$, differentiation of the corresponding $J_N$
+gives $J_N'(\ell)=\int_0^{2\pi-\ell}k_N(t)\,dt-\int_0^\ell k_N(t)\,dt$ and
+$J_N''(\ell)=-2k_N(\ell)\le 0$ by symmetry. The $J_N$ converge
+pointwise by monotone convergence and finiteness of $J$: at each
+interval endpoint the near-diagonal crossing integral is integrable
+because $s<1$. Jensen's inequality, since $\sum_i\ell_i=2\pi$, gives
+\begin{equation}\label{eq:angular-bound}
+A(w)\le A(w_Y),
+\end{equation}
+where $w_Y$ is the spherical extension of the $120^\circ$ tripod.
+In particular the bound requires neither a choice of orientation
+nor a smallness bound on the three openings.
+
+\section{Radial filling and decay of the excess}\label{sec:decay}
+
+For an angular map $h$ with zero equatorial trace, the sharp inequality
+\begin{equation}\label{eq:sphere-gap}
+A(h)\ge 2s M(h)
+\end{equation}
+follows from the positive function $t^s$ in the height coordinate
+$t=\omega_3\in(0,1)$. In these coordinates the area element is
+$dt\,d\theta$ and the coefficient of $|\partial_t h|^2$ in $A(h)$
+is $p(t)=t^a(1-t^2)$. The function $w_0(t)=t^s$ satisfies
+$-(p w_0')'=2s\,t^a w_0$. On a truncated interval, integration by parts
+gives
+\[
+ \int p|h_t|^2-2s\int t^a|h|^2
+ =\int p w_0^2 |(h/w_0)'|^2+
+       [p(w_0'/w_0)|h|^2] .
+\]
+The upper endpoint term is nonnegative. At $t=\varepsilon$ the
+zero trace and Cauchy--Schwarz give
+$\varepsilon^{-s}|h(\varepsilon,\theta)|^2
+ \le C\int_0^\varepsilon p|h_t|^2\,dt$ for $\varepsilon<1/2$.
+The integrated lower endpoint term tends to zero. Passing to the
+endpoints and adding the nonnegative angular derivative term proves \eqref{eq:sphere-gap}.
+The function $t^s$ attains equality.
+
+At a singular point define
+\[
+ \Theta(r)=r^{-d}\int_{B_r^+}z^a|\nabla V|^2\,dX,\qquad
+ \Theta_Y=A(w_Y)/d,\qquad e(r)=\Theta(r)-\Theta_Y .
+\]
+By extension monotonicity \cite[Lemma~5.3]{GM} and the tripod blow-ups,
+$\Theta(r)\downarrow\Theta_Y$ as $r\downarrow0$, so $e\ge0$. At almost
+every sufficiently small $r$, the spherical restriction $v_r=V(r\,\cdot)$
+lies in weighted $H^1(S)$ and its equatorial trace is the circular
+restriction of $u$. This follows by slicing on annuli and continuity of
+the weighted trace on spherical patches at the equator. Equivalently,
+approximate $V$ by smooth maps in a fixed weighted annulus, then take
+a subsequence converging in the angular weighted Sobolev norm and in
+the flat trace norm for almost every radius. By Section~\ref{sec:annuli} this circular trace
+has three intervals. Let $w$ be the spherical Poisson extension of the
+degree-zero trace with those intervals, and set $h=v_r-w$. The cone
+filling with boundary values $v_r$ has normalized energy
+\[
+ \Theta_{\rm cone}(r)=\frac{A(v_r)}d=\frac{A(w)+A(h)}d
+\]
+by orthogonality. Instead fill the half-ball by
+\[
+ W(\rho\omega)=w(\omega)+(\rho/r)^s h(\omega),
+                 \qquad 0<\rho<r .
+\]
+This matches $V$ on the spherical face, has discrete trace on the
+flat disk because $h$ has zero trace, and has finite weighted energy.
+It can be glued to $V$ outside the half-ball by matching the trace
+at $\rho=r$.
+
+The local comparison for this extension follows from
+minimality of the original partition. If $W=V+\Phi$ with $\Phi$ compactly
+supported in the closed half-space and its flat trace change $f$ supported
+in an interior comparison ball, expand the energy difference into
+$2\int z^a\nabla V\cdot\nabla\Phi+\int z^a|\nabla\Phi|^2$.
+By the Dirichlet-to-Neumann formula \cite[\S2.2]{GM}, the first term
+is twice the fractional mixed pairing of $u$ and $f$ times the
+extension normalization. The second is bounded below by the energy
+of the Poisson extension of $f$, which equals its fractional
+seminorm squared times that same normalization. The resulting lower
+bound is the normalized difference of the two trace energies, since
+the data agree off the support of $f$. It is nonnegative for a
+simplex-valued competitor. The energy comparison holds in a half-ball
+whose closed flat disk is contained in an interior comparison ball.
+
+Compute the normalized energy of $W$ by integrating in the radial
+variable. By \eqref{eq:sphere-gap}, and using $d+2s=2+s$, it is
+\[
+ \frac{A(w)}d+\frac{A(h)+s^2 M(h)}{d+2s}
+ \ \le\ \frac{A(w)}d+\frac12 A(h).
+\]
+Subtract $\Theta_Y$ and use \eqref{eq:angular-bound}. Minimality of $V$ now gives the
+epiperimetric inequality
+\begin{equation}\label{eq:epiperimetric}
+e(r)\le (1-s/2)(\Theta_{\rm cone}(r)-\Theta_Y).
+\end{equation}
+Indeed, the cone part $A(w)/d-\Theta_Y$ is nonpositive, and
+$\tfrac12=(1-s/2)/d$.
+
+Differentiating the ball energy at almost every $r$ gives
+\[
+ r\Theta'(r)=A(v_r)+r^2 M(\partial_r v_r)-d\Theta(r)
+             \ \ge\ d(\Theta_{\rm cone}(r)-\Theta(r)).
+\]
+Combining this with \eqref{eq:epiperimetric} and using $d=2(1-s/2)$ yields
+$r e'(r)\ge s e(r)$. Since $e$ is locally absolutely continuous on
+the positive radius interval, it follows that $r^{-s}e(r)$ is
+nondecreasing. In particular
+\begin{equation}\label{eq:decay}
+e(r)\le C r^s
+\end{equation}
+for all sufficiently small $r$. This uses both the discrete trace
+constraint in the choice of $W$ and the equal weights in \eqref{eq:angular-bound}.
+
+\section{The labelled tangent and the regularity of the arcs}\label{sec:tangent}
+
+The extension monotonicity identity gives
+\[
+ \Theta(R)-\Theta(r)=2\int_r^R t\, M(\partial_t v_t)\,dt .
+\]
+For $R/2\le t\le R$, Cauchy--Schwarz gives
+\[
+ M(v_R-v_t)^{1/2}
+ \le (\log 2)^{1/2}\Big(\int_{R/2}^R
+                  \rho\, M(\partial_\rho v_\rho)\,d\rho\Big)^{1/2}
+ \le C R^{s/2}
+\]
+by \eqref{eq:decay}. Summing these bounds on dyadic intervals
+shows that $v_r$ converges in weighted spherical $L^2$ to a single
+$w_*$, with $M(v_r-w_*)^{1/2}=O(r^{s/2})$. Any subsequential tangent
+extension from Section~\ref{sec:annuli}
+has spherical restriction $w_*$, by convergence on annuli. Therefore
+$w_*$ is the extension of a unique labelled tripod trace $u_*$.
+
+Here is a quantitative passage from the extension to the planar
+interfaces. Set $Z_r(X)=V(rX)-w_*(X/|X|)$. Radial integration
+of the spherical estimate gives
+$\int_{B_4^+}z^a|Z_r|^2=O(r^s)$. Its weighted gradient energy
+on $B_4^+$ is uniformly bounded by extension monotonicity and the
+finite cone energy. For $0<\eta<1$, compare the trace at $z=0$
+with the values at heights in $(\eta/2,\eta)$. Vertical
+Cauchy--Schwarz and weighted averaging give
+\[
+ \int_{B_2} |Z_r(x,0)|^2\,dx
+ \le C\eta^{-(1+a)}\int_{B_4^+}z^a|Z_r|^2\,dX
+       +C\eta^{1-a}\int_{B_4^+}z^a|\partial_z Z_r|^2\,dX .
+\]
+Indeed, the vertical difference squared is bounded by
+$(\int_0^\eta z^{-a}\,dz)\int_0^\eta z^a|\partial_z Z_r|^2\,dz$.
+Taking $\eta=r^{s/2}$ bounds the left side by $C r^{s^2/2}$.
+The squared distance between distinct simplex vertices is one, so
+this is a bound on the area where the rescaled labelling disagrees
+with its labelled tangent tripod.
+
+Annular graph convergence from Section~\ref{sec:annuli} is now to this fixed tripod.
+Write its three ray angles as $\theta_i^*$ and the angle of the
+$i$th arc at radius $r$ as $\theta_i(r)$, using continuous angle
+branches near $\theta_i^*$. On the scaled annulus the angular widths of
+the three mislabelled strips on a circle are
+$|\theta_i(rt)-\theta_i^*|$. Thus the functions
+$f_{i,r}(t)=\theta_i(rt)-\theta_i^*$ have $L^1([1/2,2])$ norm
+$O(r^{s^2/2})$ by the area estimate. Their $C^{1,\beta}$ norms
+there are uniformly bounded. On a smaller interval containing
+$1$, a uniform Lipschitz bound gives
+$\|f\|_\infty\le C\|f\|_1^{1/2}$ for small $\|f\|_1$.
+A difference quotient and the uniform $\beta$-H\"older bound on
+$f'$ give $\|f'\|_\infty\le C\|f\|_\infty^{\beta/(1+\beta)}$
+on a further slightly smaller interval. In particular with
+$\lambda=s^2\beta/(4(1+\beta))>0$,
+\begin{equation}\label{eq:angles}
+|\theta_i(r)-\theta_i^*|+r|\theta_i'(r)|
+                              \le C r^\lambda .
+\end{equation}
+
+Parametrize the arc by $\gamma_i(r)=r e^{i\theta_i(r)}$ and
+$\gamma_i(0)=0$. Equation~\eqref{eq:angles} gives $\gamma_i'(0)=e^{i\theta_i^*}$
+and $|\gamma_i'(r)-\gamma_i'(0)|\le C r^\lambda$. The derivatives
+in normalized radius have uniform $\beta$-H\"older bounds on
+rescaled annuli. For positive comparable radii $r,t$,
+\[
+ |\gamma_i'(r)-\gamma_i'(t)|
+ \le C\min\{r^\lambda,(|r-t|/r)^\beta\},
+ \qquad r/2\le t\le 2r .
+\]
+Interpolate the two terms with
+$\alpha=\lambda\beta/(\lambda+\beta)$ to obtain a bound
+$C|r-t|^\alpha$. For noncomparable radii the estimates relative
+to the endpoint give the same conclusion directly. Choosing,
+for instance, $\beta=s/2$ gives an exponent depending only
+on $s$. These radial parametrizations have nonzero derivative
+and are embedded. The endpoint directions are the three rays of the
+labelled tangent partition, and hence form $120^\circ$ angles.
+This proves Theorem~\ref{thm:regularity}.
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -480,10 +872,22 @@ A.~Cesaroni and M.~Novaga,
 Nonlinear Anal. \textbf{199} (2020), 111945.
 \href{https://arxiv.org/abs/1910.03429}{arXiv:1910.03429}.
 
+\bibitem{DVV}
+S.~Dipierro, E.~Valdinoci and R.~Villa,
+\emph{On non-local almost minimal sets and an application to the
+non-local Massari's problem},
+\href{https://arxiv.org/abs/2411.07727v2}{arXiv:2411.07727v2} (2025).
+
 \bibitem{GM}
 T.~Gabard and V.~Millot,
 \emph{Fractional multi-phase transitions and nonlocal minimal partitions},
-\href{https://arxiv.org/abs/2506.20226}{arXiv:2506.20226v1} (2025).
+\href{https://arxiv.org/abs/2506.20226v1}{arXiv:2506.20226v1} (2025).
+
+\bibitem{OV}
+R.~Ognibene and B.~Velichkov,
+\emph{Structure of the free interfaces near triple junction singularities
+in harmonic maps and optimal partition problems},
+\href{https://arxiv.org/abs/2412.00781v1}{arXiv:2412.00781v1} (2024).
 
 \bibitem{Pag}
 V.~Pagliari,

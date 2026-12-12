@@ -1,25 +1,25 @@
 {
   "edition": {
     "pdf": "planar-fractional-perimeter-cones.pdf",
-    "pdf_sha256": "fcf45fa82394309792011ea72a2ca8816c581a656f98bf17aef29d76c9ec4533",
-    "source_sha256": "0555d0c403f2e5135eeaa93f6bee7fb23671689c97e2245e9043dca8a4a950c6",
-    "archive_sha256": "0f32dc0b2935d66da09a2ced14eff0e438250c748d0cdedd748e3ad642ea0392",
-    "pages": 6
+    "pdf_sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513",
+    "source_sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
+    "archive_sha256": "9f29bbeed9f858944187951846642355e48f9c0183c17d6d5d3f1882a830378d",
+    "pages": 11
   },
-  "scope": "Theorem 1 is the full equal-weight planar cone classification for finite partitions and 0<s<1. The proof uses no numerical tests.",
+  "scope": "Theorem 1 classifies all nonconstant equal-weight finite planar minimizing cones for 0<s<1. Theorem 2 gives full interior regularity for finite planar local minimizers with the same equal-weight kernel and free volumes. Section 8 proves O(r^s) extension energy decay at each junction. The proofs use no numerical tests.",
   "source_aware_review": {
-    "reviewer": "OpenAI Codex",
-    "outcome": "Traced the proof from measurable minimizers through sector reduction, stationarity, the paired angular estimate, the finite-cut identity and taper, and the two minimality arguments.",
+    "reviewer": "OpenAI Codex with a separate internal mathematical reviewer",
+    "outcome": "Rechecked the finite-sector reduction, stationarity, paired angular estimate, exact cut identity, taper and minimizing comparisons. A source-aware reviewer reconstructed the annular two-phase flatness and three branches, the angular energy and zero-trace gap, the admissible radial filling and power decay, and the trace and interpolation estimates for the unique labelled tangent and C^{1,alpha} arcs. The manuscript now spells out the scalar comparison and smoothness of the annular arms and attributes the known partial interior conclusions to Cesaroni and Novaga.",
     "primary_references": [
       {
         "reference": "Cesaroni–Novaga, arXiv:1910.03429v3",
-        "inspected": "(1)–(2), Definition 2.4, Definition 3.1, Theorem 3.4 and Remark 3.5",
-        "application": "Equal-weight cut, bounded-perturbation comparison, and the near-one classification and conjecture."
+        "inspected": "(1)–(2), Definition 2.4, Theorem 2.6, Definition 3.1, Theorem 3.4 and Remark 3.5",
+        "application": "Equal-weight cut, bounded-perturbation comparison, planar partial interior regularity, and the near-one classification and conjecture."
       },
       {
         "reference": "Gabard–Millot, arXiv:2506.20226v1",
-        "inspected": "(1.19)–(1.21), (1.26), Theorem 1.4, Corollary 5.6 and the open representative convention",
-        "application": "Use their order s/2, simplex tensions and a ball. Their geometric energy is half the ordered cut in the manuscript."
+        "inspected": "§2.2, (1.19)–(1.21), (1.26), (5.30), Theorems 1.4 and 5.24, Lemmas 5.3, 5.11, 5.13, 5.16, 5.18, 7.9 and 7.12, Corollaries 5.6 and 5.10, Remark 5.20 and Proposition 7.1",
+        "application": "Use order s/2 and unit simplex tensions. Covers the sector reduction, smooth regular set, weighted Poisson identity and monotonicity, compactness of minimizing blow-ups, annular interface convergence, non-infiltration and scalar almost-minimality."
       },
       {
         "reference": "Savin–Valdinoci, arXiv:1202.0973v1",
@@ -35,35 +35,45 @@
         "reference": "Pagliari, arXiv:1905.00623",
         "inspected": "Half-plane sign calibration",
         "application": "Attribution for the scalar comparison, which is derived in Section 5."
+      },
+      {
+        "reference": "Dipierro–Valdinoci–Villa, arXiv:2411.07727v2",
+        "inspected": "Definition 1.1, Theorems 1.4 and 2.18 and proof §2.6, including (2.79) and the normal estimate",
+        "application": "The rescaled scalar comparison has uniform constant rho^s Lambda. The boundary lies in a vanishing slab. The tangent estimates give a single C^{1,beta} graph with uniform bounds in each smaller ray patch."
+      },
+      {
+        "reference": "Ognibene–Velichkov, arXiv:2412.00781v1",
+        "inspected": "Theorems 1.3, 1.6 and 1.7",
+        "application": "Context for the epiperimetric method in local harmonic maps into trees and spectral partitions."
       }
     ],
-    "priority": "The closest located classification is Cesaroni–Novaga's near-one theorem. The paper ascribes that theorem and the conjecture to them and makes no wider priority claim."
+    "priority": "Cesaroni and Novaga prove the cone classification near s=1 and conjecture it throughout (0,1). Their partial interior theorem gives smoothness off a discrete planar singular set. The additional conclusions here describe the three local phases, unique labelled tangent and junction geometry for every s. Ognibene and Velichkov treat a different functional with 3/2-homogeneous tangent maps."
   },
   "pdf_only_review": {
-    "reviewer": "Isolated OpenAI Codex reviewer",
+    "reviewer": "Fresh isolated OpenAI Codex reviewer",
     "status": "completed and rechecked",
-    "supplied_context": "The first compiled PDF and the five questions from the repository paper guide, then the revised PDF for recheck. The reviewer did not consult the manuscript source, repository, chat history or external papers.",
-    "initial_pdf_sha256": "1cae988314aa2413917cbe3ccaa5812b95df7a4edb3b16b92cbe9b1354569e4d",
-    "rechecked_pdf_sha256": "fcf45fa82394309792011ea72a2ca8816c581a656f98bf17aef29d76c9ec4533",
+    "supplied_context": "Only the isolated compiled manuscript PDF and the five reader questions, followed by the revised isolated PDF. The reviewer consulted no source, workspace documents, conversation history or cited papers.",
+    "initial_pdf_sha256": "a2d1d46d402519c92cb01d7c89a3fa5cb08a01b74845148f458247d863a142ad",
+    "rechecked_pdf_sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513",
     "answers": {
-      "contribution": "The full-order classification, with exclusion of repeated-label narrowest sectors as the main innovation.",
-      "mechanism": "Summing the two discrepancy potentials gives monotonicity via angular convexity. Stationarity calibrates the endpoint, the increase in radius yields a strict gain, and tapering gives a bounded better competitor.",
-      "hardest_step": "Lemma 1, Table 1 and (3)–(4) on pp. 3–4. The technical bridge is the exact identity (5) and taper estimate (6) on pp. 4–5.",
-      "limitations": "Planar conical finite-label partitions, equal weights, the fractional power kernel and free volumes. The cutoff uses 0<s<1.",
-      "verification_obstacles": "The regularity and two-phase theorem statements and the cited rearrangement inequality require consultation of the cited papers."
+      "contribution": "The full-order classification and the interior structure of finite planar minimizing partitions, with three C^{1,alpha} arcs, a unique labelled tangent and O(r^s) energy decay at each junction.",
+      "mechanism": "The paired discrepancy bound and taper exclude a narrow sector. For junctions, the angular energy is maximized at equal openings, and radial damping of the zero-trace correction gives a summable change of extension across scales.",
+      "hardest_step": "The angular discrepancy and bounded comparison in Sections 3–4. In the regularity proof, the graph reduction in Section 6 and the spherical split and radial filling in Sections 7–8, equations (7)–(10).",
+      "limitations": "Planar finite-label equal-weight partitions, the fractional power kernel, free volumes, 0<s<1 and interior regularity.",
+      "verification_obstacles": "The cited compactness, stratification, non-infiltration and scalar flatness results require primary-source checks. The first PDF left some comparison and convergence hypotheses implicit."
     },
     "revisions": [
-      "Present the tripod proof as included for completeness.",
-      "List all four pair-membership cases after equation (5).",
-      "Apply Tonelli separately to the two nonnegative cuts in a common enclosing ball in Section 5."
+      "Define the finite angular discrepancy by subtracting the integrands on the exterior.",
+      "Invoke interface convergence on the whole compact subannulus, give the normalized scalar almost-minimality bound and slab condition, and connect two-phase graph points to smoothness.",
+      "Require the flat trace change in the extension comparison to lie in one interior comparison ball."
     ],
-    "recheck": "The reviewer confirmed each revision and found no remaining material issue in the revised PDF. This was an internal reading."
+    "recheck": "The reviewer verified the exact revised hash, confirmed these changes and found no remaining material issue in the PDF-only reading. Primary-source checks were performed in the separate source-aware review."
   },
   "build": {
     "command": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=planar-fractional-perimeter-cones main.tex",
     "environment": "Ubuntu 24.04 WSL, TeX Live 2023/Debian, pdfTeX 1.40.25, latexmk 4.83, Poppler rendering",
-    "outcome": "Built both the retained source and a clean ZIP extraction. No unresolved references, LaTeX warnings or box warnings. The outputs were byte-identical.",
-    "visual_review": "Rendered all six pages at 108 dpi and inspected the final title, text, equations, figure, table, page breaks and references."
+    "outcome": "Built the retained source in a clean directory and built a clean extraction of the source-only archive. Both outputs matched the reviewed PDF byte for byte. The final compiler logs had no unresolved references, LaTeX warnings or box warnings.",
+    "visual_review": "Rendered and inspected all eleven pages at 108 dpi, including both theorem statements, the proof displays, the retreat diagram, the discrepancy table and the bibliography."
   },
   "assurance": {
     "numerical_proof_inputs": false,

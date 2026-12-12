@@ -1,8 +1,11 @@
-# Classification of planar fractional perimeter cones
+# Minimal cones and interior regularity for planar fractional perimeter
 
 The paper classifies nonconstant planar minimizing cones for the equal-weight
-fractional perimeter throughout \(0<s<1\). It gives the paired variation for
-repeated phases and proves that the two surviving partitions minimize.
+fractional perimeter throughout \(0<s<1\). It also proves full interior
+regularity for finite equal-weight planar minimizing partitions with free
+volumes. The junction proof gives three \(C^{1,\alpha}\) arcs meeting at
+\(120^\circ\), a unique labelled tangent and \(O(r^s)\) decay of the normalized
+extension energy excess.
 
 [Review PDF](planar-fractional-perimeter-cones.pdf) ·
 [Hexagon source ZIP](planar-fractional-perimeter-cones-hexagon-source.zip) ·
@@ -31,15 +34,18 @@ repeated phases and proves that the two surviving partitions minimize.
    this edition, and confirm the contributor credit and authority to deposit.
    Select the distribution license yourself. CC BY 4.0 follows earlier
    deposits.
-5. Check the compiled preview against the local PDF, including the theorem,
-   Figure 1, the angular discrepancy table and the bibliography. Confirm
+5. Check the compiled preview against the local PDF, including both theorems,
+   Figure 1, the angular discrepancy table, the junction energy estimates and
+   the bibliography. Confirm
    correctness, interest, citation accuracy, distribution rights, and the
    venue’s deposition terms before submitting. Use “Initial deposit” if a
    version note is requested.
 
 Hexagon accepts pdfLaTeX sources, links contributions to ORCID and screens
-deposits before publication. The Python diagnostic remains with the
-[research proof](../../research/plurality-stability/PLANAR_FRACTIONAL_CONES.md).
+deposits before publication. The analytic proofs and primary dependencies
+are also recorded in the research notes on
+[cone classification](../../research/plurality-stability/PLANAR_FRACTIONAL_CONES.md)
+and [interior regularity](../../research/plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md).
 [Hexagon’s official deposit and source requirements](https://hexagonmath.org/about)
 
 ## Build and verify

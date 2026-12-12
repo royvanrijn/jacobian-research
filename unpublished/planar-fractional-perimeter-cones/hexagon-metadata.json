@@ -4,8 +4,8 @@
   "requirementsUrl": "https://hexagonmath.org/about",
   "status": "prepared-locally",
   "fields": {
-    "title": "Classification of planar fractional perimeter cones",
-    "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The main step excludes cones with several sectors carrying the same phase. We retreat a narrowest sector and use convexity of the angular interaction kernel to control the sum of the variations on its two faces. A taper turns the strict gain into a bounded competitor.",
+    "title": "Minimal cones and interior regularity for planar fractional perimeter",
+    "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
     "authors": [
       {
         "name": "Roy van Rijn",
@@ -25,7 +25,9 @@
       "fractional perimeter",
       "minimal partitions",
       "planar cones",
-      "triple junctions"
+      "triple junctions",
+      "interior regularity",
+      "epiperimetric inequality"
     ],
     "aiSystems": [
       {
@@ -37,8 +39,8 @@
         "name": "Codex"
       }
     ],
-    "provenance": "OpenAI ChatGPT developed the paired sector variation and accompanying numerical diagnostics. OpenAI Codex audited the proof and its sources, drafted and edited the manuscript, and performed an isolated PDF-only reading.",
-    "comments": "6 pages, 1 figure.",
+    "provenance": "OpenAI ChatGPT and Codex assisted with the mathematical arguments, literature checks, exposition, proof review and numerical diagnostics. Codex prepared the source and carried out internal source-aware and isolated PDF-only reviews.",
+    "comments": "11 pages, 1 figure, 1 table.",
     "changeNote": "Initial deposit",
     "textOrigin": "Primarily AI-generated",
     "authorshipMode": null,
@@ -54,14 +56,14 @@
   "archive": {
     "file": "planar-fractional-perimeter-cones-hexagon-source.zip",
     "entryPoint": "main.tex",
-    "sha256": "0f32dc0b2935d66da09a2ced14eff0e438250c748d0cdedd748e3ad642ea0392",
+    "sha256": "9f29bbeed9f858944187951846642355e48f9c0183c17d6d5d3f1882a830378d",
     "texFileCount": 1,
     "buildCommand": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=planar-fractional-perimeter-cones main.tex",
-    "localBuild": "A clean extraction and the retained source produced identical six-page PDFs with no LaTeX warnings."
+    "localBuild": "The retained source and a clean ZIP extraction produced identical eleven-page PDFs with no LaTeX warnings."
   },
   "reviewPdf": {
     "file": "planar-fractional-perimeter-cones.pdf",
-    "sha256": "fcf45fa82394309792011ea72a2ca8816c581a656f98bf17aef29d76c9ec4533"
+    "sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513"
   },
   "reviewRecord": "verification.json"
 }

@@ -1,15 +1,15 @@
 {
-  "title": "Classification of planar fractional perimeter cones",
+  "title": "Minimal cones and interior regularity for planar fractional perimeter",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645",
     "affiliation": "Independent researcher"
   },
-  "summary": "Classifies nonconstant planar cones locally minimizing the equal-weight fractional perimeter for every 0<s<1. The proof includes a two-face variation for repeated phases and a fiber rearrangement proof of tripod minimality.",
+  "summary": "Classifies locally minimizing planar fractional perimeter cones for every 0<s<1 and proves full interior regularity of finite equal-weight free-volume minimizing partitions. The junction proof gives exactly three C^{1,alpha} arcs, 120-degree angles, a unique labelled tangent tripod and O(r^s) extension energy excess.",
   "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-12",
-  "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The main step excludes cones with several sectors carrying the same phase. We retreat a narrowest sector and use convexity of the angular interaction kernel to control the sum of the variations on its two faces. A taper turns the strict gain into a bounded competitor.",
+  "abstract": "For every $0<s<1$, the nonconstant locally minimizing cones for the equal-weight fractional perimeter in the plane are two complementary half-planes and the $120^\\circ$ triple junction. This answers a conjecture of Cesaroni and Novaga. The cone proof excludes repeated phases by estimating both faces of a sector together. We also prove full interior regularity for finite planar minimizing partitions. The interface is smooth except at isolated triple points, where exactly three $C^{1,\\alpha}$ arcs meet at $120^\\circ$ and the labelled tangent is unique. The junction proof splits the spherical data of the weighted extension into a homogeneous part controlled by angular concavity and a zero-trace remainder that can be damped radially. The resulting extension energy excess decays as $O(r^s)$.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "source": "main.tex",
@@ -29,19 +29,21 @@
     "fractional perimeter",
     "minimal partitions",
     "planar cones",
-    "triple junctions"
+    "triple junctions",
+    "interior regularity",
+    "epiperimetric inequality"
   ],
   "submission_metadata": "hexagon-metadata.json",
   "verification": {
-    "scope": "Analytic proof audited against the primary references and read by an isolated internal PDF-only reviewer. The standardized source archive reproduced the review PDF byte for byte.",
-    "limits": "Independent specialist review and formal verification remain pending. No computation is a proof input.",
+    "scope": "Both analytic proofs were audited against the primary references. An isolated internal reader reviewed and rechecked the rendered edition. The clean source archive reproduced the review PDF byte for byte.",
+    "limits": "Independent specialist review and formal verification remain pending. The proofs use no numerical inputs.",
     "blind_reader": "completed-internal",
     "external_review": false,
     "formal_verification": false
   },
   "next_steps": [
     "Author checks the final PDF and confirms contributor, human-understanding, licensing and deposit declarations.",
-    "Independent specialist review of the finite-sector reduction, the angular discrepancy table and the bounded comparison.",
+    "Independent specialist review of the paired-face comparison, the annular regularity reduction, and the spherical energy and radial filling estimates.",
     "If submitting, check the Hexagon preview and retain the publication identifier and exact downloaded files."
   ]
 }

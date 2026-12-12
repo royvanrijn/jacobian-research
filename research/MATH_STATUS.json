@@ -11622,14 +11622,17 @@
           "canonical_source": "plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md",
           "checker": null,
           "artifact_hash": null,
-          "evidence": [],
+          "evidence": [
+            "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "../unpublished/planar-fractional-perimeter-cones/verification.json"
+          ],
           "proof_type": "weighted extension epiperimetric inequality and annular scalar flatness",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
-          "verification_note": "Written analytic proof with internal source-aware review. Uses the cone classification, half-space extension, annular two-phase flatness and an explicit epiperimetric inequality. Independent specialist review remains pending."
+          "verification_note": "Written analytic proof with internal source-aware and isolated PDF-only manuscript review. Uses the cone classification, half-space extension, annular two-phase flatness and an explicit epiperimetric inequality. Independent specialist review remains pending."
         },
         {
           "id": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-29-50",
@@ -392113,7 +392116,7 @@
         "sources": [
           {
             "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
-            "sha256": "0555d0c403f2e5135eeaa93f6bee7fb23671689c97e2245e9043dca8a4a950c6",
+            "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
             "locator": "lem:convex"
           }
         ]
@@ -392166,6 +392169,11 @@
             "path": "plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md",
             "sha256": "a493f23eed33d11dc1b836c1c24511f8fac9da454d8f898d8b705ffc3ef2f627",
             "locator": "Section 1, three arcs on each small annulus"
+          },
+          {
+            "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
+            "locator": "Section 6"
           }
         ]
       },
@@ -392183,6 +392191,11 @@
             "path": "plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md",
             "sha256": "a493f23eed33d11dc1b836c1c24511f8fac9da454d8f898d8b705ffc3ef2f627",
             "locator": "Sections 2–3, equations (1)–(4)"
+          },
+          {
+            "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+            "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
+            "locator": "Sections 7–8, equations (7)–(10)"
           }
         ]
       },
@@ -715516,10 +715529,11 @@
             },
             {
               "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
-              "locator": "bibitem CN ((1)–(2), Theorem 3.4 and Remark 3.5, cut convention and conjecture)",
+              "locator": "bibitem CN ((1)–(2), Theorems 2.6 and 3.4 and Remark 3.5, cut convention, planar partial regularity and the cone conjecture)",
               "role": "context",
               "nodes": [
-                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+                "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
               ]
             }
           ]
@@ -715534,7 +715548,8 @@
           "urls": [
             "https://arxiv.org/abs/2506.20226",
             "https://arxiv.org/pdf/2506.20226",
-            "https://arxiv.org/pdf/2506.20226v1"
+            "https://arxiv.org/pdf/2506.20226v1",
+            "https://arxiv.org/abs/2506.20226v1"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -715560,11 +715575,15 @@
             },
             {
               "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
-              "locator": "bibitem GM (Theorem 1.4 and Corollary 5.6, finite-sector reduction at order s/2)",
+              "locator": "bibitem GM (Theorems 1.4 and 5.24, Corollaries 5.6 and 5.10, §§2.2, 5 and 7, sector reduction, compactness, monotonicity and two-phase regularity)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
-                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+                "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+                "EXT-PIS-GABARD-MILLOT-MINIMIZING-BLOWUPS-AND-NON-INFILTRATION",
+                "PIS-PLANAR-FRACTIONAL-ANNULAR-TRIPODS",
+                "PIS-PLANAR-FRACTIONAL-JUNCTION-ENERGY-DECAY",
+                "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
               ]
             },
             {
@@ -715989,7 +716008,8 @@
             "arxiv": "2411.07727"
           },
           "urls": [
-            "https://arxiv.org/pdf/2411.07727v2"
+            "https://arxiv.org/pdf/2411.07727v2",
+            "https://arxiv.org/abs/2411.07727v2"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -716000,6 +716020,15 @@
             {
               "path": "plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md",
               "locator": "Section 1, scalar two-phase flatness in balls away from the vertex",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-DIPIERRO-VALDINOCI-VILLA-BINARY-FLATNESS",
+                "PIS-PLANAR-FRACTIONAL-ANNULAR-TRIPODS"
+              ]
+            },
+            {
+              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "locator": "bibitem DVV (arXiv:2411.07727v2, Definition 1.1, Theorems 1.4 and 2.18 and §2.6)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-PIS-DIPIERRO-VALDINOCI-VILLA-BINARY-FLATNESS",
@@ -716016,7 +716045,8 @@
             "arxiv": "2412.00781"
           },
           "urls": [
-            "https://arxiv.org/pdf/2412.00781"
+            "https://arxiv.org/pdf/2412.00781",
+            "https://arxiv.org/abs/2412.00781v1"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -716027,6 +716057,14 @@
             {
               "path": "plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md",
               "locator": "Introduction, comparison with the local free-interface result and epiperimetric method",
+              "role": "context",
+              "nodes": [
+                "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
+              ]
+            },
+            {
+              "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
+              "locator": "bibitem OV (arXiv:2412.00781v1, Theorems 1.3, 1.6 and 1.7)",
               "role": "context",
               "nodes": [
                 "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
@@ -730962,7 +731000,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Submission edition source, exact finite verification, or review material for the primitive balanced-degree spectrum and its ordinary-reduction theorem.",
-          "sha256": "b80d1331830a5f8a1fea0435c90cbd004999c0dd92cf8b5dc3a9c8d7d56e14a9",
+          "sha256": "30032368613fdac6e83c797a45b078c01cbdef83708226be12b3fdf2cc8213e7",
           "unmapped_statements": []
         },
         {
@@ -733389,10 +733427,11 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/README.md",
-          "sha256": "6b8c9f069f8c95f8025ad0d89385680b7f1810bde995a8772f4db386cab3ca31",
+          "sha256": "97e33c230e850edaed692025fbc11294cd800df6f7facaaa6efd0f7fcd31a086",
           "role": "documentation",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -733401,10 +733440,11 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/SHA256SUMS.txt",
-          "sha256": "ad5c3a90f040a05d27321199fbb47a68cf1bf6c99b5461d940147bb2a639e21c",
+          "sha256": "9665a991798a69b24338d14fd6908033c818b976ac8babf6edc512b376ff845e",
           "role": "documentation",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -733413,10 +733453,11 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/hexagon-metadata.json",
-          "sha256": "961f5292c7ed533095840ccebddd712667afdc0406adf951d26d5ec387337d29",
+          "sha256": "7442e289bdf18217552996df4751ee56665d6f1e142e82647e511d4f91d49a04",
           "role": "documentation",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -733425,17 +733466,22 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/main.tex",
-          "sha256": "0555d0c403f2e5135eeaa93f6bee7fb23671689c97e2245e9043dca8a4a950c6",
+          "sha256": "1553ef273303d0c2f0d46b544415fbb850d39c5f4dd94fa85726248ee6827466",
           "role": "manuscript",
           "claims": [
             "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
-            "PIS-LEM-FRACTIONAL-ANGULAR-KERNEL-CONVEXITY"
+            "PIS-LEM-FRACTIONAL-ANGULAR-KERNEL-CONVEXITY",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY",
+            "PIS-PLANAR-FRACTIONAL-ANNULAR-TRIPODS",
+            "PIS-PLANAR-FRACTIONAL-JUNCTION-ENERGY-DECAY"
           ],
           "dependencies": [
             "PIS-FRACTIONAL-FINITE-SECTOR-EXCLUSION",
             "EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY",
             "EXT-PIS-SAVIN-VALDINOCI-PLANAR-BINARY-CONES",
-            "PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS"
+            "PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS",
+            "EXT-PIS-GABARD-MILLOT-MINIMIZING-BLOWUPS-AND-NON-INFILTRATION",
+            "EXT-PIS-DIPIERRO-VALDINOCI-VILLA-BINARY-FLATNESS"
           ],
           "gaps": [],
           "statements": [
@@ -733450,16 +733496,23 @@
               "nodes": [
                 "PIS-LEM-FRACTIONAL-ANGULAR-KERNEL-CONVEXITY"
               ]
+            },
+            {
+              "locator": "thm:regularity",
+              "nodes": [
+                "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
+              ]
             }
           ],
-          "explanation": "Standalone written classification with both minimizing comparisons"
+          "explanation": "Standalone proofs of the cone classification and full interior regularity"
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/metadata.json",
-          "sha256": "378605912cd7c538aa70264074ca36b608f233fde5d8ec70488c37f46ef4e147",
+          "sha256": "61dcb3ba707b118b8e9ec619ba96b92136608a714f0eee35a0b8fcf924759d0a",
           "role": "documentation",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -733468,10 +733521,11 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones-hexagon-source.zip",
-          "sha256": "0f32dc0b2935d66da09a2ced14eff0e438250c748d0cdedd748e3ad642ea0392",
+          "sha256": "9f29bbeed9f858944187951846642355e48f9c0183c17d6d5d3f1882a830378d",
           "role": "documentation",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
@@ -733480,27 +733534,29 @@
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/planar-fractional-perimeter-cones.pdf",
-          "sha256": "fcf45fa82394309792011ea72a2ca8816c581a656f98bf17aef29d76c9ec4533",
+          "sha256": "550fd39029ac4554c52aad3fdde58604ea291c4a517e8bf1d8c877af8fb92513",
           "role": "manuscript",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Visually inspected and internally reviewed six-page edition"
+          "explanation": "Visually inspected and internally reviewed eleven-page edition"
         },
         {
           "path": "../unpublished/planar-fractional-perimeter-cones/verification.json",
-          "sha256": "0a7ec4559d23ca983b70ad646ca206f986e32711ffb18f48fc08da2968da997d",
+          "sha256": "f476f0094101f87322bbd04c5c341c202b2062681022254ebfb1e3dc771df140",
           "role": "evidence",
           "claims": [
-            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION"
+            "PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION",
+            "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Edition-specific internal mathematical review and independent build reproduction"
+          "explanation": "Edition-specific internal mathematical and PDF-only reviews and clean build reproduction"
         },
         {
           "path": "../unpublished/powerful-number-representations/README.md",
