@@ -128824,7 +128824,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
-              "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+              "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
               "locator": "Unrestricted counts, equations (1) and the upper and lower bounds"
             }
           ],
@@ -128911,7 +128911,7 @@
           "sources": [
             {
               "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
-              "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+              "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
               "locator": "The cyclotomic resolvent and the Jacobian example, equations (2)–(3)"
             }
           ],
@@ -128923,6 +128923,81 @@
           "verification_note": "Internal Kummer and elementary divisor-sum proofs with exact wild discriminant exponents. PARI/GP verifies the discriminants in both degrees for one Kummer plane in each of the four local cases at 3, including the Jacobian example. Alberts–O’Dorney already supply the existence and order of the asymptotics; the written argument evaluates the constants directly.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For scalar-inversion C3^2 by C2 with quadratic resolvent Q(zeta_3), the degree-nine affine and degree-18 regular counts satisfy N_j(X) ~ C_j X^(1/k_j)(log X)^7 with k_9=6, k_18=12. The Euler products and all local weights at 3 are explicit. The HG19 Jacobian gives the plane spanned by [2],[5], of discriminants 3^10 10^6 and 3^21 10^12 in the two actions. The family is defined arithmetically by the resolvent and permutation group."
+        },
+        {
+          "id": "ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT",
+          "title": "A linear second moment of cubic discriminant multiplicities",
+          "state": "proved",
+          "scope": "For every X>=1 the sum over 0<|D|<=X of the squared number of isomorphism classes of commutative unital cubic rings of discriminant D is O(X), including orders in reducible étale algebras. This also bounds the cubic-field multiplicity moment. At most O(X/T^2) discriminants support at least T rings and those discriminants support O(X/T) rings in total. The 3-torsion in Picard groups of quadratic orders, summed to an absolute order-discriminant cutoff X, has second moment O(X).",
+          "canonical_source": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+              "locator": "Collisions at arbitrary cubic discriminants"
+            }
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written derivation with the cited theorem scopes and arithmetic transfers checked internally.",
+          "graph_scope_note": "For every X>=1 the sum over 0<|D|<=X of the squared number of isomorphism classes of commutative unital cubic rings of discriminant D is O(X), including orders in reducible étale algebras. This also bounds the cubic-field multiplicity moment. At most O(X/T^2) discriminants support at least T rings and those discriminants support O(X/T) rings in total. The 3-torsion in Picard groups of quadratic orders, summed to an absolute order-discriminant cutoff X, has second moment O(X)."
+        },
+        {
+          "id": "ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN",
+          "title": "A first moment for biquadratic class-group 3-torsion",
+          "state": "proved",
+          "scope": "Over Q, the sum of |Cl(L)[3]| over biquadratic fields L with absolute field discriminant at most X is O_epsilon(X^(1/2+epsilon)). The 3-torsion splits into the three quadratic-subfield factors by norm and extension, and their quadratic characters have product one.",
+          "canonical_source": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+              "locator": "Biquadratic 3-torsion summed by field discriminant"
+            }
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written derivation with the cited theorem scopes and arithmetic transfers checked internally.",
+          "graph_scope_note": "Over Q, the sum of |Cl(L)[3]| over biquadratic fields L with absolute field discriminant at most X is O_epsilon(X^(1/2+epsilon)). The 3-torsion splits into the three quadratic-subfield factors by norm and extension, and their quadratic characters have product one."
+        },
+        {
+          "id": "ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD",
+          "title": "The degree-54 exponent with a fixed quadratic subfield",
+          "state": "proved",
+          "scope": "Fix a squarefree integer t other than 0 and 1. Count degree-54 fields over Q whose Galois closure acts as S3^3 on cosets of the order-four even-sign subgroup of the standard complement and whose unique quadratic subfield is Q(sqrt(t)). Their count by absolute discriminant X is bounded below by c_t X^(1/24) and above by O_(t,epsilon)(X^(1/24+epsilon)); relative ramification is unrestricted.",
+          "canonical_source": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "sources": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+              "locator": "Degree-54 fields with a fixed quadratic subfield"
+            }
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Written derivation with the cited theorem scopes and arithmetic transfers checked internally.",
+          "graph_scope_note": "Fix a squarefree integer t other than 0 and 1. Count degree-54 fields over Q whose Galois closure acts as S3^3 on cosets of the order-four even-sign subgroup of the standard complement and whose unique quadratic subfield is Q(sqrt(t)). Their count by absolute discriminant X is bounded below by c_t X^(1/24) and above by O_(t,epsilon)(X^(1/24+epsilon)); relative ramification is unrestricted."
         }
       ],
       "open_questions": [
@@ -392060,6 +392135,24 @@
         "assessment": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
       },
       {
+        "id": "EXT-ARITH-CUBIC-ETALE-ORDER-INDEX-EULER-FACTORS",
+        "kind": "source",
+        "title": "Suborder counts in cubic étale algebras",
+        "scope": "For every cubic étale Q-algebra including split and quadratic-times-rational algebras, the number of suborders of index n in its maximal order is the n-th coefficient of the Datskovsky–Wright index series. The local zeta quotient is a polynomial with at most three prime-ideal factors. The rational zeta factors give a uniform O_epsilon(n^(1/3+epsilon)) bound on the number of suborders.",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_theorem",
+        "sources": [
+          {
+            "path": "arithmetic/sources/lemke-oliver-wang-wood-3-torsion-2-extensions.pdf",
+            "sha256": "d5051ab0d37f9985f1adea5cbfee2263812ce96de2b354598448765411344ce5",
+            "locator": "Lemma 3.9 (Datskovsky–Wright), pp. 13–14; convert squared index to index"
+          }
+        ]
+      },
+      {
         "id": "PIS-THREE-CELL-PREDICTOR-MASSES",
         "kind": "claim",
         "title": "Actual predictor masses exclude a small conditional centroid at a near-balanced receiver",
@@ -619633,7 +619726,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
-          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
           "locator": "Unrestricted counts, equations (1) and the upper and lower bounds"
         }
       },
@@ -619649,7 +619742,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
-          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
           "locator": "The cyclotomic resolvent and the Jacobian example, equations (2)–(3)"
         }
       },
@@ -619667,6 +619760,57 @@
           "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
           "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
           "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "EXT-FIXED-RESOLVENT-CUBIC-RAY-CHARACTERS",
+          "EXT-ARITH-CUBIC-ETALE-ORDER-INDEX-EULER-FACTORS"
+        ],
+        "conclusion": "ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+          "locator": "Collisions at arbitrary cubic discriminants"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+        ],
+        "conclusion": "ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+          "locator": "Biquadratic 3-torsion summed by field discriminant"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD",
+        "premises": [
+          "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
+          "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT",
+          "ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS",
+          "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
+          "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+        ],
+        "conclusion": "ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
+          "locator": "Degree-54 fields with a fixed quadratic subfield"
         },
         "dependency_coverage": "partial"
       },
@@ -646664,6 +646808,15 @@
               "nodes": [
                 "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
                 "ARITH-MORDELL-INERT-PRIME-CUBIC-FIELD-FIBERS"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Collisions at arbitrary cubic discriminants; Proposition 3.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FIXED-RESOLVENT-CUBIC-RAY-CHARACTERS",
+                "ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT"
               ]
             }
           ],
@@ -714446,6 +714599,46 @@
           "title_status": "source_title",
           "verification": "source_read",
           "verification_basis": "Inspected the primary archive's general weak-Malle upper-bound statement and its proof placeholder. Used for comparison of announced scope only."
+        },
+        {
+          "id": "REF-ARITH-LEMKE-OLIVER-WANG-WOOD-3-TORSION-2-EXTENSIONS",
+          "title": "The average size of 3-torsion in class groups of 2-extensions",
+          "citation": "Robert Lemke Oliver, Jiuya Wang and Melanie Matchett Wood, Forum of Mathematics, Pi 13 (2025), e19.",
+          "urls": [
+            "https://doi.org/10.1017/S2050508625000009",
+            "https://arxiv.org/abs/2110.07712"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/lemke-oliver-wang-wood-3-torsion-2-extensions.pdf",
+              "sha256": "d5051ab0d37f9985f1adea5cbfee2263812ce96de2b354598448765411344ce5",
+              "locator": "Lemma 3.9 (Datskovsky–Wright), pp. 13–14; convert squared index to index; Theorem 1.1, p. 3"
+            }
+          ],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Collisions at arbitrary cubic discriminants; Lemma 3.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-CUBIC-ETALE-ORDER-INDEX-EULER-FACTORS",
+                "ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT"
+              ]
+            },
+            {
+              "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
+              "locator": "Biquadratic 3-torsion summed by field discriminant; Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the indexed version of the order-counting lemma, including reducible cubic étale algebras, and the transposition hypothesis of Theorem 1.1. The published PDF identifies the local count as Datskovsky–Wright Theorem 6.1."
         }
       ],
       "internal_citations": [
@@ -1001984,22 +1002177,29 @@
         },
         {
           "path": "arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md",
-          "sha256": "64477799b891b9ef0f12427c08d7d53a2f7cfeb3e06566203fc9cbd1caa833c3",
+          "sha256": "2943fcb9dda6bbd40172e121a17f8728c45b1c0a1f40ca3d7fe69924065deec0",
           "role": "proof",
           "claims": [
             "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS",
-            "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS"
+            "ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS",
+            "ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT",
+            "ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN",
+            "ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD"
           ],
           "dependencies": [
             "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
             "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER",
             "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
             "EXT-ARITH-RAY-CLASS-ARTIN-AND-CONDUCTOR-KERNEL",
-            "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD"
+            "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
+            "EXT-ARITH-CUBIC-ETALE-ORDER-INDEX-EULER-FACTORS",
+            "EXT-FIXED-RESOLVENT-CUBIC-RAY-CHARACTERS",
+            "ARITH-ABC-THREE-ORIENTATION-MORDELL-PACKING-PARITY-TRIANGLE-MOMENT",
+            "ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS"
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Unrestricted ray-class and discriminant transfer, matching lower exponents, and explicit Kummer asymptotics for the fixed cyclotomic resolvent."
+          "explanation": "Unrestricted ray-class and discriminant transfer, matching lower exponents, and explicit Kummer asymptotics for the fixed cyclotomic resolvent. Also covers cubic-ring multiplicity, the biquadratic class-group moment and the fixed-quadratic-subfield degree-54 count."
         },
         {
           "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
@@ -1002031,6 +1002231,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
+        },
+        {
+          "path": "arithmetic/sources/lemke-oliver-wang-wood-3-torsion-2-extensions.pdf",
+          "sha256": "d5051ab0d37f9985f1adea5cbfee2263812ce96de2b354598448765411344ce5",
+          "claims": [
+            "EXT-ARITH-CUBIC-ETALE-ORDER-INDEX-EULER-FACTORS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
         },
         {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",

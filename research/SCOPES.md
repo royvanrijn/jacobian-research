@@ -91823,6 +91823,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Kummer and elementary divisor-sum proofs with exact wild discriminant exponents. PARI/GP verifies the discriminants in both degrees for one Kummer plane in each of the four local cases at 3, including the Jacobian example. Alberts–O’Dorney already supply the existence and order of the asymptotics; the written argument evaluates the constants directly.
 
+### ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT
+
+[A linear second moment of cubic discriminant multiplicities](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md)
+
+**Exact scope:** For every X>=1 the sum over 0<|D|<=X of the squared number of isomorphism classes of commutative unital cubic rings of discriminant D is O(X), including orders in reducible étale algebras. This also bounds the cubic-field multiplicity moment. At most O(X/T^2) discriminants support at least T rings and those discriminants support O(X/T) rings in total. The 3-torsion in Picard groups of quadratic orders, summed to an absolute order-discriminant cutoff X, has second moment O(X).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written derivation with the cited theorem scopes and arithmetic transfers checked internally.
+
+### ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN
+
+[A first moment for biquadratic class-group 3-torsion](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md)
+
+**Exact scope:** Over Q, the sum of |Cl(L)[3]| over biquadratic fields L with absolute field discriminant at most X is O_epsilon(X^(1/2+epsilon)). The 3-torsion splits into the three quadratic-subfield factors by norm and extension, and their quadratic characters have product one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written derivation with the cited theorem scopes and arithmetic transfers checked internally.
+
+### ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD
+
+[The degree-54 exponent with a fixed quadratic subfield](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md)
+
+**Exact scope:** Fix a squarefree integer t other than 0 and 1. Count degree-54 fields over Q whose Galois closure acts as S3^3 on cosets of the order-four even-sign subgroup of the standard complement and whose unique quadratic subfield is Q(sqrt(t)). Their count by absolute discriminant X is bounded below by c_t X^(1/24) and above by O_(t,epsilon)(X^(1/24+epsilon)); relative ramification is unrestricted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written derivation with the cited theorem scopes and arithmetic transfers checked internally.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

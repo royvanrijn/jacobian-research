@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 17851 claim/source nodes, 14537 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 749; proved: 17027.
+The graph contains 17855 claim/source nodes, 14540 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 749; proved: 17031.
 
 The complete endpoint inventory contains 757 records. Curated topic obligation lists omit 97 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10834,6 +10834,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION](arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 | [ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-CYCLOTOMIC-RESOLVENT-BICUBIC-DISCRIMINANT-ASYMPTOTICS](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-CUBIC-DISCRIMINANT-MULTIPLICITY-LINEAR-SECOND-MOMENT](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-BIQUADRATIC-THREE-TORSION-NEAR-LINEAR-MEAN](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-DEGREE-54-MALLE-FIXED-QUADRATIC-SUBFIELD](arithmetic/QUADRATIC_TORSION_FIELD_COUNTS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11632,7 +11635,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5366 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5370 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -203,6 +203,191 @@ quadratic subfields, and \(K_1\) determines \(d\). This bounds the
 multiplicity of the construction uniformly and proves the three lower
 bounds.
 
+## Collisions at arbitrary cubic discriminants
+
+Let \(m(D)\) count cubic fields and \(m_{\mathrm{ord}}(D)\) count
+commutative unital cubic rings of nonzero discriminant \(D\), in both
+cases up to isomorphism. The ring count includes orders in reducible
+cubic étale algebras. For \(X\ge1\),
+\[
+ \sum_{0<|D|\le X}m(D)^2
+ \ \le\ \sum_{0<|D|\le X}m_{\mathrm{ord}}(D)^2\ \ll X .
+\]
+In particular there are \(O(X)\) unordered pairs of distinct cubic
+rings with a common discriminant of absolute value at most \(X\),
+and at most \(O(X/T^2)\) discriminants at this cutoff supporting
+at least \(T\ge1\) cubic rings. The total number of rings on
+discriminants of multiplicity at least \(T\) is \(O(X/T)\).
+
+Write \(D=d g^2\) with \(d\) a fundamental discriminant, allowing
+\(d=1\) for positive squares. For nontrivial \(d\), put
+\(H(d)=|\mathrm{Cl}(\mathbb Q(\sqrt d))[3]|\) and put \(H(1)=1\).
+First bound the number of maximal cubic rings with discriminant
+\(d f^2\) by \(C\,9^{\omega(f)}H(d)\) with an absolute constant
+\(C\). In the \(S_3\) case the quadratic resolvent is
+\(K=\mathbb Q(\sqrt d)\). The cyclic cubic extension over \(K\)
+has conductor \(f\mathcal O_K\), by the conductor-discriminant
+formula and the correspondence of
+[Cohen–Thorne, Proposition 3.6](sources/cohen-thorne-2013-fixed-quadratic-resolvent-v2.pdf).
+Equivalently, its conjugation-invariant relative conductor has
+norm \(f^2\). At split primes the two conductor exponents are
+equal, at inert primes the residue degree is two, and at
+ramified primes the norm condition forces an even exponent.
+All three cases give the asserted rational modulus.
+
+The ray class exact sequence bounds the order of the quotient
+modulo cubes by the ordinary class-group quotient modulo cubes
+times the corresponding residue-unit quotient. At a rational
+prime \(p\ne3\) of the modulus, the higher local unit groups
+have order a power of \(p\) and at most two cyclic residue
+groups contribute a factor of three each. At \(3\), local
+extensions over \(\mathbb Q_3\) have degree at most two.
+Hensel's lemma gives that all units congruent to \(1\) modulo
+\(\mathfrak p^{2v_{\mathfrak p}(3)+1}\) are cubes, so the factor
+there is bounded uniformly in \(K\) and \(f\). The cyclic cubic
+case has \(d=1\) and follows from the same argument over
+\(\mathbb Q\) via characters of modulus \(f\). The remaining
+maximal cubic rings are the maximal orders in
+\(\mathbb Q\times \mathbb Q(\sqrt d)\), or in \(\mathbb Q^3\)
+when \(d=1\), with at most one for each such \(d\). This proves
+the maximal-ring bound. The same ray bound applies to the Picard
+group of the quadratic order \(\mathbb Z+f\mathcal O_K\), since
+this Picard group is a quotient of the finite ray class group
+of modulus \(f\mathcal O_K\), using the ideals prime to \(f\).
+Summing over \(f\) with \(|d|f^2\le X\) gives an \(O(X)\) second
+moment for the \(3\)-torsion in the Picard groups of all
+quadratic orders, since \(\sum_f 81^{\omega(f)}f^{-2}<\infty\).
+
+For suborders of index \(n\) in a maximal cubic ring, the local
+order count of Datskovsky–Wright gives
+\(O_\eta(n^{1/3+\eta})\), uniformly in the cubic étale algebra.
+Use [Lemke Oliver–Wang–Wood, Lemma 3.9](sources/lemke-oliver-wang-wood-3-torsion-2-extensions.pdf)
+for the scope including the split algebras. In the Euler factor
+at \(p\), the zeta quotient is
+\(\prod_{\mathfrak p\mid p}(1+z^{f_{\mathfrak p}})\) with
+\(z=p^{-s}\) when the Dirichlet variable counts the index.
+The remaining denominator factors are cyclotomic away from the
+factor \(1-pz^3\). The coefficient at \(z^k\) is therefore
+\(O((k+1)^C p^{k/3})\) for an absolute \(C\), and the Euler
+product absorbs the polynomial factors in \(n^\eta\).
+
+Every cubic ring of nonzero discriminant is an order in a cubic
+étale algebra. If its index in the maximal order is \(n\), then
+the maximal order has discriminant \(d(g/n)^2\) and \(n\mid g\).
+The preceding estimates, \(9^{\omega(f)}\ll_\eta f^\eta\), and
+\(\tau(g)\ll_\eta g^\eta\) give
+\[
+ m_{\mathrm{ord}}(d g^2)\ll_\eta g^{1/3+\eta}H(d)
+\]
+for every \(\eta>0\), rescaling the auxiliary epsilons. Sum
+first over \(|d|\le X/g^2\) using (1) on both signs and the term
+\(H(1)=1\). The remaining series is
+\(\sum_g g^{-4/3+2\eta}\), convergent for \(0<\eta<1/6\).
+This gives the linear moment with an absolute implied constant
+once \(\eta\) is fixed. The pair and tail bounds follow by
+positivity. Cauchy–Schwarz and the Davenport–Heilbronn first
+moment for cubic fields also show that \(\gg X\) distinct
+integers of each sign and absolute value at most \(X\) occur
+as cubic-field discriminants.
+
+## Biquadratic 3-torsion summed by field discriminant
+
+For biquadratic fields \(L/\mathbb Q\),
+\[
+ \sum_{|\operatorname{Disc}L|\le X}|\mathrm{Cl}(L)[3]|
+       \ll_\varepsilon X^{1/2+\varepsilon}.
+\]
+Write \(V=\operatorname{Gal}(L/\mathbb Q)\). Extension and
+norm between \(L\) and each quadratic subfield \(K_i\) give
+on the 3-torsion the identities \(N j=2\) and \(jN=1+\sigma\),
+where \(\sigma\) generates \(\operatorname{Gal}(L/K_i)\).
+Thus \(j\) identifies the 3-torsion of \(K_i\) with the
+\(\sigma\)-invariants. Applying the same identities down to
+\(\mathbb Q\) shows that the trivial eigenspace for \(V\)
+vanishes. Since 3 is prime to \(|V|\), the three nontrivial
+eigenspaces give
+\[
+ |\mathrm{Cl}(L)[3]|=\prod_{i=1}^{3}|\mathrm{Cl}(K_i)[3]|.
+\]
+The three quadratic characters have product one. Their squarefree
+radicands therefore have the form \(\epsilon_1 xy,\epsilon_2 xz,
+\epsilon_3 yz\) with positive pairwise coprime squarefree kernels
+and \(\epsilon_1\epsilon_2\epsilon_3=1\).
+Conductor-discriminant gives
+\(|\operatorname{Disc}L|=\prod_i|\operatorname{Disc}K_i|
+\ge (xyz)^2\). The three-edge estimate in the preceding
+degree-27 proof now gives the bound at \(xyz\le X^{1/2}\).
+There are \(\gg X^{1/2}\) biquadratic fields at this cutoff,
+already by fixing one quadratic subfield and varying the
+squarefree radicand of a second. The average is consequently
+\(O_\varepsilon(X^\varepsilon)\). The constant-limit result of
+[Lemke Oliver–Wang–Wood, Theorem 1.1](sources/lemke-oliver-wang-wood-3-torsion-2-extensions.pdf)
+has a transposition hypothesis. All three nonidentity elements
+of the biquadratic permutation group are double transpositions.
+
+## Degree-54 fields with a fixed quadratic subfield
+
+Let \(H\subset S_3^3\) be the order-four even-sign subgroup
+in the standard complement. Fix a squarefree integer \(t\ne0,1\)
+and count fields with action \(S_3^3\) on \(S_3^3/H\) and
+quadratic subfield \(\mathbb Q(\sqrt t)\). The lower exponent is
+\(1/24\), and the upper bound is \(O_{t,\varepsilon}(X^{1/24+\varepsilon})\).
+This allows every relative conductor. The quadratic subfield is
+unique, since the image of \(H\) in the abelianization is a
+codimension-one subspace. Its squareclass is the product of
+the three quadratic resolvent squareclasses.
+
+Use the method of the preceding upper bounds with
+\(S=\{p:p\mid 6t\}\). Outside \(S\) each prime divides either
+zero or two resolvent radicands. Set aside the finitely many
+signs and choices on \(S\) to write the three radicands as
+\(s_1 xy,s_2 xz,s_3 yz\), where the \(s_i\) are fixed signed
+squarefree numbers supported on \(S\), and \(x,y,z\) are
+positive pairwise coprime squarefree integers prime to \(S\).
+Fixing \(s_i\) merely changes a cutoff in (1) by a constant.
+The Frobenius estimate therefore bounds the weighted number
+of resolvent triples with \(P=xyz\le U\) by
+\(O_{t,\delta}(U^{1+\delta})\) for each \(\delta>0\).
+
+Let \(R\) be the product of all ramified primes of the normal
+closure outside \(S\). The degree-54 action has minimum
+nonzero index \(24\), by the
+[MP7 coset calculation](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md#mp7-a-discriminant-formulation-of-the-balanced-moment).
+All primes in \(R\) are tame, hence \(R^{24}\le X\).
+The factor \(b=R/P\) allows arbitrary relative ramification
+outside the quadratic quotient. For given \(R\) and resolvents
+the ray bound in the degree-27 argument gives
+\(O_\delta(R^\delta)\prod_i H(d_i)\), with \(d_i\) now the
+fundamental discriminants of the resolvents. Its local factors
+at \(S\) are bounded in terms of \(t\). At \(Z=X^{1/24}\) the
+upper bound is
+\[
+ O_{t,\delta}\left(Z^\delta
+           \sum_{b\le Z}(Z/b)^{1+\delta}\right)
+   = O_{t,\delta}(Z^{1+2\delta}).
+\]
+
+For the lower bound fix a positive squarefree \(u>1\) with
+\([u]\ne[t]\). Choose three rational primes congruent to
+\(1\bmod 12|ut|\), so they split in the quadratic fields of
+squareclasses \(u,t\) and have residue order divisible by 3.
+Take positive squarefree \(d>1\) congruent to one modulo
+\(12|ut|\) times those three primes. This is a class of
+positive squarefree density. The three squareclasses
+\([d],[ud],[ut]\) are independent and have product \([t]\).
+At the three fixed primes use the minus ray-class construction
+of the preceding lower bounds to obtain one \(S_3\) extension
+over each quadratic resolvent. Their compositum is \(S_3^3\)
+by the distinct-character projections on the coordinate
+translation lines. At each prime of \(d\) the inertia is a
+double flip, with index 24 in the degree-54 action. All other
+ramification is in the fixed set of primes. The degree-54 field
+has discriminant \(O_t(d^{24})\) and determines the compositum
+by core-freeness of \(H\). That compositum has only boundedly
+many quadratic subfields, so its possible \(d\) have bounded
+multiplicity. This gives the lower bound.
+
+
 ## The cyclotomic resolvent and the Jacobian example
 
 Let \(N_j^{\mathrm{cycl}}(X)\) count the degree-\(j\) fields above with
