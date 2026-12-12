@@ -368784,7 +368784,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
+            "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369416,11 +369416,16 @@
             "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
             "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
             "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+            "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+            "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). The pure displacement comparison fails on RC6. Control the overlaps and interaction in RC7 on distant maximizers or derive automatic geometric entry to the posterior and signed arm tests."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use BR5 to pay the conditional overlap charge and mixed interaction together from the binary deficits and two strips in one frame. BR6 rules out holding back a uniform fraction of the binary deficits for arbitrary assignments up to one. Automatic geometric entry is another sufficient route."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374869,7 +374874,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
+            "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375501,9 +375506,14 @@
             "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
             "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
             "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+            "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+            "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). The pure displacement comparison fails on RC6. Control the overlaps and interaction in RC7 on distant maximizers or derive automatic geometric entry to the posterior and signed arm tests."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use BR5 to pay the conditional overlap charge and mixed interaction together from the binary deficits and two strips in one frame. BR6 rules out holding back a uniform fraction of the binary deficits for arbitrary assignments up to one. Automatic geometric entry is another sufficient route."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393338,6 +393348,52 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
+      },
+      {
+        "id": "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+        "kind": "claim",
+        "title": "Three balanced binary deficits and an exact two-strip comparison",
+        "scope": "Every balanced ordinary planar partition admits a zero-circulation reference frame. At .899<=r<1, BR1 and BR5 split a lower bound for stability deficit less return probability into three nonnegative binary deficits at the doubled angle, two positive strips, mixed transfer interactions and a conditional overlap charge. The sign of the combined expression on distant worst witnesses remains open.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+            "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+            "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_binary_return_split.py",
+            "sha256": "fa9fab165bbf14e33b037a51d661508cab9e3d01f249832248aa040d6e488073",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
+      },
+      {
+        "id": "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+        "kind": "claim",
+        "title": "A junction cost that cannot be split among independent binary comparisons",
+        "scope": "For every positive constant there are balanced planar partitions arbitrarily close to the simplex in zero-circulation frames with original stability deficit below that constant times the sum of the three BR3 binary deficits, at rates arbitrarily close to one. The example makes no claim about maximizers or the sign in BR5.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+            "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+            "locator": "BR6, a moving apex with a first-order cost for the separate binary descriptions"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_binary_return_split.py",
+            "sha256": "fa9fab165bbf14e33b037a51d661508cab9e3d01f249832248aa040d6e488073",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
       }
     ],
     "implications": [
@@ -621586,6 +621642,37 @@
           "path": "plurality-stability/THREE_CELL_RETURN_COMPARISON.md",
           "sha256": "c9a4010735c1aa705e84907d42ba8670c66a9fb12322a1c82525cb0bb0917ebf",
           "locator": "RC1–RC14, recovery on single changes, overlap costs, the reflected two-rate form and measurable transfer"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+        "premises": [
+          "PIS-THREE-CELL-RETURN-COMPARISON",
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-ANCHORED-ROTATION-TRIPLE-RADIAL-CUT"
+        ],
+        "conclusion": "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+          "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+          "locator": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+        "premises": [
+          "PIS-THREE-CELL-BINARY-RETURN-SPLIT"
+        ],
+        "conclusion": "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+          "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+          "locator": "BR6, a moving apex with a first-order cost for the separate binary descriptions"
         },
         "dependency_coverage": "partial"
       }
@@ -999524,7 +999611,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "764fca840e662fc143df038fc1877ca73433a7cbd9442f8e2af98594fb032b07",
+          "sha256": "961d0e6a9582be5a0555bbad179785462e9884002d3ef9b4c063b71796c467a2",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -999635,7 +999722,9 @@
             "PIS-THREE-CELL-WORST-RATIO-EXCLUSION",
             "PIS-THREE-CELL-CYCLIC-TWO-STEP",
             "PIS-THREE-CELL-DISPLACEMENT-SIGN-OBSTRUCTION",
-            "PIS-THREE-CELL-RETURN-COMPARISON"
+            "PIS-THREE-CELL-RETURN-COMPARISON",
+            "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION",
+            "PIS-THREE-CELL-BINARY-RETURN-SPLIT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1004978,6 +1005067,39 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_return_comparison.py for exact finite cases and directed scalar margins. The program does not check the analytic arguments."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_BINARY_RETURN_SPLIT.md",
+          "sha256": "addecaf08aaf011ea3b3b7fcec67e5860bbb6881ada0984bfc17c195a6e9f964",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+            "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-RETURN-COMPARISON",
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-ANCHORED-ROTATION-TRIPLE-RADIAL-CUT"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "BR1–BR5, the two strips, the conditional overlap charge and the three balanced binary comparisons. BR6, a moving apex with a first-order cost for the separate binary descriptions"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_binary_return_split.py",
+          "sha256": "fa9fab165bbf14e33b037a51d661508cab9e3d01f249832248aa040d6e488073",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BINARY-RETURN-SPLIT",
+            "PIS-THREE-CELL-BINARY-RETURN-CAP-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_binary_return_split.py for BR2 or add --pilot for numerical illustrations. The exact enumeration only checks the overlap rule."
         }
       ]
     },

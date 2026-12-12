@@ -153,6 +153,16 @@ for balanced measurable planar assignments. The local radius
 is unquantified. The sign of RC7 on the distant worst witnesses
 remains open.
 
+The [binary return split BR1–BR6](THREE_CELL_BINARY_RETURN_SPLIT.md)
+gives an exact positive two-strip reserve on every individual
+change and makes all three binary comparisons balanced in one
+frame. The unpaid term in (BR5) is a conditional overlap charge
+minus the signed interactions of different label transfers.
+The three binary deficits and the strips are jointly available.
+A shifted junction precludes reserving a fixed positive fraction
+of the binary deficits uniformly as the correlation tends to one
+for arbitrary partitions in these frames.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
