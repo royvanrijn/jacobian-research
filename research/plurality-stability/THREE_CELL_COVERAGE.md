@@ -131,6 +131,14 @@ for unrestricted uniqueness at angles up to \(t\). No such
 comparison at \(t=10^{-90}\) is assumed. The unconditional
 endpoints are unchanged.
 
+The [oriented two-step comparison CY1–CY6](THREE_CELL_CYCLIC_TWO_STEP.md)
+is exact at the simplex and keeps the same labels at all three
+observations. Even optimizing one orientation per Gaussian
+ellipse and keeping all returns fails on balanced central
+relabelings. A position-dependent rule controls the discarded
+term by simplex score regret. Proving the sign in CY2 for
+actual worst witnesses remains open.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
