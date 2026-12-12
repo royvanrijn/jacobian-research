@@ -442,10 +442,10 @@ second term is below \(10^{-45}\). Thus the
 [phase clearing and common cuts theorem LR1–LR2](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 gives a triangle with one crossing of each tag, on a common interior
 component. In particular **absence of such a component** is excluded
-for a worst witness at these angles. The triangle need not contain
-just one junction. No conclusion that the three tags continue to
-the same apex, or that the exterior consists of three graphs,
-follows from the count. The scale assumptions in the
+for a worst witness at these angles. The count by itself does not control
+the junctions. [The posterior rank comparison and KC6](THREE_CELL_PREDICTOR_MASSES.md#one-actual-junction-and-three-finite-tagged-arms)
+give one apex and three fixed-tag arcs throughout these triangles.
+Control of the exterior remains a separate question. The scale assumptions in the
 [rotation argument](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md) still apply.
 
 ## A two-label cover after removing a small set

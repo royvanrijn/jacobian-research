@@ -368737,7 +368737,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
+            "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369312,43 +369312,48 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR8–RR9 and the common component consequence of RR7"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR1–RR7 and RR10–RR11, rank rounding, uniform density repair, linear regret and a two-label cover"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR12–RR17, normalized two-step budget, weighted score area, component degrees, diameter and price entry"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
           },
           {
             "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
-            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "sha256": "72f3fe4899e39133d1b2583149fa3b959d237b3288ec4d649922de81ee7be6fc",
             "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
+            "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Certify a lower bound .0627 for PM7 with one common missing direction and shared width functions, or produce a surviving relaxed profile. This would transfer the BC1 count to actual central ties under the degree hypothesis. The arm and exterior restrictions and the rest of the open interval also need proof."
+        "next_action": "Use the unique junction and finite fixed-tag arcs at theta<=10^-48 to bound the offsets, slopes and exterior deviations of a worst-ratio candidate. For the other angles derive boundary avoidance and winding for the actual adjusted scores or exclude the candidate without a degree count."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374797,7 +374802,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
+            "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375372,41 +375377,46 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR8–RR9 and the common component consequence of RR7"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR1–RR7 and RR10–RR11, rank rounding, uniform density repair, linear regret and a two-label cover"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR12–RR17, normalized two-step budget, weighted score area, component degrees, diameter and price entry"
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
           },
           {
             "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
-            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "sha256": "72f3fe4899e39133d1b2583149fa3b959d237b3288ec4d649922de81ee7be6fc",
             "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           },
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
+            "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
           }
         ],
-        "next_action": "Certify a lower bound .0627 for PM7 with one common missing direction and shared width functions, or produce a surviving relaxed profile. This would transfer the BC1 count to actual central ties under the degree hypothesis. The arm and exterior restrictions and the rest of the open interval also need proof."
+        "next_action": "Use the unique junction and finite fixed-tag arcs at theta<=10^-48 to bound the offsets, slopes and exterior deviations of a worst-ratio candidate. For the other angles derive boundary avoidance and winding for the actual adjusted scores or exclude the candidate without a degree count."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -391732,7 +391742,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR1–RR7 and RR10–RR11, rank rounding, uniform density repair, linear regret and a two-label cover"
           }
         ],
@@ -391949,7 +391959,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR1–RR7 and RR10–RR11, rank rounding, uniform density repair, linear regret and a two-label cover"
           },
           {
@@ -391972,7 +391982,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR8–RR9 and the common component consequence of RR7"
           },
           {
@@ -391995,7 +392005,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR12–RR17, normalized two-step budget, weighted score area, component degrees, diameter and price entry"
           },
           {
@@ -392018,7 +392028,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-            "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
             "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
           }
         ],
@@ -392130,7 +392140,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
-            "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+            "sha256": "72f3fe4899e39133d1b2583149fa3b959d237b3288ec4d649922de81ee7be6fc",
             "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
           },
           {
@@ -392171,7 +392181,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           },
           {
@@ -392194,24 +392204,62 @@
         "id": "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
         "kind": "claim",
         "title": "A singular posterior enforces simultaneous angular bounds in the same direction",
-        "scope": "If the posterior at one suspect width s0 loses rank, each reference centroid at variance 1.5(1-r^2) must satisfy the simultaneous priced angular caps PM5 with the same missing axis and width functions. PM6 gives the explicit quadratic loss. A uniform lower bound .0627 in PM7 would rule out such near-balanced rank loss at a worst ratio for all s0 between the conditional noise width and sqrt(8/5) times that width in the central disk. This lower bound is open.",
+        "scope": "If the posterior at one suspect width s0 loses rank, each reference centroid at variance 1.5(1-r^2) must satisfy the simultaneous priced angular caps PM5 with the same missing axis and width functions. PM6 gives the explicit quadratic loss. A uniform lower bound .0627 in PM7 would rule out such near-balanced rank loss at a worst ratio for all s0 between the conditional noise width and sqrt(8/5) times that width in the central disk. PM12 supplies this lower bound by a separate directed argument.",
         "status": "proved",
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-            "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
             "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
           },
           {
             "path": "plurality-stability/explore_three_cell_missing_direction.py",
             "sha256": "975a6f5412dc87aa7f7f6b14293295dc2a1c96145b938d8c8310ed25539a9a17",
-            "locator": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
+            "locator": "Written implications only. The numerical minimization in the pilot is exploratory. The lower bound uses the separate PM12 proof."
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "assessment": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
+        "assessment": "Written implications only. The numerical minimization in the pilot is exploratory. The lower bound uses the separate PM12 proof."
+      },
+      {
+        "id": "PIS-THREE-CELL-POSTERIOR-RANK",
+        "kind": "claim",
+        "title": "Uniform posterior rank through the change of scale and a unique central junction",
+        "scope": "For an ordinary planar three-partition with W_A<=.0601(1-r^2)/r^2, .899<=r<1, |x|<=.05 and all three score entries within .0001 of balance, the derivative of the Gaussian probabilities centered at rx, scaled by s0/r, has least singular value above .01 for every width s0 from the conditional standard deviation to sqrt(8/5) times that deviation. At an RR8 witness with theta<=10^-48 there is exactly one actual regular triple junction in the disk and the entire essential interface in either LR2 triangle consists of three simple fixed-tag arcs. Arm geometry and global continuation remain open.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
+            "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_posterior_rank.py",
+            "sha256": "a162261416cd942e6638decda192fa0742a22db20b2448da2e779ac2af7919fb",
+            "locator": "Internal directed verification with python-flint. Replay check_three_cell_posterior_rank.py with the supplied integer prices, trees and dyadic rays. All 121 PM7 and 243 PM12 leaves passed. No independent review or formal verification."
+          },
+          {
+            "path": "plurality-stability/three_cell_posterior_rank.json",
+            "sha256": "917eac1a6417a3ae9b2fec9c61d5af32c9250c22a3b0e035b20004d6e10acad3",
+            "locator": "Integer support prices, both closed binary subdivisions and all leaf multipliers"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_predictor_masses.py",
+            "sha256": "4a22e99acec858d128abc9719faa0d51eec2d1a13ee45d5d43d08e7103c41b89",
+            "locator": "Angular positive-part helper circle"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_centers.py",
+            "sha256": "6e09d91b20e604915ec21401cb739b33f53e902226d3eb26365b8d2af7ada612",
+            "locator": "Gaussian constants, CDF and inverse CDF helpers"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal directed verification with python-flint. Replay check_three_cell_posterior_rank.py with the supplied integer prices, trees and dyadic rays. All 121 PM7 and 243 PM12 leaves passed. No independent review or formal verification."
       }
     ],
     "implications": [
@@ -619623,7 +619671,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-          "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+          "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
           "locator": "RR1–RR7 and RR10–RR11, rank rounding, uniform density repair, linear regret and a two-label cover"
         },
         "dependency_coverage": "partial"
@@ -619642,7 +619690,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-          "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+          "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
           "locator": "RR8–RR9 and the common component consequence of RR7"
         },
         "dependency_coverage": "partial"
@@ -619660,7 +619708,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-          "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+          "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
           "locator": "RR12–RR17, normalized two-step budget, weighted score area, component degrees, diameter and price entry"
         },
         "dependency_coverage": "partial"
@@ -619676,7 +619724,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-          "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+          "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
           "locator": "RR18–RR20, positive orientation loss, rigidity of a sharp fixed score rule and the curl obstruction"
         },
         "dependency_coverage": "partial"
@@ -619791,7 +619839,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
-          "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+          "sha256": "72f3fe4899e39133d1b2583149fa3b959d237b3288ec4d649922de81ee7be6fc",
           "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
         },
         "dependency_coverage": "partial"
@@ -619858,7 +619906,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+          "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
           "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
         },
         "dependency_coverage": "partial"
@@ -619874,8 +619922,29 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+          "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
           "locator": "PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-POSTERIOR-RANK",
+        "premises": [
+          "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+          "PIS-THREE-CELL-PREDICTOR-MASSES",
+          "PIS-THREE-CELL-BALANCED-CENTERS",
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+          "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK",
+          "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+          "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-POSTERIOR-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+          "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
+          "locator": "PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
         },
         "dependency_coverage": "partial"
       }
@@ -997524,7 +997593,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
+          "sha256": "8439883a89edee36ef07ac23ee4565efab8b3721dc9e3883e3de1956cb939ce6",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -997628,7 +997697,8 @@
             "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
             "PIS-THREE-CELL-SHARP-ROUNDING-OBSTRUCTION",
             "PIS-THREE-CELL-BALANCED-CENTERS",
-            "PIS-THREE-CELL-PREDICTOR-MASSES"
+            "PIS-THREE-CELL-PREDICTOR-MASSES",
+            "PIS-THREE-CELL-POSTERIOR-RANK"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1002131,7 +1002201,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
-          "sha256": "88d8f66515745691d9de2aad7c6133ecfcf9e797c336c8d99a91f25fa60d9f76",
+          "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-RANK-ROUNDING",
@@ -1002252,7 +1002322,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
-          "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
+          "sha256": "72f3fe4899e39133d1b2583149fa3b959d237b3288ec4d649922de81ee7be6fc",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-BALANCED-CENTERS"
@@ -1002295,22 +1002365,27 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
-          "sha256": "cda610d8c4ecb2278efb02d280a47ef13e6b01a8460b4a6591062300e3817576",
+          "sha256": "f9fa861b2a7464951ec99ba2ca867681f997b506c7e58df43b6443816d54d12f",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-PREDICTOR-MASSES",
-            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION"
+            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+            "PIS-THREE-CELL-POSTERIOR-RANK"
           ],
           "dependencies": [
             "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
             "PIS-THREE-CELL-BALANCED-CENTERS",
-            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON",
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+            "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK",
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY",
+            "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
           ],
           "statements": [],
-          "explanation": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores. PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank"
+          "explanation": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores. PM4–PM7, the tilted circular support, variance transfer and sufficient test for central rank. PM8–PM12 and the single-junction corollary, including all smoothing widths and three tagged arms inside the two LR2 triangles"
         },
         {
           "path": "plurality-stability/check_three_cell_predictor_masses.py",
@@ -1002340,7 +1002415,47 @@
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Written implications only. The numerical minimization in the pilot is exploratory. No lower bound on PM7 or unconditional nondegeneracy."
+          "explanation": "Written implications only. The numerical minimization in the pilot is exploratory. The lower bound uses the separate PM12 proof."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_posterior_rank.py",
+          "sha256": "a162261416cd942e6638decda192fa0742a22db20b2448da2e779ac2af7919fb",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-POSTERIOR-RANK"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+            "PIS-THREE-CELL-PREDICTOR-MASSES",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+            "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK",
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal directed verification with python-flint. Replay check_three_cell_posterior_rank.py with the supplied integer prices, trees and dyadic rays. All 121 PM7 and 243 PM12 leaves passed. No independent review or formal verification."
+        },
+        {
+          "path": "plurality-stability/three_cell_posterior_rank.json",
+          "sha256": "917eac1a6417a3ae9b2fec9c61d5af32c9250c22a3b0e035b20004d6e10acad3",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-POSTERIOR-RANK"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-COMMON-MISSING-DIRECTION",
+            "PIS-THREE-CELL-PREDICTOR-MASSES",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-REGRET-PHASE-CLEARING-AND-CUTS",
+            "PIS-THREE-CELL-BINARY-COLLAR-TAGGED-NETWORK",
+            "PIS-THREE-CELL-LOCAL-CURVATURE-FROM-STABILITY"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Integer support prices, both closed binary subdivisions and all leaf multipliers"
         }
       ]
     },

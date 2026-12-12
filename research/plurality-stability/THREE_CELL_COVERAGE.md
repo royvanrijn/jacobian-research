@@ -62,7 +62,7 @@ exactly one component of its open preimage in the disk has
 nonzero degree. Each component has diameter below
 \(121\sqrt{1-r^2}/r\). The boundary and degree hypotheses hold
 automatically at a worst witness with \(\theta\le10^{-48}\).
-Opposite signs can still cancel within a component.
+This degree count alone allows opposite signs within a component.
 [Score multiplicity and degree, RR12–RR17](THREE_CELL_RANK_ROUNDING.md#how-many-regions-can-cover-the-central-scores)
 
 The [sharpness test RR18–RR20](THREE_CELL_RANK_ROUNDING.md#why-improving-the-constant-alone-fails)
@@ -83,7 +83,7 @@ balanced centers. They are regular and separated by more than
 there is exactly one preimage there of every target within
 \(1/40000\) of balance in total variation, including the priced
 target. The actual winner uses standard deviation \(\sqrt{1-r^2}\).
-Preventing a fold between these scales remains open.
+The next comparison controls the full interval of widths.
 
 At an actual receiver in \(B_{.05}\) with all three scores
 within \(10^{-4}\) of balance, the [shared predictor bound PM1–PM3](THREE_CELL_PREDICTOR_MASSES.md)
@@ -92,6 +92,19 @@ forces **each** conditional centroid length at standard deviation
 It uses the original labels to predict both endpoints, allowing
 arbitrary unequal masses at the wider scale. Nonzero vectors
 alone do not exclude a rank-one derivative.
+
+The [directed posterior comparison PM8–PM12](THREE_CELL_PREDICTOR_MASSES.md#uniform-rank-of-the-winner-scores)
+excludes rank loss at **all** widths between the actual and
+enlarged scores for a worst witness throughout the gap, at
+\(|x|\le.05\) and each score within \(10^{-4}\) of balance.
+The scaled least singular value exceeds .01. With
+\(\theta\le10^{-48}\) the degree test then gives exactly one
+actual regular triple junction in the disk. In either LR2
+triangle the component reaching the cuts consists of three
+simple fixed-tag arms. [KC6](THREE_CELL_CURVATURE_SHORT_INTERFACE_EXCLUSION.md#binary-loops-at-arbitrary-length-inside-a-fixed-physical-disk)
+excludes all other components in each triangle. Arm geometry,
+exterior continuation and entry to the degree test at the
+other rates require further estimates.
 
 ## The .920 checkpoint
 

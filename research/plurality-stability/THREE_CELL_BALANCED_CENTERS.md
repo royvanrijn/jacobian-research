@@ -5,8 +5,9 @@ Gaussian windows cannot each see all labels in equal proportions.
 This holds for the **single balanced target**, even if the three
 inverse branches do not cover a common triangle. The window has
 standard deviation \(\sqrt{8/5}\) times the conditional noise.
-The result at this width is stronger than a degree count. Passing
-to the narrower winner scores is open.
+The result at this width is stronger than a degree count. The [posterior rank theorem](THREE_CELL_PREDICTOR_MASSES.md#uniform-rank-of-the-winner-scores)
+transfers the count to the actual winner scores on the smaller
+disk under its boundary and degree hypotheses.
 
 ## Statement and scope
 
@@ -306,7 +307,8 @@ OPENBLAS_NUM_THREADS=1 .venv/bin/python research/plurality-stability/check_three
 
 The check establishes internal numerical bounds for these
 inequalities. It is not an independent replay or a proof of
-global optimality. In particular a pair can still disappear as
-the variance increases from \(\sigma^2\) to \(8\sigma^2/5\).
-An argument controlling that change would connect this
-single-target count to the actual junctions.
+global optimality.
+BC1 alone does not control pairs disappearing during a change
+of variance. For the common-direction comparison and the
+central junction application see
+[PM8–PM12](THREE_CELL_PREDICTOR_MASSES.md#uniform-rank-of-the-winner-scores).
