@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2154 cited resources; 643 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2155 cited resources; 643 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1914,6 +1914,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [S-squareful values of binary quadratic forms](https://arxiv.org/html/2610.20316v1#S1) | paper | source_read | [arithmetic/sources/abc-pohl-squareful-2610.20316v1.pdf](arithmetic/sources/abc-pohl-squareful-2610.20316v1.pdf) :: Theorem 1.2 | 1 uses; ARITH-ABC-JOINT-TENSOR-NORM-FRESH-RADICAL-GROWTH, EXT-POHL-S-SQUAREFUL-BINARY-ASYMPTOTIC |
 | [S-unit points on analytic hypersurfaces](https://numdam.org/item/10.1016/j.ansens.2004.09.003.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT |
 | [Sabbah, Proximite evanescente II](https://www.numdam.org/item/CM_1987__64_2_213_0/) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Schanuel's conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND |
 | [Schémas en groupes de type (p,…,p)](https://www.numdam.org/item/10.24033/bsmf.1779.pdf) | paper | source_read | [arithmetic/sources/raynaud-group-schemes-1974.pdf](arithmetic/sources/raynaud-group-schemes-1974.pdf) :: Corollary 3.3.6, full faithfulness at e<ell-1 | 1 uses; ARITH-ABC-FREY-CARTAN-KUMMER-GOOD-COEFFICIENT-VALUATIONS |
 | [Secondary terms in counting functions for cubic fields](https://arxiv.org/pdf/1102.2914) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-MIXED-EUCLIDEAN-FIXED-SIXTH-ROOT, ARITH-ABC-SQUARE-CUBE-RESIDUAL-RADICAL, ARITH-ABC-SQUARE-CUBE-SIXTH-RATIONAL-ISOGENY-AVERAGE, EXT-ABC-QUADRATIC-THREE-TORSION-FIRST-MOMENT |
 | [Self-Correlations of Hurwitz Class Numbers](https://arxiv.org/abs/2402.01455) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER |

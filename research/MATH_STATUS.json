@@ -394190,7 +394190,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Theorem: Algebraic independence over the boundary field"
           },
           {
@@ -394212,7 +394212,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Theorem: Polynomial normal form at one scale"
           },
           {
@@ -394234,7 +394234,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ]
@@ -394410,7 +394410,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Theorem: Joint comparison at several scales"
           }
         ],
@@ -394537,7 +394537,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Higher even transverse powers"
           },
           {
@@ -394598,7 +394598,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Further scope"
           }
         ],
@@ -394716,7 +394716,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Separation by the sloping edges"
           },
           {
@@ -394855,7 +394855,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394877,7 +394877,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Unbounded degree at a dyadic place"
           }
         ]
@@ -394899,7 +394899,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Product phases on cubes"
           }
         ]
@@ -394916,14 +394916,14 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Product phases on cubes, residual four-number test"
           }
         ],
         "endpoint_role": "stronger_theorem",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Prove the fixed-fiber shear transfer for Euler's constant and establish Tate-period transcendence over Qbar(e, B_2(-1)). The finite-field Frobenius fibers do not provide the required common arithmetic action."
+        "next_action": "Prove the fixed-fiber shear transfer and establish Tate-period transcendence over Qbar(e, B_2(-1)), or show that every numerical relation at scale 1 persists along infinitely many powers of one algebraic dilation. The geometric and coefficient Frobenius actions are computed, and no fixed nonzero polynomial relation can hold at infinitely many such scales."
       },
       {
         "id": "FACT-EIT-EULER-SCALE-MONODROMY",
@@ -394937,7 +394937,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Monodromy of the square and rapid-decay tail"
           }
         ]
@@ -394954,7 +394954,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Obstruction from the finite-field Frobenius fibers"
           }
         ]
@@ -394971,7 +394971,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Tame inertia in the moving-scale tail"
           }
         ]
@@ -394988,7 +394988,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Geometric monodromy of the rank-three scale family"
           }
         ]
@@ -395005,7 +395005,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "The phase-zero quotient and the constant lost under reduction"
           }
         ]
@@ -395022,7 +395022,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Coefficient Frobenius on the integral phase-zero quotient"
           }
         ]
@@ -395039,8 +395039,42 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Unbounded order of the integral descent obstruction"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-FINITE-HYPERSURFACE-HITS",
+        "title": "Each fixed polynomial relation meets finitely many Euler period matrices on a finitely generated scale group",
+        "kind": "claim",
+        "scope": "Let Gamma be generated by finitely many positive algebraic numbers and have rank rho. For every fixed nonzero polynomial over Qbar in (exp(-x), Ein(x), gamma+log x, 2 pi i), there are finitely many zeros with x in Gamma. Outside the finite zeros of one specialized coefficient in Ein(x), there are at most rho+2 hits. Consequently preservation of every relation at x=1 along infinitely many distinct powers of one algebraic a>1 would imply the full four-number test at 1.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
+            "locator": "Algebraic relations along dilated scales"
+          }
+        ]
+      },
+      {
+        "id": "FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND",
+        "title": "Schanuel's inequality implies a finite exception bound for the individual Euler period matrices",
+        "kind": "claim",
+        "scope": "This is an implication under Schanuel's inequality for one explicit finite tuple. For a finitely generated group Gamma of positive algebraic scales of rank rho, it gives algebraic independence of exp(-x), Ein(x), gamma+log x, and 2 pi i at all but at most rho+2 individual x in Gamma. Thus at most three powers of any fixed real algebraic a>1 fail the test under this hypothesis. The possible exceptions are unidentified.",
+        "topic": "factorial",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
+            "locator": "Algebraic relations along dilated scales, Schanuel-conditional exception bound"
           }
         ]
       },
@@ -395056,7 +395090,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Monodromy of the square and rapid-decay tail"
           }
         ],
@@ -395082,7 +395116,7 @@
           },
           {
             "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-            "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+            "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
             "locator": "Mixed differences of noncompact integrals"
           }
         ]
@@ -624897,7 +624931,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+          "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -624992,7 +625026,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+          "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
           "locator": "Theorem: Joint comparison at several scales"
         },
         "dependency_coverage": "partial"
@@ -722102,6 +722136,31 @@
           ],
           "verification": "source_read",
           "verification_basis": "The Kummer exact sequence and Lemma 59.28.5 apply because the coefficient order is invertible. The rank-three application computes the relative cone and its nodal gluing scalars in the note."
+        },
+        {
+          "id": "REF-EIT-OPENAI-SCHANUEL-2026",
+          "title": "Schanuel's conjecture",
+          "title_status": "source_title",
+          "citation": "OpenAI, December 2026 preprint, Theorem 1.1 at Git revision 0a7d702ba75db81ba09de7600adeefcd637588c1.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "locator": "Algebraic relations along dilated scales, Schanuel-conditional exception bound",
+              "role": "context",
+              "nodes": [
+                "FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND"
+              ],
+              "application_locator": "Theorem 1.1 states the transcendence-degree inequality used as an explicit hypothesis for one finite tuple"
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the statement of Theorem 1.1. The proof is not used as an unconditional input."
         },
         {
           "id": "REF-EIT-MIT-18785-CHEBOTAREV",
@@ -1011263,7 +1011322,7 @@
         },
         {
           "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
-          "sha256": "4988be299a1c5b8d6fe8b62fd656348d67a7eec3b1a2eba1407649165430384f",
+          "sha256": "ca3a03480cd11997682b133c09390d9de2f0ee0f6cc83f3b231866d3ae0eb948",
           "role": "proof",
           "claims": [
             "FACT-EIT-EULER-SCALE-MONODROMY",
@@ -1011273,6 +1011332,8 @@
             "FACT-EIT-EULER-PHASE-ZERO-REDUCTION-AMBIGUITY",
             "FACT-EIT-EULER-INTEGRAL-PHASE-ZERO-DESCENT",
             "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT",
+            "FACT-EIT-EULER-FINITE-HYPERSURFACE-HITS",
+            "FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND",
             "FACT-EIT-ELLIPTIC-INTERIOR-BOUNDARY-FIELD-INDEPENDENCE",
             "FACT-EIT-ELLIPTIC-POLYNOMIAL-PERIOD-NORMAL-FORM",
             "FACT-EIT-ELLIPTIC-JOINT-POLYNOMIAL-PERIOD-NORMAL-FORM",
@@ -1011358,9 +1011419,16 @@
               "nodes": [
                 "FACT-EIT-EULER-UNBOUNDED-LATTICE-DESCENT-DEFECT"
               ]
+            },
+            {
+              "locator": "Algebraic relations along dilated scales",
+              "nodes": [
+                "FACT-EIT-EULER-FINITE-HYPERSURFACE-HITS",
+                "FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND"
+              ]
             }
           ],
-          "explanation": "Consequences of joint independence over the compact polynomial line field, including the row-rank test and marked values at distinct scales. The product-phase sections prove analytic scale monodromy, rank-two and rank-three Artin–Schreier scale inertia, the fixed-scale Frobenius obstruction, and rational constant ambiguity and the unbounded integral descent obstruction for the phase-zero quotient. The numerical shear transfer remains open."
+          "explanation": "Consequences of joint independence over the compact polynomial line field, including marked values at distinct scales. Product-phase sections prove analytic and Artin–Schreier scale monodromy, arithmetic descent obstructions and finite hits of any fixed polynomial relation along a finitely generated scale group. The exception count for individually dependent matrices assumes Schanuel's inequality. Numerical transfer remains open."
         },
         {
           "path": "plurality-stability/THREE_CELL_PRICED_JUNCTION_RANK.md",
