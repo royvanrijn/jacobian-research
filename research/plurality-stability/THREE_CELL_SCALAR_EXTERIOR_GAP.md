@@ -1,4 +1,4 @@
-# Scalar profiles at infinity and cancellation at merging walls
+# Scalar profiles at infinity and a bound from the positions of switches
 
 A possible failure of the adjusted-score degree argument produces
 a stationary one-dimensional profile with a high priced energy
@@ -9,18 +9,19 @@ in **every** translate. We prove two restrictions.
    entire fractional alternative, including a shared pair repeated
    on arbitrarily many intervals. It gives an explicit wall count
    for the ordinary alternative.
-2. There is a fixed \(r_0<1\) such that **no** full-label
-   one-dimensional profile of this kind exists for \(r_0<r<1\).
-   This includes arbitrary repeated orders and infinitely many
-   walls. The proof uses local limits at switches, with the
-   translated energy bound controlling their total disagreement.
-   A sum of signed tie equations handles several switches
-   collapsing to the same point.
+2. For \(0<\sqrt{1-r^2}\le1/2500\) **no** full-label
+   one-dimensional profile of this kind exists. This includes
+   arbitrary repeated orders and infinitely many walls.
+   Thus the adjusted-score map of any actual maximizer has
+   an exhaustion of absolute degree one in this range.
 
-The second result has no numerical endpoint. Neither argument
-assumes the near-one simplex theorem. The hypotheses here are
-consequences of maximality. They do not include any incoming
-approximation to a tripod.
+The second argument uses the energy only at the unshifted
+profile. A gap on each side confines all the switches. We
+then start from the two ends of the word and count crossing
+pairs. In the last case, weighting the tie equations by the
+positions of the switches makes each pair interaction carry
+a factor of its separation. Neither result assumes the near-one
+simplex theorem or an incoming approximation to a tripod.
 
 ## Hypotheses and scope
 
@@ -183,201 +184,203 @@ and [uniform local count](THREE_CELL_EXTERIOR_LOGARITHMIC_MIXING.md#uniform-loca
 to every compact subinterval of \([3/4,1)\) for actual escaping
 profiles. Formula (SX6) itself is for \([.899,1)\).
 
-## Excluding all scalar profiles near one
+## Excluding all scalar profiles when the noise width is at most 1/2500
 
-Suppose there were examples satisfying (SX1)–(SX2) along
-\(r_n\uparrow1\). Use subscripts \(n\), sometimes suppressed,
-for their parameters and profiles. By (SX3) each profile
-is ordinary. Passing to a subsequence put \(\beta_n/h_n\to b\).
-The simplex derivative at zero angle gives \(N_T/h\to3/(2\pi)\).
-From (SX1) we have
+Assume \(0<h\le H=1/2500\). Put \(r_0=\sqrt{1-H^2}\),
+\(N_B=1-S_r(B)\), and let \(\phi,\Phi,\bar\Phi\) be the standard
+normal density, distribution and upper tail. Since
+\(\alpha\le h/r,\ N_T\le3\alpha/(2\pi)\), (SX1) and (SX2) imply
 \[
- b_i\ge-1/(2\pi),\qquad
- \sqrt{2\pi}\operatorname{osc} b\le
- A_*:=\sqrt{2\pi}\,\frac{3}{2\pi}
-            \left(\frac32-e^{-.431^2/2}\right)<.705.
+ \operatorname{osc}\beta<.282h,\qquad
+ -\beta_i\le h/(2\pi r),\qquad
+ \frac{\pi N_B}h\le\frac5{2r}<2.50001 .                          \tag{SX7}
 \]
-At **every** translation \(q\), even varying with \(n\), (SX2)
-therefore gives
+Here \(h/2\le k=h/(1+r)<.500001h\). By (SX3)–(SX6) the
+profile has a locally finite word of ordinary intervals. We
+call a change in the a.e. label a switch. Each of the two
+incident labels is a top adjusted winner at the switch.
+
+### No switches outside a fixed interval
+
+At a switch the largest two raw probabilities differ by at
+most the price span, so the largest is at most \(.5+.282h\).
+Throughout distance \(h/2\) it is at most
+\(.5+.282h+\phi(0)/2<.701\) by total variation. On that window
+the conditional disagreement is at least .299.
+
+Consider the twelve intervals
+\([.76+.006j,.765+.006j]\), \(0\le j<12\).
+A switch in each would give twelve disjoint windows of length
+\(h\) in \([0,.84]\), costing at least
+\(12h\phi(.84)\cdot .299\) in \(N_B\), contrary to (SX7).
+Fix a switch-free interval \([z,z+.005]\) from this list.
+If there is any switch farther right, let \(a\) be the first.
+The incident left label occupies \((z,a)\), so its score at
+\(a\) before pricing is at least
+\(\Phi(ka)-\bar\Phi((ra-z)/h)\). Here
 \[
-      1-S_{r_n}(B_n(q+\cdot))
-             \le (5/(2\pi)+o(1))h_n .                           \tag{SX7}
+ ra-z\ge .005-(1-r_0)\cdot .84>.004.
 \]
-
-### A switch has only one possible local limit
-
-Take any switches \(a_n\) with bounded drift \(k_n a_n\to d_0\)
-along a subsequence. Set \(f_n(z)=B_n(a_n+h_nz)\).
-Take a local weak-star limit \(f\) with values in \(\Delta_3\).
-Writing \(G\) for the standard scalar Gaussian convolution kernel,
-the limiting scores are \((G*f)(z-d_0)\), since the standardized
-conditional center is \(r_n z-k_n a_n\). Convergence of scores
-and their first derivatives is locally uniform by Gaussian
-tails, weak-star convergence and equicontinuity. Thus at least
-two labels tie for the maximum at 0, and \(f\) is supported on
-winners almost everywhere.
-
-Apply (SX7) at \(q=a_n\). Change variables in the two observations
-in the translated window to \(h_n u,h_n v\) and divide by \(h_n\).
-On every bounded square the density becomes
-\(\phi(h_nu)\phi(v-r_nu)\), tending uniformly to \(\phi(0)G(v-u)\).
-The products \(f_n(u)\cdot f_n(v)\) converge against the kernel on
-that square by uniform approximation with finite sums of products.
-Exhaust the plane using nonnegativity. This proves
+At the tie this would force a price difference at least
 \[
-       \iint G(v-u)(1-f(u)\cdot f(v))\,du\,dv<\infty .
+ 2\Phi(.76 k)-1-2\bar\Phi(.004/h)
+ \ge h\left[.76\phi(C)-2\phi(10)/.004\right]>.282h,\qquad
+ C=.00017 ,
 \]
-In particular \(1-\max_i (G*f)_i\) is integrable. It is uniformly
-Lipschitz, so tends to zero at either end. By continuity a single
-label dominates on each sufficiently far tail. The winner
-condition then makes each tail pure.
+using \(\bar\Phi(b)\le\phi(b)/b\) for \(b>0\). This is
+impossible. Reflect the argument to the left. The word is
+therefore finite, with switches in \([-.84,.84]\) and
+\(|ka|\le C\) at each switch.
 
-Reflect to have \(d_0\ge0\). Starting at the left pure tail of
-label \(i\), let \(a\) be the first point of the essential support
-of other material. There is such a point by the tie at zero.
-Continuity forces a top tie at \(a\) involving label \(i\).
-But its score is at least \(\Phi(d_0)\ge1/2\), just from the
-pure left half-line. Thus \(d_0=0\) and this label has no mass
-to the right. The other tied label has score \(1/2\), forcing
-it to fill the whole right half-line. The tie at 0 gives \(a=0\).
+### Separation from the ends inward
 
-In particular, for any such sequence of switches the local limit
-is a single binary step. Its crossing is transverse and the third
-score has a strict gap there. On every fixed compact interval
-in these coordinates there can be no second switch for large
-\(n\), by the uniform score and first derivative convergence.
-
-### No switches can escape the drift test
-
-Every switch \(a\) has another switch, possibly itself,
-within \(3h\) of \(ra\) for all sufficiently large \(n\).
-Indeed each tied label has raw score at least
-\(1/3+\beta_i>1/4\). Both must occur with positive length
-in that interval, by the Gaussian tail. If \(|ka|>4\),
-iterate this step until the drift magnitude first falls to
-at most 4. It does so in finite time since
+At a switch \(a\) from \(i\) to \(j\), suppose the left
+interval extends at least \(Lh\) from \(a\). Write \(c=ka\).
+In the source coordinate \(y=(x-ra)/h\) the step is at \(c\)
+and the conditional law at \(a\) is standard normal.
+Write \(e_L=\bar\Phi(L-C)\) with \(e_\infty=0\). The left side
+of \(c\) misses at most \(e_L\) of label \(i\) in this law.
+Label \(j\) has total probability at least
+\(\Phi(c)-e_L-.282h\) by the tie. At most \(e_L\) of it lies
+on the left, so the right side misses at most
 \[
-              |ka'|\le r|ka|+3(1-r).
+ \epsilon=.8C+.282H+2e_L
 \]
-At the first such step its magnitude is also at least
-\(4r-3(1-r)\). If arbitrarily late profiles had such a switch
-we would obtain a bounded drift sequence with nonzero limiting
-drift, contrary to the preceding classification. It follows
-that all switches have \(|ka|\le4\) eventually, and in fact
-\(\sup_a |ka|\to0\) by the same subsequence argument.
-Each profile then has finitely many switches by local finiteness.
-The minimum separation of distinct switches divided by \(h\)
-tends to infinity, again by the single-step limit.
-
-At most two switches can lie in any unit interval for large
-\(n\), uniformly over its location. Otherwise use (SX7)
-at the midpoint of three switches' enclosing unit interval.
-After passing to limits of their three relative locations \(x_j\)
-in \([-1/2,1/2]\), integrate first over disjoint squares of
-fixed noise radius around each switch. As in the previous
-limit the normalized contribution from a step at relative
-location \(x\), upon sending the noise radius to infinity, is
+of label \(j\). Use the following two rows.
 \[
-      2\phi(x)\int_0^\infty z\phi(z)\,dz
-                       =e^{-x^2/2}/\pi .
+ \begin{array}{c|c|c}
+ L&z&D\\ \hline
+ \infty&3.45&3.4\\
+ 3.4&3.08&3
+ \end{array}
 \]
-The three contributions exceed \(5/(2\pi)\) since
-\(3e^{-1/8}>5/2\). This contradicts (SX7).
+In each row \(\epsilon<\bar\Phi(z)\). We show that the
+next interval extends at least \(Dh\).
 
-### Sum the tie equations before taking the limit
-
-For a group of consecutive switches \(a_j\) let
-\(d_j=e_{\ell_{j-1}}-e_{\ell_j}\) be the successive label
-differences from left to right. Assume a bounded number
-of switches in the group and separation by a fixed positive
-physical distance from all outside switches. Extend the
-outer labels constantly at the two ends of the group to
-obtain a step profile \(B^*\). At these switches the change
-of actual scores costs \(O(e^{-c/h^2})\) for some \(c>0\),
-since \(\sup_j|ka_j|\to0\). This bound uses only the Gaussian
-tail to the nearest outside change.
-
-At zero drift the smoothed contrast at \(a_j\) equals
+At \(a+ht\), \(t\ge0\), the new law in the same source
+coordinate is \(N(u,1)\), \(u=rt\). Its likelihood ratio
+increases in \(y\). Thus the missing right part costs at most
+the upper tail above \(z\) in this law. For \(.3\le t\le D\)
+the raw score of \(j\) is at least
 \[
- d_j\cdot\mathbb E B^*(a_j+h Z)
- = \sum_{l<j} d_j\cdot d_l\,\overline\Phi((a_j-a_l)/h)
-    -\sum_{l>j}d_j\cdot d_l\,\overline\Phi((a_l-a_j)/h),
+                  \Phi(u-C)-\Phi(u-z)>.51 .
 \]
-where \(\overline\Phi=1-\Phi\). This follows by smoothing
-each jump, with zero own contrast at the midpoint. The sum
-over \(j\) is exactly zero. To restore the drift, replace
-\(Z\) by \(Z-ka_j\). Differentiating with respect to the
-subtracted shift gives \(2\phi(0)+o(1)\) uniformly along
-that shift, since every other jump is at diverging noise
-distance and the group size is bounded. The actual ties give
+This follows by unimodality and the two endpoints
+\(.3r_0,D\). It forces strict victory after pricing.
+
+For \(0\le t\le .3\), compare each contrast of \(j\) against
+a rival with its value for the exact step \(i\) to \(j\)
+at \(c\). The derivative with respect to \(u\) differs by at
+most
 \[
- \beta_{\rm left}-\beta_{\rm right}
-     =\sum_j (2\phi(0)+o(1)) k a_j+O(e^{-c/h^2}).                 \tag{SX8}
+ 2\sqrt{\epsilon+e_L}\sqrt{(1+u^2)e^{u^2}}<\phi(.3+C).
 \]
-This cancellation permits interactions much larger than \(h\)
-between switches of the group.
+Indeed the discrepancy is bounded by 2 and is supported
+on standard mass at most \(\epsilon+e_L\). Apply
+Cauchy–Schwarz with the likelihood derivative
+\((y-u)e^{uy-u^2/2}\). The perfect step gives derivative
+\(2\phi(u-c)\) against \(i\) and \(\phi(u-c)\) against
+the third label. Both actual contrasts strictly increase.
+Since \(j\) is a winner at \(a\), it wins strictly on the
+entire indicated right interval.
 
-Apply (SX8) first to any one switch together with a neighbor
-within \(1/4\), if present. There is at most one such neighbor
-and every outside switch is at distance at least \(1/4\) from
-the group, by the unit-interval bound. An unbounded sequence
-of switch positions would have the same sign throughout each
-such group, with the right side divided by \(h\) unbounded
-in magnitude because \(k/h\to1/2\). This contradicts (SX1).
-Hence **all** switches stay in a fixed compact interval and
-their total number is bounded.
+Thus the first gap is at least \(3.4h\), the second at
+least \(3h\), whenever they exist. Reflection gives the
+same bounds from the other end.
 
-### The remaining finite orders
+### Counting short crossings
 
-Pass to a fixed number \(m\) of switches with a fixed word,
-and limiting locations \(x_1\le\cdots\le x_m\), counted with
-multiplicity. Each maximal consecutive block of \(l\) equal
-limits \(x\) satisfies
+For any selected switches \(a\) whose adjacent gaps on both
+sides are at least \(Dh\), \(3\le D\le3.4\), we have
 \[
-               l x=\sqrt{2\pi}(b_{\rm left}-b_{\rm right})
+ \frac{\pi N_B}h
+ \ge .999\left(1-e^{-(1+r_0)D^2/4}\right)
+                     \sum_{\rm selected} e^{-a^2/2}.             \tag{SX8}
 \]
-by (SX8). Thus the positive locations have total at most
-\(A_*\), by telescoping over the positive blocks. The same
-holds for the absolute values of the negative locations.
-Consequently \(\sum x_j^2\le2A_*^2<1\). The disjoint square
-argument at \(q=0\) gives
-\[
- \liminf_n\frac{1-S_{r_n}(B_n)}{h_n}
-      \ge \pi^{-1}\sum_{j=1}^m e^{-x_j^2/2}
-      \ge (m-A_*^2)/\pi .
-\]
-Even coincident limiting locations make separate contributions.
-For \(m\ge3\) this contradicts (SX7).
+Indeed, count pairs \(X,Y\) crossing a selected switch with
+\(|Y-X|<Dh\). These events are disjoint and each gives a
+disagreement. The midpoint and displacement are independent
+centered normals of variances \((1+r)/2\) and \(2h^2/(1+r)\).
+For displacement of magnitude \(b\), the midpoint interval
+for crossing has length \(b\) about \(a\). There its density
+is at least \(.999\phi(a)\), since the ratio is bounded below
+by \(\exp(.84^2/2-(.84+1.7H)^2/(1+r_0))\).
+Integrate the truncated absolute first moment of displacement,
+using that its standard deviation is at least \(h\).
 
-With all labels present the only remaining order has two
-switches and three distinct labels. By the
-[ordered quantile convexity OS1–OS2](THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md#convexity-in-the-ordered-boundary-quantiles),
-stationarity makes its priced energy no greater than the
-stability of the same order with equal masses. For that fixed
-balanced order, the two distinct switches at
-\(\pm\Phi^{-1}(2/3)\) give normalized disagreement with
-liminf at least \(2e^{-.431^2/2}/\pi>3/(2\pi)\), by the same
-two-square lower bound. This contradicts (SX2) even if the
-middle interval of the original profiles tends to zero.
-The sequence is impossible.
+If there are at least four switches, select the first two
+and last two with \(D=3\). The right side exceeds 2.776,
+contradicting (SX7). At least two switches are needed for
+full support. With exactly two, stationarity and
+[ordered quantile convexity OS1–OS2](THREE_CELL_ORDERED_STRIP_EXTERIOR_EXCLUSION.md#convexity-in-the-ordered-boundary-quantiles)
+give \(\mathscr F(B)\le S_r(B_{\rm bal})\), where \(B_{\rm bal}\)
+has the same order with equal masses. Apply (SX8) to that
+profile at \(D=3\). Its switches are at
+\(\pm\Phi^{-1}(2/3)\), of magnitude between .4 and .431.
+The normalized disagreement exceeds \(1.80>3/(2r_0)\),
+contradicting (SX2).
+
+### Three switches and the signed position identity
+
+Write \(a_1<a_2<a_3\) for the switches, with consecutive
+labels \(\ell_0,\ldots,\ell_3\) and jumps
+\(d_j=e_{\ell_{j-1}}-e_{\ell_j}\). Both gaps are at least
+\(3.4h\). Put \(D_j(v)=d_j\cdot\mathbb E B(a_j+h(Z-v))\)
+for a standard normal \(Z\). The actual ties give
+\(D_j(ka_j)=d_j\cdot\beta\). At zero drift the step expansion
+gives
+\[
+ D_j(0)=\sum_{l<j} d_j\cdot d_l\,\bar\Phi((a_j-a_l)/h)
+        -\sum_{l>j} d_j\cdot d_l\,\bar\Phi((a_l-a_j)/h).
+\]
+Weight by \(a_j\) before summing. The exact result is
+\[
+ \sum_j a_jD_j(0)=
+ \sum_{l<j} (a_j-a_l)(d_j\cdot d_l)\,\bar\Phi((a_j-a_l)/h)
+ \ge -h Q,\qquad Q=4\phi(3.4)+2\phi(6.8),                         \tag{SX9}
+\]
+by Mills' inequality. The factor \(a_j-a_l\) controls the
+interaction even at gaps of order \(h\).
+
+For \(|v|\le C\) we have
+\[
+ D'_j(v)=2\phi(v)+\sum_{l\ne j}d_j\cdot d_l\,
+                \phi((a_l-a_j)/h+v)
+ \ge 2P,\qquad P=\phi(C)-2\phi(3.4-C)>0.
+\]
+Thus \(a_j[D_j(ka_j)-D_j(0)]\ge hP a_j^2\) for **either**
+sign of \(a_j\). Write \(X^2=\sum_j a_j^2\). Summing by
+parts after subtracting the minimum price gives
+\[
+ h(P X^2-Q)\le\sum_j a_j d_j\cdot\beta
+ \le\operatorname{osc}\beta\big((a_3)_++(-a_1)_+\big)
+ \le .282h\sqrt2 X .
+\]
+Indeed the coefficients of the interior labels are the two
+positive gaps, and those of the outer labels are \(a_1,-a_3\).
+The positive root is below 1.022. By Jensen,
+\(\sum_j e^{-a_j^2/2}\ge 3\exp(-1.022^2/6)\). Now (SX8)
+with \(D=3.4\) gives \(\pi N_B/h>2.510\), contradicting
+(SX7). This exhausts the orders without a restriction on
+repeated labels.
 
 ## Consequences for actual maximizers
 
 By SD5–SD6 a nonempty perfect set away from the origin
 in the common support of the three outward limits would
-produce a scalar profile satisfying (SX1)–(SX2). Near one
-the common support therefore has no such subset. In
-particular it has no continuum from zero to infinity.
-The separating-curve argument SD1 gives an exhaustion on
-which the adjusted-score degree has absolute value one.
-This forces a preimage of the adjusted triple target.
-It gives no upper bound on the distance to that preimage.
-Away from this qualitative range the sharp remaining
-obligation in the scalar reduction is to exclude ordinary
-profiles satisfying the explicit separation and count
-bounds, including repeated orders. A degree count still
-allows pairs of opposite orientation outside the region
-of [central uniqueness UC1](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md).
+produce a scalar profile satisfying (SX1)–(SX2). For
+\(\sqrt{1-1/6250000}\le r<1\) the common support therefore
+has no such subset. In particular it has no continuum from
+zero to infinity. The separating-curve argument SD1 gives
+an exhaustion on which the adjusted-score degree has
+absolute value one. This forces a preimage of the adjusted
+triple target. It gives no upper bound on the distance to
+that preimage. Below this range the remaining obligation
+in the scalar reduction is to exclude ordinary profiles
+satisfying the explicit separation and count bounds,
+including repeated orders. A degree count still allows
+pairs of opposite orientation outside the region of
+[central uniqueness UC1](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md).
 
 Run the scalar check from the repository root.
 
@@ -385,6 +388,8 @@ Run the scalar check from the repository root.
 .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py
 ~~~
 
-The check concerns the constants and (SX3)–(SX5). The
-compactness argument does not give a computational upper
-anchor for the global comparison.
+The check covers the rectangles of (SX3)–(SX5) and the
+numerical inequalities in the finite switch argument.
+The explicit range above is for degree entry. The
+unrestricted simplex interval is recorded separately in
+the [coverage ledger](THREE_CELL_COVERAGE.md).

@@ -1,4 +1,4 @@
-"""Scalar exterior score separation on [.899,1). Run without -O."""
+"""Scalar exterior score separation and finite wall estimates. Run without -O."""
 
 from flint import arb, ctx
 
@@ -30,12 +30,53 @@ def constants():
     assert 2*cdf(arb(-4)) < arb(".00007")
     cost = one/100+arb(".00007")*(1+arb(".62")*k)
     assert cost/2+cost**2/8 < arb(".0051")
-    limiting_span = (2*pi).sqrt()*3*(3*one/2-(-arb(".431")**2/2).exp())/(2*pi)
-    assert limiting_span < arb(".705")
-    assert 2*limiting_span**2 < 1
-    assert 3*(-one/8).exp() > 5*one/2
-    assert cdf(arb(".431")) > 2*one/3
-    assert 2*(-arb(".431")**2/2).exp() > 3*one/2
+
+
+def phi(x):
+    return (-x*x/2).exp()/(2*pi).sqrt()
+
+
+def finite_walls():
+    H, span = one/2500, arb(".282")
+    r0 = (1-H**2).sqrt()
+    C = arb(".00017")
+    assert 1/(1+r0) < arb(".500001")
+    assert arb(".84")*arb(".500001")*H < C
+    assert 3*(3*one/2 - (-arb(".431")**2/(1+r0)).exp())/(2*pi*r0) < span
+    limit = arb("2.50001")
+    assert 5/(2*r0) < limit
+    assert one/2+span*H+phi(arb(0))/2 < arb(".701")
+    assert 12*phi(arb(".84"))*arb(".299")*pi > limit
+    assert arb(".005")-(1-r0)*arb(".84") > arb(".004")
+    assert arb(".76")*phi(C)-2*phi(arb(10))/arb(".004") > span
+
+    for tail, z, D in [(arb(0), arb("3.45"), arb("3.4")),
+                       (cdf(C-arb("3.4")), arb("3.08"), arb(3))]:
+        eps = arb(".8")*C + span*H + 2*tail
+        assert eps < cdf(-z)
+        b = arb(".3")
+        for u in (b*r0, D):
+            assert cdf(u-C)-cdf(u-z) > arb(".51")
+        assert arb(".51")*2-1 > span*H
+        assert 2*((eps+tail)*(1+b*b)*(b*b).exp()).sqrt() < phi(b+C)
+
+    rho = arb(".84")
+    assert (rho**2/2-(rho+arb("1.7")*H)**2/(1+r0)).exp() > arb(".999")
+    def cross(d):
+        return arb(".999")*(1-(-(1+r0)*d*d/4).exp())
+    four = cross(arb(3))*4*(-rho*rho/2).exp()
+    assert four > limit
+    assert cdf(arb(".4")) < 2*one/3 < cdf(arb(".431"))
+    two = cross(arb(3))*2*(-arb(".431")**2/2).exp()
+    assert two > 3/(2*r0)
+    d = arb("3.4")
+    P = phi(C)-2*phi(d-C)
+    Q = 4*phi(d)+2*phi(2*d)
+    X = arb("1.022")
+    assert P > 0 and P*X**2 - span*root2*X - Q > 0
+    three = 3*cross(d)*(-X**2/6).exp()
+    print("normalized lower bounds (balanced two, three, four)", two, three, four)
+    assert three > limit
 
 
 def verify():
@@ -71,3 +112,4 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run without -O")
     verify()
+    finite_walls()
