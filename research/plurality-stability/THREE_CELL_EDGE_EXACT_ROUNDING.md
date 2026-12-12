@@ -292,3 +292,7 @@ correction \(L\) for maximizers, or a stronger joint bound on the
 score gradients in its place. The point estimate after (ER2)
 shows that a bound on the nonmajority score mass alone does not
 directly control \(L\) for this design.
+The separate [rank rounding](THREE_CELL_RANK_ROUNDING.md) charges
+only the majority shortfall and gives the linear balanced
+approximation under a two-step budget. It does not estimate
+\(L\) for the random tripods here.

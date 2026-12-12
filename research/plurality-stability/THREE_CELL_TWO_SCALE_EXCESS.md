@@ -7,7 +7,8 @@ on the weighted number of noise-scale junctions. This note shows that the
 junction count is not an independent input once the simplex is known to be
 optimal at the doubled angle. Under that hypothesis:
 
-- the Gaussian mass of the points where no score reaches \(\frac12\) is at
+- the Gaussian mass of the points where every score is below
+  \(\frac12\) by a fixed positive margin is at
   most an explicit multiple of \(\theta^2\) (TS1), and the weighted number
   of separated triple ties is below \(6.2\) (TS2);
 - the excess bound of EC2(4) holds with \(\lambda=1/(1+\eta)\) for every
@@ -116,7 +117,10 @@ The set \(\{\max_if_i\le\frac12-\delta\}\) is contained in
 the [TR1 route](THREE_CELL_LEVEL_SET_CHAIN.md#what-remains-for-a-near-one-entrance)
 asks for the larger set \(\{\min_if_i\ge\varepsilon_0\}\). TS1 supplies
 that input only for designs with \(D_\psi\le C(1-2\max_ip_i)_+\). No such
-design is constructed here.
+design is constructed here. The [rank rounding](THREE_CELL_RANK_ROUNDING.md)
+uses a different random partition of score space. It gives the
+balanced approximation under the two-step budget without proving
+(NS) for the original partition.
 
 **Corollary (TS2).** Let \(n=2\), let \(A\) be balanced with (H1) and (H2),
 and let \(0\le\tau<\frac16\). Put \(a=\frac13-2\tau\) and
@@ -334,11 +338,11 @@ For two cells the halfplane has \(N(\theta)=\theta/\pi\), so its
 three-point mass vanishes. The first identity in (TS5) then gives
 \(\delta_A(\theta)\ge\delta_A(2\theta)/2\), and optimality descends from
 \(2\theta\) to \(\theta\) with no further input. This is the subadditivity
-argument of Kindler and O'Donnell, which their abstract states for volume
-\(\frac12\) and \(\rho=\cos(\pi/2\ell)\). Only the abstract was inspected.
+argument of Kindler and O'Donnell, whose Theorems 2.4 and 2.5 give subadditivity
+and the volume-\(\frac12\) comparison at \(\rho=\cos(\pi/2\ell)\).
 For three cells the same descent stops at the positive three-point mass
 \(W_T\) of the junction.
-[Kindler–O'Donnell, *Gaussian noise sensitivity and Fourier tails*](https://cris.huji.ac.il/en/publications/gaussian-noise-sensitivity-and-fourier-tails-14/)
+[Kindler–O'Donnell, *Gaussian noise sensitivity and Fourier tails*](https://www.cs.cmu.edu/~odonnell/papers/gaussian-noise-sensitivity.pdf)
 
 ## Checks
 

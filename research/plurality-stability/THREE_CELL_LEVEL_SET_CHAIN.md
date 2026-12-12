@@ -851,6 +851,15 @@ immediately bound this correction. The coarse entrance of the
 [unpriced clock](THREE_CELL_NEAR_ONE_UNPRICED_ENTRANCE.md#first-packing-and-ordinary-balanced-rounding)
 controls an analogous triple-score region with large constants.
 
+The [rank-based rounding RR1–RR7](THREE_CELL_RANK_ROUNDING.md)
+takes a different route to this entrance. When the partition
+is competitive at angle \(\theta\le.001\) and its two-step slack
+does not exceed the simplex slack, it supplies the balanced
+approximation without prior proximity. These hypotheses hold
+at a worst disagreement ratio, even when the doubled angle
+lies outside the proved intervals. An upper bound on the perimeter
+of the original maximizer remains open.
+
 **Route through EC1–EC2.** By EC2(4), the conclusion of the gap follows
 from the excess-crossing bound
 

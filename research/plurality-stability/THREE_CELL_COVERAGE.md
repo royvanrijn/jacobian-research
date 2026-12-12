@@ -34,6 +34,46 @@ The rightmost-failure argument treats uniqueness failures as well
 as strict value failures. A right-contact exclusion on a subband
 cannot join an upper endpoint with unresolved optimality. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
 
+## A test over the whole open interval
+
+If either the value or equality statement fails, take a nonsimplex
+minimizer of the ratio of candidate to simplex disagreement, jointly
+over partitions and angles. The same candidate satisfies exact slope
+matching after scaling by the ratio, the mixed shape-curvature bound
+and the doubled-angle budget against **every** balanced competitor.
+This requires no optimality anchor at the doubled angle.
+[Rank rounding and the ratio test, RR8–RR11](THREE_CELL_RANK_ROUNDING.md#a-single-worst-partition-and-all-angle-tests)
+
+For \(\theta=\arccos r\le .001\), that budget pays for a balanced
+rounding at distance at most \(36\theta\) with perimeter excess at
+most \(50\theta\). The original maximizer has linear regret at most
+\(421000\theta\). For \(\theta\le10^{-48}\) the existing common
+cuts therefore lie on a single component. Cycles, the exterior
+geometry and the sharp junction comparison remain unresolved.
+These are restrictions on a worst violation, with no change to the
+unrestricted intervals.
+[RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
+
+For all rates in the gap the two-step budget also excludes
+three disjoint regions in \(B_{.05}\) each covering the triangle
+\(\max p_i<.475\) under the same Gaussian score map. When the
+boundary misses the closed triangle and the total degree is one,
+exactly one component of its open preimage in the disk has
+nonzero degree. Each component has diameter below
+\(121\sqrt{1-r^2}/r\). The boundary and degree hypotheses hold
+automatically at a worst witness with \(\theta\le10^{-48}\).
+Opposite signs can still cancel within a component.
+[Score multiplicity and degree, RR12–RR17](THREE_CELL_RANK_ROUNDING.md#how-many-regions-can-cover-the-central-scores)
+
+The [sharpness test RR18–RR20](THREE_CELL_RANK_ROUNDING.md#why-improving-the-constant-alone-fails)
+rules out removing the first-order rounding loss by tuning its
+constant. A sharp fixed score rule with small linear regret must
+give translated tripods on the model, allowing absent labels.
+For smooth translation laws the pointwise determinant and
+divergence test RR20 fails even with exact two-step slack and
+balanced variations. A comparison coupling different receivers
+of the same maximizer remains possible.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
