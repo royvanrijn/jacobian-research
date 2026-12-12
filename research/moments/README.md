@@ -510,6 +510,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Direct global three-cell Gaussian simplex inequality through 0.623 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_VARIANCE_ABSORPTION.md) |
 | Euclidean and near-one Gaussian simplex junction comparison with two ordered blocks | Internal result | proved | [Source](../plurality-stability/TWO_BLOCK_SIMPLEX_JUNCTION.md) |
 | Classification of locally minimizing planar fractional cones | Internal result | proved | [Source](../plurality-stability/PLANAR_FRACTIONAL_CONES.md) |
+| Full interior regularity of planar equal-weight fractional perimeter minimizers | Internal result | proved | [Source](../plurality-stability/PLANAR_FRACTIONAL_INTERIOR_REGULARITY.md) |
 | Unrestricted three-cell Gaussian simplex inequality through correlation 29/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
 | Balanced low-influence three-candidate Plurality Is Stablest through correlation 29/50 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_POSITIVE_ARC_ENVELOPE.md) |
 | Quantitative sharp scalar remainders and a compatible first angular mode loss | Internal result | proved | [Source](../plurality-stability/THREE_CELL_SHARP_SCALAR_REMAINDERS.md) |
