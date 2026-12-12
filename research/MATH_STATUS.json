@@ -368662,7 +368662,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
+            "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369259,11 +369259,16 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
             "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
             "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the common two-step slack and shared mass support to prevent folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
+        "next_action": "Use PM3 to price a common vanishing directional moment at an intermediate scale. Exclude folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374712,7 +374717,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
+            "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375309,9 +375314,14 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
             "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
             "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
           }
         ],
-        "next_action": "Use the common two-step slack and shared mass support to prevent folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
+        "next_action": "Use PM3 to price a common vanishing directional moment at an intermediate scale. Exclude folds between variances 8(1-r^2)/5 and 1-r^2. The unique central inverse at degree one in BC1 counts the wider windows only. Control actual interfaces and the exterior as well."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -392048,6 +392058,34 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
+      },
+      {
+        "id": "PIS-THREE-CELL-PREDICTOR-MASSES",
+        "kind": "claim",
+        "title": "Actual predictor masses exclude a small conditional centroid at a near-balanced receiver",
+        "scope": "For .899<=r<1, an ordinary planar three-partition and |x|<=.05 with all three T_r scores within .0001 of balance, the localized two-step slack plus .65 times the smallest squared conditional centroid at variance 1.5(1-r^2) exceeds .0636. At a worst ratio each such centroid has length above .069. This does not imply full rank at the winner scale.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+            "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+            "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_predictor_masses.py",
+            "sha256": "4a22e99acec858d128abc9719faa0d51eec2d1a13ee45d5d43d08e7103c41b89",
+            "locator": "Written proof and internal directed check. Arb enclosures and rationalized support prices, no external review or formal verification."
+          },
+          {
+            "path": "plurality-stability/check_three_cell_balanced_centers.py",
+            "sha256": "6e09d91b20e604915ec21401cb739b33f53e902226d3eb26365b8d2af7ada612",
+            "locator": "Imported Gaussian constants, CDF and inverse CDF helpers"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Written proof and internal directed check. Arb enclosures and rationalized support prices, no external review or formal verification."
       }
     ],
     "implications": [
@@ -619629,6 +619667,22 @@
           "path": "plurality-stability/THREE_CELL_BALANCED_CENTERS.md",
           "sha256": "4d5575c06b6f6840e41f7906c20408d79d89e16a0510fe015a770cd923ef993a",
           "locator": "BC1–BC7, the single-target count, conditional prediction, shared mass support and packing"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-PREDICTOR-MASSES",
+        "premises": [
+          "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+          "PIS-THREE-CELL-BALANCED-CENTERS",
+          "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-PREDICTOR-MASSES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+          "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+          "locator": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
         },
         "dependency_coverage": "partial"
       }
@@ -997228,7 +997282,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "31392c1bf44790dfe10e0afc4007ff1f9e2b8c9feed61845612b9f09f2b52fed",
+          "sha256": "2f3ea19f7471661396daf54d0c6bf52843232ed1ef28c4a936a8a0a0c231dcff",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -997331,7 +997385,8 @@
             "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
             "PIS-THREE-CELL-SCORE-MULTIPLICITY-BUDGET",
             "PIS-THREE-CELL-SHARP-ROUNDING-OBSTRUCTION",
-            "PIS-THREE-CELL-BALANCED-CENTERS"
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1001976,6 +1002031,38 @@
           "gaps": [],
           "statements": [],
           "explanation": "Written proof with a directed Arb and integer check. The support price proposals have no proof role. No independent review or formal verification."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_PREDICTOR_MASSES.md",
+          "sha256": "5ee0a7b4a136321e82f791d92c0c051ed81e184afc4e32fd6d220238caac9ee0",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-WORST-DISAGREEMENT-RATIO",
+            "PIS-THREE-CELL-BALANCED-CENTERS",
+            "EXT-PIS-BORELL-TWO-SET-GAUSSIAN-COMPARISON"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "PM1–PM3, simultaneous comparison of predictor and endpoint masses with actual receiver scores"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_predictor_masses.py",
+          "sha256": "4a22e99acec858d128abc9719faa0d51eec2d1a13ee45d5d43d08e7103c41b89",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-PREDICTOR-MASSES"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BALANCED-CENTERS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Written proof and internal directed check. Arb enclosures and rationalized support prices, no external review or formal verification."
         }
       ]
     },

@@ -85,6 +85,14 @@ there is exactly one preimage there of every target within
 target. The actual winner uses standard deviation \(\sqrt{1-r^2}\).
 Preventing a fold between these scales remains open.
 
+At an actual receiver in \(B_{.05}\) with all three scores
+within \(10^{-4}\) of balance, the [shared predictor bound PM1–PM3](THREE_CELL_PREDICTOR_MASSES.md)
+forces **each** conditional centroid length at standard deviation
+\(\sqrt{3/2}\sqrt{1-r^2}\) above \(.069\) at a worst witness.
+It uses the original labels to predict both endpoints, allowing
+arbitrary unequal masses at the wider scale. Nonzero vectors
+alone do not exclude a rank-one derivative.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
