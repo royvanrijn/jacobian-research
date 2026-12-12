@@ -75,16 +75,12 @@ divergence test RR20 fails even with exact two-step slack and
 balanced variations. A comparison coupling different receivers
 of the same maximizer remains possible.
 
-A [two-center comparison, BC1–BC7](THREE_CELL_BALANCED_CENTERS.md)
-counts preimages of **one target** at the enlarged conditional
-standard deviation \(\sqrt{8/5}\sqrt{1-r^2}\). At a worst witness
-throughout the gap, the disk \(B_{.1}\) contains at most two
-balanced centers. They are regular and separated by more than
-\(1.55\sqrt{8/5}\sqrt{1-r^2}/r\). At \(\theta\le10^{-48}\)
-there is exactly one preimage there of every target within
-\(1/40000\) of balance in total variation, including the priced
-target. The actual winner uses standard deviation \(\sqrt{1-r^2}\).
-The next comparison controls the full interval of widths.
+The [two-center comparison BC1–BC7](THREE_CELL_BALANCED_CENTERS.md)
+and [shared predictor bound UC2–UC4](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md#charging-the-same-nearby-labels-twice)
+give at most **one** balanced center in \(B_{.1}\) at enlarged
+width \(\sqrt{8/5}\sqrt{1-r^2}\) throughout the gap. This upper
+count needs no boundary or degree data. At \(\theta\le10^{-48}\)
+the degree also gives existence there.
 
 At an actual receiver in \(B_{.05}\) with all three scores
 within \(10^{-4}\) of balance, the [shared predictor bound PM1–PM3](THREE_CELL_PREDICTOR_MASSES.md)
@@ -107,17 +103,16 @@ excludes all other components in each triangle. Arm geometry,
 exterior continuation and entry to the degree test at the
 other rates require further estimates.
 
-The [priced junction test PRJ1–PRJ7](THREE_CELL_PRICED_JUNCTION_RANK.md)
-covers the actual posterior **without a near-balance or arm-length
-hypothesis** for the worst witness throughout the gap. In the
-closed disk of radius \(.05\) all adjusted triple ties have rank
-two, are separated by more than \(.08\sqrt{1-r^2}/r\), and number
-at most 383. This also holds for each fixed target between balance
-and the actual price target. Boundary avoidance on that segment
-and on the balanced width homotopy, with degree one at the enlarged
-width, would force a single junction there. Automatic entry to
-these conditions throughout the gap and control of the rest of
-the network remain open.
+The [priced rank test PRJ1–PRJ7](THREE_CELL_PRICED_JUNCTION_RANK.md)
+excludes singular adjusted triple ties at a worst ratio throughout
+\(B_{.05}\). The [transport argument UC1 and UC5–UC8](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md)
+gives **at most one actual triple tie** in \(B_{.005}\) throughout
+the gap, with no boundary, degree or topology assumptions.
+For \(\lambda=\sqrt{1-r^2}/r\le.0181\) the radius improves to
+\(.1-5.2\lambda\). This removes opposite orientations as a way
+to hide a pair in those disks. Proving that an arbitrary worst
+witness must have a junction there and controlling the network
+farther out remain open.
 
 The [relative mass repair and finite-arm comparison FA1–FA7](THREE_CELL_WORST_RATIO_ARMS.md)
 give a second boundary proof. At a worst witness with
