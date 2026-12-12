@@ -49193,7 +49193,7 @@
         "For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover.",
         "In the fixed-dimension joint limit (1-rho) log m -> r^2/2>0, many-sample Gaussian agreement has the attained optimum of the radius-r erosion problem. The simplex is strictly suboptimal at every r>0, while near-optimal partitions approach its orbit as r decreases to zero. At large r the two extreme Gaussian halfspaces give the leading value uniformly in dimension. The exact positive-radius optimizer remains open.",
         "For finite m>=2 and 0<rho<1, balanced parallel quantile slabs with k>=3 in dimension at least two are locally improvable. The exact even-label central split follows by truncation. For three labels the limiting problem at c=9m^2 rho/2 has a tripod transition before the slab crossing, and the normalized optimum has an additive second term as c grows with c=o(log m).",
-        "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. Exact finite-m maximizers remain open. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit."
+        "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -394255,7 +394255,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Section 1, rectangle derivative at the singular endpoint and overlap repair"
           }
         ]
@@ -394272,7 +394272,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Section 1a, sign bias and opposite monotonicity"
           }
         ]
@@ -394289,7 +394289,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Section 2, Uniform reduction"
           }
         ]
@@ -394306,7 +394306,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Sections 2 and 3, width inequality, convex crossings and repaired tilt"
           }
         ]
@@ -394323,7 +394323,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Section 3, matched halfspace deficits and nearly opposite tails"
           }
         ]
@@ -394466,7 +394466,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-            "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+            "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
             "locator": "Section 3, repaired tilt at fixed c"
           }
         ]
@@ -394483,7 +394483,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 2, compactness, affine prices and the weighted Laplacian"
           }
         ]
@@ -394500,7 +394500,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Sections 3 and 5, equations (2) and (3), prefix averages and analytic tail"
           },
           {
@@ -394527,7 +394527,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Sections 3 to 5, radial derivatives, sign table and two root brackets"
           },
           {
@@ -394554,7 +394554,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Sections 1 and 4, winner classification and local stability"
           },
           {
@@ -394581,7 +394581,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 6, equation (4) and its proof"
           }
         ]
@@ -394598,7 +394598,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 6, compactness, equation (5) and the side-cell quadratic moments"
           },
           {
@@ -394625,14 +394625,19 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
-            "locator": "Section 6, limitations at equality"
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
+            "locator": "Section 6, first-order selection at coexistence"
+          },
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Sections 1 and 6, exact finite-sample switch"
           }
         ],
         "endpoint_role": "stronger_theorem",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Analyze the balanced first variation of finite-sample unanimity near each limiting maximizer and bound the gain from curved interfaces beyond the first correction."
+        "next_action": "The bounded-window theorem resolves this endpoint for sufficiently large m. The threshold is defined by a transverse equality of branch values."
       },
       {
         "id": "PIS-MANY-SAMPLE-EXACT-DIMENSION",
@@ -394646,7 +394651,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 7, exact volume repair and weighted translation identity"
           }
         ]
@@ -394663,7 +394668,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 8, concurrent lines and conditional score limits"
           }
         ]
@@ -394680,10 +394685,175 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-            "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+            "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
             "locator": "Section 8, four regimes of strict loss and convergence"
           }
         ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-WINNER-MARGIN",
+        "title": "Uniform tail control of nearly tied finite-sample scores",
+        "kind": "claim",
+        "scope": "For planar balanced adjusted unanimity winners tending to a nondegenerate limiting maximizing fan as m tends to infinity and c remains bounded, the weighted Gaussian mass outside radius R of points with adjusted margin at most delta times the weight is delta times o_R(1), uniformly for all positive delta. Includes c tending to zero.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Sections 2 and 3, normalized scores, initial range and propagation to infinity"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+        "title": "Only rotations solve the linearized balanced fan equation",
+        "kind": "claim",
+        "scope": "For every limiting maximizing fan at finite positive c and the zero-parameter first-moment tripod, the linear system (7) has only rotational solutions. The displaced case uses the strict first-cell angular exclusions at zero orientation.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Section 4, site variation and normalized derivative (8)"
+          },
+          {
+            "path": "plurality-stability/check_three_label_transition.py",
+            "sha256": "c807b7ab748b831909ec74f7cdab81263a416be9dd30c52112ec78d166d111f4",
+            "locator": "strip at j=0, endpoint prefix averages and strict exclusions"
+          },
+          {
+            "path": "plurality-stability/three_label_transition_checks.txt",
+            "sha256": "48838ff10e5fecce39c2e7892c808730b73a98cce39a6647e7880607a9e0fc60",
+            "locator": "Angular strip coverage"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+        "title": "Local uniqueness of balanced finite-sample score winners",
+        "kind": "claim",
+        "scope": "At a limiting maximizing fan for bounded c, all sufficiently late planar balanced winners near it at the same parameters coincide modulo symmetries. Relative to the smooth limiting branch their weighted label and price errors are O(1/m), and their normalized value differs by O(1/m^2).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Section 5, normalized differences and comparison with the limiting fan"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+        "title": "Exactly one finite-sample switch in each fixed bounded range containing the first transition",
+        "kind": "claim",
+        "scope": "For any fixed C>c_*, all sufficiently large finite m and all d>=2, the balanced three-label Gaussian unanimity maximum on 0<c=9m^2 rho/2<=C switches just once. The tripod wins below c_m, a unique reflection-symmetric curved branch wins above it, and both coexist transversely at c_m=c_*+lambda_*/m+O(m^-2). Uniqueness is modulo symmetries. The branch is characterized by the balanced winner equation near the increasing displaced family. No effective cutoff.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Sections 1, 5 and 6, two constrained maxima and strict slope separation"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+        "title": "The bottom cell of the moving winner is nonconvex",
+        "kind": "claim",
+        "scope": "On the displaced branch in the bounded three-label window the leading outward displacement on compact open subarcs is given by the unique forced system (11). The height towards a side cell has strictly positive second derivative of order 1/m on each sloping subarc, so the bottom cell has no convex representative.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Section 7, score correction, shape system and curvature (12)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FINITE-CONVEX-DEFICIT",
+        "title": "Sharp order of the finite-sample loss from convexity",
+        "kind": "claim",
+        "scope": "The best convex triple loses order 3^(-m)/m^2 compared with the exact maximum at fixed c>c_* or c=c_*+lambda/m+o(1/m) for fixed lambda>lambda_*, in every dimension d>=2.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Section 8, normal transfers on a straight interface"
+          }
+        ]
+      },
+      {
+        "id": "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+        "title": "The first switch has a positive second correction",
+        "kind": "claim",
+        "scope": "For the exact first switch c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2) the coefficient lies in (3232.67,3232.71). At c=c_*+lambda_*/m the exact tripod therefore still wins for all sufficiently large m. Comparing just the two fixed fans would instead give a coefficient in (3293.38,3293.42).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Section 9, equations (13) to (16) and evaluation by ray moments"
+          },
+          {
+            "path": "plurality-stability/check_finite_three_label_transition.py",
+            "sha256": "6e0f7d7393334bbe537a9330522619c1186d767c4fc429c02464dcc2d9b9157a",
+            "locator": "Directed second correction, fixed shapes and moving gain"
+          },
+          {
+            "path": "plurality-stability/finite_three_label_transition_checks.txt",
+            "sha256": "377493c80cf9eb531c7be9f0234256fa30a4df597caed7fd7cdff97053659bd9",
+            "locator": "Directed second correction, fixed shapes and moving gain"
+          },
+          {
+            "path": "plurality-stability/check_three_label_transition.py",
+            "sha256": "c807b7ab748b831909ec74f7cdab81263a416be9dd30c52112ec78d166d111f4",
+            "locator": "Crossing box, ray functions and first correction imported into the finite-sample checker"
+          }
+        ]
+      },
+      {
+        "id": "GAP-PIS-MANY-SAMPLE-TRIPOD-EFFECTIVE-CUTOFF",
+        "title": "Effective sample cutoff for the first Gaussian switch",
+        "kind": "gap",
+        "scope": "Give a certified numerical sample bound for the unique three-label switch on 0<c<=32 and explicit finite-m error bounds on the location.",
+        "topic": "moments",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+            "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+            "locator": "Scope of verification"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "next_action": "Quantify the uniform margin estimate and the inverse of the moment and price system, then localize all near-winners using explicit deficits outside the two neighborhoods."
       }
     ],
     "implications": [
@@ -623426,7 +623596,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-          "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+          "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
           "locator": "Section 1a, exact perpendicular replacement"
         },
         "dependency_coverage": "partial"
@@ -623440,7 +623610,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-          "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+          "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
           "locator": "Sections 2 and 3, transfer of the absolute error to the supremum"
         },
         "dependency_coverage": "partial"
@@ -623540,7 +623710,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Section 2, compactness, affine prices and the weighted Laplacian"
         },
         "dependency_coverage": "partial"
@@ -623554,7 +623724,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Sections 3 and 5, equations (2) and (3), prefix averages and analytic tail"
         },
         "dependency_coverage": "partial"
@@ -623570,7 +623740,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Sections 1 and 4, winner classification and local stability"
         },
         "dependency_coverage": "partial"
@@ -623584,7 +623754,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Section 6, equation (4) and its proof"
         },
         "dependency_coverage": "partial"
@@ -623599,7 +623769,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Section 6, compactness, equation (5) and the side-cell quadratic moments"
         },
         "dependency_coverage": "partial"
@@ -623614,7 +623784,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Section 8, concurrent lines and conditional score limits"
         },
         "dependency_coverage": "partial"
@@ -623631,8 +623801,121 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "locator": "Section 8, four regimes of strict loss and convergence"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+        "premises": [
+          "PIS-MANY-SAMPLE-CENTROID-FAN-SYMMETRY",
+          "PIS-MANY-SAMPLE-TRIPOD-JUMP"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Section 4, site variation and normalized derivative (8)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+        "premises": [
+          "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+          "PIS-MANY-SAMPLE-WINNER-MARGIN"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Section 5, normalized differences and comparison with the limiting fan"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+        "premises": [
+          "PIS-MANY-SAMPLE-EXACT-DIMENSION",
+          "PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+          "PIS-MANY-SAMPLE-TRIPOD-JUMP",
+          "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION",
+          "PIS-MANY-SAMPLE-UNIFORM-WEAK-CORRELATION",
+          "PIS-MANY-SAMPLE-WEAK-CORRELATION-EXPANSION"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Sections 1, 5 and 6, two constrained maxima and strict slope separation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+        "premises": [
+          "PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Section 7, score correction, shape system and curvature (12)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FINITE-CONVEX-DEFICIT",
+        "premises": [
+          "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+          "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FINITE-CONVEX-DEFICIT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Section 8, normal transfers on a straight interface"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+        "premises": [
+          "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+          "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION",
+          "PIS-MANY-SAMPLE-WEAK-CORRELATION-EXPANSION"
+        ],
+        "conclusion": "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Section 9, equations (13) to (16) and evaluation by ray moments"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-PIS-MANY-SAMPLE-TRIPOD-FINITE-WINDOW-BY-WINNER-RIGIDITY",
+        "premises": [
+          "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION",
+          "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH"
+        ],
+        "conclusion": "GAP-PIS-MANY-SAMPLE-TRIPOD-FINITE-WINDOW",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "locator": "Sections 5 to 9, first switch, uniqueness, displacement and next-scale comparison"
         },
         "dependency_coverage": "partial"
       }
@@ -710320,6 +710603,14 @@
               "role": "context",
               "nodes": [
                 "PIS-MANY-SAMPLE-EXACT-DIMENSION"
+              ]
+            },
+            {
+              "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+              "locator": "Section 1, two-observation comparison with Theorems 1.9 and 1.10",
+              "role": "context",
+              "nodes": [
+                "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH"
               ]
             }
           ]
@@ -1008016,7 +1008307,7 @@
         },
         {
           "path": "plurality-stability/GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md",
-          "sha256": "6585e3c5dc26c8264d2675bb2927215ffc04699b83dcea9197c2b46a038e0a5d",
+          "sha256": "9e0c9e849f221e06a0e7296016fa8859d77245e7d46c5c2f62cafd12838134e2",
           "role": "proof",
           "claims": [
             "PIS-MANY-SAMPLE-FINITE-STRIP-INSTABILITY",
@@ -1008061,7 +1008352,7 @@
         },
         {
           "path": "plurality-stability/THREE_LABEL_GAUSSIAN_PHASE_TRANSITION.md",
-          "sha256": "f4af71d87fe2db5baf25a4ccb1b88b550448b76a549bb35fc14398e4af512049",
+          "sha256": "c4d13a2ad2f00fdb4762c88021c8bbdd9d2b77379c3c6d5e86b3d51f9d89448a",
           "role": "proof",
           "claims": [
             "PIS-MANY-SAMPLE-CENTROID-FAN",
@@ -1008094,7 +1008385,9 @@
             "PIS-MANY-SAMPLE-CENTROID-FAN-SYMMETRY",
             "PIS-MANY-SAMPLE-CENTROID-RADIAL-BRANCH",
             "PIS-MANY-SAMPLE-TRIPOD-JUMP",
-            "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION"
+            "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION",
+            "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1008109,12 +1008402,65 @@
             "PIS-MANY-SAMPLE-CENTROID-FAN-SYMMETRY",
             "PIS-MANY-SAMPLE-CENTROID-RADIAL-BRANCH",
             "PIS-MANY-SAMPLE-TRIPOD-JUMP",
-            "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION"
+            "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION",
+            "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "Directed interval proof inputs and output for angular exclusions, radial signs, the transition brackets and finite-sample correction. Internal replay only."
+        },
+        {
+          "path": "plurality-stability/FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md",
+          "sha256": "29717188caac9e913b29610baa410a5315488668fc0ee96c80d0fa38c2dbb3a8",
+          "role": "proof",
+          "claims": [
+            "PIS-MANY-SAMPLE-WINNER-MARGIN",
+            "PIS-MANY-SAMPLE-FAN-INFINITESIMAL-RIGIDITY",
+            "PIS-MANY-SAMPLE-FINITE-LOCAL-UNIQUENESS",
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SWITCH",
+            "PIS-MANY-SAMPLE-FINITE-INTERFACE-CURVATURE",
+            "PIS-MANY-SAMPLE-FINITE-CONVEX-DEFICIT",
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION"
+          ],
+          "dependencies": [
+            "PIS-MANY-SAMPLE-TRIPOD-JUMP",
+            "PIS-MANY-SAMPLE-TRIPOD-WINDOW-SELECTION",
+            "PIS-MANY-SAMPLE-EXACT-DIMENSION",
+            "PIS-MANY-SAMPLE-WEAK-CORRELATION-EXPANSION",
+            "PIS-MANY-SAMPLE-CENTROID-FAN-SYMMETRY",
+            "PIS-MANY-SAMPLE-UNIFORM-WEAK-CORRELATION"
+          ],
+          "gaps": [
+            "GAP-PIS-MANY-SAMPLE-TRIPOD-FINITE-WINDOW",
+            "GAP-PIS-MANY-SAMPLE-TRIPOD-EFFECTIVE-CUTOFF"
+          ],
+          "statements": [],
+          "explanation": "Analytic tail propagation and fan rigidity, exact first switch for all sufficiently large m, curvature and second correction with directed arithmetic."
+        },
+        {
+          "path": "plurality-stability/check_finite_three_label_transition.py",
+          "sha256": "6e0f7d7393334bbe537a9330522619c1186d767c4fc429c02464dcc2d9b9157a",
+          "role": "evidence",
+          "claims": [
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed enclosures for the finite-sample switch coefficient and contribution of moving the displaced fan. Uses the limiting root bracket and ray integrals."
+        },
+        {
+          "path": "plurality-stability/finite_three_label_transition_checks.txt",
+          "sha256": "377493c80cf9eb531c7be9f0234256fa30a4df597caed7fd7cdff97053659bd9",
+          "role": "evidence",
+          "claims": [
+            "PIS-MANY-SAMPLE-FINITE-TRIPOD-SECOND-CORRECTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed enclosures for the finite-sample switch coefficient and contribution of moving the displaced fan. Uses the limiting root bracket and ray integrals."
         }
       ]
     },

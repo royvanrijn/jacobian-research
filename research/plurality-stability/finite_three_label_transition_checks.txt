@@ -1,0 +1,6 @@
+305.1838 < first correction < 305.1841
+0.21608104 < curvature coefficient < 0.21608106
+52.740 < normalized gain over the fixed displaced fan < 52.742
+3293.38 < fixed shapes only < 3293.42
+3232.67 < second correction < 3232.71
+All directed comparisons passed.

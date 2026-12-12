@@ -35,7 +35,7 @@ For $m$ equicorrelated observations the relevant parameter is $c=9m^2\rho/2$. In
 $$
  305.1838<\lambda_*<305.1841.
 $$
-Section 6 gives the precise expansion and the meaning of selection. Sections 7–8 show that exact finite maximizers exist, are planar and must have a nonconvex cell on the displaced side for large $m$. Their precise shapes remain open.
+Section 6 gives the precise expansion and the meaning of selection. Sections 7–8 show that exact finite maximizers exist, are planar and must have a nonconvex cell on the displaced side for large $m$. The [finite-sample transition](FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md) gives the unique curved branch, its first displacement and the exact first switch for all sufficiently large $m$.
 
 The [weak-correlation analysis](GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md), Sections 2–3, gives the leading reduction, the tripod bound for small $c$, a single crossing, and strict suboptimality of parallel slabs at any finite $c>0$. The equal-cell first-moment theorem in the [retained source](sources/zhang-equal-gaussian-cells-ebfd905.md), Theorem 1, treats the sum of squared lengths. Its affine assignment argument in Section 2 is useful here. The exponential objective gives **unequal** multipliers, so the rigidity argument for the sum does not settle this problem. We derive the weighted equations below. Two compact ranges require [directed interval calculations](check_three_label_transition.py). This is an internal computer-assisted proof awaiting independent review.
 
@@ -258,7 +258,7 @@ $$
 $$
 Indeed integrate the coordinate times the inward normal against Gaussian line measure. On the inclined ray the coordinates are $(sS,r-sC)$ and the normal is $(C,S)$. The vertical ray contributes zero to the displayed entries using the second normal component for $D_{xy}$. Reflection gives the left cell and the bottom has $D_{yy}$ equal to minus twice the side value. Substitution, dividing both differences by $e^{c_*u_*}$, gives the positive interval in Section 1.
 
-Consequently any sequence achieving (5) to $o(m^{-1})$ in normalized units converges modulo symmetries to the unique selected shape away from $\lambda_*$. At the exact limiting threshold the tripod is selected. At $\lambda_*$ both fixed shapes attain the expansion, and finer selection remains open. This describes asymptotic selection without assuming any finite-sample optimizer is a fan.
+Consequently any sequence achieving (5) to $o(m^{-1})$ in normalized units converges modulo symmetries to the unique selected shape away from $\lambda_*$. At the exact limiting threshold the tripod is selected. At $\lambda_*$ both fixed shapes attain this expansion. Section 9 of the [finite-sample analysis](FINITE_THREE_LABEL_GAUSSIAN_TRANSITION.md) resolves the next scale. This describes asymptotic selection without assuming any finite-sample optimizer is a fan.
 
 ## 7. Exact finite optimizers live in the plane
 
