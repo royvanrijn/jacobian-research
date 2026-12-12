@@ -114,16 +114,19 @@ to hide a pair in those disks. Proving that an arbitrary worst
 witness must have a junction there and controlling the network
 farther out remain open.
 
-The [scalar exterior comparison SX1–SX9](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
+The [scalar exterior comparison SX1–SX13](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
-be ordinary, with all three adjusted score contrasts exceeding
-.01 in absolute value somewhere in \([-4,4]\) for each pair.
-There is an explicit switch count on bounded intervals. For
+be ordinary. Each adjusted contrast exceeds .01 in absolute value
+somewhere in \([-4,4]\). All switches lie in \((-6,6)\), with
+an explicit total count bound. This removes even sparse infinite
+orders. The confinement proof uses a translated distance estimate
+that also holds on the actual planar interface. For
 \(0<\sqrt{1-r^2}\le1/2500\) the signed position identity and
 short crossings exclude the entire scalar alternative. Every
 maximizer then has an adjusted triple tie by degree. Locating
-a preimage inside the UC1 disk remains a separate requirement.
+a preimage inside the UC1 disk and excluding finite repeated
+scalar orders in the remaining compact band are open.
 
 The [relative mass repair and finite-arm comparison FA1–FA7](THREE_CELL_WORST_RATIO_ARMS.md)
 give a second boundary proof. At a worst witness with

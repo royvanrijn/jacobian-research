@@ -21,6 +21,7 @@ def constants():
     r = arb(899)/1000
     k = arb(231)/1000
     h = arb(44)/100
+    assert r.acos()/(2*pi) < one/12
     assert (1-r)/(1+r) < k**2 and 1-r**2 < h**2
     assert 3*(3*one/2 - (-arb(".431")**2/(1+r)).exp())/(2*pi)*(1+r)/r < arb(".62")
     assert 1/(2*pi) < arb(".16")
@@ -79,6 +80,40 @@ def finite_walls():
     assert three > limit
 
 
+def translated_walls():
+    """Cover 1/5000 <= k <= .231 by consecutive slabs."""
+    def rate(k):
+        return (1-k*k)/(1+k*k)
+    margin, width, count = arb(1), arb(0), 0
+    # Rational subdivision, including both endpoints of each slab.
+    j = 20
+    while j < 23100:
+        n = min(23100, j + max(1, j//50))
+        lo, hi = arb(j)/100000, arb(n)/100000
+        r, upper = rate(hi), rate(lo)
+        h = 2*hi/(1+hi*hi)
+        noise = 2*one/3-3*((-r).acos()**2-(r/2).acos()**2)/(4*pi*pi)
+        span = 3*(noise-upper.acos()/pi*(-arb(".431")**2/(1+r)).exp())/2-(1-upper)/3
+        cap = 3*noise-2*upper.acos()/pi-(1-upper)/3
+        def length(x):
+            p = 3*one/2 + span/2 - cdf(x)
+            assert one/2 < p < 1
+            return x+quantile(p)
+        d = length(3*lo/2).max(length(6*hi))
+        width = width.max(h*d)
+        assert h*d < 1
+        u = upper*d
+        g = cdf(-u/2)+2*(phi(arb(0))-phi(u/2))/u
+        assert 0 < g < one/2
+        paid = g*(2*cdf((9*one/2-h*d)/2)-1)
+        paid -= (one/2-g)*(h*d)**2*phi(arb(1))/4
+        margin = margin.min(paid-cap)
+        count += 1
+        j = n
+    print("translated slabs", count, "max spacing bound", width, "min margin", margin)
+    assert count == 368 and width < arb('.751') and margin > arb('.0118')
+
+
 def verify():
     constants()
     margin, count = arb(1), 0
@@ -113,3 +148,4 @@ if __name__ == "__main__":
         raise RuntimeError("Run without -O")
     verify()
     finite_walls()
+    translated_walls()

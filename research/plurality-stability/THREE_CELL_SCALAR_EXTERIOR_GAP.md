@@ -7,16 +7,17 @@ in **every** translate. We prove two restrictions.
 1. For \(.899\le r<1\), every pair of adjusted scores separates
    by more than .01 somewhere on \([-4,4]\). This excludes the
    entire fractional alternative, including a shared pair repeated
-   on arbitrarily many intervals. It gives an explicit wall count
-   for the ordinary alternative.
+   on arbitrarily many intervals. All switches of any remaining
+   profile must lie in \((-6,6)\). There is a uniform finite
+   bound on their total number in the remaining band.
 2. For \(0<\sqrt{1-r^2}\le1/2500\) **no** full-label
    one-dimensional profile of this kind exists. This includes
    arbitrary repeated orders and infinitely many walls.
    Thus the adjusted-score map of any actual maximizer has
    an exhaustion of absolute degree one in this range.
 
-The second argument uses the energy only at the unshifted
-profile. A gap on each side confines all the switches. We
+The confinement theorem uses the translated floors. The
+small-noise exclusion uses only the unshifted floor. A gap on each side confines all the switches. We
 then start from the two ends of the word and count crossing
 pairs. In the last case, weighting the tie equations by the
 positions of the switches makes each pair interaction carry
@@ -364,6 +365,192 @@ with \(D=3.4\) gives \(\pi N_B/h>2.510\), contradicting
 (SX7). This exhausts the orders without a restriction on
 repeated labels.
 
+## Confinement for the whole gap
+
+Return to arbitrary \(.899\le r<1\). Under (SX1)–(SX2) every
+switch lies in \((-6,6)\). In particular **no infinite word**,
+even with increasingly sparse switches on both tails, can
+occur in this scalar reduction. By (SX6) the total number is
+less than \(3[100\mathrm e/\lambda^2+2\log 100]\). For the
+remaining finite words we can restrict to \(h>1/2500\) by
+(SX7)–(SX9).
+
+### A translated lower bound using all switches together
+
+Let \(E\) be the switch set, \(P_i(t)=\mathbb E B_i(t+hZ)\)
+and \(\beta_*=\min_i\beta_i\). At each \(a\in E\) and for
+each \(i\) at least one rival has adjusted score at least that
+of \(i\). Hence \(P_i(ra)\le(1+\beta_i-\beta_*)/2\).
+A shift by \(d\) can raise a Gaussian mass \(p\) to at most
+\(\Phi(\Phi^{-1}(p)+|d|/h)\), by the monotone likelihood
+ratio. As a function of \(p\) this upper bound has derivative
+at most 1 for \(p\ge1/2\). Consequently
+\[
+ 1-P_i(rt)+2\beta_i\ge
+    \bar\Phi\!\left(\operatorname{dist}(t,E)/\lambda\right)+2\beta_* .
+\]
+Apply this in the window \(B(q+\cdot)\) with \(t=q/r+X\),
+\(X\) standard normal. The actual label is \(B(q+X)\) and
+the conditional scores there are \(P_i(q+rX)\). The price is
+charged to that **same** label. Thus, for every \(b\in\mathbb R\),
+\[
+ \int \bar\Phi\!\left(\operatorname{dist}(t,E)/\lambda\right)
+                    \phi(t-b)\,dt
+ \le N_T-2\beta_*\le 3N_T-2\alpha/\pi-(1-r)/3 .                \tag{SX10}
+\]
+Equivalently one can work with the set \(rE\) in source
+coordinates, noise width \(h\) and integration density of
+standard deviation \(r\).
+
+### The chain forced by one distant switch
+
+Suppose there is a switch at or beyond 6. Write \(s\) for the
+right side of the span inequality in (SX1).
+For a switch \(y\) with previous switch \(x\) (possibly
+\(-\infty\)), the label on \((x,y)\) contributes at least
+\(\Phi(ky)+\Phi((ry-x)/h)-1\) at \(y\). Thus
+\[
+             \Phi(ky)+\Phi((ry-x)/h)\le 3/2+s/2 .
+\]
+For the first switch at or beyond 6 the same inequality holds
+with \(y\) decreased to 6, since both terms increase. For
+\(3/2\le y\le6\), this implies
+\[
+ (y-x)/h\le D,\qquad
+ D=\max_{v\in\{3k/2,6k\}}
+                [v+\Phi^{-1}(3/2+s/2-\Phi(v))].                 \tag{SX11}
+\]
+Indeed \(\Phi(v)+\Phi(D-v)\) is smallest at an endpoint
+on this segment, by its derivative. Both quantile arguments
+are in \((1/2,1)\) on the slabs below. In particular a
+previous switch exists. Starting with the last switch below
+6, which is at least \(6-hD\), follow the successive switches
+backward to the first at or below \(3/2\). This takes finitely
+many steps by local finiteness. We obtain a chain of full gaps
+of length at most \(hD\), spanning at least \(4.5-hD\).
+
+### The Gaussian cost of a chain
+
+On each gap of length \(l\) the function
+\(w(t)=\bar\Phi(\operatorname{dist}(t,E)/\lambda)\) has
+ordinary mean \(g(l/\lambda)\), where
+\[
+ g(u)=\bar\Phi(u/2)+2[\phi(0)-\phi(u/2)]/u
+\]
+is decreasing. To integrate against the Gaussian density
+\(p\) centered at the midpoint of the entire chain, on each
+gap take the second primitive \(H\) of \(w-g(l/\lambda)\)
+starting with zero value and derivative at its left end.
+Both terminal data vanish by symmetry and zero mean.
+The first primitive is nonnegative on the left half since
+\(w\) decreases there to the midpoint and has the same
+average on either half. By symmetry of \(H\) this gives
+\[
+ 0\le H\le [1/2-g(l/\lambda)]l^2/8 .
+\]
+Two integrations by parts charge a total error bounded by
+the common upper bound on \(H\) times
+\(\int(p'')_-=2\phi(1)\). Using \(l/\lambda\le rD\), the
+left side of (SX10) for this choice of center is at least
+\[
+  g(rD)[2\Phi((4.5-hD)/2)-1]
+        -(1/2-g(rD))(hD)^2\phi(1)/4 .                           \tag{SX12}
+\]
+
+It remains to check that (SX12) exceeds the cap in (SX10).
+If \(h\le 1/2500\) the earlier exclusion already applies.
+Otherwise \(1/5000<k<.231\). The directed checker uses 368
+consecutive intervals \([l,u]\) in \(k\). Compute
+\(r_-=(1-u^2)/(1+u^2)\), \(r_+=(1-l^2)/(1+l^2)\),
+\(h_+=2u/(1+u^2)\). For both \(s\) and the cap use upper
+bounds with \(N_T\) evaluated at \(r_-\), the subtracted
+angle and \(1-r\) evaluated at \(r_+\), and the exponential
+evaluated at \(r_-\). In (SX11) enlarge the segment to
+\([3l/2,6u]\) with this same upper span, obtaining \(D_+\).
+The inequality at both endpoints suffices throughout, since
+\(\Phi(v)+\Phi(D_+-v)\) is unimodal. In (SX12) use \(h_+ D_+\)
+for the maximum physical gap and \(g(r_+D_+)\) for the lower
+mean. The verified gap length bound is below .751 and the
+minimum excess over (SX10) is above .0118. This contradiction
+and reflection prove confinement.
+
+### A closed finite-dimensional obstruction
+
+Suppose such scalar profiles remain. In the compact band
+\[
+           .899\le r\le\sqrt{1-1/6250000}
+\]
+one can parameterize them by a finite union of compact sets
+of ordered wall positions, prices and rates. To include
+limits allow coincident positions, with zero length intervals
+ignored. For the switch count use the uniform integer ceiling
+of (SX6) with \(L=6,\ \lambda=1/2500\). There is no need to
+impose strict mass inequalities in this compact reduction.
+Each label has an incident switch \(a\in[-6,6]\), hence
+\[
+        \max_{|t|\le6} P_i(t)\ge 1/3+\beta_i>1/4 .
+\]
+The last comparison follows from (SX1) and
+\(\alpha/(2\pi)<1/12\) on this band. Retain the closed
+condition with right side \(1/4\). It passes to the limit
+and rules out loss of a label. Indeed scores depend
+continuously on the endpoints and parameters, uniformly on
+compact sets, by the Gaussian interval formula. The winner
+condition can be imposed by the vanishing integral of the
+nonnegative difference of the maximum adjusted score and
+the assigned adjusted score. This is continuous even at
+collapsed intervals by dominated convergence. The energy
+floor is closed at each translate and remains closed after
+intersection over all translates. The parameters for (SX1)
+are bounded and closed. This proves compactness.
+
+This reduction alone does not exclude a finite repeated
+word. The count from interpolation is large. An actual search
+can cut a proposed chain at **any** place using (SX10) and
+the full mean on each gap before branching on further labels.
+
+## A test on the actual planar interface
+
+The lower bound (SX10) has a stronger form before passing
+to a scalar profile. For any actual balanced planar maximizer
+\(A\), let \(E_A\) be the closed set where the top adjusted
+score is tied. Write \(M_i(q)=\Pr(A(q+X)=i)\), with \(X\)
+standard planar Gaussian. Then for **every** \(b\in\mathbb R^2\)
+and \(0<r<1\),
+\[
+ \begin{split}
+ \mathbb E\,\bar\Phi\!\left(
+      \operatorname{dist}(b+X,E_A)/\lambda\right)
+ +\tfrac32\sum_i(\beta_i-\beta_*)M_i(rb)
+ +\sum_{n\ge1}|M(r^n b)-M(r^{n+1}b)|^2
+ \le 1-S_r(A)-2\beta_* .                                      \tag{SX13}
+ \end{split}
+\]
+Indeed the likelihood ratio proof of (SX10) applies to
+shifts in the plane by projecting along the shift direction.
+The raw score at \(rt\) for label \(i\) is at most
+\(\Phi(\operatorname{dist}(t,E_A)/\lambda)+(\beta_i-\beta_*)/2\),
+where the raw score here means convolution of the assignment
+at width \(h\) centered at \(rt\). Integrate at \(t=b+X\)
+with label \(A(rb+X)\). On adding twice the price the
+surviving price term is \(2\beta_*+3(\beta_i-\beta_*)/2\).
+Use [TD1](THREE_CELL_TRANSLATION_DEGREE_AND_UNBOUNDEDNESS.md#the-unique-balancing-translation)
+from \(rb\) inward and telescope to zero. For a scalar profile satisfying (SX2) the same
+proof gives (SX13) with its own masses and energy on taking
+\(E_A\) to be its switches and \(X\) scalar. The telescope
+uses the stationary winner inequality alone.
+
+For \(b=0\) the upper bound on the distance term alone is
+\(1-S_r(A)-\beta_*/2\). At every center the term is
+\(\int_0^\infty\phi(u)\Pr(\operatorname{dist}(b+X,E_A)
+\le\lambda u)\,du\) by Fubini, so the estimate constrains
+the whole collection of Gaussian neighborhoods of the
+**same** wall set. A universal lower bound on interface neighborhoods
+attained by the simplex at even one positive radius would
+conflict with the
+[translated core examples A3](MANY_SAMPLE_GAUSSIAN_EROSION.md#a3-a-balanced-competitor-improves-the-simplex-at-every-positive-radius).
+No such bound enters the comparison.
+
 ## Consequences for actual maximizers
 
 By SD5–SD6 a nonempty perfect set away from the origin
@@ -377,8 +564,8 @@ absolute value one. This forces a preimage of the adjusted
 triple target. It gives no upper bound on the distance to
 that preimage. Below this range the remaining obligation
 in the scalar reduction is to exclude ordinary profiles
-satisfying the explicit separation and count bounds,
-including repeated orders. A degree count still allows
+satisfying the separation and confinement bounds,
+including finite repeated orders. A degree count still allows
 pairs of opposite orientation outside the region of
 [central uniqueness UC1](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md).
 
@@ -388,8 +575,8 @@ Run the scalar check from the repository root.
 .venv/bin/python -B research/plurality-stability/check_three_cell_scalar_exterior_gap.py
 ~~~
 
-The check covers the rectangles of (SX3)–(SX5) and the
-numerical inequalities in the finite switch argument.
+The check covers the rectangles of (SX3)–(SX5), the
+finite switch constants and the slabs of (SX10)–(SX12).
 The explicit range above is for degree entry. The
 unrestricted simplex interval is recorded separately in
 the [coverage ledger](THREE_CELL_COVERAGE.md).
