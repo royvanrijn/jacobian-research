@@ -4,11 +4,11 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Computes the exact dyadic resultant valuation at every index and proves all-algebraic-scale transcendence and all-complex-scale eventual nonvanishing for the stated elliptic families. The moment theorem also allows every fixed monomial multiplier. The marked elliptic triangles jointly generate a polynomial ring over all compact polynomial affine-line periods, with two variables per distinct triple of shape and nonzero algebraic scale. Section 7 proves joint polynomial comparison for higher even transverse powers and all-scale factorial nonvanishing under a dyadic condition including A=2.",
+  "summary": "Computes the exact dyadic resultant valuation at every index and proves all-algebraic-scale transcendence and all-complex-scale eventual nonvanishing for the stated elliptic families. The moment theorem also allows every fixed monomial multiplier. The marked elliptic triangles jointly generate a polynomial ring over all compact polynomial affine-line periods, with two variables per distinct triple of shape and nonzero algebraic scale. Section 7 proves joint polynomial comparison for higher even transverse powers and all-scale factorial nonvanishing under a dyadic condition including A=2. Section 8 separates all powers at one fixed degree, coefficient and scale through degree nine and for generic coefficients in higher degrees.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-12",
-  "abstract": "We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. Scaling the residue polynomial enlarges the dyadic range and removes the restriction on the cubic shape parameter at even transverse marker degree. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks. For the triangle family \\(AY^2-X^3+3cX\\) with real algebraic \\(A>0\\), \\(c>1/4\\) and nonzero algebraic scale, the marked periods jointly generate a polynomial ring in two variables per distinct triple over the algebra of compact polynomial exponential periods on the affine line. We also prove polynomial comparison and eventual nonvanishing for higher powers \\(X-X^d/d+2Y^r\\) with \\(d\\ge3\\) and even \\(2\\le r\\le d\\).",
+  "abstract": "We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. Scaling the residue polynomial enlarges the dyadic range and removes the restriction on the cubic shape parameter at even transverse marker degree. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks. For the triangle family \\(AY^2-X^3+3cX\\) with real algebraic \\(A>0\\), \\(c>1/4\\) and nonzero algebraic scale, the marked periods jointly generate a polynomial ring in two variables per distinct triple over the algebra of compact polynomial exponential periods on the affine line. We also prove polynomial comparison and eventual nonvanishing for higher powers \\(X-X^d/d+2Y^r\\) with \\(d\\ge3\\) and even \\(2\\le r\\le d\\). For one fixed degree, algebraic scale and real algebraic coefficient \\(A>1\\) of \\(Y^r\\), comparison holds simultaneously for all these powers through degree nine and outside a finite set of coefficients in each higher degree.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "source": "main.tex",
@@ -18,7 +18,7 @@
   "checksums": "SHA256SUMS.txt",
   "verification": {
     "scope": "Internal all-index and differential-Galois proof audit, primary-source application audit, exact finite regression replay and PDF inspection.",
-    "limits": "Independent specialist review, formal verification and PDF-only blind-reader review remain pending. The mathematical proofs are analytic and algebraic.",
+    "limits": "Independent specialist review, formal verification and PDF-only blind-reader review remain pending. Section 8 uses exact computer algebra for degrees six through nine.",
     "blind_reader": "unperformed",
     "external_review": false,
     "formal_verification": false
@@ -27,6 +27,7 @@
     "Independently verify the formal Airy translation, the integral cyclic lattice and the padded resultant normalization.",
     "Independently verify the Stokes boundary terms, the Riccati pole argument and Beukers specialization for the stated differential system.",
     "Audit the two vertical extensions, separation by the pair of representations, the traceless slope block at A=3, and specialization with arbitrary additional compact line periods.",
-    "Check the slope character and constant-shift exclusions, the joint denominator condition, and the last odd coefficient in the scaled reduction for higher transverse powers."
+    "Check the slope character and constant-shift exclusions, the joint denominator condition, and the last odd coefficient in the scaled reduction for higher transverse powers.",
+    "Review the slope commutator, the formal spectral obstruction and the two polynomial certificates in Section 8."
   ]
 }

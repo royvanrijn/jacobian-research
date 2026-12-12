@@ -191,7 +191,7 @@ To see strictness, write the old conditional posterior odds as the ratio of the 
 
 **A further strict improvement.** The transverse subdivision just constructed cannot be a finite-$m$ maximizer. For a cell $A$ its marginal score for relabelling an observation at $y$ is $G_A(y)=m\,T_s[(T_s1_A)^{m-1}](y)$, where $T_s$ is conditional Gaussian smoothing. This is the derivative by self-adjointness, and convexity bounds every net gain below by the linear gain. On the boundary $y_1=h$, the outer cell's score is constant in $y_2$. The adjacent cell with the uppermost second-coordinate interval has score strictly increasing in $y_2$ because the posterior factors and positive-correlation smoothing preserves strict increase of that factor. Choose two different finite values inside that same interval. Move a small patch from the outer to the interior cell at the larger value and an equal-mass patch the other way at the smaller. Continuity and the strict score difference guarantee positive net linear gain. This preserves balance. This last comparison uses the full transverse construction, even when the previous central-pair argument would suffice to beat the old slabs.
 
-The actual finite-$m$ optimizer is still unknown here. The exact two-observation simplex question and the three-label finite-$m$ slab problem are distinct from these results.
+The actual finite-$m$ optimizer is still unknown here. A [separate rotation argument](GAUSSIAN_FINITE_AGREEMENT_AND_TRANSITION.md) now excludes parallel slabs even for three labels at every finite $m\ge2$. Its Section 1a proves the exact central-pair improvement directly without the convex-conditioning argument above. The two-observation simplex question remains separate.
 
 ## Verification notes
 

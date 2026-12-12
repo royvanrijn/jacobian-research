@@ -1254,7 +1254,7 @@ Scope limits:
 - The exact dyadic resultant closes all-index coprimality for the original elliptic recurrence. The separate vertical-edge argument gives all-algebraic-scale transcendence, and radial limits and specialization give eventual nonvanishing at every complex scale for the stated ordinary, Gamma and block-radial elliptic families.
 - The elliptic moment theorem now permits any fixed monomial multiplier.
 - The elliptic moment proof widens the dyadic range and removes the condition on c at even transverse marker degree. The marked elliptic triangles jointly generate a polynomial ring over all compact polynomial affine-line periods, with two variables per distinct real algebraic shape A>0,c>1/4 and nonzero algebraic scale. This covers all mixed critical-value collisions.
-- For X-X^d/d+AY^r with d>=3, even 2<=r<=d and real algebraic A>1, each nonzero algebraic scale gives (d-1)r/2 independent triangle periods over all compact polynomial line periods. Joint comparison uses distinct v2(r) for common d,A,xi. Marked factorial and Gamma results at all complex scales require d-r+v(rA)>1, always satisfied for A=2.
+- For X-X^d/d+AY^r with d>=3, even 2<=r<=d and real algebraic A>1, each nonzero algebraic scale gives (d-1)r/2 independent triangle periods over all compact polynomial line periods. Distinct v2(r) suffice for finite lists at common d,A,xi. For one common triple all powers separate through d=9 and outside a finite set of A in each higher degree. Marked factorial and Gamma results at all complex scales require d-r+v(rA)>1, always satisfied for A=2.
 
 Tracked obligations (computed states):
 

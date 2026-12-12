@@ -1,5 +1,5 @@
 {
-  "scope": "The written proof covers all indices. Long–Le Blanc v3 Propositions 7.1–7.2, Theorems 6.1, 8.1 and 9.2, and Lemma 9.1 were checked in scope. Beukers Theorem 3.2 and its regular-point hypothesis were checked against the first-order system retaining the constant and vertical edge. Paper V v1 Proposition 7.2 supplies the rank-two group. Paper III Theorems 2.4 and 1.2 supply the semisimple line systems and the polynomial line presentation. Singer Theorems 1.3.9 and 1.5.2 supply the Picard–Vessiot correspondence. Siegel–Shidlovskii as stated in Beukers Theorem 1.1 applies at the common ordinary point. Section 7 uses the rational case of Paper III Theorem 3.2 on direct sums of polynomial moment systems, together with Theorems 2.4 and 1.2.",
+  "scope": "The written proof covers all indices. Long–Le Blanc v3 Propositions 7.1–7.2, Theorems 6.1, 8.1 and 9.2, and Lemma 9.1 were checked in scope. Beukers Theorem 3.2 and its regular-point hypothesis were checked against the first-order system retaining the constant and vertical edge. Paper V v1 Proposition 7.2 supplies the rank-two group. Paper III Theorems 2.4 and 1.2 supply the semisimple line systems and the polynomial line presentation. Singer Theorems 1.3.9 and 1.5.2 supply the Picard–Vessiot correspondence. Siegel–Shidlovskii as stated in Beukers Theorem 1.1 applies at the common ordinary point. Section 7 uses the rational case of Paper III Theorem 3.2 on direct sums of polynomial moment systems, together with Theorems 2.4 and 1.2. Section 8 uses the same line results, including the compressed residue bound of Paper III Theorem 2.4.",
   "analytic_review": [
     "Reconstructed the exponential-generating equation, the formal translation of the cubic and the low rows of the Hermite expansion. Checked the parity recurrence for the Airy valuations and the determinant through the binary reversal, pair change and scalar normalizations.",
     "Reconstructed Stokes signs, the two inhomogeneous equations for the interior periods, the rational coefficient pole constraints and the Riccati residues. Checked exponential type, conjugate bounds and common Taylor denominators for the eight E-functions.",
@@ -7,17 +7,20 @@
     "For the monomial extension, checked the exact multiplicity of the primitive at the vertical edge, the cubic division operator, the three residual valuation cases, and the shifted Gamma normalization.",
     "Checked the scaled residue operator, including equal valuations below two and the cubic factor at and above two, and carried the parity condition through the grouped Dirichlet limit.",
     "Checked both vertical nonsplitting equations, the constant spectra of the two Hom representations, recovery of the parameters by strict monotonicity and the traceless slope projection at A=3. Checked the three-block commutator on the solution including coincident endpoints and repeated rates. Arbitrary extra compact polynomial line systems have semisimple diagonal and a single layer of forcing. Specialization uses two transcendence degrees at z=1.",
-    "For higher powers, checked the cyclic line matrix and irreducibility by constant endomorphisms, the translated-square exclusion including even degree and quartics, and separation by the two residue constraints. Checked the monomial scaling in all three valuation cases and the transfer after shifting the Gamma shapes."
+    "For higher powers, checked the cyclic line matrix and irreducibility by constant endomorphisms, the translated-square exclusion including even degree and quartics, and separation by the two residue constraints. Checked the monomial scaling in all three valuation cases and the transfer after shifting the Gamma shapes.",
+    "Checked the adjacent slope forcing, two vanishing rows, isolation of the endpoint representation, tensor spectral test and the distinction between the single common parameter result and the finite-list theorem."
   ],
   "finite_replay": {
     "environment": "CPython 3.13.5, SymPy 1.14.0, mpmath 1.3.0, Ubuntu 24.04 WSL",
     "commands": [
       "python check_elliptic_coprimality.py",
-      "python check_vertical_edge.py"
+      "python check_vertical_edge.py",
+      "python check_infinity.py",
+      "python check_slope_separation.py"
     ],
     "arithmetic": "Airy valuation identities through j=100000, original recurrence and cyclic columns through k=128, padded resultant through k=70, three rational deformations through k=24, cubic translation through order 12.",
     "periods": "Three rational shapes through k=10, exact Stokes division and direct Laurent coefficients through z^4, zero-scale period, three-coordinate gcd and the interior system. Exact algebraic example where both interior coefficients vanish and the vertical coefficient survives. The A=3 slope twist and forcing are checked symbolically, together with 256 exact marked coefficient gcds at rational shapes in the widened valuation range. For d from 3 to 12 the checker tests 70 slope examples and the cyclic matrix. It independently reduces the marks in X,Y and tests the joint coordinate gcd for 72 cases at nine shapes including d=r and noncoprime d,r.",
-    "outcome": "Both commands passed. The resultant receipt matched byte for byte. The vertical-edge receipt reproduces the previous results and includes the new higher-power tests. The checks are finite controls.",
+    "outcome": "The first two commands passed in the preceding review. Both Section 8 computations passed. For d=6 through 9 the rational signs on ten intervals and the tail and all fourteen interpolated coefficient gcds certify the two spectral exclusions. These exact computations form part of the proof for this degree range.",
     "independent_replay": false
   },
   "pdf": {

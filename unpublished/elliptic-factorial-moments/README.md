@@ -21,8 +21,9 @@ critical-value collisions. This assertion has no dyadic hypothesis.
 Section 7 treats \(X-X^d/d+AY^r\) for \(d\ge3\), even \(2\le r\le d\),
 and real algebraic \(A>1\). There are \((d-1)r/2\) independent interior
 values per tuple over the compact polynomial line field. When \(d,A,\xi\)
-are fixed, simultaneous tuples require distinct \(2\)-adic valuations
-of \(r\). The marked nonvanishing and factorial results require
+are fixed, distinct \(2\)-adic valuations of \(r\) suffice. Section 8
+separates all even powers for one common \(d,A,\xi\) through degree nine,
+and outside a finite set of \(A\) in each higher degree. The marked nonvanishing and factorial results require
 \(d-r+v(rA)>1\) at some normalized place over two, always true for
 \(A=2\). The extension includes degenerate transverse critical points.
 
@@ -38,11 +39,15 @@ Their deterministic inputs are defined in the scripts.
 ~~~sh
 python check_elliptic_coprimality.py
 python check_vertical_edge.py
+python check_infinity.py
+python check_slope_separation.py
 sha256sum -c SHA256SUMS.txt
 ~~~
 
 The replay outputs are [coprimality-checks.txt](coprimality-checks.txt) and
 [vertical-edge-checks.txt](vertical-edge-checks.txt). The proof in
-[main.tex](main.tex) establishes the all-index statements. The scripts
-supply bounded regression checks. Independent mathematical review and
+[main.tex](main.tex) establishes the all-index statements. The first two scripts supply bounded regression checks.
+The last two supply exact sign and polynomial gcd certificates used in
+Section 8 for degrees six through nine. Their concatenated output is
+[slope-checks.txt](slope-checks.txt). Independent mathematical review and
 PDF-only blind-reader review remain pending.

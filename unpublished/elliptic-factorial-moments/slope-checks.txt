@@ -1,0 +1,46 @@
+6 30 10 finite intervals and the tail passed
+7 42 10 finite intervals and the tail passed
+8 56 10 finite intervals and the tail passed
+9 72 10 finite intervals and the tail passed
+start 6 2 sizes 20 20
+B 65
+6 2 1
+start 6 4 sizes 20 29
+B 75
+6 4 1
+start 6 6 sizes 20 38
+B 85
+6 6 (6*A - 1)**5/7776
+start 7 2 sizes 24 24
+B 90
+7 2 1
+start 7 4 sizes 24 35
+B 102
+7 4 1
+start 7 6 sizes 24 44
+B 114
+7 6 1
+start 8 2 sizes 30 30
+B 119
+8 2 1
+start 8 4 sizes 30 44
+B 133
+8 4 1
+start 8 6 sizes 30 54
+B 147
+8 6 1
+start 8 8 sizes 30 66
+B 161
+8 8 (8*A - 1)**7/2097152
+start 9 2 sizes 35 35
+B 152
+9 2 1
+start 9 4 sizes 35 51
+B 168
+9 4 1
+start 9 6 sizes 35 64
+B 184
+9 6 1
+start 9 8 sizes 35 74
+B 200
+9 8 1

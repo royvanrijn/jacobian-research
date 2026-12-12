@@ -160,13 +160,28 @@ weights with arbitrary complex scales and fixed monomial multipliers.
 This includes \(A=2\) for all these \(d,r\). The complete moment
 family is specified in the corollary labelled power-factorial.
 
+## Separation by the sloping edges
+
+At \(r=2,6\) the marks \(b=0,2\) share exponent \(1/2\). Section 8 of the
+[proof](../../../unpublished/elliptic-factorial-moments/main.tex) isolates
+the quadratic slope extension from the left endpoint. Its commutator
+with the interior forcing translates the quadratic column independently.
+[Eskandari, equation (13)](https://arxiv.org/pdf/2407.01379) describes
+the general three-level bracket. Here the essential additional step
+is to exclude copies of the chosen slope in the other adjacent spaces.
+Two [exact spectral tests](../../../unpublished/elliptic-factorial-moments/slope-checks.txt)
+exclude interference for degrees six through nine. Thus for **one**
+common \(d,A,\xi\) as above, all even powers through \(d\) are jointly
+independent over the line field for \(3\le d\le9\), including all 30
+generators for \(d=6\). In higher degrees one can isolate every slope
+with \(r<d\) outside a finite algebraic set of \(A\) depending only on \(d\).
+
 ## Further scope
 
-With \(d,A,\xi\) fixed, \(r=2\) and \(r=6\) share the vertical
-exponent \(1/2\) for \(b=0\) and \(b=2\), respectively. The two
-vertical projections alone then do not separate the corresponding
-interior columns. Whether the slope extensions suffice is open here.
-This does not affect either single-tuple theorem.
+For \(d\ge10\) the exceptional coefficients remain to be tested.
+A zero of a necessary spectral resultant alone gives no relation.
+Combining several such groups at different parameter triples also
+requires further separation beyond the finite-list theorem.
 
 The original [Kontsevich–Zagier conjecture and its
 exponential extension](https://www.ihes.fr/~maxim/TEXTS/Periods.pdf)

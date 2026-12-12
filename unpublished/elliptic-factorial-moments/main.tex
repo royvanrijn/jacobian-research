@@ -24,6 +24,7 @@
 \begin{abstract}
 We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. Scaling the residue polynomial enlarges the dyadic range and removes the restriction on the cubic shape parameter at even transverse marker degree. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for fixed monomial multiples in the ordinary family, for a family of Gamma moments, and for independent scales on several blocks. For the triangle family \(AY^2-X^3+3cX\) with real algebraic \(A>0\), \(c>1/4\) and nonzero algebraic scale, the marked periods jointly generate a polynomial ring in two variables per distinct triple over the algebra of compact polynomial exponential periods on the affine line.
 We also prove polynomial comparison and eventual nonvanishing for higher powers \(X-X^d/d+2Y^r\) with \(d\ge3\) and even \(2\le r\le d\).
+For one fixed degree, algebraic scale and real algebraic coefficient \(A>1\) of \(Y^r\), comparison holds simultaneously for all these powers through degree nine and outside a finite set of coefficients in each higher degree.
 \end{abstract}
 
 \section{Introduction}
@@ -543,7 +544,7 @@ The conclusions of Theorem~\ref{thm:FC} also hold when \(A,c\) are complex and a
 If a complex tuple made infinitely many moments zero, the equations would define a finite-type algebraic zero locus over \(\K\) after finite generation of their ideal. Its projection to the two shape parameters is constructible by Chevalley's theorem. Containing an algebraically independent complex point forces it to contain a nonempty Zariski-open set over \(\K\). The grid of positive odd integer pairs is Zariski dense and satisfies the shape hypotheses. A tuple over such a pair would contradict Theorem~\ref{thm:FC}.
 \end{proof}
 
-The moment theorem gives a threshold for each fixed polynomial. The specialization argument permits a vanishing radial limit at a transcendental scale. The same radial argument will apply to the higher powers in the last section.
+The moment theorem gives a threshold for each fixed polynomial. The specialization argument permits a vanishing radial limit at a transcendental scale. The same radial argument will apply to the higher powers in Section~7.
 
 \section{Joint polynomial relations over the compact line periods}
 
@@ -1062,6 +1063,214 @@ algebraic specialization of infinitely many zero moments proves
 the assertion for complex parameters.
 \end{proof}
 
+
+\section{Separating equal vertical exponents}
+
+When \(r=2,6\), the marks with \(b=0,2\), respectively, have the same
+vertical exponent \(1/2\). The sloping edges distinguish them.
+
+\begin{theorem}\label{thm:slope-separation}
+Fix one \(d\ge3\), one real algebraic \(A>1\) and one
+\(\xi\in\K^\times\). The values in Theorem~\ref{thm:power-lines}
+for \emph{all} even \(2\le r\le d\) together are algebraically
+independent over \(K_{\rm line}\) if \(d\le9\), and for each larger
+\(d\) outside a finite algebraic exceptional set of \(A\) depending
+only on \(d\). The same polynomial presentation holds.
+In degree six this gives thirty generators, twenty from powers two
+and six. The proof for degrees six through nine includes two exact
+polynomial computations.
+\end{theorem}
+
+\begin{proof}
+It suffices to treat \(d\ge6\). Write \(n=d-1,\ \alpha=n/d\),
+\(\beta=p(-1/2),\ e_a=\beta+A,\ e_b=p(1/2)\), and
+\(g_r=p+A(X-1/2)^r\). Since \(p(1/2)-\beta\le1\), the endpoint
+lines \(E_a,E_b\) have distinct rates \(\xi e_a,\xi e_b\).
+Use one copy of each slope \(G_r\) with matrix \(B_{\xi g_r}\),
+shared by its marks. The interior \(M_{r,s}\) has matrix
+\(B_{\xi p}-sI/z\), with \(s=(b+1)/r\).
+
+\emph{A sufficient criterion.}
+For a selected \(r<d\), suppose \(G_r\) is simple and the adjacent
+extensions from \(E_a\) to \(G_r\) and from \(G_r\) to every
+\(M_{r,s}\) are nonsplit. Suppose also that
+\(L_r=\operatorname{Hom}(E_a,G_r)\) occurs in no other forced
+adjacent Hom space of the triangles. Here Hom denotes the full
+space with its diagonal group action.
+
+As in Theorem~\ref{thm:power-lines}, include arbitrary auxiliary
+line systems. The image \(W\) of the unipotent kernel on the first
+superdiagonal projects onto \(L_r\) by nonsplitting and simplicity.
+Take \(v\) in its \(L_r\)-isotypic component. In the triangles its
+only possible entry is \(G_r E_a\). For any chosen \(s\) there is
+\(u\in W\) with \(u_{M_{r,s}G_r}\ne0\), again by nonsplitting.
+The commutator of lifts fixes the auxiliary two-level systems.
+Its only possible entries are
+\[
+ [u,v]_{M_{r,s}E_a}=u_{M_{r,s}G_r}v_{G_r E_a}.
+\]
+Varying \(v\) gives a nonzero projection for each \(s\). These
+commutators span an invariant subspace, realized by products and
+scaling in \(W\). The targets \(\operatorname{Hom}(E_a,M_{r,s})\)
+are simple and mutually nonisomorphic by the determinant and
+lowest Laurent coefficient tests of Theorem~\ref{thm:power-lines}.
+Thus the entire direct sum occurs. The actual endpoint coordinate
+is one, so this translates each selected column freely while fixing
+the others. Once the unselected columns are independent as functions,
+the same two transcendence degree comparisons at \(z=1\) give the
+result for values. The ordinary point, E-function and polynomial
+reduction arguments are unchanged.
+
+\emph{Forcing from the slope.}
+Put \(\ell=1/2-X\) and use the quotients \(h_j\) for \(p\).
+Both sloping faces give positive outward \(X\)-flux, and the
+\(Y\)-primitive is \(X^jY^{b+1}/r\). Together they give the mark
+\(2\ell^b(h_j+X^j\ell/r)\) with factor \(1/z\).
+Its degree is at most \(j+b+1\), so division by \(\xi g_r'\)
+and one differentiation suffice modulo endpoints. Write the
+adjacent forcing as \(C_1/z+C_2/z^2\). Since \(b\le d-3\), the
+first two rows of \(C_2\) vanish and row zero of \(C_1\) is
+\(2\ell^b(X/d+\ell/r)\ne0\).
+A splitting would satisfy
+\[
+ V'=(B_{\xi p}-sI/z)V-VB_{\xi g_r}+C_1/z+C_2/z^2 .
+\]
+There are no finite poles away from zero, and residue differences
+greater than \(-2\) allow at most a simple pole there.
+Assume \(C_p,C_{g_r}\) have disjoint spectra. The leading term at
+infinity excludes a polynomial part, so \(V=K/z\). In rows
+\(j=0,1\) comparison at \(z^{-2}\) requires, for a nonzero row,
+\((j-i)/d+s=1\) for some \(0\le i\le d-2\). This contradicts
+\(1-s\ge1/r>1/d\). Now row zero at \(z^{-1}\) is impossible
+since row zero of \(C_p\) uses only column one.
+
+\emph{Generic parameters.}
+Select every even \(r<d\). The eigenvalues of \(C_l\) are the
+critical values of \(l\), by multiplication modulo \(l'\).
+At \(A=0\) the critical points \(\zeta^n=1\) are simple with
+distinct values \(\alpha\zeta\). Each moving value has nonzero
+derivative \((\zeta-1/2)^r\), proving generic disjointness from
+the fixed spectrum. The joint commutant of \(C_{g_r},D_{g_r}\)
+is scalar at zero by the cyclic shift calculation, hence generically
+by a rank minor. Simplicity follows from
+\cite[Theorems~2.4 and~3.2]{LLIII}. For the extension from \(E_a\)
+the splitting equation has constant matrix \(\xi(C_{g_r}-e_a I)\),
+residue \(D_{g_r}\) and forcing \(-(h_j^{g_r}(-1/2))_j/z\)
+using the slope quotients. At zero the matrix is invertible and
+the first forcing coefficient is \(1/(2d)\). Generically both
+properties persist, excluding a polynomial solution, and the
+residues exclude finite poles.
+
+Rational isomorphisms preserve the constant trace by logarithmic
+differentiation of the determinant. Averaging over critical points
+gives, for \(\tau_i=\operatorname{tr}(C_{g_i})/n\),
+\[
+ \tau_i(0)=0,\qquad
+ \tau_i'(0)=2^{-i}+
+ \begin{cases}0&i<d-1,\\1&i=d-1,\\-d/2&i=d.\end{cases}
+\]
+The derivatives are distinct and none is one. Thus \(\tau_r-e_a\)
+differs generically from the corresponding means for other slopes
+at \(a\) and from the vertical-to-interior mean \(-\beta\), suppressing
+the common factor \(\xi\). The means at \(b\) differ already at zero.
+These blocks have rank \(n\), so an occurrence would be an
+isomorphism. The vertical endpoint blocks have rank one.
+
+A copy of \(L_r\) in \(\operatorname{Hom}(G_i,M_{i,s})\) would
+give a surjection \(G_r\otimes G_i\to M_{i,s}\otimes E_a\)
+by simplicity of the target. Necessarily
+\begin{equation}\label{eq:slope-spectrum}
+ e_a+\alpha\zeta\in
+ \operatorname{Spec}(C_{g_r})+\operatorname{Spec}(C_{g_i})
+ \qquad(\zeta^n=1).
+\end{equation}
+Indeed, dualize to an injection. Each simple leading eigenvalue
+\(\lambda\) of the dual source gives a formal solution
+\(e^{\lambda z}z^\mu\sum_{k\ge0}v_k z^{-k}\) with \(v_0\ne0\).
+Projecting the first recursion onto the eigenline fixes \(\mu\).
+On its complement the shifted leading matrix is invertible, and
+at step \(k+1\) the eigenline coefficient of \(v_k\) has multiplier
+\(k\) for \(k>0\). A full rank rational injection preserves the
+exponential rate, which must occur in the dual target. Cancelling
+\(-\xi\) proves \eqref{eq:slope-spectrum}. At \(A=0\) even
+\(\zeta=1\) fails since \(1+\beta/\alpha\) is rational strictly
+between zero and one and hence cannot be a sum of roots of unity.
+The corresponding resultant is therefore nonzero generically.
+All exclusions used only finitely many polynomial conditions over
+\(\K\), independent of \(\xi\). The possible remaining \(r=d\)
+is covered by Theorem~\ref{thm:power-lines}.
+
+\emph{The quadratic slope in degrees six through nine.}
+Select only \(r=2\). The remaining powers have distinct \(2\)-adic
+valuations. Here \(g_2=-X^d/d+AX^2+(1-A)X+A/4\).
+Division shows \(D_{g_2}\) is diagonal except possibly in column
+zero of the last row. Adding a constant to the last monomial
+diagonalizes it. In this basis rows \(0\le j\le d-3\) of \(C_{g_2}\)
+have entry \((1-A)(1-1/d)\ne0\) in column \(j+1\), by reducing
+\(X^j(A(1-2/d)X^2+(1-A)(1-1/d)X+A/4)\) modulo \(g_2'\).
+The top power in row \(d-3\) reduces to degree at most one.
+These links force a scalar commutant and hence simplicity.
+
+An endpoint splitting has no finite pole. A term of highest
+degree \(m\ge1\) lies in the \(e_a\)-eigenspace of \(C_{g_2}\).
+Projecting the next equation there would give eigenvalue \(m\)
+for the compressed residue, excluded by \cite[Theorem~2.4]{LLIII}.
+For a constant solution \(v\) we need
+\((C_{g_2}-e_a I)v=0\) and \(D_{g_2}v=(h_j^{g_2}(x_0))_j\),
+where \(x_0=-1/2\). Thus \(v_j=-x_0^{j+1}/(j+1)\) for \(j=0,1,2\).
+Row zero would give
+\[
+ 0=\int_0^{x_0}(g_2-e_a-Xg_2'/d)\dd X
+   =(1+1/d)\int_0^{x_0}(g_2-e_a)\dd X ,
+\]
+impossible since \(g_2'(-u)\le1+u^{d-1}-A(1+2u)<0\)
+for \(0\le u\le1/2\).
+
+An isomorphism from a shifted line block to the shifted quadratic
+slope is constant by \cite[Theorem~3.2]{LLIII}. Its first three
+rows have degrees \(0,1,2\) by the triangular residue equation.
+Row zero of the constant equation therefore forces the other
+phase remainder modulo its derivative to have degree two.
+For \(p\) it has degree one. For even \(i\ge4\), center \(g_i\)
+to remove degree \(d-1\). Its highest lower degree \(m\) survives
+in the remainder with factor \(1-m/d\). For \(i\le d-2\) take
+\(m=i\). For \(i=d-1,d\) take \(m=d-2\), with coefficients
+respectively
+\[
+ (d-1)A(A-1)/2,\qquad
+ \binom d2\big(A(h-1/2)^2-h^2/d\big),\quad h=dA/(2(dA-1)),
+\]
+both nonzero. The other endpoint of \(G_2\) is excluded by trace.
+
+\emph{Exact spectral tests.}
+Put \(f_i(t,A)=\operatorname{Res}_X(g_i',g_i-t)\), up to a
+nonzero rational factor. The only possible degree drop for \(i=d\)
+is at \(A=1/d\). The polynomial
+\[
+ Z_d=\operatorname{Res}_t(f_2,t^n-\alpha^n)
+\]
+has degree \(30,42,56,72\), respectively. In each case all
+coefficients have one strict sign after \(A=2+x\), and likewise
+after \(A=(a+bx)/(1+x)\) and multiplication by
+\((1+x)^{\deg Z_d}\) on each consecutive tenth \([a,b]\) of
+\([1,2]\). This certifies disjoint spectra for all \(A>1\).
+
+Finally reduce
+\(\operatorname{Res}_t(f_2(t,A),f_i(e_a+\alpha w-t,A))\)
+modulo \(w^n-1\). For every even \(2\le i\le d\) in these four
+degrees the monic gcd in \(\QQ[A]\) of its coefficients in \(w\)
+is \(1\) for \(i<d\) and \((A-1/d)^n\) for \(i=d\).
+Indeed the Sylvester determinant bounds the degree in \(A\) by
+\(n\) times the sum of the two input degrees in \(A\) after
+substitution. Evaluate from zero through this bound, checking both
+\(t\)-degrees remain \(n\), reduce powers of \(w\) modulo \(n\)
+and interpolate each coefficient by forward differences.
+The accompanying scripts \texttt{check\_infinity.py} and
+\texttt{check\_slope\_separation.py} perform the sign and gcd
+computations over the rationals. Condition \eqref{eq:slope-spectrum}
+would annihilate every coefficient, impossible for \(A>1\).
+This completes the criterion for \(r=2\).
+\end{proof}
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,

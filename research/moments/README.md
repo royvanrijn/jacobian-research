@@ -2151,7 +2151,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
 | Inner D900 comparison over [.899,.9005] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_09005.md) |
 
-**Computed obligations:** 61 unresolved; 33 resolved within their exact scope.
+**Computed obligations:** 60 unresolved; 34 resolved within their exact scope.
 
 **Assessment update needed:** GAP-PIS-FULL-RANK-STATIONARY-STABILITY now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -2262,6 +2262,7 @@ Scope limits:
 - The balanced three-candidate result reaches the optimum of the folded MAX-2-LIN(3) verifier, giving an approximation hardness factor about 0.79642 with the imported Unique Games theorem.
 - For the exact independently aligned-arc objective, local mass-distance and explicit pointwise comparisons hold uniformly on [69/100,17/20], along with two explicit purity cuts on successive bands. The remaining finite-amplitude radial profiles require a separate cover.
 - In the fixed-dimension joint limit (1-rho) log m -> r^2/2>0, many-sample Gaussian agreement has the attained optimum of the radius-r erosion problem. The simplex is strictly suboptimal at every r>0, while near-optimal partitions approach its orbit as r decreases to zero. At large r the two extreme Gaussian halfspaces give the leading value uniformly in dimension. The exact positive-radius optimizer remains open.
+- For finite m>=2 and 0<rho<1, balanced parallel quantile slabs with k>=3 in dimension at least two are locally improvable. The exact even-label central split follows by truncation. For three labels the limiting problem at c=9m^2 rho/2 has a tripod transition before the slab crossing, and the normalized optimum has an additive second term as c grows with c=o(log m).
 
 Tracked obligations (computed states):
 

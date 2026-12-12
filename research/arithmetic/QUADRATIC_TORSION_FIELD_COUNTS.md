@@ -16,16 +16,16 @@ translation by the full group. In particular \(G_2\) uses scalar inversion.
 
 ## Unrestricted counts
 
-Using [Pagano, Theorem 1.1 and Corollary 1.2](sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf),
-the following bounds hold over \(\mathbb Q\) for each \(\varepsilon>0\).
+The upper bounds use [Pagano, Theorem 1.1 and Corollary 1.2](sources/pagano-quadratic-3-torsion-second-moment-2026-12-03.pdf).
+The lower bounds are independent of torsion moment estimates. The table holds over \(\mathbb Q\) for each \(\varepsilon>0\).
 
 | Degree | Group and action | Lower bound | Upper bound |
 | --- | --- | --- | --- |
 | 9 | \(G_2\), affine | \(X^{1/4}\) | \(X^{1/4}\) |
 | 18 | \(G_2\), regular | \(X^{1/9}\) | \(X^{1/9}\) |
-| 36 | \(S_3\times S_3\), regular | \(X^{1/18}\) | \(X^{1/18+\varepsilon}\) |
-| 27 | \(G_3\), affine | \(X^{1/12}\) | \(X^{1/12+\varepsilon}\) |
-| 108 | \(G_3\), regular | \(X^{1/54}\) | \(X^{1/54+\varepsilon}\) |
+| 36 | \(S_3\times S_3\), regular | \(X^{1/18}(\log X)^2\) | \(X^{1/18+\varepsilon}\) |
+| 27 | \(G_3\), affine | \(X^{1/12}(\log X)^2\) | \(X^{1/12+\varepsilon}\) |
+| 108 | \(G_3\), regular | \(X^{1/54}(\log X)^2\) | \(X^{1/54+\varepsilon}\) |
 
 The entries are up to positive constants, with lower bounds for all
 sufficiently large \(X\). There are no restrictions on quadratic
@@ -147,61 +147,61 @@ trivial.
 
 ### Lower bounds with a fixed set of relative ramification primes
 
-Use positive squarefree \(d>1\) with \(d\equiv1\bmod M\), for
-\(M=12\cdot7\cdot13\cdot19\). There are \(\gg T\) such \(d\le T\):
-expand squarefreeness by \(\sum_{m^2\mid d}\mu(m)\) to obtain the
-positive density \(M^{-1}\prod_{p\nmid M}(1-p^{-2})\), with error
-\(O_M(\sqrt T)\). Each of \(7,13,19\) splits in both
-\(K_1=\mathbb Q(\sqrt d)\) and \(K_2=\mathbb Q(\sqrt{-3d})\), because the
-primes are \(1\bmod 3\) and \(d\equiv1\) at each of them.
+Let \(B\) be a fixed finite abelian group of odd order and let \(H=C_2^r\) with \(r\ge1\) act on it. Put \(G=B\rtimes H\) and fix any faithful transitive permutation representation. For \(h\in H\setminus\{0\}\) let \(a_h\) be the index of the permutation \((0,h)\), the degree minus its number of cycles. Write
+\[
+ a=\min_{h\ne0}a_h,\qquad
+ I=\{h\ne0:a_h=a\},\qquad b=|I|.
+\]
 
-For either \(K_i\), take the ray class group of the rational modulus
-\(7\cdot13\cdot19\). Its residue unit group has three independent
-minus directions modulo cubes, one from each exchanged pair of split
-prime factors. The image of global units has dimension at most one
-after reduction modulo cubes, since a real quadratic unit group has
-rank one with no 3-torsion and \(K_2\ne\mathbb Q(\zeta_3)\) is imaginary
-with no 3-torsion in its units. More explicitly, on the finite
-3-primary groups the minus summand is cut out by \((1-\sigma)/2\);
-this operation is exact. The image of the residue unit group in the
-ray class group has minus 3-rank at least two by the ray exact
-sequence. A subgroup of a finite abelian 3-group has 3-rank at most
-that of the group, as seen on 3-torsion. Hence the ray class group has
-a \(C_3^2\) quotient on which conjugation acts by inversion. Class field
-theory gives a \(G_2\) extension over \(\mathbb Q\), with a complement
-of order two and relative ramification only above \(7,13,19\).
+In this action we have
+\[
+ N_G(X)\gg_G X^{1/a}(\log X)^{b-1}.
+\]
+If the global minimum index is attained by involutions only, these are the power and logarithmic exponents of the classical Malle lower prediction over \(\mathbb Q\). In fact all order-two lifts of a given \(h\) are conjugate by \(B\). The order-two equation forces the translation into the minus component for \(h\), where multiplication by two is invertible. Different \(h\) remain distinct by projection, and inversion fixes involutions. In the regular action \(a=|G|/2\), \(b=2^r-1\). For example, the regular action of \(S_3^r\) gives
+\[
+ N_{S_3^r}(X)\gg_r X^{2/6^r}(\log X)^{2^r-2}.
+\]
+The argument also permits a nonfaithful action of \(H\) on \(B\) if the chosen permutation representation of \(G\) is faithful.
 
-This gives the lower bounds in degrees 9 and 18 by varying \(K_1\).
-Every prime dividing \(d\) has order-two inertia and index 4 in the
-degree-nine action or 9 in the regular action. Their absolute
-discriminants are \(O(d^4)\) and \(O(d^9)\), respectively. The quadratic
-resolvent is recovered from the normal closure. In either affine
-action used here the sign subgroup is a core-free complement, so
-taking its fixed field gives a field with the required normal closure
-and permutation action.
+#### Constructing the quotient with prescribed tame inertia
 
-For the other three bounds choose a cyclic cubic line over each of
-\(K_1,K_2\) using the same ray class construction. The two resulting
-\(S_3\) Galois fields have distinct quadratic resolvents and their
-compositum has group \(S_3^2\). For \(G_3\) add the fixed \(S_3\) field
-\(\mathbb Q(\zeta_3,\sqrt[3]{2})\) with resolvent
-\(K_3=\mathbb Q(\zeta_3)\). To check both compositum groups, let \(E\)
-be the compositum of the quadratic resolvents. The group over \(E\)
-is an \(\mathbb F_3\)-subspace of the coordinate translation space that
-surjects onto each coordinate, since \(E/K_i\) has degree a power of
-two. It is stable under the quadratic quotient, which acts by distinct
-characters on the coordinates. The character projections preserve the
-subspace, so it contains every coordinate line. The image over
-\(\mathbb Q\) is consequently the whole direct or indicated sign-product
-subgroup. For \(p\mid d\) the inertia maps to order at most two in every
-coordinate, and to an involution in the quadratic quotient, so it has
-order two. In \(G_3\) it flips two coordinates. The discriminants are
-therefore \(O(d^a)\) in the respective actions. The factors at the
-fixed primes \(2,3,7,13,19\) are bounded in fixed degree by the local
-different bound. Finally, a normal closure contains only boundedly many
-quadratic subfields, and \(K_1\) determines \(d\). This bounds the
-multiplicity of the construction uniformly and proves the three lower
-bounds.
+Choose \(L\) greater than the generator rank of \(B\) and fix \(L\) distinct odd auxiliary primes \(q\equiv1\bmod\exp(B)\), avoiding divisors of \(2|B|\). Take \(M\) divisible by \(8\), by all these primes and by every prime of \(|B|\). For each \(h\in I\) choose one variable positive squarefree integer \(x_h>1\) congruent to one modulo a common multiple of \(M\). Complete the span of \(I\) in \(H\) by a fixed list of extra vectors and assign to each extra vector a different fixed prime congruent to one modulo \(M\). Require the variable integers to be pairwise coprime and congruent to one also modulo all these extra primes. These extra factors are constants. Write \(x_h\) for both types of assigned factors.
+
+For each character \(\chi:H\to\{\pm1\}\) put
+\[
+ d_\chi=\prod_{\chi(h)=-1} x_h.
+\]
+This defines an injection of the character group into rational squareclasses, since the labels span \(H\) and their supports are disjoint and nonempty. The compositum \(E\) of the quadratic fields with radicands \(d_\chi\) has group \(H\) by the squareclass pairing. A prime of \(x_h\) has inertia generated by \(h\), as can be tested on every character. All nontrivial quadratic subfields are real and every auxiliary prime splits completely.
+
+#### A uniform odd lift
+
+The sign idempotents \(|H|^{-1}\sum_{h\in H}\chi(h)h\) act on \(B\) because it has odd order. Write \(B=\bigoplus_\chi B_\chi\). For nontrivial \(\chi\) with \(B_\chi\ne0\), set \(K=\mathbb Q(\sqrt{d_\chi})\). We need an abelian extension of \(K\) with group \(B_\chi\) on which the quadratic involution acts by inversion, of conductor dividing the fixed product of the auxiliary primes.
+
+Here are details for higher prime powers in the kernel. For each odd \(\ell\mid |B|\), write \(\ell^e\) for the \(\ell\)-part of the exponent of \(B\). On the \(\ell\)-part the minus projection is exact. Each split \(q\) contributes a cyclic minus summand of order divisible by \(\ell^e\) to the residue unit group, from the exchanged pair of factors. The image of global units in this minus group is cyclic by the real quadratic unit theorem and the absence of odd roots of unity of order greater than one. The same cyclicity for imaginary quadratic fields follows from their finite cyclic unit groups, as needed below for degree 54. If there are \(L\) auxiliary primes, the quotient by that image contains at least \(L-1\) invariant factors of order at least \(\ell^e\). Indeed the residue group surjects onto \((\mathbb Z/\ell^e)^L\), and quotienting this target by one vector leaves at least \(L-1\) full factors by elementary divisor theory.
+
+This quotient of the minus residue group embeds in the minus ray class group by the ray exact sequence. For finite abelian \(\ell\)-groups, an embedded subgroup with \(j\) cyclic factors of order at least \(\ell^e\) forces at least \(j\) such factors in the ambient group. Apply the injection to the \(\ell\)-torsion of the images under \(\ell^{e-1}\). Thus the ambient minus ray group has the desired quotient when \(L\) exceeds the largest required generator rank. Combine the odd primes and apply class field theory. The kernel is invariant under conjugation, which acts by inversion on the quotient. The resulting extension over \(\mathbb Q\) has group \(B_\chi\rtimes C_2\) because an extension with coprime kernel and quotient splits. For the trivial character use a fixed abelian extension over \(\mathbb Q\) from the auxiliary cyclotomic fields, taking enough cyclic factors.
+
+Over \(E\) each of these odd groups survives in full by coprimality. Their joint Galois group over \(E\) is a subgroup of \(\bigoplus B_\chi\) projecting surjectively to each summand, stable under \(H\). The same character idempotents force equality. Over \(\mathbb Q\) the extension splits by coprimality, giving the required \(G\). Indeed in either splitting step, for an additive factor set \(c(h,k)\) of a section, put \(u(h)=|H|^{-1}\sum_t c(h,t)\) in the odd kernel, using the relevant quotient \(H\). Averaging the cocycle identity yields \(c(h,k)=u(h)+h u(k)-u(h+k)\). Subtract \(u\) from the section.
+
+#### Discriminant and multiplicity
+
+Outside the auxiliary primes, fixed quotient factors and primes of \(2|B|\), the only ramification is from the variable \(x_h\). Every odd lift is unramified relatively there, so inertia maps isomorphically to the prescribed order-two inertia in \(E\). The tame index formula in the chosen permutation action gives
+\[
+ |\operatorname{Disc}|\ll_G\left(\prod_{h\in I}x_h\right)^a.
+\]
+All radicands are \(1\bmod 8\), so two is unramified. Every ramified prime avoids \(2|B|\) by construction, including the fixed primes. Thus ramification is tame throughout, and the index at a fixed prime is bounded by the degree. Take the fixed field of a point stabilizer to realize the specified action. Faithfulness ensures that its normal closure is the constructed field.
+
+The odd kernel \(B\) is characteristic as the largest normal odd-order subgroup. From the quotient field and an identification of its group with \(H\) one recovers every variable factor from the prime inertia labels away from the fixed set. There are boundedly many identifications. Thus distinct tuples have uniformly bounded multiplicity even after forgetting the marking of the field.
+
+#### Counting lemma
+
+For fixed \(b,M'\) there are \(\gg_{b,M'}T(\log T)^{b-1}\) ordered tuples of pairwise coprime squarefree \(x_i>1\) congruent to one modulo \(M'\) with product at most \(T\). To see this take dyadic intervals \([2^{j_i},2^{j_i+1})\) in each variable and impose \(\sum_i j_i=\lfloor\log_2 T\rfloor-b\), with each \(j_i\ge(\log_2 T)/(3b)\). There are \(\gg_b(\log T)^{b-1}\) pairwise disjoint boxes of volume \(\asymp_b T\) and every side length tends uniformly to infinity.
+
+In each box impose the required progressions and the squarefree and pairwise conditions at primes up to a fixed \(P\) by CRT. The density is bounded below independently of \(P\) since each unrestricted prime forbids at most \(O_b(1/p^2)\) of the residues, with strictly positive local density. The remaining large primes cost \(O_b(\sum_{p>P}p^{-2})\) of the box volume. Indeed on \([L,2L)\) the number of multiples of \(q\) is at most \(2L/q\), valid also when the count is zero. Apply this to \(p^2\) in one coordinate or \(p\) in two. Choose \(P\) large, then the side lengths large. Summing proves the lemma.
+
+#### The five actions
+
+For \(G_2\) there is one nonzero sign, of index four on nine points and nine in the regular action. For the other three rows all three nonzero signs have minimal involution index. In the regular actions their indices are \(18\) and \(54\). On the affine space of size \(27\) an even double flip fixes three points and exchanges twelve pairs. Thus \(b=3\) in all three rows. Concretely, the quadratic radicands are \(xy,xz,yz\) for three coprime factors. Two independent characters suffice for \(S_3^2\) and all three are used for \(G_3\). Pairwise gcds recover the factors up to permutation. Taking \(T\) a sufficiently small fixed multiple of \(X^{1/a}\) in the counting lemma proves the table. The construction gives no matching logarithmic upper bound.
 
 ## Collisions at arbitrary cubic discriminants
 
@@ -518,6 +518,15 @@ subfield and the full 3-torsion field are \(3^{10}10^6\) and
 Its definition imposes no geometric realization condition.
 
 ## Primary sources and scope of the comparison
+
+- The lower construction uses the [ray exact sequence, Theorem 21.8](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_lec21.pdf)
+  and the [tame index formula, pp. 25–26](https://arxiv.org/pdf/2501.18574).
+  [Alberts, Corollary 1.7](https://arxiv.org/pdf/1907.06289v3) uses an
+  abelian normal subgroup with fixed quotient. Here varying the quotient
+  supplies the three inertia labels. [Goel, Theorem 1.1](https://hexagonmath.org/pdf/2612.00875v1)
+  requires concentration in the abelian kernel. In the last three rows
+  the odd kernel has strictly larger minimum index than the involutions.
+  No priority claim is intended.
 
 - Pagano's [December 3, 2026 preprint](https://github.com/google-deepmind/superhuman/blob/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra/second_moment_3_torsion.pdf)
   states the two signed moment bounds on pp. 2–3 and concludes their
