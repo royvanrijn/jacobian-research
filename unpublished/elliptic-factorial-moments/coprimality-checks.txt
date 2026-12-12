@@ -1,0 +1,8 @@
+Airy coefficient valuation identities checked through j = 100000
+Original recurrence, Laguerre coordinates and cyclic columns checked through k = 128
+Padded Sylvester valuations checked independently through k = 70
+v2 for k=2,3,...,13: [3, 3, 11, 11, 20, 20, 40, 40, 55, 55, 79, 79]
+Deformation a=5, c=2: padded resultant checked through k=24
+Deformation a=1/3, c=-1/5: padded resultant checked through k=24
+Deformation a=3, c=0: padded resultant checked through k=24
+Cubic translation and coefficient integrality checked to order 12 in both parities

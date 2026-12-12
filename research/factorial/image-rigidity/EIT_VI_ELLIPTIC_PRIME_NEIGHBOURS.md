@@ -1,10 +1,12 @@
 # A nearby-prime test and two local obstructions for elliptic factorial moments
 
-**Proposed extension to Long–Le Blanc VI, 12 December 2026**
+**Nearby-prime reductions for Long–Le Blanc VI**
+
+The [dyadic resultant proof](../../../unpublished/elliptic-factorial-moments/main.tex) now establishes coprimality at every index. The nearby-prime argument and its finite checks below have a separate verification scope.
 
 ## Statements
 
-The open problem in the [research catalogue](EIT_KONTSEVICH_ZAGIER_AUDIT.md#open-elliptic-recurrence-coprimality-target-in-eit-vi) concerns the two coordinates of the recurrence in [Long and Le Blanc, *Exponential Periods and Factorial Moments*, Proposition 7.1](https://hexagonmath.org/pdf/2612.00058v3#page=8). Their Theorem 5.1 excludes scales $\xi$ with $v(\xi)\le0$ at some place over five. Their Proposition 7.2 treats $0\le k\le100$ at every nonzero algebraic scale.
+The recurrence problem in the [research catalogue](EIT_KONTSEVICH_ZAGIER_AUDIT.md#elliptic-recurrence-coprimality-in-eit-vi) concerns the two coordinates of the recurrence in [Long and Le Blanc, *Exponential Periods and Factorial Moments*, Proposition 7.1](https://hexagonmath.org/pdf/2612.00058v3#page=8). Their Theorem 5.1 excludes scales $\xi$ with $v(\xi)\le0$ at some place over five. Their Proposition 7.2 treats $0\le k\le100$ at every nonzero algebraic scale.
 
 For a nonzero algebraic $\xi$ define
 $$
@@ -19,7 +21,7 @@ Here are three proposed all-order extensions. Each concerns the algebraic remain
 2. If at most **three** primes larger than 29 belong to $\mathcal B(\xi)$, the remainder is nonzero for every $k$. There is no bound on the exponents of these primes, on the number of smaller primes, on the algebraic degree, or on denominators. This conclusion uses the exact check below. For instance $\xi=10i$ fails the cited sufficient condition at five and is covered here.
 3. For **any fixed finite** set $S$ of rational primes, one can compute a finite list of possible exceptional indices for all scales with $\mathcal B(\xi)\subseteq S$ simultaneously. The same list works for arbitrary degrees and heights. This part has a short proof independent of the larger finite check.
 
-**The strongest scale-uniform conclusion is in Section 6.** A separate nearby-prime argument covers all $k\le1{,}000{,}000$ (through dimension 1,000,003) and every index $k=p+j$ for prime $p$ and $0\le j\le10$. These results leave the all-scale, all-index gcd open. Novelty and the proofs require independent checking.
+**The strongest scale-uniform conclusion is in Section 6.** A separate nearby-prime argument covers all $k\le1{,}000{,}000$ (through dimension 1,000,003) and every index $k=p+j$ for prime $p$ and $0\le j\le10$. The nearby-prime results alone cover the displayed domains. Novelty and the proofs require independent checking.
 
 ## 1. Recurrence, normalization and the meaning of the result
 
@@ -206,12 +208,12 @@ For offsets 0 through 10 form the integer $R_j(2j+7)(j(j+7)+27)$ with the result
 
 The companion script verifies every prime factor by trial division and checks the factorization by multiplication. For the separate interval claim it sieves primes through one million. At each index from 199 onward it tries primes downwards, taking $p>k/2$. For $j\le40$ a nonzero integer resultant modulo $p$ suffices. For larger offsets it computes the two short rows and their modular gcd directly. Every index passes. The largest offset is 113. This is a finite certificate algorithm, with no numerical approximation. It is not a proof of arbitrarily long coverage.
 
-**Remaining target.** A first exceptional $k$ would require *every* prime $k/2<p\le k$ to fail (4) or give a common root modulo $p$ at the shorter index $j=k-p$. In particular, away from the explicit factors in (4), $p$ must divide the nonzero integer resultant $R_j$. A prime gap bound alone gives no such nondivisibility. This is the cleanest new sufficient route I found to the unrestricted theorem.
+**Limits of the nearby-prime method.** A first exceptional $k$ would require *every* prime $k/2<p\le k$ to fail (4) or give a common root modulo $p$ at the shorter index $j=k-p$. In particular, away from the explicit factors in (4), $p$ must divide the nonzero integer resultant $R_j$. A prime gap bound alone gives no such nondivisibility. This is the cleanest new sufficient route I found to the unrestricted theorem.
 
 ## 7. Consequences and limits
 
 For the elliptic triangle and $q=Y^2-X^3+3X$, the paper's linear comparison and Stokes decomposition turn nonzero remainder into nonvanishing of $J_k(\xi)=\int_T\ell^k e^{\xi q}$. Under those external results, the [degree-four family in Theorem 6.1](https://hexagonmath.org/pdf/2612.00058v3#page=8) therefore has eventual factorial nonvanishing in every dimension $n\ge3$ for the scales above, with $k=n-3$. Real scales already give a positive integral directly. The new algebraic certificate is most useful for complex scales. It does not imply a support-length window, and the analytic comparison in the external paper is not independently verified here.
 
-A failure would now require a common root of both coordinates beyond 1,000,000, the dyadic constraint at every place, the original obstruction at five and at least four more primes greater than 29 where the scale vanishes at every place. The number of forced distinct primes becomes an effective obstruction for any prescribed support. Unrestricted scales can introduce new primes with $k$, so this does not establish uniform coprimality.
+Under these local tests alone, a failure would require a common root of both coordinates beyond 1,000,000, the dyadic constraint at every place, the original obstruction at five and at least four more primes greater than 29 where the scale vanishes at every place. The number of forced distinct primes becomes an effective obstruction for any prescribed support. Unrestricted scales can introduce new primes with $k$, so this does not establish uniform coprimality.
 
 From this directory, run [check_elliptic_recurrence.py](check_elliptic_recurrence.py) and then [check_prime_neighbours.py](check_prime_neighbours.py) with Python 3 and SymPy and assertions enabled. The [local checks](eit_vi_elliptic_local_checks.txt) and [nearby-prime checks](eit_vi_elliptic_prime_neighbour_checks.txt) preserve the original chat-run output. The first script verifies the initial 198 and the supporting smooth-number computation. It also tests the weighted coefficient bounds in Section 2 through index 68. Those finite tests are separate from the path proof at all indices. The highest priority checks are the reduction of multiplication by $\ell^p$ on the additive quotient, the weighted paths with changing parity, completeness of the Pell enumeration and the leading vectors for the four cases of Section 6.

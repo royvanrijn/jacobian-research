@@ -33,11 +33,11 @@ For uniform simplex shapes and common $a_i=q\ge1$, cancellation leaves $q(d-1)$ 
 
 For either displayed moment family, Corollary 8.7 shows that a scale transcendental over the field of the coefficients of $R$ gives nonzero moments at every positive index. Each $m$-th moment is a degree $m$ polynomial in the scale with positive rational leading coefficient. When $R=0$ its constant term is positive, so each odd index has a negative real algebraic root. These witnesses exclude a uniform eventual threshold.
 
-## Radial correction and the remaining elliptic questions
+## Radial correction and elliptic periods
 
 Theorem 2.1 gives the normalized limit for $f=S^D+\text{lower terms}$. Proposition 2.3 gives $I_0+m^{-1}I_1+O(m^{-2})$ for $D\ge2$, where $I_0=\int e^{A/D}dt$ and $I_1=\int e^{A/D}(B/D^2-(D-1)A^2/(2D^3)-(n-1)A/D^2)dt$. Here $A,B$ are the degree-$(D-1)$, degree-$(D-2)$ layers on the simplex. The bound is uniform for bounded coefficients at fixed dimension and degree. If $I_0=0$ and $I_1\ne0$, eventual nonvanishing follows. Corollary 2.5 proves the same correction for positive integer shapes by replacing each variable with a sum of exponentials, using total shape in place of $n$, and using coordinate measure weighted by $\prod_i t_i^{\alpha_i-1}/\Gamma(\alpha_i)$. This correction, the cube and single-simplex results, and Lemma 9.1 have direct proofs.
 
-The [elliptic comparison proof](EIT_KONTSEVICH_ZAGIER_AUDIT.md#elliptic-continued-density-comparison-and-period-consequence) gives nonvanishing whenever the specialized remainder vector is nonzero. All-index coprimality over $\mathbb Q[t]$ remains open.
+The [all-index proof](../../../unpublished/elliptic-factorial-moments/main.tex) shows that the original elliptic recurrence coordinates are coprime over $\mathbb Q[t]$ at every index. Its vertical-edge argument proves all-algebraic-scale period transcendence independently of the [continued-density comparison](EIT_KONTSEVICH_ZAGIER_AUDIT.md#elliptic-continued-density-comparison-and-period-consequence).
 
 The end of Corollary 8.7 gives a finite-window implication of [Barez, Corollary 8.2](https://hexagonmath.org/2611.01318v1). For $F=(\prod_i x_i)(\sum_i\mu_i x_i)$ with $s>0$ nonzero $\mu_i$, $P(z)=\int_{\Delta_{d-1}}\exp(zF(t))dt$ has $P^{(k)}(0)=L_d(F^k)/\Gamma((d+1)k+d)$ by homogeneous radial integration. Thus the factorial $s$-window transfers to the Taylor coefficients at zero. General coupled angular and simplex nonvanishing, the unrestricted Factorial Conjecture, and the unrestricted Strong Factorial Conjecture remain open.
 
@@ -91,29 +91,23 @@ Write \(S=\sum x_i\) and set
 \(Q(t)=q(t_1-1/2,t_1+2t_2-1)\) on \(S=1\).
 For \(n\ge3,D\ge4\), take
 \(f=S^D+D\xi S^{D-1}Q(x/S)+R\) with \(\deg R\le D-2\).
-The radial limit is \(J_{n-3}(\xi)/(2(n-3)!)\). Thus every
-algebraic scale outside \(E_{n-3}\) and every real scale gives
-eventual nonvanishing. By Lemma 9.1 the same eventual conclusion
-holds for all complex scales outside \(E_{n-3}\setminus\mathbb R\),
-with arbitrary complex \(R\). This domain is the complement of
-a finite algebraic set, and real algebraic scales in \(E_{n-3}\)
-already have positive limits. In dimensions 3 through 103 this
-covers all scales.
+The radial limit is \(J_{n-3}(\xi)/(2(n-3)!)\). The original exceptional set \(E_{n-3}\) is empty by the all-index theorem.
+The period is nonzero at every algebraic scale and the specialization of
+the moment equations gives eventual nonvanishing at every complex scale,
+with arbitrary complex \(R\).
 
-The same slicing works for Gamma weights when \(\alpha_1=\alpha_2=1\)
-and \(\tau=\sum_{i\ge3}\alpha_i\) is a positive integer. The
-Dirichlet law of \(t_1,t_2,1-t_1-t_2\) has parameters \(1,1,\tau\),
-so the angular limit is a positive multiple of \(J_{\tau-1}\).
-The block-radial proof allows all positive real shapes for the
-limit itself. If the individual shapes are algebraic, the moment
-polynomials have algebraic rising-factorial coefficients and the
-same complex-parameter specialization applies. In particular
-\(1\le\tau\le101\) gives eventual nonvanishing at every complex
-scale in this weighted family.
+The same slicing works for fixed positive algebraic Gamma shapes when
+\(\alpha_1=\alpha_2=1\) and \(\tau=\sum_{i\ge3}\alpha_i\) is a positive
+integer. The grouped Dirichlet law has parameters \(1,1,\tau\), so the
+angular limit is a positive multiple of \(J_{\tau-1}\). The moment
+polynomials have algebraic rising-factorial coefficients, and the same
+specialization covers every complex scale for every such \(\tau\).
 [Paper VI PDF, Theorems 2.1, 5.1 and 6.1, Propositions 7.1–7.2 and Lemma 9.1](sources/long-le-blanc-2612.00058v2.pdf)
 [Gamma block limit](COUPLED_BLOCK_PERIODS.tex)
 
 ## A first correction at exceptional elliptic scales
+
+The following conditional first-correction calculation is retained from the exceptional-scale approach. For the original recurrence the all-index theorem gives \(E_{n-3}=\varnothing\).
 
 Fix \(n\ge3,\ D\ge4\) in the ordinary elliptic family above.
 At every \(\xi\in E_{n-3}\) there is an explicit proper affine

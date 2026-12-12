@@ -2672,9 +2672,9 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 [Topic guide](factorial/README.md)
 
-**Computed obligations:** 91 unresolved; 41 resolved within their exact scope.
+**Computed obligations:** 86 unresolved; 47 resolved within their exact scope.
 
-**Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
+**Assessment update needed:** GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON, GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON, GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY, GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -3817,8 +3817,8 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does the optional stronger monic ordinary Anti-coefficient property H hold with all its stated quantifiers? Universal quadratic forcing is already proved independently; no converse to H is asserted.](factorial/image-rigidity/QUADRATIC_HALF_VALUATION_MONIC_ANTI_GATE_CONDITIONAL_CLOSURE.md) — HAG-OPEN-UNIVERSAL-MONIC-ORDINARY-ANTI-COEFFICIENT-BOUND
 - **verification / proved (discharged):** Authored question: [Verify EIT V’s strict-extremum comparison on the specific EIT VI odd family.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON
 - **verification / proved (discharged):** Authored question: [Audit EIT V’s continued-density variation and linear comparison at nonzero algebraic scales for the fixed EIT VI elliptic triangle.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON
-- **mathematical / open:** [Prove all-index coprimality of the EIT VI elliptic recurrence in Q[t] or exhibit a common-root counterexample.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY
-- **mathematical / open:** [Deduce elliptic period nonvanishing at every nonzero algebraic scale once both the algebraic coprimality and continued-density comparison are established.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD
+- **mathematical / proved (discharged):** Authored question: [Prove all-index coprimality of the EIT VI elliptic recurrence in Q[t] or exhibit a common-root counterexample.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY
+- **mathematical / proved (discharged):** Authored question: [Deduce elliptic period nonvanishing at every nonzero algebraic scale once both the algebraic coprimality and continued-density comparison are established.](factorial/image-rigidity/EIT_KONTSEVICH_ZAGIER_AUDIT.md) — GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD
 - **mathematical / open:** [Find a carry invariant for distinct factorial subset sums containing 1! that supports every precision, including unbounded jumps in factorial valuations. Full residue coverage is proved through precision 488272.](factorial/ERDOS_404_FACTORIAL_SUMS.md) — GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT
 - **mathematical / open:** [Prove f(1,5)=infinity, where f is the supremum of v_5 of finite sums of distinct factorials whose smallest index is 1. A uniform carry invariant is one proposed route, not a known equivalence.](factorial/ERDOS_404_FACTORIAL_SUMS.md) — GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE
 - **mathematical / open:** [Construct increasing indices starting at 1 such that the 5-adic valuations of their partial factorial sums tend to infinity. The compactness implication from f(1,5)=infinity is proved in the canonical note, but that premise is open.](factorial/ERDOS_404_FACTORIAL_SUMS.md) — GAP-FACT-ERDOS404-INFINITE-SEQUENCE

@@ -1,0 +1,490 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,microtype}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!60!black,urlcolor=blue!60!black,
+  pdftitle={All-index coprimality and nonvanishing for elliptic factorial moments},
+  pdfauthor={Roy van Rijn}]{hyperref}
+\newcommand{\K}{\overline{\mathbb Q}}
+\newcommand{\C}{\mathbb C}
+\newcommand{\B}{\mathcal B}
+\newcommand{\Lcal}{\mathcal L}
+\newcommand{\dd}{\,d}
+\newcommand{\QQ}{\mathbb Q}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\title{All-index coprimality and nonvanishing for elliptic factorial moments}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for an integral-total-shape family of Gamma moments and for independent scales on several blocks.
+\end{abstract}
+
+\section{Introduction}
+
+Long and Le Blanc \cite[Sections~5--7 and~9]{LL} associate two polynomials to each index of an elliptic exponential period. A root common to the two coordinates is an exceptional parameter for their remainder certificate. Their characteristic-five argument excludes a class of scales at every index, and their finite computation eliminates the exception through index 100. We prove that the exceptional sets are empty at every index and give an exact valuation of the resultant that certifies this.
+
+The arithmetic argument reverses the polynomials and uses a divided Hermite basis. In the original monomials, powers of two can hide the degree information needed for a resultant. In the divided basis, a leading coordinate remains odd. In the quotient by one polynomial, multiplication by \(x-1\) acts modulo two as a shift. The other polynomial starts at the top of that shift and is therefore a cyclic vector. The main step before this lattice calculation is an integrality estimate for two formal Airy solutions.
+
+A separate proof works directly on the triangle and covers shapes for which the two-coordinate test can fail. The vertical edge supplies a third coefficient in addition to the two interior remainders. Dyadic reduction shows that the three coefficients cannot vanish together. A differential system distinguishes the vertical period and the two interior periods from the sloping-edge periods. Beukers' linear lifting theorem then detects the resulting nonzero coefficient at each nonzero algebraic scale. The moment conclusions follow by radial integration and algebraic specialization.
+
+\section{The elliptic recurrence and its dyadic resultant}
+
+Let $W_k=(A_k,B_k)$ be the following sequence in $\mathbb Z[t]^2$, from Long and Le Blanc \cite[Proposition 7.1]{LL}.
+\begin{align}
+  W_0&=(1,0),\qquad W_1=(1,-2),\nonumber\\
+  W_{j+2}&=2W_{j+1}+[3-6(2j+1)t]W_j+4jtW_{j-1}
+            -36j(j-1)t^2W_{j-2}.\label{eq:rec}
+\end{align}
+Terms with zero prefactor are omitted. For $n=\lfloor k/2\rfloor$ both degrees are at most $n$. Write $\mathrm{Res}_{n,n}$ for the binary resultant of the two degree-$n$ homogenizations. Thus leading zeros are retained in the Sylvester matrix. Write $v=v_2$ with $v(2)=1$ and put $d_i=i+v(i!)$.
+
+\begin{theorem}\label{th:main}
+For every $k\ge0$, $\gcd_{\QQ[t]}(A_k,B_k)=1$. More precisely, for $k=2n$ and $2n+1$ with $n\ge1$,
+\begin{equation}\label{eq:val}
+ v\!\left(\mathrm{Res}_{n,n}(A_k,B_k)\right)=
+ n^2+n+nd_n-\sum_{i=0}^{n-1}d_i .
+\end{equation}
+\end{theorem}
+
+For $k=2$ the pair is $(5-6t,-4)$. Its usual resultant is $-4$, and padding the constant to homogeneous degree one makes the resultant $24$ up to sign, of valuation $3$ as in \eqref{eq:val}.
+
+\paragraph{The quotient lattice.}
+Take $x=1/(2t)$ and replace the coordinate basis $1,X$ by $1,s$ with $s=1-2X$. Scale both coordinates by $x^n/(2^n n!)$. In a polynomial basis $L_0,L_1,\ldots$ over $\QQ$, the coefficients of both transformed polynomials are integral at two. After ordering them by parity, modulo two their last nonzero coordinates are in positions $n$ and $n-1$. Taking the quotient by the degree-$n$ polynomial leaves a rank-$n$ lattice on which $x-1$ shifts the basis down by one. The second polynomial therefore generates the entire quotient under multiplication by polynomials. This gives coprimality and the determinant calculation in the same step.
+
+The integrality used here is in the $L_i$ coordinates. Reducing the original pair of polynomials modulo two would lose information.
+\subsection{Two generating functions}
+Work over $\QQ(x)$ and write $t=1/(2x)$. Let $N$ be the linear map on polynomials in $X$ fixing $1,X$ and defined by
+\[
+ N[X^m]=N[X^{m-2}]+(m-2)tN[X^{m-3}]\quad(m\ge2).
+\]
+At $m=2$ the second term is omitted. Its values are linear in $X$. Equivalently,
+\begin{equation}\label{eq:ibp}
+ N[P'+2x(1-X^2)P]=0 .
+\end{equation}
+All series operations below are formal and \(N\) acts coefficientwise. We use only linearity and \eqref{eq:ibp}.
+
+\paragraph{Recovering the pair.}
+Set $E(r)=N[\exp(-2rX)]$. Equation \eqref{eq:ibp} gives $E''=4(1-2tr)E$. Thus $T(r)=\exp(r-3tr^2)E(r)$ satisfies
+\[
+ T''=2(1-6tr)T'+(3-6t+4tr-36t^2r^2)T .
+\]
+Since $T(0)=1$ and $T'(0)=s$, comparison with \eqref{eq:rec} gives
+\[
+ T(r)=\sum_{k\ge0}(A_k(t)+B_k(t)X)\frac{r^k}{k!}.
+\]
+Define $F_{n,e},G_{n,e}$ for $e=0,1$ by the identity
+\begin{equation}\label{eq:trans}
+ F_{n,e}+sG_{n,e}
+ =\frac{x^n}{2^n n!}(A_{2n+e}(1/(2x))+B_{2n+e}(1/(2x))X).
+\end{equation}
+Both are polynomials in $x$ of degree at most $n$.
+
+\paragraph{The divided Hermite basis.}
+Define $L_i\in\QQ[x]$ by
+\[
+ \mathcal H(x,z)=\sum_{i\ge0} L_i(x)z^i
+   =(1+3z)^{-1/2}\exp\left(\frac{xz}{2(1+3z)}\right),\qquad
+ Z=\frac{z}{1+3z}.
+\]
+Each $L_i$ has degree $i$ and leading coefficient $1/(2^ii!)$. Differentiation in $z$ gives, with $L_{-1}=0$,
+\begin{equation}\label{eq:jac}
+ xL_i=2(i+1)L_{i+1}+3(4i+1)L_i+9(2i-1)L_{i-1}.
+\end{equation}
+The parity generating functions of \eqref{eq:trans} are
+\begin{equation}\label{eq:gf}
+ \sum_{n\ge0}(F_{n,e}+sG_{n,e})z^n
+ =\mathcal H(x,z)(1+3z)^{-e}
+     N\!\left[s^e\exp\{2xZ(X^2-X)\}\right].
+\end{equation}
+Indeed, before applying $N$, extract $(2n+e)![r^{2n+e}]$ from $\exp(sr-3r^2/(2x))$ and multiply by $x^n/(2^nn!)$. The binomial series sums the result over $n$ to $s^e(1+3z)^{-e}\mathcal H(xs^2,z)$. Equivalently, writing $n=i+j$, the coefficient of $s^{2i+e}x^i z^{i+j}$ is $(-3)^j(i+e+1/2)_j/(2^ii!j!)$ with the rising factorial. Now $s^2-1=4(X^2-X)$ gives \eqref{eq:gf}.
+\subsection{An integral Airy expansion}
+
+Put $R=\mathbb Z_{(2)}$, the rationals with odd denominator. Define
+\[
+ Y(w)=N[\exp(2xwX)] .
+\]
+Then \eqref{eq:ibp} gives $Y''=4x^2(1+w)Y$, with $Y(0)=1$ and $Y'(0)=2xX$.
+
+\begin{lemma}\label{lem:airy}
+$Y(w)-1$ lies in $2xR[x,X][[w]]$, and its coefficients are linear in $X$.
+\end{lemma}
+
+\begin{proof}
+First solve $y''=4x^2u\,y$ at $u=0$. The fundamental solutions with initial data $(1,0)$ and $(0,1)$ are
+\[
+ f(u)=\sum_{j\ge0}\frac{(4x^2)^j u^{3j}}{\prod_{i=1}^j(3i)(3i-1)},\qquad
+ g(u)=\sum_{j\ge0}\frac{(4x^2)^j u^{3j+1}}{\prod_{i=1}^j(3i)(3i+1)} .
+\]
+We claim $f\in 1+2x^2R[u][[x]]$ and $g\in R[u][[x]]$. To check the valuations, use the three sequences
+\[
+ u_j(\delta)=2j-v(j!)-\sum_{i=1}^j v(3i+\delta),\quad
+ (a_j,b_j,c_j)=\big(u_j(-1),u_j(1),u_j(-2)\big).
+\]
+All three start at zero. Splitting the even factors off the products gives
+\[
+\begin{array}{c|ccc}
+ j & a_j & b_j & c_j\\ \hline
+ 2r   & c_r & a_r & a_r\\
+ 2r+1 & b_r+1 & a_{r+1}+v(r+1)-1 & a_r+2
+\end{array}
+\]
+For instance, in the $3i+1$ product with $j=2r+1$ the even factors are $2(3l-1)$ for $1\le l\le r+1$. In the $3i-1$ product they are $2(3l-2)$ over the same range, and the product of those $3l-2$ equals $\prod_{i=1}^r(3i+1)$. The $3i-2$ product uses even $i$ only. At $j=1$ the triple is $(1,0,2)$. Induction now gives $a_j,c_j\ge1$ and $b_j\ge0$ for every $j\ge1$.
+
+The Wronskian $fg'-f'g$ is one. Translating to $u=1+w$ therefore gives
+\begin{align*}
+ Y(w)={}& f(1+w)g'(1)-g(1+w)f'(1)\\
+        &+2xX\bigl(g(1+w)f(1)-f(1+w)g(1)\bigr).
+\end{align*}
+This translation is performed coefficientwise in $x$, where each coefficient is polynomial in $u$. By the Wronskian at 1, the first line differs from 1 by a multiple of $2x^2$ in $R[w][[x]]$. The second is a multiple of $2x$. Finally, the initial data and the differential equation for $Y$ show recursively that each coefficient in $w$ is a polynomial in $x,X$ over $\QQ$. Thus the divisibility holds in the asserted ring.
+\end{proof}
+\subsection{Translation of the cubic phase}
+
+Let $\phi(X)=X-X^3/3$. For a formal variable $Z$ and polynomial $P$ we have
+\begin{align}
+ &N[P(X)\exp\{2xZ(X^2-X)\}]\nonumber\\
+ &\quad =
+ \exp\{2x(Z-Z^2+2Z^3/3)\}
+ N[P(X+Z)\exp\{2x(Z^2-Z)X\}].\label{eq:translat}
+\end{align}
+To justify the translation inside a linear quotient, set
+$U(X)=P(X)\exp\{2xZ(X^2-X)\}$ and introduce a second formal variable $a$. The expression
+\[
+ N\!\left[U(X+a)\exp\{2x(\phi(X+a)-\phi(X))\}\right]
+\]
+has zero derivative in $a$. Indeed, on the full integrand $\partial_a$ agrees with $\partial_X+2x(1-X^2)$, so \eqref{eq:ibp} applies. Evaluate at $a=0$ and $a=Z$ and expand the cubic to obtain \eqref{eq:translat}.
+
+\begin{lemma}\label{lem:factor}
+For $e=0,1$ expand the last factors in \eqref{eq:gf} as
+\[
+ (1+3z)^{-e}N[s^e\exp\{2xZ(X^2-X)\}]
+ =\sum_{j\ge0}(p_{j,e}(x)+s q_{j,e}(x))z^j .
+\]
+All $p_{j,e},q_{j,e}$ belong to $R[x]$ and have degree at most $j$. Their first two rows are
+\[
+\begin{array}{c|cc|cc}
+ &p_{0,e}&q_{0,e}&p_{1,e}&q_{1,e}\\\hline
+ e=0 &1&0&x&x\\
+ e=1 &0&1&3x-2&3x-3
+\end{array}
+\]
+\end{lemma}
+
+\begin{proof}
+In \eqref{eq:translat} the scalar exponential has coefficients in $R[x]$ since $2^j/j!\in R$. The remaining expression, at $w=Z^2-Z$, is respectively
+\[
+ Y(w),\qquad (1-2Z)Y(w)-Y'(w)/x .
+\]
+By Lemma \ref{lem:airy} these are integral in $1,X$ coordinates with the coefficient of $X$ even. Substitution of $X=(1-s)/2$ consequently gives integral $1,s$ coordinates. Composition with $Z=z/(1+3z)$ and the prefactor preserve integrality.
+
+For the degree bound use the original series before translation. At exponent $Z^l$ the polynomial $s^e(X^2-X)^l$ has $X$-degree at most $2l+1$. Each factor of $1/(2x)$ in its reduction drops $X$-degree by three. Hence multiplication by $x^l$ leaves nonnegative degrees at most $l$. Finally $N[X^2]=1$ and $N[X^3]=X+1/(2x)$ give the two rows directly, including the term $-3s$ from the odd prefactor.
+\end{proof}
+\subsection{A cyclic vector modulo two}
+
+Define the free $R$-module $\Lambda_m=\bigoplus_{i=0}^m R L_i$ with $\Lambda_{-1}=0$. Equation \eqref{eq:jac} implies
+\[
+ x\Lambda_m\subseteq\Lambda_{m+1},\qquad
+ (x-1)L_i\equiv L_{i-1}\pmod{2\Lambda_{i+1}} .
+\]
+In particular, for any $p\in R[x]$ of degree at most $j$,
+\begin{equation}\label{eq:tri}
+ p(x)L_i\in\Lambda_{i+j},\qquad
+ p(x)L_i\bmod 2\Lambda_{i+j}
+ \text{ is supported in positions }0,\ldots,i .
+\end{equation}
+This follows by iterating the multiplication formula. Reduction refers throughout to coordinates in the divided basis.
+
+\begin{proof}[Proof of Theorem \ref{th:main}]
+Take $n\ge1$. For even $k$ put $(P,Q)=(F_{n,0},G_{n,0})$ and for odd $k$ put $(P,Q)=(G_{n,1},F_{n,1})$. From \eqref{eq:gf} and Lemma \ref{lem:factor}, both lie in $\Lambda_n$. Indeed each summand in the coefficient of $z^n$ has the form in \eqref{eq:tri} with $i=n-j$. In the reduction of $P$, only $j=0$ can contribute to position $n$, giving 1. In $Q$ the $j=0$ term is absent. Only $j=1$ can contribute to position $n-1$, giving 1 since both $x$ and $3x-2$ take odd values at $x=1$. Thus
+\[
+ \bar P=L_n+\text{lower terms},\qquad
+ \bar Q=L_{n-1}+\text{lower terms}.
+\]
+In particular $P$ has degree $n$ and $v(\operatorname{lc} P)=-d_n$.
+
+Map $\Lambda_{n-1}$ into $\QQ[x]/(P)$ by taking classes. This map is injective by degrees. Its image is stable under multiplication by $x$. To see this, eliminate the $L_n$ coefficient of $xL_{n-1}$ by subtracting an $R$-multiple of $P$. The coefficient to eliminate is $2n$, and the $L_n$ coefficient of $P$ is a unit. The multiple subtracted is therefore even. Exactly the same argument applies to $Q$, whose $L_n$ coefficient is even. These eliminations preserve the stated reductions.
+
+In the resulting rank-$n$ lattice, multiplication by $x-1$ reduces to the shift $L_i\mapsto L_{i-1}$, with $L_{-1}=0$. Consequently the classes
+\begin{equation}\label{eq:cols}
+ Q,\ (x-1)Q,\ \ldots,\ (x-1)^{n-1}Q
+\end{equation}
+have decreasing last nonzero positions $n-1,\ldots,0$ modulo two. Their determinant in the lattice basis is a unit. Over $\QQ$ they span the quotient, so $Q$ is invertible modulo $P$. This proves coprimality in $x$.
+
+For the determinant, pass from the $L_i$ coordinates to the monomial basis. This triangular change has determinant of valuation $-\sum_{i<n}d_i$. The input basis $(x-1)^j$, $0\le j<n$, has determinant one in the monomial basis. Thus multiplication by $Q$ on $\QQ[x]/(P)$ has determinant of valuation $-\sum_{i<n}d_i$.
+
+\medskip
+\noindent\emph{Returning to the original variable.}
+
+The padded resultant of $P,Q$ is the determinant of multiplication by $Q$ modulo $P$, multiplied by $\operatorname{lc}(P)^n$. This follows from the root formula with multiplicities, which applies also when $\deg Q<n$. Hence
+\[
+ v(\mathrm{Res}_{n,n}(P,Q))=-nd_n-\sum_{i<n}d_i .
+\]
+For binary forms of common degree $n$, a change of variables with determinant $\delta$ multiplies the resultant by $\delta^{n^2}$, and a linear recombination of the pair with determinant $\eta$ multiplies it by $\eta^n$. The first identity follows by factoring both forms into linear factors. For the second, it suffices to check a shear, a swap and scaling, each immediate from the resultant formula.
+
+In \eqref{eq:trans} the reciprocal substitution with the factor $x^n$ is the binary change $(x,y)\mapsto(y/2,x)$, of determinant $-1/2$. The pair changes from $(A,B)$ to $(A+B/2,-B/2)$, with determinant $-1/2$, up to a swap. Finally the two scalars $1/(2^nn!)$ contribute $-2nd_n$ to the valuation. Altogether
+\[
+ v(\mathrm{Res}_{n,n}(A_k,B_k))
+ =-nd_n-\sum_{i<n}d_i+n^2+n+2nd_n ,
+\]
+which is \eqref{eq:val}. Nonzero binary resultant excludes any common root, including zero and infinity. The initial pairs for $k=0,1$ are immediate. \end{proof}
+
+\subsection{Dyadically integral deformations}
+
+\begin{corollary}\label{cor:deform}
+The valuation formula \eqref{eq:val} also holds for the coordinate pair obtained from the same construction with rational \(a,c\) satisfying \(v(a)=0\) and \(v(c)\ge0\), when \(N[X^m]=cN[X^{m-2}]+(m-2)tN[X^{m-3}]\) and the quadratic factor is \(\exp(-3tr^2/a)\).
+\end{corollary}
+\begin{proof}
+The Hermite parameter becomes $\beta=3/a$, replacing $3,9$ by $\beta,\beta^2$ in \eqref{eq:jac}. The Airy translation is now to $u=c+w$, and the scalar phase in \eqref{eq:translat} starts with $cZ$ instead of $Z$. These changes preserve integrality. The two complementary coefficients $q_{1,0}$ and $p_{1,1}$ become $x$ and $(4c-1)x-2$, respectively, both odd at 1. Since \(\beta\) is odd in \(\mathbb Z_{(2)}\), the same shift and determinant proof applies.
+\end{proof}
+
+\section{The elliptic triangle and its vertical edge}
+
+Let $T=\{(X,Y):-1/2\le X\le1/2,\ |Y|\le1/2-X\}$. Write
+\[
+ q=AY^2-X^3+3cX,\qquad
+ \ell=\frac{1-2X-2Y}{4},\qquad
+ J_k(z)=\int_T\ell^k e^{zq}\dd X\dd Y .
+\]
+The case $A=c=1$ is the elliptic triangle of Long and Le Blanc \cite[Sections 5--7]{LL}. We allow positive real algebraic $A,c$ with $c>1/4$. Assume some place of $\QQ(A,c)$ above 2, normalized by $v(2)=1$, satisfies
+\begin{equation}\label{eq:local}
+ v(A)>-1,\qquad v(c)>-2 .
+\end{equation}
+In particular positive odd integers $A,c$ are permitted. These restrictions apply to the shape of the phase.
+\begin{theorem}\label{thm:period}
+For every integer $k\ge0$ and every $\xi\in\K^\times$, $J_k(\xi)$ is transcendental. Also $J_k(0)=2k!/(k+2)!$.
+\end{theorem}
+
+\subsection{The boundary terms}
+For $z\ne0$ write $h=1/z$, $s=1-2X$, $u=2h/A$ and $b=1/8-3c/2$. Define
+\[
+ M_i(z)=\int_T X^i e^{zq}\dd X\dd Y\quad(i=0,1),\qquad
+ F(z)=\int_{-1}^1 e^{z(b+AY^2)}\dd Y .
+\]
+The two sloping edges have the same phase $g(X)=A(1/2-X)^2-X^3+3cX$.
+Let $\B$ denote the $\K(z)$-span of the five functions
+\[
+ 1,\qquad e^{(b+A)z},\qquad e^{-bz},\qquad
+ G_i(z)=\int_{-1/2}^{1/2}X^i e^{zg(X)}\dd X\quad (i=0,1).
+\]
+Polynomially marked integrals on those edges belong to $\B$. Indeed, modulo the endpoint terms, one may subtract $(h\partial_X+g')P$ from a marker. Its top term eliminates any degree at least two, since $g'$ is quadratic with leading coefficient $-3$. This procedure involves only polynomials in $h$, so all reductions specialize at every nonzero $z$. It also proves $\B' \subseteq \B$ by differentiating the generators.
+
+\subsection{Stokes reduction}
+Write $D_Y=h\partial_Y+2AY$ and $D_X=h\partial_X+3(c-X^2)$. Inside the triangle, these give ordinary derivatives after multiplication by the exponential and division by $h$. First reduce $(s-2Y)^k$ in $Y$ alone. The remainder is
+\begin{equation}\label{eq:Q}
+ Q_k(s)=\sum_{j=0}^{\lfloor k/2\rfloor}
+ \binom{k}{2j}(2j-1)!!\,(-u)^j s^{k-2j},
+ \qquad (-1)!!=1 .
+\end{equation}
+Indeed, $Y^r$ reduces to $-h(r-1)Y^{r-2}/(2A)$ for $r\ge2$ and $Y$ reduces to zero. The $D_Y$ primitive contributes only to the sloping edges because their complement in the boundary has zero $Y$-normal.
+
+On $\K[s]$ at a fixed algebraic scale, or over $\K(z)$ before specialization, write
+\[
+ L P=(s^2-2s+1-4c)P+\tfrac43 AuP', \qquad D_XP=-\tfrac34 LP ,
+\]
+where the prime on $P$ denotes differentiation in $s$. There is a unique decomposition
+\begin{equation}\label{eq:division}
+ Q_k(s)=a_k+b_kX+LP_k,\qquad X=(1-s)/2 .
+\end{equation}
+The leading term of $L$ raises degree by two with coefficient one, so ordinary descending elimination works. All coefficients are polynomial in $h$. Our $a_k,b_k$ refer to the unscaled marker $4^k\ell^k$.
+
+Integration in $X$ now gives
+\begin{equation}\label{eq:master}
+ 4^kJ_k=a_kM_0+b_kM_1+\tfrac{4h}{3}P_k(2)F+B_k,\qquad B_k\in\B .
+\end{equation}
+The sign follows from the lower integration endpoint $X=-1/2$, where $s=2$. In particular the coefficient on that edge is available even when both interior coefficients vanish. The reduction of $B_k$ in the five displayed generators is regular at every nonzero $z$.
+\subsection{The three coefficients do not vanish together}
+
+\begin{lemma}\label{lem:local}
+At every $\xi\in\K^\times$, the three numbers $a_k,b_k,P_k(2)$ in \eqref{eq:division} cannot all vanish.
+\end{lemma}
+
+\begin{proof}
+Extend the chosen dyadic place to an algebraic closure, specialize $z=\xi$, and suppose that $Q_k=LP$ with $P(2)=0$. This already excludes $k<2$, since $Q_k$ is nonzero of degree $k$. We use that $1-4c$ is a unit with residue 1 by \eqref{eq:local}.
+
+\smallskip
+\noindent\textbf{Case $v(u)>0$.}
+The polynomial $Q_k$ is integral. Descending elimination with $L$ makes $P$ integral as well, since $v(4Au/3)>0$. Reduction in the residue field gives
+\[
+ s^k=(s^2+1)\overline P(s).
+\]
+Evaluation at $s=1$ contradicts this identity in characteristic two.
+
+\smallskip
+\noindent\textbf{Case $v(u)<0$.}
+Choose $d$ with $d^2=u$ and put $s=dx$, $P(dx)=d^{k-2}U(x)$. Divide the equation by $d^k$. This yields
+\[
+ \sum_j\binom{k}{2j}(2j-1)!!(-1)^j x^{k-2j}
+ =
+ \left(x^2-\frac{2x}{d}+\frac{1-4c}{d^2}\right)U
+       +\frac{4A}{3d}U'.
+\]
+Here $v(d)<0$. All coefficients on the right multiplying $U,U'$ are integral, so $U$ is integral by the same monic elimination. Reduction makes the right side a multiple of $x^2$. The left side has an odd constant coefficient for even $k$, and an odd coefficient of $x$ for odd $k$. Both possibilities give a contradiction.
+
+\smallskip
+\noindent\textbf{Case $v(u)=0$.}
+Again $P$ is integral. At $s=2$ the last summand in \eqref{eq:Q} is the unique one of lowest valuation. Its binomial coefficient is 1 or $k$ with $k$ odd, and each other summand has at least two extra powers of 2. Hence
+\[
+ v(Q_k(2))=
+ \begin{cases}
+ 0&\text{if $k$ is even},\\
+ 1&\text{if $k$ is odd}.
+ \end{cases}
+\]
+But $P(2)=0$ gives $Q_k(2)=\tfrac43 AuP'(2)$ of valuation at least $2+v(A)>1$. This is impossible.
+\end{proof}
+
+At \(h=0\), the quadratic \((s-1)^2-4c\) cannot divide \(s^k\). Together with the lemma, this also proves that the three polynomials in \eqref{eq:division}, with the third evaluated at \(s=2\), have no common root in \(\mathbb C\). A common root would be algebraic since at least one polynomial is nonzero.
+
+\paragraph{A common zero of the interior coefficients.}
+The extra term can be necessary within this family. Let $c=1$ and put
+\[
+ y=4+2\sqrt6,\qquad A=\frac{9y}{2(10-y)},\qquad h=\frac{3y}{8},\qquad \xi=1/h.
+\]
+We have $0<y<10$, $v(y)=3/2$, $v(10-y)=1$ and $v(A)=-1/2$. Thus \eqref{eq:local} holds. Since $y^2-8y-8=0$, direct substitution gives
+\[
+ Q_4(s)=s^4-(10-y)s^2+(10-y)^2/12
+        =L(s^2+2s+y-3).
+\]
+Here $a_4=b_4=0$, yet $P_4(2)=5+y\ne0$. The vertical coefficient detects the period at this common zero.
+\section{Functional independence and specialization}
+
+\begin{lemma}\label{lem:ind}
+The images of $F,M_0,M_1$ modulo $\B$ are linearly independent over $\K(z)$.
+\end{lemma}
+
+\begin{proof}
+First, $F\notin\B$. The minimum of $g$ on the entire edge is strictly greater than $b$. Indeed, $-X^3+3cX$ is strictly increasing on $[-1/2,1/2]$, and the added square is positive at the left endpoint. Also $b<0$ and both vertex values exceed $b$. At $z=-r$ with $r\to+\infty$,
+\[
+ F(-r)\sim e^{-br}\sqrt{\pi/(Ar)}.
+\]
+Every element of $\B$ is $O(r^N e^{-(b+\epsilon)r})$ for some $N$ and $\epsilon>0$. This gives the claim.
+
+Differentiation in $z$ and integration by parts give, modulo $\B$,
+\begin{align}
+ F'&\equiv(b-\tfrac h2)F, \nonumber\\
+ M_0'&\equiv-\tfrac{5h}{6}M_0+2cM_1+\tfrac h6 F,\label{eq:sys}\\
+ M_1'&\equiv2c^2M_0-\tfrac{7h}{6}M_1+\tfrac{h(2c-1/4)}3 F.\nonumber
+\end{align}
+For the two interior equations apply the identities
+\begin{align*}
+ q&=D_X(X/3)+D_Y(Y/2)+2cX-5h/6,\\
+ Xq&=D_X((X^2-2c)/3)+D_Y(XY/2)+2c^2-7hX/6 .
+\end{align*}
+The $F$ terms are the negative of $h$ times the two $X$ primitives at $X=-1/2$.
+
+Put $\mathcal D=\B+\K(z)F$, a differential subspace. If $M_0\in\mathcal D$, then $M_1\in\mathcal D$ by \eqref{eq:sys}. Writing their coefficients of $F$ as a column $w$ gives
+\[
+ w'=
+ \left[
+ \begin{pmatrix}-b&2c\\2c^2&-b\end{pmatrix}
+ -\frac1z\begin{pmatrix}1/3&0\\0&2/3\end{pmatrix}\right]w
+ +\frac1z\binom{1/6}{(2c-1/4)/3}.
+\]
+A rational $w$ cannot have a pole away from zero, by comparing pole orders. At zero, a pole of order $m>0$ would require $m=1/3$ or $2/3$ by the leading coefficient equation. Thus $w$ is polynomial. The constant matrix is invertible since $-2c^{3/2}<b<0$, by comparing the cubic at $-\sqrt c$ and $-1/2$. The highest power of any nonzero polynomial $w$ is therefore impossible, and $w=0$ contradicts the forcing term.
+
+Finally, a dependence would now give $M_1\equiv r M_0\bmod\mathcal D$ for rational $r$. Differentiation gives
+\[
+ r'=2c^2-r/(3z)-2cr^2 .
+\]
+All finite poles are simple, with residue $1/(2c)$ away from zero and $1/(3c)$ at zero if present. At infinity $r$ must tend to $\pm\sqrt c$. Comparison of the next coefficient gives $r=\pm\sqrt c-1/(12cz)+O(z^{-2})$. That negative coefficient of $1/z$ cannot equal the sum of the finite residues.
+\end{proof}
+
+
+\begin{proof}[Proof of Theorem \ref{thm:period}]
+Take the vector consisting of the five generators of $\B$ followed by $F,M_0,M_1$. It satisfies a homogeneous linear differential system over $\K(z)$ with no finite poles outside zero. Indeed, the reductions in Sections 2 and 4 express every derivative in the vector using only polynomial coefficients in $1/z$.
+
+All eight functions are E-functions. To see the arithmetic condition directly, parametrize the triangle by $X=t-1/2$, $Y=(1-t)(2w-1)$ on the unit square, with Jacobian $2(1-t)$. The edges have affine parametrizations. For the exponential Taylor coefficient written with denominator $m!$, the remaining coefficient integrates a fixed polynomial times a polynomial to the $m$th power. The coefficient norms under every embedding grow at most exponentially, by submultiplicativity of the sum of absolute coefficients. Fixed algebraic denominators cost at most an exponential factor. Integrating the monomials through order $m$ costs at most the square of $\operatorname{lcm}(1,\ldots,Cm+C)$ with a fixed integer $C$, also at most exponential by the elementary Chebyshev bound. This verifies the E-function conditions.
+
+By Beukers' linear lifting theorem \cite[Theorem 3.2]{B}, at a nonzero algebraic $\xi$ every algebraic linear relation between these values is the specialization of a rational-function relation. Lemma \ref{lem:ind} forces every such relation to have zero coefficients on $F,M_0,M_1$. If $J_k(\xi)$ were algebraic, \eqref{eq:master} and the constant generator 1 would give a relation with a nonzero coefficient on at least one of these three functions by Lemma \ref{lem:local}. This contradiction proves transcendence. At zero the change \(X=t_1-1/2,\ Y=t_1+2t_2-1\) has Jacobian two and \(\ell=1-t_1-t_2\). The integral over \(t_1,t_2\ge0,\ t_1+t_2\le1\) gives \(J_k(0)=2/((k+1)(k+2))\).
+\end{proof}
+
+
+\section{Factorial and Gamma moments}
+
+Let \(\Lcal_n(x^\nu)=\prod_i\nu_i!\), extended linearly, put \(S=\sum_i x_i\), and define
+\[
+ H_n=A S(x_1+2x_2-S)^2-(x_1-S/2)^3+3cS^2(x_1-S/2).
+\]
+For \(A=c=1\) this is the cubic defining the elliptic family in \cite[Theorem~6.1]{LL}. More generally we use the same \(A,c\) as in Theorem~\ref{thm:period}.
+
+\begin{theorem}\label{thm:FC}
+Fix \(n\ge3\), \(D\ge4\), \(\xi\in\C\) and \(R_0\in\C[x_1,\ldots,x_n]\) with \(\deg R_0\le D-2\). For
+\[
+ f=S^D+D\xi S^{D-4}H_n+R_0
+\]
+one has \(\Lcal_n(f^m)\ne0\) for all sufficiently large integers \(m\). The same conclusion holds for \(\Lcal_{\alpha}(x^\nu)=\prod_i(\alpha_i)_{\nu_i}\), where the fixed shapes \(\alpha_i\) are positive algebraic numbers with
+\[
+ \alpha_1=\alpha_2=1,\qquad \tau=\sum_{i=3}^n\alpha_i\in\mathbb Z_{>0}.
+\]
+\end{theorem}
+
+\begin{proof}
+Use independent unit-rate Gamma variables with shapes \(\alpha_i\). Their sum has shape \(b_*=\sum_i\alpha_i\), and their proportions \(t\) are independent of the sum and have Dirichlet law \(\operatorname{Dir}(\alpha)\). The ordinary functional occurs at \(\alpha_i=1\). On the simplex write \(f(rt)=r^D+\sum_{j=1}^D r^{D-j}A_j(t)\). Radial integration gives the coefficient of \(\prod_j A_j(t)^{k_j}/k_j!\) in the normalized conditional moment \(\Lcal_{\alpha}(f^m)/(b_*)_{Dm}\) as
+\[
+ \frac{m!}{(m-K)!}\frac{\Gamma(Dm-J+b_*)}{\Gamma(Dm+b_*)},
+ \qquad K=\sum_j k_j\le m,\quad J=\sum_j jk_j .
+\]
+This coefficient is at most one. In fact \(K\le J\le DK\), and the first \(K\) of the \(J\) factors in the denominator product dominate the \(K\) numerator factors since \(Dm-J\ge D(m-K)\) and \(b_*>2\). At fixed indices the coefficient is asymptotic to \(D^{-J}m^{K-J}\). The uniform bound and the exponential majorant on the compact simplex allow dominated summation. The limit is \(\mathbb E_{\operatorname{Dir}(\alpha)}[\exp(A_1(t)/D)]\).
+
+Now \((t_1,t_2,1-t_1-t_2)\) has Dirichlet parameters \((1,1,\tau)\). The map \(X=t_1-1/2,\ Y=t_1+2t_2-1\) has Jacobian two and \(\ell=1-t_1-t_2\). Since \(A_1(t)/D=\xi q(X,Y)\), the limit is
+\[
+ \frac{\tau(\tau+1)}2\,J_{\tau-1}(\xi).
+\]
+For the ordinary functional, the equivalent normalization is
+\[
+ \lim_{m\to\infty}\frac{\Lcal_n(f^m)}{\Gamma(Dm+n)}
+     =\frac{J_{n-3}(\xi)}{2(n-3)!}.
+\]
+Theorem~\ref{thm:period} and the value at zero give eventual nonvanishing for algebraic \(\xi\) with arbitrary complex coefficients of \(R_0\).
+
+For complex parameters, suppose one tuple \((\xi,R_0)\) made infinitely many moments zero. The corresponding moment polynomials have coefficients in \(\K\), including in the Gamma case, since all fixed shapes are algebraic. They generate a proper ideal because of the complex tuple. The weak Nullstellensatz gives a simultaneous algebraic zero, which contradicts the radial limit. This implements the specialization principle of \cite[Lemma~9.1]{LL}.
+\end{proof}
+
+For \(A=c=1\), a second proof uses Theorem~\ref{th:main} and \cite[Theorem~9.2]{LL}. At \(A=c=1\) the coefficients \(a_k,b_k\) of the unscaled marker in \eqref{eq:division} are \(A_k(h/3),B_k(h/3)\) by the two twisted reductions in Proposition~7.1. The exceptional set \(E_k\) there is therefore empty for every \(k\).
+
+\begin{corollary}\label{cor:block}
+Partition the variables into blocks of sizes \(n_j\ge3\), with sums \(S_j\). Fix integers \(d_j\ge1\) with \(D=\sum_j d_j\ge4\), let \(C_d=\prod_j d_j^{d_j}\), and choose a permitted elliptic cubic \(H^{(j)}\) in each block. Let \(G\) be homogeneous of degree \(D-1\) with
+\[
+ G(d_1t^{(1)},\ldots,d_rt^{(r)})/C_d
+    =\sum_{j=1}^r\xi_j H^{(j)}(t^{(j)})
+\]
+on the product of the block simplices. For every choice of the complex scales and every \(\deg R_0\le D-2\), the polynomial \(f=\prod_j S_j^{d_j}+G+R_0\) has eventually nonzero ordinary factorial moments.
+\end{corollary}
+
+\begin{proof}
+Apply the block-radial limit \cite[Theorem~8.1]{LL} on the prescribed product of simplices. The limit factors as \(\prod_j J^{(j)}_{n_j-3}(\xi_j)/(2(n_j-3)!)\), which is nonzero when the scales are algebraic. For fixed \(G\) depending linearly on the \(\xi_j\), specialize the simultaneous zero moment equations exactly as above. For example, the prescribed angular layer is realized for all the stated \(d_j\) by
+\[
+ G=C_d\left(\frac{\sum_j S_j}{D}\right)^{D-4}
+             \sum_j\frac{\xi_j H^{(j)}}{d_j^3}.
+\]
+When each \(d_j\ge4\), it is also realized by the block layers \(d_j\xi_j S_j^{d_j-4}H^{(j)}\prod_{l\ne j}S_l^{d_l}\) in \cite[Corollary~8.2]{LL}. For a general such \(G\), any additional degree-\((D-1)\) coefficients can be treated as parameters in the linear subspace vanishing on the product of simplices. This subspace is defined over \(\K\) by polynomial coefficient equations after affine parametrization, and algebraic specialization within it preserves the prescribed angular layer.
+\end{proof}
+
+\begin{corollary}\label{cor:generic}
+The conclusions of Theorem~\ref{thm:FC} also hold when \(A,c\) are complex and algebraically independent over \(\K\).
+\end{corollary}
+
+\begin{proof}
+If a complex tuple made infinitely many moments zero, the equations would define a finite-type algebraic zero locus over \(\K\) after finite generation of their ideal. Its projection to the two shape parameters is constructible by Chevalley's theorem. Containing an algebraically independent complex point forces it to contain a nonempty Zariski-open set over \(\K\). The grid of positive odd integer pairs is Zariski dense and satisfies the shape hypotheses. A tuple over such a pair would contradict Theorem~\ref{thm:FC}.
+\end{proof}
+
+The moment theorem gives a threshold for each fixed polynomial. The specialization argument permits a vanishing radial limit at a transcendental scale. The moment statements are restricted to the displayed elliptic families.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{LL}
+\small
+\bibitem[B]{B} F. Beukers, \emph{A refined version of the Siegel--Shidlovskii theorem},
+Annals of Mathematics \textbf{163} (2006), 369--379.
+\href{https://doi.org/10.4007/annals.2006.163.369}{doi:10.4007/annals.2006.163.369}.
+\bibitem[LL]{LL} C. D. Long and A.-A. Le Blanc,
+\emph{Exponential Periods and Factorial Moments}, December 2026,
+\href{https://hexagonmath.org/pdf/2612.00058v3}{Hexagon 2612.00058v3}. See especially Propositions 7.1--7.2, Theorem 8.1 and Lemma 9.1.
+\end{thebibliography}
+\end{document}

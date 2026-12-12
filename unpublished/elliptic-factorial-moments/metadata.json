@@ -1,0 +1,30 @@
+{
+  "title": "All-index coprimality and nonvanishing for elliptic factorial moments",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Computes the exact dyadic resultant valuation at every index and proves all-algebraic-scale transcendence and all-complex-scale eventual nonvanishing for the stated elliptic families.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-12",
+  "abstract": "We compute the exact dyadic valuation of the padded resultant of the two polynomial coordinates in the elliptic factorial recurrence of Long and Le Blanc. In particular the coordinates are coprime at every index. Separately, a Stokes reduction that retains the vertical edge proves transcendence at every nonzero algebraic scale for a family of elliptic triangle periods. These results remove the scale exceptions from eventual nonvanishing of the associated factorial moments in every dimension and degree of the family. We also obtain all-scale results for an integral-total-shape family of Gamma moments and for independent scales on several blocks.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "source": "main.tex",
+  "pdf": "elliptic-factorial-moments.pdf",
+  "build": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=elliptic-factorial-moments main.tex",
+  "verification_record": "verification.json",
+  "checksums": "SHA256SUMS.txt",
+  "verification": {
+    "scope": "Internal all-index proof audit, primary-source application audit, exact finite regression replay and visual PDF inspection.",
+    "limits": "Independent specialist review, formal verification and PDF-only blind-reader review remain pending. The mathematical proofs are analytic and algebraic.",
+    "blind_reader": "unperformed",
+    "external_review": false,
+    "formal_verification": false
+  },
+  "next_steps": [
+    "Independently verify the formal Airy translation, the integral cyclic lattice and the padded resultant normalization.",
+    "Independently verify the Stokes boundary terms, the Riccati pole argument and Beukers specialization for the stated differential system."
+  ]
+}

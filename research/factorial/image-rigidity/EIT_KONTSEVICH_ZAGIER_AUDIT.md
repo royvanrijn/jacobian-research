@@ -314,7 +314,7 @@ algebraic independence of values at a nonzero exponential parameter.
 
 Ordinary univariate binomial SFC is complete at every starting order by the [all-order theorem](ORDINARY_BINOMIAL_RESIDUAL_REGION.md). Factorial in dimension at least three and unrestricted Strong Factorial remain open.
 
-## Open elliptic recurrence coprimality target in EIT VI
+## Elliptic recurrence coprimality in EIT VI
 
 In the pinned EIT VI, Proposition `prop:recurrence` defines integer
 polynomial pairs
@@ -326,15 +326,13 @@ polynomial pairs
 with zero-prefactor terms omitted. Proposition `prop:finite` checks
 \(\gcd_{\mathbb Q[t]}(W_{k,1},W_{k,2})=1\) for \(0\le k\le100\) by exact
 computation. The all-\(k\) characteristic-five theorem covers a
-restricted parameter class, not all algebraic scales. The standalone
-open target is to prove this gcd is one for every \(k\ge0\), or produce
-one explicit counterexample. A possible route extends the
-characteristic-five matrix argument to the remaining valuation regime;
-another seeks a resultant invariant of the recurrence. A longer finite
-scan cannot settle the universal statement.
-
-A common coordinate zero would invalidate this certificate. The
-associated period could still be nonzero.
+restricted parameter class. The
+[dyadic resultant theorem](../../../unpublished/elliptic-factorial-moments/main.tex)
+proves that the two coordinates are coprime at every index, with an exact
+valuation of the padded resultant. Thus the original elliptic certificate
+has no exceptional algebraic scales. The same manuscript also proves
+period transcendence directly by retaining the vertical boundary term.
+Its proof applies to a wider family of phases.
 
 ## Elliptic continued-density comparison and period consequence
 
@@ -402,9 +400,10 @@ combination of the two basis periods, with coefficients rescaled by
 \(4^{-k}\), plus a term in the fixed boundary span. Linear comparison
 therefore makes \(J_k(\xi)\) transcendental. The block-radial limit in
 `thm:elliptic-family` then gives eventual factorial nonvanishing
-for its stated family, at every nonzero algebraic scale once both
-premises are established. The algebraic gcd problem is independent of
-the comparison. A finite SFC window requires separate estimates.
+for its stated family. The dyadic resultant theorem supplies the gcd
+premise. The retained-vertical-edge proof in the same manuscript gives
+an independent route to period transcendence and eventual nonvanishing.
+A finite SFC window requires separate estimates.
 [Pinned EIT VI](sources/long-eit-vi-current.tex)
 
 ## Separable phases and the strict-extremum application

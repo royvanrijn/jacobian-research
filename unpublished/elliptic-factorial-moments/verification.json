@@ -1,0 +1,27 @@
+{
+  "scope": "The written proof covers all indices. Long–Le Blanc v3 Propositions 7.1–7.2, Theorems 6.1, 8.1 and 9.2, and Lemma 9.1 were checked in scope. Beukers Theorem 3.2 and its regular-point hypothesis were checked against the first-order system retaining the constant and vertical edge.",
+  "analytic_review": [
+    "Reconstructed the exponential-generating equation, the formal translation of the cubic and the low rows of the Hermite expansion. Checked the parity recurrence for the Airy valuations and the determinant through the binary reversal, pair change and scalar normalizations.",
+    "Reconstructed Stokes signs, the two inhomogeneous equations for the interior periods, the rational coefficient pole constraints and the Riccati residues. Checked exponential type, conjugate bounds and common Taylor denominators for the eight E-functions.",
+    "Checked the degree accounting in radial integration, ordinary and Gamma normalizations, independent block scales and the algebraic parameter specialization."
+  ],
+  "finite_replay": {
+    "environment": "CPython 3.13.5, SymPy 1.14.0, mpmath 1.3.0, Ubuntu 24.04 WSL",
+    "commands": [
+      "python check_elliptic_coprimality.py",
+      "python check_vertical_edge.py"
+    ],
+    "arithmetic": "Airy valuation identities through j=100000, original recurrence and cyclic columns through k=128, padded resultant through k=70, three rational deformations through k=24, cubic translation through order 12.",
+    "periods": "Three rational shapes through k=10, exact Stokes division and direct Laurent coefficients through z^4, zero-scale period, three-coordinate gcd and the interior system. Exact algebraic example where both interior coefficients vanish and the vertical coefficient survives.",
+    "outcome": "Both commands passed and reproduced the original output byte for byte. These finite controls are regression checks.",
+    "independent_replay": false
+  },
+  "pdf": {
+    "command": "SOURCE_DATE_EPOCH=1797033600 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=elliptic-factorial-moments main.tex",
+    "engine": "TeX Live 2023/Debian, pdfTeX 1.40.25, latexmk 4.83, Ubuntu 24.04 WSL",
+    "review": "Inspected all rendered pages for equation, table, typography and page-break issues.",
+    "blind_reader": "unperformed"
+  },
+  "external_review": false,
+  "formal_verification": false
+}
