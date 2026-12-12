@@ -368784,7 +368784,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
+            "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -369431,11 +369431,16 @@
             "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
             "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
             "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison. ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges. JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use JA1 on the central junctions and bound short connections which leave the cluster. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -374884,7 +374889,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
+            "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375531,9 +375536,14 @@
             "path": "plurality-stability/THREE_CELL_INTERNAL_CUT.md",
             "sha256": "6b19e26d80123ad03cb54213d6f6d0479d6444373db93fd330af2fb2cb12beab",
             "locator": "ILC1–ILC3 and ILC8, common cut, two finite recolorings, corrected mass chords and uniform scalar comparison. ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges. JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
           }
         ],
-        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Exclude the common minimum-ratio witness on 10^-90 < theta < acos(.899). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use JA1 on the central junctions and bound short connections which leave the cluster. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -393529,6 +393539,52 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
+      },
+      {
+        "id": "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+        "kind": "claim",
+        "title": "Two long arms force distinct tags and a lower bound on their joint starting gradient",
+        "scope": "At every actual balanced planar maximizer on [.899,1), take junctions in the closed central disk of radius .1 at distance at most b/1000 with b=sqrt((1-r^2)/r). Two disjoint open arms starting there of length 25b must have distinct tags and starting gradient sum above 1.08 times the Gaussian maximum for a single pair. Any regular edge connecting such junctions has length at most forty times their separation.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_junction_arclength.py",
+            "sha256": "a62310bbf2a24eb297e7c96d29d44c21f4936bee57c85762b7d1b57d0494839c",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py for directed scalar checks. No independent review."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py for directed scalar checks. No independent review."
+      },
+      {
+        "id": "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+        "kind": "claim",
+        "title": "A central junction cluster with long outgoing edges is a single rank-two junction",
+        "scope": "At every actual balanced planar maximizer on [.899,1), a nonempty collection of genuine junctions in the closed disk of radius .1 of diameter at most b/1000 with b=sqrt((1-r^2)/r) consists of one trivalent junction satisfying JA1 if every edge to an outside junction has arclength at least 25b. Larger networks of shorter edges remain open.",
+        "status": "proved",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+            "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+            "locator": "JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_junction_arclength.py",
+            "sha256": "a62310bbf2a24eb297e7c96d29d44c21f4936bee57c85762b7d1b57d0494839c",
+            "locator": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py for directed scalar checks. No independent review."
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "assessment": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py for directed scalar checks. No independent review."
       }
     ],
     "implications": [
@@ -621887,6 +621943,39 @@
           "locator": "ILC4–ILC7, planar paths through the enlarged label, projection gaps and the role of spectator material"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+        "premises": [
+          "PIS-THREE-CELL-INTERNAL-CUT",
+          "PIS-THREE-CELL-PROJECTED-INTERFACE-MULTIPLICITY",
+          "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION"
+        ],
+        "conclusion": "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+          "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+          "locator": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+        "premises": [
+          "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-CENTRAL-ENCLOSED-COMPONENT-DIAMETER",
+          "PIS-THREE-CELL-COMPACT-EXTRAS-APEX"
+        ],
+        "conclusion": "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+          "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+          "locator": "JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -716966,6 +717055,32 @@
               "role": "context",
               "nodes": [
                 "PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-EXNER-HARRELL-LOSS-MEAN-CHORDS",
+          "title": "Inequalities for means of chords, with application to isoperimetric problems",
+          "citation": "Pavel Exner, Evans M. Harrell and Michael Loss, arXiv:math-ph/0508060v1 (2005).",
+          "identifiers": {
+            "arxiv": "math-ph/0508060"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math-ph/0508060"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the unit-speed periodic curve hypotheses, (2.1), Theorem 2.2 at power two and its Fourier argument. The internal KC6 proof supplies this inequality directly.",
+          "uses": [
+            {
+              "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+              "locator": "JA8, intermediate edge, the periodic squared chord comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-THREE-CELL-JUNCTION-ARM-STABILITY"
               ]
             }
           ]
@@ -999823,7 +999938,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "c091ea4437542d82faa32616be8d2eeb003480b7d276b147a99b4e51d44ebc83",
+          "sha256": "e27a48f1f8f5c146e8cecc184bb67ae308bed71566c477f8ae6a95fe9513d820",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -999941,7 +1000056,9 @@
             "PIS-THREE-CELL-MOVING-BINARY-EXTERIOR",
             "PIS-THREE-CELL-SPECTATOR-RECOLORING",
             "PIS-THREE-CELL-INTERNAL-CUT",
-            "PIS-THREE-CELL-CONNECTED-ENLARGEMENT"
+            "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
+            "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1005385,6 +1005502,41 @@
           "gaps": [],
           "statements": [],
           "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_internal_cut.py for the directed scalar checks. No independent review."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_JUNCTION_ARCLENGTH.md",
+          "sha256": "fc6cbb8820e2de9c7b23f4eba1b893d7c9b5b24b3869a1881d79ec9620e8bce7",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-INTERNAL-CUT",
+            "PIS-THREE-CELL-PROJECTED-INTERFACE-MULTIPLICITY",
+            "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-CENTRAL-ENCLOSED-COMPONENT-DIAMETER",
+            "PIS-THREE-CELL-COMPACT-EXTRAS-APEX"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "JA2–JA8, derivative recovery, paired arms and the folded arclength comparison for returning edges. JA1 and JA9–JA10, outgoing incidences, compact component exclusion and the rank estimate"
+        },
+        {
+          "path": "plurality-stability/check_three_cell_junction_arclength.py",
+          "sha256": "a62310bbf2a24eb297e7c96d29d44c21f4936bee57c85762b7d1b57d0494839c",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-JUNCTION-ARM-STABILITY",
+            "PIS-THREE-CELL-JUNCTION-CLUSTER-ALTERNATIVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Internal analytic derivation. Run .venv/bin/python -B research/plurality-stability/check_three_cell_junction_arclength.py for directed scalar checks. No independent review."
         }
       ]
     },

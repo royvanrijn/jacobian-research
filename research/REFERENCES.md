@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2135 cited resources; 636 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2136 cited resources; 636 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1142,6 +1142,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Independence of volume and genus g bridge numbers](https://arxiv.org/pdf/1512.03869v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE |
 | [Independent structural proof excluding the (72,108) case of the plane Jacobian Conjecture](https://github.com/wstrinz/plane-jacobian-72-108) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION |
 | [Inductive methods for counting number fields](https://doi.org/10.1515/crelle-2025-0074) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ABC-BALANCED-JOINT-CLASS-MOMENTS-REDUCE-TO-DEGREE-36-AND-54-MALLE-COUNTS, ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS, GAP-ARITH-ABC-QUADRATIC-THREE-TORSION-SECOND-MOMENT, GAP-ARITH-DEGREE-NINE-SCALAR-MIRROR-FIELD-COUNT |
+| [Inequalities for means of chords, with application to isoperimetric problems](https://arxiv.org/pdf/math-ph/0508060) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-JUNCTION-ARM-STABILITY |
 | [Inequalities of Riesz-Sobolev type for compact connected Abelian groups](https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-christ-iliop.pdf) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; PIS-THREE-CELL-EXPLICIT-ANGULAR-MOMENT-COMPATIBILITY |
 | [Inertia groups and fibers](https://math.stanford.edu/~conrad/papers/inertiapaper.pdf) | paper | source_read | [arithmetic/sources/conrad-inertia-groups-fibers-1999.pdf](arithmetic/sources/conrad-inertia-groups-fibers-1999.pdf) :: Theorem 0.2, page 2; setup and relation to Beckmann's Theorem 0.1, pages 1-3 | 5 uses; ARITH-ABC-HYPERBOLIC-P-SIGNATURE-RESIDUAL-RADICAL, ARITH-ABC-ROOT-RATIO-MIXED-VALUATIONS-MOVING-CLASS-MOMENT, ARITH-QUADRATIC-PARAMETER-VIRTUALITY-NECESSARY-DIVISOR-POWER, EXT-GLOBAL-SPECIALIZATION-INERTIA-CONTROL |
 | [Inertia groups and fibers](https://math.stanford.edu/~conrad/papers/inertiapaper.pdf) | paper | source_read | [arithmetic/sources/conrad-inertia-specialization.pdf](arithmetic/sources/conrad-inertia-specialization.pdf) :: Theorems 0.1–0.2 | 2 uses; ARITH-ABC-TAME-SPECIALIZATION-EXACT-ROOT-DISCRIMINANT-WEIGHTS, ARITH-ABC-THREE-POINT-COVER-TAME-NORMALIZED-DISCRIMINANT-MASS, ARITH-ABC-THREE-POINT-TAME-DENSE-VALUATION-CONDUCTOR-FRONTIER, EXT-ABC-BECKMANN-CONRAD-EXACT-SPECIALIZED-INERTIA |

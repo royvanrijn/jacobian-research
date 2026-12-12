@@ -194,6 +194,16 @@ still permit closely spaced components. (ILC8) bounds the
 relative disagreement cost of arbitrary mass changes by
 a sharp multiple of total variation from balance.
 
+The [junction alternative JA1–JA10](THREE_CELL_JUNCTION_ARCLENGTH.md)
+applies throughout \([.899,1)\) to every actual planar maximizer.
+Put \(b=\sqrt{(1-r^2)/r}\). A nonempty set of genuine junctions
+in the centered disk of radius \(.1\), of diameter at most
+\(b/1000\), either consists of one quantitatively nondegenerate
+junction or sends an edge shorter than \(25b\) to another
+junction outside the set. This excludes isolated short lenses
+and isolated rank-one junctions with long outgoing arms.
+Larger networks of short edges remain possible.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
