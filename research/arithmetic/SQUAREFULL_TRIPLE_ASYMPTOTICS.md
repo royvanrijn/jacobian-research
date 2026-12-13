@@ -4,20 +4,20 @@ Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. 
 
 ## Theorem on square-full triples
 
-The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=2) separates the unconditional estimates from the large-cube tail. Write \(R=\max y_i\) and use subscripts \(\le V\) and \(>V\) for the corresponding restrictions. Unconditionally, for \(0<v<1/6\) and \(\beta=\min(v/2,1/132,1/2-3v)\),
+The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=2) separates the unconditional estimates from the large-cube tail. Write \(R=\max y_i\) and use subscripts \(\le V\) and \(>V\) for the corresponding restrictions. Unconditionally, for \(0<v<1/6\) and \(\beta=\min(v/2,1/2-3v)\),
 \[
  P_{\le X^v}(X)=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}),\qquad
  Q_{\le X^v}(X)=C\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}).
 \]
 In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
 
-The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=12) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/14,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/30\) and \(1/32\). We display the case \(\delta=1/30\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
 \[
 \begin{aligned}
- P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
- Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
+ P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/30+\varepsilon}),\\
+ Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/30+\varepsilon}),\\
  A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
-       +O_\varepsilon(X^{1/2-1/134+\varepsilon}),\\
+       +O_\varepsilon(X^{1/2-1/32+\varepsilon}),\\
  D&=C\gamma+\tfrac12\int_1^\infty (Q(t)-C\sqrt t)t^{-3/2}\,dt .
 \end{aligned}
 \]
@@ -31,15 +31,13 @@ The lcm of the cube factors keeps the small conics few enough for a uniform erro
 
 ## Uniform conic estimate
 
-For positive integers \(d_i\), let \(H=\max d_i\) and let \(F_{\mathbf d}(U)\) count positive primitive vectors \(\mathbf z\) with \(d_1z_1^2+d_2z_2^2=d_3z_3^2\le U\). Uniformly for \(U>0\),
+For positive integers \(d_i\), put \(\Delta=4d_1d_2d_3\) and let \(F_{\mathbf d}(U)\) count positive primitive vectors \(\mathbf z\) with \(d_1z_1^2+d_2z_2^2=d_3z_3^2\le U\). For every \(\varepsilon>0\), uniformly for all coefficients and \(U>0\),
 \[
  F_{\mathbf d}(U)=f_{\mathbf d}\sqrt U+
- O(H^5 U^{1/4}\log(2+U)),\qquad
+ O_\varepsilon(\Delta^\varepsilon U^{1/4}\log(2+U)),\qquad
  f_{\mathbf d}=\lim_{U\to\infty}F_{\mathbf d}(U)/\sqrt U. \tag{1}
 \]
-Indeed the form is nonsingular, and without a rational point both quantities vanish. Otherwise use [Sofos, Theorem 1.1 and (1.3)](sources/sofos-uniform-conics-1305.0374v4.pdf#page=2) with \(B=\sqrt U\ge2\) and \(\|\mathbf z\|=\max_i\sqrt{d_i}|z_i|\). This invertible diagonal transform of the maximum norm has \(K_0=1+1/\sqrt{\min d_i}\le2\). On the conic the height bound is exactly \(\|\mathbf z\|\le B\).
-
-There is a normalization issue in [Sofos, (3.1) and Lemma 3.1](sources/sofos-uniform-conics-1305.0374v4.pdf#page=6). Coprime parameters with \(t>0\) count a projective point once up to \(O(1)\) exceptions. Each point gives **two** primitive integer vectors in the opening definition of \(N\). Off the coordinate lines there are four projective points or eight signed vectors per positive solution. Each coordinate line contributes at most two projective points. Thus the projective parameter count divided by four suffices. We [verify the error directly](#verification-of-the-projective-error) without using a density normalization or a smaller coefficient exponent. At \(U=4\) there are at most eight positive vectors, so \(f_{\mathbf d}\ll H^5\). This gives (1) also for \(1\le U<4\) and for \(0<U<1\), where the count is zero.
+[Sofos, Theorem 1.1 and §§2–3](sources/sofos-uniform-conics-1305.0374v4.pdf#page=3) gives a uniform estimate with polynomial dependence on coefficient size and the parametrization by lines. Compare [Heath-Brown, Theorem 1](https://arxiv.org/pdf/2203.13889v1#page=3) on partitioning primitive zeros of primitive isotropic ternary forms among lattices in three variables. We [prove (1) directly](#verification-of-the-projective-error) using lattices in the two parameters and the diagonal height. Neither a small zero nor a restriction on common coefficient factors is needed. We use both signs of the primitive parameter pair and divide by eight off the coordinate lines.
 
 ## Primitive entries and primitive roots
 
@@ -50,13 +48,13 @@ For \(P\) the entries must be pairwise coprime by the equation. Set \(p_{\mathbf
  P_{\mathbf y}(X)=\sum_{k_i\mid y_i}\mu(k)
  \sum_{L\mid W^\infty} F_{(y_i^3/k_i^2)}\!\left(\frac{X}{(kL)^2}\right). \tag{2}
 \]
-The inner sum includes \(1\). Inserting (1) for every argument gives the coefficient \(p_{\mathbf y}=\sum_{k_i\mid y_i}\mu(k) f_{(y_i^3/k_i^2)} k^{-1}\prod_{p\mid W}(1-p^{-1})^{-1}\). The errors are absolutely summable since
+The inner sum includes \(1\). Inserting (1) for every argument gives the coefficient \(p_{\mathbf y}=\sum_{k_i\mid y_i}\mu(k) f_{(y_i^3/k_i^2)} k^{-1}\prod_{p\mid W}(1-p^{-1})^{-1}\). Since \(\Delta\le4W^3\), the determinant factor is absorbed by reducing the exponent allowance. The errors are absolutely summable since
 \(\tau(W)\prod_{p\mid W}(1-p^{-1/2})^{-1}\ll_\varepsilon W^\varepsilon\)
 by absorbing the bounded small primes separately. Thus for \(X\ge2\),
 \[
  |P_{\mathbf y}(X)-p_{\mathbf y}\sqrt X|+
  |Q_{\mathbf y}(X)-q_{\mathbf y}\sqrt X|
- \ll_\varepsilon R^{15}X^{1/4}\log(2X)W^\varepsilon. \tag{3}
+ \ll_\varepsilon X^{1/4}\log(2X)W^\varepsilon. \tag{3}
 \]
 
 **Effect on the lower bound.** In the [published article](https://doi.org/10.1080/10586458.2011.605733), p. 209, right column, the Möbius inversion immediately before the application of (3–1) counts projective points with height evaluated on primitive coordinates as on p. 206. Thus restricting to nonzero coordinates and dividing by four for signs gives only the \(L=1\) sum \(J_{\mathbf y}\). The same display precedes the application of (15) on p. 7 in both the [arXiv version](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=7) and the [July 2011 KU Leuven manuscript](sources/browning-van-valckenborgh-squareful-leuven-2011.pdf#page=7). Grouping (2) by \(L\) gives \(P_{\mathbf y}(X)=\sum_{L\mid W^\infty}J_{\mathbf y}(X/L^2)\). Inverting over the primes of \(W\) gives
@@ -65,7 +63,7 @@ by absorbing the bounded small primes separately. Thus for \(X\ge2\),
  \lim_{X\to\infty} J_{\mathbf y}(X)/\sqrt X
  =p_{\mathbf y}\prod_{p\mid W}(1-p^{-1}).
 \]
-Thus the per-conic step changes the leading coefficient if \(W>1\) and \(p_{\mathbf y}>0\). Their Theorem 1.2 on p. 205 still follows with the series (2–2) on p. 206 (Theorem 1 and (3) in the preprint). The fixed-conic identification in [§4.2](../../unpublished/square-full-sums-and-triples/paper.pdf#page=7) and positivity give \(\liminf P(X)/\sqrt X\ge\sum_{R\le T}p_{\mathbf y}\) for each fixed \(T\). Let \(T\to\infty\). No uniform conic error or tail assumption is needed for this lower bound.
+Thus the per-conic step changes the leading coefficient if \(W>1\) and \(p_{\mathbf y}>0\). Their Theorem 1.2 on p. 205 still follows with the series (2–2) on p. 206 (Theorem 1 and (3) in the preprint). The fixed-conic identification in [§4.2](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) and positivity give \(\liminf P(X)/\sqrt X\ge\sum_{R\le T}p_{\mathbf y}\) for each fixed \(T\). Let \(T\to\infty\). No uniform conic error or tail assumption is needed for this lower bound.
 
 **Finite check.** At \(X=3125\) and \(\mathbf y=(1,1,5)\) the two conics have no rational points on the axes. Their positive primitive counts give \(J_{\mathbf y}=6-4=2\). The \(L=5\) terms supply \(4-2=2\), giving the direct count four. For instance, the negative \(k=5\) term includes \((2,11,5)\), whose inverse image \((10,55,5)\) is divisible by five. The positive \(L=5\) term restores that cancellation.
 
@@ -102,17 +100,17 @@ For \(0<\alpha<1/2\), \(\sum_{\mathbf y}M_{\mathbf y} L_0^\alpha<\infty\). Bound
 
 ## Summing the conics
 
-Take \(V=X^v\), \(T=\min(V,X^{1/66})\) with \(0<v<1/6\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
+Take \(V=X^v\) with \(0<v<1/6\). For each squarefree \(L_0\le V\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. Here \(R\le L_0\) and \(W\le L_0^3\), so summing (3) costs \(O_\varepsilon(X^{1/4+\varepsilon}V)\), using smaller exponent allowances in (3).
 
-For all \(L_0>T\) the tail of either coefficient sum is \(O_\varepsilon(T^{-1/2+\varepsilon})\) by the moment bound. In the part with \(R\le V\), the box bound gives
+For \(L_0>V\) the moment bounds the main terms of both counts by \(O_\varepsilon(\sqrt X V^{-1/2+\varepsilon})\) in total. This includes all omitted main terms for \(R>V\). On the part with \(R\le V\) the box bound gives
 \[
- \sum_{L_0>T,\ R\le V}Q_{\mathbf y}(X)\ll_\varepsilon V^{3+\varepsilon}+\sqrt X\,T^{-1/2+\varepsilon}.
+ \sum_{L_0>V,\ R\le V}Q_{\mathbf y}(X)\ll_\varepsilon V^{3+\varepsilon}+\sqrt X\,V^{-1/2+\varepsilon}.
 \]
-Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. Since \(X^{1/4}T^{16}\le X^{1/2-1/132}\) and \(\sqrt X\,T^{-1/2}=X^{1/2-\min(v/2,1/132)}\), the sum of absolute errors on \(R\le V\) plus the omitted main terms on \(R>V\) is \(O_\varepsilon(X^{1/2-\beta+\varepsilon})\). This proves the unconditional truncated estimates, with the full saving \(1/132\) for \(1/66\le v\le65/396\). At \(v=1/7\) we get \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for any fixed \(0<b<1/132\). The exact common-square identity below sums these errors to \(O(\sqrt X)\), giving the unconditional lower bound for \(A\).
+Indeed \(D_0\le W^3\le V^9\) here. Since \(X^{1/4}V\le\sqrt X\,V^{-1/2}\), the sum of absolute errors on \(R\le V\) plus the omitted main terms is \(O_\varepsilon(X^{1/2-\beta+\varepsilon})\) with \(\beta=\min(v/2,1/2-3v)\). Its maximum is \(1/14\) at \(v=1/7\), where \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for any fixed \(0<b<1/14\). The common-square identity sums these errors to \(O(\sqrt X)\), giving the unconditional lower bound for \(A\).
 
-The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\) they give the claimed saving \(\delta\) even for the sum of absolute errors over all vectors. If \(v<1/66\), first increase \(v\) to \(1/66\), which only shrinks the tail and preserves \(\delta\).
+The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\), first replace \(v\) by \(\max(v,1/7)\). This can only shrink the tail, and the resulting \(\min(\beta,\sigma)\) equals \(\delta=\min(1/14,1/2-3v,\sigma)\) for the original \(v\). This proves the claimed saving for the sum of absolute errors over all vectors.
 
-Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). Thus \(\theta=2/m\) gives \(1/350\) at \(m=25\) and \(1/126\) at \(m=27\), before taking the minimum with \(1/132\). The [fixed-dimension estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) is sharper on the relevant targets. Under \(\mathrm V_m\), each costs \(O_{m,\varepsilon}(X^\varepsilon\operatorname{rad}(N)^{2/m})\). Here \(\operatorname{rad}(N)\le\sqrt{X/V}\), so all three positions together cost \(O_{m,\varepsilon}(X^\varepsilon (X/V)^{1/2+1/m})\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). Dimension 11 gives a saving \(1/158\) for the restricted counts, and dimension 12 gives \(\sigma=1/86>1/132\), sufficient for both displayed rates.
+Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). For \(\theta=2/m\) this gives \((m-24)/(14m)\). The [radical estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) instead gives \(O_{m,\varepsilon}(X^\varepsilon(X/V)^{1/2+1/m})\) since \(\operatorname{rad}(N)\le\sqrt{X/V}\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). A saving of \(1/30\) is reached at \(m=45\) and \(m=19\) respectively. The direct argument below needs only four factors.
 
 ## Least representatives and their multipliers
 
@@ -151,11 +149,10 @@ Set \(V=X^{1/7}\). For primitive roots \(k=1\), and \(\max y'_i>V\) implies \(Wb
  \begin{aligned}
  Q_{>V}(X)&\ll_\rho X^\rho\sum_{b\le X^{1/3}}\mathcal L_{>V/b}(X/b^3)\\
  &\ll_\rho X^\rho\left(X^{7/15+\rho}\sum_b b^{-7/5}
- +\sqrt X V^{-1/2+\rho}\sum_{b\le V}b^{-1-\rho}
- +\sqrt X\sum_{b>V}b^{-3/2}\right).
+ +\sqrt X V^{-1/2+\rho}\sum_b b^{-1-\rho}\right).
  \end{aligned}
 \]
-The last two terms in parentheses total \(O_\rho(X^{3/7+\rho/7})\), including \(V/b<1\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/30)\), since \(7/15=1/2-1/30\). This gives both numerical rates for all three counts.
+For \(0<\rho<1/2\) one has \(\max(1,V/b)^{-1/2+\rho}\le(V/b)^{-1/2+\rho}\) even when \(b>V\). Both series converge, and the second term inside the parentheses is \(O_\rho(X^{3/7+\rho/7})\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/30)\), since \(7/15=1/2-1/30\). This gives both numerical rates for all three counts.
 
 For a general split at \(W=X^s\), the same median bound gives \(B(L/(Bw))^m\le X^{1/2}W^{-(m+1)/4}\) for \(m\ge2\). Saving a power here and in the additive conic errors requires \(2/(m+1)<s<1/2\). This method leaves the tail under \(\mathrm V_2,\mathrm V_3\) or ordinary \(abc\) unsettled.
 
@@ -163,7 +160,7 @@ For a general split at \(W=X^s\), the same median bound gives \(B(L/(Bw))^m\le X
 
 Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves the squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplication by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\).
 
-For the stated numerical rates assume the tail bound with \(\delta=1/132\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/134}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
+For the stated numerical rates assume the tail bound with \(\delta=1/30\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/32}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
 \[
  A(X)=\sum_{k\le K}Q(X/k^2)
   +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
@@ -175,7 +172,7 @@ by the harmonic sum estimate and \(\sum_{k\le K}k^{-1+2\delta}\ll K^{2\delta}\).
  \sqrt X\sum_{n\le U}q_n n^{-1/2}-KQ(U)
  =\tfrac12\sqrt X\int_1^U Q(t)t^{-3/2}\,dt,
 \]
-because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{132/134}\), so both errors give the stated saving \(1/134\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
+because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{15/16}\), so both errors give the stated saving \(1/32\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
 
 For the joint law assume any \(\mathrm T(v,\sigma)\) as above. Write \(\ell=L_0\) and \(g=\gcd(\mathbf a)\). At each prime some normalized root \(x_i/k\) is a unit, so \(k^2\mid g\mid k^2\ell^3\). For any set \(S\) of vectors and cutoffs \(0<K_{\mathbf y}\le\sqrt X\), summing the absolute conic error over vectors at each height \(X/k^2\) gives
 \[
@@ -190,29 +187,29 @@ For \(B=\sum_{W\ {\rm squarefree}}q_{\mathbf y}\), the least representatives cou
 
 ## Verification of the projective error
 
-Here are details of the specialization of [Sofos, §§2–6](sources/sofos-uniform-conics-1305.0374v4.pdf#page=4) used in (1). For a soluble form, [Cassels' small-zero theorem, as stated by Fukshansky, Theorem 1.1](sources/fukshansky-cassels-1204.1938.pdf#page=2) gives a primitive zero of size \(O(H)\). Complete it to the second column of an integral unimodular matrix \(M\) of size \(O(H)\) as in Sofos, Lemma 6.1. Indeed, for the zero \(\xi\), take \(w\cdot\xi=1\) and reduce the other two coordinates of \(w\) modulo the largest \(|\xi_i|\), adjusting \(w_i\). Then \(w=O(H)\). Permute so \(w=(la_0,lb_0,c)\) with \(l>0,\ (a_0,b_0)=1\). Choose \(a_0u+b_0v=c\) with \(u,v=O(H)\) by reducing one variable modulo the larger coefficient. The cross product of \((b_0,-a_0,0)\) and \((u,v,-l)\) is \(w\), so these supply the other columns.
-
-In these coordinates the form is \(G(x,z)+yL(x,z)\), where \(G(s,t)=As^2+Dst+Ft^2\) and \(L(s,t)=bs+et\), with coefficients \(O(H^3)\). Set
+Write \(q(\mathbf z)=d_1z_1^2+d_2z_2^2-d_3z_3^2\), \(B=\sqrt U\). If the conic is insoluble over the rationals take \(f_{\mathbf d}=0\). Otherwise complete any primitive integral zero to the middle column of a unimodular matrix \(M\). Write \(q(M(s,y,t)^\top)=G(s,t)+yL(s,t)\), \(G=as^2+cst+ft^2,\ L=bs+et\). Taking the determinant of twice the symmetric matrix gives \(ae^2-cbe+fb^2=\Delta\). The parametrization
 \[
- g=\gcd(b,e),\qquad \Delta=|Ae^2-Dbe+Fb^2|=4d_1d_2d_3 .
+ \mathbf F=M(sL,-G,tL)^\top=T(s^2,st,t^2)^\top,\qquad
+ T=M\begin{pmatrix}b&e&0\\-a&-c&-f\\0&b&e\end{pmatrix}
 \]
-The determinant identity follows by congruence of the symmetric matrices. In particular \(g^2\mid\Delta\). The parametrization
-\(\mathbf F=M(sL,-G,tL)^{\mathsf T}\)
-is an invertible linear transform of \((s^2,st,t^2)\) with determinant of absolute value \(\Delta\). It maps into the conic by substitution, hence is an isomorphism onto it. Its matrix entries are \(O(H^4)\). By the adjugate, the region \(\mathcal V=\{t>0:\|\mathbf F(s,t)\|\le1\}\) lies in a box of radius \(J\ll H^4/\sqrt\Delta\). Its boundary lies on a fixed number of lines and quadratics. Splitting at vertical and horizontal tangencies and singularities gives \(O(1)\) monotone arcs of total length \(O(J)\), including any straight components.
+has \(|\det T|=\Delta\). It is an invertible linear image of the Veronese map onto \(q=0\). Thus \(\mathbf F\) never vanishes at a nonzero real pair, so neither does \(F_3\) since \(d_1,d_2>0\). Consequently \(\Phi=|F_3|\) is a positive definite integral quadratic form. For primitive pairs the adjugate gives \(h=\gcd(\mathbf F)\mid\Delta\), since the three monomials have gcd one. The bound is \(\sqrt{d_3}\Phi\le Bh\). Counting both signs of the primitive pairs and dividing by eight gives \(F_{\mathbf d}(U)+O(1)\), since there are four projective sign choices off the axes and at most six projective axis points.
 
-For a primitive parameter pair its content \(\lambda=\gcd(\mathbf F(s,t))\) divides \(\Delta/g\). Indeed \(\lambda\mid L,G\) by unimodularity and primitivity. Both \(b^2G(s,t)-G(-et,bt)\) and \(e^2G(s,t)-G(es,-bs)\) are multiples of \(gL\) by expansion. Thus \(g\lambda\) divides \(\Delta t^2\) and \(\Delta s^2\). For any \(n\), there are at most \(ng\) primitive classes modulo \(n\) with \(n\mid\mathbf F\), since \(L=0\bmod n\) alone has \(n\gcd(n,b,e)\) solutions.
+For exact content \(\lambda\mid\Delta\) use the height test with \(\lambda\) in place of \(h\) and sum \(\mu(k)\) over \(n=k\lambda\mid\Delta\) such that \(n\mid\mathbf F\). The latter condition is \(n\mid L,G\) on primitive pairs. If none satisfy it, skip this term. Otherwise choose such a primitive pair as the second vector of an integral unimodular basis in the parameter plane. In these coordinates \(G\equiv sJ(s,t)\pmod n\) for an integral linear form \(J\). The identity
+\[
+ \mathbf 1_{n\mid sJ}=\sum_{d\mid n}\sum_{e\mid n/d}\mu(e)\mathbf 1_{de\mid s}\mathbf 1_{n/d\mid J}
+\]
+selects \(d=\gcd(s,n)\). Impose also \(n\mid L\) and sum \(\mu(j)\) over \(j\mid\gcd(s,t,n)\) for primitivity at primes of \(n\). This gives at most \(\tau(n)^3\) signed full-rank lattices, with primitivity outside \(n\) still required. Each contains \(n\mathbf Z^2\) and satisfies \(n\mid L,G\), hence \(n\mid\mathbf F\), on all its vectors.
 
-For each candidate \(\lambda\), impose exact content by summing \(\mu(k)\) over \(n=k\lambda\mid\Delta/g\) with \(n\mid\mathbf F\). In each such primitive residue class, impose primitive parameters by Möbius inversion with divisor \(m\) coprime to \(n\). After division by \(m\) we count a translated lattice of spacing \(n\) in \((\sqrt{B\lambda}/m)\mathcal V\). Write \(Z=J\sqrt{B\lambda}/n\). Counting boundary squares gives
+In a lattice basis \(\Phi/n\) is integral by evaluation at the two basis vectors and their sum. Complete a shortest nonzero vector to a basis and shear the second vector to reduce the mixed coefficient. The resulting form \(A u^2+Duv+C v^2\) has \(|D|\le A\le C\) and \(A\ge1\), so it dominates \((u^2+v^2)/2\). The ellipse \(\mathcal E=\{\sqrt{d_3}\Phi/n\le1\}\) in these coordinates has bounded area and perimeter. The number of nonzero integer points in \(r\mathcal E\) is \(r^2\operatorname{area}(\mathcal E)+O(1+r)\) by counting unit squares meeting its four coordinate-monotone boundary arcs.
+
+For \(B\ge1\), divide the ambient parameters by \(m\) with \((m,n)=1\) and weight by \(\mu(m)\). Membership in each lattice is unchanged since all congruence moduli divide \(n\). On the divided nonzero vector \(\sqrt{d_3}\Phi/n\) lies between one and \(B/(km^2)\). Thus \(m\le\sqrt B\). Take \(r=\sqrt{B/k}/m\) in the lattice bound and extend the area sum to infinity at cost \(O(\sqrt B)\). Each signed lattice contributes, before its sign,
 \[
- \frac{B\lambda\,\operatorname{area}(\mathcal V)}{m^2 n^2}
- +O(1+Z/m).
+ \frac Bk\operatorname{area}(\mathcal E)\sum_{(m,n)=1}\frac{\mu(m)}{m^2}
+       +O(\sqrt B\log(2B)).
 \]
-The count vanishes for \(m>\sqrt{B/k}\), since the divided pair has nonzero integral image divisible by \(n\) and norm at most \(B\lambda/m^2\). Apply the estimate up to \(m\le\max(1,Z,\sqrt{B/k})\), extending the main term thereafter at cost \(O(Z)\) by the area bound. The resulting absolutely convergent main term is linear in \(B\). Writing \(\mathcal E_{k,\lambda}\) for the error summed over classes gives
-\[
- |\mathcal E_{k,\lambda}|\ll ng\big(\sqrt B+ Z\log(2BH)\big)
- \ll \sqrt B\big(\Delta+H^4\sqrt g\log(2BH)\big),
-\]
-since \(ng\le\Delta\) and \(\lambda\le\Delta/g\). Now \(\sqrt g\le\Delta^{1/4}\ll H^{3/4}\), and there are at most \(\tau(\Delta)^2\) pairs. Absorb this divisor factor and \(\log(2H)\) into \(O(H^{1/4})\). This proves the projective error \(O(H^5\sqrt B\log(2B))\) with absolute constant.
+There are at most \(\tau(\Delta)^2\) pairs \(k,\lambda\). This gives the error \(O(\tau(\Delta)^5\sqrt B\log(2B))\) and \(0\le f_{\mathbf d}\ll\tau(\Delta)^5\) by the limit and the area bound. For \(0<U<1\) the count vanishes and \(\sqrt U\le U^{1/4}\). This proves (1).
+
+**Finite test.** Run [the lattice checker](verify_squarefull_conic_lattices.py) with `python3 research/arithmetic/verify_squarefull_conic_lattices.py` from the repository root using Python 3.12.3, assertions enabled, standard library only. Eight choices of form and initial basis at \(U=1,125,3125,30000\) gave 32 exact comparisons, 4,848 signed lattice terms and 3,132 surviving parameter pairs. Every absolute primitive vector and its sign multiplicity agreed with direct enumeration, including axes, shared coefficient factors and a basis shear of \(10^6\). This checks finite identities only.
 
 ## Numerical comparisons
 
@@ -226,7 +223,7 @@ g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_c
 
 At \(X=10^9\) direct enumeration gave \((P,Q,A)=(72124,415986,2234891)\) with \(1122682\) square gcds. The 10056 primitive Pythagorean triples give \(0.317999\sqrt X\) to six decimals in the coefficient, close to \(1/\pi\) from the \(1/8\) normalization. On \((1,1,5)\) the direct count of 1502 agrees with a separate scan of the transformed conics in (2). The \(L=1\) sum gives 1198.
 
-For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=18) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
+For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=16) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
 
 With \(W\le10^6\) the three partial sums are about \(2.661276,7.172014,19.499254\), giving a partial ratio \(0.367810\). These are floating-point comparisons. Neither the truncation errors for the full series nor the sign of \(D\) are established by this computation. In particular the observed square-gcd proportion \(0.502343\) still differs substantially from the partial ratio. The checker also compares data and series for the same restriction \(W\le30\). No asymptotic proof uses the numerical evidence.
 

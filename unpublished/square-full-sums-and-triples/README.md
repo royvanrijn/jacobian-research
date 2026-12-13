@@ -11,19 +11,23 @@ entries, \(Q\) primitive roots \(x_i\), and \(A\) no gcd condition.
 [Theorem 1.3](paper.pdf#page=2) gives the conic main terms
 \(c_{\mathrm{BVV}}\sqrt X\) and \(C\sqrt X\) for \(P\) and \(Q\)
 restricted to \(\max y_i\le X^v\), \(0<v<1/6\), with saving
-\(\min(v/2,1/132,1/2-3v)\) up to \(\varepsilon\). The saving equals
-\(1/132\) on \([1/66,65/396]\), including \(v=1/7\). In particular
+\(\min(v/2,1/2-3v)\) up to \(\varepsilon\). The saving equals
+\(1/14\) at \(v=1/7\). In particular
 \[
  Q(X)\ge(C-o(1))\sqrt X,\qquad
  A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X).
 \]
 Section 4 establishes the densities and a summable bound. Lemma 5.1
-and [Appendix A](paper.pdf#page=15) give a uniform error for each conic.
-The inversion (8) on page 9 keeps all common divisors supported on
+and [Appendix A](paper.pdf#page=14) give the uniform error
+\(O_\varepsilon((4d_1d_2d_3)^\varepsilon U^{1/4}\log(2+U))\).
+A divisor sum imposes the content on lattices of parameters.
+Dividing by the modulus on each lattice before reducing the height
+form removes the need to bound the initial rational point.
+The inversion (8) on page 8 keeps all common divisors supported on
 the cube factors. The inversion on p. 209 of [Browning and Van Valckenborgh](https://doi.org/10.1080/10586458.2011.605733)
 keeps only the term with common divisor one. This changes some leading
 terms. Their Theorem 1.2 still follows by positivity and the identification
-of (2–2) in Section 4.2. Identity (11) on page 12 restores common squares.
+of (2–2) in Section 4.2. Identity (11) on page 11 restores common squares.
 Both identities hold without any conjectural input. [Lemma 5.2](paper.pdf#page=10)
 classifies least square-full representatives and their multipliers
 unconditionally.
@@ -31,18 +35,15 @@ unconditionally.
 ## Conditional results
 
 - [Theorem 1.1](paper.pdf#page=1) assumes the product case of truncated
-  Vojta in (1), specialized from Vojta [12]. In dimension \(m\ge2\) it gives
+  Vojta in (1), specialized from Vojta [10]. In dimension \(m\ge2\) it gives
   \(R_\pm(N;X)\ll_{m,\varepsilon}X^\varepsilon\operatorname{rad}(N)^{2/m}\).
   Assuming every dimension gives the upper bound in Erdős problem 943
   and the analogous estimate for bounded differences. Reference [7]
   appears only in a remark about a claimed proof.
-- [Lemma 2.1](paper.pdf#page=4) and [Corollary C.1](paper.pdf#page=19)
-  count primitive
-  additive triples over all heights. Dimension seven suffices for
-  an absolute bound on the number of ordered triples of pairwise
-  coprime terms in \(Ax^p+By^q=Cz^r\) for fixed nonzero coefficients
-  across all signatures with \(1/p+1/q+1/r<1\). This gives a uniform
-  bound for coprime integral points on \(x^2-y^3=k\), \(k\ne0\).
+- [Lemma 2.1](paper.pdf#page=3) counts primitive additive triples
+  sharing a radical divisor over all heights. The [Fermat and Mordell
+  applications](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md#generalized-fermat-equations-and-mordell-curves)
+  under the seven-dimensional hypothesis are separate.
 - [Theorem 1.2](paper.pdf#page=2) assumes a power saving for \(Q\) with
   \(\max y_i>X^v\) for some \(0<v<1/6\). It gives the full asymptotics,
   the coefficient of \(\sqrt X\) in the two-term formula for \(A\), and
@@ -50,11 +51,11 @@ unconditionally.
   factors. The error \(O(1/\log X)\) is sharp and uniform over all
   thresholds and sets of vectors. Whether the second coefficient
   vanishes is open.
-- [Theorem 5.4](paper.pdf#page=12) deduces \(\mathrm T(1/7,1/30)\)
+- [Theorem 5.4](paper.pdf#page=11) deduces \(\mathrm T(1/7,1/30)\)
   from \(\mathrm V_4\). Grouping least representatives by the radical
   of the entry with median cube factor gives a bound for their tail.
-  Restoring primitive-root multiples gives the savings \(1/132\)
-  for \(P,Q\) and \(1/134\) for \(A\). [Section 6.3](paper.pdf#page=13)
+  Restoring primitive-root multiples gives the savings \(1/30\)
+  for \(P,Q\) and \(1/32\) for \(A\). [Section 6.3](paper.pdf#page=12)
   also counts distinct ratios and gives the square-gcd proportion.
 - [Corollary 3.1](paper.pdf#page=5) gives a sufficient average over
   targets with large squarefree cube factor. A pointwise exponent
@@ -62,9 +63,9 @@ unconditionally.
   bypasses the pointwise estimate.
 
 [Section 7](paper.pdf#page=13) compares exact counts through \(10^9\)
-with partial sums of the constants. [Appendix B](paper.pdf#page=18)
+with partial sums of the constants. [Appendix B](paper.pdf#page=16)
 derives the local factors and proves the normalized error \(O_T(X^{-1/6})\)
-at fixed least product cutoff \(T\). The [finite-height comparison](paper.pdf#page=14)
+at fixed least product cutoff \(T\). The [finite-height comparison](paper.pdf#page=13)
 separates the weights of multiplier classes missing at \(T=30\) from the
 errors on classes already represented. It also shows how smaller heights
 contribute to the large negative residual for \(A\). The sign of \(D\)
@@ -88,5 +89,5 @@ The bibliography is included in the source. The build needs no other
 project files. Section 5.1 compares the published text of [3]. Section 4.3
 distinguishes the sharper box estimate in arXiv Lemma 3 from journal
 Lemma 4.1. Either suffices for the stated asymptotics. Review to date is internal. The normalization in Section 4.2,
-the inversion, Appendix A and the new local factors still need independent
+the inversion, Appendix A and the local factors still need independent
 specialist review.

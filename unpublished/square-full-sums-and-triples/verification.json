@@ -1,26 +1,24 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "68c3a170d5d2b1f7bbaae86c4cb5b0df50f60412115fee795add64fd0956681a",
-    "paper.pdf": "99cccf07ff35f2dc0539742c1a9a78ea663e38c119cc548c3d68bef0597b4f2c"
+    "main.tex": "bb8eeb63c51305636fce3d0225bebdc42ffbfb76613672f40a92eebb1aecff6f",
+    "paper.pdf": "fe5b20933a04709f872b0bb11e0db35427ceefc6d87e6d05b3224d88243e4b27"
   },
-  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 and Corollary C.1 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
+  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 assumes the stated product inequality. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
   "internal_checks": [
     "Checked the product specialization. The m copies of D^(1/m) recover D once. Outside the exceptional set (delta-rho) times the sum of log heights is bounded. Removing small heights first allows interpolation on any finite subgrid.",
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
-    "For 0 < v < 1/6 take T = min(X^v, X^(1/66)). The absolute error sum saves min(v/2,1/132,1/2-3v), equal to 1/132 throughout [1/66,65/396]. Enlarging v to 1/66 when needed preserves the conditional saving. Identity (11) sums the lower bound for Q with error O(sqrt X).",
+    "For V=X^v the three unconditional costs up to epsilon are X^(1/4)V, sqrt(X)V^(-1/2) and V^3. The first is dominated for v<=1/6. The saving min(v/2,1/2-3v) peaks at 1/14 for v=1/7. Enlarging v to max(v,1/7) preserves the conditional rate. Identity (11) sums the lower bound with O(sqrt X) error.",
     "For y=(1,1,5) and X=3125 there are no rational axis points. Direct listing gave J=6-4=2, with 4-2=2 more from l=5. The k=5 vector (2,11,5) maps back to (10,55,5) and exhibits the cancellation restored by (8).",
-    "Checked the small zero and completion, determinant 4d1d2d3, inverse matrix bound, the two content identities, primitive residue classes, exact double inversion, the cutoff m>sqrt(B/k), the H^5 estimate and small U in Appendix A.",
+    "Checked the determinant and adjugate on primitive pairs and the eightfold count away from axes. Each n=k lambda with any admissible primitive pair permits a unimodular parameter basis making G a product modulo n. Splitting gcd(s,n) and imposing local primitivity costs at most tau(n)^3 signed lattices. On every vector of each lattice the height form is divisible by n. Reduction therefore gives a fixed disc, and division by m coprime to n preserves lattice membership. The area tail and boundary costs are O(sqrt B log(2B)) per lattice. At most tau(Delta)^2 outer terms give the subpower coefficient bound including U<1.",
     "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term.",
-    "Checked the cutoff rad(n)^(2/m)(2X)^eta and (ST)^(1/m-1/2)<=1. The generic threshold is theta<1/12. For square-full targets the tail savings are 1/158 and 1/86 in dimensions 11 and 12. Using only 2/m gives 1/350 and 1/126 at m=25 and 27.",
-    "Checked the signs of A,B,-C, capping at seven and the three minimal signatures, term recovery for fixed exponents, the distinction between roots and terms, and both signs and axes in the Mordell application. No count of exponent labels is asserted.",
-    "Corrected the missing factor b in G(-et,bt) in Appendix A.4 and the supporting note. Checked by exact polynomial expansion in SymPy 1.14.0 both content identities, both evaluations at multiples of (e,-b), the two determinants and the parametrization. The written proof uses only the displayed algebra.",
+    "Checked the radical cutoff and both pointwise routes. A generic exponent below 1/12 suffices. The balanced savings (m-10)/(14m+4) on square-full targets and (m-24)/(14m) from the generic bound first reach 1/30 at m=19 and 45 respectively.",
     "Checked the normalized grid criterion by taking m-th roots and using w<=X. The exceptional set is fixed before the common divisor. Repeated coordinates, mixed heights and bounded heights are allowed.",
     "Checked gq prime by prime. At p dividing d the least valuations are 3,2,2 and a prime of d contributes two extra radical factors. Parity and the two reduced units determine f,b and the exact root gcd k. The lcm divides Wb even with common primes of W and b. No conditional ratio estimate is used.",
-    "Checked the median inequalities, X^(-1/12) and delta=1/48, the conic moment for squarefree W, the factor tau(d) and the b sums on both sides of X^(1/7). Exact fractions give T(1/7,1/30), delta=1/132 and kappa=1/134.",
+    "Checked the median inequalities, X^(-1/12) and delta=1/48 in the grid, the conic moment for squarefree W, the factor tau(d) and the b^(-1-rho) majorant valid even for b>V. Balancing s=7/12-s/4 gives 7/15. Under V_4 the tail saves 1/30, which gives delta=1/30 and kappa=1/32.",
     "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
-    "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
+    "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1.2 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
     "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails.",
     "At p. 207 of [3] the two displayed counts in the proof of Lemma 2.1 print p(1-p). The preceding count of 2p(p-1) and the lemma statement use the positive sign, as does the direct computation in Appendix B. This is separate from the inversion on p. 209.",
     "At fixed least W<=T, fixing d uses finitely many local tests. The fixed lattice error O_T(U^(1/4) log(2U)) at U=X/h sums over each dyadic multiplier interval to O_T(X^(1/3)(j+1)2^(-j/12)). The omitted main terms cost O_T(X^(1/3)). The rate has no uniformity in T. The finite integral in Section 7 follows by integrating the counting steps. Its remaining tail has no certified numerical bound."
@@ -42,7 +40,7 @@
     },
     {
       "reference": "[5] and [9]",
-      "scope": "Cassels for integral isotropic ternary forms, as stated in Fukshansky, Theorem 1.1. Sofos, arXiv:1305.0374v4, Theorem 1.1, Sections 2–6 including (3.1) and Lemma 6.1. The proof in Appendix A counts projective classes before passing to positive solutions."
+      "scope": "Heath-Brown, arXiv:2203.13889v1, Theorem 1 on lattices of ternary zeros of primitive isotropic forms, for comparison. Sofos, arXiv:1305.0374v4, Theorem 1.1 and Sections 2–3 for the parameter method. Appendix A proves the error directly on binary lattices and counts both parameter signs."
     },
     {
       "reference": "[6]",
@@ -54,15 +52,6 @@
     },
     {
       "reference": "[10]",
-      "scope": "Darmon and Granville, Theorem 2, page 515. Their proper solutions require gcd(x,y,z)=1 and the equation is fixed."
-    },
-    {
-      "reference": "[11]",
-      "scope": "Read the scanned author PDF, pp. 197–207. On p. 199 ordinary abc gives height control with fixed coefficients. The argument on pp. 201–202 before Conjecture 2 uses multi-term abc to obtain a coefficient-uniform bound of two for a sufficiently large common exponent. See the distinctness convention on p. 200, Theorem 1 on varying exponents with coprime variables on pp. 202–203, and the discussion of unequal exponents on p. 204. Appendix C credits this precedent and distinguishes term coprimality.",
-      "sha256": "30a62a7ca2e9d4ec589309ae0697352ece11296b908107b1c94b1f2f83360019"
-    },
-    {
-      "reference": "[12]",
       "scope": "Vojta, A more general abc conjecture, arXiv:math/9806171v1 (1998), Section 1 p. 4, Conjectures 2.1 and 2.3 and (2.3.1) p. 6. Specialize to rational points, S consisting of infinity and the reduced product boundary. Truncation is on the pullback of the whole divisor.",
       "sha256": "00213c6a22b4232ce58bc739557584bfba855a90996087aed15fa5307e3b46d9"
     }
@@ -76,20 +65,20 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All twenty pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]. The DOI and the arXiv version of [3] are linked separately."
+    "result": "The recorded build and a clean build from main.tex alone produced identical PDF bytes. No warnings, unresolved references, overfull or underfull boxes in either final log. Rendered all 17 pages with pdftoppm and visually inspected them, including the tables and the full revised Appendix A. Inspected PDF links including [3], [5], [7], [9] and [10]."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
-    "context": "The reader reported receiving general repository instructions, the workspace path and environment details. It read only layout-preserving text from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
-    "pdf_sha256": "5a049c75d73c2b62b6e1ad23b691aca42a05161b1db6713e9ca2297b68e6b420",
+    "context": "Only a copy of the PDF and the five reader questions were supplied for review. The reader used pdftotext on the PDF alone. General instructions, repository instructions and workspace identity were visible, limiting isolation. No prior mathematical discussion or review notes were supplied.",
+    "pdf_sha256": "df6c9b46fa06e457b781e739e94de69a75c783154bb0c9c36deaec21a3e3a8a3",
     "answers": [
-      "Identified the truncated counts, the published inversion, full asymptotics and joint distribution under a tail bound, the four-factor argument and the pointwise subpower bound.",
-      "Explained the single charge for common primes, interpolation, removal of shared primes in conics and the harmonic sum from restoring squares.",
-      "Identified the median argument for least representatives in Lemma 5.3 and Theorem 5.4 on pages 11–12, and the unconditional estimate of Appendix A on pages 15–18.",
-      "Distinguished the open tail under weaker assumptions, the unknown sign of D and the uncertified full constants.",
-      "Found no internal obstruction. External inputs, the interpretation of [3] and numerical runs could not be authenticated from the PDF. On page 14 subtracting numbers already rounded to four places gave discrepancies of one in the last place."
+      "Identified the prescribed-target estimate, unconditional truncation, conditional full counts, joint law, uniform conic estimate and inversion correction. Priority unassessed.",
+      "Reconstructed the shared-prime grid, determinant, least common multiple sum, median radical and common-square argument.",
+      "Identified the signed lattices and reduction of the integral divided height in A.2–A.3 as the most delicate step.",
+      "The tail is conditional, lower dimensions are unsettled, the subpower conclusion assumes unbounded dimensions and numerical data leave the sign of D open.",
+      "No internal blocker identified. Checking the external box bound, the journal normalization and inversion requires the original sources. No audit of product Vojta or numerical replay by the reader."
     ],
-    "response": "Printed the relevant three quantities to six decimals and specified that the differences use unrounded values. Kept the interval table with its introductory paragraph. Rebuilt and inspected the resulting edition. The separate reader saw the preceding PDF."
+    "response": "Checked arXiv Lemma 3 of [3] again and made the collective gcd condition explicit. Explained the balance yielding 7/15. Distinguished Q_30 from Q_{<=30}. Rebuilt and inspected the changed edition. The separate reader saw the preceding PDF."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
@@ -113,5 +102,12 @@
     "environment": "Ubuntu 24.04 WSL, g++ 13.3.0, x86-64, long double, assertions enabled",
     "output_sha256": "dd1d42ac849fc86684f4f22296dfafd5e976ec1ad9741c76bb8f15ed5adda410",
     "result": "Reproduced exact counts through X=10^9. P=72124, Q=415986, A=2234891 and 1122682 square gcds. On (1,1,5), 1198 with l=1 and 1502 with (8), agreeing with direct addition only after correction. Separate partial sums through least W=10^6 for c_BVV, B and C gave 2.661276, 7.172014 and 19.499254. These are floating-point comparisons. The computations neither certify full constants nor prove the asymptotics. For T=30 reconstructed Q from sorted least heights and all admissible multipliers at 10^6 through 10^9 in powers of ten. At 10^9 the missing weight 0.446605501 and signed shortfall on represented classes -0.072564462 give 0.374041039 in total. Integrated the primitive-root counts over three intervals and checked both A counts by the common-square identity. At the partial coefficient C_(10^6) the integral including the Euler term is -127.772683524 and the unrestricted residual is -131.370657257. Neither is a certified value of D."
+  },
+  "conic_lattice_check": {
+    "command": "python3 research/arithmetic/verify_squarefull_conic_lattices.py",
+    "working_directory": "repository root",
+    "environment": "Python 3.12.3, standard library, assertions enabled",
+    "sha256": "b3ae9b289c729513ece6a851ff5e0da0a27331d76296405328131a62b45fa031",
+    "result": "32 exact comparisons, 4848 signed lattice terms and 3132 surviving parameter pairs. Every absolute primitive vector and its sign multiplicity matched direct enumeration. These finite checks cannot certify the unrestricted estimate."
   }
 }

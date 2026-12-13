@@ -2,13 +2,13 @@
 
 For \(X\ge1\) count ordered positive square-full triples \(a+b=c\le X\). Let \(M_X(z)\) be the number with \(a/c=z\), and \(B_r(X)\) the number of rational \(z\) with \(M_X(z)\ge r\), for integers \(r\ge1\). Each ratio has a unique least square-full representative. Its reduced numerator and denominator need not themselves be square-full. For instance \(1/2\) first appears at \(4+4=8\).
 
-We use [Square-full sums, additive triples and the truncated Vojta conjecture, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/132\) after summation, for instance \(\mathrm T(1/7,1/30)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
+We use [Square-full sums, additive triples and the truncated Vojta conjecture, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/30\) after summation, for instance \(\mathrm T(1/7,1/30)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
 
 ## Results
 
 Write \(a_i=x_i^2 y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree, and \(W=y_1y_2y_3\). Let \(Q_{\mathbf y}(X)\) count triples of this type with \(\gcd(\mathbf x)=1\) and let \(q_{\mathbf y}=\lim_{X\to\infty}Q_{\mathbf y}(X)/\sqrt X\). Put
 \[
- \delta=1/132,\qquad B=\sum_{W\ {\rm squarefree}}q_{\mathbf y},
+ \delta=1/30,\qquad B=\sum_{W\ {\rm squarefree}}q_{\mathbf y},
  \qquad C=\sum_{\mathbf y}q_{\mathbf y}.
 \]
 The restricted sum runs over ordered vectors. For every \(\varepsilon>0\),
@@ -54,7 +54,7 @@ We use two bounds from §§4–5 of the square-full draft, for \(U\ge1\),
 \]
 In the second bound \(W\) equals the lcm on this restricted set. The first proves the estimate for \(B_1\), with \(B>0\) from primitive Pythagorean triples. The square-gcd count is \(\sum_{k\le\sqrt X}B_1(X/k^2)=(B/2)\sqrt X\log X+O(\sqrt X)\), since the errors sum to \(O(\sqrt X)\) for any fixed \(0<\varepsilon<\delta\). Divide by the total
 \[
- A(X)=(C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/134+\varepsilon})
+ A(X)=(C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/32+\varepsilon})
 \]
 to get the claimed proportion. For the mean take \(A(X)/B_1(X)\). The denominator's relative error times \(\log X\) tends to zero.
 
@@ -70,10 +70,10 @@ After division by \(j\), the events at primes dividing \(j\) have already been m
  \sum_{\ell\mid W^\infty}
  F_{(y_i^3/(k'_i)^2)}\!\left(\frac U{(jk'\ell)^2}\right). \tag{3}
 \]
-Here \(\ell=1\) is included, with no restriction on exponents at the selected support. The all-height conic estimate, with coefficient height at most \(W^3\), gives for \(U\ge1\)
+Here \(\ell=1\) is included, with no restriction on exponents at the selected support. The all-height conic estimate, with determinant at most \(4W^3\), gives for \(U\ge1\)
 \[
  L_{\mathbf y,d}(U)=b_{\mathbf y,d}\sqrt U+
- O_\varepsilon(W^{15+\varepsilon}U^{1/4}\log(2U)). \tag{4}
+ O_\varepsilon(W^\varepsilon U^{1/4}\log(2U)). \tag{4}
 \]
 Both series after substitution converge absolutely, since \(\tau(W)^2\prod_{p\mid W}(1-p^{-1/2})^{-1}\ll_\varepsilon W^\varepsilon\). The limits \(b_{\mathbf y,d}\) are nonnegative and sum over \(d\mid W\) to \(q_{\mathbf y}\) by the exact partition. With \(b_d=\sum_{W\ {\rm squarefree},\,d\mid W} b_{\mathbf y,d}\), we have \(\sum_d b_d=B\) and \(\sum_d b_d d^\alpha<\infty\) for \(0<\alpha<1/2\) by (2).
 
@@ -122,15 +122,15 @@ The \(b_d\)-moment absorbs the divisor and \(K_d\) factors. Together with (5) th
 
 ## Uniformity in the multiplicity threshold
 
-For \(1\le r\le\sqrt X\), set \(U_d=X/m_{d,r}\) and \(Z=T^{1/66}\), where \(T=X/r^2\ge1\). The least representative contributes precisely when its height does not exceed \(U_d\). Hence
+For \(1\le r\le\sqrt X\), set \(U_d=X/m_{d,r}\) and \(Z=T^{1/15}\), where \(T=X/r^2\ge1\). The least representative contributes precisely when its height does not exceed \(U_d\). Hence
 \[
  B_r(X)=\sum_{W\ {\rm squarefree}}\sum_{d\mid W} L_{\mathbf y,d}(U_d),
  \qquad T\le U_d\le T K_d^2\ll_\eta T W^\eta. \tag{6}
 \]
 The corresponding main terms sum to \(\sqrt T F(r)\). For \(W\le Z\) each prime has three choices of coordinate and two choices of membership in \(d\). Summing (4) over at most \(6^{\omega(W)}\) choices per \(W\) thus costs
 \[
- \ll_\varepsilon T^{1/4+\varepsilon} Z^{16}
- =T^{1/2-\delta+\varepsilon},
+ \ll_\varepsilon T^{1/4+\varepsilon} Z
+ \le T^{1/2-\delta+\varepsilon},
 \]
 using sufficiently small exponent allowances. For \(W>Z\) the main terms are bounded in total by
 \(\sqrt T\sum_{W>Z,\,W\ {\rm squarefree}}\sum_{d\mid W} b_{\mathbf y,d}K_d
@@ -143,7 +143,7 @@ The actual counts require a common height before applying (2). For any contribut
  \le\sum_{W>Z,\,W\ {\rm squarefree}} Q_{\mathbf y}(U_*)
  \ll_\rho \sqrt{U_*} Z^{-1/2+\rho}+U_*^{1/2-\delta+\rho}.
 \]
-The two exponents of \(T\) on the right are \(1/(2(1-\eta))-\delta+\rho/66\) and \((1/2-\delta+\rho)/(1-\eta)\). Both are below \(1/2-\delta+\varepsilon\) for sufficiently small positive \(\eta,\rho\) depending only on \(\varepsilon\). This proves (1), including bounded \(T\).
+The two exponents of \(T\) on the right are \(1/(2(1-\eta))-\delta+\rho/15\) and \((1/2-\delta+\rho)/(1-\eta)\). Both are below \(1/2-\delta+\varepsilon\) for sufficiently small positive \(\eta,\rho\) depending only on \(\varepsilon\). This proves (1), including bounded \(T\).
 
 ## Sampling ratios and sampling triples
 
