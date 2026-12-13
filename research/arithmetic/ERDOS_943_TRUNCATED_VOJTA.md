@@ -1,6 +1,8 @@
 # The pointwise square-full bound from truncated Vojta
 
-Assume the truncated Vojta inequality on each product of three-marked projective lines. The exact hypothesis \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) claims a result that would imply this hypothesis. The deduction is conditional and does not rely on an assessment of that proof.
+Assume the truncated Vojta inequality on each product of three-marked projective lines. The exact hypothesis \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). It is the positive rational specialization of [Vojta, A more general abc conjecture, Conjectures 2.1 and 2.3, (2.3.1)](sources/vojta-more-general-abc-math-9806171v1.pdf#page=6). Take \(k=\mathbb Q,\ r=1,\ S=\{\infty\}\), the product with its reduced marked boundary, and \(\mathcal O(1,\ldots,1)\) as the ample bundle with tolerance \(\rho\). The [definition in §1](sources/vojta-more-general-abc-math-9806171v1.pdf#page=4) truncates the order of the entire pulled-back divisor to one, including at a crossing.
+
+[OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) claims a result that would imply this hypothesis. The deduction is conditional and does not rely on an assessment of that proof.
 
 A positive integer is square-full if its nonzero prime valuations are at least two, so \(1\) is square-full. Let \(R_\pm(N;X)\) count ordered positive square-full pairs \(a,b\le X\) with \(a\pm b=N\).
 
@@ -33,7 +35,7 @@ Thus \(O_{m,\eta}(1)\) triples suffice uniformly in \(D,X\), including mixed hei
 
 ## Generalized Fermat equations and Mordell curves
 
-[Corollary 2.2](../../unpublished/square-full-sums-and-triples/paper.pdf#page=4) assumes only \(\mathrm V_7\). Fix nonzero integers \(A,B,C\). For all signatures \(p,q,r\ge2\) with \(1/p+1/q+1/r<1\) taken together, the number of ordered term triples in \(Ax^p+By^q=Cz^r\) with positive integer variables and pairwise coprime terms is bounded by an absolute constant. The signs of \(A,B,-C\) determine the largest absolute term \(w\). Put \(D=\operatorname{rad}(|ABC|)\). Then \(D\mid L\), \(L/D\le xyz\) and
+[Corollary C.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=18) assumes only \(\mathrm V_7\). Fix nonzero integers \(A,B,C\). For all signatures \(p,q,r\ge2\) with \(1/p+1/q+1/r<1\) taken together, the number of ordered term triples in \(Ax^p+By^q=Cz^r\) with positive integer variables and pairwise coprime terms is bounded by an absolute constant. The signs of \(A,B,-C\) determine the largest absolute term \(w\). Put \(D=\operatorname{rad}(|ABC|)\). Then \(D\mid L\), \(L/D\le xyz\) and
 \[
  D^{1/7} L/D\le |ABC|^{1/7}xyz
  \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}
@@ -43,7 +45,9 @@ For the middle bound, \(|A|^{1/7}x\le (|A|x^p)^{1/\min(p,7)}\) and likewise for 
 
 Taking \(|x|^2\pm|y|^3=k\cdot1^7\) gives \(O(1)\) coprime integral points on \(x^2-y^3=k\) uniformly for \(k\ne0\). There are boundedly many sign choices and axis points. For nonzero \(x,y\), \(\gcd(x,y)=1\) gives pairwise coprimality of the terms.
 
-[Darmon and Granville, Theorem 2](sources/darmon-granville-generalized-fermat-via-curves-1995.pdf#page=3) prove finiteness for fixed data with \(\gcd(x,y,z)=1\). [Granville, Theorem 1](sources/granville-generalized-fermat-1995.pdf#page=6) constructs arbitrarily many distinct power triples with the same coefficients, pairwise coprime variables and varying common exponent. In particular one may take distinct odd primes at least five as exponents. Passing to positive bases and absorbing signs into coefficients costs a bounded number of sign patterns. This distinguishes the simultaneous bound for coprime terms from a simultaneous bound for coprime variables. No priority claim is made.
+[Darmon and Granville, Theorem 2](sources/darmon-granville-generalized-fermat-via-curves-1995.pdf#page=3) prove finiteness for fixed data with \(\gcd(x,y,z)=1\). There is a coefficient-uniform precedent. [Granville, pp. 201–202](sources/granville-generalized-fermat-1995.pdf#page=5) deduces at most two distinct nontrivial solutions for a single sufficiently large common exponent from a generalized multi-term \(abc\) hypothesis. His determinant involves six terms. See footnote 3 on p. 200 for distinctness and the discussion preceding Conjecture 2. The ordinary \(abc\) estimate on p. 199 allows the height to depend on the coefficients. He discusses unequal exponents on p. 204. Corollary C.1 counts term triples simultaneously for all hyperbolic signatures under a different conjectural input.
+
+[Granville, Theorem 1](sources/granville-generalized-fermat-1995.pdf#page=6) constructs arbitrarily many distinct power triples with the same coefficients, pairwise coprime variables and varying common exponent. In particular one may take distinct odd primes at least five as exponents. Passing to positive bases and absorbing signs into coefficients costs a bounded number of sign patterns. This distinguishes the simultaneous bound for coprime terms from a simultaneous bound for coprime variables. No priority claim is made.
 
 **Large heights with primitive variables.** Fix the signature and suppose only \(\gcd(x,y,z)=1\). Write \(H\) for the largest absolute term, \(F=|ABC|\), and \(g\) for the common gcd of the three terms. At each prime one variable is a unit, so \(g\mid F\). Divide out \(g\) to obtain the primitive triple of height \(w=H/g\). If \(H>F^{100}\), then
 \[
@@ -86,7 +90,7 @@ There are at most \(\tau(N)^3\) choices of \(g,S,T\), \(2^{\omega(n)}\le\tau(N)\
 
 ## Consequences
 
-For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives a positive saving from dimension 11 and both numerical rates from dimension 12. Using only the generic exponent \(2/m\) instead gives the saving \((m-24)/(14m)\) before the conic limit \(1/132\), so dimensions 25 and 27 suffice respectively. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains both rates under \(\mathrm V_4\) without the pointwise theorem.
+For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [the remark following Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives a positive saving from dimension 11 and both numerical rates from dimension 12. Using only the generic exponent \(2/m\) instead gives the saving \((m-24)/(14m)\) before the conic limit \(1/132\), so dimensions 25 and 27 suffice respectively. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains both rates under \(\mathrm V_4\) without the pointwise theorem.
 
 The following consequences assume all dimensions.
 

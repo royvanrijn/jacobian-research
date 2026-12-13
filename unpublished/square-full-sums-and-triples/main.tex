@@ -7,7 +7,7 @@
 \usepackage[margin=1.1in]{geometry}
 \usepackage{amssymb,mathtools,microtype}
 \usepackage[unicode,hidelinks]{hyperref}
-\hypersetup{pdftitle={Pointwise bounds and asymptotics for square-full sums},
+\hypersetup{pdftitle={Square-full sums, additive triples and the truncated Vojta conjecture},
   pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -22,8 +22,8 @@
 \newcommand{\Z}{\mathbb Z}
 \newcommand{\PP}{\mathbb P}
 
-\title[Pointwise bounds and asymptotics for square-full sums]
-  {Pointwise bounds and asymptotics for square-full sums}
+\title[Square-full sums and additive triples]
+  {Square-full sums, additive triples and the truncated Vojta conjecture}
 \author{Roy van Rijn}
 \urladdr{\url{https://orcid.org/0009-0000-2808-0645}}
 \subjclass[2020]{11D45, 11N37, 11G50}
@@ -31,27 +31,17 @@
 
 \begin{document}
 \begin{abstract}
-Write each entry of a positive square-full triple \(a_1+a_2=a_3\le X\)
-as \(x_i^2y_i^3\) with \(y_i\) squarefree. For primitive
-\((x_1,x_2,x_3)\) and \(\max y_i\le X^{1/7}\) we prove unconditionally
-an asymptotic \(C\sqrt X\) with a power-saving error. This gives
-a lower bound \((C/2-o(1))\sqrt X\log X\) for the unrestricted count.
-Assuming a power saving for the tail with large \(y_i\), we obtain a two-term
-asymptotic for that count and the conic series of Browning and
-Van Valckenborgh as the leading constant for primitive entries.
-Under the same tail hypothesis, the normalized logarithm of the gcd
-is asymptotically uniform and independent of the cube factors,
-with joint error \(O(1/\log X)\).
-The truncated Vojta inequality on four copies of the projective
-line marked at \(0,1,\infty\) suffices for the tail. We apply it
-to the least square-full multiple of each reduced triple, grouping
-by the radical of the entry with median cube factor. Assuming the
-inequality in every dimension, we obtain \(O_\varepsilon(X^\varepsilon)\)
-representations of a prescribed positive integer as a sum or difference
-of two positive square-full numbers up to \(X\), giving the upper
-bound in Erd\H{o}s problem~943. In dimension seven we obtain a
-uniform bound for hyperbolic generalized Fermat equations with
-pairwise coprime terms.
+We count ordered positive square-full triples \(a+b=c\le X\).
+Writing each entry as \(x^2y^3\) with \(y\) squarefree, we prove
+power-saving asymptotics unconditionally for \(\max y\le X^{1/7}\)
+with primitive entries or primitive roots \(x\). A power saving
+for the omitted primitive-root triples gives the full asymptotics,
+including a two-term formula for the unrestricted count. The
+truncated Vojta conjecture on the product of four marked projective
+lines suffices for this tail, by grouping least representatives according to the
+radical of the entry with median \(y\). Assuming the product conjecture
+in all dimensions gives the subpower upper bound in Erd\H{o}s
+problem~943 and its analogue for bounded differences.
 \end{abstract}
 \maketitle
 
@@ -160,7 +150,7 @@ either hypothesis. In particular, the same \(C\) gives a lower
 bound for the unrestricted count.
 
 \begin{theorem}[Unconditional]\label{thm:truncated}
-For fixed \(1/7\le v<1/6\) put \(\beta=\min\{1/132,1/2-3v\}\).
+For fixed \(0<v<1/6\) put \(\beta=\min\{v/2,1/132,1/2-3v\}\).
 For every \(\eps>0\),
 \[
  \begin{aligned}
@@ -168,7 +158,7 @@ For every \(\eps>0\),
  Q_{\le X^v}(X)&=C\sqrt X+O_\eps(X^{1/2-\beta+\eps}).
  \end{aligned}
 \]
-In particular \(\beta=1/132\) at \(v=1/7\). As \(X\to\infty\),
+Thus \(\beta=1/132\) for \(1/66\le v\le65/396\). As \(X\to\infty\),
 \[
  Q(X)\ge (C-o(1))\sqrt X,\qquad
  A(X)\ge (C/2-o(1))\sqrt X\log X.
@@ -187,15 +177,26 @@ ordered convention of \cite{BVV}. We do not determine whether
 \(D\) vanishes.
 
 \subsection*{Which results use a hypothesis?}
-Sections~\ref{sec:grid}--\ref{sec:pairs} give the deduction from
-\(\mathrm V_m\) to representation bounds and then to the tail.
-Section~\ref{sec:conics}, Lemma~\ref{lem:uniform} and the exact
-identities \eqref{eq:inversion} and \eqref{eq:common} are
-unconditional. They suffice for Theorem~\ref{thm:truncated}.
-Theorem~\ref{thm:triples} uses \(\mathrm T(v,\sigma)\) only to add
-the omitted triples in Section~\ref{sec:remove}. The direct route
-from \(\mathrm V_4\) to the tail in Sections~5.4--5.5 uses the
-unconditional arithmetic of Lemma~\ref{lem:least}.
+Section~\ref{sec:conics}, Lemmas~\ref{lem:uniform} and~\ref{lem:least}
+and identities \eqref{eq:inversion} and \eqref{eq:common} are
+unconditional. Section~5.1 explains how the lower bound in
+\cite[Theorem~1]{BVV} follows despite a problem with the displayed
+inversion in the preprint. Section~\ref{sec:remove} uses the tail hypothesis
+to prove~\eqref{eq:absolute}, which supplies the conditional input
+for Section~\ref{sec:gcd}. The following product hypotheses suffice.
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\hline
+Dimension & Conclusion\\
+\hline
+Any \(m\ge2\) & The radical bound of Theorem~\ref{thm:pairs} with exponent \(2/m\)\\
+\(4\) & All of Theorem~\ref{thm:triples} with savings \(1/132\) and \(1/134\)\\
+\(7\) & The coprime-term Fermat bound in Appendix~\ref{sec:fermat}\\
+Every \(m\) & The subpower bound for sums and differences\\
+\hline
+\end{tabular}
+\end{center}
 
 \subsection*{How the bounds fit together}
 Consider first \(a+b=N\) with \(\gcd(a,b)=1\), and write
@@ -248,7 +249,10 @@ as above with \(([u_j:w_j])_{j=1}^m\notin Z\),
 \end{equation}
 The exceptional set and constant depend only on \(m,\rho\).
 
-This is the part of the truncated Vojta conjecture needed here.
+This is the positive rational case of Vojta's truncated conjecture
+\cite[Conjectures~2.1 and~2.3, (2.3.1)]{VojtaOriginal}. In his
+notation take \(k=\Q\), \(S=\{\infty\}\), \(r=1\),
+\(\varepsilon=\rho\) and \(X=W\).
 Take the reduced union \(D\) of the inverse images of \(0,1,\infty\)
 under the coordinate projections. It has simple normal crossings
 and \(\mathcal O(K_W+D)\simeq\mathcal O(1,\ldots,1)\), since each
@@ -258,7 +262,9 @@ heights \(\log w_j\), and rational points have zero logarithmic
 discriminant. On the product model over \(\Z\), excluding only
 the infinite place, reduction meets the three sections in coordinate
 \(j\) exactly at primes dividing \(u_j,v_j,w_j\), respectively.
-Truncation assigns one \(\log p\) to their union across all factors,
+Vojta's definition \cite[\S1, p.~4]{VojtaOriginal} truncates the
+multiplicity of the pullback of the whole divisor to one. Thus
+each such prime contributes one \(\log p\) across all factors,
 even at a crossing. This gives the radical in~\eqref{eq:product}.
 
 \paragraph{Remark.}
@@ -318,54 +324,6 @@ and requires no common height interval.
 Since \(D\le w^3\), for \(3/m<\alpha<1\) it suffices to have
 \(D\mid L(q)\) and \(L(q)/D\le w^{1-\alpha}\).
 Take \(\delta=\alpha-3/m\).
-
-\begin{corollary}[Generalized Fermat equations]\label{cor:fermat}
-Assume \(\mathrm V_7\). There is an absolute constant \(M\)
-such that for all nonzero integers \(A,B,C\) and integers
-\(p,q,r\ge2\) with \(1/p+1/q+1/r<1\), the equation
-\[
-                        Ax^p+By^q=Cz^r
-\]
-has at most \(M\) positive integral solutions for which the three
-terms are pairwise coprime. For fixed coefficients the same bound
-holds for the number of distinct ordered triples of terms as the
-exponents vary over all such signatures.
-\end{corollary}
-
-\begin{proof}
-For a solution the signs of \(A,B,-C\) determine the largest
-absolute term \(w\). Write \(u+v=w\) with the other absolute
-terms in their original order. Take
-\(D=\rad(|ABC|)\), which divides \(L=\rad(uvw)\).
-Since \(L/D\le xyz\) and \(|A|x^p\le w\),
-\[
-  |A|^{1/7}x\le (|A|x^p)^{1/\min(p,7)}
-             \le w^{1/\min(p,7)} .
-\]
-Multiplying the bounds for the three terms gives
-\[
- D^{1/7}L/D\le |ABC|^{1/7}xyz
- \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}
- \le w^{41/42}.
-\]
-Indeed, in increasing order every allowed signature dominates
-one of \((2,3,7),(2,4,5),(3,3,4)\)
-coordinatewise, and capping the exponents at seven preserves
-these comparisons. Lemma~\ref{lem:grid} with \(\delta=1/42\)
-bounds the entire set of term triples. For fixed exponents each
-determines the three positive roots uniquely.
-\end{proof}
-
-Darmon and Granville \cite[Theorem~2]{DG} proved finiteness for
-fixed data with \(\gcd(x,y,z)=1\). With coprime variables alone,
-Granville \cite[Theorem~1]{Granville} exhibits arbitrarily many
-distinct power triples for the same coefficients as the common
-exponent varies.
-
-Under \(\mathrm V_7\) we also bound the number of coprime integral
-points on \(x^2-y^3=k\) uniformly for \(k\ne0\). Off the axes apply
-Corollary~\ref{cor:fermat} to \(|x|^2\pm|y|^3=k\cdot1^7\).
-The terms are coprime by the equation. The axes contribute \(O(1)\).
 
 \section{Representations of a prescribed integer}\label{sec:pairs}
 
@@ -472,14 +430,6 @@ For \(0\le\theta<1/12\) we obtain \(\mathrm T(v,\sigma)\) with
                 v=\frac{1+2\theta}{7},\qquad
                 \sigma=\frac{1-12\theta}{14}.
 \]
-For square-full targets the radical in Theorem~\ref{thm:pairs}
-gives a stronger estimate. Under \(\mathrm V_m\), \(m\ge2\),
-\[
-           A_{>T}(X)\ll_{m,\eps} X^\eps(X/T)^{1/2+1/m}.
-\]
-In particular \(\mathrm V_{11}\) suffices for a power saving in
-Theorem~\ref{thm:triples}, and \(\mathrm V_{12}\) suffices for
-\(\delta=1/132\) and \(\kappa=1/134\).
 \end{corollary}
 
 \begin{proof}
@@ -503,22 +453,15 @@ With the pointwise estimate, the saving at \(T=X^v\) is
 \(O_\eps(X^{3v+\eps})\) in additive errors. Both savings are
 positive precisely when \(2\theta<v<1/6\), an interval which
 exists exactly for \(\theta<1/12\). Balancing \(v/2-\theta=1/2-3v\)
-gives the stated choice. Using only \(\rad(N)\le2X\) in
-Theorem~\ref{thm:pairs} gives \(\theta=2/m\). The corresponding
-saving \((m-24)/(14m)\) is \(1/350\) at \(m=25\) and
-\(1/126>1/132\) at \(m=27\).
-
-For the last estimate observe that each target in \(\mathcal S(X,T)\)
-has \(\rad(N)\le xy=\sqrt{N/y}\le\sqrt{X/T}\).
-Theorem~\ref{thm:pairs} thus costs at most
-\(O_{m,\eps}(X^\eps(X/T)^{1/m})\) per target. Now balance
-\(v/2-(1-v)/m=1/2-3v\). This gives
-\[
-        v=\frac{m+2}{7m+2},\qquad \sigma=\frac{m-10}{14m+4}.
-\]
-At \(m=11\) the saving is \(1/158\), and at \(m=12\) it is
-\(1/86>1/132\).
+gives the stated choice.
 \end{proof}
+
+\paragraph{Remark.}
+For square-full targets with \(y>T\), Theorem~\ref{thm:pairs}
+and \(\rad(N)\le xy\le\sqrt{X/T}\) give
+\(A_{>T}(X)\ll_{m,\eps}X^\eps(X/T)^{1/2+1/m}\).
+The direct argument in Section~5.5 needs fewer factors to
+bound the tail for \(Q\).
 
 \section{Unconditional estimates for the conics}\label{sec:conics}
 
@@ -765,7 +708,10 @@ of their (15), counts primitive projective points on the
 transformed conics. In our notation, restricting to nonzero
 coordinates and dividing by four for signs gives the proposed sum
 \(\sum_{k_i\mid y_i}\mu(k)F_{(y_i^3/k_i^2)}(X/k^2)\).
-This retains only the \(l=1\) terms of~\eqref{eq:inversion}.
+Denote this expression by \(J_{\by}(X)\). It retains only
+the \(l=1\) terms of~\eqref{eq:inversion}. We find the same display in the July 2011
+manuscript \cite[p.~7]{BVV}. Our comparison is limited to these
+two preprints.
 For example, take \(\by=(1,1,5)\) and \(X=3125\).
 The \(l=5\) terms contribute
 \[
@@ -775,6 +721,23 @@ Indeed the third root is one in both counts. The first two roots
 are \((2,11),(5,10)\) and their reversals in the first count,
 and \((1,2),(2,1)\) in the second. Higher powers of \(5\)
 contribute nothing, so the \(l=1\) truncation undercounts by two.
+
+The discrepancy affects the leading term on a fixed conic.
+Indeed~\eqref{eq:inversion} gives
+\(P_{\by}(X)=\sum_{l\mid W^\infty}J_{\by}(X/l^2)\).
+Inverting on these primes and taking the fixed-conic limit yields
+\[
+ J_{\by}(X)=\sum_{s\mid W}\mu(s)P_{\by}(X/s^2),\qquad
+ \lim_{X\to\infty}\frac{J_{\by}(X)}{\sqrt X}
+       =p_{\by}\prod_{p\mid W}(1-p^{-1}).
+\]
+Thus the displayed per-conic step fails when \(W>1\) and
+\(p_{\by}>0\). The lower bound of \cite[Theorem~1]{BVV}
+nevertheless holds with the series \cite[(3)]{BVV}. For every
+fixed \(T\), positivity and Section~4.2 give
+\(\liminf_{X\to\infty}P(X)/\sqrt X\ge\sum_{R\le T}p_{\by}\).
+Let \(T\to\infty\). This argument needs neither the disputed
+inversion nor an estimate uniform in \(\by\).
 
 Applying Lemma~\ref{lem:uniform} to~\eqref{eq:inversion}, the main
 terms converge absolutely and the errors cost at most a factor
@@ -805,8 +768,8 @@ Indeed \(D_0\le\ell^3\) in~\eqref{eq:box}, and \(w(\by)\ll_\eps
 \ell^{-3/2+\eps}\). The product \(W\) would charge some primes
 three times.
 
-Fix \(1/7\le v<1/6\), put \(V=X^v\), \(T=X^{1/66}\) and
-\(\beta=\min\{1/132,1/2-3v\}\).
+Fix \(0<v<1/6\), put \(V=X^v\), \(T=\min(V,X^{1/66})\)
+and \(\beta=\min\{v/2,1/132,1/2-3v\}\).
 For \(\ell\le T\), use \(R\le\ell\), \(W\le\ell^3\)
 in~\eqref{eq:single}. Summing costs
 \(O_\eps(X^{1/4+\eps}T^{16})\), after reducing the exponent
@@ -816,7 +779,8 @@ terms and the volume terms in~\eqref{eq:box} total
 On \(R\le V\) the additive terms cost \(O_\eps(V^{3+\eps})\).
 
 Let \(E_{\by}(X)\) denote the left side of~\eqref{eq:single}.
-Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\),
+Since \(X^{1/4}T^{16}\le X^{1/2-1/132}\) and
+\(\sqrt X\,T^{-1/2}=X^{1/2-\min(v/2,1/132)}\),
 we have proved unconditionally that
 \[
   \sum_{R\le V} E_{\by}(X)
@@ -831,10 +795,12 @@ Theorem~\ref{thm:truncated}. In particular
 We prove the lower bound for \(A\) in Section~\ref{sec:common}.
 
 \subsection{Removing the cutoff under the tail hypothesis}\label{sec:remove}
-Assume \(\mathrm T(v,\sigma)\). If \(v<1/7\), increase \(v\)
-to \(1/7\). This only shrinks the tail and leaves \(\delta\)
-unchanged since \(1/2-3/7=1/14>1/132\). Now \(V=X^v\) is
-in the preceding range. The only omitted counts satisfy
+Assume \(\mathrm T(v,\sigma)\). For \(v<1/66\), enlarge \(v\)
+to \(1/66\) before applying the truncated estimate. This shrinks
+the tail and leaves the desired \(\delta\) unchanged, since
+\(1/2-3/66>1/132\). Thus the \(v/2\) term in \(\beta\) imposes
+no additional loss. Put \(V=X^v\) with this choice.
+The only omitted counts satisfy
 \[
  \sum_{R>V}\bigl(P_{\by}(X)+Q_{\by}(X)\bigr)
    \le 2Q_{>V}(X)\ll_\eps X^{1/2-\sigma+\eps}.
@@ -993,6 +959,13 @@ Taking \(0<\rho<\min(1/2,\eps/3)\) gives
 \(Q_{>V}(X)\ll_\eps X^{7/15+\eps}\), as required.
 \end{proof}
 
+For a split at \(W=X^s\), the same median estimate in dimension
+\(m\ge2\) gives \(B(L/(Bw))^m\le X^{1/2}W^{-(m+1)/4}\).
+A power saving here and in the additive conic terms requires
+\(2/(m+1)<s<1/2\). This argument therefore stops at four factors.
+It leaves open the tail under \(\mathrm V_2\), \(\mathrm V_3\)
+or ordinary \(abc\), as well as an unconditional tail estimate.
+
 \section{Restoring the common square}\label{sec:gcd}
 
 \subsection{An unconditional counting identity}\label{sec:common}
@@ -1101,6 +1074,67 @@ Lemma~\ref{lem:least} and~\eqref{eq:absolute} the number of such
 ratios is \(B\sqrt X+O_\eps(X^{1/2-\delta+\eps})\).
 Taking \(t=1\) and the same set of vectors in the joint law gives
 \(B/C+O(1/\log X)\) for the proportion with square gcd.
+
+\section{Numerical comparisons}\label{sec:numbers}
+
+We counted by addition independently of the conic densities.
+For each squarefree \(y\le 10^3\) we generated the integers
+\(x^2y^3\le10^9\) and stored their roots and cube factors.
+For each \(c\) in this list we tried every listed \(a\le c/2\),
+tested membership of \(c-a\) and counted both orders unless
+\(2a=c\). This exhausts the triples by uniqueness of the decomposition.
+Write \(S(X)\) for the count with square gcd. The four columns
+in the following comparison have predicted limits
+\(\cB,C,C,B/C\), respectively.
+\[
+\begin{array}{c|rrrr}
+ X & P/\sqrt X & Q/\sqrt X & 2A/(\sqrt X\log X) & S/A\\ \hline
+ 10^5 & 1.7519 & 7.0044 & 3.5257 & 0.6016\\
+ 10^6 & 1.9100 & 8.6610 & 4.3581 & 0.5682\\
+ 10^7 & 2.0751 & 10.3116 & 5.2086 & 0.5427\\
+ 10^8 & 2.1920 & 11.8297 & 6.0342 & 0.5204\\
+ 10^9 & 2.2808 & 13.1546 & 6.8207 & 0.5023
+\end{array}
+\]
+The last row comes from
+\((P,Q,A,S)=(72124,415986,2234891,1122682)\).
+The last three values of \(P\) agree with \cite[Table~1]{BVV}.
+
+For comparison, restrict each series to triples whose \emph{least}
+representative has \(W\le T\). Appendix~\ref{sec:localnum} gives the
+local calculation. The subscript \(T\) denotes this restriction.
+\[
+\begin{array}{c|rrrr}
+ T & c_{\mathrm{BVV},T} & B_T & C_T & B_T/C_T\\ \hline
+ 30 & 1.7113 & 2.9574 & 7.3930 & 0.4000\\
+ 10^3 & 2.3905 & 5.3966 & 14.1910 & 0.3803\\
+ 10^4 & 2.5577 & 6.3381 & 16.9596 & 0.3737\\
+ 10^5 & 2.6310 & 6.8832 & 18.6069 & 0.3699\\
+ 10^6 & 2.6613 & 7.1720 & 19.4993 & 0.3678
+\end{array}
+\]
+The first three columns are partial sums of nonnegative series.
+The displayed digits describe the finite calculations only. We have
+no numerical tail bound for the full constants or their ratio.
+With the \emph{same} restriction \(T=30\) on the data at \(10^9\),
+the first table's four entries become \(1.7076,7.0189,4.7018,0.4950\).
+The counts involving common squares are still far from their
+leading terms. In particular the normalization of \(A\) retains
+a term \(2D/\log X\) in the unrestricted case.
+
+Two individual conics give more sensitive checks. For \((1,1,1)\)
+use \(F=(r^2-s^2,2rs,r^2+s^2)\) in~\eqref{eq:density}.
+The real area is \(\pi\). At odd primes \(I_p=1-p^{-2}\),
+and \(I_2=1\) since the content is two exactly when both parameters
+are odd. Thus the factor \(1/8\) gives \(1/\pi\simeq0.318310\).
+The observed ratio at \(10^9\) is \(10056/\sqrt{10^9}\simeq0.317999\).
+
+For \((1,1,5)\) the predicted coefficient for \(P\) is
+\(1/(3\pi\sqrt5)\simeq0.047451\). The \(l=1\) sum in Section~5.1
+predicts only four fifths of this. At \(10^9\) a separate scan of
+\(x^2+y^2=cz^2\) for \(c=125,5\) gives \(1198\) from \(l=1\)
+and \(1502\) from~\eqref{eq:inversion}. Direct addition gives
+\(1502\), or \(0.047497\) after normalization.
 
 \appendix
 \section{Uniform counting on a diagonal conic}\label{sec:appendix}
@@ -1348,11 +1382,172 @@ count suffices. For \(0<U<1\) the count vanishes and
 \(\sqrt U\le U^{1/4}\). This completes the proof of
 Lemma~\ref{lem:uniform}.\hfill\(\square\)
 
+\section{Local factors for the numerical comparisons}\label{sec:localnum}
+
+We give the calculation for the second table of
+Section~\ref{sec:numbers}. Fix a least type \(\by\), with
+\(W=y_1y_2y_3\) squarefree, and a divisor \(d\mid W\).
+Let \(b_{\by,d}\) be the coefficient of \(\sqrt X\) for the
+least representatives of this type with entry gcd \(d^2\).
+Put \(d_i=(d,y_i)\). Writing \(x_i=(d/d_i)v_i\) and dividing
+by \(d^2\) gives the conic
+\[
+  \sum_i c_i v_i^2=0,\qquad
+  (c_1,c_2,c_3)=(y_1^3/d_1^2,y_2^3/d_2^2,-y_3^3/d_3^2).
+\]
+Indeed at \(p\mid d_i\) the original valuations are \(3,2,2\),
+with the three at \(i\). Require the reduced entries to be primitive
+and \(v_i\) a unit at each \(p\mid d_i\). Conversely, these tests
+force the product of the primes of valuation one in the reduced
+triple to be exactly \(d\). They recover precisely the least
+representatives in question by Lemma~\ref{lem:least}.
+
+Write \(\lambda_p\) for the limit of \(p^{-2n}\) times the number
+of solutions modulo \(p^n\) with these tests. Then
+\[
+ b_{\by,d}=\frac{\pi}{8W^{3/2}}\prod_p\lambda_p .
+\]
+Here is a measure calculation to specify the normalization.
+On the patch \(v_3=1\) use the differential \(dv_1/(2c_2v_2)\)
+divided in absolute value by the local height. In homogeneous
+coordinates the numerator becomes
+\((v_3\,dv_1-v_1\,dv_3)/(2c_2v_2)\), of degree one under scaling.
+It represents the same differential up to sign on cyclic charts
+by the conic equation. Under parametrization it gives the measure
+in Section~4.2 up to a rational scalar common to all places.
+Indeed on a unit chart one can use any nonzero partial derivative
+to obtain a regular nonvanishing differential there, and the degree
+one scaling identifies the resulting trivialization of
+\(K_{\mathcal C}(1)\) up to a scalar. The product formula cancels
+that scalar.
+
+At a finite prime partition by the first unit coordinate and set
+it to one. The local height is then one. Counting lifts in the
+two remaining coordinates gives the integral of the absolute
+differential on the chart. More explicitly, on a sufficiently
+small neighbourhood of a solution, take the quadratic form and
+one free coordinate as local coordinates. The inverse Jacobian
+is the reciprocal absolute value of the nonzero partial derivative
+in the other coordinate. Integrating over form values in
+\(p^n\Z_p\) and multiplying by \(p^n\) gives the chart integral
+for large \(n\), by compactness and local constancy. Restoring
+the unit coordinate gives \(1-p^{-1}\), exactly the factor in
+Section~4.2. At infinity the two branches on \(v_3=1\) give
+\[
+ \frac{1}{\sqrt{|c_3|c_2}}\int_{-\sqrt{|c_3|/c_1}}^{\sqrt{|c_3|/c_1}}
+ \frac{du}{\sqrt{|c_3|-c_1u^2}}=\frac{\pi}{\sqrt{|c_1c_2c_3|}} .
+\]
+The height cutoff is \(\sqrt X/d\) and
+\(\sqrt{|c_1c_2c_3|}=W^{3/2}/d\). The factor \(1/8\) is as
+in~\eqref{eq:density}. If the conic has no rational point,
+a local factor vanishes by the Hasse--Minkowski theorem.
+
+For \(p\nmid 2W\) we have \(\lambda_p=1-p^{-2}\) by counting
+the \(p+1\) projective points of a smooth conic over \(\mathbb F_p\)
+and lifting its nonzero vectors. For odd \(p\mid y_i\), the two
+other coordinates must be units. Reduction modulo \(p\) and
+nonsingular lifting give, with \(\{i,j,k\}=\{1,2,3\}\),
+\[
+ \lambda_p=(1-p^{-1})
+ \left(1+\left(\frac{-c_jc_k}{p}\right)\right)
+ (1-p^{-1})^{\mathbf1_{p\mid d}} .
+\]
+The last factor imposes the extra unit condition at \(i\).
+The symbol is unchanged by removing the squares \(d_j^2,d_k^2\).
+At two, count admissible solutions modulo eight and divide by \(64\).
+Primitivity ensures an odd coordinate with odd coefficient.
+For \(n\ge3\), changing the first odd coordinate with odd coefficient
+by \(2^{n-1}\) pairs solutions modulo \(2^n\) with opposite next bit
+of the form. Exactly half lift, each in eight ways, so the normalized
+density is stable. For \(d=1\) this calculation recovers
+\cite[(13)]{BVV}, using \(\prod_{p>2}(1-p^{-2})=8/\pi^2\).
+
+For each \(W\le T\) assign every prime to one of the three positions.
+Sum \(b_{\by,1}\) for \(c_{\mathrm{BVV},T}\), and sum all
+\(b_{\by,d}\) for \(B_T\). For \(C_T\) weight each \(b_{\by,d}\) by
+\[
+ \sum_{e\ {\rm squarefree}}h_d(e)^{-1/2}
+ =\frac{\zeta(3/2)}{\zeta(3)}
+    \prod_{p\mid d}\frac{1+p^{-1/2}}{1+p^{-3/2}} .
+\]
+Indeed by Lemma~\ref{lem:least} the primes occurring in at least
+two new cube factors recover \(e\), and toggling them recovers the
+least type. For a fixed new vector the sum over \(d\mid W\) is
+finite, so taking its limit and summing the nonnegative coefficients
+gives \(C\) as \(T\to\infty\). For fixed \(T\) one may also sum
+the actual counts by dominated convergence, using
+\(O_{\by,d}(\sqrt{X/h_d(e)})\) for each multiplier. Thus the
+restricted leading terms follow unconditionally, with common
+squares restored by~\eqref{eq:common}.
+The table uses integer residue tests and extended precision
+floating-point sums. No proof depends on these decimal values.
+
+
+\section{Further applications of the radical bound}\label{sec:fermat}
+
+\begin{corollary}[Generalized Fermat equations]\label{cor:fermat}
+Assume \(\mathrm V_7\). There is an absolute constant \(M\)
+such that for all nonzero integers \(A,B,C\) and integers
+\(p,q,r\ge2\) with \(1/p+1/q+1/r<1\), the equation
+\[
+                        Ax^p+By^q=Cz^r
+\]
+has at most \(M\) positive integral solutions for which the three
+terms are pairwise coprime. For fixed coefficients the same bound
+holds for the number of distinct ordered triples of terms as the
+exponents vary over all such signatures.
+\end{corollary}
+
+\begin{proof}
+For a solution the signs of \(A,B,-C\) determine the largest
+absolute term \(w\). Write \(u+v=w\) with the other absolute
+terms in their original order. Take
+\(D=\rad(|ABC|)\), which divides \(L=\rad(uvw)\).
+Since \(L/D\le xyz\) and \(|A|x^p\le w\),
+\[
+  |A|^{1/7}x\le (|A|x^p)^{1/\min(p,7)}
+             \le w^{1/\min(p,7)} .
+\]
+Multiplying the bounds for the three terms gives
+\[
+ D^{1/7}L/D\le |ABC|^{1/7}xyz
+ \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}
+ \le w^{41/42}.
+\]
+Indeed, in increasing order every allowed signature dominates
+one of \((2,3,7),(2,4,5),(3,3,4)\)
+coordinatewise, and capping the exponents at seven preserves
+these comparisons. Lemma~\ref{lem:grid} with \(\delta=1/42\)
+bounds the entire set of term triples. For fixed exponents each
+determines the three positive roots uniquely.
+\end{proof}
+
+For fixed coefficients and signature, Darmon and Granville
+\cite[Theorem~2]{DG} proved finiteness with \(\gcd(x,y,z)=1\).
+There is also a coefficient-uniform precedent. For one sufficiently
+large common exponent, Granville \cite[pp.~201--202, Conjecture~2
+and the preceding argument]{Granville} deduces a bound of two
+for distinct nontrivial solutions with pairwise coprime variables
+from a generalized \(abc\) hypothesis for sums of several terms.
+The determinant there involves six terms. He also discusses unequal
+exponents \cite[p.~204]{Granville}. His Theorem~1 constructs
+arbitrarily many power triples for the same coefficients as the
+common exponent varies, with coprime variables. In
+Corollary~\ref{cor:fermat} we impose coprimality on the terms and
+count their union over all hyperbolic signatures, including small
+exponents. We make no comparison of the strengths of the two
+conjectural inputs.
+
+Under \(\mathrm V_7\) we also bound the number of coprime integral
+points on \(x^2-y^3=k\) uniformly for \(k\ne0\). Off the axes apply
+Corollary~\ref{cor:fermat} to \(|x|^2\pm|y|^3=k\cdot1^7\).
+The terms are coprime by the equation. The axes contribute \(O(1)\).
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{11}
+\begin{thebibliography}{12}
 \bibitem{Erdos}
 T.~F.~Bloom, \emph{Erd\H{o}s problem \#943},
 \url{https://www.erdosproblems.com/943}.
@@ -1364,8 +1559,10 @@ V.~Blomer and A.~Sch\"obel, \emph{Twins of powerful numbers},
 
 \bibitem{BVV}
 T.~D.~Browning and K.~Van Valckenborgh, \emph{Sums of three squareful
-numbers}, Exp. Math. \textbf{21} (2012), 204--211.
-Numbering follows \href{https://arxiv.org/abs/1106.4472v1}{arXiv:1106.4472v1}.
+numbers}, \href{https://doi.org/10.1080/10586458.2011.605733}{Exp. Math.
+\textbf{21} (2012), 204--211}. Numbering follows
+\href{https://arxiv.org/abs/1106.4472v1}{arXiv:1106.4472v1}.
+See also the \href{https://lirias.kuleuven.be/retrieve/935875c2-6a09-467c-9870-7ea388fc264d}{July 2011 author manuscript}.
 
 \bibitem{Chan}
 T.~H.~Chan, \emph{Twin squareful numbers},
@@ -1403,5 +1600,10 @@ and \(Ax^p+By^q=Cz^r\)},
 \bibitem{Granville}
 A.~Granville, \emph{On the number of solutions to the generalized
 Fermat equation}, \href{https://dms.umontreal.ca/~andrew/PDF/GenFerm.pdf}{CMS Conf. Proc. \textbf{15} (1995), 197--207}.
+
+\bibitem{VojtaOriginal}
+P.~Vojta, \emph{A more general \(abc\) conjecture},
+\href{https://arxiv.org/abs/math/9806171v1}{arXiv:math/9806171v1} (1998).
+
 \end{thebibliography}
 \end{document}

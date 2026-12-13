@@ -4,14 +4,14 @@ Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. 
 
 ## Theorem on square-full triples
 
-The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=2) separates the unconditional estimates from the large-cube tail. Write \(R=\max y_i\) and use subscripts \(\le V\) and \(>V\) for the corresponding restrictions. Unconditionally, for \(1/7\le v<1/6\) and \(\beta=\min(1/132,1/2-3v)\),
+The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=2) separates the unconditional estimates from the large-cube tail. Write \(R=\max y_i\) and use subscripts \(\le V\) and \(>V\) for the corresponding restrictions. Unconditionally, for \(0<v<1/6\) and \(\beta=\min(v/2,1/132,1/2-3v)\),
 \[
  P_{\le X^v}(X)=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}),\qquad
  Q_{\le X^v}(X)=C\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}).
 \]
 In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
 
-The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=12) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
 \[
 \begin{aligned}
  P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
@@ -59,6 +59,14 @@ by absorbing the bounded small primes separately. Thus for \(X\ge2\),
  \ll_\varepsilon R^{15}X^{1/4}\log(2X)W^\varepsilon. \tag{3}
 \]
 
+**Effect on the lower bound.** The displayed inversion before the application of (15) on p. 7 in both the [arXiv version](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=7) and the [July 2011 KU Leuven manuscript](sources/browning-van-valckenborgh-squareful-leuven-2011.pdf#page=7), after restricting to nonzero coordinates and dividing by four for signs, gives just the \(L=1\) sum \(J_{\mathbf y}\). We checked the [journal record](https://doi.org/10.1080/10586458.2011.605733) but could not compare the publisher's full text. Grouping (2) by \(L\) gives \(P_{\mathbf y}(X)=\sum_{L\mid W^\infty}J_{\mathbf y}(X/L^2)\). Inverting over the primes of \(W\) gives
+\[
+ J_{\mathbf y}(X)=\sum_{s\mid W}\mu(s)P_{\mathbf y}(X/s^2),\qquad
+ \lim_{X\to\infty} J_{\mathbf y}(X)/\sqrt X
+ =p_{\mathbf y}\prod_{p\mid W}(1-p^{-1}).
+\]
+Thus the per-conic step changes the leading coefficient if \(W>1\) and \(p_{\mathbf y}>0\). Their Theorem 1 still follows with the series in (3) of their paper. The fixed-conic identification in [§4.2](../../unpublished/square-full-sums-and-triples/paper.pdf#page=7) and positivity give \(\liminf P(X)/\sqrt X\ge\sum_{R\le T}p_{\mathbf y}\) for each fixed \(T\). Let \(T\to\infty\). No uniform conic error or tail assumption is needed for this lower bound.
+
 **Finite check.** With \(\mathbf y=(1,1,5)\) and \(X=30000\), the \(L=1\) terms give \(14-8=6\), the \(L=5\) terms give \(4-2=2\), and larger powers give zero. The direct count is eight. In particular one cannot use only primitive transformed roots in the Möbius step of [Browning and Van Valckenborgh, §3](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=7). Running [the integer check](verify_squarefull_triple_inversion.py) with `python3 research/arithmetic/verify_squarefull_triple_inversion.py` from the repository root (Python 3.12.3, standard library) compared (2) to direct addition of square-full entries for all 1,075 ordered pairwise coprime vectors with squarefree coordinates through 19 at this height. All agreed. Keeping only \(L=1\) failed in 25 cases. The check tests the identity on this finite domain only.
 
 ## Fixed conics and the uniform majorant
@@ -92,15 +100,15 @@ For \(0<\alpha<1/2\), \(\sum_{\mathbf y}M_{\mathbf y} L_0^\alpha<\infty\). Bound
 
 ## Summing the conics
 
-Take \(T=X^{1/66}\), \(V=X^v\) with \(1/7\le v<1/6\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
+Take \(V=X^v\), \(T=\min(V,X^{1/66})\) with \(0<v<1/6\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
 
 For all \(L_0>T\) the tail of either coefficient sum is \(O_\varepsilon(T^{-1/2+\varepsilon})\) by the moment bound. In the part with \(R\le V\), the box bound gives
 \[
  \sum_{L_0>T,\ R\le V}Q_{\mathbf y}(X)\ll_\varepsilon V^{3+\varepsilon}+\sqrt X\,T^{-1/2+\varepsilon}.
 \]
-Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\), the sum of absolute errors on \(R\le V\) plus the omitted main terms on \(R>V\) is \(O_\varepsilon(X^{1/2-\beta+\varepsilon})\). This proves the unconditional truncated estimates. At \(v=1/7\) we get \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for any fixed \(0<b<1/132\). The exact common-square identity below sums these errors to \(O(\sqrt X)\), giving the unconditional lower bound for \(A\).
+Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. Since \(X^{1/4}T^{16}\le X^{1/2-1/132}\) and \(\sqrt X\,T^{-1/2}=X^{1/2-\min(v/2,1/132)}\), the sum of absolute errors on \(R\le V\) plus the omitted main terms on \(R>V\) is \(O_\varepsilon(X^{1/2-\beta+\varepsilon})\). This proves the unconditional truncated estimates, with the full saving \(1/132\) for \(1/66\le v\le65/396\). At \(v=1/7\) we get \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for any fixed \(0<b<1/132\). The exact common-square identity below sums these errors to \(O(\sqrt X)\), giving the unconditional lower bound for \(A\).
 
-The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\) they give the claimed saving \(\delta\) even for the sum of absolute errors over all vectors. If \(v<1/7\), first increase \(v\) to \(1/7\), which only shrinks the tail and preserves \(\delta\).
+The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\) they give the claimed saving \(\delta\) even for the sum of absolute errors over all vectors. If \(v<1/66\), first increase \(v\) to \(1/66\), which only shrinks the tail and preserves \(\delta\).
 
 Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). Thus \(\theta=2/m\) gives \(1/350\) at \(m=25\) and \(1/126\) at \(m=27\), before taking the minimum with \(1/132\). The [fixed-dimension estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) is sharper on the relevant targets. Under \(\mathrm V_m\), each costs \(O_{m,\varepsilon}(X^\varepsilon\operatorname{rad}(N)^{2/m})\). Here \(\operatorname{rad}(N)\le\sqrt{X/V}\), so all three positions together cost \(O_{m,\varepsilon}(X^\varepsilon (X/V)^{1/2+1/m})\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). Dimension 11 gives a saving \(1/158\) for the restricted counts, and dimension 12 gives \(\sigma=1/86>1/132\), sufficient for both displayed rates.
 
@@ -146,6 +154,8 @@ Set \(V=X^{1/7}\). For primitive roots \(k=1\), and \(\max y'_i>V\) implies \(Wb
  \end{aligned}
 \]
 The last two terms in parentheses total \(O_\rho(X^{3/7+\rho/7})\), including \(V/b<1\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/30)\), since \(7/15=1/2-1/30\). This gives both numerical rates for all three counts.
+
+For a general split at \(W=X^s\), the same median bound gives \(B(L/(Bw))^m\le X^{1/2}W^{-(m+1)/4}\) for \(m\ge2\). Saving a power here and in the additive conic errors requires \(2/(m+1)<s<1/2\). This method leaves the tail under \(\mathrm V_2,\mathrm V_3\) or ordinary \(abc\) unsettled.
 
 ## Common squares and the gcd distribution
 
@@ -201,6 +211,22 @@ The count vanishes for \(m>\sqrt{B/k}\), since the divided pair has nonzero inte
  \ll \sqrt B\big(\Delta+H^4\sqrt g\log(2BH)\big),
 \]
 since \(ng\le\Delta\) and \(\lambda\le\Delta/g\). Now \(\sqrt g\le\Delta^{1/4}\ll H^{3/4}\), and there are at most \(\tau(\Delta)^2\) pairs. Absorb this divisor factor and \(\log(2H)\) into \(O(H^{1/4})\). This proves the projective error \(O(H^5\sqrt B\log(2B))\) with absolute constant.
+
+## Numerical comparisons
+
+The [checker](verify_squarefull_constants.cpp) counts by direct addition and evaluates the finite comparisons in [§7](../../unpublished/square-full-sums-and-triples/paper.pdf#page=13). Run at the repository root with GCC 13.3.0 and assertions enabled.
+
+~~~sh
+mkdir -p .scratch
+g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_constants.cpp -o .scratch/verify_squarefull_constants
+.scratch/verify_squarefull_constants
+~~~
+
+At \(X=10^9\) direct enumeration gave \((P,Q,A)=(72124,415986,2234891)\) with \(1122682\) square gcds. The 10056 primitive Pythagorean triples give \(0.317999\sqrt X\) to six decimals in the coefficient, close to \(1/\pi\) from the \(1/8\) normalization. On \((1,1,5)\) the direct count of 1502 agrees with a separate scan of the transformed conics in (2). The \(L=1\) sum gives 1198.
+
+For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=17) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
+
+With \(W\le10^6\) the three partial sums are about \(2.661276,7.172014,19.499254\), giving a partial ratio \(0.367810\). These are floating-point comparisons. Neither the truncation errors for the full series nor the sign of \(D\) are established by this computation. In particular the observed square-gcd proportion \(0.502343\) still differs substantially from the partial ratio. The checker also compares data and series for the same restriction \(W\le30\). No asymptotic proof uses the numerical evidence.
 
 ## Comparison with previous bounds
 

@@ -1,15 +1,15 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "a84a7c9166e45ad5dabc91df86aa0a85eb7fd0dbe63be452fecc5bcfe07f51df",
-    "paper.pdf": "765a5e00ece641e9ddc58db8db63692492ce3b06ef3187d69b49e04c6526b205"
+    "main.tex": "30f75cae5ccf97ec89a55882c44ece25f2f82d65abcb52cec85a2747d28b69ed",
+    "paper.pdf": "529d93e2a9fd84691e9531eb840de977a5b1c447afc3acf1fad45eaca9df6d09"
   },
-  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 and Corollary 2.2 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
+  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 and Corollary C.1 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
   "internal_checks": [
     "Checked the product specialization. The m copies of D^(1/m) recover D once. Outside the exceptional set (delta-rho) times the sum of log heights is bounded. Removing small heights first allows interpolation on any finite subgrid.",
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
-    "Checked the unconditional error sum for 1/7 <= v < 1/6, the moment bound, the cutoff X^(1/66) and the loss X^(3v). Identity (11) sums the lower bound for Q with error O(sqrt X).",
+    "For 0 < v < 1/6 take T = min(X^v, X^(1/66)). The absolute error sum saves min(v/2,1/132,1/2-3v), equal to 1/132 throughout [1/66,65/396]. Enlarging v to 1/66 when needed preserves the conditional saving. Identity (11) sums the lower bound for Q with error O(sqrt X).",
     "Checked the support restriction on the transformed gcd and the signed correction at X=3125 for y=(1,1,5) by listing the solutions. The paper derives equation (8) without using the displayed inversion from Section 3 of arXiv:1106.4472v1.",
     "Checked the small zero and completion, determinant 4d1d2d3, inverse matrix bound, the two content identities, primitive residue classes, exact double inversion, the cutoff m>sqrt(B/k), the H^5 estimate and small U in Appendix A.",
     "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term.",
@@ -19,7 +19,9 @@
     "Checked the normalized grid criterion by taking m-th roots and using w<=X. The exceptional set is fixed before the common divisor. Repeated coordinates, mixed heights and bounded heights are allowed.",
     "Checked gq prime by prime. At p dividing d the least valuations are 3,2,2 and a prime of d contributes two extra radical factors. Parity and the two reduced units determine f,b and the exact root gcd k. The lcm divides Wb even with common primes of W and b. No conditional ratio estimate is used.",
     "Checked the median inequalities, X^(-1/12) and delta=1/48, the conic moment for squarefree W, the factor tau(d) and the b sums on both sides of X^(1/7). Exact fractions give T(1/7,1/30), delta=1/132 and kappa=1/134.",
-    "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion."
+    "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
+    "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
+    "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails."
   ],
   "source_checks": [
     {
@@ -32,7 +34,8 @@
     },
     {
       "reference": "[3] and [8]",
-      "scope": "Browning and Van Valckenborgh, arXiv:1106.4472v1, Conjecture 1, Theorems 1 and 2, (2)–(9), Section 3 and Lemma 3 with d=2. Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). The paper checks the conic series directly and makes no claim about the quoted decimal. Checked the residue and convergence factors in (6)–(8) and the unnumbered inversion on p. 7 before the application of (15). Rechecked the pairwise coprimality required on p. 8 and translated the p. 7 projective sum into the positive convention beside (8)."
+      "scope": "Browning and Van Valckenborgh, arXiv:1106.4472v1, Conjecture 1, Theorems 1 and 2, (2)–(9), Section 3 and Lemma 3 with d=2. Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). The paper checks the conic series directly and makes no claim about the quoted decimal. Checked the residue and convergence factors in (6)–(8) and the unnumbered inversion on p. 7 before the application of (15). Rechecked the pairwise coprimality required on p. 8 and translated the p. 7 projective sum into the positive convention beside (8). Confirmed the display before (15) in the July 2011 KU Leuven manuscript on p. 7 and checked Table 1 against direct counts. The journal bibliographic record matches DOI 10.1080/10586458.2011.605733. Access to the journal text was unavailable, so no assessment of its display is made.",
+      "leuven_sha256": "3a93e3006109efb0de01b9ba94adf896fa6f29e30822b2ba9027efc4e2a3f3ab"
     },
     {
       "reference": "[5] and [9]",
@@ -52,7 +55,13 @@
     },
     {
       "reference": "[11]",
-      "scope": "Granville, pages 197–199 and Theorem 1 on page 202, including its distinction between triples with a fixed common exponent and varying common exponents. The variables in the construction are pairwise coprime. This comparison does not imply a counterexample for coprime terms."
+      "scope": "Read the scanned author PDF, pp. 197–207. On p. 199 ordinary abc gives height control with fixed coefficients. The argument on pp. 201–202 before Conjecture 2 uses multi-term abc to obtain a coefficient-uniform bound of two for a sufficiently large common exponent. See the distinctness convention on p. 200, Theorem 1 on varying exponents with coprime variables on pp. 202–203, and the discussion of unequal exponents on p. 204. Appendix C credits this precedent and distinguishes term coprimality.",
+      "sha256": "30a62a7ca2e9d4ec589309ae0697352ece11296b908107b1c94b1f2f83360019"
+    },
+    {
+      "reference": "[12]",
+      "scope": "Vojta, A more general abc conjecture, arXiv:math/9806171v1 (1998), Section 1 p. 4, Conjectures 2.1 and 2.3 and (2.3.1) p. 6. Specialize to rational points, S consisting of infinity and the reduced product boundary. Truncation is on the pullback of the whole divisor.",
+      "sha256": "00213c6a22b4232ce58bc739557584bfba855a90996087aed15fa5307e3b46d9"
     }
   ],
   "finite_check": {
@@ -64,20 +73,20 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one in an isolated directory containing only main.tex, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All seventeen pages were rendered with pdftoppm and visually inspected. The PDF link list includes the pinned contextual reference [7]."
+    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All nineteen pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
     "context": "The reader reported receiving general repository instructions and the workspace path. It read only layout-preserving text extracted from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
-    "pdf_sha256": "e363f75cefcf6f8a895af4ce4e1f093b11ddb22f26f6616e9210d8b5974446fb",
+    "pdf_sha256": "59526fa2062eaf236b018ee7a02bfe6a12f7c9d3668ff9ae8b5e6fb0f6196195",
     "answers": [
-      "Identified unconditional truncated counts and lower bounds, the conditional two-term count and joint law, the V_4 tail, pointwise and generalized Fermat bounds, and the correction in (8).",
-      "Explained the shared-prime grid, disjoint supports on least representatives, the median choice, the conic sum and the harmonic factor.",
-      "Identified Lemma 5.3 on page 11 and the uniform conic estimate in Appendix A on pages 13–16 as the hard steps in the supplied edition.",
-      "Distinguished the hypotheses and the limits on term coprimality and difference heights. No proof of the product conjecture was assessed.",
-      "Found no internal obstruction. The reader could not authenticate priority, [3] or the small-zero input from the PDF. Suggested making the assumption on the gcd law explicit in the abstract and displaying the earlier inversion in our notation."
+      "Identified the truncated counts, the preprint inversion, full asymptotics and joint distribution under a tail bound, the four-factor argument and the pointwise subpower bound.",
+      "Explained the single charge for common primes, grid interpolation, fixed conics and the harmonic sum from restoring squares.",
+      "Identified the least-representative median argument on pages 10–12 and uniformity in Appendix A on pages 14–17.",
+      "Distinguished the hypotheses, dimensions two and three, ordinary abc, the unconditional tail, the unknown D and the uncertified full constants.",
+      "Found no internal obstruction. Priority, external theorem statements and displays, the claimed proof and numerical reproducibility could not be verified from the PDF. Recommended clarifying the product in the abstract and how (10) is used."
     ],
-    "response": "Repeated the tail condition in the abstract and displayed the l=1 comparison next to (8). Rechecked the cited formula and inspected all pages of the resulting 17-page edition internally. The separate reader saw the earlier 16-page PDF only."
+    "response": "Specified the product of four marked projective lines in the abstract and explained the role of (10) on page 3. Clarified the two manuscript copies and the local-factor derivation. The final 19-page edition was rebuilt and inspected internally. The separate reader saw the preceding PDF."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
@@ -92,5 +101,14 @@
     "sha256": "49bee701b8d5f1af8f51387f81516a591a5bfac924aacd5d5f1e2df30e4f8f26",
     "environment": "Python 3.12.3, standard library and the enumerator from the inversion check.",
     "result": "Direct addition through 10^6 gave 30105 triples and 4279 reduced ratios. Checked every multiplier, the exact radical identity, all three choices of index, median inequalities at H and X, lcm divisibility, square gcds and both gcd cutoffs. The 4941 primitive-root tail cases include 1257 with f>1 and 373 with b^7>X. All 11233 local event counts through 30000 agreed. Finite evidence only."
+  },
+  "author_review": "The author reports checking exponents and logic. This does not cover a line-by-line review of Appendix A or the normalization in Section 4.2. The latest revisions still require author approval.",
+  "numerical_comparisons": {
+    "command": "g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_constants.cpp -o .scratch/verify_squarefull_constants && .scratch/verify_squarefull_constants",
+    "working_directory": "repository root with .scratch present",
+    "sha256": "2a60e01e16637817fab5df2ef1831d4dbc777a765da237a3b42ecf2251d1b60a",
+    "environment": "Ubuntu 24.04 WSL, g++ 13.3.0, x86-64, long double, assertions enabled",
+    "output_sha256": "3cc8e659b95e7dbc66dc096b86257e285f48acbbaf51f133233202e06fa422ff",
+    "result": "Reproduced exact counts through X=10^9. P=72124, Q=415986, A=2234891 and 1122682 square gcds. On (1,1,5), 1198 with l=1 and 1502 with (8), agreeing with direct addition only after correction. Separate partial sums through least W=10^6 for c_BVV, B and C gave 2.661276, 7.172014 and 19.499254. These are floating-point comparisons. The computations neither certify full constants nor prove the asymptotics."
   }
 }
