@@ -2356,3 +2356,301 @@ g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
   "$src/verify_erdos404_depth16_core_directions.cpp" -o .scratch/d16-directions
 OMP_NUM_THREADS=5 .scratch/d16-directions < "$src/erdos404_depth16_core_directions.txt"
 ~~~
+
+## Paying the lower labels after choosing the rows
+
+Keep the independent groups and reserved coarse cover of the
+[23-group argument](#independent-switches-before-the-previous-cover).
+Call a collection of nonempty digit sets \(A_b=T_i(b)\) a menu.
+We may discard masks and whole rows. Only the sites used by
+different groups and by the reserved cover must be disjoint.
+On a menu choose a row at random and a probability law \(\nu_b\)
+on its digits. Define
+\[
+ S(t)=\mathbb E_b|\widehat\nu_b(t)|^2,\qquad
+ K=\sum_{t\ne0}S(t)^2,\qquad
+ \widehat\nu_b(t)=\sum_z\nu_b(z)e^{2\pi itz/p}.
+\]
+Translating digits separately in each row leaves \(K\) unchanged.
+A unit multiplier common to the menu permutes its frequencies.
+
+**Proposition (Four independent row choices before the coarse payment).**
+Four groups suffice if \(\prod_{i=1}^4 K_i<1\). With independent
+row choices the probability of drawing a tuple covering the
+final digit is at least \(1-(\prod_i K_i)^{1/4}\).
+
+Indeed Cauchy–Schwarz followed by Hölder gives
+\[
+ \mathbb E\sum_{t\ne0}\prod_i|\widehat\nu_{i,b_i}(t)|
+ \le\sum_{t\ne0}\prod_i S_i(t)^{1/2}
+ \le\prod_i K_i^{1/4}.
+\]
+Markov's inequality bounds the probability that the absolute
+sum reaches one. Below one, Fourier inversion gives positive
+convolution on every digit for that fixed tuple. Subtract the
+chosen lower labels from the prescribed target and use the
+coarse cover **once**. This witness and the carries translate
+a full digit set. We never condition the draws on a target.
+
+For uniform measures on distinct digits put \(n_b=|A_b|\).
+Assign row mass \(w_b n_b^2/D\) with nonnegative integer
+multipliers \(w_b\) and \(D=\sum_b w_b n_b^2>0\). Then
+\[
+ C(z)=\sum_b w_b\,\#\{(x,y)\in A_b^2:x-y=z\},\qquad
+ K=p\frac{\sum_z C(z)^2}{D^2}-1 .
+\]
+Indeed \(S=\widehat C/D\), so this is Parseval with the zero
+frequency subtracted. Repeating a row in the histogram changes
+only its probability. Each realization still uses a single mask.
+
+## Three menus by excluding simultaneous translates
+
+For a menu \(\mathcal A\) put
+\[
+ L(\mathcal A)=\min_{(t_b)}\left|\bigcup_b(A_b+t_b)\right|.
+\]
+This measures how small one set could be while containing
+some translate of every row. It is unchanged by row translations,
+a common nonzero multiplier or reflection.
+
+**Proposition (A pair sumset and a lower bound for a union of translates).**
+If two groups have rows whose sumset has size at least \(s\)
+and a third has \(L>p-s\), some tuple of three rows covers
+every digit. Two groups admit such a pair with size at least
+\[
+             \left\lceil\frac{p}{1+\sqrt{K_1K_2}}\right\rceil .
+\]
+
+For the first assertion fix the two rows and let \(H\) be
+the complement of their sumset. If each third row \(A_b\)
+leaves some digit \(x_b\) missing in the threefold sum, then
+\(x_b-A_b\subseteq H\) for every \(b\). This contradicts
+\(|H|<L\). For the second assertion draw the first two rows
+independently. By Parseval the expected collision probability
+of their convolution equals
+\[
+ \frac{1+\sum_{t\ne0}S_1(t)S_2(t)}p
+       \le\frac{1+\sqrt{K_1K_2}}p .
+\]
+Some pair does at least this well. Its support is at least
+the reciprocal of its collision probability by Cauchy–Schwarz.
+As before, pay the lower labels after choosing the tuple.
+
+Here is an integer certificate for \(L\) using only a subfamily
+of rows. Write \(T=\sum_i |A_i|\) for that family. For \(i<j\)
+put
+\[
+ c_{ij}(d)=\#\{(x,y)\in A_i\times A_j:x-y=d\},\quad
+ m_{ij}=\max_d c_{ij}(d),\quad e_{ij}=m_{ij}-c_{ij}.
+\]
+The actual overlap is \(c_{ij}(t_j-t_i)\). These displacements
+add around a triangle. Thus for each \(i<j<k\) the total loss
+in overlap from the three separate maxima is at least
+\[
+ d_{ijk}=\min\left(5,\min_{a,b}
+  (e_{ij}(a)+e_{jk}(b)+e_{ik}(a+b))\right).
+\]
+The cap five permits ignoring any displacement already losing
+five. For any collection of **edge-disjoint** triangles let
+\(R\) be the sum of their \(d_{ijk}\). Vertices can be reused.
+The multiplicity \(f(x)\) of the translated rows satisfies
+\[
+ \sum_x f(x)^2\le E=T+2\sum_{i<j}m_{ij}-2R .
+\]
+For \(v=\lfloor E/T\rfloor\ge1\), sum
+\((f-v)(f-v-1)\ge0\) over the occupied points. This proves
+\[
+ L\ \ge\ \left\lceil\frac{(2v+1)T-E}{v(v+1)}\right\rceil .
+\]
+All these bounds apply to every choice of translations,
+even when the shifts of different rows are unrelated.
+
+## Cost replay and the three-menu certificate
+
+**Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets).**
+Take three menus from the 4,064-mask list with arbitrary,
+possibly different, parameters \(u\bmod257^2\). Allow any
+nonzero multiplier per menu and any translation per row.
+Some choice of three rows sums to \(\mathbb F_{257}\).
+With two such menus the analogous fixed-tuple assertion
+already fails at \(u_1=u_2=0\) with both multipliers one.
+This is a statement about digit sets. A lift using it would
+require three compatible physical realizations as well as a
+coarse cover.
+
+The [same checker](verify_erdos404_depth16_core_directions.cpp)
+recomputes the affine data from the literal masks. Write
+\(u=h+pk\) as above. The table gives minima of the counts
+and maxima of the costs over the 66,049 parameters. Costs are
+rounded **upward** to multiples of \(10^{-6}\) with a 128-bit
+scaled numerator. A single row with fewer than 16 digits is
+ineligible in the single-row tests.
+
+| Statistic | First 3,312 | All 4,064 |
+|---|---:|---:|
+| Number of rows with at least 17 digits | 19 | 74 |
+| Largest unsigned direction count in a row | 97 | 114 |
+| Best single row | 1.190952 | 0.796283 |
+| Parameters with rounded best single cost at least one | 907 | 0 |
+| Single row selected at \(h\) before \(k\) | 1.600125 | 0.979927 |
+| Mixture of all rows of size at least 17 | 0.754433 | 0.642174 |
+| Best cutoff among all sizes at least 16 | 0.725812 | 0.489027 |
+
+The early row choice takes \(\max_h\min_x\max_k K_{h,k,x}\).
+It allows the digits in the row to depend on \(k\). The two
+mixtures take \(w_b=1\) on retained rows. Choosing the cutoff
+after \(h,k\) is legal. Failure of an upper bound is inconclusive.
+
+For the three-menu assertion sort the enlarged rows by decreasing
+size, breaking ties by increasing low digit. Start with an empty
+histogram. At each of 60 steps add the histogram of one of
+the first 32 rows minimizing the resulting rounded cost,
+allowing repeats and breaking ties by the displayed order.
+Use the best nonempty prefix. The worst cost is **0.472487**.
+Thus even for the four-group test three such costs allow a
+fourth cost of \(9.48\), since \(472487^3\cdot948<100\cdot10^{18}\).
+
+The following three checks together avoid a search over triples
+of parameters.
+
+1. For every menu the bound on \(L\) is at least 77. Test the
+   prefixes of lengths 12 through 28. For each prefix greedily take
+   edge-disjoint triangles in decreasing order of \(d_{ijk}\),
+   breaking ties by increasing \((k,j,i)\). Use the largest
+   certified lower bound. Its minimum over parameters is 77.
+2. Call a menu ordinary for this test if its rounded greedy cost
+   is strictly below \(77/180\). Two ordinary menus have a pair
+   of rows summing to more than 180 digits by the collision bound.
+3. Exactly 560 parameters are left. For each unordered pair
+   with repetition and each of 256 relative unit multipliers,
+   test the largest row of the second against up to the first
+   four rows of the first, stopping at size 181. The first
+   menu has the smaller parameter, and reversing the pair
+   inverts the multiplier. All \(40{,}212{,}480\) tests succeed
+   with eight failed row attempts in total. The minimum accepted
+   size is 181.
+
+Every triple has either two ordinary or two exceptional menus.
+In both cases the corresponding pair leaves at most 76 holes,
+so the third menu suffices. For the two-menu limitation the
+maximum over all \(257^2\) row pairs at the stated parameters
+is 251. This does not preclude changing rows with the target.
+
+The replay command above runs all tests in this section and
+the fresh-site tests below. The SHA-256 of the physical input
+is `5551f37b92c5ebdc8d5d1e3a8f9f76879b6029bb383736b6e31f926c393dbcef`.
+The first 3,312 lines including their line endings hash to
+`49bb4b0f674484dfae11bac4ed97387828bc68b1007cdb5bd5da9ed6a0026f5c`.
+
+## A stronger restriction on the 138 parts
+
+**Proposition (Capacitated direction obstruction with the empty parts counted separately).**
+At a failed lift in any indicated subdivision into 138 parts,
+let \(z\) be the number with \(D_i=\varnothing\).
+At least one of the following holds.
+
+* \(z\ge10\).
+* At least 53 parts have all directions in one common sign class.
+* At least \(105-z\) parts have all directions in two common
+  sign classes, when \(z\le9\).
+
+Empty parts count in the last two alternatives. In particular
+the third threshold is always at least 96 when needed.
+
+First, giving each sign 43 slots makes a matching of 129
+parts sufficient. Put the chosen increments in consecutive
+equal-sign blocks and deal cyclically into 43 triples. No
+sign repeats in a triple. Each triple contributes at least
+six to the Cauchy–Davenport increase by Balandraud's bound.
+If the maximum matching has size at most 128, the alternating
+paths from all unmatched parts give a family \(I\) with
+\(|I|-43|\bigcup_{i\in I}D_i|\ge10\). All neighbouring slots
+are matched and the corresponding matched parts are reached.
+The union has size at most two, giving thresholds 10, 53, 96.
+For 152 parts the same proof gives 24, 67, 110.
+
+For the sharper last threshold, suppose \(z\le9\) and match
+all \(n=138-z\) active parts with capacity \(c=52-z\) per
+sign. A successful matching deals cyclically into \(c\)
+blocks of size two or three since \(2c\le n\le3c\).
+The \(n-2c\) triples and \(3c-n\) pairs give an increase of
+at least \(6(n-2c)+3(3c-n)=258\) up to saturation.
+Thus Hall gives a deficient family of active parts with
+\(m\ge1\) neighbouring signs and at least \(cm+1\) members.
+Here \(m\le2\) since \(n\le3c\). Adding back the \(z\)
+empty parts gives the asserted 53 or \(105-z\).
+This reasoning holds for every legal physical partition.
+
+## Four consecutive batches on fresh sites
+
+**Proposition (A fresh-site replay at depth sixteen and its precision limit).**
+Merge the 23 groups in consecutive batches of 5, 6, 6 and 6.
+This union preserves disjointness and the reserved-cover proof
+at every depth. At depth sixteen take \(N=p^{16}u>0\).
+The following tests hold for **every** \(u\), including those
+divisible by \(p\). They use the actual unmarked sites.
+
+The first test places the two-layer words of the enlarged
+catalogue at every adjacent pair of unmarked layers within
+one batch, keeping the offset in each layer. The menu includes
+each placement as an alternative and the empty mask once.
+There are no two distinct words in this menu sharing a coarse
+label, even when comparing different placements in the same
+batch. All four costs at the required final digit are 256.
+
+| Batch | Closest reverse layer | Local full precision there | Placements | Nonempty words | Maximum extra valuation |
+|---|---:|---:|---:|---:|---:|
+| 1 | 16 | 31 | 66 | 268,158 | 3 |
+| 2 | 83 | 98 | 279 | 1,133,577 | 3 |
+| 3 | 366 | 382 | 1,066 | 4,331,158 | 3 |
+| 4 | 1,445 | 1,465 | 4,070 | 16,536,410 | 4 |
+
+Indeed the last ordinal is 5,521 and the last physical layer
+is 5,563. The only marked layers are \(jp+1,jp+2\) for
+positive \(j\) in range. For a placement starting at reverse
+layer \(l\), remove the valuation
+\(e_l=J(W-1)-J(pl-1)\) of its first site in \(A!\) units.
+The local full precision is \(F-e_l=J(pl-1)+16\).
+Keep the unit multiplier from \(A!\) to that layer. Every
+intervening factor \(N-d\) has valuation at most two, so its
+unit after stripping agrees with that at zero modulo \(p^{12}\).
+The checker advances the start unit one layer at a time,
+stripping the powers of \(p\) from the last factor. Within
+a two-layer word it uses the unstripped factors modulo \(p^{12}\).
+For each nonempty word it obtains a nonzero residue of extra
+valuation \(v\le4\). It sorts by \(e_l+v\) and the next
+seven unit digits. Equality modulo \(p^{F-1}\) would imply
+equal keys, since \(e_l+12\le F-1\). There are zero repeated
+keys among the 22,269,303 nonempty words compared within batches.
+
+This also excludes products of such menus at fixed starts
+separated by at least eleven layers. At the earliest differing
+start the pair has difference valuation strictly below
+\(e_l+11\), whereas subsequent terms have valuation at least
+\(e_l+11\). Closer combinations and other masks remain possible.
+
+The second test generates masks directly on the first 44
+nonanchor sites of the closest layer of each batch. In that
+layer's own factorial units, enumerate **all** masks with
+value zero modulo \(p^4\) by joining two lists of \(2^{22}\)
+words. For a local precision \(j\) evaluate their digits in
+rows modulo \(p^{j-1}\). The columns \(m_j\) give the largest
+row size. The sixth-digit cost pools all nonempty rows with
+\(w_b=1\). The first twelve digits are independent of \(u\)
+by the same specialization.
+
+| Layer | Guarded masks | \(m_5\) | \(m_6\) | \(K_6\) rounded up | \(m_7\) | \(m_8\) | \(m_9\) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 16 | 4,019 | 257 | 26 | 0.878440 | 3 | 2 | 1 |
+| 83 | 4,000 | 257 | 27 | 0.892922 | 2 | 2 | 1 |
+| 366 | 4,107 | 257 | 27 | 0.838141 | 4 | 1 | 1 |
+| 1,445 | 4,002 | 257 | 26 | 0.878149 | 3 | 1 | 1 |
+
+Every list is injective modulo \(p^8\). Thus at the actual
+coarse cutoffs all its rows are singletons and even optimizing
+over all row and digit laws gives \(K=256\) for each batch.
+The four sixth digits are at different absolute valuations.
+Their costs cannot be combined as a common final-digit test.
+Neither experiment bounds the unrestricted supports on the
+four batches. A uniform construction at the actual cutoff
+remains open.
