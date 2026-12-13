@@ -94358,6 +94358,78 @@
           "graph_scope_note": "For fixed orders s_i>=6, M=max s_i, ordered positive full triples a+b=c<=X with arbitrary gcd have a signed expansion in l1 over primitive quotients through X^(1/(M+J)) with error O_(s,J,epsilon)(X^(1/(M+J+1)+epsilon)), for J=0 or J>=1 with M>=max(8(J+1),2(J+1)^2). All coefficients have strict alternating signs starting positive. For fixed orders s_i>=6 the primitive quotient law converges in total variation at rate O_(s,epsilon)(X^(-1/(M(M+1))+epsilon)) and both laws have a uniform power tail in primitive height for sufficiently large X."
         },
         {
+          "id": "ARITH-ERDOS939-FOUR-FULL-QUOTIENT-MASS",
+          "title": "The limiting fraction that stays four-full after gcd division",
+          "state": "proved",
+          "scope": "At (4,4,4) the probability that the primitive quotient remains four-full equals b_0(1)/C_0 times the finite sum of w^(-1/4) over primitive four-full quotients, up to O(X^(-1/84+epsilon)). The limit is positive exactly if #939 has a primitive example. Original gcd one has probability O(X^(-1/4)). No existence or exclusion follows.",
+          "canonical_source": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The external replay covers the log inequality alone. No independent review of the application.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At (4,4,4) the probability that the primitive quotient remains four-full equals b_0(1)/C_0 times the finite sum of w^(-1/4) over primitive four-full quotients, up to O(X^(-1/84+epsilon)). The limit is positive exactly if #939 has a primitive example. Original gcd one has probability O(X^(-1/4)). No existence or exclusion follows."
+        },
+        {
+          "id": "ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
+          "title": "Exact convergence rate of the primitive quotient law",
+          "state": "proved",
+          "scope": "Whenever Theorem 1.1 or 6.1 admits J=1, total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction. This includes all fixed orders at least six.",
+          "canonical_source": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The external replay covers the log inequality alone. No independent review of the application.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Whenever Theorem 1.1 or 6.1 admits J=1, total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction. This includes all fixed orders at least six."
+        },
+        {
+          "id": "ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT",
+          "title": "How many distinct primitive quotients occur",
+          "state": "proved",
+          "scope": "At fixed orders >=4 the number of distinct quotients represented by X is O(X^(1/(Mb)+epsilon)) with b as in Theorem 6.1. This saves a power over the total except possibly for permutations of (4,4,M), M>4.",
+          "canonical_source": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The external replay covers the log inequality alone. No independent review of the application.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At fixed orders >=4 the number of distinct quotients represented by X is O(X^(1/(Mb)+epsilon)) with b as in Theorem 6.1. This saves a power over the total except possibly for permutations of (4,4,M), M>4."
+        },
+        {
+          "id": "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+          "title": "Sharp exponent from order four for arbitrary common divisors",
+          "state": "proved",
+          "scope": "For all fixed orders s_i>=4 with minimum m and maximum M, the arbitrary-gcd count is X^(1/M+o(1)). For three sixes take b=5/4, otherwise for m>=5 take b=1+(m-4)/(2m). For exactly one, three or two 4s take b=41/40, 21/20 or 1 respectively. The repair series has a height power tail for sigma>1/(Mb). For b>1 the positive main term holds in l1 with error O(X^(max(1/(M+1),1/(Mb))+epsilon)), giving a quotient law with power savings and uniform height tail. Higher expansions through J>=1 hold if M(b-1)>J and either M>=2(J+1)^2 or J=1 with M>=6, with error O(X^(max(1/(M+J+1),1/(Mb))+epsilon)). Every m>=6 admits two terms.",
+          "canonical_source": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The external replay covers the log inequality alone. No independent review of the application.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For all fixed orders s_i>=4 with minimum m and maximum M, the arbitrary-gcd count is X^(1/M+o(1)). For three sixes take b=5/4, otherwise for m>=5 take b=1+(m-4)/(2m). For exactly one, three or two 4s take b=41/40, 21/20 or 1 respectively. The repair series has a height power tail for sigma>1/(Mb). For b>1 the positive main term holds in l1 with error O(X^(max(1/(M+1),1/(Mb))+epsilon)), giving a quotient law with power savings and uniform height tail. Higher expansions through J>=1 hold if M(b-1)>J and either M>=2(J+1)^2 or J=1 with M>=6, with error O(X^(max(1/(M+J+1),1/(Mb))+epsilon)). Every m>=6 admits two terms."
+        },
+        {
           "id": "ARITH-ABC-COMPARABLE-POWERFUL-TRIPLES-ASYMPTOTIC-EXPANSION",
           "title": "Alternating asymptotic terms for comparable powerful triples",
           "state": "proved",
@@ -130203,7 +130275,7 @@
         {
           "node": "GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT",
           "kind": "mathematical",
-          "question": "Prove an absolute delta>0 and N_lambda(X) << X^((1/3-delta)lambda+epsilon) for all sufficiently small fixed positive lambda. The equivalent minimally repaired primitive quotient count remains open at arbitrary balanced profiles. A transfer must force a bounded-radical imbalanced output, a sufficiently low affine power defect, or another restriction using all three original radical caps.",
+          "question": "Prove an absolute delta>0 and N_lambda(X) << X^((1/3-delta)lambda+epsilon) for all sufficiently small fixed positive lambda.",
           "source": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md"
         },
         {
@@ -130763,6 +130835,12 @@
           "kind": "mathematical",
           "question": "For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).",
           "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING",
+          "kind": "mathematical",
+          "question": "For each fixed permutation of (4,4,M), M>4, can one save a fixed power below X^(1/M) in the number of distinct primitive quotients with wZ<=X?",
+          "source": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md"
         }
       ],
       "scope_notes": [
@@ -130945,7 +131023,8 @@
         "The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.",
         "Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.",
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
-        "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2."
+        "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
+        "The sharp arbitrary-gcd counting exponent holds from order four. A positive main term with power saving holds except possibly for two orders four and one larger order. The primitive four-full existence question remains open. All orders at least six admit two terms and an exact total variation rate."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -131239,7 +131318,8 @@
         "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
         "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
         "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
-        "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS"
+        "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
+        "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -277440,7 +277520,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Radical and powerfulness scopes"
           }
         ]
@@ -277458,7 +277538,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "The limit of the six-index projection"
           }
         ]
@@ -277476,7 +277556,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Exact optimization and fixed offsets"
           }
         ]
@@ -277531,7 +277611,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Opening and Radical and powerfulness scopes"
           },
           {
@@ -277620,7 +277700,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           },
           {
@@ -277644,7 +277724,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           }
         ]
@@ -277662,7 +277742,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Replay of the 19 November modulus-locking certificate"
           }
         ]
@@ -278005,7 +278085,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Exceptional-set estimates and dyadic coordinates, Carella v3"
           }
         ]
@@ -279719,7 +279799,7 @@
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Exceptional-set improvement from grouped roots"
           },
           {
@@ -279765,7 +279845,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -279783,7 +279863,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -280813,7 +280893,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A matching order for the Fourier and two-group estimates"
           }
         ]
@@ -286504,7 +286584,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "One possible high-degree coordinate per letter"
           }
         ]
@@ -286522,7 +286602,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Two-tall strip bound"
           }
         ]
@@ -286540,7 +286620,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "The leading coefficient for whole-coordinate bounds"
           }
         ]
@@ -287778,7 +287858,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A strict small-budget saving for two tall powers and a short letter"
           }
         ]
@@ -287796,12 +287876,12 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A strict small-budget saving for a common high degree"
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Refining the common-degree exponent to \\(4/9\\)"
           }
         ]
@@ -287819,7 +287899,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A \\(3/7\\) small-budget bound with a short letter"
           }
         ]
@@ -288180,7 +288260,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "An exact curve with many points in one class"
           }
         ]
@@ -288893,7 +288973,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Height concentration and prime roots near the half bound"
           }
         ]
@@ -288911,7 +288991,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A partial-power modulus for clustered high degrees"
           }
         ]
@@ -288929,7 +289009,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "An affine surface after fixing a complete letter"
           }
         ]
@@ -288947,7 +289027,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Releasing four roots on three letters"
           }
         ]
@@ -288965,7 +289045,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Radical shares in near-half boxes"
           }
         ]
@@ -288983,7 +289063,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A uniform small-budget exponent below one half"
           }
         ]
@@ -289001,7 +289081,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Releasing a bounded number of high-degree coordinates"
           }
         ]
@@ -289055,7 +289135,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A three-point cover with a p-group, Belyi §4 and its forward direction"
           }
         ]
@@ -289073,7 +289153,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Rank over bounded-degree Galois \\(p\\)-extensions"
           }
         ]
@@ -289091,7 +289171,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A uniform count of fields and points"
           }
         ]
@@ -289109,7 +289189,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A three-point cover with a p-group"
           }
         ]
@@ -289127,7 +289207,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "For the finite projected program"
           }
         ]
@@ -290093,7 +290173,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Maps to elliptic curves"
           }
         ]
@@ -290111,7 +290191,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Uniform rank and point bounds for the two twist families"
           }
         ]
@@ -290129,7 +290209,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Summation over residual radicals"
           }
         ]
@@ -290201,7 +290281,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A fixed-target surface with a cubic factor and a quartic power"
           }
         ]
@@ -290219,7 +290299,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A small-budget coefficient of \\(3/7\\)"
           }
         ]
@@ -290274,7 +290354,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A diagonal surface with a cubic power and two quartic powers"
           }
         ]
@@ -290611,7 +290691,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Using the short cofactor to count in a lattice"
           }
         ]
@@ -290762,7 +290842,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -290780,7 +290860,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -290798,7 +290878,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -290816,7 +290896,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -290834,7 +290914,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -290852,7 +290932,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -290870,7 +290950,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -290888,7 +290968,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -290906,7 +290986,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Small-coefficient determinant-one families"
           }
         ]
@@ -290924,7 +291004,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A support correction in a consecutive pair"
           }
         ]
@@ -291035,7 +291115,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A graph count with two or three prime roots"
           }
         ]
@@ -291053,7 +291133,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Numerical height zero on the short letter"
           }
         ]
@@ -292178,7 +292258,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -292196,7 +292276,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -292214,7 +292294,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
           }
         ]
@@ -292232,7 +292312,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A one-class-group bound from the rational three-isogeny"
           }
         ]
@@ -292250,7 +292330,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "The determinant at high precision"
           }
         ]
@@ -292268,7 +292348,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A real short-strip estimate with a free low cofactor"
           }
         ]
@@ -292286,7 +292366,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "The short-height-zero bound \\(d\\le11/27\\)"
           }
         ]
@@ -292322,7 +292402,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A modulus of half the available mass"
           }
         ]
@@ -292898,7 +292978,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Making the low coefficient short in anatomic boxes"
           }
         ]
@@ -298203,7 +298283,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "Lemma. Keeping the deficient primes after division"
           }
         ]
@@ -299227,7 +299307,7 @@
       {
         "id": "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
         "title": "A coprimality-uniform expansion for full integers",
-        "scope": "The number of M-full integers coprime to a given squarefree P has the first J+1 terms at reciprocal exponents 1/(M+j), with alternating strict signs and error O_(M,J,sigma)(2^((J+1)omega(P))Y^sigma) for sigma>1/(M+J+1) below the last retained exponent. Holds for M>=2(J+1)^2. The elementary product-power hyperbola and absolute convergence of the residual Dirichlet series give uniformity in P.",
+        "scope": "The number of M-full integers coprime to a given squarefree P has the first J+1 terms at reciprocal exponents 1/(M+j), with alternating strict signs and error O_(M,J,sigma)(2^((J+1)omega(P))Y^sigma) for sigma>1/(M+J+1) below the last retained exponent. Holds for M>=2(J+1)^2 or J=1 and M>=6. The elementary product-power hyperbola and absolute convergence of the residual Dirichlet series give uniformity in P.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -299237,12 +299317,12 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "Counting the coprime part of the common divisor"
           },
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
             "locator": "lem:single"
           }
         ]
@@ -299277,7 +299357,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "Asymptotic expansion for comparable orders"
           }
         ],
@@ -299308,7 +299388,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-            "sha256": "c269239df6fb99e61c2694cf1305f4d43bc9cecdbde61138efea8b2fca176526",
+            "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
             "locator": "Summation in total variation"
           }
         ],
@@ -299339,7 +299419,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-            "sha256": "c269239df6fb99e61c2694cf1305f4d43bc9cecdbde61138efea8b2fca176526",
+            "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
             "locator": "Uniform tail in the primitive height"
           }
         ],
@@ -299729,7 +299809,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -299747,7 +299827,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -299765,7 +299845,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "A quotient bound in the weighted height sector"
           }
         ]
@@ -301673,7 +301753,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
           }
         ]
@@ -306143,7 +306223,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Scope of the few-prime sum-product approach"
           }
         ]
@@ -306348,7 +306428,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "Residual obstruction"
           }
         ]
@@ -316432,7 +316512,7 @@
       {
         "id": "GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT",
         "title": "An unrestricted small-budget coefficient strictly below one third",
-        "scope": "Prove an absolute delta>0 and N_lambda(X) << X^((1/3-delta)lambda+epsilon) for all sufficiently small fixed positive lambda. The equivalent minimally repaired primitive quotient count remains open at arbitrary balanced profiles. A transfer must force a bounded-radical imbalanced output, a sufficiently low affine power defect, or another restriction using all three original radical caps. One sufficient input is a uniform scalar same-target product-image loss on the full multiplicity mesh. At balanced saturation all complete dictionary exponents coincide. Cheap full locks force almost every retained row into residue cells of exponent u on each free dictionary and 2u in actual rows. A uniform arithmetic saving on the residual cells, including the u=0 occurrence endpoint, is still required. The one-sided fixed-shift transfer requires conditional defect compression, active valuation-floor height or a width gain; the current tests leave broad tall values. Uniform closure near u=0 requires a saving in occupied residue cells or their record prices, since the cell diagonal permits the full exponent. At zero complete multiplicity one may retain an actual induced matching; a short real filter preserves it at modulus exponent just above the matching exponent, with a further exact integer carry relation. The missing power saving concerns this mixed incidence with original target radicals, not an abstract finite-group matching bound. Arbitrary-shift half bounds now include low factors at large primitive quotient height; bounded normalized quotient paths are negligible at every positive fixed multiplicity. The remaining issue is a power improvement of actual conditional diffuse record prices or an arithmetic incidence bound on their true outputs, together with occupied-cell savings near zero multiplicity. Thin-window completion and short divisor-lattice line occupancy improve the count when actual records reach the half-area threshold. At occurrence all complete dictionaries have an additive-energy power gain and local signed tree estimates beat the elementary cubic scale, but single-letter occupied registers may be injective and direct row splits do not realize the required joint law. Higher-order projective coincidence sums are bounded by area minus twice the extension-scale log, and anchored empirical prices also cover fresh determinant primes. The missing input is a lower supply of compatible high-content tuples or a cheap dual/divisor record for arbitrary genuine balanced profiles. Independent support-product spectator units and exact defect-preserving affine splits are available, while original label retention and the shared history law remain open. The original-fibre reverse transfer eliminates active conditional height-floor equality, but broad diffuse profiles survive the proved half-price, compression and outside stripping tests. At zero multiplicity a conditional residue information constraint persists and an occupied-cell saving is still needed. In the fine-layer near-zero sector with three cheap locks, a dense genuine shallow Latin array survives. Eliminating it requires an arithmetic obstruction to its three-cap lifts. Joint CRT real spectators now give signed upper bounds with actual original-label recovery, with a matching-sensitive lower bound open. At shallow depth the mixed real-residue list and proper-hit interpolation bounds exclude specified compression patterns. The radical caps still have to force one of them or yield another uniform saving. Near occurrence the common secant gcd has vanishing mean normalized size and a fixed-budget power tail, while the primitive direction and physical near-splice shifts still carry large fresh radical. Half-depth cells give opposite-support privacy but leave the squarefree marked-support overlap required by an axis interpolation transfer. The optimized full-factor mixed list test requires a fixed conditional list deficit at near-zero complete multiplicity. The local SHF transfer has a finite-chart codegree threshold and leaves a sharp broad diffuse raw-price obstruction. Typical physical shifts and actual splices in strict subterminal zero-degree hybrid cells escape every fixed outside radical cap. Fine subroots after a paid large-prime record extend the physical comparison to profiles with macroscopic layers below residual nonatomic depth. The global count still needs an arithmetic restriction on the simultaneous original three-cap lifts. An economical actual third divisor D and two affordable weighted powers suffice by elementary primitive slope recovery when D>=X^(2/k), uniformly in the order and with no restriction on its primes. Joint sparse-pool prices, fine-grid root-ratio recovery, and mixed valuation defects give further sufficient records. Their uniform three-cap extraction is open. A separate sufficient input is a fixed below-saturation bound for the joint outside radical of a prescribed finite cyclotomic output family on enough true primitive rows, or extraction of a cheap numerical signed remainder and an affordable full third divisor. The new fresh-radical inequality applies across the full balanced dictionary range, but only below its output budget threshold. An explicit extraction route costs strictly less in coefficient/divisor or separating-pool count exponent than it loses in retained original rows. The separating-pool extraction may use relative-height covers and comparable unequal orders. Fine-grid centered distances require new conditional arithmetic beyond typical global height averages. Across different targets the two-lock complementary count gives a conditional pair extraction route at occurrence. Typical gcd-normalized least-repaired shifts may require arbitrarily large fresh radical even with the three original caps. At each positive balanced dictionary surplus, occupied absolute residue lists must expand maximally through all fixed signed products. In joint target-ray counts a genuine field catalogue discount can improve on raw support pricing; the separate budgets alone give no extraction. Exact normalized resultant registers recover primitive pairs at quantified precision. Cross-phase ray counts replace two field records by one real squareclass and explicit reduced shifts, and common-field pairs yield two auxiliary primitive abc rows. The necessary three-cap record extraction remains open. Exact joint displacement fibres exclude maximal-depth same-register charts in the open intermediate minimum range. A field-free product auxiliary can be counted with only its invisible shared parity cap. Extraction across remaining balanced profiles is open. Tight numerical full-lock depth excludes alpha<2/9 and forces full joint register information in the remaining range. Generic pairs have independent fresh power-defect classes, and a cheap one-row defect budget would give a strict saving. The least-multiplier fixed-shift transfer gives a separate actual incidence criterion. In the adaptive pool route a strict certificate requires positive actual divisor multiplicity and, at occurrence, residual radical spread on the third role. At least two original denominator roles have near-maximal signed odds images on every retained row subfamily. Actual repeated divisor fibres amplify these exact shift catalogues. Least-repaired plane curves, projective displacement records and graph Vandermonde moments give separate concrete incidence constraints. Exact shifted numerators in two reciprocal denominator roles give a joint norm recovery criterion, and a single shifted numerator recovers the tuple after exposing the larger half of the private denominators. Different coprime order classes in the outside graph give a separate dual-descent wedge criterion with explicitly weighted field costs. Deep projected registers can be counted by CF1, and a fixed-doubling lift can remove their entire enumeration price. Full defective and nondefective divisors and joint CM moments give a separate exact valuation criterion. The product auxiliary fails the pair savings budget on generic near-disjoint supports. Amplified binary-form ray moments make fixed-power coefficient-pair price below 1/6 incompatible with saturation in every fixed order on every pair. The unrestricted extraction still needs such a joint coefficient discount or another reduction. Two-native deep projections exhibit a conditional divisor-record floor; a generic charge already reaches one third. Translated high valuation grids with growing menus and profitable exception costs are excluded by PV1–PV2. EN3 excludes balanced norm-defect prices below 1/6 uniformly over orders, or below 1/3 by fixed margin at sufficiently large order. A fixed-loss extraction from arbitrary genuine three-cap rows remains open. PV4–PV6 rule out cheap shared exact valuation-root parameter models using all three caps, through a rational collision sieve or a polynomial degree cover at arbitrary box occupancy. Extracting such models remains open. EN5–EN6 extend the excluded norm-defect sector using joint full divisors, angular width and already recorded norm height. RL2–RL7 exclude economical two-label algebraic or rational probe models within balanced cells and conditional common cross-cell models including occurrence. TE3–TE4 give an independent conditional energy and valuation-depth obstruction. No extraction of those hypotheses is established for arbitrary balanced families. PQ1–PQ5 strengthen positive-fibre quantile constraints by crediting exact shared-pool and escaped numerical depth, and price actual marked records. RD1–RD5 identify what finite radical-scale residues force and SRP1–SRP5 exclude cheap low-rank target support models. These inputs leave general occurrence and nonseparated profiles open.",
+        "scope": "Prove an absolute delta>0 and N_lambda(X) << X^((1/3-delta)lambda+epsilon) for all sufficiently small fixed positive lambda.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -316443,7 +316523,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
             "locator": "The unrestricted small-budget obligation"
           },
           {
@@ -316482,7 +316562,7 @@
             "locator": "PQ2. Arbitrarily many fixed copies"
           }
         ],
-        "next_action": "Establish exact cohort coverage with an extraction loss strictly below the saving. Start from the registered MP12 13/40 sector and MP13 marginal and high-three-edge moments. Record all three original radical caps, valuation bands, retained count, dictionary and witness exponents, divisor purchases, and total conditional record price. Give a uniform extraction bound or specify the full residual family and the missing arithmetic inequality."
+        "next_action": "The external log inequality gives a uniform O(1) bound for 0<lambda<=1/2. Separate internal methods can be pursued independently."
       },
       {
         "id": "FACT-MULTIVARIATE-TERMINAL-FOURTEEN-SMALL-OUTER-REPLAY",
@@ -322943,10 +323023,11 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
             "locator": "A reverse transfer by repairing only the target, equation (MRG)"
           }
-        ]
+        ],
+        "next_action": "The external log inequality gives a uniform O(1) bound for 0<lambda<=1/2. Separate internal methods can be pursued independently."
       },
       {
         "id": "ARITH-POWERFUL-MS-ENDPOINT-TRANSFER",
@@ -322994,7 +323075,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
             "locator": "thm:main"
           }
         ]
@@ -323011,7 +323092,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
             "locator": "cor:law"
           }
         ]
@@ -323028,7 +323109,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
             "locator": "Section 5, final paragraph"
           }
         ]
@@ -323045,7 +323126,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
             "locator": "prop:cost"
           }
         ]
@@ -397224,6 +397305,61 @@
             "locator": "CR6 compact interval implication"
           }
         ]
+      },
+      {
+        "id": "ARITH-POWERFUL-MS-ORDER-FOUR",
+        "title": "Sharp exponent from order four and lower-order asymptotics",
+        "scope": "For all fixed orders s_i>=4 with minimum m and maximum M, the arbitrary-gcd count is X^(1/M+o(1)). For three sixes take b=5/4, otherwise for m>=5 take b=1+(m-4)/(2m). For exactly one, three or two 4s take b=41/40, 21/20 or 1 respectively. The repair series has a height power tail for sigma>1/(Mb). For b>1 the positive main term holds in l1 with error O(X^(max(1/(M+1),1/(Mb))+epsilon)), giving a quotient law with power savings and uniform height tail. Higher expansions through J>=1 hold if M(b-1)>J and either M>=2(J+1)^2 or J=1 with M>=6, with error O(X^(max(1/(M+J+1),1/(Mb))+epsilon)). Every m>=6 admits two terms.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/powerful-triple-asymptotics/main.tex",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
+            "locator": "thm:four"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
+        "title": "Nonvanishing of the normalized first correction",
+        "scope": "Whenever Theorem 1.1 or 6.1 admits J=1, total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction. This includes all fixed orders at least six.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/powerful-triple-asymptotics/main.tex",
+            "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
+            "locator": "cor:sharp"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING",
+        "title": "A power saving for distinct quotients with two orders four",
+        "scope": "For each fixed permutation of (4,4,M), M>4, can one save a fixed power below X^(1/M) in the number of distinct primitive quotients with wZ<=X?",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+            "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
+            "locator": "Distinct quotients and the remaining mixed case"
+          }
+        ],
+        "next_action": "Exclude equality d=y at radical exponent one. Both order-four entries then have only valuations 1, 4 and 5 up to subpower factors, with valuation-four mass at least valuation-five mass. A saving gives a positive main term by summation."
       }
     ],
     "implications": [
@@ -488268,7 +488404,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Fourier counting in a box and Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -488282,7 +488418,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -488297,7 +488433,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Stronger saving from the grouped moments"
         },
         "dependency_coverage": "partial"
@@ -488621,7 +488757,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "From the exact FullOC optimum to the exceptional-set count"
         },
         "dependency_coverage": "partial"
@@ -489676,7 +489812,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -489690,7 +489826,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -489721,7 +489857,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -489736,7 +489872,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -490578,7 +490714,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Selecting the released coordinates"
         },
         "dependency_coverage": "partial"
@@ -490595,7 +490731,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Leading constant for the small-budget saving"
         },
         "dependency_coverage": "partial"
@@ -490688,7 +490824,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A matching order for the Fourier and two-group estimates"
         },
         "dependency_coverage": "partial"
@@ -490756,7 +490892,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -490788,7 +490924,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -492411,7 +492547,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A proportional saving from powerful-modulus compression and bound (16)"
         },
         "dependency_coverage": "partial"
@@ -492488,7 +492624,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "One possible high-degree coordinate per letter"
         },
         "dependency_coverage": "partial"
@@ -492506,7 +492642,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A small-budget bound from higher moments and two tall terms"
         },
         "dependency_coverage": "partial"
@@ -492526,7 +492662,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "The leading coefficient for whole-coordinate bounds"
         },
         "dependency_coverage": "partial"
@@ -493359,7 +493495,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residue counts at shrinking residual heights"
         },
         "dependency_coverage": "partial"
@@ -493373,7 +493509,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residue counts at shrinking residual heights and (17)"
         },
         "dependency_coverage": "partial"
@@ -493389,7 +493525,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "The stability supplied by the half-bound proof"
         },
         "dependency_coverage": "partial"
@@ -493405,7 +493541,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Separated degrees and a limit of single-base compression"
         },
         "dependency_coverage": "partial"
@@ -493781,7 +493917,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A strict small-budget saving for two tall powers and a short letter"
         },
         "dependency_coverage": "partial"
@@ -493802,7 +493938,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A strict small-budget saving for a common high degree"
         },
         "dependency_coverage": "partial"
@@ -493821,7 +493957,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A \\(3/7\\) small-budget bound with a short letter"
         },
         "dependency_coverage": "partial"
@@ -494128,7 +494264,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residue counts at shrinking residual heights, independent-power extension"
         },
         "dependency_coverage": "partial"
@@ -494144,7 +494280,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Recovering a primitive ratio from a dominant divisor and (18)"
         },
         "dependency_coverage": "partial"
@@ -494158,7 +494294,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Auxiliary surfaces and a transverse curve reduction"
         },
         "dependency_coverage": "partial"
@@ -494172,7 +494308,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "An exact curve with many points in one class"
         },
         "dependency_coverage": "partial"
@@ -494498,7 +494634,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Auxiliary curves in every residue class"
         },
         "dependency_coverage": "partial"
@@ -494513,7 +494649,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Counting the coprime roots without good reduction"
         },
         "dependency_coverage": "partial"
@@ -494529,7 +494665,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Transfer to boxes with two heavy roots on each letter"
         },
         "dependency_coverage": "partial"
@@ -494666,7 +494802,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A fixed-proportion saving below the half-budget exponent"
         },
         "dependency_coverage": "partial"
@@ -494683,7 +494819,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Height concentration and prime roots near the half bound"
         },
         "dependency_coverage": "partial"
@@ -494699,7 +494835,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A partial-power modulus for clustered high degrees"
         },
         "dependency_coverage": "partial"
@@ -494714,7 +494850,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "An affine surface after fixing a complete letter"
         },
         "dependency_coverage": "partial"
@@ -494729,7 +494865,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Releasing four roots on three letters"
         },
         "dependency_coverage": "partial"
@@ -494747,7 +494883,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Radical shares in near-half boxes"
         },
         "dependency_coverage": "partial"
@@ -494767,7 +494903,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A uniform small-budget exponent below one half"
         },
         "dependency_coverage": "partial"
@@ -494783,7 +494919,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Releasing a bounded number of high-degree coordinates"
         },
         "dependency_coverage": "partial"
@@ -494803,7 +494939,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "The small-budget coefficient \\(6/13\\)"
         },
         "dependency_coverage": "partial"
@@ -494850,7 +494986,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A three-point cover with a p-group"
         },
         "dependency_coverage": "partial"
@@ -494868,7 +495004,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residual radical bounds for hyperbolic prime-power signatures"
         },
         "dependency_coverage": "partial"
@@ -494883,7 +495019,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "For the finite projected program"
         },
         "dependency_coverage": "partial"
@@ -494904,7 +495040,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "An explicit coefficient below (5/11), equation (32)"
         },
         "dependency_coverage": "partial"
@@ -494919,7 +495055,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Rational compression with controlled exact fibers, equations (R1) and (R2)"
         },
         "dependency_coverage": "partial"
@@ -495668,7 +495804,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Uniform rank and point bounds for the two twist families"
         },
         "dependency_coverage": "partial"
@@ -495683,7 +495819,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residual radical bounds for two Euclidean signatures"
         },
         "dependency_coverage": "partial"
@@ -495698,7 +495834,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Summation over residual radicals"
         },
         "dependency_coverage": "partial"
@@ -495743,7 +495879,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A fixed-target surface with a cubic factor and a quartic power"
         },
         "dependency_coverage": "partial"
@@ -495762,7 +495898,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A small-budget coefficient of \\(3/7\\)"
         },
         "dependency_coverage": "partial"
@@ -495786,7 +495922,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Improving the gap to \\(10^{-3}\\)"
         },
         "dependency_coverage": "partial"
@@ -495831,7 +495967,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A diagonal surface with a cubic power and two quartic powers"
         },
         "dependency_coverage": "partial"
@@ -496119,7 +496255,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Using the short cofactor to count in a lattice"
         },
         "dependency_coverage": "partial"
@@ -496235,7 +496371,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A uniform fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -496250,7 +496386,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -496265,7 +496401,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -496280,7 +496416,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -496295,7 +496431,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -496310,7 +496446,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -496325,7 +496461,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Small-coefficient determinant-one families"
         },
         "dependency_coverage": "partial"
@@ -496421,7 +496557,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A graph count with two or three prime roots"
         },
         "dependency_coverage": "partial"
@@ -496435,7 +496571,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Numerical height zero on the short letter"
         },
         "dependency_coverage": "partial"
@@ -497465,7 +497601,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
         },
         "dependency_coverage": "partial"
@@ -497479,7 +497615,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A one-class-group bound from the rational three-isogeny"
         },
         "dependency_coverage": "partial"
@@ -497493,7 +497629,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A real short-strip estimate with a free low cofactor"
         },
         "dependency_coverage": "partial"
@@ -497512,7 +497648,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "The short-height-zero bound \\(d\\le11/27\\)"
         },
         "dependency_coverage": "partial"
@@ -497532,7 +497668,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "The full small-budget coefficient \\(8/19\\)"
         },
         "dependency_coverage": "partial"
@@ -497562,7 +497698,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A modulus of half the available mass"
         },
         "dependency_coverage": "partial"
@@ -497582,7 +497718,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "An explicit small-budget coefficient \\(13/31\\)"
         },
         "dependency_coverage": "partial"
@@ -497601,7 +497737,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A limiting small-budget coefficient of \\(5/12\\)"
         },
         "dependency_coverage": "partial"
@@ -498114,7 +498250,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Making the low coefficient short in anatomic boxes"
         },
         "dependency_coverage": "partial"
@@ -503176,7 +503312,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Excluding the remaining limiting profile; explicit equal-summand family"
         },
         "dependency_coverage": "partial"
@@ -503835,7 +503971,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Uniform bound for primitive quotients"
         },
         "dependency_coverage": "partial"
@@ -503850,7 +503986,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -503959,7 +504095,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -503975,7 +504111,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "c269239df6fb99e61c2694cf1305f4d43bc9cecdbde61138efea8b2fca176526",
+          "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
           "locator": "Summation in total variation"
         },
         "dependency_coverage": "partial"
@@ -503991,7 +504127,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "c269239df6fb99e61c2694cf1305f4d43bc9cecdbde61138efea8b2fca176526",
+          "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
           "locator": "Uniform tail in the primitive height"
         },
         "dependency_coverage": "partial"
@@ -504341,14 +504477,14 @@
       {
         "id": "DERIVE-ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
         "premises": [
-          "ARITH-POWERFUL-TRIPLES-SHARP-ALL-COMMON-DIVISORS"
+          "ARITH-POWERFUL-COMMON-DIVISOR-WITH-REQUIRED-PRIMES"
         ],
         "conclusion": "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
-          "locator": "An arbitrary-order upper bound with common divisors"
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
+          "locator": "An arbitrary-order upper bound with common divisors, (GU1) and (GU3)"
         },
         "dependency_coverage": "partial"
       },
@@ -504364,7 +504500,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -504379,7 +504515,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -504397,7 +504533,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A quotient bound in the weighted height sector"
         },
         "dependency_coverage": "partial"
@@ -504413,7 +504549,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An asymptotic with a weighted primitive height constraint"
         },
         "dependency_coverage": "partial"
@@ -504429,7 +504565,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A fixed-target estimate with a repaired target"
         },
         "dependency_coverage": "partial"
@@ -504444,7 +504580,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An explicit pointwise saving for arbitrary full orders"
         },
         "dependency_coverage": "partial"
@@ -506038,7 +506174,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
         },
         "dependency_coverage": "partial"
@@ -506056,7 +506192,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A joint bound for height and valuation deficiency"
         },
         "dependency_coverage": "partial"
@@ -506071,7 +506207,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A global bound with a tail for the mandatory multiplier"
         },
         "dependency_coverage": "partial"
@@ -506087,7 +506223,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Asymptotic terms in the same sector"
         },
         "dependency_coverage": "partial"
@@ -506103,7 +506239,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Separate tails for the prescribed letters"
         },
         "dependency_coverage": "partial"
@@ -506138,7 +506274,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "One prescribed fullness order and captured scaled degrees"
         },
         "dependency_coverage": "partial"
@@ -507636,7 +507772,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Fixed targets, short summands and large common divisors"
         },
         "dependency_coverage": "partial"
@@ -507653,7 +507789,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An aggregate count under an original-target radical cap"
         },
         "dependency_coverage": "partial"
@@ -507670,7 +507806,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A quarter coefficient at very small target radical"
         },
         "dependency_coverage": "partial"
@@ -507687,7 +507823,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Fixed targets with a short-summand cap and gcd cutoff"
         },
         "dependency_coverage": "partial"
@@ -507703,7 +507839,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Aggregate counterpart at very small original target radical"
         },
         "dependency_coverage": "partial"
@@ -511295,7 +511431,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "The primitive quotient with a fractional repair cost"
         },
         "dependency_coverage": "partial"
@@ -511312,7 +511448,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Fixed-target count with arbitrary common divisor"
         },
         "dependency_coverage": "partial"
@@ -511330,7 +511466,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Aggregate count with both original radical caps"
         },
         "dependency_coverage": "partial"
@@ -511709,7 +511845,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "An exact-power summand at a full fixed target"
         },
         "dependency_coverage": "partial"
@@ -511725,7 +511861,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Full fixed targets with an approximate valuation basis"
         },
         "dependency_coverage": "partial"
@@ -511741,7 +511877,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Scalar asymptotics in the one-full primitive quotient sector"
         },
         "dependency_coverage": "partial"
@@ -513012,7 +513148,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Scope of the few-prime sum-product approach"
         },
         "dependency_coverage": "partial"
@@ -513432,7 +513568,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "locator": "Residual obstruction"
         },
         "dependency_coverage": "partial"
@@ -517003,7 +517139,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "The exponent of the minimally repaired primitive count"
         },
         "dependency_coverage": "partial"
@@ -517018,7 +517154,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "A reverse transfer by repairing only the target"
         },
         "dependency_coverage": "partial"
@@ -546897,7 +547033,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
           "locator": "thm:main"
         },
         "dependency_coverage": "complete"
@@ -546912,7 +547048,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
           "locator": "cor:law"
         },
         "dependency_coverage": "complete"
@@ -546926,7 +547062,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
           "locator": "Section 5, final paragraph"
         },
         "dependency_coverage": "complete"
@@ -546941,7 +547077,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
           "locator": "prop:cost"
         },
         "dependency_coverage": "complete"
@@ -627875,7 +628011,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -627890,7 +628026,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -627904,8 +628040,130 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "locator": "Unrestricted ratios from six onwards"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR",
+        "premises": [
+          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
+          "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+          "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
+          "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+        ],
+        "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
+          "locator": "thm:four"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
+        "premises": [
+          "ARITH-POWERFUL-MS-ORDER-FOUR",
+          "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
+          "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
+        ],
+        "conclusion": "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
+          "locator": "cor:sharp"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+        "premises": [
+          "ARITH-POWERFUL-MS-ORDER-FOUR"
+        ],
+        "conclusion": "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
+          "locator": "Fourth moments and lower orders"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT",
+        "premises": [
+          "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+          "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+          "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY"
+        ],
+        "conclusion": "ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
+          "locator": "Distinct quotients and the remaining mixed case"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
+        "premises": [
+          "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE"
+        ],
+        "conclusion": "ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
+          "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
+          "locator": "The first correction and the four-full event"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS939-FOUR-FULL-QUOTIENT-MASS",
+        "premises": [
+          "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+          "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "ARITH-ERDOS939-FOUR-FULL-QUOTIENT-MASS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
+          "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
+          "locator": "The first correction and the four-full event"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "VIA-STRICT-ABC-GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT",
+        "premises": [
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "locator": "The unrestricted small-budget obligation"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "VIA-STRICT-ABC-GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
+        "premises": [
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
+          "locator": "A reverse transfer by repairing only the target, equation (MRG)"
         },
         "dependency_coverage": "complete"
       }
@@ -678697,7 +678955,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ABC-BBLT-LAMBDA-COUNT",
-                "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+                "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+                "ARITH-POWERFUL-MS-ORDER-FOUR"
               ]
             },
             {
@@ -678707,6 +678966,14 @@
               "nodes": [
                 "EXT-ABC-BBLT-LAMBDA-COUNT",
                 "ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR"
+              ]
+            },
+            {
+              "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+              "locator": "Fourth moments and lower orders",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POWERFUL-TRIPLES-FROM-FOUR"
               ]
             }
           ],
@@ -723984,7 +724251,8 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
-                "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+                "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+                "ARITH-POWERFUL-MS-ORDER-FOUR"
               ]
             },
             {
@@ -742120,7 +742388,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/README.md",
-          "sha256": "1aa0cf46b801c82acc5422f89a7d2e1e094a66f7a2a7d70a95da13c4d7413012",
+          "sha256": "50c4da31fa8db5090e52af611dd180c0c9d66c1d7690d707b52b6d3b1fc91ef0",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -742130,13 +742398,15 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
+          "sha256": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
           "claims": [
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
             "ARITH-POWERFUL-MS-LARGE-DEFICIENCY-EXPANSION",
             "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
-            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+            "ARITH-POWERFUL-MS-ORDER-FOUR",
+            "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
@@ -742148,7 +742418,7 @@
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 82,
+              "line": 87,
               "title": "thm:main",
               "nodes": [
                 "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION"
@@ -742158,7 +742428,7 @@
             {
               "locator": "cor:law",
               "kind": "corollary",
-              "line": 116,
+              "line": 121,
               "title": "cor:law",
               "nodes": [
                 "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW"
@@ -742168,7 +742438,7 @@
             {
               "locator": "prop:cost",
               "kind": "proposition",
-              "line": 177,
+              "line": 182,
               "title": "prop:cost",
               "nodes": [
                 "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
@@ -742178,20 +742448,40 @@
             {
               "locator": "lem:single",
               "kind": "lemma",
-              "line": 307,
+              "line": 312,
               "title": "lem:single",
               "nodes": [
                 "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
               ],
               "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "thm:four",
+              "kind": "theorem",
+              "line": 475,
+              "title": "thm:four",
+              "nodes": [
+                "ARITH-POWERFUL-MS-ORDER-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:sharp",
+              "kind": "corollary",
+              "line": 621,
+              "title": "cor:sharp",
+              "nodes": [
+                "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "manuscript",
-          "explanation": "Theorem 1.1 uses exact repair costs and the external logarithmic radical bound. Section 6 also gives a cumulative-count route."
+          "explanation": "Theorems 1.1 and 6.1 combine the external log inequality with exact minimum gcd valuations. Section 6 proves its fourth-moment estimate directly. Section 7 normalizes the second term. Section 8 uses the cumulative count."
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/metadata.json",
-          "sha256": "c48acb968947aa934c708c47fb37aa93c5be6bef6294a3ec1fbd9a1652bb8341",
+          "sha256": "ad883caf77b65d7111b801d332c98e63e2bf82c50f01e18e91480a45033c244f",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -742201,13 +742491,15 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/paper.pdf",
-          "sha256": "5f6377b08455552abce408714d0ae82d585eaf3fdd73f09ae57a0218df8578c9",
+          "sha256": "ba159d0e866b4584ac68f903f0ddde254da886a0bfa7b1c5a536151bcf9591e0",
           "claims": [
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
             "ARITH-POWERFUL-MS-LARGE-DEFICIENCY-EXPANSION",
             "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
-            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+            "ARITH-POWERFUL-MS-ORDER-FOUR",
+            "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE"
           ],
           "dependencies": [],
           "gaps": [],
@@ -742217,7 +742509,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/verification.json",
-          "sha256": "09dfa52e1964a84a4d6ddf214d62b44da387013943e7ed0d1da823e73a8e965e",
+          "sha256": "4b9b9884daecb9ba663f451b14e44a746ed26bc8d9f66b21187067dcc88145c6",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -744722,7 +745014,7 @@
         },
         {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "aecb6deae3cba22fb7e68789c4db81534d888c08cece57e81528da7ff3089063",
+          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
           "claims": [
             "ARITH-ABC-CARELLA-V3-EULER-FACTOR-ERROR",
             "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
@@ -763498,9 +763790,9 @@
         },
         {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "09e201d1367988a2fd21c2e7a8196b7e45bd714cdc882f0d878b8f3ca6724558",
+          "sha256": "c33c822cf3648238d27c405267fe78debe24a75b82edf3123ecbd328e3447d5a",
           "role": "proof",
-          "explanation": "Gcd division with required prime support, one-third endpoint exclusion, and a matching explicit family.",
+          "explanation": "Exact minimum gcd, the valuation-one and fourth-moment estimates, counts of distinct quotients and the target-only repair sector.",
           "claims": [
             "ARITH-POWERFUL-TRIPLES-SHARP-ALL-COMMON-DIVISORS",
             "ARITH-POWERFUL-COMMON-DIVISOR-WITH-REQUIRED-PRIMES",
@@ -763544,7 +763836,9 @@
             "ARITH-ABC-MINIMAL-REPAIR-THREE-SUPPORT-OCCURRENCE-EQUIVALENCE",
             "ARITH-ABC-MINIMAL-REPAIR-TARGET-RADICAL-WEIGHTED-TAIL",
             "ARITH-POWERFUL-TRIPLES-UNRESTRICTED-RATIOS",
-            "ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR"
+            "ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR",
+            "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+            "ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT"
           ],
           "dependencies": [
             "EXT-ABC-DE-BRUIJN-TRIVIAL-COUNT",
@@ -763588,10 +763882,13 @@
             "EXT-ABC-BBLT-LAMBDA-COUNT",
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
-            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
+            "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+            "ARITH-POWERFUL-MS-ORDER-FOUR",
+            "GAP-ARITH-ABC-CONJECTURE"
           ],
           "gaps": [
-            "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING"
+            "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
+            "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING"
           ],
           "statements": [
             {
@@ -763619,21 +763916,40 @@
                 "ARITH-POWERFUL-TRIPLES-UNRESTRICTED-RATIOS",
                 "ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR"
               ]
+            },
+            {
+              "locator": "Fourth moments and lower orders",
+              "nodes": [
+                "ARITH-POWERFUL-TRIPLES-FROM-FOUR"
+              ]
+            },
+            {
+              "locator": "Distinct quotients and the remaining mixed case",
+              "nodes": [
+                "ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT",
+                "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING"
+              ]
             }
           ]
         },
         {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "c269239df6fb99e61c2694cf1305f4d43bc9cecdbde61138efea8b2fca176526",
+          "sha256": "13c7b509c01d2f8f23951d78ae6e3f5742a4680da91bbd02bdec1c7856b15ef9",
           "role": "proof",
           "claims": [
             "ARITH-POWERFUL-PRIMITIVE-QUOTIENT-LIMIT-LAW",
-            "ARITH-POWERFUL-PRIMITIVE-QUOTIENT-UNIFORM-TAIL"
+            "ARITH-POWERFUL-PRIMITIVE-QUOTIENT-UNIFORM-TAIL",
+            "ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
+            "ARITH-ERDOS939-FOUR-FULL-QUOTIENT-MASS"
           ],
           "dependencies": [
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
-            "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW"
+            "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
+            "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
+            "ARITH-POWERFUL-TRIPLES-FROM-FOUR",
+            "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+            "GAP-ARITH-ABC-CONJECTURE"
           ],
           "gaps": [],
           "statements": [
@@ -763648,9 +763964,16 @@
               "nodes": [
                 "ARITH-POWERFUL-PRIMITIVE-QUOTIENT-UNIFORM-TAIL"
               ]
+            },
+            {
+              "locator": "The first correction and the four-full event",
+              "nodes": [
+                "ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
+                "ARITH-ERDOS939-FOUR-FULL-QUOTIENT-MASS"
+              ]
             }
           ],
-          "explanation": "Applies the absolute-sum expansion at arbitrary order ratios and the exact repair tail."
+          "explanation": "Absolute summation, the normalized first correction and the finite set of primitive four-full quotients."
         },
         {
           "path": "arithmetic/PRESCRIBED_PRIME_BINARY_VARIANCE.md",
@@ -1026205,6 +1026528,48 @@
           "proof_locator": "proof of cor:generic beginning at ../unpublished/elliptic-factorial-moments/main.tex:550",
           "routes": [
             "DERIVE-EIT-VI-ELLIPTIC-GENERIC-COMPLEX-SHAPES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "locator": "proof of thm:four; reference lem:single at line 599",
+          "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
+          "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "dependency": "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+          "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "reference": "lem:single",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:508",
+          "routes": [
+            "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "locator": "proof of thm:four; reference prop:cost at line 509",
+          "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
+          "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+          "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "reference": "prop:cost",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:508",
+          "routes": [
+            "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "locator": "proof of thm:four; reference prop:cost at line 592",
+          "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
+          "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+          "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "reference": "prop:cost",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:508",
+          "routes": [
+            "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
           ]
         }
       ],

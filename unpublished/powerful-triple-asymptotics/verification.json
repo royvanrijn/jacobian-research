@@ -1,12 +1,15 @@
 {
   "date": "2026-12-13",
-  "proof_status": "Internal written proof for all fixed orders at least six using the external log radical inequality. No comparability assumption. The separate cumulative-count route requires M>=39(J+1) and M>=2(J+1)^2.",
+  "proof_status": "Internal written proof from the external logarithmic radical bound. Sharp exponent from order four, positive main term except possibly for permutations of (4,4,M) with M>4. Exact total variation asymptotic where two terms are available. Two terms and the exact rate for all orders at least six.",
   "internal_checks": [
     "Checked exact compulsory and optional valuations including a tie for the largest order. Checked the costs on the two other entries at valuation one, at larger deficient valuations and at nondeficient valuations.",
     "Checked the determinant divisibility by n_3, distinct primitive slopes, all three upper count exponents and the subsequence argument for a uniform negative margin. For M=6,7 the high entry uses 6e+30>=6M for e>=2. For M=8 the endpoint comparison is non-strict and sigma is chosen strictly above it.",
     "Checked the product-power induction, cancellation by interpolation, uniform coprimality loss, tail convolution, alternating signs and U<1. With k=J+1 and M>=2k^2, (1-1/k)(1+1/(2k))^2<1.",
-    "Checked absolute summation before normalization and the common height tail. Checked that (6,6,100) permits J=1 by both methods. In Section 6 the strict budget is used with a fixed excess before taking its limit, and the elementary bound is used at and above two.",
-    "Built the declared source using latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and inspected the seven pages."
+    "Checked absolute summation before normalization and the common height tail. Checked that (6,6,100) permits J=1 by both methods. In Section 8 the strict budget is used with a fixed excess before taking its limit, and the elementary bound is used at and above two.",
+    "Checked the exact-valuation factorization, the zero difference and the two divisor bounds for nonzero differences. Checked the 4,4,2 and 3,3,3 moment inequalities, the order-dependent margins, the b=1 endpoint and the support restriction at equality.",
+    "At J=1 and M>=6 the induction uses (1+1/M)^2<=49/36<3/2 and the convolution uses (1+2/M)^2/2<=8/9<1. The third moment at three sixes gives b=5/4 and error exponent 2/15<1/7. For m>=6 and M>=7 the gain M(b-1)>=M/6 exceeds one.",
+    "Checked the l1 normalization and the lower bound on the ratio of Euler factors at the two poles. The positive total variation constant requires two terms.",
+    "Built the declared source using latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and inspected the nine pages."
   ],
   "source_checks": [
     {
@@ -21,8 +24,8 @@
     },
     {
       "citation": "Bernert, Browning, Lichtman and Teräväinen, Bounds on the exceptional set in the abc conjecture, arXiv:2410.12234v2",
-      "locator": "Propositions 1.1 and 4.1, Theorem 1.2 and Sections 4–5",
-      "scope": "Section 3 proves the special geometry estimate directly by slope spacing. Section 6 separately uses the (23 lambda+3)/40 bound only at fixed 0<lambda<=2. Theorem 1.3 does not cover the necessary budgets."
+      "locator": "Propositions 1.1, 3.1 and 4.1, Theorem 1.2 and Sections 4–5",
+      "scope": "Section 3 proves the special geometry estimate directly by slope spacing. Section 6 adapts the proof of Proposition 3.1 to exact valuation factors with selected moments. Section 8 separately uses the (23 lambda+3)/40 bound only at fixed 0<lambda<=2. Theorem 1.3 does not cover the necessary budgets."
     },
     {
       "citation": "OpenAI, The abc conjecture, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1",
@@ -31,8 +34,8 @@
     }
   ],
   "edition_sha256": {
-    "main.tex": "21e77e51ddd7008ccbaafccb92a361c89cd401faccbf72e9ea853e02a17ed0f7",
-    "paper.pdf": "5f6377b08455552abce408714d0ae82d585eaf3fdd73f09ae57a0218df8578c9"
+    "main.tex": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
+    "paper.pdf": "ba159d0e866b4584ac68f903f0ddde254da886a0bfa7b1c5a536151bcf9591e0"
   },
   "pdf_only_internal_review": {
     "status": "unperformed",

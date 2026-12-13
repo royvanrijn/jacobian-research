@@ -62,3 +62,40 @@ coefficient sums since \(1/(M+j)>\sigma\). With \(J=0\) and
        \ll_{\boldsymbol s} Y^{-\delta}
 \]
 uniformly for all sufficiently large \(X\) and \(Y\ge1\).
+
+## The first correction and the four-full event
+
+Use also the [lower-order ranges](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#fourth-moments-and-lower-orders).
+For every admissible two-term expansion write \(\Delta=1/(M(M+1))\).
+[Corollary 7.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=8)
+gives
+\[
+ \|\mathbb P_X-\mathbb P_\infty\|_{\rm TV}
+ \sim \tfrac12\|\mu_1/C_0-C_1\mu_0/C_0^2\|_1 X^{-\Delta}.
+\]
+The coefficient is strictly positive. Uniformly under omission of primes
+from the Euler products, \(|\mu_1(q)|/\mu_0(q)\gg_{M,\varepsilon}
+w^{\Delta-\varepsilon}\), so the two measures cannot be proportional.
+This includes all orders at least six, giving \(\Delta=1/42\) for
+\((6,6,6)\) and \(\Delta=1/10100\) for \((6,6,100)\).
+
+For \((4,4,4)\), let \(E\) mean that the quotient after gcd division
+is still four-full, equivalently \(D(q)=1\). This set of primitive
+quotients is finite because \(\operatorname{rad}(uvw)\le w^{3/4}\)
+and strict subunit radical budgets give only finitely many exceptions.
+For each such quotient the allowed multipliers are exactly the four-full
+integers, since every prime misses at least two quotient entries.
+Hence the exact numerator of the probability is
+\(\sum_{q\in E} B_4(X/w;1)\), in the notation of Lemma 4.1.
+Using that lemma and Theorem 6.1 gives
+\[
+ \mathbb P_X(E)=
+ \frac{b_0(1)}{C_{(4,4,4),0}}\sum_{q\in E}w^{-1/4}
+ + O_\varepsilon(X^{-1/84+\varepsilon}).
+\]
+The limit is positive if and only if the
+[existence question in Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md)
+has a positive answer. By contrast the probability that the original
+triple has gcd one is \(O(X^{-1/4})\), since its numerator is bounded
+by \(|E|\). The unrestricted leading term already receives a positive
+contribution from \(1+1=2\), which lies outside \(E\).

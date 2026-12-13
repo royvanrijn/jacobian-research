@@ -23,16 +23,17 @@
 \begin{document}
 \begin{abstract}
 We count ordered positive triples \(a+b=c\le X\) with prescribed fullness
-orders and arbitrary common divisor. For any three fixed orders at least
-six we prove an asymptotic formula with positive leading term of order
-\(X^{1/M}\), where \(M\) is the largest order. The orders need not be
-comparable. For \(J\ge1\) and \(M\ge\max\{8(J+1),2(J+1)^2\}\) we obtain
-strictly alternating terms through \(X^{1/(M+J)}\) with error
-\(O_\varepsilon(X^{1/(M+J+1)+\varepsilon})\) at fixed orders and truncation.
-The expansion holds in \(\ell^1\) over primitive quotients and gives a
-limiting law with a power saving in total variation. The proof combines
-the \(abc\) theorem with a count of the primes occurring exactly once
-and the minimum common divisor needed to restore fullness.
+orders and arbitrary common divisor. For fixed orders at least four
+the count is \(X^{1/M+o(1)}\), where \(M\) is the largest order.
+Except possibly for permutations of \((4,4,M)\) with \(M>4\),
+we obtain a positive main term with a power-saving error.
+At orders at least six we obtain a negative second term of order \(X^{1/(M+1)}\).
+We give strictly alternating lower-order terms under explicit
+truncation conditions. The expansion holds in \(\ell^1\) over
+primitive quotients. Whenever two terms are available, the second
+determines the exact rate of convergence in total variation.
+We use the \(abc\) theorem, the cost of restoring fullness and
+fourth moments on selected entries.
 \end{abstract}
 \maketitle
 
@@ -78,6 +79,10 @@ equation with few primitive solutions. The important asymmetry is that
 a prime deficient in either of the two entries outside a chosen
 maximum-order entry costs a full \(M\) powers in the common divisor.
 We combine these observations in Section~\ref{sec:cost}.
+Theorem~\ref{thm:main} gives the expansion from order six.
+Theorem~\ref{thm:four} reaches order four and gives two terms
+for every triple of orders at least six by a fourth-moment argument, and Corollary~\ref{cor:sharp} shows that the first
+correction survives normalization.
 
 \begin{theorem}\label{thm:main}
 Let \(m\ge6\). Take \(J=0\), or an integer \(J\ge1\) satisfying
@@ -305,7 +310,8 @@ define \(G(t;P)\) by
 \end{equation}
 
 \begin{lemma}\label{lem:single}
-If \(M\ge2(J+1)^2\) and \(1/(M+J+1)<\sigma<1/(M+J)\), then uniformly
+Suppose \(M\ge2(J+1)^2\) or \(J=1,\ M\ge6\).
+If \(1/(M+J+1)<\sigma<1/(M+J)\), then uniformly
 for squarefree \(P\) and \(U>0\),
 \begin{align}
  B_M(U;P)&=\sum_{j=0}^J b_j(P)U^{1/a_j}
@@ -457,6 +463,192 @@ The same expansion applies on any fixed nonempty set of quotients by
 restricting the sum in \eqref{eq:main}. For instance, when \(M>20\)
 the set \(D(q)>w^{20/M}\) contains \(1+1=2\), so all its scalar
 coefficients are nonzero.
+
+\section{Fourth moments and the second term}\label{sec:four}
+
+At lower orders the cost of restoring fullness can be too small for
+the preceding count. We use a fourth moment on precisely the two
+entries whose deficient primes cost \(M\) each. A different choice
+of moments treats equal orders four and six. This also improves the
+truncation range at higher orders.
+
+\begin{theorem}\label{thm:four}
+For fixed orders \(s_i\ge4\),
+\[
+ X^{1/M}\ll_{\sord} A_{\sord}(X)\ll_{\sord,\eps} X^{1/M+\eps}.
+\]
+Define \(b\) by the following table, allowing permutations.
+\[
+\begin{array}{c|c}
+ \text{orders}& b\\ \hline
+ (6,6,6)&5/4\\
+ m\ge5,\ \sord\ne(6,6,6) & 1+(m-4)/(2m)\\
+ \text{exactly one order four} &41/40\\
+ (4,4,4)&21/20\\
+ (4,4,M),\ M>4&1
+\end{array}
+\]
+For every \(\sigma>1/(Mb)\), the tail estimate \eqref{eq:cost}
+holds. If \(b>1\), there is a positive leading term as in
+\eqref{eq:main} and \eqref{eq:scalar} with \(J=0\) and error
+\(O_{\sord,\eps}(X^{\tau+\eps})\), where
+\(\tau=\max\{1/(M+1),1/(Mb)\}<1/M\).
+The quotient law has the same uniform power tail as in
+Corollary~\ref{cor:law}, with total-variation error
+\(O_{\sord,\eps}(X^{\tau-1/M+\eps})\).
+For \(J\ge1\), assume \(M(b-1)>J\) and either \(J=1,\ M\ge6\)
+or \(M\ge2(J+1)^2\). The expansions \eqref{eq:main} and \eqref{eq:scalar}
+hold with error \(O_{\sord,J,\eps}(X^{\tau_J+\eps})\), where
+\[
+ \tau_J=\max\{1/(M+J+1),1/(Mb)\}<1/(M+J).
+\]
+In particular \(J=1\) is admissible whenever \(m\ge6\).
+\end{theorem}
+
+\begin{proof}
+Use the limiting boxes of Proposition~\ref{prop:cost}. Further
+subdivide dyadically on each entry \(i\) by the products of primes
+that are deficient, nondeficient of positive valuation, or of exact
+valuation \(j\) for \(j\in\{4,5,s_i\}\), respectively. Denote the logarithmic
+limits by \(l_i,x_i,f_{i,j}\), and put \(r_i=l_i+x_i\).
+Thus \(\sum_i r_i=\lambda\) and \(d\le 2\lambda/3\).
+Put \(x=\sum_{i\in L}x_i\). As \(R_h^M\le wZ_h\) and the other
+deficiencies cost \(M\) powers each,
+\begin{equation}\label{eq:lower-cost}
+ y\ge r_h+\sum_{i\in L}l_i=\lambda-x .
+\end{equation}
+
+For each \(i\) let \(F_i(\alpha)\) be the sum of
+\(\exp(2\pi\mathrm i\alpha n)\) over the possible distinct values
+of that entry in the box. We use the argument of
+\cite[Proposition~3.1]{BBLT} to obtain
+\begin{equation}\label{eq:moment}
+ \int_0^1 |F_i|^2\le Y^{r_i+o(1)},\qquad
+ \int_0^1 |F_i|^4\le Y^{3r_i-f_i+o(1)},\qquad
+ f_i=\max_{j\in\{4,5,s_i\}}f_{i,j}.
+\end{equation}
+The first bound follows by orthogonality and the fixed-radical
+count in Section~\ref{sec:cost}. Choose \(j\) attaining the maximum.
+Write each \(n=a z^j\) with \(z\) the product of primes of exact
+valuation \(j\). There are at most \(Y^{r_i-f_i+o(1)}\) possible
+\(a\), by their radical sizes. Apply Cauchy--Schwarz over \(a\)
+to one copy of \(|F_i|^2\) and integrate against the other.
+After the factor counting \(a\), we count
+\[
+ a(z^j-z'^j)=n_1-n_2.
+\]
+If \(n_1=n_2\), the choices of \(n_1\) and \(a z^j\) suffice.
+Otherwise \(a\) divides the nonzero difference, and the absolute
+gap of \(z,z'\) divides the resulting quotient. Each fixed gap
+gives at most one pair by strict monotonicity and the prescribed
+sign. The divisor bound thus gives \(Y^{2r_i+o(1)}\) solutions
+in both cases. This proves \eqref{eq:moment} without requiring
+the possible pairs \((a,z)\) to form a Cartesian product.
+
+Use H\"older with exponents \(4,4,2\), assigning \(2\) to \(h\).
+By additive orthogonality,
+\[
+ d\le \tfrac12\lambda+\tfrac14\sum_{i\in L}(r_i-f_i).
+\]
+The height bound gives \((s_i+1)x_i+l_i-f_{i,s_i}\le1\),
+since a nondeficient exponent other than \(s_i\) is at least \(s_i+1\).
+Consequently
+\begin{equation}\label{eq:momentgain}
+ d\le(\lambda+1)/2-\tfrac14\sum_{i\in L}s_i x_i,\qquad
+ y-d\ge(\lambda-1)/2+\tfrac14\sum_{i\in L}(s_i-4)x_i .
+\end{equation}
+Also \(y-d\ge\lambda/3-x\). For \(m\ge5\), combine these
+two bounds on \(y-d\) with weights \(4/m\) and \(1-4/m\).
+This gives
+\[
+ y-d\ge (m-4)\lambda/(3m)\ge (m-4)d/(2m).
+\]
+With exactly one order four, let \(x_*\le1/4\) be that entry's
+nondeficient mass. Then \(\sum_{i\in L}(s_i-4)x_i\ge x-x_*\),
+so weights \(4/5,1/5\) give \(y-d\ge\lambda/15-x_*/5
+\ge\lambda/60\ge d/40\). With two orders four,
+\eqref{eq:momentgain} already gives \(y\ge d\).
+
+For \((4,4,4)\), write \(l=\sum_i l_i\). Now \(Z=D^4\), so
+\(y=1/4+l\) and \(4\lambda-3l\le3\) by the three heights.
+On each entry interpolate the two moments in \eqref{eq:moment}
+by Cauchy--Schwarz to bound the third moment. H\"older with
+exponents \(3,3,3\) gives
+\[
+ d\le\tfrac23\lambda-\tfrac16\sum_i f_i
+   \le \frac{-\lambda+4l+3}{6},
+\]
+since \(\sum_i f_i\ge 5\lambda-4l-3\).
+Thus \(40(y-21d/20)\ge7\lambda+12l-11\ge0\), using
+\(\lambda\ge1\) and \(l\ge1/3\).
+
+For \((6,6,6)\), similarly \(y=1/6+l\) and
+\(\sum_i f_i\ge7\lambda-6l-3\). The same third-moment estimate
+gives \(d\le l+(1-\lambda)/2\), so
+\(y-d\ge1/6+(\lambda-1)/2\ge\lambda/6\ge d/4\).
+
+This proves \(y\ge bd\) in all cases. For \(m\ge6\) we have
+\(M(b-1)\ge M/6>1\) if \(M>6\), and \(M(b-1)=3/2\) if \(M=6\).
+Thus the final box summation in Proposition~\ref{prop:cost} gives
+\eqref{eq:cost}. For \(b>1\), repeat Section~\ref{sec:sum} with
+\(\sigma\) just above \(\tau\) when \(J=0\), or just above \(\tau_J\)
+for higher truncations. In either case \(\sigma\) can be chosen
+below the last retained exponent and above \(1/(Mb)\).
+
+For \(b=1\), use \(B_M(U;P)\ll_M U^{1/M}\) for \(U\ge1\),
+by Lemma~\ref{lem:single} at \(P=1,J=0\). For any
+\(\sigma>1/M\), this gives \(B_M(U;P)\ll_M U^\sigma\) for
+all \(U>0\). Equations \eqref{eq:fibres}, \eqref{eq:repair}
+and \eqref{eq:cost} at an intermediate exponent between \(1/M\)
+and \(\sigma\) give the asserted upper bound. The lower bound
+was given in the introduction.
+\end{proof}
+
+The remaining family for a positive leading constant is
+\((4,4,M)\), \(M>4\), up to permutation. The argument localizes
+any box limit with \(d=y\) to \(\lambda=1\), by
+\eqref{eq:momentgain}. On each order-four entry the height
+inequality must be tight, so primes outside valuations \(1,4,5\)
+have total logarithmic weight \(o(\log Y)\), even counting
+multiplicity. Indeed their valuation excess over the lower bounds
+\(1\) for deficient primes and \(5\) for exponents above four
+controls at least one sixth of their total multiplicity.
+Also \(f_{i,4}\ge f_{i,5}\) there. This does not establish
+convergence at the critical exponent.
+
+\section{The first correction to the quotient law}\label{sec:tv}
+
+\begin{corollary}\label{cor:sharp}
+Whenever the expansion with \(J=1\) above is available, there is
+a constant \(K_{\sord}>0\) such that
+\[
+ \|\mathbb P_X-\mathbb P_\infty\|_{\mathrm{TV}}
+ \sim K_{\sord} X^{-1/(M(M+1))}.
+\]
+\end{corollary}
+
+\begin{proof}
+Write \(C_j=C_{\sord,j}\), \(\Delta=1/M-1/(M+1)\).
+Taking \(\eps<1/(M+1)-\tau_1\) in the two-term expansion
+and dividing by its scalar sum gives convergence in \(\ell^1\),
+\[
+ X^\Delta(\mathbb P_X-\mathbb P_\infty)
+   \longrightarrow \frac{\mu_1}{C_0}-\frac{C_1\mu_0}{C_0^2}.
+\]
+The right side is nonzero. Indeed, for \(J=1\) the ratio
+\(|b_1(P)|/b_0(P)\) is bounded below by
+\(c_M\prod_{p\mid P}(1-p^{-M/(M+1)})\), with \(c_M>0\).
+This follows from \eqref{eq:b}, since the two absolutely
+convergent positive products defining the values of \(G\)
+are bounded above and away from zero uniformly under omission
+of any primes. The displayed product is
+\(\gg_{M,\eps}w^{-\eps}\) for \(P=P(q)\), as in \eqref{eq:repair}.
+The sum over \(f\) in \eqref{eq:mu} increases as the exponent
+decreases. Thus
+\(\lvert\mu_1(q)\rvert/\mu_0(q)\gg_{M,\eps}w^{\Delta-\eps}\),
+which is unbounded, for example along \(q=(1,w-1,w)\).
+Taking half the \(\ell^1\) norm of the limit gives \(K_{\sord}\).
+\end{proof}
 
 \section{Comparison with a cumulative radical count}
 

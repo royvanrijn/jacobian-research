@@ -63,6 +63,100 @@ losses in (GU3) and the coprimality factor in the single-integer error.
 The [full summation](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=6)
 then applies the triangle inequality before summing over \(q\).
 
+## Fourth moments and lower orders
+
+Let \(m=\min_i s_i\), \(M=\max_i s_i\). The
+[manuscript, Theorem 6.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=7)
+gives the sharp exponent \(A_{\boldsymbol s}(X)=X^{1/M+o(1)}\)
+for **all fixed orders at least four**, with arbitrary common divisor.
+The quotient \(1+1=2\) gives the lower bound. Use the
+following values of \(b\), allowing permutations.
+
+| Orders | \(b\) |
+| --- | --- |
+| Three sixes | \(5/4\) |
+| Minimum \(m\ge5\), except three sixes | \(1+(m-4)/(2m)\) |
+| Exactly one four | \(41/40\) |
+| Three fours | \(21/20\) |
+| Two fours and \(M>4\) | \(1\) |
+
+Indeed in the limiting boxes above, subdivide also by deficient and
+nondeficient radical sizes on each entry and by the products of primes
+of exact valuation four, five and \(s_i\). Let \(l_i,x_i\) be the deficient
+and nondeficient logarithmic masses, \(r_i=l_i+x_i\), and \(f_i\)
+the maximum of the exact-valuation masses. Write
+\(x=\sum_{i\in L}x_i\).
+The fourth moment of the exponential sum over distinct values of
+entry \(i\) is at most \(Y^{3r_i-f_i+o(1)}\).
+The proof in Section 6 adapts [BBLT Proposition 3.1](sources/bernert-browning-lichtman-teravainen-2410.12234v2.pdf#page=5)
+by bounding representations of nonzero differences of like powers
+after Cauchy–Schwarz. With fourth moments on \(L\) and a second
+moment on \(h\) we get
+\[
+ d\le\lambda/2+\tfrac14\sum_{i\in L}(r_i-f_i)
+ \le(\lambda+1)/2-\tfrac14\sum_{i\in L}s_i x_i,\qquad y\ge\lambda-x .
+\]
+Here \(f_i\ge(s_i+1)x_i+l_i-1\) by height. Thus
+\(y-d\ge(\lambda-1)/2+\tfrac14\sum_{i\in L}(s_i-4)x_i\).
+For \(m\ge5\), combining this with \(y-d\ge\lambda/3-x\)
+in the ratio \(4:(m-4)\) gives at least \((m-4)d/(2m)\).
+For a single four use weights \(4/5,1/5\) and its nondeficient
+mass bound \(1/4\) to obtain at least \(\lambda/15-1/20\ge d/40\).
+For the diagonal four, interpolation on
+all three entries instead gives \(6d\le-\lambda+4l+3\), where
+\(l=\sum l_i\ge(4\lambda-3)/3\) and \(y=1/4+l\).
+For the diagonal six the same interpolation gives
+\(d\le l+(1-\lambda)/2\), whence \(y-d\ge1/6+(\lambda-1)/2
+\ge d/4\). These give \(y\ge bd\) in the table.
+
+Consequently \(\sum_q(wZ)^{-\sigma}\) has a power tail in \(w\)
+for \(\sigma>1/(Mb)\). If \(b>1\), put
+\(\tau=\max(1/(M+1),1/(Mb))\). The leading term holds in
+absolute sum with error \(O_{\boldsymbol s,\varepsilon}(X^{\tau+\varepsilon})\),
+including
+\[
+ A_{(4,4,4)}(X)=C X^{1/4}+O_\varepsilon(X^{5/21+\varepsilon}),\qquad C>0 .
+\]
+For \(J\ge1\) with \(M(b-1)>J\) and either \(M\ge2(J+1)^2\)
+or \(J=1,\ M\ge6\), retain terms through \(J\) with error
+\(O_{\boldsymbol s,J,\varepsilon}(X^{\max(1/(M+J+1),1/(Mb))+\varepsilon})\).
+In particular **every fixed triple with minimum at least six has a
+negative second term**. For \(M\ge7\), \(M(b-1)\ge M/6>1\) in
+this range, and for three sixes the formula with \(c_0,c_1>0\) is
+\[
+ A_{(6,6,6)}(X)=c_0 X^{1/6}-c_1 X^{1/7}
+       + O_\varepsilon(X^{2/15+\varepsilon}).
+\]
+See also the
+[quotient law and #939](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md#the-first-correction-and-the-four-full-event).
+
+### Distinct quotients and the remaining mixed case
+
+Use \(b\) from the table. A quotient occurs by height
+\(X\) exactly when \(wZ(q)\le X\), since the minimum multiplier
+itself works. Therefore the number of distinct quotients satisfies
+\[
+ Q_{\boldsymbol s}(X)\le X^\sigma\sum_q(wZ)^{-\sigma}
+ \ll_{\boldsymbol s,\varepsilon} X^{1/(Mb)+\varepsilon}
+ \quad\bigl(\sigma=1/(Mb)+\varepsilon\bigr).
+\]
+For \(b>1\) this saves a power over the total, so the average number
+of triples per represented quotient grows at least as
+\(X^{(1-1/b)/M-\varepsilon}\) up to a constant.
+
+For permutations of \((4,4,M)\), \(M>4\), seek
+\(Q_{\boldsymbol s}(X)\ll X^{1/M-\eta}\) for some \(\eta>0\)
+depending on the orders. This is equivalent to convergence of the
+repair series at some \(0<\sigma<1/M\), by dyadic summation in
+\(wZ\) and the displayed inequality. A slightly larger exponent then
+gives a power tail since \(wZ\ge w\), hence a positive main term
+with a power saving by Section 5. The current proof gives only
+\(b=1\). By equality in the moment and height inequalities any
+limiting box with \(d=y\) has \(\lambda=1\) and both order-four
+entries supported on valuations \(1,4,5\) up to a factor \(Y^{o(1)}\).
+On each the valuation-four radical mass is at least the valuation-five
+mass. A strict saving in this residual case would suffice by compactness.
+
 ## Theorem. The sharp exponent with arbitrary common divisor
 
 For all sufficiently large fixed \(s\), the
@@ -264,6 +358,11 @@ fixed \(\sigma>0\), its allowed series satisfies
 \]
 This follows by comparing each local factor outside a
 finite set with \(p^{\epsilon/3}\), and using \(P\le w^3\).
+
+The single-integer argument holds also at \(J=1,\ M=6,7\).
+Indeed \((1+1/M)^2\le49/36<3/2\) and
+\((1+2/M)^2/2\le8/9<1\), as needed for the induction and
+convolution in Lemma 4.1 of the manuscript.
 
 Let \(B_M(Y;P)\) count \(M\)-full integers at most \(Y\)
 coprime to \(P\), and put \(a_i=M+i\) for \(0\le i\le J\).
@@ -2157,6 +2256,18 @@ The following two existence statements are equivalent.
    \tag{MRG}
   \]
 
+The numerical bound (MRG) follows directly from
+[strict radical finiteness](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
+Take \(\xi=1/12,\ \sigma=1/2,\ K=12\), for which the expression
+in the parameter condition is \(1/4<1/3\).
+For \(0<\lambda\le1/2\), the two upper caps imply
+\(\operatorname{rad}(abc)\le c^{(1+2\xi)\lambda}\le c^{7/12}<c^{2/3}\).
+Thus a single finite set of original primitive triples covers
+the sector, uniformly in the budget. Each determines one minimal
+repair for fixed \(M\), so the count is \(O(1)\). The reverse
+transfer below remains useful for approaches independent of the
+external radical inequality.
+
 For the reverse transfer to abc, the sector covers every
 strict exception except those with a letter whose radical is
 at most \(c^{(1/3-\xi/2)\lambda}\). Indeed a target above the
@@ -2179,7 +2290,7 @@ First take \(\xi\) small in terms of \(\delta_0\), then choose
 \(\sigma>0\) leaving a strict margin, and finally take \(K\)
 large enough for the required inequality.
 
-This places the remaining abc problem in a specific
+This places the small-budget estimate in a specific
 one-prescribed-order tail of the powerful-triple count.
 The [one-order weighted sector](#one-prescribed-fullness-order-and-captured-scaled-degrees)
 has an extra restriction on the unprescribed degree spectra.

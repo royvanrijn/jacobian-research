@@ -11803,6 +11803,14 @@ powerful-triple estimates are applicable.
 
 ## The unrestricted small-budget obligation
 
+The numerical target follows from [strict radical finiteness](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
+For all \(0<\lambda\le1/2\) a single finite set with
+\(\operatorname{rad}(abc)<c^{2/3}\) covers the primitive exceptions,
+giving \(N_\lambda(X)=O(1)\) uniformly and in particular the desired
+bound with \(\delta=1/6\). The [target-only repair count](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#a-reverse-transfer-by-repairing-only-the-target)
+is likewise bounded. The following questions concern proofs independent
+of the external logarithmic radical bound.
+
 In the simultaneous packet sector, a sufficient missing
 estimate is a fixed loss \(\sigma>0\) from
 \(n^{2(1/6-d)}\) in a joint affine cell count with all three
@@ -11828,7 +11836,7 @@ sector. When \(w>6d\), ordinary synchronized differencing
 cannot supply a second family at the same relative budget
 on the forced Latin cells.
 
-The remaining target is an absolute \(\delta>0\) and
+For this alternative route the target is an absolute \(\delta>0\) and
 \(N_\lambda(X)\ll_{\lambda,\varepsilon}
 X^{(1/3-\delta)\lambda+\varepsilon}\) for all sufficiently small
 fixed \(\lambda>0\). The least-target-repair equivalence retains

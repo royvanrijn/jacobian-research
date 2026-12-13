@@ -12,7 +12,15 @@ including two terms for \(M\ge16\). Corollary 1.2 gives the quotient law.
 Section 3 uses the [logarithmic radical inequality](../../research/arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
 It combines the [exact cost of the common divisor](../../research/arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#an-arbitrary-order-upper-bound-with-common-divisors)
 with elementary counts, including the valuation-one argument of
-Bernert, Browning, Lichtman and Teräväinen. Section 6 gives a shorter
+Bernert, Browning, Lichtman and Teräväinen. Section 6 uses fourth moments to
+prove the sharp exponent for every fixed triple of orders at least four.
+It gives a negative second term for all orders at least six, including
+\((6,6,6)\) with error \(O_\varepsilon(X^{2/15+\varepsilon})\).
+It gives a positive leading term with power saving except possibly for
+permutations of \((4,4,M)\), \(M>4\). Section 7 proves that whenever
+two terms are available the total variation distance is asymptotic to
+a positive constant times \(X^{-1/(M(M+1))}\).
+Section 8 gives a shorter
 argument using their Theorem 1.2 in a narrower range that includes
 \((6,6,100)\).
 
