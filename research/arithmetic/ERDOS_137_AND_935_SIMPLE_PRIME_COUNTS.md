@@ -297,3 +297,121 @@ Consequently the sum in (7) stays **bounded** as \(X\to\infty\) for each fixed \
 Combining (13) with the complementary comparison gives the eventual Ramanujan minimum. At the explicit level the [all-width proof](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#explicit-consequences-for-all-widths) works with \(T=\lfloor\sqrt{T_4(80000003)}\rfloor\), by taking \(\eta=1/25\) in (L) on square targets. Thus every powerful block of length at least three has \(M\le2T\), and the minimum is \(\pi_R(k)\) for \(k>\sqrt{2T}\). No exclusion of the remaining pairs follows.
 
 For comparison, [Prizmic's 13 December 2026 snapshot](https://zenodo.org/records/25134529) already gives Lean deductions for #935(i),(iii), #367(i) and #137 at each fixed width from the classical abc development. The inspected declarations are in `lean/openai_unconditional/MarkPort/`, especially `Unconditional935.lean`, `Erdos935Complete.lean`, `Erdos367All.lean` and `Erdos137.lean`. Its #137 theorem fixes \(k\) before asserting finiteness. We use our own written deductions from (L) and make no claim to a first solution or to a replay of that snapshot.
+
+## Two determinants for large square divisors
+
+Here is a fully explicit version of a portion of the polynomial-height range in
+[Venkat, Theorem 3.1](sources/venkat-ramanujan-primes-2611.00598v1.pdf#page=3).
+That theorem gives more asymptotically. We need numerical constants for an
+effective cutoff. We bound points close to \(M/x^2\), as in the
+[short-interval squarefree problem](sources/filaseta-trifonov-fractional-parts-1996.pdf).
+The proof below supplies the constants directly.
+
+**Claim.** Put \(\alpha=2/9+10^{-7}\). If \(\log M\ge10^{14}\) and
+\(M^\alpha\le k<\sqrt M\), then \(S_k(n)>k/4\). This estimate uses no
+\(abc\) hypothesis.
+
+The floor differences for \(\binom Mk\) give at least
+\(k\log(M/k)/\log M>k/2\) distinct prime factors. Discard primes through
+\(Z=2^{16}k\), fewer than \(k/1000\) by [Dusart (6.5)](sources/dusart-primes-1002.0442v1.pdf#page=9).
+For a remaining prime failing to be simple, there is an integer \(b\) with
+\(M-k<bp^2\le M\). For \(p\ge Y=256\sqrt{M/k}\) this costs at most
+\(k/2^{16}\) primes, since \(b\le k/2^{16}\) and distinct squares of
+integers above \(k\) are separated by more than \(k\).
+
+Partition the remaining primes into bands \(P\le p<2P\), starting at
+\(P=Z\) and doubling while \(P<Y\). Each band is split into at most
+\(256 M^{2/9}\) intervals of length at most \(H=P/(128 M^{2/9})\).
+In one such interval the integer pairs \((x,b)=(p,b)\) have distinct
+abscissae and
+\[
+ |b-f(x)|\le e=k/P^2,\qquad f(x)=M/x^2 .
+\]
+For \(r+1\) such points write \(V\) for the absolute Vandermonde
+product and \(\Delta_r\) for the determinant with columns
+\(1,x,\ldots,x^{r-1},b\). Replacing \(b\) by \(f\) gives a determinant
+of absolute value
+\[
+ V\frac{(r+1)M}{\xi^{r+2}},\qquad P\le\xi\le2P,
+\]
+by the mean value formula for divided differences (interpolate and
+apply Rolle's theorem \(r\) times). Replacement costs at most
+\(e\sum_i V_i\) by cofactor expansion, where \(V_i\) omits point \(i\).
+
+* If \(P\ge M^{1/3}\), every three points satisfy
+  \(|\Delta_2|\le3MH^3/P^4+3eH<1\), hence are collinear. Three
+  abscissae with pairwise spacing at least \(4096\) would give
+  \(3M/(16P^4)\le3e/4096^2\) after division by \(V\), impossible
+  since \(kP^2/M<2^{16}\). Taking the first, 4097th and 8193rd
+  abscissae if present bounds the count by 8192.
+* If \(P<M^{1/3}\), then \(kP^2/M<2^{-16}\), so even unit spacing
+  rules out three collinear points by the same comparison. Thus each
+  triple has \(1\le|\Delta_2|\le3MV/P^4+3eH\), implying
+  \(V\ge P^4/(6M)\). On four points
+  \[
+    |\Delta_3|\le4MH^6/P^5+4eH^3<1
+  \]
+  by \(P^3<M\) and \(kP<M^{2/3}\). If this determinant vanishes,
+  fix any point and sort its three distances as \(a\le b'\le c'\).
+  The triple with the two nearest neighbors has Vandermonde product
+  at most \(2ab'c'\). Hence \(ab'c'\ge P^4/(12M)\).
+  Dividing the four-point estimate for the replacement error by \(V\)
+  now gives
+  \[
+      M/(8P^5)\le 48 kM/P^6,
+  \]
+  contradicting \(P\ge2^{16}k\). There are at most three points.
+
+There are at most \(2\log M\) bands. The total loss in them is at most
+\(2^{22} M^{2/9}\log M<k/1000\), since for \(L=\log M\ge10^{14}\)
+we have \(10^{-7}L>\log(1000\cdot2^{22}L)\) by evaluation at the
+endpoint and monotonicity of the difference. This proves the claim.
+
+## A sharper explicit cutoff in every width
+
+Put \(\eta=64000/406589\), \(J=T_4(20329453)\) and \(U=4J^{1/6}\).
+Then **every powerful block of width at least three has \(M\le U\)**.
+Moreover for **every integer \(k>\sqrt U\)** the minimum of \(S_k(n)\)
+over \(n\ge0\) equals \(\pi_R(k)\).
+
+Suppose \(M>U\), so \(\log M>10^{14}\).
+For \(M\le k^2\) use the [complementary comparison](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-complementary-range-and-the-exact-minimum).
+For \(M>k^2,\ k\ge M^\alpha\) the determinant estimate applies.
+It remains to exclude \(S_k(n)=0\) at smaller widths, and even
+\(S_k(n)\le D(k)\) there when \(\log k\ge10^{12}\).
+
+If \(k=3,4\) and the product is powerful, every \(w(m)\) in the
+block divides 6. The first triple has center \(t>M/2\) and radical
+at most \(6^{3/2}t^{3/2}<t^{8/5}\), contradicting
+[(L)](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum)
+at \(\eta'=1/5\) for the sum \(1+(t^2-1)=t^2\).
+Indeed \(t^2>J^{1/3}>T_4(16000003)\), since
+\(T_3(20329453)>3T_3(16000003)\).
+
+Otherwise \(k\ge5\). Set \(q=\lfloor k/5\rfloor,\ S=S_k(n)\).
+By (2) some unmarked group with center \(t\) has
+\(F=\prod_{i=-2}^2 w(t+i)\le(256k)^{k/(q-S)}\) provided \(S<q\).
+If \(\log k<10^{12}\) and \(S=0\), this gives
+\(\log F\le9\log(256k)<0.1\log M\).
+Otherwise \(\log k\ge10^{12}\) and \(S\le D(k)\le0.51k/\log k\),
+so \(q>S\) and \(k/(q-S)\le5+10^{-8}\).
+Thus in either case
+\[
+ \log F\le (5+10^{-8})(\alpha\log M+\log256).
+\]
+On the other hand, the
+[five-entry substitution](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target)
+gives \(u=(t^3-3t)/2\ge t^3/4\) and
+\(\operatorname{rad}(u(u^2-1))<t^{9/2}\sqrt F\).
+Since \(t>M/2\), \(u^2>M^6/1024>J\).
+Applying (L) to \(1+(u^2-1)=u^2\) forces
+\[
+  \log F>(3-12\eta)\log t-8\log2.
+\]
+This contradicts the preceding bound, because
+\(3-12\eta-(5+10^{-8})\alpha>3\cdot10^{-6}\).
+For \(k>\sqrt U\), all \(M>k^2\) are now excluded from the minimum,
+as \(D(k)<k/4\) and \(\log k>10^{12}\). The complementary comparison
+supplies the minimum and its attainment. This strengthens the cutoff
+above while leaving a finite but inaccessible range beyond the
+[bounded exclusion](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-all-width-exclusion-through-ten-to-the-nineteenth).

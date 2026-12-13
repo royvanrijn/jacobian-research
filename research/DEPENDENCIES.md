@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18088 claim/source nodes, 14746 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 738; proved: 17275.
+The graph contains 18093 claim/source nodes, 14751 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 738; proved: 17280.
 
 The complete endpoint inventory contains 795 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8684,6 +8684,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The sharp arbitrary-gcd counting exponent holds from order four. A positive main term with power saving holds except possibly for two orders four and one larger order. The primitive four-full existence question remains open. All orders at least six admit two terms and an exact total variation rate.
 
+**Authored scope assessment:** Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -10485,6 +10487,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS367-935-SHARP-EXPONENT](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-UNIFORM-SIMPLE-PRIME-LOWER](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-BOUNDED-DEFICIENT-LENGTH](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS137-SIXTH-ROOT-CUTOFF](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-FOUR-LEVEL-CUTOFF](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS939-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
@@ -11139,7 +11145,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | WORK-QUADRATIC-GAUGE-NONPROPERNESS-2 | workflow | open | complete | Decide whether to release this companion note separately. | WORK-QUADRATIC-GAUGE-NONPROPERNESS-2 (open) |
 | GAP-ARITH-ERDOS365-FIXED-FIBER-CUBIC-COUNT | mathematical | proved / discharged | partial | For every squarefree d>=1, positive integer v and either sign, the number of positive integral solutions of d^3*u^2 +/- 1=v^2*e^3 is O(2^omega(v)*h_3(Q(sqrt(-/+d)))), with h_3=1 in the split case. In particular this is O_epsilon(d^(1/2+epsilon)*v^epsilon). | none in declared routes |
 | HYP-ARITH-MORDELL-RAMIFIED-CM-THREE-CONVERSE | mathematical | proved / discharged | partial | For every MCT16 curve E_R/Q, full 3-primary Selmer corank one implies analytic and rational rank one and finiteness of the entire Sha. This is the p=3, r=1 specialization of the accepted OpenAI all-prime Theorem 1.1. The former mathematical hypothesis is resolved by that external input. The legacy ID is retained for stable references. OA1--OA4 remain separate proof-review tasks; no completed proof audit or assurance upgrade is asserted. | none in declared routes |
-| GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE | mathematical | open | partial | Do there exist integers n>=0 and k>=3 such that the product of n+1 through n+k is powerful? A witness for #364 is a width-three witness. The all-width finiteness route still leaves the finite exclusion or a witness. | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open) |
+| GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE | mathematical | open | partial | Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open) |
 | GAP-ARITH-M12-DILATION-EVENTUAL-POSITIVITY | mathematical | open | partial | Use the unrestricted positive raw coordinate count R=R_[0,1] and admissible targets N congruent to 2 modulo 12. R(N)>0 for all sufficiently large admissible N with one threshold. This implies the positivity hypotheses of both dilation theorems at each fixed p, since N>=p^v_p(N). | GAP-ARITH-M12-NATURAL-LOWER (open) |
 | GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT | mathematical | open | partial | Independent joint route at width exponent 11/105: after removing the separately counted components, bound surviving candidates by O_epsilon(X^(6/25+epsilon)) in each box with all pair sums in (14/45,16/45). The second determinant cuts shared surfaces with a curve projection in b, a or c=ba. The remaining geometry consists of shared surfaces dominating all three blocks and positive-genus curves of lift degrees 12 through 21. | GAP-ERDOS-364-COUPLED-COLLISIONS (open) |
 | GAP-BINARY-GENERAL-SEMIGROUP-LEADING | mathematical | proved / discharged | partial | For every fixed evenL0, fixed abelian splitting subgroupsH1,H2, fixed residue filtersU,V and coprime bad-supported coefficientsA,B, the ordered numerical-value count is asymptotic to c1*c2*Gamma(N)*C_common*J_common(N)*N/[AB log^(2-rho1-rho2)N] uniformly on positive finite-density targets; zero-density targets have zero count. Includes the explicit primitiveGaussian formula, every fixed imaginaryquadraticorder with arbitrary conductor/ringclassgroup and primitive local VALUE Haar factors, and C12+C12 main12*c12^2*C_E*J_E*N/log^(3/2)N onN2mod12. Written proof uses the explicitly cited recent graph and fixed zero-free theorems after applicable source proof inspection; PartII7/8 is unnecessary. | none in declared routes |
@@ -11744,7 +11750,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5433 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5438 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

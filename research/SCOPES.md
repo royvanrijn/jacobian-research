@@ -61175,6 +61175,8 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The sharp arbitrary-gcd counting exponent holds from order four. A positive main term with power saving holds except possibly for two orders four and one larger order. The primitive four-full existence question remains open. All orders at least six admit two terms and an exact total variation rate.
 
+**Authored scope assessment:** Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
+
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
 [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](../unpublished/common-arithmetic-fibers/main.tex)
@@ -86355,6 +86357,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof using the exact external log inequality. The downstream mathematics is not formally verified.
 
+### ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19
+
+[A simple prime in every block through 10^19](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** For every 3<=k<=M<=10^19 the product of M-k+1 through M has a prime of exponent one. No abc input. In particular a center t for #364 must have t+1>10^19.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written incidence and binomial estimates with an exact internal GCC 13.3.0 replay. The scan visited 31531893728 values from 64 through 10^19. The total check shares the coefficient list. No independent review or formal verification.
+
+### ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES
+
+[An explicit polynomial range for simple primes](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** For M=n+k with log M>=10^14 and M^(2/9+10^-7)<=k<sqrt(M), more than k/4 primes occur exactly once in the block. The two determinant estimates need no abc input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by divided differences with separate three-point and four-point tests. No independent review.
+
+### ARITH-ERDOS137-SIXTH-ROOT-CUTOFF
+
+[Sharper all-width cutoff and Ramanujan minimum](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Set U=4 T_4(20329453)^(1/6), with T_0(x)=x and T_(i+1)=2^T_i. All powerful blocks of width at least three end by U. For every integer k>sqrt(U), the minimum number of simple primes over starts n>=0 is pi_R(k).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal application of the external log inequality. Only the imported inequality has kernel replay. The sixth-root bound uses the factorization in the five-entry test, with a different radical exponent.
+
+### ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS
+
+[Necessary radical multipliers for a primitive example in #364 or #939](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** A #364 example at center t has c=t^2, R=rad(t(t^2-1)) and c/R^(11/10)>14^(11/20)t^(7/20)>19070866. A primitive #939 example has c/rad(abc)^(11/10)>12541. Both c<T_4(12800003). These are necessary conditions. Neither required upper estimate nor nonexistence is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument using the Pell index parity, elementary descent and two bounded searches. The larger reported search for #364 is not used.
+
 ### ARITH-ERDOS137-FOUR-LEVEL-CUTOFF
 
 [Four-level cutoff for powerful blocks and the exact minimum](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
@@ -95424,7 +95482,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS** (verification; open): Externally audit the Cardano divisor and all full torsion descents overQ,K, positive-rank inference, direct disjoint-divisor Weil evaluations, two-step Galois filtration and all quadratic characters, all Qbar tangent directions and conic parametrization, the good-curve-reduction-at2 proof including specialization in characteristic2, and the exact four-equation chart equivalence. Internal exact checks pass; no global maximal-rank rational curve is constructed.
 - **GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT** (mathematical; open): Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences.
 - **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND** (verification; open): Check the written derivation of the maximum bound (1) through Vojta Appendix A and its imported nonvanishing estimates.
-- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Do there exist integers n>=0 and k>=3 such that the product of n+1 through n+k is powerful? A witness for #364 is a width-three witness. The all-width finiteness route still leaves the finite exclusion or a witness.
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).
 - **GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL** (mathematical; proved / discharged): Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.
 - **GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION** (mathematical; proved / discharged): For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.
 - **GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING** (mathematical; proved / discharged): Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.
@@ -95606,7 +95664,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION — verification; open.** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md)
 - **VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT — verification; open.** [Independently audit/replay the all-k2 positive first-deficit classification.](arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md)
 - **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND — verification; open.** [Check the separate written Vojta Appendix A derivation of the maximum bound. The numerical theorem already follows from the replayed log inequality.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
-- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Does any width k>=3 give a powerful consecutive product? The remaining range is M<=2 floor(sqrt(T_4(80000003))).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL — mathematical; proved / discharged.** Authored question: [Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION — mathematical; proved / discharged.** Authored question: [For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING — mathematical; proved / discharged.** Authored question: [Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)

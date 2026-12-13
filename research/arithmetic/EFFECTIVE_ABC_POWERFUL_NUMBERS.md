@@ -79,6 +79,203 @@ This is already a positive primitive sum. If \(t-1,t,t+1\) are powerful, \(R\le(
 
 For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md), the hypothesis is that the product in (2) is powerful. Any odd prime divides at most one term. When \(t\) is even the terms are pairwise coprime, so all three are powerful. When \(t\) is odd, one even neighbor has 2-adic valuation one and the other has valuation at least two. The middle term and the other even neighbor are powerful, and dividing the valuation-one neighbor by two makes it powerful. These conditions also suffice for the product to be powerful. In both parity cases the product itself gives \(R<t^{3/2}\), so **\(t^2\le B_4\)** here as well. A witness for #364 is a width-three witness for #137 with start \(n=t-2\). The converse for width three requires the odd-center alternative to be excluded, or the particular witness to satisfy individual powerfulness.
 
+## The all-width exclusion through ten to the nineteenth
+
+**Finite result.** For \(3\le k\le M\le10^{19}\), at least one prime
+occurs exactly once in the product of \(M-k+1,\ldots,M\). This combines
+a bounded exact enumeration with elementary estimates and Dusart's
+prime-count bounds. It uses no \(abc\) hypothesis.
+
+### A density test after one prime division
+
+Let \(\mathcal A\) consist of integers with no simple prime above 13,
+where simple means of valuation one. Put \(m=M-k+1\).
+First suppose that \(m\ge2^{26}\) and \(m>256 k^2\).
+The [finite checker](verify_erdos137_all_widths.cpp) supplies two facts.
+
+* No \(t\ge2^{26}\) with \(t+2\le10^{19}\) has
+  \(t,t+1,t+2\in\mathcal A\).
+* Within \([1,10^{19}]\) any set of members of \(\mathcal A\) with
+  minimum \(z\) and span at most \(\sqrt z/16\) has at most \(C=16\)
+  elements. The run actually gives 12 as an upper bound.
+
+For \(k\le17\) a powerful block would be wholly in \(\mathcal A\).
+For \(18\le k\le20\) only 17 and 19 can be simple above 13 in a
+member. Removing at most four positions leaves at least 14 entries in
+at most five runs, one of length at least three. Both cases contradict
+the first fact. This argument for \(k\le20\) only needs \(m\ge2^{26}\).
+
+For larger widths write \(h_p=\lceil k/p\rceil\) and let \(s\) count
+simple primes of the whole product. We have the general inequality
+\[
+  2k\le 2s+2C+\sum_{13<p<k}\big(h_p+\min(C,h_p)\big),              \tag{SD}
+\]
+summing over primes. To see it, remove at most \(s\) entries containing
+a simple prime at least \(k\). Such a prime can divide only one entry.
+Among the remaining entries let \(N_i\) count those with exactly \(i\)
+simple primes above 13. Then \(\sum iN_i\le\sum h_p\), and
+\(2(k-s)\le2N_0+N_1+\sum iN_i\). Clearly \(N_0\le C\).
+For each entry contributing to \(N_1\) divide by its unique such
+prime \(p\). The quotients for fixed \(p\) are distinct members of
+\(\mathcal A\) of span at most \((k-1)/p\), less than
+\(\sqrt{m/p}/16\) and hence less than \(\sqrt z/16\) for their
+actual minimum \(z\). This gives \(N_1\le\sum\min(C,h_p)\).
+The proof works at any height with a corresponding local bound \(C\).
+In particular it specifies the density estimate needed at larger heights.
+
+For every \(21\le k\le2\,000\,000\), the checker finds that \(2k\)
+minus the right side at \(s=0\) is at least 2. A prime enters the sum
+with cost 4 at \(k=p+1\). Subsequent increments at \(k=jp+1,\ j\ge2\)
+are \(1+\mathbf1_{j<C}\). This checks all widths in one sieve.
+
+### Complementary starts and widths
+
+If \(k\le511\) and \(m<2^{26}\), the checker sieves the largest
+simple prime of each integer up to \(2^{26}+511\). Multiples of each
+prime except its square multiples receive that prime's label. A
+nonzero sentinel on the other composites prevents mistaking a prime
+power for a prime. For each start and tested width \(k\), let \(p\)
+be the largest label in the block, or zero if none. If \(p\ge k\),
+all admissible widths from \(k\) to \(p\) at this start have that
+simple prime. Otherwise the checker tests primes \(q<k\) directly
+for one multiple and a quotient prime to \(q\). This handles 1,558
+residual blocks. For \(m\ge2^{26}\) these widths satisfy \(m>256k^2\).
+
+Now take \(k\ge512\). If \(M\le2k\), a prime in \((M/2,M]\)
+belongs to the block and occurs once. For \(512\le M<1200\) the
+primes 509, 997 and 1193 cover the range, and for \(M\ge1200\)
+[Dusart (6.5)](sources/dusart-primes-1002.0442v1.pdf#page=9)
+gives the assertion by subtraction.
+For \(2k\le M\le k^2\), the ratio \(\binom Mk/M^{\pi(k)}\)
+is increasing in \(M\), by factoring out \(M^k\) in the numerator.
+At \(2k\) it exceeds one since
+\[
+ 2^{2k}>(2k+1)(2k)^{\pi(k)} .
+\]
+For \(512\le k<4096\) the checker bounds the base-two logarithm
+of the right side above by the bit length of \(2k+1\) plus
+\(\pi(k)\lceil\log_2((2k)^8)\rceil/8\).
+For \(k\ge4096\), after taking natural logarithms and dividing by
+\(k\), Dusart gives an upper bound
+\(\log(2k+1)/k+(1+1.2762/\log k)(1+\log2/\log k)<1.26\),
+decreasing from the endpoint. Use also
+\(\binom{2k}k\ge2^{2k}/(2k+1)\).
+Since each prime power in the binomial coefficient is at most \(M\)
+by the factorial floor differences, there is a prime above \(k\),
+necessarily simple for \(M\le k^2\).
+
+For \(M>k^2\), \(\binom Mk\ge(M/k)^k>M^{k/2}\).
+As in [Venkat, proof of Theorem 3.1](sources/venkat-ramanujan-primes-2611.00598v1.pdf#page=3),
+at most \(\pi(Z)+\lfloor M/Z^2\rfloor\) prime divisors can be at
+most \(Z\ge k\) or divide the block nonsimply. Indeed each larger
+nonsimple prime has \(bp^2\) in the block, and for fixed \(b\)
+there is at most one by spacing. If \(k\ge2\,000\,000\), take
+\(Z=3k\). Dusart gives \(\pi(3k)<0.22k\) and
+\(M/(9k^2)\le10^{19}/(9k^2)<0.14k\).
+For smaller \(k\ge512\) and \(M\le257k^2\), take \(Z=2k\).
+The checker verifies \(\pi(2k)+64<k/2\) throughout.
+Otherwise \(m>256k^2\) and \(m\ge2^{26}\), as needed for (SD).
+This exhausts the domain.
+
+### Enumeration and replay
+
+Every member of \(\mathcal A\) has a unique form \(h r^2\) with
+\(h=d b^3,\ d\mid30030,\ b\) squarefree and coprime to 30030.
+Assign odd valuations at primes through 13 to \(d\) and odd valuations
+at larger primes to \(b\), leaving even nonnegative exponents. Conversely
+every such number belongs to \(\mathcal A\). Enumerate all \(h\) using
+\(b\le\lfloor(10^{19})^{1/3}\rfloor=2154434\).
+
+Split at squares \(u^2\) beginning with \(u=8\), taking
+\(v=u+\min(2^{\lfloor\log_2u\rfloor},2^{19})\) for the next root.
+On the job \([u^2,v^2)\), truncate at the height limit and use bins
+of length \(w=2^{\lfloor\log_2u\rfloor}/8\) in integer coordinates.
+Since \(v\le2^{1+\lfloor\log_2u\rfloor}\), for any first point \(z\)
+in the job we have \(w\ge\sqrt z/16\). Below 64 the span bound
+permits at most one point. Include an extra bin beyond the job,
+still capped at \(10^{19}\), so any qualifying set is contained in
+the first point's bin and the next. The same holds for triples
+starting at \(t\ge2^{26}\). The checker counts bins and scatters
+the exact values into the corresponding ranges of a single array,
+testing both successors of every possible triple start there.
+It uses integer-corrected square roots, wide products for \(hr^2\),
+and a checked 32-bit job size for offsets. The total excludes the
+overlap and must equal the separate sum of
+\(\lfloor\sqrt{10^{19}/h}\rfloor-\lfloor\sqrt{63/h}\rfloor\).
+This consistency check shares the coefficient list with the scan.
+
+Replay from the repository root with GCC 13.3.0 and OpenMP.
+
+~~~sh
+g++ -std=c++20 -O3 -Wall -Wextra -fopenmp research/arithmetic/verify_erdos137_all_widths.cpp -o /tmp/verify137
+OMP_NUM_THREADS=12 /tmp/verify137
+~~~
+
+~~~text
+widths 21..2000000 minimum_slack 2
+low_starts 67108863 residual_blocks 1558
+top 10000000000000000000 coefficients 6155735 jobs 6047 total 31531893728 expected 31531893728 maximum_pair_of_bins 12 consecutive_triples 0
+PASS
+~~~
+
+This is an internal finite computation. Together with the
+[two-determinant cutoff](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md#a-sharper-explicit-cutoff-in-every-width)
+it confines any witness to \(10^{19}<M\le4T_4(20329453)^{1/6}\).
+
+## Multiplier targets for the two primitive questions
+
+A restricted inequality \(c\le K\operatorname{rad}(abc)^{11/10}\)
+would suffice at the constants below. **Neither multiplier bound
+has been proved here.** The log theorem (L) has a very large height
+threshold and cannot be used at these constants. At \(\eta=1/4\)
+it does give \(c<T_4(12800003)\) in both cases since the radicals
+are strictly below \(c^{3/4}\).
+
+**Three consecutive powerful integers.** For a center \(t\), put
+\(c=t^2\) in (2). The plain radical bound gives \(K>t^{7/20}\),
+or about \(5.01\cdot10^7\) at \(t=10^{22}\). There is an extra
+factor from the [Pell kernels](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md#pell-descent-and-minimal-repair).
+Write \(t+i=b_i^3 a_i^2\) with \(b_i\) squarefree, and
+\(D=b_{-1}b_0b_1\). Then \(D\ge14\). Indeed \(4\mid t\).
+For \(t\equiv4\bmod8\) the odd outer kernels are 3 and 5 modulo 8,
+giving \(D\ge15\). Otherwise the outer product \(q\equiv7\bmod8\)
+is either at least 15 or equal to 7. In the latter case the fundamental
+Pell unit is \(8+3\sqrt7\) (test second coordinates 1 and 2).
+The trace \(t\) comes from an odd power, so \(v_2(t)=3\) by the
+odd Chebyshev expansion in the linked proof. Thus \(2\mid b_0\).
+Consequently
+\[
+ R\le\sqrt{(t^3-t)/D},\qquad K>14^{11/20}t^{7/20}.
+\]
+The all-width exclusion above forces \(t+1>10^{19}\), so even
+\(K\le19\,070\,866\) would suffice using only this local search.
+With a separate exclusion through \(t=10^{22}\), the sufficient
+constant rises to \(213\,978\,638\). We do not use that larger
+reported search as a premise.
+
+**Primitive four-full triples.** Here \(R^4\le abc\le c^3/4\).
+The [finite search](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#exhaustive-search-in-a-finite-height-range)
+gives \(c>10^{22}\), hence \(K>4^{11/40}10^{22\cdot7/40}\),
+approximately \(10364.93\). In fact \(abc/R^4\ge2\). Otherwise
+each term is a fourth power by primitivity, contrary to the descent
+below. Thus \(R^4\le c^3/8\) and
+\[
+ K>8^{11/40}10^{22\cdot7/40}>12541.
+\]
+A bound with \(K\le12541\) would therefore suffice.
+
+For the descent, suppose \(x^4+y^4=z^2\) with \(z\) least positive
+and \(x,y>0\). The pair is coprime and, modulo 4, one is even,
+say \(y\). Parametrize the primitive right triangle as
+\(x^2=r^2-s^2,\ y^2=2rs,\ z=r^2+s^2\), with \(r>s\) coprime
+and \(r\) odd by reduction modulo 4. Thus \(r=u^2,\ s=2v^2\).
+The primitive triangle \(x^2+(2v^2)^2=u^4\) similarly gives
+\(u^2=h^2+j^2,\ v^2=hj\) with \(h,j>0\) coprime. Both are squares,
+giving a new solution with right-hand square root \(u<z\).
+The parametrization used twice here follows by factoring the square
+of half the even leg into the coprime half-sum and half-difference
+of the hypotenuse and odd leg.
+
 ## Erdős #137 with growing width
 
 The closest precedent is [Granville, *On the scarcity of powerful binomial coefficients*](sources/granville-powerful-binomial-coefficients-1999.pdf), §3, Proposition 3 and (3), which extracts a three-term window and applies (2). Theorem 1 treats the binomial coefficient with \(3\le k\le M/2\), where \(M\) is the last entry. To transfer a simple prime from \(\binom{M}{k}\) directly to the unnormalized product it must exceed \(k\). Corollary 4(ii) supplies such a prime for all sufficiently large widths, since the product of the simple primes at least \(k\) grows exponentially with \(k\). The argument below quantifies the small-width part for the unnormalized product itself and gives two ways to cover the other widths.

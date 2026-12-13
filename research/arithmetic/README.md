@@ -1807,6 +1807,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The sharp logarithmic exponent for Erdős #367 and #935 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Uniform lower bound for the simple-prime product and count | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Only finitely many deficient blocks under the two tests | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| A simple prime in every block through 10^19 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| An explicit polynomial range for simple primes | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Sharper all-width cutoff and Ramanujan minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Necessary radical multipliers for a primitive example in #364 or #939 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Four-level cutoff for powerful blocks and the exact minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Uniform effective abc cutoff for primitive full triples | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Effective abc cutoff for primitive 4-full triples in Erdős #939 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
@@ -2445,6 +2449,7 @@ Scope limits:
 - At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 - The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.
 - The sharp arbitrary-gcd counting exponent holds from order four. A positive main term with power saving holds except possibly for two orders four and one larger order. The primitive four-full existence question remains open. All orders at least six admit two terms and an exact total variation rate.
+- Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
 Tracked obligations (computed states):
 
@@ -2616,7 +2621,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION
 - **verification / open:** [Independently audit/replay the all-k2 positive first-deficit classification.](POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT
 - **verification / open:** [Check the separate written Vojta Appendix A derivation of the maximum bound. The numerical theorem already follows from the replayed log inequality.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND
-- **mathematical / open:** [Does any width k>=3 give a powerful consecutive product? The remaining range is M<=2 floor(sqrt(T_4(80000003))).](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
+- **mathematical / open:** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
 - **mathematical / proved (discharged):** Authored question: [Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL
 - **mathematical / proved (discharged):** Authored question: [For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION
 - **mathematical / proved (discharged):** Authored question: [Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING
