@@ -3396,3 +3396,427 @@ Convexity passes the bound to the mixture. No representation
 uses two alternatives on the same sites. What is still
 missing is such a law, or just a witness for the required
 digit, on a specified exceptional path.
+
+## A prescribed boundary and the full free cube
+
+Throughout the rest of this note fix **one** positive \(N\)
+divisible by \(p^r\), \(p=257,\ r\ge17\), and one coarse
+target \(b\). No other boundary parameter will be used.
+Use the [polynomial width and signed-box comparison](#polynomial-widths-with-carries-in-the-old-start-coset)
+at this \(N\). At depth seventeen use the
+[protected seed](ERDOS_404_DEPTH16_UNIFORM.md#the-inherited-deletion-seed-and-the-next-step).
+At larger depths assume the earlier all-divisible covers with
+the specified inherited exclusions. Put
+\[
+  A=N-W,\qquad F=J(W-1)+r,\qquad q=p^{F-1},\qquad
+  G=\mathbb Z/(pq),\qquad w_j=(A+j)!/A!.
+\]
+For a signed mask \(v\) write \([v]=\sum_j v_j w_j\) in
+\(G\), keeping the original offsets even for later masks.
+
+Use the safe cut \(E\) within the first \(m=m_r\) positions.
+At depth seventeen take \(E=A+128p\). Put \(T=J(E)-J(A)\).
+There are \(L\) unprotected whole ordinary layers before \(E\).
+Use \(L=128\) at depth seventeen. In general \(pL>0.938m\).
+In each layer choose 145 available sites, 97 for free bits and
+48 for correction. The latter cover one digit by the
+[209-deletion theorem](ERDOS_404_PROJECTED_TERMINAL_ROWS.md).
+There are
+\[
+                    n=97L\ge0.34m\ge11000
+\]
+free bits. The entire cube \(\{0,1\}^n\) can be used.
+
+For each word \(x\) let \(U(x)\) be its free mask. Pay
+\(b\bmod p^T\) using only other sites before \(E\), in
+increasing order. Write \(A(x)\) for these corrections and
+\(P(x)=U(x)+A(x)\). Within each unprotected layer use a fixed
+table of one 48-site mask per required residue, including
+the empty mask if chosen for zero. The table can depend on
+all earlier choices, but its dependence on the current free
+bits is only through the needed residue. For precision, first
+partition the prefix backwards into the earlier covers at
+deep endpoints and the intervening ordinary layers. Choose
+the physical windows before paying any digits. No deep
+window can use an unprotected layer. Apply these covers
+forwards. Thus no earlier correction depends on later free
+bits. Subtracting the earlier sum and dividing by the next
+multiplier retains all carries.
+
+Let \(Y(x)\) be **any** legal mask on \([E,N)\) completing
+the coarse target. This includes payment from \(E\) to the
+old start and then one predecessor witness. Existence for
+each \(x\) follows from safety of \(E\), the interior covers
+and the earlier same-endpoint cover. We have
+\[
+       [P(x)]+[Y(x)]=b+qz(x),\qquad z(x)\in\mathbb F_p .
+\]
+Keep the canonical lift of \(b\) throughout. Let
+\(\mu_b\) be the law of \(z(x)\) for a uniform word, and
+\(C_b=\sum_z\mu_b(z)^2\). Write \(g,H_0\) for the signed-box
+precision and coefficient allowance. In particular
+\(g\le F-1,\ H_0\ge4\). The actual requests at \(E\)
+are distinct. All subsequent obstructions must hold for
+**every** such choice of tables and completions if one
+prescribed digit is missing.
+
+### Energy without extracting a smaller cube
+
+**Proposition (Sharp cube energy for arbitrary banks of matched predecessors).**
+For any nonempty \(B\subseteq\{0,1\}^n\) take the uniform
+law \(\lambda_B\) on the actual suffix values \([Y(x)]\),
+\(x\in B\). Put \(\alpha_k=\log_2\binom{2k}{k}\). For
+\(1\le k\le H_0\) and every \(0\le j\le F-g\),
+\[
+ \mathbb E_{v\equiv v_0\bmod p^j}
+               |\widehat\lambda_B(v)|^{2k}
+          \ \le\ |B|^{\alpha_k-2k}.
+\]
+The same bound holds for the prefix law. In particular a
+missing digit forces a class of at least \(2^{n-8}\)
+prefixes at one common full value. On this class the
+bound is at most \((\binom{2k}{k}/4^k)^{n-8}\), and the
+two transforms are conjugate up to the phase of the common
+value. All \(n\) coordinates are retained.
+
+Indeed the class average uses uniform frequencies in \(G\).
+Its expansion requires the two \(k\)-fold sums of suffix
+values to agree modulo \(p^{F-j}\). Hence the prefix sums
+agree at least modulo \(p^{\min(F-j,F-1)}\) by the matching
+equations. This forces equality of the physical prefix
+counts, in particular of all free-bit counts, by signed-box
+dissociation. Bound the surviving phases in absolute value.
+The number of possible ordered tuples is at most
+\(E_k(B)\), counting sums of \(k\) words equal as vectors
+in \(\mathbb Z^n\). By [Kovač, Corollary 2, equations
+(1.2)–(1.3)](https://arxiv.org/pdf/2206.01591v5#page=1),
+\(E_k(B)\le |B|^{\alpha_k}\). This sharp exponent applies
+to a subset of a binary cube. The preceding implication
+to integer counts is essential before using it on modular
+sums. Division by \(|B|^{2k}\) proves the estimate. The
+class assertion follows by pigeonholing the at most 256
+outputs. High moments on this class alone permit exact
+cancellation of prefix phases by suffix phases.
+
+## A four-mask test of the actual corrections
+
+Take four free words with
+\(x_1+x_2=x_3+x_4\) coordinatewise. At each bit choose
+independently one of the six balanced patterns with equal
+probability. For any object \(D\) evaluated on a word let
+\(\Delta D=D_1+D_2-D_3-D_4\). We will need the probability
+that the actual **correction masks** have specified integer
+counts under \(\Delta\), without imposing any digit conditions.
+
+**Proposition (Uniform four-mask concentration bound in a surviving layer).**
+At a fixed unprotected layer condition on the past of the
+four words. For any fixed integer vector \(v\), the chance
+that the layer correction difference equals \(v\) is at
+most \(21/40\) for any choice of the 97 free sites. They
+can be selected among any 145 survivors so that the bound
+is
+\[
+                      \rho=503/5000 .
+\]
+Choose a split minimizing the mass defined below.
+This choice uses only the surviving offsets and works
+simultaneously for all histories, all tables and all \(v\).
+Consequently any prescribed correction differences on
+\(\ell\) selected layers have probability at most
+\(\rho^\ell\) with this allocation.
+
+In local units the weights modulo \(p\) are
+\(u_j=j!\bmod p\) for offsets \(0\le j<p\).
+The four free residues satisfy one linear equation. At
+one bit the first three binary entries, doubled and
+centered at zero by subtracting one, are uniform on the
+three pairs of opposite vectors represented by
+\[
+               (1,1,1),\quad (1,-1,1),\quad(1,-1,-1).
+\]
+These vectors are a basis over \(\mathbb F_p\).
+By an invertible frequency change, the absolute Fourier
+coefficients of the first three free residues are therefore
+\[
+ \prod_{j\in I} f_j(a,b',c),\qquad
+ f_j=\frac{|\cos(2\pi a u_j/p)+\cos(2\pi b' u_j/p)
+                         +\cos(2\pi c u_j/p)|}{3}
+\]
+for the 97 free offsets \(I\). Fourier inversion bounds
+each atom by \(p^{-3}(1+R_I)\), with \(R_I\) the sum of
+these products off the origin.
+
+The four tables have images \(D_i\subseteq\{0,1\}^{48}\)
+of size \(p\), since distinct required residues use distinct
+masks. Each correction quadruple specifies at most one
+free residue triple given the histories. The number of
+quadruples with difference \(v\) is at most
+\[
+             \prod_{i=1}^4 E_2(D_i)^{1/4}
+                       \le p^{\log_2 6}.
+\]
+For the first inequality extract the coefficient at \(v\)
+in the product of two table sums and two conjugate table
+sums on the 48-dimensional torus, then apply Hölder.
+The second is the same theorem of Kovač for \(k=2\).
+Consequently the probability is at most
+\((1+R_I)p^{\log_2 6-3}\), with \(p^{\log_2 6-3}<1/10\).
+
+For each nonzero triple sort all 257 factors \(f_j\)
+in decreasing order. The product of the first 97 bounds
+the term for arbitrary \(I\). For selection, the expected
+product on a uniformly chosen 97-subset of the surviving
+145 is at most the 97th power of the mean of the largest
+145 factors. Indeed the normalized elementary symmetric
+mean is maximized at equal entries for fixed sum, as
+averaging two entries increases their product and leaves
+their sum fixed. Iterating on the largest and smallest
+entries converges to the mean. Sum **before** choosing
+\(I\), so one choice works for the entire Fourier bound.
+These are the two off-origin upper bounds from the
+[integer checker](verify_erdos404_balanced_prefix.py).
+
+| Bound | Numerator over \(2^{58}\) | Strict upper bound |
+|---|---:|---:|
+| Arbitrary 97 offsets | 1,215,102,538,820,691,062 | \(17/4\) |
+| Mean for selection from any 145 | 1,604,861,415,969,914 | \(56/10000\) |
+
+Run from the root with CPython 3.
+
+~~~sh
+python3 research/factorial/verify_erdos404_balanced_prefix.py
+~~~
+
+The checker enumerates triples up to signs and permutations,
+with multiplicities summing to \(257^3-1\). It encloses
+cosines by monotonicity on \([0,\pi]\), the bounds
+\(3.14159<\pi<3.14160\), and the alternating Taylor
+polynomials through degrees 18 and 20. The omitted terms
+decrease in magnitude at these orders. It rounds outwards
+to multiples of \(2^{-30}\), then rounds the nonnegative
+products or powers upwards at scale \(2^{58}\).
+It checks the exponent comparison with
+\(6^{1000}<2^{2585}\) and \(10^{1000}<257^{415}\).
+Finally iterate the conditional estimate in physical
+layer order. Only the table decisions must be causal.
+The matched suffix may depend on the entire free word.
+
+## One signed free change at the prescribed target
+
+**Theorem (A missing digit forces many different compensations of the same signed change).**
+Use the selected sites of the four-mask estimate. Suppose
+\(b+qz_*\) is missing among all legal masks, and fix any
+of the predecessor selectors above. There is one nonzero
+signed free word \(h\) and one \(z\ne z_*\) for which
+more than
+\[
+           \frac{(2^{-8}-2^{-19}-2^{-14})^2}{256\rho^L}             \tag{1}
+\]
+distinct suffix **values** \([Y(x)-Y(y)]\in G\) occur
+on pairs with \(x-y=h,\ z(x)=z(y)=z\). They are distinct
+even modulo \(p^g\). Each pair gives an exact signed
+factorial relation
+\[
+       [U(h)]+[A(x)-A(y)]+[Y(x)-Y(y)]=0\quad\text{in }G
+\]
+where \(U\) is extended linearly to signed words. Both the
+correction and the suffix differences must vary. In fact
+there are more than \(2^{0.63n-22}\) pairs at this same
+\(h,z\), with distinct first words and distinct second words.
+
+There is also a **common** set \(B_h\subset p^T G\), of
+size greater than \(2^{n/5}\), with the following restriction.
+For a signed mask \(D\) let
+\(\Sigma(D)=\{[D|_J]:J\text{ a subset of its sites}\}\),
+where restriction keeps the signs. For every pair above,
+\[
+ \left(\Sigma(A(x)-A(y))+\Sigma(Y(x)-Y(y))\right)
+   \cap\left(\{\pm q(z_*-z)\}-B_h\right)=\varnothing .       \tag{2}
+\]
+This exclusion also holds between the first word of
+**any** realizing pair and the second word of **any**
+other such pair. The two forbidden translates are disjoint,
+and the elements of \(B_h\) have distinct coarse labels. Thus the
+same forbidden set constrains even the union of all the
+signed suffix subsum sets. It is not permissible to add
+the suffix sets of different pairs.
+
+At depth seventeen the seed supplies the required covers.
+If a digit is missing under the stated exclusions, the
+following consequences hold. There are **more than \(2^{400}\)**
+distinct compensations, with **more than \(2^{2680}\)**
+common coarse requests each forbidding two fine values.
+The two families each have more than \(2^{7801}\)
+members, and the cross-pairs give more than \(2^{11038}\)
+distinct suffix differences avoiding the same translates.
+Off the diagonal of this array the entire free difference
+can vary outside the support of \(h\).
+For an arbitrary split into 97 and 48 sites, replacing
+\(\rho\) by \(21/40\) still gives more than \(2^{94}\)
+compensations. At growing depths the exponents in the
+selected construction are \(\Omega(m_r)\), conditional
+only on the earlier covers used for matching.
+
+**Resampling the common bits.**
+Use the four balanced words from the preceding proof.
+For \(h=x_1-x_3=x_4-x_2\), the coordinates are independent
+with probabilities \(1/6,2/3,1/6\) for \(1,0,-1\).
+Conditional on \(h\), the ordered pairs
+\((x_1,x_3)\) and \((x_4,x_2)\) are independent with the
+same law. In each pair the nonzero coordinates are fixed
+and the two words agree on the other coordinates, where
+their common bits are independent and fair. Let \((x,y)\)
+have this conditional pair law. Write
+\[
+ a_{h,z,v}=\Pr\bigl(z(x)=z(y)=z,\ [Y(x)-Y(y)]=v\mid h\bigr).
+\]
+If both pairs realize the same suffix difference \(v\),
+then \([\Delta Y]=0\). The free bits balance and all masks
+match \(b\) coarsely, so \([\Delta A]=0\bmod q\).
+This is a signed relation of height at most two inside
+the first \(m\) positions. By the resultant comparison
+\(\Delta A=0\) as an integer vector. Consequently
+\[
+       \mathbb E_h\sum_{z,v}a_{h,z,v}^2\le\rho^L.             \tag{3}
+\]
+Equality of the residue differences alone forced the
+physical equality of the corrections. No independence
+of the four selected suffix masks was assumed.
+
+The unconditional pair \((x,y)\) has independent bit
+positions and changes a bit with probability \(1/3\).
+For \(f_z=1_{\{z(x)=z\}}\) use the orthonormal signs
+\((-1)^{\sum_{i\in S}x_i}\) on the uniform cube.
+The pair expectation of two such signs is zero unless
+the index sets agree, in which case it is \(3^{-|S|}\).
+Hence
+\[
+   \mathbb E_h\sum_{z,v} a_{h,z,v}
+      =\sum_z\sum_S 3^{-|S|}|\widehat f_z(S)|^2
+      \ge C_b .
+\]
+This is a lower bound at the prescribed \(N,b\) for the
+actual matched law. Missing \(z_*\) implies \(C_b\ge1/256\).
+
+**Retaining many common coarse requests.**
+Identify a free word with its physical mask in this step.
+Let \(s=|\operatorname{supp}h|\) and take
+\[
+                B_h=\Sigma(U(h))\cap p^T G .
+\]
+With probability greater than \(1-2^{-19}\) over \(h\),
+\[
+                  3n/10\le s\le37n/100,\qquad
+                  |B_h|\ge 2^{s-20}/p^T.                  \tag{4}
+\]
+Indeed Markov applied to \((6/7)^s\) bounds the lower
+tail by \((20/21)^n(7/6)^{3n/10}<2^{-40}\) for \(n\ge11000\).
+Applying it to \((7/6)^s\) bounds the upper tail by
+\((19/18)^n(6/7)^{37n/100}<2^{-40}\).
+For fixed support the positive set of \(h\) is a uniform
+subset. Partition its \(2^s\) possibilities by mask
+value modulo \(p^T\). Fewer than or equal to \(2^{s-20}\)
+possibilities are in classes smaller than \(2^{s-20}/p^T\).
+Subtracting every member of the chosen class from the
+positive set gives restrictions of \(U(h)\) with value
+zero modulo \(p^T\). Their values are distinct modulo
+\(p^g\) by signed-box dissociation. This proves (4)
+without assuming a distribution in the lower quotient.
+Since \(A\) is aligned modulo \(P_r\) and \(E-A<P_r\),
+\(T=J(E-A)\le m/256\). Thus (4) gives
+\[
+      \log_2 |B_h|\ge 0.3n-20-(8.01)m/256>n/5 .
+\]
+At depth seventeen \(n=12416,\ s\ge3725,\ T=128\), giving
+the asserted stronger numerical bound.
+
+**Counting compensations.**
+Call the event (4) good and let \(R_{h,z}\) be the number
+of \(v\) with \(a_{h,z,v}>0\). Cauchy–Schwarz and (3) give
+the fixed-boundary inequality
+\[
+         C_b < 2^{-19}
+         +\left(\rho^L\,\mathbb E_h
+                 1_{\rm good}\sum_z R_{h,z}\right)^{1/2}. \tag{5}
+\]
+Under the failure assumption at most 256 digits occur.
+Discard also each cell \(h,z\) of conditional mass
+\(\sum_v a_{h,z,v}\le 2^{-22}\). This costs at most
+\(256\cdot 2^{-22}=2^{-14}\) in the expectation before
+Cauchy–Schwarz. The remaining mass exceeds
+\(2^{-8}-2^{-19}-2^{-14}\). Applying (3) on the retained
+cells proves (1) on one good \(h,z\).
+The conditional pair law has \(2^{n-s}\) equally likely
+possibilities, so this cell contains more than
+\(2^{n-s-22}\) pairs. At fixed \(h,z\)
+the differences of two realizations have no free component.
+If their suffix values agree modulo \(p^g\), subtracting
+the two exact relations forces equality of the physical
+correction differences by the same signed-box argument.
+The full suffix values then agree. This proves the claimed
+separation. The numerical comparisons are in the same
+integer checker.
+
+**The forbidden signed subsums.**
+For any realizing pair take the two complete binary masks
+\(M_x,M_y\). Both have full value \(b+qz\). Swapping the
+bits on any subset of sites between them gives two legal
+masks with changes \(\pm[(M_x-M_y)|_J]\). The excluded
+sites stay empty. The free, correction and suffix supports
+are disjoint, so the subset can be chosen independently
+on those three parts. Neither change may reach the missing
+digit. Restricting the free contribution to \(B_h\) gives
+(2). All first words agree on the support of \(h\), as
+do all second words. Thus for any cross-pair we can swap
+only on this support in the free part and still use every
+member of \(B_h\). Both endpoints still have digit \(z\).
+The same argument gives the full cross exclusion.
+Since \(B_h\) is injective modulo \(q\) and \(p\) is odd, the two translates are disjoint. Also the uniform
+law on \(B_h\) has every prefix moment from the sharp
+cube bound with \(|B|=|B_h|\). Indeed these values are
+a translate of the negatives of the binary masks in
+the positive set's class used in (4), and one applies
+signed-box separation directly to these free masks.
+
+**How many different suffix values occur across the array?**
+Write \(K\) for the number of realizing pairs in the cell.
+Each side gives \(K\) distinct suffix values even modulo
+\(p^g\), since all prefixes are separated there.
+The number of coincidences of ordered cross-differences
+modulo \(p^g\) is at most \(K^{\log_2 6}\). Indeed each
+side has this upper bound on its own additive energy by
+the integer-count argument of the sharp cube proposition,
+and the mixed count is at most the geometric mean by
+Cauchy–Schwarz on the two difference histograms.
+A second Cauchy–Schwarz on the \(K^2\) cross-pairs gives
+at least \(K^{4-\log_2 6}\) distinct differences.
+For \(n=12416\), \(n-s\ge7823\), so \(K>2^{7801}\)
+and \(7801(4-\log_2 6)>11038\). For every one of these physical
+suffix differences, (2) applies to every signed restriction.
+
+**Limit of the argument.**
+Even complete coverage implies \(C_b\ge1/257\). Thus
+much of the multiplicity forced by (5) is intrinsic to
+matching. The two simultaneous exclusions (2) use the
+missing digit essentially. To get a contradiction it
+would suffice to show that, for every good \(h\) and
+every nonzero \(\delta\), at most (1) distinct signed
+suffix values can occur in the displayed exact relation
+while avoiding both translates \(\{\pm q\delta\}-B_h\).
+The upper bound in (5) by itself loses too much
+to certify \(C_b<1/256\) for the selected allocation.
+Indeed the same checker gives the stronger layer constant
+\(\rho'=0.10056\) for that choice. Put \(e=2^{-19}\)
+and \(R=\mathbb E_h1_{\rm good}\sum_z R_{h,z}\).
+With no missing-digit hypothesis, (5) with \(\rho'\)
+forces \(R>(1/257-e)^2/(\rho')^L\).
+Thus the right side with the rounded \(\rho\) is above
+\[
+           e+(\rho/\rho')^{L/2}(1/257-e)>1/256
+                       \quad(L\ge128).
+\]
+This numerical loss is checked by rational arithmetic.
+It says nothing adverse about the true digit law.
+A contradiction from the simultaneous exclusions is still
+open. Counting signed relations as independent switches
+would reuse sites across different alternatives.

@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2165 cited resources; 656 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2166 cited resources; 656 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1459,6 +1459,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On arithmetic Dijkgraaf–Witten theory](https://arxiv.org/pdf/2106.02308) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [On Artin's L-series with general group characters](https://doi.org/10.2307/1969183) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES, CM-RM-SPLIT-CANONICAL-MOVING-IDEAL-THIN-QUOTIENT, EXT-CM-BRAUER-INDUCTION-FROBENIUS-ANGLES |
 | [On asymptotic density properties of the sequence (n!)](https://math.unideb.hu/sites/default/files/inline-files/factsqp_revised.pdf#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS |
+| [On binomial sums, additive energies, and lazy random walks](https://arxiv.org/abs/2206.01591v5) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; CERT-FACT-ERDOS404-BALANCED-LAYER, FACT-ERDOS404-PRESCRIBED-CUBE-ENERGY, FACT-ERDOS404-PRESCRIBED-SIGNED-CHANGE |
 | [On Bombieri's asymptotic sieve](https://www.ford126.web.illinois.edu/wwwpapers/asymsieve.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ROUGH-TWIN-SHIFTED-PRIME-PARITY-MODELS |
 | [On Catalan Trees and the Jacobian Conjecture](https://doi.org/10.37236/1546) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-SHUFFLE-EXACT-SMALL-DEGREES |
 | [On character sums and L-series, II](https://doi.org/10.1112/plms/s3-13.1.524) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-PRIVATE-SQUARE-KERNEL-QUADRATIC-SIGNATURE-SECOND-MOMENT |
