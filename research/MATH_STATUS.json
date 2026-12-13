@@ -120420,7 +120420,7 @@
           "id": "ARITH-ERDOS935-LARGE-POWERFUL-PART",
           "title": "Large powerful parts in Erdős #935",
           "state": "proved",
-          "scope": "For fixed r>=2 and epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=m^2 is O_{r,epsilon}(X^(3/5+epsilon)).",
+          "scope": "For fixed r>=2 and epsilon>0 the count of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) is O_{r,epsilon}(X^(3/5+epsilon)), improving to O_{r,epsilon}(X^(7/12+epsilon)) for 2<=r<=4. This includes the threshold m^2.",
           "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -129572,6 +129572,91 @@
           "dependency_coverage": "partial",
           "verification_note": "Written derivation with the cited theorem scopes and arithmetic transfers checked internally.",
           "graph_scope_note": "Fix a squarefree integer t other than 0 and 1. Count degree-54 fields over Q whose Galois closure acts as S3^3 on cosets of the order-four even-sign subgroup of the standard complement and whose unique quadratic subfield is Q(sqrt(t)). Their count by absolute discriminant X is bounded below by c_t X^(1/24) and above by O_(t,epsilon)(X^(1/24+epsilon)); relative ramification is unrestricted."
+        },
+        {
+          "id": "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION",
+          "title": "Five prime squares in distinct entries outside a small set",
+          "state": "proved",
+          "scope": "At fixed r>=2, outside O_{r,epsilon}(X^(7/12+epsilon)) starts in [X,2X], Q_2(P_r(m))>=m^(5/3) requires at least five primes >X^(1/6) of valuation two in distinct entries. Every five obey (F). For 0<=d<=1/60 only s<2/5+d and t>3/5-d need be retained at cost O_{r,epsilon}(X^(3/5-d+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No independent review or formalization.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+          "title": "Exactly five prime squares and a bound for the smallest three",
+          "state": "proved",
+          "scope": "At fixed r>=5, outside O_{r,epsilon}(X^(7/12+epsilon)) starts in [X,2X], Q_2(P_r(m))>=m^(5/3) forces exactly five repeated primes above X^(1/6), in distinct entries with valuation two and satisfying (F). The three smallest have product at most X^(3/5+o(1)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No independent review or formalization.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+          "title": "Plymesser exponent for a positive powerful fraction",
+          "state": "proved",
+          "scope": "For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(77/320+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+          "title": "Plymesser exponent for total length of deficient blocks",
+          "state": "proved",
+          "scope": "Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(77/320+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+          "title": "Retuned exponent for a positive powerful fraction",
+          "state": "proved",
+          "scope": "For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(6/25-10^-7+epsilon)).",
+          "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.",
+          "dependency_coverage": "partial"
         }
       ],
       "open_questions": [
@@ -130630,6 +130715,18 @@
           "kind": "mathematical",
           "question": "For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.",
           "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
+          "kind": "mathematical",
+          "question": "Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
+          "kind": "mathematical",
+          "question": "For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).",
+          "source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
         }
       ],
       "scope_notes": [
@@ -130810,7 +130907,8 @@
         "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.",
         "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
         "The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.",
-        "Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct."
+        "Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.",
+        "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -131102,7 +131200,9 @@
         "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
         "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
         "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
-        "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+        "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+        "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
+        "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -396541,7 +396641,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "Short windows inside a long block"
           }
         ]
@@ -396559,7 +396659,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "An elementary count for two repaired entries"
           }
         ]
@@ -396579,7 +396679,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "One spacing suffices"
           }
         ],
@@ -396600,7 +396700,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "One spacing suffices"
           }
         ],
@@ -396621,7 +396721,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "A subpower condition from Erdős 935"
           }
         ],
@@ -396642,7 +396742,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -396663,7 +396763,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -396909,6 +397009,48 @@
           }
         ],
         "audit_boundary": "The challenge contains placeholders. Both local verified-mode kernel checks accepted the pinned solution export, with three foundational axiom declarations. The narrow interface comparison and Sutherland’s full comparator report support this import. No local source rebuild, Appendix A audit or formal proof of our applications."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
+        "title": "Three-prime exponential sums for square divisibilities",
+        "scope": "Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+            "locator": "A short exponential sum sufficient for all widths"
+          }
+        ],
+        "next_action": "Bound the first absolute moment over the short frequency range. At equal prime sizes the trivial estimate loses X^(1/60)."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
+        "title": "Seven twelfths at arbitrary fixed width",
+        "scope": "For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+            "locator": "A short exponential sum sufficient for all widths"
+          }
+        ],
+        "next_action": "Attack (T) or count simultaneous square divisibilities directly using all five primes. This is a quantitative refinement of #935."
       }
     ],
     "implications": [
@@ -626685,7 +626827,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "The height of a distant block"
         }
       },
@@ -626701,7 +626843,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "One spacing suffices"
         }
       },
@@ -626715,7 +626857,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "One spacing suffices"
         }
       },
@@ -626731,7 +626873,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "One spacing suffices"
         }
       },
@@ -626745,7 +626887,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "One spacing suffices"
         }
       },
@@ -626759,7 +626901,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626773,7 +626915,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -626788,7 +626930,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626802,7 +626944,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626817,7 +626959,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626833,7 +626975,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -626848,7 +626990,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -626864,7 +627006,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "One spacing suffices"
         }
       },
@@ -626879,7 +627021,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -626895,7 +627037,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626909,7 +627051,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -626925,7 +627067,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -626941,7 +627083,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -626956,22 +627098,21 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Fixed widths and finiteness"
         }
       },
       {
         "id": "DERIVE-ARITH-ERDOS935-LARGE-POWERFUL-PART",
         "premises": [
-          "ARITH-ERDOS137-WINDOW-PRODUCT",
-          "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+          "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION"
         ],
         "conclusion": "ARITH-ERDOS935-LARGE-POWERFUL-PART",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "locator": "Two fixed-width estimates for Erdős 935"
         }
       },
@@ -626986,8 +627127,8 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
-          "locator": "Two fixed-width estimates for Erdős 935"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A positive fraction of the full product"
         }
       },
       {
@@ -627147,7 +627288,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627161,7 +627302,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627175,7 +627316,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627190,7 +627331,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Sharp exponent and the two products",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627205,7 +627346,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627222,7 +627363,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627239,7 +627380,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627253,7 +627394,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627268,7 +627409,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627282,7 +627423,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627296,7 +627437,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627310,7 +627451,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627325,7 +627466,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627339,7 +627480,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627353,7 +627494,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
         }
       },
       {
@@ -627367,7 +627508,139 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
+        }
+      },
+      {
+        "id": "VIA-935-ARITH-ERDOS935-FIVE-SQUARE-REDUCTION",
+        "premises": [
+          "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+        ],
+        "conclusion": "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "Two fixed-width estimates for Erdős 935"
+        }
+      },
+      {
+        "id": "VIA-935-ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+        "premises": [
+          "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION",
+          "ARITH-ERDOS935-EFFECTIVE-WIDTH"
+        ],
+        "conclusion": "ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A short exponential sum sufficient for all widths"
+        }
+      },
+      {
+        "id": "VIA-935-GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
+        "premises": [
+          "ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+          "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A short exponential sum sufficient for all widths"
+        }
+      },
+      {
+        "id": "VIA-935-ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+        "premises": [
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A positive fraction of the full product"
+        }
+      },
+      {
+        "id": "VIA-935-ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+        "premises": [
+          "ARITH-ERDOS137-DISTANT-HEIGHT",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
+        ],
+        "conclusion": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "Total length of exceptional blocks"
+        }
+      },
+      {
+        "id": "VIA-935-ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+        "premises": [
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ERDOS-137-SMALL-COEFFICIENT-TRIPLES"
+        ],
+        "conclusion": "ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A positive fraction of the full product"
+        }
+      },
+      {
+        "id": "VIA-LIMIT-ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+        "premises": [
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+        ],
+        "conclusion": "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A positive fraction of the full product"
+        }
+      },
+      {
+        "id": "VIA-LIMIT-ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+        "premises": [
+          "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+        ],
+        "conclusion": "ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "A positive fraction of the full product"
+        }
+      },
+      {
+        "id": "VIA-BOUNDED-ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+        "premises": [
+          "ARITH-ERDOS137-BOUNDED-DEFICIENT-LENGTH"
+        ],
+        "conclusion": "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
+          "locator": "Total length of exceptional blocks"
         }
       }
     ],
@@ -675762,6 +676035,15 @@
                 "ARITH-ERDOS935-LARGE-POWERFUL-PART",
                 "ARITH-ERDOS935-POSITIVE-FRACTION"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Theorem 1 with (2,1) and fixed shift. A large powerful part",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS",
+                "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -679211,6 +679493,16 @@
                 "EXT-ERDOS-137-PLYMESSER-PRIMITIVE-SMALL-SHIFT",
                 "ERDOS-137-SMALL-COEFFICIENT-TRIPLES",
                 "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+              "locator": "Lemma 8.3, p. 13. Total length of exceptional blocks and A positive fraction of the full product",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT",
+                "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320"
               ]
             }
           ],
@@ -732406,22 +732698,22 @@
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
               "locator": "The height of a distant block"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
               "locator": "One spacing suffices"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
               "locator": "Total length of exceptional blocks"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
               "locator": "Two fixed-width estimates for Erdős 935"
             }
           ]
@@ -732478,17 +732770,17 @@
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Width three and the coefficient bound",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "An effective estimate at every width",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Uniformity in the long block",
-              "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067"
+              "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef"
             }
           ]
         }
@@ -1013358,9 +1013650,9 @@
         },
         {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "0a68fa2a1c83fdd7a2b49edc38284ee5a062cd685ccbc2edd27d2e4ed6e88067",
+          "sha256": "7235c0935002f0ccb5ca13b8514328b4346194cb9584ef6d1208e180f96f3cef",
           "role": "proof",
-          "explanation": "Short windows relate Erdős #137 and #935. Fixed shifts suffice for both density estimates in (8).",
+          "explanation": "The Reuss bounds, five-square reduction and Plymesser transfers are separate from the pointwise log inequality. The three-prime cancellation estimate remains open.",
           "claims": [
             "ARITH-ERDOS137-DISTANT-HEIGHT",
             "ARITH-ERDOS137-WINDOW-PRODUCT",
@@ -1013383,7 +1013675,12 @@
             "ARITH-ERDOS137-BOUNDED-DEFICIENT-LENGTH",
             "ARITH-ERDOS137-FOUR-LEVEL-CUTOFF",
             "ERDOS-137-SMALL-COEFFICIENT-TRIPLES",
-            "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS"
+            "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS",
+            "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION",
+            "ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+            "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+            "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+            "ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED"
           ],
           "dependencies": [
             "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
@@ -1013397,14 +1013694,17 @@
             "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
             "ERDOS-137-SMALL-COEFFICIENT-TRIPLES",
             "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
-            "ARITH-ABC-LOG-TO-MAXIMUM"
+            "ARITH-ABC-LOG-TO-MAXIMUM",
+            "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
             "GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING",
             "GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH",
             "GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT",
-            "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT"
+            "GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT",
+            "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
+            "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS"
           ],
           "statements": [
             {
@@ -1013447,7 +1013747,9 @@
               "locator": "Total length of exceptional blocks",
               "nodes": [
                 "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH",
-                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED"
+                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED",
+                "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320",
+                "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
               ]
             },
             {
@@ -1013455,7 +1013757,8 @@
               "nodes": [
                 "ARITH-ERDOS935-LARGE-POWERFUL-PART",
                 "ARITH-ERDOS935-POSITIVE-FRACTION",
-                "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS"
+                "EXT-ARITH-REUSS-FIXED-SQUARE-AND-CUBE-WINDOWS",
+                "ARITH-ERDOS935-FIVE-SQUARE-REDUCTION"
               ]
             },
             {
@@ -1013500,6 +1013803,23 @@
                 "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS",
                 "ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS",
                 "ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED"
+              ]
+            },
+            {
+              "locator": "A short exponential sum sufficient for all widths",
+              "nodes": [
+                "ARITH-ERDOS935-EXACTLY-FIVE-SQUARES",
+                "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
+                "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS"
+              ]
+            },
+            {
+              "locator": "A positive fraction of the full product",
+              "nodes": [
+                "ARITH-ERDOS935-POSITIVE-FRACTION-77-320",
+                "ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED",
+                "ARITH-ERDOS935-POSITIVE-FRACTION",
+                "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
               ]
             }
           ]

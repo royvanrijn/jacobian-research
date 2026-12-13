@@ -6,7 +6,7 @@ Write \(P_r(m)=m(m+1)\cdots(m+r-1)\) for \(m\ge1\). Put
 \]
 Here \(p\parallel a\) means that \(p\) divides \(a\) exactly once. In [Erdős #935](https://arxiv.org/pdf/2601.22401v3#page=21), \(r=\ell+1\). The first question asks for \(Q_2(P_r(m))<m^{2+\delta}\) eventually for every fixed \(r\ge2,\delta>0\). The third asks whether \(W_r(m)\to\infty\) for each fixed \(r\ge3\), since \(P_r(m)\sim m^r\). The second, about unbounded limsup after division by \(m^2\), is separate.
 
-For [Erdős #137](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target) let \(M=n+k\), \(n\ge0\), and \(S_k(n)=\omega(W_k(n+1))\), the number of simple primes. Put \(D(x)=\pi(x)-\pi(x/2)\). A failure of the Ramanujan minimum for large \(k\) would force a block with \(M>k^2\) and \(S_k(n)\le D(k)\). We show that such blocks force arbitrarily long runs of small \(w\), and bound their total length. The counting arguments through (9) do not use \(abc\). The [width-three bound](#width-three-and-the-coefficient-bound) and subsequent pointwise results use the replayed external log inequality.
+For [Erdős #137](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target) let \(M=n+k\), \(n\ge0\), and \(S_k(n)=\omega(W_k(n+1))\), the number of simple primes. Put \(D(x)=\pi(x)-\pi(x/2)\). A failure of the Ramanujan minimum for large \(k\) would force a block with \(M>k^2\) and \(S_k(n)\le D(k)\). We show that such blocks force arbitrarily long runs of small \(w\), and bound their total length. The counts (7) and (8) and the short-width improvement do not use \(abc\). The [three-prime reduction](#a-short-exponential-sum-sufficient-for-all-widths), the [width-three bound](#width-three-and-the-coefficient-bound) and subsequent pointwise results use the replayed external log inequality.
 
 ## The height of a distant block
 
@@ -105,7 +105,9 @@ Indeed \(M\le2X\) since \(k\le M/2\). Uniformly over retained blocks \(k\le X^{o
 
 The width, position of this triple, its three coefficients \(w\), and a marked position anywhere in the block have \(X^{o(1)}\) choices together. The first entry \(m\le2X\) of the triple then recovers \(n\). Apply (6) to its first two entries and absorb the losses to obtain (7).
 
-With the [uniform three-entry count](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) the very same sum is \(O_{\varepsilon,h,\rho}(X^{6/25-10^{-7}+\varepsilon})\). Use start \(m-1\), absorb the case \(m=1\) separately, and choose the coefficient exponent after fixing half the desired loss. This determinant route depends on the still unaudited growing-shift estimate. Neither counting argument implies finiteness. The last section proves boundedness by a separate argument using (L).
+[Plymesser, Lemma 8.3](sources/plymesser-powerful-products-hexagon2611.00602-v1.0.1.pdf#page=13) gives the intermediate exponent \(77/320=0.240625\) in (7) in place of \(2/5\), subject to that source input. For loss \(\varepsilon/2\) take the lemma's \(\eta>0\). The three coefficients above are all at most \((2X)^\eta\) for large \(X\). Apply the lemma to each fixed triple at \(Y=2X,\ N=m-1\), including \(N=0\). All choices together cost \(X^{o(1)}\), absorbed by the remaining loss. The source's Lemma 8.2 only needs uniformity on primitive windows after removal of the two common divisors in Lemma 8.3. We use the latter statement directly, with no primitivity assumption on the coefficients.
+
+With the [uniform three-entry count](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) the very same sum is \(O_{\varepsilon,h,\rho}(X^{6/25-10^{-7}+\varepsilon})\). Use start \(m-1\), absorb the case \(m=1\) separately, and choose the coefficient exponent after fixing half the desired loss. This determinant route depends on the still unaudited growing-shift estimate. None of these counting arguments implies finiteness. The last section proves boundedness by a separate argument using (L).
 
 ## Two fixed-width estimates for Erdős 935
 
@@ -117,7 +119,7 @@ For fixed \(r\ge3\), \(\lambda>0\), \(\varepsilon>0\), we have
  &\ll_{r,\lambda,\varepsilon}X^{29/100+\varepsilon}.               \tag{8}
 \end{aligned}
 \]
-The first estimate also holds for \(r=2\). These are exceptional-set bounds, even allowing the exponent two in the first. They do not by themselves give pointwise bounds. For comparison, the single-factor argument in [this working report, (3.4)–(3.5)](https://www.erdosproblemaday.com/report/935) gives exponents \(1-(2+\delta)/(2r)\) at \(m^{2+\delta}\) and \(1/2\) at \(\lambda m^r\). No optimality claim is intended.
+The first estimate holds even at \(m^{5/3}\) for \(r\ge2\), with exponent \(7/12\) in place of \(3/5\) for \(r\le4\), as proved below. These are exceptional-set bounds, even allowing the exponent two in the first. They do not by themselves give pointwise bounds. For comparison, the single-factor argument in [this working report, (3.4)–(3.5)](https://www.erdosproblemaday.com/report/935) gives exponents \(1-(2+\delta)/(2r)\) at \(m^{2+\delta}\) and \(1/2\) at \(\lambda m^r\). No optimality claim is intended.
 
 ### The fixed-shift input
 
@@ -130,19 +132,70 @@ All applications have both products of order \(X\) with constants depending only
 
 ### A large powerful part
 
-Let \(d_i^2\) be the largest square dividing \(m+i\), \(0\le i<r\). Since \(j\le3\lfloor j/2\rfloor\) for \(j\ge2\), (4) gives
+In fact put \(E_r(X)=\{X\le m\le2X:Q_2(P_r(m))\ge m^{5/3}\}\). We prove
 \[
- Q_2(P_r(m))\le C_r\prod_i Q_2(m+i)\le C_r(\prod_i d_i)^3.
+ |E_r(X)|\ll_{r,\varepsilon}
+ \begin{cases}
+ X^{7/12+\varepsilon}&2\le r\le4,\\
+ X^{3/5+\varepsilon}&r\ge5.
+ \end{cases}
 \]
-Thus \(\prod_i d_i\gg_r X^{2/3}\). If any \(d_i\ge X^{2/5}\), counting multiples of its square costs \(O_r(X^{3/5})\) by summing \(O(X/d_i^2)\) up to \(\sqrt{2X+r}\).
+The key is to retain the full multiplicity of each repeated prime when selecting congruences. Put \(a=5/12,\ b=7/12\). For each \(p^j\parallel P_r(m)\) with \(j\ge2\) write
+\(x_p=\log_X p,\ y_p=(j-1)x_p\).
+For a selection of these primes let \(C=\prod p,\ B=\prod p^{j-1}\), over the selection. We may discard at cost \(O_{r,\varepsilon}(X^{b+\varepsilon})\) all starts admitting a selection with
+\[
+ \log_X C\le b,\qquad \log_X B\ge a.                         \tag{S}
+\]
+Indeed the modulus \(CB\) permits \(O_{r,\varepsilon}(X^\varepsilon)\) residue classes. For \(p\ge r\) there are at most \(r\) choices of the vanishing entry modulo \(p^j\). For each \(p<r\) choose an entry of maximal valuation. Each other valuation is at most \(\lfloor\log_p r\rfloor\) by subtraction, giving at most \(r p^{(r-1)\lfloor\log_p r\rfloor}\) classes. Apply the Chinese remainder theorem and absorb \(r^{\omega(C)}\) by bounding \(r\le p^\varepsilon\) for large primes.
 
-If a subset of the \(d_i\) has product \(B\in[X^{2/5},X^{3/5}]\), fix its values. Their squares have least common multiple \(\gg_r B^2\) because pairwise gcds divide nonzero differences of indices. Hence \(O_r(1+X/B^2)\) starts satisfy those congruences. In each dyadic range \(B\asymp B_0\) there are \(O_r(B_0\log^r(2X))\) tuples by grouping each factor dyadically, giving the desired bound after summation.
+For each squarefree \(C\) there are \(O_{r,\varepsilon}(X^\varepsilon)\) choices of exponents. Indeed \(CB\le(3X)^r\) for large \(X\), so for any \(\delta>0\) the count is at most
+\((3X)^{r\delta}\prod_{p\mid C}\sum_{j\ge2}p^{-j\delta}\).
+Only finitely many local sums exceed one. Choose \(\delta\) sufficiently small. Summing \(1+X/(CB)\le1+X^b/C\) over \(C\le X^b\) proves the assertion, starting with smaller losses.
 
-Otherwise the largest two factors have product \(>X^{3/5}\). Indeed if the second largest were \(\le X^{1/5}\), multiplying in decreasing order up to the first crossing of \(X^{2/5}\) would give a subset in the forbidden range. With the second largest \(>X^{1/5}\), the pair exceeds \(X^{2/5}\), so it must also exceed \(X^{3/5}\).
+Call \(p\) large if \(x_p>1/6=b-a\). Outside (S), every \(y_p<a\) since \(p\le\sqrt{2X+r}\) for large \(X\) (the primes below \(r\) also satisfy this). If two large primes have \(x_p+x_q\ge a\), then their sum exceeds \(b\) by (S). They occur in different entries since \((pq)^2>X^{7/6}\). Apply (9) with square divisors \(p,q\), \((2,1)\) and the difference of the indices. Here \(b\le s\le2a\) up to \(O(1/\log X)\), so \(DE\gg X^{1/2}\) and both logarithmic conditions hold. For \(s\le2/3\), \(s(1+9(2-2s)/8)/2\) increases to \(7/12\), and \(D,E\ll X^a\). For \(s\ge2/3\), \((2-2s)(1+9s/8)/2\) decreases from \(7/12\), and \(D,E\gg X^{2/3-a}=X^{1/4}\) give \(U,V\ll X^{1/2}\). Discard these starts at the same cost.
 
-For a pair of product \(>X^{3/5}\), use (9) with \((a,b)=(2,1)\) and \(h\) the difference of the corresponding indices. Here \(3/5\le s\le4/5\) up to constant factors in the sizes. For \(s\le2/3\), \((s+9s(2-2s)/8)/2\) is increasing and at most \(7/12\), and \(D,E\ll X^{2/5}\). For \(s\ge2/3\), \((2-2s)(1+9s/8)/2\) is decreasing from \(7/12\), and both \(D,E\gg X^{1/4}\), so \(U,V\ll X^{1/2}\).
+Now every pair of large primes has sum of \(x\)'s below \(a\). Its sum of \(y\)'s is also below \(a\) by (S). In particular when there are at least two large primes, all have valuation exactly two, since \(3/6>a\). Write \(\sigma=\sum_{x_p\le1/6} y_p\). For **any** at most two large primes their combined \(y\)-sum plus \(\sigma\) is below \(a\). Otherwise append small primes one at a time until the \(y\)-sum first reaches \(a\). Just before crossing, the \(x\)-sum is below \(a\), so the last step gives (S). With at most four large primes, splitting them into two groups now gives \(\sum y_p<2a\), whereas
+\(\log_X Q_2(P_r(m))=\sum(x_p+y_p)\le2\sum y_p\).
+This contradicts \(Q_2\ge m^{5/3}\).
 
-### A positive fraction of the full product
+Every triple of large primes has \(x\)-sum greater than \(b\), since it exceeds \(1/2\) and (S) fails. If two occur in one entry, group them as a single square divisor and take a third prime in a different entry (all three in one is impossible). The two square divisors have individual exponents below \(a\) and sum above \(b\), so the identical Reuss argument applies. Thus outside \(O_{r,\varepsilon}(X^{b+\varepsilon})\) starts, **at least five distinct entries carry distinct prime squares**. This proves the short-width bound.
+
+### Five squares and the three smallest primes
+
+Take five of the large primes, ordered with exponents \(x_1\ge\cdots\ge x_5\). Put \(s=x_1+x_2,\ t=x_3+x_4+x_5\). We have
+\[
+ 7/12<t\le3s/2,\qquad s+\sigma<5/12,\qquad
+ 1/6<x_5\le x_1<2/9,\qquad \sigma<1/36.                     \tag{F}
+\]
+Indeed \(x_2\ge t/3>7/36\). For fixed dyadic sizes and fixed distinct offsets, counting congruences for the two largest primes costs \(O_r(X^{1-s}+X^s)\). For the three smallest it costs \(O_r(X^t+X^{1-t})\). Here and below actual exponents can be replaced by dyadic ones at constant cost in the bounds. If \(s\ge2/5\) use the pair, otherwise \(t<3/5\) and use the triple. This proves the all-width estimate. The two bounds meet at \(s=2/5,t=3/5\), which forces all five exponents to equal \(1/5\).
+
+More precisely, for \(0\le d\le1/60\) the same proof costs \(O_{r,\varepsilon}(X^{3/5-d+\varepsilon})\) except when
+\[
+ s<2/5+d,\qquad t>3/5-d.
+\]
+There \(1/5-2d<x_i<1/5+4d/3\), by \(x_5\ge t-s\) and \(x_2\ge t/3\). This explains why the equal-size case matters even for a small improvement.
+
+## A short exponential sum sufficient for all widths
+
+We now use the [pointwise estimate (12)](#an-effective-estimate-at-every-width) in addition to the counting argument. For every fixed \(r\), \(\log_X Q_2(P_r(m))\le2+o(1)\) uniformly on the dyadic interval. Six large primes would contribute more than \(4b>2\) by splitting into two triples. Thus there are exactly five in the remaining case. Moreover \(s+t\le1+o(1)\), whence \(t\le3/5+o(1)\) by (F). For the original threshold \(m^2\) we also have \(s+t+\sigma\ge1\). These deductions do not assert that the five primes alone supply the whole powerful part.
+
+Here is a sufficient estimate involving **only three primes**. Fix distinct nonnegative offsets \(i,j,k\), and take distinct primes \(p,q,l\) in dyadic intervals with lower endpoints \(P,Q,L\) between \(X^{1/6}/2\) and \(X^{5/24}\). These cover the three smallest by \(x_3\le s/2\). Put \(R=PQL\), \(H=\lfloor R/X^{7/12}\rfloor\), and write \(e(z)=\exp(2\pi\mathrm i z)\). For every \(\varepsilon>0\) it would suffice to prove, uniformly for \(2X^{7/12}\le R\le X^{3/5+\varepsilon}\),
+\[
+ \sum_{h=1}^{H-1}\left|\sum_{p,q,l}^{*}
+ e\left(h\left[
+ \frac{(k-i)\overline{(ql)^2}}{p^2}+
+ \frac{(k-j)\overline{(pl)^2}}{q^2}\right]\right)\right|
+ \ll_{i,j,k,\varepsilon} R X^\varepsilon .                    \tag{T}
+\]
+The star restricts to distinct primes, and each inverse is taken modulo the displayed denominator. For the actual remaining boxes \(H\le X^{1/60+o(1)}\). The trivial bound costs an extra factor \(H\).
+
+Indeed if \(p^2,q^2,l^2\) divide \(m+i,m+j,m+k\) respectively, the phase in brackets equals \((m+k)/(pql)^2\) modulo one by the Chinese remainder theorem. Each triple determines at most one start since \((pql)^2>X\). For \(R<2X^{7/12}\) count triples directly. Otherwise \(H\) times the distance to the nearest integer is \(O(X^{1-7/12}/R)=o(1)\). Hence the squared modulus of the geometric sum over \(0\le h<H\) at this phase is at least \(H^2/4\) for large \(X\). Summing over all triples and expanding bounds the number of hits by
+\[
+ \ll H^{-1}\left(R+\sum_{h=1}^{H-1}|\text{inner sum in (T)}|\right).
+\]
+Since \(R/H\ll X^{7/12}\), (T) gives the desired bound after absorbing logarithms. A sufficiently small loss in (T) is chosen first, then (12) ensures the corresponding upper endpoint for \(R\). This would give \(O_{r,\varepsilon}(X^{7/12+\varepsilon})\) even at \(m^{5/3}\) for every fixed width. The cancellation in (T) is open here. Reuss's Theorem 3 gives an error for a different count, the simultaneous squarefree sieve. Its proof in §4 retains the \(3/5\) loss at the sieve truncation for squares. Theorem 1 alone bounds the large pairs above.
+
+## A positive fraction of the full product
 
 Now \(W_r(m)\ll_{r,\lambda}1\), so all \(w(m+i)\) are bounded by (4). Fix these finitely many coefficients. Write the first three entries as \(f_i d_i^3 u_i^2\). Two of the three \(d_i\)'s lie on the same side of \(X^{29/100}\) (include equality on the lower side). For that pair, with coefficients \(f,g\) and indices \(i,j\), multiply the difference by \(f^2g^2\). The two products become
 \((f d_i)^3(g u_i)^2,\ (g d_j)^3(f u_j)^2\).
@@ -157,6 +210,12 @@ In the outstanding imbalanced range \(s\ge0.4,\ \gamma<0.14\), we have \(\beta>0
  \ll_{h,\varepsilon} X^\varepsilon EU(1+D/E^3).
 \]
 The exponents \(1/2-3\beta/2+\gamma,\ 1/2-\beta/2-2\gamma\) are at most \(0.25,0.15\), respectively. Finally a bounded smaller cube factor in the first branch has \(DE\ll X^{0.29}\), already covered by spacing. This proves (8) without a growing-shift estimate.
+
+For the sharper estimate one can bypass this pair analysis. Under [Plymesser, Lemma 8.3](sources/plymesser-powerful-products-hexagon2611.00602-v1.0.1.pdf#page=13) the second count in (8) is
+\[
+ O_{r,\lambda,\varepsilon}(X^{77/320+\varepsilon}).
+\]
+Indeed \(W_r\le 2^r/\lambda\) for large \(X\), so fix the three \(f_i=w(m+i)\) for \(i=0,1,2\), each bounded by \(2^r C_r/\lambda\). The lemma applies with \(N=m-1,\ Y=2X\). Even its fixed-coefficient specialization suffices. The [retuned estimate](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) yields \(0.2399999\) by the same substitution. These determinant routes have separate audit obligations. Independently, (10) and (4) make this set empty for sufficiently large \(X\), since \(W_r\ge W_3/C_r\).
 
 ## Fixed widths and finiteness
 

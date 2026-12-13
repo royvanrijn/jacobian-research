@@ -60802,7 +60802,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the stronger carrier support-capacity estimate remains open. On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 228 open; 62 proved / discharged.
+**Computed obligation progress:** 230 open; 62 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -61159,6 +61159,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 
 **Authored scope assessment:** Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
+
+**Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -86470,7 +86472,7 @@ Tracked obligations from the catalogue:
 
 [Large powerful parts in Erdős #935](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 
-**Exact scope:** For fixed r>=2 and epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=m^2 is O_{r,epsilon}(X^(3/5+epsilon)).
+**Exact scope:** For fixed r>=2 and epsilon>0 the count of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) is O_{r,epsilon}(X^(3/5+epsilon)), improving to O_{r,epsilon}(X^(7/12+epsilon)) for 2<=r<=4. This includes the threshold m^2.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -92460,6 +92462,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written derivation with the cited theorem scopes and arithmetic transfers checked internally.
 
+### ARITH-ERDOS935-FIVE-SQUARE-REDUCTION
+
+[Five prime squares in distinct entries outside a small set](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** At fixed r>=2, outside O_{r,epsilon}(X^(7/12+epsilon)) starts in [X,2X], Q_2(P_r(m))>=m^(5/3) requires at least five primes >X^(1/6) of valuation two in distinct entries. Every five obey (F). For 0<=d<=1/60 only s<2/5+d and t>3/5-d need be retained at cost O_{r,epsilon}(X^(3/5-d+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review or formalization.
+
+### ARITH-ERDOS935-EXACTLY-FIVE-SQUARES
+
+[Exactly five prime squares and a bound for the smallest three](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** At fixed r>=5, outside O_{r,epsilon}(X^(7/12+epsilon)) starts in [X,2X], Q_2(P_r(m))>=m^(5/3) forces exactly five repeated primes above X^(1/6), in distinct entries with valuation two and satisfying (F). The three smallest have product at most X^(3/5+o(1)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review or formalization.
+
+### ARITH-ERDOS935-POSITIVE-FRACTION-77-320
+
+[Plymesser exponent for a positive powerful fraction](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(77/320+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.
+
+### ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320
+
+[Plymesser exponent for total length of deficient blocks](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(77/320+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.
+
+### ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED
+
+[Retuned exponent for a positive powerful fraction](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+
+**Exact scope:** For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(6/25-10^-7+epsilon)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -95261,6 +95333,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH** (mathematical; proved / discharged): For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.
 - **GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT** (mathematical; proved / discharged): Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.
 - **GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT** (mathematical; proved / discharged): For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.
+- **GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION** (mathematical; open): Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).
+- **GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS** (mathematical; open): For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).
 
 Tracked obligations from the catalogue:
 
@@ -95440,6 +95514,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH — mathematical; proved / discharged.** Authored question: [For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT — mathematical; proved / discharged.** Authored question: [Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT — mathematical; proved / discharged.** Authored question: [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION — mathematical; open.** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
+- **GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS — mathematical; open.** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 
 ## Formal verification
 

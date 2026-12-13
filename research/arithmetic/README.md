@@ -2245,8 +2245,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A linear second moment of cubic discriminant multiplicities | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 | A first moment for biquadratic class-group 3-torsion | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
 | The degree-54 exponent with a fixed quadratic subfield | Internal result | proved | [Source](QUADRATIC_TORSION_FIELD_COUNTS.md) |
+| Five prime squares in distinct entries outside a small set | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Exactly five prime squares and a bound for the smallest three | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Plymesser exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Plymesser exponent for total length of deficient blocks | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Retuned exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 
-**Computed obligations:** 228 unresolved; 62 resolved within their exact scope.
+**Computed obligations:** 230 unresolved; 62 resolved within their exact scope.
 
 **Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -2431,6 +2436,7 @@ Scope limits:
 - Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.
 - The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 - Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
+- At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
 Tracked obligations (computed states):
 
@@ -2610,5 +2616,7 @@ Tracked obligations (computed states):
 - **mathematical / proved (discharged):** Authored question: [For some fixed r>=3 prove log W_r(m) / ((log m)^(2/3)(log log m)^(1/3)) tends to infinity.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH
 - **mathematical / proved (discharged):** Authored question: [Prove Q_2(P_r(m))<m^(2+delta) eventually for each fixed r>=2 and delta>0.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT
 - **mathematical / proved (discharged):** Authored question: [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT
+- **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
+- **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
