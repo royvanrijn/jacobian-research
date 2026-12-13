@@ -6,9 +6,18 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9506/9506 documents; 9311 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9508/9514 documents; 9313 explicit source declarations indexed. 6 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
+
+## Coverage issues
+
+- unmapped retained document: factorial/erdos404_paired_extension.bin.xz
+- unmapped retained document: factorial/erdos404_paired_shifts14.txt
+- unmapped retained document: factorial/verify_erdos404_paired_lower.cpp
+- unmapped retained document: factorial/verify_erdos404_paired_masks.py
+- unmapped retained document: factorial/verify_erdos404_paired_support.cpp
+- unmapped retained document: plurality-stability/check_three_cell_slack_packing.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -4951,6 +4960,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md](foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md) | proof | 4 | CM-NEWTON-HIGHER-TORSION-LINE-DISCRIMINANTS, CM-NEWTON-PRIMITIVE-FORMAL-POINT-DIFFERENT, CM-NEWTON-HIGHER-TORSION-LINE-LOCAL-FACTORS, CM-NEWTON-HIGHER-TORSION-UNIFORM-DIFFERENT, EXT-CM-FONTAINE-FINITE-FLAT-DIFFERENT | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_HILBERT_MODULAR_STRATUM_OBSTRUCTIONS.md](foundations/extended-geometry/CM_NEWTON_HILBERT_MODULAR_STRATUM_OBSTRUCTIONS.md) | proof | 2 | CM-RM-SPLIT-GOREN-OORT-DEGREE, CM-RM-HECKE-BOUNDED-DEGREE-OBSTRUCTION | Written proof, conditional arithmetic estimate or exact replay for the continued CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_HORIZONTAL_DENOMINATOR_GROWTH.md](foundations/extended-geometry/CM_NEWTON_HORIZONTAL_DENOMINATOR_GROWTH.md) | proof | 2 | CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE, CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
+| [foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md](foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md) | proof | 2 | CM-RM-HORIZONTAL-MINOR-RANK, CM-RM-PROJECTIVE-DISK-VECTOR-COST, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Rank savings at all good places and independent analytic bounds on the corrected threshold. |
 | [foundations/extended-geometry/CM_NEWTON_INFINITE_MOMENT_FAMILIES.md](foundations/extended-geometry/CM_NEWTON_INFINITE_MOMENT_FAMILIES.md) | proof | 0 | CM-CYCLIC-COVER-INFINITE-MOMENT-FAMILIES, CM-CYCLIC-NORMALIZER-INFINITE-SPHERE-MOMENTS, CM-CYCLIC-NORMALIZER-BRANCH-LABEL-SEARCH, CM-CYCLIC-NORMALIZER-BALANCED-IMAGE-EXCLUSION | Proof, exact verification, or scope documentation for Newton polygons with CM field action. |
 | [foundations/extended-geometry/CM_NEWTON_LINKED_RANK_FOUR_PFAFFIAN.md](foundations/extended-geometry/CM_NEWTON_LINKED_RANK_FOUR_PFAFFIAN.md) | proof | 1 | CM-LINKED-RANK-FOUR-PFAFFIAN-MU-ORDINARITY, CM-LINKED-RANK-FOUR-EXACT-COMPONENT-POWER, CM-LINKED-RANK-FOUR-TENSOR-MIDPOINT-OBSTRUCTION, CM-RANK-FOUR-TENSOR-SPECTRUM-REDUCTION | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_MIXED_HEIGHT_MOMENTS.md](foundations/extended-geometry/CM_NEWTON_MIXED_HEIGHT_MOMENTS.md) | proof | 0 | CM-SPHERE-DIVISIBLE-MOMENT-MIXED-HEIGHT | Written proof, conditional arithmetic estimate or exact replay for the continued CM Newton campaign. |
@@ -5386,6 +5396,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [foundations/extended-geometry/verify_cm_newton_full_width_projective_boundary.py](foundations/extended-geometry/verify_cm_newton_full_width_projective_boundary.py) | evidence | 0 | CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-BOUNDARY-331 | Exact leading-form ideals and local elimination jets at 331. |
 | [foundations/extended-geometry/verify_cm_newton_full_width_reconstruction_certificates.py](foundations/extended-geometry/verify_cm_newton_full_width_reconstruction_certificates.py) | evidence | 0 | CM-SPHERE-FULL-WIDTH-EXCEPTIONAL-RADIAL-LINE-BEZOUT, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-ODD-QUARTIC, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-POLE-SLICES, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-POLE-COHERENT-QUINTIC, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-POLE-GENERIC-BASE, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-POLE-ARBITRARY-RADIAL, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-POLE-SINGLE-NORMALIZED-POLE | Exact triangular reconstruction certificates, the coherent quintic and its multiplication norm, radial leading minor, finite-algebra comparisons and single-pole exclusions. |
 | [foundations/extended-geometry/verify_cm_newton_full_width_strip_moments.py](foundations/extended-geometry/verify_cm_newton_full_width_strip_moments.py) | evidence | 0 | CM-SPHERE-FULL-WIDTH-COHERENT-INPUT-STRIP, CM-SPHERE-FULL-WIDTH-ONE-SIXTH-AND-TWO-NINTHS-DENSITY, CM-SPHERE-FULL-WIDTH-UPPER-HALF-SECONDARY-POLE, CM-SPHERE-SYMMETRIC-ANGULAR-PRIME-ISOLATION, CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-THREE-PARAMETERS | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
+| [foundations/extended-geometry/verify_cm_newton_horizontal_minor_rank.py](foundations/extended-geometry/verify_cm_newton_horizontal_minor_rank.py) | evidence | 0 | CM-RM-HORIZONTAL-MINOR-RANK | Finite Legendre rank regression only. |
 | [foundations/extended-geometry/verify_cm_newton_infinite_moment_families.py](foundations/extended-geometry/verify_cm_newton_infinite_moment_families.py) | evidence | 0 | CM-CYCLIC-COVER-INFINITE-MOMENT-FAMILIES | Proof, exact verification, or scope documentation for Newton polygons with CM field action. |
 | [foundations/extended-geometry/verify_cm_newton_mixed_height_moments.py](foundations/extended-geometry/verify_cm_newton_mixed_height_moments.py) | evidence | 0 | CM-SPHERE-DIVISIBLE-MOMENT-MIXED-HEIGHT | Written proof, conditional arithmetic estimate or exact replay for the continued CM Newton campaign. |
 | [foundations/extended-geometry/verify_cm_newton_moving_branch_ratio_certificates.py](foundations/extended-geometry/verify_cm_newton_moving_branch_ratio_certificates.py) | evidence | 0 | CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-MOVING-BRANCH-EXACT | Exact rational coefficient-span identity after eliminating two correction inputs. |

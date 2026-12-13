@@ -137446,6 +137446,61 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-HORIZONTAL-MINOR-RANK",
+          "title": "Rank correction for horizontal minors and the disk threshold",
+          "scope": "For s twice the genus plus the geometric puncture count, c=1/(2s), the disk ceiling is A*=3−3Dc. With q=(A*−A)/(1−c), the upper failed weight fraction is at most min(1,2q/(1+q)). The sufficient score for positive lower density drops to A>2−(3D−1)c. Attainment is open. The local Legendre example is outside the neat cubic setting.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+              "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+              "locator": "Rank correction and sharp local example"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_horizontal_minor_rank.py",
+              "sha256": "c337121a37c79f40999cb9d3186bc483c0c02f4ea8136c07e3b12de88ec26232",
+              "locator": "Legendre scaled column ranks at eight primes"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_horizontal_minor_rank.py",
+          "artifact_hash": "sha256:c337121a37c79f40999cb9d3186bc483c0c02f4ea8136c07e3b12de88ec26232",
+          "evidence": [],
+          "proof_type": "Rank correction and sharp local example",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-PROJECTIVE-DISK-VECTOR-COST",
+          "title": "Finite vector continuation restricts genus-zero projective disks",
+          "scope": "In genus zero A_i≤1−D/3+(5−1/h)B_i/12 with B_i the weighted log radius loss for continuing the vector at selected finite places. Full vector continuation excludes even the corrected threshold. Positive genus and two common omitted points per label are separately excluded.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+              "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+              "locator": "Cost of continuing only a line"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Cost of continuing only a line",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
         }
       ],
       "open_questions": [
@@ -137480,7 +137535,7 @@
           "node": "GAP-HOPF-ODD-START-UNIT-CENTER-CLASSIFICATION"
         },
         {
-          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. The analytic disk criterion needs A>2 for positive lower density, but A≤0 in positive genus. Genus-zero disks with two common omitted points per label are also insufficient. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
+          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Positive genus, two common omitted points per label and full vector continuation each obstruct it. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
           "source": "../unpublished/cm-newton-polygon-constraints/global.tex",
           "kind": "mathematical",
           "node": "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
@@ -137546,7 +137601,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. Abelian integrals preclude the disk threshold in positive genus. The full-jet projection obstruction is separate. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. Abelian integrals and finite vector continuation exclude broad classes of disks. The full-jet projection obstruction is separate. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -322575,7 +322630,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. The analytic disk criterion needs A>2 for positive lower density, but A≤0 in positive genus. Genus-zero disks with two common omitted points per label are also insufficient. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Positive genus, two common omitted points per label and full vector continuation each obstruct it. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -322726,10 +322781,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_DISK_SCORE_OBSTRUCTION.md",
             "sha256": "2b91f3c89b15586311bb66c06fd01e9b91e39fd9a96901ca38caf503a46267a1",
             "locator": "Comparison with primitives"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+            "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+            "locator": "Rank correction and finite vector continuation"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. For the disk approach determine whether genus-zero continuations can escape the common omitted point bounds at the exceptional places."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. For genus-zero disks test whether loss of vector continuation at exceptional finite places can coexist with the required projective score and failure of the omission bounds."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -639920,6 +639980,36 @@
           "sha256": "2b91f3c89b15586311bb66c06fd01e9b91e39fd9a96901ca38caf503a46267a1",
           "locator": "Comparison with primitives and consequences for the choice of curve"
         }
+      },
+      {
+        "id": "DERIVE-CM-RM-HORIZONTAL-MINOR-RANK",
+        "conclusion": "CM-RM-HORIZONTAL-MINOR-RANK",
+        "premises": [
+          "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+          "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+          "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+          "locator": "Rank correction and sharp local example"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-PROJECTIVE-DISK-VECTOR-COST",
+        "conclusion": "CM-RM-PROJECTIVE-DISK-VECTOR-COST",
+        "premises": [
+          "CM-RM-DISK-SCORE-OBSTRUCTION",
+          "CM-RM-HORIZONTAL-MINOR-RANK"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+          "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+          "locator": "Cost of continuing only a line"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -708280,6 +708370,15 @@
               "nodes": [
                 "CM-SPHERE-CONDUCTOR-18-FIXED-BOUNDARY-STRATUM"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+              "nodes": [
+                "CM-RM-HORIZONTAL-MINOR-RANK",
+                "CM-RM-PROJECTIVE-DISK-VECTOR-COST"
+              ],
+              "locator": "Katz (5.2.0), (11.2.1), Proposition 11.3 and Theorem 14.1",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -1033533,6 +1033632,60 @@
             }
           ],
           "explanation": "Analytic obstruction for the fixed disk criterion, independent of prime distribution."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_HORIZONTAL_MINOR_RANK.md",
+          "sha256": "291a5b4d9faa9c962821a57e1a16e45d0c69e01d564f018a562fee5c0f6036f9",
+          "role": "proof",
+          "claims": [
+            "CM-RM-HORIZONTAL-MINOR-RANK",
+            "CM-RM-PROJECTIVE-DISK-VECTOR-COST"
+          ],
+          "dependencies": [
+            "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+            "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION",
+            "CM-RM-DISK-SCORE-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (rank correction).** For arbitrary admissible multipliers",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem (rank correction).** For arbitrary admissible multipliers",
+              "nodes": [
+                "CM-RM-HORIZONTAL-MINOR-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (cost of continuing only a line).** With the neat level",
+              "kind": "theorem",
+              "line": 174,
+              "title": "Theorem (cost of continuing only a line).** With the neat level",
+              "nodes": [
+                "CM-RM-PROJECTIVE-DISK-VECTOR-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rank savings at all good places and independent analytic bounds on the corrected threshold."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_horizontal_minor_rank.py",
+          "sha256": "c337121a37c79f40999cb9d3186bc483c0c02f4ea8136c07e3b12de88ec26232",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-HORIZONTAL-MINOR-RANK"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite Legendre rank regression only."
         }
       ]
     },
