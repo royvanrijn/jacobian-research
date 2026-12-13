@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9524/9524 documents; 9325 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9525/9525 documents; 9328 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -4942,6 +4942,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md](foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md) | proof | 2 | CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER, CM-RM-FULL-JET-PROJECTION-OBSTRUCTION, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Written restricted results and exact boundaries of the split ordinary-density problem. |
 | [foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md](foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md) | proof | 2 | CM-NEWTON-ADJOINT-PROJECTIVE-T-VALUATIONS, CM-NEWTON-ADJOINT-WEIGHTED-FLAT-FACTOR-BOUND, CM-NEWTON-ADJOINT-TWO-ACTIVE-POTENTIAL-ORDINARY, CM-NEWTON-ADJOINT-HALF-SLOPE-P-RANK | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_BLOCK_RANK_MOMENTS.md](foundations/extended-geometry/CM_NEWTON_BLOCK_RANK_MOMENTS.md) | proof | 4 | CM-CYCLIC-COHERENT-BLOCK-RANK, CM-CYCLIC-BLOCK-RANK-54-162, CM-SPHERE-MARKED-RANK-TWO-BLOCK-229, CM-SPHERE-MOMENT-DEFORMATION-RIGIDITY-229 | One-step rank bounds and a marked moment reconstruction with a two-dimensional target. |
+| [foundations/extended-geometry/CM_NEWTON_CUSP_OMISSION.md](foundations/extended-geometry/CM_NEWTON_CUSP_OMISSION.md) | proof | 3 | CM-RM-HORIZONTAL-POWER-CONSTANT-REDUCTION, CM-RM-PROJECTIVE-CUSP-OMISSION, CM-RM-ALL-GENERA-DISK-OBSTRUCTION, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Special-component comparison, geometric omission and the resulting obstruction to the analytic score. |
 | [foundations/extended-geometry/CM_NEWTON_CYCLIC_LIMIT_TAIL_PERIODS.md](foundations/extended-geometry/CM_NEWTON_CYCLIC_LIMIT_TAIL_PERIODS.md) | proof | 2 | CM-SPHERE-CONDUCTOR-18-ESCAPING-TAIL-PERIODS, CM-SPHERE-FULL-WIDTH-UNRESTRICTED-RECONSTRUCTION | Endpoint disks and explicit compact escaping periods at a finite root. |
 | [foundations/extended-geometry/CM_NEWTON_DIRECT_STRIP_MOMENTS.md](foundations/extended-geometry/CM_NEWTON_DIRECT_STRIP_MOMENTS.md) | proof | 2 | CM-SPHERE-FIXED-DEGREE-ELEVEN-DIRECT-STRIP, CM-SPHERE-UNBOUNDED-DEGREE-DIRECT-STRIP, CM-SPHERE-TWO-ORDER-FIVE-DIRECT-STRIPS | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md](foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md) | proof | 2 | CM-RM-CYCLIC-ENDOMORPHISM-GENERATOR-ORDINARITY, CM-RANK-TWO-INTERSECTING-ACTIONS-CENTER-BLOCKS, CM-RM-TENSOR-WEIGHT-ONE-RIGIDITY, CM-RM-CUBIC-FIXED-EXAMPLE-SPLIT-SYMMETRY | Written proof, exact replay or explicit scope for the continued CM Newton campaign. |

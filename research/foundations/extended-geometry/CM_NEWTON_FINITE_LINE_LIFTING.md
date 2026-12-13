@@ -328,7 +328,7 @@ single counting fiber does not imply this family hypothesis.
 Even without extra level only two or three rational characteristics
 can now supply the required discrepancy. Inequality (2) is an
 exclusion test. Large upper bounds on loss supply no lower bound
-on the analytic score or on the ordinary density.
+on the analytic score or on the ordinary density. [Cusp omission](CM_NEWTON_CUSP_OMISSION.md) excludes attainment in all cases.
 
 ## A necessary test on at most fifteen coefficients
 

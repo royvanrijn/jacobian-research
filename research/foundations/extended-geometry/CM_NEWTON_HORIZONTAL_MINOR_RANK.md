@@ -32,7 +32,7 @@ of the disk test,
 Thus \(A>2-(3D-1)c\) suffices for positive lower density, and
 approaching \(A_*\) suffices for density one. The lower limit of
 the denominator constant is at least \(11/6-\min(1,2q/(1+q))/3\).
-These are sufficient analytic conditions. No attainment is asserted.
+[Cusp omission](CM_NEWTON_CUSP_OMISSION.md) precludes attainment.
 
 **The line and its degree.** Use a fixed rank-two bundle \(V\)
 extending the summand with logarithmic connection along \(Z=C-U\).
@@ -153,7 +153,7 @@ The maximizing subsequence argument in the test gives (1).
 The [denominator identity](CM_NEWTON_HORIZONTAL_DENOMINATOR_GROWTH.md)
 gives the last assertion. \(\square\)
 
-## Why the better threshold is still hard to reach
+## Restrictions on the improved threshold
 
 By [comparison with primitives](CM_NEWTON_DISK_SCORE_OBSTRUCTION.md),
 in positive genus \(A\le3-D\), already below the new threshold
@@ -266,12 +266,12 @@ therefore gives, in the notation of the primitive comparison,
 Combine with \(L\le H\) with weights \(3/4,1/4\) to obtain (3).
 \(\square\)
 
-The remaining possibility in this approach requires genus zero,
-large total loss for lifting projective solutions to vectors at
-finite places, and failure of the common omission bound. A
-projective continuation alone has not been shown to control those
-finite radii. Neither determinant proves that such choices exist
-or that the ordinary primes have positive lower density.
+The [finite lifting theorem](CM_NEWTON_FINITE_LINE_LIFTING.md)
+restricts the places contributing to this loss. The
+[cusp omission theorem](CM_NEWTON_CUSP_OMISSION.md) shows that the
+common omission bound always applies in genus zero, even when
+the vector radius is smaller. Consequently the score in (1)
+cannot prove positive lower density in the stated setting.
 
 ## A sharp local example
 

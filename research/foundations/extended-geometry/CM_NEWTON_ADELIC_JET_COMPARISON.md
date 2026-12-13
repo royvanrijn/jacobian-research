@@ -5,7 +5,7 @@ in dimension three, including the field and level enlargements there.
 There are two different determinant problems. Keeping all jet orders as
 one index gives no negative local contribution at almost every prime.
 Allowing polynomial multipliers and taking a growing exterior power
-instead gives a test [obstructed in positive genus](CM_NEWTON_DISK_SCORE_OBSTRUCTION.md).
+instead gives a test [obstructed in all genera](CM_NEWTON_CUSP_OMISSION.md).
 
 ## An independent size criterion
 
@@ -189,8 +189,8 @@ prime distribution. A simultaneous rescaling of \(t\) by an element
 of \(K^\times\) gives no improvement when all affected places and
 the corresponding substitutions are included, by the product formula.
 The [comparison with primitives](CM_NEWTON_DISK_SCORE_OBSTRUCTION.md)
-forces \(A\le0\) in positive genus. Attaining \(A>2\) remains open
-in genus zero. This test uses the individual components of the
+forces \(A\le0\) in positive genus. [Cusp omission](CM_NEWTON_CUSP_OMISSION.md)
+excludes genus zero. This test uses the individual components of the
 given tensor. It avoids assuming an ordinary label in advance or a
 normal Padé table. Compare [Calegari–Dimitrov–Tang](https://arxiv.org/abs/2408.15403),
 Theorems 6.0.2, 7.0.1 and 8.0.1. In 7.0.1 the bound on the number of
