@@ -207,9 +207,16 @@ forces either a cycle through that tie or **at least two cycles**
 in the cut component. Before the first further branching, short
 two-edge lenses are allowed in the rigidity test if separated
 from other passages by at least \(5.5h\) of ordinary path.
-The final split may follow a lens immediately. The remaining
-obstructions are a cycle through the tie, closely spaced passages,
-more complicated short pieces or the absence of a central tie.
+The final split may follow a lens immediately.
+
+[Collective perimeter CP1–CP2](THREE_CELL_CLUSTER_PERIMETER.md)
+removes spacing and count restrictions on each initial branch
+whose passages are all two-edge lenses of perimeter at most
+\(.6h\), or all have outer boundary length at most \(.2h\).
+These options and LP2 may also be used in separate groups
+with \(8h\) of ordinary path between groups. A cycle through
+the tie, larger or mixed groups outside these tests, and the
+absence of a central tie remain open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
