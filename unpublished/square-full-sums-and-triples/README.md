@@ -2,34 +2,49 @@
 
 [Paper](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
 
-Theorem 1.1 gives the upper bound in Erdős problem 943 and the same uniform
-bound for bounded differences. Theorem 1.2 counts positive ordered
-square-full triples with primitive entries, with primitive \(x_i\) in
-\(a_i=x_i^2y_i^3\), and with arbitrary gcd. The first two counts have a
-power saving of \(1/132\) up to \(\varepsilon\). The unrestricted count is
+For an ordered positive square-full triple \(a_1+a_2=a_3\le X\), write
+\(a_i=x_i^2y_i^3\) with \(y_i\) squarefree. Let \(P\) impose primitive
+entries, \(Q\) primitive roots \(x_i\), and \(A\) no gcd condition.
+
+## Unconditional results
+
+[Theorem 1.3](paper.pdf#page=2) gives the conic main terms
+\(c_{\mathrm{BVV}}\sqrt X\) and \(C\sqrt X\) for \(P\) and \(Q\)
+restricted to \(\max y_i\le X^{1/7}\), with a saving of \(1/132\)
+up to \(\varepsilon\). In particular
 \[
-  (C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/134+\varepsilon}).
+ Q(X)\ge(C-o(1))\sqrt X,\qquad
+ A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X).
 \]
-The coefficient \(D\) is given by an absolutely convergent integral and
-Euler's constant. Its nonvanishing is open. The logarithm of the common
-divisor divided by \(\log X\) has a uniform limit law.
+Section 4 establishes the densities and a summable bound. Lemma 5.1
+and [Appendix A](paper.pdf#page=11) give a uniform error for each conic.
+The inversion (8) on page 8 keeps all common divisors supported on
+the cube factors. Identity (11) on page 10 restores common squares.
+Both identities hold without any conjectural input.
 
-## Reading the proof
+## Conditional results
 
-- Lemma 2.1 deduces the common radical divisor estimate directly from
-  [OpenAI, Theorem A](../../research/arithmetic/sources/openai-vojta-2026-12-11.pdf#page=2).
-  The [higher-order paper](../powerful-triple-asymptotics/) uses the same lemma.
-  Neither its expansions nor its proof are needed here.
-- Sections 3 and 4 suffice for the leading terms of the two restricted
-  counts. Section 5.3 gives the alternative primitive tail argument.
-- Equation (8) retains all common divisors supported on the cube factors.
-  The example on page 7 explains the correction. Appendix A proves the
-  uniform conic estimate with the required sign convention.
-- Section 6 isolates the coefficient of \(\sqrt X\) and proves the gcd law.
+- [Theorem 1.1](paper.pdf#page=1) assumes the product case of truncated
+  Vojta in (1). It gives the upper bound in Erdős problem 943 and the same
+  uniform estimate for differences with bounded height. Reference [7]
+  appears in a remark about a claimed proof. Its validity is not a premise
+  of the article.
+- [Theorem 1.2](paper.pdf#page=2) assumes a power saving for \(Q\) with
+  \(\max y_i>X^v\) for some \(0<v<1/6\). It gives the full asymptotics,
+  the coefficient of \(\sqrt X\) in the two-term formula for \(A\), and
+  the uniform law for the normalized logarithm of the gcd. Whether the
+  second coefficient vanishes is open.
+- [Corollary 3.1](paper.pdf#page=5) gives a sufficient average over
+  targets with large squarefree cube factor. A pointwise exponent
+  \(\theta<1/12\) suffices. The product conjecture in dimension 73
+  gives a positive saving, and dimension 81 gives the savings \(1/132\)
+  for \(P,Q\) and \(1/134\) for \(A\). Section 5.4 gives a separate
+  argument for \(P\) under a product hypothesis.
 
 The [pointwise proof](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md)
 and [triple estimates](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md)
-record the supporting arguments and sources.
+record the supporting arguments. The [higher-order paper](../powerful-triple-asymptotics/)
+is separate.
 
 ## Build and review
 
@@ -40,8 +55,5 @@ latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 ~~~
 
 The bibliography is included in the source. The build needs no other
-project files. Theorem A is used as a cited result. Its proof was not
-replayed. The internal reading and finite inversion check are recorded
-separately. Author and specialist review remain open, particularly on the
-uniformity in Lemma 2.1, the local measures in Section 4, the inversion
-in Section 5 and the coefficient dependence in Appendix A.
+project files. The review record distinguishes the internal reading,
+the finite inversion check and the unperformed external review.

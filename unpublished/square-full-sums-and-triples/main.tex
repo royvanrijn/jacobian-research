@@ -31,19 +31,21 @@
 
 \begin{document}
 \begin{abstract}
-We use the truncated Vojta inequality on products of projective lines
-to bound the number of ordered representations of any positive integer
-as a sum or difference of two positive square-full numbers up to \(X\)
-by \(O_\varepsilon(X^\varepsilon)\). The sum bound answers
-Erd\H{o}s problem~943 in its upper-bound formulation.
-For primitive square-full triples \(a+b=c\le X\) we obtain the
-main term \(c_{\mathrm{BVV}}\sqrt X\) of Browning and Van Valckenborgh
-with a power-saving error. Without the coprimality condition the
-count is \((C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/134+\varepsilon})\).
-We express \(C\) as a convergent series of conic densities and \(D\)
-in terms of a convergent integral.
-The logarithm of the common divisor, divided by \(\log X\),
-has a uniform limiting distribution on \([0,1]\).
+Write each entry of a positive square-full triple \(a_1+a_2=a_3\le X\)
+as \(x_i^2y_i^3\) with \(y_i\) squarefree. For primitive
+\((x_1,x_2,x_3)\) and \(\max y_i\le X^{1/7}\) we prove unconditionally
+an asymptotic \(C\sqrt X\) with a power-saving error. This gives
+a lower bound \((C/2-o(1))\sqrt X\log X\) for the unrestricted count.
+Assuming a power saving for the tail with large \(y_i\), we obtain a two-term
+asymptotic for that count, a uniform limiting law for the normalized
+logarithm of the common divisor, and the conic series of Browning
+and Van Valckenborgh as the leading constant for primitive entries.
+A uniform representation bound with exponent below \(1/12\) suffices
+for this tail. Assuming the truncated Vojta conjecture on products
+of three-marked projective lines, we obtain the stronger bound
+\(O_\varepsilon(X^\varepsilon)\) for sums and differences of two
+positive square-full numbers up to \(X\), giving the upper bound
+in Erd\H{o}s problem~943.
 \end{abstract}
 \maketitle
 
@@ -59,10 +61,12 @@ value. We will need the same estimate for both signs, uniformly in
 that value.
 
 Let \(R_\pm(N;X)\) count ordered pairs of positive square-full integers
-\(a,b\le X\) with \(a\pm b=N\). We use OpenAI's truncated Vojta inequality \cite[Theorem~A]{Vojta}.
-Section~\ref{sec:grid} gives the precise specialization we use.
+\(a,b\le X\) with \(a\pm b=N\).
 
 \begin{theorem}\label{thm:pairs}
+Assume the truncated Vojta inequality \(\mathrm V_m\) of
+Section~\ref{sec:grid} for rational points on \((\PP^1)^m\) with
+\(0,1,\infty\) marked in each factor, for every \(m\ge1\).
 For every \(\eps>0\), uniformly for \(X\ge2\) and integers \(1\le N\le 2X\),
 \[
                   R_+(N;X)+R_-(N;X)\ll_\eps X^\eps .
@@ -91,14 +95,32 @@ We write \(a_i=x_i^2y_i^3\) and let \(Q(X)\) count the triples with
 \(8+8=16\), where \(\bx=(1,1,4)\) and \(\by=(2,2,1)\).
 It contributes to \(Q\) and fails the condition for \(P\).
 
+Put \(R=\max_i y_i\). For \(F=P,Q,A\) write \(F_{\le V}(X)\)
+and \(F_{>V}(X)\) for the counts with \(R\le V\) and \(R>V\),
+respectively. The full triple asymptotics need only the following
+bound for the count with primitive roots.
+
+\smallskip\noindent\textbf{Tail hypothesis \(\mathrm T(v,\sigma)\).}
+For fixed \(0<v<1/6\) and \(\sigma>0\), suppose that for every
+\(\eps>0\)
+\[
+                     Q_{>X^v}(X)\ll_\eps X^{1/2-\sigma+\eps}.
+\]
+Throughout, constants may depend on fixed hypothesis parameters.
+
 \begin{theorem}\label{thm:triples}
+Assume \(\mathrm T(v,\sigma)\). Put
+\[
+  \delta=\min\{1/132,\,1/2-3v,\,\sigma\},\qquad
+  \kappa=\frac{\delta}{1+2\delta}.
+\]
 For every \(\eps>0\), as \(X\to\infty\),
 \[
  \begin{aligned}
- P(X)&=\cB\sqrt X+O_\eps(X^{1/2-1/132+\eps}),\\
- Q(X)&=C\sqrt X+O_\eps(X^{1/2-1/132+\eps}),\\
+ P(X)&=\cB\sqrt X+O_\eps(X^{1/2-\delta+\eps}),\\
+ Q(X)&=C\sqrt X+O_\eps(X^{1/2-\delta+\eps}),\\
  A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
-                         +O_\eps(X^{1/2-1/134+\eps}).
+                         +O_\eps(X^{1/2-\kappa+\eps}).
  \end{aligned}
 \]
 The positive constants \(\cB\) and \(C\) are the convergent series
@@ -113,11 +135,36 @@ uniformly among those counted by \(A(X)\),
 \]
 \end{theorem}
 
-The formula for \(P\) gives the asymptotic in
+Theorem~\ref{thm:pairs} implies \(\mathrm T(1/7,1/14)\), giving
+\(\delta=1/132\) and \(\kappa=1/134\). In fact a pointwise exponent
+\(\theta<1/12\) suffices for a power saving, and \(\mathrm V_{81}\)
+alone gives both displayed numerical savings
+(Corollary~\ref{cor:tail}). The formula for \(P\) gives
 \cite[Conjecture~1]{BVV} with the constant defined by the series.
-Browning and Van Valckenborgh stated the corresponding lower bound
-and an upper bound \(O(X^{3/5}\log^{12}X)\)
-\cite[Theorems~1 and~2]{BVV}. Heath-Brown
+
+The contribution below the cutoff can be evaluated without
+either hypothesis. In particular, the same \(C\) gives a lower
+bound for the unrestricted count.
+
+\begin{theorem}[Unconditional]\label{thm:truncated}
+For fixed \(1/7\le v<1/6\) put \(\beta=\min\{1/132,1/2-3v\}\).
+For every \(\eps>0\),
+\[
+ \begin{aligned}
+ P_{\le X^v}(X)&=\cB\sqrt X+O_\eps(X^{1/2-\beta+\eps}),\\
+ Q_{\le X^v}(X)&=C\sqrt X+O_\eps(X^{1/2-\beta+\eps}).
+ \end{aligned}
+\]
+In particular \(\beta=1/132\) at \(v=1/7\). As \(X\to\infty\),
+\[
+ Q(X)\ge (C-o(1))\sqrt X,\qquad
+ A(X)\ge (C/2-o(1))\sqrt X\log X.
+\]
+\end{theorem}
+
+For \(P\), Browning and Van Valckenborgh
+\cite[Theorems~1 and~2]{BVV} stated the lower bound with constant
+\(\cB\) and an upper bound \(O(X^{3/5}\log^{12}X)\). Heath-Brown
 \cite[Theorem~1.1]{HB} obtained
 \(A(X)\ll_\eps X^{3/5-3/1555+\eps}\), allowing arbitrary common
 divisor. The distinction between the conic series and another
@@ -125,6 +172,17 @@ leading constant proposed for Campana points is discussed by
 Shute \cite[Theorem~1.2 and \S4]{Shute}. We use the positive,
 ordered convention of \cite{BVV}. We do not determine whether
 \(D\) vanishes.
+
+\subsection*{Which results use a hypothesis?}
+Sections~\ref{sec:grid}--\ref{sec:pairs} give the deduction from
+\(\mathrm V_m\) to representation bounds and then to the tail.
+Section~\ref{sec:conics}, Lemma~\ref{lem:uniform} and the exact
+identities \eqref{eq:inversion} and \eqref{eq:common} are
+unconditional. They suffice for Theorem~\ref{thm:truncated}.
+Theorem~\ref{thm:triples} uses \(\mathrm T(v,\sigma)\) only to add
+the omitted triples in Section~\ref{sec:remove}. The alternative
+proof for \(P\) in Section~\ref{sec:direct} uses the product
+inequality directly.
 
 \subsection*{How the bounds fit together}
 Consider first \(a+b=N\) with \(\gcd(a,b)=1\), and write
@@ -144,10 +202,12 @@ which we treat by comparing slopes modulo the target.
 
 For triples, fixing \(\by\) leaves a conic. The obstacle to summing
 the conic estimates is an additive constant in the bound for each
-conic, even one containing a single small point. Theorem~\ref{thm:pairs}
-allows us to discard every triple with a large \(y_i\) by fixing
-the corresponding entry \(a_i\). For the remaining conics we first
-remove primes shared by their coefficients. This gives a summable
+conic, even one containing a single small point. Below the cutoff
+we can sum these constants directly. Above it we need a bound
+on the triples themselves. One way to obtain this bound is to fix
+the entry \(a_i\) with large \(y_i\) and count representations.
+For the conics below the cutoff we remove primes shared by their
+coefficients. This gives a summable
 bound for \(Q\). A uniform conic estimate then gives a power saving
 which lets us isolate the term of order \(\sqrt X\) in \(A\).
 Finally the common factor of the three \(x_i\)
@@ -161,45 +221,49 @@ Write \(\rad(m)=\prod_{p\mid m}p\). For a positive primitive triple
 Here primitivity means \(\gcd(u,v,w)=1\), equivalently pairwise
 coprimality by the equation.
 
-\begin{lemma}\label{lem:grid}
-Fix \(0<\delta<1\). Uniformly for \(Y\ge2\) and squarefree \(B\ge1\),
-the number of such triples with
-\[
-       Y\le w<2Y,\qquad B\mid L(q),\qquad L(q)/B\le Y^{1-\delta}
-\]
-is \(O_\delta(1)\).
-\end{lemma}
-
-\begin{proof}
-Fix an integer \(m>3/\delta\) and a rational
-\(0<\rho<\delta-3/m\).
-On \(W=(\PP^1_\Q)^m\) take the reduced union \(D\) of the inverse
-images of \(0,1,\infty\) under the coordinate projections.
-The variety is smooth, projective and integral, and \(D\) has simple
-normal crossings. Each factor contributes degree \(-2+3=1\), so
-\(\mathcal O(K_W+D)\simeq\mathcal O(1,\ldots,1)\).
-Use this ample bundle also for the error term, with the Segre
-presentation for both heights. Use the product model over \(\Z\),
-the same marked sections and only the infinite place excluded.
-
-Apply \cite[\S1.1, Theorem~A, (1.1)]{Vojta} over \(\Q\) with
-degree bound one and tolerance \(\rho\). The logarithmic discriminant
-is zero. We obtain a proper closed subset \(Z\subset W\) and a
-constant \(K\) such that, for rational points outside \(Z\) of the
-form \(([u_j:w_j])_{j=1}^m\) with \(q_j=(u_j,v_j,w_j)\) as above,
+\smallskip\noindent\textbf{Product hypothesis \(\mathrm V_m\).}
+Let \(m\ge1\). For each rational \(0<\rho<1\) there are a proper
+closed subset \(Z\subset W=(\PP^1_\Q)^m\) and a constant \(K\)
+such that for all positive primitive triples \(q_j=(u_j,v_j,w_j)\)
+as above with \(([u_j:w_j])_{j=1}^m\notin Z\),
 \begin{equation}\label{eq:product}
  (1-\rho)\sum_{j=1}^m\log w_j
        \le \log\rad\!\left(\prod_{j=1}^m u_jv_jw_j\right)+K .
 \end{equation}
-Indeed, the Segre height is the sum of the coordinate heights,
-each equal to \(\log w_j\) since \(0<u_j<w_j\) and \((u_j,w_j)=1\).
-Reduction at \(p\) meets \(0,1,\infty\) in coordinate \(j\) exactly
-when \(p\) divides \(u_j,v_j,w_j\), respectively.
-The truncated count in \cite[\S1.1]{Vojta} assigns one \(\log p\)
-to the union of these events, even at a crossing.
-All data determining \(Z\) and \(K\) have been fixed before \(B,Y\)
-enter the argument.
+The exceptional set and constant depend only on \(m,\rho\).
 
+This is the part of the truncated Vojta conjecture needed here.
+Take the reduced union \(D\) of the inverse images of \(0,1,\infty\)
+under the coordinate projections. It has simple normal crossings
+and \(\mathcal O(K_W+D)\simeq\mathcal O(1,\ldots,1)\), since each
+factor contributes degree \(-2+3=1\). Use this ample bundle also
+for the error term. The Segre height is the sum of the coordinate
+heights \(\log w_j\), and rational points have zero logarithmic
+discriminant. On the product model over \(\Z\), excluding only
+the infinite place, reduction meets the three sections in coordinate
+\(j\) exactly at primes dividing \(u_j,v_j,w_j\), respectively.
+Truncation assigns one \(\log p\) to their union across all factors,
+even at a crossing. This gives the radical in~\eqref{eq:product}.
+
+\paragraph{Remark.}
+OpenAI \cite[\S1.1, Theorem~A, (1.1)]{Vojta} has claimed a proof
+of a general truncated Vojta inequality which would imply
+\(\mathrm V_m\) for every \(m\). We state our deductions conditionally
+and make no assessment of that proof.
+
+\begin{lemma}\label{lem:grid}
+Assume \(\mathrm V_m\) for a fixed \(m\) and let \(3/m<\delta<1\).
+Uniformly for \(Y\ge2\) and squarefree \(B\ge1\), the number of
+positive primitive triples with
+\[
+       Y\le w<2Y,\qquad B\mid L(q),\qquad L(q)/B\le Y^{1-\delta}
+\]
+is \(O_{m,\delta}(1)\).
+\end{lemma}
+
+\begin{proof}
+Choose a rational \(0<\rho<\delta-3/m\) and fix \(Z,K\) from
+\(\mathrm V_m\) before choosing \(B,Y\).
 Let \(E\) be the set of reduced fractions \(u/w\) in the lemma.
 Each determines \(q\). If \(E\ne\varnothing\), then \(B\le(2Y)^3\).
 For every point in \(E^m\) the radical term in~\eqref{eq:product}
@@ -224,7 +288,9 @@ many triples even before imposing the conditions on \(B\).
 \section{Representations of a prescribed integer}\label{sec:pairs}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pairs}]
-Fix the sign and \(g=\gcd(a,b)\mid N\). Write
+We first use only \(\mathrm V_m\) for a single \(m>6\).
+Fix \(6/m<\eta<1\) and put \(\delta=(3/m+\eta/2)/2\), so
+\(3/m<\delta<\eta/2\). Choose the sign and \(g=\gcd(a,b)\mid N\). Write
 \[
  a=gU,\qquad b=gV,\qquad n=N/g,\qquad U\pm V=n .
 \]
@@ -248,7 +314,7 @@ square and cube. The factors \(x,y\) may have common primes, as may
 \(z,t\).
 
 \smallskip\noindent\emph{Large cube factors.}
-Fix \(0<\eta<1\). For \(yt>Y^\eta\) use the common divisor
+For \(yt>Y^\eta\) use the common divisor
 \[
                     B=\rad(n)ST
 \]
@@ -260,10 +326,11 @@ and gives
     \le xyzt=\sqrt{\frac{UV}{STyt}}\le 2Y^{1-\eta/2}.
 \]
 In particular no bound on \(\rad(n)\) is needed here.
-For \(Y\ge 2^{4/\eta}\) the last expression is at most \(Y^{1-\eta/4}\).
-Lemma~\ref{lem:grid} gives \(O_\eta(1)\) possibilities for the
-primitive triple, which recovers the ordered pair. Smaller \(Y\)
-can be absorbed in this bound.
+Since \(\delta<\eta/2\), the last expression is at most
+\(Y^{1-\delta}\) for all sufficiently large \(Y\).
+Lemma~\ref{lem:grid} gives \(O_{m,\delta}(1)\) possibilities for
+the primitive triple, which recovers the ordered pair. Smaller
+\(Y\) can be absorbed in this bound.
 
 \smallskip\noindent\emph{Small cube factors.}
 There are \(O(Y^\eta\log(2Y))\) pairs with \(yt\le Y^\eta\), by
@@ -305,26 +372,64 @@ There are at most \(\tau(N)^3\) choices for \(g,S,T\), where
 \(\tau\) is the divisor function. Since \(2^{\omega(n)}\le\tau(N)\),
 summing over the height intervals gives
 \[
-             R_\pm(N;X)\ll_\eta
+             R_\pm(N;X)\ll_{m,\eta}
              \tau(N)^4 X^\eta \log^3(2X).
 \]
-Choose \(0<\eta<\min(1,\eps)\) and use the divisor bound
-uniformly for \(N\le2X\).
+Taking \(\eta\) sufficiently close to \(6/m\) from above and using
+the divisor bound uniformly for \(N\le2X\) gives
+\[
+  \mathrm V_m\quad\Longrightarrow\quad
+  R_+(N;X)+R_-(N;X)\ll_{m,\eps} X^{6/m+\eps}
+            \qquad(m>6).
+\]
+Under the hypothesis of Theorem~\ref{thm:pairs} take \(m>12/\eps\)
+with \(m>6\) and use \(\eps/2\) in this estimate.
 \end{proof}
 
 \begin{corollary}\label{cor:tail}
-For any \(T\ge1\) and \(\eps>0\), the triples counted by \(A(X)\)
-with \(\max_i y_i>T\) number \(O_\eps(X^{1/2+\eps}T^{-1/2})\).
+If \(R_+(N;X)+R_-(N;X)\ll_\eps X^{\theta+\eps}\) uniformly for
+\(1\le N\le X\), then for every \(T\ge1\),
+\[
+                  A_{>T}(X)\ll_\eps X^{1/2+\theta+\eps}T^{-1/2}.
+\]
+For \(0\le\theta<1/12\) we obtain \(\mathrm T(v,\sigma)\) with
+\[
+                v=\frac{1+2\theta}{7},\qquad
+                \sigma=\frac{1-12\theta}{14}.
+\]
+Thus \(\mathrm V_{73}\) suffices for a power saving in
+Theorem~\ref{thm:triples}, and \(\mathrm V_{81}\) suffices for
+\(\delta=1/132\) and \(\kappa=1/134\).
 \end{corollary}
 
 \begin{proof}
-For each position there are at most
-\(\sqrt X\sum_{y>T}y^{-3/2}\ll\sqrt{X/T}\) choices of the affected
-entry. Fixing \(a_3\) leaves a sum and fixing \(a_1\) or \(a_2\)
-leaves a difference. Apply Theorem~\ref{thm:pairs} to each choice.
+Let \(\mathcal S(X,T)\) be the set of square-full integers
+\(N=x^2y^3\le X\) with \(y\) squarefree and \(y>T\). Fix the
+affected entry in each of the three positions. A sum remains
+when it is \(a_3\) and a difference when it is a summand. Thus
+\[
+ Q_{>T}(X)\le A_{>T}(X)
+ \le\sum_{N\in\mathcal S(X,T)}
+             \bigl(R_+(N;X)+2R_-(N;X)\bigr).
+\]
+Since \(\#\mathcal S(X,T)\le\sqrt X\sum_{y>T}y^{-3/2}\ll\sqrt{X/T}\),
+the pointwise bound gives the estimate. Theorem~\ref{thm:pairs}
+yields the case \(\theta=0\).
+In particular an upper bound \(O_\eps(X^{1/2-\sigma+\eps})\)
+for this sum at \(T=X^v\) suffices on its own. No bound on an
+individual target is required for \(\mathrm T(v,\sigma)\).
+
+With the pointwise estimate, the saving at \(T=X^v\) is
+\(v/2-\theta\). The conic sum below the cutoff costs
+\(O_\eps(X^{3v+\eps})\) in additive errors. Both savings are
+positive precisely when \(2\theta<v<1/6\), an interval which
+exists exactly for \(\theta<1/12\). Balancing \(v/2-\theta=1/2-3v\)
+gives the stated choice. For \(m=73\) we have \(6/m<1/12\).
+For \(m=81\), taking \(\theta=2/27\) gives \(v=31/189\)
+and \(\sigma=1/126>1/132\).
 \end{proof}
 
-\section{The conics and their coefficients}\label{sec:conics}
+\section{Unconditional estimates for the conics}\label{sec:conics}
 
 For a triple \(\by\) of positive squarefree integers, let
 \(P_{\by}(X)\) and \(Q_{\by}(X)\) denote the corresponding
@@ -415,7 +520,7 @@ local tests. These two divisions give~\eqref{eq:density}, with
 no division for interchanging the summands.
 
 \subsection{Normalization of the constants}
-The constants of Theorem~\ref{thm:triples} are
+We define the two leading constants by
 \begin{equation}\label{eq:series}
        \cB=\sum_{\by}p_{\by}, \qquad C=\sum_{\by}q_{\by},
 \end{equation}
@@ -446,9 +551,12 @@ Indeed the conic embedding pulls the anticanonical bundle back to
 has norm \(1/M_v(u,1)\) for the height defined above.
 Identifying this frame with \(\partial/\partial u\) gives the
 local measure \(du/M_v(u,1)\), up to a common rational scalar
-whose absolute values cancel by the product formula. The finite
-convergence factors are \(1-p^{-1}\) at every prime after including
-the residue in \cite[(8)]{BVV}. The volume factor of
+whose absolute values cancel by the product formula. For \(p\nmid 2y_1y_2y_3\)
+the inverse convergence factor of \cite[(6)--(7)]{BVV} is
+\(1-p^{-1}\). At the excluded primes it is one, but the residue
+in \cite[(8)]{BVV} is precisely \(\prod_{p\mid 2y_1y_2y_3}(1-p^{-1})\).
+Thus every finite prime supplies the factor in \(I_p\) exactly once.
+The volume factor of
 \cite[(5)]{BVV} is \(1/2\), the same factor as for opposite
 parameter pairs. Consequently
 \[
@@ -501,13 +609,20 @@ seven exponents greater than one. In particular
 \(0\le p_{\by}\le q_{\by}\ll w(\by)\), proving convergence
 in~\eqref{eq:series}.
 
-For the leading asymptotics of \(P\) and \(Q\) this suffices.
-Restrict to \(\max y_i\le X^{1/10}\), at a cost of \(o(\sqrt X)\)
-by Corollary~\ref{cor:tail}. The additive terms in~\eqref{eq:box}
-sum to \(O(X^{3/10+o(1)})\) there. After division by \(\sqrt X\),
-the contribution from \(\max y_i>T\) is thus
-\(O(\sum_{\max y_i>T} w(\by))+o(1)\). Take the fixed-conic
-limits for \(\max y_i\le T\), then let \(T\to\infty\).
+\subsection{The truncated sum}
+Let \(V=X^v\) with \(0<v<1/6\). Unconditionally,
+\[
+   \sum_{R\le V} P_{\by}(X)=\cB\sqrt X+o(\sqrt X),\qquad
+   \sum_{R\le V} Q_{\by}(X)=C\sqrt X+o(\sqrt X).
+\]
+Indeed \(D_0\le(y_1y_2y_3)^3\le V^9\) on this range, so the
+additive terms in~\eqref{eq:box} total \(O(V^{3+o(1)})=o(\sqrt X)\).
+For fixed \(T\) use the limits of Section~4.1 on \(R\le T\).
+After division by \(\sqrt X\) the contribution of \(T<R\le V\)
+is \(O(\sum_{R>T}w(\by))+o(1)\). Letting \(T\to\infty\)
+proves both formulas. Thus the remaining question for the leading
+terms is whether the actual triples with \(R>V\) contribute
+\(o(\sqrt X)\).
 
 \section{A power saving in the conic sum}\label{sec:power}
 
@@ -519,7 +634,7 @@ we need a quantitative error for \(Q\). We adapt the argument
 of Sofos \cite[Theorem~1.1]{Sofos} in the appendix, keeping
 track of the dependence on the coefficients and of projective signs.
 
-\begin{lemma}\label{lem:uniform}
+\begin{lemma}[Unconditional]\label{lem:uniform}
 With \(H=\max_i d_i\) there is a constant \(f_{\mathbf d}\ge0\)
 such that uniformly in \(\mathbf d\) and \(U>0\),
 \[
@@ -528,8 +643,8 @@ such that uniformly in \(\mathbf d\) and \(U>0\),
 \]
 \end{lemma}
 
-\subsection{The coprimality condition}
-Write \(R=\max_i y_i\), \(W=y_1y_2y_3\) and
+\subsection{An unconditional inversion}
+Write \(W=y_1y_2y_3\) and
 \(\ell=\operatorname{lcm}(y_1,y_2,y_3)\).
 For \(Q_{\by}(X)\) we simply use \(F_{(y_i^3)}(X)\).
 For \(P_{\by}\) assume \(W\) is squarefree. At a prime
@@ -544,16 +659,20 @@ The common divisor \(l=\gcd(v_1,v_2,v_3)\) may be any integer
 supported on \(W\), since the multipliers \(k/k_i\) are units
 outside \(W\). Conversely, multiplying a primitive solution by
 such an \(l\) gives precisely the allowed vectors for the selected
-events, with any further events permitted. Thus
+events, with any further events permitted. This gives the exact
+identity, valid for every \(X\ge1\),
 \begin{equation}\label{eq:inversion}
  P_{\by}(X)=\sum_{k_i\mid y_i}\mu(k)
         \sum_{l\mid W^\infty}
         F_{(y_i^3/k_i^2)}\!\left(\frac{X}{(kl)^2}\right),
 \end{equation}
 where \(l\mid W^\infty\) means that every prime of \(l\)
-divides \(W\), and includes \(l=1\). The inversion displayed in \cite[\S3]{BVV}
-retains only the \(l=1\) terms when the transformed coordinates
-are taken primitive.
+divides \(W\), and includes \(l=1\).
+The inversion for \(N^+_{\mathcal C_{\by},H_{\by}}\) on
+page~7 of \cite[\S3]{BVV}, immediately before the application
+of their (15), counts primitive projective points on the
+transformed conics. In our positive convention this retains only
+the \(l=1\) terms.
 For example, take \(\by=(1,1,5)\) and \(X=3125\).
 The \(l=5\) terms contribute
 \[
@@ -579,7 +698,7 @@ we obtain
        \ll_\eps R^{15}X^{1/4}\log(2X)W^\eps .
 \end{equation}
 
-\subsection{Summing the errors}
+\subsection{Summing the errors up to the cutoff}
 The useful cutoff is the least common multiple \(\ell\).
 Each prime of \(\ell\) selects one of seven nonempty subsets
 of the coordinates, so there are \(7^{\omega(\ell)}\) vectors
@@ -593,33 +712,55 @@ Indeed \(D_0\le\ell^3\) in~\eqref{eq:box}, and \(w(\by)\ll_\eps
 \ell^{-3/2+\eps}\). The product \(W\) would charge some primes
 three times.
 
-Put \(T=X^{1/66}\), \(V=X^{1/10}\).
+Fix \(1/7\le v<1/6\), put \(V=X^v\), \(T=X^{1/66}\) and
+\(\beta=\min\{1/132,1/2-3v\}\).
 For \(\ell\le T\), use \(R\le\ell\), \(W\le\ell^3\)
 in~\eqref{eq:single}. Summing costs
 \(O_\eps(X^{1/4+\eps}T^{16})\), after reducing the exponent
 allowance in the individual estimate. For \(\ell>T\), the main
 terms and the volume terms in~\eqref{eq:box} total
 \(O_\eps(\sqrt X\,T^{-1/2+\eps})\) by the moment bound.
-Apply~\eqref{eq:box} to actual counts in this range only when
-\(R\le V\). The additive terms then cost \(O_\eps(V^{3+\eps})\),
-since \(D_0\le W^3\le V^9\). For \(R>V\) use
-Corollary~\ref{cor:tail}, at cost \(O_\eps(X^{1/2+\eps}V^{-1/2})\).
+On \(R\le V\) the additive terms cost \(O_\eps(V^{3+\eps})\).
 
-The two largest bounds balance at
-\(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\).
-In fact we have proved
+Let \(E_{\by}(X)\) denote the left side of~\eqref{eq:single}.
+Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\),
+we have proved unconditionally that
+\[
+  \sum_{R\le V} E_{\by}(X)
+       +\sqrt X\sum_{R>V}(p_{\by}+q_{\by})
+          \ll_\eps X^{1/2-\beta+\eps}.
+\]
+Here \(R>V\) implies \(\ell>T\), so the second sum was already
+covered by the estimate for the main terms. By the triangle
+inequality this proves the two truncated asymptotics of
+Theorem~\ref{thm:truncated}. In particular
+\(Q(X)\ge Q_{\le X^{1/7}}(X)\ge(C-o(1))\sqrt X\).
+We prove the lower bound for \(A\) in Section~\ref{sec:common}.
+
+\subsection{Removing the cutoff under the tail hypothesis}\label{sec:remove}
+Assume \(\mathrm T(v,\sigma)\). If \(v<1/7\), increase \(v\)
+to \(1/7\). This only shrinks the tail and leaves \(\delta\)
+unchanged since \(1/2-3/7=1/14>1/132\). Now \(V=X^v\) is
+in the preceding range. The only omitted counts satisfy
+\[
+ \sum_{R>V}\bigl(P_{\by}(X)+Q_{\by}(X)\bigr)
+   \le 2Q_{>V}(X)\ll_\eps X^{1/2-\sigma+\eps}.
+\]
+Adding this to the unconditional estimate yields, with
+\(\delta=\min\{\beta,\sigma\}\),
 \begin{equation}\label{eq:absolute}
  \sum_{\by}\left(|P_{\by}(X)-p_{\by}\sqrt X|
            +|Q_{\by}(X)-q_{\by}\sqrt X|\right)
-           \ll_\eps X^{1/2-1/132+\eps}.
+           \ll_\eps X^{1/2-\delta+\eps}.
 \end{equation}
 This proves the first two estimates of Theorem~\ref{thm:triples}.
 In particular the vector \(\by\) in a uniform sample from \(Q(X)\)
 has limiting mass \(q_{\by}/C\).
 
-\subsection{A shorter route for primitive triples}
-For \(P\) one can bypass Theorem~\ref{thm:pairs} entirely.
-It suffices to replace the estimate for \(R>V\) above.
+\subsection{A shorter route for primitive triples}\label{sec:direct}
+Assume \(\mathrm V_m\) for any one \(m>288\). For \(P\) we can
+estimate the range \(R>V=X^{1/7}\) directly by Lemma~\ref{lem:grid},
+without a bound for \(Q_{>V}\) or for representations.
 Work on \(Y\le a_3<2Y\) with \(Y\) dyadic and put \(\alpha=1/24\).
 If at most one \(y_i>Y^\alpha\), then
 \(W\le (2Y)^{1/3}Y^{2\alpha}\).
@@ -637,37 +778,52 @@ By pairwise coprimality the radical of \(a_1a_2a_3\) divided by
 gives \(O(1)\) triples per \(B\), enlarging the constant for
 bounded \(Y\). The resulting bound \(O(Y^{1/2-1/48})\) and the
 bounds in the first case sum geometrically over \(Y\le X\),
-preserving the saving in~\eqref{eq:absolute} for \(P\).
+giving the saving \(1/132\) in~\eqref{eq:absolute} for \(P\).
 
 \section{Restoring the common square}\label{sec:gcd}
 
+\subsection{An unconditional counting identity}\label{sec:common}
 Put \(k=\gcd(x_1,x_2,x_3)\). Dividing each \(a_i\) by \(k^2\)
 preserves every \(y_i\), even at primes dividing \(k\). Conversely
 multiplication by \(k^2\) takes a triple counted by \(Q(X/k^2)\)
-to one with this exact value of \(k\). Hence
+to one with this exact value of \(k\). This bijection gives, for
+every \(X\ge1\),
 \begin{equation}\label{eq:common}
                     A(X)=\sum_{k\le\sqrt X} Q(X/k^2).
 \end{equation}
-The leading term of \(Q\) gives a harmonic sum. To retain terms
-of order \(\sqrt X\) we must also account for the range in which
-\(X/k^2\) is small.
 
-Write \(\delta=1/132\) and \(E(t)=Q(t)-C\sqrt t\). By
-\eqref{eq:absolute}, \(E(t)\ll_\eps t^{1/2-\delta+\eps}\) for
-\(t\ge1\). With \(\gamma\) denoting Euler's constant, define
-\begin{equation}\label{eq:second}
-        D=C\gamma+\frac12\int_1^\infty E(t)t^{-3/2}\,dt .
-\end{equation}
-This converges absolutely by taking \(0<\eps<\delta\).
+To complete Theorem~\ref{thm:truncated}, use its truncated estimate
+at \(v=1/7\) and a fixed \(0<\eps<1/132\). For \(b=1/132-\eps>0\)
+we have \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for all \(t\ge1\).
+Inserting this into~\eqref{eq:common} gives
+\[
+ A(X)\ge C\sqrt X\sum_{k\le\sqrt X}\frac1k
+      -O\left(X^{1/2-b}\sum_{k\le\sqrt X}k^{-1+2b}\right)
+ \ge \tfrac12 C\sqrt X\log X-O(\sqrt X).
+\]
+This lower bound uses no assumption on large cube factors.
 
-Let \(K=\lfloor X^{1/134}\rfloor\), \(U=X/K^2\), and
+For any integer \(1\le K\le\sqrt X\), put \(U=X/K^2\) and
 \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\).
 Counting the terms with \(k>K\) by the height \(n\) after division
-gives the exact identity
+gives a second exact identity
 \[
  A(X)=\sum_{k\le K}Q(X/k^2)
        +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
 \]
+
+\subsection{The unrestricted asymptotic}
+We return to Theorem~\ref{thm:triples}, assuming only
+\(\mathrm T(v,\sigma)\). Use its parameters \(\delta,\kappa\)
+and put \(E(t)=Q(t)-C\sqrt t\). By~\eqref{eq:absolute},
+\(E(t)\ll_\eps t^{1/2-\delta+\eps}\) for \(t\ge1\).
+With \(\gamma\) denoting Euler's constant, define
+\begin{equation}\label{eq:second}
+        D=C\gamma+\frac12\int_1^\infty E(t)t^{-3/2}\,dt .
+\end{equation}
+The integral converges absolutely by taking \(0<\eps<\delta\).
+
+Take \(K=\lfloor X^\kappa\rfloor\) in the preceding split.
 The first sum equals
 \[
  C\sqrt X(\log K+\gamma)
@@ -682,11 +838,12 @@ costs \(O(Q(U))=O(\sqrt X/K)\). Partial summation and
 \]
 The logarithms combine by \(\log K+\frac12\log U=\frac12\log X\).
 Extending the integral of the error to infinity costs
-\(O_\eps(\sqrt X\,U^{-\delta+\eps})\). Since \(U\asymp X^{132/134}\),
-all errors are \(O_\eps(X^{1/2-1/134+\eps})\), proving the expansion
+\(O_\eps(\sqrt X\,U^{-\delta+\eps})\). Since \(U\asymp X^{1-2\kappa}\)
+and \(\delta(1-2\kappa)=\kappa\), all errors are
+\(O_\eps(X^{1/2-\kappa+\eps})\), proving the expansion
 for \(A(X)\).
 
-\subsection*{Distribution of the common divisor}
+\subsection{Distribution of the common divisor}
 For fixed \(0<t<1\), restricting~\eqref{eq:common} to
 \(k\le X^{t/2}\) gives \((tC/2+o(1))\sqrt X\log X\), since
 \(X/k^2\ge X^{1-t}\) throughout. Thus \(2\log k/\log X\) has
@@ -695,124 +852,264 @@ at least one root \(x_i/k\) is a unit. Consequently
 \[
               \gcd(a_1,a_2,a_3)/k^2\mid(y_1y_2y_3)^3 .
 \]
-For every fixed \(\eta>0\), Corollary~\ref{cor:tail} with
-\(T=X^\eta\) and \(\eps<\eta/2\) shows that the proportion with
-some \(y_i>X^\eta\) tends to zero. On the complement the two
-normalized logarithms differ by at most \(9\eta\). Letting
-\(\eta\) tend to zero proves the distribution statement and
-completes the proof of Theorem~\ref{thm:triples}.
+For \(T\ge1\) restrict~\eqref{eq:common} to \(R>T\).
+Since scaling preserves \(\by\), summing~\eqref{eq:absolute}
+as in Section~\ref{sec:common} with \(0<\eps<\delta\) gives
+\[
+ A_{>T}(X)=\sqrt X\sum_{k\le\sqrt X}\frac1k\sum_{R>T}q_{\by}
+     +O(\sqrt X).
+\]
+Thus the limiting proportion \(C^{-1}\sum_{R>T}q_{\by}\) tends to
+zero as \(T\to\infty\). On \(R\le T\) the normalized logarithms
+differ by at most \(9\log T/\log X\). Taking \(X\to\infty\) first
+gives convergence of the difference to zero in probability and
+proves Theorem~\ref{thm:triples}.
 
 \appendix
 \section{Uniform counting on a diagonal conic}\label{sec:appendix}
+\numberwithin{equation}{section}
+\setcounter{equation}{0}
 
-We prove Lemma~\ref{lem:uniform} using the parametrization and
-lattice argument of Sofos \cite[\S\S2--6]{Sofos}.
-We count projective points first, so that a parameter pair
-and its negative are identified throughout the argument.
+We give an unconditional proof of Lemma~\ref{lem:uniform}, following
+the method of Sofos \cite[\S\S2--6]{Sofos}. Two features matter for
+the application in Section~\ref{sec:power}. We allow common factors
+among the \(d_i\), and we need the error to grow at most as \(H^5\),
+where \(H=\max_i d_i\). We keep track of the determinant of the
+parametrization in both the size of the real region and the number
+of residue classes. All implied constants in this appendix are absolute.
 
-\begin{proof}[Proof of Lemma~\ref{lem:uniform}]
-If the conic has no rational point take \(f_{\mathbf d}=0\).
-Otherwise let \(B=\sqrt U\ge2\) and
-\(\|\mathbf z\|=\max_i\sqrt{d_i}|z_i|\). By Cassels' small-zero
-theorem \cite[Theorem~1.1]{Cassels}, the ternary form
-\(d_1z_1^2+d_2z_2^2-d_3z_3^2\) has a primitive integral zero
-\(\xi\) of sup norm \(O(H)\).
-Complete \(\xi\) to the middle column of a unimodular integral
-matrix \(M\) with entries \(O(H)\), as in \cite[Lemma~6.1]{Sofos}.
-Indeed, choose \(w\cdot\xi=1\) and reduce the other two components
-of \(w\) modulo the largest \(|\xi_i|\), adjusting \(w_i\).
-This gives \(w=O(H)\). Permute coordinates so \(w=(la_0,lb_0,c)\)
-with \(l>0\) and \((a_0,b_0)=1\). Solve \(a_0u+b_0v=c\) with
-\(u,v=O(H)\) by reducing one variable modulo the larger coefficient
-in absolute value. The cross product of \((b_0,-a_0,0)\) and
-\((u,v,-l)\) is \(w\), giving the two remaining columns.
-
-\smallskip\noindent\emph{Parametrization.}
-In the coordinates given by \(M\) the form is
-\(G(x,z)+yL(x,z)\), where
+\subsection{Projective points and a small zero}
+Write
 \[
- G(s,t)=As^2+Dst+Ft^2,\qquad L(s,t)=bs+et .
+ q(\mathbf z)=d_1z_1^2+d_2z_2^2-d_3z_3^2,\qquad
+ \|\mathbf z\|=\max_i\sqrt{d_i}\,|z_i|,\qquad B=\sqrt U .
 \]
-The coefficients are \(O(H^3)\). Set
-\[
-       g=\gcd(b,e),\qquad \Delta=|Ae^2-Dbe+Fb^2|=4d_1d_2d_3 .
-\]
-The last equality follows by taking determinants of the symmetric
-matrices of the quadratic forms. In particular \(g>0\) and
-\(g^2\mid\Delta\). Lines through the chosen zero give
-\[
-           \mathbf F(s,t)=M(sL,-G,tL)^{\mathsf T}.
-\]
-The matrix carrying \((s^2,st,t^2)\) to \(\mathbf F\) has
-determinant of absolute value \(\Delta\), so this is an isomorphism
-from the projective line onto the conic. Taking primitive pairs with \(t>0\) counts
-each projective point once, apart from the point at \(t=0\).
+On \(q=0\) the norm equals \(\sqrt{d_3}|z_3|\). Let \(N(B)\) count
+rational projective points on this conic whose primitive integral
+representative, unique up to sign, has norm at most \(B\).
+At most six points lie on the coordinate lines. Off these lines
+each positive solution gives eight choices of signs, hence four
+projective points. Thus
+\begin{equation}\label{eq:projective}
+                 F_{\mathbf d}(B^2)=\tfrac14 N(B)+O(1).
+\end{equation}
+If there is no rational point, the lemma holds with \(f_{\mathbf d}=0\).
+Suppose henceforth that the conic has a rational point and \(B\ge2\).
 
-Let \(\mathcal V=\{(s,t):t>0,\ \|\mathbf F(s,t)\|\le1\}\).
-The matrix entries are \(O(H^4)\). Its adjugate bounds
-\(\max(s^2,t^2)\ll H^8/\Delta\) on \(\mathcal V\), so this
-region lies in a box of radius \(J\ll H^4/\sqrt\Delta\).
-Its boundary lies on a bounded number of lines and conics.
-Splitting at singularities and horizontal and vertical tangencies
-gives \(O(1)\) monotone arcs of total length \(O(J)\), treating
-straight components separately.
+Cassels' small-zero theorem \cite[Theorem~1.1]{Cassels} gives a
+nonzero integral zero \(\xi\) with
+\(\|\xi\|_\infty\le 3(d_1+d_2+d_3)\le9H\).
+Divide out its content to make it primitive.
+We need a unimodular matrix \(M\) with middle column \(\xi\)
+and entries \(O(H)\). We include the completion argument
+of \cite[Lemma~6.1]{Sofos} to record the size of the entries.
 
-\newpage\noindent\emph{Content and residue classes.}
-For a primitive parameter pair \((s,t)\), let \(\lambda\)
-be the gcd of the three coordinates of \(\mathbf F(s,t)\).
-By unimodularity this equals \(\gcd(L(s,t),G(s,t))\).
-We claim \(\lambda\mid\Delta/g\). Indeed,
+Choose \(w\in\Z^3\) with \(w\cdot\xi=1\) and an index \(i\)
+with \(|\xi_i|=\|\xi\|_\infty\). Reduce \(w_j\) modulo \(|\xi_i|\)
+for \(j\ne i\), adjusting \(w_i\) to preserve the dot product.
+Then \(|w_i|\le(1+2|\xi_i|^2)/|\xi_i|\), so \(w=O(H)\).
+After a permutation write \(w=(la_0,lb_0,c_0)\), where \(l>0\),
+\(\gcd(a_0,b_0)=1\) and \(|a_0|\ge|b_0|\). Choose
+\(v\) with \(|v|<|a_0|\) and \(b_0v\equiv c_0\bmod |a_0|\).
+Then \(u=(c_0-b_0v)/a_0\) satisfies \(|u|\le |c_0|+|b_0|\).
+The cross product of \((b_0,-a_0,0)\) and \((u,v,-l)\) is \(w\).
+Using these two vectors as the outer columns and undoing the
+permutation gives the required matrix, since \(|\det M|=|w\cdot\xi|=1\).
+
+\subsection{Parametrization and determinant}
+The coefficient of \(y^2\) in \(q(M(x,y,z)^{\mathsf T})\) vanishes.
+Write the transformed form as \(G(x,z)+yL(x,z)\), where
 \[
- b^2G(s,t)-G(-et,t),\qquad
- e^2G(s,t)-G(es,-bs)
+       G(s,t)=as^2+cst+ft^2,\qquad L(s,t)=bs+et .
 \]
-are both divisible by \(gL(s,t)\) as polynomials, by expansion.
-Since \(g\mid b,e\), this gives \(g\lambda\mid\Delta t^2\)
-and \(g\lambda\mid\Delta s^2\), proving the assertion.
-For \(n\ge1\) there are at most \(ng\) classes of pairs modulo
-\(n\) with \(\gcd(s,t,n)=1\) and \(n\mid\mathbf F(s,t)\)
-coordinatewise. They must satisfy \(L(s,t)\equiv0\bmod n\),
-which has \(n\gcd(n,b,e)\) solutions.
-
-For each candidate \(\lambda\) count primitive pairs in
-\(\sqrt{B\lambda}\,\mathcal V\). To impose exact content, sum
-with weight \(\mu(k)\) over \(n=k\lambda\mid\Delta/g\),
-requiring \(n\mid\mathbf F\). In each of the above classes
-impose primitive parameters by a further M\"obius inversion
-with divisor \(m\) coprime to \(n\). Dividing the parameters by
-\(m\) gives one translated lattice of spacing \(n\) in
-\((\sqrt{B\lambda}/m)\mathcal V\).
-Writing \(Z=J\sqrt{B\lambda}/n\), the count is
+All five coefficients are \(O(H^3)\). Twice the symmetric matrix
+of this form gives
 \[
-      \frac{B\lambda\,\operatorname{area}(\mathcal V)}{m^2 n^2}
-                   +O(1+Z/m)
+ -8d_1d_2d_3
+     =\det\begin{pmatrix}2a&b&c\\ b&0&e\\ c&e&2f\end{pmatrix}
+     =-2(ae^2-cbe+fb^2).
 \]
-by counting the grid squares that meet the boundary.
+In particular \(L\) is nonzero. Put
+\begin{equation}\label{eq:delta}
+ \Delta=G(e,-b)=4d_1d_2d_3,\qquad g=\gcd(b,e),\qquad
+ g^2\mid\Delta .
+\end{equation}
 
-\smallskip\noindent\emph{Summing the errors.}
-There are no points for \(m>\sqrt{B/k}\), since the divided pair
-has nonzero integral image divisible by \(n\) and norm at most
-\(B\lambda/m^2\). Sum the estimate up to
-\(m\le M_0=\max(1,Z,\sqrt{B/k})\), extending its main term to
-infinity at cost \(O(Z^2/M_0)=O(Z)\).
-The resulting main term is linear in \(B\). For each \(k,\lambda\)
-the error over all classes is
+On the line \((x,z)=r(s,t)\) through \([0:1:0]\), the equation
+becomes \(r(rG(s,t)+yL(s,t))=0\). Its second intersection,
+in the original coordinates, is represented by
+\begin{equation}\label{eq:param}
+ \mathbf F(s,t)=M
+  \begin{pmatrix}sL\\-G\\tL\end{pmatrix}
+   =\underbrace{M\begin{pmatrix}b&e&0\\-a&-c&-f\\0&b&e\end{pmatrix}}_{T}
+        \begin{pmatrix}s^2\\st\\t^2\end{pmatrix}.
+\end{equation}
+Here \(|\det T|=\Delta\). The map is the degree-two Veronese
+embedding followed by an invertible linear change of coordinates.
+It therefore gives an isomorphism onto the conic, with no common
+projective zero of the three quadratics. The direction \(L=0\)
+maps to the original point \([\xi]\). Taking coprime integers
+\(s,t\) with \(t>0\) counts each projective point once, apart
+from the single direction \([1:0]\).
+
+\subsection{The real region and the lattice estimate}
+Let
 \[
-  \ll ng\bigl(\sqrt B+Z\log(2BH)\bigr)
-  \ll \sqrt B\bigl(\Delta+H^4\sqrt g\log(2BH)\bigr),
+       \mathcal V=\{(s,t)\in\mathbb R^2:t>0,\
+                                   \|\mathbf F(s,t)\|\le1\}.
 \]
-since \(ng\le\Delta\), \(\lambda\le\Delta/g\) and
-\(J\ll H^4/\sqrt\Delta\).
-We have \(\sqrt g\le\Delta^{1/4}\ll H^{3/4}\).
-Absorbing \(\tau(\Delta)^2\log(2H)\ll H^{1/4}\) accounts for
-all \(k,\lambda\) and gives an error \(O(H^5\sqrt B\log(2B))\).
+The entries of \(T\) are \(O(H^4)\), so its adjugate has entries
+\(O(H^8)\). On \(\mathcal V\) every component of \(\mathbf F\) is
+bounded by one. Inverting~\eqref{eq:param} gives
+\(\max(s^2,t^2)\ll H^8/\Delta\). Thus \(\mathcal V\) lies in a box
+of radius \(J=C_0H^4/\sqrt\Delta\) for an absolute \(C_0\), and
+\(\operatorname{area}(\mathcal V)\ll J^2\).
 
-The coordinate lines contain \(O(1)\) projective points. Dividing by four
-for signs off the axes gives the asserted positive count.
-At \(U=4\) there are at most eight positive vectors, so
-\(f_{\mathbf d}\ll H^5\). For \(0<U<4\) this suffices, since
-the count is bounded and vanishes for \(U<1\).
-\end{proof}
+For every \(r>0\), modulus \(n\ge1\) and residue pair
+\(\mathbf a\bmod n\), we have
+\begin{equation}\label{eq:lattice}
+ \#\bigl(r\mathcal V\cap(\mathbf a+n\Z^2)\bigr)
+   =\frac{r^2}{n^2}\operatorname{area}(\mathcal V)
+      +O(1+rJ/n).
+\end{equation}
+Indeed, the boundary lies on \(t=0\) and the six curves
+\(F_i(s,t)=\pm d_i^{-1/2}\). Splitting these curves in the box
+at intersections, singularities and horizontal or vertical
+tangencies gives \(O(1)\) arcs monotone in both coordinates.
+Straight components can be split separately, counting coincident
+components once. The number of pieces is absolute since the curves
+have degree at most two. Tile the plane by squares of side \(n\)
+centred at the lattice points. Only squares meeting the dilated
+boundary can contribute to the discrepancy. Each monotone arc
+meets \(O(1+rJ/n)\) squares by its variation in each coordinate.
+This also covers arcs on grid lines and the exclusion of \(t=0\).
+
+\subsection{Content and residue classes}
+For coprime \(s,t\) let \(h(s,t)\) be the positive gcd of the
+three coordinates of \(\mathbf F(s,t)\). By unimodularity and
+\(\gcd(s,t)=1\) it equals \(\gcd(L(s,t),G(s,t))\). We claim
+\begin{equation}\label{eq:content}
+                    h(s,t)\mid\Lambda,\qquad \Lambda=\Delta/g .
+\end{equation}
+Indeed, expansion gives
+\[
+ \begin{aligned}
+ b^2G(s,t)-G(-et,t)&=L(s,t)\bigl(a(bs-et)+cbt\bigr),\\
+ e^2G(s,t)-G(es,-bs)&=L(s,t)\bigl(ces+f(et-bs)\bigr).
+ \end{aligned}
+\]
+Both bracketed expressions are divisible by \(g\). Hence \(gh(s,t)\)
+divides both \(G(-et,t)=\Delta t^2\) and \(G(es,-bs)=\Delta s^2\).
+This proves~\eqref{eq:content} even in the tangent direction.
+
+For \(n\ge1\) let \(\mathcal R_n\) consist of pairs \(\mathbf r\)
+modulo \(n\) with \(\gcd(r_1,r_2,n)=1\) and
+\(\mathbf F(\mathbf r)\equiv\mathbf0\bmod n\). Write
+\(\rho(n)=\#\mathcal R_n\), so \(\rho(1)=1\).
+By~\eqref{eq:param}, \(n\) divides both \(r_1L(\mathbf r)\)
+and \(r_2L(\mathbf r)\). Thus \(n\mid L(\mathbf r)\).
+The image of the linear map \(L\) modulo \(n\) has order
+\(n/\gcd(n,b,e)\). Bounding by the size of its kernel gives
+\begin{equation}\label{eq:classes}
+                    \rho(n)\le n\gcd(n,b,e)\le ng .
+\end{equation}
+
+\subsection{The two coprimality conditions}
+The height of the projective image of a primitive pair is
+\(\|\mathbf F(s,t)\|/h(s,t)\). For a candidate content
+\(\lambda\mid\Lambda\) the height test is therefore membership
+in \(\sqrt{B\lambda}\,\mathcal V\). On primitive pairs the indicator
+of exact content \(\lambda\) is
+\[
+             \sum_{\substack{k\lambda\mid\Lambda\\
+                         k\lambda\mid\mathbf F(s,t)}}\mu(k),
+\]
+where divisibility is coordinatewise. Indeed, if \(\lambda\mid h(s,t)\)
+this is the divisor sum of \(\mu\) over \(h(s,t)/\lambda\)
+by~\eqref{eq:content}, and otherwise it is empty.
+
+For each \(n=k\lambda\), first restrict to \(\mathbf r\in\mathcal R_n\).
+A common divisor \(m\) of the parameters is now coprime to \(n\).
+Expand the indicator of coprimality as \(\sum_{m\mid(s,t)}\mu(m)\)
+and write \((s,t)=m\mathbf w\). Put
+\(L_n(r,\mathbf a)=\#(r\mathcal V\cap(\mathbf a+n\Z^2))\).
+Apart from the possible point at \(t=0\) the count is exactly
+\begin{equation}\label{eq:twoinversions}
+ N(B)=O(1)+
+ \sum_{k\lambda\mid\Lambda}\mu(k)
+ \sum_{\mathbf r\in\mathcal R_n}
+ \sum_{\substack{m\ge1\\(m,n)=1}}\mu(m)
+ L_n\!\left(\frac{\sqrt{B\lambda}}m,m^{-1}\mathbf r\right),
+ \quad n=k\lambda .
+\end{equation}
+The order of the argument matters. The content bound was used
+only for primitive pairs. For the divided pairs \(\mathbf w\)
+we use just the congruence \(n\mid\mathbf F(\mathbf w)\), which
+follows by homogeneity since \(m\) is a unit modulo \(n\).
+
+\subsection{Summing the lattice errors}
+Fix \(k,\lambda,\mathbf r\) in~\eqref{eq:twoinversions} and put
+\(Z=J\sqrt{B\lambda}/n\). By~\eqref{eq:lattice} the individual
+lattice count is
+\[
+       \frac{B\lambda\,\operatorname{area}(\mathcal V)}{m^2 n^2}
+                   +O(1+Z/m).
+\]
+If a divided pair occurs, its image is nonzero and integral
+with every coordinate divisible by \(n\). Thus
+\[
+       n\le\|\mathbf F(\mathbf w)\|\le B\lambda/m^2,
+       \qquad m\le\sqrt{B/k}.
+\]
+We may sum the lattice estimate up to the larger cutoff
+\(M_0=\max(1,Z,\sqrt{B/k})\). This choice bounds the error in
+extending the area terms to infinity by
+\(O(Z^2/M_0)=O(Z)\), since \(\operatorname{area}(\mathcal V)\ll J^2\).
+The accumulated lattice error is
+\[
+ O\bigl(M_0+Z\log(2M_0)\bigr)
+     =O\bigl(\sqrt B+Z\log(2BH)\bigr),
+\]
+using \(Z\ll H^4\sqrt B\). The absolutely convergent sum of
+\(\mu(m)/m^2\) over \((m,n)=1\) is \(\prod_{p\nmid n}(1-p^{-2})\).
+The area terms therefore give \(c_{\mathbf d}B\), where
+\[
+ c_{\mathbf d}=\operatorname{area}(\mathcal V)
+   \sum_{k\lambda\mid\Lambda}
+     \frac{\mu(k)\lambda\rho(k\lambda)}{(k\lambda)^2}
+     \prod_{p\nmid k\lambda}(1-p^{-2}).
+\]
+
+By~\eqref{eq:classes} there are at most \(ng\) classes for each
+\(k,\lambda\). Since \(n\mid\Delta/g\) and \(\lambda\le\Delta/g\),
+\[
+ ng\sqrt B\le\Delta\sqrt B,\qquad
+ ngZ=gJ\sqrt{B\lambda}\ll H^4\sqrt{Bg}.
+\]
+Here the factor \(1/\sqrt\Delta\) in \(J\) cancels the growth
+of \(\sqrt\lambda\) up to the factor \(1/\sqrt g\).
+There are at most \(\tau(\Delta)^2\) pairs \(k,\lambda\).
+By~\eqref{eq:delta}, \(\sqrt g\le\Delta^{1/4}\ll H^{3/4}\).
+The divisor bound with exponent \(1/48\) gives
+\(\tau(\Delta)^2\ll H^{1/8}\), and \(\log(2H)\ll H^{1/8}\).
+It follows that
+\[
+ \begin{aligned}
+ N(B)-c_{\mathbf d}B
+   &\ll \tau(\Delta)^2\sqrt B
+         \bigl(\Delta+H^4\sqrt g\log(2BH)\bigr)\\
+   &\ll H^5\sqrt B\log(2B).
+ \end{aligned}
+\]
+
+Taking \(B\to\infty\) shows \(c_{\mathbf d}\ge0\).
+Equation~\eqref{eq:projective} now proves the lemma for \(U\ge4\)
+with \(f_{\mathbf d}=c_{\mathbf d}/4\). At \(U=4\) each positive
+coordinate is at most two, so \(F_{\mathbf d}(4)\le8\) and
+\(f_{\mathbf d}\ll H^5\). For \(1\le U<4\) the same bound on the
+count suffices. For \(0<U<1\) the count vanishes and
+\(\sqrt U\le U^{1/4}\). This completes the proof of
+Lemma~\ref{lem:uniform}.\hfill\(\square\)
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,

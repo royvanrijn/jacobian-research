@@ -1,18 +1,19 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
-    "paper.pdf": "3f806cca99978938013cb3f6619c2c632004bb5b15ed32d71fd2c5d6ee977e73"
+    "main.tex": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+    "paper.pdf": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a"
   },
-  "proof_status": "Written proof using the cited Theorem A. The author accepts the external result as an input. Its proof was not independently audited or replayed here.",
+  "proof_status": "Theorem 1.3 is unconditional. Theorems 1.1 and 1.2 are implications from the stated product and tail hypotheses respectively. Reference [7] is context only. No proof of either hypothesis is asserted.",
   "internal_checks": [
     "Checked the product model, once-per-prime count, degree one, Segre height, the positive gap m(delta-rho)-3 and the exceptional polynomial fixed before the common divisor and height.",
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
-    "Checked overlap removal, the lcm weight, the seven choices per prime, the direct primitive tail and both cutoffs. The parameters 1/66 and 1/134 balance the two independent error estimates in Sections 5 and 6.",
+    "Checked the unconditional error sum for 1/7 <= v < 1/6, the moment bound, the cutoff X^(1/66) and the loss X^(3v). Identity (11) sums the lower bound for Q with error O(sqrt X).",
     "Checked the support restriction on the transformed gcd and the signed correction at X=3125 for y=(1,1,5) by listing the solutions. The paper derives equation (8) without using the displayed inversion from Section 3 of arXiv:1106.4472v1.",
-    "Checked the adjugate bound, the content divisor Delta/g, primitive residue classes, the cutoff m>sqrt(B/k), the error summed over classes and the extension to small U in Appendix A.",
-    "Checked the floor identity, partial summation for real U, the convergent integral, and the difference between log gcd and twice the log of the root gcd."
+    "Checked the small zero and completion, determinant 4d1d2d3, inverse matrix bound, the two content identities, primitive residue classes, exact double inversion, the cutoff m>sqrt(B/k), the H^5 estimate and small U in Appendix A.",
+    "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term. Summing the absolute error (10) on R>T proves tightness in A without a further representation estimate.",
+    "At fixed m>6 choose 3/m<delta<eta/2 and take eta down to 6/m. The inequalities 2 theta<v<1/6 give theta<1/12 for this argument. At m=81, theta=2/27 gives v=31/189 and sigma=1/126. The savings cap at 1/132 and 1/134."
   ],
   "source_checks": [
     {
@@ -25,7 +26,7 @@
     },
     {
       "reference": "[3] and [8]",
-      "scope": "Browning and Van Valckenborgh, arXiv:1106.4472v1, Conjecture 1, Theorems 1 and 2, (2)–(9), Section 3 and Lemma 3 with d=2. Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). The paper checks the conic series directly and makes no claim about the quoted decimal."
+      "scope": "Browning and Van Valckenborgh, arXiv:1106.4472v1, Conjecture 1, Theorems 1 and 2, (2)–(9), Section 3 and Lemma 3 with d=2. Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). The paper checks the conic series directly and makes no claim about the quoted decimal. Checked the residue and convergence factors in (6)–(8) and the unnumbered inversion on p. 7 before the application of (15)."
     },
     {
       "reference": "[5] and [9]",
@@ -37,7 +38,7 @@
     },
     {
       "reference": "[7]",
-      "scope": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, Section 1.1, Theorem A (1.1), p. 2. Read the counting definition and statement and checked the rational product specialization. SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a."
+      "scope": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, Section 1.1, Theorem A (1.1), p. 2. Read the counting definition and statement and checked the rational product specialization. SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a. The citation is confined to the remark in Section 2 about the claimed proof."
     }
   ],
   "finite_check": {
@@ -49,21 +50,21 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one in an isolated directory containing only main.tex, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All ten pages were rendered with pdftoppm and visually inspected. The PDF link list includes the pinned source for Theorem A."
+    "result": "Two builds, one in an isolated directory containing only main.tex, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All fourteen pages were rendered with pdftoppm and visually inspected. The PDF link list includes the pinned contextual reference [7]."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
     "context": "The reader reported receiving general repository instructions and the workspace location. It used only the text extracted from the supplied PDF and the five reader questions, with no research notes or earlier findings. This limits the isolation of the test.",
-    "pdf_sha256": "00f09be65701c6340d5e8f71a5647d506a5928445dde1f5b36b15c8a94634234",
+    "pdf_sha256": "a49398062afb0698006d1ee176e58d9bdba8a93b22ef71900389abf6e0a5f588",
     "answers": [
-      "Uniform pointwise estimates, two restricted asymptotics, a two-term unrestricted count and a log gcd law.",
-      "The common radical contributes once on a product. Interpolation and modular slopes control representations, which bound the conic tail. Common squares give a harmonic sum.",
-      "The main difficulty is the uniformity of Lemma 2.1 on pages 2–3. Appendix A on pages 9–10 contains the technical coefficient estimate.",
-      "There is no lower bound for individual targets, no explicit implied constant and no assertion that D is nonzero. The primitive shortcut still uses the product inequality.",
-      "The cited Vojta theorem, the density normalization and the conic box estimate cannot be authenticated from the article alone."
+      "The reader distinguished the unconditional truncated estimates and lower bound from the full tail-conditional estimates, the pointwise result under product Vojta and the corrected inversion.",
+      "The product charges the shared primes once, interpolation bounds the grid, removing overlaps makes conic weights summable and the common square produces a harmonic sum.",
+      "The difficult step is the uniformity of Lemma 5.1, proved on pages 11–13 by balancing the real region against content and residue classes.",
+      "The large-cube tail and product inequality are assumptions. Nonvanishing of D is left open.",
+      "The PDF cannot establish priority or independently verify imported results. The reader requested the finite convergence factors and a precise locator for the inversion in [3]."
     ],
-    "response": "Made the signed undercount in Section 5.1 explicit and added the page and theorem locator to the pinned link in [7]. Added a short leading-term argument at the end of Section 4. The reader rechecked the revised PDF text, found the two clarifications present and raised no further internal issue. Link target checked separately with pdfinfo -url.",
-    "rechecked_pdf_sha256": "3f806cca99978938013cb3f6619c2c632004bb5b15ed32d71fd2c5d6ee977e73"
+    "response": "Expanded the residue comparison on page 7 and identified the unnumbered formula on page 7 of [3] on our page 8. The reader confirmed both changes on the revised PDF and checked the summation of (10) in Section 6.3. The reader did not consult [3].",
+    "rechecked_pdf_sha256": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a"
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",

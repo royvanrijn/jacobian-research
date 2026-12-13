@@ -1,6 +1,6 @@
 # The pointwise square-full bound from truncated Vojta
 
-We use the product specialization of [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf). The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf) proves the deduction in Sections 2–3. Theorem A is a cited input. No independent replay of its proof is claimed.
+Assume the truncated Vojta inequality on each product of three-marked projective lines. The exact hypothesis \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) claims a result that would imply this hypothesis. The deduction is conditional and does not rely on an assessment of that proof.
 
 A positive integer is square-full if its nonzero prime valuations are at least two, so \(1\) is square-full. Let \(R_\pm(N;X)\) count ordered positive square-full pairs \(a,b\le X\) with \(a\pm b=N\).
 
@@ -18,14 +18,14 @@ For a positive primitive triple \(q=(u,v,w)\) with \(u+v=w\), put \(P(q)=\operat
 \]
 uniformly for \(Y\ge 2\) and squarefree \(B\ge 1\). This is the first assertion of [Lemma 6.2](../../unpublished/powerful-triple-asymptotics/main.tex).
 
-Let \(E\) consist of the fractions \(u/w\) in this family. They are reduced and determine the triples. Fix an integer \(m>3/\delta\) and a positive rational \(\theta<\delta-3/m\). Use Theorem A on \((\mathbf P^1_{\mathbf Q})^m\) with the reduced coordinate boundary at \(0,1,\infty\), the product model over \(\mathbf Z\), only the infinite place excluded, and degree bound one. The boundary has simple normal crossings. Its log canonical bundle is \(\mathcal O(1,\ldots,1)\), which is ample and also serves as the error bundle. With the Segre height, the height of a grid point is \(\sum_i\log w_i\ge m\log Y\), and the discriminant term is zero.
+Let \(E\) consist of the fractions \(u/w\) in this family. They are reduced and determine the triples. Fix an integer \(m>3/\delta\) and a positive rational \(\theta<\delta-3/m\). Use \(\mathrm V_m\) on \((\mathbf P^1_{\mathbf Q})^m\) with the reduced coordinate boundary at \(0,1,\infty\), the product model over \(\mathbf Z\), only the infinite place excluded, and degree bound one. The boundary has simple normal crossings. Its log canonical bundle is \(\mathcal O(1,\ldots,1)\), which is ample and also serves as the error bundle. With the Segre height, the height of a grid point is \(\sum_i\log w_i\ge m\log Y\), and the discriminant term is zero.
 
-For a primitive fraction \([u:w]\), the three reduction tests detect \(p\mid u\), \(p\mid w-u\), and \(p\mid w\), respectively. The support of the reduced product boundary is the union of the contact sets. By the definition in §1.1 each finite prime in that union contributes one \(\log p\), including at crossings. Thus on \(E^m\) the count is at most
+For a primitive fraction \([u:w]\), the three reduction tests detect \(p\mid u\), \(p\mid w-u\), and \(p\mid w\), respectively. The support of the reduced product boundary is the union of the contact sets. By the product hypothesis each finite prime in that union contributes one \(\log p\), including at crossings. Thus on \(E^m\) the count is at most
 \[
  \log B+\sum_{i=1}^m\log(P(q_i)/B)
  \le [3+m(1-\delta)]\log Y+3\log 2,
 \]
-since a nonempty family has \(B\le (2Y)^3\). Theorem A fixes its proper closed exceptional set and additive constant from the data above, before choosing \(Y\) and \(B\). The inequality off that set is impossible for large enough \(Y\) because \(m(1-\theta)>3+m(1-\delta)\). The entire grid then lies in the same exceptional set. On the dense affine chart, a nonzero polynomial vanishes on the exceptional set. If \(|E|\) exceeded its maximum individual degree, interpolation in each variable would force the polynomial to be zero. Bounded \(Y\) gives finitely many primitive triples uniformly in \(B\).
+since a nonempty family has \(B\le (2Y)^3\). The hypothesis \(\mathrm V_m\) fixes its proper closed exceptional set and additive constant from the data above, before choosing \(Y\) and \(B\). The inequality off that set is impossible for large enough \(Y\) because \(m(1-\theta)>3+m(1-\delta)\). The entire grid then lies in the same exceptional set. On the dense affine chart, a nonzero polynomial vanishes on the exceptional set. If \(|E|\) exceeded its maximum individual degree, interpolation in each variable would force the polynomial to be zero. Bounded \(Y\) gives finitely many primitive triples uniformly in \(B\).
 
 ## Proof of the pointwise bound
 
@@ -54,6 +54,8 @@ For sums, \(xz',x'z<n/\sqrt{AC}\le n\), so there is at most one solution per cla
 Here \(x\ge\sqrt{C/A}\,z\), \(x'\ge\sqrt{C/A}\,z'\), and \(1\le z'/z<2\). Hence each class has at most one solution per interval, and \(z<2Y\) allows \(O(\log(2Y))\) intervals. Without a height bound, the difference one already has infinitely many square-full pairs \((x^2,8z^2)\) from \(x+z\sqrt8=(3+\sqrt8)^k\) for integers \(k\ge 1\).
 
 There are at most \(\tau(N)^3\) choices of \(g,S,T\) and \(O(\log(2X))\) height intervals. Since \(N\le 2X\), both \(\tau(N)\) and \(2^{\omega(n)}\) are \(X^{o(1)}\) uniformly. Summation gives a bound of \(X^{\eta+o(1)}\) for fixed \(\eta\). Taking \(0<\eta<\min(1,\varepsilon)\) proves the claim.
+
+For a fixed \(m>6\), take \(6/m<\eta<1\). In the large-factor step replace \(\eta/4\) by any \(\delta\) with \(3/m<\delta<\eta/2\), absorbing the constant 2 for bounded height. This uses only \(\mathrm V_m\). Taking \(\eta\) close enough to \(6/m\) gives \(O_{m,\varepsilon}(X^{6/m+\varepsilon})\). [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=5) transfers this bound to a triple tail.
 
 ## Consequences
 

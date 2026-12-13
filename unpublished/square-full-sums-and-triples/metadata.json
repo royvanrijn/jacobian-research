@@ -4,20 +4,20 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The pointwise upper bound for Erdős problem 943, uniform bounded differences, power savings for two primitive triple counts, and a two-term expansion and gcd law for unrestricted triples.",
+  "summary": "Unconditional asymptotics for truncated square-full triples and lower bounds for the full counts. A tail estimate implies the full asymptotics and gcd law. Product Vojta implies the pointwise upper bound for Erdős problem 943.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We use the truncated Vojta inequality on products of projective lines to bound the number of ordered representations of any positive integer as a sum or difference of two positive square-full numbers up to \\(X\\) by \\(O_\\varepsilon(X^\\varepsilon)\\). The sum bound answers Erd\\H{o}s problem~943 in its upper-bound formulation. For primitive square-full triples \\(a+b=c\\le X\\) we obtain the main term \\(c_{\\mathrm{BVV}}\\sqrt X\\) of Browning and Van Valckenborgh with a power-saving error. Without the coprimality condition the count is \\((C/2)\\sqrt X\\log X+D\\sqrt X+O_\\varepsilon(X^{1/2-1/134+\\varepsilon})\\). We express \\(C\\) as a convergent series of conic densities and \\(D\\) in terms of a convergent integral. The logarithm of the common divisor, divided by \\(\\log X\\), has a uniform limiting distribution on \\([0,1]\\).",
+  "abstract": "Write each entry of a positive square-full triple \\(a_1+a_2=a_3\\le X\\) as \\(x_i^2y_i^3\\) with \\(y_i\\) squarefree. For primitive \\((x_1,x_2,x_3)\\) and \\(\\max y_i\\le X^{1/7}\\) we prove unconditionally an asymptotic \\(C\\sqrt X\\) with a power-saving error. This gives a lower bound \\((C/2-o(1))\\sqrt X\\log X\\) for the unrestricted count. Assuming a power saving for the tail with large \\(y_i\\), we obtain a two-term asymptotic for that count, a uniform limiting law for the normalized logarithm of the common divisor, and the conic series of Browning and Van Valckenborgh as the leading constant for primitive entries. A uniform representation bound with exponent below \\(1/12\\) suffices for this tail. Assuming the truncated Vojta conjecture on products of three-marked projective lines, we obtain the stronger bound \\(O_\\varepsilon(X^\\varepsilon)\\) for sums and differences of two positive square-full numbers up to \\(X\\), giving the upper bound in Erd\\H{o}s problem~943.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Written deductions from Theorem A of the December 11 OpenAI preprint, the diagonal conic box bound of Browning and Van Valckenborgh, and the small-zero theorem of Cassels. The article gives its own uniform conic argument following Sofos.",
-    "limits": "Theorem A is cited without local replay. No formal verification or independent specialist review. No numerical evaluation of the constants or nonvanishing assertion for D."
+    "scope": "Theorem 1.3, the conic calculation, Lemma 5.1 and identities (8) and (11) are unconditional. Theorem 1.1 assumes product Vojta. Theorem 1.2 assumes only the stated tail estimate. The conic argument uses Browning and Van Valckenborgh, Cassels and the method of Sofos.",
+    "limits": "The product inequality and the required tail are hypotheses. Reference [7] records a claimed proof and has not been independently reviewed here. No formal verification, independent specialist review, numerical evaluation of the constants or nonvanishing assertion for D."
   },
   "next_steps": [
     "Seek specialist review of the product truncation and uniformity in Lemma 2.1, the local density calculation, equation (8) and the uniform conic count in Appendix A.",

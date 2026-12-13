@@ -131184,7 +131184,7 @@
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
-        "The standalone paper Pointwise bounds and asymptotics for square-full sums uses OpenAI’s Theorem A as a cited result. The ordered sum and bounded difference counts are O_epsilon(X^epsilon) uniformly for 1<=N<=2X, giving the upper bound in Erdős #943. The two primitive triple counts save 1/132 up to epsilon. The unrestricted count is (C/2)sqrt(X) log X + D sqrt(X) with saving 1/134 up to epsilon, and the normalized log gcd has a uniform limit. Nonvanishing of D is open.",
+        "The standalone paper Pointwise bounds and asymptotics for square-full sums proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^(1/7), with saving 1/132 up to epsilon. They give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. The pointwise upper bound in Erdős #943 assumes product Vojta. Reference [7] records a claimed proof only.",
         "For square-full triples the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Using the same truncated Vojta input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
@@ -257445,7 +257445,7 @@
       {
         "id": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
         "title": "Subpolynomial square-full representation bound in Erdős #943",
-        "scope": "For every epsilon>0 the number of ordered representations of N as the sum of two positive square-full integers is O_epsilon(N^epsilon). The full bound follows from the cited truncated Vojta inequality on products of three-marked lines. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)) without that input.",
+        "scope": "For every epsilon>0 the number of ordered representations of N as the sum of two positive square-full integers is O_epsilon(N^epsilon). The full bound follows from the assumed truncated Vojta inequality on products of three-marked lines. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)) without that input.",
         "kind": "gap",
         "status": "proved",
         "gap_kind": "mathematical",
@@ -257476,15 +257476,35 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "Theorem 1.1 at X=N, plus sign"
           }
         ]
       },
       {
+        "id": "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT",
+        "title": "Height and boundary terms on a product of marked lines",
+        "scope": "The Segre height on the positive rational grid is the sum of the logarithmic denominators. The reduced boundary counts each prime of the product once. These calculations specify the two sides of (1) without asserting the conjectural inequality.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "locator": "Section 2, product hypothesis and calculation following (1)"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
         "id": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
         "title": "Uniform common radical divisor bound for primitive additive triples",
-        "scope": "For fixed 0<delta<1, uniformly in Y>=2 and squarefree B>=1, at most O_delta(1) positive primitive u+v=w with Y<=w<2Y satisfy B|rad(uvw) and rad(uvw)/B<=Y^(1-delta). The proof specializes the cited product inequality directly.",
+        "scope": "For fixed 0<delta<1, uniformly in Y>=2 and squarefree B>=1, at most O_delta(1) positive primitive u+v=w with Y<=w<2Y satisfy B|rad(uvw) and rad(uvw)/B<=Y^(1-delta). Assume V_m of (1) for one fixed m>3/delta, allowing the constant to depend on m.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257493,7 +257513,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "lem:grid"
           }
         ],
@@ -257504,7 +257524,7 @@
       {
         "id": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
         "title": "Tail of the squarefree cube factors in a square-full triple",
-        "scope": "For any T>=1, X>=2 and epsilon>0 the number of ordered positive square-full a_1+a_2=a_3<=X with some y_i>T in a_i=x_i^2 y_i^3, y_i squarefree, is O_epsilon(X^(1/2+epsilon) T^(-1/2)).",
+        "scope": "For any T>=1, X>=2 and epsilon>0 the number of ordered positive square-full a_1+a_2=a_3<=X with some y_i>T in a_i=x_i^2 y_i^3, y_i squarefree, is O_epsilon(X^(1/2+epsilon) T^(-1/2)). This uses the pointwise exponent zero. In general a pointwise exponent theta incurs the factor X^theta and any theta<1/12 gives a power saving for the tail at v=(1+2 theta)/7.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257513,7 +257533,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "cor:tail"
           }
         ],
@@ -257524,7 +257544,7 @@
       {
         "id": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
         "title": "Square-full sums and bounded differences from truncated Vojta",
-        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. The deduction uses the shared radical divisor estimate from Theorem A of the December 11 preprint. The statement and the application were checked against the pinned source. Theorem A is used as a cited result without local replay.",
+        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. This assumes the truncated Vojta inequality V_m of (1) for every m. A single dimension m>6 gives exponent 6/m+epsilon.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257533,12 +257553,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "6abc2d40351e9d28c0506b6f827b450ce15de82a484a34578c19f56bb9765c9f",
+            "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
             "locator": "The shared radical divisor estimate and Proof of the pointwise bound"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "thm:pairs"
           }
         ],
@@ -398368,13 +398388,53 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
             "locator": "Uniform conic estimate and Verification of the projective error"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "lem:uniform"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+        "title": "Unconditional truncated counts and two lower bounds",
+        "scope": "For 1/7<=v<1/6 and max y_i<=X^v, the P and Q counts have main terms c_BVV sqrt(X) and C sqrt(X) and saving min(1/132,1/2-3v) up to epsilon. In particular Q>=(C-o(1))sqrt(X) and A>=(C/2)sqrt(X) log X - O(sqrt(X)). No tail hypothesis is used.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+        "title": "Implication from a large-cube tail to full triple asymptotics",
+        "scope": "If Q with max y_i>X^v is O_epsilon(X^(1/2-sigma+epsilon)) for 0<v<1/6 and sigma>0, the full P,Q counts save delta=min(1/132,1/2-3v,sigma) up to epsilon in the sum of absolute vector errors. The two-term A count saves delta/(1+2delta), and log gcd/log X tends to Uniform[0,1]. This is an implication only.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "locator": "thm:triples, Sections 5.2–5.3 and 6"
           }
         ],
         "independent_replay": false,
@@ -398384,7 +398444,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
         "title": "Power saving for primitive square-full triples",
-        "scope": "P(X) counts ordered positive square-full a_1+a_2=a_3<=X with gcd(a_1,a_2,a_3)=1. For every epsilon>0, P(X)=c_BVV sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) with the positive conic series in Browning and Van Valckenborgh (3). The bound holds for the sum of absolute fixed-vector errors, via either the shared radical divisor estimate or the pointwise sum and difference bounds.",
+        "scope": "P(X) counts ordered positive square-full a_1+a_2=a_3<=X with gcd(a_1,a_2,a_3)=1. For every epsilon>0, P(X)=c_BVV sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) with the positive conic series in Browning and Van Valckenborgh (3). The bound holds for the sum of absolute fixed-vector errors, via either the shared radical divisor estimate or the pointwise sum and difference bounds. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398393,12 +398453,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
             "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics, also A direct tail bound for primitive triples"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "thm:triples, P and Sections 4–5"
           }
         ],
@@ -398409,7 +398469,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
         "title": "Power saving for square-full triples with primitive roots",
-        "scope": "For ordered positive square-full a_1+a_2=a_3<=X written uniquely as a_i=x_i^2 y_i^3 with y_i squarefree, the count Q(X) with gcd(x_1,x_2,x_3)=1 is C sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) for every epsilon>0. The error bounds the sum of absolute fixed-vector errors. C=sum_y q_y>0 and y has limiting mass q_y/C. Overlaps are allowed.",
+        "scope": "For ordered positive square-full a_1+a_2=a_3<=X written uniquely as a_i=x_i^2 y_i^3 with y_i squarefree, the count Q(X) with gcd(x_1,x_2,x_3)=1 is C sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) for every epsilon>0. The error bounds the sum of absolute fixed-vector errors. C=sum_y q_y>0 and y has limiting mass q_y/C. Overlaps are allowed. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398418,12 +398478,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
             "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "thm:triples, Q and Sections 4–5"
           }
         ],
@@ -398434,7 +398494,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
         "title": "Two terms and the gcd law for unrestricted square-full triples",
-        "scope": "For all ordered positive square-full a_1+a_2=a_3<=X, A(X)=(C/2) sqrt(X) log X+D sqrt(X)+O_epsilon(X^(1/2-1/134+epsilon)) for every epsilon>0. Here D=C gamma+(1/2) integral_1^infinity (Q(t)-C sqrt(t)) t^(-3/2) dt converges absolutely, with no nonvanishing claim. For a uniform draw log gcd(a_1,a_2,a_3)/log X converges in law to Uniform[0,1].",
+        "scope": "For all ordered positive square-full a_1+a_2=a_3<=X, A(X)=(C/2) sqrt(X) log X+D sqrt(X)+O_epsilon(X^(1/2-1/134+epsilon)) for every epsilon>0. Here D=C gamma+(1/2) integral_1^infinity (Q(t)-C sqrt(t)) t^(-3/2) dt converges absolutely, with no nonvanishing claim. For a uniform draw log gcd(a_1,a_2,a_3)/log X converges in law to Uniform[0,1]. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398443,12 +398503,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
             "locator": "Common squares and the gcd distribution"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
             "locator": "thm:triples, A and Section 6"
           }
         ],
@@ -631382,16 +631442,19 @@
       {
         "id": "DERIVE-ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
         "premises": [
-          "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES"
+          "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT"
         ],
         "conclusion": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
           "locator": "lem:grid"
         },
-        "dependency_coverage": "complete"
+        "dependency_coverage": "complete",
+        "assumptions": [
+          "Truncated Vojta inequality V_m in (1) on products of three-marked lines for each required dimension m"
+        ]
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
@@ -631402,7 +631465,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
           "locator": "cor:tail"
         },
         "dependency_coverage": "complete"
@@ -631416,7 +631479,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "6abc2d40351e9d28c0506b6f827b450ce15de82a484a34578c19f56bb9765c9f",
+          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
           "locator": "Proof of the pointwise bound"
         },
         "dependency_coverage": "complete"
@@ -631430,7 +631493,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "6abc2d40351e9d28c0506b6f827b450ce15de82a484a34578c19f56bb9765c9f",
+          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
           "locator": "Pointwise bound with the plus sign and X=N"
         },
         "dependency_coverage": "complete"
@@ -631445,9 +631508,39 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "locator": "Uniform conic estimate and Verification of the projective error"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+        "premises": [
+          "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
+          "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
+          "EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+        "premises": [
+          "ARITH-SQUAREFULL-TRUNCATED-TRIPLES"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "locator": "thm:triples, Sections 5.2–5.3 and 6"
+        },
+        "dependency_coverage": "partial"
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-DIRECT",
@@ -631462,7 +631555,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics, also A direct tail bound for primitive triples"
         }
       },
@@ -631470,34 +631563,65 @@
         "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-POINTWISE",
         "premises": [
           "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
-          "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
-          "EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT",
-          "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR"
+          "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
         ],
         "conclusion": "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC-TAIL-ONLY",
+        "premises": [
+          "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "locator": "thm:triples, Section 5.3"
+        },
+        "dependency_coverage": "partial",
+        "assumptions": [
+          "Large-cube tail T(1/7,1/132) for primitive roots as in Theorem 1.2"
+        ]
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE",
         "premises": [
           "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
-          "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
-          "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR"
+          "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
         ],
         "conclusion": "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC-TAIL-ONLY",
+        "premises": [
+          "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "locator": "thm:triples, Section 5.3"
+        },
+        "dependency_coverage": "partial",
+        "assumptions": [
+          "Large-cube tail T(1/7,1/132) for primitive roots as in Theorem 1.2"
+        ]
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD",
@@ -631509,7 +631633,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "locator": "Common squares and the gcd distribution"
         }
       },
@@ -728591,10 +728715,9 @@
             {
               "path": "../unpublished/square-full-sums-and-triples/main.tex",
               "locator": "bibitem Vojta",
-              "role": "mathematical_input",
+              "role": "context",
               "nodes": [
-                "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES",
-                "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+                "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT"
               ]
             }
           ],
@@ -747590,7 +747713,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "9f88c4f4f6bd355a3c5d0a845c30e2555e5f3336006b74e39aacd903d5cd1039",
+          "sha256": "f1dcd5434c44eb99eaa51579f1617d30d5fefb51f0b067941b8710955b4e5187",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -747600,7 +747723,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "b3302490da353ce59f1435951befbb04ac415ff555953c999993ede329eb43a2",
+          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -747608,10 +747731,12 @@
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
-            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC"
+            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
+            "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
           ],
           "dependencies": [
-            "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES",
+            "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT",
             "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
             "EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT",
             "EXT-ABC-CASSELS-ISOTROPIC-TERNARY-SMALL-ZERO"
@@ -747623,7 +747748,7 @@
             {
               "locator": "thm:pairs",
               "kind": "theorem",
-              "line": 65,
+              "line": 66,
               "title": "thm:pairs",
               "nodes": [
                 "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
@@ -747633,9 +747758,10 @@
             {
               "locator": "thm:triples",
               "kind": "theorem",
-              "line": 94,
+              "line": 111,
               "title": "thm:triples",
               "nodes": [
+                "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
                 "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
                 "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
                 "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC"
@@ -747643,9 +747769,19 @@
               "mapping_kind": "combined-statement"
             },
             {
+              "locator": "thm:truncated",
+              "kind": "theorem",
+              "line": 149,
+              "title": "Unconditional",
+              "nodes": [
+                "ARITH-SQUAREFULL-TRUNCATED-TRIPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "lem:grid",
               "kind": "lemma",
-              "line": 164,
+              "line": 254,
               "title": "lem:grid",
               "nodes": [
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
@@ -747655,7 +747791,7 @@
             {
               "locator": "cor:tail",
               "kind": "corollary",
-              "line": 315,
+              "line": 389,
               "title": "cor:tail",
               "nodes": [
                 "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
@@ -747665,8 +747801,8 @@
             {
               "locator": "lem:uniform",
               "kind": "lemma",
-              "line": 522,
-              "title": "lem:uniform",
+              "line": 637,
+              "title": "Unconditional",
               "nodes": [
                 "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR"
               ],
@@ -747674,11 +747810,11 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Standalone proof of the pointwise bounds, cube-factor tail, conic estimates, two restricted counts, unrestricted expansion and gcd law."
+          "explanation": "Standalone conditional pointwise theorem and tail transfer, unconditional truncated asymptotics and lower bounds, inversion and uniform conic estimate."
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/metadata.json",
-          "sha256": "eb6bae1a5b64b9a035743ebb4981836affa57fe0c452d3e7617fcd9ef1cc04f8",
+          "sha256": "1e212d4b9ab80ca0f4fdad9a83d28fba6acf662edfe3831e0cbe3246d458aa06",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -747688,7 +747824,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/paper.pdf",
-          "sha256": "3f806cca99978938013cb3f6619c2c632004bb5b15ed32d71fd2c5d6ee977e73",
+          "sha256": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -747696,17 +747832,19 @@
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
-            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC"
+            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
+            "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Compiled ten-page article from main.tex."
+          "explanation": "Compiled article with product and tail hypotheses and a separate unconditional theorem."
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "6f7e51327c2bed7dacf9cee59ca5987a176634376cb2ecdcb8dc7522f4b48d7d",
+          "sha256": "a3dd5879afb2764599765cbbffa8bd60202ff46f84ab142e4ba6698605aba116",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -766051,14 +766189,14 @@
         },
         {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "6abc2d40351e9d28c0506b6f827b450ce15de82a484a34578c19f56bb9765c9f",
+          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
           "claims": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
           ],
           "dependencies": [
-            "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES"
+            "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS"
@@ -773801,12 +773939,14 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "41002a77b3bfd0425204511051414a608a0527e90ba7706182c795e2cecaff88",
+          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
           "claims": [
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
-            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC"
+            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
+            "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
           ],
           "dependencies": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -773832,7 +773972,7 @@
             }
           ],
           "role": "proof",
-          "explanation": "Uniform projective conic error, supported gcd inversion for primitive entries, lcm moment, both primitive tail routes, common-square convolution and gcd limit."
+          "explanation": "Unconditional conic and truncated estimates, tail hypothesis and threshold, two conditional primitive routes, common-square convolution and gcd law."
         },
         {
           "path": "arithmetic/verify_squarefull_triple_inversion.py",
@@ -1033002,13 +1033142,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of thm:pairs; reference lem:grid at line 264",
+          "locator": "proof of thm:pairs; reference lem:grid at line 331",
           "conclusion": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:226",
+          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:290",
           "routes": [
             "DERIVE-ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
           ]
@@ -1033016,13 +1033156,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of cor:tail; reference thm:pairs at line 324",
+          "locator": "proof of cor:tail; reference thm:pairs at line 416",
           "conclusion": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "thm:pairs",
-          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:320",
+          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:405",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
           ]

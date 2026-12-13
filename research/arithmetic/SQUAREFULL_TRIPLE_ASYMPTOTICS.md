@@ -4,7 +4,14 @@ Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. 
 
 ## Theorem on square-full triples
 
-We use the [pointwise sum and bounded-height difference bounds](ERDOS_943_TRUNCATED_VOJTA.md) \(R_\pm(N;X)\ll_\varepsilon X^\varepsilon\) uniformly for \(1\le N\le 2X\). These follow from the product case of [Theorem A, §1.1 of the December 11 preprint](sources/openai-vojta-2026-12-11.pdf#page=2). The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf) gives both arguments, using Theorem A as a cited result without local replay. For every \(\varepsilon>0\),
+The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=2) separates the unconditional estimates from the large-cube tail. Write \(R=\max y_i\) and use subscripts \(\le V\) and \(>V\) for the corresponding restrictions. Unconditionally, for \(1/7\le v<1/6\) and \(\beta=\min(1/132,1/2-3v)\),
+\[
+ P_{\le X^v}(X)=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}),\qquad
+ Q_{\le X^v}(X)=C\sqrt X+O_\varepsilon(X^{1/2-\beta+\varepsilon}).
+\]
+In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
+
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows for example from \(\mathrm T(1/7,1/14)\). For every \(\varepsilon>0\),
 \[
 \begin{aligned}
  P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
@@ -81,19 +88,21 @@ For \(0<\alpha<1/2\), \(\sum_{\mathbf y}M_{\mathbf y} L_0^\alpha<\infty\). Bound
 
 ## Summing the conics
 
-Take \(T=X^{1/66}\), \(V=X^{1/10}\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
+Take \(T=X^{1/66}\), \(V=X^v\) with \(1/7\le v<1/6\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
 
 For all \(L_0>T\) the tail of either coefficient sum is \(O_\varepsilon(T^{-1/2+\varepsilon})\) by the moment bound. In the part with \(R\le V\), the box bound gives
 \[
  \sum_{L_0>T,\ R\le V}Q_{\mathbf y}(X)\ll_\varepsilon V^{3+\varepsilon}+\sqrt X\,T^{-1/2+\varepsilon}.
 \]
-Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. For \(R>V\) there are at most \(\sqrt X\sum_{y>V}y^{-3/2}\ll\sqrt X\, V^{-1/2}\) choices of an entry with this large cube factor. Fixing \(a_3\) leaves a sum and fixing either summand leaves a positive difference with both terms bounded by \(X\). The [pointwise estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) therefore bounds this part by \(O_\varepsilon(X^{1/2+\varepsilon}V^{-1/2})\).
+Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\), the sum of absolute errors on \(R\le V\) plus the omitted main terms on \(R>V\) is \(O_\varepsilon(X^{1/2-\beta+\varepsilon})\). This proves the unconditional truncated estimates. At \(v=1/7\) we get \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for any fixed \(0<b<1/132\). The exact common-square identity below sums these errors to \(O(\sqrt X)\), giving the unconditional lower bound for \(A\).
 
-Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\), even the sum over all \(\mathbf y\) of the two absolute errors on the left of (3) is \(O_\varepsilon(X^{1/2-1/132+\varepsilon})\). This proves the formulas for \(P\) and \(Q\).
+The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\) they give the claimed saving \(\delta\) even for the sum of absolute errors over all vectors. If \(v<1/7\), first increase \(v\) to \(1/7\), which only shrinks the tail and preserves \(\delta\).
+
+Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). The [fixed-dimension estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) gives \(\theta=6/m\) under \(\mathrm V_m\). Thus \(m=73\) gives a positive saving and \(m=81\) gives \(\sigma=1/126\), enough for both displayed rates.
 
 ## A direct tail bound for primitive triples
 
-For \(P\) one can replace the pointwise step for \(R>V\) by the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate). Work on dyadic shells \(Y\le a_3<2Y\), \(Y\le X\), with \(\alpha=1/24\). If at most one \(y_i>Y^\alpha\), then \(W\le 2^{1/3}Y^{1/3+2\alpha}\). The number of ordered factorizations of a given product is subpower. The additive terms in the box bound cost \(O_\varepsilon(Y^{5/12+\varepsilon})\) per shell. The volume terms cost \(O_\varepsilon(\sqrt Y\,V^{-1/2+\varepsilon})\) since \(L_0\ge R>V\).
+Under the product hypothesis, for \(P\) and \(V=X^{1/7}\) one can replace the pointwise step for \(R>V\) by the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate). Work on dyadic shells \(Y\le a_3<2Y\), \(Y\le X\), with \(\alpha=1/24\). If at most one \(y_i>Y^\alpha\), then \(W\le 2^{1/3}Y^{1/3+2\alpha}\). The number of ordered factorizations of a given product is subpower. The additive terms in the box bound cost \(O_\varepsilon(Y^{5/12+\varepsilon})\) per shell. The volume terms cost \(O_\varepsilon(\sqrt Y\,V^{-1/2+\varepsilon})\) since \(L_0\ge R>V\).
 
 If \(y_i,y_j>Y^\alpha\) for distinct indices, fix their indices and \(B=\operatorname{rad}(a_i)\). Always \(\operatorname{rad}(a_\ell)\le\sqrt{a_\ell/y_\ell}\), so \(B\le\sqrt{2}\,Y^{1/2-\alpha/2}\) and the product of the other two radicals is at most \(2Y^{1-\alpha/2}\). By pairwise coprimality that product is the full radical divided by \(B\). The shared divisor estimate at \(\delta=\alpha/4\) gives \(O_\alpha(1)\) triples per \(B\), including bounded \(Y\) after enlarging the constant. Thus the shell count here is \(O(Y^{1/2-1/48})\). Summing geometrically leaves the saving \(1/132\) intact.
 
@@ -101,7 +110,7 @@ If \(y_i,y_j>Y^\alpha\) for distinct indices, fix their indices and \(B=\operato
 
 Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves the squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplication by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\).
 
-Let \(\delta=1/132\), \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/134}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
+For the stated numerical rates assume the tail bound with \(\delta=1/132\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/134}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
 \[
  A(X)=\sum_{k\le K}Q(X/k^2)
   +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
