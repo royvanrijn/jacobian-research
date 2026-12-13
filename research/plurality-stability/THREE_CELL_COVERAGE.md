@@ -91,14 +91,13 @@ and three proper arms. With the derivative sign, the surface
 comparison improves regret to \(17\sin\theta\) and yields rigidity.
 [MR5](THREE_CELL_RATIO_REGRET.md#bounding-the-junction-sum-without-separation)
 bounds the weighted trivalent junction sum without separation.
-Together these estimates put every nonsimplex minimum-ratio witness in
-\(1.2\cdot10^{-9}<\theta<\arccos(.90264)\). The unrestricted intervals
-are unchanged. [MR4](THREE_CELL_RATIO_REGRET.md#a-necessary-sum-over-trivalent-junctions-at-larger-angles)
-requires that sum to exceed
-\(.38+3\cdot10^{-8}/\sin\theta\) at such a witness through
-\(\theta=10^{-8}\), forcing at least four trivalent junctions
-in the closed disk of radius 11.1. MR5 bounds the sum by
-25.35 in that band and by 27.5 through \(h=.008\).
+[NI1–NI3](THREE_CELL_NETWORK_INTERACTIONS.md) retain interactions
+across the entire network. NI1 bounds the perimeter loss through
+\(h=.008\). Under both comparisons, a local flux estimate then
+excludes all additional junctions through \(\theta=10^{-8}\)
+and yields rigidity. Every nonsimplex minimum-ratio witness has
+\(10^{-8}<\theta<\arccos(.90264)\). The unrestricted intervals
+are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
 For all rates in the gap the two-step budget also excludes
@@ -289,12 +288,13 @@ and using signed crossings to handle the junction displacement.
 The argument needs no origin score estimate. Together with the
 [uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
 and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
-[MR3–MR5](THREE_CELL_RATIO_REGRET.md) give a single-band test.
-For \(0<t\le1.2\cdot10^{-9}\), a failure anywhere at angles \(0<u\le t\)
+[MR3–MR5](THREE_CELL_RATIO_REGRET.md) and
+[NI3](THREE_CELL_NETWORK_INTERACTIONS.md) give a single-band test.
+For \(0<t\le10^{-8}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 A value comparison on that single band would suffice for
 unrestricted uniqueness through angle \(t\). Such a comparison
-at \(t=1.2\cdot10^{-9}\) remains open.
+at \(t=10^{-8}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
