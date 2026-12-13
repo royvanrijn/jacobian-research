@@ -22,9 +22,9 @@ Let \(B\) contain infinity and all exceptional finite places, including
 bad models, ramification, nonprimitive data and bad expansions of the
 \(g_a\). At each \(v\in B\) and for each \(i\), choose a convergent
 substitution \(t=\phi(z)\), \(\phi(0)=0,\ |\phi'(0)|_v=r_{iv}>0\).
-Require the following germs to extend analytically to a neighborhood
-of the closed unit disk (power series of radius greater than one at
-finite places):
+In the basic version require analytic continuation of the following
+germs to a neighborhood of the closed unit disk (power series of
+radius greater than one at finite places)
 \[
  \phi,\qquad
  b(z)(g_a u_i)(\phi(z)),\qquad b(z)(g_a w_i)(\phi(z))\quad(1\le a\le h).
@@ -35,7 +35,18 @@ Write \(M_{iv}\) for the supremum norm of \(\phi\) on the disk
 algebraic implicit functions and the horizontal recursion. Indeed
 after shrinking and scaling the system its matrix coefficients are
 integral at a finite place and \(n!\) clears the degree \(n\) solution
-coefficient, giving a positive radius. Define
+coefficient, giving a positive radius.
+
+There is a stronger archimedean option. If \(\phi\) is injective
+meromorphic on a neighborhood of the closed disk, with all the
+weighted germs involving \(g_a\) still holomorphic there, **use
+\(M_{iv}=r_{iv}\)** even when \(\phi\) has a pole. Limits from
+smaller disks are allowed. For example \(\phi(z)=cz/(1-az)^2\)
+with \(c\ne0\) and \(|a|<1\) is injective there, since equality at
+distinct arguments would require \(a^2zw=1\). The crude cost uses
+\(|c|/(1-|a|)^2\), whereas the sharper one uses \(|c|\). This
+is a comparison of the parameter costs, conditional on continuation
+of the weighted germs. Define
 \[
  A_i=1-D+\sum_{v\in B}d_v\left(\log r_{iv}
                  -\frac{\log M_{iv}}{2h}\right),\qquad A=\sum_i A_i .
@@ -101,6 +112,38 @@ times \(M_{iv}^j\). Expanding determinants and using Cauchy–Binet gives
              +h n(n-1)\log M_{iv}+O_v(R\log R).
 \]
 This handles the missing rows and both signs of \(\log M_{iv}\).
+
+**Removing the size penalty for univalent maps.** Fix an
+archimedean place with the stronger hypotheses. Put
+\(c=\phi'(0),\ \psi=c/\phi,\ B(z)=z\psi(z)\), so \(B\) is
+holomorphic with \(B(0)=1\) and \(\psi=z^{-1}+O(1)\). Multiply
+by \(bB^{n-1}\) after substitution. The triangular determinant
+is unchanged and its entries are still at most \(\exp(O(R))\)
+by restriction to a small circle. Each group of \(n\) transformed
+columns now has the form
+\[
+       c^j z^{n-1}\psi^{n-1-j} f(z),\qquad 0\le j<n,
+\]
+where \(f\) is a fixed holomorphic weighted germ. Extract the
+constants \(c^j\). In each block of powers of
+\(\psi\), change the monomials to the monic Faber polynomials
+defined by the generating series
+\[
+      -\frac{s\psi'(s)}{\psi(s)-w}=\sum_{j\ge0}P_j(w)s^j .
+\]
+They are monic of degree \(j\) by expanding about the pole at zero.
+This column operation has determinant one up to ordering. For
+\(w=\psi(z), |z|=1\), subtract \(1/(1-s/z)\) from the generating
+function. The pole at \(z\) cancels, and injectivity and the
+nonzero derivative exclude every other singularity on some common
+closed disk of radius \(1+\epsilon\). The remainder is uniformly
+bounded on that outer circle by compactness. Cauchy's estimate gives
+\(P_j(\psi(z))=z^{-j}+O((1+\epsilon)^{-j})\) uniformly on the unit
+circle. Since \(j<n\), the functions \(z^{n-1}P_j(\psi(z))f(z)\)
+are holomorphic across zero. Their coefficients are uniformly
+bounded. The only quadratic column cost left is therefore
+\(h n(n-1)\log |c|\), as asserted. This calculation is local,
+so no arithmetic integrality is needed of the Faber polynomials.
 
 **Other finite places.** At every good unramified prime the horizontal
 matrix through degree \(R+C_0\) has denominator exponent at most

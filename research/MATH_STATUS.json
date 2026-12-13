@@ -137325,7 +137325,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-              "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+              "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
               "locator": "Analytic size criterion, Wronskian and complementary minors"
             }
           ],
@@ -137350,7 +137350,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-              "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+              "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
               "locator": "Fixed projection and local saturation"
             }
           ],
@@ -322689,7 +322689,7 @@
           },
           {
             "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-            "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+            "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
             "locator": "Analytic size criterion and fixed projection"
           },
           {
@@ -639119,7 +639119,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
           "locator": "Analytic size criterion, Wronskian and complementary minors"
         }
       },
@@ -639133,7 +639133,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
           "locator": "Fixed projection and local saturation"
         }
       },
@@ -1032181,7 +1032181,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
-          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "sha256": "34633b1e5eb7003ddabd048d2bff5c29e7c783044149fe151779e15d23bf2558",
           "role": "proof",
           "claims": [
             "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
@@ -1032199,7 +1032199,7 @@
             {
               "locator": "Theorem (analytic size and the failed prime weight).",
               "kind": "theorem",
-              "line": 45,
+              "line": 56,
               "title": "Theorem (analytic size and the failed prime weight).",
               "nodes": [
                 "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER"
@@ -1032209,7 +1032209,7 @@
             {
               "locator": "Proposition (fixed projection and local saturation).",
               "kind": "proposition",
-              "line": 228,
+              "line": 271,
               "title": "Proposition (fixed projection and local saturation).",
               "nodes": [
                 "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
