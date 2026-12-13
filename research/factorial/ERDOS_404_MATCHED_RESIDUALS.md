@@ -2654,3 +2654,469 @@ Their costs cannot be combined as a common final-digit test.
 Neither experiment bounds the unrestricted supports on the
 four batches. A uniform construction at the actual cutoff
 remains open.
+
+## A local estimate on matched final digits
+
+Fix one earlier cut \(B'\) and normalize there. Put
+\(D=J(N-1)-J(B')\), \(q=p^{D+r-1}\), \(G=\mathbb Z/(pq)\).
+Write a bar for reduction modulo \(q\). A carry \(x\in G\)
+requests predecessor label \(b-\bar x\) at coarse target \(b\).
+For a fixed law \(\eta\) on legal carries, let \(T_x(b)\) be the
+set of attainable final digits of the **combined** sum at \(b\).
+The predecessor choices may depend on the carry and target.
+Keep the same prefix masks throughout this section. In particular
+the lower target paid before \(B'\) stays fixed.
+
+**Lemma (A short list of translates tests matched witnesses one erasure at a time).**
+Let \(w_i\in G\) be weights after the prefix. For each \(i\)
+suppose that after excluding site \(i\) there is still a legal
+predecessor witness at every label for each carry. Adding site
+\(i\) to such a witness must be legal. The witness used for a
+different \(i\) can be different. Suppose a signed word of
+length \(K\) in the \(w_i\) sums to a nonzero element of \(qG\).
+There is a list of \(K\) coarse shifts \(t_j\), including zero,
+independent of the target and carry, such that at **every** \(b\)
+\[
+ \sum_{j=0}^{K-1}\eta\{x:|T_x(b+t_j)|\ge2\}\ \ge\ 1 .
+\]
+If \(\mu_b\) is obtained by keeping \(\eta\) and choosing uniformly
+among the distinct attainable digits for each carry, then
+\[
+ \frac1K\sum_{j=0}^{K-1}\sum_z\mu_{b+t_j}(z)^2
+ \ \le\ 1-\frac1{2K}.
+\]
+Thus some translate has at least \(1/K\) of the actual carry
+mass with two choices, even if \(\eta\) was concentrated on
+one carry.
+
+Use the successive coarse partial sums of the word up to but
+excluding its last endpoint. For fixed \(x\), suppose every
+vertex on this closed walk has a unique combined lift. For a
+positive step \(w_i\), take a predecessor match at the starting
+vertex avoiding \(i\), then add \(i\). For a negative step do
+this in reverse starting at the other vertex. The unique lifts
+must differ by the signed step. Telescoping contradicts the
+nonzero total. This proves the first inequality by integration.
+Convexity bounds the squared norm of the mixture by the mean
+of \(1/|T_x|\), proving the second. Repeated steps are allowed
+in the proof. A physical mask on any edge uses its extra site
+at most once.
+
+This differs from counting extra lifts over a whole reserve
+coset. The same test list works starting **anywhere**, for
+arbitrary carry weights, and does not require the predecessor
+to survive simultaneous deletion of the list.
+
+## Polynomial length at arbitrary excess valuation
+
+**Proposition (A polynomial matched test at every divisible boundary under single-site availability).**
+Use the polynomial widths above at \(p=257,\ r\ge17\).
+In reverse distance \(d=N-1-n\) let
+\[
+ L=p(r+12),\qquad
+ I=\{0\le d<L:\ d\bmod p^2\ge8p\}.
+\]
+In each whole layer of \(I\) allow up to 112 sites to be
+absent. Suppose each remaining site separately satisfies the
+preceding edge hypothesis. Then at every \(p^r\)-divisible
+boundary one may take
+\[
+ K\le L^{2282}.
+\]
+If \(s=v_p(N)-r\) is below the last valuation specified
+below, one may take \(K\le p^8 L^2\). These are bounds on
+the size of the test list. They do not bound the numerical
+sizes of its shifts.
+
+The band is inside the predecessor. At \(r=17\) its width is
+less than \(p^6\), and each subsequent minimum width grows by
+at least \(p^2\). Write \(w_d=(N-1-d)!/B'!\). Then
+\[
+ v_p(w_d)=D-J(d),\qquad d w_d+w_{d-1}=Nw_d .
+\]
+These identities use \(0<d<p^r\) and hold at higher valuations
+as well. The excluded layers are the last eight before each
+multiple of \(p^2\). This fixed exclusion makes the erasure
+hypothesis explicit even inside wider reservations.
+
+Let \(d_0>\cdots>d_m\) be the surviving indices and
+\(\lambda=J(d_0)\). If \(s<\lambda\), take the first eligible
+layer in increasing distance with \(J(d)>s\). The valuation is
+constant in the layer. At least 145 sites survive, so some
+adjacent \(d-1,d\) survive. Use the word
+\[
+             p^{J(d)-1-s}(d w_d+w_{d-1}).
+\]
+Its valuation is \(D+r-1\). The first eligible layer has
+valuation eight. Between successive eligible layers at most
+nine multiples of \(p\) are crossed, of which at most one is
+a multiple of \(p^2\). Hence \(J(d)-1-s\le8+\lfloor\log_p L\rfloor\)
+and the length is at most \(p^8L^2\).
+
+If \(s\ge\lambda\), divide by \(w_{d_0}\) as an integer
+factor. At precision \(p^{r+\lambda}\) the resulting weights
+are exactly the signed integers
+\[
+ (-1)^{d_0-d_j} a_j,\qquad a_j=d_0!/d_j!.
+\]
+Here \(a_0=1\). Each gap is at most \(8p+2\cdot112+1=2281\),
+so each radix \(a_{j+1}/a_j\le L^{2281}\). Also
+\(d_0\ge L-1-8p-112,\ d_m\le8p+112\). Thus
+\(d_0-d_m\ge p(r-4)-225>r+L/(p-1)\ge r+\lambda\).
+Every factor in \(a_m\) exceeds \(p\).
+Expand \(p^{r+\lambda-1}<a_m\) by successive remainders in
+these radices and insert the specialization signs. The length
+is at most \(mL^{2281}\), and restoring \(w_{d_0}\) gives
+valuation exactly \(D+r-1\). This case includes arbitrarily
+large excess, where the direct two-term recurrence can give
+zero.
+
+One sufficient induction hypothesis for this estimate is
+predecessor coverage at the chosen width after any 112
+erasures per layer outside the last eight layers before
+**every** multiple of \(p^2\), with at most 111 erasures
+already inherited there. The additional site is charged only
+for its edge. This version permits an erasure inside a long
+interior reservation away from its frozen end. It is stronger
+than forbidding all charges inside reservations. The polynomial
+estimate is conditional on edge availability, and leaves
+open both its propagation with the full deletion budget and
+coverage at the prescribed unshifted target.
+
+## What is forced at depth seventeen
+
+**Corollary (A local two-choice estimate for the actual depth-seventeen requests).**
+For the [protected seed and its prefix masks](ERDOS_404_DEPTH16_UNIFORM.md#the-inherited-deletion-seed-and-the-next-step)
+take \(r=17\). The list bounds below hold unconditionally for
+the stated at least \(2^{8253}\) distinct requests under the
+seed exclusions, or \(2^{27581}\) with no deletions.
+Write \(s=v_p(N)-17\).
+
+| Excess | Upper bound on \(K\) |
+|---|---:|
+| \(0\) | \(259\) |
+| \(1\le s\le7\) | \(2313p^{7-s}\) |
+| \(s\ge8\) | \(18\cdot2312^{15}\) |
+| \(s\ge8\), no deletions | \(18\cdot2074\) |
+
+Indeed the depth-sixteen certificate uses only the first
+240 nonanchors and the nine anchors in layer two. The last
+anchor offset is 234, so all eight sites at offsets 249
+through 256, or \(d=p,\ldots,p+7\), are spare. When \(s=0\),
+\(258w_{258}+w_{257}=Nw_{258}\) has valuation \(D+16\).
+Thus for uniform carry weights some translate among
+\(b+j\bar w_{258}\), \(0\le j\le258\), gives at least
+\(\lceil 2^{8253}/259\rceil\) carries with a second lift.
+
+For positive excess use layer nine, \(8p\le d<9p\).
+It is an ordinary step of the seed outside every deeper
+reservation. One more deletion is legal since \(113\le209\).
+In fact the general band above at \(r=17\) stops before the
+first interior multiple of \(p^2\) in reverse order. For
+\(s\le7\) use the adjacent pair there in layer nine with
+\(J(d)=8\). For \(s\ge8\) use 19 survivors with consecutive
+gaps at most 15. Otherwise splitting at gaps exceeding 15
+gives at least nine runs of at most 18 sites, costing at least
+\(8\cdot15>112\) deletions. The 18 radices are at most
+\(2312^{15}\), and their product is at least \(2056^{18}>p^{24}\),
+the required power. Without deletions take \(2056\) through
+\(2074\). These arguments use actual predecessor masks on
+either side of every edge, with the original prefix held fixed.
+
+## Why the spare packet alone cannot settle a prescribed target
+
+**Proposition (Eight exact factorial shifts admit cancelling coarse sections).**
+At \(r\ge17\) keep the actual weights at \(d=p,\ldots,p+7\)
+and allow all 256 of their subset sums. Suppose the carries
+are distinct modulo \(p^{D-1}\), as in the depth-seventeen
+construction. Fix any target \(b_*\) modulo \(q\). There is
+a single abstract predecessor section, one lift per label,
+such that even with **all** these shifts and carries the
+matched final digit is unique at \(b_*\). Throughout its
+coset modulo \(p^{D-1}\) at most two final digits occur
+per label. At least \(15\%\) of the labels in that coset
+have only one, increasing to at least
+\(1-8\cdot264^7/p^r\) when \(p^{r+1}\mid N\).
+
+The section is unrestricted and need not be made of
+factorial masks. This tests exactly what follows from coarse
+surjectivity, carry separation and the full recurrence on
+the spare packet. In particular the two-choice conclusion
+on translates cannot be converted to all digits at a fixed
+target from just this information.
+
+Divide the subgroup \(p^{D-1}G\) by \(p^{D-1}\), so it has
+order \(p^{r+1}\) and its coarse quotient has order \(p^r\).
+Write \(g_j=w_{p+j}/p^{D-1}\) for its eight units. We show
+there is a unit dilation \(\alpha\) such that the dilated
+weights have signed representatives \(a_j\) satisfying
+\[
+             R=\sum_{j=0}^7 |a_j|<0.85p^r .
+\]
+When \(p^{r+1}\mid N\) set \(\alpha g_7=1\) and use the exact
+recurrence
+\[
+       g_{j-1}+(p+j)g_j=N g_j .
+\]
+Then \(|a_j|\le264^{7-j}\), giving the stronger bound.
+
+Otherwise let \(u=N/p^r\) and prescribe
+\(\alpha u g_0=14\bmod p\). The centered values
+\(t_j=\alpha u g_j\bmod p\) for \(j=1,\ldots,7\) are
+\[
+          -14,\ 7,\ -88,\ 22,\ 47,\ 35,\ -5 ,
+\]
+by \(t_j=-t_{j-1}/j\bmod p\). Solve the real equations
+\(c_0=0,\ c_{j-1}+(p+j)c_j=t_j\). Summing absolute
+bounds gives \(\sum |c_j|\le218/257\). Take \(a_7\)
+nearest to \(p^r c_7\) in the prescribed residue class
+\(\alpha g_7\bmod p\). This fixes the unit
+\(\alpha=a_7/g_7\bmod p^{r+1}\). Put
+\(a_{j-1}=p^r t_j-(p+j)a_j\) backwards. These are the
+required representatives, with
+\[
+ \sum |a_j|/p^r\le218/257+4p\cdot264^7/p^r<0.85 .
+\]
+All inequalities here are rational.
+
+In the dilated coordinates the subset sums are contained
+in an integer interval \([l,l+R]\) with both endpoints
+attained. Fix any lift \(y_*\) of \(b_*\). For carry \(x\)
+take the section on the coset of \(b_*-\bar x\) to be
+\(y_*-x\) plus the inverse image under the subgroup
+coordinates and dilation of the interval
+\[
+             [-l-R,\ -l-R+p^r-1].
+\]
+This covers that coarse coset once. Different carries
+specify disjoint cosets, so these choices are compatible
+and the section elsewhere can be arbitrary. Adding back
+the carry and allowing every spare shift gives in each case
+exactly the same interval relative to \(y_*\),
+\([-R,p^r-1]\), because the two endpoint translates
+already overlap. It contains only one lift of zero and
+exactly \(R\) coarse labels with two lifts. In the actual
+depth-seventeen family the separation precision \(g-d\)
+of the seed is below \(D-1\), so no two carry prescriptions
+conflict. A proof of pointwise diversity must constrain the
+other predecessor sites or connect those different cosets.
+
+## Comparing actual matches at two boundaries
+
+Here targets and final digits use the normalization at the
+**start** \(A=N-W\) of the whole window. Write
+\(F=J(W-1)+r\). For \(b\bmod p^{F-1}\), let \(Z_N(b)\)
+be the distinct final digits of legal matches, allowing the
+prefix carry and its completing mask to vary. A full sum is
+\(b+p^{F-1}z\bmod p^F\) with the canonical representative of
+\(b\). We keep the same excluded offsets as the boundary moves.
+
+**Lemma (Prescribing a derivative digit while paying an ordinary prefix layer).**
+At \(p=257\) suppose the next layer starts at \(n\equiv0\bmod p\)
+and ends at \(n+p\) of valuation \(a>0\). Put
+\[
+ R(X)=\prod_{j=1}^p(X+j),\quad
+ H=R'(n)/R(n),\quad
+ Y(X)=\sum_{j\in I}\prod_{i=1}^j(X+i),\quad I\subset[0,p-1].
+\]
+For \(a=1\), retain any 125 sites in this layer. For \(2\le a\le4\)
+retain the sites of the one-layer eight-digit certificate.
+Given any prescribed value and first derivative \(B,C\)
+in these local units, one can choose \(I\) on the retained sites
+so that the remaining value and derivative after this layer
+are integral in the next units. In formulas,
+\[
+ B_+=(B-Y(n))/R(n),\qquad
+ C_+=(C-Y'(n)-H(B-Y(n)))/R(n)
+               \quad\text{belong to }\mathbb Z_p .
+\]
+Other contributions already fixed in the layer may first be
+subtracted from \(B,C\).
+
+Indeed \(H=1/(n+p)+u\) with \(u\in\mathbb Z_p\).
+For \(l=H^{-1}\) one has \(v_p(l)=a\) and
+\(n-l\equiv-p\bmod p^{2a}\). The single congruence
+\[
+             Y(-p)\equiv B-l C\pmod{p^{2a}}
+\]
+gives both conditions. Taylor expansion identifies the left
+side with \(Y(n)-lY'(n)\). Reduction modulo \(p^a\)
+first gives the value condition, and division of the difference
+by \(l\) gives the derivative condition.
+For \(a=1\) use the
+[arbitrary 125-site theorem](ERDOS_404_PROJECTED_TERMINAL_ROWS.md#any-125-sites-in-an-ordinary-layer-cover-two-digits-at-257)
+at positive start \(p^2-p\). For larger \(a\) use the
+[eight-digit theorem](ERDOS_404_DENSE_PRIMARY_FIBRES.md#one-layer-tests-at-other-primes)
+at boundary \(p^8\). Both give precisely the needed negative
+specialization. This argument uses a scalar cover in twice
+the local jump precision.
+
+For a polynomial mask sum normalized at the original start,
+let \(V\) be the factor from that start to the layer, of valuation
+\(e\). If the actual remaining value after the layer agrees with
+\(B_+\) modulo \(p^a\), then the derivative of the local completion
+\(Y+R\,(\text{tail})\) is \(C\bmod p^a\).
+Indeed \(R'\) is a unit and the derivative of the tail is
+integral. More generally, if the full value matches its target
+modulo \(p^k\), the local value error before the layer is divisible
+by \(p^{k-e}\). In original units the derivative contains
+\(V'\) times this error. The bound
+\(k-e\ge e+a\) suffices to ignore it modulo \(p^{e+a}\), and
+\(k-e\ge2a\) suffices for the tail comparison. In particular
+one can run the integral updates successively through ordinary
+layers, specifying the derivative to the total depth traversed,
+provided the full value is ultimately matched with this margin.
+
+**Theorem (A depth-seventeen product bound over 128 boundary digits).**
+Fix \(p=257,\ r=17,\ p^r\mid N_0\) and the inherited exclusions
+of the protected seed. Select the good width \(W=p^6+c p^2\)
+at \(N_0\) as in that seed. For
+\[
+              N_h=N_0+p^{F-128}h,\qquad 0\le h<p^{128},
+\]
+at every fixed coarse target \(b\bmod p^{F-1}\) and all
+distinct \(h,h'\) one has
+\[
+       Z_{N_{h'}}(b)-Z_{N_h}(b)=\mathbb F_p,
+       \qquad |Z_{N_h}(b)|\,|Z_{N_{h'}}(b)|\ge257 .
+\]
+In particular at most **one** parameter has at most 16 digits.
+If a parameter has a singleton, every other parameter has all
+257 digits at that same target. In that case the other parameters
+admit a matched law with collision \(1/257\) on distinct carries.
+
+The first 128 layers are ordinary and unprotected. In each,
+after 112 deletions keep 125 sites for the lemma and take
+20 more as arbitrary free bits. Set \(t=127-v_p(h'-h)\).
+At \(N_h\), prescribe the full value \(b\) and derivative
+\(p^t\beta\) for any \(\beta\in\mathbb F_p\). Run the updates
+for these 128 layers starting at \(B=b,\ C=p^t\beta\), with
+an arbitrary free word fixed beforehand. The resulting prefix
+pays \(b\bmod p^{128}\). The rest of the prefix to \(N_h-p^6\)
+can pay all intervening digits by the same seed argument.
+In particular its first deeper endpoint is at least
+\(p^2-128p>6p\) from this cut. The earlier depth-sixteen
+cover now pays through \(p^{F-1}\). With that precision the
+derivative is \(p^t\beta\bmod p^{128}\) by the lemma. Equivalently,
+after the 128 updates the derivative error is a multiple of
+\(p^{128}\) plus the derivative of the whole prefix multiplier
+times a value error divisible by \(p^{F-1-128}\).
+
+The same offsets give a legal mask at \(N_{h'}\). Their
+normalized sum is an integer polynomial \(P(N)\), so
+\[
+ P(N_{h'})-P(N_h)
+ \equiv p^{F-1}\frac{h'-h}{p^{127-t}}\,\beta\pmod{p^F}.
+\]
+Here \(2(F-128)\ge F\). The coarse target stays fixed and the
+coefficient of \(\beta\) in the final digit is a unit. This
+proves the difference-set claim with **paired actual witnesses**.
+
+For each \(\beta\) the \(2^{2560}\) free words give distinct
+coarse carry requests at the cut after 128 layers. Indeed
+the seed's resultant separation modulo \(p^g\) on the first
+\(m_*\) sites persists since \(g\le F-128\). Distinct free
+words change the physical mask there. Distinct prescriptions
+for \(\beta\) also require distinct prefix masks, since an
+identical prefix fixes the derivative modulo \(p^{128}\)
+once the full coarse target is fixed. Each request therefore
+has a legal match at both boundaries. In the singleton case
+take equal mass on the \(p\) prescriptions and equal mass on
+their free words. The carried digits at the other boundary
+are uniform. This last statement uses the cut after 128
+layers and allows the rest of the prefix to respond to the
+request.
+
+## Growing boundary comparisons across skipped layers
+
+**Proposition (Packing the small matched supports along translated targets).**
+Use the polynomial widths, a fixed candidate \(W\) and a safe
+prefix cut \(E\) as above, with the same permitted exclusions
+in relative coordinates. Assume the earlier all-divisible
+covers needed for the suffix at the boundaries being compared.
+Write \(T=J(E)-J(A)\), and let \(\mathcal E\) consist of
+the **starting valuations** \(e=J(n)-J(A)\) of the unprotected
+whole ordinary layers \([n,n+p)\subset[A,E)\). Then
+\[
+           |\mathcal E|>0.938m_r/p,\qquad
+           \mathcal E\subset[0,T-1].
+\]
+Write \(N_h=N_0+p^{F-T}h,\ 0\le h<p^T\). For each coarse
+label \(b\) there is a slope \(d_b\bmod p^T\), depending
+only on \(b\bmod p^{2T}\), such that for
+\[
+ b_h=b+p^{F-T}h d_b\bmod p^{F-1}
+\]
+the following hold.
+
+* For every pair with \(e=T-1-v_p(h'-h)\in\mathcal E\),
+  \(Z_{N_{h'}}(b_{h'})-Z_{N_h}(b_h)=\mathbb F_p\).
+* At most \(p^{T-|\mathcal E|}\) parameters have
+  \(|Z_{N_h}(b_h)|\le16\). For each \(h\) the map
+  \(b\mapsto b_h\) is a permutation. Consequently the
+  proportion of boundary and target pairs with at most
+  16 digits is at most \(p^{-|\mathcal E|}\), with the
+  same bound when the target modulo \(p^{2T}\) is fixed.
+
+The size bound on \(\mathcal E\) is the safe-cut count.
+Here \(3T\le F\) and \(F-T\ge r\). Indeed \(T\le
+J(B')-J(A)\le4P_r/(p-1)+3s_r+6\), whereas
+\(F-r\ge\lfloor(U_{r-1}-1)/p\rfloor\) and
+\(U_{r-1}\ge4p(s_r+2)P_r^2\).
+Thus the target translations preserve \(b\bmod p^{2T}\),
+giving the permutation assertion. Positions of interior
+reservations are unchanged.
+
+For each \(b\bmod p^{2T}\) fix a reference match at \(N_0\)
+for its least nonnegative representative, using the earlier
+cover after the prefix. Let \(d_b\) be the derivative of
+its normalized polynomial at \(N_0\) modulo \(p^T\).
+For a tested pair retain its mask strictly before the active
+layer of valuation \(e\). At \(N_h\) write the desired full
+value as \(b_h\). Subtract the retained prefix and divide by
+the multiplier \(V\) at this layer to get the local value
+\(B\). This differs from the reference local tail value by
+a multiple of \(p^{2T-e}\), since both the input parameter
+and the prescribed value agree through \(2T\) digits.
+The original derivative of a completion is
+\[
+           P_{\rm before}'+V' B+V\,(\text{local derivative})
+                        \pmod{p^{e+1}} .
+\]
+The possible error in \(B\) from a full coarse match vanishes
+here. The first two terms agree with their reference terms
+modulo \(p^{e+1}\). In particular the derivative modulo
+\(p^e\) is already \(d_b\).
+
+Choose the local derivative modulo \(p\) to make the displayed
+quantity \(d_b+p^e\beta\bmod p^{e+1}\). This is possible
+because \(V/p^e\) is a unit. The ordinary-layer lemma uses
+only 125 of at least 145 sites. It pays the layer value and
+forces this derivative for every subsequent full match.
+Such a match exists. No protected window ending later can
+cross the active layer, so pay the remaining prefix up to
+the selected old start by the same interior induction and
+then apply the predecessor cover. These choices do not use
+the retained sites again.
+
+Transport the entire mask by offsets to \(N_{h'}\).
+After subtracting the target translation the fine difference
+is \(\beta(h'-h)/p^{T-1-e}\bmod p\), up to a constant
+from the chosen coarse representatives. The quadratic term
+vanishes since \(2(F-T)\ge F\). Varying \(\beta\) proves
+the first assertion. For the second, fix the base-\(p\) digits
+of \(h\) outside positions \(T-1-e\) for \(e\in\mathcal E\),
+numbered from zero. Any two distinct words in this class
+are a tested pair. Two sets of size at most 16 have at most
+256 differences, so each class contains at most one such
+parameter. This proves the claimed bound.
+
+At depth seventeen the contiguous first 128 layers permit
+zero slope for every target. At growing depths the reference
+slope absorbs the gaps and the tested positions need not be
+consecutive. Neither result controls a prescribed individual
+boundary. Even a full difference set between every two
+parameters permits holes. For example all the digit sets
+could equal \(\mathbb F_p\setminus\{0\}\) under the difference
+test alone. The matched collision threshold or direct
+attainment of the required digit is still open.
