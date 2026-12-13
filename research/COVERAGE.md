@@ -6,14 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9391/9393 documents; 9098 explicit source declarations indexed. 2 coverage issues.
+**Inventory:** 9391/9391 documents; 9098 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- unmapped retained document: plurality-stability/check_three_cell_receiver_transfer.py
-- unmapped retained document: plurality-stability/three_cell_receiver_transfer.json
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
