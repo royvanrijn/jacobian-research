@@ -97,10 +97,13 @@ across the entire network. NI1 bounds the perimeter loss through
 excludes all additional junctions through \(\theta=10^{-8}\)
 and yields rigidity. [DF1–DF3](THREE_CELL_DIRECTIONAL_FLUX.md)
 control prices by translating the random rounding and integrate
-the orientation error along a strip. These estimates put every
-nonsimplex minimum-ratio witness in
-\(10^{-7}<\theta<\arccos(.90264)\). The unrestricted intervals
-are unchanged.
+the orientation error along a strip. [CPV1–CPV3](THREE_CELL_CENTROID_PENALTY.md)
+give a planar inequality for any three masses, bounding the first
+Hermite deficit by \(100/3\) times the perimeter excess plus
+\(400\) times the squared Euclidean mass error. Combined with the
+directional flux estimate this puts every nonsimplex minimum-ratio
+witness in \(1.8\cdot10^{-6}<\theta<\arccos(.90264)\).
+The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
 For all rates in the gap the two-step budget also excludes
@@ -292,13 +295,14 @@ The argument needs no origin score estimate. Together with the
 [uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
 and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
 [MR3–MR5](THREE_CELL_RATIO_REGRET.md),
-[NI3](THREE_CELL_NETWORK_INTERACTIONS.md) and
-[DF3](THREE_CELL_DIRECTIONAL_FLUX.md) give a single-band test.
-For \(0<t\le10^{-7}\), a failure anywhere at angles \(0<u\le t\)
+[NI3](THREE_CELL_NETWORK_INTERACTIONS.md),
+[DF3](THREE_CELL_DIRECTIONAL_FLUX.md) and
+[CPV3](THREE_CELL_CENTROID_PENALTY.md) give a single-band test.
+For \(0<t\le1.8\cdot10^{-6}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 A value comparison on that single band would suffice for
 unrestricted uniqueness through angle \(t\). Such a comparison
-at \(t=10^{-7}\) remains open.
+at \(t=1.8\cdot10^{-6}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
