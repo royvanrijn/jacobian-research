@@ -4179,3 +4179,440 @@ the placement, without enumerating a depth-seventeen fibre.
 The all-divisible claim at seventeen is the construction and
 its necessary restrictions. The support conclusion at growing
 depths, starting at seventeen, remains open.
+
+## A missing target forces cancellation on the entire predecessor support
+
+Work at one prescribed \(N\) divisible by \(p^r\), including
+\(v_p(N)>r\). Here \(p=257\). Use the width caps of the
+[eight-pair construction](#placement-and-digit-counts) above.
+At seventeen the only terminal input needed is the
+[all-divisible depth-sixteen cover](ERDOS_404_DEPTH16_UNIFORM.md).
+At greater depths assume the earlier all-divisible covers with
+these caps and \(p\)-aligned starts. The construction below uses
+a different split of the prefix. It never uses two copies of the
+previous terminal cover.
+
+**Proposition (A prescribed hole restricts the Fourier sum on every actual predecessor value).**
+Let \(A\) be the aligned start, \(B\) the start of an actual
+previous cover at \(N\), and put
+\[
+ d=J(B)-J(A),\quad s=J(N-1)-J(B)+r,\quad F=d+s.
+\]
+Use \(A!\) units and the group of order \(p^F\). Let \(T\)
+be the distinct legal sums on \([B,N)\) divided by \(p^d\),
+in the group of order \(p^s\). The embedding includes the
+unit \(B!/(p^d A!)\). In particular \(|T|\ge p^{s-1}\).
+We may take all binary masks in defining \(T\).
+
+On \([A,B)\) take independent mask sums of laws
+\(\lambda,\kappa,\nu\) on mutually disjoint sites.
+
+* The first is uniform on one representative per class modulo \(p^d\).
+* The second is uniform on \(p^{d-g}\) values distinct modulo \(p^d\).
+* The third uses independent fair bits on a set \(V\) of spare sites.
+
+Write \(X\) for the total, \(\eta=\lambda*\kappa*\nu\), and
+\[
+ D(h)=-\log|\widehat\nu(h)|
+     =-\sum_{j\in V}\log|\cos(\pi h w_j/p^F)|,\qquad
+ w_j=j!/A!.
+\]
+For \(0\le b<p^d\), use the **actual** carry law
+\(\rho_b(c)=\Pr(X=b+p^d c\mid X\equiv b\bmod p^d)\).
+Use the negative-sign transform as at the start of this note,
+and put \(e_m(x)=\exp(2\pi i x/m)\). For a real cutoff \(L>0\) set
+\[
+ a_b(\alpha)=
+ \sum_{\substack{h\bmod p^F,\ h\equiv\alpha\bmod p^s\\D(h)<L}}
+    \widehat\eta(h)e_{p^F}(hb),\qquad
+ R_b(c)=\sum_{\alpha\bmod p^s}a_b(\alpha)e_{p^s}(\alpha c).
+\]
+Here \(a_b(0)=1\). If the target \(b+p^d z\) is missing,
+then
+\[
+ \boxed{\quad
+   \frac1{|T|}\sum_{y\in T}|R_b(z-y)|^2
+       \le \frac{p^{2s+g}}{|T|}e^{-2L}
+       \le p^{s+g+1}e^{-2L} .\quad}                       \tag{12}
+\]
+This holds simultaneously for every permitted choice of the
+prefix laws. The average is over distinct terminal values at the
+prescribed target and boundary. No multiplicity assumption on
+their masks enters.
+
+**Proof.**
+The low residue of \(X\) is uniform by the first law. Expanding its
+indicator and dividing by \(p^{-d}\) gives
+\[
+ \widehat\rho_b(\alpha)=
+ \sum_{h\equiv\alpha\bmod p^s}
+    \widehat\lambda(h)\widehat\kappa(h)\widehat\nu(h)e_{p^F}(hb).
+\]
+In each such sum, the squared masses of the first two factors
+separately are exactly \(1,p^g\). Indeed summing the phases of
+a pair of masks over these \(p^d\) frequencies kills pairs with
+different lower values. Every remaining pair is diagonal.
+For \(\alpha=0\) the first factor kills every nonzero frequency.
+Cauchy–Schwarz bounds the discarded part of each coefficient by
+\(p^{g/2}e^{-L}\). Hence
+\[
+ \frac1{p^s}\sum_c |p^s\rho_b(c)-R_b(c)|^2\le p^{s+g}e^{-2L}.
+\]
+Absence of the target forces \(\rho_b(z-y)=0\) for **each** \(y\in T\),
+since one prefix mask and one terminal mask would be compatible.
+Restriction of the squared error proves (12).
+
+For an explicit matched collision test, choose any one terminal
+value \(y_i\) above each \(i\bmod p^{s-1}\) and put
+\(\ell=\operatorname{Unif}\{y_i\}\). For a prescribed
+\(x\bmod p^{s-1}\), draw \(c\) with law \(\rho_b\) and take
+\(y_{x-c}\). The digit law of \((c+y_{x-c}-x)/p^{s-1}\)
+has nonconstant transform within \(p^{(s-1+g)/2}e^{-L}\)
+per frequency of
+\[
+ U_t=\sum_{\alpha\equiv t\bmod p}
+       a_b(\alpha)\widehat\ell(\alpha)e_{p^s}(\alpha x),
+ \qquad 1\le t<p.                                       \tag{13}
+\]
+Indeed the matching law equals the independent sum conditioned
+on its lower residue, so the exact formula uses
+\(\widehat\rho_b\) in place of \(a_b\). For each \(t\) the
+squared mass of \(\widehat\ell\) on the indicated frequencies
+is one, by the same diagonal calculation. Thus it suffices that
+\[
+ \left(\sum_{t=1}^{p-1}|U_t|^2\right)^{1/2}
+        +\sqrt{p-1}\,p^{(s-1+g)/2} e^{-L}<1/16.          \tag{14}
+\]
+Digit Parseval then gives collision strictly below \(1/256\).
+A missing digit requires the reverse weak inequality for
+**every** such choice of the \(y_i\).
+
+## Four consecutive layers separate lifts at seventeen
+
+**Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen).**
+Take \(N\) divisible by \(p^{17}\), \(A=N-p^2\), \(B=N-8p\).
+Then \(F=273,\ d=249,\ s=24\). Each of the 249 prefix layers
+has length \(p\) and advances exactly one digit. For
+\(\lambda,\kappa\) respectively take one mask per digit on
+the following two sets of offsets in each layer,
+\[
+ \{4,9,43,115,143,165,199,211,234\},\qquad
+ \{0,14,60,64,71,186,208,220,237,246\}.
+\]
+The remaining 238 sites per layer form \(V\). In both alphabets
+the normalized units are \(j!\bmod p\) up to a common unit.
+The exact subset test below checks coverage. Independent
+uniform letters give \(g=0\) by looking at the first differing
+letter. Conditional on the other two draws and the requested
+low value \(b\), exactly one sequence of first letters pays
+the residual. Thus all choices on the spare cube participate.
+
+Take \(L=73\). In every class \(h\bmod p^{24}\), all retained
+frequencies agree modulo \(p^{270}\). Only the last three digits
+may vary. In particular a missing target requires the left side
+of (12) to be **below \(0.0007\)**. In (14) the additive error
+is **below \(0.00165\)**, so \(\|U\|_2\le0.06085\) would suffice.
+
+**Proof.**
+For real \(x,y\), the absolute product of the cosines at
+\(\pi x,\pi(x+y)\) is at most \((1+|\cos\pi y|)/2\).
+Consequently for any two retained frequencies \(h,h'\),
+\[
+ \sum_{j\in V} f(\|(h-h') w_j/p^F\|)<146,\qquad
+ f(x)=-2\log\cos(\pi x/2).
+\]
+Here \(\|\cdot\|\) denotes distance to the nearest integer.
+If \(24\le v_p(h-h')<270\), put \(k=272-v_p(h-h')\).
+Then \(3\le k\le248\). Number layers from zero. On layers
+\(k-3,\ldots,k\) the difference phase has respective orders
+\(p^4,p^3,p^2,p\). Absorb the starting factorial unit in the
+primitive numerator. The relative weights are the successive
+products starting with the empty product at
+\(N-p^2+(k-3)p\), computed modulo \(p^4\). They are exactly
+their specialization at \(N=0\), also for higher valuations.
+For every \(k\) and every primitive numerator the four layers
+alone give a sum **at least 146** by the integer verification
+below. This contradicts the strict inequality. The numerical
+errors follow from \(p^{25}e^{-146}<0.0007\) and
+\(\sqrt{256}\,p^{23/2}e^{-73}<0.00165\).
+
+There is an additional additive restriction on the retained
+graph. Any four frequencies of loss at most 16 satisfying
+\(h_1+h_2=h_3+h_4\bmod p^{24}\) satisfy the same relation
+modulo \(p^{270}\). Indeed
+\(-\log|\cos\pi x|\ge\pi^2\|x\|^2/2\) by integration and
+\(f(x)\le4(\log 2)x^2\) on \([0,1/2]\), since
+\(\tan t/t\) increases there after rescaling. The triangle
+inequality for the vector of circular distances bounds the
+four-layer penalty of this signed combination by
+\(4(\log 2)(4\sqrt{32}/\pi)^2<146\).
+The same difference-frequency test applies. Thus even a
+selection of very low loss modes at different prefixes must
+preserve their two-sum relations.
+
+### An absolute weight bound across the surviving classes
+
+For a fixed \(v\bmod p^{23}\), consider the \(p\) possible
+\(\alpha\bmod p^{24}\) above \(v\). Put
+\(m_\alpha=\min_{h\equiv\alpha\bmod p^{24}} D(h)\).
+For **either** \(f_b=\widehat\rho_b\) or \(f_b=a_b\),
+\[
+ \sum_{\alpha\equiv v\bmod p^{23}}|f_b(\alpha)|<31.254,\qquad
+ \sum_{\alpha\equiv v\bmod p^{23}}|f_b(\alpha)|^2<21.757 .
+\]
+Indeed \(|f_b(\alpha)|\le e^{-m_\alpha}\) by the two
+unit squared masses in the proof of (12). To bound the
+largest contributions, take any positive integer \(n\).
+Select one minimizing frequency per \(\alpha\) satisfying
+\(m_\alpha\le64/n^2\), reducing it modulo \(p^{270}\)
+to form a set \(C\). Then
+\[
+                       n(|C|-1)\le256 .
+\]
+To see this, compare any two \(n\)-fold sums from \(C\)
+with equal residues modulo \(p^{24}\). The bound on their
+signed difference penalty is
+\(4(\log 2)(2n\sqrt{128}/(n\pi))^2<146\), as above.
+They must agree modulo \(p^{270}\). Therefore \(nC\)
+projects injectively, and has size at most \(257\) since
+all sums have the same residue modulo \(p^{23}\).
+
+For completeness, any nonempty sumset \(X+Y\) projecting
+injectively in this way has size at least \(|X|+|Y|-1\).
+It cannot contain a whole coset of any nonzero subgroup
+since each contains elements of order \(p\) in the kernel.
+Proceed by induction on \(|Y|\), starting with a singleton.
+If \(|Y|>1\), some \(Y+t\) meets \(X\) without being
+contained in it. Otherwise \(X+(Y-Y)\subseteq X\), giving
+a forbidden coset. Replace \(X,Y\) by \(X\cup(Y+t)\) and
+\(Y\cap(X-t)\). Their sizes still sum to \(|X|+|Y|\),
+the second shrinks, and the sumset is contained in the
+original one. This proves the bound. Apply it successively
+to \(jC\), whose translates lie in \(nC\) for \(1\le j\le n\)
+when \(C\) is nonempty.
+
+Ordering the minima from index zero, the one at index \(i>0\)
+must thus exceed \(64/(1+\lfloor256/i\rfloor)^2\).
+For \(a=1,2\) the numerical bounds above follow by summing
+\[
+  1+\sum_{i=1}^{256}
+  \left(\sum_{j=0}^{22}
+   \frac{(64a/(1+\lfloor256/i\rfloor)^2)^j}{j!}\right)^{-1}
+\]
+as rational numbers. The bounds hold at the prescribed input,
+without averaging the low residue \(b\). The restriction is
+within each set of 257 characters. The number of these sets
+is still \(p^{23}\).
+
+### Exact separation check
+
+The [integer checker](verify_erdos404_alias_separation.cpp)
+uses
+\[
+ f(x)\ \ge\ 2.467x^2+1.014x^4+0.667x^6
+ \quad (0\le x\le1/2).
+\]
+Integrate \(\tan t\ge t+t^3/3+2t^5/15\), obtained by iterating
+\(\tan'=1+\tan^2\), and use \(\pi>3.14159\).
+For a layer with phase denominator \(p^m\) after removing
+its valuation, reveal the numerator digits from low to high.
+After \(m\) digits its phases are fixed. Each digit contribution
+is rounded down in units \(2^{-32}\) and the additions are
+modulo \(2^{32}\). The circular error is at most \(4/2^{32}\).
+The table takes the smaller of the unsigned phase and its
+bitwise complement, drops 19 low bits, then subtracts one
+more grid step with clipping at zero. This underestimates
+the true distance on the grid of spacing \(2^{-13}\).
+The scaled polynomial is rounded down in units \(2^{-16}\).
+Only nonnegative lower bounds are accumulated, so pruning
+at 146 is valid for every extension. The first nonzero
+digit ranges from 1 to 128 by exact sign symmetry.
+
+| Digits exposed | Prefixes still below the pruning threshold across 246 windows |
+|---:|---:|
+| 1 | 31,488 |
+| 2 | 8,092,416 |
+| 3 | 42,217,820 |
+| 4 | 0 |
+
+This tests possible **differences** of lifted frequencies.
+It does not show that the remaining lift above a given
+prefix is absent, or that its weight is small.
+
+## A uniform bound on the number of terms needed per frequency class
+
+**Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character).**
+Use the earlier-cover hypotheses above. For \(r\ge18\) put
+\(u=U_r/p=p\,192^{r-17}\). There is a disjoint allocation
+as in (12), with
+\[
+  g<0.00000042u,\qquad s+g<0.005594u,
+\]
+such that for **every** \(\alpha\bmod p^s\)
+\[
+ \sum_{h\equiv\alpha\bmod p^s}|\widehat\nu(h)|^{1/4}
+        \le p^g \exp(0.000315u).                          \tag{15}
+\]
+In particular at \(L=0.0157u\) each \(a_b(\alpha)\) uses
+fewer than \(p^{0.000766u}\) terms, and a missing target
+requires
+\[
+     \frac1{|T|}\sum_{y\in T}|R_b(z-y)|^2
+       \le p e^{-0.00035u}<0.000009.                      \tag{16}
+\]
+This restricts the exceptional terms at a **fixed** boundary.
+They retain the exact phases at that boundary, however large
+the valuation of \(N\).
+
+### Allocation and the price of interior jumps
+
+Take \(B\) at the actual start of one earlier cover at \(N\)
+of width at most \(U_{r-1}\), which gives the required size of
+\(T\). Choose \(A\) by the unmarked-layer rule above, outside
+the entire terminal cap. Work backwards from \(B\) to \(A\).
+At a current endpoint \(Y>A\) put \(j=v_p(Y)\).
+For \(j\le3\) take just the preceding layer. For \(j\ge4\)
+take an earlier aligned cover ending at \(Y\) and restart at
+its actual beginning. The marks ensure this beginning is at
+least \(A\). These blocks are disjoint by construction. The
+identity \(v_p(N-t)=v_p(t)\) for \(0<t\le U_r<p^r\) justifies
+all counts. In particular these interior depths are strictly
+smaller than \(r\).
+
+An interval \([Y-W',Y)\) contributes
+\(J(Y)-J(Y-W')=J(W'-1)+j\) digits if \(W'<p^j\).
+For a single layer the contribution is \(j\) also at \(j=1\).
+In every block use one physical mask per local residue, for
+the full block precision, in \(\lambda\). For \(j\le3\) use
+a second such alphabet on separate sites in \(\kappa\), and
+take **all** remaining sites of that layer for \(\nu\).
+For \(j=1\) use the two lists at seventeen. For \(j=2\) take
+offsets \(0,\ldots,19\) and \(20,\ldots,39\), and for \(j=3\)
+take \(0,\ldots,28\) and \(29,\ldots,56\). The binary
+subset-sum replay checks all residues on each list using
+\(\prod_{i=1}^{a}(i-p)\bmod p^j\) at offset \(a\).
+Indeed \(p^j\mid Y\), and the starting factorial contributes
+only a common unit in the divided block.
+
+For deeper blocks leave both \(\kappa\) and \(\nu\) empty.
+The total precision of these blocks is \(g\). Independent
+uniform letters in the respective blocks have the asserted
+injectivity modulo \(p^d\), by their first different block.
+In particular no second high-depth alphabet is assumed.
+
+There are at most \(u/p^{j-1}\) endpoints of depth \(j\).
+Thus
+\[
+ \frac gu \le
+ \sum_{j\ge4}\frac{J(U_j-1)+j}{p^{j-1}}
+ <0.00000042 .
+\]
+Through \(j=16\) use \(J(U_j-1)\le j-1\). Thereafter
+\(J(U_j-1)\le U_j/256\), giving geometric ratio \(192/p\)
+for that term and a convergent arithmetico-geometric sum
+for \(j/p^{j-1}\). Also
+\[
+ \frac su\le \frac{257}{256\cdot192}+\frac{18}{192p}
+\]
+by the preceding cap and the decrease of \(r/u\).
+This gives the displayed bound on \(s+g\).
+
+### A positive Fourier majorant for the spare cube
+
+Fix the lower frequency digits and expose the \(j\) digits
+of a layer of depth \(j\le3\), from rightmost block to
+leftmost. If its starting valuation is \(e\), these are the
+digits starting at frequency position \(F-e-j\), numbered
+from zero. The spare phases modulo one take the form
+\(x_a+c v_a/p^j\), with \(c\bmod p^j\) varying,
+\(v_a=\prod_{i=1}^a(i-p)\) up to a common unit. The \(x_a\)
+are arbitrary fixed phases. Concavity gives
+\[
+ |\cos\pi x|^{1/4}\le 1-\tfrac18\sin^2\pi x
+     =\tfrac1{32}\big(30+e_1(x)+e_1(-x)\big).
+\]
+The right hand side is the transform of a positive
+three-point law. In the product expansion, summing over \(c\)
+kills every term except those with total signed weight zero
+modulo \(p^j\). Removing the phases from the remaining terms
+can only increase the absolute value. Thus a uniform upper
+bound for the sum of fourth roots is
+\[
+  Z_j=p^j\Pr\left(\sum_a \xi_a v_a=0\bmod p^j\right),
+ \quad \Pr(\xi_a=-1,0,1)=(1,30,1)/32
+\]
+with independent choices on the spare sites. This bound uses
+the specialized ratios only in the **difference** of lifts.
+It does not specialize the unknown higher phases of a retained
+frequency.
+
+The integer replay propagates the walk starting at zero,
+rounding each entry upwards in units of \(2^{-56}\) after
+each step. It gives the following upper bounds.
+
+| \(j\) | Spare sites | Numerator for \(2^{56}Z_j/p^j\) |
+|---:|---:|---:|
+| 1 | 238 | 280393964727600 |
+| 2 | 217 | 1150596348537 |
+| 3 | 200 | 183257600882 |
+
+They give \(\log Z_1+p^{-1}\log Z_2+p^{-2}\log Z_3<0.000315\).
+For example the three weighted terms are below
+\(0.00005073,0.00020705,0.00005701\), respectively.
+Each comparison can use the positive exponential series
+through degree 24 on the claimed unweighted upper bound.
+The calculation fits unsigned 64-bit arithmetic since even
+the unrounded numerator of an update is at most
+\(32(2^{56}+257)+31\).
+For a block with no spare sites the cost is just the number
+of frequency extensions. Iterating the uniform bounds over
+the digit tree gives (15). For any retained term the fourth
+root exceeds \(e^{-L/4}\), proving the count using
+\(\log p>5.54\). For (16) apply (12) with \(\log p<5.55\)
+and \(u\ge49344\).
+
+### What the estimates still permit
+
+The per-class bounds alone still permit a missed digit.
+Here is a test of the numerical restrictions at seventeen.
+In a comparison model put \(m=p^{24}\), choose \(T\) so
+\(-T=[0,m/p)\), and let \(\rho\) be uniform on the complement
+of \(-T\). This misses zero even though \(T\) is a transversal.
+Each nonzero coefficient at its centered integer frequency \(a\)
+has modulus bounded by
+\[
+  \min\{1/256,\ p/(2(p-1)|a|)\},
+\]
+by the geometric sum on the omitted interval and
+\(|\sin(\pi a/m)|\ge 2|a|/m\). Thus the absolute weight
+bounds above hold even with the constant term included.
+
+Formally place each nonzero coefficient on the single lift
+given by its centered integer frequency, assigning it loss
+minus the logarithm of its modulus. The restrictions on
+\(n\)-fold sums at loss at most \(64/n^2\) also hold.
+For \(n=1\) injectivity is immediate. For \(n\ge4\) only
+the constant can qualify. For \(n=2,3\) the displayed
+bound gives \(|a|<e^{16}\) on the qualifying set, so
+congruence of the two sums modulo \(m\) is integer equality.
+This tests the restrictions on the surviving coefficients.
+It does not realize the factorial product law. In particular
+one cannot finish just by counting these modes or by the
+additive restrictions on the smallest losses.
+
+The remaining step is to bound the signed contributions
+of the retained lifts with the actual predecessor masks.
+At seventeen it would suffice to contradict (12) for the
+single surviving prefix per class, with its three free
+digits, or prove (14) for a legal section at every request.
+At later depths the corresponding pointwise test is (16)
+or (14). The frequency count alone does not establish
+either conclusion. The uniform lifting base remains sixteen.
+
+Run the exact local checks from the repository root with
+GCC 13.3.0, C++17 and OpenMP. All assertions must be enabled.
+
+~~~sh
+g++ -std=c++17 -O3 -march=native -fopenmp research/factorial/verify_erdos404_alias_separation.cpp -o /tmp/erdos404-separation
+OMP_NUM_THREADS=10 /tmp/erdos404-separation
+~~~
