@@ -6,17 +6,23 @@ defaultTargets = ["SquareFull"]
 autoImplicit = false
 
 [[require]]
+name = "OAI"
+git = "https://github.com/openai/math.git"
+rev = "0a7d702ba75db81ba09de7600adeefcd637588c1"
+subDir = "lean"
+
+# The definition modules compile on Lean 4.34.1. The immutable problem
+# statement is checked separately against bench-v1-lean4.27.0.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "v4.33.1"
+
+# Lake resolves later requirements first. Use OAI's exact Mathlib revision.
+[[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 [[lean_lib]]
 name = "SquareFull"
-
-[[lean_lib]]
-name = "OAI"
-srcDir = ".lake/openai/lean"
-
-[[lean_lib]]
-name = "FormalConjecturesForMathlib"
-srcDir = ".lake/formal-conjectures"
