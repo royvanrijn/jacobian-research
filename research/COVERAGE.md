@@ -6,18 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9508/9514 documents; 9313 explicit source declarations indexed. 6 coverage issues.
+**Inventory:** 9508/9508 documents; 9313 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- unmapped retained document: factorial/erdos404_paired_extension.bin.xz
-- unmapped retained document: factorial/erdos404_paired_shifts14.txt
-- unmapped retained document: factorial/verify_erdos404_paired_lower.cpp
-- unmapped retained document: factorial/verify_erdos404_paired_masks.py
-- unmapped retained document: factorial/verify_erdos404_paired_support.cpp
-- unmapped retained document: plurality-stability/check_three_cell_slack_packing.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
