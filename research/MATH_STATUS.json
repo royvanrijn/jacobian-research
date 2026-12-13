@@ -77985,7 +77985,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth sixteen give f(1,257)>=363599377753747234444180318979443165200.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth seventeen give f(1,257)>=93445040082713039252154341977716893456657.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -335446,7 +335446,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth sixteen give f(1,257)>=363599377753747234444180318979443165200. A distinct-factorial witness at prime three gives f(1,3)≥2391484.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth seventeen give f(1,257)>=93445040082713039252154341977716893456657. A distinct-factorial witness at prime three gives f(1,3)≥2391484.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
@@ -335537,6 +335537,16 @@
             "path": "factorial/ERDOS_404_DEPTH16_UNIFORM.md",
             "sha256": "9479947b12f105552462a5249a74fef7db74ee3c1e5e9d93184f5cf72a343b7a",
             "locator": "Corollary (Anchored lower bound from uniform depth sixteen at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound)."
           }
         ],
         "next_action": "Find an all-precision cancellation at any fixed prime and positive starting index. The periodic alphabet estimates bound the density of finite-precision witnesses from below, leaving a fixed positive integer identity to be proved."
@@ -348114,7 +348124,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform size-fifteen lifting and size-sixteen lifts on u=0,1,2,3 mod p^2 are proved. The other size-sixteen classes and the all-depth bridge remain open.",
+        "scope": "At p=257, certify every remaining actual exact-boundary class in the local lifting induction, or the actual anchored target at those classes. Boundary-digit averaging supplies full local cover outside a proportion at most p^(−2r) under earlier interior covers. Uniform local coverage through depth seventeen holds at every divisible boundary. Depth eighteen and the growing-depth estimate remain open.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_BOUNDARY_AVERAGING.md",
@@ -348155,6 +348165,11 @@
             "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
             "locator": "Theorem (Depth-sixteen lifting on the fifth boundary progression at 257).",
             "sha256": "857361e854d35ea91ae49b4781e060cb5dbf4738632f37afcb6c6871d9c53b9e"
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257)."
           }
         ],
         "next_action": "Use the exact logarithmic shear across wider factorial intervals and control modular wrap beyond the short terminal packet, or repair the remaining genuine terminal holes with disjoint projected corrections."
@@ -348315,7 +348330,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with a protected depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved. At every r>=17 the conditional polynomial placement now has sparse prefix carries using at most 35 sites per unprotected layer. Uniform within-fibre growth follows if a sparse reserve can cover a nonzero coarse subgroup and earlier predecessors survive three reserve erasures. Isolated short changes cannot achieve this growth by themselves. The eight-layer cover proves the all-divisible depth-sixteen seed with the last eight layers frozen. The polynomial schedule now supplies at least 2^8253 distinct legal carry requests per target at depth seventeen under the stated exclusions. A different geometric allocation starts directly at depth sixteen without inherited deletions. Failure in the 23-group allocation requires a Hall deficiency and at least ten parts with at most one direction in every indicated 138-part subdivision. The terminal two-layer test gives a 24-digit fibre at every depth-sixteen parameter but uses the old cover. Three independently scaled enlarged terminal menus always admit a full row sumset as digit sets. There is only one physical instance. Direct placements and the tested 44-site searches on the four fresh batches give singleton rows at the required precision. At depth seventeen, among 257^128 boundary variants at fixed coarse target at most one has at most 16 digits. Small supports satisfy an exponential packing estimate on translated targets under the earlier polynomial covers. A polynomial list of translates detects variation with an extra erasure assumption. Exact spare weights alone allow abstract sections that cancel a prescribed target. With the earlier covers, the proportion missing even one digit along a translated target is at most 1.243(256/257)^L for L free active parameter digits. At depth seventeen any 56 of the top 256 parameter positions include a complete choice for each fixed target. The line hypothesis alone permits any one exceptional path. With the earlier covers, the successful subtrees admit collision 1/257 together with exponential carry multiplicities and prefix moments after setting aside a share of the active layers. At depth seventeen over 54.1 percent of the 256-position variants have at least ceil(2^2560/257) distinct requests per digit for each fixed target. At a prescribed boundary a missing digit forces exact compensations of the same signed free change and common forbidden translates for two large families of actual masks. The selected depth-seventeen split forces over 2^400 distinct compensations for one change and over 2^11038 differences across the families. Kovač energy bounds survive selection. The rounded counting relaxation cannot certify the collision threshold by itself. Eight disjoint pairs can pool the correction error and exchange actual masks at the prescribed boundary. At depth seventeen one error occurs on at least 257^1832 tuples. Failure requires a common-frequency product obstruction on each seven of the eight pairs. The high-digit estimate remains open. At seventeen all lifts of loss below 73 over a given 24-digit prefix agree through digit 270. A missing target forces the retained trace to have mean square below 0.0007 over the reflected terminal support. A growing-depth fourth-root estimate bounds the number of retained terms under earlier covers. At seventeen the sixteen-layer factorial lattice calculation gives more than half of all 17-digit carries for each fixed lower 15 digits. The joint law still need not fill the final digit at a prescribed 31-digit label.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with a protected depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved. At every r>=17 the conditional polynomial placement now has sparse prefix carries using at most 35 sites per unprotected layer. Uniform within-fibre growth follows if a sparse reserve can cover a nonzero coarse subgroup and earlier predecessors survive three reserve erasures. Isolated short changes cannot achieve this growth by themselves. The eight-layer cover proves the all-divisible depth-sixteen seed with the last eight layers frozen. The polynomial schedule now supplies at least 2^8253 distinct legal carry requests per target at depth seventeen under the stated exclusions. A different geometric allocation starts directly at depth sixteen without inherited deletions. Failure in the 23-group allocation requires a Hall deficiency and at least ten parts with at most one direction in every indicated 138-part subdivision. The terminal two-layer test gives a 24-digit fibre at every depth-sixteen parameter but uses the old cover. Three independently scaled enlarged terminal menus always admit a full row sumset as digit sets. There is only one physical instance. Direct placements and the tested 44-site searches on the four fresh batches give singleton rows at the required precision. At depth seventeen, among 257^128 boundary variants at fixed coarse target at most one has at most 16 digits. Small supports satisfy an exponential packing estimate on translated targets under the earlier polynomial covers. A polynomial list of translates detects variation with an extra erasure assumption. Exact spare weights alone allow abstract sections that cancel a prescribed target. With the earlier covers, the proportion missing even one digit along a translated target is at most 1.243(256/257)^L for L free active parameter digits. At depth seventeen any 56 of the top 256 parameter positions include a complete choice for each fixed target. The line hypothesis alone permits any one exceptional path. With the earlier covers, the successful subtrees admit collision 1/257 together with exponential carry multiplicities and prefix moments after setting aside a share of the active layers. At depth seventeen over 54.1 percent of the 256-position variants have at least ceil(2^2560/257) distinct requests per digit for each fixed target. At a prescribed boundary a missing digit forces exact compensations of the same signed free change and common forbidden translates for two large families of actual masks. The selected depth-seventeen split forces over 2^400 distinct compensations for one change and over 2^11038 differences across the families. Kovač energy bounds survive selection. The rounded counting relaxation cannot certify the collision threshold by itself. Eight disjoint pairs can pool the correction error and exchange actual masks at the prescribed boundary. At depth seventeen one error occurs on at least 257^1832 tuples. Failure requires a common-frequency product obstruction on each seven of the eight pairs. The high-digit estimate remains open. At seventeen all lifts of loss below 73 over a given 24-digit prefix agree through digit 270. A missing target forces the retained trace to have mean square below 0.0007 over the reflected terminal support. A growing-depth fourth-root estimate bounds the number of retained terms under earlier covers. At seventeen the sixteen-layer factorial lattice calculation gives more than half of all 17-digit carries for each fixed lower 15 digits. A separate twelve-layer allocation proves uniform lifting through seventeen including higher valuations. The fixed three-digit match has too few pairs to pay a fifth upper digit, and independent Gaussian phase lattices of dimension o(r) cannot give the growing-depth estimate. Short-window earlier shifts give injective sums and a small fraction of near-maximal coefficients, yet on highly divisible boundaries a primitive coefficient tends to one.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -348905,17 +348920,17 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact two-layer matched residual calibrations).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_PROJECTED_TERMINAL_ROWS.md",
@@ -348925,102 +348940,102 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A transport bound for target-matched witness choices).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Short separated factorial bands cannot change the final digit).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Two disjoint coarse sections and one spare give two lifts at every label).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Sparse guarded carries survive in the polynomial width schedule).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/ERDOS_404_DEPTH16_FIRST_BOUNDARY.md",
@@ -349034,57 +349049,57 @@
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Two directions per part in 129 parts suffice)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A common near-unit alias in the obstructing groups)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A fresh allocation of 23 groups from depth sixteen)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Hall obstruction and direct fibre bound for 23 groups)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Common progression rigidity at twelve digits per group)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Four independent row choices before the coarse payment)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A pair sumset and a lower bound for a union of translates)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Capacitated direction obstruction with the empty parts counted separately)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A fresh-site replay at depth sixteen and its precision limit)."
           },
           {
@@ -349104,116 +349119,156 @@
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (A short list of translates tests matched witnesses one erasure at a time)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A polynomial matched test at every divisible boundary under single-site availability)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A local two-choice estimate for the actual depth-seventeen requests)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Eight exact factorial shifts admit cancelling coarse sections)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (Prescribing a derivative digit while paying an ordinary prefix layer)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (A depth-seventeen product bound over 128 boundary digits)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Packing the small matched supports along translated targets)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (Missing digits on a tree with one line of each slope)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Complete matched supports on boundary subtrees)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (Complete final digits at depth seventeen in every short boundary block)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A uniform matched digit law with dispersed carries on the successful subtrees)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Sharp cube energy for arbitrary banks of matched predecessors)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Uniform four-mask concentration bound in a surviving layer)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (A missing digit forces many different compensations of the same signed change)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Eight disjoint pairs with one common error at a prescribed boundary)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A prescribed hole restricts the Fourier sum on every actual predecessor value)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Uniform terminal support and character contraction at seventeen)."
           },
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A missing depth-seventeen digit excludes large compatible sumsets)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (A count at eighteen and a necessary number of active layers)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Independent phase lattices need growing dimension)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Disjoint earlier shifts with injective pair sums)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Lemma (Boolean energy with mixed integer radices)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Corollary (A joint moment at the actual boundary)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Near-maximal Fourier coefficients at every prescribed low label)."
           }
         ],
-        "next_action": "At seventeen prove the actual earlier masks supply compatible shifts violating (20), or obtain cancellation control at each requested lower label in (14). The support bound in (17) allows the middle fifteen digits to vary. Growing jumps still require a uniform argument and an all-divisible bridge."
+        "next_action": "At depth eighteen and above, prove matched support at the prescribed boundary using changes across a growing number of layers. A scalable Fourier estimate must preserve common frequencies or go beyond sublinear independent lattice blocks. The all-divisible induction is verified through seventeen."
       },
       {
         "id": "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -350149,7 +350204,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fifteen hold uniformly and the first four depth-sixteen boundaries are crossed.",
+        "scope": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through seventeen hold at all divisible boundaries.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
@@ -350400,6 +350455,11 @@
             "path": "factorial/ERDOS_404_VIRTUAL_PHASE_ENERGY.md",
             "sha256": "e1801be3baf9c767f157e3c914d0b8f18cc73e31e63c3b71b44d108eaa04dcf5",
             "locator": "Proposition (Operator-norm limit for exact-zero virtual relations)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257)."
           }
         ],
         "next_action": "At p=257 prioritize the buffered terminal-hole estimate, which can accept exact exceptions instead of requiring full terminal coverage. The first depth-fifteen calibration verifies global cross-row mixing and complementary slopes on selected projected classes. Uniform terminal contraction remains an alternative route."
@@ -392574,7 +392634,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392595,7 +392655,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact two-layer matched residual calibrations).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/verify_erdos404_matched_residuals.cpp",
@@ -392621,7 +392681,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392680,7 +392740,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A transport bound for target-matched witness choices).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392701,7 +392761,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392722,7 +392782,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392743,7 +392803,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/verify_erdos404_depth16_matched_transport.py",
@@ -392779,7 +392839,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392800,7 +392860,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/verify_erdos404_depth16_matched_transport_sweep.py",
@@ -392846,7 +392906,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392867,7 +392927,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392888,7 +392948,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/verify_erdos404_depth16_hall_margin.py",
@@ -392939,7 +392999,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -392960,7 +393020,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           },
           {
             "path": "factorial/verify_erdos404_depth16_hall_spectral.cpp",
@@ -393011,7 +393071,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393032,7 +393092,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393053,7 +393113,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393074,7 +393134,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393095,7 +393155,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Short separated factorial bands cannot change the final digit).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393116,7 +393176,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393137,7 +393197,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393158,7 +393218,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Two disjoint coarse sections and one spare give two lifts at every label).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -393179,7 +393239,7 @@
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
             "locator": "Proposition (Sparse guarded carries survive in the polynomial width schedule).",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
           }
         ],
         "independent_replay": false,
@@ -398335,7 +398395,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Two directions per part in 129 parts suffice)."
           }
         ],
@@ -398356,7 +398416,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A common near-unit alias in the obstructing groups)."
           }
         ],
@@ -398377,7 +398437,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A fresh allocation of 23 groups from depth sixteen)."
           }
         ],
@@ -398398,7 +398458,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect)."
           },
           {
@@ -398566,7 +398626,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Hall obstruction and direct fibre bound for 23 groups)."
           }
         ],
@@ -398587,7 +398647,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Common progression rigidity at twelve digits per group)."
           }
         ],
@@ -399479,7 +399539,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Four independent row choices before the coarse payment)."
           }
         ],
@@ -399500,7 +399560,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A pair sumset and a lower bound for a union of translates)."
           }
         ],
@@ -399521,7 +399581,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets)."
           },
           {
@@ -399552,7 +399612,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Capacitated direction obstruction with the empty parts counted separately)."
           }
         ],
@@ -399573,7 +399633,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A fresh-site replay at depth sixteen and its precision limit)."
           },
           {
@@ -400064,7 +400124,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (A short list of translates tests matched witnesses one erasure at a time)."
           }
         ],
@@ -400085,7 +400145,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A polynomial matched test at every divisible boundary under single-site availability)."
           }
         ],
@@ -400106,7 +400166,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A local two-choice estimate for the actual depth-seventeen requests)."
           }
         ],
@@ -400127,7 +400187,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Eight exact factorial shifts admit cancelling coarse sections)."
           }
         ],
@@ -400148,7 +400208,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (Prescribing a derivative digit while paying an ordinary prefix layer)."
           }
         ],
@@ -400169,7 +400229,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (A depth-seventeen product bound over 128 boundary digits)."
           }
         ],
@@ -400190,7 +400250,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Packing the small matched supports along translated targets)."
           }
         ],
@@ -400406,7 +400466,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Lemma (Missing digits on a tree with one line of each slope)."
           }
         ],
@@ -400427,7 +400487,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Complete matched supports on boundary subtrees)."
           }
         ],
@@ -400448,7 +400508,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (Complete final digits at depth seventeen in every short boundary block)."
           }
         ],
@@ -400469,7 +400529,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A uniform matched digit law with dispersed carries on the successful subtrees)."
           }
         ],
@@ -400661,7 +400721,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Sharp cube energy for arbitrary banks of matched predecessors)."
           }
         ],
@@ -400682,7 +400742,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Uniform four-mask concentration bound in a surviving layer)."
           },
           {
@@ -400708,7 +400768,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (A missing digit forces many different compensations of the same signed change)."
           },
           {
@@ -400860,7 +400920,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Eight disjoint pairs with one common error at a prescribed boundary)."
           },
           {
@@ -400886,7 +400946,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies)."
           }
         ],
@@ -400907,7 +400967,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs)."
           },
           {
@@ -401289,7 +401349,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (A prescribed hole restricts the Fourier sum on every actual predecessor value)."
           }
         ],
@@ -401310,7 +401370,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen)."
           },
           {
@@ -401336,7 +401396,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character)."
           },
           {
@@ -401808,7 +401868,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Theorem (Uniform terminal support and character contraction at seventeen)."
           },
           {
@@ -401844,7 +401904,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-            "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+            "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
             "locator": "Corollary (A missing depth-seventeen digit excludes large compatible sumsets)."
           }
         ],
@@ -401940,6 +402000,234 @@
             "locator": "RR8 derivative and two-step comparison"
           }
         ]
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+        "title": "Uniform depth seventeen via disjoint earlier shifts at 257",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "Every positive boundary divisible by 257^17 admits full binary coverage modulo 257^28 in the twelve-layer window, for any assignment of the nonanchors in four unused layers. Three earlier pairs each pay four digits. The terminal nonzero-key pairs miss one of 1121154893057 parameter and target pairs. Two earlier carries above every four-digit request avoid that single hole.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257)."
+          },
+          {
+            "path": "factorial/generate_erdos404_prime257_width1285_depth14_palette_early.cpp",
+            "sha256": "43152f392bd4d8b4f6248c9cb4bc0daab8a3535f788c36030224ed304cbea931",
+            "locator": "Interval generator specialized to layers 3, 4, 7, 8, 11 and 12."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_lower.py",
+            "sha256": "00491a558b3c6cebfc549e7a39b6b6dd92a99774f8cd2062b693e66cae91746b",
+            "locator": "Recompute all ordinary anchor sets, check mask exclusions and guards, and decode the earlier shifts."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth16_lower.cu",
+            "sha256": "74cbe99950987bdcd57f7c9113abb464b62c870dfad90e6991960053c726c21d",
+            "locator": "Four-digit sumset kernel and host check with specialized list lengths."
+          },
+          {
+            "path": "factorial/erdos404_cyclic_subset_bits.hpp",
+            "sha256": "f0c878521b84c891ea8e1b464b41d5f5a23390ac3d843888b59eae25b5979de9",
+            "locator": "Word type for the four-digit sumset kernel."
+          },
+          {
+            "path": "factorial/generate_erdos404_depth17_terminal.cpp",
+            "sha256": "2b5b9dcbeee6d60f8ffd00262cd6d6a2b1a487db12267cabe9dde081a1f97e5a",
+            "locator": "Search::build and Search::run generate exact terminal values and slopes from nonanchor blocks."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_pair_count.cpp",
+            "sha256": "b84a81b6015caf9eb98ecea0042704b6ffcb66934328d04872dd36f654d3aef0",
+            "locator": "Counts complementary labels from the two raw lists, including repeated records."
+          },
+          {
+            "path": "factorial/pack_erdos404_depth17_terminal.cpp",
+            "sha256": "d80c378d1176b1a9a69f39ba114ca9927056ac393cc337b47de9bd5c765fb095",
+            "locator": "Repack by guard with a high-digit increment on nonzero keys. Use the documented translation correction and zero-key audit."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_carries.cu",
+            "sha256": "3b2dfbee5ff21e72d43aa3fc6e2762f475a32149db7cc87d1d61e1c87ebb9346",
+            "locator": "Check that layers 3 and 4 supply two distinct carries over every four-digit residue."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_exceptional.cpp",
+            "sha256": "aef1e798ec30076357e9322299a2f9ec25806037853a8a1afe994b2eeada378f",
+            "locator": "Discard key zero and directly audit the 7707 affected rows and the incomplete row in true coordinates."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_terminal.cu",
+            "sha256": "202547ef5bad8993ac216aa77a7d686d007d56b79edcb3e8f4a3e0f4db9dde6f",
+            "locator": "Join the matched masks, add the next carry and check every parameter at each encoded row using the documented counter variant for the second interval."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN",
+        "title": "Matched digit collision 1/257 at depth seventeen and the new anchored bound",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "All 31 lower digits may be prescribed in the sixteen-layer window at every 257^17-divisible boundary. A selected matched law has collision 1/257 after arbitrary settings of 1984 free bits. Aligned induction gives f(1,257) ≥ J_257(257^18)−1 = 93445040082713039252154341977716893456657.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-ACTIVE-LAYER-REQUIREMENT",
+        "title": "Terminal list capacity and the number of active layers at overdivisible boundaries",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "The fixed guard match has 163109912003 pairs, fewer than the 257^5 outputs required for its direct reuse at depth eighteen. At a sufficiently divisible boundary a separate high correction preserving s digits beyond J(N−1) needs (1−o(1)) log s/log log s changed layers even with arbitrary gaps and widths W<p^r. Other allocations remain possible.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (A count at eighteen and a necessary number of active layers)."
+          },
+          {
+            "path": "factorial/generate_erdos404_depth17_terminal.cpp",
+            "sha256": "2b5b9dcbeee6d60f8ffd00262cd6d6a2b1a487db12267cabe9dde081a1f97e5a",
+            "locator": "Search::build and Search::run generate exact terminal values and slopes from nonanchor blocks."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth17_pair_count.cpp",
+            "sha256": "b84a81b6015caf9eb98ecea0042704b6ffcb66934328d04872dd36f654d3aef0",
+            "locator": "Counts complementary labels from the two raw lists, including repeated records."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-INDEPENDENT-LATTICE-DIMENSION",
+        "title": "Independent full-lattice summation loses the gain for sublinear block dimensions",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At 257, replacing frequencies separately by the full nonzero phase lattices in a Gaussian Hölder estimate gives a bound at least 257^(r−o(r)) with disjoint blocks of dimension o(r), regardless of width. For linear widths the loss persists for separate Hölder norms of the actual block spectra. This is a lower bound on those relaxations alone.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Independent phase lattices need growing dimension)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-EARLIER-SHIFT-CUBES",
+        "title": "Two disjoint earlier shift sets at every sufficiently large divisible boundary",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For H maximal with 4H^2(H−1)!<257^r, two disjoint guard classes give more than 2^(0.91H) injective pair sums in a window of width at most H. Every prescribed low input through D+17 can be paid by one separate mask assuming aligned interior covers in the stated caps at depths 18 through floor(log_257 H).",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Disjoint earlier shifts with injective pair sums)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY",
+        "title": "Boolean additive energy with integer carries in mixed radices",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "For any subset of the Boolean cube, weights in a divisibility chain and integer k≥1, the sharp cube energy bound for integer weighted sums incurs a factor at most 1+2 sqrt(pi k)/d at each radix d≤k. Larger radices cost nothing.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Lemma (Boolean energy with mixed integer radices)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-EARLIER-SHIFT-MOMENT",
+        "title": "A high moment for the product of two fixed earlier guard classes",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "The 2H^2 moment of the earlier pair law is at most 257^(−0.91r) in every dual class modulo 257^j for 0≤j≤D at sufficiently large r. This controls near-maximal coefficients only.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Corollary (A joint moment at the actual boundary)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-ADAPTIVE-LAYER-MOMENT",
+        "title": "Fourier coefficients near one after adapting single layers to the requested guard",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "Under the interior hypotheses of the earlier shift construction at 257, every prescribed low label through D+17 admits a matched law in a window of width at most H with 2H^2 moment at most 257^(−(1−6·10^(−12))r) for sufficiently large r. For fixed 0<β≤1 the proportion of amplitudes at least exp(−r^(1−β)) is ≤257^(−(1−6·10^(−12))βr/2) in each frequency class modulo 257^j for 0≤j≤D, with polynomial thresholds also allowed at β=1. On highly divisible boundaries even a primitive frequency has amplitude at least cos(pi/H^2) for every such law.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+            "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+            "locator": "Proposition (Near-maximal Fourier coefficients at every prescribed low label)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       }
     ],
     "implications": [
@@ -619614,7 +619902,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -619628,7 +619916,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact two-layer matched residual calibrations).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -619644,7 +619932,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Guarded carry strips have joint prefix moments).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -620968,7 +621256,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A transport bound for target-matched witness choices).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -620982,7 +621270,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -620997,7 +621285,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621011,7 +621299,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621116,7 +621404,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621132,7 +621420,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621147,7 +621435,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621243,7 +621531,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621257,7 +621545,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621272,7 +621560,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621287,7 +621575,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621303,7 +621591,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621319,7 +621607,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621333,7 +621621,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621414,7 +621702,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621428,7 +621716,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621442,7 +621730,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Two disjoint coarse sections and one spare give two lifts at every label).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -621457,7 +621745,7 @@
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
           "locator": "Proposition (Sparse guarded carries survive in the polynomial width schedule).",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176"
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c"
         }
       },
       {
@@ -632795,7 +633083,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Corollary (A common near-unit alias in the obstructing groups)."
         }
       },
@@ -632815,7 +633103,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (A fresh allocation of 23 groups from depth sixteen)."
         }
       },
@@ -632958,7 +633246,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Common progression rigidity at twelve digits per group)."
         }
       },
@@ -633700,7 +633988,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (A pair sumset and a lower bound for a union of translates)."
         }
       },
@@ -633715,7 +634003,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets)."
         }
       },
@@ -633730,7 +634018,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Capacitated direction obstruction with the empty parts counted separately)."
         }
       },
@@ -633746,7 +634034,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (A fresh-site replay at depth sixteen and its precision limit)."
         }
       },
@@ -633938,7 +634226,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (A polynomial matched test at every divisible boundary under single-site availability)."
         }
       },
@@ -633955,7 +634243,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Corollary (A local two-choice estimate for the actual depth-seventeen requests)."
         }
       },
@@ -633970,7 +634258,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Eight exact factorial shifts admit cancelling coarse sections)."
         }
       },
@@ -633985,7 +634273,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Lemma (Prescribing a derivative digit while paying an ordinary prefix layer)."
         }
       },
@@ -634001,7 +634289,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Theorem (A depth-seventeen product bound over 128 boundary digits)."
         }
       },
@@ -634016,7 +634304,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Packing the small matched supports along translated targets)."
         }
       },
@@ -634125,7 +634413,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Theorem (Complete matched supports on boundary subtrees)."
         }
       },
@@ -634144,7 +634432,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Corollary (Complete final digits at depth seventeen in every short boundary block)."
         }
       },
@@ -634162,7 +634450,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Corollary (A uniform matched digit law with dispersed carries on the successful subtrees)."
         }
       },
@@ -634248,7 +634536,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Sharp cube energy for arbitrary banks of matched predecessors)."
         }
       },
@@ -634262,7 +634550,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Uniform four-mask concentration bound in a surviving layer)."
         }
       },
@@ -634279,7 +634567,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Theorem (A missing digit forces many different compensations of the same signed change)."
         }
       },
@@ -634345,7 +634633,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Theorem (Eight disjoint pairs with one common error at a prescribed boundary)."
         }
       },
@@ -634359,7 +634647,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies)."
         }
       },
@@ -634373,7 +634661,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs)."
         }
       },
@@ -634536,7 +634824,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen)."
         }
       },
@@ -634551,7 +634839,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character)."
         }
       },
@@ -634737,7 +635025,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "locator": "Corollary (A missing depth-seventeen digit excludes large compatible sumsets)."
         }
       },
@@ -634780,6 +635068,68 @@
           "locator": "LP1, single cycle consequence of LP2"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SIXTEEN",
+          "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SIXTEEN"
+        ],
+        "conclusion": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+          "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+          "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-EARLIER-SHIFT-CUBES-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SIXTEEN"
+        ],
+        "conclusion": "FACT-ERDOS404-EARLIER-SHIFT-CUBES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+          "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+          "locator": "Proposition (Disjoint earlier shifts with injective pair sums)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-EARLIER-SHIFT-MOMENT-ROUTE",
+        "premises": [
+          "FACT-ERDOS404-EARLIER-SHIFT-CUBES",
+          "FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY"
+        ],
+        "conclusion": "FACT-ERDOS404-EARLIER-SHIFT-MOMENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+          "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+          "locator": "Corollary (A joint moment at the actual boundary)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-ADAPTIVE-LAYER-MOMENT-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SIXTEEN",
+          "CERT-FACT-ERDOS404-DISJOINT-SCALAR-PACKETS-257"
+        ],
+        "conclusion": "FACT-ERDOS404-ADAPTIVE-LAYER-MOMENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+          "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+          "locator": "Proposition (Near-maximal Fourier coefficients at every prescribed low label)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -710857,6 +711207,14 @@
                 "CERT-FACT-ERDOS404-NARROW-AFFINE-SAMPLES"
               ],
               "role": "context"
+            },
+            {
+              "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+              "locator": "Reproduction and arithmetic checks",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -731601,7 +731959,7 @@
         {
           "id": "EXT-KOVAC-BINOMIAL-SUMS-2023",
           "title": "On binomial sums, additive energies, and lazy random walks",
-          "citation": "Vjekoslav Kovač, arXiv:2206.01591v5 (2023), Corollary 2, equations (1.2)–(1.3).",
+          "citation": "Vjekoslav Kovač, arXiv:2206.01591v5 (2023), Theorem 1 and Corollary 2, equations (1.1)–(1.3).",
           "identifiers": {},
           "urls": [
             "https://arxiv.org/abs/2206.01591v5",
@@ -731632,12 +731990,45 @@
                 "FACT-ERDOS404-PRESCRIBED-SIGNED-CHANGE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+              "locator": "Lemma (Boolean energy with mixed integer radices).",
+              "nodes": [
+                "FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "resource_type": "paper",
           "verification": "source_read",
           "title_status": "source_title",
-          "verification_basis": "Checked Theorem 1 and Corollary 2 on pages 1–2 and the proof mechanism in Section 2. The count is for k-fold sums in the integer binary cube for every positive integer k. At the prescribed boundary the signed-box bound transfers modular equalities to integer coordinate equalities. The local four-mask estimate applies the k=2 result to images of the correction tables in 48 coordinates."
+          "verification_basis": "Checked Theorem 1 and Corollary 2 on pages 1–2 and the proof mechanism in Section 2. The count is for k-fold sums in the integer binary cube for every positive integer k. At the prescribed boundary the signed-box bound transfers modular equalities to integer coordinate equalities. The local four-mask estimate applies the k=2 result to images of the correction tables in 48 coordinates. For mixed radices, Theorem 1 applies to the two nonnegative sizes of the binary split. The off-diagonal integer carries are estimated separately."
+        },
+        {
+          "id": "EXT-LIN-VASUDEVAN-K-TREE",
+          "title": "On Wagner's k-Tree Algorithm Over Integers",
+          "citation": "Haoxing Lin and Prashant Nalini Vasudevan, arXiv:2410.06856v2 (2024), Theorem 1.",
+          "identifiers": {},
+          "urls": [
+            "https://arxiv.org/abs/2410.06856",
+            "https://arxiv.org/pdf/2410.06856#page=4"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+              "locator": "Reproduction and arithmetic checks",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+              ],
+              "role": "context"
+            }
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "verification_basis": "Checked the random-list hypotheses in Theorem 1. They do not model the deterministic factorial lists and are used for comparison only."
         }
       ],
       "internal_citations": [
@@ -932753,7 +933144,8 @@
           "role": "evidence",
           "claims": [
             "CERT-FACT-ERDOS404-PRIME257-UNIFORM-FOURTEEN",
-            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SIXTEEN"
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SIXTEEN",
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
           ],
           "dependencies": [],
           "gaps": [],
@@ -998442,7 +998834,7 @@
         },
         {
           "path": "factorial/ERDOS_404_MATCHED_RESIDUALS.md",
-          "sha256": "f171e6242e3121348b5fe89e290fccd0bebac7f8b288581de2772f1f37430176",
+          "sha256": "a8a062157673e941c0d44a2eca9361dec9e7e77e62cde1c991e968831a92d68c",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-MATCHED-RESIDUAL-COLLISION-COSET",
@@ -998510,7 +998902,7 @@
             {
               "locator": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
               "kind": "proposition",
-              "line": 7,
+              "line": 15,
               "title": "Proposition (Exact collision and coarse-coset averaging for matched residuals).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-RESIDUAL-COLLISION-COSET"
@@ -998520,7 +998912,7 @@
             {
               "locator": "Proposition (Exact two-layer matched residual calibrations).",
               "kind": "proposition",
-              "line": 64,
+              "line": 72,
               "title": "Proposition (Exact two-layer matched residual calibrations).",
               "nodes": [
                 "CERT-FACT-ERDOS404-MATCHED-RESIDUAL-PRIME-COMPARISON"
@@ -998530,7 +998922,7 @@
             {
               "locator": "Proposition (Guarded carry strips have joint prefix moments).",
               "kind": "proposition",
-              "line": 153,
+              "line": 161,
               "title": "Proposition (Guarded carry strips have joint prefix moments).",
               "nodes": [
                 "FACT-ERDOS404-GUARDED-STRIPS-JOINT-PREFIX-MOMENTS"
@@ -998540,7 +998932,7 @@
             {
               "locator": "Proposition (A transport bound for target-matched witness choices).",
               "kind": "proposition",
-              "line": 236,
+              "line": 244,
               "title": "Proposition (A transport bound for target-matched witness choices).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-WITNESS-TRANSPORT"
@@ -998550,7 +998942,7 @@
             {
               "locator": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
               "kind": "proposition",
-              "line": 280,
+              "line": 288,
               "title": "Proposition (Nearly full predecessor fibres can miss one prescribed digit with a small primitive spectrum).",
               "nodes": [
                 "FACT-ERDOS404-NEAR-COMPLETE-ABSTRACT-MATCHED-OBSTRUCTION"
@@ -998560,7 +998952,7 @@
             {
               "locator": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
               "kind": "proposition",
-              "line": 338,
+              "line": 346,
               "title": "Proposition (The old terminal window cannot connect distinct requested carry labels).",
               "nodes": [
                 "FACT-ERDOS404-OLD-WINDOW-REQUEST-SEPARATION"
@@ -998570,7 +998962,7 @@
             {
               "locator": "Proposition (Exact matched transport for two depth-sixteen targets).",
               "kind": "proposition",
-              "line": 425,
+              "line": 433,
               "title": "Proposition (Exact matched transport for two depth-sixteen targets).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-MATCHED-WITNESS-TRANSPORT"
@@ -998580,7 +998972,7 @@
             {
               "locator": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
               "kind": "proposition",
-              "line": 490,
+              "line": 498,
               "title": "Proposition (A fixed witness law has an affine collision cost across boundary shifts).",
               "nodes": [
                 "FACT-ERDOS404-FIXED-LAW-AFFINE-COLLISION-COST"
@@ -998590,7 +998982,7 @@
             {
               "locator": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
               "kind": "proposition",
-              "line": 537,
+              "line": 545,
               "title": "Proposition (Adaptive matched transport across the final depth-sixteen boundary digit).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-ADAPTIVE-WITNESS-SWEEP"
@@ -998600,7 +998992,7 @@
             {
               "locator": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
               "kind": "proposition",
-              "line": 591,
+              "line": 599,
               "title": "Proposition (Trimming a safe prefix preserves exponential carry supply and shortens the boundary period).",
               "nodes": [
                 "FACT-ERDOS404-SAFE-PREFIX-SHORTENED-BOUNDARY-PERIOD"
@@ -998610,7 +999002,7 @@
             {
               "locator": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
               "kind": "proposition",
-              "line": 675,
+              "line": 683,
               "title": "Proposition (Every old primitive alias has an aligned lift through the early intervening sites).",
               "nodes": [
                 "FACT-ERDOS404-ALIGNED-EARLY-INTERVENING-LIFTS"
@@ -998620,7 +999012,7 @@
             {
               "locator": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
               "kind": "proposition",
-              "line": 734,
+              "line": 742,
               "title": "Proposition (The exact depth-sixteen Hall margin is 11/31611).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-EXACT-HALL-MARGIN"
@@ -998630,7 +999022,7 @@
             {
               "locator": "Proposition (Within-carry witness variance bounds every Hall cut).",
               "kind": "proposition",
-              "line": 877,
+              "line": 885,
               "title": "Proposition (Within-carry witness variance bounds every Hall cut).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-HALL-TWO-WITNESS-MOMENT"
@@ -998640,7 +999032,7 @@
             {
               "locator": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
               "kind": "proposition",
-              "line": 908,
+              "line": 916,
               "title": "Proposition (Two witness moments certify the middle Hall cuts in every depth-sixteen graph).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-HALL-SPECTRAL"
@@ -998650,7 +999042,7 @@
             {
               "locator": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
               "kind": "proposition",
-              "line": 963,
+              "line": 971,
               "title": "Proposition (A bounded change of the carry law preserves the resultant moment bounds).",
               "nodes": [
                 "FACT-ERDOS404-DOMINATED-MATCHED-CARRY-LAW"
@@ -998660,7 +999052,7 @@
             {
               "locator": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
               "kind": "proposition",
-              "line": 1009,
+              "line": 1017,
               "title": "Proposition (A short factorial word forces additional predecessor lifts in every reserve coset).",
               "nodes": [
                 "FACT-ERDOS404-FACTORIAL-RESERVE-COSET-GROWTH"
@@ -998670,7 +999062,7 @@
             {
               "locator": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
               "kind": "proposition",
-              "line": 1208,
+              "line": 1216,
               "title": "Proposition (A polynomial width schedule puts the actual carries in one old start coset).",
               "nodes": [
                 "FACT-ERDOS404-POLYNOMIAL-WIDTH-SHARED-OLD-COSET"
@@ -998680,7 +999072,7 @@
             {
               "locator": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
               "kind": "proposition",
-              "line": 1475,
+              "line": 1483,
               "title": "Proposition (At the zero specialization both parts of the matched predecessor distinguish the actual carries).",
               "nodes": [
                 "FACT-ERDOS404-TWO-PART-OLD-WITNESS-INJECTIVITY"
@@ -998690,7 +999082,7 @@
             {
               "locator": "Proposition (Short separated factorial bands cannot change the final digit).",
               "kind": "proposition",
-              "line": 1537,
+              "line": 1545,
               "title": "Proposition (Short separated factorial bands cannot change the final digit).",
               "nodes": [
                 "FACT-ERDOS404-LOCAL-BANDS-FINE-RIGIDITY"
@@ -998700,7 +999092,7 @@
             {
               "locator": "Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).",
               "kind": "proposition",
-              "line": 1600,
+              "line": 1608,
               "title": "Proposition (Sparse coarse witnesses with two erasures give two lifts at every target).",
               "nodes": [
                 "FACT-ERDOS404-TWO-ERASURE-FINE-FLEXIBILITY"
@@ -998710,7 +999102,7 @@
             {
               "locator": "Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).",
               "kind": "proposition",
-              "line": 1647,
+              "line": 1655,
               "title": "Proposition (A sparse nonzero subgroup of reserve shifts suffices for two lifts with the same protected suffix).",
               "nodes": [
                 "FACT-ERDOS404-ASYNCHRONOUS-SUBGROUP-TWO-LIFTS"
@@ -998720,7 +999112,7 @@
             {
               "locator": "Proposition (Two disjoint coarse sections and one spare give two lifts at every label).",
               "kind": "proposition",
-              "line": 1682,
+              "line": 1690,
               "title": "Proposition (Two disjoint coarse sections and one spare give two lifts at every label).",
               "nodes": [
                 "FACT-ERDOS404-DISJOINT-SECTIONS-TWO-LIFTS"
@@ -998730,7 +999122,7 @@
             {
               "locator": "Proposition (Sparse guarded carries survive in the polynomial width schedule).",
               "kind": "proposition",
-              "line": 1715,
+              "line": 1723,
               "title": "Proposition (Sparse guarded carries survive in the polynomial width schedule).",
               "nodes": [
                 "FACT-ERDOS404-SPARSE-POLYNOMIAL-PREFIX-CARRIES"
@@ -998740,7 +999132,7 @@
             {
               "locator": "Proposition (Hall obstruction and direct fibre bound for 23 groups).",
               "kind": "proposition",
-              "line": 1896,
+              "line": 1904,
               "title": "Proposition (Hall obstruction and direct fibre bound for 23 groups).",
               "nodes": [
                 "FACT-ERDOS404-SWITCH-HALL-FIBRES"
@@ -998750,7 +999142,7 @@
             {
               "locator": "Proposition (Common progression rigidity at twelve digits per group).",
               "kind": "proposition",
-              "line": 1926,
+              "line": 1934,
               "title": "Proposition (Common progression rigidity at twelve digits per group).",
               "nodes": [
                 "FACT-ERDOS404-TWELVE-DIGIT-RIGIDITY"
@@ -998760,7 +999152,7 @@
             {
               "locator": "Proposition (Two directions per part in 129 parts suffice).",
               "kind": "proposition",
-              "line": 2006,
+              "line": 2014,
               "title": "Proposition (Two directions per part in 129 parts suffice).",
               "nodes": [
                 "FACT-ERDOS404-COMMON-SWITCH-DIRECTIONS"
@@ -998770,7 +999162,7 @@
             {
               "locator": "Corollary (A common near-unit alias in the obstructing groups).",
               "kind": "corollary",
-              "line": 2049,
+              "line": 2057,
               "title": "Corollary (A common near-unit alias in the obstructing groups).",
               "nodes": [
                 "FACT-ERDOS404-COMMON-ALIAS-OBSTRUCTION"
@@ -998780,7 +999172,7 @@
             {
               "locator": "Proposition (A fresh allocation of 23 groups from depth sixteen).",
               "kind": "proposition",
-              "line": 2091,
+              "line": 2099,
               "title": "Proposition (A fresh allocation of 23 groups from depth sixteen).",
               "nodes": [
                 "FACT-ERDOS404-FRESH-GROUP-ALLOCATION"
@@ -998790,7 +999182,7 @@
             {
               "locator": "Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect).",
               "kind": "proposition",
-              "line": 2261,
+              "line": 2269,
               "title": "Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-ALL-SIGNED-DIRECTIONS"
@@ -998800,7 +999192,7 @@
             {
               "locator": "Proposition (Four independent row choices before the coarse payment).",
               "kind": "proposition",
-              "line": 2376,
+              "line": 2384,
               "title": "Proposition (Four independent row choices before the coarse payment).",
               "nodes": [
                 "FACT-ERDOS404-FOUR-MENU-ENERGY"
@@ -998810,7 +999202,7 @@
             {
               "locator": "Proposition (A pair sumset and a lower bound for a union of translates).",
               "kind": "proposition",
-              "line": 2415,
+              "line": 2423,
               "title": "Proposition (A pair sumset and a lower bound for a union of translates).",
               "nodes": [
                 "FACT-ERDOS404-TRANSLATE-UNION"
@@ -998820,7 +999212,7 @@
             {
               "locator": "Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets).",
               "kind": "proposition",
-              "line": 2469,
+              "line": 2477,
               "title": "Proposition (Any three independently scaled enlarged depth-sixteen menus suffice as digit sets).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-THREE-MENUS"
@@ -998830,7 +999222,7 @@
             {
               "locator": "Proposition (Capacitated direction obstruction with the empty parts counted separately).",
               "kind": "proposition",
-              "line": 2546,
+              "line": 2554,
               "title": "Proposition (Capacitated direction obstruction with the empty parts counted separately).",
               "nodes": [
                 "FACT-ERDOS404-CAPACITATED-SIGNS"
@@ -998840,7 +999232,7 @@
             {
               "locator": "Proposition (A fresh-site replay at depth sixteen and its precision limit).",
               "kind": "proposition",
-              "line": 2585,
+              "line": 2593,
               "title": "Proposition (A fresh-site replay at depth sixteen and its precision limit).",
               "nodes": [
                 "CERT-FACT-ERDOS404-DEPTH16-FOUR-BATCH-SCAN"
@@ -998850,7 +999242,7 @@
             {
               "locator": "Lemma (A short list of translates tests matched witnesses one erasure at a time).",
               "kind": "lemma",
-              "line": 2669,
+              "line": 2677,
               "title": "Lemma (A short list of translates tests matched witnesses one erasure at a time).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-WALK-TRANSLATES"
@@ -998860,7 +999252,7 @@
             {
               "locator": "Proposition (A polynomial matched test at every divisible boundary under single-site availability).",
               "kind": "proposition",
-              "line": 2711,
+              "line": 2719,
               "title": "Proposition (A polynomial matched test at every divisible boundary under single-site availability).",
               "nodes": [
                 "FACT-ERDOS404-POLYNOMIAL-ERASURE-WALK"
@@ -998870,7 +999262,7 @@
             {
               "locator": "Corollary (A local two-choice estimate for the actual depth-seventeen requests).",
               "kind": "corollary",
-              "line": 2787,
+              "line": 2795,
               "title": "Corollary (A local two-choice estimate for the actual depth-seventeen requests).",
               "nodes": [
                 "FACT-ERDOS404-DEPTH17-MATCHED-WALK"
@@ -998880,7 +999272,7 @@
             {
               "locator": "Proposition (Eight exact factorial shifts admit cancelling coarse sections).",
               "kind": "proposition",
-              "line": 2827,
+              "line": 2835,
               "title": "Proposition (Eight exact factorial shifts admit cancelling coarse sections).",
               "nodes": [
                 "FACT-ERDOS404-SPARE-PACKET-CANCELLATION"
@@ -998890,7 +999282,7 @@
             {
               "locator": "Lemma (Prescribing a derivative digit while paying an ordinary prefix layer).",
               "kind": "lemma",
-              "line": 2913,
+              "line": 2921,
               "title": "Lemma (Prescribing a derivative digit while paying an ordinary prefix layer).",
               "nodes": [
                 "FACT-ERDOS404-LAYER-VALUE-DERIVATIVE-UPDATE"
@@ -998900,7 +999292,7 @@
             {
               "locator": "Theorem (A depth-seventeen product bound over 128 boundary digits).",
               "kind": "theorem",
-              "line": 2969,
+              "line": 2977,
               "title": "Theorem (A depth-seventeen product bound over 128 boundary digits).",
               "nodes": [
                 "FACT-ERDOS404-DEPTH17-MATCHED-BOUNDARY-PAIRS"
@@ -998910,7 +999302,7 @@
             {
               "locator": "Proposition (Packing the small matched supports along translated targets).",
               "kind": "proposition",
-              "line": 3031,
+              "line": 3039,
               "title": "Proposition (Packing the small matched supports along translated targets).",
               "nodes": [
                 "FACT-ERDOS404-TRANSLATED-BOUNDARY-PACKING"
@@ -998920,7 +999312,7 @@
             {
               "locator": "Lemma (Missing digits on a tree with one line of each slope).",
               "kind": "lemma",
-              "line": 3131,
+              "line": 3139,
               "title": "Lemma (Missing digits on a tree with one line of each slope).",
               "nodes": [
                 "FACT-ERDOS404-MISSING-DIGIT-TREE"
@@ -998930,7 +999322,7 @@
             {
               "locator": "Theorem (Complete matched supports on boundary subtrees).",
               "kind": "theorem",
-              "line": 3206,
+              "line": 3214,
               "title": "Theorem (Complete matched supports on boundary subtrees).",
               "nodes": [
                 "FACT-ERDOS404-COMPLETE-MATCHED-SUBTREES"
@@ -998940,7 +999332,7 @@
             {
               "locator": "Corollary (Complete final digits at depth seventeen in every short boundary block).",
               "kind": "corollary",
-              "line": 3246,
+              "line": 3254,
               "title": "Corollary (Complete final digits at depth seventeen in every short boundary block).",
               "nodes": [
                 "FACT-ERDOS404-DEPTH17-COMPLETE-PARAMETERS"
@@ -998950,7 +999342,7 @@
             {
               "locator": "Corollary (A uniform matched digit law with dispersed carries on the successful subtrees).",
               "kind": "corollary",
-              "line": 3289,
+              "line": 3297,
               "title": "Corollary (A uniform matched digit law with dispersed carries on the successful subtrees).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-SUBTREE-CARRY-LAWS"
@@ -998960,7 +999352,7 @@
             {
               "locator": "Proposition (Sharp cube energy for arbitrary banks of matched predecessors).",
               "kind": "proposition",
-              "line": 3464,
+              "line": 3472,
               "title": "Proposition (Sharp cube energy for arbitrary banks of matched predecessors).",
               "nodes": [
                 "FACT-ERDOS404-PRESCRIBED-CUBE-ENERGY"
@@ -998970,7 +999362,7 @@
             {
               "locator": "Proposition (Uniform four-mask concentration bound in a surviving layer).",
               "kind": "proposition",
-              "line": 3510,
+              "line": 3518,
               "title": "Proposition (Uniform four-mask concentration bound in a surviving layer).",
               "nodes": [
                 "CERT-FACT-ERDOS404-BALANCED-LAYER"
@@ -998980,7 +999372,7 @@
             {
               "locator": "Theorem (A missing digit forces many different compensations of the same signed change).",
               "kind": "theorem",
-              "line": 3605,
+              "line": 3613,
               "title": "Theorem (A missing digit forces many different compensations of the same signed change).",
               "nodes": [
                 "FACT-ERDOS404-PRESCRIBED-SIGNED-CHANGE"
@@ -998990,7 +999382,7 @@
             {
               "locator": "Theorem (Eight disjoint pairs with one common error at a prescribed boundary).",
               "kind": "theorem",
-              "line": 3834,
+              "line": 3842,
               "title": "Theorem (Eight disjoint pairs with one common error at a prescribed boundary).",
               "nodes": [
                 "FACT-ERDOS404-POOLED-RECURRENCE-COPIES"
@@ -999000,7 +999392,7 @@
             {
               "locator": "Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies).",
               "kind": "proposition",
-              "line": 4022,
+              "line": 4030,
               "title": "Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies).",
               "nodes": [
                 "FACT-ERDOS404-POOLED-ERROR-SPECTRUM"
@@ -999010,7 +999402,7 @@
             {
               "locator": "Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs).",
               "kind": "proposition",
-              "line": 4121,
+              "line": 4129,
               "title": "Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs).",
               "nodes": [
                 "CERT-FACT-ERDOS404-POOLED-DISTINCT-SUMS"
@@ -999020,7 +999412,7 @@
             {
               "locator": "Proposition (A prescribed hole restricts the Fourier sum on every actual predecessor value).",
               "kind": "proposition",
-              "line": 4194,
+              "line": 4202,
               "title": "Proposition (A prescribed hole restricts the Fourier sum on every actual predecessor value).",
               "nodes": [
                 "FACT-ERDOS404-PRESCRIBED-WITNESS-TRACE"
@@ -999030,7 +999422,7 @@
             {
               "locator": "Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen).",
               "kind": "proposition",
-              "line": 4291,
+              "line": 4299,
               "title": "Proposition (One possible prefix of length 270 per 24 frequency digits at depth seventeen).",
               "nodes": [
                 "CERT-FACT-ERDOS404-FOUR-LAYER-SEPARATION"
@@ -999040,7 +999432,7 @@
             {
               "locator": "Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character).",
               "kind": "proposition",
-              "line": 4443,
+              "line": 4451,
               "title": "Proposition (Small fourth-root Fourier mass on lifts of any fixed terminal character).",
               "nodes": [
                 "FACT-ERDOS404-PRESCRIBED-LIFT-MASS"
@@ -999050,7 +999442,7 @@
             {
               "locator": "Theorem (Uniform terminal support and character contraction at seventeen).",
               "kind": "theorem",
-              "line": 4626,
+              "line": 4635,
               "title": "Theorem (Uniform terminal support and character contraction at seventeen).",
               "nodes": [
                 "CERT-FACT-ERDOS404-TERMINAL-LATTICE-SEVENTEEN"
@@ -999060,7 +999452,7 @@
             {
               "locator": "Corollary (A missing depth-seventeen digit excludes large compatible sumsets).",
               "kind": "corollary",
-              "line": 4826,
+              "line": 4835,
               "title": "Corollary (A missing depth-seventeen digit excludes large compatible sumsets).",
               "nodes": [
                 "FACT-ERDOS404-MATCHED-TAIL-SEVENTEEN"
@@ -1024182,6 +1024574,168 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed bounds on the reduced reserve and ordered surface interactions and a covering of the short lens length triangle for both exits."
+        },
+        {
+          "path": "factorial/verify_erdos404_depth17_lower.py",
+          "sha256": "00491a558b3c6cebfc549e7a39b6b6dd92a99774f8cd2062b693e66cae91746b",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Recompute all ordinary anchor sets, check mask exclusions and guards, and decode the earlier shifts."
+        },
+        {
+          "path": "factorial/generate_erdos404_depth17_terminal.cpp",
+          "sha256": "2b5b9dcbeee6d60f8ffd00262cd6d6a2b1a487db12267cabe9dde081a1f97e5a",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+            "FACT-ERDOS404-ACTIVE-LAYER-REQUIREMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Search::build and Search::run generate exact terminal values and slopes from nonanchor blocks."
+        },
+        {
+          "path": "factorial/verify_erdos404_depth17_pair_count.cpp",
+          "sha256": "b84a81b6015caf9eb98ecea0042704b6ffcb66934328d04872dd36f654d3aef0",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+            "FACT-ERDOS404-ACTIVE-LAYER-REQUIREMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Counts complementary labels from the two raw lists, including repeated records."
+        },
+        {
+          "path": "factorial/pack_erdos404_depth17_terminal.cpp",
+          "sha256": "d80c378d1176b1a9a69f39ba114ca9927056ac393cc337b47de9bd5c765fb095",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Repack by guard with a high-digit increment on nonzero keys. Use the documented translation correction and zero-key audit."
+        },
+        {
+          "path": "factorial/verify_erdos404_depth17_exceptional.cpp",
+          "sha256": "aef1e798ec30076357e9322299a2f9ec25806037853a8a1afe994b2eeada378f",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Discard key zero and directly audit the 7707 affected rows and the incomplete row in true coordinates."
+        },
+        {
+          "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
+          "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
+          "role": "proof",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+            "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN",
+            "FACT-ERDOS404-ACTIVE-LAYER-REQUIREMENT",
+            "FACT-ERDOS404-INDEPENDENT-LATTICE-DIMENSION",
+            "FACT-ERDOS404-EARLIER-SHIFT-CUBES",
+            "FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY",
+            "FACT-ERDOS404-EARLIER-SHIFT-MOMENT",
+            "FACT-ERDOS404-ADAPTIVE-LAYER-MOMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Uniform depth-seventeen lifting in twelve factorial layers at 257).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound).",
+              "kind": "corollary",
+              "line": 213,
+              "title": "Corollary (A complete matched final digit at seventeen and the anchored bound).",
+              "nodes": [
+                "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A count at eighteen and a necessary number of active layers).",
+              "kind": "proposition",
+              "line": 258,
+              "title": "Proposition (A count at eighteen and a necessary number of active layers).",
+              "nodes": [
+                "FACT-ERDOS404-ACTIVE-LAYER-REQUIREMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Independent phase lattices need growing dimension).",
+              "kind": "proposition",
+              "line": 321,
+              "title": "Proposition (Independent phase lattices need growing dimension).",
+              "nodes": [
+                "FACT-ERDOS404-INDEPENDENT-LATTICE-DIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Disjoint earlier shifts with injective pair sums).",
+              "kind": "proposition",
+              "line": 398,
+              "title": "Proposition (Disjoint earlier shifts with injective pair sums).",
+              "nodes": [
+                "FACT-ERDOS404-EARLIER-SHIFT-CUBES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Boolean energy with mixed integer radices).",
+              "kind": "lemma",
+              "line": 480,
+              "title": "Lemma (Boolean energy with mixed integer radices).",
+              "nodes": [
+                "FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A joint moment at the actual boundary).",
+              "kind": "corollary",
+              "line": 538,
+              "title": "Corollary (A joint moment at the actual boundary).",
+              "nodes": [
+                "FACT-ERDOS404-EARLIER-SHIFT-MOMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Near-maximal Fourier coefficients at every prescribed low label).",
+              "kind": "proposition",
+              "line": 571,
+              "title": "Proposition (Near-maximal Fourier coefficients at every prescribed low label).",
+              "nodes": [
+                "FACT-ERDOS404-ADAPTIVE-LAYER-MOMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Disjoint twelve-layer cover through depth seventeen, the matched digit and limits of the method, growing compatible shifts and moment bounds at prescribed labels."
         }
       ]
     },

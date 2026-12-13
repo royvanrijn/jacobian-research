@@ -5,6 +5,14 @@ uses actual previous-cover masks at the coarse label
 specified by each carry. Here the probability law is
 formed after that matching.
 
+At \(257\) the [disjoint earlier-shift construction](ERDOS_404_DEPTH17_UNIFORM.md)
+now gives a matched law of final-digit collision \(1/257\) at
+**every** prescribed 31-digit label at depth seventeen.
+The last two layers alone leave one hole in the retained
+catalogue. The earlier shifts choose between two carries at
+the same lower label to avoid it. The estimate at arbitrary
+depth remains open.
+
 **Proposition (Exact collision and coarse-coset averaging for matched residuals).**
 Put \(Q=pq\) and use a carry law \(\eta\) and a disjoint
 witness law \(\lambda\), with \(\lambda\) projecting
@@ -4607,7 +4615,8 @@ single surviving prefix per class, with its three free
 digits, or prove (14) for a legal section at every request.
 At later depths the corresponding pointwise test is (16)
 or (14). The frequency count alone does not establish
-either conclusion. The uniform lifting base remains sixteen.
+either conclusion. The [separate twelve-layer proof](ERDOS_404_DEPTH17_UNIFORM.md)
+settles the prescribed input at seventeen by changing the allocation.
 
 Run the exact local checks from the repository root with
 GCC 13.3.0, C++17 and OpenMP. All assertions must be enabled.
@@ -4885,9 +4894,13 @@ collision of the last digit **after specifying** \(x\). For
 example a comparison distribution uniform off one point in
 \(\mathbb Z/M\) has every nonconstant amplitude \(1/(M-1)\)
 and squared sum \(1/(M-1)\). It misses a digit at one prescribed
-lower request. The remaining task is to exploit the actual
-earlier masks against (20), or obtain further control within
-each requested fibre. The terminal group above has seventeen
+lower request. The [compatible shift pairs](ERDOS_404_DEPTH17_UNIFORM.md#steering-around-the-missing-digit)
+settle all requests in this window directly. They use a different
+terminal law and are not assumed disjoint from the bits used in
+(17). At growing depth [earlier masks with distinct pair sums](ERDOS_404_DEPTH17_UNIFORM.md#two-compatible-earlier-sets-at-growing-depth)
+give a high-moment bound, with a primitive obstruction to
+uniform contraction in the same short window. The terminal
+group above has seventeen
 digits even when \(v_p(N)>17\). The estimate does not give the
 additional digits of a larger jump.
 
