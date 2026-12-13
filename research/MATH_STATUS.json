@@ -130290,8 +130290,8 @@
         {
           "node": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
           "kind": "mathematical",
-          "question": "Prove the subpolynomial pointwise bound for ordered representations of N as the sum of two positive square-full integers in Erdős #943. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)). The ideal-class descent bounds nonfundamental prime-power pairs and isolates torsion for large kernels at odd perfect powers. Fundamental and arbitrary-target counts remain open.",
-          "source": "arithmetic/ERDOS_943_CUBE_MODULUS_BOXES.md"
+          "question": "The ordered square-full sum count in Erdős #943 is O_epsilon(N^epsilon) assuming truncated Vojta on products of three-marked lines. The bound without that input remains O_epsilon(N^(3/10+epsilon)) in this repository.",
+          "source": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md"
         },
         {
           "node": "GAP-ARITH-ERDOS943-ONE-THIRD-CARRY-AVERAGE",
@@ -257448,7 +257448,7 @@
       {
         "id": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
         "title": "Subpolynomial square-full representation bound in Erdős #943",
-        "scope": "Prove the subpolynomial pointwise bound for ordered representations of N as the sum of two positive square-full integers in Erdős #943. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)). The ideal-class descent bounds nonfundamental prime-power pairs and isolates torsion for large kernels at odd perfect powers. Fundamental and arbitrary-target counts remain open.",
+        "scope": "For every epsilon>0 the number of ordered representations of N as the sum of two positive square-full integers is O_epsilon(N^epsilon). The full bound follows from the asserted truncated Vojta inequality on products of three-marked lines. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)) without that input.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -257478,7 +257478,27 @@
             "locator": "Sections 6–7: remaining fixed-target frequency transfer; Sections 9–10: restricted seventh-power result"
           }
         ],
-        "next_action": "Use a fixed-target frequency input to treat cube-poor prescribed targets. The arbitrary-base seventh-power exponent 2/7 result does not settle the all-target subpolynomial bound."
+        "next_action": "Review the proof of the product specialization of Theorem A or establish the bound independently of that input."
+      },
+      {
+        "id": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+        "title": "Square-full sums and bounded differences from truncated Vojta",
+        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. The deduction uses the shared radical divisor estimate from Theorem A of the December 11 preprint. The statement and the application were checked against the pinned source. Review of the imported theorem's proof remains outstanding.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+            "sha256": "547e3868f44f85bb1773187e637b1cb0bfd825acff990ff01bb989dc82e5f8b1",
+            "locator": "The shared radical divisor estimate and Proof of the pointwise bound"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       },
       {
         "id": "SRC-HOPF-AUTOMORPHISM-ORBIT-SPECTRA",
@@ -629925,6 +629945,37 @@
         "dependency_coverage": "complete"
       },
       {
+        "id": "DERIVE-ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+        "premises": [
+          "ARITH-POWERFUL-MS-SHARED-DIVISOR"
+        ],
+        "conclusion": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+        "status": "proved",
+        "assumptions": [
+          "Validity of OpenAI's December 11 preprint, Theorem A on products of three-marked lines"
+        ],
+        "proof": {
+          "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+          "sha256": "547e3868f44f85bb1773187e637b1cb0bfd825acff990ff01bb989dc82e5f8b1",
+          "locator": "Proof of the pointwise bound"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS943-TRUNCATED-VOJTA-SUM",
+        "premises": [
+          "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+          "sha256": "547e3868f44f85bb1773187e637b1cb0bfd825acff990ff01bb989dc82e5f8b1",
+          "locator": "Pointwise bound with the plus sign and X=N"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
         "id": "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
         "premises": [
           "ARITH-POWERFUL-MS-SHARED-DIVISOR",
@@ -763411,6 +763462,23 @@
             }
           ],
           "unmapped_statements": []
+        },
+        {
+          "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+          "sha256": "547e3868f44f85bb1773187e637b1cb0bfd825acff990ff01bb989dc82e5f8b1",
+          "claims": [
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+          ],
+          "dependencies": [
+            "ARITH-POWERFUL-MS-SHARED-DIVISOR",
+            "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS"
+          ],
+          "role": "proof",
+          "explanation": "Shared-divisor product estimate, gcd reduction, modular-root spacing for bounded sums and differences, and consequences for mixed orders and the square-full cube-factor tail.",
+          "statements": []
         },
         {
           "path": "arithmetic/ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md",
