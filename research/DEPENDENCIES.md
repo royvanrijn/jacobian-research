@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18318 claim/source nodes, 14961 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17517.
+The graph contains 18324 claim/source nodes, 14967 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17523.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8692,6 +8692,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
+**Authored scope assessment:** For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/10 up to epsilon. The gcd-one count is subpower. The proof uses the shared radical argument from Erdős 943 and a uniform elliptic point bound.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -10952,6 +10954,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-77-320](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS935-POSITIVE-FRACTION-RETUNED](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [FORMAL-ARITH-SQUAREFULL-POINTWISE](arithmetic/formal/square-full/README.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS937-TWO-TERM](arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11764,7 +11767,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5489 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5495 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

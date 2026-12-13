@@ -2266,6 +2266,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Plymesser exponent for total length of deficient blocks | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Retuned exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Erdős 943 upper bound and uniform bounded differences in Lean | Internal result | proved | [Source](formal/square-full/README.md) |
+| Two terms for arithmetic progressions of powerful numbers | Internal result | proved | [Source](ERDOS_937_POWERFUL_PROGRESSIONS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
@@ -2459,6 +2460,7 @@ Scope limits:
 - Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.
 - Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.
 - Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
+- For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/10 up to epsilon. The gcd-one count is subpower. The proof uses the shared radical argument from Erdős 943 and a uniform elliptic point bound.
 
 Tracked obligations (computed states):
 

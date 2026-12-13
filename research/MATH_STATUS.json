@@ -129960,6 +129960,23 @@
           "verification_note": "Lean 4.34.1 built OpenAI’s pinned joint radical and divisor theorems through Lake. Checked the affirmative answer to bench-v1-lean4.27.0, both later problem signatures, deletion controls and transitive axiom lists. Only propext, Classical.choice and Quot.sound occur. The formal pointwise result does not certify the entire paper.",
           "dependency_coverage": "partial",
           "graph_scope_note": "The external Lean proof and Mathlib imports are pinned at the package boundary. The formal theorem uses the joint radical bound directly."
+        },
+        {
+          "id": "ARITH-ERDOS937-TWO-TERM",
+          "title": "Two terms for arithmetic progressions of powerful numbers",
+          "state": "proved",
+          "scope": "For every fixed k>=4 and epsilon>0 the count of increasing k-term arithmetic progressions of positive powerful integers at most X, with unrestricted gcd, is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(3/10+epsilon)). Both constants in (3) are strictly positive and the series converge absolutely.",
+          "canonical_source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument using the joint radical estimate, the pointwise sum and difference bounds, Corollary 1.3 of Dujella and the uniform multiplier count. The Lean proof of the pointwise input does not cover progressions.",
+          "dependency_coverage": "complete"
         }
       ],
       "open_questions": [
@@ -131223,7 +131240,8 @@
         "The standalone paper Erdős Problem 943 and the Asymptotics of Square-Full Triples uses OpenAI’s joint radical theorem to prove the upper bound in Erdős 943 and uniform bounded differences. Lean checks the pointwise theorem, both Formal Conjectures signatures, and the large-cube estimate for real cutoffs. The written conic analysis and this tail estimate give error exponents 3/7 for primitive entries and primitive roots and 7/16 for the unrestricted two-term count, up to epsilon. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). The conic computation also recovers the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the published inversion. With only four factors the savings are 1/22 and 1/24. A proof using only three factors remains open. The density normalization, uniform conic estimate, second term and joint limiting law remain written proofs.",
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
-        "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
+        "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.",
+        "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/10 up to epsilon. The gcd-one count is subpower. The proof uses the shared radical argument from Erdős 943 and a uniform elliptic point bound."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -407515,6 +407533,106 @@
             "locator": "Small-window obstruction"
           }
         ]
+      },
+      {
+        "id": "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+        "title": "Reduced four-term progressions in one product squareclass",
+        "scope": "For X>=2 and any fixed positive integer M<=X^4, O_epsilon(X^epsilon) coprime positive u,v with u+3v<=X have product of u+iv for i=0,...,3 in M times the rational squares, uniformly in M.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+            "locator": "Four entries and one elliptic curve"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-SHARED-DIVISOR",
+        "title": "A shared radical divisor for four terms in progression",
+        "scope": "For fixed delta>0 and any squarefree E>=1, uniformly O_delta(1) coprime positive u,v over all heights H=u+3v have E dividing P=rad(product of u+iv for i=0,...,3) and P/E<=H^(2-delta).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+            "locator": "A shared divisor for four terms, (4) and (5)"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+        "title": "Subpower count for coprime powerful progressions",
+        "scope": "Uniformly for fixed S, O_epsilon(X^epsilon) coprime positive u,v with u+3v<=X have S equal to the product of primes above 3 occurring to exponent one in some entry of the first four terms. This includes gcd-one powerful progressions of any fixed length at least four.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+            "locator": "A shared divisor for four terms, (6) and fixed S"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-LEAST-MULTIPLES",
+        "title": "Counting least powerful multiples of progressions",
+        "scope": "For k>=4 the number of reduced positive increasing progressions whose least entrywise powerful multiple has last term at most X is O_epsilon(X^(3/10+epsilon)), uniformly in k.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+            "locator": "Counting least multiples, (7) to (9), and first-four restriction before (2)"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS937-ONE-TERM",
+        "title": "One-term progression estimate from the pointwise bound",
+        "scope": "For fixed k>=4 the unrestricted positive increasing powerful progression count is C_k sqrt(X)+O_{k,epsilon}(X^(4/9+epsilon)) with positive C_k from (3). This route requires no separate four-term radical estimate.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+            "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       }
     ],
     "implications": [
@@ -642163,6 +642281,96 @@
           "locator": "SJ4, (4) through (6)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+        "premises": [
+          "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION"
+        ],
+        "conclusion": "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "Four entries and one elliptic curve"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-SHARED-DIVISOR",
+        "premises": [
+          "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+        ],
+        "conclusion": "ARITH-ERDOS937-SHARED-DIVISOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "A shared divisor for four terms, (4) and (5)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+        "premises": [
+          "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+          "ARITH-ERDOS937-SHARED-DIVISOR"
+        ],
+        "conclusion": "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "A shared divisor for four terms, (6) and fixed S"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-LEAST-MULTIPLES",
+        "premises": [
+          "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+          "ARITH-ERDOS937-SHARED-DIVISOR",
+          "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+        ],
+        "conclusion": "ARITH-ERDOS937-LEAST-MULTIPLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "Counting least multiples, (7) to (9), and first-four restriction before (2)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-ONE-TERM",
+        "premises": [
+          "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+          "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+          "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+        ],
+        "conclusion": "ARITH-ERDOS937-ONE-TERM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS937-TWO-TERM",
+        "premises": [
+          "ARITH-ERDOS937-LEAST-MULTIPLES",
+          "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+        ],
+        "conclusion": "ARITH-ERDOS937-TWO-TERM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "locator": "Least multiples and the two constants, (1) to (3)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -700238,6 +700446,15 @@
               "locator": "Dujella, Theorem 1.1 and Corollary 1.3 attested at line 236",
               "role": "application_unverified",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+              "locator": "Four entries and one elliptic curve, Corollary 1.3 over Q with ell=2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+                "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -700725,7 +700942,8 @@
           "citation": "Prajeet Bajpai, Michael A. Bennett and Tsz Ho Chan, arXiv:2302.03113v1, 6 February 2023.",
           "urls": [
             "https://arxiv.org/pdf/2302.03113",
-            "https://arxiv.org/abs/2302.03113"
+            "https://arxiv.org/abs/2302.03113",
+            "https://arxiv.org/pdf/2302.03113#page=19"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -700745,6 +700963,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-ABC-AGGREGATE-ARBITRARY-STEP-RADICAL-CAPPED-PROGRESSION-PAIRS"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+              "locator": "Introduction, Theorem 1.2 and Proposition 5.2 on infinitude",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
               ]
             }
           ],
@@ -724726,6 +724952,15 @@
                 "ARITH-SQUAREFULL-RATIOS-THREE-TERM-PROFILE",
                 "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+              "locator": "Least multiples and the two constants, ordinary count in the multiplier estimate",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS937-TWO-TERM",
+                "EXT-ARITH-SQUAREFULL-COUNT-SIXTH-REMAINDER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -739616,6 +739851,56 @@
               "role": "mathematical_input"
             }
           ]
+        },
+        {
+          "id": "EXT-ERDOS-PROBLEM-937-STATEMENT",
+          "title": "Erdős Problem #937",
+          "citation": "Erdős Problems, problem 937, four-term progressions of coprime powerful numbers.",
+          "urls": [
+            "https://www.erdosproblems.com/937"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+              "locator": "Introduction, coprime existence question",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+              ]
+            }
+          ],
+          "resource_type": "web_reference",
+          "title_status": "source_title",
+          "verification": "citation_only"
+        },
+        {
+          "id": "REF-ARITH-BENNETT-WALSH-PROGRESSIONS",
+          "title": "Computing Four-Term Arithmetic Progressions of Powerful Numbers",
+          "citation": "Michael A. Bennett and P. G. Walsh, Integers 24A (2024), A3.",
+          "urls": [
+            "https://math.colgate.edu/~integers/a3Proc23/a3Proc23.pdf#page=2"
+          ],
+          "local_sources": [],
+          "identifiers": {
+            "doi": "10.5281/zenodo.11352598"
+          },
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+              "locator": "Introduction, §§2 and 5 on signatures and the definition of primitive quadruples",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+                "ARITH-ERDOS937-LEAST-MULTIPLES"
+              ]
+            }
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the genus-one construction in (1.2) and (1.3) and the divisibility condition before Table 1. These comparisons supply no counting bound."
         }
       ],
       "internal_citations": [
@@ -1036607,6 +1036892,28 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar comparisons for SJ1–SJ4. No numerical compactness scale."
+        },
+        {
+          "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+          "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
+          "claims": [
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-ONE-TERM",
+            "ARITH-ERDOS937-TWO-TERM"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "proof",
+          "explanation": "Four-term product squareclasses, shared radicals, least powerful multiples and uniform summation of admissible scales for all lengths at least four."
         }
       ]
     },
