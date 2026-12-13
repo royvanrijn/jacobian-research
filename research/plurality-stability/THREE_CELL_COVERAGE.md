@@ -11,10 +11,10 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le11283/12500=.90264\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) |
-| \(1-\tfrac12\,10^{-230}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) |
+| \(1-\tfrac12\,10^{-170}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) |
 
 The open unrestricted interval is
-\((.90264,1-\tfrac12\,10^{-230})\).
+\((.90264,1-\tfrac12\,10^{-170})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -80,7 +80,7 @@ most \(50\theta\). The original maximizer has linear regret at most
 \(421000\theta\). For \(\theta\le10^{-48}\) the existing common
 cuts therefore lie on a single component. The arguments below eliminate
 the cycles there and control the exterior and junction at
-\(\theta\le10^{-90}\).
+\(\theta\le10^{-50}\).
 These are restrictions on a worst violation, with no change to the
 unrestricted intervals.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
@@ -175,15 +175,17 @@ conditional on the minimum-ratio witness throughout.
 
 The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md)
 continues the arms to infinity and absorbs the common shift,
-including unbounded extra interfaces. If there is a failure of
-either value or uniqueness, a nonsimplex minimum of the ratio
-must, by [MS4](THREE_CELL_D900_STOPPING.md), occur in \(10^{-90}<\theta<\arccos(.90264)\). For
-\(0<t\le10^{-90}\), a failure anywhere at angles \(0<u\le t\)
-would force a **strict** value failure at some \(t<u\le2t\).
-Thus a value comparison on that one angular band would suffice
-for unrestricted uniqueness at angles up to \(t\). No such
-comparison at \(t=10^{-90}\) is assumed. The unconditional
-endpoints are unchanged.
+including unbounded extra interfaces. With the
+[uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
+and [MS4](THREE_CELL_D900_STOPPING.md), any nonsimplex minimum
+of the ratio witnessing a failure must occur in
+\(10^{-50}<\theta<\arccos(.90264)\). For \(0<t\le10^{-50}\),
+a failure anywhere at angles \(0<u\le t\) would force a **strict**
+value failure at some \(t<u\le2t\). A value comparison on that
+single band would suffice for unrestricted uniqueness through
+angle \(t\). Such a comparison at \(t=10^{-50}\) remains open.
+The quadratic displacement bound in UA1 cannot hold at arbitrary
+vertices, even for balanced fans (UA5).
 
 The [oriented two-step comparison CY1–CY9](THREE_CELL_CYCLIC_TWO_STEP.md)
 is exact at the simplex and keeps the same labels at all three
@@ -480,11 +482,14 @@ partition. The integrated correction remains open.
    cluster of diameter at most \(3\cdot10^{30}e\), containing
    exactly one regular adjusted triple tie by
    [RJ1](THREE_CELL_ONE_REGULAR_JUNCTION.md). The common fit
-   uses force and torque at three crossings. RJ2 then applies
-   the whole-arm comparison at a rightmost failure, giving exact
-   uniqueness for \(e\le10^{-115}\). To use RJ1 throughout its
-   larger range we still need the price, exterior and small-error
-   estimates in that comparison.
+   uses force and torque at three crossings. The
+   [translation price estimate and uniform comparison UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
+   now give exact uniqueness throughout \(e\le10^{-85}\).
+   For every \(.9\le r<1\), UA1 excludes a nonsimplex rightmost
+   failure with three simple proper arms of distinct tags at a
+   junction within \(2\cdot10^{-13}\) of the origin and only
+   additional binary components. Proving this geometry, or treating
+   more distant or multiple junctions, remains open in the middle interval.
    The single-cell comparison drops
    the thinness requirement on one of the three arms. Under exact
    reflection, (RP8) propagates slope from a short intrinsic collar
