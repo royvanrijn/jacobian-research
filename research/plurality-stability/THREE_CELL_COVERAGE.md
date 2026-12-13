@@ -388,7 +388,15 @@ in the centered disk of radius \(.1\), of diameter at most
 junction or sends an edge shorter than \(25b\) to another
 junction outside the set. This excludes isolated short lenses
 and isolated rank-one junctions with long outgoing arms.
-Larger networks of short edges remain possible.
+[SJ1–SJ4](THREE_CELL_SHORT_JUNCTION_NETWORKS.md) extend this
+alternative to radius \(.09/h\) at \(0<h\le .008\). In that
+range a uniform bound on triple ties per noise-scale disk
+reduces every connected group with sufficiently short steps
+to one ordered chain of bounded size. Each nonsingleton
+group contained in the disk forces an outgoing edge of length
+between \(\delta b\) and \(25b\). The lower scale \(\delta>0\)
+is existential. Paired paths pay for both span and opening in
+the GP1 budget. Networks with intermediate edges remain possible.
 
 ## The .920 checkpoint
 
