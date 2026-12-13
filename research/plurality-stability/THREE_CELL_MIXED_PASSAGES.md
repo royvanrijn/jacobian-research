@@ -130,9 +130,10 @@ of perimeter **strictly between \(.6h\) and \(2.9h\)**.
 Indeed the two exterior bridges lead out of the Jordan domain
 and the interior trace has the common third label by RA3, so
 MP1 applies. Larger lenses pass the unequal length test.
-The remaining interval, complex pieces outside the tests,
-cycles through the tie and the existence of the central tie
-are unresolved.
+[LCH1–LCH2](THREE_CELL_LENS_CHAINS.md) cover the remaining
+lens interval under the same assumptions, using a collective
+flux estimate. More complex passages, cycles through the tie
+and the existence of the central tie remain open.
 
 ### One removal and several intervals
 

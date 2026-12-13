@@ -221,10 +221,16 @@ rule out two-edge lenses with common interior label of perimeter
 in \([2.9h,6.1h]\) in the cut disk at \(h\le .008\), even without
 a central tie. Under the CP1 tie, comparison and no-cycle-through-tie
 hypotheses, the small passages on an arm can alternate freely with
-long two-route passages as in MP2. If all initial passages are
-two-edge lenses, a nonsimplex witness needs one of perimeter in
-\((.6h,2.9h)\). This interval, more complex passages beyond the
-tests, cycles through the tie and absence of a central tie remain open.
+long two-route passages as in MP2.
+
+[Arbitrary lens chains LCH1–LCH2](THREE_CELL_LENS_CHAINS.md)
+cover **all** two-edge lenses under the same hypotheses. The
+collective flux bound puts less than .153 of any conditional
+Gaussian in all the short lenses of one branch. A nonsimplex
+witness now needs a passage before first branching that fails
+the long test of MP2 and has a trivalent vertex away from the
+two attachments. Such pieces, cycles through the central tie
+and the existence and location of the tie remain open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
