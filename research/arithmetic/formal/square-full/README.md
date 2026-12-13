@@ -2,7 +2,7 @@
 
 [Formal Conjectures #943](SquareFull/Erdos943.lean) · [Positive summands](SquareFull/Statements.lean) · [Proof of the uniform estimate](SquareFull/Pointwise.lean) · [Axiom audit](Audit.lean)
 
-Lean supplement to *Square-full sums, differences and additive triples*
+Lean supplement to *Erdős Problem 943 and the Asymptotics of Square-Full Triples*
 by Roy van Rijn (ORCID 0009-0000-2808-0645). The local proofs were
 developed with OpenAI's ChatGPT and Codex. The upstream mathematical
 inputs and the source of the problem statement are credited below.

@@ -1,4 +1,4 @@
-# Square-full sums, differences and additive triples
+# Erdős Problem 943 and the Asymptotics of Square-Full Triples
 
 [Paper](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
 

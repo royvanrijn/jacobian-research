@@ -2,7 +2,7 @@
 
 For \(X\ge1\) count ordered positive square-full triples \(a+b=c\le X\). Let \(M_X(z)\) be the number with \(a/c=z\), and \(B_r(X)\) the number of rational \(z\) with \(M_X(z)\ge r\), for integers \(r\ge1\). Each ratio has a unique least square-full representative. Its reduced numerator and denominator need not themselves be square-full. For instance \(1/2\) first appears at \(4+4=8\).
 
-We use [Square-full sums, differences and additive triples, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/22\) after summation, for instance \(\mathrm T(1/7,1/22)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
+We use [Erdős Problem 943 and the Asymptotics of Square-Full Triples, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/22\) after summation, for instance \(\mathrm T(1/7,1/22)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
 
 ## Results
 

@@ -131220,7 +131220,7 @@
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
-        "The standalone paper Square-full sums, differences and additive triples uses OpenAI’s joint radical theorem to prove the upper bound in Erdős 943 and uniform bounded differences. Lean checks the pointwise theorem, both Formal Conjectures signatures, and the large-cube estimate for real cutoffs. The written conic analysis and this tail estimate give error exponents 3/7 for primitive entries and primitive roots and 7/16 for the unrestricted two-term count, up to epsilon. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). The conic computation also recovers the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the published inversion. With only four factors the savings are 1/22 and 1/24. A proof using only three factors remains open. The density normalization, uniform conic estimate, second term and joint limiting law remain written proofs.",
+        "The standalone paper Erdős Problem 943 and the Asymptotics of Square-Full Triples uses OpenAI’s joint radical theorem to prove the upper bound in Erdős 943 and uniform bounded differences. Lean checks the pointwise theorem, both Formal Conjectures signatures, and the large-cube estimate for real cutoffs. The written conic analysis and this tail estimate give error exponents 3/7 for primitive entries and primitive roots and 7/16 for the unrestricted two-term count, up to epsilon. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). The conic computation also recovers the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the published inversion. With only four factors the savings are 1/22 and 1/24. A proof using only three factors remains open. The density normalization, uniform conic estimate, second term and joint limiting law remain written proofs.",
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
@@ -257513,7 +257513,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "Theorem 1.1 at X=N, plus sign"
           }
         ]
@@ -257530,7 +257530,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "Section 2, product hypothesis and calculation following (1)"
           }
         ],
@@ -257550,7 +257550,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "lem:grid"
           }
         ],
@@ -257630,7 +257630,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "lem:least"
           },
           {
@@ -257655,7 +257655,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "lem:leasttail"
           },
           {
@@ -257680,7 +257680,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:four"
           },
           {
@@ -257708,7 +257708,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "cor:three"
           },
           {
@@ -257770,7 +257770,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, Section 6.3"
           },
           {
@@ -257795,7 +257795,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "cor:tail and its proof"
           },
           {
@@ -257825,7 +257825,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:pairs"
           }
         ],
@@ -399085,7 +399085,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "lem:uniform and Appendix A"
           }
         ],
@@ -399105,7 +399105,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "Sections 4.1–4.3 and 5.1, equation (8) and the inversion for J"
           },
           {
@@ -399130,7 +399130,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B"
           },
           {
@@ -399155,7 +399155,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
           }
         ],
@@ -399175,7 +399175,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, Sections 5.2–5.3 and 6"
           }
         ],
@@ -399200,7 +399200,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, P and Sections 4–5"
           }
         ],
@@ -399225,7 +399225,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, Q and Sections 4–5"
           }
         ],
@@ -399250,7 +399250,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, A and Section 6"
           }
         ],
@@ -399270,7 +399270,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+            "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
             "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
           }
         ],
@@ -399290,7 +399290,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+            "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
             "locator": "Least representatives"
           }
         ],
@@ -399310,7 +399310,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+            "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
             "locator": "Uniformity in the multiplicity threshold"
           }
         ],
@@ -399330,7 +399330,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+            "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
             "locator": "Sampling ratios and sampling triples"
           }
         ],
@@ -403542,7 +403542,7 @@
         "sources": [
           {
             "path": "arithmetic/formal/square-full/README.md",
-            "sha256": "eace6aa26736f8d176f3afb6ff95862610da3b7e4f356001990eb48e55ade47e",
+            "sha256": "80b6dda46f716681479bc29c77bb0d20a29bd445123dc869ca5c4ccbbdd0125f",
             "locator": "Replay, exact input declarations and links"
           },
           {
@@ -403891,7 +403891,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "thm:triples, cor:tail, Sections 5 and 6"
           },
           {
@@ -635830,7 +635830,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "lem:grid"
         },
         "dependency_coverage": "complete",
@@ -635892,7 +635892,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "lem:leasttail"
         }
       },
@@ -635907,7 +635907,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:four"
         }
       },
@@ -635923,7 +635923,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "cor:three"
         }
       },
@@ -635956,7 +635956,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:triples, Section 6.3"
         }
       },
@@ -635984,7 +635984,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "cor:tail and its proof, with the balanced exponents in Summing the conics of SQUAREFULL_TRIPLE_ASYMPTOTICS.md"
         },
         "dependency_coverage": "complete"
@@ -636027,7 +636027,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "Sections 4.1–4.3 and 5.1, equation (8) and the inversion for J"
         },
         "dependency_coverage": "partial"
@@ -636043,7 +636043,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B"
         },
         "dependency_coverage": "partial"
@@ -636060,7 +636060,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
         },
         "dependency_coverage": "partial"
@@ -636074,7 +636074,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:triples, Sections 5.2–5.3 and 6"
         },
         "dependency_coverage": "partial"
@@ -636118,7 +636118,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -636150,7 +636150,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -636184,7 +636184,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+          "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
           "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
         }
       },
@@ -636201,7 +636201,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+          "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
           "locator": "Least representatives"
         }
       },
@@ -636216,7 +636216,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+          "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
           "locator": "Uniformity in the multiplicity threshold"
         }
       },
@@ -636231,7 +636231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+          "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
           "locator": "Sampling ratios and sampling triples"
         }
       },
@@ -638308,7 +638308,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "thm:triples, cor:tail, Sections 5 and 6"
         },
         "dependency_coverage": "partial"
@@ -638323,7 +638323,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "locator": "Section 2, equation (1) and lem:grid"
         },
         "dependency_coverage": "partial"
@@ -750765,7 +750765,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "ee16f8e18824a5c2c5d938e1b387d9f1d3840d952d5c84eddad0af400d85f6f1",
+          "sha256": "11e125323e52cac849017627acaaa6b44394929ed58d20e44bceadba110b8fc2",
           "unmapped_statements": []
         },
         {
@@ -753982,7 +753982,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "1078d5901cfa42cceecb45f73318def920c3e5f22f9353fd863ecbfc20fbc2fc",
+          "sha256": "3d7d2f070ad6fbe4e0d5dad7e8e8ce03a45ea67c6e22ea19d4df086196b08a98",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -753992,7 +753992,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -754134,7 +754134,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/metadata.json",
-          "sha256": "4712ded030da83e23424142969b14c5408d4ad5bcab8091df5f2af434c25bbd4",
+          "sha256": "ff6514a456f6856a21be0d4e10da9a7be72e4f9f80afd79b20eff4c2d091c638",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -754144,7 +754144,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/paper.pdf",
-          "sha256": "b9ab95b80a26e6445e8374c03cfb0599b038a1ed82f7acb1ede8b9aa2f17e874",
+          "sha256": "8f50ceca9aca4c6b2dd3da4b37054a12fa76d6b0e42419a5a5b8bc40404efe05",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -754174,7 +754174,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "720e7a53c3df547d73cbac8dd93b398bde059ad1815dff28eeea8f9fe363a6db",
+          "sha256": "316d8fed226ea6c3475fab00f3daa75ccc9af125e10e79c0ed710c98f0be037d",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -780179,7 +780179,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
+          "sha256": "bba75066597d75f19826fb930e7f77fab8637878820f24af0f6abe1e8205c7e9",
           "claims": [
             "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
             "ARITH-SQUAREFULL-RATIOS-DISTINCT",
@@ -1028912,7 +1028912,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "eace6aa26736f8d176f3afb6ff95862610da3b7e4f356001990eb48e55ade47e"
+          "sha256": "80b6dda46f716681479bc29c77bb0d20a29bd445123dc869ca5c4ccbbdd0125f"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull.lean",
@@ -1030967,7 +1030967,7 @@
           "gaps": [],
           "statements": [],
           "explanation": "Local Lean source supplement with SHA256SUMS, build instructions, axiom output, deletion controls and pinned Git requirements.",
-          "sha256": "0c2527c10b4345c6fc4e9e6a9de17686c5c30538bcb5b00bc5089630821a9a9e"
+          "sha256": "16b6df6619f4dca19bbe8544bb6fce6a1325f2eac09d585c55069089e9ead1a5"
         },
         {
           "path": "plurality-stability/THREE_CELL_RATIO_REGRET.md",
