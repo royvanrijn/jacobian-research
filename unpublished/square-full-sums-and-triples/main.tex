@@ -39,9 +39,12 @@ roots \(x\). We count parameters on lattices where the height
 form can be divided by the modulus. A power saving in the omitted
 primitive-root count gives the full asymptotics, including a
 two-term formula for the unrestricted count. The truncated Vojta
-conjecture on a product of four marked projective lines suffices for this tail.
-Assuming the product conjecture
-in all dimensions gives the subpower upper bound in Erd\H{o}s
+conjecture on a product of four marked projective lines gives savings of \(1/22\)
+for the primitive counts and \(1/24\) for the unrestricted count.
+We choose between two divisors of the radical of a reduced triple
+according to its least square-full multiple. In dimension three we
+reduce the tail estimate to a restricted counting problem.
+Assuming the product conjecture in all dimensions gives the subpower upper bound in Erd\H{o}s
 problem~943 and its analogue for bounded differences.
 \end{abstract}
 \maketitle
@@ -139,7 +142,7 @@ independent of the limiting cube factors.
 \end{theorem}
 
 In dimension four the product hypothesis already gives
-\(\mathrm T(1/7,1/30)\), hence \(\delta=1/30\) and \(\kappa=1/32\)
+\(\mathrm T(1/7,1/22)\), hence \(\delta=1/22\) and \(\kappa=1/24\)
 (Theorem~\ref{thm:four}). Alternatively a pointwise exponent
 \(\theta<1/12\) gives a power saving, and the subpower bound gives
 \(\mathrm T(1/7,1/14)\) (Corollary~\ref{cor:tail}).
@@ -190,7 +193,7 @@ of that article. The following dimensions suffice under \(\mathrm V_m\).
 Dimension & Conclusion\\
 \hline
 Any \(m\ge2\) & The radical bound of Theorem~\ref{thm:pairs} with exponent \(2/m\)\\
-\(4\) & All of Theorem~\ref{thm:triples} with savings \(1/30\) and \(1/32\)\\
+\(4\) & All of Theorem~\ref{thm:triples} with savings \(1/22\) and \(1/24\)\\
 Every \(m\) & The subpower bound for sums and differences\\
 \hline
 \end{tabular}
@@ -208,8 +211,8 @@ For triples, fixing \(\by\) leaves a conic. We sum the uniform
 error over small least common multiples of the \(y_i\) and use a
 box estimate for the rest. Its additive constant per conic limits
 the range of this argument. Beyond the cutoff we count the least
-square-full multiple of each reduced triple, fixing only the
-radical of the entry with median \(y_i\). Finally the common
+square-full multiple of each reduced triple, choosing a divisor of its
+radical according to the size of the median \(y_i\). Finally the common
 factor of the three roots contributes a harmonic sum, explaining
 both the logarithm in \(A\) and the uniform law.
 
@@ -844,61 +847,67 @@ gives the triple \((8,8,16)\) from Section~1, with \(\by'=(2,2,1)\).
 
 \subsection{The tail in dimension four}
 Let \(\mathcal L_{>Z}(X)\) count least representatives with
-\(H\le X\) and \(W>Z\). The split at \(W=X^s\) below costs
-\(X^{s+\eps}\) in additive conic errors. Above it the median
-cube factor exceeds \(X^{(s-1/3)/2}\), leaving at most
-\(X^{7/12-s/4}\) choices of its entry's radical. Equating
-these exponents before the \(\eps\) loss gives \(s=7/15\).
+\(H\le X\) and \(W>Z\). Order their cube factors as
+\(y_-\le y_0\le y_+\), breaking ties by index. We use two
+divisors of \(L=L(q)\). A large median makes the radical of
+its entry small. For a small median the product of the other
+two cube factors is large enough to give a saving in the grid.
 
 \begin{lemma}\label{lem:leasttail}
 Assume \(\mathrm V_4\). For \(X\ge1,\ Z>0\) and \(0<\rho<1/2\),
 \[
  \mathcal L_{>Z}(X)\ll_\rho
- X^{7/15+\rho}+\sqrt X\,\max(1,Z)^{-1/2+\rho}.
+ X^{5/11+\rho}+\sqrt X\,\max(1,Z)^{-1/2+\rho}.
 \]
 \end{lemma}
 
 \begin{proof}
-For \(Z<W\le X^{7/15}\) use~\eqref{eq:box}. By
+For \(Z<W\le X^{5/11+\rho/2}\) use~\eqref{eq:box}. By
 Lemma~\ref{lem:least} the roots are primitive and \(\ell=W\).
 For each squarefree \(W\) there are \(3^{\omega(W)}\) ordered
-factorizations into the \(y_i\), and \(D_0=W^3\). The additive
-terms thus sum to \(O_\rho(X^{7/15+\rho})\). The volume terms give
-the second bound by the moment of Section~5.2 with
-\(\alpha=1/2-\rho\).
+factorizations into the \(y_i\), and \(D_0=W^3\). Since \(W\le X\),
+the additive cost per product is \(O_\rho(X^{\rho/2})\).
+The volume terms give the second bound by the moment of
+Section~5.2 with \(\alpha=1/2-\rho\).
 
-Suppose \(W>X^{7/15}\) and choose \(y_i\) to be a median, breaking
-ties by index. Write \(j,k\) for the other indices. Since
-\(W\le X^{1/3}y_i^2\) and \(W\ge y_i^2\), we have
-\(X^{1/15}<y_i\le\sqrt W\). Put
+Now take \(W>X^{5/11+\rho/2}\). Each prime of \(d\) divides
+one entry of \(q\) and all three entries of \(d^2q\). Other primes
+of \(L\) divide just one entry of each triple. Thus
+\(\prod_i\rad(a_i)=d^2L\), and both \(W\) and the radical \(B_0\)
+of the entry with cube factor \(y_0\) divide \(L\). Using
+\(\rad(a_i)\le x_i y_i\le\sqrt{H/y_i}\) on all three entries,
+then on the two outside the median, gives
 \[
- B=\rad(a_i)\le x_i y_i\le\sqrt{X/y_i}\le X^{7/15}.
+ \frac Lw\le\sqrt{\frac H W},\qquad
+ B_0\le\sqrt{X/y_0},\qquad
+ \frac{L}{B_0w}\le\sqrt{\frac{y_0}W}.
 \]
-Every prime of \(d\) divides exactly one entry of \(q\) and all
-three entries of \(d^2q\). Every other prime of \(L(q)\) divides
-just one entry of each triple, and there are no further primes.
-Consequently \(B\mid L(q)\) and
+Write \(G_m(B)=B(L/(Bw))^m\). If \(B\mid L\) and
+\(G_m(B)\le X^{-c}\) for fixed \(0<c<m\), then \(w\le X\)
+allows Lemma~\ref{lem:grid} with \(\delta=c/m\) under \(\mathrm V_m\).
+
+To have at most \(X^{5/11}\) choices for \(B_0\) it suffices that
+\(\sqrt{X/y_0}\le X^{5/11}\), or \(y_0\ge X^{1/11}\).
+In this case take \(B=B_0\). Since \(y_0^2\le W\),
 \[
- \prod_{s=1}^3\rad(a_s)=d^2L(q),\qquad
- \frac{L(q)}B=\frac{\rad(a_j)\rad(a_k)}{d^2}
-       \le\frac{H}{d^2\sqrt{y_jy_k}}=\frac w{\sqrt{y_jy_k}} .
+ G_4(B)\le X^{1/2}y_0^{3/2}W^{-2}
+       \le X^{1/2}W^{-5/4}< X^{-3/44}.
 \]
-The median leaves enough saving in the other two factors, since
+If \(y_0<X^{1/11}\), take \(B=W/y_0=y_-y_+\). Then
 \[
- B\left(\frac{L(q)}{Bw}\right)^4
- \le X^{1/2}y_i^{-1/2}(y_jy_k)^{-2}
- =X^{1/2}y_i^{3/2}W^{-2}
- \le X^{1/2}W^{-5/4}<X^{-1/12}.
+ X^{4/11+\rho/2}< B\le X^{1/11+1/3}< X^{5/11},\qquad
+ G_4(B)\le\frac{X^2}{W^2 B^3}<X^{-5\rho/2}.
 \]
-As \(w\le H\le X\), Lemma~\ref{lem:grid} with \(\delta=1/48\)
-gives \(O(1)\) reduced triples per \(B\). Each determines its least
-representative, so this range contributes \(O(X^{7/15})\).
+Here the extra \(\rho/2\) in the cutoff supplies the strict saving. Indeed,
+at \(W=X^s\) and \(y_0=X^{1-2s}\) the last bound would be
+\(X^{5-11s}\). In either case there are \(O_\rho(1)\) reduced
+triples per \(B\), each giving one least representative.
 \end{proof}
 
 \begin{theorem}\label{thm:four}
-The hypothesis \(\mathrm V_4\) implies \(\mathrm T(1/7,1/30)\).
+The hypothesis \(\mathrm V_4\) implies \(\mathrm T(1/7,1/22)\).
 In particular all conclusions of Theorem~\ref{thm:triples} hold
-under \(\mathrm V_4\) with \(\delta=1/30\) and \(\kappa=1/32\).
+under \(\mathrm V_4\) with \(\delta=1/22\) and \(\kappa=1/24\).
 \end{theorem}
 
 \begin{proof}
@@ -913,22 +922,77 @@ all positive \(b\) gives
    \sum_{b\le X^{1/3}}\mathcal L_{>V/b}(X/b^3).
 \]
 In Lemma~\ref{lem:leasttail} the first terms sum to
-\(O_\rho(X^{7/15+\rho})\) before the outer factor, since
-\(\sum b^{-7/5}<\infty\). For \(0<\rho<1/2\) use
+\(O_\rho(X^{5/11+\rho})\) before the outer factor, since
+\(\sum b^{-15/11}<\infty\). For \(0<\rho<1/2\) use
 \(\max(1,V/b)^{-1/2+\rho}\le(V/b)^{-1/2+\rho}\) even for \(b>V\).
 The remaining terms sum to at most
 \(\sqrt X\,V^{-1/2+\rho}\sum_b b^{-1-\rho}
  \ll_\rho X^{3/7+\rho/7}\).
 Taking \(0<\rho<\min(1/2,\eps/3)\) gives
-\(Q_{>V}(X)\ll_\eps X^{7/15+\eps}\), as required.
+\(Q_{>V}(X)\ll_\eps X^{5/11+\eps}\), as required.
 \end{proof}
 
-For a general split at \(W=X^s\), the same median estimate in dimension
-\(m\ge2\) gives \(B(L/(Bw))^m\le X^{1/2}W^{-(m+1)/4}\).
-A power saving here and in the additive conic terms requires
-\(2/(m+1)<s<1/2\). This argument therefore stops at four factors.
-It leaves open the tail under \(\mathrm V_2\), \(\mathrm V_3\)
-or ordinary \(abc\), as well as an unconditional tail estimate.
+\subsection{What remains in dimension three}
+The median estimate alone gives \(G_3(B_0)\le X^{1/2}/W\).
+Near \(W=X^{1/2}\) we can still discard all triples for which \(L\)
+has a divisor in a suitable interval.
+
+\begin{corollary}\label{cor:three}
+Assume \(\mathrm V_3\) and fix \(0<\eta<1/200\).
+Among least representatives of height at most \(X\), let
+\(E_\eta(X)\) count those satisfying all the following conditions.
+\[
+ \begin{gathered}
+ X^{1/2-\eta}<W<X^{1/2+\eta},\qquad y_-\le X^{7\eta},\\
+ X^{1/4-3\eta}\le y_0\le y_+\le X^{1/4+4\eta},\\
+ L\text{ has no divisor in }[X^{3/8+\eta},X^{1/2-\eta}].
+ \end{gathered}
+\]
+Require also that \(W\) be a product of an integer \(<X^{2\eta}\)
+and at most four primes, each \(>X^{1/8-3\eta}\).
+If \(E_\eta(X)\ll X^{1/2-\lambda}\) for some \(\lambda>0\), then
+\(\mathrm T(1/7,\min\{\eta,\lambda\})\) holds.
+\end{corollary}
+
+\begin{proof}
+The box bound~\eqref{eq:box} and the moment in Section~5.2 bound the
+contribution of \(Z<W\le X^{1/2-\eta}\) by
+\[
+ O_\rho(X^{1/2-\eta+\rho}+\sqrt X\max(1,Z)^{-1/2+\rho}).
+\]
+For \(W>X^{1/2-\eta}\) we have \(W\le X^{1/3}y_0^2\), so
+\(B_0\le X^{11/24+\eta/4}\le X^{1/2-\eta}\). We have
+\[
+ G_3(B_0)\le X^{1/2}y_0 W^{-3/2}\le X^{1/2}/W .
+\]
+This is at most \(X^{-\eta}\) if \(W\ge X^{1/2+\eta}\)
+or, by the first bound, if \(y_0<X^{1/4-3\eta}\).
+The remaining bounds on \(y_-\) and \(y_+\) follow by division.
+For any divisor \(B\) of \(L\) in the displayed interval,
+\[
+ G_3(B)\le X^{3/2}W^{-3/2}B^{-2}\le X^{-\eta/2}.
+\]
+Each of these applications of Lemma~\ref{lem:grid} therefore costs
+\(O_\eta(X^{1/2-\eta})\) in total.
+
+For the surviving triples, a divisor \(g\mid W\) in
+\([X^{2\eta},X^{1/8-3\eta}]\) would put \(W/g\) in the excluded
+interval. The product of primes of \(W\) below \(X^{2\eta}\)
+is less than \(X^{2\eta}\), since the first partial product reaching
+that threshold would be below \(X^{4\eta}\le X^{1/8-3\eta}\).
+At most four primes remain since \(5(1/8-3\eta)>1/2+\eta\).
+This leaves just \(E_\eta(X)\). Put \(s=1/2-\min\{\eta,\lambda\}\).
+The assumed bound thus gives an additive term \(O_\rho(X^{s+\rho})\)
+in the least-representative estimate. Restoring the multipliers
+of Lemma~\ref{lem:least} as above costs
+\(O_\rho(X^{s+2\rho}\sum_b b^{-3s}+X^{3/7+8\rho/7})\).
+Since \(s>3/7\), taking \(\rho\) sufficiently small proves the claim.
+\end{proof}
+
+A power saving for \(E_\eta(X)\) remains open. In this range the
+roots paired with \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\).
+The reduction leaves the tail under \(\mathrm V_3\), \(\mathrm V_2\)
+or ordinary \(abc\) unsettled.
 
 \section{Restoring the common square}\label{sec:gcd}
 

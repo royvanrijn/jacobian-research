@@ -18,7 +18,7 @@ restricted to \(\max y_i\le X^v\), \(0<v<1/6\), with saving
  A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X).
 \]
 Section 4 establishes the densities and a summable bound. Lemma 5.1
-and [Appendix A](paper.pdf#page=14) give the uniform error
+and [Appendix A](paper.pdf#page=15) give the uniform error
 \(O_\varepsilon((4d_1d_2d_3)^\varepsilon U^{1/4}\log(2+U))\).
 A divisor sum imposes the content on lattices of parameters.
 Dividing by the modulus on each lattice before reducing the height
@@ -27,7 +27,7 @@ The inversion (8) on page 8 keeps all common divisors supported on
 the cube factors. The inversion on p. 209 of [Browning and Van Valckenborgh](https://doi.org/10.1080/10586458.2011.605733)
 keeps only the term with common divisor one. This changes some leading
 terms. Their Theorem 1.2 still follows by positivity and the identification
-of (2–2) in Section 4.2. Identity (11) on page 11 restores common squares.
+of (2–2) in Section 4.2. Identity (11) on page 12 restores common squares.
 Both identities hold without any conjectural input. [Lemma 5.2](paper.pdf#page=10)
 classifies least square-full representatives and their multipliers
 unconditionally.
@@ -40,7 +40,7 @@ unconditionally.
   Assuming every dimension gives the upper bound in Erdős problem 943
   and the analogous estimate for bounded differences. Reference [7]
   appears only in a remark about a claimed proof.
-- [Lemma 2.1](paper.pdf#page=3) counts primitive additive triples
+- [Lemma 2.1](paper.pdf#page=4) counts primitive additive triples
   sharing a radical divisor over all heights. The [Fermat and Mordell
   applications](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md#generalized-fermat-equations-and-mordell-curves)
   under the seven-dimensional hypothesis are separate.
@@ -51,12 +51,17 @@ unconditionally.
   factors. The error \(O(1/\log X)\) is sharp and uniform over all
   thresholds and sets of vectors. Whether the second coefficient
   vanishes is open.
-- [Theorem 5.4](paper.pdf#page=11) deduces \(\mathrm T(1/7,1/30)\)
-  from \(\mathrm V_4\). Grouping least representatives by the radical
-  of the entry with median cube factor gives a bound for their tail.
-  Restoring primitive-root multiples gives the savings \(1/30\)
-  for \(P,Q\) and \(1/32\) for \(A\). [Section 6.3](paper.pdf#page=12)
+- [Theorem 5.4](paper.pdf#page=11) deduces \(\mathrm T(1/7,1/22)\)
+  from \(\mathrm V_4\). According to the median cube factor, use
+  the radical of its entry or the product of the other two cube
+  factors. This bounds the large-product range for least representatives.
+  Restoring primitive-root multiples gives savings of \(1/22\) for
+  \(P,Q\) and \(1/24\) for \(A\). [Section 6.3](paper.pdf#page=13)
   also counts distinct ratios and gives the square-gcd proportion.
+- [Corollary 5.5](paper.pdf#page=11) reduces the three-factor case to
+  [a restricted family of least representatives](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md#a-remaining-family-in-dimension-three).
+  A power saving for that family is open. Any such saving would
+  suffice under \(\mathrm V_3\) for a positive saving in all three counts.
 - [Corollary 3.1](paper.pdf#page=5) gives a sufficient average over
   targets with large squarefree cube factor. A pointwise exponent
   \(\theta<1/12\) suffices. The four-dimensional argument
@@ -65,7 +70,7 @@ unconditionally.
 [Section 7](paper.pdf#page=13) compares exact counts through \(10^9\)
 with partial sums of the constants. [Appendix B](paper.pdf#page=16)
 derives the local factors and proves the normalized error \(O_T(X^{-1/6})\)
-at fixed least product cutoff \(T\). The [finite-height comparison](paper.pdf#page=13)
+at fixed least product cutoff \(T\). The [finite-height comparison](paper.pdf#page=14)
 separates the weights of multiplier classes missing at \(T=30\) from the
 errors on classes already represented. It also shows how smaller heights
 contribute to the large negative residual for \(A\). The sign of \(D\)

@@ -11,13 +11,13 @@ The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#
 \]
 In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
 
-The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/14,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/30\) and \(1/32\). We display the case \(\delta=1/30\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/14,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/22\) and \(1/24\). We display the case \(\delta=1/22\), which follows from \(\mathrm T(1/7,1/22)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
 \[
 \begin{aligned}
- P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/30+\varepsilon}),\\
- Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/30+\varepsilon}),\\
+ P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/22+\varepsilon}),\\
+ Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/22+\varepsilon}),\\
  A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
-       +O_\varepsilon(X^{1/2-1/32+\varepsilon}),\\
+       +O_\varepsilon(X^{1/2-1/24+\varepsilon}),\\
  D&=C\gamma+\tfrac12\int_1^\infty (Q(t)-C\sqrt t)t^{-3/2}\,dt .
 \end{aligned}
 \]
@@ -110,7 +110,7 @@ Indeed \(D_0\le W^3\le V^9\) here. Since \(X^{1/4}V\le\sqrt X\,V^{-1/2}\), the s
 
 The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\), first replace \(v\) by \(\max(v,1/7)\). This can only shrink the tail, and the resulting \(\min(\beta,\sigma)\) equals \(\delta=\min(1/14,1/2-3v,\sigma)\) for the original \(v\). This proves the claimed saving for the sum of absolute errors over all vectors.
 
-Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). For \(\theta=2/m\) this gives \((m-24)/(14m)\). The [radical estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) instead gives \(O_{m,\varepsilon}(X^\varepsilon(X/V)^{1/2+1/m})\) since \(\operatorname{rad}(N)\le\sqrt{X/V}\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). A saving of \(1/30\) is reached at \(m=45\) and \(m=19\) respectively. The direct argument below needs only four factors.
+Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). For \(\theta=2/m\) this gives \((m-24)/(14m)\). The [radical estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) instead gives \(O_{m,\varepsilon}(X^\varepsilon(X/V)^{1/2+1/m})\) since \(\operatorname{rad}(N)\le\sqrt{X/V}\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). A saving of \(1/22\) is reached at \(m=66\) and \(m=28\) respectively. The direct argument below needs only four factors.
 
 ## Least representatives and their multipliers
 
@@ -128,39 +128,76 @@ The new cube factors are \(y'_i=y_i e/(y_i,e)^2\) by parity. Their lcm \(\ell'\)
 
 Assume \(\mathrm V_4\). Let \(\mathcal L_{>Z}(X)\) count least representatives with \(H\le X\), \(W>Z\). For \(X\ge1,\ Z>0,\ 0<\rho<1/2\) we claim
 \[
- \mathcal L_{>Z}(X)\ll_\rho X^{7/15+\rho}+\sqrt X\max(1,Z)^{-1/2+\rho}.
+ \mathcal L_{>Z}(X)\ll_\rho X^{5/11+\rho}+\sqrt X\max(1,Z)^{-1/2+\rho}.
 \]
-For \(Z<W\le X^{7/15}\) use the unconditional conic bound. There are \(3^{\omega(W)}\) ordered factorizations for squarefree \(W\) and \(D_0=W^3\), giving total additive cost \(O_\rho(X^{7/15+\rho})\). The volume terms give the second term by \(L_0=W\) and the moment with exponent \(1/2-\rho\).
+For \(Z<W\le X^{5/11+\rho/2}\) use the unconditional conic bound. Each squarefree \(W\) has \(3^{\omega(W)}\) ordered factorizations and \(D_0=W^3\). Since \(W\le X\), the additive terms cost \(O_\rho(X^{\rho/2})\) per product. The volume terms give the second term by \(L_0=W\) and the moment with \(\alpha=1/2-\rho\).
 
-If \(W>X^{7/15}\), let \(y_i\) be a median and \(j,k\) the remaining indices. Since \(y_i^2\le W\le X^{1/3}y_i^2\), we have \(X^{1/15}<y_i\le\sqrt W\). Fix \(B=\operatorname{rad}(a_i)\le\sqrt{X/y_i}\le X^{7/15}\). Every prime of \(d\) occurs in one reduced entry and all three least entries. Every prime of \(L/d\) occurs once in each list of radicals. Thus \(B\mid L\), \(\prod_s\operatorname{rad}(a_s)=d^2L\), and
+Order the cube factors \(y_-\le y_0\le y_+\), breaking ties by index. Let \(B_0\) be the radical of the entry with cube factor \(y_0\). Every prime of \(d\) occurs in one reduced entry and all three least entries. The other primes of \(L\) occur once in each triple's list of radicals, and no new primes occur. Thus \(W,B_0\mid L\) and \(\prod_i\operatorname{rad}(a_i)=d^2 L\). Apply \(\operatorname{rad}(a_i)\le x_i y_i\le\sqrt{H/y_i}\) to all three entries and to the two outside the median to obtain
 \[
- \frac LB=\frac{\operatorname{rad}(a_j)\operatorname{rad}(a_k)}{d^2}
- \le\frac{H}{d^2\sqrt{y_jy_k}}=\frac w{\sqrt{y_jy_k}}.
+ \frac Lw\le\sqrt{\frac H W},\qquad B_0\le\sqrt{X/y_0},
+ \qquad \frac L{B_0 w}\le\sqrt{\frac{y_0}W}.
 \]
-It follows that
-\[
- B\left(\frac L{Bw}\right)^4\le X^{1/2}y_i^{3/2}W^{-2}
- \le X^{1/2}W^{-5/4}<X^{-1/12}.
-\]
-The [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate) applies with \(\delta=1/48\) since \(w\le X\). Each \(B\) accounts for \(O(1)\) reduced triples and each such triple determines its least representative. This proves the claim.
+Write \(G_m(B)=B(L/(Bw))^m\) for \(B\mid L\). Under \(\mathrm V_m\), if \(G_m(B)\le X^{-c}\) for fixed \(0<c<m\), the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate) with \(\delta=c/m\) applies since \(w\le X\).
 
-Set \(V=X^{1/7}\). For primitive roots \(k=1\), and \(\max y'_i>V\) implies \(Wb\ge\ell'>V\). For fixed \(b\) and least representative, \(Hfb^3\le X\) allows at most \(\tau(d)\ll_\rho X^\rho\) choices of \(f\), since \(d\le\sqrt X\). Drop \(f\) from the height restriction and allow all \(b\). Then
+For \(W>X^{5/11+\rho/2}\) use two choices.
+
+- If \(y_0\ge X^{1/11}\), take \(B=B_0\le X^{5/11}\). As \(y_0^2\le W\),
+  \[
+   G_4(B)\le X^{1/2}y_0^{3/2}W^{-2}\le X^{1/2}W^{-5/4}<X^{-3/44}.
+  \]
+- If \(y_0<X^{1/11}\), take \(B=W/y_0=y_-y_+\). Since \(y_+\le X^{1/3}\),
+  \[
+   X^{4/11+\rho/2}< B\le X^{14/33}<X^{5/11},\qquad
+   G_4(B)\le X^2 W^{-2}B^{-3}< X^{-5\rho/2}.
+  \]
+
+Thus the large range contributes \(O_\rho(X^{5/11})\), since each \(B\) allows boundedly many reduced triples and each determines its least representative. The slack is essential in the second test. For a target cost \(X^s\), the median threshold \(X^{1-2s}\) makes \(B_0\le X^s\) above the threshold. Below it the complementary test at \(W=X^s\) gives only \(X^{5-11s}\).
+
+For \(V=X^{1/7}\), a primitive-root multiple has \(k=1\) and \(Hfb^3\le X\). If its maximum cube factor exceeds \(V\), then \(Wb>V\). For each \(b\) and least representative, \(f\mid d\) leaves at most \(\tau(d)\ll_\rho X^\rho\) choices. Drop \(f\) from the height restriction to get
 \[
  \begin{aligned}
  Q_{>V}(X)&\ll_\rho X^\rho\sum_{b\le X^{1/3}}\mathcal L_{>V/b}(X/b^3)\\
- &\ll_\rho X^\rho\left(X^{7/15+\rho}\sum_b b^{-7/5}
- +\sqrt X V^{-1/2+\rho}\sum_b b^{-1-\rho}\right).
+ &\ll_\rho X^\rho\left(X^{5/11+\rho}\sum_b b^{-15/11}
+       +\sqrt X\, V^{-1/2+\rho}\sum_b b^{-1-\rho}\right).
  \end{aligned}
 \]
-For \(0<\rho<1/2\) one has \(\max(1,V/b)^{-1/2+\rho}\le(V/b)^{-1/2+\rho}\) even when \(b>V\). Both series converge, and the second term inside the parentheses is \(O_\rho(X^{3/7+\rho/7})\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/30)\), since \(7/15=1/2-1/30\). This gives both numerical rates for all three counts.
+For \(0<\rho<1/2\), \(\max(1,V/b)^{-1/2+\rho}\le(V/b)^{-1/2+\rho}\) even when \(b>V\). Both series converge. The exponents after the outer factor are \(5/11+2\rho\) and \(3/7+8\rho/7\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/22)\). Thus \(\delta=1/22\) and \(\kappa=1/24\). No estimate of the number of representations of an individual target enters this argument.
 
-For a general split at \(W=X^s\), the same median bound gives \(B(L/(Bw))^m\le X^{1/2}W^{-(m+1)/4}\) for \(m\ge2\). Saving a power here and in the additive conic errors requires \(2/(m+1)<s<1/2\). This method leaves the tail under \(\mathrm V_2,\mathrm V_3\) or ordinary \(abc\) unsettled.
+## A remaining family in dimension three
+
+**Reduction (Corollary 5.5).** Assume \(\mathrm V_3\) and fix \(0<\eta<1/200\). Write \(E_\eta(X)\) for the number of least representatives of height at most \(X\) satisfying all four restrictions.
+
+1. \(X^{1/2-\eta}<W<X^{1/2+\eta}\).
+2. \(y_-\le X^{7\eta}\) and \(X^{1/4-3\eta}\le y_0\le y_+\le X^{1/4+4\eta}\).
+3. \(L\) has no divisor in \([X^{3/8+\eta},X^{1/2-\eta}]\).
+4. \(W\) is a product of an integer \(<X^{2\eta}\) and at most four primes, each \(>X^{1/8-3\eta}\).
+
+For \(0<\rho<1/2\) the same conic argument on \(Z<W\le X^{1/2-\eta}\) gives the first two terms of
+\[
+ \mathcal L_{>Z}(X)\ll_{\eta,\rho}
+ X^{1/2-\eta+\rho}+\sqrt X\max(1,Z)^{-1/2+\rho}+E_\eta(X).
+\]
+Above this range \(W\le X^{1/3}y_0^2\) gives \(B_0\le X^{11/24+\eta/4}\le X^{1/2-\eta}\). Since
+\[
+ G_3(B_0)\le X^{1/2}y_0 W^{-3/2}\le X^{1/2}/W,
+\]
+we have \(G_3(B_0)\le X^{-\eta}\) if \(W\ge X^{1/2+\eta}\), or if \(y_0<X^{1/4-3\eta}\) by the first inequality. Otherwise \(y_-\le W/y_0^2\) and \(y_+\le W/y_0\) give the remaining size restrictions. A divisor in the interval of condition 3 gives
+\[
+ G_3(B)\le X^{3/2}W^{-3/2}B^{-2}\le X^{-\eta/2}.
+\]
+Both tests together therefore discard at most \(O_\eta(X^{1/2-\eta})\) representatives.
+
+Now \(W\mid L\). A divisor \(g\mid W\) in \([X^{2\eta},X^{1/8-3\eta}]\) would put \(W/g\) in the excluded interval. The first partial product of primes of \(W\) below \(X^{2\eta}\) reaching \(X^{2\eta}\) would be below \(X^{4\eta}\le X^{1/8-3\eta}\), which is impossible. The other primes exceed \(X^{1/8-3\eta}\) and five would exceed the upper bound on \(W\). This proves the estimate.
+
+**Open counting problem.** Obtain \(E_\eta(X)\ll X^{1/2-\lambda}\) for some fixed \(0<\eta<1/200\) and \(\lambda>0\). With this input and \(\mathrm V_3\), the multiplier sum above gives \(\mathrm T(1/7,\sigma)\) for \(\sigma=\min(\eta,\lambda)\), since \(1/2-\sigma>3/7\). The general transfer then gives savings \(\sigma\) for \(P,Q\) and \(\sigma/(1+2\sigma)\) for \(A\). This gives no specific four-factor rate under \(\mathrm V_3\).
+
+The two roots associated to \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\). A starting case is \(y_-=1\) with \(y_0,y_+\) prime near \(X^{1/4}\), averaging the signed equation over these two short roots. Restricting to primes alone saves only logarithms. To see the limitation of size estimates, model the nonunit cube factors by distinct primes of exponent \(1/4\) on the \(X\) scale and the three roots by further distinct primes of exponents \(1/2,1/8,1/8\). Then \(L/w\) has exponent \(1/4\) and all divisor exponents are multiples of \(1/8\). Saving a power both in \(G_3(B)\) and in counting the possible \(B\)'s by size would require a divisor exponent strictly between \(3/8\) and \(1/2\). This model asserts no additive solution.
 
 ## Common squares and the gcd distribution
 
 Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves the squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplication by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\).
 
-For the stated numerical rates assume the tail bound with \(\delta=1/30\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/32}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
+For the stated numerical rates assume the tail bound with \(\delta=1/22\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/24}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
 \[
  A(X)=\sum_{k\le K}Q(X/k^2)
   +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
@@ -172,7 +209,7 @@ by the harmonic sum estimate and \(\sum_{k\le K}k^{-1+2\delta}\ll K^{2\delta}\).
  \sqrt X\sum_{n\le U}q_n n^{-1/2}-KQ(U)
  =\tfrac12\sqrt X\int_1^U Q(t)t^{-3/2}\,dt,
 \]
-because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{15/16}\), so both errors give the stated saving \(1/32\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
+because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{11/12}\), so both errors give the stated saving \(1/24\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
 
 For the joint law assume any \(\mathrm T(v,\sigma)\) as above. Write \(\ell=L_0\) and \(g=\gcd(\mathbf a)\). At each prime some normalized root \(x_i/k\) is a unit, so \(k^2\mid g\mid k^2\ell^3\). For any set \(S\) of vectors and cutoffs \(0<K_{\mathbf y}\le\sqrt X\), summing the absolute conic error over vectors at each height \(X/k^2\) gives
 \[

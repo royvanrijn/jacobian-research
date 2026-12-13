@@ -2,13 +2,13 @@
 
 For \(X\ge1\) count ordered positive square-full triples \(a+b=c\le X\). Let \(M_X(z)\) be the number with \(a/c=z\), and \(B_r(X)\) the number of rational \(z\) with \(M_X(z)\ge r\), for integers \(r\ge1\). Each ratio has a unique least square-full representative. Its reduced numerator and denominator need not themselves be square-full. For instance \(1/2\) first appears at \(4+4=8\).
 
-We use [Square-full sums, additive triples and the truncated Vojta conjecture, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/30\) after summation, for instance \(\mathrm T(1/7,1/30)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
+We use [Square-full sums, additive triples and the truncated Vojta conjecture, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/22\) after summation, for instance \(\mathrm T(1/7,1/22)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
 
 ## Results
 
 Write \(a_i=x_i^2 y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree, and \(W=y_1y_2y_3\). Let \(Q_{\mathbf y}(X)\) count triples of this type with \(\gcd(\mathbf x)=1\) and let \(q_{\mathbf y}=\lim_{X\to\infty}Q_{\mathbf y}(X)/\sqrt X\). Put
 \[
- \delta=1/30,\qquad B=\sum_{W\ {\rm squarefree}}q_{\mathbf y},
+ \delta=1/22,\qquad B=\sum_{W\ {\rm squarefree}}q_{\mathbf y},
  \qquad C=\sum_{\mathbf y}q_{\mathbf y}.
 \]
 The restricted sum runs over ordered vectors. For every \(\varepsilon>0\),
@@ -54,7 +54,7 @@ We use two bounds from §§4–5 of the square-full draft, for \(U\ge1\),
 \]
 In the second bound \(W\) equals the lcm on this restricted set. The first proves the estimate for \(B_1\), with \(B>0\) from primitive Pythagorean triples. The square-gcd count is \(\sum_{k\le\sqrt X}B_1(X/k^2)=(B/2)\sqrt X\log X+O(\sqrt X)\), since the errors sum to \(O(\sqrt X)\) for any fixed \(0<\varepsilon<\delta\). Divide by the total
 \[
- A(X)=(C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/32+\varepsilon})
+ A(X)=(C/2)\sqrt X\log X+D\sqrt X+O_\varepsilon(X^{1/2-1/24+\varepsilon})
 \]
 to get the claimed proportion. For the mean take \(A(X)/B_1(X)\). The denominator's relative error times \(\log X\) tends to zero.
 
@@ -122,7 +122,7 @@ The \(b_d\)-moment absorbs the divisor and \(K_d\) factors. Together with (5) th
 
 ## Uniformity in the multiplicity threshold
 
-For \(1\le r\le\sqrt X\), set \(U_d=X/m_{d,r}\) and \(Z=T^{1/15}\), where \(T=X/r^2\ge1\). The least representative contributes precisely when its height does not exceed \(U_d\). Hence
+For \(1\le r\le\sqrt X\), set \(U_d=X/m_{d,r}\) and \(Z=T^{1/11}\), where \(T=X/r^2\ge1\). The least representative contributes precisely when its height does not exceed \(U_d\). Hence
 \[
  B_r(X)=\sum_{W\ {\rm squarefree}}\sum_{d\mid W} L_{\mathbf y,d}(U_d),
  \qquad T\le U_d\le T K_d^2\ll_\eta T W^\eta. \tag{6}
@@ -143,7 +143,7 @@ The actual counts require a common height before applying (2). For any contribut
  \le\sum_{W>Z,\,W\ {\rm squarefree}} Q_{\mathbf y}(U_*)
  \ll_\rho \sqrt{U_*} Z^{-1/2+\rho}+U_*^{1/2-\delta+\rho}.
 \]
-The two exponents of \(T\) on the right are \(1/(2(1-\eta))-\delta+\rho/15\) and \((1/2-\delta+\rho)/(1-\eta)\). Both are below \(1/2-\delta+\varepsilon\) for sufficiently small positive \(\eta,\rho\) depending only on \(\varepsilon\). This proves (1), including bounded \(T\).
+The two exponents of \(T\) on the right are \(1/(2(1-\eta))-\delta+\rho/11\) and \((1/2-\delta+\rho)/(1-\eta)\). Both are below \(1/2-\delta+\varepsilon\) for sufficiently small positive \(\eta,\rho\) depending only on \(\varepsilon\). This proves (1), including bounded \(T\).
 
 ## Sampling ratios and sampling triples
 
@@ -179,4 +179,4 @@ python3 research/arithmetic/verify_squarefull_ratios.py
 
 The internal run used Python 3.12.3, the standard library and the [existing primitive conic enumerator](verify_squarefull_triple_inversion.py). Direct addition through \(10^6\) gave 30,105 ordered triples, 8,661 with primitive roots, 1,910 with primitive entries, 17,105 with square gcd, 4,279 ratios and 2,096 singletons. For every ratio the least gcd and the full list of multipliers, root gcds and cube factors agreed. At height 30,000, (3) matched the direct counts for all 11,233 choices of pairwise coprime squarefree \(y_i\le19\) and \(d\mid W\).
 
-For all three indices of each least representative the radical cancellation and bound agreed. At the full cutoff, 96 representatives satisfy \(W^{15}>X^7\), including 56 with \(d>1\). At their own heights \(H\), 228 satisfy \(W^{15}>H^7\). The median inequalities, including ties, passed by integer powers. Among 4,941 primitive-root triples with \(R^7>X\), 1,257 have \(f>1\) and 373 have \(b^7>X\). The lcm divisibility, square-gcd criterion and both gcd cutoffs passed, including endpoint thresholds and 2,756 occurrences of \((W,b)>1\). These checks concern finite identities only.
+For all three indices of each least representative the radical cancellation and bound agreed. At the full cutoff 126 representatives satisfy \(W^{11}>X^5\), including 76 with \(d>1\), all in the median case. At their own heights \(H\), 260 use the median and six the complement. Integer powers test the bounds for \(G_4(B)\) on this whole range, including the sharper \(G_4(W/y_0)\le X^{25/11}W^{-5}\) below the median threshold. For the [three-factor reduction](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#a-remaining-family-in-dimension-three) at \(\eta=1/240\), testing also at the 84 intermediate cutoffs \(X'=W^2\) with \(H\le X'\le10^6\) gives 78 median cases and six cases with an interval divisor. No remaining exceptional family was encountered at these test heights. Among 4,941 primitive-root triples with \(R^7>X\), 1,257 have \(f>1\) and 373 have \(b^7>X\). The lcm divisibility, square-gcd criterion and both gcd cutoffs passed, including endpoint thresholds and 2,756 occurrences of \((W,b)>1\). These checks concern finite identities only.

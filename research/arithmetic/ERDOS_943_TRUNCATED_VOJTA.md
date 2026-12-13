@@ -90,7 +90,7 @@ There are at most \(\tau(N)^3\) choices of \(g,S,T\), \(2^{\omega(n)}\le\tau(N)\
 
 ## Consequences
 
-For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [the proof of Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=5) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives saving \((m-10)/(14m+4)\), positive from dimension 11 and at least \(1/30\) from dimension 19. Using only the generic exponent \(2/m\) gives \((m-24)/(14m)\), with corresponding dimensions 25 and 45. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) gets the saving \(1/30\) for \(P,Q\) and \(1/32\) for \(A\) under \(\mathrm V_4\) without the pointwise theorem.
+For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [the proof of Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=5) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives saving \((m-10)/(14m+4)\), positive from dimension 11 and at least \(1/22\) from dimension 28. Using only the generic exponent \(2/m\) gives \((m-24)/(14m)\), with corresponding dimensions 25 and 66. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) gets the saving \(1/22\) for \(P,Q\) and \(1/24\) for \(A\) under \(\mathrm V_4\) without the pointwise theorem.
 
 The following consequences assume all dimensions.
 

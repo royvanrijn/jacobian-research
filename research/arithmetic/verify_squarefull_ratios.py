@@ -32,7 +32,7 @@ def radical(n):
 
 
 def check_least(q, d, y, cases):
-    """Test support, cancellation and the median estimate using integer powers."""
+    """Test support, cancellation and both divisor estimates using integer powers."""
     w, W = q[2], prod(y)
     L = radical(prod(q))
     H = d*d*w
@@ -42,19 +42,55 @@ def check_least(q, d, y, cases):
     for i, B in enumerate(r):
         if L % B or (L//B)**2 * (W//y[i]) > w*w:
             raise AssertionError((q, d, y, B))
-    for bound, name in ((H, "height"), (X, "cutoff")):
-        if W**15 <= bound**7:
+    if L % W or L*L*W > w*w*H:
+        raise AssertionError((q, d, W, L))
+    low, middle, high = sorted(y)
+    bounds = [(H, "height"), (X, "cutoff")]
+    if H <= W*W <= X:
+        bounds.append((W*W, "central"))
+    for bound, name in bounds:
+        if W**11 > bound**5:
+            large = middle**11 >= bound
+            cases[name + (" median" if large else " complement")] += 1
+            cases[name + " with d>1"] += d > 1
+            for i, t in enumerate(y):
+                if t != middle:
+                    continue
+                B = r[i] if large else W // t
+                if L % B or B**11 > bound**5:
+                    raise AssertionError((q, d, y, bound, B))
+                grid = B * (L//B)**4
+                # G_4 < X^(-3/44), or G_4 <= X^(25/11) W^(-5).
+                if large:
+                    if grid**44 * bound**3 >= w**176:
+                        raise AssertionError((q, d, y, B))
+                elif (grid * W**5)**11 > bound**25 * w**44:
+                    raise AssertionError((q, d, y, B))
+
+        # Three factors at eta=1/240. Compare powers with common denominator 240.
+        if W**240 <= bound**119:
             continue
-        cases[name] += 1
-        cases[name + " with d>1"] += d > 1
-        for i, t in enumerate(y):
-            if t != sorted(y)[1]:
-                continue
-            B = r[i]
-            if t**15 <= bound or t*t > W or B**15 > bound**7:
-                raise AssertionError((q, d, y, bound, i))
-            if (B*(L//B)**4)**12 * bound >= w**48:
-                raise AssertionError((q, d, y, bound, B))
+        if W**240 >= bound**121 or middle**240 < bound**57:
+            for i, B in enumerate(r):
+                if y[i] == middle and (B**240 > bound**119 or
+                                      (B * (L//B)**3)**240 * bound > w**720):
+                    raise AssertionError((q, d, y, B))
+            cases[name + " three median"] += 1
+            continue
+        if low**240 > bound**7 or high**240 > bound**64:
+            raise AssertionError((q, d, y, bound))
+        interval = [B for B, _ in divisors(L) if bound**91 <= B**240 <= bound**119]
+        if interval:
+            for B in interval:
+                if (B * (L//B)**3)**480 * bound > w**1440:
+                    raise AssertionError((q, d, y, B))
+            cases[name + " three divisor"] += 1
+        else:
+            primes = [p for p, _ in valuations(W)]
+            small = prod(p for p in primes if p**240 <= bound**27)
+            if small**240 >= bound**2 or sum(p**240 > bound**27 for p in primes) > 4:
+                raise AssertionError((q, d, y, bound, primes))
+            cases[name + " three remaining"] += 1
 
 
 def check_scaling(g, d, k, e, y, new_y, height, cases):
@@ -184,7 +220,7 @@ def main():
     print(f"X={X}: all, primitive roots, primitive entries, square gcd, ratios, singletons")
     print(totals)
     print("All least representatives, multipliers, root gcds and cube factors match")
-    print("Radical, median, multiplier and gcd checks:", dict(sorted(cases.items())))
+    print("Radical, divisor, multiplier and gcd checks:", dict(sorted(cases.items())))
     print(f"X={LOCAL_HEIGHT}: {checked} exact event counts match for y_i <= {max(Y)}")
 
 

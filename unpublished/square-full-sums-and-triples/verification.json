@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "bb8eeb63c51305636fce3d0225bebdc42ffbfb76613672f40a92eebb1aecff6f",
-    "paper.pdf": "fe5b20933a04709f872b0bb11e0db35427ceefc6d87e6d05b3224d88243e4b27"
+    "main.tex": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+    "paper.pdf": "d4bffc2799119e8c4c0406951a71c3cb6a514ab372fea6fa9e121de4a5f9abb8"
   },
-  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 assumes the stated product inequality. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
+  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 assumes the stated product inequality. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and savings 1/22 and 1/24 under V_4. Corollary 5.5 is a reduction under V_3 and leaves a counting problem open. Reference [7] is context only.",
   "internal_checks": [
     "Checked the product specialization. The m copies of D^(1/m) recover D once. Outside the exceptional set (delta-rho) times the sum of log heights is bounded. Removing small heights first allows interpolation on any finite subgrid.",
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
@@ -13,10 +13,11 @@
     "For y=(1,1,5) and X=3125 there are no rational axis points. Direct listing gave J=6-4=2, with 4-2=2 more from l=5. The k=5 vector (2,11,5) maps back to (10,55,5) and exhibits the cancellation restored by (8).",
     "Checked the determinant and adjugate on primitive pairs and the eightfold count away from axes. Each n=k lambda with any admissible primitive pair permits a unimodular parameter basis making G a product modulo n. Splitting gcd(s,n) and imposing local primitivity costs at most tau(n)^3 signed lattices. On every vector of each lattice the height form is divisible by n. Reduction therefore gives a fixed disc, and division by m coprime to n preserves lattice membership. The area tail and boundary costs are O(sqrt B log(2B)) per lattice. At most tau(Delta)^2 outer terms give the subpower coefficient bound including U<1.",
     "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term.",
-    "Checked the radical cutoff and both pointwise routes. A generic exponent below 1/12 suffices. The balanced savings (m-10)/(14m+4) on square-full targets and (m-24)/(14m) from the generic bound first reach 1/30 at m=19 and 45 respectively.",
+    "Checked the radical cutoff and both pointwise routes. A generic exponent below 1/12 suffices. The balanced savings (m-10)/(14m+4) on square-full targets and (m-24)/(14m) from the generic bound first reach 1/22 at m=28 and 66 respectively.",
     "Checked the normalized grid criterion by taking m-th roots and using w<=X. The exceptional set is fixed before the common divisor. Repeated coordinates, mixed heights and bounded heights are allowed.",
     "Checked gq prime by prime. At p dividing d the least valuations are 3,2,2 and a prime of d contributes two extra radical factors. Parity and the two reduced units determine f,b and the exact root gcd k. The lcm divides Wb even with common primes of W and b. No conditional ratio estimate is used.",
-    "Checked the median inequalities, X^(-1/12) and delta=1/48 in the grid, the conic moment for squarefree W, the factor tau(d) and the b^(-1-rho) majorant valid even for b>V. Balancing s=7/12-s/4 gives 7/15. Under V_4 the tail saves 1/30, which gives delta=1/30 and kappa=1/32.",
+    "Checked W divides L and the two radical bounds even at nontrivial d. With W>X^(5/11+rho/2) the median case gives G_4<X^(-3/44), the complementary case gives G_4<X^(-5rho/2), and both divisors are at most X^(5/11). The smaller range absorbs X^(rho/2) in divisor losses. The sums over b have exponents -15/11 and -1-rho even for b>V. This gives delta=1/22 and kappa=1/24.",
+    "For 0<eta<1/200 the three-factor median and interval tests save eta and eta/2 in the grid, respectively. Checked the endpoint exclusions, complementary divisors, first partial product and five-prime contradiction. If the remaining family saves lambda, taking s=1/2-min(eta,lambda)>3/7 allows the same multiplier sum. This does not establish a bound for that family.",
     "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
     "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1.2 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
     "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails.",
@@ -65,20 +66,20 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "The recorded build and a clean build from main.tex alone produced identical PDF bytes. No warnings, unresolved references, overfull or underfull boxes in either final log. Rendered all 17 pages with pdftoppm and visually inspected them, including the tables and the full revised Appendix A. Inspected PDF links including [3], [5], [7], [9] and [10]."
+    "result": "Recorded build and clean build from main.tex alone produced identical PDF bytes. Final logs had no warnings, unresolved references, overfull or underfull boxes. Rendered all 18 pages with pdftoppm. Inspected the page layouts and the revised divisor tests and restoration arguments on pages 10–12."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
-    "context": "Only a copy of the PDF and the five reader questions were supplied for review. The reader used pdftotext on the PDF alone. General instructions, repository instructions and workspace identity were visible, limiting isolation. No prior mathematical discussion or review notes were supplied.",
-    "pdf_sha256": "df6c9b46fa06e457b781e739e94de69a75c783154bb0c9c36deaec21a3e3a8a3",
+    "context": "Only a copy of the compiled PDF and the reader questions were supplied as mathematical context. General instructions and workspace identity were visible. The reader reports reading all pages and inspecting selected rendered pages without consulting repository files or other mathematical sources.",
+    "pdf_sha256": "35657e9e91c3153032ecd937e3fb09792e7ae386fba32a873fe907e9ea77443b",
     "answers": [
-      "Identified the prescribed-target estimate, unconditional truncation, conditional full counts, joint law, uniform conic estimate and inversion correction. Priority unassessed.",
-      "Reconstructed the shared-prime grid, determinant, least common multiple sum, median radical and common-square argument.",
-      "Identified the signed lattices and reduction of the integral divided height in A.2–A.3 as the most delicate step.",
-      "The tail is conditional, lower dimensions are unsettled, the subpower conclusion assumes unbounded dimensions and numerical data leave the sign of D open.",
-      "No internal blocker identified. Checking the external box bound, the journal normalization and inversion requires the original sources. No audit of product Vojta or numerical replay by the reader."
+      "Identified the unconditional truncated counts and inversion correction, conditional full counts, joint law and distinct dimensions for triple and pointwise bounds.",
+      "Explained lattice division, the shared-prime grid, two radical divisors on least representatives and the harmonic common-square sum.",
+      "Identified the strict grid saving in Lemma 5.3, the multiplier sum of Theorem 5.4 and the lattice argument in Appendix A.2–A.3.",
+      "The tail is conditional, Corollary 5.5 leaves an exceptional family, and the sign of D and numerical errors for full constants remain open.",
+      "No internal gap identified. The published inversion, box estimate, product conjecture, priority and numerical replay cannot be assessed from the PDF alone."
     ],
-    "response": "Checked arXiv Lemma 3 of [3] again and made the collective gcd condition explicit. Explained the balance yielding 7/15. Distinguished Q_30 from Q_{<=30}. Rebuilt and inspected the changed edition. The separate reader saw the preceding PDF."
+    "response": "Derived the 1/11 threshold explicitly from the divisor budget on page 11. Spelled out the conic and multiplier estimates in the three-factor proof so it can be read independently of V_4. Rebuilt and checked pages 10–12. The reader saw the preceding PDF."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
@@ -90,9 +91,9 @@
   "least_representative_check": {
     "command": "python3 research/arithmetic/verify_squarefull_ratios.py",
     "working_directory": "repository root",
-    "sha256": "49bee701b8d5f1af8f51387f81516a591a5bfac924aacd5d5f1e2df30e4f8f26",
+    "sha256": "d2a21b3cf28376609c3b699f085e5dccaeb68211029b0fca222c3855e64514e9",
     "environment": "Python 3.12.3, standard library and the enumerator from the inversion check.",
-    "result": "Direct addition through 10^6 gave 30105 triples and 4279 reduced ratios. Checked every multiplier, the exact radical identity, all three choices of index, median inequalities at H and X, lcm divisibility, square gcds and both gcd cutoffs. The 4941 primitive-root tail cases include 1257 with f>1 and 373 with b^7>X. All 11233 local event counts through 30000 agreed. Finite evidence only."
+    "result": "Direct addition through 10^6 gave 30105 triples and 4279 reduced ratios. Checked radical cancellation, both divisor choices, multiplier identities, lcm and gcd tests. For W^11>H^5 there were 260 median and six complement cases. At H<=W^2<=10^6, testing the three-factor split at W^2 for eta=1/240 gave 78 median and six interval-divisor cases. No residual example occurred in these tests. Of 4941 primitive-root tail cases, 1257 had f>1 and 373 had b^7>X. All 11233 local event counts through 30000 agreed. Finite checks only."
   },
   "author_review": "The author reports checking exponents and logic. This does not cover a line-by-line review of Appendix A or the normalization in Section 4.2. The latest revisions still require author approval.",
   "numerical_comparisons": {

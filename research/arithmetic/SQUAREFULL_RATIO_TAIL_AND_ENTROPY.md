@@ -8,7 +8,7 @@ The global square-full estimates use the [large-cube tail](SQUAREFULL_TRIPLE_ASY
 
 Count ordered positive square-full triples \(a+b=c\le X\). Let \(M_X(z)\) be the multiplicity of \(z=a/c\), \(B_r(X)=\#\{z:M_X(z)\ge r\}\), and \(A(X)=\sum_z M_X(z)\). For \(z=u/w\in(0,1)\) in lowest terms, \(d\) is the product of primes of valuation one in \(u(w-u)w\). The least representative has height \(H(z)=d^2w\). Its allowable multipliers are the positive integers square-full outside \(d\), in increasing order \(m_{d,r}\). Write \(N_d(U)\) for their count through \(U\), taken as zero for \(0<U<1\). Thus \(M_X(z)=N_d(X/H(z))\).
 
-Use the [weights of the least representatives](SQUAREFULL_RATIO_MULTIPLICITIES.md#separating-the-gcd-on-a-fixed-conic) \(b_d\ge0\), indexed by squarefree \(d\). We have \(b_1>0\) and \(\sum_d b_d d^\alpha<\infty\) for \(0<\alpha<1/2\). The [uniform estimate](SQUAREFULL_RATIO_MULTIPLICITIES.md#uniformity-in-the-multiplicity-threshold) gives, for \(1\le r\le\sqrt X\), \(T=X/r^2\) and \(\delta=1/30\),
+Use the [weights of the least representatives](SQUAREFULL_RATIO_MULTIPLICITIES.md#separating-the-gcd-on-a-fixed-conic) \(b_d\ge0\), indexed by squarefree \(d\). We have \(b_1>0\) and \(\sum_d b_d d^\alpha<\infty\) for \(0<\alpha<1/2\). The [uniform estimate](SQUAREFULL_RATIO_MULTIPLICITIES.md#uniformity-in-the-multiplicity-threshold) gives, for \(1\le r\le\sqrt X\), \(T=X/r^2\) and \(\delta=1/22\),
 \[
  B_r(X)=\sqrt T\left(F(r)+O_\varepsilon(T^{-\delta+\varepsilon})\right),
  \qquad F(r)=\sum_d b_d\,r/\sqrt{m_{d,r}} .
@@ -27,7 +27,7 @@ Here \(K_d\) is the Euler product of the ratio note, \(C=\sum_d b_d K_d\), and \
  C_2=\tfrac13\sum_d b_d L_d^2 K_d^{-1/3}>0 .
  \end{aligned} \tag{1}
 \]
-For \(B_r(X)/\sqrt T\) retain the separate error in \(T\). With \(r\to\infty\) the term of order \(r^{-j/3}\) is resolved for \(r\le X^{1/(10j+2)-\eta}\) with a fixed positive margin \(\eta\) and \(j=1,2\). Indeed, at \(r\le X^a\) it suffices to have \((1-2a)/30>ja/3\), then take \(\varepsilon\) small. This gives the respective thresholds \(1/12\) and \(1/22\), without an endpoint claim.
+For \(B_r(X)/\sqrt T\) retain the separate error in \(T\). With \(r\to\infty\) the term of order \(r^{-j/3}\) is resolved for \(r\le X^{3/(22j+6)-\eta}\) with a fixed positive margin \(\eta\) and \(j=1,2\). Indeed, at \(r\le X^a\) it suffices to have \((1-2a)/22>ja/3\), then take \(\varepsilon\) small. This gives the respective thresholds \(3/28\) and \(3/50\), without an endpoint claim.
 
 ## From ordinary square-full numbers to the weighted inverse
 
@@ -107,7 +107,7 @@ Sample a triple uniformly. Write \(p_X(z)=M_X(z)/A(X)\), \(J=\sqrt X\), \(h=\log
  \dfrac{s}{s-1}\log\log X+O_s(1),&s>1.
  \end{cases}
 \]
-The proof below also identifies the bounded terms. Use the [two-term total count](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#common-squares-and-the-gcd-distribution) \(A(X)/J=Ch+D+O(X^{-\nu})\) for any fixed \(0<\nu<1/32\). For any function \(f\) with \(f(0)=0\), summing increments gives
+The proof below also identifies the bounded terms. Use the [two-term total count](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#common-squares-and-the-gcd-distribution) \(A(X)/J=Ch+D+O(X^{-\nu})\) for any fixed \(0<\nu<1/24\). For any function \(f\) with \(f(0)=0\), summing increments gives
 \[
  \sum_z f(M_X(z))=\sum_{r\ge1}(f(r)-f(r-1))B_r(X).
 \]

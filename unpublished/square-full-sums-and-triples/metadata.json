@@ -4,23 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The primitive counts save 1/14 unconditionally up to the cube-factor cutoff X^(1/7). A large-cube tail gives full asymptotics and the joint gcd law. Product Vojta in dimension four gives savings 1/30 for the two primitive counts and 1/32 for the unrestricted count. All dimensions give the pointwise upper bound for Erdős problem 943.",
+  "summary": "The primitive counts save 1/14 unconditionally up to the cube-factor cutoff X^(1/7). A large-cube tail gives full asymptotics and the joint gcd law. Product Vojta in dimension four gives savings 1/22 for the two primitive counts and 1/24 for the unrestricted count. All dimensions give the pointwise upper bound for Erdős problem 943.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We count ordered positive square-full triples \\(a+b=c\\le X\\). Writing each entry as \\(x^2y^3\\) with \\(y\\) squarefree, we prove asymptotics with error \\(O_\\eps(X^{3/7+\\eps})\\) unconditionally for \\(\\max y\\le X^{1/7}\\) with primitive entries or primitive roots \\(x\\). We count parameters on lattices where the height form can be divided by the modulus. A power saving in the omitted primitive-root count gives the full asymptotics, including a two-term formula for the unrestricted count. The truncated Vojta conjecture on a product of four marked projective lines suffices for this tail. Assuming the product conjecture in all dimensions gives the subpower upper bound in Erd\\H{o}s problem~943 and its analogue for bounded differences.",
+  "abstract": "We count ordered positive square-full triples \\(a+b=c\\le X\\). Writing each entry as \\(x^2y^3\\) with \\(y\\) squarefree, we prove asymptotics with error \\(O_\\eps(X^{3/7+\\eps})\\) unconditionally for \\(\\max y\\le X^{1/7}\\) with primitive entries or primitive roots \\(x\\). We count parameters on lattices where the height form can be divided by the modulus. A power saving in the omitted primitive-root count gives the full asymptotics, including a two-term formula for the unrestricted count. The truncated Vojta conjecture on a product of four marked projective lines gives savings of \\(1/22\\) for the primitive counts and \\(1/24\\) for the unrestricted count. We choose between two divisors of the radical of a reduced triple according to its least square-full multiple. In dimension three we reduce the tail estimate to a restricted counting problem. Assuming the product conjecture in all dimensions gives the subpower upper bound in Erd\\H{o}s problem~943 and its analogue for bounded differences.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Theorem 1.3, the conic calculation, Lemmas 5.1 and 5.2 and identities (8) and (11) are unconditional. Appendix A proves the uniform diagonal-conic estimate by a divisor sum of lattices and reduction of the divided height. Theorem 1.2 requires the stated tail estimate. Theorem 5.4 deduces T(1/7,1/30) under V_4. Theorem 1.1 uses product Vojta.",
+    "scope": "Theorem 1.3, the conic calculation, Lemmas 5.1 and 5.2 and identities (8) and (11) are unconditional. Appendix A proves the uniform diagonal-conic estimate by a divisor sum of lattices and reduction of the divided height. Theorem 1.2 requires the stated tail estimate. Theorem 5.4 deduces T(1/7,1/22) under V_4. Theorem 1.1 uses product Vojta. Corollary 5.5 gives a reduction under V_3. The restricted count is open.",
     "limits": "The product inequality and tail are hypotheses. Reference [7] records a claimed proof only. Section 5.1 compares the published inversion on p. 209 of [3] and gives a separate proof of its Theorem 1.2. Section 7 uses finite counts and partial sums. Appendix B gives a rate for a fixed least product cutoff. The apparent second term omits an uncontrolled integral tail. There is no certified numerical evaluation of the full constants, independent specialist review, formal verification or nonvanishing assertion for D."
   },
   "next_steps": [
-    "Obtain independent specialist review, particularly of Section 4.2, equation (8), the four-dimensional tail, the joint law and Appendices A and B.",
+    "Obtain independent specialist review, particularly of Section 4.2, equation (8), both choices of divisor and the three-dimensional reduction, the joint law and Appendices A and B.",
     "Arrange a fully isolated PDF-only reading and author approval of the exact edition before submission."
   ]
 }

@@ -4168,7 +4168,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 228 unresolved; 65 resolved within their exact scope.
+**Computed obligations:** 229 unresolved; 65 resolved within their exact scope.
 
 **Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT, GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT, GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -6612,6 +6612,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 - **mathematical / proved (discharged):** Authored question: [For each fixed permutation of (4,4,M), M>4, can one save a fixed power below X^(1/M) in the number of distinct primitive quotients with wZ<=X?](arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) — GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING
+- **mathematical / open:** [Under V_3, can the restricted family E_eta(X) in Corollary 5.5 be bounded by O(X^(1/2-lambda)) for some 0<eta<1/200 and lambda>0? This would give power savings for the full triple counts.](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md) — GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT
 
 ## Formal verification
 
