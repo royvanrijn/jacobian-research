@@ -103,8 +103,15 @@ Hermite deficit by \(100/3\) times the perimeter excess plus
 \(400\) times the squared Euclidean mass error. [SPK1–SPK3](THREE_CELL_SLACK_PACKING.md)
 charge the two ends of each short path together, count centers
 on a larger disk and propagate a curved boundary along each axis.
+[GP1–GP3](THREE_CELL_GAUSSIAN_PATH_POTENTIAL.md) retain the
+angular moments and combine Gaussian windows on the same jump
+set. Under maximality and the two-step comparison alone this
+gives \(Z<21.8\) through \(h=.008\), and a separate rounding
+and flux argument gives \(Z\le1\) through \(\theta=10^{-6}\).
+With the derivative sign, the improved path estimate excludes
+arbitrary nonsimplex networks through \(\theta=1.75\cdot10^{-5}\).
 Every nonsimplex minimum-ratio witness therefore satisfies
-\(1.44\cdot10^{-5}<\theta<\arccos(.90264)\).
+\(1.75\cdot10^{-5}<\theta<\arccos(.90264)\).
 The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
@@ -299,13 +306,14 @@ and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
 [MR3–MR5](THREE_CELL_RATIO_REGRET.md),
 [NI3](THREE_CELL_NETWORK_INTERACTIONS.md),
 [DF3](THREE_CELL_DIRECTIONAL_FLUX.md),
-[CPV3](THREE_CELL_CENTROID_PENALTY.md) and
-[SPK3](THREE_CELL_SLACK_PACKING.md) give a single-band test.
-For \(0<t\le1.44\cdot10^{-5}\), a failure anywhere at angles \(0<u\le t\)
+[CPV3](THREE_CELL_CENTROID_PENALTY.md),
+[SPK3](THREE_CELL_SLACK_PACKING.md) and
+[GP3](THREE_CELL_GAUSSIAN_PATH_POTENTIAL.md) give a single-band test.
+For \(0<t\le1.75\cdot10^{-5}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 A value comparison on that single band would suffice for
 unrestricted uniqueness through angle \(t\). Such a comparison
-at \(t=1.44\cdot10^{-5}\) remains open.
+at \(t=1.75\cdot10^{-5}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
