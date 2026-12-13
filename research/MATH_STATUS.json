@@ -131185,6 +131185,7 @@
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
         "The standalone paper Pointwise bounds and asymptotics for square-full sums uses OpenAI’s Theorem A as a cited result. The ordered sum and bounded difference counts are O_epsilon(X^epsilon) uniformly for 1<=N<=2X, giving the upper bound in Erdős #943. The two primitive triple counts save 1/132 up to epsilon. The unrestricted count is (C/2)sqrt(X) log X + D sqrt(X) with saving 1/134 up to epsilon, and the normalized log gcd has a uniform limit. Nonvanishing of D is open.",
+        "For square-full triples the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Using the same truncated Vojta input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
       ],
       "gap_ids": [
@@ -398425,6 +398426,86 @@
         "external_review": false
       },
       {
+        "id": "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+        "title": "Least square-full representatives and multiplier constants",
+        "scope": "For reduced u/w in (0,1), d is the product of primes of valuation one in u(w-u)w. The least square-full representative has gcd d^2. The least counts at each squarefree product W and d|W have error O_epsilon(W^(15+epsilon) U^(1/4) log(2U)) for height U>=1. Their coefficients sum by d to b_d with all moments below 1/2 finite. Toggling cube factors gives C=sum_d b_d K_d and F(r)=sum_d b_d r/sqrt(m_(d,r))=C+O(r^(-1/3)) for the r-th multiplier square-full outside d.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+            "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+            "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-RATIOS-DISTINCT",
+        "title": "Distinct ratios, square gcds and mean multiplicity",
+        "scope": "For positive ordered square-full triples a+b=c<=X, the distinct a/c count is B sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) with B=sum q_y over squarefree y_1 y_2 y_3. The proportion of triples with square gcd tends to B/C and the mean multiplicity per represented ratio is (C/(2B)) log X+D/B+o(1). Uses the square-full estimates from product truncated Vojta.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+            "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+            "locator": "Least representatives"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-RATIOS-MULTIPLICITY",
+        "title": "Uniform multiplicity thresholds for square-full ratios",
+        "scope": "For positive ordered square-full triples a+b=c<=X let B_r count ratios a/c occurring at least r times. Uniformly for integers 1<=r<=sqrt(X) and T=X/r^2, B_r=sqrt(T)(F(r)+O_epsilon(T^(-1/132+epsilon))) with F(r)=C+O(r^(-1/3)). Thus B_r~C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Uses the summed absolute error from product truncated Vojta.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+            "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+            "locator": "Uniformity in the multiplicity threshold"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-RATIOS-SAMPLING",
+        "title": "Multiplicity laws under sampling of ratios and triples",
+        "scope": "Among distinct ratios of ordered positive square-full triples a+b=c<=X, the limiting fraction with at least r appearances is F(r)/(rB) for fixed r. The singleton limit lies strictly between 1-1/sqrt(2) and 1/2. Under uniform triple sampling twice the log multiplicity of a/c divided by log X converges in law to Uniform[0,1]. Uses the uniform threshold estimate from product truncated Vojta.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+            "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+            "locator": "Sampling ratios and sampling triples"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
         "id": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
         "title": "Alternating expansion by the product height inequality",
         "scope": "For fixed orders s_i>=4 with maximum M, the repair series has a height power tail for sigma>3/(4M). For J>=0 with 3J<M and J(J+1)<=2M the alternating expansion through X^(1/(M+J)) holds in l1 over primitive quotients, with error O_(s,J,epsilon)(X^(max(1/(M+J+1),3/(4M))+epsilon)). This gives two terms for every M, three for M>=7 and four for M>=10.",
@@ -631100,6 +631181,66 @@
         }
       },
       {
+        "id": "DERIVE-ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+        "premises": [
+          "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
+          "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+          "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+          "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-RATIOS-DISTINCT",
+        "premises": [
+          "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
+          "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-RATIOS-DISTINCT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+          "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+          "locator": "Least representatives"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-RATIOS-MULTIPLICITY",
+        "premises": [
+          "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+          "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-RATIOS-MULTIPLICITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+          "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+          "locator": "Uniformity in the multiplicity threshold"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-RATIOS-SAMPLING",
+        "premises": [
+          "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+          "ARITH-SQUAREFULL-RATIOS-MULTIPLICITY"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-RATIOS-SAMPLING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+          "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+          "locator": "Sampling ratios and sampling triples"
+        }
+      },
+      {
         "id": "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
         "premises": [
           "ARITH-POWERFUL-MS-SHARED-DIVISOR",
@@ -728110,6 +728251,14 @@
                 "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
                 "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC"
               ]
+            },
+            {
+              "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+              "locator": "Least representatives, comparison with (1)",
+              "role": "context",
+              "nodes": [
+                "ARITH-SQUAREFULL-RATIOS-DISTINCT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -772913,6 +773062,41 @@
             }
           ],
           "explanation": "Level-one local identities, exact main constant, near-square-root mixed estimates, hyperbolic truncation, bounds for the full pair and the remaining coupled product tail."
+        },
+        {
+          "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
+          "sha256": "9521e58e3e41dcff988644ebbb8489577d77de35adf2a7c7578938924ec6a9bb",
+          "claims": [
+            "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+            "ARITH-SQUAREFULL-RATIOS-DISTINCT",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLICITY",
+            "ARITH-SQUAREFULL-RATIOS-SAMPLING"
+          ],
+          "dependencies": [
+            "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
+            "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
+            "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
+            "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "proof",
+          "explanation": "Least square-full representatives, exact event inversion, multiplier bijection, uniform thresholds and both sampling laws."
+        },
+        {
+          "path": "arithmetic/verify_squarefull_ratios.py",
+          "sha256": "0a5c3357fdbeb45c016d3d6d6c678de230639ecb5f4fd51ecce1cf8241c09d5a",
+          "claims": [
+            "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
+            "ARITH-SQUAREFULL-RATIOS-DISTINCT",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLICITY",
+            "ARITH-SQUAREFULL-RATIOS-SAMPLING"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Direct ratio and multiplier checks through 10^6 and all exact gcd strata at height 30000 for squarefree pairwise coprime y_i<=19. Uses the primitive conic enumerator in verify_squarefull_triple_inversion.py."
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",

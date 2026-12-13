@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18153 claim/source nodes, 14807 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 736; proved: 17342.
+The graph contains 18157 claim/source nodes, 14811 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 736; proved: 17346.
 
 The complete endpoint inventory contains 795 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8686,6 +8686,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The standalone paper Pointwise bounds and asymptotics for square-full sums uses OpenAI’s Theorem A as a cited result. The ordered sum and bounded difference counts are O_epsilon(X^epsilon) uniformly for 1<=N<=2X, giving the upper bound in Erdős #943. The two primitive triple counts save 1/132 up to epsilon. The unrestricted count is (C/2)sqrt(X) log X + D sqrt(X) with saving 1/134 up to epsilon, and the normalized log gcd has a uniform limit. Nonvanishing of D is open.
 
+**Authored scope assessment:** For square-full triples the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Using the same truncated Vojta input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.
+
 **Authored scope assessment:** Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
@@ -11757,7 +11759,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5456 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5460 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
