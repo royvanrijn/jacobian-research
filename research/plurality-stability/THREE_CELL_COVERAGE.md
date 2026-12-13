@@ -78,9 +78,9 @@ For \(\theta=\arccos r\le .001\), that budget pays for a balanced
 rounding at distance at most \(36\theta\) with perimeter excess at
 most \(50\theta\). The original maximizer has linear regret at most
 \(421000\theta\). For \(\theta\le10^{-48}\) the existing common
-cuts therefore lie on a single component. The arguments below eliminate
-the cycles there and control the exterior and junction at
-\(\theta\le10^{-50}\).
+cuts therefore lie on a single component. The [axis separation argument](THREE_CELL_AXIS_SEPARATION.md)
+uses three pure directions to control the exterior and junction
+for \(\theta\le10^{-23}\).
 These are restrictions on a worst violation, with no change to the
 unrestricted intervals.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
@@ -166,8 +166,12 @@ widths \(h,\sqrt{8/5}\,h\) gives at most one adjusted tie
 inside. Omission of a label at each point of a compact annulus
 and on each specified disk in its outer shell gives exactly
 one regular junction on the plane and three proper arms.
-The simplex passes these tests. Deriving them for an arbitrary
-worst witness and controlling the displacement remain open.
+The simplex passes these tests. AS1 derives them for every
+worst witness at \(\theta\le10^{-23}\). Across the gap AS4–AS5 suffice
+if, in a single regular frame, the linear gap of the assigned
+label is at most \(8\cdot10^{-7}\) through radius .14 and
+.00005 from there through radius five. Proving this fixed-disk
+test for general worst witnesses remains open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
@@ -200,15 +204,19 @@ conditional on the minimum-ratio witness throughout.
 
 The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md)
 continues the arms to infinity and absorbs the common shift,
-including unbounded extra interfaces. With the
+including unbounded extra interfaces.
+[Axis separation AS1–AS5](THREE_CELL_AXIS_SEPARATION.md) extends
+the exclusion by cutting off the third label between pure rays
+and using signed crossings to handle the junction displacement.
+The argument needs no origin score estimate. Together with the
 [uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
-and [MS4](THREE_CELL_D900_STOPPING.md), any nonsimplex minimum
+and [MS4](THREE_CELL_D900_STOPPING.md), it shows that any nonsimplex minimum
 of the ratio witnessing a failure must occur in
-\(10^{-50}<\theta<\arccos(.90264)\). For \(0<t\le10^{-50}\),
+\(10^{-23}<\theta<\arccos(.90264)\). For \(0<t\le10^{-23}\),
 a failure anywhere at angles \(0<u\le t\) would force a **strict**
 value failure at some \(t<u\le2t\). A value comparison on that
 single band would suffice for unrestricted uniqueness through
-angle \(t\). Such a comparison at \(t=10^{-50}\) remains open.
+angle \(t\). Such a comparison at \(t=10^{-23}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
