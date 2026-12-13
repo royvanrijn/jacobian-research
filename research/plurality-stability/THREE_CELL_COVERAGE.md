@@ -173,6 +173,16 @@ label is at most \(8\cdot10^{-7}\) through radius .14 and
 .00005 from there through radius five. Proving this fixed-disk
 test for general worst witnesses remains open.
 
+[Finite arms FR1–FR3](THREE_CELL_FINITE_ARM_RIGIDITY.md)
+give an alternative without an initial alignment. At a nonsimplex
+minimum-ratio witness, every adjusted triple tie within .00002
+of the origin must reach another junction along an edge of
+length below 20. This allows other junctions anywhere else.
+Such a witness has Gaussian label distance above \(10^{-21}\)
+from every simplex and first Hermite weight below
+\(9/(8\pi)-10^{-45}\). These uniform bounds still leave
+the comparison for more distant candidates open.
+
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
@@ -519,11 +529,15 @@ partition. The integrated correction remains open.
    \(10^8 e\) before the derivative comparison. The
    [translation and surface estimates UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
    then give exact uniqueness on this whole interval.
-   For every \(.9\le r<1\), UA1 excludes a nonsimplex rightmost
-   failure with three simple proper arms of distinct tags at a
-   junction within \(2\cdot10^{-13}\) of the origin and only
-   additional binary components. Proving this geometry, or treating
-   more distant or multiple junctions, remains open in the middle interval.
+   At a rightmost failure in the gap the fixed-partition
+   derivative comparison applies without a two-step estimate.
+   [FR2](THREE_CELL_FINITE_ARM_RIGIDITY.md) rules out a genuine
+   junction within .00007 of zero isolated from other junctions
+   in the radius-21 disk. It also excludes a nonempty cluster
+   there within .00007 of zero of diameter at most
+   \(h/(1000\sqrt r)\), isolated in the same disk.
+   Establishing this geometry or excluding the other cases
+   remains open.
    The single-cell comparison drops
    the thinness requirement on one of the three arms. Under exact
    reflection, (RP8) propagates slope from a short intrinsic collar
