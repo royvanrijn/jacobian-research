@@ -200,8 +200,16 @@ the tie, or before the first further branching in this tree some
 piece with two incident bridges has distinct attachment points at
 internal distance below \(6h\). A two-edge lens responsible for
 this obstruction has perimeter below \(5h\) and needs exterior
-source of its interior label near both endpoints. These cases
-and the absence of a central tie remain open.
+source of its interior label near both endpoints.
+
+[Conditional perimeter LP1–LP2](THREE_CELL_LENS_PERIMETER.md)
+forces either a cycle through that tie or **at least two cycles**
+in the cut component. Before the first further branching, short
+two-edge lenses are allowed in the rigidity test if separated
+from other passages by at least \(5.5h\) of ordinary path.
+The final split may follow a lens immediately. The remaining
+obstructions are a cycle through the tie, closely spaced passages,
+more complicated short pieces or the absence of a central tie.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
