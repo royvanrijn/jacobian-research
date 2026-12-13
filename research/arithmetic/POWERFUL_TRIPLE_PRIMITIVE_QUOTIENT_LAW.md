@@ -66,14 +66,17 @@ uniformly for all sufficiently large \(X\) and \(Y\ge1\).
 ## The first correction and the four-full event
 
 With the [product height inequality](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#shared-divisors-and-the-threshold-at-three),
-the same argument gives a power tail and convergence at rate \(O(X^{-\kappa})\)
-for all fixed orders at least three. In that case use \(J=0\) and
-the smaller order-dependent saving of Theorem 6.4. At orders at least
-four use Theorem 6.3 with \(J=1\).
+the same argument gives a power tail for all fixed orders at least
+three. For minimum three use Theorem 6.4 with \(J=0\), replacing
+the error exponent before the epsilon allowance by
+\(\max\{1/(M+1),17/(18M)\}\). Total variation is then
+\(O_{\boldsymbol s,\varepsilon}(X^{-\min(1/(M(M+1)),1/(18M))+\varepsilon})\).
+Use \(J=1\) for \(M\ge18\) or, by Theorem 6.3, whenever the
+minimum order is at least four.
 
 Use also the [lower-order ranges](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#fourth-moments-and-lower-orders).
 For every admissible two-term expansion write \(\Delta=1/(M(M+1))\).
-[Corollary 7.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=11)
+[Corollary 7.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=13)
 gives
 \[
  \|\mathbb P_X-\mathbb P_\infty\|_{\rm TV}
@@ -82,7 +85,7 @@ gives
 The coefficient is strictly positive. Uniformly under omission of primes
 from the Euler products, \(|\mu_1(q)|/\mu_0(q)\gg_{M,\varepsilon}
 w^{\Delta-\varepsilon}\), so the two measures cannot be proportional.
-This includes all orders at least four, giving \(\Delta=1/42\) for
+This includes \((3,3,18)\) with \(\Delta=1/342\), and all orders at least four, giving \(\Delta=1/42\) for
 \((6,6,6)\) and \(\Delta=1/10100\) for \((6,6,100)\).
 
 For \((4,4,4)\), let \(E\) mean that the quotient after gcd division

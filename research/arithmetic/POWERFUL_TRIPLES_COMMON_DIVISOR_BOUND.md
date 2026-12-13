@@ -6,13 +6,17 @@ is at least \(s\).
 ## Shared divisors and the threshold at three
 
 For fixed orders \(s_i\ge3\) and maximum \(M\), the count with arbitrary
-common divisor satisfies
+common divisor has a signed expansion in absolute sum over primitive
+quotients through \(X^{1/(M+J)}\) whenever \(17J<M\) and \(J(J+1)\le2M\).
+The error exponent is \(\max\{1/(M+J+1),17/(18M)\}+\varepsilon\).
+In particular the leading coefficient is positive, and even with two
+orders three the second term is available for \(M\ge18\). For example
 \[
- A_{\boldsymbol s}(X)=C_0 X^{1/M}+O_{\boldsymbol s}(X^{1/M-\kappa}),
- \qquad C_0,\kappa>0 .
+ A_{(3,3,18)}(X)=c_0X^{1/18}-c_1X^{1/19}
+ +O_\varepsilon(X^{17/324+\varepsilon}),\qquad c_0,c_1>0 .
 \]
-This holds in absolute sum over primitive quotients, with positive
-weights and a power tail in primitive height. For **all** \(s_i\ge4\)
+The gap \(1/19-17/324=1/6156\) is strictly positive.
+For **all** \(s_i\ge4\)
 there are alternating terms through \(X^{1/(M+J)}\) if
 \(3J<M\) and \(J(J+1)\le2M\), with error exponent
 \(\max\{1/(M+J+1),3/(4M)\}+\varepsilon\).
@@ -20,7 +24,7 @@ This gives two terms at \((4,4,4)\), three at \((4,4,7)\) and
 fourteen at \((4,4,100)\). Keep the better error whenever the
 [one-dimensional argument](#fourth-moments-and-lower-orders) applies.
 The exact rate in the [quotient law](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md#the-first-correction-and-the-four-full-event)
-follows for all fixed orders at least four.
+follows when the minimum is at least four or when the minimum is three and \(M\ge18\).
 
 The essential additional input is [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2),
 with the end of the proof in §11. This is the written truncated
@@ -46,13 +50,29 @@ give the proofs. In the box notation below the steps are as follows.
   The repair series has a power tail for \(\sigma>3/(4M)\).
   The improved [coprime expansion](#counting-the-coprime-part-of-the-common-divisor)
   and absolute summation give the stated error.
-* At order three, \(d\ge y\) forces \(\lambda=1\) or \(4/3\) and two
-  entries equal to cubes times subpower factors. The first case
-  forces a third such entry and contradicts the [uniform plane curve
-  bound of Walsh, Theorem 1.2](sources/walsh-1308.0574v2.pdf#page=1).
-  In the second, a square modulus of size \(Y^{2/3+o(1)}\) spaces the
-  primitive ratios of the two cube roots, contradicting \(d=2/3\).
-  Compactness yields an order-dependent saving. At \((2,2,2)\)
+* At order three Theorem 6.4 proves \(d\le17y/18\). Otherwise
+  \(\lambda\ge3/2\) is ruled out by the moment bound and heights.
+  Below this split factor the entries on \(L\) as \(A_i z_i^3\)
+  with \(z_i\) their nondeficient radicals. For \(a=2/3-x\),
+  \(A_1A_2\le Y^{3a+o(1)}\). If the remaining entry is of size
+  \(W\), then \(|z_1-\gamma z_2|\ll Y^{1/3}W/Y\) for a fixed slope
+  after ordering. The cube congruence modulo \(q_h/S_h\) spaces
+  fractions within this strip and gives \(d\le3a+1/2\). Together
+  with the shared-divisor estimate this forces \(d\le1/3\).
+* Now \(y<6/17\). If both simple and exact-square radical masses on
+  \(h\) are small, the grid estimate on their combined product across
+  all three entries forces three cubes up to subpower factors.
+  [Walsh, Theorem 1.2](sources/walsh-1308.0574v2.pdf#page=1)
+  gives \(d\le2/9\). Large simple mass contradicts spacing.
+  In the remaining case \(q_h=Cz^2\), with exact-square mass \(E\ge d\).
+  The grid estimate bounds the number of coefficient triples by
+  \(Y^{\lambda-1+o(1)}\). In each residue modulo \(C\), rational
+  approximation covers the strip by \(Y^{E-1/6+o(1)}\) lines.
+  Apply [Castryck–Cluckers–Dittmann–Nguyen, Theorem 3](sources/castryck-cluckers-dittmann-nguyen-dimension-growth-2020.pdf#page=5)
+  to the integral affine cubics and the quadratic norm argument of
+  Theorem 6.4 when leading terms cancel. This gives
+  \(d\le7y/3-1/2<17y/18\), again impossible.
+* At \((2,2,2)\)
   primitive Pythagorean triangles and square multiples give
   \(\gg X^{1/2}\log X\), whereas each fixed quotient gives \(O_q(X^{1/2})\).
   Thus the threshold for this uniform assertion is sharp.
@@ -202,8 +222,9 @@ The [shared-divisor proof](#shared-divisors-and-the-threshold-at-three)
 allows \(b=4/3\) for every \(m\ge4\), including all permutations
 of \((4,4,M)\), \(M>4\). Thus \(Q_{\boldsymbol s}(X)\ll X^{3/(4M)+\varepsilon}\)
 and the mean multiplicity is \(\gg X^{1/(4M)-\varepsilon}\).
-For \(m=3\) the same argument with the exponent \(\sigma_0<1/M\)
-in the proof of Theorem 6.4 saves a positive power. The one-dimensional
+For \(m=3\), Theorem 6.4 gives
+\(Q_{\boldsymbol s}(X)\ll_{\boldsymbol s,\varepsilon}X^{17/(18M)+\varepsilon}\)
+and mean multiplicity \(\gg_{\boldsymbol s,\varepsilon}X^{1/(18M)-\varepsilon}\). The one-dimensional
 method alone still has the equality case described after Theorem 6.1.
 
 ## Theorem. The sharp exponent with arbitrary common divisor

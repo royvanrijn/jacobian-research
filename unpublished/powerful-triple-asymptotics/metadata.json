@@ -4,23 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "A positive main term from order three, alternating asymptotics from order four and the primitive quotient law for arbitrary common divisors.",
+  "summary": "Explicit power savings from order three, alternating terms including two at (3,3,18), and the primitive quotient law for arbitrary common divisors.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-11-25",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. For all fixed orders at least three we obtain a positive main term of order \\(X^{1/M}\\) with a power-saving error, where \\(M\\) is the largest order. From order four we obtain a negative second term of order \\(X^{1/(M+1)}\\) and an exact asymptotic for convergence of the primitive quotient law in total variation. A positive third term occurs for \\(M\\ge7\\) in this range. The expansions hold in absolute sum over primitive quotients. We use the truncated Vojta inequality on products of lines to bound families sharing a radical divisor. At order three the two limiting cases reduce to a diagonal cubic and a congruence modulo a square.",
+  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. For all fixed orders at least three we obtain a positive main term of order \\(X^{1/M}\\) with a power-saving error, where \\(M\\) is the largest order. A negative second term and an exact total-variation asymptotic for the primitive quotient law hold in this range if the minimum order is at least four or if \\(M\\ge18\\). For minimum order at least four a positive third term occurs for \\(M\\ge7\\). The expansions hold in absolute sum over primitive quotients. We use the truncated Vojta inequality on products of lines to bound families sharing a radical divisor. At order three we combine congruences between cube roots with uniform counts on projective and affine curves.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Written proofs from the truncated Vojta inequality on products and Walsh’s plane curve bound. Separate one-dimensional results use the logarithmic radical bound. Section 8 compares BBLT Theorem 1.2.",
-    "limits": "The local EffectiveABC replay covers only the one-dimensional input. No local verification of the full Vojta theorem, formalization of the deductions, independent PDF-only review or specialist review."
+    "scope": "Written proofs from the truncated Vojta inequality on products, Walsh’s projective curve bound and the uniform affine curve bound of Castryck, Cluckers, Dittmann and Nguyen. Older one-dimensional arguments use abc. Internal PDF-only readings are recorded separately.",
+    "limits": "The local EffectiveABC replay covers only the one-dimensional input. No full Vojta replay, formalization of the deductions or independent specialist review."
   },
   "next_steps": [
-    "Obtain an isolated reading of the PDF and independent mathematical review, especially of the product height normalization, limiting boxes, cubic cases and cancellation in Lemma 4.1.",
+    "Obtain specialist review of Lemma 6.2 and Theorem 6.4, especially the varying-square slices, the uniformity of the curve estimates and the endpoint comparisons.",
     "Review the exact edition with the author before any submission."
   ]
 }

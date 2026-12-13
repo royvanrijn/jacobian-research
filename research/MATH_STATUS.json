@@ -94379,7 +94379,7 @@
           "id": "ARITH-POWERFUL-QUOTIENT-EXACT-TV-RATE",
           "title": "Exact convergence rate of the primitive quotient law",
           "state": "proved",
-          "scope": "For every fixed triple of orders at least four the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction.",
+          "scope": "For fixed orders with minimum at least four or minimum three and maximum M>=18 the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction.",
           "canonical_source": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
           "checker": null,
           "artifact_hash": null,
@@ -94391,13 +94391,13 @@
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using the product form of truncated Vojta. The local EffectiveABC replay covers only the separate one-dimensional input. No independent review or formalization of this deduction.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For every fixed triple of orders at least four the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction."
+          "graph_scope_note": "For fixed orders with minimum at least four or minimum three and maximum M>=18 the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction."
         },
         {
           "id": "ARITH-POWERFUL-DISTINCT-QUOTIENT-COUNT",
           "title": "How many distinct primitive quotients occur",
           "state": "proved",
-          "scope": "The number of distinct quotients represented by X is O_(s,epsilon)(X^(3/(4M)+epsilon)) for fixed minimum order at least four, and O_s(X^(1/M-eta)) for some eta>0 at minimum three. Better one-dimensional bounds still apply when available.",
+          "scope": "The number of distinct quotients represented by X is O_(s,epsilon)(X^(3/(4M)+epsilon)) for fixed minimum order at least four, and O_(s,epsilon)(X^(17/(18M)+epsilon)) at minimum three. Better one-dimensional bounds still apply when available.",
           "canonical_source": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
           "checker": null,
           "artifact_hash": null,
@@ -94409,7 +94409,7 @@
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using the product form of truncated Vojta. The local EffectiveABC replay covers only the separate one-dimensional input. No independent review or formalization of this deduction.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "The number of distinct quotients represented by X is O_(s,epsilon)(X^(3/(4M)+epsilon)) for fixed minimum order at least four, and O_s(X^(1/M-eta)) for some eta>0 at minimum three. Better one-dimensional bounds still apply when available."
+          "graph_scope_note": "The number of distinct quotients represented by X is O_(s,epsilon)(X^(3/(4M)+epsilon)) for fixed minimum order at least four, and O_(s,epsilon)(X^(17/(18M)+epsilon)) at minimum three. Better one-dimensional bounds still apply when available."
         },
         {
           "id": "ARITH-ABC-SHARED-DIVISOR-HALF-BUDGET",
@@ -94449,9 +94449,9 @@
         },
         {
           "id": "ARITH-POWERFUL-TRIPLES-FROM-THREE",
-          "title": "A power-saving main term from order three",
+          "title": "Explicit power savings from order three and two terms for M>=18",
           "state": "proved",
-          "scope": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the positive main term C_0 X^(1/M) has error O_s(X^(1/M-kappa)) in absolute sum over primitive quotients for some kappa>0. The primitive quotient law converges in total variation at rate O_s(X^(-kappa)) with uniform power tails in primitive height. The repair series has a power tail at some sigma_0<1/M.",
+          "scope": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the repair series has a power tail for sigma>17/(18M). For J>=0 with 17J<M and J(J+1)<=2M the alternating expansion through X^(1/(M+J)) has error O_(s,J,epsilon)(X^(max(1/(M+J+1),17/(18M))+epsilon)) in absolute sum over primitive quotients. The main term is positive and there is a negative second term for M>=18. Total variation is O_(s,epsilon)(X^(-min(1/(M(M+1)),1/(18M))+epsilon)) with uniform power tails in primitive height.",
           "canonical_source": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
           "checker": null,
           "artifact_hash": null,
@@ -94463,7 +94463,7 @@
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using the product form of truncated Vojta. The local EffectiveABC replay covers only the separate one-dimensional input. No independent review or formalization of this deduction.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the positive main term C_0 X^(1/M) has error O_s(X^(1/M-kappa)) in absolute sum over primitive quotients for some kappa>0. The primitive quotient law converges in total variation at rate O_s(X^(-kappa)) with uniform power tails in primitive height. The repair series has a power tail at some sigma_0<1/M."
+          "graph_scope_note": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the repair series has a power tail for sigma>17/(18M). For J>=0 with 17J<M and J(J+1)<=2M the alternating expansion through X^(1/(M+J)) has error O_(s,J,epsilon)(X^(max(1/(M+J+1),17/(18M))+epsilon)) in absolute sum over primitive quotients. The main term is positive and there is a negative second term for M>=18. Total variation is O_(s,epsilon)(X^(-min(1/(M(M+1)),1/(18M))+epsilon)) with uniform power tails in primitive height."
         },
         {
           "id": "ARITH-POWERFUL-TRIPLES-SQUARE-MASS-ESCAPE",
@@ -131189,7 +131189,7 @@
         "Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.",
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
-        "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three, with Walsh at the cubic boundary. From order four there are two terms and an exact total variation rate, including two orders four and one larger order. The primitive four-full existence question remains open.",
+        "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
       ],
       "gap_ids": [
@@ -298454,7 +298454,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "Lemma. Keeping the deficient primes after division"
           }
         ]
@@ -299488,12 +299488,12 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "Counting the coprime part of the common divisor"
           },
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "lem:single"
           }
         ]
@@ -299528,7 +299528,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "Asymptotic expansion for comparable orders"
           }
         ],
@@ -299559,7 +299559,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-            "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+            "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
             "locator": "Summation in total variation"
           }
         ],
@@ -299590,7 +299590,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-            "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+            "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
             "locator": "Uniform tail in the primitive height"
           }
         ],
@@ -299980,7 +299980,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -299998,7 +299998,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -300016,7 +300016,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "A quotient bound in the weighted height sector"
           }
         ]
@@ -323194,7 +323194,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "A reverse transfer by repairing only the target, equation (MRG)"
           }
         ],
@@ -323246,7 +323246,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "thm:main"
           }
         ]
@@ -323263,7 +323263,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "cor:law"
           }
         ]
@@ -323280,7 +323280,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "Section 5, final paragraph"
           }
         ]
@@ -323297,7 +323297,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "prop:cost"
           }
         ]
@@ -397599,7 +397599,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "thm:four"
           }
         ]
@@ -397607,7 +397607,7 @@
       {
         "id": "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
         "title": "Nonvanishing of the normalized first correction",
-        "scope": "For every fixed triple of orders at least four the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction.",
+        "scope": "For fixed orders with minimum at least four or minimum three and maximum M>=18 the total variation distance to the primitive quotient law is asymptotic to K X^(-1/(M(M+1))) with K strictly positive, half the l1 norm of the normalized first correction.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -397616,7 +397616,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "cor:sharp"
           }
         ]
@@ -397636,7 +397636,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
             "locator": "Distinct quotients and the mixed case"
           }
         ],
@@ -398079,7 +398079,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "lem:grid"
           }
         ]
@@ -398096,15 +398096,15 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "thm:product"
           }
         ]
       },
       {
         "id": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
-        "title": "A positive main term at the cubic boundary",
-        "scope": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the positive main term C_0 X^(1/M) has error O_s(X^(1/M-kappa)) in absolute sum over primitive quotients for some kappa>0. The primitive quotient law converges in total variation at rate O_s(X^(-kappa)) with uniform power tails in primitive height. The repair series has a power tail at some sigma_0<1/M.",
+        "title": "An explicit repair bound at minimum order three",
+        "scope": "For fixed orders s_i>=3 with maximum M and arbitrary common divisor, the repair series has a power tail for sigma>17/(18M). For J>=0 with 17J<M and J(J+1)<=2M the alternating expansion through X^(1/(M+J)) has error O_(s,J,epsilon)(X^(max(1/(M+J+1),17/(18M))+epsilon)) in absolute sum over primitive quotients. The main term is positive and there is a negative second term for M>=18. Total variation is O_(s,epsilon)(X^(-min(1/(M(M+1)),1/(18M))+epsilon)) with uniform power tails in primitive height.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398113,7 +398113,7 @@
         "sources": [
           {
             "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-            "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+            "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
             "locator": "thm:cubic"
           }
         ]
@@ -504484,7 +504484,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Excluding the remaining limiting profile; explicit equal-summand family"
         },
         "dependency_coverage": "partial"
@@ -505143,7 +505143,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Uniform bound for primitive quotients"
         },
         "dependency_coverage": "partial"
@@ -505158,7 +505158,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -505267,7 +505267,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -505283,7 +505283,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+          "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
           "locator": "Summation in total variation"
         },
         "dependency_coverage": "partial"
@@ -505299,7 +505299,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+          "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
           "locator": "Uniform tail in the primitive height"
         },
         "dependency_coverage": "partial"
@@ -505655,7 +505655,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An arbitrary-order upper bound with common divisors, (GU1) and (GU3)"
         },
         "dependency_coverage": "partial"
@@ -505672,7 +505672,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -505687,7 +505687,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -505705,7 +505705,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A quotient bound in the weighted height sector"
         },
         "dependency_coverage": "partial"
@@ -505721,7 +505721,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An asymptotic with a weighted primitive height constraint"
         },
         "dependency_coverage": "partial"
@@ -505737,7 +505737,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A fixed-target estimate with a repaired target"
         },
         "dependency_coverage": "partial"
@@ -505752,7 +505752,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An explicit pointwise saving for arbitrary full orders"
         },
         "dependency_coverage": "partial"
@@ -507364,7 +507364,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A joint bound for height and valuation deficiency"
         },
         "dependency_coverage": "partial"
@@ -507379,7 +507379,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A global bound with a tail for the mandatory multiplier"
         },
         "dependency_coverage": "partial"
@@ -507395,7 +507395,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Asymptotic terms in the same sector"
         },
         "dependency_coverage": "partial"
@@ -507411,7 +507411,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Separate tails for the prescribed letters"
         },
         "dependency_coverage": "partial"
@@ -507446,7 +507446,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "One prescribed fullness order and captured scaled degrees"
         },
         "dependency_coverage": "partial"
@@ -508944,7 +508944,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Fixed targets, short summands and large common divisors"
         },
         "dependency_coverage": "partial"
@@ -508961,7 +508961,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An aggregate count under an original-target radical cap"
         },
         "dependency_coverage": "partial"
@@ -508978,7 +508978,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A quarter coefficient at very small target radical"
         },
         "dependency_coverage": "partial"
@@ -508995,7 +508995,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Fixed targets with a short-summand cap and gcd cutoff"
         },
         "dependency_coverage": "partial"
@@ -509011,7 +509011,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Aggregate counterpart at very small original target radical"
         },
         "dependency_coverage": "partial"
@@ -512603,7 +512603,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "The primitive quotient with a fractional repair cost"
         },
         "dependency_coverage": "partial"
@@ -512620,7 +512620,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Fixed-target count with arbitrary common divisor"
         },
         "dependency_coverage": "partial"
@@ -512638,7 +512638,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Aggregate count with both original radical caps"
         },
         "dependency_coverage": "partial"
@@ -513017,7 +513017,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "An exact-power summand at a full fixed target"
         },
         "dependency_coverage": "partial"
@@ -513033,7 +513033,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Full fixed targets with an approximate valuation basis"
         },
         "dependency_coverage": "partial"
@@ -513049,7 +513049,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Scalar asymptotics in the one-full primitive quotient sector"
         },
         "dependency_coverage": "partial"
@@ -518311,7 +518311,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "The exponent of the minimally repaired primitive count"
         },
         "dependency_coverage": "partial"
@@ -518326,7 +518326,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A reverse transfer by repairing only the target"
         },
         "dependency_coverage": "partial"
@@ -548205,7 +548205,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "thm:main"
         },
         "dependency_coverage": "complete"
@@ -548220,7 +548220,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "cor:law"
         },
         "dependency_coverage": "complete"
@@ -548234,7 +548234,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "Section 5, final paragraph"
         },
         "dependency_coverage": "complete"
@@ -548249,7 +548249,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "prop:cost"
         },
         "dependency_coverage": "complete"
@@ -629183,7 +629183,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -629198,7 +629198,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -629212,7 +629212,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -629230,7 +629230,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "thm:four"
         },
         "dependency_coverage": "complete"
@@ -629241,13 +629241,14 @@
           "ARITH-POWERFUL-MS-ORDER-FOUR",
           "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
           "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
-          "ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
+          "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
+          "ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
         ],
         "conclusion": "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE",
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "cor:sharp"
         },
         "dependency_coverage": "complete"
@@ -629261,7 +629262,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Fourth moments and lower orders"
         },
         "dependency_coverage": "complete"
@@ -629279,7 +629280,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Distinct quotients and the mixed case"
         },
         "dependency_coverage": "complete"
@@ -629293,7 +629294,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+          "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
           "locator": "The first correction and the four-full event"
         },
         "dependency_coverage": "complete"
@@ -629309,7 +629310,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+          "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
           "locator": "The first correction and the four-full event"
         },
         "dependency_coverage": "complete"
@@ -629337,7 +629338,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "A reverse transfer by repairing only the target, equation (MRG)"
         },
         "dependency_coverage": "complete"
@@ -629562,7 +629563,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "lem:grid"
         },
         "dependency_coverage": "complete"
@@ -629581,7 +629582,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "thm:product"
         },
         "dependency_coverage": "complete"
@@ -629595,13 +629596,14 @@
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
           "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
           "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
-          "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
+          "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+          "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
         ],
         "conclusion": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
         "status": "proved",
         "proof": {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "locator": "thm:cubic"
         },
         "dependency_coverage": "complete"
@@ -629616,7 +629618,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -629630,7 +629632,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -629644,7 +629646,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -629659,7 +629661,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -629673,7 +629675,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "locator": "Distinct quotients and the mixed case"
         },
         "dependency_coverage": "complete"
@@ -682740,6 +682742,24 @@
               "nodes": [
                 "EXT-CCDN-UNIFORM-FINITE-PROJECTION",
                 "ARITH-ABC-BOUNDED-ROOTS-WIDE-COFACTOR-MODULUS"
+              ]
+            },
+            {
+              "path": "../unpublished/powerful-triple-asymptotics/main.tex",
+              "locator": "bibitem CCDN",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS-364-CCDN-CURVE-COUNTS",
+                "ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
+              ]
+            },
+            {
+              "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+              "locator": "Shared divisors and the threshold at three",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS-364-CCDN-CURVE-COUNTS",
+                "ARITH-POWERFUL-TRIPLES-FROM-THREE"
               ]
             }
           ],
@@ -744248,7 +744268,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/README.md",
-          "sha256": "5036f29565d8944880e606e2a7139f1f5c4561c5229595e39e4a90c0c759d1eb",
+          "sha256": "2d5d547d39c68e1f6bef1ab7f68e03275e2c451fc87397315c5abbedfbb418f7",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -744258,7 +744278,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "sha256": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+          "sha256": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
           "claims": [
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
@@ -744276,14 +744296,15 @@
             "EXT-ABC-BBLT-LAMBDA-COUNT",
             "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
             "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES",
-            "EXT-WALSH-COEFFICIENT-SENSITIVE-PLANE-CURVES"
+            "EXT-WALSH-COEFFICIENT-SENSITIVE-PLANE-CURVES",
+            "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
           ],
           "gaps": [],
           "statements": [
             {
               "locator": "thm:main",
               "kind": "theorem",
-              "line": 106,
+              "line": 118,
               "title": "thm:main",
               "nodes": [
                 "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION"
@@ -744293,7 +744314,7 @@
             {
               "locator": "cor:law",
               "kind": "corollary",
-              "line": 140,
+              "line": 152,
               "title": "cor:law",
               "nodes": [
                 "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW"
@@ -744303,7 +744324,7 @@
             {
               "locator": "prop:cost",
               "kind": "proposition",
-              "line": 201,
+              "line": 213,
               "title": "prop:cost",
               "nodes": [
                 "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM"
@@ -744313,7 +744334,7 @@
             {
               "locator": "lem:single",
               "kind": "lemma",
-              "line": 331,
+              "line": 343,
               "title": "lem:single",
               "nodes": [
                 "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
@@ -744323,7 +744344,7 @@
             {
               "locator": "thm:four",
               "kind": "theorem",
-              "line": 499,
+              "line": 511,
               "title": "thm:four",
               "nodes": [
                 "ARITH-POWERFUL-MS-ORDER-FOUR"
@@ -744333,7 +744354,7 @@
             {
               "locator": "lem:grid",
               "kind": "lemma",
-              "line": 653,
+              "line": 665,
               "title": "lem:grid",
               "nodes": [
                 "ARITH-POWERFUL-MS-SHARED-DIVISOR"
@@ -744343,7 +744364,7 @@
             {
               "locator": "thm:product",
               "kind": "theorem",
-              "line": 710,
+              "line": 730,
               "title": "thm:product",
               "nodes": [
                 "ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
@@ -744353,7 +744374,7 @@
             {
               "locator": "thm:cubic",
               "kind": "theorem",
-              "line": 784,
+              "line": 804,
               "title": "thm:cubic",
               "nodes": [
                 "ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
@@ -744363,7 +744384,7 @@
             {
               "locator": "cor:sharp",
               "kind": "corollary",
-              "line": 898,
+              "line": 1027,
               "title": "cor:sharp",
               "nodes": [
                 "ARITH-POWERFUL-MS-SHARP-QUOTIENT-RATE"
@@ -744372,11 +744393,11 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Theorems 1.1 and 6.1 retain the logarithmic abc argument. Lemma 6.2 and Theorems 6.3–6.4 use truncated Vojta on products, with Walsh at the cubic boundary. Section 7 normalizes the second term."
+          "explanation": "Theorems 1.1 and 6.1 retain the logarithmic abc argument. Lemma 6.2 and Theorems 6.3–6.4 use truncated Vojta on products, with Walsh and Castryck–Cluckers–Dittmann–Nguyen at the cubic boundary. Section 7 normalizes the second term."
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/metadata.json",
-          "sha256": "62525f83cf95ba347bc88782f41c89f5104f712e25f1cbc3e79a195313292bba",
+          "sha256": "f715590f74155d4aa8824030c5644acc66470f4f8dfc3821ea5113c46a66cf0b",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -744386,7 +744407,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/paper.pdf",
-          "sha256": "78cf677c783bc8c9f311c55118f3aafe3499e24c3284b09cb9cd1d3d6c49cafe",
+          "sha256": "4643b1ee07e576e45e9ac669ffee4155e0626e3247b6f41a8d0ff506924fe89f",
           "claims": [
             "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
             "ARITH-POWERFUL-MS-ORDER-SIX-QUOTIENT-LAW",
@@ -744407,7 +744428,7 @@
         },
         {
           "path": "../unpublished/powerful-triple-asymptotics/verification.json",
-          "sha256": "cf0f1f8f09f52ea6d7fb47cbf7aa930d9afc91cf6299bd612c29c763507cddcd",
+          "sha256": "71d3b182fec0c3d998d4b3e0f710bbf0c6cdf203dbdde167684dea49953f9722",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -765688,7 +765709,7 @@
         },
         {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "b11f1ea17d86a6004e8e889c74fdc297d3661bd236c00c0a1112262ac990e558",
+          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
           "role": "proof",
           "explanation": "Shared-divisor bound, repair margins through order three, square-order obstruction and separate one-dimensional estimates.",
           "claims": [
@@ -765789,7 +765810,8 @@
             "GAP-ARITH-ABC-CONJECTURE",
             "ARITH-POWERFUL-MS-SHARED-DIVISOR",
             "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
-            "ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
+            "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
+            "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
           ],
           "gaps": [
             "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
@@ -765848,7 +765870,7 @@
         },
         {
           "path": "arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md",
-          "sha256": "56499b14a093c6086c095acc4579d5967dd9e03cc8128d17e47806bc95d64599",
+          "sha256": "4bb291bd704f5267d881fb13777944bbb1641b9084fdb85ed5d42c0415b053e9",
           "role": "proof",
           "claims": [
             "ARITH-POWERFUL-PRIMITIVE-QUOTIENT-LIMIT-LAW",
@@ -1028858,13 +1028880,41 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:cubic; reference thm:product at line 796",
+          "locator": "proof of thm:cubic; reference lem:single at line 1000",
+          "conclusion": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
+          "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "dependency": "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
+          "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "reference": "lem:single",
+          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:819",
+          "routes": [
+            "DERIVE-ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "locator": "proof of thm:cubic; reference prop:cost at line 998",
+          "conclusion": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
+          "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
+          "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "reference": "prop:cost",
+          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:819",
+          "routes": [
+            "DERIVE-ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
+          "locator": "proof of thm:cubic; reference thm:product at line 826",
           "conclusion": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "thm:product",
-          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:795",
+          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:819",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
           ]
@@ -1028872,13 +1028922,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:cubic; reference lem:grid at line 809",
+          "locator": "proof of thm:cubic; reference lem:grid at line 840",
           "conclusion": "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-SHARED-DIVISOR",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:795",
+          "proof_locator": "proof of thm:cubic beginning at ../unpublished/powerful-triple-asymptotics/main.tex:819",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-CUBIC-BOUNDARY"
           ]
@@ -1028886,13 +1028936,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:four; reference lem:single at line 623",
+          "locator": "proof of thm:four; reference lem:single at line 635",
           "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "lem:single",
-          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:532",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:544",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
           ]
@@ -1028900,13 +1028950,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:four; reference prop:cost at line 533",
+          "locator": "proof of thm:four; reference prop:cost at line 545",
           "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "prop:cost",
-          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:532",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:544",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
           ]
@@ -1028914,13 +1028964,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:four; reference prop:cost at line 616",
+          "locator": "proof of thm:four; reference prop:cost at line 628",
           "conclusion": "ARITH-POWERFUL-MS-ORDER-FOUR",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "prop:cost",
-          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:532",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/powerful-triple-asymptotics/main.tex:544",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR"
           ]
@@ -1028928,13 +1028978,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:product; reference lem:single at line 778",
+          "locator": "proof of thm:product; reference lem:single at line 798",
           "conclusion": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "lem:single",
-          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:726",
+          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:746",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
           ]
@@ -1028942,13 +1028992,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:product; reference prop:cost at line 775",
+          "locator": "proof of thm:product; reference prop:cost at line 795",
           "conclusion": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "prop:cost",
-          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:726",
+          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:746",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
           ]
@@ -1028956,13 +1029006,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:product; reference thm:four at line 727",
+          "locator": "proof of thm:product; reference thm:four at line 747",
           "conclusion": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-ORDER-FOUR",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "thm:four",
-          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:726",
+          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:746",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
           ]
@@ -1028970,13 +1029020,13 @@
         {
           "entrypoint": "../unpublished/powerful-triple-asymptotics/main.tex",
           "source_path": "../unpublished/powerful-triple-asymptotics/main.tex",
-          "locator": "proof of thm:product; reference lem:grid at line 739",
+          "locator": "proof of thm:product; reference lem:grid at line 759",
           "conclusion": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
           "conclusion_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "dependency": "ARITH-POWERFUL-MS-SHARED-DIVISOR",
           "dependency_path": "../unpublished/powerful-triple-asymptotics/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:726",
+          "proof_locator": "proof of thm:product beginning at ../unpublished/powerful-triple-asymptotics/main.tex:746",
           "routes": [
             "DERIVE-ARITH-POWERFUL-MS-PRODUCT-EXPANSION"
           ]

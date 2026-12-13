@@ -25,14 +25,15 @@
 We count ordered positive triples \(a+b=c\le X\) with prescribed fullness
 orders and arbitrary common divisor. For all fixed orders at least three
 we obtain a positive main term of order \(X^{1/M}\) with a power-saving
-error, where \(M\) is the largest order. From order four we obtain a
-negative second term of order \(X^{1/(M+1)}\) and an exact asymptotic
-for convergence of the primitive quotient law in total variation.
-A positive third term occurs for \(M\ge7\) in this range. The expansions
-hold in absolute sum over primitive quotients. We use the truncated
-Vojta inequality on products of lines to bound families sharing a
-radical divisor. At order three the two limiting cases reduce to a
-diagonal cubic and a congruence modulo a square.
+error, where \(M\) is the largest order. A negative second term and
+an exact total-variation asymptotic for the primitive quotient law
+hold in this range if the minimum order is at least four or if \(M\ge18\).
+For minimum order at least four a positive third term occurs for
+\(M\ge7\). The expansions hold in absolute sum over primitive
+quotients. We use the truncated Vojta inequality on products of
+lines to bound families sharing a radical divisor. At order three
+we combine congruences between cube roots with uniform counts on
+projective and affine curves.
 \end{abstract}
 \maketitle
 
@@ -61,7 +62,7 @@ asymptotic terms. The cost of the first part can be used to show that
 the resulting series over all primitive quotients converges.
 
 Browning and Verzobio \cite[Theorem~1.1]{BV} count primitive triples of
-fixed nearby orders. For \(s_i=k\) their upper-bound exponent is
+fixed offsets from a sufficiently large minimum order. For \(s_i=k\) their upper-bound exponent is
 \(2/k-1/k^2+O(k^{-5/2})\), apart from the arbitrary exponent allowance.
 Their theorem fixes the common divisor to one. A primitive quotient in the
 present count can have a prime of any positive valuation in its entries.
@@ -90,9 +91,20 @@ geometric exceptional set. Theorem~\ref{thm:cubic} gives a positive
 main term with a power saving for every \(m\ge3\).
 For \(m\ge4\), Theorem~\ref{thm:product} gives alternating terms
 through \(X^{1/(M+J)}\) for \(3J<M\) and \(J(J+1)\le2M\).
+The table lists sufficient ranges, with \(J=1\) denoting two terms.
+\[
+\begin{array}{lll}
+\text{Height input}&\text{Orders}&\text{Conclusion}\\ \hline
+ abc & m\ge6 & J=1\ \text{by Theorem~\ref{thm:four}}\\
+ \text{Product inequality}&m\ge4 & 3J<M,\ J(J+1)\le2M\\
+ \text{Product inequality}&m\ge3 & 17J<M,\ J(J+1)\le2M
+\end{array}
+\]
 For instance, with positive constants depending on the orders,
 \[
 \begin{aligned}
+ A_{(3,3,18)}(X)&=b_0 X^{1/18}-b_1 X^{1/19}
+                +O_\eps(X^{17/324+\eps}),\\
  A_{(4,4,4)}(X)&=c_0 X^{1/4}-c_1 X^{1/5}
                 +O_\eps(X^{3/16+\eps}),\\
  A_{(4,4,7)}(X)&=c'_0 X^{1/7}-c'_1 X^{1/8}+c'_2 X^{1/9}
@@ -220,7 +232,7 @@ logarithms of all these quantities and the box count have limits. The
 limits are unchanged by any choice of representatives inside the boxes.
 Denote by
 \[
- \lambda,\quad t,\quad s,\quad y,\quad d
+ \lambda,\quad t,\quad \xi,\quad y,\quad d
 \]
 the limiting logarithms of \(P\), \(\prod_{i\in L}R_i\),
 \(\prod_i S_i\), \((wZ)^{1/M}\), and the number of quotients in the box,
@@ -231,7 +243,7 @@ respectively. By \eqref{eq:abc}, \(1\le\lambda\le3\).
 We claim that
 \begin{equation}\label{eq:d}
  d\le t,\qquad d\le 2\lambda/3,\qquad
- d\le\max\{\lambda-s,\lambda-1\}.
+ d\le\max\{\lambda-\xi,\lambda-1\}.
 \end{equation}
 For a fixed radical \(R\le 2Y\), there are \(Y^{o(1)}\) possibilities
 for a positive integer at most \(2Y\) with that radical. Indeed for any
@@ -244,7 +256,7 @@ gives the first two bounds, as in \cite[Proposition~1.1]{BBLT}.
 For the third bound we give the valuation-one case of the geometry
 argument in \cite[Proposition~4.1]{BBLT}. Fix \(n_i=q_i/S_i\). Their
 radicals are \(R_i/S_i\), so there are at most
-\(Y^{\lambda-s+o(1)}\) choices in total. The \(n_i\) are pairwise coprime.
+\(Y^{\lambda-\xi+o(1)}\) choices in total. The \(n_i\) are pairwise coprime.
 Write \(S_i\in[U_i,2U_i)\). The distinct solutions to
 \(n_1 S_1+n_2 S_2=n_3 S_3\) have distinct slopes \(S_2/S_1\) by
 coprimality. For two such solutions the nonzero determinant
@@ -256,8 +268,8 @@ in an interval of length at most \(2U_2/U_1\). This gives
 
 \smallskip
 \noindent\emph{Lower bounds on the common divisor.}
-Write \(s_L,s_h'\) for the limiting logarithms of
-\(\prod_{i\in L} S_i\) and \(S_h\), so that \(s_L+s_h'=s\).
+Write \(\xi_L,\xi_h\) for the limiting logarithms of
+\(\prod_{i\in L} S_i\) and \(S_h\), so that \(\xi_L+\xi_h=\xi\).
 For \(i\in L\), let \(D_i\) be the product of primes deficient in
 \(q_i\). Each costs \(M\) in the exponent of \(Z\), since it misses
 \(q_h\). Furthermore
@@ -267,13 +279,13 @@ For \(i\in L\), let \(D_i\) be the product of primes deficient in
 This follows prime by prime, with \(1+4+1=6\) for valuation one,
 \(e+4\ge6\) for deficient valuations \(e\ge2\), and \(e\ge6\)
 otherwise. Thus these two entries contribute at least
-\((6t-2-s_L)/4\) to the limiting logarithm of \(Z^{1/M}\).
+\((6t-2-\xi_L)/4\) to the limiting logarithm of \(Z^{1/M}\).
 
 Let \(Z_h\) be the part of \(Z\) on primes of \(q_h\). Since
 \(K_p\ge M-v_p(q_h)\), we have \(wZ_h\ge q_h Z_h\ge R_h^M\).
 Adding the contributions gives
 \begin{equation}\label{eq:y}
- y\ge \lambda+\tfrac12 t-\tfrac12-\tfrac14 s.
+ y\ge \lambda+\tfrac12 t-\tfrac12-\tfrac14 \xi.
 \end{equation}
 For \(M=6,7\) we also have
 \[
@@ -283,9 +295,9 @@ For valuation one the exponent on the right is at least \(5M+1+M\).
 For \(2\le e<M\), it is at least \(6e+30\ge6M\), since \(K_p\ge6\).
 For \(e\ge M\) it is \(6e\). Hence the contribution from
 \((w Z_h)^{1/M}\) is at least
-\(6(\lambda-t)/5-1/(5M)-s_h'/5\). This gives
+\(6(\lambda-t)/5-1/(5M)-\xi_h/5\). This gives
 \begin{equation}\label{eq:small}
- y\ge \tfrac65\lambda+\tfrac3{10}t-\tfrac8{15}-\tfrac14 s
+ y\ge \tfrac65\lambda+\tfrac3{10}t-\tfrac8{15}-\tfrac14 \xi
  \qquad(M=6,7),
 \end{equation}
 using \(1/(5M)\le1/30\).
@@ -294,8 +306,8 @@ using \(1/(5M)\le1/30\).
 \noindent\emph{Comparison.}
 We show \(y\ge b_M d\). If \(d\le\lambda-1\), use
 \(y\ge\lambda-1/2\) from the proof of \eqref{eq:y}, since
-\(s_L\le t\). This suffices as \(\lambda\le3\).
-Otherwise \eqref{eq:d} gives \(s\le\lambda-d\) and \(t\ge d\).
+\(\xi_L\le t\). This suffices as \(\lambda\le3\).
+Otherwise \eqref{eq:d} gives \(\xi\le\lambda-d\) and \(t\ge d\).
 By \eqref{eq:y},
 \[
  y-\tfrac98 d\ge\tfrac34\lambda-\tfrac38d-\tfrac12
@@ -517,7 +529,7 @@ holds. If \(b>1\), there is a positive leading term as in
 \eqref{eq:main} and \eqref{eq:scalar} with \(J=0\) and error
 \(O_{\sord,\eps}(X^{\tau+\eps})\), where
 \(\tau=\max\{1/(M+1),1/(Mb)\}<1/M\).
-The quotient law has the same uniform power tail as in
+When \(b>1\), the quotient law has the same uniform power tail as in
 Corollary~\ref{cor:law}, with total-variation error
 \(O_{\sord,\eps}(X^{\tau-1/M+\eps})\).
 For \(J\ge1\), assume \(M(b-1)>J\) and either \(J=1,\ M\ge6\)
@@ -675,7 +687,15 @@ This is a simple normal crossings divisor, and \(K_V+D_V\) represents
 the ample bundle \(\mathcal O(1,\ldots,1)\). Take this also as the big
 bundle in Theorem~A, with the Segre height, the product model over
 \(\mathbb Z\), only the infinite place excluded and degree bound one.
-The discriminant term vanishes. For every tuple in \(E^n\) the
+The discriminant term vanishes. Thus for each fixed positive
+rational \(\eta\) the input gives, off a single proper closed set,
+\[
+ (1-\eta)\sum_{j=1}^n h(z_j)
+ \le\sum_{p:\,\exists j,\ z_j\bmod p\in\{0,1,\infty\}}\log p
+      +O_{n,\eta}(1).
+\]
+The exceptional set is chosen before the family of quotients.
+For every tuple in \(E^n\) the
 height is at least \(n\log Y\), whereas the truncated count is at most
 \[
  \log B+\sum_{j=1}^n\log(P(q^{(j)})/B)
@@ -750,10 +770,10 @@ by splitting at \(4/3\), and \(t\ge d\) finishes this case.
 
 Let \(\lambda\ge3/2\). For \(d\le\lambda-1\) use the second
 bound in \eqref{eq:paircost} and \(t\ge d\). Otherwise
-\(s\le\lambda-d\) by \eqref{eq:d}. Counting each valuation
+\(\xi\le\lambda-d\) by \eqref{eq:d}. Counting each valuation
 first against two powers and then against three gives
 \[
- 3\ge2\lambda-s+2x,\qquad 3\ge3\lambda-2s-e+x .
+ 3\ge2\lambda-\xi+2x,\qquad 3\ge3\lambda-2\xi-e+x .
 \]
 Indeed the nondeficient primes in \(L\) have valuation at least
 four. Inequality \eqref{eq:moment} with the exponent two in
@@ -782,95 +802,204 @@ Apply Lemma~\ref{lem:single} and Section~\ref{sec:sum} with
 \subsection*{The cubic boundary}
 
 \begin{theorem}\label{thm:cubic}
-For every fixed triple with \(m\ge3\) there is a \(\kappa>0\)
-depending on the orders such that
+For every fixed triple with \(m\ge3\), the tail estimate \eqref{eq:cost}
+holds for \(\sigma>17/(18M)\). For integers \(J\ge0\) with
+\(17J<M\) and \(J(J+1)\le2M\), the signed expansions
+\eqref{eq:main} and \eqref{eq:scalar} hold with error
+\(O_{\sord,J,\eps}(X^{\psi_J+\eps})\), where
 \[
- \sum_q |a_q(X)-\mu_0(q)X^{1/M}|\ll_{\sord} X^{1/M-\kappa}.
+ \psi_J=\max\{1/(M+J+1),17/(18M)\}<1/(M+J).
 \]
-The weights \(\mu_0\) have positive finite sum. The quotient law converges
-in total variation with error \(O_{\sord}(X^{-\kappa})\), and both
-laws have a uniform power tail in \(w\) as in Corollary~\ref{cor:law}.
+In particular there is always a positive main term and there are
+two terms for \(M\ge18\). Both quotient laws have uniform power
+tails as in Corollary~\ref{cor:law}, with total-variation error
+\(O_{\sord,\eps}(X^{\psi_0-1/M+\eps})\).
 \end{theorem}
 
 \begin{proof}
-Use the dyadic subdivisions from the proof of Theorem~\ref{thm:product},
-now allowing order three. The bounds \eqref{eq:d},
-\eqref{eq:lower-cost} and \(6d\le4\lambda-e\) still hold, as
-their proofs do not need \(m\ge4\). Suppose a limiting box has
-\(d\ge y\). Since \(x\le2/3\), we have
+We prove \(d\le17y/18\). The idea is to write two entries as cubes
+times small coefficients. A large divisor of the remaining entry
+then restricts the ratio of the two cube roots. When a large square
+factor is free to vary, we cut the resulting lattice into lines and
+count integral points on each slice.
+
+Use the boxes from the proof of Theorem~\ref{thm:product}, allowing
+order three. Write \(\xi_i\) for the limiting logarithm of \(S_i\),
+so \(\xi=\sum_i \xi_i\). We may further subdivide by any fixed
+list of products or factors below, all of polynomial size in \(Y\).
+In particular all masses used below are uniform within a box.
+The bounds \eqref{eq:d}, \eqref{eq:lower-cost} and
+\(6d\le4\lambda-e\) still hold since their proofs do not need \(m\ge4\).
+Suppose \(d>17y/18\). Since \(x\le2/3\), we have
+\(d>17(\lambda-2/3)/18>\lambda-1\) for \(1\le\lambda\le3\).
+Hence \(\xi\le\lambda-d\).
+
+\smallskip
+\noindent\emph{Large radicals.}
+If \(\lambda\ge3/2\), then \(d>\lambda/2\).
+Every \(r_i\le\lambda-1\), since otherwise Lemma~\ref{lem:grid}
+and counting the other two entries would give
+\(d\le\min(r_i,\lambda-r_i)\). Thus \(t\ge1\).
+On \(L\) we have \(r_i+2x_i\le1\), so \(x\le1/2\).
+Charging three powers per prime gives
+\(3\ge3\lambda-2\xi-e\), whence
 \[
- d\ge y\ge\lambda-x\ge\lambda-2/3>\lambda-1,
- \qquad s\le\lambda-d\le x.
+ 8d\le3\lambda+3,\qquad
+ d\le(15/16)(\lambda-1/2)\le(15/16)y ,
 \]
-Charging two powers per prime, with one extra for nondeficient
-primes in \(L\), gives \(3\ge2\lambda-s+x\ge2\lambda\).
-At \(\lambda=3/2\) we would have \(d\ge5/6\).
-Any \(r_i>1/2\) forces \(d\le\lambda/2\) by
-Lemma~\ref{lem:grid} and the count of the other entries.
-Thus all \(r_i=1/2\). Each entry in \(L\) has simple-prime
-mass at least \(x_i\), since \(2r_i+x_i\) minus that mass
-is at most one. Hence \(x_i\le1/4\), so \(d\ge1\).
-Equality in the total height bound forces \(s=x\) and all primes
-outside the simple primes and the nondeficient primes of \(L\)
-to have valuation two up to zero limiting radical mass.
-Thus \(e=\lambda-s-x\ge1/2\), contradicting \(6d\le4\lambda-e\).
+a contradiction. We may therefore take \(\lambda<3/2\) and
+\(d\le\lambda/2\) by the argument for \eqref{eq:smallrad}.
 
-For \(\lambda<3/2\), \(d\le\lambda/2\) as above, so
-\(x\ge\lambda/2\) and \(\lambda\le4/3\).
-Apply \eqref{eq:grid} to the product of nondeficient primes
-on each \(i\in L\). If \(d>1/3\), then \(x_i\le1/3<d\),
-whence \(x_i\le\lambda-1\). Thus
-\(\lambda/2\le2(\lambda-1)\), forcing \(\lambda=4/3\).
-If \(d\le1/3\), then \(\lambda=1\) and \(d=1/3\).
-In both cases \(x=2/3\).
-Each \(x_i\) on \(L\) is \(1/3\), so the two orders are three and their entries
-are \(A_1 z_1^3,A_2 z_2^3\) with \(A_i=Y^{o(1)}\) and
-\(z_i\le(2Y)^{1/3}\). Indeed the cubes of the nondeficient
-radicals already exhaust the height. We have \(t=2/3\) and
-\(r_h=\lambda-2/3=d=y\).
+\smallskip
+\noindent\emph{Two cubes and an arbitrary modulus.}
+Label the two entries on \(L\) locally as \(A_1 z_1^3,A_2 z_2^3\),
+taking \(z_i\) to be the nondeficient radical of that entry.
+Put \(a=2/3-x\), so
+\[
+ 0\le a,\qquad A_1A_2\le Y^{3a+o(1)},\qquad
+ y\ge\lambda-2/3+a,\qquad z_i\le(2Y)^{1/3}.
+\]
+There are at most \(Y^{3a+o(1)}\) coefficient pairs by the divisor
+bound. Fix such a pair and a divisor \(N\mid q_h\). The ratio
+\(z_1/z_2\) modulo \(N\) has prescribed unit cube \(\pm A_2/A_1\).
+There are at most \(3^{\omega(N)}=Y^{o(1)}\) residues. Indeed at
+primes other than three each root lifts uniquely, while modulo
+\(3^k\) the kernel of cubing has size at most three. For \(k\ge2\)
+a kernel element \(b\) satisfies \(b\equiv1\bmod3\) and
+\(v_3(b^2+b+1)=1\), hence \(b\equiv1\bmod 3^{k-1}\).
 
-At \(\lambda=1\), every positive limiting mass of a selected radical
-divisor must be at least \(1/3\). On \(h\), a mass \(1/3\) at
-valuation \(j=1\) or \(2\) would give
-\(y\ge(1+(M-j)/3)/M>1/3\) from \(K_p\ge M-j\).
-Hence both masses vanish. The height bound now forces the
-remaining mass \(1/3\) to be at valuation three up to zero
-limiting mass. This entry too is \(A_3z_3^3\) with
-\(A_3=Y^{o(1)}\). For each of the \(Y^{o(1)}\) coefficient
-tuples the additive relation defines a smooth diagonal plane
-cubic. It is geometrically irreducible since two components
-would meet at a singular point. After removing coefficient
-content, Walsh's uniform bound \cite[Theorem~1.2]{Walsh}
-gives \(O(Y^{2/9})\) rational points of height at most
-\((2Y)^{1/3}\), as \((1+\log H)H^{-1/9}\) is bounded for
-coefficient height \(H\ge1\). Primitivity makes the positive
-vector of roots primitive and hence unique per point. This
-contradicts \(d=1/3\).
+Write \(W\le q_h<2W\) dyadically. Interchange the two entries if
+necessary so that \(A_1z_1^3\ge Y/2\). For some real \(\gamma\)
+fixed by the coefficients and signs we have
+\begin{equation}\label{eq:band}
+ |z_1-\gamma z_2|\ll Y^{1/3}W/Y .
+\end{equation}
+For a difference of cubes take \(\gamma=(A_2/A_1)^{1/3}\) and
+factor the difference, using \(A_1z_1^2\gg Y^{2/3}\).
+For a sum take \(\gamma=0\) since \(q_h=w\).
+In one residue and \(H\le z_2<2H\), distinct fractions have
+spacing at least \(N/(4H^2)\) in an interval of length
+\(O(Y^{1/3}W/(YH))\). Each reduced fraction determines the two
+positive roots. There are thus \(O(1+Y^{-1/3}W/N)\) choices per
+denominator range. Taking \(N=q_h/S_h\) gives
+\begin{equation}\label{eq:cubespacing}
+ d\le3a+\max\{r_h-\xi_h,r_h-1/3\}\le3a+1/2 .
+\end{equation}
+Indeed \(N\) has radical mass \(r_h-\xi_h\) and hence at most
+\(Y^{r_h-\xi_h+o(1)}\) possible values by the fixed-radical count.
+Since \(\rad(N)^2\le N\le 2Y\), \(r_h-\xi_h\le1/2\).
+Also \(W/N\le S_h\), giving the second exponent in the maximum,
+and \(r_h\le y<9\lambda/17<5/6\).
 
-At \(\lambda=4/3\), \(r_h=2/3\). The simple-prime mass on
-\(h\) is at least \(1/3\) by height. If strictly greater,
-\eqref{eq:grid} forces it to be \(2/3\), giving
-\(y\ge(1+2(M-1)/3)/M>2/3\). Thus it is \(1/3\), leaving
-mass \(1/3\) at valuation two by height. Let \(B\) be the
-product of these exact-square primes. Fix \(A_1,A_2,B\).
-The fraction \(z_1/z_2\) modulo \(B^2\) has prescribed unit
-cube \(\pm A_2/A_1\) by pairwise coprimality. There are at most
-\(3^{\omega(B)}=Y^{o(1)}\) such residues, by simple lifting
-away from three and direct reduction modulo nine at three.
-Within one residue, distinct fractions differ by at least
-\(B^2/(z_2 z'_2)\). Grouping denominators in \([H,2H)\)
-there are \(O(1+Y^{1/3}H/B^2)=Y^{o(1)}\) choices,
-since \(B=Y^{1/3+o(1)}\). The reduced positive fraction
-determines both roots and hence the quotient. Even summing
-over all \(B\) gives \(d\le1/3\), a contradiction.
+If \(d>1/3\), then \(x_i\le1/3<d\) on \(L\), so
+\eqref{eq:grid} gives \(x_i\le\lambda-1\). Consequently
+\(\lambda/2\ge d>17(2-\lambda)/18\), or \(\lambda>17/13\).
+Also \(a<2/3-8\lambda/17<2/39\). But then
+\[
+ d>\tfrac{17}{18}(\lambda-2/3+a)>1/2+3a,
+\]
+contradicting \eqref{eq:cubespacing}. Indeed the middle expression
+minus \(1/2+3a\) increases with \(\lambda\), decreases with \(a\)
+and is zero at \((17/13,2/39)\).
 
-Thus \(y-d\) is uniformly positive for all sufficiently large
-boxes, since a sequence approaching zero or less would have
-a limiting subsequence just excluded. As \(y\le3+1/M\), the
-power tail \eqref{eq:cost} holds for some \(\sigma_0<1/M\).
-Use the summation of Section~\ref{sec:sum} with \(J=0\) and
-\(\max\{\sigma_0,1/(M+1)\}<\sigma=1/M-\kappa<1/M\).
-The same majorant gives both the asserted error and the height tail.
+\smallskip
+\noindent\emph{Small radical excess.}
+We are left with
+\[
+ d\le1/3,\quad y<6/17,\quad u_0=\lambda-1\ge0,\quad
+ u_0+a\le y-1/3<1/51,\quad d>17/54 .
+\]
+The two masses \(\xi_h,e_h\) are each either at most \(u_0\) or
+at least \(d\) by \eqref{eq:grid}. If \(\xi_h\ge d\), then
+\eqref{eq:cubespacing} gives
+\(d\le3a+\max(y-d,y-1/3)<17/54\), impossible.
+Thus \(\xi_h\le u_0\). If also \(e_h\le u_0\), the combined mass \(\xi+e\) of primes of
+valuation one or two is at most \(3a+2u_0<d\), since on \(L\)
+they divide \(A_1A_2\). Applying \eqref{eq:grid} to their product
+gives \(\xi+e\le u_0\). Now
+\(3\ge3\lambda-2\xi-e\ge3+u_0\).
+Thus \(\lambda=1\) and \(\xi=e=0\). The three products of primes of valuation at
+least three have combined mass one. Extracting their cubes leaves
+three coefficients with product \(Y^{o(1)}\).
+For each coefficient tuple the additive relation defines a smooth
+diagonal plane cubic, geometrically irreducible since two components
+would meet at a singular point. After removing coefficient content,
+Walsh's bound \cite[Theorem~1.2]{Walsh} gives \(O(Y^{2/9})\)
+rational points of height at most \((2Y)^{1/3}\), uniformly since
+\((1+\log H)H^{-1/9}\) is bounded for coefficient height \(H\ge1\).
+Primitivity makes the positive root vector unique per point. This
+contradicts \(d>17/54\).
+
+\smallskip
+\noindent\emph{A varying square.}
+Finally \(E=e_h\ge d\). Write \(q_h=C z^2\) with \(z\) the product of
+the primes of exact valuation two. Then
+\[
+ \log_Y\rad(A_1A_2C)\le3a+r_h-E+o(1)
+ \le3a+y-d+o(1).
+\]
+The limiting upper bound is less than \(d\), so \eqref{eq:grid}
+applied to this radical bounds its mass by \(u_0\).
+There are at most \(Y^{u_0+o(1)}\) coefficient triples, by the
+fixed-radical count and the divisor bound. Fix one such triple
+and a residue \(z_1\equiv r z_2\bmod C\) from the cube congruence.
+In \eqref{eq:band} we have \(W/C\le z^2=Y^{2E+o(1)}\). Thus
+\[
+ k=(z_1-rz_2)/C\in\mathbb Z,\qquad
+ |k-\alpha z_2|\ll Y^{2E-2/3+o(1)},\qquad
+ \alpha=(\gamma-r)/C .
+\]
+By pigeonholing fractional parts, take integers \(b,c\) with
+\(1\le b\le Q=\lfloor Y^{1/2-E}\rfloor\) and
+\(|b\alpha-c|\le1/Q\). The integer \(bk-cz_2\) is bounded in
+absolute value by
+\[
+ O(QY^{2E-2/3+o(1)}+Y^{1/3}/Q)=Y^{E-1/6+o(1)} .
+\]
+Here \(17/54<E\le y<6/17\). This covers the pairs by at most
+\(Y^{E-1/6+o(1)}\) lines \(z_1=\rho z_2+\tau\) with rational
+coefficients of polynomial height, since \(0\le r<C\) and all the
+preceding parameters are polynomially bounded.
+
+A line through the origin contains at most one coprime positive pair.
+Otherwise the equation on a line is
+\[
+ C z^2=\pm A_1(\rho z_2+\tau)^3\pm A_2 z_2^3 .
+\]
+If the cubic coefficient survives, this is a geometrically integral
+affine cubic since an odd-degree polynomial cannot be a square in
+\(\overline{\mathbb Q}(z_2)\). The uniform integral point estimate
+of Castryck, Cluckers, Dittmann and Nguyen \cite[Theorem~3]{CCDN}
+bounds the number of pairs \((z_2,z)\) by
+\(Y^{\max(1/3,E)/3+o(1)}\).
+
+If the cubic terms cancel, \(\rho\tau\ne0\) and the residual
+quadratic is proportional to
+\(3\rho^2 z_2^2+3\rho\tau z_2+\tau^2\), of nonzero discriminant.
+Clearing denominators and completing the square gives
+\(U^2-D z^2=N_0\) with \(DN_0\ne0\), \(U\) an injective integral
+affine function of \(z_2\), and all sizes polynomial in \(Y\).
+For square \(D\) the divisor bound suffices. Otherwise the ideal
+generated by \(U+z\sqrt D\) divides \((N_0)\) in the quadratic
+integer ring, giving at most \(\prod_{p^j\parallel N_0}(2j+1)^2
+=Y^{o(1)}\) ideals. Each admits \(O(\log Y)\) such generators.
+Indeed both conjugate magnitudes lie between reciprocal polynomial
+and polynomial bounds by the nonzero norm. Imaginary quadratic
+units have bounded cardinality, and real units of absolute value
+greater than one are at least the golden ratio by their trace and
+norm. This proves the required uniform bound also in this case.
+
+Combining the coefficients, residues, lines and points gives
+\[
+ d\le u_0+E-1/6+\max(1/3,E)/3
+ \le 7y/3-1/2<17y/18,
+\]
+since \(u_0\le y-1/3\) and \(y<6/17\). This final contradiction
+proves the box bound. As in Proposition~\ref{prop:cost}, the fixed
+gap for \(\sigma>17/(18M)\) gives the power tail by compactness.
+Apply Lemma~\ref{lem:single} and Section~\ref{sec:sum} just above
+\(\psi_J\). The normalization and height-tail estimates follow as
+there from the absolute majorant at \(J=0\).
 \end{proof}
 
 The threshold three cannot be lowered uniformly. At orders
@@ -979,7 +1108,7 @@ exposition, proof review and verification code.
 \bibitem{ABC}
 OpenAI, \emph{The \(abc\) conjecture}, 2026.
 \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean}{Effective ABC, logarithmic radical bound},
-revision \texttt{0a7d702b}, theorem \texttt{log\_radical\_bound}.
+\texttt{openai/math} revision \texttt{0a7d702b}, theorem \texttt{log\_radical\_bound}.
 
 \bibitem{BBLT}
 C.~Bernert, T.~Browning, J.~D. Lichtman, and J.~Ter\"av\"ainen,
@@ -998,7 +1127,13 @@ integers}, Acta Sci. Math. (Szeged) \textbf{31} (1970), 363--371.
 \bibitem{Vojta}
 OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
 11 December 2026, \S1.1, Theorem~A and \S11.
-\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{Preprint, revision \texttt{0a7d702b}}.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{Preprint, \texttt{openai/math} revision \texttt{0a7d702b}}.
+
+\bibitem{CCDN}
+W.~Castryck, R.~Cluckers, P.~Dittmann and K.~H. Nguyen,
+\emph{The dimension growth conjecture, polynomial in the degree and
+without logarithmic factors}, Algebra Number Theory \textbf{14} (2020),
+\href{https://msp.org/ant/2020/14-8/ant-v14-n8-p09-s.pdf}{Theorem~3, p.~2264}.
 
 \bibitem{Walsh}
 M.~N. Walsh, \emph{Bounded rational points on curves},

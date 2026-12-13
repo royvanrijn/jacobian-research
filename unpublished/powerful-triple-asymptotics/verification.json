@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "proof_status": "Internal written proof. Theorems 6.3 and 6.4 use the written truncated Vojta theorem. A positive main term holds from order three, two terms and exact total variation rate from order four. Independent review outstanding.",
+  "proof_status": "Internal written proof. Theorems 6.3 and 6.4 use the written truncated Vojta theorem. A power saving holds from order three, with two terms and exact total variation rate from order four or when the minimum is three and M>=18. Independent specialist review outstanding.",
   "internal_checks": [
     "Checked exact compulsory and optional valuations including a tie for the largest order. Checked the costs on the two other entries at valuation one, at larger deficient valuations and at nondeficient valuations.",
     "Checked the determinant divisibility by n_3, distinct primitive slopes, all three upper count exponents and the subsequence argument for a uniform negative margin. For M=6,7 the high entry uses 6e+30>=6M for e>=2. For M=8 the endpoint comparison is non-strict and sigma is chosen strictly above it.",
@@ -9,8 +9,8 @@
     "Checked the exact-valuation factorization, the zero difference and the two divisor bounds for nonzero differences. Checked the 4,4,2 and 3,3,3 moment inequalities, the order-dependent margins, the b=1 endpoint and the support restriction at equality.",
     "Checked the earlier abc-only margins at three sixes and at M>=7. For the product estimate checked strictness of beta>lambda-1, the common exceptional polynomial, the two ranges at lambda=3/2 and the moment comparison at d=9/10.",
     "Checked the l1 normalization and the lower bound on the ratio of Euler factors at the two poles. The positive total variation constant requires two terms.",
-    "At minimum order three checked the contradiction at lambda=3/2, equality of both nondeficient masses, the uniform diagonal cubic bound at lambda=1 and the unit cube roots modulo square moduli at lambda=4/3, including modulus nine. The square-order comparison uses distinct primitive triangles.",
-    "Built with latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and visually inspected all twelve pages with research context."
+    "For Theorem 6.4 checked the large-radical split, strip width, unit cube congruences, endpoint (17/13,2/39), combined grid bound, line count and nonsingular and degenerate slices separately. Checked the square-order obstruction by primitive triangles. As supplementary arithmetic checks verified the strict exponent margins for all admissible J at 3<=M<=599, including the gap 1/6156, and the bound on unit cube fibers for moduli 1 through 1299. The proof uses the general inequalities.",
+    "Built with latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and visually inspected all fourteen pages with research context."
   ],
   "source_checks": [
     {
@@ -42,15 +42,45 @@
       "citation": "Miguel N. Walsh, Bounded rational points on curves, arXiv:1308.0574v2",
       "locator": "Theorem 1.2, deduction from Theorem 1.3 and Section 4",
       "scope": "Smooth plane cubic with coefficient content removed. Primitive roots give distinct projective points. The constant after dropping the height factor is uniform in coefficients."
+    },
+    {
+      "citation": "Castryck, Cluckers, Dittmann and Nguyen, The dimension growth conjecture, polynomial in the degree and without logarithmic factors, Algebra & Number Theory 14 (2020)",
+      "locator": "Theorem 3 p. 2264, Corollary 4.2.4 and proof of Theorem 3",
+      "scope": "Uniform integer point estimate O(B^(1/3) log(2B)) for geometrically integral affine cubic slices at B>=1. The quadratic degeneration is counted separately."
     }
   ],
   "edition_sha256": {
-    "main.tex": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
-    "paper.pdf": "78cf677c783bc8c9f311c55118f3aafe3499e24c3284b09cb9cd1d3d6c49cafe"
+    "main.tex": "aab7d0e3bc3ca56d4d66a426280d72db616dbe7d6cbb303ee951932b7c13f940",
+    "paper.pdf": "4643b1ee07e576e45e9ac669ffee4155e0626e3247b6f41a8d0ff506924fe89f"
   },
   "pdf_only_internal_review": {
-    "status": "unperformed",
-    "scope": "The earlier isolated reading concerned the superseded conditional edition. The current visual check used research context."
+    "status": "completed",
+    "scope": "Two separate internal AI readers received only the respective PDF and reading questions, without research context, sources or history. They used text extracted from the PDF. Neither identified a definite internal proof error assuming the cited inputs. This test does not establish priority, verify those inputs or constitute independent specialist review.",
+    "readings": [
+      {
+        "pdf_sha256": "78cf677c783bc8c9f311c55118f3aafe3499e24c3284b09cb9cd1d3d6c49cafe",
+        "answers": [
+          "Compared with the cited primitive counts the paper allows arbitrary common divisor and sums the signed expansion absolutely over primitive quotients. The previous edition gave a main term from three and two terms from four.",
+          "The repair cost makes the Euler product for the free coprime full factor summable over quotients.",
+          "The grid lemma and the cubic endpoints at 1 and 4/3 were hardest to follow.",
+          "Fixed orders, no explicit cubic saving in that edition, no primitive existence, and an obstruction at order two.",
+          "Cannot authenticate crossing multiplicities, uniformity of the exceptional set, abc or Walsh from the PDF alone."
+        ],
+        "response": "Added the comparison table, clarified the role of b>1 and the notation for simple mass. Replaced the qualitative cubic proof by a quantitative one."
+      },
+      {
+        "pdf_sha256": "23eaec2eb8e620d469433425f11d0fbee4d75e8712df05476cee81faff8e31d5",
+        "rechecked_pdf_sha256": "4643b1ee07e576e45e9ac669ffee4155e0626e3247b6f41a8d0ff506924fe89f",
+        "answers": [
+          "The signed expansion for unrestricted common divisors has a power-saving leading term from order three and a nonzero normalized correction in the stated ranges.",
+          "A coprime M-full factor generates the terms. The cost of restoring fullness supplies the summable majorant.",
+          "Theorem 6.4 on pages 10–12 is hardest, especially the varying square, line slices, affine cubic estimate and quadratic norm argument following the grid lemma on page 9.",
+          "Sufficient ranges for fixed orders. Optimality and primitive existence are unresolved. Three square-full entries preclude a uniform extension.",
+          "The PDF cannot verify inputs [1], [5], [6] or [7]."
+        ],
+        "response": "Added the bounds on the radical of N and on W/N, the monotonicity and endpoint details in (25), and the repository name for [1] and [5]. The same reader rechecked the final PDF and found the concerns addressed."
+      }
+    ]
   },
   "independent_pdf_only_review": "unperformed",
   "external_specialist_review": "unperformed",
