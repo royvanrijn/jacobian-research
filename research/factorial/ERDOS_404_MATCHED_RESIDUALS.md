@@ -1870,3 +1870,274 @@ assert M == 12530657037564856 and M**5 > 2**267
 gain = Fraction(938,1000)*Fraction(267,5)/p-Fraction(192,1000)
 assert gain == Fraction(1863,642500) > Fraction(1,400)
 ~~~
+
+## Independent switches before the previous cover
+
+**Proposition (A failed lift forces 24 groups into the same two sign classes).**
+Let \(p=257\), \(G=\mathbb Z/(pq)\), \(q\) a power of \(p\).
+Suppose a reserved set of sites covers modulo \(q\) and there
+are 152 further mutually disjoint groups of sites outside that
+set. In group \(i\) let \(D_i\) be the set of unordered signs
+\(\{\delta,-\delta\}\), \(\delta\ne0\) in \(\mathbb F_p\),
+for which two binary masks on that group differ by
+\(q\delta\bmod pq\). Each pair may use its own common lower
+label. If any target fails, some 24 groups satisfy
+\[
+                 \left|\bigcup_{i\text{ in those groups}}D_i\right|\le 2.
+\]
+
+Indeed, greedily take triples of previously unused groups from
+which one can choose three different signs, one per group.
+Choose the corresponding mask pairs. Three increments \(a,b,c\)
+distinct up to sign give at least seven subset sums. The first
+two give the four distinct points \(0,a,b,a+b\). Translation
+by \(c\) overlaps these in at most one point, because a difference
+other than \(\pm a,\pm b\) occurs at most once as an ordered
+difference among them. By Cauchy–Davenport, 43 triples give at
+least \(\min(p,1+6\cdot43)=p\) final digits. Equivalently use
+[Kneser's theorem, Theorem 1 in DeVos](https://arxiv.org/pdf/1303.3539)
+in the group of prime order, where every proper nonempty sumset
+has trivial stabilizer. To realize a target, subtract one base
+choice per pair, pay the resulting lower label once with the
+reserved cover, then choose the required increments. The masks
+within a pair are alternatives. Each actual representation uses
+just one of them.
+
+Failure therefore leaves at least \(152-3\cdot42=26\) groups
+when the greedy procedure stops. In the bipartite graph between
+these groups and their signs a maximal matching has size at
+most two. Remove its at most two matched groups. Every edge
+from a remaining group ends in one of the matched signs, proving
+the assertion. In particular three signs per group in any 129
+groups suffice. A sign can come from just one pair anywhere
+in the group. No common label across the three signs is needed.
+
+**Corollary (A common near-unit alias in the obstructing groups).**
+In the same 24 groups, failure implies a single
+\(t\in\mathbb F_p^\times\) such that for every probability law on
+the legal masks in each group, and every occupied coarse label,
+the conditional final-digit law \(\nu\) satisfies
+\[
+             |\widehat\nu(t)|^2\ge\cos^2(16\pi/257).
+\]
+In fact pad the two signs if necessary and choose representatives
+\(a,b\ne0\). Among the \(17^2>257\) values
+\(bx-ay\bmod257\) with \(0\le x,y\le16\) there is a repeat.
+Subtracting the points gives a nonzero vector congruent to
+\(t(a,b)\), with both coordinates of magnitude at most 16.
+Thus after multiplication by \(t\), any two digits in a
+fibre differ by at most 16 in circular distance. Centering at
+one digit puts them in \([-16,16]\), where the total span is
+at most 16 by the same pairwise bound. Rotate the midpoint
+of this arc to the positive real axis and take real parts.
+
+For the unconditioned sum law \(\rho_i\) modulo \(pq\) this implies
+\[
+ \frac{\sum_{s\bmod q}|\widehat\rho_i(t+ps)|^2}
+      {\sum_{s\bmod q}|\widehat\rho_i(ps)|^2}
+ \ \ge\ \cos^2(16\pi/257).
+\]
+Indeed orthogonality in \(s\) forces equal coarse labels in the
+two copies. This gives the average of the conditional squares
+with weights proportional to the squared lower masses. A
+sufficient estimate is therefore to rule out 24 simultaneous
+ratios this large at any one nonzero \(t\), using any fixed
+mask law per group. Even the law and lower fibre used to
+contradict the conditional bound can depend on \(i,t\).
+For a fair mask the numerator and denominator use the actual
+products of cosine squares. The constant threshold alone
+does not bound those products.
+
+## Placing the groups at every divisible boundary
+
+**Proposition (A fresh allocation for the 24-group obstruction from depth sixteen).**
+Use the [uniform base through fifteen](ERDOS_404_DEPTH15_UNIFORM.md)
+at \(p=257\). Set the caps in physical sites to
+\[
+ U_j=pj\quad(1\le j\le15),\qquad
+ U_j=p^3\,192^{j-16}\quad(j\ge16).
+\]
+The following allocation is defined for every \(r\ge16\) and
+positive \(N\) divisible by \(p^r\). Use windows of length a multiple of \(p\). At the first
+failure of the all-divisible local-cover induction in these caps, the
+24-group obstruction above must hold on this allocation.
+It uses one copy of the preceding cover, with no inherited
+deletions. In particular excluding the obstruction at all
+these depths would give \(f(1,257)=\infty\).
+
+Count layers of \(p\) sites backwards, so layer \(l\) is
+\([N-pl,N-p(l-1))\). In the interval of width \(U_r\), mark
+the windows \([Y-U_j,Y)\) for interior boundaries
+\(Y=N-d\), \(0<d<U_r\), \(j=v_p(d)\ge2\).
+Here \(U_r<p^r\), so \(v_p(Y)=j<r\) also at higher valuations
+of \(N\). Each reservation is a union of whole layers.
+In the last \(L\) layers, \(pL\le U_r\), a reservation
+meeting these layers has \(d<pL\). The marked fraction is at most
+\[
+ \sum_{j\ge2}U_j/p^j
+ \le\sum_{j=2}^{15}j/p^{j-1}+
+           p^{-13}/(1-192/p)<1/100.
+\]
+Use the ordinal numbers of the unmarked layers, starting at
+one from the terminal end. Put
+\[
+ t_0=U_{r-1}/p,\qquad
+ n_i=\left\lceil (t_{i-1}+r)/29\right\rceil,\qquad
+ t_i=t_{i-1}+n_i\quad(1\le i\le152).
+\]
+Group \(i\) uses the 248 nonanchor sites in each unmarked
+layer of ordinal \(t_{i-1}+1,\ldots,t_i\). Exclude offsets
+\(4,9,43,115,143,165,199,211,234\) from each layer start.
+These [nine anchors](ERDOS_404_DENSE_PRIMARY_FIBRES.md#one-layer-tests-at-other-primes)
+cover modulo \(p\) in that layer's units since the site residues
+are \(j!\bmod p\). Every group is strictly outside the previous
+cap in the sense that all its sites are before \(N-U_{r-1}\).
+
+The placement fits, since
+\[
+ t_{152}\le (30/29)^{152}(t_0+r+29)<173(t_0+r+29)
+                              <0.99\,U_r/p .
+\]
+For \(r=16\) use \(t_0=15\) and \(U_{16}/p=p^2\).
+For \(r\ge17\) use \(U_r/p=192t_0\) and
+\((r+29)/t_0\le46/p^2\).
+Let \(L_i\) be the actual layer number of unmarked layer
+\(t_i\). End the allocation at width \(W=pL_{152}\) and write
+\(A=N-W\). No marked window with endpoint strictly inside
+\((A,N)\) crosses \(A\), since that would mark layer \(L_{152}\).
+
+Work in \(A!\) units with \(F=J(W-1)+r\) and \(q=p^{F-1}\),
+where \(J(d)=v_p(d!)\). We verify the reserved coarse cover
+assuming the preceding all-divisible steps. For each interior
+multiple \(Y\) of \(p\) after \(A\), cover through precision
+\(J(Y)-J(A)\) on \([A,Y)\), avoiding the groups. At an
+ordinary step use the nine anchors in the preceding layer,
+whether marked or unmarked. At depth \(j\ge2\) use the
+earlier cover in its reservation. In both cases use the
+already proved prefix coverage through the valuation of
+the start factorial of that local cover, with empty prefix
+at \(A\). The start is a multiple of \(p\) and rechoosing
+the prefix avoids using overlapping reservations twice.
+If a cover is shorter than its cap use its actual aligned
+start. Finally use the preceding depth-\((r-1)\) cover at
+\(N\) itself, inside the untouched last \(U_{r-1}\) sites.
+Its start has the same prefix property. This covers through
+\(J(N-1)-J(A)+r-1=F-1\). This last step needs coverage at
+higher-divisibility endpoints. The base and the asserted
+induction both include them.
+
+Thus the 152-group proposition applies. Its directions must
+be measured in the **same** \(A!\) units. If \(A_i=N-pL_i\)
+and a pair is tested in \(A_i!\) units at exponent
+\(F_i=J(pL_i-1)+r\), multiply its final digit by the unit part
+of \(A_i!/A!\bmod p\), meaning reduce after removing all
+\(p\)-factors. This follows from
+\(J(A_i)-J(A)=F-F_i\). Multiplication preserves each separate
+direction count, but may permute signs between groups.
+
+Each group has many coincident lower labels counted with
+multiplicity. Indeed \(n_i\ge(t_i+r)/30\), \(L_i\le100t_i/99\)
+and \(J(pL_i-1)\le pL_i/(p-1)\), so
+\[
+  248n_i-F_i\log_2 p >
+  \left(\frac{248}{30}-\frac{801}{100}
+              \frac{257}{256}\frac{100}{99}\right)(t_i+r)
+      >0.144(t_i+r).
+\]
+Some lower class therefore contains more than
+\(2^{0.144(t_i+r)}\) masks. They could still all give the same
+fine digit. The counting argument proves no direction at all.
+
+If the obstruction is excluded at every step, the local
+covers give arbitrary anchored precision by prefix induction
+over positive multiples of \(p\). At the first boundary the
+nine offsets work while keeping \(1!\). Later covers fit
+after index 1 since \(U_j<p^j\) for \(j\ge2\), and the
+ordinary later layers also start after 1. The
+[compactness argument](ERDOS_404_FACTORIAL_SUMS.md#uniform-lifting-obligation)
+then applies. An estimate only beyond depth 16 requires
+the intervening all-divisible covers with compatible caps.
+The required estimate on the actual groups is open.
+
+## What the actual depth-sixteen switches can do
+
+**Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect).**
+Put \(N=p^{16}u>0\), \(p=257\). Use only layers
+\([N-3p,N-2p)\) and \([N-2p,N-p)\), avoiding the nine
+anchor offsets in each and using only the first 240
+nonanchor sites in the second. In units of \((N-3p)!\)
+there is a fixed catalogue of 3,312 masks with all of
+the following properties, uniformly in \(u\).
+
+* Each value is divisible by \(p^{16}\). Above every
+  label \(p^{16}x\bmod p^{17}\) there are at least two
+  lifts modulo \(p^{18}\). The total support has size
+  at least 3,189.
+* For every nonzero \(\delta\bmod p\) there are two
+  masks whose difference is \(p^{17}\delta\bmod p^{18}\).
+  Even after any one site is excluded, such a switch
+  exists on the remaining sites by cancelling the common
+  sites of the two masks. Their new common coarse label
+  can change.
+* At a fixed parameter, every two such switches from
+  this list have intersecting symmetric differences.
+  Each changes at least 187 sites. In particular these
+  switches cannot be taken as independent binary choices
+  on disjoint sites.
+
+The [physical input](erdos404_depth16_core_directions.txt)
+has two hexadecimal integers per line, one per layer,
+with bit zero at the layer start. The masks were selected
+from the [depth-sixteen early and middle joins](ERDOS_404_DEPTH16_FIRST_BOUNDARY.md#a-complete-high-fibre-from-three-disjoint-reservoirs)
+by matching their sum modulo \(p^{16}\) to zero. The
+[checker](verify_erdos404_depth16_core_directions.cpp)
+uses only the two literal masks on each line. It recomputes
+the constant modulo \(p^{18}\) and derivative modulo \(p^2\)
+by multiplying by \(X-3p+j\) from site to site. Since
+\(2\cdot16\ge18\), the actual value divided by \(p^{16}\)
+is exactly \(a+ub\bmod p^2\), with \(a\) the divided
+constant and \(b\) the derivative.
+
+Write \(u=h+pk\bmod p^2\). For each \(h\) group the
+masks by \(a+hb\bmod p\). Each pair in a group has
+fine difference \(z+ks\) where \(z\) is the difference
+of the next digits and \(s\) the difference of the
+slopes modulo \(p\). Discard identically zero differences.
+The checker tests physical intersection for every pair
+of remaining switches at each \(h\), even before testing
+\(k\). For every \(h,k\) it counts distinct values and
+the pairs for each nonzero sign. The minimum pair count
+per sign is 99. In every case the intersection of **all**
+changed sets for that sign is empty, which proves the
+one-deletion claim. Reversing the pair chooses the sign.
+The support and individual row minima are exactly 3,189
+and two. The parameter check includes \(h=k=0\).
+
+A further consequence is that at least three signs
+survive any two site exclusions. Partition the original
+masks by their two bits on the excluded sites. Some
+part contains at least \(\lceil3189/4\rceil\) distinct
+values. Among its \(p\) possible coarse labels some
+label has at least four distinct fine digits. Their
+differences give at least seven residues including zero
+by Cauchy–Davenport. Again common sites cancel.
+
+This is a test at the actual top digit. Embedding into
+the six-layer window multiplies the differences by
+\(p^3\) times a unit, giving every nonzero increment
+at \(p^{20}\bmod p^{21}\). Both layers lie inside the
+depth-fifteen cover. The computation does not supply a
+single group of the fresh allocation above or a second
+independent copy of this menu. It certifies differences,
+not full support over a prescribed label. The overlap
+conclusion applies to the recorded pairs, without ruling
+out other factorial masks.
+
+Replay with GCC 13.3.0 on Linux:
+
+~~~sh
+src=research/factorial
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$src/verify_erdos404_depth16_core_directions.cpp" -o .scratch/d16-directions
+OMP_NUM_THREADS=5 .scratch/d16-directions < "$src/erdos404_depth16_core_directions.txt"
+~~~
