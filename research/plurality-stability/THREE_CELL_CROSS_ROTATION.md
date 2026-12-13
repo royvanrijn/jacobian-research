@@ -171,8 +171,9 @@ where \(u,v\) denote the two rounded directions. Indeed subtract
 \(\mathbb Et^4=3/(m(m+2))\) by spherical symmetry and
 \((\mathbb E|X|)^2/m\to1\). This contradicts the cutoff.
 
-At .9025 a strict bound below the tripod with the CT2 cutoff
-would settle that endpoint and all smaller positive rates.
+[WC2](THREE_CELL_D900_WEIGHTED.md) proves uniqueness through .9025.
+Thus a finite level succeeds on the entire slab [.9005,.9025] with
+the CT2 cutoff. This implication does not specify the level.
 Without a fixed
 separation, [bounded rank alone](THREE_CELL_CROSS_ROTATION_LIMIT.md)
 can admit arbitrarily small false gains.

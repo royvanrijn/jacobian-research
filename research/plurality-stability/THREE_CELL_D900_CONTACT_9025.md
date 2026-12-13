@@ -27,8 +27,9 @@ must have \(10^{-90}<\theta<\arccos(c)\), by the slope identity
 **CT2.** An upper bound of \(2.34\cdot10^{-6}\) on \(G(c)\) in
 the two indicated open annuli would imply unrestricted uniqueness
 through **.9016 inclusive**. A weak comparison \(G(c)\le0\)
-there would suffice for all \(0<r<c\). Both proposed bounds on those annuli
-remain open. The first is a tolerance on the gain of one fixed
+there would suffice for all \(0<r<c\). [WC1–WC2](THREE_CELL_D900_WEIGHTED.md)
+prove both bounds with strict slack and include the right endpoint.
+The first is a tolerance on the gain of one fixed
 partition, derived below by integrating its differential inequality.
 
 ## Prices at the two endpoints
