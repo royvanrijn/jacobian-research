@@ -79,10 +79,13 @@ rounding at distance at most \(36\theta\) with perimeter excess at
 most \(50\theta\). The original maximizer has linear regret at most
 \(421000\theta\). For \(\theta\le10^{-48}\) the existing common
 cuts therefore lie on a single component. The [axis separation argument](THREE_CELL_AXIS_SEPARATION.md)
-uses three pure directions to control the exterior and junction
-for \(\theta\le10^{-23}\).
-These are restrictions on a worst violation, with no change to the
-unrestricted intervals.
+uses three pure directions to control the exterior and junction.
+[Sector escape SE1–SE3](THREE_CELL_SECTOR_ESCAPE.md) gives one
+regular triple tie with three proper arms for \(\theta\le10^{-13}\)
+under the two-step bound, and absorbs its displacement with the
+derivative sign for \(\theta\le10^{-16}\). Thus every nonsimplex
+minimum-ratio witness has \(10^{-16}<\theta<\arccos(.90264)\).
+The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
 For all rates in the gap the two-step budget also excludes
@@ -228,8 +231,12 @@ tie within .00002 of zero, a nonsimplex maximizer must have a
 closed boundary of an incident label **through that tie** in
 the generic radius \((21.1,22)\) cut, even after separating
 four-valent contacts along each tag. The boundary has perimeter
-greater than \(14h\). Excluding this return and establishing the
-central tie remain open.
+greater than \(14h\). By [SE2](THREE_CELL_SECTOR_ESCAPE.md)
+this requires linear regret above \(1.5\cdot10^{-9}\) in every
+simplex frame and first Hermite weight below \(9/(8\pi)-10^{-10}\).
+For \(\theta\le10^{-13}\) sector escape is automatic under the
+two-step bound. Excluding a trapped sector at larger angles and
+forcing a sufficiently central tie remain open in general.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
