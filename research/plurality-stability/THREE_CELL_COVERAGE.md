@@ -219,11 +219,17 @@ through \(5h\) in the cut disk even without the central tie.
 The corrected route estimate replaces the earlier logarithmic
 length table. It needs at most two tags on each terminal route,
 available from the exterior walks. The separate three-tag
-length guarantee is withdrawn. With only trivalent vertices a
-counterexample under these hypotheses now needs a passage
-with at least six vertices. Mixed valences, cycles through
-the central tie and the existence and location of that tie
-remain open in general.
+length guarantee is withdrawn.
+
+[Routing through arbitrary passages TVP1–TVP3](THREE_CELL_TRIVALENT_PASSAGES.md)
+removes all restrictions on passages, including mixed valences.
+At \(h\le .008\) with the two comparisons and an adjusted triple
+tie within .00002 of zero, a nonsimplex maximizer must have a
+closed boundary of an incident label **through that tie** in
+the generic radius \((21.1,22)\) cut, even after separating
+four-valent contacts along each tag. The boundary has perimeter
+greater than \(14h\). Excluding this return and establishing the
+central tie remain open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout

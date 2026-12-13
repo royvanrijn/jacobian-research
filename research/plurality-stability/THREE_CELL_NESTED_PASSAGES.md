@@ -28,12 +28,10 @@ trivalent, a nonsimplex witness requires at least **four**
 trivalent vertices besides the attachments in one passage.
 This follows by parity of the sum of degrees in each piece.
 
-The argument also allows the long passages below. It does
-not settle pieces combining extra trivalent and four-valent
-vertices in general, more complicated trivalent pieces,
-cycles through the distinguished tie, or entry of a tie into
-the required central disk. It gives no new unrestricted
-correlation interval.
+The [general passage argument TVP1–TVP3](THREE_CELL_TRIVALENT_PASSAGES.md)
+extends this to all passage sizes and mixed valences. Cycles
+through the distinguished tie and entry of a tie into the
+central disk remain separate questions.
 
 ## Enumeration with labels
 
