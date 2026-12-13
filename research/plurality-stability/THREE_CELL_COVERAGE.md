@@ -10,20 +10,25 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le361/400=.9025\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) |
+| \(0<r\le11283/12500=.90264\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) |
 | \(1-\tfrac12\,10^{-330}\le r<1\) | Same unrestricted scope and equality statement. | [Near-one composition](THREE_CELL_NEAR_ONE_CLOCK_165.md) |
 
 The open unrestricted interval is
-\((.9025,1-\tfrac12\,10^{-330})\).
+\((.90264,1-\tfrac12\,10^{-330})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
 [WC1–WC2](THREE_CELL_D900_WEIGHTED.md) fill the entire intervening
 annulus \(.01675\le B\le.097\) with a gain at most \(-.000007\)
 on \([.9005,.9025]\). They optimize both prices on the same
-moment square for all interpolation weights. For real powers
+moment square for all interpolation weights.
+[MS2](THREE_CELL_D900_STOPPING.md#stopping-at-a-negative-knot)
+joins three slabs from a single relative estimate and reaches .90252.
+[MS3–MS4](THREE_CELL_D900_STOPPING.md#paying-for-four-slabs-with-one-terminal-energy)
+charge the integrated curvature to the negative width term at .9165
+and use rotation for the absolute reserve, reaching .90264. For real powers
 sufficiently close to two, uniqueness extends a positive distance
-past .9025.
+past .90264.
 [Consistency on a single circle](THREE_CELL_SINGLE_CIRCLE_LIMIT.md)
 and positive Hermite weights alone still allow a spurious gain in
 any untested open interval. The exterior comparison uses extra
@@ -35,7 +40,8 @@ Hermite weight cutoff \(9/(8\pi)-.0000473\), WC2 and CR6 imply that
 a finite level succeeds on \([.9005,.9025]\). Its size is unknown.
 On \([.9025,.920]\) the [inner comparison](THREE_CELL_D900_INNER_0920.md)
 gives the necessary cutoff \(9/(8\pi)-1.68\cdot10^{-7}\).
-Whether a finite level succeeds there remains open.
+With this cutoff a finite level succeeds on \([.9025,.90264]\) by MS4
+and CR6. Existence for the whole band through .920 remains open.
 The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
 the original circle example at high rank and constructs different
 false gains at every prescribed finite rank without the cutoff.
@@ -171,7 +177,7 @@ The [small-angle ratio exclusion WR1–WR10](THREE_CELL_WORST_RATIO_EXCLUSION.md
 continues the arms to infinity and absorbs the common shift,
 including unbounded extra interfaces. If there is a failure of
 either value or uniqueness, a nonsimplex minimum of the ratio
-must, by [CT1](THREE_CELL_D900_CONTACT_9025.md), occur in \(10^{-90}<\theta<\arccos(.9025)\). For
+must, by [MS4](THREE_CELL_D900_STOPPING.md), occur in \(10^{-90}<\theta<\arccos(.90264)\). For
 \(0<t\le10^{-90}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 Thus a value comparison on that one angular band would suffice
