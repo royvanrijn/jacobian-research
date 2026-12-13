@@ -4616,3 +4616,299 @@ GCC 13.3.0, C++17 and OpenMP. All assertions must be enabled.
 g++ -std=c++17 -O3 -march=native -fopenmp research/factorial/verify_erdos404_alias_separation.cpp -o /tmp/erdos404-separation
 OMP_NUM_THREADS=10 /tmp/erdos404-separation
 ~~~
+
+## A lattice estimate for the actual terminal masks at seventeen
+
+Here is a different way to control the exceptional frequencies.
+It uses only the last sixteen layers and works pointwise in \(N\).
+The estimate is on integer factorial masks with the lower fifteen
+digits paid. The full predecessor request would fix **31** digits.
+
+**Theorem (Uniform terminal support and character contraction at seventeen).**
+Let \(p=257\), \(N>0\), \(p^{17}\mid N\), \(C=N-16p\),
+\(M=p^{17}\). In \(C!\) units the full group has order \(p^{32}\).
+There is a probability law on binary masks of \([C,N)\) which
+projects uniformly modulo \(p^{15}\). Write \(X\) for its value
+and, for any \(b\bmod p^{15}\), let
+\[
+  \rho_b=\operatorname{Law}\left(
+   (X-b)/p^{15}\bmod M\ \middle|\ X\equiv b\bmod p^{15}\right).
+\]
+Simultaneously for all such \(b\),
+\[
+ \max_{\alpha\ne0}|\widehat\rho_b(\alpha)|<0.0000061,
+ \qquad
+ \sum_{\alpha\ne0}|\widehat\rho_b(\alpha)|^2<0.809 .        \tag{17}
+\]
+In particular the support has more than \(M/1.809>0.5527M\)
+distinct elements. The binary choices in this theorem can overlap
+the depth-sixteen certificate. The two are alternative constructions.
+
+### Passing from exact factorials to a lattice
+
+Number the layers from the right, with layer \(j\) starting at
+\(N-jp\), \(1\le j\le16\). It has starting valuation \(16-j\).
+In layers \(2,\ldots,16\) use the two alphabets of the
+[four-layer test](#four-consecutive-layers-separate-lifts-at-seventeen).
+The same offset lists are valid because the normalized units
+in each layer are \(i!\bmod p\) up to a common factor. In each
+alphabet choose one fixed mask per digit, then choose the digit
+uniformly and independently. The two products of alphabets each
+project bijectively to the low fifteen digits. For **every** layer,
+including layer one, list the remaining 238 offsets in increasing
+order after excluding the same 19 positions. Use the first 237,
+in three successive blocks of 79, as independent fair bits.
+Unused sites are set to zero.
+
+Write \(\nu\) for the law of these fair bits alone and
+\(w_i=i!/C!\) for an actual factorial weight. As in (12), the
+two digit alphabets each have squared Fourier mass one in every
+class \(h\equiv\alpha\bmod M\). Cauchy–Schwarz gives
+\[
+             |\widehat\rho_b(\alpha)|
+                \le \max_{h\equiv\alpha\bmod M}|\widehat\nu(h)|.
+                                                               \tag{18}
+\]
+Thus a single choice of a maximizing lift for each nonzero
+\(\alpha\) works in the bound for **all** requests \(b\).
+
+In layer \(j\) put \(Q_j=p^{16+j}\) and write
+\[
+ f_i(Z)=\prod_{\ell=1}^{i}(Z-jp+\ell),\qquad
+ a_i=f_i(0),\qquad c_i=f_i'(0)
+\]
+for the polynomial at offset \(i\). Restrict the two vectors to
+one of its 79-site blocks \(I\). Take the real lattice
+\[
+ \Lambda_I=\mathbb Z^{79}
+     + \mathbb Z\,a/Q_j+\mathbb Z\,p^{17}c/Q_j .
+\]
+The ratio of successive weights is the actual factorial
+multiplier. In particular \(f_i(N)=a_i+Nc_i\bmod Q_j\)
+since \(16+j\le32<34\). Multiplying by the unit of the
+starting factorial and by \(h\) shows that the centered phase
+vector \(x_I(h)\) belongs to this lattice. Allowing the two
+multipliers in the lattice to vary independently enlarges the
+set of possible vectors.
+
+For any choice of one lift per nonzero \(\alpha\), these
+vectors are nonzero and distinct **in each block**. Indeed
+even one coordinate determines \(h\bmod Q_j\), by its unit
+factor in the divided layer, and \(M\mid Q_j\). This allows
+summation over the full lattice without a factor for the
+number of lifts or parameters.
+
+### A sufficient lattice inequality in any dimension
+
+For a block \(I\) in layer \(j\) define
+\[
+ g_I=10^{-9}\left\lfloor10^9 p^{-2(15+2j)/79}\right\rfloor,
+ \quad G=\sum_I g_I,\quad \gamma_I=g_I/G,\quad
+ y_I(h)=\|x_I(h)\|_2^2/g_I .
+\]
+Use any positive \(R_I\) bounding
+\(\|x\|_2^2/g_I\) from below for all nonzero lattice vectors.
+For \(0<t_I<\pi^2G\) put
+\[
+ Z_I=\sum_{x\in\Lambda_I}\exp(-t_I\|x\|_2^2/g_I).
+\]
+The cosine bound \(|\cos\pi x|\le e^{-\pi^2 x^2/2}\)
+for centered \(x\) gives the pointwise upper bound
+\(\exp(-\pi^2\sum_I g_I R_I/2)\) in (18).
+For the squared sum apply weighted Hölder to the same maximizing
+lifts \(h_\alpha\). This gives
+\[
+ \begin{split}
+ \sum_{\alpha\ne0}|\widehat\rho_b(\alpha)|^2
+ &\le\prod_I\left(\sum_{\alpha\ne0}
+               e^{-\pi^2G y_I(h_\alpha)}\right)^{\gamma_I}\\
+ &\le\exp\left(
+       \sum_I\gamma_I\big[\log Z_I-(\pi^2G-t_I)R_I\big]
+           \right).                                       \tag{19}
+ \end{split}
+\]
+The second line uses injectivity in the block and the lower
+bound on \(y_I\). It even allows the zero vector when bounding
+the remaining Gaussian sum. This argument applies in other
+dimensions whenever the phase vectors have the stated
+membership and injectivity properties.
+
+If \(d_i\) are the squared Gram–Schmidt lengths of an ordered
+basis, then
+\[
+ Z_I\le\prod_i\sum_{m\in\mathbb Z}
+                      \exp(-t_I d_i m^2/g_I).
+\]
+Indeed sum over the first integer coefficient with all later
+ones fixed, then repeat. In each step the integer variable has
+a real shift. The maximum is at zero shift, since the Fourier
+coefficients of the periodized Gaussian at integer frequencies
+\(k\) are \(\sqrt{\pi/v}\exp(-\pi^2 k^2/v)\) for exponent \(v>0\).
+This follows by integrating the Gaussian on the real line.
+
+### Exact evidence for the 48 lattices
+
+The [basis records](erdos404_terminal_bases.txt) encode integer
+vectors. Lattice reduction was used to find short bases, with
+no reduction quality assumption in the proof. The
+[Python verifier](verify_erdos404_terminal_lattice.py) recomputes
+the factorial and derivative rows. Modulo \(Q_j\), normalize
+the first coordinate of \(a\) to one. For \(j>1\), subtract
+the first coordinate of \(c\) times the normalized first row
+from \(c\). Its second coordinate is a unit, checked by modular
+inversion. Normalize that coordinate to one and multiply the row
+by \(p^{17}\). Reduce the second coordinate of the first row
+modulo \(p^{17}\) using this row. For \(j=1\) the second row
+vanishes. These operations preserve the generated group.
+The two pivots give lattice covolume \(p^{-(15+2j)}\), since
+the orders modulo the integer lattice are \(p^{16+j}\) and
+\(p^{j-1}\), with independent generators.
+
+Records are ordered by increasing layer and block, 79 lines
+per basis. The first two integers on each line specify a
+combination of these normalized rows. Center modulo \(Q_j\),
+divide by \(Q_j\), then add the remaining listed pairs of
+zero-based coordinate and integer increment. The verifier
+encloses the Gram matrix and its successive Schur complements
+with directed rounding on a grid of spacing \(2^{-240}\).
+All pivots are positive. Their product is strictly below four
+times the squared covolume, so the index is a positive integer
+less than two. This certifies the basis property.
+
+Set \(S=2^{23}\), \(k=0,1,2\) in a layer and \(e=1\) for
+\((j,k)=(1,2)\), zero otherwise. Use
+\[
+ R_I=S^{-1}\left\lfloor S(2260-35(j-1)+390e)/1000\right\rfloor,
+ \quad t_I=\begin{cases}5.30&e=1,\\5.84+0.06j&e=0.\end{cases}
+\]
+The [integer enumerator](verify_erdos404_terminal_minimum.cpp)
+excludes all nonzero vectors of normalized squared norm
+strictly below \(R_I\). Descend from the last basis coefficient
+to the first. The \(i\)-th summand in the squared norm is
+\[
+ (d_i/g_I)\left(z_i+\sum_{k>i}\mu_{ki}z_k\right)^2 .
+\]
+The diagonal lower bounds have denominator \(S\), and the
+approximations to \(\mu_{ki}\) have error at most \(2^{-32}\).
+Subtract \(2^{-32}\sum_{k>i}|z_k|\) from the absolute approximate
+coordinate, clip at zero and round down to a multiple of \(2^{-14}\).
+Round each cost down again to a multiple of \(1/S\).
+On either side of the approximate center these lower costs
+increase weakly, so the first excluded choice ends that side.
+The first nonzero coefficient may be positive by sign symmetry.
+Coordinates of magnitude at least eight after rounding already
+cost at least four, since the diagonal lower bound is at least
+\(1/16\). The search aborts on a coefficient sum above \(10^7\).
+With the checked input ranges, the dot products are bounded
+by \(2^{32}10^7\), the absolute candidate products by this
+bound plus \(12\cdot2^{32}\), and the cost products by
+\(32S(8\cdot2^{14})^2<2^{63}\).
+
+For the Gaussian sums the verifier uses the same lower
+diagonals. Each exponent coefficient is at least \(1/4\).
+The tail from \(|m|\ge16\) is at most \(4\cdot2^{-64}\)
+by comparison with \(2^{-4|m|}\). For each remaining term use
+\(e^{-x}\le(1+x/2^{30})^{-2^{30}}\), rounding up after
+each squaring. For the logarithm of an upper sum \(z\) use
+22 terms of \(2\sum_{i\ge0}v^{2i+1}/(2i+1)\), with
+\(v=(z-1)/(z+1)\) rounded upwards and a geometric tail bound.
+
+The resulting values satisfy
+\[
+ G=1.111708329,\qquad
+ \sum_I g_I R_I>2.4353,\qquad
+ \sum_I\gamma_I[\log Z_I-(\pi^2G-t_I)R_I]<-0.212.
+\]
+Using \(\pi^2>9.8695\) proves (17), and Cauchy–Schwarz
+with Parseval gives the support statement.
+
+### Consequences at a prescribed input
+
+**Corollary (A missing depth-seventeen digit excludes large compatible sumsets).**
+Fix \(N,b\) as in (17) and put \(S_b=\operatorname{supp}\rho_b\).
+For a requested \(z\bmod M\), let \(H\) be any set of additional
+shifts in the divided units, legal with every mask used for \(S_b\).
+For example choose earlier masks with a common low payment up to
+and including the fifteen lower digits of the terminal window.
+Absorb their common representative in the target before defining
+\(b,z\). Put \(\epsilon=0.0000061\).
+
+If \(z\notin S_b+H\), then
+\[
+ |H|<0.4473M,\qquad
+ \sum_{\alpha\ne0}|\widehat\omega(\alpha)|>1/\epsilon
+\]
+for every probability law \(\omega\) supported on \(H\).
+In particular, for **every** \(U+V\subseteq H\),
+\[
+                  |U||V|<\epsilon^2 M^2                  \tag{20}
+\]
+when both sets are nonempty. The first bound is by disjointness
+of \(S_b,z-H\). Fourier inversion at the missing target gives the
+second, since the constant term is one and (17) bounds each other
+multiplier. Apply it to the convolution of uniform laws on \(U,V\).
+Cauchy–Schwarz and Parseval bound its nonconstant absolute mass by
+\(\sqrt{(M/|U|-1)(M/|V|-1)}\), proving (20).
+The set inclusion suffices. If establishing it by adding two
+physical mask pools, their disjointness must be proved.
+
+In particular \(S_b\) meets **every** unit-step arithmetic
+progression of length \(p^{15}\) in \(\mathbb Z/M\), including
+all translates and all steps prime to \(p\). Otherwise reflect
+the missing progression about zero and take \(z=0\). Split the
+reflected progression into a sum of two progressions of sizes
+\((p^{15}+1)/2\) in its step. Each size exceeds \(\epsilon M\),
+contradicting (20). Thus any prescribed lower fifteen digits and
+any prescribed **top two digits** can be paid together, with the
+fifteen intervening digits free. This excludes the interval hole
+of the comparison model above for the law here.
+
+There is also a direct restriction on **actual matched final digits**.
+For \(x\bmod p^{16}\) count the attainable last digits above
+\(b+p^{15}x\bmod p^{31}\). Their mean over \(x\) is at least
+\(|S_b|/p^{16}>142.067\). At least one request has at least 143
+lifts, and more than \(10.9\%\) have at least 129 lifts, since
+\(128+129\cdot0.109<142.067\). In the 143-lift row each prescribed
+nonzero increment occurs in at least 29 ordered pairs of
+distinct digits. Indeed the digit set and its translate
+intersect in at least \(2\cdot143-257=29\) points. These are
+alternative switches and may use common sites. Every request
+has at least one lift by the old depth-sixteen cover on the last eight layers
+after ordinary correction on the first eight. This argument
+takes a union of possible masks and never adds overlapping masks.
+
+For the whole window the support thus exceeds half the group of
+order \(p^{32}\). Subtracting it from itself represents every
+target with coefficients in \(\{-1,0,1\}\). This does not give
+the corresponding binary statement. Nor does (17) bound the
+collision of the last digit **after specifying** \(x\). For
+example a comparison distribution uniform off one point in
+\(\mathbb Z/M\) has every nonconstant amplitude \(1/(M-1)\)
+and squared sum \(1/(M-1)\). It misses a digit at one prescribed
+lower request. The remaining task is to exploit the actual
+earlier masks against (20), or obtain further control within
+each requested fibre. The terminal group above has seventeen
+digits even when \(v_p(N)>17\). The estimate does not give the
+additional digits of a larger jump.
+
+### Replay of the terminal lattice certificate
+
+Run at the repository root with Python 3.12 and GCC 13.3.0
+on x86-64 Linux. The Python step verifies the bases and
+Gaussian estimates and writes one integer stream. The C++17
+step must also pass to certify the norm cutoffs. No lattice
+reduction library is needed for either check.
+
+~~~sh
+set -e
+work=$(mktemp -d)
+src=research/factorial
+python3 "$src/verify_erdos404_terminal_lattice.py" > "$work/gram"
+g++ -std=c++17 -O3 -march=native -Wall -Wextra -fopenmp \
+  "$src/verify_erdos404_terminal_minimum.cpp" -o "$work/minimum"
+OMP_NUM_THREADS=14 "$work/minimum" < "$work/gram"
+~~~
+
+The internal replay visited 182,496,204,229 search nodes and
+excluded all nonzero vectors below the respective cutoffs in
+the 48 lattices.
