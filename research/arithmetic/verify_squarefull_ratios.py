@@ -2,7 +2,7 @@
 
 from collections import Counter, defaultdict
 from itertools import combinations, product
-from math import gcd, isqrt, prod
+from math import gcd, isqrt, lcm, prod
 
 from verify_squarefull_triple_inversion import X as LOCAL_HEIGHT, Y, primitive
 
@@ -25,6 +25,57 @@ def valuations(n):
 
 def squarefree(n):
     return all(power == 1 for _, power in valuations(n))
+
+
+def radical(n):
+    return prod(p for p, _ in valuations(n))
+
+
+def check_least(q, d, y, cases):
+    """Test support, cancellation and the median estimate using integer powers."""
+    w, W = q[2], prod(y)
+    L = radical(prod(q))
+    H = d*d*w
+    r = tuple(radical(d*d*t) for t in q)
+    if L % d or W % d or W != lcm(*y) or prod(r) != d*d*L:
+        raise AssertionError((q, d, W, L, r))
+    for i, B in enumerate(r):
+        if L % B or (L//B)**2 * (W//y[i]) > w*w:
+            raise AssertionError((q, d, y, B))
+    for bound, name in ((H, "height"), (X, "cutoff")):
+        if W**15 <= bound**7:
+            continue
+        cases[name] += 1
+        cases[name + " with d>1"] += d > 1
+        for i, t in enumerate(y):
+            if t != sorted(y)[1]:
+                continue
+            B = r[i]
+            if t**15 <= bound or t*t > W or B**15 > bound**7:
+                raise AssertionError((q, d, y, bound, i))
+            if (B*(L//B)**4)**12 * bound >= w**48:
+                raise AssertionError((q, d, y, bound, B))
+
+
+def check_scaling(g, d, k, e, y, new_y, height, cases):
+    """Compare with the observed triple, including both gcd cutoffs."""
+    W, ell = prod(y), lcm(*new_y)
+    b = e // gcd(e, d)
+    if (W*b) % ell or (k*k*ell**3) % g or g % (k*k):
+        raise AssertionError((g, d, k, e, y, new_y))
+    simple = squarefree(prod(new_y))
+    if simple != (isqrt(g)**2 == g) or (k == 1 and simple) != (g == d*d):
+        raise AssertionError((g, d, k, e, new_y))
+    cases["overlap"] += gcd(W, b) > 1
+    if k == 1 and max(new_y)**7 > X:
+        cases["tail"] += 1
+        cases["tail with f>1"] += gcd(e, d) > 1
+        cases["tail with b^7>X"] += b**7 > X
+        if (W*b)**7 <= X or height*b**3 > X:
+            raise AssertionError((g, d, k, e, new_y, height))
+    for cutoff in {1, X, max(1, g-1), g, k*k, min(X, k*k*ell**3)}:
+        if not (k*k*ell**3 <= cutoff) <= (g <= cutoff) <= (k*k <= cutoff):
+            raise AssertionError((g, k, ell, cutoff))
 
 
 def divisors(n):
@@ -94,7 +145,7 @@ def main():
             squares += isqrt(g)**2 == g
             groups[a//g, c//g][g] = (k, y)
 
-    local = Counter()
+    local, cases = Counter(), Counter()
     for (u, w), group in groups.items():
         d = prod(p for p, power in valuations(u*(w-u)*w) if power == 1)
         if min(group) != d*d:
@@ -103,12 +154,17 @@ def main():
         height = d*d*w
         if not squarefree(prod(y)) or prod(y) % d:
             raise AssertionError((y, d))
+        check_least((u, w-u, w), d, y, cases)
         if height <= LOCAL_HEIGHT:
             local[y, d] += 1
         predicted = []
         for m, k, e in multipliers(d, X // height):
             new_y = tuple(t*e // gcd(t, e)**2 for t in y)
-            predicted.append((d*d*m, (k, new_y)))
+            g = d*d*m
+            predicted.append((g, (k, new_y)))
+            if group.get(g) != (k, new_y):
+                raise AssertionError((u, w, g, k, new_y))
+            check_scaling(g, d, k, e, y, new_y, height, cases)
         if sorted(predicted) != sorted(group.items()):
             raise AssertionError((u, w, d, predicted, group))
 
@@ -128,6 +184,7 @@ def main():
     print(f"X={X}: all, primitive roots, primitive entries, square gcd, ratios, singletons")
     print(totals)
     print("All least representatives, multipliers, root gcds and cube factors match")
+    print("Radical, median, multiplier and gcd checks:", dict(sorted(cases.items())))
     print(f"X={LOCAL_HEIGHT}: {checked} exact event counts match for y_i <= {max(Y)}")
 
 

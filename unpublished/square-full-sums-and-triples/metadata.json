@@ -4,23 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "Unconditional truncated square-full counts and lower bounds. A tail estimate implies the full asymptotics and gcd law. Product Vojta implies the pointwise upper bound for Erdős problem 943 and a uniform bound for generalized Fermat equations with coprime terms.",
+  "summary": "Unconditional truncated square-full counts and lower bounds. A large-cube tail gives full asymptotics and the joint gcd law. Product Vojta in dimension four supplies this tail. All dimensions give the pointwise upper bound for Erdős problem 943 and dimension seven suffices for the generalized Fermat bound with coprime terms.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "Write each entry of a positive square-full triple \\(a_1+a_2=a_3\\le X\\) as \\(x_i^2y_i^3\\) with \\(y_i\\) squarefree. For primitive \\((x_1,x_2,x_3)\\) and \\(\\max y_i\\le X^{1/7}\\) we prove unconditionally an asymptotic \\(C\\sqrt X\\) with a power-saving error. This gives a lower bound \\((C/2-o(1))\\sqrt X\\log X\\) for the unrestricted count. Assuming a power saving for the tail with large \\(y_i\\), we obtain a two-term asymptotic for that count, a uniform limiting law for the normalized logarithm of the common divisor, and the conic series of Browning and Van Valckenborgh as the leading constant for primitive entries. A uniform representation bound with exponent below \\(1/12\\) suffices for this tail. Assuming the truncated Vojta conjecture on products of three-marked projective lines, we obtain the stronger bound \\(O_\\varepsilon(X^\\varepsilon)\\) for sums and differences of two positive square-full numbers up to \\(X\\), giving the upper bound in Erd\\H{o}s problem~943. The same argument in dimension seven bounds the number of positive solutions of hyperbolic generalized Fermat equations with pairwise coprime terms, uniformly in the coefficients and exponents.",
+  "abstract": "Write each entry of a positive square-full triple \\(a_1+a_2=a_3\\le X\\) as \\(x_i^2y_i^3\\) with \\(y_i\\) squarefree. For primitive \\((x_1,x_2,x_3)\\) and \\(\\max y_i\\le X^{1/7}\\) we prove unconditionally an asymptotic \\(C\\sqrt X\\) with a power-saving error. This gives a lower bound \\((C/2-o(1))\\sqrt X\\log X\\) for the unrestricted count. Assuming a power saving for the tail with large \\(y_i\\), we obtain a two-term asymptotic for that count and the conic series of Browning and Van Valckenborgh as the leading constant for primitive entries. Under the same tail hypothesis, the normalized logarithm of the gcd is asymptotically uniform and independent of the cube factors, with joint error \\(O(1/\\log X)\\). The truncated Vojta inequality on four copies of the projective line marked at \\(0,1,\\infty\\) suffices for the tail. We apply it to the least square-full multiple of each reduced triple, grouping by the radical of the entry with median cube factor. Assuming the inequality in every dimension, we obtain \\(O_\\varepsilon(X^\\varepsilon)\\) representations of a prescribed positive integer as a sum or difference of two positive square-full numbers up to \\(X\\), giving the upper bound in Erd\\H{o}s problem~943. In dimension seven we obtain a uniform bound for hyperbolic generalized Fermat equations with pairwise coprime terms.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Theorem 1.3, the conic calculation, Lemma 5.1 and identities (8) and (11) are unconditional. Theorem 1.1 assumes product Vojta, as does Corollary 2.2 in dimension seven. Theorem 1.2 assumes only the stated tail estimate. The conic argument uses Browning and Van Valckenborgh, Cassels and the method of Sofos.",
+    "scope": "Theorem 1.3, the conic calculation, Lemmas 5.1 and 5.2 and identities (8) and (11) are unconditional. Theorem 1.2 requires the stated tail estimate. Theorem 5.4 deduces T(1/7,1/30) under V_4. Theorem 1.1 uses product Vojta and Corollary 2.2 uses V_7. The conic argument uses Browning and Van Valckenborgh, Cassels and the method of Sofos.",
     "limits": "The product inequality and the required tail are hypotheses. Reference [7] records a claimed proof and has not been independently reviewed here. No formal verification, independent specialist review, numerical evaluation of the constants or nonvanishing assertion for D."
   },
   "next_steps": [
-    "Seek specialist review of the product truncation and uniformity in Lemma 2.1, the local density calculation, equation (8) and the uniform conic count in Appendix A.",
+    "Seek specialist review of Lemma 2.1, the least-representative argument in Sections 5.4–5.5, the joint law, the local densities, (8) and Appendix A.",
     "Arrange a fully isolated PDF-only reading and author approval of the exact edition before submission."
   ]
 }

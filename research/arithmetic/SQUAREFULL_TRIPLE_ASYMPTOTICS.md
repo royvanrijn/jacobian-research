@@ -11,7 +11,7 @@ The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#
 \]
 In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
 
-The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows for example from \(\mathrm T(1/7,1/14)\). For every \(\varepsilon>0\),
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/132,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/132\) and \(1/134\). We display the case \(\delta=1/132\), which follows from \(\mathrm T(1/7,1/30)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=12) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
 \[
 \begin{aligned}
  P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
@@ -21,7 +21,11 @@ The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1
  D&=C\gamma+\tfrac12\int_1^\infty (Q(t)-C\sqrt t)t^{-3/2}\,dt .
 \end{aligned}
 \]
-Here \(\gamma\) is Euler's constant. The integral is absolutely convergent. Whether \(D\ne0\) is left open. The positive constants \(c_{\rm BVV}\) and \(C\) sum the fixed-vector coefficients \(p_{\mathbf y}\) and \(q_{\mathbf y}\) defined below. The first is the ordered conic series in Browning and Van Valckenborgh (3). For a uniform draw among the \(A(X)\) triples, \(\log\gcd(\mathbf a)/\log X\) converges in law to the uniform distribution on \([0,1]\).
+Here \(\gamma\) is Euler's constant. The integral is absolutely convergent. Whether \(D\ne0\) is left open. The positive constants \(c_{\rm BVV}\) and \(C\) sum the fixed-vector coefficients \(p_{\mathbf y}\) and \(q_{\mathbf y}\) defined below. The first is the ordered conic series in Browning and Van Valckenborgh (3). For a uniform draw among the \(A(X)\) triples the logarithmic gcd is asymptotically uniform and independent of the cube factors. For any admissible \(\mathrm T(v,\sigma)\), uniformly for \(0\le t\le1\) and sets \(S\) of cube-factor vectors,
+\[
+ \Pr\!\left(\frac{\log\gcd(\mathbf a)}{\log X}\le t,\ \mathbf y\in S\right)
+ =\frac{t}{C}\sum_{\mathbf y\in S} q_{\mathbf y}+O(1/\log X).
+\]
 
 The lcm of the cube factors keeps the small conics few enough for a uniform error while giving a summable tail even at primes shared by all three factors. The resulting power saving for \(Q\) makes the second term accessible by splitting off the common square. Only \(P\) needs the extra coprimality inversion.
 
@@ -98,17 +102,50 @@ Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms i
 
 The missing actual counts are at most \(2Q_{>V}(X)\). Under \(\mathrm T(v,\sigma)\) they give the claimed saving \(\delta\) even for the sum of absolute errors over all vectors. If \(v<1/7\), first increase \(v\) to \(1/7\), which only shrinks the tail and preserves \(\delta\).
 
-Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). The [fixed-dimension estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) is sharper on the relevant targets. Under \(\mathrm V_m\), each costs \(O_{m,\varepsilon}(X^\varepsilon\operatorname{rad}(N)^{2/m})\). Here \(\operatorname{rad}(N)\le\sqrt{X/V}\), so all three positions together cost \(O_{m,\varepsilon}(X^\varepsilon (X/V)^{1/2+1/m})\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). Dimension 11 gives a saving \(1/158\) for the restricted counts, and dimension 12 gives \(\sigma=1/86>1/132\), sufficient for both displayed rates.
+Fixing an entry \(N=x^2y^3\le X\) with squarefree \(y>V\) leaves a sum or a difference. Thus an upper bound \(O_\varepsilon(X^{1/2-\sigma+\varepsilon})\) for the sum of \(R_+(N;X)+2R_-(N;X)\) over just these targets suffices. There are \(O(\sqrt X V^{-1/2})\) targets. A uniform exponent \(\theta+\varepsilon\) suffices when \(2\theta<v<1/6\), possible precisely for \(\theta<1/12\) in this argument. Taking \(v=(1+2\theta)/7\) gives \(\sigma=(1-12\theta)/14\). Thus \(\theta=2/m\) gives \(1/350\) at \(m=25\) and \(1/126\) at \(m=27\), before taking the minimum with \(1/132\). The [fixed-dimension estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) is sharper on the relevant targets. Under \(\mathrm V_m\), each costs \(O_{m,\varepsilon}(X^\varepsilon\operatorname{rad}(N)^{2/m})\). Here \(\operatorname{rad}(N)\le\sqrt{X/V}\), so all three positions together cost \(O_{m,\varepsilon}(X^\varepsilon (X/V)^{1/2+1/m})\). Balancing \(v/2-(1-v)/m=1/2-3v\) gives \(v=(m+2)/(7m+2)\) and \(\sigma=(m-10)/(14m+4)\). Dimension 11 gives a saving \(1/158\) for the restricted counts, and dimension 12 gives \(\sigma=1/86>1/132\), sufficient for both displayed rates.
 
-## A direct tail bound for primitive triples
+## Least representatives and their multipliers
 
-For \(P\) alone assume \(\mathrm V_5\), put \(V=X^{1/7}\), \(s=1/2-1/132\) and consider \(R>V\). For \(W\le X^s\), ordered factorizations of \(W\) show that the additive terms cost \(O_\varepsilon(X^{s+\varepsilon})\). The volume terms cost \(O_\varepsilon(\sqrt X V^{-1/2+\varepsilon})\) by the moment bound since \(L_0\ge R>V\).
+The following identities are unconditional. Reduce a positive additive triple to \(gq\), where \(q=(u,v,w)\), \(u+v=w\), \(\gcd(q)=1\). Put \(d=\prod_{p:v_p(uvw)=1}p\) and \(L=\operatorname{rad}(uvw)\). At least two entries of \(q\) are units at each prime. Thus \(gq\) is square-full exactly when \(g\) is square-full and \(d^2\mid g\). The unique least representative \(\mathbf a=d^2q\) has height \(H=d^2w\). Its odd valuations are supported on disjoint sets of primes because \(q\) has pairwise coprime entries. Hence \(W=y_1y_2y_3=L_0\) is squarefree and \(d\mid W,\ d\mid L\).
 
-For \(W>X^s\) put \(H=a_3\) and take \(i\) with \(y_i=R\). Each radical satisfies \(\operatorname{rad}(a_j)\le\sqrt{H/y_j}\), so \(D=\operatorname{rad}(a_i)\) has at most \(X^{3/7}\) choices. Pairwise coprimality gives \(L/D=\prod_{j\ne i}\operatorname{rad}(a_j)\), where \(L=\operatorname{rad}(a_1a_2a_3)\). Thus
+Write \(e\) for the squarefree product of the primes of odd valuation in \(g/d^2\). The minimum odd exponent in this quotient is one on primes of \(d\) and three elsewhere. Setting \(f=(d,e)\), \(b=e/f\) gives the unique expression
 \[
- D^{1/5}L/D\le (H/R)^{1/10}H\sqrt{R/W}\le H^{1+7/30-s/2},
+ gq=k^2h_d(e)\mathbf a,\qquad h_d(e)=e^3/(e,d)^2=fb^3,\quad f\mid d,\quad (b,d)=1 .
 \]
-using \(R\le H^{1/3}\) and \(W>H^s\). The [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate) with \(\delta=s/2-7/30=17/1320\) gives \(O(1)\) triples per \(D\) over all heights. This preserves the saving \(1/132\) for \(P\).
+Conversely all such choices work. Before multiplication by \(k^2\), the two reduced units get exponent three at \(p\mid e\), giving unit roots. At \(p\nmid e\) they stay units unless \(p\mid d\), in which case the three valuations are \(3,2,2\) in some order. Thus the root gcd is exactly \(k\), with no coprimality condition on \(k\).
+
+The new cube factors are \(y'_i=y_i e/(y_i,e)^2\) by parity. Their lcm \(\ell'\) divides \(Wb\) because \(f\mid d\mid W\). A prime of \(e\) occurs in at least two of the new factors. Hence their product is squarefree precisely for \(e=1\), equivalently \(g\) square. With \(k=1\) this characterizes the least representatives. No estimate for the number or multiplicities of ratios enters these identities.
+
+## The tail in dimension four
+
+Assume \(\mathrm V_4\). Let \(\mathcal L_{>Z}(X)\) count least representatives with \(H\le X\), \(W>Z\). For \(X\ge1,\ Z>0,\ 0<\rho<1/2\) we claim
+\[
+ \mathcal L_{>Z}(X)\ll_\rho X^{7/15+\rho}+\sqrt X\max(1,Z)^{-1/2+\rho}.
+\]
+For \(Z<W\le X^{7/15}\) use the unconditional conic bound. There are \(3^{\omega(W)}\) ordered factorizations for squarefree \(W\) and \(D_0=W^3\), giving total additive cost \(O_\rho(X^{7/15+\rho})\). The volume terms give the second term by \(L_0=W\) and the moment with exponent \(1/2-\rho\).
+
+If \(W>X^{7/15}\), let \(y_i\) be a median and \(j,k\) the remaining indices. Since \(y_i^2\le W\le X^{1/3}y_i^2\), we have \(X^{1/15}<y_i\le\sqrt W\). Fix \(B=\operatorname{rad}(a_i)\le\sqrt{X/y_i}\le X^{7/15}\). Every prime of \(d\) occurs in one reduced entry and all three least entries. Every prime of \(L/d\) occurs once in each list of radicals. Thus \(B\mid L\), \(\prod_s\operatorname{rad}(a_s)=d^2L\), and
+\[
+ \frac LB=\frac{\operatorname{rad}(a_j)\operatorname{rad}(a_k)}{d^2}
+ \le\frac{H}{d^2\sqrt{y_jy_k}}=\frac w{\sqrt{y_jy_k}}.
+\]
+It follows that
+\[
+ B\left(\frac L{Bw}\right)^4\le X^{1/2}y_i^{3/2}W^{-2}
+ \le X^{1/2}W^{-5/4}<X^{-1/12}.
+\]
+The [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate) applies with \(\delta=1/48\) since \(w\le X\). Each \(B\) accounts for \(O(1)\) reduced triples and each such triple determines its least representative. This proves the claim.
+
+Set \(V=X^{1/7}\). For primitive roots \(k=1\), and \(\max y'_i>V\) implies \(Wb\ge\ell'>V\). For fixed \(b\) and least representative, \(Hfb^3\le X\) allows at most \(\tau(d)\ll_\rho X^\rho\) choices of \(f\), since \(d\le\sqrt X\). Drop \(f\) from the height restriction and allow all \(b\). Then
+\[
+ \begin{aligned}
+ Q_{>V}(X)&\ll_\rho X^\rho\sum_{b\le X^{1/3}}\mathcal L_{>V/b}(X/b^3)\\
+ &\ll_\rho X^\rho\left(X^{7/15+\rho}\sum_b b^{-7/5}
+ +\sqrt X V^{-1/2+\rho}\sum_{b\le V}b^{-1-\rho}
+ +\sqrt X\sum_{b>V}b^{-3/2}\right).
+ \end{aligned}
+\]
+The last two terms in parentheses total \(O_\rho(X^{3/7+\rho/7})\), including \(V/b<1\). Take \(0<\rho<\min(1/2,\varepsilon/3)\) to obtain \(\mathrm T(1/7,1/30)\), since \(7/15=1/2-1/30\). This gives both numerical rates for all three counts.
 
 ## Common squares and the gcd distribution
 
@@ -128,7 +165,16 @@ by the harmonic sum estimate and \(\sum_{k\le K}k^{-1+2\delta}\ll K^{2\delta}\).
 \]
 because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{132/134}\), so both errors give the stated saving \(1/134\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
 
-For \(0<t<1\) the convolution restricted to \(k\le X^{t/2}\) has main term \(\tfrac12 tC\sqrt X\log X\), since \(X/k^2\ge X^{1-t}\) there. Thus \(2\log k/\log X\) has the uniform limit law. For each fixed \(\mathbf y\), summing (1) over all \(k\le\sqrt X\) gives \(\tfrac12 q_{\mathbf y}\sqrt X\log X+O_{\mathbf y}(\sqrt X)\). Indeed \(\sum_{k\le Z}k^{-1/2}\log(2+(Z/k)^2)\ll\sqrt Z\) by dyadic subdivision. Thus the limiting proportion is \(q_{\mathbf y}/C\), including when \(q_{\mathbf y}=0\). These masses sum to one, so the squarefree cube factors are tight. After dividing out \(k^2\), at each prime some normalized root is a unit. Therefore \(\gcd(\mathbf a/k^2)\mid(y_1y_2y_3)^3\). Tightness implies that the logarithm of this remaining gcd divided by \(\log X\) tends to zero in probability, giving the gcd law.
+For the joint law assume any \(\mathrm T(v,\sigma)\) as above. Write \(\ell=L_0\) and \(g=\gcd(\mathbf a)\). At each prime some normalized root \(x_i/k\) is a unit, so \(k^2\mid g\mid k^2\ell^3\). For any set \(S\) of vectors and cutoffs \(0<K_{\mathbf y}\le\sqrt X\), summing the absolute conic error over vectors at each height \(X/k^2\) gives
+\[
+ \sum_{\mathbf y\in S}\sum_{k\le K_{\mathbf y}}Q_{\mathbf y}(X/k^2)
+ =\sqrt X\sum_{\mathbf y\in S} q_{\mathbf y}\log^+ K_{\mathbf y}+O(\sqrt X).
+\]
+Indeed for fixed \(0<\varepsilon<\delta\) all errors are bounded by a constant times \(X^{1/2-\delta+\varepsilon}\sum_{k\le\sqrt X}k^{-1+2\delta-2\varepsilon}\ll\sqrt X\), even allowing any subset of vectors at each \(k\). The harmonic sum equals \(\log^+ u+O(1)\) with \(\log^+u=\max(0,\log u)\), including the empty sum when \(u<1\).
+
+The count with \(g\le X^t\) and \(\mathbf y\in S\) is between these sums with cutoffs \(X^{t/2}\ell^{-3/2}\) and \(X^{t/2}\). For \(0\le t\le1\) their positive logarithms differ by at most \(\tfrac32\log\ell\). Since \(\sum q_{\mathbf y}(1+\log\ell)<\infty\), both have main term \(\tfrac12 t\sqrt X\log X\sum_{\mathbf y\in S}q_{\mathbf y}\) with uniform error \(O(\sqrt X)\). Divide by \(A(X)\) to obtain the stated law, including sets depending on \(X,t\). At \(t=0\) for all vectors the probability is \(P(X)/A(X)\sim 2c_{\rm BVV}/(C\log X)\), proving sharpness.
+
+For \(B=\sum_{W\ {\rm squarefree}}q_{\mathbf y}\), the least representatives count distinct ratios \(a_1/a_3\) once each, so their count is \(B\sqrt X+O_\varepsilon(X^{1/2-\delta+\varepsilon})\) by the absolute error estimate. At \(t=1\) the same set of vectors gives square-gcd proportion \(B/C+O(1/\log X)\). The [finite test](verify_squarefull_ratios.py) checks the radical, multiplier and gcd identities by direct addition through \(10^6\). The [test results](SQUAREFULL_RATIO_MULTIPLICITIES.md#finite-verification) provide finite evidence only.
 
 ## Verification of the projective error
 

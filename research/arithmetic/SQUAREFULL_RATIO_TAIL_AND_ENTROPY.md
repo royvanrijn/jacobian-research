@@ -2,7 +2,7 @@
 
 For ordered square-full triples, the number of ordered pairs sharing a ratio has an unconditional three-term expansion. The [square-full ratio estimates](SQUAREFULL_RATIO_MULTIPLICITIES.md) also give results on multiplicity and sampling. The multiplicity profile has two lower-order terms with opposite signs. The probability that two independent uniform triples have the same ratio decays as a positive constant times \((\log X)^{-2}\). For fixed fullness orders all at least three, this probability has a positive limit.
 
-We use the global counting estimates and the higher-order quotient law under their respective inputs, including the cited truncated Vojta inequality on products. The expansion of the coefficient series \(F\) itself needs only the local conic results and a classical square-full counting theorem. The entropy arguments do not require the new terms of \(F\).
+The global square-full estimates use the [large-cube tail](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) with the stated power saving, supplied for instance by \(\mathrm V_4\). The higher-order quotient law retains its separate hypotheses. The expansion of the coefficient series \(F\) itself needs only the local conic results and a classical square-full counting theorem. The entropy arguments do not require the new terms of \(F\).
 
 ## The coefficient series and the observed tail
 

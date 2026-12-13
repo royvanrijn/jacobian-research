@@ -37,18 +37,21 @@ as \(x_i^2y_i^3\) with \(y_i\) squarefree. For primitive
 an asymptotic \(C\sqrt X\) with a power-saving error. This gives
 a lower bound \((C/2-o(1))\sqrt X\log X\) for the unrestricted count.
 Assuming a power saving for the tail with large \(y_i\), we obtain a two-term
-asymptotic for that count, a uniform limiting law for the normalized
-logarithm of the common divisor, and the conic series of Browning
-and Van Valckenborgh as the leading constant for primitive entries.
-A uniform representation bound with exponent below \(1/12\) suffices
-for this tail. Assuming the truncated Vojta conjecture on products
-of three-marked projective lines, we obtain the stronger bound
-\(O_\varepsilon(X^\varepsilon)\) for sums and differences of two
-positive square-full numbers up to \(X\), giving the upper bound
-in Erd\H{o}s problem~943. The same argument in dimension seven
-bounds the number of positive solutions of hyperbolic generalized
-Fermat equations with pairwise coprime terms, uniformly in the
-coefficients and exponents.
+asymptotic for that count and the conic series of Browning and
+Van Valckenborgh as the leading constant for primitive entries.
+Under the same tail hypothesis, the normalized logarithm of the gcd
+is asymptotically uniform and independent of the cube factors,
+with joint error \(O(1/\log X)\).
+The truncated Vojta inequality on four copies of the projective
+line marked at \(0,1,\infty\) suffices for the tail. We apply it
+to the least square-full multiple of each reduced triple, grouping
+by the radical of the entry with median cube factor. Assuming the
+inequality in every dimension, we obtain \(O_\varepsilon(X^\varepsilon)\)
+representations of a prescribed positive integer as a sum or difference
+of two positive square-full numbers up to \(X\), giving the upper
+bound in Erd\H{o}s problem~943. In dimension seven we obtain a
+uniform bound for hyperbolic generalized Fermat equations with
+pairwise coprime terms.
 \end{abstract}
 \maketitle
 
@@ -133,20 +136,23 @@ The positive constants \(\cB\) and \(C\) are the convergent series
 in~\eqref{eq:series}. The first is the conic series of Browning and
 Van Valckenborgh \cite[(3)]{BVV}. The real constant \(D\) is
 given by~\eqref{eq:second}.
-For an ordered triple chosen
-uniformly among those counted by \(A(X)\),
+For a uniformly chosen triple in \(A(X)\), uniformly in \(0\le t\le1\)
+and in all sets \(S\) of cube-factor vectors,
 \[
-          \frac{\log\gcd(a_1,a_2,a_3)}{\log X}
-                  \ \xrightarrow{\ \mathrm{law}\ }\ \mathrm{Uniform}[0,1].
+ \Pr\!\left(\frac{\log\gcd(\ba)}{\log X}\le t,\ \by\in S\right)
+   =\frac{t}{C}\sum_{\by\in S}q_{\by}+O(1/\log X),
 \]
+where \(q_{\by}\) is the summand of \(C\) in~\eqref{eq:series}.
+Thus the normalized logarithm has a uniform limit on \([0,1]\)
+independent of the limiting cube factors.
 \end{theorem}
 
-Assuming all \(\mathrm V_m\), Theorem~\ref{thm:pairs} gives
-\(\mathrm T(1/7,1/14)\), hence
-\(\delta=1/132\) and \(\kappa=1/134\). A pointwise exponent
-\(\theta<1/12\) suffices for a power saving, and \(\mathrm V_{12}\)
-alone gives both displayed numerical savings
-(Corollary~\ref{cor:tail}). The formula for \(P\) gives
+In dimension four the product hypothesis already gives
+\(\mathrm T(1/7,1/30)\), hence \(\delta=1/132\) and \(\kappa=1/134\)
+(Theorem~\ref{thm:four}). Alternatively a pointwise exponent
+\(\theta<1/12\) gives a power saving, and the subpower bound gives
+\(\mathrm T(1/7,1/14)\) (Corollary~\ref{cor:tail}).
+The formula for \(P\) gives
 \cite[Conjecture~1]{BVV} with the constant defined by the series.
 
 The contribution below the cutoff can be evaluated without
@@ -187,9 +193,9 @@ Section~\ref{sec:conics}, Lemma~\ref{lem:uniform} and the exact
 identities \eqref{eq:inversion} and \eqref{eq:common} are
 unconditional. They suffice for Theorem~\ref{thm:truncated}.
 Theorem~\ref{thm:triples} uses \(\mathrm T(v,\sigma)\) only to add
-the omitted triples in Section~\ref{sec:remove}. The alternative
-proof for \(P\) in Section~\ref{sec:direct} uses the product
-inequality directly.
+the omitted triples in Section~\ref{sec:remove}. The direct route
+from \(\mathrm V_4\) to the tail in Sections~5.4--5.5 uses the
+unconditional arithmetic of Lemma~\ref{lem:least}.
 
 \subsection*{How the bounds fit together}
 Consider first \(a+b=N\) with \(\gcd(a,b)=1\), and write
@@ -213,6 +219,9 @@ conic, even one containing a single small point. Below the cutoff
 we can sum these constants directly. Above it we need a bound
 on the triples themselves. One way to obtain this bound is to fix
 the entry \(a_i\) with large \(y_i\) and count representations.
+A more economical use of the product inequality is to count the
+least square-full multiple of each reduced triple. We then need
+only fix the radical of the entry with median \(y_i\).
 For the conics below the cutoff we remove primes shared by their
 coefficients. This gives a summable
 bound for \(Q\). A uniform conic estimate then gives a power saving
@@ -295,6 +304,16 @@ in the first variable makes each coefficient vanish on the
 remaining grid. Repeating gives \(F=0\), a contradiction.
 Each reduced fraction determines its triple.
 \end{proof}
+
+In particular, for fixed \(\eta>0\), \(w\le X\) and \(D\mid L(q)\),
+the condition
+\[
+           D\left(\frac{L(q)}{Dw}\right)^m\le X^{-\eta}
+\]
+gives \(O_{m,\eta}(1)\) triples uniformly in \(D,X\). Indeed
+\(D^{1/m}L(q)/D\le w X^{-\eta/m}\le w^{1-\delta}\) with
+\(\delta=\min(\eta/m,1/2)\). The lemma includes bounded \(X\)
+and requires no common height interval.
 
 Since \(D\le w^3\), for \(3/m<\alpha<1\) it suffices to have
 \(D\mid L(q)\) and \(L(q)/D\le w^{1-\alpha}\).
@@ -484,7 +503,10 @@ With the pointwise estimate, the saving at \(T=X^v\) is
 \(O_\eps(X^{3v+\eps})\) in additive errors. Both savings are
 positive precisely when \(2\theta<v<1/6\), an interval which
 exists exactly for \(\theta<1/12\). Balancing \(v/2-\theta=1/2-3v\)
-gives the stated choice.
+gives the stated choice. Using only \(\rad(N)\le2X\) in
+Theorem~\ref{thm:pairs} gives \(\theta=2/m\). The corresponding
+saving \((m-24)/(14m)\) is \(1/350\) at \(m=25\) and
+\(1/126>1/132\) at \(m=27\).
 
 For the last estimate observe that each target in \(\mathcal S(X,T)\)
 has \(\rad(N)\le xy=\sqrt{N/y}\le\sqrt{X/T}\).
@@ -740,8 +762,10 @@ divides \(W\), and includes \(l=1\).
 The inversion for \(N^+_{\mathcal C_{\by},H_{\by}}\) on
 page~7 of \cite[\S3]{BVV}, immediately before the application
 of their (15), counts primitive projective points on the
-transformed conics. In our positive convention this retains only
-the \(l=1\) terms.
+transformed conics. In our notation, restricting to nonzero
+coordinates and dividing by four for signs gives the proposed sum
+\(\sum_{k_i\mid y_i}\mu(k)F_{(y_i^3/k_i^2)}(X/k^2)\).
+This retains only the \(l=1\) terms of~\eqref{eq:inversion}.
 For example, take \(\by=(1,1,5)\) and \(X=3125\).
 The \(l=5\) terms contribute
 \[
@@ -826,29 +850,148 @@ This proves the first two estimates of Theorem~\ref{thm:triples}.
 In particular the vector \(\by\) in a uniform sample from \(Q(X)\)
 has limiting mass \(q_{\by}/C\).
 
-\subsection{A shorter route for primitive triples}\label{sec:direct}
-For \(P\) alone, \(\mathrm V_5\) suffices for the saving \(1/132\).
-We bound the omitted range \(R>V=X^{1/7}\) without counting
-representations. Put \(s=1/2-1/132\).
-For \(W\le X^s\) the additive terms of~\eqref{eq:box} cost
-\(O_\eps(X^{s+\eps})\) by the divisor bound for ordered
-factorizations of \(W\). The volume terms cost
-\(O_\eps(\sqrt X\,V^{-1/2+\eps})\) since \(\ell\ge R>V\).
+\subsection{Least square-full representatives}\label{sec:direct}
+We now prove the tail bound directly in dimension four. We first
+count the least square-full multiple of each primitive additive
+triple. At this multiple the three cube factors have disjoint
+prime supports. This allows us to select a common radical divisor
+by the size of the \emph{middle} cube factor. The other multiples
+can be restored by an elementary divisor sum.
 
-For \(W>X^s\), put \(H=a_3\) and choose \(i\) with \(y_i=R\).
-There are at most \(\sqrt{X/V}=X^{3/7}\) choices for
-\(D=\rad(a_i)\), since \(\rad(a_j)\le\sqrt{H/y_j}\) for each \(j\).
-Primitivity gives \(L/D=\prod_{j\ne i}\rad(a_j)\), where
-\(L=\rad(a_1a_2a_3)\). Using \(R\le H^{1/3}\) and \(W>H^s\),
+\begin{lemma}[Unconditional]\label{lem:least}
+Let \(q=(u,v,w)\) be a positive primitive triple with \(u+v=w\).
+Put
 \[
- D^{1/5}\frac{L}{D}
- \le (H/R)^{1/10}\frac{H\sqrt R}{\sqrt W}
- \le H^{1+7/30-s/2}.
+ d=\prod_{p:\,v_p(uvw)=1}p .
 \]
-Since \(s/2>7/30\), Lemma~\ref{lem:grid} gives \(O(1)\) triples
-per \(D\) over the whole range. Adding these estimates to
-Section~5.2 proves~\eqref{eq:absolute} for the \(P\) summands with
-\(\delta=1/132\).
+The least square-full multiple of \(q\) is \(\ba=d^2q\), of height
+\(H=d^2w\). Write \(a_i=x_i^2y_i^3\) and \(W=y_1y_2y_3\).
+Then \(W\) is squarefree and \(d\mid W,\ d\mid L(q)\).
+
+All square-full multiples of \(q\) are uniquely of the form
+\[
+ \ba'=k^2 h_d(e)\ba,\qquad
+ h_d(e)=\frac{e^3}{\gcd(e,d)^2}=fb^3,\qquad
+ e=fb\ \text{squarefree},\quad f\mid d,\quad (b,d)=1 .
+\]
+Here \(k\ge1\) is the gcd of the new roots. The new cube factors satisfy
+\[
+ y'_i=\frac{y_i e}{\gcd(y_i,e)^2},\qquad
+ \ell'=\operatorname{lcm}(y'_1,y'_2,y'_3)\mid Wb .
+\]
+A square-full triple has square gcd precisely when its cube factors
+have squarefree product. Among triples with primitive roots these
+are exactly the least representatives.
+\end{lemma}
+
+\begin{proof}
+At every prime at least two entries of \(q\) are units. Thus \(gq\)
+is square-full exactly when \(g\) is square-full and \(d^2\mid g\).
+This gives the least representative. Multiplication by \(d^2\)
+preserves parity of valuations, so a prime occurs in at most one
+\(y_i\), and every prime of \(d\) occurs in one.
+
+Let \(e\) be the product of primes of odd valuation in \(g/d^2\).
+At such a prime the minimum allowed odd exponent in \(g/d^2\) is
+one if \(p\mid d\) and three otherwise. Taking \(f=(e,d)\) and
+\(b=e/f\) leaves a unique square \(k^2\). Conversely every such
+choice works. Before multiplying by \(k^2\), the two unit entries
+of \(q\) acquire exponent three at \(p\mid e\), so their roots
+are units. At \(p\nmid e\) these entries retain exponent zero
+unless \(p\mid d\). In that case the three exponents are
+\(3,2,2\) in some order, again giving a unit root. Thus the root
+gcd is exactly \(k\), including at primes shared by \(k\) and \(e\).
+
+Odd valuations in the multiplier toggle membership in each cube
+factor, giving the formula for \(y'_i\). As \(f\mid d\mid W\),
+all primes of the squarefree \(\ell'\) divide \(Wb\), even if
+\(b\) shares primes with \(W\). If \(e>1\), each prime of \(e\)
+now occurs in at least two cube factors. Hence their product is
+squarefree exactly when \(e=1\), equivalently when \(g\) is a square
+since \(\gcd(q)=1\). Adding \(k=1\) leaves just \(g=d^2\).
+\end{proof}
+
+For example, \(q=(1,1,2)\) has \(d=2\). The least representative
+is \((4,4,8)\), with \(\by=(1,1,2)\). Taking \(f=2\), \(b=k=1\)
+gives the triple \((8,8,16)\) from Section~1, with \(\by'=(2,2,1)\).
+
+\subsection{The tail in dimension four}
+Let \(\mathcal L_{>Z}(X)\) count least representatives with
+\(H\le X\) and \(W>Z\).
+
+\begin{lemma}\label{lem:leasttail}
+Assume \(\mathrm V_4\). For \(X\ge1,\ Z>0\) and \(0<\rho<1/2\),
+\[
+ \mathcal L_{>Z}(X)\ll_\rho
+ X^{7/15+\rho}+\sqrt X\,\max(1,Z)^{-1/2+\rho}.
+\]
+\end{lemma}
+
+\begin{proof}
+For \(Z<W\le X^{7/15}\) use~\eqref{eq:box}. By
+Lemma~\ref{lem:least} the roots are primitive and \(\ell=W\).
+For each squarefree \(W\) there are \(3^{\omega(W)}\) ordered
+factorizations into the \(y_i\), and \(D_0=W^3\). The additive
+terms thus sum to \(O_\rho(X^{7/15+\rho})\). The volume terms give
+the second bound by the moment of Section~5.2 with
+\(\alpha=1/2-\rho\).
+
+Suppose \(W>X^{7/15}\) and choose \(y_i\) to be a median, breaking
+ties by index. Write \(j,k\) for the other indices. Since
+\(W\le X^{1/3}y_i^2\) and \(W\ge y_i^2\), we have
+\(X^{1/15}<y_i\le\sqrt W\). Put
+\[
+ B=\rad(a_i)\le x_i y_i\le\sqrt{X/y_i}\le X^{7/15}.
+\]
+Every prime of \(d\) divides exactly one entry of \(q\) and all
+three entries of \(d^2q\). Every other prime of \(L(q)\) divides
+just one entry of each triple, and there are no further primes.
+Consequently \(B\mid L(q)\) and
+\[
+ \prod_{s=1}^3\rad(a_s)=d^2L(q),\qquad
+ \frac{L(q)}B=\frac{\rad(a_j)\rad(a_k)}{d^2}
+       \le\frac{H}{d^2\sqrt{y_jy_k}}=\frac w{\sqrt{y_jy_k}} .
+\]
+The median leaves enough saving in the other two factors, since
+\[
+ B\left(\frac{L(q)}{Bw}\right)^4
+ \le X^{1/2}y_i^{-1/2}(y_jy_k)^{-2}
+ =X^{1/2}y_i^{3/2}W^{-2}
+ \le X^{1/2}W^{-5/4}<X^{-1/12}.
+\]
+As \(w\le H\le X\), Lemma~\ref{lem:grid} with \(\delta=1/48\)
+gives \(O(1)\) reduced triples per \(B\). Each determines its least
+representative, so this range contributes \(O(X^{7/15})\).
+\end{proof}
+
+\begin{theorem}\label{thm:four}
+The hypothesis \(\mathrm V_4\) implies \(\mathrm T(1/7,1/30)\).
+In particular all conclusions of Theorem~\ref{thm:triples} hold
+under \(\mathrm V_4\) with \(\delta=1/132\) and \(\kappa=1/134\).
+\end{theorem}
+
+\begin{proof}
+Put \(V=X^{1/7}\). In Lemma~\ref{lem:least} take \(k=1\).
+If \(\max y'_i>V\), then \(V<\ell'\le Wb\). Also
+\(Hfb^3\le X\). For fixed \(b\) and least representative there
+are at most \(\tau(d)\ll_\rho X^\rho\) choices of \(f\), since
+\(d\le\sqrt X\). Dropping \(f\) from the height bound and allowing
+all positive \(b\) gives
+\[
+ Q_{>V}(X)\ll_\rho X^\rho
+   \sum_{b\le X^{1/3}}\mathcal L_{>V/b}(X/b^3).
+\]
+In Lemma~\ref{lem:leasttail} the first terms sum to
+\(O_\rho(X^{7/15+\rho})\) before the outer factor, since
+\(\sum b^{-7/5}<\infty\). The remaining terms sum to at most
+\[
+ \sqrt X\,V^{-1/2+\rho}\sum_{b\le V}b^{-1-\rho}
+ +\sqrt X\sum_{b>V}b^{-3/2}
+ \ll_\rho X^{3/7+\rho/7}.
+\]
+Taking \(0<\rho<\min(1/2,\eps/3)\) gives
+\(Q_{>V}(X)\ll_\eps X^{7/15+\eps}\), as required.
+\end{proof}
 
 \section{Restoring the common square}\label{sec:gcd}
 
@@ -908,24 +1051,56 @@ and \(\delta(1-2\kappa)=\kappa\), all errors are
 \(O_\eps(X^{1/2-\kappa+\eps})\), proving the expansion
 for \(A(X)\).
 
-\subsection{Distribution of the common divisor}
-For fixed \(0<t<1\), restricting~\eqref{eq:common} to
-\(k\le X^{t/2}\) gives \((tC/2+o(1))\sqrt X\log X\), since
-\(X/k^2\ge X^{1-t}\) throughout. Thus \(2\log k/\log X\) has
-the uniform limit law. At each prime some \(x_i/k\) is a unit,
-so \(\gcd(a_1,a_2,a_3)/k^2\mid(y_1y_2y_3)^3\).
-For \(T\ge1\) restrict~\eqref{eq:common} to \(R>T\).
-Since scaling preserves \(\by\), summing~\eqref{eq:absolute}
-as in Section~\ref{sec:common} with \(0<\eps<\delta\) gives
+\subsection{Joint distribution of the gcd and the cube factors}
+Put \(g=\gcd(\ba)\). After division by \(k\), at least one root
+is a unit at each prime, so
 \[
- A_{>T}(X)=\sqrt X\sum_{k\le\sqrt X}\frac1k\sum_{R>T}q_{\by}
-     +O(\sqrt X).
+                    k^2\mid g\mid k^2\ell^3 .
 \]
-Thus the limiting proportion \(C^{-1}\sum_{R>T}q_{\by}\) tends to
-zero as \(T\to\infty\). On \(R\le T\) the normalized logarithms
-differ by at most \(9\log T/\log X\). Taking \(X\to\infty\) first
-gives convergence of the difference to zero in probability and
-proves Theorem~\ref{thm:triples}.
+For \(S\) any set of cube-factor vectors and \(0<K_{\by}\le\sqrt X\)
+consider
+\[
+ N(S,K)=\sum_{\by\in S}\sum_{k\le K_{\by}}Q_{\by}(X/k^2).
+\]
+Replacing each \(Q_{\by}(X/k^2)\) by \(q_{\by}\sqrt X/k\)
+costs \(O(\sqrt X)\) uniformly in \(S,K\). Indeed, sum first over
+\(\by\) at fixed \(k\), use~\eqref{eq:absolute} with a fixed
+\(0<\eps<\delta\), and bound the total error by a constant times
+\[
+ X^{1/2-\delta+\eps}\sum_{k\le\sqrt X}k^{-1+2\delta-2\eps}
+ \ll\sqrt X .
+\]
+The bound extends down to \(X/k^2=1\) by convergence of the series.
+Thus
+\[
+ N(S,K)=\sqrt X\sum_{\by\in S}q_{\by}\log^+ K_{\by}+O(\sqrt X),
+ \qquad \log^+ u=\max(0,\log u),
+\]
+since the harmonic sum is empty for \(u<1\) and otherwise equals
+\(\log u+O(1)\).
+
+The count with \(g\le X^t\) and \(\by\in S\) lies between these
+sums with cutoffs \(X^{t/2}\ell^{-3/2}\) and \(X^{t/2}\).
+For \(0\le t\le1\) their positive logarithms differ by at most
+\(\tfrac32\log\ell\). By Section~5.2,
+\(\sum_{\by}q_{\by}(1+\log\ell)<\infty\). Both sums therefore equal
+\[
+       \tfrac12 t\sqrt X\log X\sum_{\by\in S}q_{\by}+O(\sqrt X),
+\]
+even if \(S\) depends on \(X,t\). Dividing by \(A(X)\) proves
+Theorem~\ref{thm:triples}. The uniform error has optimal order,
+since at \(t=0\) with all vectors the probability is
+\(P(X)/A(X)\sim 2\cB/(C\log X)\).
+
+\paragraph{Distinct ratios.}
+Under the same tail hypothesis, put
+\(B=\sum_{W\ {\rm squarefree}}q_{\by}\).
+Each distinct ratio \(a_1/a_3=u/w\) in \(A(X)\) determines exactly
+one least representative of height at most \(X\). By
+Lemma~\ref{lem:least} and~\eqref{eq:absolute} the number of such
+ratios is \(B\sqrt X+O_\eps(X^{1/2-\delta+\eps})\).
+Taking \(t=1\) and the same set of vectors in the joint law gives
+\(B/C+O(1/\log X)\) for the proportion with square gcd.
 
 \appendix
 \section{Uniform counting on a diagonal conic}\label{sec:appendix}

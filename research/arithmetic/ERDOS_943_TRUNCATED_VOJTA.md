@@ -8,7 +8,7 @@ A positive integer is square-full if its nonzero prime valuations are at least t
 \[
  R_+(N;X)+R_-(N;X)\ll_{m,\varepsilon} X^\varepsilon\operatorname{rad}(N)^{2/m}.
 \]
-Assuming all dimensions, the bound is \(O_\varepsilon(X^\varepsilon)\).
+In particular the exponent of \(X\) is at most \(2/m+\varepsilon\), since \(\operatorname{rad}(N)\le 2X\). Assuming all dimensions, the bound is \(O_\varepsilon(X^\varepsilon)\).
 For sums, \(X=N\) gives the upper-bound form of [Erdős #943](https://www.erdosproblems.com/943). The difference bound concerns pairs of bounded height.
 
 ## The shared radical divisor estimate
@@ -24,6 +24,12 @@ Fix a rational \(0<\rho<\delta\). On the product of \(m\) projective lines mark 
  (1-\rho)S\le\log D+\sum_j\log(L(q_j)/D)+K\le(1-\delta)S+K .
 \]
 Remove the bounded number of triples with \(\log w\le\max(0,K)/(\delta-\rho)\). The remaining fractions form a set \(E\) with \(E^m\subset Z\), since repetitions are allowed. A nonzero polynomial vanishing on the affine part of \(Z\) bounds the size of \(E\) by its maximum individual degree, by interpolation on any finite subgrid. Each reduced fraction recovers the triple.
+
+For the [four-dimensional tail estimate](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four), use the following form. If \(w\le X\), \(D\mid L(q)\), and \(D(L(q)/(Dw))^m\le X^{-\eta}\) for fixed \(\eta>0\), then
+\[
+ D^{1/m}L(q)/D\le w X^{-\eta/m}\le w^{1-\delta},\qquad \delta=\min(\eta/m,1/2).
+\]
+Thus \(O_{m,\eta}(1)\) triples suffice uniformly in \(D,X\), including mixed heights and bounded \(X\). Equivalently, on each grid tuple the radical is at most \(X^{-\eta}\prod_j w_j\), obtained by taking the \(m\)-th root of each individual inequality before multiplying.
 
 ## Generalized Fermat equations and Mordell curves
 
@@ -80,7 +86,9 @@ There are at most \(\tau(N)^3\) choices of \(g,S,T\), \(2^{\omega(n)}\le\tau(N)\
 
 ## Consequences
 
-For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). The following consequences assume all dimensions.
+For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives a positive saving from dimension 11 and both numerical rates from dimension 12. Using only the generic exponent \(2/m\) instead gives the saving \((m-24)/(14m)\) before the conic limit \(1/132\), so dimensions 25 and 27 suffice respectively. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains both rates under \(\mathrm V_4\) without the pointwise theorem.
+
+The following consequences assume all dimensions.
 
 For fixed orders \(s_1,s_2,s_3\ge 2\) with maximum \(M\), the number of ordered positive \((s_1,s_2,s_3)\)-full triples \(a+b=c\le X\) with arbitrary common divisor is \(X^{1/M+o(1)}\). Fix one position of order \(M\). There are \(O_M(X^{1/M})\) choices for that entry. Indeed, an \(M\)-full number can be written as \(d^M\prod_{j=1}^{M-1}b_j^{M+j}\), assigning primes of exponent congruent to \(j\) modulo \(M\) to \(b_j\) once. Summing the upper bound for \(d\) uses the convergent series \(\sum_{b\ge 1} b^{-(M+j)/M}\). If the fixed entry is \(c\), use the sum bound, and if it is \(a\) or \(b\), use the difference bound. For the lower bound take \(a=b=(2k)^M,\ c=2(2k)^M\).
 

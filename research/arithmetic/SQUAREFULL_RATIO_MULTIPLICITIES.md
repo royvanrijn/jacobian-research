@@ -2,7 +2,7 @@
 
 For \(X\ge1\) count ordered positive square-full triples \(a+b=c\le X\). Let \(M_X(z)\) be the number with \(a/c=z\), and \(B_r(X)\) the number of rational \(z\) with \(M_X(z)\ge r\), for integers \(r\ge1\). Each ratio has a unique least square-full representative. Its reduced numerator and denominator need not themselves be square-full. For instance \(1/2\) first appears at \(4+4=8\).
 
-We use [Pointwise bounds and asymptotics for square-full sums, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global counts inherit the use of truncated Vojta on products in that draft. The local identities and the identification of the conic series below do not require that inequality. Its proof is not reviewed here.
+We use [Pointwise bounds and asymptotics for square-full sums, §§4–6 and Appendix A](../../unpublished/square-full-sums-and-triples/main.tex) and the [supporting conic estimates](SQUAREFULL_TRIPLE_ASYMPTOTICS.md). The global estimates below assume the large-cube tail with saving \(\delta=1/132\) after summation, for instance \(\mathrm T(1/7,1/30)\). The [dimension-four proof](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) obtains this hypothesis under \(\mathrm V_4\) using only elementary least representatives and multipliers from this analysis. The identities and the conic series below are unconditional. No multiplicity asymptotic enters the tail proof.
 
 ## Results
 
@@ -15,7 +15,7 @@ The restricted sum runs over ordered vectors. For every \(\varepsilon>0\),
 \[
  B_1(X)=B\sqrt X+O_\varepsilon(X^{1/2-\delta+\varepsilon}).
 \]
-The proportion of triples with square gcd tends to \(B/C\). The mean multiplicity among represented ratios is
+The [joint gcd law](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#common-squares-and-the-gcd-distribution) gives square-gcd proportion \(B/C+O(1/\log X)\). The mean multiplicity among represented ratios is
 \[
  \frac C{2B}\log X+\frac DB+o(1),
 \]
@@ -177,4 +177,6 @@ Run [verify_squarefull_ratios.py](verify_squarefull_ratios.py) from the reposito
 python3 research/arithmetic/verify_squarefull_ratios.py
 ~~~
 
-The internal run used Python 3.12.3, the standard library and the [existing primitive conic enumerator](verify_squarefull_triple_inversion.py). Direct addition through \(10^6\) gave 30,105 ordered triples, 8,661 with primitive roots, 1,910 with primitive entries, 17,105 with square gcd, 4,279 ratios and 2,096 singletons. For every ratio the least gcd and the full list of multipliers, root gcds and cube factors agreed. At height 30,000, (3) matched the direct counts for all 11,233 choices of pairwise coprime squarefree \(y_i\le19\) and \(d\mid W\). These checks concern finite identities only.
+The internal run used Python 3.12.3, the standard library and the [existing primitive conic enumerator](verify_squarefull_triple_inversion.py). Direct addition through \(10^6\) gave 30,105 ordered triples, 8,661 with primitive roots, 1,910 with primitive entries, 17,105 with square gcd, 4,279 ratios and 2,096 singletons. For every ratio the least gcd and the full list of multipliers, root gcds and cube factors agreed. At height 30,000, (3) matched the direct counts for all 11,233 choices of pairwise coprime squarefree \(y_i\le19\) and \(d\mid W\).
+
+For all three indices of each least representative the radical cancellation and bound agreed. At the full cutoff, 96 representatives satisfy \(W^{15}>X^7\), including 56 with \(d>1\). At their own heights \(H\), 228 satisfy \(W^{15}>H^7\). The median inequalities, including ties, passed by integer powers. Among 4,941 primitive-root triples with \(R^7>X\), 1,257 have \(f>1\) and 373 have \(b^7>X\). The lcm divisibility, square-gcd criterion and both gcd cutoffs passed, including endpoint thresholds and 2,756 occurrences of \((W,b)>1\). These checks concern finite identities only.

@@ -17,10 +17,12 @@ up to \(\varepsilon\). In particular
  A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X).
 \]
 Section 4 establishes the densities and a summable bound. Lemma 5.1
-and [Appendix A](paper.pdf#page=12) give a uniform error for each conic.
+and [Appendix A](paper.pdf#page=14) give a uniform error for each conic.
 The inversion (8) on page 9 keeps all common divisors supported on
-the cube factors. Identity (11) on page 11 restores common squares.
-Both identities hold without any conjectural input.
+the cube factors. Identity (11) on page 12 restores common squares.
+Both identities hold without any conjectural input. [Lemma 5.2](paper.pdf#page=11)
+classifies least square-full representatives and their multipliers
+unconditionally.
 
 ## Conditional results
 
@@ -39,14 +41,22 @@ Both identities hold without any conjectural input.
 - [Theorem 1.2](paper.pdf#page=2) assumes a power saving for \(Q\) with
   \(\max y_i>X^v\) for some \(0<v<1/6\). It gives the full asymptotics,
   the coefficient of \(\sqrt X\) in the two-term formula for \(A\), and
-  the uniform law for the normalized logarithm of the gcd. Whether the
-  second coefficient vanishes is open.
+  the joint law of the normalized logarithm of the gcd and the cube
+  factors. The error \(O(1/\log X)\) is sharp and uniform over all
+  thresholds and sets of vectors. Whether the second coefficient
+  vanishes is open.
+- [Theorem 5.4](paper.pdf#page=12) deduces \(\mathrm T(1/7,1/30)\)
+  from \(\mathrm V_4\). Grouping least representatives by the radical
+  of the entry with median cube factor gives a bound for their tail.
+  Restoring primitive-root multiples gives the savings \(1/132\)
+  for \(P,Q\) and \(1/134\) for \(A\). [Section 6.3](paper.pdf#page=13)
+  also counts distinct ratios and gives the square-gcd proportion.
 - [Corollary 3.1](paper.pdf#page=6) gives a sufficient average over
   targets with large squarefree cube factor. A pointwise exponent
-  \(\theta<1/12\) suffices. The product conjecture in dimension 11
-  gives a positive saving, and dimension 12 gives the savings \(1/132\)
-  for \(P,Q\) and \(1/134\) for \(A\). Section 5.4 gives a separate
-  argument for \(P\) in dimension five.
+  \(\theta<1/12\) suffices. Via \(2/m\), dimensions 25 and 27
+  give positive and full savings respectively. Using the radical
+  of square-full targets improves these to 11 and 12. The
+  four-dimensional argument bypasses the pointwise estimate.
 
 The [pointwise proof](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md)
 and [triple estimates](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md)
@@ -63,4 +73,4 @@ latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 
 The bibliography is included in the source. The build needs no other
 project files. The review record distinguishes the internal reading,
-the finite inversion check and the unperformed external review.
+the finite inversion and multiplier checks and the unperformed external review.
