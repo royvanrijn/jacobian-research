@@ -136032,19 +136032,22 @@
         },
         {
           "id": "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH",
-          "title": "Power-width square-root cofactor profiles under GRH",
-          "scope": "For a fixed exact real-cubic RM threefold, fixed nonzero lambda, and 0≤nu<1/42, split degree-one nonordinary primes with |N(a_v)/p−lambda sqrt(p)|≤p^nu have a power-saving count under the stated GRH.",
+          "title": "Power-width square-root cofactor profiles using Dedekind ERH",
+          "scope": "For a fixed exact real-cubic RM threefold, fixed nonzero lambda, and 0≤nu<1/42, split degree-one nonordinary primes with |N(a_v)/p−lambda sqrt(p)|≤p^nu have a power-saving count using Dedekind ERH.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
               "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
               "locator": "Proposition 4, power widths under GRH"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+              "locator": "Other consequences and limits of the import"
             }
           ],
-          "assumptions": [
-            "GRH for Dedekind zeta functions of the auxiliary torsion fields K(B[ell])"
-          ],
+          "assumptions": [],
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
           "checker": null,
@@ -137313,6 +137316,111 @@
               "locator": "Simultaneous comparison of ideals for each rational member"
             }
           ]
+        },
+        {
+          "id": "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+          "title": "An analytic disk criterion for ordinary density on the split cubic locus",
+          "scope": "Under the split Hodge and level hypotheses, the analytic score A of the three rank-two systems is at most 3. The upper failed weight fraction is at most min(1,2(3−A)/(4−A)). A>2 suffices for positive lower density and scores approaching 3 suffice for density one. No such disk sizes are asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+              "locator": "Analytic size criterion, Wronskian and complementary minors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Analytic size criterion, Wronskian and complementary minors",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION",
+          "title": "Fixed projections obstruct direct adelic comparison of full Hodge jets",
+          "scope": "Under the adelic comparison axioms, for full jets with a single order leg the summed expected negative part below geometric value is O(λ) uniformly in placement and truncation. Fixed algebraic frames give exact local norm saturation at large split primes outside boundedly many characteristics per order. This excludes a linear negative contribution from those full jets.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+              "locator": "Fixed projection and local saturation"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Fixed projection and local saturation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-MOVING-DISCRIMINANT-LISTS",
+          "title": "Power saving for moving lists of squarefree discriminant cofactors",
+          "scope": "For a fixed exact real-cubic RM threefold with action defined, dyadic split one-failure primes with squarefree discriminant cofactor on any list of size at most X^δ number Oε(X^(1−(1−13δ)/14+ε)) for 0≤δ<1/13.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+              "locator": "Moving lists and the bounded fixed-line character"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_flag_sieve.py",
+              "sha256": "8194da295e7d979c0913a5d3510b90291edd2565259c2e32dfe60351acc2e7cd",
+              "locator": "Exhaustive fixed-line counts over five prime fields"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_flag_sieve.py",
+          "artifact_hash": "sha256:8194da295e7d979c0913a5d3510b90291edd2565259c2e32dfe60351acc2e7cd",
+          "evidence": [],
+          "proof_type": "Moving lists and the bounded fixed-line character",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+          "title": "Polynomially many independent fields forced by a positive failure proportion",
+          "scope": "In the exact RM cubic setting the ambient dyadic fraction with one failure and b, −d or −bd in a moving rank-r squareclass space over the coefficient normal closure is O((log(2+r)/log X)^j) with j=1,1,2. A fixed positive failure proportion forces X^η simultaneously disjoint degree-32 augmented fields for some η>0.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+              "locator": "Moving subspaces and simultaneous independence"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Moving subspaces and simultaneous independence",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
         }
       ],
       "open_questions": [
@@ -137347,7 +137455,7 @@
           "node": "GAP-HOPF-ODD-START-UNIT-CENTER-CLASSIFICATION"
         },
         {
-          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown.",
+          "question": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. The analytic disk criterion would suffice at scores approaching three. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
           "source": "../unpublished/cm-newton-polygon-constraints/global.tex",
           "kind": "mathematical",
           "node": "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
@@ -137412,7 +137520,8 @@
         "The two octahedral Dirichlet laws project regular angular markers to polynomial height markers, and the two-arrangement law gives a second exact stripped-Hopf trace realization. Over formally real fields, full-field rational endpoint phases are pure exactly in (E), with exact eventual regular-marker ideals E(E-G^N) for N>=2 and E(E-G)G for N=1. The exceptional compact regular Mathieu questions retain their separate scope.",
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
-        "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns."
+        "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
+        "Split cubic ordinarity remains open. The disk transfer and full-jet obstruction have different hypotheses. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -322441,7 +322550,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. The analytic disk criterion would suffice at scores approaching three. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -322577,10 +322686,20 @@
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
             "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
             "locator": "Theorem 2 and Propositions 3–4, moving cofactor profiles"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+            "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+            "locator": "Analytic size criterion and fixed projection"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Moving lists and moving subspaces"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Alternatively bound the analytic disk score including all exceptional costs, targeting A>2 first."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -323036,19 +323155,22 @@
       },
       {
         "id": "CM-RM-SPLIT-SMALL-DISCRIMINANT-COFACTOR-GRH",
-        "title": "Conditional power saving for small squarefree discriminant cofactors",
-        "scope": "Under GRH, the number of identity-class one-failed-pair primes of norm at most X with squarefree cofactor at most p^δ is O(X^(1−θ+δ)) for 0<δ<θ<1/38. The exponent does not cover every a priori possible cofactor.",
+        "title": "Power saving for small squarefree discriminant cofactors",
+        "scope": "Using Dedekind ERH, the number of identity-class one-failed-pair primes of norm at most X with squarefree cofactor at most p^δ is O(X^(1−θ+δ)) for 0<δ<θ<1/38. The exponent does not cover every a priori possible cofactor.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_FROBENIUS_DISCRIMINANT_SIEVE.md",
             "sha256": "4238c7c25d9cb3c969cfe1b899d82ad4af9791912566d7d58be2e547c08d1464",
             "locator": "Theorem and the two-auxiliary-prime square sieve"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for Dedekind zeta functions of the relevant torsion-field composita and subfields"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -323056,7 +323178,7 @@
       },
       {
         "id": "CM-RM-FROBENIUS-FIELD-ERDOS-KAC-GRH",
-        "title": "Conditional Erdős–Kac law for relative Frobenius field ramification",
+        "title": "Erdős–Kac law for relative Frobenius field ramification",
         "scope": "Under GRH the number of coefficient prime ideals ramified in the relative quadratic Frobenius field of a fixed real-cubic RM threefold, centered by log log p and scaled by its square root, tends to the standard normal law on the split identity class.",
         "dependency_coverage": "partial",
         "sources": [
@@ -323064,11 +323186,14 @@
             "path": "foundations/extended-geometry/CM_NEWTON_FROBENIUS_DISCRIMINANT_SIEVE.md",
             "sha256": "4238c7c25d9cb3c969cfe1b899d82ad4af9791912566d7d58be2e547c08d1464",
             "locator": "Theorem and count of ramified prime ideals"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for Dedekind zeta functions of the relevant torsion-field composita and subfields"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -323165,7 +323290,7 @@
       },
       {
         "id": "CM-RM-SPLIT-TRACE-COFACTOR-TORSION-GRH",
-        "title": "Conditional trace cofactor power saving under torsion-field GRH",
+        "title": "Trace cofactor power saving under torsion-field GRH",
         "scope": "With torsion-field GRH, |N(a_v)/p|≤p^δ cuts out O(X^(16(1+δ)/17)(log X)^2) split degree-one nonordinary primes of norm at most X, for 0≤δ<1/16.",
         "dependency_coverage": "partial",
         "sources": [
@@ -323173,11 +323298,14 @@
             "path": "foundations/extended-geometry/CM_NEWTON_TRACE_COFACTOR_SIEVE.md",
             "sha256": "5651888ad5a09da3cca77cbbb3dba5e44f53c6e806e89e626ec6bfce585b3111",
             "locator": "GRH bounds, fixed family of abelian subgroups"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for Dedekind zeta functions of the auxiliary torsion fields and their subfields"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -323185,20 +323313,22 @@
       },
       {
         "id": "CM-RM-SPLIT-TRACE-COFACTOR-FIELD-GRH",
-        "title": "Conditional trace cofactor power saving with Frobenius-field GRH",
-        "scope": "With torsion-field and Frobenius-field GRH, |N(a_v)/p|≤p^δ cuts out O(X^(10(1+δ)/11)(log X)^2) split degree-one nonordinary primes of norm at most X for 0≤δ<1/10.",
+        "title": "Trace cofactor power saving with Frobenius-field GRH",
+        "scope": "Using Dedekind ERH, |N(a_v)/p|≤p^δ cuts out O(X^(10(1+δ)/11)(log X)^2) split degree-one nonordinary primes of norm at most X for 0≤δ<1/10.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_TRACE_COFACTOR_SIEVE.md",
             "sha256": "5651888ad5a09da3cca77cbbb3dba5e44f53c6e806e89e626ec6bfce585b3111",
             "locator": "GRH bounds, averaging over triangularizable auxiliary classes"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for Dedekind zeta functions of the auxiliary torsion fields and their subfields",
-          "GRH for Dedekind zeta functions of the varying Frobenius splitting fields and their composita with the coefficient normal closure"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -323711,7 +323841,7 @@
       },
       {
         "id": "CM-RM-SPLIT-SHORT-RETURN-SPARSITY-GRH",
-        "title": "Conditional power range for sparsity of short isogeny returns",
+        "title": "Power range for sparsity of short isogeny returns",
         "scope": "Under GRH for the relevant torsion-field composita and subfields, the split one-failure primes of a fixed exact real-cubic RM threefold admitting a return of degree at most p^δ for δ<1/38 have relative density zero.",
         "dependency_coverage": "partial",
         "sources": [
@@ -323719,11 +323849,14 @@
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_ISOGENY_RETURNS.md",
             "sha256": "e3eefc556611635d93ea0c727280cfc7548d0e4296a3e7f091deb88c61de1f57",
             "locator": "Corollary, conditional power range"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for the torsion-field composita and subfields used by the split discriminant sieve"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -325946,7 +326079,7 @@
       },
       {
         "id": "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
-        "title": "Joint fractional-power and Chebotarev count under GRH",
+        "title": "Joint fractional-power and Chebotarev count using Dedekind ERH",
         "scope": "Theorem 1.1 and Remark 2 give joint fractional power equidistribution with explicit errors for Frobenius classes over a fixed number field under Dedekind-zeta GRH.",
         "dependency_coverage": "partial",
         "sources": [
@@ -325954,11 +326087,14 @@
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
             "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
             "locator": "Power widths under GRH, Theorem 1.1 and Remark 2"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Other consequences and limits of the import"
           }
         ],
-        "assumptions": [
-          "GRH for Dedekind zeta functions of the auxiliary torsion fields K(B[ell])"
-        ],
+        "assumptions": [],
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
@@ -332266,19 +332402,24 @@
       {
         "id": "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "gap_kind": "verification",
         "endpoint_role": "source_audit",
         "topic": "foundations",
         "origin": "internal",
-        "title": "Audit the growing torsion-level imports for the relative cofactor normal laws",
-        "scope": "Check the common-determinant image and independence jointly with a fixed conditioning extension, and the exact Lagarias–Odlyzko degree, discriminant and exceptional-zero hypotheses in the unconditionally truncated normal law and the GRH full normal law for a fixed exact real-cubic RM threefold. Record the squareclass exception rates relative to the ambient split prime set separately from the unrestricted one-failure density.",
+        "title": "Growing torsion-level inputs for the cofactor normal laws",
+        "scope": "The common-determinant independence and growing torsion level applications of Lagarias–Odlyzko in the cofactor normal laws meet the stated degree, discriminant and exceptional-zero requirements. The squareclass estimates count exceptions relative to the ambient split set.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
             "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
             "locator": "Local probabilities; Equidistribution with growing torsion levels; Theorems 1 and 2 and Corollary"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope and joint normal law import check"
           }
         ]
       },
@@ -332618,7 +332759,7 @@
         "kind": "claim",
         "title": "Truncated joint cofactor normal law",
         "scope": "For a fixed exact real-cubic RM threefold with all geometric endomorphisms defined, at good absolute degree-one primes in any nonempty fixed Frobenius-class condition, remove a density-zero set where U=0. At y=exp(log log X/log log log X), the prime divisor counts up to y for U=|N(a_v)| and V=−N(a_v²−4p), or their positive squarefree parts, converge after centering at log log log X and scaling by its square root to independent standard normals. The count of common prime divisors at most y is tight.",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "topic": "foundations",
         "dependency_coverage": "partial",
@@ -332627,16 +332768,21 @@
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
             "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
             "locator": "Theorem 1.** Unconditionally, take"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope and joint normal law import check"
           }
         ],
-        "assessment": "A written argument is retained. The joint image, independence and growing-level counting applications await the scoped import audit."
+        "assessment": "Written proof with internal growing-level application audit. Dedekind ERH is an imported theorem."
       },
       {
         "id": "CM-RM-COFACTOR-FULL-JOINT-NORMAL-LAW-GRH",
         "kind": "claim",
         "title": "Full joint cofactor normal law under torsion-field GRH",
         "scope": "In the same fixed real-cubic and fixed Frobenius-class setting, assume GRH for the Dedekind zeta functions of the absolute normal closures of the torsion fields composed with the conditioning field. The full distinct prime divisor counts of the two cofactors and of their squarefree parts have the joint independent normal law with log log X centering and scaling by its square root. The common count is o(sqrt(log log X)) in probability.",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "topic": "foundations",
         "dependency_coverage": "partial",
@@ -332645,16 +332791,21 @@
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
             "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
             "locator": "Theorem 2.** Assume GRH for the Dedekind zeta functions of the"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope and joint normal law import check"
           }
         ],
-        "assessment": "A written argument is retained. The joint image, independence and growing-level counting applications await the scoped import audit."
+        "assessment": "Written proof with internal growing-level application audit. Dedekind ERH is an imported theorem."
       },
       {
         "id": "CM-RM-COFACTOR-SQUARECLASS-INDEPENDENCE",
         "kind": "claim",
         "title": "Relative squareclass exclusion for the two divided cofactors",
         "scope": "For the same real-cubic threefold, at split degree-one primes with exactly one failed factor and a_v≠0, the trace and discriminant cofactors after dividing by p are independent modulo each fixed finite rational squareclass subgroup, outside the stated sparse set measured relative to all split degree-one primes. This claim concerns exceptional proportions in the ambient set.",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "topic": "foundations",
         "dependency_coverage": "partial",
@@ -332663,9 +332814,14 @@
             "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
             "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
             "locator": "Corollary.** Fix a finite subgroup \\(H_0\\subset"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope and joint normal law import check"
           }
         ],
-        "assessment": "A written argument is retained. The joint image, independence and growing-level counting applications await the scoped import audit."
+        "assessment": "Written proof with internal growing-level application audit. Dedekind ERH is an imported theorem."
       },
       {
         "id": "HOPF-WINDING-ONE-CUBIC-LOW-BRANCH-COLLISION-EXCLUSION",
@@ -405074,6 +405230,40 @@
             "path": "plurality-stability/THREE_CELL_UNIFORM_ARM_COMPARISON.md",
             "sha256": "da526a415a68f8a198f9b500d34af6e3f9cb0811ae1156eb5d8c31765636f27b",
             "locator": "UA1 and marginal formula"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-OAI-DEDEKIND-ERH",
+        "title": "Extended Riemann hypothesis for Dedekind zeta functions",
+        "scope": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem 1.1. Every zero in the open critical strip of the Dedekind zeta function of any number field has real part 1/2. Imported theorem, no local formal replay.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope, Theorem 1.1 and pin"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-LO-ERH-CLASS-COUNT",
+        "title": "Effective class count with Dedekind ERH",
+        "scope": "Lagarias–Odlyzko Theorem 1.1 applied to every finite Galois extension M/J using Dedekind ERH, with the class-weighted square-root error and additive log discriminant in (1).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+            "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+            "locator": "Arithmetic inputs and their scope, (1)"
           }
         ]
       }
@@ -554104,7 +554294,8 @@
         "premises": [
           "CM-RM-SPLIT-BOUNDED-DISCRIMINANT-COFACTOR",
           "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
-          "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE"
+          "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -554120,7 +554311,8 @@
         "premises": [
           "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
           "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -554246,7 +554438,8 @@
         "conclusion": "CM-RM-SPLIT-TRACE-COFACTOR-TORSION-GRH",
         "premises": [
           "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -554261,7 +554454,8 @@
         "conclusion": "CM-RM-SPLIT-TRACE-COFACTOR-FIELD-GRH",
         "premises": [
           "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -554911,7 +555105,8 @@
         "premises": [
           "CM-RM-SPLIT-ISOGENY-TRACE-ZERO-RETURN",
           "CM-RM-SPLIT-ISOGENY-RETURN-MINIMUM",
-          "CM-RM-SPLIT-SMALL-DISCRIMINANT-COFACTOR-GRH"
+          "CM-RM-SPLIT-SMALL-DISCRIMINANT-COFACTOR-GRH",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -557592,7 +557787,8 @@
         "premises": [
           "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
           "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
-          "CM-RM-SPLIT-SQRT-COFACTOR-PROFILES"
+          "CM-RM-SPLIT-SQRT-COFACTOR-PROFILES",
+          "EXT-CM-OAI-DEDEKIND-ERH"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
@@ -638897,6 +639093,160 @@
           "locator": "DF3, signed comparison and doubled-angle consequence"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-EXT-CM-LO-ERH-CLASS-COUNT",
+        "conclusion": "EXT-CM-LO-ERH-CLASS-COUNT",
+        "premises": [
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "locator": "Arithmetic inputs and their scope, (1)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+        "conclusion": "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+        "premises": [
+          "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION",
+          "CM-RM-SPLIT-PROJECTIVE-PCURVATURE-FIRST-DENOMINATORS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "locator": "Analytic size criterion, Wronskian and complementary minors"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-FULL-JET-PROJECTION-OBSTRUCTION",
+        "conclusion": "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION",
+        "premises": [
+          "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "locator": "Fixed projection and local saturation"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-MOVING-DISCRIMINANT-LISTS",
+        "conclusion": "CM-RM-MOVING-DISCRIMINANT-LISTS",
+        "premises": [
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+          "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
+          "EXT-CM-LO-ERH-CLASS-COUNT",
+          "CM-RM-DEGREE-ONE-SINGLE-FAILURE-FROBENIUS-WEYL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "locator": "Moving lists and the bounded fixed-line character"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+        "conclusion": "CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+        "premises": [
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+          "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
+          "EXT-CM-LO-ERH-CLASS-COUNT",
+          "CM-NEWTON-DYADIC-FROBENIUS-ISOLATION",
+          "CM-NEWTON-DYADIC-NORMALIZED-KUMMER-RANK"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "locator": "Moving subspaces and simultaneous independence"
+        }
+      },
+      {
+        "id": "DERIVE-EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
+        "conclusion": "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
+        "premises": [
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "locator": "Other consequences and limits of the import"
+        }
+      },
+      {
+        "id": "DERIVE-GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+        "conclusion": "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+        "premises": [
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+          "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
+          "EXT-CM-LO-ERH-CLASS-COUNT",
+          "EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "locator": "Arithmetic inputs and their scope and joint normal law import check"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-COFACTOR-TRUNCATED-JOINT-NORMAL-LAW",
+        "conclusion": "CM-RM-COFACTOR-TRUNCATED-JOINT-NORMAL-LAW",
+        "premises": [
+          "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
+          "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
+          "locator": "Theorem 1.** Unconditionally, take"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-COFACTOR-FULL-JOINT-NORMAL-LAW-GRH",
+        "conclusion": "CM-RM-COFACTOR-FULL-JOINT-NORMAL-LAW-GRH",
+        "premises": [
+          "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
+          "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
+          "locator": "Theorem 2.** Assume GRH for the Dedekind zeta functions of the"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-COFACTOR-SQUARECLASS-INDEPENDENCE",
+        "conclusion": "CM-RM-COFACTOR-SQUARECLASS-INDEPENDENCE",
+        "premises": [
+          "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+          "EXT-CM-OAI-DEDEKIND-ERH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_COFACTOR_PRIME_FACTORS.md",
+          "sha256": "6b2480b16854b320b85f77f4188fbab6aebfe2c53eb2e576adfb157f25dab0b8",
+          "locator": "Corollary.** Fix a finite subgroup \\(H_0\\subset"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -705209,6 +705559,16 @@
                 "CM-RM-SPLIT-POLYNOMIAL-COFACTOR-STRIPS",
                 "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "nodes": [
+                "CM-RM-MOVING-DISCRIMINANT-LISTS",
+                "CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+                "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS"
+              ],
+              "locator": "Theorem 1.4",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -705261,6 +705621,16 @@
               "nodes": [
                 "CM-RM-SPLIT-FAILED-PAIR-GENUS-CHARACTERS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "nodes": [
+                "CM-RM-MOVING-DISCRIMINANT-LISTS",
+                "CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+                "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS"
+              ],
+              "locator": "Theorem 1 and §3.1",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -705569,6 +705939,15 @@
               "nodes": [
                 "CM-RM-SPLIT-FAILED-PAIR-GENUS-CHARACTER-RATE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "nodes": [
+                "EXT-CM-LO-ERH-CLASS-COUNT",
+                "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS"
+              ],
+              "locator": "Theorems 1.1, 1.3 and 1.4",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -706883,6 +707262,15 @@
               "nodes": [
                 "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Section 3.2",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -707271,6 +707659,14 @@
               "nodes": [
                 "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER"
+              ],
+              "locator": "Theorems 6.0.2, 7.0.1 and 8.0.1",
+              "role": "context"
             }
           ]
         },
@@ -731149,7 +731545,8 @@
           "citation": "OpenAI Math Release preprint, 24 November 2026.",
           "identifiers": {},
           "urls": [
-            "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
+            "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
           ],
           "local_sources": [],
           "uses": [
@@ -731168,6 +731565,14 @@
               "nodes": [
                 "JAC-CUBIC-TENSOR-PRICE-ENGEL-CANCELLATION-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Theorem 1.1",
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -735969,6 +736374,103 @@
                 "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
               ],
               "application_locator": "Formal verification and acknowledgements. Pinned Lean library used throughout the formalization."
+            }
+          ]
+        },
+        {
+          "id": "REF-CM-ADELIC-TENSORS",
+          "title": "Adelic comparison for tensors and Hodge filtrations",
+          "citation": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorems A.1, G.12 and H.1.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Theorem A.1, axioms for the obstruction",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER"
+              ],
+              "locator": "Theorems G.12 and H.1",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-CM-ARITHMETIC-TENSORS",
+          "title": "Arithmetic tensor geometry",
+          "citation": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem 1.1 and Corollary 1.2.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Two-error comparison",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-CM-DEDEKIND-ERH",
+          "title": "The extended Riemann hypothesis for Dedekind zeta functions",
+          "citation": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem 1.1 and Corollary 1.2.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+            "https://github.com/openai/math/blob/main/history.md"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+              "nodes": [
+                "EXT-CM-OAI-DEDEKIND-ERH"
+              ],
+              "locator": "Arithmetic inputs and their scope",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Definitions 3.2 and 5.3, Theorems 5.5, 5.6 and 9.2",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-CM-ETO-ERH",
+          "title": "Reading OpenAI’s proof of the extended Riemann hypothesis",
+          "citation": "T. Eto, hexagon:2612.01637v1, §§4–8.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.01637v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "locator": "Tags, sectors and arithmetic comparison",
+              "role": "context"
             }
           ]
         }
@@ -848349,11 +848851,11 @@
           ],
           "dependencies": [
             "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
-            "EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV"
+            "EXT-CM-LO-EFFECTIVE-GENUS-CHARACTER-CHEBOTAREV",
+            "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
+            "EXT-CM-OAI-DEDEKIND-ERH"
           ],
-          "gaps": [
-            "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS"
-          ],
+          "gaps": [],
           "unmapped_statements": [],
           "statements": [
             {
@@ -848375,7 +848877,7 @@
               ]
             }
           ],
-          "explanation": "Written cofactor normal-law and squareclass arguments awaiting a scoped check of the growing-level import applications."
+          "explanation": "Cofactor moments and squareclass bounds with growing-level inputs checked in the moving squareclass sieves."
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_SPLIT_CYCLIC_REFINEMENTS.md",
@@ -1031676,6 +1032178,104 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed constants for DF1–DF3, including the strip and disk tests."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_ADELIC_JET_COMPARISON.md",
+          "sha256": "cbaf543ca524cd78f76d87d87683f66150eb94c58a64e5d98920df612ac80460",
+          "role": "proof",
+          "claims": [
+            "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER",
+            "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "CM-RM-SPLIT-HODGE-TENSOR-DENOMINATOR-DISTRIBUTION",
+            "CM-RM-SPLIT-PROJECTIVE-PCURVATURE-FIRST-DENOMINATORS"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (analytic size and the failed prime weight).",
+              "kind": "theorem",
+              "line": 45,
+              "title": "Theorem (analytic size and the failed prime weight).",
+              "nodes": [
+                "CM-RM-ANALYTIC-DISK-ORDINARY-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (fixed projection and local saturation).",
+              "kind": "proposition",
+              "line": 228,
+              "title": "Proposition (fixed projection and local saturation).",
+              "nodes": [
+                "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Written restricted results and exact boundaries of the split ordinary-density problem."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
+          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
+          "role": "proof",
+          "claims": [
+            "CM-RM-MOVING-DISCRIMINANT-LISTS",
+            "CM-RM-MOVING-SQUARECLASS-SUBSPACES",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-CM-LO-ERH-CLASS-COUNT",
+            "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS"
+          ],
+          "dependencies": [
+            "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+            "EXT-CM-NEWTON-SERRE-TATE-ALMOST-INDEPENDENCE",
+            "CM-NEWTON-DYADIC-NORMALIZED-KUMMER-RANK",
+            "CM-NEWTON-DYADIC-FROBENIUS-ISOLATION"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (moving lists).** Let \\(0\\le\\delta<1/13\\).",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Theorem (moving lists).** Let \\(0\\le\\delta<1/13\\).",
+              "nodes": [
+                "CM-RM-MOVING-DISCRIMINANT-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (moving subspaces and simultaneous independence).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (moving subspaces and simultaneous independence).",
+              "nodes": [
+                "CM-RM-MOVING-SQUARECLASS-SUBSPACES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Written restricted results and exact boundaries of the split ordinary-density problem."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_flag_sieve.py",
+          "sha256": "8194da295e7d979c0913a5d3510b90291edd2565259c2e32dfe60351acc2e7cd",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-MOVING-DISCRIMINANT-LISTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite fixed-line regression only."
         }
       ]
     },
