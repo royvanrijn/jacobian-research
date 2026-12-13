@@ -1,0 +1,24 @@
+name = "Powerful943"
+defaultTargets = ["Erdos943Challenge", "Erdos943Solution"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "Erdos208"
+git = "https://github.com/max-otc/crx-erdos-208"
+rev = "9b28466e157ed400f12ef1a4721d5a193a9690aa"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "065356127b1dc0016f66b7283ce0ce2c4055aa55"
+
+[[lean_lib]]
+name = "Erdos943Challenge"
+
+[[lean_lib]]
+name = "Erdos943Solution"
+
+[[lean_lib]]
+name = "SquareFull"

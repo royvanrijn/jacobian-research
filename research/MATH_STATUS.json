@@ -755505,7 +755505,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "3d7d2f070ad6fbe4e0d5dad7e8e8ce03a45ea67c6e22ea19d4df086196b08a98",
+          "sha256": "9f348eb1f969b44247ea51e7a8f50c9bf808b1ebcf616283463bcc0fcac054eb",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -755696,8 +755696,236 @@
           "explanation": "Square-full sums and bounded differences from the joint radical theorem, full triple estimates from the large-cube bound and conic estimates, alternative four-factor argument and numerical comparisons."
         },
         {
+          "path": "../unpublished/square-full-sums-and-triples/erdos943-palomar.zip",
+          "sha256": "c3371d66c07d0aa711ce6466fb908e100aa1896092a12ecaf018529468e08f63",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Standalone proof of the Formal Conjectures upper bound with a single comparison target. Local verification does not imply registration."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Licence text placed at the root of the isolated Lean snapshot only."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/Audit.lean",
+          "sha256": "a44dd8fa78a37ff41f8a85e2de21f2f176c460481582aa507311b253733b9063",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Transitive axiom checks for the solution, its imported input, the endpoint conversion and the divisor bound."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/Divisors.lean",
+          "sha256": "632e224f078de1fd611c408993a74cea3cc3c3d35523924fb154210b8ffa6579",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "prime_cost",
+              "kind": "lemma",
+              "line": 16,
+              "title": "prime_cost",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "tau_fifth",
+              "kind": "theorem",
+              "line": 23,
+              "title": "tau_fifth",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Bernoulli's inequality controls the fifth power of the divisor count in the port."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/Erdos943Challenge.lean",
+          "sha256": "d07314592a4e85a159d44ad62df011cdac7d09971274e2bc2c324903021971b7",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "indicatorOne",
+              "kind": "def",
+              "line": 50,
+              "title": "indicatorOne",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "sumConv",
+              "kind": "def",
+              "line": 63,
+              "title": "sumConv",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "sumRep",
+              "kind": "def",
+              "line": 68,
+              "title": "sumRep",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "Full",
+              "kind": "def",
+              "line": 75,
+              "title": "Full",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "Powerful",
+              "kind": "abbrev",
+              "line": 78,
+              "title": "Powerful",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            },
+            {
+              "locator": "erdos_943",
+              "kind": "theorem",
+              "line": 88,
+              "title": "erdos_943",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ]
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Mathlib-only statement with the deliberate Comparator challenge placeholder. The separately generated solution supplies the proof."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/README.md",
+          "sha256": "2418e708075f678f160860ef9148d432c88c6667076e411f1eb17b6e15da4b5f",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "documentation",
+          "explanation": "Statement, proof strategy, attribution and build guide for the Palomar export."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/check.py",
+          "sha256": "ddb1df999f70a0c41f8f303cbbab43c65d049767b1f3b7bea3aecd81db5b1bcc",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Signature, source and deletion checks against the canonical project and external revisions."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/comparator.json",
+          "sha256": "1392938eccf24eb705bbbe7b88b75fa13451ba45469d6379684159e698f1b33c",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Single challenge and solution pair for the upper bound in Erdős problem 943."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/export.py",
+          "sha256": "a73543c86e82bd598ad9c344cca8e5e9aa05c88a11ece8dfe7c53641761f2894",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Deterministic assembly of the isolated Palomar project from the canonical Lean sources."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/formalization.yaml",
+          "sha256": "53ffd684553a0fe47bfb038c56ba624e4ff5a69c5f8c763156bee3ebc4187dfd",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Provenance, scope and automation disclosures for the isolated proof."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/lake-manifest.json",
+          "sha256": "d05b4274d262988517663685aa9dce0306b139f5d01146679ab5625c5001f71e",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Resolved dependency revisions including the OAI compatibility port."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/lakefile.toml",
+          "sha256": "9b7e8fb7ef2cb30612e8be79aac7b7348c8c3b48ddf146adbd1dc370df07bc17",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Project configuration for separate challenge and solution libraries."
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/palomar/lean-toolchain",
+          "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean release for the Palomar project."
+        },
+        {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "316d8fed226ea6c3475fab00f3daa75ccc9af125e10e79c0ed710c98f0be037d",
+          "sha256": "92307762a62730b1b9279f1ab1ab1eb498437a42723f970d6f36206cf648f90b",
           "claims": [],
           "dependencies": [],
           "gaps": [],

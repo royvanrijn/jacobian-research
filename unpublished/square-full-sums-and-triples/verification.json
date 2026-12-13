@@ -139,5 +139,18 @@
     "sha256": "16b6df6619f4dca19bbe8544bb6fce6a1325f2eac09d585c55069089e9ead1a5",
     "command": "From research/arithmetic/formal/square-full run python3 bundle.py ../../../../unpublished/square-full-sums-and-triples/erdos943-lean.zip",
     "result": "The ZIP contains local sources, the project manifest, checksums and instructions. It reproduced its own bytes from an extracted copy. The clean build used identical sources with an empty project build directory and the Mathlib cache. First use requires network access. The supplied manifest avoids the upstream post-update hook that assumes a top-level OAI package. The retitled ZIP differs from the replayed archive only in README.md and SHA256SUMS. The proof files, dependency pins and scripts are identical."
+  },
+  "palomar": {
+    "file": "erdos943-palomar.zip",
+    "sha256": "c3371d66c07d0aa711ce6466fb908e100aa1896092a12ecaf018529468e08f63",
+    "git_tree": "8146d94f7fc666dcda6f862f1eee72239b73e428",
+    "target": "Erdos943.erdos_943",
+    "status": "Locally checked source snapshot. No Palomar submission, registration or independent human review.",
+    "license": "Apache-2.0 for the isolated source snapshot only.",
+    "build": "Run python3 palomar/export.py from this paper directory. In the extracted project run lake exe cache get, lake build, lake env lean Audit.lean and lake comparator. The extracted replay rebuilt local modules using the pinned dependency build cache.",
+    "inputs": "Lean 4.35.0-rc2 with matching Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55. The pinned Erdos208 package at 9b28466e157ed400f12ef1a4721d5a193a9690aa supplies only its OAI library. Of 646 upstream files, 642 match openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1 byte for byte. The four documented compatibility changes were checked. SquareFull.tau_fifth supplies the divisor estimate locally.",
+    "statement": "The challenge imports Mathlib only. Its deliberate placeholder is absent from the solution. The definitions and proposition were checked against bench-v1-lean4.27.0 and dafc97c41c5b3807281840878d096534769e7876, allowing the affirmative answer and the Set notation change. Both deletion controls in palomar/check.py passed.",
+    "checks": "The solution uses only propext, Classical.choice and Quot.sound. Comparator and the Lean kernel accepted the theorem. On the full export produced with Palomar's target list, con-ron --jobs=2 --verified accepted 101928 declarations and NanoDa exited successfully. These local runs do not reproduce the hosted review or rendering.",
+    "preflight": "Local PalomarSubmission e54accd4d2753bddebc7a485cad6f6ca73ec6df5 checks covered all 13 Lean sources, Comparator configuration, toolchain, Mathlib and dependency pins, source preservation, licence identification and metadata. The metadata also passed formalization.yaml v0.4 at 99c678e569c7c4c0772db297c5ddd5e4c9b6322e."
   }
 }

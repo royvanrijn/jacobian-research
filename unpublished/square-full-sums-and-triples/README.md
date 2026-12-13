@@ -91,6 +91,28 @@ cd research/arithmetic/formal/square-full
 python3 bundle.py ../../../../unpublished/square-full-sums-and-triples/erdos943-lean.zip
 ~~~
 
+## Palomar project for Erdős problem 943
+
+[Download the isolated project](erdos943-palomar.zip) or read the
+[statement](palomar/Erdos943Challenge.lean) and [proof guide](palomar/README.md).
+The only target is `Erdos943.erdos_943`. The project uses Lean 4.35.0-rc2
+and a pinned compatibility port of OpenAI's joint radical theorem.
+It includes its own proof of the divisor estimate. Apache-2.0 applies to
+the isolated source snapshot only.
+
+Use the contents of the extracted `erdos943-palomar` directory as the
+root of a standalone Git snapshot. Its Comparator path is `comparator.json`.
+The full research checkout exceeds Palomar's size limit. Registration
+requires a public commit of the isolated tree. The [local checks](verification.json)
+are complete for the proof, and no submission has been made.
+
+Rebuild the archive from this paper directory with `python3 palomar/export.py`.
+The script derives the solution from the canonical Lean development.
+For an additional comparison with the benchmark and two deletion tests,
+first replay the original supplement in the repository as above. Then from
+the built, extracted Palomar project run `lake env python3 -B` with the absolute
+path to [palomar/check.py](palomar/check.py) as the script argument.
+
 ## Numerical checks
 
 [Section 7](paper.pdf#page=14) compares exact counts through \(10^9\)

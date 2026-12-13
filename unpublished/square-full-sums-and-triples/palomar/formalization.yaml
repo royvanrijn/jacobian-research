@@ -1,0 +1,88 @@
+version: "v0.4"
+project:
+  name: "Erdős Problem 943 on sums of two powerful numbers"
+  description: >-
+    Let r(n) count ordered pairs of powerful numbers with sum n. For every real
+    ε > 0, r(n) ≤ n^ε for all sufficiently large n. This gives the affirmative
+    answer to the upper-bound question Erdos943.erdos_943 in Formal Conjectures.
+    A joint radical bound of OpenAI controls representations with large
+    squarefree coefficients. A determinant bound handles the other representations.
+    The proof includes the two possible representations involving zero in the
+    Formal Conjectures convention. It requires no additional number-theoretic
+    hypothesis.
+  authors: ["Roy van Rijn"]
+  responsible_maintainers: ["Roy van Rijn"]
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11D45", "11N37", "11P99"]
+
+sources:
+  - title: "Square-full sums, differences and additive triples"
+    authors: ["Roy van Rijn"]
+    type: paper
+    relationship: formalizes
+    location: "https://github.com/royvanrijn/jacobian-research/blob/7afa479e065ce9614531b2d6dc581cc9b652db44/unpublished/square-full-sums-and-triples/main.tex"
+    note: >-
+      Theorem 1.1 at X = N, with the conversion to the convolution in the
+      question. This public draft has since been retitled Erdős Problem 943
+      and the Asymptotics of Square-Full Triples. Only the pointwise question
+      is submitted here.
+  - title: "Erdős Problem 943"
+    type: other
+    relationship: background
+    location: "https://www.erdosproblems.com/943"
+    note: "The representation count can vanish. The claim is an upper bound."
+  - title: "Joint radical bound for products of marked lines"
+    authors: ["OpenAI"]
+    type: other
+    relationship: background
+    location: "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean"
+    note: "The imported proof of jointRadicalBound is the principal arithmetic input."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/tree/dafc97c41c5b3807281840878d096534769e7876"
+    relationship: adapts
+    note: >-
+      The main statement and five definitions come from this revision under
+      Apache-2.0. The challenge spells the set of powerful numbers using set
+      comprehension. The original problem file supplies no proof.
+  - id: "https://github.com/royvanrijn/jacobian-research/tree/7afa479e065ce9614531b2d6dc581cc9b652db44/research/arithmetic/formal/square-full"
+    relationship: adapts
+    note: "Earlier Lean 4.34.1 formalization of this proof by the same author."
+  - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean"
+    relationship: builds-on
+    note: "OpenAI's Lean proof of the joint radical bound. The divisor estimate is proved locally here."
+  - id: "https://github.com/max-otc/crx-erdos-208/tree/9b28466e157ed400f12ef1a4721d5a193a9690aa"
+    relationship: builds-on
+    note: >-
+      Max Guillabert (CRX) ported the OpenAI modules to this Lean release.
+      Only the OAI library enters this proof. No result on problem 208 is used.
+  - id: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064"
+    relationship: other
+    note: >-
+      Adam Haytoumi's earlier 7/18 + ε bound for the same convolution provided
+      a model for the set notation in the challenge. Its proof is not used.
+
+status:
+  scope: >-
+    One upper bound for ordered sums. No lower bound, effective threshold,
+    bound on the number of unbounded differences or asymptotic for triples is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT (OpenAI)", "Codex (OpenAI)"]
+      framework: "ChatGPT and Codex"
+      tool_setup: >-
+        AI assisted the mathematical argument, wrote the Lean development,
+        ported it to Lean 4.35.0-rc2 and ran the local checks. Roy van Rijn
+        directed the work and is responsible for the submission.
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Local checks address the theorem statement, formal proof and dependency
+    closure. No independent human mathematical review is claimed.
