@@ -3120,3 +3120,167 @@ parameters permits holes. For example all the digit sets
 could equal \(\mathbb F_p\setminus\{0\}\) under the difference
 test alone. The matched collision threshold or direct
 attainment of the required digit is still open.
+
+## Counting parameters with even one missing digit
+
+The construction used for the difference-set estimate gives
+more than pairs. At each tested digit it gives one entire
+line of forced outputs for each slope, valid on **all**
+deeper continuations. Counting with these lines gives an
+estimate for complete supports.
+
+**Lemma (Missing digits on a tree with one line of each slope).**
+Let \(p=257\). Attach a set of attainable digits to every
+leaf of a regular \(p\)-ary tree. At each node of an active
+level, for every \(\beta\in\mathbb F_p^\times\) suppose
+there is an \(a_\beta\) such that **every** leaf in child
+\(i\in\mathbb F_p\) attains \(a_\beta+i\beta\).
+The intercepts may depend on the node. No condition is
+placed on the other levels. If there are \(L\) active levels,
+then
+\[
+ \Pr(\text{a uniform leaf misses at least one digit})
+ \ \le\ V(p)(256/257)^L,\qquad V(p)<1.243 .
+\]
+For a single prescribed digit the factor \(V(p)\) can be
+replaced by one.
+
+For each node let \(U\) be the **union** of missing digits
+over its leaves, \(n=|U|\), and let \(U_i\subseteq U\)
+be the child unions. At an active node take one line for
+each nonzero slope. For \(z\in U\) let \(I_z\) consist of
+the child indices at which at least one selected line takes
+the value \(z\). Then \(z\notin U_i\) for \(i\in I_z\).
+This already proves the single-digit bound, since \(I_z\)
+is nonempty. For \(n\ge2\) we claim
+\[
+ \sum_i(n-|U_i|)\ \ge\ \sum_{z\in U}|I_z|\ \ge\
+ D(n):=\max\{16n,\ 256n^2/(n+255)\}.
+\]
+Indeed for distinct \(z,w\) the differences of their child
+indices on the same line run through \((z-w)/\beta\) for
+all \(\beta\ne0\). Thus \(|I_z||I_w|\ge256\).
+Summing \(|I_z|+|I_w|\ge32\) gives the first bound.
+For the other let \(c_{i,z}\) count the selected lines
+through \((i,z)\). Summing over \(i\) and \(z\in U\)
+gives first moment \(256n\) and second moment at most
+\(256n+256\cdot255\), since distinct slopes intersect
+only once. Cauchy–Schwarz gives the second bound.
+
+Put \(D(1)=1,\ V(0)=0,\ V(1)=1\) and
+\[
+             V(n)=V(n-1)D(n)/(D(n)-1)\qquad(2\le n\le p).
+\]
+Its successive increments are \(V(n)/D(n)\) and decrease,
+since \(D(n+1)\ge D(n)+1\). For the rational branch of
+the maximum this last inequality follows by subtraction
+for \(n\ge1\). Thus for \(n>0\)
+\[
+ \sum_i[V(n)-V(|U_i|)]
+      \ge \frac{V(n)}{D(n)}\sum_i(n-|U_i|)\ge V(n).
+\]
+At inactive nodes the potential cannot increase.
+Iterate on a uniform path and use \(V(n)\ge1\) for
+nonempty leaf defects. The rational constants, including
+the ones below, can be checked directly.
+
+~~~python
+from fractions import Fraction as R
+V = R(1)
+for n in range(2, 258):
+    D = max(R(16*n), R(256*n*n, n+255))
+    V *= D/(D-1)
+assert V < R(1243, 1000)
+for L, upper in [(56, 1000), (128, 755), (256, 459)]:
+    assert V*R(256, 257)**L < R(upper, 1000)
+~~~
+
+The exponential factor is sharp for this line information.
+On the active levels fix one special child per node. A
+leaf attains every digit except zero if it never takes a
+special child, and all digits otherwise. At each active
+node take the lines through output zero at the special
+child. Even slope zero can be included by using a constant
+nonzero digit. A prescribed path can remain exceptional
+at every level.
+
+**Theorem (Complete matched supports on boundary subtrees).**
+Under the hypotheses of the growing boundary comparison,
+fix \(b\) and the reference slope \(d_b\). For the targets
+\(b_h\), the proportion of parameters missing **any**
+final digit is at most
+\[
+          V(257)(256/257)^{|\mathcal E|}.
+\]
+The same conclusion holds conditionally after fixing
+arbitrary parameter digits, counting only the remaining
+active positions in the exponent. In particular any 56
+free active positions suffice to give a parameter with
+all 257 digits. With all active positions free the bound
+is \(\exp(-\Omega_p(m_r))\). It is uniform in the initial
+boundary, including all higher valuations, subject to the
+earlier covers.
+
+Use as origin for the final digit the **unreduced** integer
+\(b+p^{F-T}h d_b\). This only translates the digit set
+at a leaf. Expose parameter digits from least to most
+significant. At a node about to expose position \(j\) with
+\(e=T-1-j\in\mathcal E\), choose the continuation \(h_0\)
+with zero at \(j\) and any permitted later digits. Use
+the construction above there with derivative
+\(d_b+p^e\beta\bmod p^{e+1}\) and one actual matching
+witness. At every continuation \(h=h_0+p^j i\bmod p^{j+1}\)
+of this node the **same physical offsets** are legal.
+Subtracting the two unreduced origins, the normalized
+output difference modulo \(p^F\) is
+\[
+   p^{F-T}(h-h_0)(P'(N_{h_0})-d_b)
+               \equiv p^{F-1} i\beta\pmod{p^F}.
+\]
+The omitted Taylor terms vanish as before. This proves
+the line hypothesis, including its quantifier over the
+later digits. Fixed positions may simply be contracted.
+The lemma now applies. The selected mask can change
+between different lines, since every representation uses
+only one of them.
+
+**Corollary (Complete final digits at depth seventeen in every short boundary block).**
+At \(r=17\) in either seed extension \(W=p^6+c p^2\),
+\(c=1,2\), use the same inherited exclusions. Let
+\(N_0\) be any positive multiple of \(p^{17}\).
+For **each** coarse target \(b\bmod p^{F-1}\), more than
+\(54.1\%\) of
+\[
+             N_0+p^{F-256}h,\qquad 0\le h<p^{256},
+\]
+have all 257 digits over \(b\). Fixing any positions and
+keeping 128 free gives more than \(24.5\%\). Keeping just
+56 free still guarantees at least one complete parameter.
+The target stays fixed. The successful parameter can depend
+on the target.
+
+In fact the first 256 layers all have outgoing depth one,
+since the start is divisible by \(p^2\). The layer lemma
+works even if some of these layers are in a protected
+window, since only 125 sites are needed and the charged
+sites miss the protected windows. Use these layers once,
+with value \(b\) and any derivative modulo \(p^{256}\).
+The next layer by itself pays the jump at \(A+p^2\),
+of depth six if \(c=1\) and two if \(c=2\). It is protected
+and the uniform one-layer result covers those depths.
+For \(c=2\) there is one more block of \(p\) layers,
+with ordinary steps followed by a single protected
+depth-six layer. This reaches the old start, where the
+depth-sixteen seed finishes the coarse match. Thus no
+ordinary site used in the derivative calculation is
+needed again. Now take \(T=256,\ d_b=0\) in the line
+argument. The bounds follow from the rational comparison.
+No resultant separation is needed for this corollary.
+
+This gives a local estimate for holes even if a failed
+target has 256 digits. The tree example shows why the
+line argument alone cannot exclude a specified exceptional
+path. It makes no claim that such a path is realized by
+factorial witnesses. Excluding that possibility at the
+actual boundary, or guaranteeing the required digit
+there by another argument, remains necessary.
