@@ -191,8 +191,17 @@ in its component within intrinsic distance 22. Even without
 the two-step estimate, the derivative comparison gives the
 simplex if there is a genuine junction in this central disk
 and the actual jump graph in \(B_{23}(0)\) is a forest.
-Both an absent central junction and cycles remain possible
-under the current estimates.
+
+[Rejoining arms RA1–RA3](THREE_CELL_REJOINING_ARMS.md) further
+restrict the cycles at such a central worst-ratio tie. Cut the
+component at a generic radius in \((21.1,22)\) and contract the
+pieces left after deleting bridges. Either a cycle passes through
+the tie, or before the first further branching in this tree some
+piece with two incident bridges has distinct attachment points at
+internal distance below \(6h\). A two-edge lens responsible for
+this obstruction has perimeter below \(5h\) and needs exterior
+source of its interior label near both endpoints. These cases
+and the absence of a central tie remain open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
