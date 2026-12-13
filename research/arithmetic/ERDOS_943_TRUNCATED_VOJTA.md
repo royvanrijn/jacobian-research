@@ -4,32 +4,55 @@ Assume the truncated Vojta inequality on each product of three-marked projective
 
 A positive integer is square-full if its nonzero prime valuations are at least two, so \(1\) is square-full. Let \(R_\pm(N;X)\) count ordered positive square-full pairs \(a,b\le X\) with \(a\pm b=N\).
 
-**Pointwise bound.** For every \(\varepsilon>0\), uniformly for \(X\ge 2\) and integers \(1\le N\le 2X\),
+**Pointwise bound.** Under \(\mathrm V_m\) for any fixed \(m\ge2\), for every \(\varepsilon>0\) and uniformly for \(X\ge2\), \(1\le N\le2X\),
 \[
- R_\pm(N;X)\ll_\varepsilon X^\varepsilon.
+ R_+(N;X)+R_-(N;X)\ll_{m,\varepsilon} X^\varepsilon\operatorname{rad}(N)^{2/m}.
 \]
+Assuming all dimensions, the bound is \(O_\varepsilon(X^\varepsilon)\).
 For sums, \(X=N\) gives the upper-bound form of [Erdős #943](https://www.erdosproblems.com/943). The difference bound concerns pairs of bounded height.
 
 ## The shared radical divisor estimate
 
-For a positive primitive triple \(q=(u,v,w)\) with \(u+v=w\), put \(P(q)=\operatorname{rad}(uvw)\). For fixed \(0<\delta<1\), there are \(O_\delta(1)\) triples satisfying
+For a positive primitive triple \(q=(u,v,w)\), \(u+v=w\), put \(L(q)=\operatorname{rad}(uvw)\). Under \(\mathrm V_m\), for fixed \(0<\delta<1\) and any squarefree \(D\ge1\), there are \(O_{m,\delta}(1)\) such triples over all heights with
 \[
- Y\le w<2Y,\qquad B\mid P(q),\qquad P(q)/B\le Y^{1-\delta},
+ D\mid L(q),\qquad D^{1/m}L(q)/D\le w^{1-\delta}.
 \]
-uniformly for \(Y\ge 2\) and squarefree \(B\ge 1\). This is the first assertion of [Lemma 6.2](../../unpublished/powerful-triple-asymptotics/main.tex).
+In particular \(L(q)/D\le w^{1-\alpha}\) suffices for \(3/m<\alpha<1\) if \(D\mid L(q)\), since \(D\le w^3\).
 
-Let \(E\) consist of the fractions \(u/w\) in this family. They are reduced and determine the triples. Fix an integer \(m>3/\delta\) and a positive rational \(\theta<\delta-3/m\). Use \(\mathrm V_m\) on \((\mathbf P^1_{\mathbf Q})^m\) with the reduced coordinate boundary at \(0,1,\infty\), the product model over \(\mathbf Z\), only the infinite place excluded, and degree bound one. The boundary has simple normal crossings. Its log canonical bundle is \(\mathcal O(1,\ldots,1)\), which is ample and also serves as the error bundle. With the Segre height, the height of a grid point is \(\sum_i\log w_i\ge m\log Y\), and the discriminant term is zero.
-
-For a primitive fraction \([u:w]\), the three reduction tests detect \(p\mid u\), \(p\mid w-u\), and \(p\mid w\), respectively. The support of the reduced product boundary is the union of the contact sets. By the product hypothesis each finite prime in that union contributes one \(\log p\), including at crossings. Thus on \(E^m\) the count is at most
+Fix a rational \(0<\rho<\delta\). On the product of \(m\) projective lines mark \(0,1,\infty\) in each factor. The Segre height of a grid point of reduced fractions \(u_j/w_j\) is \(S=\sum_j\log w_j\). The truncated count charges each prime of \(\prod_j u_jv_jw_j\) just once. The exceptional set \(Z\) and additive constant \(K\) of (1) are fixed before choosing \(D\). Outside \(Z\) the inequality implies
 \[
- \log B+\sum_{i=1}^m\log(P(q_i)/B)
- \le [3+m(1-\delta)]\log Y+3\log 2,
+ (1-\rho)S\le\log D+\sum_j\log(L(q_j)/D)+K\le(1-\delta)S+K .
 \]
-since a nonempty family has \(B\le (2Y)^3\). The hypothesis \(\mathrm V_m\) fixes its proper closed exceptional set and additive constant from the data above, before choosing \(Y\) and \(B\). The inequality off that set is impossible for large enough \(Y\) because \(m(1-\theta)>3+m(1-\delta)\). The entire grid then lies in the same exceptional set. On the dense affine chart, a nonzero polynomial vanishes on the exceptional set. If \(|E|\) exceeded its maximum individual degree, interpolation in each variable would force the polynomial to be zero. Bounded \(Y\) gives finitely many primitive triples uniformly in \(B\).
+Remove the bounded number of triples with \(\log w\le\max(0,K)/(\delta-\rho)\). The remaining fractions form a set \(E\) with \(E^m\subset Z\), since repetitions are allowed. A nonzero polynomial vanishing on the affine part of \(Z\) bounds the size of \(E\) by its maximum individual degree, by interpolation on any finite subgrid. Each reduced fraction recovers the triple.
+
+## Generalized Fermat equations and Mordell curves
+
+[Corollary 2.2](../../unpublished/square-full-sums-and-triples/paper.pdf#page=4) assumes only \(\mathrm V_7\). Fix nonzero integers \(A,B,C\). For all signatures \(p,q,r\ge2\) with \(1/p+1/q+1/r<1\) taken together, the number of ordered term triples in \(Ax^p+By^q=Cz^r\) with positive integer variables and pairwise coprime terms is bounded by an absolute constant. The signs of \(A,B,-C\) determine the largest absolute term \(w\). Put \(D=\operatorname{rad}(|ABC|)\). Then \(D\mid L\), \(L/D\le xyz\) and
+\[
+ D^{1/7} L/D\le |ABC|^{1/7}xyz
+ \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}
+ \le w^{41/42}.
+\]
+For the middle bound, \(|A|^{1/7}x\le (|A|x^p)^{1/\min(p,7)}\) and likewise for the other terms. In increasing order the exponents dominate \((2,3,7)\), \((2,4,5)\) or \((3,3,4)\), even after capping at seven. Apply the lemma with \(\delta=1/42\). For each fixed signature the terms determine the variables. Across signatures we count distinct terms, since a unit base can admit infinitely many exponent labels.
+
+Taking \(|x|^2\pm|y|^3=k\cdot1^7\) gives \(O(1)\) coprime integral points on \(x^2-y^3=k\) uniformly for \(k\ne0\). There are boundedly many sign choices and axis points. For nonzero \(x,y\), \(\gcd(x,y)=1\) gives pairwise coprimality of the terms.
+
+[Darmon and Granville, Theorem 2](sources/darmon-granville-generalized-fermat-via-curves-1995.pdf#page=3) prove finiteness for fixed data with \(\gcd(x,y,z)=1\). [Granville, Theorem 1](sources/granville-generalized-fermat-1995.pdf#page=6) constructs arbitrarily many distinct power triples with the same coefficients, pairwise coprime variables and varying common exponent. In particular one may take distinct odd primes at least five as exponents. Passing to positive bases and absorbing signs into coefficients costs a bounded number of sign patterns. This distinguishes the simultaneous bound for coprime terms from a simultaneous bound for coprime variables. No priority claim is made.
+
+**Large heights with primitive variables.** Fix the signature and suppose only \(\gcd(x,y,z)=1\). Write \(H\) for the largest absolute term, \(F=|ABC|\), and \(g\) for the common gcd of the three terms. At each prime one variable is a unit, so \(g\mid F\). Divide out \(g\) to obtain the primitive triple of height \(w=H/g\). If \(H>F^{100}\), then
+\[
+ w\ge H^{99/100},\qquad L\le Fxyz\le H^{1/100+41/42}
+ \le w^{1-8/2079}.
+\]
+The lemma with \(D=1\) gives an absolute bound on the number of reduced triples, even under \(\mathrm V_1\) alone. For each reduced triple write \(u_1,u_2,u_3\) for the absolute reduced terms in the original order and \(A_1,A_2,A_3=A,B,C\), respectively. Then
+\[
+ v_\ell(g)=\max_i\bigl(v_\ell(|A_i|)-v_\ell(u_i)\bigr).
+\]
+Indeed each difference is \(v_\ell(g)\) minus the valuation of the corresponding power, and at least one such valuation is zero. Thus \(g\) is recovered uniquely and there is no factor \(2^{\omega(F)}\). This argument leaves the smaller heights untreated for primitive variables.
 
 ## Proof of the pointwise bound
 
-Fix \(g=(a,b)\mid N\) and write \(a=gU,\ b=gV,\ n=N/g\). The integers \(U,V,n\) are pairwise coprime. For sums take the primitive triple \((U,V,n)\), and for differences take \((V,n,U)\). Its height \(H=\max(U,V,n)\) satisfies \(2\le H\le 2X\). Fix a dyadic interval \(Y\le H<2Y\).
+Fix \(g=(a,b)\mid N\) and write \(a=gU,\ b=gV,\ n=N/g\). The integers \(U,V,n\) are pairwise coprime. For sums take the primitive triple \((U,V,n)\), and for differences take \((V,n,U)\). Its height \(H=\max(U,V,n)\) satisfies \(2\le H\le 2X\).
 
 Let \(S\) and \(T\) be the products of primes with valuation one in \(U\) and \(V\), respectively. Such a prime must divide \(g\), since otherwise its valuation would also be one in \(a\) or \(b\). Primes dividing \(g\) with higher remaining valuations fit the same decompositions as the other primes. Fix \(S,T\), and write uniquely
 \[
@@ -37,27 +60,27 @@ Let \(S\) and \(T\) be the products of primes with valuation one in \(U\) and \(
 \]
 with \(y,t\) squarefree, using one cube at each odd valuation at least three. In particular \((S,xy)=(T,zt)=1\).
 
-Fix \(0<\eta<1\). If \(yt>Y^\eta\), the fixed squarefree integer \(B=\operatorname{rad}(n)ST\) divides \(P=\operatorname{rad}(UVn)\) by coprimality. On this slice,
+Fix \(0<\eta<1\) and put \(J=\operatorname{rad}(n)^{2/m}(2X)^\eta\). For \(yt>J\) set \(D=\operatorname{rad}(n)ST\), a squarefree divisor of \(L=\operatorname{rad}(UVn)\). We have \(L/D\le xyzt=\sqrt{UV/(STyt)}\), so
 \[
- P/B=\operatorname{rad}(U/S)\operatorname{rad}(V/T)
- \le xyzt=\sqrt{UV/(STyt)}\le 2Y^{1-\eta/2}.
+ D^{1/m}L/D\le H\operatorname{rad}(n)^{1/m}(ST)^{1/m-1/2}/\sqrt{yt}
+ \le H(2X)^{-\eta/2}\le H^{1-\eta/2}.
 \]
-For sufficiently large \(Y\) this is at most \(Y^{1-\eta/4}\). The shared radical divisor estimate gives \(O_\eta(1)\) triples and hence as many ordered pairs. The finitely many smaller height intervals obey the same bound after increasing the constant.
+The shared radical divisor estimate counts \(O_{m,\eta}(1)\) triples on the slice.
 
-For \(yt\le Y^\eta\), there are \(O(Y^\eta\log(2Y))\) possible pairs of cube factors, by summing \(\lfloor Y^\eta/y\rfloor\) over \(y\le Y^\eta\). Fix them and put \(A=Sy^3\) and \(C=Tt^3\). Positive solutions to \(Ax^2\pm Cz^2=n\) on this slice have \((Ax^2,Cz^2)=1\), so \(A,C,x,z\) are units modulo \(n\) when \(n>1\). The class \(x/z\) is a square root of \(\mp C/A\) modulo \(n\). There are at most \(4\cdot 2^{\omega(n)}\) classes, since an odd prime power has at most two unit roots and a power of two at most four. Use one class when \(n=1\). Two solutions in the same class have \(n\mid xz'-x'z\), including when \(n=1\). If the determinant is zero, the vectors are positively proportional, and homogeneity with the fixed nonzero right side forces equality.
+For \(yt\le J\), there are \(O(J\log(2J))\) pairs by summing \(\lfloor J/y\rfloor\) over \(y\le J\). Fix them and put \(A=Sy^3\) and \(C=Tt^3\). Positive solutions to \(Ax^2\pm Cz^2=n\) on this slice have \((Ax^2,Cz^2)=1\), so \(A,C,x,z\) are units modulo \(n\) when \(n>1\). The class \(x/z\) is a square root of \(\mp C/A\) modulo \(n\). There are at most \(4\cdot 2^{\omega(n)}\) classes, since an odd prime power has at most two unit roots and a power of two at most four. Use one class when \(n=1\). Two solutions in the same class have \(n\mid xz'-x'z\), including when \(n=1\). If the determinant is zero, the vectors are positively proportional, and homogeneity with the fixed nonzero right side forces equality.
 
 For sums, \(xz',x'z<n/\sqrt{AC}\le n\), so there is at most one solution per class. For differences, take \(z,z'\) in the same dyadic interval and order them by \(z'\ge z\). The two equations give
 \[
  |xz'-x'z|=\frac{n(z'^2-z^2)}{A(xz'+x'z)}
  \le \frac{n}{2\sqrt{AC}}\left(\frac{z'}{z}-\frac{z}{z'}\right)<n.
 \]
-Here \(x\ge\sqrt{C/A}\,z\), \(x'\ge\sqrt{C/A}\,z'\), and \(1\le z'/z<2\). Hence each class has at most one solution per interval, and \(z<2Y\) allows \(O(\log(2Y))\) intervals. Without a height bound, the difference one already has infinitely many square-full pairs \((x^2,8z^2)\) from \(x+z\sqrt8=(3+\sqrt8)^k\) for integers \(k\ge 1\).
+Here \(x\ge\sqrt{C/A}\,z\), \(x'\ge\sqrt{C/A}\,z'\), and \(1\le z'/z<2\). Hence each class has at most one solution per interval, and \(z\le\sqrt X\) allows \(O(\log(2X))\) intervals. Without a height bound, the difference one already has infinitely many square-full pairs \((x^2,8z^2)\) from \(x+z\sqrt8=(3+\sqrt8)^k\) for integers \(k\ge 1\).
 
-There are at most \(\tau(N)^3\) choices of \(g,S,T\) and \(O(\log(2X))\) height intervals. Since \(N\le 2X\), both \(\tau(N)\) and \(2^{\omega(n)}\) are \(X^{o(1)}\) uniformly. Summation gives a bound of \(X^{\eta+o(1)}\) for fixed \(\eta\). Taking \(0<\eta<\min(1,\varepsilon)\) proves the claim.
-
-For a fixed \(m>6\), take \(6/m<\eta<1\). In the large-factor step replace \(\eta/4\) by any \(\delta\) with \(3/m<\delta<\eta/2\), absorbing the constant 2 for bounded height. This uses only \(\mathrm V_m\). Taking \(\eta\) close enough to \(6/m\) gives \(O_{m,\varepsilon}(X^{6/m+\varepsilon})\). [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=5) transfers this bound to a triple tail.
+There are at most \(\tau(N)^3\) choices of \(g,S,T\), \(2^{\omega(n)}\le\tau(N)\) and \(\operatorname{rad}(n)\le\operatorname{rad}(N)\). Summation gives \(O_{m,\eta}(\tau(N)^4\operatorname{rad}(N)^{2/m}X^\eta\log^2(2X))\). Take \(\eta<\varepsilon\) for the fixed-dimension bound. For the subpower bound take \(m>4/\varepsilon\) and use the fixed-dimension bound with \(\varepsilon/2\).
 
 ## Consequences
+
+For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=6) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). The following consequences assume all dimensions.
 
 For fixed orders \(s_1,s_2,s_3\ge 2\) with maximum \(M\), the number of ordered positive \((s_1,s_2,s_3)\)-full triples \(a+b=c\le X\) with arbitrary common divisor is \(X^{1/M+o(1)}\). Fix one position of order \(M\). There are \(O_M(X^{1/M})\) choices for that entry. Indeed, an \(M\)-full number can be written as \(d^M\prod_{j=1}^{M-1}b_j^{M+j}\), assigning primes of exponent congruent to \(j\) modulo \(M\) to \(b_j\) once. Summing the upper bound for \(d\) uses the convergent series \(\sum_{b\ge 1} b^{-(M+j)/M}\). If the fixed entry is \(c\), use the sum bound, and if it is \(a\) or \(b\), use the difference bound. For the lower bound take \(a=b=(2k)^M,\ c=2(2k)^M\).
 

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18177 claim/source nodes, 14831 implication rules and 138 documented equivalence components. conditional: 45; falsified: 42; open: 736; proved: 17354.
+The graph contains 18180 claim/source nodes, 14834 implication rules and 138 documented equivalence components. conditional: 48; falsified: 42; open: 736; proved: 17354.
 
 The complete endpoint inventory contains 795 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8684,7 +8684,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.
 
-**Authored scope assessment:** The standalone paper Pointwise bounds and asymptotics for square-full sums proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^(1/7), with saving 1/132 up to epsilon. They give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. The pointwise upper bound in Erdős #943 assumes product Vojta. Reference [7] records a claimed proof only.
+**Authored scope assessment:** The standalone paper Pointwise bounds and asymptotics for square-full sums proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^(1/7), with saving 1/132 up to epsilon. They give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. Under product Vojta in dimension m>=2 the pointwise bound is O_{m,epsilon}(X^epsilon rad(N)^(2/m)), giving Erdős #943 if all dimensions hold. Dimension 12 suffices for the stated full triple savings, dimension five for primitive entries alone, and dimension seven for a coefficient-uniform generalized Fermat bound with coprime terms. Reference [7] records a claimed proof only.
 
 **Authored scope assessment:** For square-full triples the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Using the same truncated Vojta input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.
 
@@ -11761,7 +11761,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5468 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5471 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

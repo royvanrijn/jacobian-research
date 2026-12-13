@@ -131184,7 +131184,7 @@
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
-        "The standalone paper Pointwise bounds and asymptotics for square-full sums proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^(1/7), with saving 1/132 up to epsilon. They give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. The pointwise upper bound in Erdős #943 assumes product Vojta. Reference [7] records a claimed proof only.",
+        "The standalone paper Pointwise bounds and asymptotics for square-full sums proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^(1/7), with saving 1/132 up to epsilon. They give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. Under product Vojta in dimension m>=2 the pointwise bound is O_{m,epsilon}(X^epsilon rad(N)^(2/m)), giving Erdős #943 if all dimensions hold. Dimension 12 suffices for the stated full triple savings, dimension five for primitive entries alone, and dimension seven for a coefficient-uniform generalized Fermat bound with coprime terms. Reference [7] records a claimed proof only.",
         "For square-full triples the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Using the same truncated Vojta input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
@@ -257476,7 +257476,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "Theorem 1.1 at X=N, plus sign"
           }
         ]
@@ -257493,7 +257493,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "Section 2, product hypothesis and calculation following (1)"
           }
         ],
@@ -257504,7 +257504,7 @@
       {
         "id": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
         "title": "Uniform common radical divisor bound for primitive additive triples",
-        "scope": "For fixed 0<delta<1, uniformly in Y>=2 and squarefree B>=1, at most O_delta(1) positive primitive u+v=w with Y<=w<2Y satisfy B|rad(uvw) and rad(uvw)/B<=Y^(1-delta). Assume V_m of (1) for one fixed m>3/delta, allowing the constant to depend on m.",
+        "scope": "Under V_m and for fixed 0<delta<1, uniformly for squarefree D>=1 there are O_{m,delta}(1) positive primitive u+v=w over all heights with D|L=rad(uvw) and D^(1/m)L/D<=w^(1-delta). In particular L/D<=w^(1-alpha) suffices for 3/m<alpha<1 when D|L.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257513,8 +257513,68 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "lem:grid"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+        "title": "Uniform generalized Fermat bound with coprime terms",
+        "scope": "Under V_7 there is an absolute bound for each nonzero integer coefficient triple A,B,C on distinct ordered term triples Ax^p+By^q=Cz^r with positive integral variables and pairwise coprime terms, over all integer signatures p,q,r>=2 with 1/p+1/q+1/r<1 together. For fixed exponents the same bound counts solutions. Exponent labels are not counted.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
+            "locator": "cor:fermat"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-COPRIME-MORDELL-POINTS-UNIFORM",
+        "title": "Coprime integral points on Mordell curves",
+        "scope": "Under V_7, uniformly for nonzero integers k, the number of integral pairs x,y with x^2-y^3=k and gcd(x,y)=1 is O(1), including signs and axis points.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
+            "locator": "After cor:fermat, application with signature (2,3,7)"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-PRIMITIVE-GENERALIZED-FERMAT-LARGE-HEIGHT",
+        "title": "Large generalized Fermat solutions with primitive variables",
+        "scope": "Under V_1, for fixed nonzero integer coefficients and any fixed hyperbolic signature, the number of positive integral solutions with gcd(x,y,z)=1 and largest absolute term exceeding |ABC|^100 is bounded absolutely. No assertion for smaller heights under this weaker coprimality condition.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+            "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
+            "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
           }
         ],
         "independent_replay": false,
@@ -257524,7 +257584,7 @@
       {
         "id": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
         "title": "Tail of the squarefree cube factors in a square-full triple",
-        "scope": "For any T>=1, X>=2 and epsilon>0 the number of ordered positive square-full a_1+a_2=a_3<=X with some y_i>T in a_i=x_i^2 y_i^3, y_i squarefree, is O_epsilon(X^(1/2+epsilon) T^(-1/2)). This uses the pointwise exponent zero. In general a pointwise exponent theta incurs the factor X^theta and any theta<1/12 gives a power saving for the tail at v=(1+2 theta)/7.",
+        "scope": "For any T>=1, X>=2 and epsilon>0 the number of ordered positive square-full a_1+a_2=a_3<=X with some y_i>T in a_i=x_i^2 y_i^3, y_i squarefree, is O_epsilon(X^(1/2+epsilon) T^(-1/2)). This uses the pointwise exponent zero. In general a pointwise exponent theta incurs the factor X^theta and any theta<1/12 gives a power saving for the tail at v=(1+2 theta)/7. For fixed m>=2, V_m gives O_{m,epsilon}(X^epsilon (X/T)^(1/2+1/m)). Dimensions 11 and 12 give savings 1/158 and 1/86 in the balanced cutoff and tail estimates.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257533,7 +257593,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "cor:tail"
           }
         ],
@@ -257544,7 +257604,7 @@
       {
         "id": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
         "title": "Square-full sums and bounded differences from truncated Vojta",
-        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. This assumes the truncated Vojta inequality V_m of (1) for every m. A single dimension m>6 gives exponent 6/m+epsilon.",
+        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. This assumes the truncated Vojta inequality V_m of (1) for every m. A single V_m with m>=2 gives O_{m,epsilon}(X^epsilon rad(N)^(2/m)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257553,12 +257613,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
+            "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
             "locator": "The shared radical divisor estimate and Proof of the pointwise bound"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:pairs"
           }
         ],
@@ -398418,12 +398478,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+            "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
             "locator": "Uniform conic estimate and Verification of the projective error"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "lem:uniform"
           }
         ],
@@ -398443,7 +398503,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
           }
         ],
@@ -398463,7 +398523,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:triples, Sections 5.2–5.3 and 6"
           }
         ],
@@ -398474,7 +398534,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
         "title": "Power saving for primitive square-full triples",
-        "scope": "P(X) counts ordered positive square-full a_1+a_2=a_3<=X with gcd(a_1,a_2,a_3)=1. For every epsilon>0, P(X)=c_BVV sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) with the positive conic series in Browning and Van Valckenborgh (3). The bound holds for the sum of absolute fixed-vector errors, via either the shared radical divisor estimate or the pointwise sum and difference bounds. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
+        "scope": "P(X) counts ordered positive square-full a_1+a_2=a_3<=X with gcd(a_1,a_2,a_3)=1. For every epsilon>0, P(X)=c_BVV sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) with the positive conic series in Browning and Van Valckenborgh (3). The bound holds for the sum of absolute fixed-vector errors. Sufficient hypotheses are V_5 directly or the large-cube estimate T(1/7,1/132).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398483,12 +398543,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+            "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
             "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics, also A direct tail bound for primitive triples"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:triples, P and Sections 4–5"
           }
         ],
@@ -398499,7 +398559,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
         "title": "Power saving for square-full triples with primitive roots",
-        "scope": "For ordered positive square-full a_1+a_2=a_3<=X written uniquely as a_i=x_i^2 y_i^3 with y_i squarefree, the count Q(X) with gcd(x_1,x_2,x_3)=1 is C sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) for every epsilon>0. The error bounds the sum of absolute fixed-vector errors. C=sum_y q_y>0 and y has limiting mass q_y/C. Overlaps are allowed. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
+        "scope": "For ordered positive square-full a_1+a_2=a_3<=X written uniquely as a_i=x_i^2 y_i^3 with y_i squarefree, the count Q(X) with gcd(x_1,x_2,x_3)=1 is C sqrt(X)+O_epsilon(X^(1/2-1/132+epsilon)) for every epsilon>0. The error bounds the sum of absolute fixed-vector errors. C=sum_y q_y>0 and y has limiting mass q_y/C. Overlaps are allowed. Either T(1/7,1/132) or V_12 suffices for these rates. See also the general transfer in Theorem 1.2.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398508,12 +398568,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+            "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
             "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:triples, Q and Sections 4–5"
           }
         ],
@@ -398524,7 +398584,7 @@
       {
         "id": "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
         "title": "Two terms and the gcd law for unrestricted square-full triples",
-        "scope": "For all ordered positive square-full a_1+a_2=a_3<=X, A(X)=(C/2) sqrt(X) log X+D sqrt(X)+O_epsilon(X^(1/2-1/134+epsilon)) for every epsilon>0. Here D=C gamma+(1/2) integral_1^infinity (Q(t)-C sqrt(t)) t^(-3/2) dt converges absolutely, with no nonvanishing claim. For a uniform draw log gcd(a_1,a_2,a_3)/log X converges in law to Uniform[0,1]. The tail hypothesis T(1/7,1/132) is sufficient for these rates. See also the general transfer in Theorem 1.2.",
+        "scope": "For all ordered positive square-full a_1+a_2=a_3<=X, A(X)=(C/2) sqrt(X) log X+D sqrt(X)+O_epsilon(X^(1/2-1/134+epsilon)) for every epsilon>0. Here D=C gamma+(1/2) integral_1^infinity (Q(t)-C sqrt(t)) t^(-3/2) dt converges absolutely, with no nonvanishing claim. For a uniform draw log gcd(a_1,a_2,a_3)/log X converges in law to Uniform[0,1]. Either T(1/7,1/132) or V_12 suffices for these rates. See also the general transfer in Theorem 1.2.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -398533,12 +398593,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+            "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
             "locator": "Common squares and the gcd distribution"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+            "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
             "locator": "thm:triples, A and Section 6"
           }
         ],
@@ -631697,13 +631757,55 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "lem:grid"
         },
         "dependency_coverage": "complete",
         "assumptions": [
           "Truncated Vojta inequality V_m in (1) on products of three-marked lines for each required dimension m"
         ]
+      },
+      {
+        "id": "DERIVE-ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+        "premises": [
+          "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+        ],
+        "conclusion": "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
+          "locator": "cor:fermat"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-COPRIME-MORDELL-POINTS-UNIFORM",
+        "premises": [
+          "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+        ],
+        "conclusion": "ARITH-COPRIME-MORDELL-POINTS-UNIFORM",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
+          "locator": "After cor:fermat, application with signature (2,3,7)"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-PRIMITIVE-GENERALIZED-FERMAT-LARGE-HEIGHT",
+        "premises": [
+          "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+        ],
+        "conclusion": "ARITH-PRIMITIVE-GENERALIZED-FERMAT-LARGE-HEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+          "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
+          "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
+        },
+        "dependency_coverage": "complete"
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
@@ -631714,7 +631816,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "cor:tail"
         },
         "dependency_coverage": "complete"
@@ -631728,7 +631830,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
+          "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
           "locator": "Proof of the pointwise bound"
         },
         "dependency_coverage": "complete"
@@ -631742,7 +631844,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
+          "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
           "locator": "Pointwise bound with the plus sign and X=N"
         },
         "dependency_coverage": "complete"
@@ -631757,7 +631859,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "locator": "Uniform conic estimate and Verification of the projective error"
         }
       },
@@ -631772,7 +631874,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
         },
         "dependency_coverage": "partial"
@@ -631786,7 +631888,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "thm:triples, Sections 5.2–5.3 and 6"
         },
         "dependency_coverage": "partial"
@@ -631804,7 +631906,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics, also A direct tail bound for primitive triples"
         }
       },
@@ -631819,7 +631921,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -631832,7 +631934,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -631851,7 +631953,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -631864,7 +631966,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -631882,7 +631984,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "locator": "Common squares and the gcd distribution"
         }
       },
@@ -656368,6 +656470,45 @@
           "title_status": "source_title",
           "verification_basis": "Exact cached primary statement and the polynomial-circle hypotheses inspected",
           "retained_review_scope": "Only the Rouche theorem in Section1.10(iv) is imported: holomorphy on and inside the circle, strict modulus dominance on the boundary, and equality of interior zero counts with multiplicity. The exact witness has one linear-comparison zero, hence a simple root in the recorded right-half-plane disk. No audit of other DLMF sections or independent external proof review is claimed."
+        },
+        {
+          "id": "REF-ARITH-GRANVILLE-FERMAT-1995",
+          "title": "On the number of solutions to the generalized Fermat equation",
+          "citation": "Andrew Granville, CMS Conference Proceedings 15 (1995), 197–207.",
+          "urls": [
+            "https://dms.umontreal.ca/~andrew/PDF/GenFerm.pdf",
+            "https://dms.umontreal.ca/~andrew/PDF/GenFerm.pdf#page=6"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/granville-generalized-fermat-1995.pdf",
+              "sha256": "30a62a7ca2e9d4ec589309ae0697352ece11296b908107b1c94b1f2f83360019",
+              "locator": "Pages 197–199 and Theorem 1 on page 202"
+            }
+          ],
+          "identifiers": {},
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem Granville",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+              "locator": "Generalized Fermat equations and Mordell curves",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+              ]
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Inspected the primary formulation, the uniformity questions and Theorem 1 for pairwise coprime variables and varying common exponents. Used only for context."
         },
         {
           "id": "REF-PETREOLLE-SOKAL-ZHU-1807-03271V2",
@@ -686277,6 +686418,22 @@
               "nodes": [
                 "EXT-ABC-DARMON-GRANVILLE-THREE-POINT-SPECIALIZATION",
                 "ARITH-ABC-TOTALLY-REAL-THREE-CUSP-ENDPOINT-INERTIA-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem DG",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
+              "locator": "Generalized Fermat equations and Mordell curves",
+              "role": "context",
+              "nodes": [
+                "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
               ]
             }
           ],
@@ -748060,7 +748217,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "f1dcd5434c44eb99eaa51579f1617d30d5fefb51f0b067941b8710955b4e5187",
+          "sha256": "5a9b48fd03bb538fa7515ce0be94054f9484c3dee68e823154f6d37b22460b41",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -748070,7 +748227,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
+          "sha256": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -748080,7 +748237,9 @@
             "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
-            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+            "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+            "ARITH-COPRIME-MORDELL-POINTS-UNIFORM"
           ],
           "dependencies": [
             "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT",
@@ -748095,7 +748254,7 @@
             {
               "locator": "thm:pairs",
               "kind": "theorem",
-              "line": 66,
+              "line": 69,
               "title": "thm:pairs",
               "nodes": [
                 "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
@@ -748105,7 +748264,7 @@
             {
               "locator": "thm:triples",
               "kind": "theorem",
-              "line": 111,
+              "line": 117,
               "title": "thm:triples",
               "nodes": [
                 "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
@@ -748118,7 +748277,7 @@
             {
               "locator": "thm:truncated",
               "kind": "theorem",
-              "line": 149,
+              "line": 156,
               "title": "Unconditional",
               "nodes": [
                 "ARITH-SQUAREFULL-TRUNCATED-TRIPLES"
@@ -748128,7 +748287,7 @@
             {
               "locator": "lem:grid",
               "kind": "lemma",
-              "line": 254,
+              "line": 265,
               "title": "lem:grid",
               "nodes": [
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
@@ -748136,9 +748295,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "cor:fermat",
+              "kind": "corollary",
+              "line": 303,
+              "title": "Generalized Fermat equations",
+              "nodes": [
+                "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "cor:tail",
               "kind": "corollary",
-              "line": 389,
+              "line": 445,
               "title": "cor:tail",
               "nodes": [
                 "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
@@ -748148,7 +748317,7 @@
             {
               "locator": "lem:uniform",
               "kind": "lemma",
-              "line": 637,
+              "line": 706,
               "title": "Unconditional",
               "nodes": [
                 "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR"
@@ -748157,11 +748326,11 @@
             }
           ],
           "role": "manuscript",
-          "explanation": "Standalone conditional pointwise theorem and tail transfer, unconditional truncated asymptotics and lower bounds, inversion and uniform conic estimate."
+          "explanation": "Conditional representations, generalized Fermat corollary, tail transfer, unconditional truncated estimates, inversion, lower bounds and uniform conic estimate."
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/metadata.json",
-          "sha256": "1e212d4b9ab80ca0f4fdad9a83d28fba6acf662edfe3831e0cbe3246d458aa06",
+          "sha256": "64a8f463f99e20cf6c2e9f1507d7b0eded03f9f7516b81e9c69eafaecf1c336e",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -748171,7 +748340,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/paper.pdf",
-          "sha256": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a",
+          "sha256": "bb236ad2cf2d7e4758e58330630b033321fd6bc3f60ad80596cc81683e64988b",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -748181,7 +748350,9 @@
             "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
             "ARITH-SQUAREFULL-TRUNCATED-TRIPLES",
-            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+            "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+            "ARITH-COPRIME-MORDELL-POINTS-UNIFORM"
           ],
           "dependencies": [],
           "gaps": [],
@@ -748191,7 +748362,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "a3dd5879afb2764599765cbbffa8bd60202ff46f84ab142e4ba6698605aba116",
+          "sha256": "c9706f78fee960a95e81d6d23243155a498772618e2593cc9be155a66eaae625",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -763934,6 +764105,18 @@
           "explanation": null
         },
         {
+          "path": "arithmetic/sources/granville-generalized-fermat-1995.pdf",
+          "sha256": "30a62a7ca2e9d4ec589309ae0697352ece11296b908107b1c94b1f2f83360019",
+          "claims": [],
+          "dependencies": [
+            "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "reference",
+          "explanation": "Granville, Theorem 1. Varying the common exponent gives arbitrarily many distinct power triples with pairwise coprime variables. The uniform corollary requires coprime terms."
+        },
+        {
           "path": "arithmetic/verify_erdos_364_power_centers.cpp",
           "sha256": "d94790b42676eb3e3ac645922d3c5f19619d786c774e920042441e3409db4818",
           "role": "evidence",
@@ -766536,11 +766719,14 @@
         },
         {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "a0bd1f5788e28d551a2249596a7bf7236bfa68c0707813de815d8e2d133465f4",
+          "sha256": "5c35cc96a7b8ad29f9725a4fe3b40ca58e5ae664d9e4d293fb8f0c69f4c283dd",
           "claims": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
-            "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
+            "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
+            "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+            "ARITH-COPRIME-MORDELL-POINTS-UNIFORM",
+            "ARITH-PRIMITIVE-GENERALIZED-FERMAT-LARGE-HEIGHT"
           ],
           "dependencies": [
             "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT"
@@ -766549,7 +766735,7 @@
             "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS"
           ],
           "role": "proof",
-          "explanation": "Shared-divisor product estimate, gcd reduction, modular-root spacing for bounded sums and differences, and consequences for mixed orders and the square-full cube-factor tail.",
+          "explanation": "All-height common radical lemma, coprime-term Fermat and Mordell applications, primitive variables at large heights, and fixed-target bounds by modular-root spacing.",
           "statements": []
         },
         {
@@ -774286,7 +774472,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "a92cf01cb380cf0679c07b1acd75183006bf473098212af6cd7ca8a4d504eb3b",
+          "sha256": "9ad9fda4608c250d9b89ea2b9812d72046ef58af5538e27dd8b8f4402ec50f3d",
           "claims": [
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
@@ -1033624,13 +1033810,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of thm:pairs; reference lem:grid at line 331",
+          "locator": "proof of thm:pairs; reference lem:grid at line 392",
           "conclusion": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:290",
+          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:353",
           "routes": [
             "DERIVE-ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
           ]
@@ -1033638,15 +1033824,29 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of cor:tail; reference thm:pairs at line 416",
+          "locator": "proof of cor:tail; reference thm:pairs at line 491",
           "conclusion": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "thm:pairs",
-          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:405",
+          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:466",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
+          "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "locator": "proof of cor:fermat; reference lem:grid at line 335",
+          "conclusion": "ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT",
+          "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+          "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "reference": "lem:grid",
+          "proof_locator": "proof of cor:fermat beginning at ../unpublished/square-full-sums-and-triples/main.tex:316",
+          "routes": [
+            "DERIVE-ARITH-TERM-PRIMITIVE-GENERALIZED-FERMAT"
           ]
         }
       ],

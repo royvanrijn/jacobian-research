@@ -45,7 +45,10 @@ for this tail. Assuming the truncated Vojta conjecture on products
 of three-marked projective lines, we obtain the stronger bound
 \(O_\varepsilon(X^\varepsilon)\) for sums and differences of two
 positive square-full numbers up to \(X\), giving the upper bound
-in Erd\H{o}s problem~943.
+in Erd\H{o}s problem~943. The same argument in dimension seven
+bounds the number of positive solutions of hyperbolic generalized
+Fermat equations with pairwise coprime terms, uniformly in the
+coefficients and exponents.
 \end{abstract}
 \maketitle
 
@@ -65,15 +68,18 @@ Let \(R_\pm(N;X)\) count ordered pairs of positive square-full integers
 
 \begin{theorem}\label{thm:pairs}
 Assume the truncated Vojta inequality \(\mathrm V_m\) of
-Section~\ref{sec:grid} for rational points on \((\PP^1)^m\) with
-\(0,1,\infty\) marked in each factor, for every \(m\ge1\).
+Section~\ref{sec:grid} for rational points on \((\PP^1)^m\)
+with \(0,1,\infty\) marked in each factor, for a fixed \(m\ge2\).
 For every \(\eps>0\), uniformly for \(X\ge2\) and integers \(1\le N\le 2X\),
 \[
-                  R_+(N;X)+R_-(N;X)\ll_\eps X^\eps .
+ R_+(N;X)+R_-(N;X)\ll_{m,\eps} X^\eps\rad(N)^{2/m},
+ \qquad \rad(N)=\prod_{p\mid N}p.
 \]
+If \(\mathrm V_m\) holds in every dimension, the bound is
+\(O_\eps(X^\eps)\).
 \end{theorem}
 
-Taking \(X=N\) for \(N\ge2\) gives the upper bound in Erd\H{o}s
+Taking \(X=N\) in the last assertion for \(N\ge2\) gives the upper bound in Erd\H{o}s
 problem~943 \cite{Erdos}. The count can vanish. Blomer and Sch\"obel
 \cite[Corollary~2]{BS} give \(O_\eps(N^{2/5+\eps})\) for the sum.
 For differences, Chan \cite[Theorem~6]{Chan} deduced a bound
@@ -135,9 +141,10 @@ uniformly among those counted by \(A(X)\),
 \]
 \end{theorem}
 
-Theorem~\ref{thm:pairs} implies \(\mathrm T(1/7,1/14)\), giving
-\(\delta=1/132\) and \(\kappa=1/134\). In fact a pointwise exponent
-\(\theta<1/12\) suffices for a power saving, and \(\mathrm V_{81}\)
+Assuming all \(\mathrm V_m\), Theorem~\ref{thm:pairs} gives
+\(\mathrm T(1/7,1/14)\), hence
+\(\delta=1/132\) and \(\kappa=1/134\). A pointwise exponent
+\(\theta<1/12\) suffices for a power saving, and \(\mathrm V_{12}\)
 alone gives both displayed numerical savings
 (Corollary~\ref{cor:tail}). The formula for \(P\) gives
 \cite[Conjecture~1]{BVV} with the constant defined by the series.
@@ -216,7 +223,7 @@ contributes a harmonic sum, accounting for both the logarithm in
 
 \section{Primitive triples with a common radical divisor}\label{sec:grid}
 
-Write \(\rad(m)=\prod_{p\mid m}p\). For a positive primitive triple
+For a positive primitive triple
 \(q=(u,v,w)\) with \(u+v=w\), put \(L(q)=\rad(uvw)\).
 Here primitivity means \(\gcd(u,v,w)=1\), equivalently pairwise
 coprimality by the equation.
@@ -251,53 +258,107 @@ of a general truncated Vojta inequality which would imply
 \(\mathrm V_m\) for every \(m\). We state our deductions conditionally
 and make no assessment of that proof.
 
+The common primes can be shared equally between the \(m\)
+coordinates. Keeping this share in the bound lets us count triples
+of different heights together.
+
 \begin{lemma}\label{lem:grid}
-Assume \(\mathrm V_m\) for a fixed \(m\) and let \(3/m<\delta<1\).
-Uniformly for \(Y\ge2\) and squarefree \(B\ge1\), the number of
-positive primitive triples with
+Assume \(\mathrm V_m\) and fix \(0<\delta<1\). Uniformly in the
+squarefree integer \(D\ge1\), there are \(O_{m,\delta}(1)\) positive
+primitive triples \(q=(u,v,w)\), \(u+v=w\), satisfying
 \[
-       Y\le w<2Y,\qquad B\mid L(q),\qquad L(q)/B\le Y^{1-\delta}
+           D\mid L(q),\qquad D^{1/m}\frac{L(q)}D\le w^{1-\delta}.
 \]
-is \(O_{m,\delta}(1)\).
 \end{lemma}
 
 \begin{proof}
-Choose a rational \(0<\rho<\delta-3/m\) and fix \(Z,K\) from
-\(\mathrm V_m\) before choosing \(B,Y\).
-Let \(E\) be the set of reduced fractions \(u/w\) in the lemma.
-Each determines \(q\). If \(E\ne\varnothing\), then \(B\le(2Y)^3\).
-For every point in \(E^m\) the radical term in~\eqref{eq:product}
-is at most
+Choose a rational \(0<\rho<\delta\) and fix \(Z,K\) from
+\(\mathrm V_m\) before choosing \(D\). For any \(m\) triples in the
+family, repetitions allowed, put \(S=\sum_j\log w_j\). Then
 \[
-  \log B+\sum_{j=1}^m\log\frac{L(q_j)}B
-      \le \bigl(3+m(1-\delta)\bigr)\log Y+3\log 2 .
+ \log\rad\!\left(\prod_j u_jv_jw_j\right)
+ \le \log D+\sum_j\log\frac{L(q_j)}D
+ =\sum_j\log\left(D^{1/m}\frac{L(q_j)}D\right)
+ \le(1-\delta)S .
 \]
-The left side of~\eqref{eq:product} is at least
-\(m(1-\rho)\log Y\), whose coefficient exceeds \(3+m(1-\delta)\).
-Thus \(E^m\subset Z\) for all sufficiently large \(Y\).
+Outside \(Z\), equation~\eqref{eq:product} forces
+\((\delta-\rho)S\le K\). Remove all triples with
+\(\log w\le\max(0,K)/(\delta-\rho)\). Their number is bounded
+independently of \(D\). For the remaining reduced fractions
+\(E=\{u/w\}\) we have \(E^m\subset Z\).
 
-In the dense affine chart \(\mathbb A^m\) choose a nonzero polynomial
-\(F\) vanishing on \(Z\cap\mathbb A^m\). If
-\(|E|>\max_j\deg_j F\), fixing the last \(m-1\) coordinates in \(E\)
-makes \(F\) identically zero in the first variable. Repeating this
-for its coefficients gives \(F=0\), a contradiction.
-This bounds \(|E|\) uniformly. Bounded \(Y\) gives only boundedly
-many triples even before imposing the conditions on \(B\).
+Choose a nonzero polynomial \(F\) vanishing on
+\(Z\cap\mathbb A^m\) in the dense affine chart.
+Put \(d=\max_j\deg_j F\).
+If \(|E|>d\), take \(d+1\) elements of \(E\). Interpolation
+in the first variable makes each coefficient vanish on the
+remaining grid. Repeating gives \(F=0\), a contradiction.
+Each reduced fraction determines its triple.
 \end{proof}
+
+Since \(D\le w^3\), for \(3/m<\alpha<1\) it suffices to have
+\(D\mid L(q)\) and \(L(q)/D\le w^{1-\alpha}\).
+Take \(\delta=\alpha-3/m\).
+
+\begin{corollary}[Generalized Fermat equations]\label{cor:fermat}
+Assume \(\mathrm V_7\). There is an absolute constant \(M\)
+such that for all nonzero integers \(A,B,C\) and integers
+\(p,q,r\ge2\) with \(1/p+1/q+1/r<1\), the equation
+\[
+                        Ax^p+By^q=Cz^r
+\]
+has at most \(M\) positive integral solutions for which the three
+terms are pairwise coprime. For fixed coefficients the same bound
+holds for the number of distinct ordered triples of terms as the
+exponents vary over all such signatures.
+\end{corollary}
+
+\begin{proof}
+For a solution the signs of \(A,B,-C\) determine the largest
+absolute term \(w\). Write \(u+v=w\) with the other absolute
+terms in their original order. Take
+\(D=\rad(|ABC|)\), which divides \(L=\rad(uvw)\).
+Since \(L/D\le xyz\) and \(|A|x^p\le w\),
+\[
+  |A|^{1/7}x\le (|A|x^p)^{1/\min(p,7)}
+             \le w^{1/\min(p,7)} .
+\]
+Multiplying the bounds for the three terms gives
+\[
+ D^{1/7}L/D\le |ABC|^{1/7}xyz
+ \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}
+ \le w^{41/42}.
+\]
+Indeed, in increasing order every allowed signature dominates
+one of \((2,3,7),(2,4,5),(3,3,4)\)
+coordinatewise, and capping the exponents at seven preserves
+these comparisons. Lemma~\ref{lem:grid} with \(\delta=1/42\)
+bounds the entire set of term triples. For fixed exponents each
+determines the three positive roots uniquely.
+\end{proof}
+
+Darmon and Granville \cite[Theorem~2]{DG} proved finiteness for
+fixed data with \(\gcd(x,y,z)=1\). With coprime variables alone,
+Granville \cite[Theorem~1]{Granville} exhibits arbitrarily many
+distinct power triples for the same coefficients as the common
+exponent varies.
+
+Under \(\mathrm V_7\) we also bound the number of coprime integral
+points on \(x^2-y^3=k\) uniformly for \(k\ne0\). Off the axes apply
+Corollary~\ref{cor:fermat} to \(|x|^2\pm|y|^3=k\cdot1^7\).
+The terms are coprime by the equation. The axes contribute \(O(1)\).
 
 \section{Representations of a prescribed integer}\label{sec:pairs}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pairs}]
-We first use only \(\mathrm V_m\) for a single \(m>6\).
-Fix \(6/m<\eta<1\) and put \(\delta=(3/m+\eta/2)/2\), so
-\(3/m<\delta<\eta/2\). Choose the sign and \(g=\gcd(a,b)\mid N\). Write
+Fix \(m\ge2\) and \(0<\eta<1\). Choose the sign and
+\(g=\gcd(a,b)\mid N\). Write
 \[
  a=gU,\qquad b=gV,\qquad n=N/g,\qquad U\pm V=n .
 \]
 Then \(U,V,n\) are pairwise coprime. The primitive triple is
 \((U,V,n)\) for sums and \((V,n,U)\) for differences. In both cases
-its largest entry \(H\) lies in \([2,2X]\). Fix a dyadic interval
-\(Y\le H<2Y\).
+its largest entry \(H\) lies in \([2,2X]\).
 
 The reduced entries \(U,V\) need not be square-full. Let \(S,T\)
 be the products of primes occurring to exponent exactly one in
@@ -314,27 +375,27 @@ square and cube. The factors \(x,y\) may have common primes, as may
 \(z,t\).
 
 \smallskip\noindent\emph{Large cube factors.}
-For \(yt>Y^\eta\) use the common divisor
+Put \(J=\rad(n)^{2/m}(2X)^\eta\). For \(yt>J\) use the
+common divisor \(D=\rad(n)ST\) of \(L=\rad(UVn)\).
+Pairwise coprimality makes \(D\) squarefree and gives
 \[
-                    B=\rad(n)ST
+  \frac{L}{D}=\rad(U/S)\rad(V/T)
+      \le xyzt=\sqrt{\frac{UV}{STyt}}.
 \]
-of \(L=\rad(UVn)\). Pairwise coprimality makes \(B\) squarefree
-and gives
+Since \(m\ge2\), the cost of \(S,T\) is absorbed by the denominator.
+Thus
 \[
-  \frac{L}{B}
-    =\rad(U/S)\rad(V/T)
-    \le xyzt=\sqrt{\frac{UV}{STyt}}\le 2Y^{1-\eta/2}.
+  D^{1/m}\frac{L}{D}\le
+  \frac{H\rad(n)^{1/m}}{\sqrt{yt}}(ST)^{1/m-1/2}
+  \le H(2X)^{-\eta/2}\le H^{1-\eta/2}.
 \]
-In particular no bound on \(\rad(n)\) is needed here.
-Since \(\delta<\eta/2\), the last expression is at most
-\(Y^{1-\delta}\) for all sufficiently large \(Y\).
-Lemma~\ref{lem:grid} gives \(O_{m,\delta}(1)\) possibilities for
-the primitive triple, which recovers the ordered pair. Smaller
-\(Y\) can be absorbed in this bound.
+Lemma~\ref{lem:grid} bounds the number of primitive triples by
+\(O_{m,\eta}(1)\) over all heights at once. Each recovers the
+ordered pair.
 
 \smallskip\noindent\emph{Small cube factors.}
-There are \(O(Y^\eta\log(2Y))\) pairs with \(yt\le Y^\eta\), by
-summing \(Y^\eta/y\) over \(y\le Y^\eta\). Fix one pair, put
+There are \(O(J\log(2J))\) pairs with \(yt\le J\), by summing
+\(J/y\) over \(y\le J\). Fix one pair, put
 \(D=Sy^3,\ E=Tt^3\), and consider
 \begin{equation}\label{eq:binary}
             Dx^2\pm Ez^2=n,\qquad \gcd(Dx^2,Ez^2)=1 .
@@ -365,25 +426,20 @@ equations by \(z'^2,z^2\) and subtracting gives
 \]
 Here \(x\ge\sqrt{E/D}\,z\) and likewise for the primed variables.
 There is at most one solution per class in each dyadic interval
-for \(z\), also for \(n=1\). Since \(z^2\le V<2Y\), there are
-\(O(\log(2Y))\) intervals.
+for \(z\), also for \(n=1\). Since \(z^2\le V\le X\), there are
+\(O(\log(2X))\) intervals.
 
 There are at most \(\tau(N)^3\) choices for \(g,S,T\), where
-\(\tau\) is the divisor function. Since \(2^{\omega(n)}\le\tau(N)\),
-summing over the height intervals gives
+\(\tau\) is the divisor function. Since \(2^{\omega(n)}\le\tau(N)\)
+and \(\rad(n)\le\rad(N)\), we obtain
 \[
-             R_\pm(N;X)\ll_{m,\eta}
-             \tau(N)^4 X^\eta \log^3(2X).
+  R_\pm(N;X)\ll_{m,\eta}
+  \tau(N)^4\rad(N)^{2/m}X^\eta\log^2(2X).
 \]
-Taking \(\eta\) sufficiently close to \(6/m\) from above and using
-the divisor bound uniformly for \(N\le2X\) gives
-\[
-  \mathrm V_m\quad\Longrightarrow\quad
-  R_+(N;X)+R_-(N;X)\ll_{m,\eps} X^{6/m+\eps}
-            \qquad(m>6).
-\]
-Under the hypothesis of Theorem~\ref{thm:pairs} take \(m>12/\eps\)
-with \(m>6\) and use \(\eps/2\) in this estimate.
+Choose \(0<\eta<\min(1,\eps)\) and apply the divisor bound.
+If every \(\mathrm V_m\) holds, take \(m>4/\eps\) with \(m\ge2\)
+and use the fixed-dimension bound with \(\eps/2\), since
+\(\rad(N)\le2X\).
 \end{proof}
 
 \begin{corollary}\label{cor:tail}
@@ -397,8 +453,13 @@ For \(0\le\theta<1/12\) we obtain \(\mathrm T(v,\sigma)\) with
                 v=\frac{1+2\theta}{7},\qquad
                 \sigma=\frac{1-12\theta}{14}.
 \]
-Thus \(\mathrm V_{73}\) suffices for a power saving in
-Theorem~\ref{thm:triples}, and \(\mathrm V_{81}\) suffices for
+For square-full targets the radical in Theorem~\ref{thm:pairs}
+gives a stronger estimate. Under \(\mathrm V_m\), \(m\ge2\),
+\[
+           A_{>T}(X)\ll_{m,\eps} X^\eps(X/T)^{1/2+1/m}.
+\]
+In particular \(\mathrm V_{11}\) suffices for a power saving in
+Theorem~\ref{thm:triples}, and \(\mathrm V_{12}\) suffices for
 \(\delta=1/132\) and \(\kappa=1/134\).
 \end{corollary}
 
@@ -413,8 +474,7 @@ when it is \(a_3\) and a difference when it is a summand. Thus
              \bigl(R_+(N;X)+2R_-(N;X)\bigr).
 \]
 Since \(\#\mathcal S(X,T)\le\sqrt X\sum_{y>T}y^{-3/2}\ll\sqrt{X/T}\),
-the pointwise bound gives the estimate. Theorem~\ref{thm:pairs}
-yields the case \(\theta=0\).
+the pointwise bound gives the first estimate.
 In particular an upper bound \(O_\eps(X^{1/2-\sigma+\eps})\)
 for this sum at \(T=X^v\) suffices on its own. No bound on an
 individual target is required for \(\mathrm T(v,\sigma)\).
@@ -424,9 +484,18 @@ With the pointwise estimate, the saving at \(T=X^v\) is
 \(O_\eps(X^{3v+\eps})\) in additive errors. Both savings are
 positive precisely when \(2\theta<v<1/6\), an interval which
 exists exactly for \(\theta<1/12\). Balancing \(v/2-\theta=1/2-3v\)
-gives the stated choice. For \(m=73\) we have \(6/m<1/12\).
-For \(m=81\), taking \(\theta=2/27\) gives \(v=31/189\)
-and \(\sigma=1/126>1/132\).
+gives the stated choice.
+
+For the last estimate observe that each target in \(\mathcal S(X,T)\)
+has \(\rad(N)\le xy=\sqrt{N/y}\le\sqrt{X/T}\).
+Theorem~\ref{thm:pairs} thus costs at most
+\(O_{m,\eps}(X^\eps(X/T)^{1/m})\) per target. Now balance
+\(v/2-(1-v)/m=1/2-3v\). This gives
+\[
+        v=\frac{m+2}{7m+2},\qquad \sigma=\frac{m-10}{14m+4}.
+\]
+At \(m=11\) the saving is \(1/158\), and at \(m=12\) it is
+\(1/86>1/132\).
 \end{proof}
 
 \section{Unconditional estimates for the conics}\label{sec:conics}
@@ -758,50 +827,48 @@ In particular the vector \(\by\) in a uniform sample from \(Q(X)\)
 has limiting mass \(q_{\by}/C\).
 
 \subsection{A shorter route for primitive triples}\label{sec:direct}
-Assume \(\mathrm V_m\) for any one \(m>288\). For \(P\) we can
-estimate the range \(R>V=X^{1/7}\) directly by Lemma~\ref{lem:grid},
-without a bound for \(Q_{>V}\) or for representations.
-Work on \(Y\le a_3<2Y\) with \(Y\) dyadic and put \(\alpha=1/24\).
-If at most one \(y_i>Y^\alpha\), then
-\(W\le (2Y)^{1/3}Y^{2\alpha}\).
-The additive terms of~\eqref{eq:box} cost
-\(O_\eps(Y^{5/12+\eps})\) by the divisor bound for ordered
+For \(P\) alone, \(\mathrm V_5\) suffices for the saving \(1/132\).
+We bound the omitted range \(R>V=X^{1/7}\) without counting
+representations. Put \(s=1/2-1/132\).
+For \(W\le X^s\) the additive terms of~\eqref{eq:box} cost
+\(O_\eps(X^{s+\eps})\) by the divisor bound for ordered
 factorizations of \(W\). The volume terms cost
-\(O_\eps(\sqrt Y\,V^{-1/2+\eps})\), since \(\ell\ge R>V\).
+\(O_\eps(\sqrt X\,V^{-1/2+\eps})\) since \(\ell\ge R>V\).
 
-If \(y_i,y_j>Y^\alpha\) for distinct indices, fix the indices
-and \(B=\rad(a_i)\). Since \(\rad(a_r)\le\sqrt{a_r/y_r}\),
-there are \(O(Y^{1/2-\alpha/2})\) choices for \(B\).
-By pairwise coprimality the radical of \(a_1a_2a_3\) divided by
-\(B\) is the product of the other two radicals, at most
-\(2Y^{1-\alpha/2}\). Lemma~\ref{lem:grid} with \(\delta=\alpha/4\)
-gives \(O(1)\) triples per \(B\), enlarging the constant for
-bounded \(Y\). The resulting bound \(O(Y^{1/2-1/48})\) and the
-bounds in the first case sum geometrically over \(Y\le X\),
-giving the saving \(1/132\) in~\eqref{eq:absolute} for \(P\).
+For \(W>X^s\), put \(H=a_3\) and choose \(i\) with \(y_i=R\).
+There are at most \(\sqrt{X/V}=X^{3/7}\) choices for
+\(D=\rad(a_i)\), since \(\rad(a_j)\le\sqrt{H/y_j}\) for each \(j\).
+Primitivity gives \(L/D=\prod_{j\ne i}\rad(a_j)\), where
+\(L=\rad(a_1a_2a_3)\). Using \(R\le H^{1/3}\) and \(W>H^s\),
+\[
+ D^{1/5}\frac{L}{D}
+ \le (H/R)^{1/10}\frac{H\sqrt R}{\sqrt W}
+ \le H^{1+7/30-s/2}.
+\]
+Since \(s/2>7/30\), Lemma~\ref{lem:grid} gives \(O(1)\) triples
+per \(D\) over the whole range. Adding these estimates to
+Section~5.2 proves~\eqref{eq:absolute} for the \(P\) summands with
+\(\delta=1/132\).
 
 \section{Restoring the common square}\label{sec:gcd}
 
 \subsection{An unconditional counting identity}\label{sec:common}
-Put \(k=\gcd(x_1,x_2,x_3)\). Dividing each \(a_i\) by \(k^2\)
-preserves every \(y_i\), even at primes dividing \(k\). Conversely
-multiplication by \(k^2\) takes a triple counted by \(Q(X/k^2)\)
-to one with this exact value of \(k\). This bijection gives, for
-every \(X\ge1\),
+Put \(k=\gcd(x_1,x_2,x_3)\). Dividing by \(k^2\) preserves the
+\(y_i\) even at primes dividing \(k\), and gives primitive roots.
+Multiplying back recovers exactly the triples with root gcd \(k\).
+Hence for \(X\ge1\),
 \begin{equation}\label{eq:common}
                     A(X)=\sum_{k\le\sqrt X} Q(X/k^2).
 \end{equation}
 
-To complete Theorem~\ref{thm:truncated}, use its truncated estimate
-at \(v=1/7\) and a fixed \(0<\eps<1/132\). For \(b=1/132-\eps>0\)
-we have \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\) for all \(t\ge1\).
-Inserting this into~\eqref{eq:common} gives
+The estimate at \(v=1/7\) gives \(Q(t)\ge C\sqrt t-O(t^{1/2-b})\)
+for \(t\ge1\) and fixed \(0<b<1/132\). Thus~\eqref{eq:common}
+completes Theorem~\ref{thm:truncated} by giving
 \[
  A(X)\ge C\sqrt X\sum_{k\le\sqrt X}\frac1k
       -O\left(X^{1/2-b}\sum_{k\le\sqrt X}k^{-1+2b}\right)
  \ge \tfrac12 C\sqrt X\log X-O(\sqrt X).
 \]
-This lower bound uses no assumption on large cube factors.
 
 For any integer \(1\le K\le\sqrt X\), put \(U=X/K^2\) and
 \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\).
@@ -813,11 +880,9 @@ gives a second exact identity
 \]
 
 \subsection{The unrestricted asymptotic}
-We return to Theorem~\ref{thm:triples}, assuming only
-\(\mathrm T(v,\sigma)\). Use its parameters \(\delta,\kappa\)
-and put \(E(t)=Q(t)-C\sqrt t\). By~\eqref{eq:absolute},
-\(E(t)\ll_\eps t^{1/2-\delta+\eps}\) for \(t\ge1\).
-With \(\gamma\) denoting Euler's constant, define
+Under \(\mathrm T(v,\sigma)\), equation~\eqref{eq:absolute} gives
+\(E(t)=Q(t)-C\sqrt t\ll_\eps t^{1/2-\delta+\eps}\) for \(t\ge1\).
+With Euler's constant \(\gamma\), put
 \begin{equation}\label{eq:second}
         D=C\gamma+\frac12\int_1^\infty E(t)t^{-3/2}\,dt .
 \end{equation}
@@ -847,11 +912,8 @@ for \(A(X)\).
 For fixed \(0<t<1\), restricting~\eqref{eq:common} to
 \(k\le X^{t/2}\) gives \((tC/2+o(1))\sqrt X\log X\), since
 \(X/k^2\ge X^{1-t}\) throughout. Thus \(2\log k/\log X\) has
-the uniform limit law. After removing \(k^2\), at every prime
-at least one root \(x_i/k\) is a unit. Consequently
-\[
-              \gcd(a_1,a_2,a_3)/k^2\mid(y_1y_2y_3)^3 .
-\]
+the uniform limit law. At each prime some \(x_i/k\) is a unit,
+so \(\gcd(a_1,a_2,a_3)/k^2\mid(y_1y_2y_3)^3\).
 For \(T\ge1\) restrict~\eqref{eq:common} to \(R>T\).
 Since scaling preserves \(\by\), summing~\eqref{eq:absolute}
 as in Section~\ref{sec:common} with \(0<\eps<\delta\) gives
@@ -994,12 +1056,12 @@ three coordinates of \(\mathbf F(s,t)\). By unimodularity and
 Indeed, expansion gives
 \[
  \begin{aligned}
- b^2G(s,t)-G(-et,t)&=L(s,t)\bigl(a(bs-et)+cbt\bigr),\\
+ b^2G(s,t)-G(-et,bt)&=L(s,t)\bigl(a(bs-et)+cbt\bigr),\\
  e^2G(s,t)-G(es,-bs)&=L(s,t)\bigl(ces+f(et-bs)\bigr).
  \end{aligned}
 \]
 Both bracketed expressions are divisible by \(g\). Hence \(gh(s,t)\)
-divides both \(G(-et,t)=\Delta t^2\) and \(G(es,-bs)=\Delta s^2\).
+divides both \(G(-et,bt)=\Delta t^2\) and \(G(es,-bs)=\Delta s^2\).
 This proves~\eqref{eq:content} even in the tangent direction.
 
 For \(n\ge1\) let \(\mathcal R_n\) consist of pairs \(\mathbf r\)
@@ -1115,7 +1177,7 @@ Lemma~\ref{lem:uniform}.\hfill\(\square\)
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{11}
 \bibitem{Erdos}
 T.~F.~Bloom, \emph{Erd\H{o}s problem \#943},
 \url{https://www.erdosproblems.com/943}.
@@ -1157,5 +1219,14 @@ Numbering follows \href{https://arxiv.org/abs/2104.14946v2}{arXiv:2104.14946v2}.
 \bibitem{Sofos}
 E.~Sofos, \emph{Uniformly counting rational points on conics},
 \href{https://arxiv.org/abs/1305.0374v4}{arXiv:1305.0374v4}.
+
+\bibitem{DG}
+H.~Darmon and A.~Granville, \emph{On the equations \(z^m=F(x,y)\)
+and \(Ax^p+By^q=Cz^r\)},
+\href{https://www.math.mcgill.ca/darmon/pub/Articles/Research/12.Granville/pub12.pdf}{Bull. London Math. Soc. \textbf{27} (1995), 513--543}.
+
+\bibitem{Granville}
+A.~Granville, \emph{On the number of solutions to the generalized
+Fermat equation}, \href{https://dms.umontreal.ca/~andrew/PDF/GenFerm.pdf}{CMS Conf. Proc. \textbf{15} (1995), 197--207}.
 \end{thebibliography}
 \end{document}

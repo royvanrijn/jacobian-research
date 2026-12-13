@@ -1,19 +1,21 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "e14298b7579f2a6c088ae85a971142b4ef343b7b4264cfb8136fe6c481c3f14a",
-    "paper.pdf": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a"
+    "main.tex": "8e88daaae1704191ec612d3e89dbea5e96dfd7965b7022806bb17ca20a39ae41",
+    "paper.pdf": "bb236ad2cf2d7e4758e58330630b033321fd6bc3f60ad80596cc81683e64988b"
   },
-  "proof_status": "Theorem 1.3 is unconditional. Theorems 1.1 and 1.2 are implications from the stated product and tail hypotheses respectively. Reference [7] is context only. No proof of either hypothesis is asserted.",
+  "proof_status": "Theorem 1.3 is unconditional. Theorem 1.1 and Corollary 2.2 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Reference [7] is context only.",
   "internal_checks": [
-    "Checked the product model, once-per-prime count, degree one, Segre height, the positive gap m(delta-rho)-3 and the exceptional polynomial fixed before the common divisor and height.",
+    "Checked the product specialization. The m copies of D^(1/m) recover D once. Outside the exceptional set (delta-rho) times the sum of log heights is bounded. Removing small heights first allows interpolation on any finite subgrid.",
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
     "Checked the unconditional error sum for 1/7 <= v < 1/6, the moment bound, the cutoff X^(1/66) and the loss X^(3v). Identity (11) sums the lower bound for Q with error O(sqrt X).",
     "Checked the support restriction on the transformed gcd and the signed correction at X=3125 for y=(1,1,5) by listing the solutions. The paper derives equation (8) without using the displayed inversion from Section 3 of arXiv:1106.4472v1.",
     "Checked the small zero and completion, determinant 4d1d2d3, inverse matrix bound, the two content identities, primitive residue classes, exact double inversion, the cutoff m>sqrt(B/k), the H^5 estimate and small U in Appendix A.",
     "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term. Summing the absolute error (10) on R>T proves tightness in A without a further representation estimate.",
-    "At fixed m>6 choose 3/m<delta<eta/2 and take eta down to 6/m. The inequalities 2 theta<v<1/6 give theta<1/12 for this argument. At m=81, theta=2/27 gives v=31/189 and sigma=1/126. The savings cap at 1/132 and 1/134."
+    "Checked the cutoff rad(n)^(2/m)(2X)^eta and (ST)^(1/m-1/2)<=1. The generic threshold is theta<1/12. For square-full targets the tail savings are 1/158 and 1/86 in dimensions 11 and 12. The direct primitive estimate in dimension five uses 65/264-7/30=17/1320.",
+    "Checked the signs of A,B,-C, capping at seven and the three minimal signatures, term recovery for fixed exponents, the distinction between roots and terms, and both signs and axes in the Mordell application. No count of exponent labels is asserted.",
+    "Corrected the missing factor b in G(-et,bt) in Appendix A.4 and the supporting note. Checked by exact polynomial expansion in SymPy 1.14.0 both content identities, both evaluations at multiples of (e,-b), the two determinants and the parametrization. The written proof uses only the displayed algebra."
   ],
   "source_checks": [
     {
@@ -39,6 +41,14 @@
     {
       "reference": "[7]",
       "scope": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, Section 1.1, Theorem A (1.1), p. 2. Read the counting definition and statement and checked the rational product specialization. SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a. The citation is confined to the remark in Section 2 about the claimed proof."
+    },
+    {
+      "reference": "[10]",
+      "scope": "Darmon and Granville, Theorem 2, page 515. Their proper solutions require gcd(x,y,z)=1 and the equation is fixed."
+    },
+    {
+      "reference": "[11]",
+      "scope": "Granville, pages 197–199 and Theorem 1 on page 202, including its distinction between triples with a fixed common exponent and varying common exponents. The variables in the construction are pairwise coprime. This comparison does not imply a counterexample for coprime terms."
     }
   ],
   "finite_check": {
@@ -50,21 +60,21 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one in an isolated directory containing only main.tex, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All fourteen pages were rendered with pdftoppm and visually inspected. The PDF link list includes the pinned contextual reference [7]."
+    "result": "Two builds, one in an isolated directory containing only main.tex, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All fifteen pages were rendered with pdftoppm and visually inspected. The PDF link list includes the pinned contextual reference [7]."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
     "context": "The reader reported receiving general repository instructions and the workspace location. It used only the text extracted from the supplied PDF and the five reader questions, with no research notes or earlier findings. This limits the isolation of the test.",
-    "pdf_sha256": "a49398062afb0698006d1ee176e58d9bdba8a93b22ef71900389abf6e0a5f588",
+    "pdf_sha256": "16bffb38af216c21c87da8bfbcd910bdf174228685596a561a15b04f0498ebc3",
     "answers": [
-      "The reader distinguished the unconditional truncated estimates and lower bound from the full tail-conditional estimates, the pointwise result under product Vojta and the corrected inversion.",
-      "The product charges the shared primes once, interpolation bounds the grid, removing overlaps makes conic weights summable and the common square produces a harmonic sum.",
-      "The difficult step is the uniformity of Lemma 5.1, proved on pages 11–13 by balancing the real region against content and residue classes.",
-      "The large-cube tail and product inequality are assumptions. Nonvanishing of D is left open.",
-      "The PDF cannot establish priority or independently verify imported results. The reader requested the finite convergence factors and a precise locator for the inversion in [3]."
+      "The reader distinguished the unconditional truncated estimates from the full tail-conditional estimates, the pointwise result and generalized Fermat corollary under product Vojta.",
+      "Shared primes contribute once. Interpolation bounds the exceptional grid, conic estimates are summable after removing overlaps and the common square produces a harmonic sum.",
+      "The difficult step is the uniformity of Lemma 5.1 on pages 12–14 and its summation in Section 5.2.",
+      "The tail and product inequalities are hypotheses. The difference bound requires a height cutoff and the Fermat result concerns coprime terms.",
+      "The reader identified the incorrect G(-et,t) on page 13. The PDF alone cannot authenticate external citations, local normalization against [3] or priority."
     ],
-    "response": "Expanded the residue comparison on page 7 and identified the unnumbered formula on page 7 of [3] on our page 8. The reader confirmed both changes on the revised PDF and checked the summation of (10) in Section 6.3. The reader did not consult [3].",
-    "rechecked_pdf_sha256": "3bb7d6ed0b7cbbba6504aa7ea02fffd2a1c37ceb03d494c7e59d9e3334062a4a"
+    "response": "Corrected both arguments to G(-et,bt). The reader rechecked the revised PDF and confirmed that the expansions yield divisibility by gh of both Delta t^2 and Delta s^2 and hence (A.5). No further internal issue was reported.",
+    "rechecked_pdf_sha256": "bb236ad2cf2d7e4758e58330630b033321fd6bc3f60ad80596cc81683e64988b"
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
