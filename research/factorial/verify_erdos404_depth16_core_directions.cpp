@@ -11,7 +11,7 @@
 // The only input is the physical pair list, one mask per layer in hex.
 // All arithmetic uses the trailing 3p normalization, with N=p^16*u.
 namespace {
-constexpr int p=257, order=p*p;
+constexpr int p=257, order=p*p, core=3312, extended=4064;
 using Sites=std::bitset<2*p>;
 using Digits=std::array<int,18>;
 struct Mask { Sites bits; int a,b; };
@@ -81,7 +81,7 @@ std::vector<Mask> load() {
         for(int j=0;j<16;++j) require(sum[j]==0);
         masks.push_back({sites,sum[16]+p*sum[17],slope});
     }
-    require(std::cin.eof() && masks.size()==3312);
+    require(std::cin.eof() && masks.size()==extended);
     for (std::size_t i=0;i<masks.size();++i)
         for (std::size_t j=0;j<i;++j) require(masks[i].bits!=masks[j].bits);
     return masks;
@@ -92,13 +92,16 @@ int main() {
     const auto masks=load();
     int mindegree=p, minpairs=std::numeric_limits<int>::max(), minchanged=2*p, minfull=order;
     int disjoint=0, failed=0;
-    #pragma omp parallel for schedule(dynamic) reduction(min:mindegree,minpairs,minchanged,minfull) reduction(|:disjoint,failed)
+    int peak=p, fixed=p, extended_peak=p, extended_fixed=p;
+    #pragma omp parallel for schedule(dynamic) reduction(min:mindegree,minpairs,minchanged,minfull,peak,fixed,extended_peak,extended_fixed) reduction(|:disjoint,failed)
     for(int h=0;h<p;++h) {
         // At u=h+p*k each row's common low digit is independent of k.
         std::array<std::vector<Mask>,p> rows;
-        for(auto m:masks) {
+        std::array<std::vector<Mask>,p> extra;
+        for(int i=0;i<extended;++i) {
+            const auto& m=masks[i];
             const int v=(m.a+h*m.b)%order;
-            rows[v%p].push_back({m.bits,v/p,m.b%p});
+            (i<core ? rows : extra)[v%p].push_back({m.bits,v/p,m.b%p});
         }
         std::vector<Switch> moves;
         for(const auto& row:rows) {
@@ -120,14 +123,27 @@ int main() {
                 if(!(w&low[j]) && (moves[j].changed&m.changed).none()) disjoint=1;
             low.push_back(w);
         }
+        // Old switch assertions use only the core. For row sizes also
+        // test a choice of row depending just on h, before k is known.
+        std::array<int,p> worst, extended_worst;
+        worst.fill(p);
+        extended_worst.fill(p);
         for(int k=0;k<p;++k) {
-            int full=0;
-            for(const auto& row:rows) {
+            int full=0, best=0, extended_best=0;
+            for(int x=0;x<p;++x) {
                 std::bitset<p> digits;
-                for(auto& m:row) digits.set((m.a+k*m.b)%p);
-                full+=digits.count();
-                mindegree=std::min(mindegree,int(digits.count()));
+                for(const auto& m:rows[x]) digits.set((m.a+k*m.b)%p);
+                const int size=digits.count();
+                full+=size;
+                mindegree=std::min(mindegree,size);
+                best=std::max(best,size);
+                worst[x]=std::min(worst[x],size);
+                for(const auto& m:extra[x]) digits.set((m.a+k*m.b)%p);
+                extended_best=std::max(extended_best,int(digits.count()));
+                extended_worst[x]=std::min(extended_worst[x],int(digits.count()));
             }
+            peak=std::min(peak,best);
+            extended_peak=std::min(extended_peak,extended_best);
             minfull=std::min(minfull,full);
             std::array<int,129> counts{};
             std::array<Sites,129> shared;
@@ -145,11 +161,16 @@ int main() {
                 if(shared[i].any()) failed=1;
             }
         }
+        fixed=std::min(fixed,*std::max_element(worst.begin(),worst.end()));
+        extended_fixed=std::min(extended_fixed,*std::max_element(extended_worst.begin(),extended_worst.end()));
     }
-    std::cout<<"records "<<masks.size()<<" parameters "<<order
+    std::cout<<"core "<<core<<" records "<<masks.size()<<" parameters "<<order
              <<" min row "<<mindegree<<" min support "<<minfull
              <<" min pairs per sign "<<minpairs<<" minimum changed "<<minchanged
              <<" disjoint "<<disjoint<<" one-deletion failure "<<failed<<'\n';
+    std::cout<<"core min best row "<<peak<<" preselected "<<fixed
+             <<" extended min best row "<<extended_peak<<" preselected "<<extended_fixed<<'\n';
+    require(peak==19 && fixed==17 && extended_peak==24 && extended_fixed==24);
     require(!disjoint && !failed && mindegree==2 && minfull==3189);
     require(minpairs==99 && minchanged==187);
 }

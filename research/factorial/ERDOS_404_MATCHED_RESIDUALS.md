@@ -1873,47 +1873,183 @@ assert gain == Fraction(1863,642500) > Fraction(1,400)
 
 ## Independent switches before the previous cover
 
-**Proposition (A failed lift forces 24 groups into the same two sign classes).**
 Let \(p=257\), \(G=\mathbb Z/(pq)\), \(q\) a power of \(p\).
-Suppose a reserved set of sites covers modulo \(q\) and there
-are 152 further mutually disjoint groups of sites outside that
-set. In group \(i\) let \(D_i\) be the set of unordered signs
-\(\{\delta,-\delta\}\), \(\delta\ne0\) in \(\mathbb F_p\),
-for which two binary masks on that group differ by
-\(q\delta\bmod pq\). Each pair may use its own common lower
-label. If any target fails, some 24 groups satisfy
+Reserve sites covering modulo \(q\). Use further mutually disjoint
+groups of sites outside this cover. For group \(i\), let \(T_i(b)\)
+consist of the digits \(z\in\mathbb F_p\) attained by binary masks
+of value \(b+qz\) with \(0\le b<q\). Write
 \[
-                 \left|\bigcup_{i\text{ in those groups}}D_i\right|\le 2.
+ m_i=\max_b |T_i(b)|,\qquad
+ D_i=\{\{\delta,-\delta\}:0\ne\delta\in
+                         \bigcup_b(T_i(b)-T_i(b))\}.
 \]
+Thus a direction is unsigned. Different directions may use different
+labels. All groups use the same units.
 
-Indeed, greedily take triples of previously unused groups from
-which one can choose three different signs, one per group.
-Choose the corresponding mask pairs. Three increments \(a,b,c\)
-distinct up to sign give at least seven subset sums. The first
-two give the four distinct points \(0,a,b,a+b\). Translation
-by \(c\) overlaps these in at most one point, because a difference
-other than \(\pm a,\pm b\) occurs at most once as an ordered
-difference among them. By Cauchy–Davenport, 43 triples give at
-least \(\min(p,1+6\cdot43)=p\) final digits. Equivalently use
-[Kneser's theorem, Theorem 1 in DeVos](https://arxiv.org/pdf/1303.3539)
-in the group of prime order, where every proper nonempty sumset
-has trivial stabilizer. To realize a target, subtract one base
-choice per pair, pay the resulting lower label once with the
-reserved cover, then choose the required increments. The masks
-within a pair are alternatives. Each actual representation uses
-just one of them.
+For any one choice of a nonempty fibre per group we can subtract
+one representative per fibre from a prescribed target, then settle
+the lower residue once with the reserved cover. Changing the
+representatives now adds the sumset of the translated fibres in
+the final digit. This also works for any subcollections within
+the chosen fibres, including a single pair per group. It never
+combines two alternative masks on the same sites.
 
-Failure therefore leaves at least \(152-3\cdot42=26\) groups
-when the greedy procedure stops. In the bipartite graph between
-these groups and their signs a maximal matching has size at
-most two. Remove its at most two matched groups. Every edge
-from a remaining group ends in one of the matched signs, proving
-the assertion. In particular three signs per group in any 129
-groups suffice. A sign can come from just one pair anywhere
-in the group. No common label across the three signs is needed.
+**Proposition (Hall obstruction and direct fibre bound for 23 groups).**
+With 23 groups, failure at even one target implies both
+\[
+ \sum_i(m_i-1)\le255,\qquad
+ \exists\, I\ne\varnothing:\quad
+                \left|\bigcup_{i\in I}D_i\right|<|I|.
+\]
+If \(|I|=k\), every fibre in each of these \(k\) groups has
+at most \(k\) digits.
+
+Indeed, summing maximum fibres by Cauchy–Davenport gives at least
+\(\min(p,1+\sum_i(m_i-1))\) digits. For the other assertion, a
+matching of all groups to distinct directions gives 23 switch
+increments, nonzero and distinct up to sign. By
+[Balandraud, Theorem 3](https://arxiv.org/pdf/1702.06419)
+their subset sums, including the empty sum, number at least
+\(\min(p,1+23\cdot24/2)=p\). Hence Hall's condition fails.
+Explicitly, from an unmatched group of a maximum matching follow
+edges to signs and matched edges back to groups. No reached sign
+can be unmatched by maximality of the matching size. The reached
+groups have one more element than their neighbourhood. Any
+nonempty fibre \(T\) there has
+\(\min(p,2|T|-1)\le |T-T|\le 2k-1\), as claimed.
+
+A 24-point fibre in each group gives 23 directions per group
+and permits greedy matching. In the common-label setting within
+each group, **13 points suffice**, even 12 in twenty groups and
+13 in three. The lower labels need never agree across groups.
+The matching test also applies when no individual fibre is large.
+
+**Proposition (Common progression rigidity at twelve digits per group).**
+Suppose every \(m_i\ge12\) and a target fails. There is a single
+\(d\in\mathbb F_p^\times\) and there are integers \(a_i\ge11\)
+with
+\[
+ \sum_i(a_i-11)\le2,\qquad
+ D_i\subseteq\{\{\pm jd\}:1\le j\le a_i\}.
+\]
+Every occupied fibre of group \(i\) lies in a translate of
+\(d[0,a_i]\). In at least 21 groups the direction set consists
+of exactly the first eleven multiples up to sign, and every
+12-point fibre in those groups is a full progression of step \(d\).
+
+Choose a 12-point subset \(T_i\) of one fibre per group.
+Join \(i,j\) if \(|T_i+T_j|\ge24\). Three disjoint edges would
+gain three digits over the Cauchy–Davenport lower bound
+\(1+23\cdot11=254\), giving all 257 digits. Delete the endpoints
+of a maximal matching. At least 19 groups remain, and every pair
+among them has sumset size exactly \(23=12+12-1<257-1\).
+[Vosper's critical pair theorem](https://doi.org/10.1112/jlms/s1-31.2.200)
+in the [form stated by Jayasuriya, Reich and Wheeler, Theorem 4.1](https://www.mathematics.pitt.edu/sites/default/files/Revised%20Inverse%20EHP%20Finite%20Groups.pdf#page=5)
+makes them progressions of a common step up to sign. That step
+is unique up to sign since just the two adjacent differences
+occur eleven times as ordered differences of a 12-term progression.
+
+For completeness the critical pair step follows by additive
+energy. For \(a=|A|\ge b=|B|\ge2\) and
+\(|A+B|=a+b-1\le p-2\), induct lexicographically on
+\((a+b,b)\). If one summand is an interval in some step,
+the first translation by that step adds exactly one point
+to the other summand, since each further translation adds
+at least one until saturation. Thus the other summand has
+one run in that step. This treats \(b=2\). The same conclusion
+holds if \(A+B\) is an interval. Its complement \(C\) is
+an interval of length at least two and \(C-A\) misses \(B\),
+so \(|C-A|=p-b=|C|+a-1\) by Cauchy–Davenport.
+
+For \(b\ge3\) set \(t_x=|A\cap(B+x)|\). If \(2\le t_x<b\),
+the pair \(A\cup(B+x),(A-x)\cap B\) has unchanged total
+size, smaller minimum and sumset contained in \(A+B\).
+Equality follows from Cauchy–Davenport and induction makes
+the sumset an interval. Otherwise put \(R=\{x:t_x=b\}\).
+Counting equal differences or equal sums gives
+\[
+ ab+b(b-1)|R|=\sum_x t_x^2
+       \ge (ab)^2/(a+b-1).
+\]
+Thus \(|R|\ge a(a-1)/(a+b-1)>a-b\).
+Since \(R+B\subseteq A\), Cauchy–Davenport gives
+\(|R|=a-b+1\) and \(R+B=A\). Here \(|R|\ge2\), since for
+\(a=b\ge3\) the displayed lower bound on \(|R|\) exceeds one.
+Apply induction to \(R,B\) with smaller total size.
+
+Measure differences in units \(d\) of this step. Let \(a_i\) be
+the largest circular distance of two points in **any** one
+fibre of group \(i\). Thus \(a_i\le128\). If \(a_i\le10\),
+centering on a point puts its 12-point set inside \([-10,10]\)
+with ordinary diameter at most ten, which is impossible.
+
+Take any three indices to test, whether or not
+in the matching. Choose twelve of the at least 19 progression
+groups avoiding these three. Their sum is a translate of
+\([0,132]\). For each remaining group choose a pair at distance
+\(a_i\), orienting its difference positively. Adding that pair
+to an interval of length at least 133 extends its length by
+\(a_i\) up to saturation, since \(a_i\le128\). Failure forces
+\(133+\sum_{\rm remaining}a_i\le256\), so the eleven remaining
+groups have total excess over eleven at most two. If the total
+excess were larger, three indices could have been chosen
+carrying at least three units of it. This proves the bound.
+Now \(a_i\le13\), so centering each fibre as above gives the
+ordinary interval assertion. For \(a_i=11\) a 12-point subset
+fills its interval and gives every asserted sign.
+
+This is sharp as an abstract support test. A reserved transversal
+\([0,q-1]\) and eleven independent copies of \(q\) per group
+give just 254 final digits. Even two additional copies across
+the groups leave one digit missing. This example makes no
+factorial claim.
+
+**Proposition (Two directions per part in 129 parts suffice).**
+For any partition into \(g\ge129\) disjoint parts in place of
+the groups, failure forces at least \(g-128\) parts with at
+most one direction each. Separately, at least \(g-128\) parts
+have their directions contained in the same two sign classes.
+
+For the first assertion take 129 parts with at least two
+directions each, if possible. Repeatedly take triples with
+distinct representatives. Each triple has at least seven
+subset sums by Balandraud's bound. Suppose \(l\) parts remain.
+If \(l\ge3\), all the remaining direction sets equal the same
+two-element set. Otherwise some three sets have union of
+size at least three and admit distinct representatives by
+Hall's condition. Also \(l\) is a multiple of three.
+
+When \(l>0\), write \(a,b\) for the two increments up to sign.
+We can realize at least \(\min(p,2l)\) sums. If one is twice
+the other up to sign, take one small step and \(l-1\) double
+steps, obtaining an interval of length \(2l\) in the small
+step. Otherwise blocks of four using \(a,a,b,b\) give nine
+distinct sums, since a coincidence would force \(a/b\) to be
+one of \(\pm1,\pm2,\pm1/2\). Remainders of one, two or three
+give at least two, four or six sums using respectively \(a\),
+\(a,b\) or \(a,a,b\). Cauchy–Davenport proves the claim and
+combining with the triples gives at least
+\(\min(p,6(129-l)/3+2l)=p\). For \(l=0\) the triples alone
+suffice.
+
+For the separate assertion greedily take such triples from
+all \(g\) parts, with no minimum degree assumption. Failure
+permits at most 42 triples. The remaining graph has matching
+number at most two. Discard its at most two matched parts.
+Every remaining edge ends at a matched sign, proving the bound.
+
+A part with at most one direction has at most two digits per
+fibre. Furthermore every two nonzero switches there intersect
+in their changed sites. Otherwise cancel the common sites of
+each pair and orient both increments as \(a\). Combining
+the two disjoint pairs would also give the direction of
+\(2a\). Consequently deleting the changed sites of **any**
+one switch leaves a cube on which every equality of lower
+labels is an equality at full precision.
 
 **Corollary (A common near-unit alias in the obstructing groups).**
-In the same 24 groups, failure implies a single
+On the \(g-128\) parts confined to two common directions,
+failure implies a single
 \(t\in\mathbb F_p^\times\) such that for every probability law on
 the legal masks in each group, and every occupied coarse label,
 the conditional final-digit law \(\nu\) satisfies
@@ -1940,17 +2076,20 @@ For the unconditioned sum law \(\rho_i\) modulo \(pq\) this implies
 Indeed orthogonality in \(s\) forces equal coarse labels in the
 two copies. This gives the average of the conditional squares
 with weights proportional to the squared lower masses. A
-sufficient estimate is therefore to rule out 24 simultaneous
+sufficient estimate is therefore to rule out \(g-128\) simultaneous
 ratios this large at any one nonzero \(t\), using any fixed
 mask law per group. Even the law and lower fibre used to
 contradict the conditional bound can depend on \(i,t\).
 For a fair mask the numerator and denominator use the actual
 products of cosine squares. The constant threshold alone
-does not bound those products.
+does not bound those products. Under the twelve-digit
+hypothesis, the progression result gives the stronger common
+frequency \(t=d^{-1}\) on all 23 whole groups, with lower
+bound \(\cos^2(13\pi/257)\) by the same rotation argument.
 
 ## Placing the groups at every divisible boundary
 
-**Proposition (A fresh allocation for the 24-group obstruction from depth sixteen).**
+**Proposition (A fresh allocation of 23 groups from depth sixteen).**
 Use the [uniform base through fifteen](ERDOS_404_DEPTH15_UNIFORM.md)
 at \(p=257\). Set the caps in physical sites to
 \[
@@ -1960,7 +2099,7 @@ at \(p=257\). Set the caps in physical sites to
 The following allocation is defined for every \(r\ge16\) and
 positive \(N\) divisible by \(p^r\). Use windows of length a multiple of \(p\). At the first
 failure of the all-divisible local-cover induction in these caps, the
-24-group obstruction above must hold on this allocation.
+Hall and direct fibre obstructions hold on this allocation.
 It uses one copy of the preceding cover, with no inherited
 deletions. In particular excluding the obstruction at all
 these depths would give \(f(1,257)=\infty\).
@@ -1982,8 +2121,8 @@ Use the ordinal numbers of the unmarked layers, starting at
 one from the terminal end. Put
 \[
  t_0=U_{r-1}/p,\qquad
- n_i=\left\lceil (t_{i-1}+r)/29\right\rceil,\qquad
- t_i=t_{i-1}+n_i\quad(1\le i\le152).
+ n_i=\left\lceil (t_{i-1}+r)/4\right\rceil,\qquad
+ t_i=t_{i-1}+n_i\quad(1\le i\le23).
 \]
 Group \(i\) uses the 248 nonanchor sites in each unmarked
 layer of ordinal \(t_{i-1}+1,\ldots,t_i\). Exclude offsets
@@ -1995,16 +2134,18 @@ cap in the sense that all its sites are before \(N-U_{r-1}\).
 
 The placement fits, since
 \[
- t_{152}\le (30/29)^{152}(t_0+r+29)<173(t_0+r+29)
+ t_{23}\le (5/4)^{23}(t_0+r+4)<170(t_0+r+4)
                               <0.99\,U_r/p .
 \]
+Indeed \(t_i+r+4\le(5/4)(t_{i-1}+r+4)\), and
+\(5^{23}<170\cdot4^{23}\).
 For \(r=16\) use \(t_0=15\) and \(U_{16}/p=p^2\).
 For \(r\ge17\) use \(U_r/p=192t_0\) and
-\((r+29)/t_0\le46/p^2\).
+\((r+4)/t_0\le21/p^2\).
 Let \(L_i\) be the actual layer number of unmarked layer
-\(t_i\). End the allocation at width \(W=pL_{152}\) and write
+\(t_i\). End the allocation at width \(W=pL_{23}\) and write
 \(A=N-W\). No marked window with endpoint strictly inside
-\((A,N)\) crosses \(A\), since that would mark layer \(L_{152}\).
+\((A,N)\) crosses \(A\), since that would mark layer \(L_{23}\).
 
 Work in \(A!\) units with \(F=J(W-1)+r\) and \(q=p^{F-1}\),
 where \(J(d)=v_p(d!)\). We verify the reserved coarse cover
@@ -2026,7 +2167,7 @@ Its start has the same prefix property. This covers through
 higher-divisibility endpoints. The base and the asserted
 induction both include them.
 
-Thus the 152-group proposition applies. Its directions must
+Thus the 23-group results apply. All directions must
 be measured in the **same** \(A!\) units. If \(A_i=N-pL_i\)
 and a pair is tested in \(A_i!\) units at exponent
 \(F_i=J(pL_i-1)+r\), multiply its final digit by the unit part
@@ -2036,17 +2177,33 @@ of \(A_i!/A!\bmod p\), meaning reduce after removing all
 direction count, but may permute signs between groups.
 
 Each group has many coincident lower labels counted with
-multiplicity. Indeed \(n_i\ge(t_i+r)/30\), \(L_i\le100t_i/99\)
+multiplicity. Indeed \(n_i\ge(t_i+r)/5\), \(L_i\le100t_i/99\)
 and \(J(pL_i-1)\le pL_i/(p-1)\), so
 \[
   248n_i-F_i\log_2 p >
-  \left(\frac{248}{30}-\frac{801}{100}
+  \left(\frac{248}{5}-\frac{801}{100}
               \frac{257}{256}\frac{100}{99}\right)(t_i+r)
-      >0.144(t_i+r).
+      >41.47(t_i+r).
 \]
+Here \(\log_2 p<8.01\) follows from \(257^{100}<2^{801}\).
 Some lower class therefore contains more than
-\(2^{0.144(t_i+r)}\) masks. They could still all give the same
-fine digit. The counting argument proves no direction at all.
+\(2^{41.47(t_i+r)}\) masks. The coefficient before rounding
+is \(41.47748\ldots\), over 287 times the corresponding
+\(248/30-(801/100)(257/256)(100/99)\) from division by 29.
+Multiplicity alone proves no direction.
+
+In each layer divide the 248 sites into six parts, each with
+at least 41 sites. Combine corresponding parts across the
+layers of each group. This gives \(g=138\) disjoint parts.
+For **every** such partition, failure forces ten parts with
+at most one direction each and, possibly on different parts,
+ten with the common two-direction obstruction. Each part still
+has excess greater than \(0.077(t_i+r)\) bits since \(41/5\)
+replaces \(248/5\). A sufficient way to rule out failure is
+to find two disjoint nonzero switches per part in any 129
+parts. The disjointness is needed only for that particular
+test. Two distinct directions in each of those parts suffice
+even if their switches intersect within the part.
 
 If the obstruction is excluded at every step, the local
 covers give arbitrary anchored precision by prefix induction
@@ -2059,6 +2216,47 @@ then applies. An estimate only beyond depth 16 requires
 the intervening all-divisible covers with compatible caps.
 The required estimate on the actual groups is open.
 
+### Limits of inverse concentration
+
+The elementary rigidity above concerns concentration **conditional**
+on equality of coarse labels. For actual factorial weights the
+unconditional discrepancy in the usual inverse Littlewood–Offord
+test is exponentially small, including under the failure
+hypothesis. Take two independent fair masks on a whole group
+or one of its six parts. Their difference has independent
+coordinates of law \(0,\pm1\) with probabilities
+\(1/2,1/4,1/4\). Keep just one site in each unmarked layer
+of the group and condition on all the other coordinates.
+The \(n_i\) retained sites have different valuations, each
+below \(F_i-1\) in local units. Two different retained
+words differ at the least changed valuation by a unit times
+one of \(\pm1,\pm2\). They give distinct sums even modulo
+\(p^{F_i-1}\). Thus every atom at either precision is at most
+\(2^{-n_i}\), as is its absolute discrepancy from uniformity.
+There are at most \(248n_i\) sites. This rules out the
+polynomial lower hypothesis of
+[Koenig, Nguyen and Pan, Theorem 1.6](https://people.math.osu.edu/nguyen.1261/cikk/ILO-arXiv.pdf#page=3)
+as \(n_i\) grows, even for these lazy Bernoulli differences.
+Conditioning on a shared label generally destroys independence
+of the mask coordinates.
+
+One can also see exactly where the extra information must
+enter. In local units put \(s=248n_i\) and
+\(h=1+\lceil\log_p(2s)\rceil\). Replace each of the \(s\)
+weights by its least nonnegative representative modulo
+\(p^{F_i-h}\). The sum of **all** representatives is below
+\(p^{F_i-1}\), so every coarse equality holds at full
+precision. These models preserve the factorial recurrence
+modulo \(p^{F_i-h}\) on consecutive sites and have the same
+multiplicity budget. For large \(r\) they also preserve the
+valuations of every site. Indeed a site \(N-d\) in the group
+has valuation \(F_i-r-J(d-1)\) in local units and
+\(d>U_{r-1}\). Here \(h=O(\log U_r)\) whereas
+\(J(d-1)\ge U_{r-1}/p\). Consequently even the unit parts
+agree for at least \(r\) digits eventually. This is a
+counterexample to reasoning from these truncated data alone.
+It does not respect the full factorial recurrence.
+
 ## What the actual depth-sixteen switches can do
 
 **Proposition (All fine differences survive one deletion at depth sixteen but the catalogue switches intersect).**
@@ -2066,8 +2264,8 @@ Put \(N=p^{16}u>0\), \(p=257\). Use only layers
 \([N-3p,N-2p)\) and \([N-2p,N-p)\), avoiding the nine
 anchor offsets in each and using only the first 240
 nonanchor sites in the second. In units of \((N-3p)!\)
-there is a fixed catalogue of 3,312 masks with all of
-the following properties, uniformly in \(u\).
+the first 3,312 masks of a fixed 4,064-mask catalogue
+have the following properties, uniformly in \(u\).
 
 * Each value is divisible by \(p^{16}\). Above every
   label \(p^{16}x\bmod p^{17}\) there are at least two
@@ -2085,6 +2283,22 @@ the following properties, uniformly in \(u\).
   switches cannot be taken as independent binary choices
   on disjoint sites.
 
+For a list \(L\) let \(c_L(h,k,x)\) count its distinct fine
+digits at label \(p^{16}x\bmod p^{17}\) for \(u=h+pk\bmod p^2\).
+The best fibre sizes obey the following exact bounds.
+
+| List | \(\min_{h,k}\max_x c_L(h,k,x)\) | \(\min_h\max_x\min_k c_L(h,k,x)\) |
+|---|---:|---:|
+| First 3,312 | 19 | 17 |
+| All 4,064 | 24 | 24 |
+
+Thus the original list meets the 13-digit test and can fail
+the 24-digit test despite giving every direction. With 752
+more masks one may choose the label knowing only \(u\bmod p\)
+and get at least 24 digits for every remaining parameter digit.
+The intersection and deletion checks above refer to the first
+3,312 masks.
+
 The [physical input](erdos404_depth16_core_directions.txt)
 has two hexadecimal integers per line, one per layer,
 with bit zero at the layer start. The masks were selected
@@ -2099,7 +2313,10 @@ is exactly \(a+ub\bmod p^2\), with \(a\) the divided
 constant and \(b\) the derivative.
 
 Write \(u=h+pk\bmod p^2\). For each \(h\) group the
-masks by \(a+hb\bmod p\). Each pair in a group has
+masks by \(a+hb\bmod p\). The checker counts distinct next
+digits in each row for both list sizes, taking extrema in the
+indicated orders over all \(p^2\) parameters. Restrict now to
+the first 3,312 masks. Each pair in a group has
 fine difference \(z+ks\) where \(z\) is the difference
 of the next digits and \(s\) the difference of the
 slopes modulo \(p\). Discard identically zero differences.
@@ -2114,7 +2331,7 @@ The support and individual row minima are exactly 3,189
 and two. The parameter check includes \(h=k=0\).
 
 A further consequence is that at least three signs
-survive any two site exclusions. Partition the original
+survive any two site exclusions. Partition the first 3,312
 masks by their two bits on the excluded sites. Some
 part contains at least \(\lceil3189/4\rceil\) distinct
 values. Among its \(p\) possible coarse labels some
@@ -2128,12 +2345,10 @@ the six-layer window multiplies the differences by
 at \(p^{20}\bmod p^{21}\). Both layers lie inside the
 depth-fifteen cover. The computation does not supply a
 single group of the fresh allocation above or a second
-independent copy of this menu. It certifies differences,
-not full support over a prescribed label. The overlap
-conclusion applies to the recorded pairs, without ruling
-out other factorial masks.
+independent copy of this menu. The label yielding 24 digits may vary. The overlap
+conclusion applies only to pairs in the first 3,312 masks.
 
-Replay with GCC 13.3.0 on Linux:
+Replay with GCC 13.3.0 on Linux.
 
 ~~~sh
 src=research/factorial
