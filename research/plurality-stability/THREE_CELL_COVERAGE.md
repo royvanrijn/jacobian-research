@@ -85,9 +85,20 @@ regular triple tie with three proper arms for \(\theta\le10^{-13}\)
 under the two-step bound, and absorbs its displacement with the derivative sign for
 \(\theta\le10^{-16}\). [Arm alignment AA1](THREE_CELL_ARM_ALIGNMENT.md)
 extends the displacement argument through \(\theta=10^{-13}\).
-Thus every nonsimplex minimum-ratio witness has
-\(10^{-13}<\theta<\arccos(.90264)\). The unrestricted intervals
-are unchanged.
+For \(10^{-13}\le\theta\le10^{-9}\), [MR1–MR3](THREE_CELL_RATIO_REGRET.md)
+use the two-step bound to give linear regret at most \(4200\theta\)
+and three proper arms. With the derivative sign, the surface
+comparison improves regret to \(17\sin\theta\) and yields rigidity.
+[MR5](THREE_CELL_RATIO_REGRET.md#bounding-the-junction-sum-without-separation)
+bounds the weighted trivalent junction sum without separation.
+Together these estimates put every nonsimplex minimum-ratio witness in
+\(1.2\cdot10^{-9}<\theta<\arccos(.90264)\). The unrestricted intervals
+are unchanged. [MR4](THREE_CELL_RATIO_REGRET.md#a-necessary-sum-over-trivalent-junctions-at-larger-angles)
+requires that sum to exceed
+\(.38+3\cdot10^{-8}/\sin\theta\) at such a witness through
+\(\theta=10^{-8}\), forcing at least four trivalent junctions
+in the closed disk of radius 11.1. MR5 bounds the sum by
+25.35 in that band and by 27.5 through \(h=.008\).
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
 For all rates in the gap the two-step budget also excludes
@@ -236,7 +247,7 @@ four-valent contacts along each tag. The boundary has perimeter
 greater than \(14h\). By [SE2](THREE_CELL_SECTOR_ESCAPE.md)
 this requires linear regret above \(1.5\cdot10^{-9}\) in every
 simplex frame and first Hermite weight below \(9/(8\pi)-10^{-10}\).
-For \(\theta\le10^{-13}\) sector escape is automatic under the
+By [MR2](THREE_CELL_RATIO_REGRET.md), for \(\theta\le10^{-9}\) sector escape is automatic under the
 two-step bound. Excluding a trapped sector at larger angles and
 forcing a sufficiently central tie remain open in general.
 
@@ -277,13 +288,13 @@ the exclusion by cutting off the third label between pure rays
 and using signed crossings to handle the junction displacement.
 The argument needs no origin score estimate. Together with the
 [uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
-and [MS4](THREE_CELL_D900_STOPPING.md), it shows that any nonsimplex minimum
-of the ratio witnessing a failure must occur in
-\(10^{-23}<\theta<\arccos(.90264)\). For \(0<t\le10^{-23}\),
-a failure anywhere at angles \(0<u\le t\) would force a **strict**
-value failure at some \(t<u\le2t\). A value comparison on that
-single band would suffice for unrestricted uniqueness through
-angle \(t\). Such a comparison at \(t=10^{-23}\) remains open.
+and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
+[MR3–MR5](THREE_CELL_RATIO_REGRET.md) give a single-band test.
+For \(0<t\le1.2\cdot10^{-9}\), a failure anywhere at angles \(0<u\le t\)
+would force a **strict** value failure at some \(t<u\le2t\).
+A value comparison on that single band would suffice for
+unrestricted uniqueness through angle \(t\). Such a comparison
+at \(t=1.2\cdot10^{-9}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
