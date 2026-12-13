@@ -82,10 +82,12 @@ cuts therefore lie on a single component. The [axis separation argument](THREE_C
 uses three pure directions to control the exterior and junction.
 [Sector escape SE1–SE3](THREE_CELL_SECTOR_ESCAPE.md) gives one
 regular triple tie with three proper arms for \(\theta\le10^{-13}\)
-under the two-step bound, and absorbs its displacement with the
-derivative sign for \(\theta\le10^{-16}\). Thus every nonsimplex
-minimum-ratio witness has \(10^{-16}<\theta<\arccos(.90264)\).
-The unrestricted intervals are unchanged.
+under the two-step bound, and absorbs its displacement with the derivative sign for
+\(\theta\le10^{-16}\). [Arm alignment AA1](THREE_CELL_ARM_ALIGNMENT.md)
+extends the displacement argument through \(\theta=10^{-13}\).
+Thus every nonsimplex minimum-ratio witness has
+\(10^{-13}<\theta<\arccos(.90264)\). The unrestricted intervals
+are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
 For all rates in the gap the two-step budget also excludes
