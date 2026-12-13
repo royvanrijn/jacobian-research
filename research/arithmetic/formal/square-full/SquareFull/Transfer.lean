@@ -66,3 +66,43 @@ theorem primitiveEstimates {c C : ℝ}
   ⟨removeCutoff (fun _ => filter_subset _ _) p,removeCutoff (fun _ => filter_subset _ _) q⟩
 
 end SquareFull
+
+noncomputable section
+namespace SquareFull
+open Finset Real
+open scoped Classical
+
+/-- The count omitted by the canonical cube cutoff in any subfamily. -/
+def above (s : Finset Pair) (T : ℝ) := s \ trunc s T
+
+/-- Corollary 3.1 with exponent zero, for real heights and all positive cutoffs. -/
+theorem realTail {ε : ℝ} (he : 0 < ε) :
+    ∃ B : ℝ, 0 < B ∧ ∀ X T : ℝ, 1 ≤ X → 0 < T → ∀ s ⊆ triples ⌊X⌋₊,
+      ((above s T).card : ℝ) ≤ B * X^((1:ℝ)/2+ε) / √T := by
+  obtain ⟨B,hB,h⟩ := tailBoundAt he
+  refine ⟨B,hB,?_⟩
+  intro X T hx ht s hs
+  have hc : (above s T).card ≤ (tail ⌊X⌋₊ T).card := by
+    unfold above
+    rw [card_sdiff_of_subset (show trunc s T ⊆ s from filter_subset _ _)]
+    exact Nat.sub_le_iff_le_add.mpr (by rw [add_comm]; exact omitted s hs T)
+  apply (Nat.cast_le.mpr hc).trans
+  apply (h _ (Nat.floor_pos.mpr hx) _ ht).trans
+  exact div_le_div_of_nonneg_right (mul_le_mul_of_nonneg_left
+    (Real.rpow_le_rpow (by positivity) (Nat.floor_le (by linarith)) (by positivity)) hB.le)
+    (Real.sqrt_nonneg _)
+
+/-- The precise tail T(1/7,1/14) for the primitive-root count. -/
+theorem rootTail {ε : ℝ} (he : 0 < ε) :
+    ∃ B : ℝ, 0 < B ∧ ∀ X : ℝ, 1 ≤ X →
+      ((above (primitiveRoots ⌊X⌋₊) (X^((1:ℝ)/7))).card : ℝ)
+        ≤ B * X^((3:ℝ)/7+ε) := by
+  obtain ⟨B,hB,h⟩ := realTail he
+  refine ⟨B,hB,?_⟩
+  intro X hx
+  have pos := zero_lt_one.trans_le hx
+  apply (h X (X^((1:ℝ)/7)) hx (by positivity) _ (filter_subset _ _)).trans
+  rw [Real.sqrt_eq_rpow, ← Real.rpow_mul pos.le, mul_div_assoc, ← Real.rpow_sub pos]
+  exact le_of_eq (by congr 2; ring)
+
+end SquareFull

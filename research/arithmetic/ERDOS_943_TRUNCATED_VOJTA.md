@@ -1,10 +1,10 @@
 # The pointwise square-full bound from truncated Vojta
 
-The [Lean proof](formal/square-full/README.md) separately derives the required rational product inequality from the pinned joint radical theorem, then proves the uniform bounds for both signs. The approved axiom list is checked transitively. The conditional deduction below also makes sense with the product inequality as an explicit input.
+The [Lean proof](formal/square-full/README.md) specializes OpenAI's [joint radical theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean) to rational points and proves the uniform bounds for both signs. The approved axiom list is checked transitively. The separate [Formal Conjectures statement](formal/square-full/SquareFull/Erdos943.lean) uses Google DeepMind's definitions and accounts for the two possible extra representations involving zero.
 
-Assume the truncated Vojta inequality on each product of three-marked projective lines. The exact hypothesis \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). It is the positive rational specialization of [Vojta, A more general abc conjecture, Conjectures 2.1 and 2.3, (2.3.1)](sources/vojta-more-general-abc-math-9806171v1.pdf#page=6). Take \(k=\mathbb Q,\ r=1,\ S=\{\infty\}\), the product with its reduced marked boundary, and \(\mathcal O(1,\ldots,1)\) as the ample bundle with tolerance \(\rho\). The [definition in §1](sources/vojta-more-general-abc-math-9806171v1.pdf#page=4) truncates the order of the entire pulled-back divisor to one, including at a crossing.
+The joint radical estimate \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). It is the positive rational specialization of [Vojta, A more general abc conjecture, Conjectures 2.1 and 2.3, (2.3.1)](sources/vojta-more-general-abc-math-9806171v1.pdf#page=6). Take \(k=\mathbb Q,\ r=1,\ S=\{\infty\}\), the product with its reduced marked boundary, and \(\mathcal O(1,\ldots,1)\) as the ample bundle with tolerance \(\rho\). The [definition in §1](sources/vojta-more-general-abc-math-9806171v1.pdf#page=4) truncates the order of the entire pulled-back divisor to one, including at a crossing.
 
-[OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) claims a result that would imply this hypothesis. The deduction is conditional and does not rely on an assessment of that proof.
+[OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) gives the broader geometric context. For (1), take the field parameter one and the coordinates \(z_j=u_j/w_j\) over \(\mathbb Q\) in the joint radical theorem. The field cost is constant, the logarithmic heights are \(\log w_j\), and the archimedean contribution to the radical vanishes. A finite prime contributes once if some \(z_j\) or \(1-z_j\) fails to be a unit. The nonzero exceptional polynomial is chosen before the points.
 
 A positive integer is square-full if its nonzero prime valuations are at least two, so \(1\) is square-full. Let \(R_\pm(N;X)\) count ordered positive square-full pairs \(a,b\le X\) with \(a\pm b=N\).
 
@@ -12,7 +12,7 @@ A positive integer is square-full if its nonzero prime valuations are at least t
 \[
  R_+(N;X)+R_-(N;X)\ll_{m,\varepsilon} X^\varepsilon\operatorname{rad}(N)^{2/m}.
 \]
-In particular the exponent of \(X\) is at most \(2/m+\varepsilon\), since \(\operatorname{rad}(N)\le 2X\). Assuming all dimensions, the bound is \(O_\varepsilon(X^\varepsilon)\).
+In particular the exponent of \(X\) is at most \(2/m+\varepsilon\), since \(\operatorname{rad}(N)\le 2X\). Choosing the dimension sufficiently large, the bound is \(O_\varepsilon(X^\varepsilon)\).
 For sums, \(X=N\) gives the upper-bound form of [Erdős #943](https://www.erdosproblems.com/943). The difference bound concerns pairs of bounded height.
 
 ## The shared radical divisor estimate
@@ -34,6 +34,8 @@ For the [four-dimensional tail estimate](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-ta
  D^{1/m}L(q)/D\le w X^{-\eta/m}\le w^{1-\delta},\qquad \delta=\min(\eta/m,1/2).
 \]
 Thus \(O_{m,\eta}(1)\) triples suffice uniformly in \(D,X\), including mixed heights and bounded \(X\). Equivalently, on each grid tuple the radical is at most \(X^{-\eta}\prod_j w_j\), obtained by taking the \(m\)-th root of each individual inequality before multiplying.
+
+The same argument works with \(L(q)\mid Bc(q)\) and \(B^{1/m}c(q)\le w^{1-\delta}\) for positive integers \(B,c(q)\). The radical of the product on the grid divides \(B\prod_j c(q_j)\). No divisibility of \(L(q)\) by \(B\) is needed.
 
 ## Generalized Fermat equations and Mordell curves
 
@@ -63,6 +65,10 @@ The lemma with \(D=1\) gives an absolute bound on the number of reduced triples,
 Indeed each difference is \(v_\ell(g)\) minus the valuation of the corresponding power, and at least one such valuation is zero. Thus \(g\) is recovered uniquely and there is no factor \(2^{\omega(F)}\). This argument leaves the smaller heights untreated for primitive variables.
 
 ## Proof of the pointwise bound
+
+[Section 3](../../unpublished/square-full-sums-and-triples/paper.pdf#page=4) and the [formal proof](formal/square-full/SquareFull/Pointwise.lean) use the squarefree parts \(U=Dx^2,V=Ez^2\) after removing \(g=\gcd(a,b)\). Outside \(N\) every prime of \(UV\) divides \(xz\), so use \(B=\operatorname{rad}(N)\), \(c=xz\) above for \(DE>B^{2/m}(2X)^\eta\). For smaller products, fix a solution \((r,s)\) of \(Dx^2\pm Ez^2=n=N/g\) and group solutions by \(\gcd(n,xs+rz)\) and the dyadic intervals of \(x^2,z^2\). The determinant doubled is divisible by \(n\) and has magnitude below \(n\).
+
+The following variant uses squarefree cube factors and modular square roots.
 
 Fix \(g=(a,b)\mid N\) and write \(a=gU,\ b=gV,\ n=N/g\). The integers \(U,V,n\) are pairwise coprime. For sums take the primitive triple \((U,V,n)\), and for differences take \((V,n,U)\). Its height \(H=\max(U,V,n)\) satisfies \(2\le H\le 2X\).
 
@@ -94,7 +100,7 @@ There are at most \(\tau(N)^3\) choices of \(g,S,T\), \(2^{\omega(n)}\le\tau(N)\
 
 For a square-full target \(N=x^2y^3\le X\) with \(y>T\), \(\operatorname{rad}(N)\le\sqrt{X/T}\). There are \(O(\sqrt{X/T})\) such targets, so [the proof of Corollary 3.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=5) bounds the triple tail by \(O_{m,\varepsilon}(X^\varepsilon(X/T)^{1/2+1/m})\). Balancing against the conic errors gives saving \((m-10)/(14m+4)\), positive from dimension 11 and at least \(1/22\) from dimension 28. Using only the generic exponent \(2/m\) gives \((m-24)/(14m)\), with corresponding dimensions 25 and 66. The [direct argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four) gets the saving \(1/22\) for \(P,Q\) and \(1/24\) for \(A\) under \(\mathrm V_4\) without the pointwise theorem.
 
-The following consequences assume all dimensions.
+The following consequences use all dimensions.
 
 For fixed orders \(s_1,s_2,s_3\ge 2\) with maximum \(M\), the number of ordered positive \((s_1,s_2,s_3)\)-full triples \(a+b=c\le X\) with arbitrary common divisor is \(X^{1/M+o(1)}\). Fix one position of order \(M\). There are \(O_M(X^{1/M})\) choices for that entry. Indeed, an \(M\)-full number can be written as \(d^M\prod_{j=1}^{M-1}b_j^{M+j}\), assigning primes of exponent congruent to \(j\) modulo \(M\) to \(b_j\) once. Summing the upper bound for \(d\) uses the convergent series \(\sum_{b\ge 1} b^{-(M+j)/M}\). If the fixed entry is \(c\), use the sum bound, and if it is \(a\) or \(b\), use the difference bound. For the lower bound take \(a=b=(2k)^M,\ c=2(2k)^M\).
 

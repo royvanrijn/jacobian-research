@@ -13,7 +13,7 @@ Drafts and standalone notes with their current review status.
 | [Nonzero sphere moments from nonordinary cyclic covers](cm-newton-cyclic-cover-moments/) | draft |
 | [Primitive sums of powerful integers and the \(abc\) endpoint](powerful-number-representations/) | draft |
 | [Asymptotic counts for powerful triples with arbitrary common divisor](powerful-triple-asymptotics/) | draft |
-| [Square-full sums, additive triples and the truncated Vojta conjecture](square-full-sums-and-triples/) | draft |
+| [Square-full sums, differences and additive triples](square-full-sums-and-triples/) | draft |
 
 ## Parked
 

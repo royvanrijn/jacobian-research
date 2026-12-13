@@ -29,7 +29,12 @@ unsafe def main : IO Unit := do
   withImportModules #[{module := `SquareFull}] {} fun env => do
     let names := [`Erdos943.erdos_943, `Erdos943.erdos_943.variants.upper_bound_seven_eighteenths,
       `SquareFull.full_iff_powerful, `SquareFull.sumRep_exact, `SquareFull.erdos943_explicit, `SquareFull.realHeight,
-      `SquareFull.radical_realHeight, `SquareFull.tailBound, `SquareFull.sandwich,
+      `SquareFull.radical_realHeight, `OAI.Ostmann.Arithmetic.divisors_card_pow_le_rpow,
+      `SquareFull.radical_uniform,
+      `SquareFull.tailBoundAt,
+      `SquareFull.realTail,
+      `SquareFull.rootTail,
+      `SquareFull.tailBound, `SquareFull.sandwich,
       `SquareFull.primitiveEstimates, `SquareFull.primitiveSum, `SquareFull.rootSum,
       `SquareFull.commonSquares, `SquareFull.leadingA, `SquareFull.unrestricted,
       `SquareFull.pointwise, `SquareFull.erdos943, `SquareFull.product,

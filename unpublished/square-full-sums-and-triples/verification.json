@@ -1,23 +1,24 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
-    "paper.pdf": "d4bffc2799119e8c4c0406951a71c3cb6a514ab372fea6fa9e121de4a5f9abb8"
+    "main.tex": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+    "paper.pdf": "b9ab95b80a26e6445e8374c03cfb0599b038a1ed82f7acb1ede8b9aa2f17e874",
+    "erdos943-lean.zip": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b"
   },
-  "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 assumes the stated product inequality. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and savings 1/22 and 1/24 under V_4. Corollary 5.5 is a reduction under V_3 and leaves a counting problem open. Reference [7] is context only.",
+  "proof_status": "Theorem 1.1 uses OpenAI’s joint radical theorem [11] specialized to rational tuples. Corollary 3.1 gives T(1/7,1/14). Combining this with Theorem 1.3 gives Theorem 1.2 with savings 1/14 and 1/16. Theorem 5.4 gives alternate savings 1/22 and 1/24 from four factors. Corollary 5.5 isolates a remaining family for a proof with only three factors. Reference [7] gives geometric context.",
   "internal_checks": [
     "Checked the product specialization. The m copies of D^(1/m) recover D once. Outside the exceptional set (delta-rho) times the sum of log heights is bounded. Removing small heights first allows interpolation on any finite subgrid.",
-    "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
+    "After removing g all primes outside N in U=Dx² or V=Ez² divide xz. Checked the classification by gcd(n,xs+rz), divisibility of twice the determinant, modulus one, strict dyadic bounds on the squared roots and equality of proportional solutions.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
     "For V=X^v the three unconditional costs up to epsilon are X^(1/4)V, sqrt(X)V^(-1/2) and V^3. The first is dominated for v<=1/6. The saving min(v/2,1/2-3v) peaks at 1/14 for v=1/7. Enlarging v to max(v,1/7) preserves the conditional rate. Identity (11) sums the lower bound with O(sqrt X) error.",
     "For y=(1,1,5) and X=3125 there are no rational axis points. Direct listing gave J=6-4=2, with 4-2=2 more from l=5. The k=5 vector (2,11,5) maps back to (10,55,5) and exhibits the cancellation restored by (8).",
     "Checked the determinant and adjugate on primitive pairs and the eightfold count away from axes. Each n=k lambda with any admissible primitive pair permits a unimodular parameter basis making G a product modulo n. Splitting gcd(s,n) and imposing local primitivity costs at most tau(n)^3 signed lattices. On every vector of each lattice the height form is divisible by n. Reduction therefore gives a fixed disc, and division by m coprime to n preserves lattice membership. The area tail and boundary costs are O(sqrt B log(2B)) per lattice. At most tau(Delta)^2 outer terms give the subpower coefficient bound including U<1.",
-    "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term.",
+    "The real-height tail at T=X^(1/7) costs O(X^(3/7+epsilon)). Combining it with the absolute conic errors gives delta=1/14. Partial summation with kappa=delta/(1+2delta)=1/16 gives the second term with error exponent 7/16 plus epsilon.",
     "Checked the radical cutoff and both pointwise routes. A generic exponent below 1/12 suffices. The balanced savings (m-10)/(14m+4) on square-full targets and (m-24)/(14m) from the generic bound first reach 1/22 at m=28 and 66 respectively.",
     "Checked the normalized grid criterion by taking m-th roots and using w<=X. The exceptional set is fixed before the common divisor. Repeated coordinates, mixed heights and bounded heights are allowed.",
     "Checked gq prime by prime. At p dividing d the least valuations are 3,2,2 and a prime of d contributes two extra radical factors. Parity and the two reduced units determine f,b and the exact root gcd k. The lcm divides Wb even with common primes of W and b. No conditional ratio estimate is used.",
     "Checked W divides L and the two radical bounds even at nontrivial d. With W>X^(5/11+rho/2) the median case gives G_4<X^(-3/44), the complementary case gives G_4<X^(-5rho/2), and both divisors are at most X^(5/11). The smaller range absorbs X^(rho/2) in divisor losses. The sums over b have exponents -15/11 and -1-rho even for b>V. This gives delta=1/22 and kappa=1/24.",
-    "For 0<eta<1/200 the three-factor median and interval tests save eta and eta/2 in the grid, respectively. Checked the endpoint exclusions, complementary divisors, first partial product and five-prime contradiction. If the remaining family saves lambda, taking s=1/2-min(eta,lambda)>3/7 allows the same multiplier sum. This does not establish a bound for that family.",
+    "For 0<eta<1/200 the three-factor median and interval tests save eta and eta/2 in the grid, respectively. Checked the endpoint exclusions, complementary divisors, first partial product and five-prime contradiction. If the remaining family saves lambda, taking s=1/2-min(eta,lambda)>3/7 allows the same multiplier sum. The all-dimensions estimate at half the lower bound for y_+ gives exponent 3/8+3eta/2+epsilon. Obtaining a saving using three factors alone remains open.",
     "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
     "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1.2 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
     "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails.",
@@ -49,12 +50,28 @@
     },
     {
       "reference": "[7]",
-      "scope": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, Section 1.1, Theorem A (1.1), p. 2. Read the counting definition and statement and checked the rational product specialization. SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a. The citation is confined to the remark in Section 2 about the claimed proof."
+      "scope": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, 11 December 2026, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, Section 1.1, Theorem A (1.1), p. 2. Read the counting definition and statement and checked the rational product specialization. SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a. Used for context. The mathematical input comes from [11]."
     },
     {
       "reference": "[10]",
       "scope": "Vojta, A more general abc conjecture, arXiv:math/9806171v1 (1998), Section 1 p. 4, Conjectures 2.1 and 2.3 and (2.3.1) p. 6. Specialize to rational points, S consisting of infinity and the reduced product boundary. Truncation is on the pullback of the whole divisor.",
       "sha256": "00213c6a22b4232ce58bc739557584bfba855a90996087aed15fa5307e3b46d9"
+    },
+    {
+      "reference": "[11]",
+      "scope": "OpenAI, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1. Compiled LinearForms.jointRadicalBound and Ostmann.Arithmetic.divisors_card_pow_le_rpow from source. Checked the rational specializations and downstream uses in the selected kernel replay."
+    },
+    {
+      "reference": "[12]",
+      "scope": "The Formal Conjectures Authors, Google DeepMind, dafc97c41c5b3807281840878d096534769e7876. Imported the definitions, compiled both problem signatures separately and checked the local proofs against them. The problem module itself is excluded from imports."
+    },
+    {
+      "reference": "[13]",
+      "scope": "Adam Haytoumi, Palomar PALOMAR-2026-12-11-000064 and Challenge.lean at 29f6743914fb2b75231495231e402984d274adab. Compared the 7/18 plus epsilon statement. Its proof was not independently replayed."
+    },
+    {
+      "reference": "[14]",
+      "scope": "The Mathlib Community, Mathlib 4 at d13f23b723b8a846827a245b89c10fc7d3f11612. Checked the pinned dependency and built the supplement with Lean 4.34.1."
     }
   ],
   "finite_check": {
@@ -66,25 +83,25 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Recorded build and clean build from main.tex alone produced identical PDF bytes. Final logs had no warnings, unresolved references, overfull or underfull boxes. Rendered all 18 pages with pdftoppm. Inspected the page layouts and the revised divisor tests and restoration arguments on pages 10–12."
+    "result": "Recorded build and isolated build from main.tex alone produced identical PDF bytes. No warnings, unresolved references, overfull or underfull boxes. Rendered and inspected all 19 pages."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
-    "context": "Only a copy of the compiled PDF and the reader questions were supplied as mathematical context. General instructions and workspace identity were visible. The reader reports reading all pages and inspecting selected rendered pages without consulting repository files or other mathematical sources.",
-    "pdf_sha256": "35657e9e91c3153032ecd937e3fb09792e7ae386fba32a873fe907e9ea77443b",
+    "context": "A fresh internal AI reader received only the preceding PDF and reader questions as mathematical context. General instructions were visible.",
+    "pdf_sha256": "3767b0a3a140635b158c16cccf1f0c4d34e926c9b49db6e81b173cbcdd7a6da6",
     "answers": [
-      "Identified the unconditional truncated counts and inversion correction, conditional full counts, joint law and distinct dimensions for triple and pointwise bounds.",
-      "Explained lattice division, the shared-prime grid, two radical divisors on least representatives and the harmonic common-square sum.",
-      "Identified the strict grid saving in Lemma 5.3, the multiplier sum of Theorem 5.4 and the lattice argument in Appendix A.2–A.3.",
-      "The tail is conditional, Corollary 5.5 leaves an exceptional family, and the sign of D and numerical errors for full constants remain open.",
-      "No internal gap identified. The published inversion, box estimate, product conjecture, priority and numerical replay cannot be assessed from the PDF alone."
+      "Identified the pointwise theorem, full triple asymptotics, joint law and correction to the per-conic inversion.",
+      "Explained the radical grid and determinant argument, large-cube bound, lattice count and harmonic common-square sum.",
+      "Flagged the external specialization on pp. 3–4 and the uniform conic argument on p. 16 for closer review.",
+      "The sign of D and a proof using only three factors remain unresolved. The Lean proof covers selected results.",
+      "No blocking mathematical defect identified. The journal comparison, external Lean source, replay and numerical data cannot be verified from the PDF alone."
     ],
-    "response": "Derived the 1/11 threshold explicitly from the divisor budget on page 11. Spelled out the conic and multiplier estimates in the three-factor proof so it can be read independently of V_4. Rebuilt and checked pages 10–12. The reader saw the preceding PDF."
+    "response": "Named the three partial-sum columns explicitly and clarified the scope of the four-factor alternative. Rebuilt and inspected the revised PDF. The reader did not see these final edits."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
   "external_specialist_review": "unperformed",
-  "formal_verification": "Partial. The pointwise bound, including the upper-bound form of Erdős 943 and both signs at real cutoffs, and the large-cube tail at integer heights are Lean theorems with no conjectural parameters. Erdos943.erdos_943 uses the imported Nat.Powerful and AdditiveCombinatorics.sumRep definitions. For positive n the count increases by two precisely when n is powerful because zero is allowed. Identity (11), the finite gcd sandwich and the exact conic decompositions are checked. The estimates for the truncated conic sums are explicit hypotheses of primitiveEstimates. The leading term for the unrestricted count with O(sqrt X) error follows from the truncated estimate for Q in leadingA. The density normalization, Appendix A, the four-dimensional route, the second term and the limiting laws remain outside the formalization.",
+  "formal_verification": "Partial. The pointwise bound, including the upper-bound form of Erdős 943 and both signs at real cutoffs, and the large-cube tail for real heights and arbitrary positive cutoffs, including rootTail with saving 1/14, are Lean theorems with no conjectural parameters. Erdos943.erdos_943 uses the imported Nat.Powerful and AdditiveCombinatorics.sumRep definitions. For positive n the count increases by two precisely when n is powerful because zero is allowed. Identity (11), the finite gcd sandwich and the exact conic decompositions are checked. The estimates for the truncated conic sums are explicit hypotheses of primitiveEstimates. The leading term for the unrestricted count with O(sqrt X) error follows from the truncated estimate for Q in leadingA. The density normalization, Appendix A, the four-dimensional route, the second term and the limiting laws remain outside the formalization.",
   "independent_replay": "unperformed",
   "priority_review": "Comparison restricted to the cited works. Historical priority remains unverified.",
   "published": false,
@@ -113,8 +130,14 @@
   },
   "lean_check": {
     "source": "../../research/arithmetic/formal/square-full/README.md",
-    "command": "cd research/arithmetic/formal/square-full && ./replay.sh --kernel && LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull",
+    "command": "From the extracted erdos943-lean directory run bash replay.sh --kernel && LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull",
     "environment": "Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, google-deepmind/formal-conjectures dafc97c41c5b3807281840878d096534769e7876",
-    "result": "The two type signatures from Formal Conjectures problem 943 were checked against the local proofs. Fresh Lean kernel replay of 104002 declarations in the selected proof closure passed. Local Lake build, transitive axiom audit and local module replay over imports passed. The audit allows only propext, Classical.choice and Quot.sound. No independent review inferred."
+    "result": "Built the packaged sources in an empty project build directory with pinned Mathlib dependencies and cache. Checked both problem 943 signatures. Lean replayed 104007 declarations from the selected transitive proof closure in an empty kernel environment. The axiom audit allows only propext, Classical.choice and Quot.sound. Local leanchecker module replay over imports also passed. All checks were internal."
+  },
+  "lean_supplement": {
+    "file": "erdos943-lean.zip",
+    "sha256": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b",
+    "command": "From research/arithmetic/formal/square-full run python3 bundle.py ../../../../unpublished/square-full-sums-and-triples/erdos943-lean.zip",
+    "result": "Two builds were byte-identical. Archive integrity and SHA256SUMS passed. Includes 648 OpenAI and three Formal Conjectures imported modules as source, the problem specification for signature comparison, licenses and dependency pins. The Lean toolchain and Mathlib are fetched separately."
   }
 }

@@ -7,7 +7,7 @@
 \usepackage[margin=1.1in]{geometry}
 \usepackage{amssymb,mathtools,microtype}
 \usepackage[unicode,hidelinks]{hyperref}
-\hypersetup{pdftitle={Square-full sums, additive triples and the truncated Vojta conjecture},
+\hypersetup{pdftitle={Square-full sums, differences and additive triples},
   pdfauthor={Roy van Rijn}}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -23,7 +23,7 @@
 \newcommand{\PP}{\mathbb P}
 
 \title[Square-full sums and additive triples]
-  {Square-full sums, additive triples and the truncated Vojta conjecture}
+  {Square-full sums, differences and additive triples}
 \author{Roy van Rijn}
 \urladdr{\url{https://orcid.org/0009-0000-2808-0645}}
 \subjclass[2020]{11D45, 11N37, 11G50}
@@ -31,21 +31,21 @@
 
 \begin{document}
 \begin{abstract}
-We count ordered positive square-full triples \(a+b=c\le X\).
-Writing each entry as \(x^2y^3\) with \(y\) squarefree, we prove
-asymptotics with error \(O_\eps(X^{3/7+\eps})\) unconditionally
-for \(\max y\le X^{1/7}\) with primitive entries or primitive
-roots \(x\). We count parameters on lattices where the height
-form can be divided by the modulus. A power saving in the omitted
-primitive-root count gives the full asymptotics, including a
-two-term formula for the unrestricted count. The truncated Vojta
-conjecture on a product of four marked projective lines gives savings of \(1/22\)
-for the primitive counts and \(1/24\) for the unrestricted count.
-We choose between two divisors of the radical of a reduced triple
-according to its least square-full multiple. In dimension three we
-reduce the tail estimate to a restricted counting problem.
-Assuming the product conjecture in all dimensions gives the subpower upper bound in Erd\H{o}s
-problem~943 and its analogue for bounded differences.
+We prove that the number of ordered pairs of positive square-full
+integers \(a,b\le X\) with \(a+b=N\) or \(a-b=N\) is
+\(O_\eps(X^\eps)\), uniformly for \(1\le N\le 2X\).
+This gives the upper bound in Erd\H{o}s problem~943.
+The proof uses OpenAI's joint radical theorem on products of marked
+lines. A Lean formalization verifies the pointwise bound and the
+resulting estimate for triples with a large cube factor.
+For \(a+b=c\le X\), write each entry as \(x^2y^3\) with \(y\)
+squarefree. We obtain asymptotics with error \(O_\eps(X^{3/7+\eps})\)
+both for primitive entries and for primitive roots \(x\).
+The first count has the conic constant of Browning and Van Valckenborgh.
+Without a coprimality condition the count is
+\((C/2)\sqrt X\log X+D\sqrt X+O_\eps(X^{7/16+\eps})\).
+The logarithm of the common divisor, divided by \(\log X\), has a
+uniform limit on \([0,1]\).
 \end{abstract}
 \maketitle
 
@@ -64,21 +64,24 @@ Let \(R_\pm(N;X)\) count ordered pairs of positive square-full integers
 \(a,b\le X\) with \(a\pm b=N\).
 
 \begin{theorem}\label{thm:pairs}
-Assume the truncated Vojta inequality \(\mathrm V_m\) of
-Section~\ref{sec:grid} for rational points on \((\PP^1)^m\)
-with \(0,1,\infty\) marked in each factor, for a fixed \(m\ge2\).
-For every \(\eps>0\), uniformly for \(X\ge2\) and integers \(1\le N\le 2X\),
+For every \(\eps>0\), uniformly for \(X\ge2\) and integers
+\(1\le N\le 2X\),
+\[
+                 R_+(N;X)+R_-(N;X)\ll_\eps X^\eps .
+\]
+Using only the joint radical estimate~\eqref{eq:product}
+in a fixed dimension \(m\ge2\) gives
 \[
  R_+(N;X)+R_-(N;X)\ll_{m,\eps} X^\eps\rad(N)^{2/m},
  \qquad \rad(N)=\prod_{p\mid N}p.
 \]
-If \(\mathrm V_m\) holds in every dimension, the bound is
-\(O_\eps(X^\eps)\).
 \end{theorem}
 
-Taking \(X=N\) in the last assertion for \(N\ge2\) gives the upper bound in Erd\H{o}s
+Taking \(X=N\) for \(N\ge2\) gives the upper bound in Erd\H{o}s
 problem~943 \cite{Erdos}. The count can vanish. Blomer and Sch\"obel
 \cite[Corollary~2]{BS} give \(O_\eps(N^{2/5+\eps})\) for the sum.
+Haytoumi \cite{Haytoumi} gives a Lean proof of the bound
+\(O_\eps(N^{7/18+\eps})\) for the convolution allowing zero.
 For differences, Chan \cite[Theorem~6]{Chan} deduced a bound
 \(O_{\eps,N}(X^\eps)\) from \(abc\) for each fixed shift \(N\).
 The height restriction is essential even for \(N=1\). The powers
@@ -109,21 +112,17 @@ For fixed \(0<v<1/6\) and \(\sigma>0\), suppose that for every
 \[
                      Q_{>X^v}(X)\ll_\eps X^{1/2-\sigma+\eps}.
 \]
-Throughout, constants may depend on fixed hypothesis parameters.
+Theorem~\ref{thm:pairs} gives \(\mathrm T(1/7,1/14)\) by fixing
+one entry (Corollary~\ref{cor:tail}).
 
 \begin{theorem}\label{thm:triples}
-Assume \(\mathrm T(v,\sigma)\). Put
-\[
-  \delta=\min\{1/14,\,1/2-3v,\,\sigma\},\qquad
-  \kappa=\frac{\delta}{1+2\delta}.
-\]
 For every \(\eps>0\), as \(X\to\infty\),
 \[
  \begin{aligned}
- P(X)&=\cB\sqrt X+O_\eps(X^{1/2-\delta+\eps}),\\
- Q(X)&=C\sqrt X+O_\eps(X^{1/2-\delta+\eps}),\\
+ P(X)&=\cB\sqrt X+O_\eps(X^{3/7+\eps}),\\
+ Q(X)&=C\sqrt X+O_\eps(X^{3/7+\eps}),\\
  A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
-                         +O_\eps(X^{1/2-\kappa+\eps}).
+                         +O_\eps(X^{7/16+\eps}).
  \end{aligned}
 \]
 The positive constants \(\cB\) and \(C\) are the convergent series
@@ -141,19 +140,22 @@ Thus the normalized logarithm has a uniform limit on \([0,1]\)
 independent of the limiting cube factors.
 \end{theorem}
 
-In dimension four the product hypothesis already gives
-\(\mathrm T(1/7,1/22)\), hence \(\delta=1/22\) and \(\kappa=1/24\)
-(Theorem~\ref{thm:four}). Alternatively a pointwise exponent
-\(\theta<1/12\) gives a power saving, and the subpower bound gives
-\(\mathrm T(1/7,1/14)\) (Corollary~\ref{cor:tail}).
-The formula for \(P\) gives
-\cite[Conjecture~1.1]{BVV} with the constant defined by the series.
+The formula for \(P\) gives \cite[Conjecture~1.1]{BVV} with the
+constant defined by the series. More generally, the proof uses only
+\(\mathrm T(v,\sigma)\) to pass from the truncated counts below to the
+full counts. With that input the two error exponents \(3/7,7/16\)
+become \(1/2-\delta,1/2-\kappa\), respectively, where
+\[
+  \delta=\min\{1/14,\,1/2-3v,\,\sigma\},\qquad
+  \kappa=\frac{\delta}{1+2\delta}.
+\]
+Thus \(v=1/7,\ \sigma=1/14\) give \(\delta=1/14,\ \kappa=1/16\).
+Using just four factors in~\eqref{eq:product} gives
+\(\delta=1/22,\ \kappa=1/24\) by Theorem~\ref{thm:four}.
 
-The contribution below the cutoff can be evaluated without
-either hypothesis. In particular, the same \(C\) gives a lower
-bound for the unrestricted count.
+The following result uses no joint radical estimate.
 
-\begin{theorem}[Unconditional]\label{thm:truncated}
+\begin{theorem}[Truncated counts]\label{thm:truncated}
 For fixed \(0<v<1/6\) put \(\beta=\min\{v/2,1/2-3v\}\).
 For every \(\eps>0\),
 \[
@@ -180,41 +182,43 @@ Shute \cite[Theorem~1.2 and \S4]{Shute}. We use the positive,
 ordered convention of \cite{BVV}. We do not determine whether
 \(D\) vanishes.
 
-\subsection*{Proof strategy and hypotheses}
-Section~\ref{sec:conics}, Lemmas~\ref{lem:uniform} and~\ref{lem:least}
-and identities \eqref{eq:inversion} and \eqref{eq:common} are
-unconditional. Section~5.1 also gives the lower bound of
-\cite[Theorem~1.2]{BVV} independently of the inversion on p.~209
-of that article. The following dimensions suffice under \(\mathrm V_m\).
-
-\begin{center}
-\begin{tabular}{@{}ll@{}}
-\hline
-Dimension & Conclusion\\
-\hline
-Any \(m\ge2\) & The radical bound of Theorem~\ref{thm:pairs} with exponent \(2/m\)\\
-\(4\) & All of Theorem~\ref{thm:triples} with savings \(1/22\) and \(1/24\)\\
-Every \(m\) & The subpower bound for sums and differences\\
-\hline
-\end{tabular}
-\end{center}
-
-For a fixed target \(N\), the radical of \(N\) can absorb all
-the saving from a large cube factor in either summand. On a
-product of lines the heights add while each prime of \(N\) counts
-only once. This forces a Cartesian power of the representations
-with large cube factors into one proper algebraic set, and
-interpolation bounds their number. For small cube factors we
-compare slopes modulo the target.
+\subsection*{Proof strategy}
+Fix \(N\) and remove the common divisor of the summands. Outside
+the primes of \(N\), any prime in either reduced entry must still
+occur at least twice. Thus a large squarefree part reduces the
+product of the remaining radicals. On a product of marked lines
+the heights add while each prime of \(N\) counts only once.
+OpenAI's joint radical bound \cite{OAILean} then forces a Cartesian
+power of the corresponding fractions into one proper algebraic set.
+Interpolation bounds their number. For small squarefree parts we
+group the slopes by divisors of the reduced target.
 
 For triples, fixing \(\by\) leaves a conic. We sum the uniform
 error over small least common multiples of the \(y_i\) and use a
 box estimate for the rest. Its additive constant per conic limits
-the range of this argument. Beyond the cutoff we count the least
-square-full multiple of each reduced triple, choosing a divisor of its
-radical according to the size of the median \(y_i\). Finally the common
-factor of the three roots contributes a harmonic sum, explaining
-both the logarithm in \(A\) and the uniform law.
+the range of this argument. Beyond the cutoff Theorem~\ref{thm:pairs}
+bounds the number of completions of each large-cube entry.
+The alternative four-factor argument counts the least square-full
+multiple of each reduced triple. Finally the common factor of the
+three roots contributes a harmonic sum, explaining both the logarithm
+in \(A\) and the uniform law. Section~5.1 also proves the lower bound
+of \cite[Theorem~1.2]{BVV} independently of the inversion on p.~209
+of that article.
+
+\subsection*{Formal statements}
+The Lean supplement proves Theorem~\ref{thm:pairs} for real \(X\)
+and the large-cube bound of Corollary~\ref{cor:tail} with \(\theta=0\).
+The formulation in Google DeepMind's \emph{Formal Conjectures}
+\cite{FormalConjectures} includes zero among the powerful numbers.
+For \(N>0\) its ordered convolution is exactly
+\[
+ r(N)=R_+(N;N)+2\,\mathbf 1_{\{N\ {\rm square\text{-}full}\}}.
+\]
+The two additional pairs, when present, are \((0,N)\) and \((N,0)\).
+For \(N>1\), put \(o(N)=\log(1+r(N))/\log N\). Applying
+Theorem~\ref{thm:pairs} with \(\eps/2\) gives \(1+r(N)\le N^\eps\)
+eventually for every \(\eps>0\). Thus \(o(N)\to0\) and
+\(r(N)\le N^{o(N)}\), as required by the formal statement.
 
 \section{Primitive triples with a common radical divisor}\label{sec:grid}
 
@@ -223,7 +227,7 @@ For a positive primitive triple
 Here primitivity means \(\gcd(u,v,w)=1\), equivalently pairwise
 coprimality by the equation.
 
-\smallskip\noindent\textbf{Product hypothesis \(\mathrm V_m\).}
+\smallskip\noindent\textbf{Joint radical bound \(\mathrm V_m\) \cite{OAILean}.}
 Let \(m\ge1\). For each rational \(0<\rho<1\) there are a proper
 closed subset \(Z\subset W=(\PP^1_\Q)^m\) and a constant \(K\)
 such that for all positive primitive triples \(q_j=(u_j,v_j,w_j)\)
@@ -234,7 +238,21 @@ as above with \(([u_j:w_j])_{j=1}^m\notin Z\),
 \end{equation}
 The exceptional set and constant depend only on \(m,\rho\).
 
-This is the positive rational case of Vojta's truncated conjecture
+To deduce this from \texttt{jointRadicalBound} in \cite{OAILean},
+take the index set \(\{1,\ldots,m\}\), tolerance \(\rho\), field
+parameter \(1\), ground field \(\Q\) and coordinates \(z_j=u_j/w_j\).
+The theorem supplies a nonzero polynomial over \(\Q\) before the
+points are chosen. Take for \(Z\) the closure of its zero locus on
+the affine chart together with the divisors at infinity.
+The field cost is constant on \(\Q\). The logarithmic height of
+\(z_j\) is \(\log w_j\), since the fraction is reduced and
+\(0<u_j<w_j\). The joint radical has zero archimedean contribution.
+At \(p\) it contributes \(\log p\) if any \(z_j\) or \(1-z_j\)
+is not a \(p\)-adic unit, and zero otherwise. Since
+\(1-z_j=v_j/w_j\), these are exactly the primes on the right of
+\eqref{eq:product}. This proves the displayed estimate.
+
+The same estimate is the positive rational case of Vojta's truncated conjecture
 \cite[Conjectures~2.1 and~2.3, (2.3.1)]{VojtaOriginal}. In his
 notation take \(k=\Q\), \(S=\{\infty\}\), \(r=1\),
 \(\varepsilon=\rho\) and \(X=W\).
@@ -252,18 +270,16 @@ multiplicity of the pullback of the whole divisor to one. Thus
 each such prime contributes one \(\log p\) across all factors,
 even at a crossing. This gives the radical in~\eqref{eq:product}.
 
-\paragraph{Remark.}
-OpenAI \cite[\S1.1, Theorem~A, (1.1)]{Vojta} has claimed a proof
-of a general truncated Vojta inequality which would imply
-\(\mathrm V_m\) for every \(m\). We state our deductions conditionally
-and make no assessment of that proof.
+For the broader geometric statement see OpenAI
+\cite[\S1.1, Theorem~A]{Vojta}. The only height estimate we use
+is the joint radical bound just specialized.
 
 The common primes can be shared equally between the \(m\)
 coordinates. Keeping this share in the bound lets us count triples
 of different heights together.
 
 \begin{lemma}\label{lem:grid}
-Assume \(\mathrm V_m\) and fix \(0<\delta<1\). Uniformly in the
+Fix \(m\ge1\) and \(0<\delta<1\). Uniformly in the
 squarefree integer \(D\ge1\), there are \(O_{m,\delta}(1)\) positive
 primitive triples \(q=(u,v,w)\), \(u+v=w\), satisfying
 \[
@@ -294,6 +310,13 @@ If \(|E|>d\), take \(d+1\) elements of \(E\). Interpolation
 in the first variable makes each coefficient vanish on the
 remaining grid. Repeating gives \(F=0\), a contradiction.
 Each reduced fraction determines its triple.
+
+The same argument permits an arbitrary positive integer \(B\)
+and positive integers \(c(q)\) such that
+\(L(q)\mid Bc(q)\) and \(B^{1/m}c(q)\le w^{1-\delta}\).
+Indeed the radical of the product divides \(B\prod_j c(q_j)\):
+each prime outside \(B\) occurs in at least one of the \(c(q_j)\).
+No divisibility of \(L(q)\) by \(B\) is needed.
 \end{proof}
 
 In particular, for fixed \(\eta>0\), \(w\le X\) and \(D\mid L(q)\),
@@ -318,90 +341,78 @@ Then \(U,V,n\) are pairwise coprime. The primitive triple is
 \((U,V,n)\) for sums and \((V,n,U)\) for differences. In both cases
 its largest entry \(H\) lies in \([2,2X]\).
 
-The reduced entries \(U,V\) need not be square-full. Let \(S,T\)
-be the products of primes occurring to exponent exactly one in
-\(U,V\), respectively. A prime of \(S\) divides \(g\), since otherwise
-it would occur to exponent one in \(a\). Likewise \(T\mid g\).
-Fix \(S,T\) and write uniquely
+Write uniquely \(U=Dx^2,\ V=Ez^2\) with \(D,E\) squarefree.
+A prime outside \(N\) cannot divide \(g\). If it divides \(U\),
+its exponent in \(U\) is at least two by square-fullness of \(a\).
+It must therefore divide \(x\), even if it divides \(D\) as well.
+Likewise every prime of \(V\) outside \(N\) divides \(z\). Hence
 \[
-       U=Sx^2y^3,\qquad V=Tz^2t^3,
-       \qquad y,t\ \text{squarefree}.
+     L=\rad(UVn)\mid\rad(N)xz,\qquad DE(xz)^2=UV\le H^2 .
 \]
-We have \((S,xy)=(T,zt)=1\). Primes dividing \(g\) with exponent
-at least two in a reduced entry are already accounted for by its
-square and cube. The factors \(x,y\) may have common primes, as may
-\(z,t\).
+This covers the primes of \(g\) without placing any square-fullness
+condition on the reduced entries.
 
-\smallskip\noindent\emph{Large cube factors.}
-Put \(J=\rad(n)^{2/m}(2X)^\eta\). For \(yt>J\) use the
-common divisor \(D=\rad(n)ST\) of \(L=\rad(UVn)\).
-Pairwise coprimality makes \(D\) squarefree and gives
+\smallskip\noindent\emph{Large squarefree parts.}
+Put \(J=\rad(N)^{2/m}(2X)^\eta\). If \(DE>J\), then
 \[
-  \frac{L}{D}=\rad(U/S)\rad(V/T)
-      \le xyzt=\sqrt{\frac{UV}{STyt}}.
+ \rad(N)^{1/m}xz
+ \le H\frac{\rad(N)^{1/m}}{\sqrt{DE}}
+ < H(2X)^{-\eta/2}\le H^{1-\eta/2}.
 \]
-Since \(m\ge2\), the cost of \(S,T\) is absorbed by the denominator.
-Thus
-\[
-  D^{1/m}\frac{L}{D}\le
-  \frac{H\rad(n)^{1/m}}{\sqrt{yt}}(ST)^{1/m-1/2}
-  \le H(2X)^{-\eta/2}\le H^{1-\eta/2}.
-\]
-Lemma~\ref{lem:grid} bounds the number of primitive triples by
-\(O_{m,\eta}(1)\) over all heights at once. Each recovers the
+Apply the last part of the proof of Lemma~\ref{lem:grid} with
+\(B=\rad(N)\) and \(c(q)=xz\). For each sign and \(g\), this gives
+\(O_{m,\eta}(1)\) triples over all heights. Each determines the
 ordered pair.
 
-\smallskip\noindent\emph{Small cube factors.}
-There are \(O(J\log(2J))\) pairs with \(yt\le J\), by summing
-\(J/y\) over \(y\le J\). Fix one pair, put
-\(D=Sy^3,\ E=Tt^3\), and consider
+\smallskip\noindent\emph{Small squarefree parts.}
+Summing \(J/D\) over \(D\le J\) gives \(O(J\log(2J))\) possible
+pairs with \(DE\le J\). Fix one pair and consider
 \begin{equation}\label{eq:binary}
-            Dx^2\pm Ez^2=n,\qquad \gcd(Dx^2,Ez^2)=1 .
+           Dx^2\pm Ez^2=n,\qquad \gcd(Dx^2,Ez^2)=1 .
 \end{equation}
-For \(n>1\) all four factors \(D,E,x,z\) are units modulo \(n\),
-so \(x/z\) is a square root of \(\mp E/D\) modulo \(n\).
-There are at most \(4\cdot 2^{\omega(n)}\) such classes, where
-\(\omega(n)\) counts distinct prime factors. Indeed the ratio of
-two roots squares to \(1\), giving at most two choices modulo
-each odd prime power and at most four modulo a power of two.
-Use one class when \(n=1\).
-
-Two solutions in one class satisfy \(n\mid xz'-x'z\). A zero
-determinant forces equality, since the positive vectors would be
-proportional and the common right side of~\eqref{eq:binary} is
-nonzero. For the plus sign both \(xz'\) and \(x'z\) are strictly
-less than \(n/\sqrt{DE}\le n\). Thus each class contains at most
-one solution.
-
-For the minus sign take \(z\le z'<2z\). Multiplying the two
-equations by \(z'^2,z^2\) and subtracting gives
+All four factors \(D,E,x,z\) are coprime to \(n\).
+If there is a solution, fix one \((r,s)\). Classify each solution
+\((x,z)\) by the divisor \(d=\gcd(n,xs+rz)\).
+Indeed, \((xs)^2\equiv(rz)^2\pmod n\), so \(n/d\mid xs-rz\).
+For a second solution \((x',z')\) with the same divisor, both
+\((xs-rz)(x's+rz')\) and \((x's-rz')(xs+rz)\) are divisible by \(n\).
+Subtracting and cancelling \(rs\) gives
 \[
- \left|xz'-x'z\right|
-   =\frac{n(z'^2-z^2)}{D(xz'+x'z)}
-   \le \frac{n}{2\sqrt{DE}}
-           \left(\frac{z'}{z}-\frac{z}{z'}\right)
-   <\frac{3n}{4\sqrt{DE}}\le n .
+                          n\mid 2(xz'-x'z).
 \]
-Here \(x\ge\sqrt{E/D}\,z\) and likewise for the primed variables.
-There is at most one solution per class in each dyadic interval
-for \(z\), also for \(n=1\). Since \(z^2\le V\le X\), there are
-\(O(\log(2X))\) intervals.
+This argument includes \(n=1\).
 
-There are at most \(\tau(N)^3\) choices for \(g,S,T\), where
-\(\tau\) is the divisor function. Since \(2^{\omega(n)}\le\tau(N)\)
-and \(\rad(n)\le\rad(N)\), we obtain
+Place \(x^2\) and \(z^2\) in dyadic intervals. For two solutions
+in the same two intervals each cross product \(xz',x'z\) is less
+than twice the other. For the plus sign both are less than
+\(n/\sqrt{DE}\le n\), so twice their absolute difference is less
+than \(n\). For the minus sign suppose \(z'\ge z\). Then
 \[
-  R_\pm(N;X)\ll_{m,\eta}
-  \tau(N)^4\rad(N)^{2/m}X^\eta\log^2(2X).
+ 2|xz'-x'z|
+   =\frac{2n(z'^2-z^2)}{D(xz'+x'z)}
+   \le \frac{n(z'^2-z^2)}{\sqrt{DE}\,zz'}<n,
 \]
-Choose \(0<\eta<\min(1,\eps)\) and apply the divisor bound.
-If every \(\mathrm V_m\) holds, take \(m>4/\eps\) with \(m\ge2\)
-and use the fixed-dimension bound with \(\eps/2\), since
-\(\rad(N)\le2X\).
+since \(x\ge\sqrt{E/D}\,z\), likewise for the primed variables,
+and \(z'^2<2z^2\). Thus the determinant vanishes in both cases.
+Proportional positive solutions with the same nonzero right side
+are equal.
+
+There are at most \(\tau(N)\) choices for each of \(g,d\), where
+\(\tau\) denotes the divisor function. Since \(x^2,z^2\le X\)
+and \(J\le(2X)^2\), the two ranges together give
+\[
+ R_\pm(N;X)\ll_{m,\eta}
+          \tau(N)^2\rad(N)^{2/m}X^\eta\log^3(2X).
+\]
+Take \(0<\eta<\min(1,\eps)\) and apply the divisor bound.
+Finally choose \(m>4/\eps\), \(m\ge2\), and use the fixed-dimensional
+bound with \(\eps/2\) and \(\rad(N)\le2X\).
 \end{proof}
 
 \begin{corollary}\label{cor:tail}
-If \(R_+(N;X)+R_-(N;X)\ll_\eps X^{\theta+\eps}\) uniformly for
+For all \(T\ge1\) we have
+\(A_{>T}(X)\ll_\eps X^{1/2+\eps}T^{-1/2}\).
+More generally, if \(R_+(N;X)+R_-(N;X)\ll_\eps X^{\theta+\eps}\) uniformly for
 \(1\le N\le X\), then for every \(T\ge1\),
 \[
                   A_{>T}(X)\ll_\eps X^{1/2+\theta+\eps}T^{-1/2}.
@@ -422,8 +433,9 @@ such targets. The three positions give
  \le\sum_N \bigl(R_+(N;X)+2R_-(N;X)\bigr),
 \]
 so the corresponding average alone suffices. The pointwise
-bound gives the first claim. Equating the resulting saving
-\(v/2-\theta\) at \(T=X^v\) with \(1/2-3v\) gives the second.
+bound gives the general estimate, and Theorem~\ref{thm:pairs}
+allows \(\theta=0\). Equating the resulting saving
+\(v/2-\theta\) at \(T=X^v\) with \(1/2-3v\) gives the stated \(v,\sigma\).
 For these targets \(\rad(N)\le xy\le\sqrt{X/T}\), so
 Theorem~\ref{thm:pairs} also gives
 \(A_{>T}(X)\ll_{m,\eps}X^\eps(X/T)^{1/2+1/m}\).
@@ -760,10 +772,11 @@ Theorem~\ref{thm:truncated}. In particular
 \(Q(X)\ge Q_{\le X^{1/7}}(X)\ge(C-o(1))\sqrt X\).
 We prove the lower bound for \(A\) in Section~\ref{sec:common}.
 
-\subsection{Removing the cutoff under the tail hypothesis}\label{sec:remove}
-Assume \(\mathrm T(v,\sigma)\). Replace \(v\) by \(\max(v,1/7)\)
+\subsection{Removing the cutoff}\label{sec:remove}
+Use \(\mathrm T(1/7,1/14)\) from Corollary~\ref{cor:tail}, or more
+generally any \(\mathrm T(v,\sigma)\). Replace \(v\) by \(\max(v,1/7)\)
 and put \(V=X^v\). This only shrinks the tail and leaves
-\(\delta\) in Theorem~\ref{thm:triples} unchanged.
+\(\delta\) defined after Theorem~\ref{thm:triples} unchanged.
 The only omitted counts satisfy
 \[
  \sum_{R>V}\bigl(P_{\by}(X)+Q_{\by}(X)\bigr)
@@ -776,7 +789,8 @@ Adding this to the unconditional estimate yields, with
            +|Q_{\by}(X)-q_{\by}\sqrt X|\right)
            \ll_\eps X^{1/2-\delta+\eps}.
 \end{equation}
-This proves the first two estimates of Theorem~\ref{thm:triples}.
+Taking \(\delta=1/14\) proves the first two estimates of
+Theorem~\ref{thm:triples}.
 In particular the vector \(\by\) in a uniform sample from \(Q(X)\)
 has limiting mass \(q_{\by}/C\).
 
@@ -854,7 +868,7 @@ its entry small. For a small median the product of the other
 two cube factors is large enough to give a saving in the grid.
 
 \begin{lemma}\label{lem:leasttail}
-Assume \(\mathrm V_4\). For \(X\ge1,\ Z>0\) and \(0<\rho<1/2\),
+For \(X\ge1,\ Z>0\) and \(0<\rho<1/2\), the estimate \(\mathrm V_4\) gives
 \[
  \mathcal L_{>Z}(X)\ll_\rho
  X^{5/11+\rho}+\sqrt X\,\max(1,Z)^{-1/2+\rho}.
@@ -905,7 +919,7 @@ triples per \(B\), each giving one least representative.
 \end{proof}
 
 \begin{theorem}\label{thm:four}
-The hypothesis \(\mathrm V_4\) implies \(\mathrm T(1/7,1/22)\).
+The four-factor estimate \(\mathrm V_4\) implies \(\mathrm T(1/7,1/22)\).
 In particular all conclusions of Theorem~\ref{thm:triples} hold
 under \(\mathrm V_4\) with \(\delta=1/22\) and \(\kappa=1/24\).
 \end{theorem}
@@ -932,7 +946,7 @@ Taking \(0<\rho<\min(1/2,\eps/3)\) gives
 \(Q_{>V}(X)\ll_\eps X^{5/11+\eps}\), as required.
 \end{proof}
 
-\subsection{What remains in dimension three}
+\subsection{The limit of the three-factor argument}
 The median estimate alone gives \(G_3(B_0)\le X^{1/2}/W\).
 Near \(W=X^{1/2}\) we can still discard all triples for which \(L\)
 has a divisor in a suitable interval.
@@ -989,10 +1003,15 @@ of Lemma~\ref{lem:least} as above costs
 Since \(s>3/7\), taking \(\rho\) sufficiently small proves the claim.
 \end{proof}
 
-A power saving for \(E_\eta(X)\) remains open. In this range the
-roots paired with \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\).
-The reduction leaves the tail under \(\mathrm V_3\), \(\mathrm V_2\)
-or ordinary \(abc\) unsettled.
+With the full pointwise theorem this exceptional count is small.
+Indeed \(y_+\ge X^{1/4-3\eta}\), so Corollary~\ref{cor:tail} with
+\(T=X^{1/4-3\eta}/2\) gives
+\[
+ E_\eta(X)\ll_{\eta,\eps} X^{3/8+3\eta/2+\eps}.
+\]
+The remaining question is whether one can save a power using only
+the three-factor estimate. In this range the roots paired with
+\(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\).
 
 \section{Restoring the common square}\label{sec:gcd}
 
@@ -1094,7 +1113,7 @@ since at \(t=0\) with all vectors the probability is
 \(P(X)/A(X)\sim 2\cB/(C\log X)\).
 
 \paragraph{Distinct ratios.}
-Under the same tail hypothesis, put
+Put
 \(B=\sum_{W\ {\rm squarefree}}q_{\by}\).
 Each distinct ratio \(a_1/a_3=u/w\) in \(A(X)\) determines exactly
 one least representative of height at most \(X\). By
@@ -1142,7 +1161,7 @@ whereas \(Q_{\le30}\) restricts the current maximum cube factor.
  10^6 & 2.6613 & 7.1720 & 19.4993 & 0.3678
 \end{array}
 \]
-The first three columns are partial sums of nonnegative series.
+The columns \(c_{\mathrm{BVV},T},B_T,C_T\) are partial sums of nonnegative series.
 The displayed digits describe the finite calculations only. We have
 no numerical tail bound for the full constants or their ratio.
 With the \emph{same} restriction \(T=30\) on the data at \(10^9\),
@@ -1189,7 +1208,7 @@ For a count \(F\) and comparison coefficient \(c\), write
  I_X(F,c)=c\gamma+\frac12\int_1^X
         \left(\frac{F(t)}{\sqrt t}-c\right)\frac{dt}{t}.
 \]
-Thus \(D=\lim_{X\to\infty} I_X(Q,C)\) under the tail hypothesis.
+Thus \(D=\lim_{X\to\infty} I_X(Q,C)\) by~\eqref{eq:second}.
 For the computation, each triple counted by \(F\) at height \(n\le X\)
 adds \(n^{-1/2}-X^{-1/2}\) to \(c(\gamma-\tfrac12\log X)\).
 
@@ -1456,9 +1475,30 @@ The local sums use integer residue tests and extended precision
 floating-point sums. No proof depends on these decimal values.
 
 
-\paragraph{AI assistance and review.}
-ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
-exposition, proof review and verification code.
+\section*{Formal verification and acknowledgements}
+The supplement \texttt{erdos943-lean.zip} uses Lean~4.34.1 and
+Mathlib~\cite{Mathlib}. The two imported number-theoretic estimates
+are OpenAI's \texttt{jointRadicalBound} and its bound for fixed
+powers of the divisor function \cite{OAILean}. The specialization
+to \(\Q\), the grid argument and the counting proof give
+\texttt{SquareFull.realHeight} and \texttt{SquareFull.radical\_uniform}.
+The theorem \texttt{Erdos943.erdos\_943} uses the definitions of
+\texttt{Nat.Powerful} and \texttt{sumRep} from \cite{FormalConjectures}.
+The replay compiles the target propositions separately from the proofs.
+It checks their transitive axioms against \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}.
+
+For triples, \texttt{SquareFull.realTail} and \texttt{SquareFull.rootTail}
+give the large-cube estimate and \(\mathrm T(1/7,1/14)\).
+The formalization includes the finite conic decompositions,
+\eqref{eq:common} and the inequalities for the gcd.
+The transfer to \(P,Q\) and the leading term for \(A\) take the
+truncated asymptotics as inputs. The conic estimates and densities,
+the second term, the joint limit law and the separate argument with
+four factors are proved here on paper.
+
+ChatGPT and Codex (OpenAI) assisted with the mathematical arguments,
+literature checks, writing, review, computation and Lean formalization.
 
 \begin{thebibliography}{10}
 \bibitem{Erdos}
@@ -1508,6 +1548,27 @@ E.~Sofos, \emph{Uniformly counting rational points on conics},
 \bibitem{VojtaOriginal}
 P.~Vojta, \emph{A more general \(abc\) conjecture},
 \href{https://arxiv.org/abs/math/9806171v1}{arXiv:math/9806171v1} (1998).
+
+\bibitem{OAILean}
+OpenAI, \emph{Lean formalizations}, \texttt{openai/math}, revision
+\texttt{0a7d702ba75d}. See the
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean}{joint radical statement},
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean}{its proof}
+and the \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Ostmann/Arithmetic/DivisorGrowth.lean}{divisor estimate}.
+
+\bibitem{FormalConjectures}
+The Formal Conjectures Authors, \emph{Formal Conjectures},
+Google DeepMind, revision \texttt{dafc97c41c5b},
+\href{https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean}{Erd\H{o}s problem 943}.
+
+\bibitem{Haytoumi}
+A.~Haytoumi, \emph{Sums of two powerful numbers},
+\href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064}{Palomar 2026-12-11-000064},
+\href{https://github.com/ahaytoumi97/erdos-943-seven-eighteenths/blob/29f6743914fb2b75231495231e402984d274adab/Challenge.lean}{formal statement} (2026).
+
+\bibitem{Mathlib}
+The Mathlib Community, \emph{Mathlib 4},
+\href{https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612}{revision \texttt{d13f23b723b8}}.
 
 \end{thebibliography}
 \end{document}

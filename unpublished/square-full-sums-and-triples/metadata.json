@@ -1,26 +1,27 @@
 {
-  "title": "Square-full sums, additive triples and the truncated Vojta conjecture",
+  "title": "Square-full sums, differences and additive triples",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The primitive counts save 1/14 unconditionally up to the cube-factor cutoff X^(1/7). A large-cube tail gives full asymptotics and the joint gcd law. Product Vojta in dimension four gives savings 1/22 for the two primitive counts and 1/24 for the unrestricted count. All dimensions give the pointwise upper bound for Erdős problem 943.",
+  "summary": "The Lean proof gives the Erdős 943 upper bound, uniform bounded differences and the large-cube estimate. Combining it with the conic calculation gives error exponents 3/7 for both primitive triple counts and 7/16 for the unrestricted two-term formula, up to epsilon.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We count ordered positive square-full triples \\(a+b=c\\le X\\). Writing each entry as \\(x^2y^3\\) with \\(y\\) squarefree, we prove asymptotics with error \\(O_\\eps(X^{3/7+\\eps})\\) unconditionally for \\(\\max y\\le X^{1/7}\\) with primitive entries or primitive roots \\(x\\). We count parameters on lattices where the height form can be divided by the modulus. A power saving in the omitted primitive-root count gives the full asymptotics, including a two-term formula for the unrestricted count. The truncated Vojta conjecture on a product of four marked projective lines gives savings of \\(1/22\\) for the primitive counts and \\(1/24\\) for the unrestricted count. We choose between two divisors of the radical of a reduced triple according to its least square-full multiple. In dimension three we reduce the tail estimate to a restricted counting problem. Assuming the product conjecture in all dimensions gives the subpower upper bound in Erd\\H{o}s problem~943 and its analogue for bounded differences.",
+  "abstract": "We prove that the number of ordered pairs of positive square-full integers \\(a,b\\le X\\) with \\(a+b=N\\) or \\(a-b=N\\) is \\(O_\\eps(X^\\eps)\\), uniformly for \\(1\\le N\\le 2X\\). This gives the upper bound in Erd\\H{o}s problem~943. The proof uses OpenAI's joint radical theorem on products of marked lines. A Lean formalization verifies the pointwise bound and the resulting estimate for triples with a large cube factor. For \\(a+b=c\\le X\\), write each entry as \\(x^2y^3\\) with \\(y\\) squarefree. We obtain asymptotics with error \\(O_\\eps(X^{3/7+\\eps})\\) both for primitive entries and for primitive roots \\(x\\). The first count has the conic constant of Browning and Van Valckenborgh. Without a coprimality condition the count is \\((C/2)\\sqrt X\\log X+D\\sqrt X+O_\\eps(X^{7/16+\\eps})\\). The logarithm of the common divisor, divided by \\(\\log X\\), has a uniform limit on \\([0,1]\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Theorem 1.3, the conic calculation, Lemmas 5.1 and 5.2 and identities (8) and (11) are unconditional. Appendix A proves the uniform diagonal-conic estimate by a divisor sum of lattices and reduction of the divided height. Theorem 1.2 requires the stated tail estimate. Theorem 5.4 deduces T(1/7,1/22) under V_4. Theorem 1.1 uses product Vojta. Corollary 5.5 gives a reduction under V_3. The restricted count is open. A separate Lean proof establishes the pointwise theorem and the large-cube tail using the pinned joint radical theorem. It also checks identity (11) and the finite gcd bounds. The proof also gives the exact Formal Conjectures statement for Erdős 943 with zero allowed.",
-    "limits": "The written manuscript retains the product and tail hypotheses. Reference [7] records a claimed proof only. Section 5.1 compares the published inversion on p. 209 of [3] and gives a separate proof of its Theorem 1.2. Section 7 uses finite counts and partial sums. Appendix B gives a rate for a fixed least product cutoff. The apparent second term omits an uncontrolled integral tail. There is no certified numerical evaluation of the full constants, independent specialist review, whole-paper formal verification or nonvanishing assertion for D."
+    "scope": "Theorem 1.1 uses OpenAI’s joint radical theorem [11] specialized to rational tuples. Corollary 3.1 gives T(1/7,1/14). Combining this with Theorem 1.3 gives Theorem 1.2 with savings 1/14 and 1/16. Theorem 5.4 gives alternate savings 1/22 and 1/24 from four factors. Corollary 5.5 isolates a remaining family for a proof with only three factors. Reference [7] gives geometric context.",
+    "limits": "Lean verifies the pointwise theorem, large-cube tail and selected reductions for triples. The full triple asymptotics rely on the written conic analysis. Section 5.1 compares the published inversion on p. 209 of [3]. The numerical comparisons use partial sums and leave an uncontrolled integral tail for D. There is no independent specialist review, certified value of the full constants or nonvanishing assertion for D."
   },
   "next_steps": [
     "Obtain independent specialist review, particularly of Section 4.2, equation (8), both choices of divisor and the three-dimensional reduction, the joint law and Appendices A and B.",
-    "Arrange a fully isolated PDF-only reading and author approval of the exact edition before submission."
-  ]
+    "Obtain author approval of the exact edition and supplement before submission or deposit."
+  ],
+  "lean_supplement": "erdos943-lean.zip"
 }

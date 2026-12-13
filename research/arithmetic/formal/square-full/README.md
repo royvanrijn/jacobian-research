@@ -1,6 +1,11 @@
 # Square-full sums and bounded differences in Lean
 
-[Formal Conjectures #943](SquareFull/Erdos943.lean) · [Positive summands](SquareFull/Statements.lean) · [Proof of the uniform estimate](SquareFull/Pointwise.lean) · [Axiom audit](Audit.lean) · [Manuscript](../../../../unpublished/square-full-sums-and-triples/README.md)
+[Formal Conjectures #943](SquareFull/Erdos943.lean) · [Positive summands](SquareFull/Statements.lean) · [Proof of the uniform estimate](SquareFull/Pointwise.lean) · [Axiom audit](Audit.lean)
+
+Lean supplement to *Square-full sums, differences and additive triples*
+by Roy van Rijn (ORCID 0009-0000-2808-0645). The local proofs were
+developed with OpenAI's ChatGPT and Codex. The upstream mathematical
+inputs and the source of the problem statement are credited below.
 
 For every real ε > 0 a constant C > 0 bounds the number of ordered positive
 square-full pairs with sum N by C N^ε for all positive integers N.
@@ -35,20 +40,31 @@ tends to zero and r(n) ≤ n^o(n) for n > 1, including when r(n) = 0.
 The same proof gives the file's separate 7/18 + ε variant.
 
 On each replay the script compares both signatures with the pinned file
-and generates Lean examples from the two upstream propositions using the
-local proofs as terms. This checks the statement in our environment.
+and compiles the two upstream propositions before importing any local
+proof. A second Lean module checks the local proofs against those types.
 It carries no claim of upstream acceptance or independent review.
 
 ## Replay
 
-Run the following from the repository root in Linux with Git, Python 3 and
-Elan installed. The first run downloads sources and the Mathlib cache.
+Use Linux or WSL with Git, Bash, GNU coreutils, Python 3 and Elan.
+From this directory (the extracted `erdos943-lean` directory in the ZIP)
+run the commands below. Allow network access for the pinned Lean compiler,
+Mathlib, its dependencies and their build caches. A first build needs
+several GB of storage. Set `LEAN_NUM_THREADS` lower if memory is limited.
 
 ```sh
-cd research/arithmetic/formal/square-full
-./replay.sh --kernel
+bash replay.sh --kernel
 LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull
 ```
+
+The ZIP supplies the imported OpenAI and Formal Conjectures modules as
+source under `vendor/`, each with the upstream LICENSE and Git revision.
+It also includes the Formal Conjectures problem file for signature checks.
+Running the script in the archive verifies the files against `SHA256SUMS`
+before the build. In a repository checkout the script obtains the same
+sources using Git. Success requires exit code zero. Look for
+`Checked both pinned Formal Conjectures signatures for problem 943`
+and `All selected declarations replayed` in the first command's output.
 
 The [script](replay.sh) checks the source revisions, Lean version and shared
 package revisions, runs Lake, and runs an audit that fails on any transitive
@@ -58,14 +74,14 @@ It collects the declarations used by the selected endpoints, checks the
 axiom names, and sends their transitive closure to Lean's kernel in an
 empty environment. The driver uses Lean's import API and is separate
 from the proof modules. The second command replays the local modules in
-Lean's kernel over their imports. For a substantially longer replay including imports in an empty
-environment, use `./replay.sh --fresh`. Lean's own checker is an internal
+Lean's kernel over their imports. For a longer replay of all imports
+in an empty environment, use `bash replay.sh --fresh`. Lean's own checker is an internal
 check. Independent verification and external review are separate.
 
 Lean 4.34.1 and Mathlib revision
 `d13f23b723b8a846827a245b89c10fc7d3f11612` match the
 [OpenAI source revision](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean).
-Lake builds the imported modules directly from this checkout under
+Lake builds the imported modules from the pinned sources under
 `.lake/openai`. The two mathematical inputs are the
 [joint radical theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean)
 with its [affine statement](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean)
@@ -104,7 +120,8 @@ The comparator challenges are unnecessary for this build.
    function up to (2X)² absorbs all slicing factors. Choosing m after
    ε gives the subpower estimate. The fixed-dimensional result
    `radical_realHeight` retains the product assumption as an argument,
-   discharged for every positive m by `SquareFull.product`.
+   discharged for every positive m by `SquareFull.product`. The resulting
+   theorem with no product premise is `SquareFull.radical_uniform`.
 
 ## Triple results and limits
 
@@ -120,7 +137,12 @@ retaining the entry gcd test for P and allowing repeated primes for Q.
 [Tail](SquareFull/Tail.lean) proves a uniform O_ε(X^((1−v)/2+ε)) bound
 at integer X ≥ 1 for triples admitting any cube witness y > X^v.
 Dropping squarefreeness of this witness enlarges the counted set.
-[Transfer](SquareFull/Transfer.lean) removes the cutoff at v = 1/7 for
+[Transfer](SquareFull/Transfer.lean) proves `realTail` for all real X ≥ 1
+and thresholds T > 0, even for an arbitrary subfamily. In particular
+`rootTail` proves the omitted primitive-root count at T = X^(1/7) is
+O_ε(X^(3/7+ε)) with no conic estimate assumed.
+
+The theorem `primitiveEstimates` removes the cutoff at v = 1/7 for
 both primitivity conditions given the two explicitly stated truncated
 estimates. The resulting error is O_ε(X^(3/7+ε)).
 [Harmonic summation](SquareFull/Harmonic.lean) deduces

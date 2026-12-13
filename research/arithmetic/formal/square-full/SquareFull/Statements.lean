@@ -80,3 +80,14 @@ theorem realHeight {ε : ℝ} (he : 0 < ε) :
   linarith [both true,both false]
 
 end SquareFull
+
+namespace SquareFull
+
+/-- Fixed-dimensional bound with the rational product input discharged. -/
+theorem radical_uniform {m : ℕ} (hm : 0 < m) {ε : ℝ} (he : 0 < ε) :
+    ∃ C : ℝ, 0 < C ∧ ∀ (X : ℝ) (N : ℕ), 2 ≤ X → 0 < N → (N:ℝ) ≤ 2*X →
+      (↑((pairs true N ⌊X⌋₊).card + (pairs false N ⌊X⌋₊).card) : ℝ) ≤
+        C*X^ε * (UniqueFactorizationMonoid.radical N : ℕ)^((2:ℝ)/m) :=
+  radical_realHeight hm (product m) he
+
+end SquareFull

@@ -129938,7 +129938,7 @@
           "scope": "For every real epsilon>0 a common C>0 bounds the sum of the ordered positive square-full pair counts a+b=N and a=N+b by C X^epsilon for real X>=2, 1<=N<=2X and a,b<=X. The explicit sum statement holds for all positive integers N with X=N. Erdos943.erdos_943 also gives the pinned Formal Conjectures statement with Nat.Powerful, sumRep and an exponent tending to zero. The product bound is derived for all dimensions. The fixed-m estimate retains the factor rad(N)^(2/m).",
           "canonical_source": "arithmetic/formal/square-full/README.md",
           "checker": "arithmetic/formal/square-full/replay.sh",
-          "artifact_hash": "sha256:8e1be5c1e7ba8299db728e7dca1f1eacb8a71cd54d05c39ef8a904bdad026050",
+          "artifact_hash": "sha256:239eb12b8dc988345a5181a1055f844ca4971abcbd3deeb005831abf3b362c23",
           "evidence": [
             "arithmetic/formal/square-full/Audit.lean",
             "arithmetic/formal/square-full/Replay.lean",
@@ -131217,7 +131217,7 @@
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
-        "The standalone paper Square-full sums, additive triples and the truncated Vojta conjecture proves unconditional truncated estimates for primitive entries and primitive roots at max y_i <= X^v for 0<v<1/6, with saving min(v/2,1/2-3v) up to epsilon, maximized at 1/14 for v=1/7. The conic error uses reduction on lattices of parameters after division by the modulus. The fixed-conic calculation gives the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the inversion on p. 209 of the published article. The truncated estimates give Q >= (C-o(1))sqrt(X) and A >= (C/2)sqrt(X) log X - O(sqrt(X)). A power saving in the large-cube tail for Q suffices for full asymptotics and the log gcd law. A uniform exponent below 1/12 suffices for that tail. Under product Vojta in dimension m>=2 the pointwise bound is O_{m,epsilon}(X^epsilon rad(N)^(2/m)), giving Erdős #943 if all dimensions hold. In dimension four, choosing either the median entry radical or the product of the other two cube factors gives T(1/7,1/22). The resulting savings are 1/22 for P,Q and 1/24 for A. In dimension three a power saving for the restricted family of Corollary 5.5 remains open. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). A separate application in dimension seven gives a coefficient-uniform generalized Fermat bound with coprime terms. Reference [7] records a claimed proof only.",
+        "The standalone paper Square-full sums, differences and additive triples uses OpenAI’s joint radical theorem to prove the upper bound in Erdős 943 and uniform bounded differences. Lean checks the pointwise theorem, both Formal Conjectures signatures, and the large-cube estimate for real cutoffs. The written conic analysis and this tail estimate give error exponents 3/7 for primitive entries and primitive roots and 7/16 for the unrestricted two-term count, up to epsilon. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). The conic computation also recovers the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the published inversion. With only four factors the savings are 1/22 and 1/24. A proof using only three factors remains open. The density normalization, uniform conic estimate, second term and joint limiting law remain written proofs.",
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only."
@@ -257510,7 +257510,7 @@
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "Theorem 1.1 at X=N, plus sign"
           }
         ]
@@ -257518,7 +257518,7 @@
       {
         "id": "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT",
         "title": "Height and boundary terms on a product of marked lines",
-        "scope": "The Segre height on the positive rational grid is the sum of the logarithmic denominators. The reduced boundary counts each prime of the product once. These calculations specify the two sides of (1) without asserting the conjectural inequality.",
+        "scope": "The Segre height on the positive rational grid is the sum of the logarithmic denominators. The reduced boundary counts each prime of the product once. These calculations specify the two sides of (1) independently of the proof of that inequality.",
         "kind": "source",
         "status": "proved",
         "topic": "arithmetic",
@@ -257527,7 +257527,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "Section 2, product hypothesis and calculation following (1)"
           }
         ],
@@ -257538,7 +257538,7 @@
       {
         "id": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
         "title": "Uniform common radical divisor bound for primitive additive triples",
-        "scope": "Under V_m and for fixed 0<delta<1, uniformly for squarefree D>=1 there are O_{m,delta}(1) positive primitive u+v=w over all heights with D|L=rad(uvw) and D^(1/m)L/D<=w^(1-delta). In particular L/D<=w^(1-alpha) suffices for 3/m<alpha<1 when D|L. For applications with w<=X, the condition D|L and D(L/(Dw))^m<=X^(-eta) suffices for O_{m,eta}(1) uniformly in D,X for eta>0.",
+        "scope": "Under V_m and for fixed 0<delta<1, uniformly for squarefree D>=1 there are O_{m,delta}(1) positive primitive u+v=w over all heights with D|L=rad(uvw) and D^(1/m)L/D<=w^(1-delta). In particular L/D<=w^(1-alpha) suffices for 3/m<alpha<1 when D|L. For applications with w<=X, the condition D|L and D(L/(Dw))^m<=X^(-eta) suffices for O_{m,eta}(1) uniformly in D,X for eta>0. The proof also works when L divides Bc and B^(1/m)c<=w^(1-delta) with B fixed, by bounding the joint radical by B times the product of the c values.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257547,7 +257547,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "lem:grid"
           }
         ],
@@ -257567,7 +257567,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+            "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
             "locator": "Generalized Fermat equations and Mordell curves"
           }
         ],
@@ -257587,7 +257587,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+            "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
             "locator": "Generalized Fermat equations and Mordell curves"
           }
         ],
@@ -257607,7 +257607,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+            "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
             "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
           }
         ],
@@ -257627,12 +257627,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "lem:least"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Least representatives and their multipliers"
           }
         ],
@@ -257652,12 +257652,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "lem:leasttail"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "The tail in dimension four"
           }
         ],
@@ -257677,12 +257677,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:four"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "The tail in dimension four"
           }
         ],
@@ -257705,12 +257705,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "cor:three"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "A remaining family in dimension three"
           }
         ]
@@ -257718,7 +257718,7 @@
       {
         "id": "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT",
         "title": "Power saving for the exceptional least representatives in dimension three",
-        "scope": "For 0<eta<1/200 let E_eta(X) count least representatives of height H<=X with X^(1/2-eta)<W<X^(1/2+eta), y_-<=X^(7eta), X^(1/4-3eta)<=y_0<=y_+<=X^(1/4+4eta), no divisor of L in [X^(3/8+eta),X^(1/2-eta)] and W equal to a factor below X^(2eta) times at most four primes above X^(1/8-3eta). Prove E_eta(X) << X^(1/2-lambda) for some fixed 0<eta<1/200 and lambda>0, at least under V_3.",
+        "scope": "For 0<eta<1/200 let E_eta(X) count least representatives of height H<=X with X^(1/2-eta)<W<X^(1/2+eta), y_-<=X^(7eta), X^(1/4-3eta)<=y_0<=y_+<=X^(1/4+4eta), no divisor of L in [X^(3/8+eta),X^(1/2-eta)] and W equal to a factor below X^(2eta) times at most four primes above X^(1/8-3eta). Prove E_eta(X) << X^(1/2-lambda) for some fixed 0<eta<1/200 and lambda>0, using at most V_3. The unrestricted pointwise route gives exponent 3/8+3eta/2+epsilon using all dimensions.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -257729,7 +257729,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "A remaining family in dimension three, Open counting problem"
           }
         ],
@@ -257738,7 +257738,7 @@
       {
         "id": "ARITH-SQUAREFULL-THREE-DIMENSIONAL-ASYMPTOTICS",
         "title": "Power savings for the full square-full triple counts from three factors",
-        "scope": "Deduce under V_3 alone a power saving for the full P,Q and two-term A asymptotics. On the proposed route the savings are sigma=min(eta,lambda) and sigma/(1+2sigma), respectively, up to epsilon. The estimate for E_eta remains open.",
+        "scope": "Deduce under V_3 alone a power saving for the full P,Q and two-term A asymptotics. On the proposed route the savings are sigma=min(eta,lambda) and sigma/(1+2sigma), respectively, up to epsilon. A proof for E_eta using at most V_3 remains open.",
         "kind": "goal",
         "status": "open",
         "topic": "arithmetic",
@@ -257750,7 +257750,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "A remaining family in dimension three, consequence of a power saving"
           }
         ]
@@ -257767,12 +257767,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:triples, Section 6.3"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Common squares and the gcd distribution"
           }
         ],
@@ -257792,12 +257792,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "cor:tail and its proof"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Summing the conics, balanced pointwise criteria"
           }
         ],
@@ -257808,7 +257808,7 @@
       {
         "id": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
         "title": "Square-full sums and bounded differences from truncated Vojta",
-        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. The manuscript assumes V_m of (1) in every dimension. The Lean route proves this product input at the required rational points. A single V_m with m>=2 gives O_{m,epsilon}(X^epsilon rad(N)^(2/m)).",
+        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. Equation (1) follows from the joint radical theorem on rational tuples. The Lean proof checks this specialization. A single V_m with m>=2 gives O_{m,epsilon}(X^epsilon rad(N)^(2/m)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257817,12 +257817,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+            "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
             "locator": "The shared radical divisor estimate and Proof of the pointwise bound"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:pairs"
           }
         ],
@@ -399027,12 +399027,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Uniform conic estimate and Verification of the projective error"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "lem:uniform and Appendix A"
           }
         ],
@@ -399052,12 +399052,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "Sections 4.1–4.3 and 5.1, equation (8) and the inversion for J"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Primitive entries and primitive roots"
           }
         ],
@@ -399077,12 +399077,12 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Numerical comparisons, including Finite heights and the apparent second term"
           }
         ],
@@ -399102,7 +399102,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
           }
         ],
@@ -399122,7 +399122,7 @@
         "sources": [
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:triples, Sections 5.2–5.3 and 6"
           }
         ],
@@ -399142,12 +399142,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, Summing the conics and The tail in dimension four"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:triples, P and Sections 4–5"
           }
         ],
@@ -399167,12 +399167,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:triples, Q and Sections 4–5"
           }
         ],
@@ -399192,12 +399192,12 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
             "locator": "Common squares and the gcd distribution"
           },
           {
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
-            "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
             "locator": "thm:triples, A and Section 6"
           }
         ],
@@ -399217,7 +399217,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
             "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
           }
         ],
@@ -399237,7 +399237,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
             "locator": "Least representatives"
           }
         ],
@@ -399257,7 +399257,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
             "locator": "Uniformity in the multiplicity threshold"
           }
         ],
@@ -399277,7 +399277,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-            "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+            "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
             "locator": "Sampling ratios and sampling triples"
           }
         ],
@@ -403489,12 +403489,12 @@
         "sources": [
           {
             "path": "arithmetic/formal/square-full/README.md",
-            "sha256": "d99d162aaf2d10dc97e2467fce1d9aeeed2760590643b647fe01235feae13d5d",
+            "sha256": "c9d055fd1865bc57e07381b54531de2bdfde6dc1ce7d0add57499b80fc075cc8",
             "locator": "Replay, exact input declarations and links"
           },
           {
             "path": "arithmetic/formal/square-full/replay.sh",
-            "sha256": "8e1be5c1e7ba8299db728e7dca1f1eacb8a71cd54d05c39ef8a904bdad026050",
+            "sha256": "239eb12b8dc988345a5181a1055f844ca4971abcbd3deeb005831abf3b362c23",
             "locator": "Pinned checkout and manifest comparison"
           },
           {
@@ -403521,7 +403521,7 @@
       {
         "id": "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
         "title": "Formal large-cube tail and common-square identities",
-        "scope": "At integer X>=1 and every real v, the unrestricted count with any cube witness y>X^v is O_epsilon(X^((1-v)/2+epsilon)) uniformly in v. Exact sums over fixed conics, canonical scaling, the sum over common squares on every vector set, the finite gcd sandwich, and transfer from truncated to full primitive estimates at v=1/7, together with the resulting leading term for A with O(sqrt X) error are checked. The two truncated estimates are premises of the transfer theorem, not asserted here.",
+        "scope": "For real X>=1 and any real T>0, the count in any family of positive square-full additive triples of height at most X with some cube witness y>T is O_epsilon(X^(1/2+epsilon)/sqrt(T)). In particular rootTail gives T(1/7,1/14) for primitive roots. Exact sums over fixed conics, canonical scaling, common-square sums, the finite gcd sandwich and transfer from truncated estimates at v=1/7 are checked. The formal primitive estimates and leading unrestricted term still require the appropriate truncated estimates as inputs.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -403540,7 +403540,7 @@
           },
           {
             "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
-            "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e",
+            "sha256": "0e11d5e187a2b01a3c9ee3a51deb1567a030ff49c246f7a3f5e021712ba411f4",
             "locator": "tailBound"
           },
           {
@@ -403555,8 +403555,8 @@
           },
           {
             "path": "arithmetic/formal/square-full/SquareFull/Transfer.lean",
-            "sha256": "6388c49aa6b2d8f328c7a6f25f2ac6eec32e19e983de727285ec36a2528aff47",
-            "locator": "primitiveEstimates with explicit hypotheses"
+            "sha256": "1b8559aeacd03fcb2aff776381a11c3269745475cf83b0fb65abca6fc17b2813",
+            "locator": "realTail, rootTail and primitiveEstimates"
           }
         ],
         "independent_replay": false,
@@ -403817,6 +403817,31 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-TRIPLES-FULL-RATES",
+        "title": "Full square-full triple estimates with savings 1/14 and 1/16",
+        "scope": "For every epsilon>0 the sums of absolute fixed-vector errors in the ordered primitive-entry and primitive-root counts P and Q are O_epsilon(X^(3/7+epsilon)), with main terms c_BVV sqrt(X) and C sqrt(X). The unrestricted count is (C/2)sqrt(X) log X + D sqrt(X) + O_epsilon(X^(7/16+epsilon)). The real-height large-cube estimate supplies T(1/7,1/14). The conic analysis and the two-term transfer are written proofs. Whether D vanishes remains open.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "sources": [
+          {
+            "path": "../unpublished/square-full-sums-and-triples/main.tex",
+            "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+            "locator": "thm:triples, cor:tail, Sections 5 and 6"
+          },
+          {
+            "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
+            "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
+            "locator": "Theorem on square-full triples and Common squares and the gcd distribution"
+          }
+        ]
       }
     ],
     "implications": [
@@ -634862,7 +634887,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "lem:grid"
         },
         "dependency_coverage": "complete",
@@ -634879,7 +634904,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "locator": "Generalized Fermat equations and Mordell curves"
         },
         "dependency_coverage": "complete"
@@ -634893,7 +634918,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "locator": "Generalized Fermat equations and Mordell curves"
         },
         "dependency_coverage": "complete"
@@ -634907,7 +634932,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
         },
         "dependency_coverage": "complete"
@@ -634924,7 +634949,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "lem:leasttail"
         }
       },
@@ -634939,7 +634964,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:four"
         }
       },
@@ -634955,7 +634980,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "cor:three"
         }
       },
@@ -634971,7 +634996,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "A remaining family in dimension three, Open counting problem"
         }
       },
@@ -634988,7 +635013,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:triples, Section 6.3"
         }
       },
@@ -635003,7 +635028,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -635016,7 +635041,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "cor:tail and its proof, with the balanced exponents in Summing the conics of SQUAREFULL_TRIPLE_ASYMPTOTICS.md"
         },
         "dependency_coverage": "complete"
@@ -635030,7 +635055,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "locator": "Proof of the pointwise bound"
         },
         "dependency_coverage": "complete"
@@ -635044,7 +635069,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "locator": "Pointwise bound with the plus sign and X=N"
         },
         "dependency_coverage": "complete"
@@ -635059,7 +635084,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "Sections 4.1–4.3 and 5.1, equation (8) and the inversion for J"
         },
         "dependency_coverage": "partial"
@@ -635075,7 +635100,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "Sections 4.1–4.3, Lemma 5.2, Section 7 and Appendices A.3 and B"
         },
         "dependency_coverage": "partial"
@@ -635092,7 +635117,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:truncated, Sections 4, 5.1–5.2 and 6.1"
         },
         "dependency_coverage": "partial"
@@ -635106,7 +635131,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:triples, Sections 5.2–5.3 and 6"
         },
         "dependency_coverage": "partial"
@@ -635122,7 +635147,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -635137,7 +635162,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -635150,7 +635175,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -635169,7 +635194,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -635182,7 +635207,7 @@
         "status": "proved",
         "proof": {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "locator": "thm:triples, Section 5.3"
         },
         "dependency_coverage": "partial",
@@ -635200,7 +635225,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "locator": "Common squares and the gcd distribution"
         }
       },
@@ -635216,7 +635241,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
           "locator": "Least representatives, Separating the gcd on a fixed conic, and Multipliers and the constant C"
         }
       },
@@ -635233,7 +635258,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
           "locator": "Least representatives"
         }
       },
@@ -635248,7 +635273,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
           "locator": "Uniformity in the multiplicity threshold"
         }
       },
@@ -635263,7 +635288,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
           "locator": "Sampling ratios and sampling triples"
         }
       },
@@ -637203,7 +637228,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/formal/square-full/SquareFull/Statements.lean",
-          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7",
+          "sha256": "29d320fae1d9660b2f3af036f394caf87c7fa60bf93afa551c554620b407c6b3",
           "locator": "realHeight and radical_realHeight, applying the product theorem proved in Product.lean"
         },
         "dependency_coverage": "partial"
@@ -637217,7 +637242,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/formal/square-full/SquareFull/Statements.lean",
-          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7",
+          "sha256": "29d320fae1d9660b2f3af036f394caf87c7fa60bf93afa551c554620b407c6b3",
           "locator": "erdos943_explicit for positive pairs. The zero-inclusive version follows separately in Erdos943.lean"
         },
         "dependency_coverage": "partial"
@@ -637230,9 +637255,9 @@
         "conclusion": "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
         "status": "proved",
         "proof": {
-          "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
-          "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e",
-          "locator": "tailBound using pointwise. Common.lean and Distribution.lean are independent of the height input"
+          "path": "arithmetic/formal/square-full/SquareFull/Transfer.lean",
+          "sha256": "1b8559aeacd03fcb2aff776381a11c3269745475cf83b0fb65abca6fc17b2813",
+          "locator": "realTail and rootTail from tailBoundAt. Common.lean and Distribution.lean are independent of the height input"
         },
         "dependency_coverage": "partial"
       },
@@ -637329,6 +637354,36 @@
           "sha256": "28fec505af40fd45c0a43586f53ac430e137104780bb60dd362fbca01bb2cf30",
           "locator": "Theorem (Uniform final-digit majority and progression intersection at eighteen)."
         }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TRIPLES-FULL-RATES",
+        "premises": [
+          "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
+          "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TRIPLES-FULL-RATES",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "locator": "thm:triples, cor:tail, Sections 5 and 6"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "JOINT-RADICAL-ROUTE-ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+        "premises": [
+          "EXT-ARITH-LEAN-JOINT-RADICAL",
+          "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+        "status": "proved",
+        "proof": {
+          "path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
+          "locator": "Section 2, equation (1) and lem:grid"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -734301,6 +734356,17 @@
                 "FORMAL-ARITH-SQUAREFULL-POINTWISE"
               ],
               "application_locator": "Theorems LinearForms.jointRadicalBound and Ostmann.Arithmetic.divisors_card_pow_le_rpow, specialized by Rational.lean, Product.lean and Pointwise.lean."
+            },
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem OAILean",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEAN-JOINT-RADICAL",
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+                "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+              ],
+              "application_locator": "Section 2 specializes jointRadicalBound to positive rational tuples. The Lean proof also uses divisor growth."
             }
           ]
         },
@@ -734327,6 +734393,65 @@
                 "FORMAL-ARITH-SQUAREFULL-POINTWISE"
               ],
               "application_locator": "The two propositions are specifications. Erdos943.lean imports Nat.Powerful, AdditiveCombinatorics.sumRep and sumRep_def, then proves both propositions without importing the problem module."
+            },
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem FormalConjectures",
+              "role": "mathematical_input",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "application_locator": "Sections 1 and Formal verification. Both problem signatures and the zero-inclusive convention are checked."
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HAYTOUMI-943",
+          "title": "Sums of two powerful numbers",
+          "title_status": "descriptive",
+          "citation": "Adam Haytoumi, Sums of two powerful numbers, PALOMAR-2026-12-11-000064, Challenge.lean at 29f6743914fb2b75231495231e402984d274adab (2026).",
+          "urls": [
+            "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000064",
+            "https://github.com/ahaytoumi97/erdos-943-seven-eighteenths/blob/29f6743914fb2b75231495231e402984d274adab/Challenge.lean"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem Haytoumi",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+              ],
+              "application_locator": "Section 1 compares the earlier exponent 7/18 plus epsilon. Statement checked without independent replay."
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MATHLIB-SQUAREFULL",
+          "title": "Mathlib 4 for the square-full formalization",
+          "title_status": "descriptive",
+          "citation": "The Mathlib Community, Mathlib 4, revision d13f23b723b8a846827a245b89c10fc7d3f11612.",
+          "urls": [
+            "https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "../unpublished/square-full-sums-and-triples/main.tex",
+              "locator": "bibitem Mathlib",
+              "role": "mathematical_input",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "application_locator": "Formal verification and acknowledgements. Pinned Lean library used throughout the formalization."
             }
           ]
         }
@@ -749479,7 +749604,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "04bbb6ce3be8f7fe650a7da2a21de3a2dc5e7ed752c9790b46494083a4bed523",
+          "sha256": "ee16f8e18824a5c2c5d938e1b387d9f1d3840d952d5c84eddad0af400d85f6f1",
           "unmapped_statements": []
         },
         {
@@ -752696,7 +752821,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "9047545cef7bc08a8c857ba7a96ef6576edb3c1835f523afc24dae2ca8637240",
+          "sha256": "f8019642a684ba68f0510a70016bd34565c4191a4acd8457dd90c1b2cc2cc0b3",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -752706,7 +752831,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "sha256": "31f3a4ba6b9623ba2871d7de3ecdbb53878b2a96ab00913f905cfb15eeaf41a1",
+          "sha256": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -752723,12 +752848,14 @@
             "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
             "ARITH-SQUAREFULL-CONIC-INVERSION",
             "ARITH-SQUAREFULL-LEAST-TYPE-COEFFICIENTS",
-            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
+            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
+            "ARITH-SQUAREFULL-TRIPLES-FULL-RATES"
           ],
           "dependencies": [
             "SRC-ARITH-SQUAREFULL-PRODUCT-HEIGHT",
             "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
-            "EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT"
+            "EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT",
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
@@ -752748,22 +752875,23 @@
             {
               "locator": "thm:triples",
               "kind": "theorem",
-              "line": 114,
+              "line": 118,
               "title": "thm:triples",
               "nodes": [
                 "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
                 "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
                 "ARITH-SQUAREFULL-TRIPLES-ROOT-PRIMITIVE-ASYMPTOTIC",
                 "ARITH-SQUAREFULL-TRIPLES-ARBITRARY-GCD-ASYMPTOTIC",
-                "ARITH-SQUAREFULL-JOINT-GCD-LAW"
+                "ARITH-SQUAREFULL-JOINT-GCD-LAW",
+                "ARITH-SQUAREFULL-TRIPLES-FULL-RATES"
               ],
               "mapping_kind": "combined-statement"
             },
             {
               "locator": "thm:truncated",
               "kind": "theorem",
-              "line": 156,
-              "title": "Unconditional",
+              "line": 158,
+              "title": "Truncated counts",
               "nodes": [
                 "ARITH-SQUAREFULL-TRUNCATED-TRIPLES"
               ],
@@ -752772,7 +752900,7 @@
             {
               "locator": "lem:grid",
               "kind": "lemma",
-              "line": 265,
+              "line": 281,
               "title": "lem:grid",
               "nodes": [
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
@@ -752782,7 +752910,7 @@
             {
               "locator": "cor:tail",
               "kind": "corollary",
-              "line": 403,
+              "line": 412,
               "title": "cor:tail",
               "nodes": [
                 "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
@@ -752792,7 +752920,7 @@
             {
               "locator": "lem:uniform",
               "kind": "lemma",
-              "line": 633,
+              "line": 645,
               "title": "Unconditional",
               "nodes": [
                 "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR"
@@ -752802,7 +752930,7 @@
             {
               "locator": "lem:least",
               "kind": "lemma",
-              "line": 791,
+              "line": 805,
               "title": "Unconditional",
               "nodes": [
                 "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE"
@@ -752812,7 +752940,7 @@
             {
               "locator": "lem:leasttail",
               "kind": "lemma",
-              "line": 856,
+              "line": 870,
               "title": "lem:leasttail",
               "nodes": [
                 "ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL"
@@ -752822,7 +752950,7 @@
             {
               "locator": "thm:four",
               "kind": "theorem",
-              "line": 907,
+              "line": 921,
               "title": "thm:four",
               "nodes": [
                 "ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL"
@@ -752831,21 +752959,21 @@
             },
             {
               "locator": "cor:three",
+              "kind": "corollary",
+              "line": 954,
+              "title": "cor:three",
               "nodes": [
                 "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
               ],
-              "mapping_kind": "exact-statement",
-              "kind": "corollary",
-              "line": 940,
-              "title": "cor:three"
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "manuscript",
-          "explanation": "Unconditional conic and least-representative arguments, representation bounds and four-dimensional tail under product Vojta, general tail transfer, two-term count and joint gcd law. Includes the comparison with the journal inversion and finite numerical checks. Corollary 5.5 reduces the three-factor case to a restricted count."
+          "explanation": "Square-full sums and bounded differences from the joint radical theorem, full triple estimates from the large-cube bound and conic estimates, alternative four-factor argument and numerical comparisons."
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/metadata.json",
-          "sha256": "9c2414071c973877f7fd5af78e18f664465245647b089c50b9df62a62eafbbcf",
+          "sha256": "4712ded030da83e23424142969b14c5408d4ad5bcab8091df5f2af434c25bbd4",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -752855,7 +752983,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/paper.pdf",
-          "sha256": "d4bffc2799119e8c4c0406951a71c3cb6a514ab372fea6fa9e121de4a5f9abb8",
+          "sha256": "b9ab95b80a26e6445e8374c03cfb0599b038a1ed82f7acb1ede8b9aa2f17e874",
           "claims": [
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -752870,19 +752998,22 @@
             "ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL",
             "ARITH-SQUAREFULL-JOINT-GCD-LAW",
             "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
-            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
+            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
+            "ARITH-SQUAREFULL-TRIPLES-FULL-RATES"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
           "gaps": [
             "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT"
           ],
           "statements": [],
           "role": "evidence",
-          "explanation": "Compiled article with product and tail hypotheses and a separate unconditional theorem."
+          "explanation": "Square-full sums and bounded differences from the joint radical theorem, full triple estimates from the large-cube bound and conic estimates, alternative four-factor argument and numerical comparisons."
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "62ecff681adc489b82d010d49f3690c10512ffcef272f63cc1e07e834073ada3",
+          "sha256": "a67117b177ae2fbed5fdac08b1f8dc31b9b91fec16f026b9523df5e9cd6eeae4",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -771239,7 +771370,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
+          "sha256": "740f570f5141bf0e7c959568c3f232864ec89f4621fa96e5d23b9bf4adb6cf3d",
           "claims": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
@@ -778887,7 +779018,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_RATIO_MULTIPLICITIES.md",
-          "sha256": "a85d40918691672fdae399324c7b0fc0310ceb8bab02431dc2bc5d891da0da11",
+          "sha256": "01cb93517d41f0e86c1d9dd281b86e638847980806a836efc8130fbcedae2588",
           "claims": [
             "ARITH-SQUAREFULL-RATIOS-LOCAL-STRATA",
             "ARITH-SQUAREFULL-RATIOS-DISTINCT",
@@ -779006,7 +779137,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
+          "sha256": "9f1e6db0abc765c82b317903b5a2d42c4f382c4259a58a08853248070dbdff5e",
           "claims": [
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
@@ -779021,7 +779152,8 @@
             "ARITH-SQUAREFULL-CONIC-INVERSION",
             "ARITH-SQUAREFULL-LEAST-TYPE-COEFFICIENTS",
             "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
-            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-ASYMPTOTICS"
+            "ARITH-SQUAREFULL-THREE-DIMENSIONAL-ASYMPTOTICS",
+            "ARITH-SQUAREFULL-TRIPLES-FULL-RATES"
           ],
           "dependencies": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -1027598,7 +1027730,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "84a1ca60a6a60a8cbc4f6ce1d3b668c1a7d20d47f63afc82612612b479a854fc"
+          "sha256": "ce82a3edc278accb765134ccaa05c733676fb1eaffd58d67e40f35f40415d816"
         },
         {
           "path": "arithmetic/formal/square-full/README.md",
@@ -1027611,7 +1027743,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "d99d162aaf2d10dc97e2467fce1d9aeeed2760590643b647fe01235feae13d5d"
+          "sha256": "c9d055fd1865bc57e07381b54531de2bdfde6dc1ce7d0add57499b80fc075cc8"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull.lean",
@@ -1028882,11 +1029014,21 @@
                 "FORMAL-ARITH-SQUAREFULL-POINTWISE"
               ],
               "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "radical_uniform",
+              "kind": "theorem",
+              "line": 85,
+              "title": "radical_uniform",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
             }
           ],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7"
+          "sha256": "29d320fae1d9660b2f3af036f394caf87c7fa60bf93afa551c554620b407c6b3"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
@@ -1028977,9 +1029119,19 @@
               "mapping_kind": "formal-support"
             },
             {
-              "locator": "tailBound",
+              "locator": "tailBoundAt",
               "kind": "theorem",
               "line": 106,
+              "title": "tailBoundAt",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "tailBound",
+              "kind": "theorem",
+              "line": 137,
               "title": "tailBound",
               "nodes": [
                 "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
@@ -1028989,7 +1029141,7 @@
           ],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e"
+          "sha256": "0e11d5e187a2b01a3c9ee3a51deb1567a030ff49c246f7a3f5e021712ba411f4"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull/Transfer.lean",
@@ -1029058,11 +1029210,41 @@
                 "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
               ],
               "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "above",
+              "kind": "def",
+              "line": 74,
+              "title": "above",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "realTail",
+              "kind": "theorem",
+              "line": 77,
+              "title": "realTail",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "rootTail",
+              "kind": "theorem",
+              "line": 94,
+              "title": "rootTail",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
             }
           ],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "6388c49aa6b2d8f328c7a6f25f2ac6eec32e19e983de727285ec36a2528aff47"
+          "sha256": "1b8559aeacd03fcb2aff776381a11c3269745475cf83b0fb65abca6fc17b2813"
         },
         {
           "path": "arithmetic/formal/square-full/lake-manifest.json",
@@ -1029282,7 +1029464,7 @@
           ],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "bf999a2aaee6dab77804771555b6469af0dab71e09fbbb312323ce85329dc83e"
+          "sha256": "23c4ddf73f65f615dbfa99fe3662c6054133981165d5ee106a1349eafdcf7108"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull/Harmonic.lean",
@@ -1029587,6 +1029769,36 @@
             }
           ],
           "explanation": "Final-digit support and arithmetic progressions at every matched row at eighteen, with a bound on jointly usable binary changes."
+        },
+        {
+          "path": "arithmetic/formal/square-full/bundle.py",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Reproducible source archive builder. Checks the revisions of all packaged dependency sources.",
+          "sha256": "d6b0487671a5aa94a9100330274f5823661ef0ecbb325129dd9aed96206087a0"
+        },
+        {
+          "path": "../unpublished/square-full-sums-and-triples/erdos943-lean.zip",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Source supplement with locally proved statements, imported Lean sources, licenses, checksums and replay scripts. Toolchain and Mathlib are fetched separately.",
+          "sha256": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b"
         }
       ]
     },
@@ -1041530,13 +1041742,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of thm:pairs; reference lem:grid at line 350",
+          "locator": "proof of thm:pairs; reference lem:grid at line 362",
           "conclusion": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:311",
+          "proof_locator": "proof of thm:pairs beginning at ../unpublished/square-full-sums-and-triples/main.tex:334",
           "routes": [
             "DERIVE-ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
           ]
@@ -1041544,13 +1041756,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of cor:tail; reference thm:pairs at line 428",
+          "locator": "proof of cor:tail; reference thm:pairs at line 436",
           "conclusion": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "thm:pairs",
-          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:416",
+          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:427",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
           ]
@@ -1041558,13 +1041770,27 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of thm:four; reference lem:leasttail at line 924",
+          "locator": "proof of cor:tail; reference thm:pairs at line 440",
+          "conclusion": "ARITH-SQUAREFULL-CUBE-FACTOR-TAIL",
+          "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "dependency": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+          "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "reference": "thm:pairs",
+          "proof_locator": "proof of cor:tail beginning at ../unpublished/square-full-sums-and-triples/main.tex:427",
+          "routes": [
+            "DERIVE-ARITH-SQUAREFULL-CUBE-FACTOR-TAIL"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
+          "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
+          "locator": "proof of thm:four; reference lem:leasttail at line 938",
           "conclusion": "ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:leasttail",
-          "proof_locator": "proof of thm:four beginning at ../unpublished/square-full-sums-and-triples/main.tex:913",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/square-full-sums-and-triples/main.tex:927",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL"
           ]
@@ -1041572,13 +1041798,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of thm:four; reference lem:least at line 914",
+          "locator": "proof of thm:four; reference lem:least at line 928",
           "conclusion": "ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:least",
-          "proof_locator": "proof of thm:four beginning at ../unpublished/square-full-sums-and-triples/main.tex:913",
+          "proof_locator": "proof of thm:four beginning at ../unpublished/square-full-sums-and-triples/main.tex:927",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-FOUR-DIMENSIONAL-TAIL"
           ]
@@ -1041586,13 +1041812,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of lem:leasttail; reference lem:grid at line 887",
+          "locator": "proof of lem:leasttail; reference lem:grid at line 901",
           "conclusion": "ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of lem:leasttail beginning at ../unpublished/square-full-sums-and-triples/main.tex:864",
+          "proof_locator": "proof of lem:leasttail beginning at ../unpublished/square-full-sums-and-triples/main.tex:878",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL"
           ]
@@ -1041600,13 +1041826,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of lem:leasttail; reference lem:least at line 866",
+          "locator": "proof of lem:leasttail; reference lem:least at line 880",
           "conclusion": "ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:least",
-          "proof_locator": "proof of lem:leasttail beginning at ../unpublished/square-full-sums-and-triples/main.tex:864",
+          "proof_locator": "proof of lem:leasttail beginning at ../unpublished/square-full-sums-and-triples/main.tex:878",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-LEAST-PRODUCT-TAIL"
           ]
@@ -1041614,13 +1041840,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of cor:three; reference lem:grid at line 975",
+          "locator": "proof of cor:three; reference lem:grid at line 989",
           "conclusion": "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of cor:three beginning at ../unpublished/square-full-sums-and-triples/main.tex:957",
+          "proof_locator": "proof of cor:three beginning at ../unpublished/square-full-sums-and-triples/main.tex:971",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
           ]
@@ -1041628,13 +1041854,13 @@
         {
           "entrypoint": "../unpublished/square-full-sums-and-triples/main.tex",
           "source_path": "../unpublished/square-full-sums-and-triples/main.tex",
-          "locator": "proof of cor:three; reference lem:least at line 987",
+          "locator": "proof of cor:three; reference lem:least at line 1001",
           "conclusion": "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
           "conclusion_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "dependency": "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
           "dependency_path": "../unpublished/square-full-sums-and-triples/main.tex",
           "reference": "lem:least",
-          "proof_locator": "proof of cor:three beginning at ../unpublished/square-full-sums-and-triples/main.tex:957",
+          "proof_locator": "proof of cor:three beginning at ../unpublished/square-full-sums-and-triples/main.tex:971",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
           ]

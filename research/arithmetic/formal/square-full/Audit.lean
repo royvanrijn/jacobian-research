@@ -11,6 +11,11 @@ run_cmd do
                ``SquareFull.full_iff_powerful, ``SquareFull.sumRep_exact,
                ``SquareFull.product, ``SquareFull.shared, ``SquareFull.radical_bound,
                ``SquareFull.pointwise, ``SquareFull.erdos943_explicit, ``SquareFull.realHeight, ``SquareFull.radical_realHeight,
+               ``OAI.Ostmann.Arithmetic.divisors_card_pow_le_rpow,
+               ``SquareFull.radical_uniform,
+               ``SquareFull.tailBoundAt,
+               ``SquareFull.realTail,
+               ``SquareFull.rootTail,
                ``SquareFull.tailBound, ``SquareFull.Coordinates.unique, ``SquareFull.Full.coordinates,
                ``SquareFull.commonSquares, ``SquareFull.unrestricted, ``SquareFull.content_bounds,
                ``SquareFull.sandwich, ``SquareFull.rootSum, ``SquareFull.primitiveSum,
@@ -26,6 +31,9 @@ run_cmd do
 #check SquareFull.sumRep_exact
 #check SquareFull.erdos943_explicit
 #check SquareFull.realHeight
+#check SquareFull.radical_uniform
+#check SquareFull.realTail
+#check SquareFull.rootTail
 #check SquareFull.tailBound
 #check SquareFull.primitiveEstimates
 #check SquareFull.leadingA

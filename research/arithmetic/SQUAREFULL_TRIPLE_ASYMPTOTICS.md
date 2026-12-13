@@ -1,6 +1,6 @@
 # A second term for square-full triples
 
-The [Lean project](formal/square-full/README.md) proves the large-cube bound at integer heights using the pointwise theorem. It checks the fixed-conic decompositions, common-square sum and finite gcd inequalities. The analytic estimates and limiting statements below remain written arguments.
+The [Lean project](formal/square-full/README.md) proves the real-height large-cube bound for any positive cutoff using the pointwise theorem. It checks the fixed-conic decompositions, common-square sum and finite gcd inequalities. The formal transfers for primitive counts and the leading unrestricted term take the truncated estimates as inputs. The analytic estimates and limiting statements below use written proofs.
 
 Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. Write \(a_i=x_i^2y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree. Let \(A(X)\) count all such triples, \(P(X)\) those with \(\gcd(\mathbf a)=1\), and \(Q(X)\) those with \(\gcd(\mathbf x)=1\).
 
@@ -13,13 +13,13 @@ The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#
 \]
 In particular \(Q(X)\ge(C-o(1))\sqrt X\) and \(A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X)\).
 
-The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). Theorem 1.2 gives the following formulas under this hypothesis with savings \(\delta=\min(1/14,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\) in place of \(1/22\) and \(1/24\). We display the case \(\delta=1/22\), which follows from \(\mathrm T(1/7,1/22)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) deduces that tail from the product hypothesis \(\mathrm V_4\) alone. For every \(\varepsilon>0\),
+The tail hypothesis \(\mathrm T(v,\sigma)\) is \(Q_{>X^v}(X)\ll_\varepsilon X^{1/2-\sigma+\varepsilon}\) for fixed \(0<v<1/6,\ \sigma>0\) and every \(\varepsilon>0\). The [pointwise bound](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) gives \(\mathrm T(1/7,1/14)\) by fixing one large-cube entry. Thus Theorem 1.2 takes \(\delta=1/14,\ \kappa=1/16\). More generally a tail \(\mathrm T(v,\sigma)\) suffices for \(\delta=\min(1/14,1/2-3v,\sigma)\) and \(\kappa=\delta/(1+2\delta)\). [Theorem 5.4](../../unpublished/square-full-sums-and-triples/paper.pdf#page=11) gives the alternative savings \(1/22,1/24\) from four factors alone. With the full pointwise bound, for every \(\varepsilon>0\),
 \[
 \begin{aligned}
- P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/22+\varepsilon}),\\
- Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/22+\varepsilon}),\\
+ P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{3/7+\varepsilon}),\\
+ Q(X)&=C\sqrt X+O_\varepsilon(X^{3/7+\varepsilon}),\\
  A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
-       +O_\varepsilon(X^{1/2-1/24+\varepsilon}),\\
+       +O_\varepsilon(X^{7/16+\varepsilon}),\\
  D&=C\gamma+\tfrac12\int_1^\infty (Q(t)-C\sqrt t)t^{-3/2}\,dt .
 \end{aligned}
 \]
@@ -191,7 +191,9 @@ Both tests together therefore discard at most \(O_\eta(X^{1/2-\eta})\) represent
 
 Now \(W\mid L\). A divisor \(g\mid W\) in \([X^{2\eta},X^{1/8-3\eta}]\) would put \(W/g\) in the excluded interval. The first partial product of primes of \(W\) below \(X^{2\eta}\) reaching \(X^{2\eta}\) would be below \(X^{4\eta}\le X^{1/8-3\eta}\), which is impossible. The other primes exceed \(X^{1/8-3\eta}\) and five would exceed the upper bound on \(W\). This proves the estimate.
 
-**Open counting problem.** Obtain \(E_\eta(X)\ll X^{1/2-\lambda}\) for some fixed \(0<\eta<1/200\) and \(\lambda>0\). With this input and \(\mathrm V_3\), the multiplier sum above gives \(\mathrm T(1/7,\sigma)\) for \(\sigma=\min(\eta,\lambda)\), since \(1/2-\sigma>3/7\). The general transfer then gives savings \(\sigma\) for \(P,Q\) and \(\sigma/(1+2\sigma)\) for \(A\). This gives no specific four-factor rate under \(\mathrm V_3\).
+The full pointwise bound gives \(E_\eta(X)\ll_{\eta,\varepsilon} X^{3/8+3\eta/2+\varepsilon}\) by taking the cutoff \(\tfrac12 X^{1/4-3\eta}\) below the lower bound for \(y_+\).
+
+**Open problem using only three factors.** Using at most \(\mathrm V_3\), obtain \(E_\eta(X)\ll X^{1/2-\lambda}\) for some fixed \(0<\eta<1/200\) and \(\lambda>0\). With this input and \(\mathrm V_3\), the multiplier sum above gives \(\mathrm T(1/7,\sigma)\) for \(\sigma=\min(\eta,\lambda)\), since \(1/2-\sigma>3/7\). The general transfer then gives savings \(\sigma\) for \(P,Q\) and \(\sigma/(1+2\sigma)\) for \(A\). This gives no specific four-factor rate under \(\mathrm V_3\).
 
 The two roots associated to \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\). A starting case is \(y_-=1\) with \(y_0,y_+\) prime near \(X^{1/4}\), averaging the signed equation over these two short roots. Restricting to primes alone saves only logarithms. To see the limitation of size estimates, model the nonunit cube factors by distinct primes of exponent \(1/4\) on the \(X\) scale and the three roots by further distinct primes of exponents \(1/2,1/8,1/8\). Then \(L/w\) has exponent \(1/4\) and all divisor exponents are multiples of \(1/8\). Saving a power both in \(G_3(B)\) and in counting the possible \(B\)'s by size would require a divisor exponent strictly between \(3/8\) and \(1/2\). This model asserts no additive solution.
 
@@ -199,7 +201,7 @@ The two roots associated to \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\). A start
 
 Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves the squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplication by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\).
 
-For the stated numerical rates assume the tail bound with \(\delta=1/22\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/24}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
+Use the estimate with \(\delta=1/14\). Let \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/16}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
 \[
  A(X)=\sum_{k\le K}Q(X/k^2)
   +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
@@ -211,7 +213,7 @@ by the harmonic sum estimate and \(\sum_{k\le K}k^{-1+2\delta}\ll K^{2\delta}\).
  \sqrt X\sum_{n\le U}q_n n^{-1/2}-KQ(U)
  =\tfrac12\sqrt X\int_1^U Q(t)t^{-3/2}\,dt,
 \]
-because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{11/12}\), so both errors give the stated saving \(1/24\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
+because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{7/8}\), so both errors give the stated saving \(1/16\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
 
 For the joint law assume any \(\mathrm T(v,\sigma)\) as above. Write \(\ell=L_0\) and \(g=\gcd(\mathbf a)\). At each prime some normalized root \(x_i/k\) is a unit, so \(k^2\mid g\mid k^2\ell^3\). For any set \(S\) of vectors and cutoffs \(0<K_{\mathbf y}\le\sqrt X\), summing the absolute conic error over vectors at each height \(X/k^2\) gives
 \[
@@ -252,7 +254,7 @@ There are at most \(\tau(\Delta)^2\) pairs \(k,\lambda\). This gives the error \
 
 ## Numerical comparisons
 
-The [checker](verify_squarefull_constants.cpp) counts by direct addition and evaluates the finite comparisons in [§7](../../unpublished/square-full-sums-and-triples/paper.pdf#page=13). Run at the repository root with GCC 13.3.0 and assertions enabled.
+The [checker](verify_squarefull_constants.cpp) counts by direct addition and evaluates the finite comparisons in [§7](../../unpublished/square-full-sums-and-triples/paper.pdf#page=14). Run at the repository root with GCC 13.3.0 and assertions enabled.
 
 ~~~sh
 mkdir -p .scratch
@@ -262,7 +264,7 @@ g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_c
 
 At \(X=10^9\) direct enumeration gave \((P,Q,A)=(72124,415986,2234891)\) with \(1122682\) square gcds. The 10056 primitive Pythagorean triples give \(0.317999\sqrt X\) to six decimals in the coefficient, close to \(1/\pi\) from the \(1/8\) normalization. On \((1,1,5)\) the direct count of 1502 agrees with a separate scan of the transformed conics in (2). The \(L=1\) sum gives 1198.
 
-For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=16) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
+For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=17) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
 
 With \(W\le10^6\) the three partial sums are about \(2.661276,7.172014,19.499254\), giving a partial ratio \(0.367810\). These are floating-point comparisons. Neither the truncation errors for the full series nor the sign of \(D\) are established by this computation. In particular the observed square-gcd proportion \(0.502343\) still differs substantially from the partial ratio. The checker also compares data and series for the same restriction \(W\le30\). No asymptotic proof uses the numerical evidence.
 

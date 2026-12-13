@@ -104,14 +104,13 @@ private theorem tail_cover (X : ℕ) (Y : ℝ) :
       mem_union.mpr (.inl (mem_union.mpr (.inl (mem_filter.mpr
         ⟨mem_product.mpr ⟨ax,bx⟩,ha,hb,rfl⟩))))⟩
 
-/-- Uniform in the cutoff and valid even with arbitrary common divisor. -/
-theorem tailBound {ε : ℝ} (he : 0 < ε) :
-    ∃ B : ℝ, 0 < B ∧ ∀ (X : ℕ), 0 < X → ∀ v : ℝ,
-      ((tail X ((X:ℝ)^v)).card : ℝ) ≤ B * (X:ℝ)^((1-v)/2+ε) := by
+/-- The counting argument is uniform in an arbitrary positive threshold. -/
+theorem tailBoundAt {ε : ℝ} (he : 0 < ε) :
+    ∃ B : ℝ, 0 < B ∧ ∀ (X : ℕ), 0 < X → ∀ Y : ℝ, 0 < Y →
+      ((tail X Y).card : ℝ) ≤ B * (X:ℝ)^((1:ℝ)/2+ε) / √Y := by
   obtain ⟨C,hC,h⟩ := pointwise he
   refine ⟨12*C,by positivity,?_⟩
-  intro X hx v
-  let Y := (X:ℝ)^v
+  intro X hx Y hy
   have count := (card_le_card (tail_cover X Y)).trans card_biUnion_le
   apply (Nat.cast_le.mpr count).trans
   rw [Nat.cast_sum]
@@ -131,12 +130,20 @@ theorem tailBound {ε : ℝ} (he : 0 < ε) :
       linarith
     _ ≤ (4 * √(X:ℝ) / √Y) * (3 * C * (X:ℝ)^ε) := by
       rw [sum_const, nsmul_eq_mul]
-      exact mul_le_mul_of_nonneg_right (entries_bound X (by unfold Y; positivity)) (by positivity)
+      exact mul_le_mul_of_nonneg_right (entries_bound X hy) (by positivity)
     _ = _ := by
-      unfold Y
-      rw [Real.sqrt_eq_rpow, Real.sqrt_eq_rpow, ← Real.rpow_mul (by positivity),
-        mul_div_assoc,
-        ← Real.rpow_sub (by positivity), Real.rpow_add (by positivity)]
-      ring_nf
+      rw [Real.sqrt_eq_rpow, Real.rpow_add (by positivity)]
+      ring
+
+/-- Uniform in the cutoff and valid even with arbitrary common divisor. -/
+theorem tailBound {ε : ℝ} (he : 0 < ε) :
+    ∃ B : ℝ, 0 < B ∧ ∀ (X : ℕ), 0 < X → ∀ v : ℝ,
+      ((tail X ((X:ℝ)^v)).card : ℝ) ≤ B * (X:ℝ)^((1-v)/2+ε) := by
+  obtain ⟨B,hB,h⟩ := tailBoundAt he
+  refine ⟨B,hB,fun X hx v => ?_⟩
+  apply (h X hx ((X:ℝ)^v) (by positivity)).trans
+  rw [Real.sqrt_eq_rpow, ← Real.rpow_mul (by positivity), mul_div_assoc,
+      ← Real.rpow_sub (by positivity)]
+  exact le_of_eq (by congr 2; ring)
 
 end SquareFull
