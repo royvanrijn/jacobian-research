@@ -3,10 +3,10 @@
 The [relative noise chord](THREE_CELL_D900_RELATIVE_NOISE_CHORD.md)
 joins two endpoint comparisons with a debit proportional to the
 squared D900 moment. Its adverse width budget uses one physical
-probe. Near .920 that budget degenerates: in a floating search over
-the probe coefficient, the single-probe radial comparison found no
-coefficient \(c<1\) at the right endpoint .920. This observation is not
-directed and is not used below. Pinning the second physical
+probe. A [directed single-probe test](THREE_CELL_D900_SIGNED_BAND_0920.md)
+now gives a coefficient below one even at .920, with a large
+last-slab budget. The signed test there also gives a smaller
+uniform first-moment budget. Pinning the second physical
 probe as well restores a strict budget on the whole band. The
 resulting chord charges an endpoint reserve proportional to
 \(b_1^2\) and \(b_2^2\), with no absolute term. The fitted upper bounds

@@ -4,7 +4,9 @@ The exact halfspaces for the shared D900 moments do not improve
 the fixed-price comparison on the 18 outstanding products in the
 \([.120,.125]\) scout. This refers to the selected whole-product
 witness on each of these 18 products and to the existing sixteen
-priced support directions. The covered region still starts at \(.125\).
+priced support directions. The [simultaneous comparison SP92](THREE_CELL_D900_SIGNED_BAND_0920.md)
+uses new prices and covers the entire scout, including all 18 products.
+The earlier obstruction concerns the frozen prices only.
 [Proved upper strip](THREE_CELL_D900_FAR_WEST_125_0920.md).
 
 ## Joint geometry on the flagged products

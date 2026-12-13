@@ -274,7 +274,7 @@ complement.
 | All circular masses are \(1/3\) almost everywhere | **Proved.** Circular rearrangement and its strict equality case give the simplex. [Equal-width rigidity](THREE_CELL_D900_EXTERIOR_0892.md#unrestricted-optimality-through-892) |
 | \(y_1\ge.21035\), or the first pair lies in the exact far-corner triangle | **Proved**, for every second head and every angular arrangement. [Binary cap](THREE_CELL_D900_BINARY_CAP.md) · [Complete far corner](THREE_CELL_D900_CORNER_COMPLETE_0920.md) |
 | \(x_1\ge.138\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. [Western wedge and joins](THREE_CELL_D900_FINAL_WESTERN_WEDGE_0920.md) |
-| \(y_1\ge.125\) | **Proved**, every feasible first coordinate, second head and ordinary angular arrangement. [Complete \(.125\) strip](THREE_CELL_D900_FAR_WEST_125_0920.md) |
+| \(y_1\ge.115\), or \(x_1\le.115,\ y_1\ge.105\) | **Proved** for every second head and ordinary angular arrangement. [Simultaneous upper strip SP92](THREE_CELL_D900_SIGNED_BAND_0920.md) · [Earlier \(.125\) strip](THREE_CELL_D900_FAR_WEST_125_0920.md) |
 | \(.124\le x_1<.138\) and \(y_1\ge.0862\) | **Proved**, from the upper part of original root 249 and all of original root 250. [Root 249 upper comparison](THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md) · [Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
 | \(x_1\le4\cdot10^{-9}\) | **Proved**, with arbitrary width excursions and a relative loss. The exterior frontier starts at \(3\cdot10^{-9}\). [Origin-centered compact-core comparison](THREE_CELL_D900_ORIGIN_CENTERED_INNER_0920.md) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
@@ -285,11 +285,12 @@ the remaining tests below to the same candidate in each window.
 
 | Remaining \(x_1\) range | Necessary \(y_1\) range |
 | --- | --- |
-| \(4\cdot10^{-9}<x_1<.124\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.125\) |
+| \(4\cdot10^{-9}<x_1\le.115\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.105\) |
+| \(.115<x_1<.124\) | \(x_1/2\le y_1<.115\) |
 | \(.124\le x_1<.138\) | \(x_1/2\le y_1<.0862\) |
 
 The [exhaustive residual frontier](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md#remaining-roots-after-the-compact-core-and-upper-strip-comparisons)
-has 22 active four-dimensional roots, retaining the relative
+lists 22 four-dimensional roots before the SP92 cuts, retaining the relative
 second-head constraint (RF1). The exterior search includes the
 overlap with the compact-core inner region. Apply other tests on
 the same assignment within those roots.
@@ -437,18 +438,16 @@ partition. The integrated correction remains open.
 ## Three missing implications
 
 1. **Cover the unclassified first heads at .920.** The direct comparisons
-   cover every feasible first head with \(x_1\ge.138\) or \(y_1\ge.125\).
-   The 22 remaining roots still require a direct upper or a proof
-   that actual maximizers satisfy one of the existing exclusion tests. Such a proof
-   would finish the .920 checkpoint. A matched joint-head benchmark
-   below \(y_1=.125\) shows where the frozen prices need refitting.
-   [The worst tested western product](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md)
-   Near the simplex the fitted uppers shrink with the squared moments,
-   so absolute band joins fail there. The two-probe relative chord
-   replaces them by nine fixed-rate reserves proportional to
-   \(b_1^2\) and \(b_2^2\). On the four lower slabs a single-probe budget
-   needs only \(b_1^2\), and every adverse law there has \(b_2<3.62\,b_1\).
-   [Two-probe relative chord](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
+   now cover every feasible first head with \(x_1\ge.138\) or
+   \(y_1\ge.115\), as well as \(x_1\le.115,\ y_1\ge.105\).
+   The [simultaneous comparison](THREE_CELL_D900_SIGNED_BAND_0920.md)
+   clears all 18 products in the [western benchmark](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md).
+   On \([.9025,.920]\) SB92 requires \(b_2^2<(32/3)b_1^2\)
+   for any nonconstant competitive profile. In the remaining windows
+   SC92 would suffice with endpoint deficits of \(.020b_1^2\) on the
+   five slabs, or use the smaller debit from the
+   [two-probe comparison](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
+   where it helps.
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common
    polar body retains one ordinary partition across all probes.
