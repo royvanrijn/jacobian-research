@@ -77985,7 +77985,7 @@
           "source": "factorial/image-rigidity/SFC_TRIANGLE_OVERLAP_MOMENTS.md"
         },
         {
-          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth seventeen give f(1,257)>=93445040082713039252154341977716893456657.",
+          "question": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth eighteen give f(1,257)>=24015375301257251087803665888273241618361106.",
           "source": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
           "kind": "mathematical",
           "node": "GAP-FACT-ERDOS404-ANY-PRIME-INFINITE-SEQUENCE"
@@ -335879,7 +335879,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth seventeen give f(1,257)>=93445040082713039252154341977716893456657. A distinct-factorial witness at prime three gives f(1,3)≥2391484.",
+        "scope": "Do there exist a prime p and an infinite increasing sequence a_1<a_2<... of positive indices whose partial factorial sums have p-adic valuations tending to infinity? Equivalently, does f(a,p)=infinity hold for some positive a and prime p by compactness? The recorded p=5 and a=1 route is sufficient. The existence of many cancelling starts in Z_p, with a Hausdorff dimension lower bound, gives no individual positive-integer start. At prime 41, f(1,41)>=23127577557875340732 by the uniform depth-twelve construction. At prime 257, uniform lifts through depth eighteen give f(1,257)>=24015375301257251087803665888273241618361106. A distinct-factorial witness at prime three gives f(1,3)≥2391484.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_FACTORIAL_SUMS.md",
@@ -335980,6 +335980,11 @@
             "path": "factorial/ERDOS_404_DEPTH17_UNIFORM.md",
             "sha256": "e01bb7b99af2b34425e8b47d88f9c65c3ffd164516fe111a8a6972b76b7910db",
             "locator": "Corollary (A complete matched final digit at seventeen and the anchored bound)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Corollary (A matched law at eighteen and the anchored bound)."
           }
         ],
         "next_action": "Find an all-precision cancellation at any fixed prime and positive starting index. The periodic alphabet estimates bound the density of finite-precision witnesses from below, leaving a fixed positive integer identity to be proved."
@@ -348763,7 +348768,7 @@
         "topic": "factorial",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with a protected depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved. At every r>=17 the conditional polynomial placement now has sparse prefix carries using at most 35 sites per unprotected layer. Uniform within-fibre growth follows if a sparse reserve can cover a nonzero coarse subgroup and earlier predecessors survive three reserve erasures. Isolated short changes cannot achieve this growth by themselves. The eight-layer cover proves the all-divisible depth-sixteen seed with the last eight layers frozen. The polynomial schedule now supplies at least 2^8253 distinct legal carry requests per target at depth seventeen under the stated exclusions. A different geometric allocation starts directly at depth sixteen without inherited deletions. Failure in the 23-group allocation requires a Hall deficiency and at least ten parts with at most one direction in every indicated 138-part subdivision. The terminal two-layer test gives a 24-digit fibre at every depth-sixteen parameter but uses the old cover. Three independently scaled enlarged terminal menus always admit a full row sumset as digit sets. There is only one physical instance. Direct placements and the tested 44-site searches on the four fresh batches give singleton rows at the required precision. At depth seventeen, among 257^128 boundary variants at fixed coarse target at most one has at most 16 digits. Small supports satisfy an exponential packing estimate on translated targets under the earlier polynomial covers. A polynomial list of translates detects variation with an extra erasure assumption. Exact spare weights alone allow abstract sections that cancel a prescribed target. With the earlier covers, the proportion missing even one digit along a translated target is at most 1.243(256/257)^L for L free active parameter digits. At depth seventeen any 56 of the top 256 parameter positions include a complete choice for each fixed target. The line hypothesis alone permits any one exceptional path. With the earlier covers, the successful subtrees admit collision 1/257 together with exponential carry multiplicities and prefix moments after setting aside a share of the active layers. At depth seventeen over 54.1 percent of the 256-position variants have at least ceil(2^2560/257) distinct requests per digit for each fixed target. At a prescribed boundary a missing digit forces exact compensations of the same signed free change and common forbidden translates for two large families of actual masks. The selected depth-seventeen split forces over 2^400 distinct compensations for one change and over 2^11038 differences across the families. Kovač energy bounds survive selection. The rounded counting relaxation cannot certify the collision threshold by itself. Eight disjoint pairs can pool the correction error and exchange actual masks at the prescribed boundary. At depth seventeen one error occurs on at least 257^1832 tuples. Failure requires a common-frequency product obstruction on each seven of the eight pairs. The high-digit estimate remains open. At seventeen all lifts of loss below 73 over a given 24-digit prefix agree through digit 270. A missing target forces the retained trace to have mean square below 0.0007 over the reflected terminal support. A growing-depth fourth-root estimate bounds the number of retained terms under earlier covers. At seventeen the sixteen-layer factorial lattice calculation gives more than half of all 17-digit carries for each fixed lower 15 digits. A separate twelve-layer allocation proves uniform lifting through seventeen including higher valuations. The fixed three-digit match has too few pairs to pay a fifth upper digit, and independent Gaussian phase lattices of dimension o(r) cannot give the growing-depth estimate. Short-window earlier shifts give injective sums and a small fraction of near-maximal coefficients, yet on highly divisible boundaries a primitive coefficient tends to one. At every prescribed divisible boundary, movable earlier blocks give all projected carries through linearly many digits. Under the earlier induction each projected class has many distinct matched predecessor requests. Every first row of the literal depth-seventeen terminal lists has a hole from eighteen onward, even at guards covering the predecessor precision. A short terminal cube gives a polynomial gap on every nonprincipal frequency via one legal draw. A failed lift forces many omitted earlier values in every low guard class. Abstract earlier sets can still miss a prescribed target with the actual 39-site cube at eighteen even at high density. Four matched families force many requests outside any two next digits. Separate middle classes must omit translates of the whole final support. A maximal abstract middle can realize all these omissions. At eighteen every three-digit terminal guard together with every following digit is achievable on earlier sites. At eighteen the enlarged terminal lists guarantee 141 final digits at every prescribed label and intersect every 26-term nonconstant progression. This leaves an actual binary lift to prove. Two earlier catalogues give all four high digits for compatible payments at u=0 or 1 modulo p^8. Their pooled rows outside these classes have size at most six modulo p^28 with a fixed extra payment. This does not cover every prescribed middle label. At eighteen and u congruent to 2 modulo p^8, all signed pairs work on the enlarged catalogue, while no triple passes the unrestricted 116-digit test. In twelve layers positions 16, 17, 18 and 21 are jointly free at prefixes 0 and p^16-1. In fourteen layers the first 19 digits and position 23 are free. Both results allow all four final digits.",
+        "scope": "At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with a protected depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved. At every r>=17 the conditional polynomial placement now has sparse prefix carries using at most 35 sites per unprotected layer. Uniform within-fibre growth follows if a sparse reserve can cover a nonzero coarse subgroup and earlier predecessors survive three reserve erasures. Isolated short changes cannot achieve this growth by themselves. The eight-layer cover proves the all-divisible depth-sixteen seed with the last eight layers frozen. The polynomial schedule now supplies at least 2^8253 distinct legal carry requests per target at depth seventeen under the stated exclusions. A different geometric allocation starts directly at depth sixteen without inherited deletions. Failure in the 23-group allocation requires a Hall deficiency and at least ten parts with at most one direction in every indicated 138-part subdivision. The terminal two-layer test gives a 24-digit fibre at every depth-sixteen parameter but uses the old cover. Three independently scaled enlarged terminal menus always admit a full row sumset as digit sets. There is only one physical instance. Direct placements and the tested 44-site searches on the four fresh batches give singleton rows at the required precision. At depth seventeen, among 257^128 boundary variants at fixed coarse target at most one has at most 16 digits. Small supports satisfy an exponential packing estimate on translated targets under the earlier polynomial covers. A polynomial list of translates detects variation with an extra erasure assumption. Exact spare weights alone allow abstract sections that cancel a prescribed target. With the earlier covers, the proportion missing even one digit along a translated target is at most 1.243(256/257)^L for L free active parameter digits. At depth seventeen any 56 of the top 256 parameter positions include a complete choice for each fixed target. The line hypothesis alone permits any one exceptional path. With the earlier covers, the successful subtrees admit collision 1/257 together with exponential carry multiplicities and prefix moments after setting aside a share of the active layers. At depth seventeen over 54.1 percent of the 256-position variants have at least ceil(2^2560/257) distinct requests per digit for each fixed target. At a prescribed boundary a missing digit forces exact compensations of the same signed free change and common forbidden translates for two large families of actual masks. The selected depth-seventeen split forces over 2^400 distinct compensations for one change and over 2^11038 differences across the families. Kovač energy bounds survive selection. The rounded counting relaxation cannot certify the collision threshold by itself. Eight disjoint pairs can pool the correction error and exchange actual masks at the prescribed boundary. At depth seventeen one error occurs on at least 257^1832 tuples. Failure requires a common-frequency product obstruction on each seven of the eight pairs. The high-digit estimate remains open. At seventeen all lifts of loss below 73 over a given 24-digit prefix agree through digit 270. A missing target forces the retained trace to have mean square below 0.0007 over the reflected terminal support. A growing-depth fourth-root estimate bounds the number of retained terms under earlier covers. At seventeen the sixteen-layer factorial lattice calculation gives more than half of all 17-digit carries for each fixed lower 15 digits. A separate twelve-layer allocation proves uniform lifting through seventeen including higher valuations. The fixed three-digit match has too few pairs to pay a fifth upper digit, and independent Gaussian phase lattices of dimension o(r) cannot give the growing-depth estimate. Short-window earlier shifts give injective sums and a small fraction of near-maximal coefficients, yet on highly divisible boundaries a primitive coefficient tends to one. At every prescribed divisible boundary, movable earlier blocks give all projected carries through linearly many digits. Under the earlier induction each projected class has many distinct matched predecessor requests. Every first row of the literal depth-seventeen terminal lists has a hole from eighteen onward, even at guards covering the predecessor precision. A short terminal cube gives a polynomial gap on every nonprincipal frequency via one legal draw. A failed lift forces many omitted earlier values in every low guard class. Abstract earlier sets can still miss a prescribed target with the actual 39-site cube at eighteen even at high density. Four matched families force many requests outside any two next digits. Separate middle classes must omit translates of the whole final support. A maximal abstract middle can realize all these omissions. At eighteen the terminal payment is now complete for every divisible boundary and every request, even with 496 freely assigned earlier bits. At nineteen the retained terminal points have 4 to 65 slopes per column. For one witness per point at least 9 earlier translates are necessary for the five high digits. Distinct slopes may cancel at the actual boundary.",
         "sources": [
           {
             "path": "factorial/ERDOS_404_TARGET_BUFFERS.md",
@@ -349859,9 +349864,24 @@
             "path": "factorial/ERDOS_404_PAIRED_PAYMENTS.md",
             "sha256": "97dbb31c81223c5e0c2c7df979baec43c0503471f7ecaa54e2709eb439cd0839",
             "locator": "Theorem (Arbitrary first nineteen digits and a free digit at position 23)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Theorem (Uniform depth-eighteen lifting with 496 freely assignable nonanchors)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Proposition (Multiplicity of terminal slopes above every depth-eighteen value)."
+          },
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Corollary (A matched law at eighteen and the anchored bound)."
           }
         ],
-        "next_action": "At eighteen match the remaining middle requests and the other boundary classes. For further edits choose signs at the requested payment or test against actual terminal sets. Requiring all eight orientations of any fixed triple at the previous threshold fails. At growing depths, establish sufficient support on compatible masks at each prescribed boundary."
+        "next_action": "Use the 496 free nonanchor bits in layers 9 and 10 to vary earlier payments compatibly at depth nineteen and control distinct lifts at the prescribed boundary. For unbounded depths prove a sustained terminal support or matched-witness bound with growing active layers."
       },
       {
         "id": "FACT-ERDOS404-VIRTUAL-PHASE-ENERGY-TRANSFER",
@@ -406959,6 +406979,99 @@
             "locator": "Balanced short lenses, test of local edits"
           }
         ]
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+        "title": "Uniform lifting at depth eighteen with 496 freely assignable sites",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At every positive 257^18-divisible N, binary sums on [N−12p,N) in (N−12p)! units cover modulo p^29 for p=257, after every assignment of the nonanchors in layers 9 and 10. Layers 1 and 2 alone on nonanchor sites supply every multiple of p^25 modulo p^29, including when p^19 divides N.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Theorem (Uniform depth-eighteen lifting with 496 freely assignable nonanchors)."
+          },
+          {
+            "path": "factorial/generate_erdos404_depth18_halves.cpp",
+            "sha256": "199a9c8a70163c3addb6a1fa66576d3e5550a2ac6b59f276a682d4074b5517e9",
+            "locator": "Generate filtered half-layer sums with exact centered carries and layer-two slopes."
+          },
+          {
+            "path": "factorial/index_erdos404_depth18_terminal.cpp",
+            "sha256": "56a053845c158e5765c4ece8bd7a511d992843cc94fe7ffdf4556df4867757a9",
+            "locator": "Match layer two and retain one exact record per present four-digit key."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth18_uniform.cu",
+            "sha256": "8dfe441eb0bb1f81b399c7b6e37f3dc5badfdd87f40a23911ed0a0ff98967777",
+            "locator": "Stream layer one, check matched affine sets at all parameters, measure slope populations and exercise scalar controls."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18",
+        "title": "Terminal slopes for each of the four-digit requests at higher valuations",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "scope": "At p=257 and every p^19-divisible boundary the retained affine points have 4 to 65 distinct slopes at each four-digit request. Keeping one mask pair per point gives 131118112952 choices. At least 9 earlier translations are needed to fill all five digits at nineteen with that compressed list. This does not bound the number of distinct lifts from below by the slope count.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Proposition (Multiplicity of terminal slopes above every depth-eighteen value)."
+          },
+          {
+            "path": "factorial/generate_erdos404_depth18_halves.cpp",
+            "sha256": "199a9c8a70163c3addb6a1fa66576d3e5550a2ac6b59f276a682d4074b5517e9",
+            "locator": "Generate filtered half-layer sums with exact centered carries and layer-two slopes."
+          },
+          {
+            "path": "factorial/index_erdos404_depth18_terminal.cpp",
+            "sha256": "56a053845c158e5765c4ece8bd7a511d992843cc94fe7ffdf4556df4867757a9",
+            "locator": "Match layer two and retain one exact record per present four-digit key."
+          },
+          {
+            "path": "factorial/verify_erdos404_depth18_uniform.cu",
+            "sha256": "8dfe441eb0bb1f81b399c7b6e37f3dc5badfdd87f40a23911ed0a0ff98967777",
+            "locator": "Stream layer one, check matched affine sets at all parameters, measure slope populations and exercise scalar controls."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-EIGHTEEN",
+        "title": "Matched digit collision 1/257 at depth eighteen and the anchored bound",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "scope": "At p=257 every 28-digit label in the twelve-layer window at every p^18-divisible N admits a matched law of final digit collision 1/257 after assigning the 496 nonanchors in layers 9 and 10. Aligned induction yields f(1,257) ≥ J_257(257^19)−1 = 24015375301257251087803665888273241618361106.",
+        "sources": [
+          {
+            "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+            "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+            "locator": "Corollary (A matched law at eighteen and the anchored bound)."
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       }
     ],
     "implications": [
@@ -641429,6 +641542,50 @@
           "path": "foundations/extended-geometry/CM_NEWTON_FINITE_LINE_LIFTING.md",
           "sha256": "5ae607882a3af70548e7de2eae36e49deaf2a88ccee3a2d60df5d290d8c7f468",
           "locator": "Legendre disk, derivative recursion and tensor square"
+        }
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN",
+          "CERT-FACT-ERDOS404-ALL-FOUR-GUARD-DIGITS-18"
+        ],
+        "conclusion": "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+          "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+          "locator": "Theorem (Uniform depth-eighteen lifting with 496 freely assignable nonanchors)."
+        }
+      },
+      {
+        "id": "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN"
+        ],
+        "conclusion": "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+          "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+          "locator": "Proposition (Multiplicity of terminal slopes above every depth-eighteen value)."
+        }
+      },
+      {
+        "id": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-EIGHTEEN-ROUTE",
+        "premises": [
+          "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+          "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-SEVENTEEN"
+        ],
+        "conclusion": "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-EIGHTEEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+          "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+          "locator": "Corollary (A matched law at eighteen and the anchored bound)."
         }
       }
     ],
@@ -1035623,6 +1035780,77 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact finite dyadic regression only."
+        },
+        {
+          "path": "factorial/generate_erdos404_depth18_halves.cpp",
+          "sha256": "199a9c8a70163c3addb6a1fa66576d3e5550a2ac6b59f276a682d4074b5517e9",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+            "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Generate filtered half-layer sums with exact centered carries and layer-two slopes."
+        },
+        {
+          "path": "factorial/index_erdos404_depth18_terminal.cpp",
+          "sha256": "56a053845c158e5765c4ece8bd7a511d992843cc94fe7ffdf4556df4867757a9",
+          "role": "evidence",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+            "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Match layer two and retain one exact record per present four-digit key."
+        },
+        {
+          "path": "factorial/ERDOS_404_DEPTH18_UNIFORM.md",
+          "sha256": "ca2966cbe6f6e2369aa97e19cf4bd75f5718ad10b740a93f627972203a918f47",
+          "role": "proof",
+          "claims": [
+            "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN",
+            "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18",
+            "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-EIGHTEEN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem (Uniform depth-eighteen lifting with 496 freely assignable nonanchors).",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem (Uniform depth-eighteen lifting with 496 freely assignable nonanchors).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-PRIME257-UNIFORM-EIGHTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Multiplicity of terminal slopes above every depth-eighteen value).",
+              "kind": "proposition",
+              "line": 187,
+              "title": "Proposition (Multiplicity of terminal slopes above every depth-eighteen value).",
+              "nodes": [
+                "CERT-FACT-ERDOS404-TERMINAL-SLOPE-MULTIPLICITY-18"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A matched law at eighteen and the anchored bound).",
+              "kind": "corollary",
+              "line": 229,
+              "title": "Corollary (A matched law at eighteen and the anchored bound).",
+              "nodes": [
+                "FACT-ERDOS404-PRIME257-BOUND-AFTER-UNIFORM-EIGHTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "All-divisible depth eighteen, the matched law, the anchored bound and the remaining slope ambiguity."
         }
       ]
     },
