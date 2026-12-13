@@ -460,8 +460,8 @@ Its counts have sum of squares at least
 \(593/369^2>1/256\). Polynomial evaluation modulo
 \(p^{21}\) gives the
 boundary progression claim. These are two prescribed
-coarse targets, and the known uniform base remains
-depth fifteen.
+coarse targets. The [eight-layer proof](ERDOS_404_DEPTH16_UNIFORM.md)
+gives uniform depth sixteen separately.
 
 The two lists at \(N=p^{16}\) fail to cover the fine
 digits at \(N=p^{16}(1+p^4 h)\) with \(1\le h<p\). All stored
@@ -1254,8 +1254,8 @@ signed-box prefix moments described below.
 The cumulative inherited and current charge on each
 ordinary layer is assumed at most 112, and all charged
 sites avoid the protected interior windows.
-The depth-sixteen inherited-deletion cover in
-the seed width is a hypothesis.
+The [protected seed](ERDOS_404_DEPTH16_UNIFORM.md#the-inherited-deletion-seed-and-the-next-step)
+provides the depth-sixteen call when the last eight layers are frozen.
 
 **Growth of the widths.**
 The set defining \(s_r\) contains 2 at the seed and
@@ -1468,8 +1468,8 @@ late reserve sites of the preceding proposition
 have valuation at least \(J(N-1)-J(B')-O_p(r)\)
 in old-window units, above \(g-d'\) for large \(r\).
 Their reserve cosets still separate the distinct
-carry requests. The tested all-divisible base
-ends at depth fifteen.
+carry requests. The [all-divisible base](ERDOS_404_DEPTH16_UNIFORM.md)
+now includes depth sixteen.
 
 ## Both portions of the old witness must vary
 

@@ -101,7 +101,7 @@ shallower jumps, and the theorem at \(257^{16}\).
 The next depth-sixteen jump is \(2\cdot257^{16}\).
 The depth-fifteen cover supplies its first fifteen
 missing digits. Legendre's formula gives the displayed
-bound. Uniform depth-sixteen lifting remains open.
+bound. The [eight-layer construction](ERDOS_404_DEPTH16_UNIFORM.md) covers all boundary parameters.
 
 ## Exact replay
 
