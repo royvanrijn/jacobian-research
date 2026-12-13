@@ -129930,6 +129930,33 @@
           "review_status": "internal_only",
           "verification_note": "The numerical conclusion follows separately from the pointwise log radical route. The cited counting input has its own audit status.",
           "dependency_coverage": "partial"
+        },
+        {
+          "id": "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+          "title": "Erdős 943 upper bound and uniform bounded differences in Lean",
+          "state": "proved",
+          "scope": "For every real epsilon>0 a common C>0 bounds the sum of the ordered positive square-full pair counts a+b=N and a=N+b by C X^epsilon for real X>=2, 1<=N<=2X and a,b<=X. The explicit sum statement holds for all positive integers N with X=N. Erdos943.erdos_943 also gives the pinned Formal Conjectures statement with Nat.Powerful, sumRep and an exponent tending to zero. The product bound is derived for all dimensions. The fixed-m estimate retains the factor rad(N)^(2/m).",
+          "canonical_source": "arithmetic/formal/square-full/README.md",
+          "checker": "arithmetic/formal/square-full/replay.sh",
+          "artifact_hash": "sha256:8e1be5c1e7ba8299db728e7dca1f1eacb8a71cd54d05c39ef8a904bdad026050",
+          "evidence": [
+            "arithmetic/formal/square-full/Audit.lean",
+            "arithmetic/formal/square-full/Replay.lean",
+            "arithmetic/formal/square-full/SquareFull/Erdos943.lean",
+            "arithmetic/formal/square-full/SquareFull/Statements.lean",
+            "arithmetic/formal/square-full/SquareFull/Pointwise.lean",
+            "arithmetic/formal/square-full/SquareFull/Rational.lean",
+            "arithmetic/formal/square-full/SquareFull/Product.lean",
+            "arithmetic/formal/square-full/lake-manifest.json",
+            "arithmetic/formal/square-full/lean-toolchain"
+          ],
+          "proof_type": "formal",
+          "independent_replay": false,
+          "formal_verification": true,
+          "external_review": false,
+          "verification_note": "Lean 4.34.1 built the pinned joint radical and divisor theorems from source and the local formalization. Transitive axioms are limited to propext, Classical.choice and Quot.sound. This assurance covers the formal pointwise result. The full triple asymptotics are outside that scope.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The external Lean proof and Mathlib imports are pinned at the package boundary. The formal theorem uses the joint radical bound directly."
         }
       ],
       "open_questions": [
@@ -257452,7 +257479,7 @@
       {
         "id": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
         "title": "Subpolynomial square-full representation bound in Erdős #943",
-        "scope": "For every epsilon>0 the number of ordered representations of N as the sum of two positive square-full integers is O_epsilon(N^epsilon). The full bound follows from the assumed truncated Vojta inequality on products of three-marked lines. The two graph bounds and the mixed cubic estimate give O_epsilon(N^(3/10+epsilon)) without that input.",
+        "scope": "For every epsilon>0 the number of ordered representations of N as the sum of two positive square-full integers is O_epsilon(N^epsilon). The Lean route uses the pinned joint radical theorem and counts ordered pairs including 1. The separate Formal Conjectures statement also includes zero. Its exact endpoint correction is checked in Lean. The earlier conditional route remains separately recorded.",
         "kind": "gap",
         "status": "proved",
         "gap_kind": "mathematical",
@@ -257540,7 +257567,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
             "locator": "Generalized Fermat equations and Mordell curves"
           }
         ],
@@ -257560,7 +257587,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
             "locator": "Generalized Fermat equations and Mordell curves"
           }
         ],
@@ -257580,7 +257607,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
             "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
           }
         ],
@@ -257605,7 +257632,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Least representatives and their multipliers"
           }
         ],
@@ -257630,7 +257657,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "The tail in dimension four"
           }
         ],
@@ -257655,7 +257682,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "The tail in dimension four"
           }
         ],
@@ -257683,7 +257710,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "A remaining family in dimension three"
           }
         ]
@@ -257702,7 +257729,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "A remaining family in dimension three, Open counting problem"
           }
         ],
@@ -257723,7 +257750,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "A remaining family in dimension three, consequence of a power saving"
           }
         ]
@@ -257745,7 +257772,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Common squares and the gcd distribution"
           }
         ],
@@ -257770,7 +257797,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Summing the conics, balanced pointwise criteria"
           }
         ],
@@ -257781,7 +257808,7 @@
       {
         "id": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
         "title": "Square-full sums and bounded differences from truncated Vojta",
-        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. This assumes the truncated Vojta inequality V_m of (1) for every m. A single V_m with m>=2 gives O_{m,epsilon}(X^epsilon rad(N)^(2/m)).",
+        "scope": "For every epsilon>0, uniformly for X>=2 and 1<=N<=2X, there are O_epsilon(X^epsilon) ordered positive square-full pairs a,b<=X with a+b=N, and the same bound holds for a-b=N. The manuscript assumes V_m of (1) in every dimension. The Lean route proves this product input at the required rational points. A single V_m with m>=2 gives O_{m,epsilon}(X^epsilon rad(N)^(2/m)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -257790,7 +257817,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-            "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+            "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
             "locator": "The shared radical divisor estimate and Proof of the pointwise bound"
           },
           {
@@ -398975,7 +399002,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Uniform conic estimate and Verification of the projective error"
           },
           {
@@ -399005,7 +399032,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Primitive entries and primitive roots"
           }
         ],
@@ -399030,7 +399057,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Numerical comparisons, including Finite heights and the apparent second term"
           }
         ],
@@ -399090,7 +399117,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, Summing the conics and The tail in dimension four"
           },
           {
@@ -399115,7 +399142,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
           },
           {
@@ -399140,7 +399167,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+            "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
             "locator": "Common squares and the gcd distribution"
           },
           {
@@ -403424,6 +403451,92 @@
             "locator": "NP2–NP3 up to finite contacts"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-LEAN-JOINT-RADICAL",
+        "title": "Joint radical estimate and divisor growth in the pinned Lean sources",
+        "scope": "OpenAI math 0a7d702ba75db81ba09de7600adeefcd637588c1, LinearForms.jointRadicalBound at K=Q. For any finite family of rational coordinates away from 0,1 and any eta>0, outside a fixed nonzero polynomial, (1-eta) times the sum of logarithmic heights is bounded by the joint marked prime count plus a constant. Ostmann.Arithmetic.divisors_card_pow_le_rpow bounds every fixed power of the divisor count by O_epsilon,k(n^epsilon) for n>0. Both declarations are built from the pinned sources.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/formal/square-full/README.md",
+            "sha256": "d99d162aaf2d10dc97e2467fce1d9aeeed2760590643b647fe01235feae13d5d",
+            "locator": "Replay, exact input declarations and links"
+          },
+          {
+            "path": "arithmetic/formal/square-full/replay.sh",
+            "sha256": "8e1be5c1e7ba8299db728e7dca1f1eacb8a71cd54d05c39ef8a904bdad026050",
+            "locator": "Pinned checkout and manifest comparison"
+          },
+          {
+            "path": "arithmetic/formal/square-full/lake-manifest.json",
+            "sha256": "d65a77997958130bc9a0745d94b3b1bd22016aec4e7a35ee680238e2dc64398c",
+            "locator": "Mathlib and shared dependency revisions"
+          },
+          {
+            "path": "arithmetic/formal/square-full/lean-toolchain",
+            "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b",
+            "locator": "Lean 4.34.1"
+          },
+          {
+            "path": "arithmetic/formal/square-full/lakefile.toml",
+            "sha256": "95c6da6794f4a5fcc33ea3ee6f56f1b2843d80892e09aa089b8b8206a49ef154",
+            "locator": "OAI and SquareFull build targets"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": true,
+        "external_review": false,
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
+        "title": "Formal large-cube tail and common-square identities",
+        "scope": "At integer X>=1 and every real v, the unrestricted count with any cube witness y>X^v is O_epsilon(X^((1-v)/2+epsilon)) uniformly in v. Exact sums over fixed conics, canonical scaling, the sum over common squares on every vector set, the finite gcd sandwich, and transfer from truncated to full primitive estimates at v=1/7, together with the resulting leading term for A with O(sqrt X) error are checked. The two truncated estimates are premises of the transfer theorem, not asserted here.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Harmonic.lean",
+            "sha256": "810905b5a16e72b4fb6f9a38c3f06ac102400654df8525f503785e0b27db28a0",
+            "locator": "leadingA with the truncated primitive-root estimate as hypothesis"
+          },
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Conics.lean",
+            "sha256": "daec3eaf0334de87e2cac890f17fca3ffd1a376dd612dfacc5e50db55f9ba556",
+            "locator": "rootSum and primitiveSum"
+          },
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
+            "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e",
+            "locator": "tailBound"
+          },
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Common.lean",
+            "sha256": "d024af741a5c591098014e212b73f28c67c8f48550b3e47e041df6f77770286b",
+            "locator": "commonByRoot, commonSquares, content_bounds"
+          },
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Distribution.lean",
+            "sha256": "97adca04890359aafd866c4bddc3b1c4276374e9037181fb677359cd15a892fd",
+            "locator": "sandwich"
+          },
+          {
+            "path": "arithmetic/formal/square-full/SquareFull/Transfer.lean",
+            "sha256": "6388c49aa6b2d8f328c7a6f25f2ac6eec32e19e983de727285ec36a2528aff47",
+            "locator": "primitiveEstimates with explicit hypotheses"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": true,
+        "external_review": false
       },
       {
         "id": "PIS-THREE-CELL-SECTOR-DENSITY",
@@ -634622,7 +634735,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "locator": "Generalized Fermat equations and Mordell curves"
         },
         "dependency_coverage": "complete"
@@ -634636,7 +634749,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "locator": "Generalized Fermat equations and Mordell curves"
         },
         "dependency_coverage": "complete"
@@ -634650,7 +634763,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "locator": "Generalized Fermat equations and Mordell curves, large heights with primitive variables"
         },
         "dependency_coverage": "complete"
@@ -634714,7 +634827,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "A remaining family in dimension three, Open counting problem"
         }
       },
@@ -634746,7 +634859,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -634773,7 +634886,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "locator": "Proof of the pointwise bound"
         },
         "dependency_coverage": "complete"
@@ -634787,7 +634900,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "locator": "Pointwise bound with the plus sign and X=N"
         },
         "dependency_coverage": "complete"
@@ -634865,7 +634978,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -634880,7 +634993,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -634912,7 +635025,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -634943,7 +635056,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "locator": "Common squares and the gcd distribution"
         }
       },
@@ -636920,6 +637033,62 @@
           "path": "plurality-stability/THREE_CELL_TRIVALENT_PASSAGES.md",
           "sha256": "77c57123bffd6e13529cf2543a582ed747a777ced7cdd93cc769a44665c2b04b",
           "locator": "TVP1, contacts, recovery and trapped sector"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FORMAL-ARITH-SQUAREFULL-POINTWISE",
+        "premises": [
+          "EXT-ARITH-LEAN-JOINT-RADICAL"
+        ],
+        "conclusion": "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/formal/square-full/SquareFull/Pointwise.lean",
+          "sha256": "6b43fb10b324c844f8515a30c4b56da9a51f47c4d8bc9c16f3be727a70c80228",
+          "locator": "budget_bound, radical_bound, pointwise and erdos943, with the explicit and real-height statements in Statements.lean"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LEAN-ROUTE-ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+        "premises": [
+          "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+        ],
+        "conclusion": "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/formal/square-full/SquareFull/Statements.lean",
+          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7",
+          "locator": "realHeight and radical_realHeight, applying the product theorem proved in Product.lean"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LEAN-ROUTE-ARITH-ERDOS943-UPPER",
+        "premises": [
+          "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/formal/square-full/SquareFull/Statements.lean",
+          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7",
+          "locator": "erdos943_explicit for positive pairs. The zero-inclusive version follows separately in Erdos943.lean"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
+        "premises": [
+          "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+        ],
+        "conclusion": "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
+          "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e",
+          "locator": "tailBound using pointwise. Common.lean and Distribution.lean are independent of the height input"
         },
         "dependency_coverage": "partial"
       },
@@ -733924,6 +734093,60 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification_basis": "Inspected the coprime-differences hypothesis and the truncated representation comparison in Theorem 4.1 on page 4. The needed special case is also proved directly in the research note."
+        },
+        {
+          "id": "REF-ARITH-OPENAI-LEAN-JOINT-RADICAL",
+          "title": "Lean formalizations of the joint radical inequality and divisor growth",
+          "title_status": "descriptive",
+          "citation": "OpenAI, math, Lean source at 0a7d702ba75db81ba09de7600adeefcd637588c1, December 2026.",
+          "urls": [
+            "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Ostmann/Arithmetic/DivisorGrowth.lean"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/formal/square-full/README.md",
+              "locator": "Replay",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEAN-JOINT-RADICAL",
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "application_locator": "Theorems LinearForms.jointRadicalBound and Ostmann.Arithmetic.divisors_card_pow_le_rpow, specialized by Rational.lean, Product.lean and Pointwise.lean."
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FORMAL-CONJECTURES-ERDOS943",
+          "title": "Formal Conjectures, Erdős problem 943 and the definitions of powerful numbers and sum representations",
+          "title_status": "descriptive",
+          "citation": "The Formal Conjectures Authors, Google DeepMind, formal-conjectures, revision dafc97c41c5b3807281840878d096534769e7876.",
+          "urls": [
+            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Data/Nat/Full.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/formal/square-full/README.md",
+              "locator": "Formal Conjectures",
+              "role": "mathematical_input",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "application_locator": "The two propositions are specifications. Erdos943.lean imports Nat.Powerful, AdditiveCombinatorics.sumRep and sumRep_def, then proves both propositions without importing the problem module."
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -752291,7 +752514,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "802ce3471c7cd0875bcf0c4f180f9f6f766a8fbf742a770359541560c1209bd3",
+          "sha256": "9047545cef7bc08a8c857ba7a96ef6576edb3c1835f523afc24dae2ca8637240",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -752440,7 +752663,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/metadata.json",
-          "sha256": "5f25deb1aa995976a299d882f2fc22c4fef14b4825563cb07c1c1d249b770880",
+          "sha256": "9c2414071c973877f7fd5af78e18f664465245647b089c50b9df62a62eafbbcf",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -752477,7 +752700,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "ebd7fb5c6cfb2de571aec510fe8b63de42ab96935489c312445149b7231a42db",
+          "sha256": "62ecff681adc489b82d010d49f3690c10512ffcef272f63cc1e07e834073ada3",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -770834,7 +771057,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_TRUNCATED_VOJTA.md",
-          "sha256": "67f771b493357e751cede3f21fd64f9b3761c5fa0c917885c02c2d90658dd282",
+          "sha256": "134a1f8b260fde12afa8e59b704db5d515b64e52770ef0f52a07f6d4feb34d99",
           "claims": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
@@ -778601,7 +778824,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "35ffc5088ff807ec1651fed20033d2faa0863d28a8f5cf2c4ea7257e4a8b4fbd",
+          "sha256": "286c5d250f20fdb54a62526469e34c215c116be6e5d29698a3b35baecdac383b",
           "claims": [
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
@@ -778632,7 +778855,7 @@
             {
               "locator": "Theorem on square-full triples",
               "kind": "theorem",
-              "line": 4,
+              "line": 6,
               "title": "Theorem on square-full triples",
               "nodes": [
                 "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
@@ -1027182,6 +1027405,1776 @@
           "explanation": "Six-vertex rotation systems, directed long-route margins and radius bound."
         },
         {
+          "path": "arithmetic/formal/square-full/Audit.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "84a1ca60a6a60a8cbc4f6ce1d3b668c1a7d20d47f63afc82612612b479a854fc"
+        },
+        {
+          "path": "arithmetic/formal/square-full/README.md",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "d99d162aaf2d10dc97e2467fce1d9aeeed2760590643b647fe01235feae13d5d"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "299af86eb4f586a62af11c6855974f92c7673146b4da04075f944b8933445b63"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Canonical.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Coordinates",
+              "kind": "structure",
+              "line": 8,
+              "title": "Coordinates",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Coordinates.full",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Coordinates.full",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.coordinates",
+              "kind": "theorem",
+              "line": 28,
+              "title": "Full.coordinates",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "uniqueSq",
+              "kind": "lemma",
+              "line": 43,
+              "title": "uniqueSq",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Coordinates.unique",
+              "kind": "theorem",
+              "line": 61,
+              "title": "Coordinates.unique",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "root",
+              "kind": "def",
+              "line": 71,
+              "title": "root",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "cube",
+              "kind": "def",
+              "line": 73,
+              "title": "cube",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.canonical",
+              "kind": "def",
+              "line": 74,
+              "title": "Full.canonical",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.root_pos",
+              "kind": "lemma",
+              "line": 82,
+              "title": "Full.root_pos",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.cube_pos",
+              "kind": "lemma",
+              "line": 84,
+              "title": "Full.cube_pos",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.val",
+              "kind": "lemma",
+              "line": 85,
+              "title": "Full.val",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.root_dvd",
+              "kind": "lemma",
+              "line": 86,
+              "title": "Full.root_dvd",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.scale",
+              "kind": "theorem",
+              "line": 88,
+              "title": "Full.scale",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Full.unscale",
+              "kind": "theorem",
+              "line": 94,
+              "title": "Full.unscale",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "aa599ad68fc8907f35aa3e50cc557393169ce55867a1780dfbffc5ba02c7b517"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Common.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "triples",
+              "kind": "def",
+              "line": 8,
+              "title": "triples",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Pair",
+              "kind": "abbrev",
+              "line": 13,
+              "title": "Pair",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "cubes",
+              "kind": "def",
+              "line": 15,
+              "title": "cubes",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gcd3",
+              "kind": "def",
+              "line": 16,
+              "title": "gcd3",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "common",
+              "kind": "def",
+              "line": 17,
+              "title": "common",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "content",
+              "kind": "def",
+              "line": 18,
+              "title": "content",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "ell",
+              "kind": "def",
+              "line": 19,
+              "title": "ell",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "scale",
+              "kind": "def",
+              "line": 20,
+              "title": "scale",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primitive",
+              "kind": "def",
+              "line": 21,
+              "title": "primitive",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primitiveRoots",
+              "kind": "def",
+              "line": 23,
+              "title": "primitiveRoots",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "mem_triples",
+              "kind": "lemma",
+              "line": 26,
+              "title": "mem_triples",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gcd3_mul",
+              "kind": "lemma",
+              "line": 32,
+              "title": "gcd3_mul",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "scale_triple",
+              "kind": "lemma",
+              "line": 35,
+              "title": "scale_triple",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "common_dvd",
+              "kind": "lemma",
+              "line": 45,
+              "title": "common_dvd",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "unscale_triple",
+              "kind": "lemma",
+              "line": 50,
+              "title": "unscale_triple",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "commonByRoot",
+              "kind": "theorem",
+              "line": 70,
+              "title": "commonByRoot",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "commonSquares",
+              "kind": "theorem",
+              "line": 99,
+              "title": "commonSquares",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "unrestricted",
+              "kind": "theorem",
+              "line": 104,
+              "title": "unrestricted",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gcd_sq",
+              "kind": "lemma",
+              "line": 108,
+              "title": "gcd_sq",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gcd3_mono",
+              "kind": "lemma",
+              "line": 118,
+              "title": "gcd3_mono",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "content_bounds",
+              "kind": "theorem",
+              "line": 124,
+              "title": "content_bounds",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "d024af741a5c591098014e212b73f28c67c8f48550b3e47e041df6f77770286b"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Count.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "budget",
+              "kind": "def",
+              "line": 7,
+              "title": "budget",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "tau_le",
+              "kind": "lemma",
+              "line": 9,
+              "title": "tau_le",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "depth_le",
+              "kind": "lemma",
+              "line": 13,
+              "title": "depth_le",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "byKey",
+              "kind": "lemma",
+              "line": 18,
+              "title": "byKey",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "xle",
+              "kind": "lemma",
+              "line": 35,
+              "title": "xle",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "zle",
+              "kind": "lemma",
+              "line": 36,
+              "title": "zle",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "xzUnit",
+              "kind": "lemma",
+              "line": 37,
+              "title": "xzUnit",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "coeffLe",
+              "kind": "lemma",
+              "line": 41,
+              "title": "coeffLe",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "code",
+              "kind": "def",
+              "line": 46,
+              "title": "code",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "code_inj",
+              "kind": "lemma",
+              "line": 49,
+              "title": "code_inj",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "fixedCoeff",
+              "kind": "lemma",
+              "line": 71,
+              "title": "fixedCoeff",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "small",
+              "kind": "lemma",
+              "line": 88,
+              "title": "small",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "760b432a14a29ddd9146008484bc0fc5c43efae5be5f3a07cd611162b610c009"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Determinant.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "transfer",
+              "kind": "lemma",
+              "line": 8,
+              "title": "transfer",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "swap",
+              "kind": "lemma",
+              "line": 20,
+              "title": "swap",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sameDivisor",
+              "kind": "theorem",
+              "line": 42,
+              "title": "sameDivisor",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Slice",
+              "kind": "def",
+              "line": 54,
+              "title": "Slice",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "slopeSq",
+              "kind": "lemma",
+              "line": 57,
+              "title": "slopeSq",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sameBin",
+              "kind": "lemma",
+              "line": 73,
+              "title": "sameBin",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "boundCross",
+              "kind": "lemma",
+              "line": 79,
+              "title": "boundCross",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sliceUnique",
+              "kind": "theorem",
+              "line": 124,
+              "title": "sliceUnique",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "b481330a4484a2193cc1d073ac3092e35c3bc3c3a2a7004e3c2432c488ebf540"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Distribution.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Vector3",
+              "kind": "abbrev",
+              "line": 8,
+              "title": "Vector3",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "lcm3",
+              "kind": "def",
+              "line": 10,
+              "title": "lcm3",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "joint",
+              "kind": "def",
+              "line": 11,
+              "title": "joint",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "weighted",
+              "kind": "def",
+              "line": 14,
+              "title": "weighted",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sandwich",
+              "kind": "theorem",
+              "line": 20,
+              "title": "sandwich",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "97adca04890359aafd866c4bddc3b1c4276374e9037181fb677359cd15a892fd"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Grid.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Triple",
+              "kind": "structure",
+              "line": 11,
+              "title": "Triple",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Triple.coord",
+              "kind": "def",
+              "line": 20,
+              "title": "Triple.coord",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Triple.terms",
+              "kind": "def",
+              "line": 22,
+              "title": "Triple.terms",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Triple.hw",
+              "kind": "lemma",
+              "line": 23,
+              "title": "Triple.hw",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "ProductBound",
+              "kind": "def",
+              "line": 24,
+              "title": "ProductBound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "radCover",
+              "kind": "lemma",
+              "line": 31,
+              "title": "radCover",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "jointLog",
+              "kind": "lemma",
+              "line": 43,
+              "title": "jointLog",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "grid",
+              "kind": "theorem",
+              "line": 56,
+              "title": "grid",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "shared",
+              "kind": "theorem",
+              "line": 73,
+              "title": "shared",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "a739b2271998421d3ef310d85618bf43ce8fa40a33de14142ce402a1f89ad29d"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Large.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "threshold",
+              "kind": "def",
+              "line": 8,
+              "title": "threshold",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "rad_pos",
+              "kind": "lemma",
+              "line": 11,
+              "title": "rad_pos",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Rep.gap",
+              "kind": "lemma",
+              "line": 13,
+              "title": "Rep.gap",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "countBound",
+              "kind": "theorem",
+              "line": 58,
+              "title": "countBound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "74538044143fac88923383b636b75e07cf1ad2da94108ebf76885b0cbf997a3c"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Pointwise.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "budget_bound",
+              "kind": "theorem",
+              "line": 10,
+              "title": "budget_bound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "finish",
+              "kind": "lemma",
+              "line": 30,
+              "title": "finish",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "radical_bound",
+              "kind": "theorem",
+              "line": 55,
+              "title": "radical_bound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pointwise",
+              "kind": "theorem",
+              "line": 78,
+              "title": "pointwise",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "erdos943",
+              "kind": "theorem",
+              "line": 103,
+              "title": "erdos943",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "6b43fb10b324c844f8515a30c4b56da9a51f47c4d8bc9c16f3be727a70c80228"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Product.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "product",
+              "kind": "theorem",
+              "line": 5,
+              "title": "product",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "c55ad5372177c1981cd08c8d8f1cfd5d4d08ed735dd58f29abc7017699f30c9d"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Rational.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Triple.height_coord",
+              "kind": "lemma",
+              "line": 13,
+              "title": "Triple.height_coord",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "unitAt",
+              "kind": "lemma",
+              "line": 24,
+              "title": "unitAt",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "good",
+              "kind": "lemma",
+              "line": 30,
+              "title": "good",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primeBelow",
+              "kind": "def",
+              "line": 44,
+              "title": "primeBelow",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "joint_le",
+              "kind": "lemma",
+              "line": 48,
+              "title": "joint_le",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "product_of_joint",
+              "kind": "theorem",
+              "line": 99,
+              "title": "product_of_joint",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "bda10d2e85b800b6c665acdc954bfd900cc5c5c9702431cd705a738dcd76c01b"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Reduction.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Full",
+              "kind": "def",
+              "line": 8,
+              "title": "Full",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Eqn",
+              "kind": "def",
+              "line": 10,
+              "title": "Eqn",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pairs",
+              "kind": "def",
+              "line": 15,
+              "title": "pairs",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Rep",
+              "kind": "structure",
+              "line": 17,
+              "title": "Rep",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "U",
+              "kind": "def",
+              "line": 44,
+              "title": "U",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "V",
+              "kind": "def",
+              "line": 45,
+              "title": "V",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pair",
+              "kind": "def",
+              "line": 46,
+              "title": "pair",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pu",
+              "kind": "lemma",
+              "line": 47,
+              "title": "pu",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pv",
+              "kind": "lemma",
+              "line": 48,
+              "title": "pv",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gu",
+              "kind": "lemma",
+              "line": 49,
+              "title": "gu",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gv",
+              "kind": "lemma",
+              "line": 50,
+              "title": "gv",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "nd",
+              "kind": "lemma",
+              "line": 51,
+              "title": "nd",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "gd",
+              "kind": "lemma",
+              "line": 52,
+              "title": "gd",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "np",
+              "kind": "lemma",
+              "line": 54,
+              "title": "np",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "rule",
+              "kind": "lemma",
+              "line": 55,
+              "title": "rule",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "units",
+              "kind": "lemma",
+              "line": 56,
+              "title": "units",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "triple",
+              "kind": "def",
+              "line": 66,
+              "title": "triple",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "shape",
+              "kind": "lemma",
+              "line": 72,
+              "title": "shape",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "coord_inj",
+              "kind": "lemma",
+              "line": 78,
+              "title": "coord_inj",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "covered",
+              "kind": "lemma",
+              "line": 99,
+              "title": "covered",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "cover",
+              "kind": "lemma",
+              "line": 114,
+              "title": "cover",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "reduction",
+              "kind": "theorem",
+              "line": 132,
+              "title": "reduction",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "fff1eb617cef598a681ff0894fb81a7dcdaf6f8502f0268c5b8500a5fe5aa3b4"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Statements.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "erdos943_explicit",
+              "kind": "theorem",
+              "line": 8,
+              "title": "erdos943_explicit",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "radical_realHeight",
+              "kind": "theorem",
+              "line": 27,
+              "title": "radical_realHeight",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "realHeight",
+              "kind": "theorem",
+              "line": 54,
+              "title": "realHeight",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "3aba28b01d98749b45d10bf085bdff9a463245a524d00144c2cfe1ff1713d7a7"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Tail.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Huge",
+              "kind": "def",
+              "line": 10,
+              "title": "Huge",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "entries",
+              "kind": "def",
+              "line": 13,
+              "title": "entries",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "step",
+              "kind": "def",
+              "line": 15,
+              "title": "step",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "telescoping",
+              "kind": "lemma",
+              "line": 17,
+              "title": "telescoping",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "entries_bound",
+              "kind": "theorem",
+              "line": 42,
+              "title": "entries_bound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "tail",
+              "kind": "def",
+              "line": 81,
+              "title": "tail",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "ends",
+              "kind": "def",
+              "line": 84,
+              "title": "ends",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "tail_cover",
+              "kind": "theorem",
+              "line": 88,
+              "title": "tail_cover",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "tailBound",
+              "kind": "theorem",
+              "line": 106,
+              "title": "tailBound",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "8efdd37dd044619ebc6553658cc51d74e49f7d820748a1e4b9d9c7c6f6318e6e"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Transfer.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "trunc",
+              "kind": "def",
+              "line": 9,
+              "title": "trunc",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "omitted",
+              "kind": "theorem",
+              "line": 12,
+              "title": "omitted",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "TruncatedEstimate",
+              "kind": "def",
+              "line": 31,
+              "title": "TruncatedEstimate",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "FullEstimate",
+              "kind": "def",
+              "line": 37,
+              "title": "FullEstimate",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "removeCutoff",
+              "kind": "theorem",
+              "line": 41,
+              "title": "removeCutoff",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primitiveEstimates",
+              "kind": "theorem",
+              "line": 62,
+              "title": "primitiveEstimates",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "6388c49aa6b2d8f328c7a6f25f2ac6eec32e19e983de727285ec36a2528aff47"
+        },
+        {
+          "path": "arithmetic/formal/square-full/lake-manifest.json",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "d65a77997958130bc9a0745d94b3b1bd22016aec4e7a35ee680238e2dc64398c"
+        },
+        {
+          "path": "arithmetic/formal/square-full/lakefile.toml",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "95c6da6794f4a5fcc33ea3ee6f56f1b2843d80892e09aa089b8b8206a49ef154"
+        },
+        {
+          "path": "arithmetic/formal/square-full/lean-toolchain",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Conics.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "roots",
+              "kind": "def",
+              "line": 9,
+              "title": "roots",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "box",
+              "kind": "def",
+              "line": 11,
+              "title": "box",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "conic",
+              "kind": "def",
+              "line": 13,
+              "title": "conic",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "fromRoots",
+              "kind": "def",
+              "line": 18,
+              "title": "fromRoots",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "roots_inverse",
+              "kind": "lemma",
+              "line": 20,
+              "title": "roots_inverse",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "toConic",
+              "kind": "lemma",
+              "line": 25,
+              "title": "toConic",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "Admissible",
+              "kind": "def",
+              "line": 37,
+              "title": "Admissible",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "ofConic",
+              "kind": "lemma",
+              "line": 40,
+              "title": "ofConic",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "conicFiber",
+              "kind": "theorem",
+              "line": 61,
+              "title": "conicFiber",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primitive_subset",
+              "kind": "theorem",
+              "line": 82,
+              "title": "primitive_subset",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "vectors",
+              "kind": "def",
+              "line": 89,
+              "title": "vectors",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "vector_mem",
+              "kind": "lemma",
+              "line": 91,
+              "title": "vector_mem",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "rootSum",
+              "kind": "theorem",
+              "line": 101,
+              "title": "rootSum",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "primitiveSum",
+              "kind": "theorem",
+              "line": 108,
+              "title": "primitiveSum",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "daec3eaf0334de87e2cac890f17fca3ffd1a376dd612dfacc5e50db55f9ba556"
+        },
+        {
+          "path": "arithmetic/formal/square-full/Replay.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "main",
+              "kind": "def",
+              "line": 26,
+              "title": "main",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "bf999a2aaee6dab77804771555b6469af0dab71e09fbbb312323ce85329dc83e"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Harmonic.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "powerStep",
+              "kind": "lemma",
+              "line": 9,
+              "title": "powerStep",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sumPower",
+              "kind": "lemma",
+              "line": 28,
+              "title": "sumPower",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sqrt_floor_error",
+              "kind": "lemma",
+              "line": 36,
+              "title": "sqrt_floor_error",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "shortSum",
+              "kind": "lemma",
+              "line": 53,
+              "title": "shortSum",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "scaledError",
+              "kind": "lemma",
+              "line": 76,
+              "title": "scaledError",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "leadingA",
+              "kind": "theorem",
+              "line": 102,
+              "title": "leadingA",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "810905b5a16e72b4fb6f9a38c3f06ac102400654df8525f503785e0b27db28a0"
+        },
+        {
           "path": "plurality-stability/THREE_CELL_SECTOR_ESCAPE.md",
           "sha256": "cfad5f900866d9b97bd7bdebea256498ec71b49fe93ee60fcbe84bc59535e115",
           "role": "proof",
@@ -1027238,6 +1029231,69 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed constants for radial density, pure directions, return charges and diagonal displacement."
+        },
+        {
+          "path": "arithmetic/formal/square-full/SquareFull/Erdos943.lean",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "full_iff_powerful",
+              "kind": "theorem",
+              "line": 15,
+              "title": "full_iff_powerful",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sumRep_exact",
+              "kind": "theorem",
+              "line": 25,
+              "title": "sumRep_exact",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "sumRep_eventually",
+              "kind": "lemma",
+              "line": 55,
+              "title": "sumRep_eventually",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "erdos_943",
+              "kind": "theorem",
+              "line": 77,
+              "title": "erdos_943",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "erdos_943.variants.upper_bound_seven_eighteenths",
+              "kind": "theorem",
+              "line": 98,
+              "title": "erdos_943.variants.upper_bound_seven_eighteenths",
+              "nodes": [
+                "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "role": "formal-support",
+          "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
+          "sha256": "5974c90c83f1162c06f1e67f760a303c24bc4991c1c8678c4259c4a2c2ed4225"
         }
       ]
     },

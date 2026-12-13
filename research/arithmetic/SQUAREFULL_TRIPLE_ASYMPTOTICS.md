@@ -1,5 +1,7 @@
 # A second term for square-full triples
 
+The [Lean project](formal/square-full/README.md) proves the large-cube bound at integer heights using the pointwise theorem. It checks the fixed-conic decompositions, common-square sum and finite gcd inequalities. The analytic estimates and limiting statements below remain written arguments.
+
 Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. Write \(a_i=x_i^2y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree. Let \(A(X)\) count all such triples, \(P(X)\) those with \(\gcd(\mathbf a)=1\), and \(Q(X)\) those with \(\gcd(\mathbf x)=1\).
 
 ## Theorem on square-full triples

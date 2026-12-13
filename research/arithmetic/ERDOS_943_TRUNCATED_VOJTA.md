@@ -1,5 +1,7 @@
 # The pointwise square-full bound from truncated Vojta
 
+The [Lean proof](formal/square-full/README.md) separately derives the required rational product inequality from the pinned joint radical theorem, then proves the uniform bounds for both signs. The approved axiom list is checked transitively. The conditional deduction below also makes sense with the product inequality as an explicit input.
+
 Assume the truncated Vojta inequality on each product of three-marked projective lines. The exact hypothesis \(\mathrm V_m\) is equation (1) of the [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf#page=3). It is the positive rational specialization of [Vojta, A more general abc conjecture, Conjectures 2.1 and 2.3, (2.3.1)](sources/vojta-more-general-abc-math-9806171v1.pdf#page=6). Take \(k=\mathbb Q,\ r=1,\ S=\{\infty\}\), the product with its reduced marked boundary, and \(\mathcal O(1,\ldots,1)\) as the ample bundle with tolerance \(\rho\). The [definition in §1](sources/vojta-more-general-abc-math-9806171v1.pdf#page=4) truncates the order of the entire pulled-back divisor to one, including at a crossing.
 
 [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf) claims a result that would imply this hypothesis. The deduction is conditional and does not rely on an assessment of that proof.

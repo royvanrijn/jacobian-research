@@ -32,6 +32,20 @@ Both identities hold without any conjectural input. [Lemma 5.2](paper.pdf#page=1
 classifies least square-full representatives and their multipliers
 unconditionally.
 
+## Lean proof of the pointwise theorem
+
+The [Lean project](../../research/arithmetic/formal/square-full/README.md)
+builds the joint radical bound from the pinned OpenAI sources, specializes it
+to rational triples and proves the upper bound in Erdős 943 and its
+bounded-difference analogue without a conjectural parameter.
+The [Formal Conjectures proof](../../research/arithmetic/formal/square-full/SquareFull/Erdos943.lean)
+uses Google DeepMind's definitions and accounts for the two possible
+representations with a zero summand. The project also proves
+the large-cube tail at integer heights, identity (11), the finite bounds
+for the gcd law and the exact fixed-conic decompositions.
+The conic estimates and limiting formulas still require
+the written arguments. The PDF retains its stated hypotheses.
+
 ## Conditional results
 
 - [Theorem 1.1](paper.pdf#page=1) assumes the product case of truncated

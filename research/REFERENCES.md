@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2174 cited resources; 657 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2176 cited resources; 657 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6399 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6400 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -992,6 +992,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Flatness results for nonlocal minimal cones and subgraphs](https://arxiv.org/abs/1706.05701) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-NEAR-ONE-PRICE-FREE-AFFINE-SLOPE-DECAY |
 | [FLINT documentation for complex-ball polynomials](https://flintlib.org/doc/acb_poly/index.html) | software documentation | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-MULTIVARIATE-TERMINAL-SEVEN-RETAINED-ROWS-REPLAY, FACT-MULTIVARIATE-TERMINAL-SIX-RETAINED-ROWS-REPLAY |
 | [Flipping bridge surfaces and bounds on the stable bridge number](https://msp.org/agt/2011/11-4/agt-v11-n4-p05-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; MRC-MORIAH-PURCELL-HIGHLY-TWISTED-BRIDGE |
+| [Formal Conjectures, Erdős problem 943 and the definitions of powerful numbers and sum representations](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean) | software | source_read | not retained; citation/application boundary recorded | 1 uses; FORMAL-ARITH-SQUAREFULL-POINTWISE |
 | [Formal degree of regular supercuspidals](https://ems.press/content/serial-article-files/48115) | paper | source_read | [arithmetic/sources/schwein-formal-degree-2024.pdf](arithmetic/sources/schwein-formal-degree-2024.pdf) :: Equation (4.4), p.3723 | 3 uses; ARITH-GENUS-THREE-PELL-CYCLOTOMIC-RAY-EXACT-CHARACTER-CONDUCTORS, ARITH-LOCAL-DICKSON-CYCLOTOMIC-NORM-UNITS-THREE-TORSION-TYPES, ARITH-LOCAL-DICKSON-PRIMITIVE-UNITS-NONCYCLOTOMIC-CONDUCTORS, ARITH-PELL-PRIME-PATH-ALL-PRIME-POWER-WILD-RAY-CONDUCTORS, ARITH-PELL-PRIME-PATH-COMPOSITE-MIRROR-EXACT-WILD-CONDUCTORS, EXT-ARITH-SCHWEIN-ARTIN-CONDUCTOR-INDUCTION |
 | [Formal proofs in real algebraic geometry: from ordered fields to quantifier elimination](https://arxiv.org/abs/1201.3731) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; MATHIEU-GROUND-FIELDS-REAL-GROUP |
 | [Formal structure of direct image of holonomic D-modules of exponential type](https://arxiv.org/abs/math/0604134v2) | paper | citation_only | not retained; citation/application boundary recorded | 6 uses; FACTORIAL-MULTIVARIATE-INHOMOGENEOUS-UNIFORM-ZERO-WINDOW-PROPAGATION |
@@ -1243,6 +1244,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Le théorème d’André–Chudnovsky–Katz](https://arxiv.org/html/2109.10239v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ACK-GFUNCTION |
 | [Le théorème d’André–Chudnovsky–Katz « au sens large »](https://nwejm.univ-lille.fr/index.php/nwejm/article/view/23) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ACK-GFUNCTION, GAUSSIAN-EXACT-REGULAR-CORE, GAUSSIAN-NONZERO-ACTION-NO-REGULAR |
 | [Leake, McSwiggen, and Vishnoi, Proposition 2.2](https://www.cs.yale.edu/homes/vishnoi/HCIZ.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Lean formalizations of the joint radical inequality and divisor growth](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean) | software | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-ARITH-LEAN-JOINT-RADICAL, FORMAL-ARITH-SQUAREFULL-POINTWISE |
 | [Lectures on 'Etale Cohomology](https://www.jmilne.org/math/CourseNotes/LEC.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-EIT-EULER-RANK-THREE-SCALE-INERTIA |
 | [Lectures on Chevalley groups](https://doi.org/10.1090/ULECT/066) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN, EXT-CM-STEINBERG-SL2-SCHUR-MULTIPLIER |
 | [Lectures on Formal and Rigid Geometry](https://doi.org/10.1007/978-3-319-04417-0) | paper | source_read | [arithmetic/sources/bosch-rigid-geometry.pdf](arithmetic/sources/bosch-rigid-geometry.pdf) :: Section 2.2, Corollary 9 | 1 uses; ARITH-ABC-ALGEBRAIC-LOCAL-ZERO-SMITH-VALUATION-PRECISION, EXT-ABC-BOSCH-TATE-WEIERSTRASS-PREPARATION |

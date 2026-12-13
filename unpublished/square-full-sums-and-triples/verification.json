@@ -84,7 +84,7 @@
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
   "external_specialist_review": "unperformed",
-  "formal_verification": "unperformed",
+  "formal_verification": "Partial. The pointwise bound, including the upper-bound form of Erdős 943 and both signs at real cutoffs, and the large-cube tail at integer heights are Lean theorems with no conjectural parameters. Erdos943.erdos_943 uses the imported Nat.Powerful and AdditiveCombinatorics.sumRep definitions. For positive n the count increases by two precisely when n is powerful because zero is allowed. Identity (11), the finite gcd sandwich and the exact conic decompositions are checked. The estimates for the truncated conic sums are explicit hypotheses of primitiveEstimates. The leading term for the unrestricted count with O(sqrt X) error follows from the truncated estimate for Q in leadingA. The density normalization, Appendix A, the four-dimensional route, the second term and the limiting laws remain outside the formalization.",
   "independent_replay": "unperformed",
   "priority_review": "Comparison restricted to the cited works. Historical priority remains unverified.",
   "published": false,
@@ -110,5 +110,11 @@
     "environment": "Python 3.12.3, standard library, assertions enabled",
     "sha256": "b3ae9b289c729513ece6a851ff5e0da0a27331d76296405328131a62b45fa031",
     "result": "32 exact comparisons, 4848 signed lattice terms and 3132 surviving parameter pairs. Every absolute primitive vector and its sign multiplicity matched direct enumeration. These finite checks cannot certify the unrestricted estimate."
+  },
+  "lean_check": {
+    "source": "../../research/arithmetic/formal/square-full/README.md",
+    "command": "cd research/arithmetic/formal/square-full && ./replay.sh --kernel && LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull",
+    "environment": "Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, google-deepmind/formal-conjectures dafc97c41c5b3807281840878d096534769e7876",
+    "result": "The two type signatures from Formal Conjectures problem 943 were checked against the local proofs. Fresh Lean kernel replay of 104002 declarations in the selected proof closure passed. Local Lake build, transitive axiom audit and local module replay over imports passed. The audit allows only propext, Classical.choice and Quot.sound. No independent review inferred."
   }
 }

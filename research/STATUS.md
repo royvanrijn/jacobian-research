@@ -4168,7 +4168,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 229 unresolved; 65 resolved within their exact scope.
+**Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
 **Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT, GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT, GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
@@ -6431,6 +6431,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Plymesser exponent for a positive powerful fraction](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(77/320+epsilon)). |
 | [Plymesser exponent for total length of deficient blocks](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | Sum k over 0<=n<=X, k>=3, M=n+k>=k^2 where either S_k(n)<=h(k) or W_k(n+1)<=M^(k rho(M)), for any nonnegative h(k)=o(k) capped by floor(k/3)/2 and rho(M) tending to zero. For every epsilon>0 this is O_{epsilon,h,rho}(X^(77/320+epsilon)). |
 | [Retuned exponent for a positive powerful fraction](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | proved | For fixed r>=3 and lambda,epsilon>0, the number of X<=m<=2X with Q_2(P_r(m))>=lambda m^r is O_{r,lambda,epsilon}(X^(6/25-10^-7+epsilon)). |
+| [Erdős 943 upper bound and uniform bounded differences in Lean](arithmetic/formal/square-full/README.md) | proved | proved | For every real epsilon>0 a common C>0 bounds the sum of the ordered positive square-full pair counts a+b=N and a=N+b by C X^epsilon for real X>=2, 1<=N<=2X and a,b<=X. The explicit sum statement holds for all positive integers N with X=N. Erdos943.erdos_943 also gives the pinned Formal Conjectures statement with Nat.Powerful, sumRep and an exponent tending to zero. The product bound is derived for all dimensions. The fixed-m estimate retains the factor rad(N)^(2/m). |
 
 Tracked obligations (computed states):
 

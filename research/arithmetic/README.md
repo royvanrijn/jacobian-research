@@ -2265,8 +2265,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Plymesser exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Plymesser exponent for total length of deficient blocks | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Retuned exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Erdős 943 upper bound and uniform bounded differences in Lean | Internal result | proved | [Source](formal/square-full/README.md) |
 
-**Computed obligations:** 229 unresolved; 65 resolved within their exact scope.
+**Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
 **Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT, GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT, GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
