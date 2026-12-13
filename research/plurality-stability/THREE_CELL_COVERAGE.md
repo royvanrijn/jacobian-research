@@ -158,6 +158,17 @@ remains open. RR12 uses a Gaussian weight and a different
 middle label. A stationary six-sector example satisfies the
 \(10e\) localization alone with a singular central tie.
 
+The [receiver transfer RT1–RT3](THREE_CELL_RECEIVER_TRANSFER.md)
+uses the original Gaussian two-step bound at a minimum-ratio
+witness throughout the gap. It bypasses the flat budget. On
+the circle of radius .14 a common low coordinate at the two
+widths \(h,\sqrt{8/5}\,h\) gives at most one adjusted tie
+inside. Omission of a label at each point of a compact annulus
+and on each specified disk in its outer shell gives exactly
+one regular junction on the plane and three proper arms.
+The simplex passes these tests. Deriving them for an arbitrary
+worst witness and controlling the displacement remain open.
+
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
