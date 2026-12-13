@@ -1,5 +1,6 @@
-"""Reproduce the four local multiplier ranks and approximations in the ratio tail."""
+"""Check equal-ratio pairs by enumeration and four local multiplier ranks."""
 
+from collections import Counter
 from math import gcd, isqrt
 
 from mpmath import mp
@@ -58,7 +59,42 @@ def row(d, m, precision):
         return tuple(int(mp.nint(x*10**6)) for x in (RANK/mp.sqrt(m), two, three))
 
 
+def equal_ratio_pairs():
+    """Exclude exactly the multiples of p that are not multiples of p squared."""
+    limit = 10**6
+    primes = bytearray([1]) * (limit + 1)
+    full = bytearray([1]) * (limit + 1)
+    full[0] = 0
+    for p in range(2, limit + 1):
+        if not primes[p]:
+            continue
+        for n in range(p, limit + 1, p):
+            primes[n] = 0
+            if (n // p) % p:
+                full[n] = 0
+    entries = [n for n, ok in enumerate(full) if ok]
+    counts = Counter()
+    distinct = 0
+    for c in entries:
+        for a in entries:
+            if a >= c:
+                break
+            if full[c-a]:
+                g = gcd(a, c)
+                z = (a // g, c // g)
+                distinct += 2 * counts[z]  # Both orders with each earlier triple.
+                counts[z] += 1
+    triples = sum(counts.values())
+    pairs = sum(m*m for m in counts.values())
+    totals = (len(entries), triples, len(counts), pairs, distinct)
+    if pairs != distinct + triples or totals != (2027, 30105, 4279, 3740275, 3710170):
+        raise AssertionError(totals)
+    print(f"X={limit}: entries, triples, ratios, ordered pairs, distinct ordered pairs")
+    print(totals)
+
+
 def main():
+    equal_ratio_pairs()
     print("d  m  r/sqrt(m)  two terms  three terms")
     for d in SUPPORTS:
         m = multiplier(d)

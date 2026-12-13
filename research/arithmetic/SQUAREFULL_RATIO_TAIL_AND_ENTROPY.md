@@ -1,6 +1,6 @@
 # The multiplicity tail and entropy of square-full ratios
 
-Two independent deductions follow from the [square-full ratio estimates](SQUAREFULL_RATIO_MULTIPLICITIES.md). The multiplicity profile has two lower-order terms with opposite signs. The probability that two independent uniform triples have the same ratio decays as a positive constant times \((\log X)^{-2}\). For fixed fullness orders all at least three, this probability has a positive limit.
+For ordered square-full triples, the number of ordered pairs sharing a ratio has an unconditional three-term expansion. The [square-full ratio estimates](SQUAREFULL_RATIO_MULTIPLICITIES.md) also give results on multiplicity and sampling. The multiplicity profile has two lower-order terms with opposite signs. The probability that two independent uniform triples have the same ratio decays as a positive constant times \((\log X)^{-2}\). For fixed fullness orders all at least three, this probability has a positive limit.
 
 We use the global counting estimates and the higher-order quotient law under their respective inputs, including the cited truncated Vojta inequality on products. The expansion of the coefficient series \(F\) itself needs only the local conic results and a classical square-full counting theorem. The entropy arguments do not require the new terms of \(F\).
 
@@ -65,6 +65,37 @@ Thus \(|x-K_d|\ll_\eta d^\eta t\), choosing smaller allowances for individual fa
 \]
 The right side before taking the limit is \(O_\eta(d^\eta)\) since the cube root is Lipschitz on \([1,\infty)\). The moment of \(b_d\) therefore permits summation of this limit and gives absolute convergence in (1). Both strict signs follow already from \(d=1\).
 
+## Equal-ratio pairs without a product hypothesis
+
+Let \(S_2(X)=\sum_z M_X(z)^2\) count ordered pairs of ordered triples having the same ratio, including identical pairs. Sum over **all** reduced \(z=u/w\in(0,1)\), with \(d=d(z)\) and \(H_z=d^2w\) as above. Unconditionally,
+\[
+ \begin{aligned}
+ S_2(X)&=V_2 X+2V_{KL}X^{5/6}+V_{LL}X^{2/3}+o(X^{2/3}),\\
+ V_2&=\sum_z\frac{K_d^2}{H_z},\qquad
+ V_{KL}=\sum_z\frac{K_dL_d}{H_z^{5/6}},\qquad
+ V_{LL}=\sum_z\frac{L_d^2}{H_z^{2/3}} .
+ \end{aligned}
+\]
+The three series converge absolutely and have signs \(+,-,+\). The expansion also holds for ordered pairs of distinct triples.
+
+To see the exact multiplicity formula, write a representative as \(g(u,w-u,w)\). At each prime at least two reduced entries are units. Thus \(g\) must be square-full, and a valuation one in the remaining entry forces the prime to divide \(g\). These conditions suffice. Equivalently \(g=d^2m\) with \(m\) square-full outside \(d\), so \(M_X(z)=N_d(X/H_z)\). This uses no estimate for the number of ratios of a given multiplicity.
+
+[Heath-Brown, Theorem 1.1](sources/heath-brown-2601.07817v1.pdf#page=3) counts positive square-full triples with unrestricted common divisor. Taking \(\varepsilon<3/1555\) gives
+\[
+ \#\{z:H_z\le Y\}\le A(Y)\ll Y^{3/5}.
+\]
+For \(0<\eta<2/15\), since \(d\le\sqrt{H_z}\), the sum of \(d^\eta H_z^{-2/3}\) on \(Y\le H_z<2Y\) is \(O_\eta(Y^{-1/15+\eta/2})\). This is summable on dyadic blocks. The bounds for \(K_d,L_d\) above give absolute convergence, and the signs follow termwise, already strictly for \(z=1/2\).
+
+Subtract \(K_d^2U+2K_dL_dU^{5/6}+L_d^2U^{2/3}\) from \(N_d(U)^2\) and divide by \(U^{2/3}\). For \(U\ge1\) the resulting remainder is
+\[
+ 2K_d E_d(U)+2L_d U^{-1/6}E_d(U)+U^{-1/3}E_d(U)^2.
+\]
+It tends to zero for fixed \(d\) and is \(O_\eta(d^\eta)\) by the finite-prime convolution above, using \(\eta/2\) for each factor. For \(0<U<1\), the zero count gives the same bound directly since the least subtracted exponent is \(2/3\). Substituting \(U=X/H_z\) and normalizing by \(X^{2/3}\) supplies the summable majorant \(O_\eta(d^\eta H_z^{-2/3})\). Dominated convergence proves the expansion. Removing the diagonal subtracts \(A(X)=o(X^{2/3})\).
+
+### Collision probability
+
+For independent uniform triples the probability of equal ratios is \(S_2(X)/A(X)^2\). The [unconditional lower bound](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#summing-the-conics) \(A(X)\gg\sqrt X\log X\) therefore gives an unconditional \(O((\log X)^{-2})\) upper bound. Assuming just the leading asymptotic \(A(X)\sim(C/2)\sqrt X\log X\) gives the equivalent \(4V_2/(C^2\log^2 X)\). The full uniform multiplicity theorem is unnecessary for this last implication.
+
 ## Entropy and collisions for square-full triples
 
 Sample a triple uniformly. Write \(p_X(z)=M_X(z)/A(X)\), \(J=\sqrt X\), \(h=\log J\). All logarithms are natural. For \(s>0\), use \(H_s=(1-s)^{-1}\log\sum_z p_X(z)^s\) for \(s\ne1\) and \(H_1=-\sum_z p_X(z)\log p_X(z)\), with zero mass contributing zero. For each fixed order,
@@ -113,11 +144,7 @@ Here \(\log h=\log\log X-\log2\). The constant uses the secondary term of the to
  \sum_z p_X(z)^s\sim\frac{V_s}{(Ch)^s},\qquad
  H_s=\frac{s\log h+s\log C-\log V_s}{s-1}+o(1).
 \]
-In particular two independent uniform triples have the same ratio with probability
-\[
- \sum_z p_X(z)^2\sim\frac{4V_2}{C^2(\log X)^2}.
-\]
-The constant is strictly positive since even one fixed ratio contributes positively.
+At \(s=2\) this agrees with the [collision probability](#collision-probability) above.
 
 ## All three fullness orders at least three
 
@@ -125,13 +152,15 @@ Fix integers \(s_1,s_2,s_3\ge3\), requiring each nonzero prime valuation in entr
 
 The collision probabilities converge to \(\sum_z P_\infty(z)^2>0\), since their difference is at most \(2\sum_z|P_X(z)-P_\infty(z)|\). For Shannon entropy the block \(2^j\le w<2^{j+1}\) contains at most \(4^{j+1}\) ratios. For either law its mass \(u_j\) is \(O(2^{-\kappa j})\), and by concavity its entropy contribution is at most \(u_j\log(4^{j+1}/u_j)\), interpreted as zero at zero. This is \(O((1+j)2^{-\kappa j})\) by monotonicity for small mass. The tail is uniformly summable, so continuity on finitely many blocks proves convergence of Shannon entropy to the finite entropy of \(P_\infty\). Mixed orders with minimum two are outside this comparison.
 
-## Local numerical check
+## Numerical checks
 
-Run the [multiplier checker](verify_squarefull_ratio_tail.py) from the repository root with Python 3.12.3 and mpmath 1.3.0.
+Run the [pair and multiplier checker](verify_squarefull_ratio_tail.py) from the repository root with Python 3.12.3 and mpmath 1.3.0.
 
 ~~~sh
 .venv/bin/python research/arithmetic/verify_squarefull_ratio_tail.py
 ~~~
+
+At \(X=10^6\), a sieve excluding valuations equal to one left 2,027 positive square-full integers. Testing every \(a<c\) in this set for square-full \(c-a\) gave 30,105 triples in 4,279 groups indexed by reduced \(a/c\). Squaring the group sizes gave **3,740,275** ordered pairs. Counting both orders with every earlier member of the same group gave **3,710,170** distinct ordered pairs. The difference equals the diagonal count. These exact finite counts do not test the asymptotic error.
 
 At \(r=10^6\), the internal run gave the following results. The last two columns truncate the expansion of \(x\) for the indicated \(d\).
 
