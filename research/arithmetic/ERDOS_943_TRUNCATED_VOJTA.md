@@ -1,6 +1,6 @@
 # The pointwise square-full bound from truncated Vojta
 
-Assume the product specialization of [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf). The application below uses the theorem statement and the definition of its counting function. The proof of the external theorem is outside this review.
+We use the product specialization of [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2) in the [December 11, 2026 preprint](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf). The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf) proves the deduction in Sections 2–3. Theorem A is a cited input. No independent replay of its proof is claimed.
 
 A positive integer is square-full if its nonzero prime valuations are at least two, so \(1\) is square-full. Let \(R_\pm(N;X)\) count ordered positive square-full pairs \(a,b\le X\) with \(a\pm b=N\).
 

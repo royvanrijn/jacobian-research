@@ -2,7 +2,9 @@
 
 Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. Write \(a_i=x_i^2y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree. Let \(A(X)\) count all such triples, \(P(X)\) those with \(\gcd(\mathbf a)=1\), and \(Q(X)\) those with \(\gcd(\mathbf x)=1\).
 
-**Conditional theorem.** Assume the [pointwise sum and bounded-height difference bounds](ERDOS_943_TRUNCATED_VOJTA.md) \(R_\pm(N;X)\ll_\varepsilon X^\varepsilon\) uniformly for \(1\le N\le 2X\). These follow from the product case of [Theorem A, §1.1 of the December 11 preprint](sources/openai-vojta-2026-12-11.pdf#page=2). Its proof remains outside this review. For every \(\varepsilon>0\),
+## Theorem on square-full triples
+
+We use the [pointwise sum and bounded-height difference bounds](ERDOS_943_TRUNCATED_VOJTA.md) \(R_\pm(N;X)\ll_\varepsilon X^\varepsilon\) uniformly for \(1\le N\le 2X\). These follow from the product case of [Theorem A, §1.1 of the December 11 preprint](sources/openai-vojta-2026-12-11.pdf#page=2). The [standalone paper](../../unpublished/square-full-sums-and-triples/paper.pdf) gives both arguments, using Theorem A as a cited result without local replay. For every \(\varepsilon>0\),
 \[
 \begin{aligned}
  P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\

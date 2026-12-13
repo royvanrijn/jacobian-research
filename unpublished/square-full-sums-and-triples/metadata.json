@@ -1,0 +1,26 @@
+{
+  "title": "Pointwise bounds and asymptotics for square-full sums",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "The pointwise upper bound for Erdős problem 943, uniform bounded differences, power savings for two primitive triple counts, and a two-term expansion and gcd law for unrestricted triples.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-13",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "We use the truncated Vojta inequality on products of projective lines to bound the number of ordered representations of any positive integer as a sum or difference of two positive square-full numbers up to \\(X\\) by \\(O_\\varepsilon(X^\\varepsilon)\\). The sum bound answers Erd\\H{o}s problem~943 in its upper-bound formulation. For primitive square-full triples \\(a+b=c\\le X\\) we obtain the main term \\(c_{\\mathrm{BVV}}\\sqrt X\\) of Browning and Van Valckenborgh with a power-saving error. Without the coprimality condition the count is \\((C/2)\\sqrt X\\log X+D\\sqrt X+O_\\varepsilon(X^{1/2-1/134+\\varepsilon})\\). We express \\(C\\) as a convergent series of conic densities and \\(D\\) in terms of a convergent integral. The logarithm of the common divisor, divided by \\(\\log X\\), has a uniform limiting distribution on \\([0,1]\\).",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification_record": "verification.json",
+  "verification": {
+    "scope": "Written deductions from Theorem A of the December 11 OpenAI preprint, the diagonal conic box bound of Browning and Van Valckenborgh, and the small-zero theorem of Cassels. The article gives its own uniform conic argument following Sofos.",
+    "limits": "Theorem A is cited without local replay. No formal verification or independent specialist review. No numerical evaluation of the constants or nonvanishing assertion for D."
+  },
+  "next_steps": [
+    "Seek specialist review of the product truncation and uniformity in Lemma 2.1, the local density calculation, equation (8) and the uniform conic count in Appendix A.",
+    "Arrange a fully isolated PDF-only reading and author approval of the exact edition before submission."
+  ]
+}
