@@ -183,6 +183,17 @@ from every simplex and first Hermite weight below
 \(9/(8\pi)-10^{-45}\). These uniform bounds still leave
 the comparison for more distant candidates open.
 
+[Branching arms BA1–BA2](THREE_CELL_BRANCHING_ARMS.md)
+rule out the acyclic case at \(h=\sqrt{1-r^2}\le .008\).
+At a nonsimplex minimum-ratio witness, an adjusted triple tie
+within .00002 of zero forces a cycle of length at most 44
+in its component within intrinsic distance 22. Even without
+the two-step estimate, the derivative comparison gives the
+simplex if there is a genuine junction in this central disk
+and the actual jump graph in \(B_{23}(0)\) is a forest.
+Both an absent central junction and cycles remain possible
+under the current estimates.
+
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
