@@ -95,8 +95,11 @@ bounds the weighted trivalent junction sum without separation.
 across the entire network. NI1 bounds the perimeter loss through
 \(h=.008\). Under both comparisons, a local flux estimate then
 excludes all additional junctions through \(\theta=10^{-8}\)
-and yields rigidity. Every nonsimplex minimum-ratio witness has
-\(10^{-8}<\theta<\arccos(.90264)\). The unrestricted intervals
+and yields rigidity. [DF1–DF3](THREE_CELL_DIRECTIONAL_FLUX.md)
+control prices by translating the random rounding and integrate
+the orientation error along a strip. These estimates put every
+nonsimplex minimum-ratio witness in
+\(10^{-7}<\theta<\arccos(.90264)\). The unrestricted intervals
 are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
@@ -288,13 +291,14 @@ and using signed crossings to handle the junction displacement.
 The argument needs no origin score estimate. Together with the
 [uniform comparison UA1 and two-angle test UA4](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
 and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
-[MR3–MR5](THREE_CELL_RATIO_REGRET.md) and
-[NI3](THREE_CELL_NETWORK_INTERACTIONS.md) give a single-band test.
-For \(0<t\le10^{-8}\), a failure anywhere at angles \(0<u\le t\)
+[MR3–MR5](THREE_CELL_RATIO_REGRET.md),
+[NI3](THREE_CELL_NETWORK_INTERACTIONS.md) and
+[DF3](THREE_CELL_DIRECTIONAL_FLUX.md) give a single-band test.
+For \(0<t\le10^{-7}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 A value comparison on that single band would suffice for
 unrestricted uniqueness through angle \(t\). Such a comparison
-at \(t=10^{-8}\) remains open.
+at \(t=10^{-7}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
