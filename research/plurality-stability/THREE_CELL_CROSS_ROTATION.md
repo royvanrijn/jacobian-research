@@ -60,7 +60,10 @@ nontripod has \(|\beta|>.0259\) by the
 [equal-width rigidity](THREE_CELL_COMPLETE_POLAR_BAND_080.md#gaussian-and-voting-consequences).
 This proves (CR1) on that whole band. On \([.892,.920]\) the
 [origin-centered comparison](THREE_CELL_D900_ORIGIN_CENTERED_INNER_0920.md)
-instead gives \(|\beta|>10^{-8}\), hence \(F-W_1>1.68\cdot10^{-17}\).
+gives \(|\beta|>10^{-8}\), hence \(F-W_1>1.68\cdot10^{-17}\).
+[IB92](THREE_CELL_D900_INNER_0920.md) strengthens this to
+\(|\beta|>.001\), hence \(F-W_1>1.68\cdot10^{-7}\) throughout
+that band. The latter is a valid cutoff in CR6.
 
 ## A linear program on directions
 

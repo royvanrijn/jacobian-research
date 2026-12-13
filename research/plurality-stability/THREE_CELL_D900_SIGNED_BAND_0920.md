@@ -90,8 +90,9 @@ Hence the upper curvature of \(-sX\) times \((\Delta s)^2/2\) is at most
 \((13.46+.13(17.1-13.46))\kappa_k b_1^2<14\kappa_k b_1^2\).
 Interpolate in \(s\). The equal-reserve claim uses
 \(.020(\sqrt{s(r_k)}+\sqrt{s(r_{k+1})})^2>14\kappa_k\).
-The endpoint inequalities themselves remain to be proved wherever
-no other comparison applies.
+[IB92](THREE_CELL_D900_INNER_0920.md) proves these endpoint
+inequalities when \(0<b_1\le.001\). They remain sufficient
+conditions elsewhere.
 
 ## A simultaneous comparison over the full upper strip
 
@@ -155,7 +156,7 @@ This last join makes no assertion about independently aligned arcs
 below .9025.
 
 For the .920 checkpoint the unclassified first heads with \(x<.124\)
-now have \(y<.105\) if \(x\le.115\), and \(y<.115\) otherwise.
+have \(b_1>.001\) by IB92 and \(y<.105\) if \(x\le.115\), and \(y<.115\) otherwise.
 The separate window \(.124\le x<.138,\ y<.0862\) remains.
 SB92 and SC92 apply to both windows. No unrestricted extension
 past .9025 follows from the strip alone.

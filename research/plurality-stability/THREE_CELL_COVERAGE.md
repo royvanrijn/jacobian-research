@@ -33,6 +33,9 @@ The [cross-rotation tests](THREE_CELL_CROSS_ROTATION.md) impose
 one common law of the labels on a net of directions. With first
 Hermite weight cutoff \(9/(8\pi)-.0000473\), WC2 and CR6 imply that
 a finite level succeeds on \([.9005,.9025]\). Its size is unknown.
+On \([.9025,.920]\) the [inner comparison](THREE_CELL_D900_INNER_0920.md)
+gives the necessary cutoff \(9/(8\pi)-1.68\cdot10^{-7}\).
+Whether a finite level succeeds there remains open.
 The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
 the original circle example at high rank and constructs different
 false gains at every prescribed finite rank without the cutoff.
@@ -276,23 +279,23 @@ complement.
 | \(x_1\ge.138\) | **Proved**, every feasible \(y_1\), second head and ordinary angular arrangement. [Western wedge and joins](THREE_CELL_D900_FINAL_WESTERN_WEDGE_0920.md) |
 | \(y_1\ge.115\), or \(x_1\le.115,\ y_1\ge.105\) | **Proved** for every second head and ordinary angular arrangement. [Simultaneous upper strip SP92](THREE_CELL_D900_SIGNED_BAND_0920.md) · [Earlier \(.125\) strip](THREE_CELL_D900_FAR_WEST_125_0920.md) |
 | \(.124\le x_1<.138\) and \(y_1\ge.0862\) | **Proved**, from the upper part of original root 249 and all of original root 250. [Root 249 upper comparison](THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md) · [Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
-| \(x_1\le4\cdot10^{-9}\) | **Proved**, with arbitrary width excursions and a relative loss. The exterior frontier starts at \(3\cdot10^{-9}\). [Origin-centered compact-core comparison](THREE_CELL_D900_ORIGIN_CENTERED_INNER_0920.md) |
+| \(b_1\le.001\) or mean circular mass discrepancy at most .0005 | **Proved** with arbitrary width excursions. [IB92 and quantitative planar stability IS92](THREE_CELL_D900_INNER_0920.md) |
 | Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
 
 Outside the direct first-head covers, a candidate lies in the ordered
-support polygon and in one of the following necessary windows. Apply
+support polygon with \(b_1>.001\). In particular \(x_1>.001/\sqrt6\)
+since \(b_1^2=2(x_1^2+y_1^2-x_1y_1)\le6x_1^2\). Apply
 the remaining tests below to the same candidate in each window.
 
 | Remaining \(x_1\) range | Necessary \(y_1\) range |
 | --- | --- |
-| \(4\cdot10^{-9}<x_1\le.115\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.105\) |
+| \(.001/\sqrt6<x_1\le.115\) | \(x_1/2\le y_1\le2x_1\) and \(y_1<.105\) |
 | \(.115<x_1<.124\) | \(x_1/2\le y_1<.115\) |
 | \(.124\le x_1<.138\) | \(x_1/2\le y_1<.0862\) |
 
 The [exhaustive residual frontier](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md#remaining-roots-after-the-compact-core-and-upper-strip-comparisons)
-lists 22 four-dimensional roots before the SP92 cuts, retaining the relative
-second-head constraint (RF1). The exterior search includes the
-overlap with the compact-core inner region. Apply other tests on
+lists 22 four-dimensional roots before the SP92 and IB92 cuts, retaining the relative
+second-head constraint (RF1). Apply other tests on
 the same assignment within those roots.
 
 The [five western common moment ellipsoids](THREE_CELL_D900_WESTERN_MOMENT_BALL_0920.md)
@@ -443,7 +446,8 @@ partition. The integrated correction remains open.
    The [simultaneous comparison](THREE_CELL_D900_SIGNED_BAND_0920.md)
    clears all 18 products in the [western benchmark](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md).
    On \([.9025,.920]\) SB92 requires \(b_2^2<(32/3)b_1^2\)
-   for any nonconstant competitive profile. In the remaining windows
+   for any nonconstant competitive profile. [IB92](THREE_CELL_D900_INNER_0920.md)
+   excludes the entire ball \(b_1\le.001\). In the remaining windows
    SC92 would suffice with endpoint deficits of \(.020b_1^2\) on the
    five slabs, or use the smaller debit from the
    [two-probe comparison](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
