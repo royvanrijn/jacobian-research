@@ -4,23 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The sharp counting exponent for fixed fullness orders at least four, asymptotic expansions and the rate of convergence to the primitive quotient law.",
+  "summary": "A positive main term from order three, alternating asymptotics from order four and the primitive quotient law for arbitrary common divisors.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-11-25",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. For fixed orders at least four the count is \\(X^{1/M+o(1)}\\), where \\(M\\) is the largest order. Except possibly for permutations of \\((4,4,M)\\) with \\(M>4\\), we obtain a positive main term with a power-saving error. At orders at least six we obtain a negative second term of order \\(X^{1/(M+1)}\\). We give strictly alternating lower-order terms under explicit truncation conditions. The expansion holds in \\(\\ell^1\\) over primitive quotients. Whenever two terms are available, the second determines the exact rate of convergence in total variation. We use the \\(abc\\) theorem, the cost of restoring fullness and fourth moments on selected entries.",
+  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. For all fixed orders at least three we obtain a positive main term of order \\(X^{1/M}\\) with a power-saving error, where \\(M\\) is the largest order. From order four we obtain a negative second term of order \\(X^{1/(M+1)}\\) and an exact asymptotic for convergence of the primitive quotient law in total variation. A positive third term occurs for \\(M\\ge7\\) in this range. The expansions hold in absolute sum over primitive quotients. We use the truncated Vojta inequality on products of lines to bound families sharing a radical divisor. At order three the two limiting cases reduce to a diagonal cubic and a congruence modulo a square.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Written proof from the external abc logarithmic inequality, including elementary quotient counts, the exact repair exponents, uniform hyperbola summation and normalization. Section 6 proves the fourth-moment bounds directly. Section 7 checks noncancellation of the first correction. Section 8 separately uses BBLT Theorem 1.2.",
-    "limits": "The local EffectiveABC replay covers only the external inequality. No formal verification of the transfer, independent reader review of this edition or specialist review."
+    "scope": "Written proofs from the truncated Vojta inequality on products and Walsh’s plane curve bound. Separate one-dimensional results use the logarithmic radical bound. Section 8 compares BBLT Theorem 1.2.",
+    "limits": "The local EffectiveABC replay covers only the one-dimensional input. No local verification of the full Vojta theorem, formalization of the deductions, independent PDF-only review or specialist review."
   },
   "next_steps": [
-    "Obtain an isolated reading of the PDF and independent mathematical review of the quotient estimates in Sections 3 and 6, the truncation and summation in Sections 4–5 and the normalization in Section 7.",
+    "Obtain an isolated reading of the PDF and independent mathematical review, especially of the product height normalization, limiting boxes, cubic cases and cancellation in Lemma 4.1.",
     "Review the exact edition with the author before any submission."
   ]
 }

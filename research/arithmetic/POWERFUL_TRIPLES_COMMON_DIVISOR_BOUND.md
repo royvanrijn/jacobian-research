@@ -3,6 +3,60 @@
 An integer is \(s\)-full if each of its nonzero prime valuations
 is at least \(s\).
 
+## Shared divisors and the threshold at three
+
+For fixed orders \(s_i\ge3\) and maximum \(M\), the count with arbitrary
+common divisor satisfies
+\[
+ A_{\boldsymbol s}(X)=C_0 X^{1/M}+O_{\boldsymbol s}(X^{1/M-\kappa}),
+ \qquad C_0,\kappa>0 .
+\]
+This holds in absolute sum over primitive quotients, with positive
+weights and a power tail in primitive height. For **all** \(s_i\ge4\)
+there are alternating terms through \(X^{1/(M+J)}\) if
+\(3J<M\) and \(J(J+1)\le2M\), with error exponent
+\(\max\{1/(M+J+1),3/(4M)\}+\varepsilon\).
+This gives two terms at \((4,4,4)\), three at \((4,4,7)\) and
+fourteen at \((4,4,100)\). Keep the better error whenever the
+[one-dimensional argument](#fourth-moments-and-lower-orders) applies.
+The exact rate in the [quotient law](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md#the-first-correction-and-the-four-full-event)
+follows for all fixed orders at least four.
+
+The essential additional input is [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2),
+with the end of the proof in §11. This is the written truncated
+Vojta inequality on each fixed product of three-marked lines.
+The EffectiveABC replay covers only the separate logarithmic inequality.
+The [manuscript, Lemma 6.2 and Theorems 6.3–6.4](../../unpublished/powerful-triple-asymptotics/main.tex)
+give the proofs. In the box notation below the steps are as follows.
+
+* For any fixed \(0<\delta<1\), squarefree \(B\) and height \(Y\le w<2Y\),
+  only \(O_\delta(1)\) primitive quotients have \(B\mid P(q)\) and
+  \(P(q)/B\le Y^{1-\delta}\). On a Cartesian power of this family
+  the common primes count once, even at crossings. A polynomial
+  cutting out a proper exceptional locus cannot vanish on a grid of
+  arbitrarily large side length. Thus for **any** divisor selected with
+  limiting mass \(\beta>\lambda-1\), \(d\le\beta\).
+  Taking the largest coordinate radical and counting the complementary
+  pair gives \(d\le\lambda/2\) if \(\lambda<3/2\). Consequently
+  \(\#\{q:w\le X,\ P(q)\le w^\nu\}\ll_{\nu,\varepsilon}X^{\nu/2+\varepsilon}\)
+  for \(1\le\nu<3/2\), independently of fullness.
+* From order four, splitting at \(3/2\) gives \(y\ge4d/3\).
+  Above the split use the fourth moment for the product of primes
+  of exact valuation two, of total mass \(e\), giving \(6d\le4\lambda-e\).
+  The repair series has a power tail for \(\sigma>3/(4M)\).
+  The improved [coprime expansion](#counting-the-coprime-part-of-the-common-divisor)
+  and absolute summation give the stated error.
+* At order three, \(d\ge y\) forces \(\lambda=1\) or \(4/3\) and two
+  entries equal to cubes times subpower factors. The first case
+  forces a third such entry and contradicts the [uniform plane curve
+  bound of Walsh, Theorem 1.2](sources/walsh-1308.0574v2.pdf#page=1).
+  In the second, a square modulus of size \(Y^{2/3+o(1)}\) spaces the
+  primitive ratios of the two cube roots, contradicting \(d=2/3\).
+  Compactness yields an order-dependent saving. At \((2,2,2)\)
+  primitive Pythagorean triangles and square multiples give
+  \(\gg X^{1/2}\log X\), whereas each fixed quotient gives \(O_q(X^{1/2})\).
+  Thus the threshold for this uniform assertion is sharp.
+
 ## Unrestricted ratios from six onwards
 
 For any three fixed orders \(s_i\ge6\), write \(M=\max_i s_i\).
@@ -130,7 +184,7 @@ this range, and for three sixes the formula with \(c_0,c_1>0\) is
 See also the
 [quotient law and #939](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md#the-first-correction-and-the-four-full-event).
 
-### Distinct quotients and the remaining mixed case
+### Distinct quotients and the mixed case
 
 Use \(b\) from the table. A quotient occurs by height
 \(X\) exactly when \(wZ(q)\le X\), since the minimum multiplier
@@ -144,18 +198,13 @@ For \(b>1\) this saves a power over the total, so the average number
 of triples per represented quotient grows at least as
 \(X^{(1-1/b)/M-\varepsilon}\) up to a constant.
 
-For permutations of \((4,4,M)\), \(M>4\), seek
-\(Q_{\boldsymbol s}(X)\ll X^{1/M-\eta}\) for some \(\eta>0\)
-depending on the orders. This is equivalent to convergence of the
-repair series at some \(0<\sigma<1/M\), by dyadic summation in
-\(wZ\) and the displayed inequality. A slightly larger exponent then
-gives a power tail since \(wZ\ge w\), hence a positive main term
-with a power saving by Section 5. The current proof gives only
-\(b=1\). By equality in the moment and height inequalities any
-limiting box with \(d=y\) has \(\lambda=1\) and both order-four
-entries supported on valuations \(1,4,5\) up to a factor \(Y^{o(1)}\).
-On each the valuation-four radical mass is at least the valuation-five
-mass. A strict saving in this residual case would suffice by compactness.
+The [shared-divisor proof](#shared-divisors-and-the-threshold-at-three)
+allows \(b=4/3\) for every \(m\ge4\), including all permutations
+of \((4,4,M)\), \(M>4\). Thus \(Q_{\boldsymbol s}(X)\ll X^{3/(4M)+\varepsilon}\)
+and the mean multiplicity is \(\gg X^{1/(4M)-\varepsilon}\).
+For \(m=3\) the same argument with the exponent \(\sigma_0<1/M\)
+in the proof of Theorem 6.4 saves a positive power. The one-dimensional
+method alone still has the equality case described after Theorem 6.1.
 
 ## Theorem. The sharp exponent with arbitrary common divisor
 
@@ -359,11 +408,7 @@ fixed \(\sigma>0\), its allowed series satisfies
 This follows by comparing each local factor outside a
 finite set with \(p^{\epsilon/3}\), and using \(P\le w^3\).
 
-The single-integer argument holds also at \(J=1,\ M=6,7\).
-Indeed \((1+1/M)^2\le49/36<3/2\) and
-\((1+2/M)^2/2\le8/9<1\), as needed for the induction and
-convolution in Lemma 4.1 of the manuscript.
-
+Assume \(M>J\) and \(2M\ge J(J+1)\), as in Lemma 4.1.
 Let \(B_M(Y;P)\) count \(M\)-full integers at most \(Y\)
 coprime to \(P\), and put \(a_i=M+i\) for \(0\le i\le J\).
 Write \(\zeta_P(t)=\zeta(t)\prod_{p\mid P}(1-p^{-t})\).
@@ -392,7 +437,7 @@ to \(P\) is
 \]
 where \(\rho_P=\prod_{\ell\mid P}(1-1/\ell)\) and the
 error exponent in (DH) can be taken to be
-\(e_I=(d-1)(1+J/M)/A\).
+\(e_I=(d-1)/A\).
 For \(d=1\) the elementary coprime count gives error
 \(O(2^{\omega(P)})\). For \(d\ge2\), put \(U=Y^{1/A}\).
 At least one coordinate is at most \(U\), so apply
@@ -402,12 +447,11 @@ complement \(B=I\setminus K\). The resulting error sums
 converge with the required exponent since \(a_j e_B<1\)
 for each \(j\in K\). Indeed, for \(b=|B|\),
 \[
- a_j e_B\le(1-1/b)(1+J/M)^2<1
+ a_j e_B\le\frac{(b-1)(M+J)}{bM+b(b-1)/2}<1
 \]
-under \(M\ge2(J+1)^2\). Summing these errors over
-the small coordinates gives \(U^{|K|+e_B\sum_{i\in B}a_i}\),
-at most \(U^{(d-1)(1+J/M)}\), with the stated
-\(2^{d\omega(P)}\) factor.
+since \((b-1)(J-b/2)\le J(J-1)/2<M\). Summing these errors over
+the small coordinates gives \(U^{|K|+e_B\sum_{i\in B}a_i}=U^{d-1}\),
+with the stated \(2^{d\omega(P)}\) factor.
 
 For each main term use, at real \(t>0,\ t\ne1\),
 \[
@@ -425,26 +469,20 @@ display uniformly. Extending the divisor sums from
 For a fixed pole index \(i\), put
 \(Z_j=\zeta_P(a_j/a_i)\) and
 \(R_j=\rho_P U^{1-a_j/a_i}/(1-a_j/a_i)\) for \(j\ne i\).
-The alternating sum over nonempty \(K\subseteq I\setminus\{i\}\)
-of the products of \(Z_j+R_j\) on \(K\) and \(Z_j\) elsewhere
-is \(\prod_{j\ne i}Z_j+(-1)^d\prod_{j\ne i}R_j\).
-The first term gives the coefficient in (DH).
-Upon multiplication by \(Y^{1/a_i}\), the second has
-coefficient
-\((-1)^d\rho_P^d a_i^{d-1}/\prod_{j\ne i}(a_i-a_j)\)
-on \(U^d\). Lagrange interpolation gives
-\(\sum_i a_i^{d-1}/\prod_{j\ne i}(a_i-a_j)=1\).
-Thus these terms cancel the all-small box, whose leading
-term is \((-1)^{d+1}\rho_P^d U^d\).
-In any product using a remainder in the \(j\)-th slot,
-the factor \(U^{-a_j/a_i}\) cancels that slot from the
-initial \(U^{A/a_i}\). Each of the other \(d-1\) slots
-then contributes an exponent at most \(1+J/M\).
-This gives the same \(U^{(d-1)(1+J/M)}\) bound for
-the remainder in the main-term calculation. This proves (DH).
-Finally \(e_I<1/(M+J+1)\) for the full \(I\) under
-\(M\ge2(J+1)^2\), using
-\((1-1/d)(1+(J+1)/M)^2<1\).
+Keep the actual weighted-sum error \(E_j\) in each slot until
+after summing over nonempty \(K\subseteq I\setminus\{i\}\).
+The alternating sum of the products of \(Z_j+R_j+E_j\) on \(K\)
+and \(Z_j\) elsewhere is exactly
+\(\prod_{j\ne i}Z_j+(-1)^d\prod_{j\ne i}(R_j+E_j)\).
+Each error saves a power of \(U\) against \(U^{1-a_j/a_i}\).
+After multiplication by \(\rho_P Y^{1/a_i}\) this bounds all
+terms with errors by \(O_{M,J}(2^{d\omega(P)}U^{d-1})\).
+The product of the \(R_j\) contributes
+\((-1)^d\rho_P^d U^d a_i^{d-1}/\prod_{j\ne i}(a_i-a_j)\).
+Lagrange interpolation gives
+\(\sum_i a_i^{d-1}/\prod_{j\ne i}(a_i-a_j)=1\), cancelling the
+all-small box's leading term. This proves (DH).
+For the full set \(e_I=J/((J+1)(M+J/2))\le1/(M+J+1)\).
 
 Convolve (DH) with the absolutely summable coefficients
 of \(G_M\), including main term tails beyond \(Y\).

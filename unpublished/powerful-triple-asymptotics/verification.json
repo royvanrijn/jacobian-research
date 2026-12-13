@@ -1,15 +1,16 @@
 {
   "date": "2026-12-13",
-  "proof_status": "Internal written proof from the external logarithmic radical bound. Sharp exponent from order four, positive main term except possibly for permutations of (4,4,M) with M>4. Exact total variation asymptotic where two terms are available. Two terms and the exact rate for all orders at least six.",
+  "proof_status": "Internal written proof. Theorems 6.3 and 6.4 use the written truncated Vojta theorem. A positive main term holds from order three, two terms and exact total variation rate from order four. Independent review outstanding.",
   "internal_checks": [
     "Checked exact compulsory and optional valuations including a tie for the largest order. Checked the costs on the two other entries at valuation one, at larger deficient valuations and at nondeficient valuations.",
     "Checked the determinant divisibility by n_3, distinct primitive slopes, all three upper count exponents and the subsequence argument for a uniform negative margin. For M=6,7 the high entry uses 6e+30>=6M for e>=2. For M=8 the endpoint comparison is non-strict and sigma is chosen strictly above it.",
-    "Checked the product-power induction, cancellation by interpolation, uniform coprimality loss, tail convolution, alternating signs and U<1. With k=J+1 and M>=2k^2, (1-1/k)(1+1/(2k))^2<1.",
+    "Checked coprimality loss, tail convolution, alternating signs and U<1. Keeping the exact partial-sum errors inside inclusion–exclusion gives exponent (d-1)/A. At equality 2M=J(J+1) the convolution uses a strictly larger sigma.",
     "Checked absolute summation before normalization and the common height tail. Checked that (6,6,100) permits J=1 by both methods. In Section 8 the strict budget is used with a fixed excess before taking its limit, and the elementary bound is used at and above two.",
     "Checked the exact-valuation factorization, the zero difference and the two divisor bounds for nonzero differences. Checked the 4,4,2 and 3,3,3 moment inequalities, the order-dependent margins, the b=1 endpoint and the support restriction at equality.",
-    "At J=1 and M>=6 the induction uses (1+1/M)^2<=49/36<3/2 and the convolution uses (1+2/M)^2/2<=8/9<1. The third moment at three sixes gives b=5/4 and error exponent 2/15<1/7. For m>=6 and M>=7 the gain M(b-1)>=M/6 exceeds one.",
+    "Checked the earlier abc-only margins at three sixes and at M>=7. For the product estimate checked strictness of beta>lambda-1, the common exceptional polynomial, the two ranges at lambda=3/2 and the moment comparison at d=9/10.",
     "Checked the l1 normalization and the lower bound on the ratio of Euler factors at the two poles. The positive total variation constant requires two terms.",
-    "Built the declared source using latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and inspected the nine pages."
+    "At minimum order three checked the contradiction at lambda=3/2, equality of both nondeficient masses, the uniform diagonal cubic bound at lambda=1 and the unit cube roots modulo square moduli at lambda=4/3, including modulus nine. The square-order comparison uses distinct primitive triangles.",
+    "Built with latexmk and pdfTeX in Ubuntu 24.04. No warnings, unresolved references or overfull boxes in the final log. Rendered and visually inspected all twelve pages with research context."
   ],
   "source_checks": [
     {
@@ -31,11 +32,21 @@
       "citation": "OpenAI, The abc conjecture, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1",
       "locator": "OAI.NumberTheory.ABC.Effective.log_radical_bound, Lean solution and comparator statement",
       "scope": "Only the eventual primitive radical lower bound is used. Sutherland’s EffectiveABC comparisons and the repository replay concern the imported theorem. No claim of independent verification of the written deduction."
+    },
+    {
+      "citation": "OpenAI, Vojta’s conjecture and strong Bombieri–Lang, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "locator": "Section 1.1, Theorem A, equation (1.1), and conclusion of Section 11. Retained PDF SHA-256 b99aba8023154463ba36b3dbecee71ec1e15b29153bfe9ed57015be5e3622e7a.",
+      "scope": "Degree one on products of three-marked projective lines. Each prime counts once across the boundary even at crossings. Inspected the statement, proof conclusion and comparator definitions Hit and count. The comparator challenge is a statement template. No full proof audit or local Vojta replay."
+    },
+    {
+      "citation": "Miguel N. Walsh, Bounded rational points on curves, arXiv:1308.0574v2",
+      "locator": "Theorem 1.2, deduction from Theorem 1.3 and Section 4",
+      "scope": "Smooth plane cubic with coefficient content removed. Primitive roots give distinct projective points. The constant after dropping the height factor is uniform in coefficients."
     }
   ],
   "edition_sha256": {
-    "main.tex": "e7287f05c0e48c7db40b5d791fedc69773fdd9279a4d00010842a6c4077a716f",
-    "paper.pdf": "ba159d0e866b4584ac68f903f0ddde254da886a0bfa7b1c5a536151bcf9591e0"
+    "main.tex": "6901c143ddeb5eb564cc21ca35f95de31825d1e3543dc06846540daddf9ab510",
+    "paper.pdf": "78cf677c783bc8c9f311c55118f3aafe3499e24c3284b09cb9cd1d3d6c49cafe"
   },
   "pdf_only_internal_review": {
     "status": "unperformed",

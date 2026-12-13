@@ -1,6 +1,6 @@
 # Quantitative law of the primitive quotient of a full triple
 
-Use the fixed orders at least six and admissible truncations of the
+For the one-dimensional proof use fixed orders at least six and admissible truncations of the
 [full-triple expansion](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#unrestricted-ratios-from-six-onwards).
 Write \(M=\max(s_A,s_B,s_C)\), and let \(q=(u,v,w)\) run over
 ordered positive primitive triples \(u+v=w\). Let \(a_q(X)\) count the
@@ -65,9 +65,15 @@ uniformly for all sufficiently large \(X\) and \(Y\ge1\).
 
 ## The first correction and the four-full event
 
+With the [product height inequality](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#shared-divisors-and-the-threshold-at-three),
+the same argument gives a power tail and convergence at rate \(O(X^{-\kappa})\)
+for all fixed orders at least three. In that case use \(J=0\) and
+the smaller order-dependent saving of Theorem 6.4. At orders at least
+four use Theorem 6.3 with \(J=1\).
+
 Use also the [lower-order ranges](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#fourth-moments-and-lower-orders).
 For every admissible two-term expansion write \(\Delta=1/(M(M+1))\).
-[Corollary 7.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=8)
+[Corollary 7.1](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=11)
 gives
 \[
  \|\mathbb P_X-\mathbb P_\infty\|_{\rm TV}
@@ -76,7 +82,7 @@ gives
 The coefficient is strictly positive. Uniformly under omission of primes
 from the Euler products, \(|\mu_1(q)|/\mu_0(q)\gg_{M,\varepsilon}
 w^{\Delta-\varepsilon}\), so the two measures cannot be proportional.
-This includes all orders at least six, giving \(\Delta=1/42\) for
+This includes all orders at least four, giving \(\Delta=1/42\) for
 \((6,6,6)\) and \(\Delta=1/10100\) for \((6,6,100)\).
 
 For \((4,4,4)\), let \(E\) mean that the quotient after gcd division
@@ -87,12 +93,17 @@ For each such quotient the allowed multipliers are exactly the four-full
 integers, since every prime misses at least two quotient entries.
 Hence the exact numerator of the probability is
 \(\sum_{q\in E} B_4(X/w;1)\), in the notation of Lemma 4.1.
-Using that lemma and Theorem 6.1 gives
+Put \(N_j=b_j(1)\sum_{q\in E}w^{-1/(4+j)}\), \(j=0,1\).
+Lemma 4.1 gives the two numerator terms with error \(O_\varepsilon(X^{1/6+\varepsilon})\).
+Divide by the two-term expansion in Theorem 6.3 with error
+\(O_\varepsilon(X^{3/16+\varepsilon})\). Since \(2/20>1/16\), this gives
 \[
- \mathbb P_X(E)=
- \frac{b_0(1)}{C_{(4,4,4),0}}\sum_{q\in E}w^{-1/4}
- + O_\varepsilon(X^{-1/84+\varepsilon}).
+ \mathbb P_X(E)=\frac{N_0}{C_0}
+ +\left(\frac{N_1}{C_0}-\frac{N_0 C_1}{C_0^2}\right)X^{-1/20}
+ +O_\varepsilon(X^{-1/16+\varepsilon}).
 \]
+Here \(C_j=C_{(4,4,4),j}\) includes its sign. The correction for this
+particular event could vanish even though the total variation constant is positive.
 The limit is positive if and only if the
 [existence question in Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md)
 has a positive answer. By contrast the probability that the original

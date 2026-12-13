@@ -419,6 +419,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The limiting fraction that stays four-full after gcd division | Internal result | proved | [Source](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md) |
 | Exact convergence rate of the primitive quotient law | Internal result | proved | [Source](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md) |
 | How many distinct primitive quotients occur | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| A half-budget bound for primitive triples with small radical | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| Two terms from order four and higher alternating terms | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| A power-saving main term from order three | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| Escape of primitive quotient mass at three orders two | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
 | Sharp exponent from order four for arbitrary common divisors | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
 | Alternating asymptotic terms for comparable powerful triples | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
 | Large-step valuation spectra force atomic mass | Internal result | proved | [Source](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) |
@@ -2262,9 +2266,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Plymesser exponent for total length of deficient blocks | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Retuned exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 
-**Computed obligations:** 229 unresolved; 64 resolved within their exact scope.
+**Computed obligations:** 228 unresolved; 65 resolved within their exact scope.
 
-**Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT, GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
+**Assessment update needed:** GAP-ARITH-ABC-CONJECTURE, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT, GAP-ARITH-ABC-FIXED-DEGREE-TOTALLY-REAL-PAIR-HEIGHT, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-FIXED-CUBIC-ADJOINT-VALUATION-BOUND, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-STRICT-SMALL-BUDGET-COEFFICIENT, GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING, GAP-ARITH-ABC-FREY-MONODROMY-GCD-BOUND, GAP-ARITH-ABC-FULL-LEVEL-SIGNED-CONGRUENCE-BOUND, GAP-ARITH-ABC-FREY-JOINT-DIVISION-FIELD-DEGREE, GAP-ARITH-ABC-FREY-RESIDUAL-SUPPORT-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-CLASSICAL-ADJOINT-LENGTH, GAP-ARITH-ABC-FREY-MIXED-ADJOINT-DEGREE-BOUND, GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL, GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION, GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING, GAP-ARITH-ERDOS935-ONE-WIDTH-POWER-SAVING, GAP-ARITH-ERDOS935-ONE-WIDTH-GROWTH, GAP-ARITH-ERDOS935-POWERFUL-PART-EXPONENT, GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT, GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING now has a resolved graph state. Read the computed states below when the authored assessment still uses open-problem wording.
 
 
 Scope limits:
@@ -2449,7 +2453,7 @@ Scope limits:
 - Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
 - At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 - The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.
-- The sharp arbitrary-gcd counting exponent holds from order four. A positive main term with power saving holds except possibly for two orders four and one larger order. The primitive four-full existence question remains open. All orders at least six admit two terms and an exact total variation rate.
+- Truncated Vojta on products gives a positive main term for fixed fullness orders at least three, with Walsh at the cubic boundary. From order four there are two terms and an exact total variation rate, including two orders four and one larger order. The primitive four-full existence question remains open.
 - Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
 Tracked obligations (computed states):
@@ -2632,6 +2636,6 @@ Tracked obligations (computed states):
 - **mathematical / proved (discharged):** Authored question: [For every fixed r>=3 prove Q_2(P_r(m))/m^r tends to zero as m tends to infinity.](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-POWERFUL-PART-LIMIT
 - **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
-- **mathematical / open:** [For each fixed permutation of (4,4,M), M>4, can one save a fixed power below X^(1/M) in the number of distinct primitive quotients with wZ<=X?](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) — GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING
+- **mathematical / proved (discharged):** Authored question: [For each fixed permutation of (4,4,M), M>4, can one save a fixed power below X^(1/M) in the number of distinct primitive quotients with wZ<=X?](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) — GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

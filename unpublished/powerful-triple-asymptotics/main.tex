@@ -1,5 +1,5 @@
 \documentclass[11pt,reqno]{amsart}
-\usepackage[margin=1.12in]{geometry}
+\usepackage[margin=1.075in]{geometry}
 \usepackage{amssymb}
 \usepackage{mathtools}
 \usepackage{microtype}
@@ -23,17 +23,16 @@
 \begin{document}
 \begin{abstract}
 We count ordered positive triples \(a+b=c\le X\) with prescribed fullness
-orders and arbitrary common divisor. For fixed orders at least four
-the count is \(X^{1/M+o(1)}\), where \(M\) is the largest order.
-Except possibly for permutations of \((4,4,M)\) with \(M>4\),
-we obtain a positive main term with a power-saving error.
-At orders at least six we obtain a negative second term of order \(X^{1/(M+1)}\).
-We give strictly alternating lower-order terms under explicit
-truncation conditions. The expansion holds in \(\ell^1\) over
-primitive quotients. Whenever two terms are available, the second
-determines the exact rate of convergence in total variation.
-We use the \(abc\) theorem, the cost of restoring fullness and
-fourth moments on selected entries.
+orders and arbitrary common divisor. For all fixed orders at least three
+we obtain a positive main term of order \(X^{1/M}\) with a power-saving
+error, where \(M\) is the largest order. From order four we obtain a
+negative second term of order \(X^{1/(M+1)}\) and an exact asymptotic
+for convergence of the primitive quotient law in total variation.
+A positive third term occurs for \(M\ge7\) in this range. The expansions
+hold in absolute sum over primitive quotients. We use the truncated
+Vojta inequality on products of lines to bound families sharing a
+radical divisor. At order three the two limiting cases reduce to a
+diagonal cubic and a congruence modulo a square.
 \end{abstract}
 \maketitle
 
@@ -79,10 +78,30 @@ equation with few primitive solutions. The important asymmetry is that
 a prime deficient in either of the two entries outside a chosen
 maximum-order entry costs a full \(M\) powers in the common divisor.
 We combine these observations in Section~\ref{sec:cost}.
-Theorem~\ref{thm:main} gives the expansion from order six.
-Theorem~\ref{thm:four} reaches order four and gives two terms
-for every triple of orders at least six by a fourth-moment argument, and Corollary~\ref{cor:sharp} shows that the first
-correction survives normalization.
+Theorem~\ref{thm:main} and Theorem~\ref{thm:four} give results
+using only this one-dimensional height input.
+
+Our strongest conclusions use the truncated Vojta inequality on
+products of lines \cite[Theorem~A]{Vojta}. In a family sharing a
+radical divisor, the product height adds across coordinates while
+a prime dividing that divisor contributes just once. Interpolation
+then controls the size of the family even in the presence of a
+geometric exceptional set. Theorem~\ref{thm:cubic} gives a positive
+main term with a power saving for every \(m\ge3\).
+For \(m\ge4\), Theorem~\ref{thm:product} gives alternating terms
+through \(X^{1/(M+J)}\) for \(3J<M\) and \(J(J+1)\le2M\).
+For instance, with positive constants depending on the orders,
+\[
+\begin{aligned}
+ A_{(4,4,4)}(X)&=c_0 X^{1/4}-c_1 X^{1/5}
+                +O_\eps(X^{3/16+\eps}),\\
+ A_{(4,4,7)}(X)&=c'_0 X^{1/7}-c'_1 X^{1/8}+c'_2 X^{1/9}
+                +O_\eps(X^{3/28+\eps}).
+\end{aligned}
+\]
+Corollary~\ref{cor:sharp} shows that the second term survives
+normalization. A main term for arbitrary common divisor gives no
+existence assertion for primitive four-full triples.
 
 \begin{theorem}\label{thm:main}
 Let \(m\ge6\). Take \(J=0\), or an integer \(J\ge1\) satisfying
@@ -310,7 +329,7 @@ define \(G(t;P)\) by
 \end{equation}
 
 \begin{lemma}\label{lem:single}
-Suppose \(M\ge2(J+1)^2\) or \(J=1,\ M\ge6\).
+Suppose \(M>J\) and \(2M\ge J(J+1)\).
 If \(1/(M+J+1)<\sigma<1/(M+J)\), then uniformly
 for squarefree \(P\) and \(U>0\),
 \begin{align}
@@ -339,7 +358,7 @@ positive product.
 
 We first count product powers. For a nonempty subset \(I\subseteq
 \{0,\ldots,J\}\), write \(d=|I|\), \(A_I=\sum_{i\in I}a_i\), and
-\(e_I=(d-1)(1+J/M)/A_I\). For \(U\ge1\), the number \(F_I(U;P)\) of
+\(e_I=(d-1)/A_I\). For \(U\ge1\), the number \(F_I(U;P)\) of
 tuples of positive integers \(x_i\) coprime to \(P\) with
 \(\prod_{i\in I}x_i^{a_i}\le U\) satisfies
 \begin{equation}\label{eq:hyperbola}
@@ -354,12 +373,13 @@ proper subset \(K\) of coordinates constrained by \(x_i\le V\), apply
 induction to \(I\setminus K=B\) at height \(U/\prod_{j\in K}x_j^{a_j}\).
 If \(b=|B|\), then for every \(j\in K\),
 \[
-  a_j e_B\le (1-1/b)(1+J/M)^2<1.
+  a_j e_B\le\frac{(b-1)(M+J)}{bM+b(b-1)/2}<1.
 \]
-Indeed \((1+J/M)^2<1+1/(J+1)\) under the size condition for \(M\).
-Summing the inductive errors over the small coordinates therefore gives
+Indeed \((b-1)(J-b/2)\le J(J-1)/2<M\) for \(1\le b\le J\).
+Summing the inductive errors over the small coordinates gives
 \[
- O_{M,J}\bigl(2^{b\omega(P)}V^{|K|+(b-1)(1+J/M)}\bigr),
+ O_{M,J}\bigl(2^{b\omega(P)}V^{|K|+e_B A_B}\bigr)
+ =O_{M,J}\bigl(2^{b\omega(P)}V^{d-1}\bigr),
 \]
 which fits the error in \eqref{eq:hyperbola}.
 
@@ -376,31 +396,35 @@ constant defined by continuation for \(0<t<1\). Apply it to
 omitted \(d'>V\), both corresponding main terms are
 \(O_t(V^{-t})\). This proves the stated uniform error.
 
-Fix a pole index \(i\), and for \(j\ne i\) in \(I\) write
-\(Z_j=\zeta_P(a_j/a_i)\) and
-\(R_j=\rho_P V^{1-a_j/a_i}/(1-a_j/a_i)\). The alternating sum over
-nonempty \(K\subseteq I\setminus\{i\}\) of products with \(Z_j+R_j\)
-on \(K\) and \(Z_j\) elsewhere equals
-\(\prod_{j\ne i} Z_j+(-1)^d\prod_{j\ne i}R_j\). The first product gives
-the corresponding main term in \eqref{eq:hyperbola}. The second
-product, after multiplication by \(\rho_P U^{1/a_i}\), contributes
+Fix a pole index \(i\). For \(j\ne i\) write
+\(Z_j=\zeta_P(a_j/a_i)\), \(R_j=\rho_P V^{1-a_j/a_i}/(1-a_j/a_i)\)
+and let \(E_j\) be the actual remainder in \eqref{eq:weighted}
+at \(t=a_j/a_i\). Keep this remainder inside the alternating sum.
+With products over \(j\in I\setminus\{i\}\), the sum over nonempty
+\(K\subseteq I\setminus\{i\}\) is exactly
+\[
+ \sum_K(-1)^{|K|+1}
+  \prod_{j\in K}(Z_j+R_j+E_j)
+  \prod_{j\in I\setminus(K\cup\{i\})}Z_j
+ =\prod_j Z_j+(-1)^d\prod_j(R_j+E_j).
+\]
+In the second product each error saves a power of \(V\) relative
+to the scale \(V^{1-a_j/a_i}\), including for \(a_j>a_i\).
+After multiplication by \(\rho_P U^{1/a_i}\) all terms containing
+an error therefore cost \(O_{M,J}(2^{d\omega(P)}V^{d-1})\).
+The product of the \(R_j\) contributes
 \[
   (-1)^d\rho_P^d V^d\frac{a_i^{d-1}}{\prod_{j\ne i}(a_i-a_j)}.
 \]
 The fractions sum to one by comparing leading coefficients in the
-Lagrange interpolation formula for \(z^{d-1}\). The resulting term
-cancels the leading contribution \((-1)^{d+1}\rho_P^dV^d\) from the
-box with all coordinates at most \(V\). That box has error
-\(O_{M,J}(2^{d\omega(P)}V^{d-1})\), by the coprime single-variable
-count in each slot. In a product using an error from \eqref{eq:weighted},
-one slot contributes \(V^{-a_j/a_i}\), canceling its share of the initial
-\(V^{A_I/a_i}\). The initial share from \(i\) is \(V\). Each of the
-other slots contributes at most \(V^{1+J/M}\) after combining it with
-its initial share, since either \(Z_j\) is bounded or \(R_j\) brings
-\(V^{1-a_j/a_i}\). This gives the error of \eqref{eq:hyperbola}.
+Lagrange interpolation formula for \(z^{d-1}\). This cancels the
+leading term \((-1)^{d+1}\rho_P^dV^d\) of the box with all
+coordinates at most \(V\). Its error is
+\(O_{M,J}(2^{d\omega(P)}V^{d-1})\) by the coprime count in each slot.
 
-For \(I=\{0,\ldots,J\}\) we have \(e_I<1/(M+J+1)\), by
-\((1-1/(J+1))(1+(J+1)/M)^2<1\). Convolve \eqref{eq:hyperbola} with
+For the full set \(I\) we have
+\(e_I=J/((J+1)(M+J/2))\le1/(M+J+1)\) since \(2M\ge J(J+1)\).
+Convolve \eqref{eq:hyperbola} with
 the coefficients of \(G\). Extending each main coefficient to include
 the terms with the convolution variable greater than \(U\) costs
 \(O_{M,J,\sigma}(U^\sigma)\) by absolute convergence at \(\sigma\).
@@ -604,7 +628,7 @@ and \(\sigma\) give the asserted upper bound. The lower bound
 was given in the introduction.
 \end{proof}
 
-The remaining family for a positive leading constant is
+The one-dimensional argument leaves the leading constant unresolved for
 \((4,4,M)\), \(M>4\), up to permutation. The argument localizes
 any box limit with \(d=y\) to \(\lambda=1\), by
 \eqref{eq:momentgain}. On each order-four entry the height
@@ -615,6 +639,259 @@ multiplicity. Indeed their valuation excess over the lower bounds
 controls at least one sixth of their total multiplicity.
 Also \(f_{i,4}\ge f_{i,5}\) there. This does not establish
 convergence at the critical exponent.
+
+\subsection*{A product height and shared divisors}
+
+A stronger input controls a different feature of the same boxes.
+If many quotients share a large part of their radical, the joint
+truncated counting function is small. We use Theorem~A of
+\cite[\S1.1]{Vojta} for rational points on products of lines.
+The argument needs the inequality in arbitrarily large fixed
+dimensions. The one-dimensional inequality \eqref{eq:abc} alone
+is sufficient for the preceding results.
+
+\begin{lemma}\label{lem:grid}
+Let \(0<\delta<1\). Uniformly in squarefree \(B\ge1\) and \(Y\ge2\),
+there are \(O_\delta(1)\) primitive quotients with
+\[
+ Y\le w<2Y,\qquad B\mid P(q),\qquad P(q)/B\le Y^{1-\delta}.
+\]
+In limiting boxes where a selected divisor \(B=B(q)\) of \(P(q)\)
+has logarithmic mass \(\beta\), we have
+\begin{equation}\label{eq:grid}
+ \beta>\lambda-1\quad\Longrightarrow\quad d\le\beta .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Identify the quotients in the first assertion with the distinct
+rational numbers \(z=u/w\) in a set \(E\). Their logarithmic heights
+are \(\log w\). In the integral projective line, reduction meets
+\(0,1,\infty\) precisely at primes dividing \(uvw\), by primitivity.
+Take \(n\delta>3\) and the smooth proper integral variety
+\(V=(\mathbb P^1_{\mathbb Q})^n\). Let \(D_V\) be the reduced union
+of the inverse images of those three points in the respective factors.
+This is a simple normal crossings divisor, and \(K_V+D_V\) represents
+the ample bundle \(\mathcal O(1,\ldots,1)\). Take this also as the big
+bundle in Theorem~A, with the Segre height, the product model over
+\(\mathbb Z\), only the infinite place excluded and degree bound one.
+The discriminant term vanishes. For every tuple in \(E^n\) the
+height is at least \(n\log Y\), whereas the truncated count is at most
+\[
+ \log B+\sum_{j=1}^n\log(P(q^{(j)})/B)
+ \le (3+n(1-\delta))\log Y+O(1).
+\]
+Indeed the count charges each prime only once even at a crossing,
+and \(B\le(2Y)^3\) if \(E\ne\varnothing\).
+Choose a positive rational \(\eta<\delta-3/n\) for the height loss.
+For all sufficiently large \(Y\), the entire grid must lie in the
+same proper closed exceptional set, independent of \(B,Y\).
+On the affine chart a nonzero polynomial vanishes on that set.
+If \(|E|\) exceeded its maximum individual degree, successive
+univariate interpolation would make the polynomial zero. This proves
+the uniform bound, enlarging the constant for bounded \(Y\).
+For \eqref{eq:grid} take \(0<\delta<\min(1,1-\lambda+\beta)\)
+and sum over at most \(Y^{\beta+o(1)}\) choices of \(B\).
+\end{proof}
+
+For example, for \(1\le\nu<3/2\) the number of primitive quotients
+with \(w\le X\) and \(P(q)\le w^\nu\) is
+\begin{equation}\label{eq:smallrad}
+ O_{\nu,\eps}(X^{\nu/2+\eps}).
+\end{equation}
+In fact \(r=\max_i r_i\ge\lambda/3>\lambda-1\), so fixing that
+radical gives \(d\le r\). Counting the other two entries gives
+\(d\le\lambda-r\). Hence \(d\le\lambda/2\), and the box summation
+of Section~\ref{sec:cost} applies. At \(\nu=3/2\) the strict
+inequality can fail.
+
+\subsection*{The expansion from order four}
+
+\begin{theorem}\label{thm:product}
+For \(m\ge4\), \eqref{eq:cost} holds whenever \(\sigma>3/(4M)\).
+For every integer \(J\ge0\) satisfying
+\[
+ 3J<M,\qquad J(J+1)\le2M,
+\]
+the expansions \eqref{eq:main} and \eqref{eq:scalar} hold with the
+same weights and with error \(O_{\sord,J,\eps}(X^{\theta_J+\eps})\),
+where
+\[
+ \theta_J=\max\{1/(M+J+1),3/(4M)\}<1/(M+J).
+\]
+In particular there are two terms for every \(M\), three for \(M\ge7\)
+and four for \(M\ge10\).
+\end{theorem}
+
+\begin{proof}
+Refine the boxes used in Theorem~\ref{thm:four} by the products of
+primes of exact valuation two on each entry, with corresponding masses
+\(e_i\) and sum \(e\). This only adds a power of \(\log(2Y)\) to the
+number of boxes. From \(x_i\le1/4\) and \(t+3x\le2\) we obtain
+\begin{equation}\label{eq:paircost}
+ y\ge\lambda-x\ge
+ \max\{\lambda-1/2,\lambda-2/3+t/3\}.
+\end{equation}
+We show \(y\ge4d/3\).
+
+Suppose first \(\lambda<3/2\). Call an index large if
+\(r_i>\lambda-1\). There is at least one, \(d\le r_i\) for
+each such index by Lemma~\ref{lem:grid}, and \(d\le\lambda/2\)
+as in \eqref{eq:smallrad}. If all three are large, \(3d\le\lambda\)
+and \(y\ge\lambda/2\). If two are large and the remaining index
+\(i\) belongs to \(L\), put \(a=\lambda-r_i\ge1\).
+Then \(2d\le a\) and \(y\ge a-1/4\ge3a/4\).
+If only \(h\) fails to be large, \(2d\le t\) and
+\(\lambda-2/3\ge t/3\), giving the claim.
+Finally if only one index is large, counting the other two gives
+\(d\le2(\lambda-1)\). Thus
+\(\min\{2(\lambda-1),\lambda/2\}\le\lambda-2/3\)
+by splitting at \(4/3\), and \(t\ge d\) finishes this case.
+
+Let \(\lambda\ge3/2\). For \(d\le\lambda-1\) use the second
+bound in \eqref{eq:paircost} and \(t\ge d\). Otherwise
+\(s\le\lambda-d\) by \eqref{eq:d}. Counting each valuation
+first against two powers and then against three gives
+\[
+ 3\ge2\lambda-s+2x,\qquad 3\ge3\lambda-2s-e+x .
+\]
+Indeed the nondeficient primes in \(L\) have valuation at least
+four. Inequality \eqref{eq:moment} with the exponent two in
+place of \(j\) gives the fourth-moment exponent \(3r_i-e_i\),
+since the same difference factorization works for squares.
+Interpolating and using three third moments gives
+\(6d\le4\lambda-e\). Thus
+\[
+ 2y\ge3\lambda+d-3,\qquad
+ y\ge8d-2\lambda-3 ,
+\]
+where the second inequality uses
+\(4\lambda-6d\ge e\ge\lambda+2d+x-3\).
+For \(d\le9/10\), the first gives \(y\ge3/4+d/2\ge4d/3\).
+Otherwise twice the first plus three times the second gives
+\(7y\ge26d-15\ge28d/3\).
+
+Now \(y\ge1/M\), so the uniform negative margin argument of
+Proposition~\ref{prop:cost} gives the stated tail. The choice of
+dimension in the grid argument comes after passing to a limit,
+where every use of \eqref{eq:grid} has a fixed strict gap.
+Apply Lemma~\ref{lem:single} and Section~\ref{sec:sum} with
+\(\theta_J<\sigma<1/(M+J)\) arbitrarily close to \(\theta_J\).
+\end{proof}
+
+\subsection*{The cubic boundary}
+
+\begin{theorem}\label{thm:cubic}
+For every fixed triple with \(m\ge3\) there is a \(\kappa>0\)
+depending on the orders such that
+\[
+ \sum_q |a_q(X)-\mu_0(q)X^{1/M}|\ll_{\sord} X^{1/M-\kappa}.
+\]
+The weights \(\mu_0\) have positive finite sum. The quotient law converges
+in total variation with error \(O_{\sord}(X^{-\kappa})\), and both
+laws have a uniform power tail in \(w\) as in Corollary~\ref{cor:law}.
+\end{theorem}
+
+\begin{proof}
+Use the dyadic subdivisions from the proof of Theorem~\ref{thm:product},
+now allowing order three. The bounds \eqref{eq:d},
+\eqref{eq:lower-cost} and \(6d\le4\lambda-e\) still hold, as
+their proofs do not need \(m\ge4\). Suppose a limiting box has
+\(d\ge y\). Since \(x\le2/3\), we have
+\[
+ d\ge y\ge\lambda-x\ge\lambda-2/3>\lambda-1,
+ \qquad s\le\lambda-d\le x.
+\]
+Charging two powers per prime, with one extra for nondeficient
+primes in \(L\), gives \(3\ge2\lambda-s+x\ge2\lambda\).
+At \(\lambda=3/2\) we would have \(d\ge5/6\).
+Any \(r_i>1/2\) forces \(d\le\lambda/2\) by
+Lemma~\ref{lem:grid} and the count of the other entries.
+Thus all \(r_i=1/2\). Each entry in \(L\) has simple-prime
+mass at least \(x_i\), since \(2r_i+x_i\) minus that mass
+is at most one. Hence \(x_i\le1/4\), so \(d\ge1\).
+Equality in the total height bound forces \(s=x\) and all primes
+outside the simple primes and the nondeficient primes of \(L\)
+to have valuation two up to zero limiting radical mass.
+Thus \(e=\lambda-s-x\ge1/2\), contradicting \(6d\le4\lambda-e\).
+
+For \(\lambda<3/2\), \(d\le\lambda/2\) as above, so
+\(x\ge\lambda/2\) and \(\lambda\le4/3\).
+Apply \eqref{eq:grid} to the product of nondeficient primes
+on each \(i\in L\). If \(d>1/3\), then \(x_i\le1/3<d\),
+whence \(x_i\le\lambda-1\). Thus
+\(\lambda/2\le2(\lambda-1)\), forcing \(\lambda=4/3\).
+If \(d\le1/3\), then \(\lambda=1\) and \(d=1/3\).
+In both cases \(x=2/3\).
+Each \(x_i\) on \(L\) is \(1/3\), so the two orders are three and their entries
+are \(A_1 z_1^3,A_2 z_2^3\) with \(A_i=Y^{o(1)}\) and
+\(z_i\le(2Y)^{1/3}\). Indeed the cubes of the nondeficient
+radicals already exhaust the height. We have \(t=2/3\) and
+\(r_h=\lambda-2/3=d=y\).
+
+At \(\lambda=1\), every positive limiting mass of a selected radical
+divisor must be at least \(1/3\). On \(h\), a mass \(1/3\) at
+valuation \(j=1\) or \(2\) would give
+\(y\ge(1+(M-j)/3)/M>1/3\) from \(K_p\ge M-j\).
+Hence both masses vanish. The height bound now forces the
+remaining mass \(1/3\) to be at valuation three up to zero
+limiting mass. This entry too is \(A_3z_3^3\) with
+\(A_3=Y^{o(1)}\). For each of the \(Y^{o(1)}\) coefficient
+tuples the additive relation defines a smooth diagonal plane
+cubic. It is geometrically irreducible since two components
+would meet at a singular point. After removing coefficient
+content, Walsh's uniform bound \cite[Theorem~1.2]{Walsh}
+gives \(O(Y^{2/9})\) rational points of height at most
+\((2Y)^{1/3}\), as \((1+\log H)H^{-1/9}\) is bounded for
+coefficient height \(H\ge1\). Primitivity makes the positive
+vector of roots primitive and hence unique per point. This
+contradicts \(d=1/3\).
+
+At \(\lambda=4/3\), \(r_h=2/3\). The simple-prime mass on
+\(h\) is at least \(1/3\) by height. If strictly greater,
+\eqref{eq:grid} forces it to be \(2/3\), giving
+\(y\ge(1+2(M-1)/3)/M>2/3\). Thus it is \(1/3\), leaving
+mass \(1/3\) at valuation two by height. Let \(B\) be the
+product of these exact-square primes. Fix \(A_1,A_2,B\).
+The fraction \(z_1/z_2\) modulo \(B^2\) has prescribed unit
+cube \(\pm A_2/A_1\) by pairwise coprimality. There are at most
+\(3^{\omega(B)}=Y^{o(1)}\) such residues, by simple lifting
+away from three and direct reduction modulo nine at three.
+Within one residue, distinct fractions differ by at least
+\(B^2/(z_2 z'_2)\). Grouping denominators in \([H,2H)\)
+there are \(O(1+Y^{1/3}H/B^2)=Y^{o(1)}\) choices,
+since \(B=Y^{1/3+o(1)}\). The reduced positive fraction
+determines both roots and hence the quotient. Even summing
+over all \(B\) gives \(d\le1/3\), a contradiction.
+
+Thus \(y-d\) is uniformly positive for all sufficiently large
+boxes, since a sequence approaching zero or less would have
+a limiting subsequence just excluded. As \(y\le3+1/M\), the
+power tail \eqref{eq:cost} holds for some \(\sigma_0<1/M\).
+Use the summation of Section~\ref{sec:sum} with \(J=0\) and
+\(\max\{\sigma_0,1/(M+1)\}<\sigma=1/M-\kappa<1/M\).
+The same majorant gives both the asserted error and the height tail.
+\end{proof}
+
+The threshold three cannot be lowered uniformly. At orders
+\((2,2,2)\) primitive Pythagorean triangles give
+\[
+ A_{(2,2,2)}(X)\gg X^{1/2}\log X .
+\]
+Indeed take coprime \(a,b\) of opposite parity with \(H<a\le2H\)
+and \(1\le b\le H\). There are \(\gg H^2\) such pairs for large \(H\).
+For instance, take \(a\) odd and \(b\) even and remove common odd
+divisors by M\"obius inversion. The count is
+\((H^2/4)\prod_{p>2}(1-p^{-2})+O(H\log H)\).
+The primitive triangles \((a^2-b^2,2ab,a^2+b^2)\) are distinct,
+as their first and last entries recover \(a,b\).
+Square all three entries and multiply by a common square.
+Each pair gives \(\lfloor\sqrt X/(a^2+b^2)\rfloor\) triples,
+disjoint across pairs by primitivity. Every dyadic scale
+\(5H^2\le\sqrt X\) contributes \(\gg\sqrt X\).
+By \eqref{eq:fibres}, \eqref{eq:repair} and Lemma~\ref{lem:single}
+at \(J=0\), any fixed quotient contributes only \(O_q(\sqrt X)\).
+Thus mass escapes every finite set of quotients at these orders.
 
 \section{The first correction to the quotient law}\label{sec:tv}
 
@@ -629,7 +906,8 @@ a constant \(K_{\sord}>0\) such that
 
 \begin{proof}
 Write \(C_j=C_{\sord,j}\), \(\Delta=1/M-1/(M+1)\).
-Taking \(\eps<1/(M+1)-\tau_1\) in the two-term expansion
+Denote the applicable error exponent before the allowance by \(\tau\).
+Taking \(\eps<1/(M+1)-\tau\) in the two-term expansion
 and dividing by its scalar sum gives convergence in \(\ell^1\),
 \[
  X^\Delta(\mathbb P_X-\mathbb P_\infty)
@@ -666,7 +944,7 @@ and \(M\ge24\), since then \(\lambda_0+20/M\le 23.3/M<1\).
 This explains why the quotients with a small deficient-prime product
 pose no difficulty at large comparable orders.
 
-For arbitrary ratios, keep \(Z\) in place of \(D\). With the notation
+For arbitrary ratios with \(m\ge6\), keep \(Z\) in place of \(D\). With the notation
 of Section~\ref{sec:cost}, we have
 \[
  P(q)\le (wZ)^{1/M}\prod_{i\in L}q_i^{1/s_i},
@@ -716,5 +994,14 @@ T.~Browning and M.~Verzobio, \emph{Sums of three powerful numbers},
 E.~Cohen and K.~J. Davis, \emph{Elementary estimates for certain types of
 integers}, Acta Sci. Math. (Szeged) \textbf{31} (1970), 363--371.
 \href{https://acta.bibl.u-szeged.hu/14284/1/math_031_fasc_003_004_363-371.pdf}{Journal archive}.
+
+\bibitem{Vojta}
+OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
+11 December 2026, \S1.1, Theorem~A and \S11.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{Preprint, revision \texttt{0a7d702b}}.
+
+\bibitem{Walsh}
+M.~N. Walsh, \emph{Bounded rational points on curves},
+\href{https://arxiv.org/abs/1308.0574v2}{arXiv:1308.0574v2}, 2013.
 \end{thebibliography}
 \end{document}
