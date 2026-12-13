@@ -214,9 +214,17 @@ removes spacing and count restrictions on each initial branch
 whose passages are all two-edge lenses of perimeter at most
 \(.6h\), or all have outer boundary length at most \(.2h\).
 These options and LP2 may also be used in separate groups
-with \(8h\) of ordinary path between groups. A cycle through
-the tie, larger or mixed groups outside these tests, and the
-absence of a central tie remain open.
+with \(8h\) of ordinary path between groups.
+
+[Closed boundaries and mixed passages MP1–MP2](THREE_CELL_MIXED_PASSAGES.md)
+rule out two-edge lenses with common interior label of perimeter
+in \([2.9h,6.1h]\) in the cut disk at \(h\le .008\), even without
+a central tie. Under the CP1 tie, comparison and no-cycle-through-tie
+hypotheses, the small passages on an arm can alternate freely with
+long two-route passages as in MP2. If all initial passages are
+two-edge lenses, a nonsimplex witness needs one of perimeter in
+\((.6h,2.9h)\). This interval, more complex passages beyond the
+tests, cycles through the tie and absence of a central tie remain open.
 
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
