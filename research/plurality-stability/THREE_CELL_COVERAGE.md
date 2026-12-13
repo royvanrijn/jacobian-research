@@ -144,6 +144,20 @@ to hide a pair in those disks. Proving that an arbitrary worst
 witness must have a junction there and controlling the network
 farther out remain open.
 
+The [midpoint test MM1–MM4](THREE_CELL_MIXING_MULTIPLICITY.md)
+counts ties on the **whole plane**. For \(h=\sqrt{1-r^2}\), use
+the triangle slack at the actual geometric midpoint with flat
+area divided by \(2\pi h^2\). A cost at most .0602 on each
+union of two radius-\(4h\) disks centered where all source
+probabilities are at least .17 gives at most one adjusted tie.
+Sublinear lower growth of the same measure gives existence by
+degree. For \(h\le1/2500\) existence already follows from SX.
+Thus a total midpoint cost at most .0602 gives one regular
+junction and three proper arms throughout the gap. This budget
+remains open. RR12 uses a Gaussian weight and a different
+middle label. A stationary six-sector example satisfies the
+\(10e\) localization alone with a singular central tie.
+
 The [scalar exterior comparison SX1–SX14](THREE_CELL_SCALAR_EXTERIOR_GAP.md)
 concerns the **existence** side of the degree argument. Throughout
 \([.899,1)\) the full-label scalar alternative to degree entry must
