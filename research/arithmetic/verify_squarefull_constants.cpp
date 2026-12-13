@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <iomanip>
 #include <iostream>
+#include <map>
 #include <numeric>
 #include <vector>
 
@@ -72,7 +73,81 @@ int conic(int c, int U) {
 
 int naive(int U) { return conic(125,U)-conic(5,U/25); }
 
+// Index by ordered least cube factors and the square root of the entry gcd.
+using Type = array<int,4>;
+map<Type,Real> weights;
+map<Type,vector<int>> heights;
+Real Ccut=0, Cpartial=0;
+
+// Sum the limiting coefficients only for (type, multiplier) pairs which
+// can have appeared by the given height. Also reconstruct Q from the
+// observed least heights to check the multiplier enumeration.
+void cutoff_comparison(int x, Int observed) {
+    auto spf=sieve(1000);
+    Real represented=0;
+    Int total=0;
+    for (auto [key,weight]:weights) {
+        const auto& base=heights.at(key);
+        int d=key[3];
+        for (int f=1; f<=d; ++f) if (d%f==0)
+            for (Int b=1; f*b*b*b<=x/base.front(); ++b) {
+                if (gcd(b,d)!=1) continue;
+                bool free=true;
+                for (int n=b;n>1;n/=spf[n])
+                    if (n/spf[n]%spf[n]==0) free=false;
+                if (!free) continue;
+                Int h=f*b*b*b;
+                represented+=weight/sqrt(Real(h));
+                total+=upper_bound(base.begin(),base.end(),x/h)-base.begin();
+            }
+    }
+    assert(total==observed);
+    Real q=observed/sqrt(Real(x));
+    if (x==X) assert(abs(represented-6.946363787L)<1e-8L);
+    cout << "cutoff " << x << " represented " << represented
+         << " missing " << Ccut-represented << " represented deficit " << represented-q
+         << " total " << Ccut-q << " scaled " << (Ccut-q)*pow(Real(x),1.L/6) << '\n';
+}
+
+// The primitive-root heights include both orders. Partial summation gives
+// half the integral of (Q(t)/sqrt(t)-c) dt/t over [1,x] from this list.
+void residuals(const vector<int>& roots, Real c, const Counts& counts) {
+    Real gamma=0.57721566490153286061L;
+    cout << "coefficient " << c << " c*gamma " << c*gamma << '\n';
+    cout << "upper endpoint, interval integral, cumulative integral, I_X\n";
+    Real sum=0, previous=0;
+    size_t i=0;
+    for (int x:{1000,1000000,X}) {
+        while (i<roots.size() && roots[i]<=x) sum+=1/sqrt(Real(roots[i++]));
+        Real value=sum-i/sqrt(Real(x))-c*log(Real(x))/2;
+        cout << x << ' ' << value-previous << ' ' << value << ' ' << value+c*gamma<<'\n';
+        previous=value;
+    }
+    assert(i==roots.size() && Int(i)==counts.Q);
+    Real integral=previous+c*gamma;
+    assert(abs(integral-(c==Ccut ? -27.677880924L : -127.772683524L))<1e-8L);
+
+    // Independent check of the last column using the common-square identity.
+    // Split the terms at heights X/k^2 = 10^3 and 10^6.
+    Real harmonic=0, loss[3]={};
+    Int a=0;
+    for (Int k=1;k*k<=X;++k) {
+        Int u=X/(k*k);
+        Int q=upper_bound(roots.begin(),roots.end(),u)-roots.begin();
+        a+=q;
+        harmonic+=1.L/k;
+        loss[u<=1000 ? 0 : (u<=1000000 ? 1 : 2)]+=c/k-q/sqrt(Real(X));
+    }
+    assert(a==counts.A);
+    Real shift=c*(harmonic-log(Real(X))/2);
+    Real residual=a/sqrt(Real(X))-c*log(Real(X))/2;
+    assert(abs(residual-(shift-loss[0]-loss[1]-loss[2]))<1e-10L);
+    cout << "harmonic shift " << shift << " losses " << loss[0] << ' ' << loss[1]
+         << ' ' << loss[2] << " residual " << residual<<'\n';
+}
+
 void count_triples() {
+    vector<int> all_roots, small_roots;
     vector<Entry> values;
     vector<uint64_t> present(1+X/64);
     auto spf=sieve(1000);
@@ -120,7 +195,15 @@ void count_triples() {
             bool square=r*r==g, prim=g==1, roots=gcd(gcd(a.x,b.x),c.x)==1;
             int ways=1+(a.a!=b.a);
             full.add(prim,roots,square,ways);
-            if (least_product(a.y,b.y,c.y)<=cut) small.add(prim,roots,square,ways);
+            if (roots) all_roots.insert(all_roots.end(),ways,c.a);
+            if (least_product(a.y,b.y,c.y)<=cut) {
+                small.add(prim,roots,square,ways);
+                if (roots) small_roots.insert(small_roots.end(),ways,c.a);
+                if (roots && square) {
+                    heights[{a.y,b.y,c.y,r}].push_back(c.a);
+                    if (ways==2) heights[{b.y,a.y,c.y,r}].push_back(c.a);
+                }
+            }
             if (a.y==1 && b.y==1) {
                 if (c.y==1) unit.add(prim,roots,square,ways);
                 if (c.y==5) five.add(prim,roots,square,ways);
@@ -131,6 +214,23 @@ void count_triples() {
     assert(full.P==72124 && full.Q==415986 && full.A==2234891 && full.squares==1122682);
     assert(small.P==54000 && small.Q==221958 && small.A==1540593 && small.squares==762552);
     assert(unit.P==10056 && five.P==1502 && five.Q==2700);
+    assert(heights.size()==weights.size());
+    Real check=0;
+    for (auto [key,weight]:weights) {
+        Real multiplier=K;
+        for (int n=key[3];n>1;n/=spf[n]) {
+            Real u=1/sqrt(Real(spf[n]));
+            multiplier*=(1+u)/(1+u/spf[n]);
+        }
+        check+=weight*multiplier;
+    }
+    assert(abs(check-Ccut)<1e-12L);
+    for (int x:{1000000,10000000,100000000,X})
+        cutoff_comparison(x,upper_bound(small_roots.begin(),small_roots.end(),x)-small_roots.begin());
+    cout << "W0<=30\n";
+    residuals(small_roots,Ccut,small);
+    cout << "unrestricted counts, partial coefficient\n";
+    residuals(all_roots,Cpartial,full);
 }
 
 int symbol(Int a,int p) {
@@ -223,6 +323,19 @@ void density_sums() {
                     if (symbol(a,primes[i])!=1) return;
                 }
                 Real v=scale*(1+(y[0]!=y[1]))/64;
+                if (W<=cut) {
+                    // Expand the local factors by d for the finite-height comparison.
+                    for (int d=1;d<=W;++d) if (W%d==0) {
+                        Real weight=scale*h[d%2==0]/64;
+                        for (int j=0;j<count;++j) {
+                            int p=primes[j];
+                            if (p>2 && d%p==0) weight*=1-1.L/p;
+                        }
+                        if (!weight) continue;
+                        weights[{y[0],y[1],y[2],d}]=weight;
+                        weights[{y[1],y[0],y[2],d}]=weight;
+                    }
+                }
                 sums.P+=v*h[0];
                 sums.B+=v*Bfactor*(h[0]+h[1]);
                 sums.C+=v*Cfactor*(h[0]+h[1]*(1+1/sqrt(2.L))/(1+1/sqrt(8.L)));
@@ -232,10 +345,12 @@ void density_sums() {
         if (W==1 || W==cut || W==1000 || W==10000 || W==100000 || W==D)
             sums.show(W);
         if (W==cut) {
+            Ccut=sums.C;
             assert(abs(sums.P-1.711255305L)<1e-8L && abs(sums.B-2.957397192L)<1e-8L);
             assert(abs(sums.C-7.392969288L)<1e-8L);
         }
         if (W==D) {
+            Cpartial=sums.C;
             assert(abs(sums.P-2.661275615L)<1e-8L && abs(sums.B-7.172014438L)<1e-8L);
             assert(abs(sums.C-19.499254381L)<1e-8L);
         }

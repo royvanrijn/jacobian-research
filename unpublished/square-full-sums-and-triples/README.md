@@ -18,7 +18,7 @@ restricted to \(\max y_i\le X^v\), \(0<v<1/6\), with saving
  A(X)\ge(C/2)\sqrt X\log X-O(\sqrt X).
 \]
 Section 4 establishes the densities and a summable bound. Lemma 5.1
-and [Appendix A](paper.pdf#page=14) give a uniform error for each conic.
+and [Appendix A](paper.pdf#page=15) give a uniform error for each conic.
 The inversion (8) on page 9 keeps all common divisors supported on
 the cube factors. The inversion on p. 209 of [Browning and Van Valckenborgh](https://doi.org/10.1080/10586458.2011.605733)
 keeps only the term with common divisor one. This changes some leading
@@ -36,7 +36,7 @@ unconditionally.
   Assuming every dimension gives the upper bound in Erdős problem 943
   and the analogous estimate for bounded differences. Reference [7]
   appears only in a remark about a claimed proof.
-- [Lemma 2.1](paper.pdf#page=4) and [Corollary C.1](paper.pdf#page=18)
+- [Lemma 2.1](paper.pdf#page=4) and [Corollary C.1](paper.pdf#page=19)
   count primitive
   additive triples over all heights. Dimension seven suffices for
   an absolute bound on the number of ordered triples of pairwise
@@ -62,8 +62,13 @@ unconditionally.
   bypasses the pointwise estimate.
 
 [Section 7](paper.pdf#page=13) compares exact counts through \(10^9\)
-with partial sums of the constants. [Appendix B](paper.pdf#page=17)
-derives the local factors. The [reproduction instructions](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md#numerical-comparisons)
+with partial sums of the constants. [Appendix B](paper.pdf#page=18)
+derives the local factors and proves the normalized error \(O_T(X^{-1/6})\)
+at fixed least product cutoff \(T\). The [finite-height comparison](paper.pdf#page=14)
+separates the weights of multiplier classes missing at \(T=30\) from the
+errors on classes already represented. It also shows how smaller heights
+contribute to the large negative residual for \(A\). The sign of \(D\)
+remains open. The [reproduction instructions](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md#numerical-comparisons)
 distinguish finite checks from the asymptotic claims.
 
 The [pointwise proof](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md)

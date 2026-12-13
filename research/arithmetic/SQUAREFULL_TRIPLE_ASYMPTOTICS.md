@@ -226,9 +226,28 @@ g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_c
 
 At \(X=10^9\) direct enumeration gave \((P,Q,A)=(72124,415986,2234891)\) with \(1122682\) square gcds. The 10056 primitive Pythagorean triples give \(0.317999\sqrt X\) to six decimals in the coefficient, close to \(1/\pi\) from the \(1/8\) normalization. On \((1,1,5)\) the direct count of 1502 agrees with a separate scan of the transformed conics in (2). The \(L=1\) sum gives 1198.
 
-For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=17) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
+For the comparison series let \(W\) be the product on the least representative. At a fixed least type and \(d\mid W\) split by entry gcd \(d^2\). Put \(d_i=(d,y_i)\), substitute \(x_i=(d/d_i)v_i\), and require primitive reduced entries and \(p\nmid v_i\) for \(p\mid d_i\). [Appendix B](../../unpublished/square-full-sums-and-triples/paper.pdf#page=18) gives the coefficient \(\pi\prod_p\lambda_p/(8W^{3/2})\) from the primitive congruence densities of this conic, including the unit tests. Sum over \(d=1\) for the primitive constant, all \(d\) for the least representative constant \(B\), and all \(d\) with weight \(\sum_e h_d(e)^{-1/2}\) over squarefree \(e\) for \(C\). This last formula follows from the elementary multiplier decomposition and fixed-vector limits alone. The primes appearing at least twice in a new vector determine \(e\), so its least type is recovered before summing over \(d\).
 
 With \(W\le10^6\) the three partial sums are about \(2.661276,7.172014,19.499254\), giving a partial ratio \(0.367810\). These are floating-point comparisons. Neither the truncation errors for the full series nor the sign of \(D\) are established by this computation. In particular the observed square-gcd proportion \(0.502343\) still differs substantially from the partial ratio. The checker also compares data and series for the same restriction \(W\le30\). No asymptotic proof uses the numerical evidence.
+
+### Finite heights and the apparent second term
+
+Use the subscript \(T\) for the restriction \(W\le T\) on the least representative throughout this comparison. For fixed \(T\) we have unconditionally
+\[
+ Q_T(X)=C_T\sqrt X+O_T(X^{1/3}).
+\]
+Indeed the count for a fixed least type \((\mathbf y,d)\) is \(b_{\mathbf y,d}\sqrt U+O_T(U^{1/4}\log(2U))\) for \(U\ge1\). On primitive roots the entry gcd \(d^2\) is fixed by residue tests at primes of \(W\) since the gcd must be the square of a divisor of \(W\). The fixed parameter classes described above therefore suffice. For common parameter divisors \(m\ll_T U^{1/4}\) coprime to the modulus the lattice error after division is \(O_T(1+U^{1/4}/m)\). Sum over \(m\) and extend the area terms with cost \(O_T(U^{1/4})\). This uses only the fixed-conic parametrization and the unconditional lattice estimate.
+
+There are \(O_T(V^{1/3})\) multipliers \(h=h_d(e)=fb^3\le V\), since \(f\mid d\). Substituting \(U=X/h\) on the range \(2^j\le U<2^{j+1}\) gives total error \(O_T((j+1)2^{-j/12}X^{1/3})\). The main terms with \(h>X\) cost \(O_T(\sqrt X\sum_{h>X}h^{-1/2})=O_T(X^{1/3})\) by dyadic summation. The implicit constant can depend on \(T\), so this gives no unrestricted rate.
+
+At \(T=30\) record the sorted heights of least representatives for each ordered \((\mathbf y,d)\). For every type with positive coefficient the scan found a first height \(H_0\le10^9\). Sum \(b_{\mathbf y,d}/\sqrt h\) over \(H_0h\le X\) to measure the weight of the classes represented at height \(X\). The checker also sums the numbers of least heights at most \(X/h\), reproducing the direct count of \(Q_{30}\) at \(10^6,10^7,10^8,10^9\). At \(10^9\) the represented weight is \(6.946363787\), compared with \(Q_{30}/\sqrt X=7.018928249\) and \(C_{30}\simeq7.392969288\). Thus the missing weight of \(0.446606\) is partly offset by \(0.072564\) from the represented classes. The net deficit relative to \(C_{30}\) is \(5.06\%\).
+
+For any counting function \(F\) below and comparison coefficient \(c\), the portion of the integral through \(X\), including the constant term, is
+\[
+ I_X(F,c)=c(\gamma-\tfrac12\log X)+
+ \sum_{n\le X}(F(n)-F(n-1))(n^{-1/2}-X^{-1/2}).
+\]
+This follows by integrating the step function. At \(10^9\) it gives \(-27.68\) for \((Q_{30},C_{30})\) and \(-127.77\) for \((Q,C_{10^6})\). In the second comparison the contributions to the integral over the three successive factors of \(10^3\) are \(-63.16,-46.54,-29.33\) before adding \(C_{10^6}\gamma\simeq11.26\). The checker reconstructs the corresponding \(A\) counts independently as sums over common squares. The residuals \(A_{30}(X)/\sqrt X-\tfrac12 C_{30}\log X\) and \(A(X)/\sqrt X-\tfrac12 C_{10^6}\log X\) are \(-27.89\) and \(-131.37\). Under the tail hypothesis \(D\) equals \(I_X(Q,C_{10^6})\) plus \((C-C_{10^6})(\gamma-\tfrac12\log X)\) and the remaining integral from \(X\) to infinity with the true \(C\). The former correction is nonpositive at this height. The latter is numerically uncontrolled, so these computations do not settle the sign of \(D\).
 
 ## Comparison with previous bounds
 

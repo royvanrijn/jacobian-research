@@ -1134,11 +1134,8 @@ The displayed digits describe the finite calculations only. We have
 no numerical tail bound for the full constants or their ratio.
 With the \emph{same} restriction \(T=30\) on the data at \(10^9\),
 the first table's four entries become \(1.7076,7.0189,4.7018,0.4950\).
-The counts involving common squares are still far from their
-leading terms. In particular the normalization of \(A\) retains
-a term \(2D/\log X\) in the unrestricted case.
 
-Two individual conics give more sensitive checks. For \((1,1,1)\)
+\paragraph{Two checks on individual conics.} For \((1,1,1)\)
 use \(F=(r^2-s^2,2rs,r^2+s^2)\) in~\eqref{eq:density}.
 The real area is \(\pi\). At odd primes \(I_p=1-p^{-2}\),
 and \(I_2=1\) since the content is two exactly when both parameters
@@ -1151,6 +1148,59 @@ predicts only four fifths of this. At \(10^9\) a separate scan of
 \(x^2+y^2=cz^2\) for \(c=125,5\) gives \(1198\) from \(l=1\)
 and \(1502\) from~\eqref{eq:inversion}. Direct addition gives
 \(1502\), or \(0.047497\) after normalization.
+
+\paragraph{The shortfall in \(Q_{30}\).}
+A bound on the least product \(W\) still allows infinitely many multipliers.
+Each least type \((\by,d)\) and squarefree \(e\) contributes
+\(b_{\by,d}/\sqrt{h_d(e)}\) to \(C_{30}\), with \(b_{\by,d}\)
+as in Appendix~\ref{sec:localnum}. If the first least representative
+of the type has height \(H_0\), this contribution to the count
+starts only at \(H_0 h_d(e)\). We took the smallest observed height
+of each least type and summed the weights for \(H_0h_d(e)\le X\).
+Types absent by height \(X\) cannot contribute at any multiplier.
+At \(X=10^9\) this sum is \(6.946364\), compared with
+\(Q_{30}(X)/\sqrt X\simeq7.018928\) and \(C_{30}\simeq7.392969\).
+Taking differences before rounding, the absent classes account for
+\(0.4466\), while the classes already present exceed their combined
+leading terms by \(0.0726\). The net deficit is \(0.3740\), or \(5.06\%\).
+For fixed \(T\), Appendix~\ref{sec:localnum} gives
+\(Q_T(X)/\sqrt X=C_T+O_T(X^{-1/6})\). At
+\(X=10^6,10^7,10^8,10^9\) the deficits for \(T=30\) multiplied
+by \(X^{1/6}\) are \(12.68,12.75,12.01,11.83\), respectively.
+
+\paragraph{The apparent second term.}
+The common-square sum samples \(Q\) at all smaller heights.
+In~\eqref{eq:second} each decade has the same logarithmic weight.
+For a count \(F\) and comparison coefficient \(c\), write
+\[
+ I_X(F,c)=c\gamma+\frac12\int_1^X
+        \left(\frac{F(t)}{\sqrt t}-c\right)\frac{dt}{t}.
+\]
+Thus \(D=\lim_{X\to\infty} I_X(Q,C)\) under the tail hypothesis.
+For the computation, each triple counted by \(F\) at height \(n\le X\)
+adds \(n^{-1/2}-X^{-1/2}\) to \(c(\gamma-\tfrac12\log X)\).
+
+\begin{samepage}
+At \(X=10^9\) the three interval columns give the signed contributions
+to the integral, including the factor \(1/2\). The last column uses \(G=A_{30}\)
+and \(G=A\), respectively, to show the residual in the actual counts.
+\[
+\begin{array}{c|rrr|rr}
+ (F,c)&[1,10^3]&[10^3,10^6]&[10^6,10^9]& I_X(F,c)
+     &G(X)/\sqrt X-\tfrac c2\log X\\ \hline
+ (Q_{30},C_{30}) &-21.34&-8.06&-2.54&-27.68&-27.89\\
+ (Q,C_{10^6}) &-63.16&-46.54&-29.33&-127.77&-131.37
+\end{array}
+\]
+\end{samepage}
+In the second row the shortfall of \(Q(t)/\sqrt t\) relative to
+\(C_{10^6}\) up to \(t=10^6\) alone contributes \(-109.70\),
+against \(c\gamma\simeq11.26\). Thus a large negative residual
+already arises from smaller heights. Replacing the partial sum
+\(C_{10^6}\) by \(C\) changes \(I_X\) by
+\((\gamma-\tfrac12\log X)(C-C_{10^6})\le0\).
+The integral beyond \(X\) in~\eqref{eq:second} has no numerical
+error bound here, so the sign of \(D\) remains open.
 
 \appendix
 \section{Uniform counting on a diagonal conic}\label{sec:appendix}
@@ -1490,12 +1540,34 @@ Indeed by Lemma~\ref{lem:least} the primes occurring in at least
 two new cube factors recover \(e\), and toggling them recovers the
 least type. For a fixed new vector the sum over \(d\mid W\) is
 finite, so taking its limit and summing the nonnegative coefficients
-gives \(C\) as \(T\to\infty\). For fixed \(T\) one may also sum
-the actual counts by dominated convergence, using
-\(O_{\by,d}(\sqrt{X/h_d(e)})\) for each multiplier. Thus the
-restricted leading terms follow unconditionally, with common
-squares restored by~\eqref{eq:common}.
-The table uses integer residue tests and extended precision
+gives \(C\) as \(T\to\infty\).
+\paragraph{Rate at fixed \(T\).} The rate used in Section~\ref{sec:numbers} is
+unconditional for each fixed \(T\). The number of least
+representatives of type \((\by,d)\) up to \(U\ge1\) is
+\[
+ b_{\by,d}\sqrt U+O_T(U^{1/4}\log(2U)).
+\]
+Indeed in Section~4.1 specifying \(d\) adds only residue tests at
+primes of \(W\) on the primitive roots. In each of the finitely
+many parameter classes the region has scale \(U^{1/4}\).
+For a common divisor \(m\ll_T U^{1/4}\) of the parameters,
+the lattice estimate~\eqref{eq:lattice} after division costs
+\(O_T(1+U^{1/4}/m)\). The classes already enforce primitivity
+at primes of their modulus. Summing by M\"obius inversion gives
+the stated error, including \(O_T(U^{1/4})\) for the tail
+of the area series.
+
+For primitive roots, sum this estimate at \(U=X/h\) with
+\(h=h_d(e)=fb^3\le X\). Since \(f\mid d\), the number of such
+multipliers up to \(V\) is \(O_T(V^{1/3})\). Thus the omitted
+main terms cost \(O_T(\sqrt X\sum_{h>X}h^{-1/2})=O_T(X^{1/3})\)
+for each type. On \(X/2^{j+1}<h\le X/2^j\), \(j\ge0\), the
+errors total \(O_T(X^{1/3}(j+1)2^{-j/12})\).
+Summing proves \(Q_T(X)=C_T\sqrt X+O_T(X^{1/3})\).
+The restriction on the least representative is unchanged by
+common squares, so~\eqref{eq:common} also holds for \(A_T,Q_T\).
+
+The local sums use integer residue tests and extended precision
 floating-point sums. No proof depends on these decimal values.
 
 

@@ -35,7 +35,7 @@ Thus \(O_{m,\eta}(1)\) triples suffice uniformly in \(D,X\), including mixed hei
 
 ## Generalized Fermat equations and Mordell curves
 
-[Corollary C.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=18) assumes only \(\mathrm V_7\). Fix nonzero integers \(A,B,C\). For all signatures \(p,q,r\ge2\) with \(1/p+1/q+1/r<1\) taken together, the number of ordered term triples in \(Ax^p+By^q=Cz^r\) with positive integer variables and pairwise coprime terms is bounded by an absolute constant. The signs of \(A,B,-C\) determine the largest absolute term \(w\). Put \(D=\operatorname{rad}(|ABC|)\). Then \(D\mid L\), \(L/D\le xyz\) and
+[Corollary C.1](../../unpublished/square-full-sums-and-triples/paper.pdf#page=19) assumes only \(\mathrm V_7\). Fix nonzero integers \(A,B,C\). For all signatures \(p,q,r\ge2\) with \(1/p+1/q+1/r<1\) taken together, the number of ordered term triples in \(Ax^p+By^q=Cz^r\) with positive integer variables and pairwise coprime terms is bounded by an absolute constant. The signs of \(A,B,-C\) determine the largest absolute term \(w\). Put \(D=\operatorname{rad}(|ABC|)\). Then \(D\mid L\), \(L/D\le xyz\) and
 \[
  D^{1/7} L/D\le |ABC|^{1/7}xyz
  \le w^{1/\min(p,7)+1/\min(q,7)+1/\min(r,7)}

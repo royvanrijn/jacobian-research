@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "490fb9e8043cd707175954ddf57d1264b84e5184bfd897872ba0964759f190fe",
-    "paper.pdf": "4d1148902bf130fe26d7bf6b440c2414554605e709c162932ad164cd3fd53411"
+    "main.tex": "68c3a170d5d2b1f7bbaae86c4cb5b0df50f60412115fee795add64fd0956681a",
+    "paper.pdf": "99cccf07ff35f2dc0539742c1a9a78ea663e38c119cc548c3d68bef0597b4f2c"
   },
   "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 and Corollary C.1 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
   "internal_checks": [
@@ -22,7 +22,8 @@
     "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
     "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
     "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails.",
-    "At p. 207 of [3] the two displayed counts in the proof of Lemma 2.1 print p(1-p). The preceding count of 2p(p-1) and the lemma statement use the positive sign, as does the direct computation in Appendix B. This is separate from the inversion on p. 209."
+    "At p. 207 of [3] the two displayed counts in the proof of Lemma 2.1 print p(1-p). The preceding count of 2p(p-1) and the lemma statement use the positive sign, as does the direct computation in Appendix B. This is separate from the inversion on p. 209.",
+    "At fixed least W<=T, fixing d uses finitely many local tests. The fixed lattice error O_T(U^(1/4) log(2U)) at U=X/h sums over each dyadic multiplier interval to O_T(X^(1/3)(j+1)2^(-j/12)). The omitted main terms cost O_T(X^(1/3)). The rate has no uniformity in T. The finite integral in Section 7 follows by integrating the counting steps. Its remaining tail has no certified numerical bound."
   ],
   "source_checks": [
     {
@@ -75,20 +76,20 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All nineteen pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]. The DOI and the arXiv version of [3] are linked separately."
+    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All twenty pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]. The DOI and the arXiv version of [3] are linked separately."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
-    "context": "The reader reported receiving repository instructions, environment details and the workspace path. It read only layout-preserving text from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
-    "pdf_sha256": "4d1148902bf130fe26d7bf6b440c2414554605e709c162932ad164cd3fd53411",
+    "context": "The reader reported receiving general repository instructions, the workspace path and environment details. It read only layout-preserving text from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
+    "pdf_sha256": "5a049c75d73c2b62b6e1ad23b691aca42a05161b1db6713e9ca2297b68e6b420",
     "answers": [
-      "Identified the truncated counts, the correction to the published inversion, conditional unrestricted asymptotics, the joint law and the distinct dimensions for the tail and pointwise bounds.",
+      "Identified the truncated counts, the published inversion, full asymptotics and joint distribution under a tail bound, the four-factor argument and the pointwise subpower bound.",
       "Explained the single charge for common primes, interpolation, removal of shared primes in conics and the harmonic sum from restoring squares.",
-      "Identified the median argument for least representatives in Lemma 5.3 and Theorem 5.4 on pages 11–12, and the unconditional estimate of Appendix A.",
-      "Distinguished the open tail under weaker assumptions, the unknown vanishing of D and the uncertified full constants.",
-      "Found no internal obstruction. The published inversion, box estimate, external conjectural input and computations could not be authenticated from the PDF. Suggested distinguishing the necessary inequalities on page 12 from sufficient conditions for the full median argument."
+      "Identified the median argument for least representatives in Lemma 5.3 and Theorem 5.4 on pages 11–12, and the unconditional estimate of Appendix A on pages 15–18.",
+      "Distinguished the open tail under weaker assumptions, the unknown sign of D and the uncertified full constants.",
+      "Found no internal obstruction. External inputs, the interpretation of [3] and numerical runs could not be authenticated from the PDF. On page 14 subtracting numbers already rounded to four places gave discrepancies of one in the last place."
     ],
-    "response": "Checked the inversion and box estimates against the published and arXiv versions and reran both numerical checkers. Page 12 states necessary conditions only for the two indicated errors. Counting possible radicals by the median also uses s>1/3, which holds at s=7/15 in Lemma 5.3. No sufficiency claim for the general interval is made."
+    "response": "Printed the relevant three quantities to six decimals and specified that the differences use unrounded values. Kept the interval table with its introductory paragraph. Rebuilt and inspected the resulting edition. The separate reader saw the preceding PDF."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
@@ -108,9 +109,9 @@
   "numerical_comparisons": {
     "command": "g++ -std=c++17 -O3 -Wall -Wextra -Werror research/arithmetic/verify_squarefull_constants.cpp -o .scratch/verify_squarefull_constants && .scratch/verify_squarefull_constants",
     "working_directory": "repository root with .scratch present",
-    "sha256": "2a60e01e16637817fab5df2ef1831d4dbc777a765da237a3b42ecf2251d1b60a",
+    "sha256": "437e08f15157eafbab6ad9a741454fe8872e24a6ff252106153fc0ef835e6408",
     "environment": "Ubuntu 24.04 WSL, g++ 13.3.0, x86-64, long double, assertions enabled",
-    "output_sha256": "3cc8e659b95e7dbc66dc096b86257e285f48acbbaf51f133233202e06fa422ff",
-    "result": "Reproduced exact counts through X=10^9. P=72124, Q=415986, A=2234891 and 1122682 square gcds. On (1,1,5), 1198 with l=1 and 1502 with (8), agreeing with direct addition only after correction. Separate partial sums through least W=10^6 for c_BVV, B and C gave 2.661276, 7.172014 and 19.499254. These are floating-point comparisons. The computations neither certify full constants nor prove the asymptotics."
+    "output_sha256": "dd1d42ac849fc86684f4f22296dfafd5e976ec1ad9741c76bb8f15ed5adda410",
+    "result": "Reproduced exact counts through X=10^9. P=72124, Q=415986, A=2234891 and 1122682 square gcds. On (1,1,5), 1198 with l=1 and 1502 with (8), agreeing with direct addition only after correction. Separate partial sums through least W=10^6 for c_BVV, B and C gave 2.661276, 7.172014 and 19.499254. These are floating-point comparisons. The computations neither certify full constants nor prove the asymptotics. For T=30 reconstructed Q from sorted least heights and all admissible multipliers at 10^6 through 10^9 in powers of ten. At 10^9 the missing weight 0.446605501 and signed shortfall on represented classes -0.072564462 give 0.374041039 in total. Integrated the primitive-root counts over three intervals and checked both A counts by the common-square identity. At the partial coefficient C_(10^6) the integral including the Euler term is -127.772683524 and the unrestricted residual is -131.370657257. Neither is a certified value of D."
   }
 }
