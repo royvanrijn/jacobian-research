@@ -6,7 +6,7 @@ Write \(P_r(m)=m(m+1)\cdots(m+r-1)\) for \(m\ge1\). Put
 \]
 Here \(p\parallel a\) means that \(p\) divides \(a\) exactly once. In [Erdős #935](https://arxiv.org/pdf/2601.22401v3#page=21), \(r=\ell+1\). The first question asks for \(Q_2(P_r(m))<m^{2+\delta}\) eventually for every fixed \(r\ge2,\delta>0\). The third asks whether \(W_r(m)\to\infty\) for each fixed \(r\ge3\), since \(P_r(m)\sim m^r\). The second, about unbounded limsup after division by \(m^2\), is separate.
 
-For [Erdős #137](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target) let \(M=n+k\), \(n\ge0\), and \(S_k(n)=\omega(W_k(n+1))\), the number of simple primes. Put \(D(x)=\pi(x)-\pi(x/2)\). A failure of the Ramanujan minimum for large \(k\) would force a block with \(M>k^2\) and \(S_k(n)\le D(k)\). We show that such blocks force arbitrarily long runs of small \(w\), and bound their total length. The argument does not assume \(abc\).
+For [Erdős #137](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target) let \(M=n+k\), \(n\ge0\), and \(S_k(n)=\omega(W_k(n+1))\), the number of simple primes. Put \(D(x)=\pi(x)-\pi(x/2)\). A failure of the Ramanujan minimum for large \(k\) would force a block with \(M>k^2\) and \(S_k(n)\le D(k)\). We show that such blocks force arbitrarily long runs of small \(w\), and bound their total length. The counting arguments through (9) do not use \(abc\). The [width-three bound](#width-three-and-the-coefficient-bound) and subsequent pointwise results use the replayed external log inequality.
 
 ## The height of a distant block
 
@@ -73,7 +73,7 @@ Assume that for **one** fixed \(r\ge3\),
 \[
  \frac{\log W_r(m)}{L(m)}\longrightarrow\infty.                  \tag{5}
 \]
-If there were arbitrarily large \(k\) with \(M\ge k^2\) and \(S\le D(k)\), then \(M>H(k)\) by (1). Thus \(m\ge M/2\) gives \(\log k\ll L(m)\), by raising the height inequality to the power \(2/3\) and using \(\log\log k\le\log\log m\). Yet (3) gives \(\log W_r(m)\le(r+o(1))\log k\). This contradicts (5). By [the complementary comparison](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-complementary-range-and-the-exact-minimum) the minimum over \(n\ge0\) is therefore \(\pi_R(k)\) for every sufficiently large \(k\), attained at \(n\le k/2\). The same comparison applies to the linear lower bound above. The bare divergence asked in the third question of #935 supplies no such rate. These criteria do not decide existence at bounded widths.
+If there were arbitrarily large \(k\) with \(M\ge k^2\) and \(S\le D(k)\), then \(M>H(k)\) by (1). Thus \(m\ge M/2\) gives \(\log k\ll L(m)\), by raising the height inequality to the power \(2/3\) and using \(\log\log k\le\log\log m\). Yet (3) gives \(\log W_r(m)\le(r+o(1))\log k\). This contradicts (5). By [the complementary comparison](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-complementary-range-and-the-exact-minimum) the minimum over \(n\ge0\) is therefore \(\pi_R(k)\) for every sufficiently large \(k\), attained at \(n\le k/2\). The same comparison applies to the linear lower bound above. The bare divergence asked in the third question of #935 supplies no such rate. The stronger pointwise estimate (10) below does. These criteria do not decide existence at bounded widths.
 
 ## An elementary count for two repaired entries
 
@@ -105,7 +105,7 @@ Indeed \(M\le2X\) since \(k\le M/2\). Uniformly over retained blocks \(k\le X^{o
 
 The width, position of this triple, its three coefficients \(w\), and a marked position anywhere in the block have \(X^{o(1)}\) choices together. The first entry \(m\le2X\) of the triple then recovers \(n\). Apply (6) to its first two entries and absorb the losses to obtain (7).
 
-With the [uniform three-entry count](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) the very same sum is \(O_{\varepsilon,h,\rho}(X^{6/25-10^{-7}+\varepsilon})\). Use start \(m-1\), absorb the case \(m=1\) separately, and choose the coefficient exponent after fixing half the desired loss. This sharper bound depends on the still unaudited growing-shift estimate. Neither count implies finiteness.
+With the [uniform three-entry count](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) the very same sum is \(O_{\varepsilon,h,\rho}(X^{6/25-10^{-7}+\varepsilon})\). Use start \(m-1\), absorb the case \(m=1\) separately, and choose the coefficient exponent after fixing half the desired loss. This determinant route depends on the still unaudited growing-shift estimate. Neither counting argument implies finiteness. The last section proves boundedness by a separate argument using (L).
 
 ## Two fixed-width estimates for Erdős 935
 
@@ -117,7 +117,7 @@ For fixed \(r\ge3\), \(\lambda>0\), \(\varepsilon>0\), we have
  &\ll_{r,\lambda,\varepsilon}X^{29/100+\varepsilon}.               \tag{8}
 \end{aligned}
 \]
-The first estimate also holds for \(r=2\). These are exceptional-set bounds, even allowing the exponent two in the first. They leave the pointwise questions open. For comparison, the single-factor argument in [this working report, (3.4)–(3.5)](https://www.erdosproblemaday.com/report/935) gives exponents \(1-(2+\delta)/(2r)\) at \(m^{2+\delta}\) and \(1/2\) at \(\lambda m^r\). No optimality claim is intended.
+The first estimate also holds for \(r=2\). These are exceptional-set bounds, even allowing the exponent two in the first. They do not by themselves give pointwise bounds. For comparison, the single-factor argument in [this working report, (3.4)–(3.5)](https://www.erdosproblemaday.com/report/935) gives exponents \(1-(2+\delta)/(2r)\) at \(m^{2+\delta}\) and \(1/2\) at \(\lambda m^r\). No optimality claim is intended.
 
 ### The fixed-shift input
 
@@ -162,6 +162,79 @@ The exponents \(1/2-3\beta/2+\gamma,\ 1/2-\beta/2-2\gamma\) are at most \(0.25,0
 
 For the third question of #935 it suffices to show \(W_3(m)\to\infty\). For each fixed \(r\ge3\), (4) gives \(W_3(m)\le C_r W_r(m)\). In particular this limit implies finiteness for each fixed width in #137 and for the consecutive powerful triples of #364. It follows already from the [square-target lower bound](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#five-entries-and-one-square-target) at exponent \(48/25\). Indeed \(\operatorname{rad}(P_3(m))^2\le P_3(m)W_3(m)\) prime by prime, giving \(W_3(m)>(m+1)^{21/25}\) eventually. This also suffices for (5).
 
-The first question of #935 follows conditionally from ordinary \(abc\) by [Granville, Theorem 1′](sources/granville-powerful-binomial-coefficients-1999.pdf#page=3). For fixed \(r\ge3\), take \(m\) large so \(r\le(m+r-1)/2\). The simple-prime product of \(\binom{m+r-1}r\) is then \(\gg_{r,\epsilon}m^{r-2-r\epsilon}\). Multiplication by \(r!\) loses at most the product of the primes through \(r\), so the same lower bound holds for \(W_r(m)\). Choose \(0<r\epsilon<\delta\). Division into \(P_r(m)\) proves the desired strict inequality for large \(m\). Width two is immediate. The strict-radical finiteness form of \(abc\) suffices since the finitely many exceptions at each fixed exponent are absorbed into the implied constant.
+The first question of #935 also follows from ordinary \(abc\) by [Granville, Theorem 1′](sources/granville-powerful-binomial-coefficients-1999.pdf#page=3). For fixed \(r\ge3\), take \(m\) large so \(r\le(m+r-1)/2\). The simple-prime product of \(\binom{m+r-1}r\) is then \(\gg_{r,\epsilon}m^{r-2-r\epsilon}\). Multiplication by \(r!\) loses at most the product of the primes through \(r\), so the same lower bound holds for \(W_r(m)\). Choose \(0<r\epsilon<\delta\). Division into \(P_r(m)\) proves the desired strict inequality for large \(m\). Width two is immediate. The strict-radical finiteness form of \(abc\) suffices since the finitely many exceptions at each fixed exponent are absorbed into the implied constant.
 
 The first question therefore supplies (5) at width three and the third question at every fixed width. More generally, (5) at any one width together with the third question suffices for all-width finiteness in #137. The eventual minimum is positive by the complementary comparison, leaving finitely many widths, each with finitely many powerful blocks. This implication gives no effective cutoff. Independently, for counting powerful blocks, (7) with \(h=\rho=0\) covers \(M\ge k^2\), and the complementary comparison leaves only finitely many pairs with \(M<k^2\). The same transfer applies to the sharper conditional count.
+
+## Width three and the coefficient bound
+
+We now use the [checked external logarithmic inequality (L)](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum). Its application below is a written argument. Put \(t=m+1\). With the threshold \(J\) defined there, for \(0<\eta<1/4\) and \(t^2\ge J(\eta)\),
+\[
+ \boxed{\quad W_3(m)>t^{1-4\eta},\qquad Q_2(P_3(m))<t^{2+4\eta}.\quad} \tag{10}
+\]
+Indeed \(1+(t^2-1)=t^2\) is primitive with radical \(\operatorname{rad}(P_3(m))\). Prime by prime \(\operatorname{rad}(a)^2\le a\,w(a)\). Apply (L) and use \(P_3(m)=t^3-t<t^3\). In particular (4) gives \(W_r(m)\ge W_3(m)/C_r\) for every fixed \(r\ge3\), proving the limit in #935(iii).
+
+Suppose \(m+i=f_i q_i\) for \(i=0,1,2\), with \(q_i\) powerful, \(f_i\ge1\). Every simple prime of the product divides \(F=f_0f_1f_2\), even without any coprimality hypotheses. Hence
+\[
+ t\le \max\{\sqrt{J(\eta)},\,F^{1/(1-4\eta)}\}.                 \tag{11}
+\]
+At \(\eta=1/8\) this caps the center by \(\max(\sqrt{J(1/8)},F^2)\). For every \(\varepsilon>0\), uniformly for \(f_i\le Y^{\varepsilon/6}\), the number of such starts \(m\le Y\) is \(O(Y^\varepsilon)\), even counting the union over those coefficients. When all three entries are powerful, this bounds every center, including both fundamental and nonfundamental Pell centers, so each of those counting functions is bounded. This gives another route to the numerical bound for [repaired triples](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md#repaired-consecutive-terms) without checking its growing-shift determinant argument.
+
+## An effective estimate at every width
+
+The following version of the Belyi argument in [Granville, Theorem 5 and §§2–3](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=4) keeps the width dependence computable. For each \(r\ge2\) we construct integers \(D_r,C'_r,M_r\) such that, for every \(0<\eta<1/2\),
+\[
+ m\ge\max(M_r,J(\eta))\quad\Longrightarrow\quad
+ Q_2(P_r(m))\le C'_r m^{2+2D_r\eta}.                            \tag{12}
+\]
+Width two is immediate with \(D_2=1,C'_2=2,M_2=1\). For \(r\ge3\) start with \(f(X)=-X/(r-1)\) for even width and \(f(X)=(1+2X/(r-1))^2\) for odd width on the marked set \(0,-1,\ldots,1-r\). Its image consists of rational numbers in \([0,1]\) including both endpoints. While there is an interior image, take the least one \(a/(a+b)\) in lowest terms, \(a,b>0\), and replace \(f\) by \(g\circ f\), where
+\[
+ g(z)=\frac{(a+b)^{a+b}}{a^a b^b}z^a(1-z)^b.
+\]
+It maps both endpoints to zero and the selected point to one. Differentiation gives all finite critical values in \(\{0,1\}\) and shows \(g([0,1])=[0,1]\). The image shrinks strictly and retains both endpoints. The chain rule preserves the critical-value condition. At termination \(f=A/B\), \(A\in\mathbb Z[X]\), \(B>0\) the least common denominator, has degree \(D=D_r\ge2\). The polynomial \(A(A-B)\) has exactly \(D+1\) distinct complex roots. Its repeated-root excess equals the total multiplicity \(D-1\) of the roots of \(A'\), since all critical points lie above zero or one and the two fibres are disjoint.
+
+Write \(A(A-B)\) as its signed content \(b_0\) times powers of distinct primitive irreducibles with positive leading coefficients. Their product is \(P_r(X)G(X)\) for some \(G\in\mathbb Z[X]\) of degree \(D+1-r\), by the marked roots and Gauss's lemma. Write \(\|\,\|_1\) for the sum of absolute coefficients. With \(a_D\) the leading coefficient of \(A\), take
+\[
+ M_r=2+2r+2B+2\|A-a_D X^D\|_1,\qquad K=2B|b_0|\|G\|_1.
+\]
+Then \(|A(m)|\ge m^D/2>B\). Rearrange \(A(m)+(B-A(m))=B\) into a positive sum and divide by \(\gcd(A(m),B)\). Its largest member \(c\) is at least \(m^D/(2B)\ge m\), and its radical is at most \(B|b_0|\operatorname{rad}(P_r(m))\|G\|_1 m^{D+1-r}\). Indeed every prime divides the constant or a value of one of the distinct factors. Applying (L) gives
+\[
+ \operatorname{rad}(P_r(m))>K^{-1} m^{r-1-D\eta}.
+\]
+Since \(Q_2(P)\le(P/\operatorname{rad}(P))^2\) and \(P_r(m)\le(2m)^r\), take \(C'_r=(2^r K)^2\). The construction depends only on the integer width. For example, the five marks at width five first map to \(0,1/4,1\) as a set. One composition then gives \(f(X)=(X+2)^2(4-(X+2)^2)^3/27\) of degree eight.
+
+For example, set \(L_4=\log_2\log_2\log_2\log_2 m\), where each log is to base two. When \(L_4\ge 2\cdot10^7\), take \(\eta=6400000/L_4\). Then \(50\lceil64000/\eta\rceil+3\le L_4/2+53\le L_4\). For all \(m\ge M_r\) in this range,
+\[
+ Q_2(P_r(m))\le C'_r m^{2+12800000D_r/L_4}.
+\]
+This proves #935(i) for every fixed width and retains the bound \(m^{2+o(1)}\) along any changing widths with \(M_r\le m,\ D_r=o(L_4),\ \log C'_r=o(\log m)\). Such unbounded widths exist by taking successive finite maxima of the constants and letting \(m\) cross the corresponding thresholds. The thresholds are far beyond practical computation.
+
+## Sharp exponent and the two products
+
+The product of the individual powerful parts divides the powerful part of the product, and (4) bounds their ratio by \(C_r\). Thus (12) proves [#367(i)](https://github.com/scottdhughes/erdos367) as well, including width one by inspection. For every fixed \(r\ge2\) the limsup of the logarithm of either product divided by \(\log m\) equals two. For \(r\ge3\) neither product is \(O_r(m^2)\), as in the Pell construction for [#935(ii), Feng et al., §4.2](https://arxiv.org/pdf/2601.22401v3#page=22).
+
+Here is a single-prime version. Put \(\alpha=3+2\sqrt2\), \(\alpha^k=x_k+y_k\sqrt8\) and \(m=8y_k^2=x_k^2-1\). Then \(m,m+1\) are powerful. Since \(\alpha^3=99+70\sqrt2\equiv-1\bmod5\), binomial expansion gives \(\alpha^{3\cdot5^j}\equiv-1\bmod5^{j+1}\) in \(\mathbb Z[\sqrt2]\). Take \(2k=3\cdot5^j+1\). Using the inverse unit as well,
+\[
+ 4(m+2)=\alpha^{2k}+6+\alpha^{-2k}\equiv-\alpha+6-\alpha^{-1}=0
+ \pmod{5^{j+1}}.
+\]
+For \(j\ge1\) the third powerful part is at least \(5^{j+1}\gg\log m\). This proves the lower assertions independently of (L). The width-two pair alone suffices for its logarithmic limsup. No novelty is claimed for the lower bound.
+
+## Uniformity in the long block
+
+For each \(\varepsilon>0\), uniformly over \(M=n+k\ge k^2\) as \(k\to\infty\),
+\[
+ \log W_k(n+1)\ge k\log(M/k)-\varepsilon k\log M,\qquad
+ S_k(n)\ge k(1-\log k/\log M-\varepsilon).                       \tag{13}
+\]
+Take \(r\ge3\) fixed with \(3/r<\varepsilon/2\). By #935(i), for every sufficiently large \(m\), \(W_r(m)\ge m^{r-3}\). Use \(\lfloor k/r\rfloor\) disjoint windows, each starting above \(M/2\). Their simple-prime products multiply to at most \((256k)^k W_k(n+1)\), by the small-prime estimate in (2) and uniqueness above \(k\). Hence
+\[
+ \log W_k(n+1)\ge (k/r-1)(r-3)\log(M/2)-k\log(256k).
+\]
+The losses besides \(k\log k\) are at most \((3k/r+r)\log M+9k\log 2\), giving the first inequality and then the second since each prime is at most \(M\). This is consistent with the uniform simple-prime product estimate of [Granville, Theorem 1′](sources/granville-powerful-binomial-coefficients-1999.pdf#page=3). Here only fixed widths enter (12).
+
+Consequently the sum in (7) stays **bounded** as \(X\to\infty\) for each fixed \(h,\rho\) there. With \(\varepsilon=1/4\), (13) excludes both tests for large \(k\). At each remaining fixed width, (3) and (10) exclude the first test for all large starts, because the cap leaves an unmarked triple with bounded product. The second test is excluded by (12) with \(2+2D_k\eta<k\), since \(W_k(n+1)\) then grows at least as a positive power of \(M\).
+
+Combining (13) with the complementary comparison gives the eventual Ramanujan minimum. At the explicit level the [all-width proof](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#explicit-consequences-for-all-widths) works with \(T=\lfloor\sqrt{T_4(80000003)}\rfloor\), by taking \(\eta=1/25\) in (L) on square targets. Thus every powerful block of length at least three has \(M\le2T\), and the minimum is \(\pi_R(k)\) for \(k>\sqrt{2T}\). No exclusion of the remaining pairs follows.
+
+For comparison, [Prizmic's 13 December 2026 snapshot](https://zenodo.org/records/25134529) already gives Lean deductions for #935(i),(iii), #367(i) and #137 at each fixed width from the classical abc development. The inspected declarations are in `lean/openai_unconditional/MarkPort/`, especially `Unconditional935.lean`, `Erdos935Complete.lean`, `Erdos367All.lean` and `Erdos137.lean`. Its #137 theorem fixes \(k\) before asserting finiteness. We use our own written deductions from (L) and make no claim to a first solution or to a replay of that snapshot.

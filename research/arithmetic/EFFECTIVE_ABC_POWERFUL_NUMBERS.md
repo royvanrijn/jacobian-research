@@ -1,4 +1,4 @@
-# What effective \(abc\) would give for powerful numbers
+# Effective \(abc\) and powerful numbers
 
 Let \(\operatorname{rad}(m)\) denote the product of the distinct prime divisors of \(m\). A positive integer is \(s\)-full when every positive prime valuation is at least \(s\), with \(1\) included. Powerful means \(2\)-full.
 
@@ -8,17 +8,64 @@ Write \(T_0(u)=u\), \(T_{i+1}(u)=2^{T_i(u)}\), and \(B_j=T_6(10^{15}j)\). The ex
 \[
  c\ \le\ \max\{B_{1+\lceil1/\delta\rceil},\ \operatorname{rad}(abc)^{1+\delta}\}.       \tag{1}
 \]
-This is the maximum form of [OpenAI, *The abc conjecture*, Theorem A, (1.1) and §13.2](sources/openai-abc-2026-12-11.pdf), at release commit [2c4c41bc](https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c). Section 13.2 specializes the height and contact count on \((\mathbb P^1,\{0,1,\infty\})\) and invokes [*Vojta’s conjecture and strong Bombieri–Lang*, Appendix A, Theorem A.1](sources/openai-vojta-2026-12-11.pdf) for the numerical threshold. The maximum in (1) is stronger than the multiplier form obtained by replacing it with a product. In the formal release, [the solution module](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/OAI/NumberTheory/ABC/Effective/Main.lean) derives `log_radical_bound` from `Rational.log_radical_bound_of_nonvanishing Line.nonvanishing one_target`. Its `explicit_abc_bound` declaration states the multiplier form. The maximum threshold used here comes from the two manuscripts. The statements and the written specialization were inspected. The Appendix A argument and its imports still require a full audit. No Lean build or transitive axiom check was performed.
+This is the maximum form of [OpenAI, *The abc conjecture*, Theorem A, (1.1) and §13.2](sources/openai-abc-2026-12-11.pdf), at release commit [2c4c41bc](https://github.com/openai/math/commit/2c4c41bc28c6b9ea621a8ca587988cfff55c269c). Section 13.2 specializes the height and contact count on \((\mathbb P^1,\{0,1,\infty\})\) and invokes [*Vojta’s conjecture and strong Bombieri–Lang*, Appendix A, Theorem A.1](sources/openai-vojta-2026-12-11.pdf) for the numerical threshold. The maximum in (1) is stronger than the multiplier form obtained by replacing it with a product. In the formal release, [the solution module](https://github.com/openai/math/blob/2c4c41bc28c6b9ea621a8ca587988cfff55c269c/lean/OAI/NumberTheory/ABC/Effective/Main.lean) derives `log_radical_bound` from `Rational.log_radical_bound_of_nonvanishing Line.nonvanishing one_target`. Its `explicit_abc_bound` declaration states the multiplier form. The separate audit of the printed Appendix A proof remains open. The next argument obtains (1) directly from a checked log inequality.
 
 For every fixed \(0<\lambda<1\), apply (1) with \(\delta=1/\lambda-1\). If \(\operatorname{rad}(abc)<c^\lambda\), then \(c\le B_{1+\lceil1/\delta\rceil}\). This implication applies to the DAG’s existing strict-radical finiteness goal.
+
+## From the checked log inequality to the maximum
+
+The mathematical input used here is the **logarithmic** theorem in the [EffectiveABC challenge](sources/openai-effective-abc-challenge-0a7d702b.lean), lines 12, 21–28 and 57–64. In [OpenAI's solution at 0a7d702b](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean), the declaration is
+`OAI.NumberTheory.ABC.Effective.log_radical_bound`. For \(0<\eta<1/2\), put
+\[
+ q=\lceil64000/\eta\rceil,\quad w=2^q,\quad d=2^{w^{50}},\quad H(\eta)=2^{d^3}.
+\]
+For positive naturals with \(a+b=c\) and \(\gcd(a,b)=1\) its conclusion is
+\[
+ \log c\ge H(\eta)\quad\Longrightarrow\quad
+ \operatorname{rad}(abc)>c^{1-\eta}.                              \tag{L}
+\]
+Indeed the source defines the radical by a product over the finite set of prime factors. The casts are to real numbers, log is natural, \(c>0\), and exponentiation of the strict logarithmic inequality preserves its direction.
+
+Set \(J(\eta)=T_4(50q+3)\). Since \(d^3=2^{3\cdot2^{50q}}\), we have \(H(\eta)\le T_3(50q+2)\). Also \(\log J(\eta)=(\log 2)T_3(50q+3)>H(\eta)\), by at least a doubling in the tower before multiplication by \(\log 2\). Thus (L) holds whenever \(c\ge J(\eta)\). For arbitrary \(\delta>0\), take
+\(\eta=\min(1/3,\delta/(1+\delta))\) and \(j=1+\lceil1/\delta\rceil\).
+Then \(1/\eta\le\max(3,j)\), \(50q+3\le10^7j\) and \((1-\eta)(1+\delta)\ge1\). Consequently
+\[
+ c\le\max\{T_4(10^7j),\operatorname{rad}(abc)^{1+\delta}\}.
+\]
+This implies (1) with room to spare. The same proof allows replacement of every \(B_j\) in the deductions below by \(T_4(10^7j)\). No estimate of a multiplier in front of the radical is needed.
+
+## Scope and replay of the external input
+
+[Andrew Sutherland's verification report](https://math.mit.edu/~drew/abc/#EffectiveABC) ([retained copy](sources/sutherland-abc-2026-12-13.html)) uses OpenAI commit `0a7d702ba75db81ba09de7600adeefcd637588c1`, Lean 4.34.1 and Mathlib `d13f23b7`. The report records successful comparison for EffectiveABC, including the theorem above, and kernel checks of the solution. A comparison failure reported for MinimalFourTermException concerns a different challenge. The supplied [challenge file](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean) is a statement template with placeholders. Its SHA-256 matches the one served by MIT. The proof is in the solution export.
+
+The [local replay](verify_erdos935_abc_export.py) used the two uncompressed EffectiveABC exports from that report. In verified mode, both con-ron and con-leche from the [Lean 4.36.0 Linux release](https://github.com/leanprover/lean4/releases/tag/v4.36.0) accepted 100030 declarations each. The complete solution export contains just the axiom declarations `propext`, `Classical.choice` and `Quot.sound`. The checker also compares the exported target type and the types and defining terms of `radical`, `wittLength`, `digitCount` and `heightThreshold` after resolving local indices and ignoring binder names. All matched. This narrow comparison relies on Sutherland's separate full challenge comparison for the imported library context. Two checkers on the same export share that input. There was no local Lean source rebuild or formalization of the deductions in this note.
+
+To reproduce from the repository root, use Python 3.12.3, zstd and the indicated Linux binaries. The script checks the uncompressed export hashes, executable hashes and local challenge hash before replay. The large downloads stay outside version control.
+
+```bash
+mkdir -p .scratch/width3
+(
+  set -eu
+  cd .scratch/width3
+  for name in challenge solution; do
+    file="EffectiveABC.$name.ndjson"
+    curl -fLsS "https://math.mit.edu/~drew/abc/exports/$file.zst" -o "$file.zst"
+    zstd -dfq "$file.zst"
+  done
+  curl -fLsS https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o lean.tar.zst
+  echo '2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean.tar.zst' | sha256sum -c -
+  tar -I zstd -xf lean.tar.zst lean-4.36.0-linux/bin/con-ron lean-4.36.0-linux/bin/con-leche
+)
+python3 research/arithmetic/verify_erdos935_abc_export.py .scratch/width3 .scratch/width3/lean-4.36.0-linux/bin
+```
 
 ## A uniform cutoff for primitive full triples
 
 Suppose \(a+b=c\) is a positive primitive \((p,q,r)\)-full triple with integers \(p,q,r\ge2\) and \(1/p+1/q+1/r<1\). The greatest reciprocal sum strictly below one is \(41/42\). To see this, sort the orders as \(u\le v\le w\). For \(u\ge4\) the sum is at most \(3/4\). For \(u=3\), the choice \(v=3\) requires \(w\ge4\), and \(v\ge4\) gives at most \(1/3+2/4\). For \(u=2\), the choice \(v=2\) is impossible. The choices \(v=3,4,\ge5\) give upper bounds \(1/2+1/3+1/7\), \(1/2+1/4+1/5\), and \(1/2+2/5\), respectively. The first is attained at \((2,3,7)\).
 
-The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, if (1) is accepted. A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
+The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, by (1). A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
 
-For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The retained bounded search rules out \(\max(a,b)\le 10^{22}\). An unrestricted negative answer still requires excluding the residual range if (1) is accepted.
+For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The retained bounded search rules out \(\max(a,b)\le 10^{22}\). An unrestricted negative answer still requires excluding the residual range.
 
 ## Erdős #364 and width three in #137
 
@@ -54,7 +101,7 @@ If \(k\le n^{1/4}\), use \(k\le t^{1/4}\) and \(\delta=1/32\) in (1). When \(t^2
  n\le \max\{2^{350},\lfloor\sqrt{B_{33}}\rfloor\}.                         \tag{3}
 \]
 
-[Tao, arXiv:2603.27990v3, Lemma 3.1](https://arxiv.org/html/2603.27990v3#S3) states \(k<n\) for any powerful block and \(k\le \exp((\log n)^{2/3+o(1)})\) as \(n\to\infty\). Thus there is \(N_0\) such that every candidate with \(n>N_0\) is covered by (3). Assuming (1) and this width input, there are only finitely many pairs \((n,k)\). That route to an explicit all-width search requires a numerical \(N_0\), or a numerical exclusion for the complementary widths from another source, followed by a certificate covering the remaining pairs. The small-width threshold (3) uses only (1) and the displayed elementary estimates.
+[Tao, arXiv:2603.27990v3, Lemma 3.1](https://arxiv.org/html/2603.27990v3#S3) states \(k<n\) for any powerful block and \(k\le \exp((\log n)^{2/3+o(1)})\) as \(n\to\infty\). Thus there is \(N_0\) such that every candidate with \(n>N_0\) is covered by (3). Using (1) and this width input, there are only finitely many pairs \((n,k)\). That route to an explicit all-width search requires a numerical \(N_0\), or a numerical exclusion for the complementary widths from another source, followed by a certificate covering the remaining pairs. The small-width threshold (3) uses only (1) and the displayed elementary estimates.
 
 ## Five entries and one square target
 

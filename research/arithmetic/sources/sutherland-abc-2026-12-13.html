@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The abc conjecture: verification status</title>
+<style>
+  :root { --bg:#eef4fa; --fg:#18202a; --muted:#56616e; --line:#c9d7e6; --card:#ffffff; --accent:#1c4f8f; --ok:#1f6b3a; --wait:#8a5a00; --no:#9b2c2c; --code:#dfe9f4; --band:#1c4f8f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f161e; --fg:#e3e9f0; --muted:#98a5b3; --line:#2a3a4c; --card:#17212c; --accent:#8fbcf0; --ok:#7fd09a; --wait:#e3b55c; --no:#f08f8f; --code:#1d2a38; --band:#3d77bd; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.55 Georgia, "Times New Roman", serif; border-top: 8px solid var(--band); }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 26px 0 8px; }
+  p { margin: 10px 0; }
+  .sub { color: var(--muted); margin: 0 0 4px; }
+  .stamp { font: 14px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--muted); }
+  a { color: var(--accent); }
+  code, pre, .hash { font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 3px; }
+  pre { background: var(--code); padding: 12px 14px; border-radius: 6px; overflow-x: auto; margin: 10px 0; }
+  .hash { word-break: break-all; color: var(--muted); }
+  code { overflow-wrap: anywhere; }
+  code.name { font-size: 12.5px; }
+  table.thm td:first-child { width: 40%; } table.thm td { width: 30%; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font: 15px/1.45 ui-sans-serif, system-ui, sans-serif; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  td:first-child { width: 30%; }
+  .ok { color: var(--ok); font-weight: 600; white-space: nowrap; }
+  .wait { color: var(--wait); font-weight: 600; white-space: nowrap; }
+  .no { color: var(--no); font-weight: 600; white-space: nowrap; }
+  pre.elab { font-size: 12px; line-height: 1.4; }
+  details { margin: 4px 0 18px; }
+  summary { cursor: pointer; color: var(--accent); font: 15px/1.45 ui-sans-serif, system-ui, sans-serif; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+  ul { padding-left: 22px; } li { margin: 5px 0; }
+  @media (max-width: 640px) {
+    .wrap table, .wrap tbody, .wrap tr, .wrap td { display: block; width: auto !important; }
+    .wrap tr:first-child { display: none; }
+    .wrap tr { border-bottom: 2px solid var(--line); padding: 6px 0; }
+    .wrap td { border-bottom: none; padding: 4px 2px; }
+    .wrap td:first-child { font-weight: 600; }
+    .wrap td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .ok, .wait, .no { white-space: normal; }
+  }
+</style>
+
+</head><body><main>
+<h1>The abc conjecture</h1>
+<p class="sub">openai/math family 383: abc over the integers, effective and optimal forms, higher abc, the four-term exception</p>
+<p>Source: <a href="https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean">openai/math</a> at commit <code>0a7d702ba75d</code>, Lean v4.34.1, Mathlib <code>d13f23b7</code>. The solution modules for these challenges and everything they import from the repository come to <strong>1,189 modules and 248,201 lines of Lean</strong>, on top of Mathlib and nothing else. Scope document <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/383.md">docs/383.md</a>.
+The checks ran on a 192-core AWS machine (AMD EPYC 9R45). Every step that runs code from the proof runs in a sandbox without network access.
+We run every checker on every challenge, whatever OpenAI’s own Comparator configuration enables, and report each result. The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.</p>
+<p>Current state: <strong>3 of 4 challenges pass every check; 1 fail one or more (see the table)</strong>. <a href="logs/timeline.txt">Timeline of the run</a>; <a href="logs/env.txt">machine and versions</a>; <a href="logs/inputs.sha256">hashes of our scripts and tools</a>.</p>
+<div class="wrap"><table><tr><th>Challenge</th><th>Result</th><th>Checks that fail</th></tr><tr><td><a href="#ClassicalABC">ClassicalABC</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#EffectiveABC">EffectiveABC</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#SharpHigherABC">SharpHigherABC</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#MinimalFourTermException">MinimalFourTermException</a></td><td><span class="no">fails: 2</span></td><td>lake comparator (Lean v4.36.0); Standalone Comparator (leanprover/comparator v4.34.0</td></tr></table></div>
+<div class="card"><h3 style="margin-top:0">What fails, and why</h3>
+<p><code>lake comparator</code> (Lean v4.36.0) rejects <code>MinimalFourTermException</code> with “Const does not match between challenge and target”. The other three abc challenges pass <code>lake comparator</code>, and every other check on this page passes.</p>
+<p>The cause is the same each time. The constant named is an auxiliary theorem that Lean generates while elaborating a definition in the statement: a proof of a type-class fact. It has the <strong>same statement</strong> in the challenge and in the solution, but a <strong>different proof term</strong>, because instance search took a different route in the two files. <code>lake comparator</code> requires every constant that the challenge statements depend on to be identical in the solution, proofs included, and stops at the first difference it finds, so there may be further constants of this kind.</p>
+<ul><li><code>OAI.NumberTheory.Vojta.Unbounded.Four.Curve.instIsPrimePolyIdeal</code> (MinimalFourTermException): <code>an instance stating that an ideal of the polynomial ring <code>Poly</code> attached to a curve is prime</code>. Challenge proof: a term of 7,881 characters in our rendering. Solution proof: a term of 7,688 characters.</li></ul>
+<p>Both versions, extracted from the two exports, are in <a href="logs/comparator-mismatch.txt">comparator-mismatch.txt</a> (script: <a href="logs/xterm.py">xterm.py</a>). The statements agree exactly once the file name embedded in a bound-variable name is disregarded.</p>
+<p>We also built the challenge files with the repository’s own lake configuration, as OpenAI’s Comparator setup does: the challenge exports are byte-identical to ours and <code>lake comparator</code> fails in the same way, so the failure does not come from how we compiled the challenge.</p>
+<p>The standalone Comparator v4.34.0, run with OpenAI’s own configuration file in the built project, gives the same results: it accepts <code>ClassicalABC</code>, <code>EffectiveABC</code> and <code>SharpHigherABC</code> and rejects <code>MinimalFourTermException</code> with the same message. So the rejection does not depend on the Comparator version.</p>
+<p>What this means: <code>MinimalFourTermException</code> does not pass Comparator as published, in either version; the abc conjecture itself (<code>ClassicalABC</code>, <code>EffectiveABC</code>) and <code>SharpHigherABC</code> pass every check. The difference is in the proofs of auxiliary propositions, not in any statement or definition, and by proof irrelevance it cannot change what the theorems say. con-leche and con-ron <code>--compare</code>, which compare theorems by statement, accept the same pairs, and every kernel accepts the solution.</p></div>
+<h2>The whole build</h2>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>Sandboxed build of the solution modules (no network; Lean v4.34.1)</td><td><span class="ok">pass</span></td><td>287 s; 0 errors, 0 panics; source tree unchanged afterwards. <a href="logs/build.log">build.log</a></td></tr>
+<tr><td>OpenAI’s challenge files compiled by us against a separate, pristine Mathlib</td><td><span class="ok">pass</span></td><td>11 sorry warnings, 0 errors. <a href="logs/challenge-files.sha256">challenge-files.sha256</a></td></tr>
+<tr><td>The proof’s Mathlib and its dependencies are byte-identical to the pristine copy</td><td><span class="ok">pass</span></td><td>8 SAME package directories. <a href="logs/mathlib-identity.txt">mathlib-identity.txt</a></td></tr>
+<tr><td>Source scan of the modules built</td><td><span class="stamp">information</span></td><td>1189 modules; counts of <code>axiom</code>, <code>sorry</code>, <code>native_decide</code>, <code>run_cmd</code> and the like in <a href="logs/scan.txt">scan.txt</a>; <a href="logs/modules.txt">modules.txt</a></td></tr>
+<tr><td><code>#print axioms</code> for every theorem</td><td><span class="ok">pass</span></td><td>11 of 11 theorems depend on exactly <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>. <a href="logs/axioms.log">axioms.log</a></td></tr>
+<tr><td>Lean kernel replay of every module (<code>leanchecker</code>, Lean v4.34.1)</td><td><span class="ok">pass</span></td><td>1189 of 1189 modules accepted, 0 failed; 168 s. <a href="logs/replay-results.txt">replay-results.txt</a></td></tr>
+<tr><td>lean4lean replay of every module (built with Lean v4.34.1)</td><td><span class="ok">pass</span></td><td>1189 of 1189 modules accepted, 0 failed; 224 s. <a href="logs/l4l-results.txt">l4l-results.txt</a></td></tr></table></div>
+<h2 id="ClassicalABC">ClassicalABC</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ClassicalABC.lean"><code>ComparatorChallenges/ClassicalABC.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.ABC.Main</code>, which with its imports from the repository is 507 modules and 104,499 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/ClassicalABC.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.ABC.abc</code></p><pre class="elab">/--
+For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime
+positive integers with `a + b = c` such that `c &gt; rad(abc)^(1+ε)`.
+-/
+theorem abc (ε : ℝ) (hε : 0 &lt; ε) :
+    {(a, b, c) : ℕ × ℕ × ℕ | 0 &lt; a ∧ 0 &lt; b ∧ 0 &lt; c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
+    a + b = c ∧ (radical &lt;| a * b * c : ℝ)^(1 + ε) &lt; c}.Finite</pre><p><code class="name">OAI.NumberTheory.ABC.abc.variants.lt_constant_mul</code></p><pre class="elab">/--
+For every positive real number `ε`, there exists a constant `K_ε` such that for all triples
+`(a, b, c)` of coprime positive integers with `a + b = c` we have `c &lt; K_ε rad(abc)^(1+ε)`.
+-/
+theorem abc.variants.lt_constant_mul (ε : ℝ) (hε : 0 &lt; ε) : ∃ K,
+    ∀ (a b c : ℕ), 0 &lt; a → 0 &lt; b → 0 &lt; c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →
+    c &lt; K * (radical &lt;| a * b * c : ℝ)^(1 + ε)</pre><p><code class="name">OAI.NumberTheory.ABC.abc.variants.quality</code></p><pre class="elab">/--
+For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime
+positive integers with `a + b = c` such that `q(a, b, c) &gt; 1 + ε`.
+-/
+theorem abc.variants.quality (ε : ℝ) (hε : 0 &lt; ε) :
+    {(a, b, c) : ℕ × ℕ × ℕ | 0 &lt; a ∧ 0 &lt; b ∧ 0 &lt; c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
+    a + b = c ∧ quality a b c &gt; (1 + ε)}.Finite</pre><details><summary>The whole challenge file, with the definitions the statements use (69 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+/-!
+# *abc* conjecture
+
+*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Abc_conjecture)
+-/
+
+@[expose] public section
+
+namespace OAI.NumberTheory.ABC
+
+/--
+The radical of `n` is the product of the distinct prime factors of `n`.
+-/
+def radical (n : ℕ) : ℕ := n.primeFactors.prod id
+
+/--
+Quality `q(a, b, c)` of the triple `(a, b, c)` is defined as `q(a,b,c) = log (c) / log (rad(abc))`.
+-/
+noncomputable def quality (a b c : ℕ) : ℝ := (c : ℝ).log / (radical &lt;| a * b * c : ℝ).log
+
+/--
+For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime
+positive integers with `a + b = c` such that `c &gt; rad(abc)^(1+ε)`.
+-/
+theorem abc (ε : ℝ) (hε : 0 &lt; ε) :
+    {(a, b, c) : ℕ × ℕ × ℕ | 0 &lt; a ∧ 0 &lt; b ∧ 0 &lt; c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
+    a + b = c ∧ (radical &lt;| a * b * c : ℝ)^(1 + ε) &lt; c}.Finite := by
+  sorry
+
+/--
+For every positive real number `ε`, there exists a constant `K_ε` such that for all triples
+`(a, b, c)` of coprime positive integers with `a + b = c` we have `c &lt; K_ε rad(abc)^(1+ε)`.
+-/
+theorem abc.variants.lt_constant_mul (ε : ℝ) (hε : 0 &lt; ε) : ∃ K,
+    ∀ (a b c : ℕ), 0 &lt; a → 0 &lt; b → 0 &lt; c → ({a, b, c} : Set ℕ).Pairwise Nat.Coprime → a + b = c →
+    c &lt; K * (radical &lt;| a * b * c : ℝ)^(1 + ε) := by
+  sorry
+
+/--
+For every positive real number `ε`, there exist only finitely many triples `(a, b, c)` of coprime
+positive integers with `a + b = c` such that `q(a, b, c) &gt; 1 + ε`.
+-/
+theorem abc.variants.quality (ε : ℝ) (hε : 0 &lt; ε) :
+    {(a, b, c) : ℕ × ℕ × ℕ | 0 &lt; a ∧ 0 &lt; b ∧ 0 &lt; c ∧ ({a, b, c} : Set ℕ).Pairwise Nat.Coprime ∧
+    a + b = c ∧ quality a b c &gt; (1 + ε)}.Finite := by
+  sorry
+
+end OAI.NumberTheory.ABC</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,015 challenge declarations, 3 theorems justified by the solution (512,042 solution declarations). <a href="logs/ClassicalABC.olean-compare.log">ClassicalABC.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="exports/ClassicalABC.challenge.ndjson.zst">ClassicalABC.challenge.ndjson.zst</a> (70 MB uncompressed, sha256 of the uncompressed file <span class="hash">9c063eedc5c913804849eeecfa92b308abe70257da62f5ff88a634d26d1b1a08</span>); <a href="exports/ClassicalABC.solution.ndjson.zst">ClassicalABC.solution.ndjson.zst</a> (920 MB uncompressed, sha256 of the uncompressed file <span class="hash">cc285f15a6f4141e1078a8e87a9182932f175a30af24362ebade5f63fd496f3c</span>). Targets: <a href="logs/ClassicalABC.targets.txt">ClassicalABC.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 7 s. <a href="logs/ClassicalABC.con-leche-compare.log">ClassicalABC.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 9 s. <a href="logs/ClassicalABC.con-ron-compare.log">ClassicalABC.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 25 s. <a href="logs/ClassicalABC.con-leche.log">ClassicalABC.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 9 s. <a href="logs/ClassicalABC.con-ron.log">ClassicalABC.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 19 s. <a href="logs/ClassicalABC.nanoda.log">ClassicalABC.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 33 s. <a href="logs/ClassicalABC.lean-default.log">ClassicalABC.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 5 s. <a href="logs/ClassicalABC.lean-paranoid.log">ClassicalABC.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/ClassicalABC.lean4lean.log">ClassicalABC.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 7 min 34 s. <a href="logs/ClassicalABC.judge.log">ClassicalABC.judge.log</a> <a href="logs/ClassicalABC.comparator.json">ClassicalABC.comparator.json</a></td></tr>
+<tr><td>Standalone Comparator (leanprover/comparator v4.34.0, built with Lean v4.34.1), run with OpenAI’s own configuration file in the built project</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 3 min 27 s. <a href="logs/ClassicalABC.comparator-v4.34.0.log">ClassicalABC.comparator-v4.34.0.log</a></td></tr></table></div>
+<h2 id="EffectiveABC">EffectiveABC</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean"><code>ComparatorChallenges/EffectiveABC.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.ABC.Effective.Main</code>, which with its imports from the repository is 569 modules and 117,320 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/EffectiveABC.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.ABC.Effective.log_radical_bound</code></p><pre class="elab">/-- Above the height threshold, the logarithm of the radical exceeds
+`(1 - η) * log c`. -/
+theorem log_radical_bound :
+  ∀ η : ℝ, 0 &lt; η → η &lt; 1 / 2 → ∀ a b c : ℕ,
+    0 &lt; a → 0 &lt; b → a + b = c → Nat.Coprime a b →
+    (heightThreshold η : ℝ) ≤ Real.log c →
+    (1 - η) * Real.log c &lt; Real.log (radical (a * b * c))</pre><p><code class="name">OAI.NumberTheory.ABC.Effective.explicit_abc_bound</code></p><pre class="elab">/-- The explicit abc inequality for any positive real exponent increment. -/
+theorem explicit_abc_bound (δ : ℝ) (hδ : 0 &lt; δ) (a b c : ℕ)
+    (ha : 0 &lt; a) (hb : 0 &lt; b) (hadd : a + b = c) (hcop : Nat.Coprime a b) :
+    (c : ℝ) ≤ (cutoff δ : ℝ) * (radical (a * b * c) : ℝ) ^ (1 + δ)</pre><p><code class="name">OAI.NumberTheory.ABC.Effective.strict_cutoff</code></p><pre class="elab">/-- Every admissible triple at or beyond the cutoff has smaller ratio than `(1, 1, 2)`. -/
+theorem strict_cutoff (δ : ℝ) (hδ : 0 &lt; δ) (t : RawTriple)
+    (ht : Admissible t) (hc : cutoff δ ≤ t.2.2) :
+    ratio δ t &lt; ratio δ (1, 1, 2)</pre><p><code class="name">OAI.NumberTheory.ABC.Effective.optimal_multiplier</code></p><pre class="elab">/-- The least valid multiplier is attained by a triple below the cutoff. -/
+theorem optimal_multiplier (δ : ℝ) (hδ : 0 &lt; δ) :
+    (cut δ).Finite ∧ 0 &lt; optimum δ ∧ IsLeast (multipliers δ) (optimum δ) ∧
+      IsGreatest (ratio δ &#x27;&#x27; cut δ) (optimum δ)</pre><p><code class="name">OAI.NumberTheory.ABC.Effective.primrec_maximizers</code></p><pre class="elab">/-- For positive rational increments the cutoff and all maximizing triples are
+uniformly primitive recursive. -/
+theorem primrec_maximizers :
+    ∃ (limit : ℕ → ℕ → ℕ) (best : ℕ → ℕ → List RawTriple),
+      Primrec₂ limit ∧ Primrec₂ best ∧ ∀ p q : ℕ, 0 &lt; p → 0 &lt; q →
+        let δ := (p : ℝ) / q
+        limit p q = cutoff δ ∧ best p q ≠ [] ∧
+        ∀ t, t ∈ best p q ↔ Admissible t ∧ ratio δ t = optimum δ</pre><p><code class="name">OAI.NumberTheory.ABC.Effective.primrec_optimum</code></p><pre class="elab">/-- For increment `p/q`, primitive recursive functions compute the rational
+`q`-th power of the optimum and its dyadic approximations at every precision. -/
+theorem primrec_optimum :
+    ∃ (power : ℕ → ℕ → ℕ × ℕ) (digits : ℕ × ℕ → ℕ → ℕ),
+      Primrec₂ power ∧ Primrec₂ digits ∧ ∀ p q : ℕ, 0 &lt; p → 0 &lt; q →
+        let δ := (p : ℝ) / q
+        let v := power p q
+        0 &lt; v.2 ∧ optimum δ ^ q = (v.1 : ℝ) / v.2 ∧
+        optimum δ = ((v.1 : ℝ) / v.2) ^ ((q : ℝ)⁻¹) ∧
+        ∀ n : ℕ, digits (p, q) n = ⌊optimum δ * 2 ^ n⌋₊</pre><details><summary>The whole challenge file, with the definitions the statements use (108 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+/-! # Effective abc and the optimal multiplier -/
+
+@[expose] public section
+
+namespace OAI.NumberTheory.ABC
+
+/-- The product of the distinct prime divisors. -/
+def radical (n : ℕ) : ℕ := n.primeFactors.prod id
+
+namespace Effective
+
+/-! ## Constants -/
+
+/-- The radical saving parameter for exponent increment δ. -/
+noncomputable def eta (δ : ℝ) : ℝ := δ / (1 + 2 * δ)
+
+/-- The Witt length parameter for the explicit bound. -/
+noncomputable def wittLength (η : ℝ) : ℕ := 2 ^ ⌈64000 / η⌉₊
+
+/-- The digit count for the explicit bound. -/
+noncomputable def digitCount (η : ℝ) : ℕ := 2 ^ ((wittLength η) ^ 50)
+
+/-- The height threshold. -/
+noncomputable def heightThreshold (η : ℝ) : ℕ := 2 ^ ((digitCount η) ^ 3)
+
+/-- The cutoff and a valid multiplier for exponent increment `δ`. -/
+noncomputable def cutoff (δ : ℝ) : ℕ := 3 ^ heightThreshold (eta δ)
+
+/-! ## The optimum -/
+
+/-- Ordered triples (a, b, c). -/
+abbrev RawTriple := ℕ × ℕ × ℕ
+
+/-- Primitive positive triples, with no ordering condition on the two summands. -/
+abbrev Admissible (t : RawTriple) : Prop :=
+  0 &lt; t.1 ∧ 0 &lt; t.2.1 ∧ t.1 + t.2.1 = t.2.2 ∧ Nat.Coprime t.1 t.2.1
+
+/-- The finite search space with c strictly below the cutoff. -/
+def cut (δ : ℝ) : Set RawTriple := {t | Admissible t ∧ t.2.2 &lt; cutoff δ}
+
+/-- Ratio used to compare triples. -/
+noncomputable def ratio (δ : ℝ) (t : RawTriple) : ℝ :=
+  (t.2.2 : ℝ) / (radical (t.1 * t.2.1 * t.2.2) : ℝ) ^ (1 + δ)
+
+/-- The supremum of the ratios below the cutoff. -/
+noncomputable def optimum (δ : ℝ) : ℝ := sSup (ratio δ &#x27;&#x27; cut δ)
+
+/-- Multipliers that work for all triples. -/
+def multipliers (δ : ℝ) : Set ℝ :=
+  {C | ∀ a b c : ℕ, Admissible (a, b, c) →
+    (c : ℝ) ≤ C * (radical (a * b * c) : ℝ) ^ (1 + δ)}
+
+/-- Above the height threshold, the logarithm of the radical exceeds
+`(1 - η) * log c`. -/
+theorem log_radical_bound :
+  ∀ η : ℝ, 0 &lt; η → η &lt; 1 / 2 → ∀ a b c : ℕ,
+    0 &lt; a → 0 &lt; b → a + b = c → Nat.Coprime a b →
+    (heightThreshold η : ℝ) ≤ Real.log c →
+    (1 - η) * Real.log c &lt; Real.log (radical (a * b * c)) := by
+  sorry
+
+/-- The explicit abc inequality for any positive real exponent increment. -/
+theorem explicit_abc_bound (δ : ℝ) (hδ : 0 &lt; δ) (a b c : ℕ)
+    (ha : 0 &lt; a) (hb : 0 &lt; b) (hadd : a + b = c) (hcop : Nat.Coprime a b) :
+    (c : ℝ) ≤ (cutoff δ : ℝ) * (radical (a * b * c) : ℝ) ^ (1 + δ) := by
+  sorry
+
+/-- Every admissible triple at or beyond the cutoff has smaller ratio than `(1, 1, 2)`. -/
+theorem strict_cutoff (δ : ℝ) (hδ : 0 &lt; δ) (t : RawTriple)
+    (ht : Admissible t) (hc : cutoff δ ≤ t.2.2) :
+    ratio δ t &lt; ratio δ (1, 1, 2) := by
+  sorry
+
+/-- The least valid multiplier is attained by a triple below the cutoff. -/
+theorem optimal_multiplier (δ : ℝ) (hδ : 0 &lt; δ) :
+    (cut δ).Finite ∧ 0 &lt; optimum δ ∧ IsLeast (multipliers δ) (optimum δ) ∧
+      IsGreatest (ratio δ &#x27;&#x27; cut δ) (optimum δ) := by
+  sorry
+
+/-- For positive rational increments the cutoff and all maximizing triples are
+uniformly primitive recursive. -/
+theorem primrec_maximizers :
+    ∃ (limit : ℕ → ℕ → ℕ) (best : ℕ → ℕ → List RawTriple),
+      Primrec₂ limit ∧ Primrec₂ best ∧ ∀ p q : ℕ, 0 &lt; p → 0 &lt; q →
+        let δ := (p : ℝ) / q
+        limit p q = cutoff δ ∧ best p q ≠ [] ∧
+        ∀ t, t ∈ best p q ↔ Admissible t ∧ ratio δ t = optimum δ := by
+  sorry
+
+/-- For increment `p/q`, primitive recursive functions compute the rational
+`q`-th power of the optimum and its dyadic approximations at every precision. -/
+theorem primrec_optimum :
+    ∃ (power : ℕ → ℕ → ℕ × ℕ) (digits : ℕ × ℕ → ℕ → ℕ),
+      Primrec₂ power ∧ Primrec₂ digits ∧ ∀ p q : ℕ, 0 &lt; p → 0 &lt; q →
+        let δ := (p : ℝ) / q
+        let v := power p q
+        0 &lt; v.2 ∧ optimum δ ^ q = (v.1 : ℝ) / v.2 ∧
+        optimum δ = ((v.1 : ℝ) / v.2) ^ ((q : ℝ)⁻¹) ∧
+        ∀ n : ℕ, digits (p, q) n = ⌊optimum δ * 2 ^ n⌋₊ := by
+  sorry
+
+end Effective
+
+end OAI.NumberTheory.ABC</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,029 challenge declarations, 6 theorems justified by the solution (807,739 solution declarations). <a href="logs/EffectiveABC.olean-compare.log">EffectiveABC.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="exports/EffectiveABC.challenge.ndjson.zst">EffectiveABC.challenge.ndjson.zst</a> (72 MB uncompressed, sha256 of the uncompressed file <span class="hash">789d48512cf1f4b789714467da754b13258cb6ee7dd31d18f8a60c6eb45aca81</span>); <a href="exports/EffectiveABC.solution.ndjson.zst">EffectiveABC.solution.ndjson.zst</a> (951 MB uncompressed, sha256 of the uncompressed file <span class="hash">d7b6cb7657ced57815da34b6ff8e9aa106d4dde956e75b874bec68fa5c65c23b</span>). Targets: <a href="logs/EffectiveABC.targets.txt">EffectiveABC.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 7 s. <a href="logs/EffectiveABC.con-leche-compare.log">EffectiveABC.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 9 s. <a href="logs/EffectiveABC.con-ron-compare.log">EffectiveABC.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 26 s. <a href="logs/EffectiveABC.con-leche.log">EffectiveABC.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 8 s. <a href="logs/EffectiveABC.con-ron.log">EffectiveABC.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 17 s. <a href="logs/EffectiveABC.nanoda.log">EffectiveABC.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 41 s. <a href="logs/EffectiveABC.lean-default.log">EffectiveABC.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 2 s. <a href="logs/EffectiveABC.lean-paranoid.log">EffectiveABC.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/EffectiveABC.lean4lean.log">EffectiveABC.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 7 min 46 s. <a href="logs/EffectiveABC.judge.log">EffectiveABC.judge.log</a> <a href="logs/EffectiveABC.comparator.json">EffectiveABC.comparator.json</a></td></tr>
+<tr><td>Standalone Comparator (leanprover/comparator v4.34.0, built with Lean v4.34.1), run with OpenAI’s own configuration file in the built project</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 3 min 38 s. <a href="logs/EffectiveABC.comparator-v4.34.0.log">EffectiveABC.comparator-v4.34.0.log</a></td></tr></table></div>
+<h2 id="SharpHigherABC">SharpHigherABC</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/SharpHigherABC.lean"><code>ComparatorChallenges/SharpHigherABC.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc</code>, which with its imports from the repository is 883 modules and 192,941 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/SharpHigherABC.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc</code></p><pre class="elab">/-- Sharp higher abc (Theorem B). -/
+theorem sharp_higher_abc :
+  ∀ (n : ℕ), 2 ≤ n → ∀ (ε : ℝ), 0 &lt; ε → ∀ (b : ℕ), 1 ≤ b →
+    ∃ P : MvPolynomial (Fin n) ℚ,
+      P ≠ 0 ∧
+      P.IsHomogeneous P.totalDegree ∧
+      (n = 2 → P = 1) ∧
+      ∀ u : ℝ, 0 &lt; u →
+        ∃ C : ℝ, ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+          (a : Fin (n+1) → E),
+          ∑ i, a i = 0 →
+          (∀ i, a i ≠ 0) →
+          MvPolynomial.aeval (a ∘ Fin.castSucc) P ≠ 0 →
+          Module.finrank F (ratioField F a) ≤ b →
+            tupleHeight a ≤ (1 + ε) * (radical a + charge F E) + C * cost u F</pre><details><summary>The whole challenge file, with the definitions the statements use (68 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+@[expose] public noncomputable section
+
+namespace OAI.NumberTheory.Vojta
+
+def normalizedLogDiscriminant (F : Type) [Field F] [NumberField F] : ℝ :=
+  Real.log |NumberField.discr F| / Module.finrank ℚ F
+
+namespace Unbounded
+
+open NumberField IsDedekindDomain
+
+/-- Base-field cost Bᵤ(F). -/
+def cost (u : ℝ) (F : Type) [Field F] [NumberField F] : ℝ :=
+  (Module.finrank ℚ F : ℝ) ^ u * (1 + normalizedLogDiscriminant F)
+
+/-- Relative ramification T(E/F). -/
+def charge (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E]
+    [Algebra F E] : ℝ :=
+  (∑ᶠ w : HeightOneSpectrum (𝓞 E),
+    ((w.asIdeal.ramificationIdx (𝓞 F) : ℝ) - 1) * Real.log w.asIdeal.absNorm)
+    / Module.finrank ℚ E
+
+-- The solution defines `radical` in a separate module with a fresh auxiliary proof cache.
+run_cmd Lean.modifyEnv fun env =&gt; Lean.Meta.auxLemmasExt.setState env {}
+
+variable {ι E : Type} [Field E] [NumberField E]
+
+/-- Absolute logarithmic projective height of a tuple. -/
+def tupleHeight (a : ι → E) : ℝ :=
+  Height.logHeight a / Module.finrank ℚ E
+
+open Classical in
+/-- The logarithmic radical counts each prime with unequal coordinate orders
+once, weighting it by the log norm divided by the absolute degree. -/
+def radical (a : ι → E) : ℝ :=
+  ∑ᶠ v : HeightOneSpectrum (𝓞 E),
+    if ∀ i j, v.valuation E (a i) = v.valuation E (a j)
+    then 0 else Real.log (Ideal.absNorm v.asIdeal) / Module.finrank ℚ E
+
+/-- Field generated over F by the ratios of coordinates. -/
+def ratioField (F : Type) [Field F] {ι E : Type} [Field E] [Algebra F E] (a : ι → E) :
+    IntermediateField F E :=
+  IntermediateField.adjoin F {x | ∃ i j, a i / a j = x}
+
+/-- Sharp higher abc (Theorem B). -/
+theorem sharp_higher_abc :
+  ∀ (n : ℕ), 2 ≤ n → ∀ (ε : ℝ), 0 &lt; ε → ∀ (b : ℕ), 1 ≤ b →
+    ∃ P : MvPolynomial (Fin n) ℚ,
+      P ≠ 0 ∧
+      P.IsHomogeneous P.totalDegree ∧
+      (n = 2 → P = 1) ∧
+      ∀ u : ℝ, 0 &lt; u →
+        ∃ C : ℝ, ∀ (F E : Type) [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E]
+          (a : Fin (n+1) → E),
+          ∑ i, a i = 0 →
+          (∀ i, a i ≠ 0) →
+          MvPolynomial.aeval (a ∘ Fin.castSucc) P ≠ 0 →
+          Module.finrank F (ratioField F a) ≤ b →
+            tupleHeight a ≤ (1 + ε) * (radical a + charge F E) + C * cost u F := by
+  sorry
+
+end Unbounded
+
+end OAI.NumberTheory.Vojta</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,019 challenge declarations, 1 theorems justified by the solution (615,366 solution declarations). <a href="logs/SharpHigherABC.olean-compare.log">SharpHigherABC.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="exports/SharpHigherABC.challenge.ndjson.zst">SharpHigherABC.challenge.ndjson.zst</a> (422 MB uncompressed, sha256 of the uncompressed file <span class="hash">b25ac88965a0c7e69a44b28f56003b23ba583e9fece111f246cf8f56fed00cec</span>); <a href="exports/SharpHigherABC.solution.ndjson.zst">SharpHigherABC.solution.ndjson.zst</a> (1,092 MB uncompressed, sha256 of the uncompressed file <span class="hash">7319fafff1c71f0941f6df58ef9e4051dedffd39264968b06f59304ede1b701a</span>). Targets: <a href="logs/SharpHigherABC.targets.txt">SharpHigherABC.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 12 s. <a href="logs/SharpHigherABC.con-leche-compare.log">SharpHigherABC.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 13 s. <a href="logs/SharpHigherABC.con-ron-compare.log">SharpHigherABC.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 31 s. <a href="logs/SharpHigherABC.con-leche.log">SharpHigherABC.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 22 s. <a href="logs/SharpHigherABC.con-ron.log">SharpHigherABC.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 21 s. <a href="logs/SharpHigherABC.nanoda.log">SharpHigherABC.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 21 s. <a href="logs/SharpHigherABC.lean-default.log">SharpHigherABC.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 53 s. <a href="logs/SharpHigherABC.lean-paranoid.log">SharpHigherABC.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/SharpHigherABC.lean4lean.log">SharpHigherABC.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 9 min 44 s. <a href="logs/SharpHigherABC.judge.log">SharpHigherABC.judge.log</a> <a href="logs/SharpHigherABC.comparator.json">SharpHigherABC.comparator.json</a></td></tr>
+<tr><td>Standalone Comparator (leanprover/comparator v4.34.0, built with Lean v4.34.1), run with OpenAI’s own configuration file in the built project</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 4 min 31 s. <a href="logs/SharpHigherABC.comparator-v4.34.0.log">SharpHigherABC.comparator-v4.34.0.log</a></td></tr></table></div>
+<h2 id="MinimalFourTermException">MinimalFourTermException</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/MinimalFourTermException.lean"><code>ComparatorChallenges/MinimalFourTermException.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Vojta.Unbounded.Four.MinimalException</code>, which with its imports from the repository is 850 modules and 177,368 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/MinimalFourTermException.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception</code></p><pre class="elab">/-- The smallest exceptional locus, computable at rational c.
+Computability concerns the equations of the exceptional curves and their union. -/
+theorem minimal_four_term_exception :
+  (∀ c : ℝ, 1 &lt; c → Smallest c) ∧ CanCompute toQbar bad</pre>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,142 challenge declarations, 1 theorems justified by the solution (603,597 solution declarations). <a href="logs/MinimalFourTermException.olean-compare.log">MinimalFourTermException.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="exports/MinimalFourTermException.challenge.ndjson.zst">MinimalFourTermException.challenge.ndjson.zst</a> (428 MB uncompressed, sha256 of the uncompressed file <span class="hash">fa0efbbadbdae1d29ca721e3cb810c7671a8203b43bbbd15ada784f86dcfec09</span>); <a href="exports/MinimalFourTermException.solution.ndjson.zst">MinimalFourTermException.solution.ndjson.zst</a> (1,086 MB uncompressed, sha256 of the uncompressed file <span class="hash">3409ade6cf311d027b3e8dc30cf68ace6d9b7cf75837633b1c4947feff8fb679</span>). Targets: <a href="logs/MinimalFourTermException.targets.txt">MinimalFourTermException.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 11 s. <a href="logs/MinimalFourTermException.con-leche-compare.log">MinimalFourTermException.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 13 s. <a href="logs/MinimalFourTermException.con-ron-compare.log">MinimalFourTermException.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 31 s. <a href="logs/MinimalFourTermException.con-leche.log">MinimalFourTermException.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 29 s. <a href="logs/MinimalFourTermException.con-ron.log">MinimalFourTermException.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 24 s. <a href="logs/MinimalFourTermException.nanoda.log">MinimalFourTermException.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 10 s. <a href="logs/MinimalFourTermException.lean-default.log">MinimalFourTermException.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 3 min 50 s. <a href="logs/MinimalFourTermException.lean-paranoid.log">MinimalFourTermException.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/MinimalFourTermException.lean4lean.log">MinimalFourTermException.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="no">FAIL (exit 1)</span></td><td>exit 1, 38 s. <a href="logs/MinimalFourTermException.judge.log">MinimalFourTermException.judge.log</a> <a href="logs/MinimalFourTermException.comparator.json">MinimalFourTermException.comparator.json</a></td></tr>
+<tr><td>Standalone Comparator (leanprover/comparator v4.34.0, built with Lean v4.34.1), run with OpenAI’s own configuration file in the built project</td><td><span class="no">FAIL (exit 1)</span></td><td>Const does not match between challenge and target &#x27;OAI.NumberTheory.Vojta.Unbounded.Four.Curve.instIsPrimePolyIdeal&#x27;. exit 1, 1 min 43 s. <a href="logs/MinimalFourTermException.comparator-v4.34.0.log">MinimalFourTermException.comparator-v4.34.0.log</a></td></tr></table></div>
+<p class="stamp">Page generated at 21:39 UTC on 12 December 2026. </p>
+</main></body></html>
