@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9505/9505 documents; 9310 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9506/9506 documents; 9311 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -4936,6 +4936,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [foundations/extended-geometry/CM_NEWTON_DIRECT_STRIP_MOMENTS.md](foundations/extended-geometry/CM_NEWTON_DIRECT_STRIP_MOMENTS.md) | proof | 2 | CM-SPHERE-FIXED-DEGREE-ELEVEN-DIRECT-STRIP, CM-SPHERE-UNBOUNDED-DEGREE-DIRECT-STRIP, CM-SPHERE-TWO-ORDER-FIVE-DIRECT-STRIPS | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md](foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md) | proof | 2 | CM-RM-CYCLIC-ENDOMORPHISM-GENERATOR-ORDINARITY, CM-RANK-TWO-INTERSECTING-ACTIONS-CENTER-BLOCKS, CM-RM-TENSOR-WEIGHT-ONE-RIGIDITY, CM-RM-CUBIC-FIXED-EXAMPLE-SPLIT-SYMMETRY | Written proof, exact replay or explicit scope for the continued CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_DISCONNECTED_SPECTRUM_INEQUALITIES.md](foundations/extended-geometry/CM_NEWTON_DISCONNECTED_SPECTRUM_INEQUALITIES.md) | proof | 3 | CM-NONSPLIT-DISCONNECTED-ARBITRARY-RANK-NORM-INEQUALITIES, CM-NONSPLIT-RANK-THREE-EXACT-CM-M-ONE, CM-NONSPLIT-PROJECTIVE-COMPRESSED-NEWTON-INEQUALITIES, CM-NONSPLIT-HOMOGENEOUS-ORDINARY-FORCING-ORBITS, CM-NONSPLIT-ORDINARY-ABSOLUTELY-SIMPLE-UNITARY-FAMILIES | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
+| [foundations/extended-geometry/CM_NEWTON_DISK_SCORE_OBSTRUCTION.md](foundations/extended-geometry/CM_NEWTON_DISK_SCORE_OBSTRUCTION.md) | proof | 1 | CM-RM-DISK-SCORE-OBSTRUCTION, GAP-CM-THREE-BALANCED-PAIR-DENSITY | Analytic obstruction for the fixed disk criterion, independent of prime distribution. |
 | [foundations/extended-geometry/CM_NEWTON_DYADIC_FROBENIUS_FIELD_ISOLATION.md](foundations/extended-geometry/CM_NEWTON_DYADIC_FROBENIUS_FIELD_ISOLATION.md) | proof | 3 | CM-NEWTON-DYADIC-FROBENIUS-ISOLATION, CM-NEWTON-DYADIC-NORMALIZED-KUMMER-RANK, CM-NEWTON-DYADIC-NORMALIZED-FIELD-INDEPENDENCE, CM-NEWTON-DYADIC-NORMALIZED-FIELD-INDEPENDENCE-GRH | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_EIGENVALUE_LAURENT_OBSTRUCTION.md](foundations/extended-geometry/CM_NEWTON_EIGENVALUE_LAURENT_OBSTRUCTION.md) | proof | 1 | CM-SPLIT-CUBIC-EIGENVALUE-LAURENT-OBSTRUCTION | Written proof, exact replay or explicit scope for the continued CM Newton campaign. |
 | [foundations/extended-geometry/CM_NEWTON_EVEN_CONDUCTOR_STRIP_FACES.md](foundations/extended-geometry/CM_NEWTON_EVEN_CONDUCTOR_STRIP_FACES.md) | proof | 2 | CM-SPHERE-EVEN-CONDUCTOR-DIRECT-STRIP-CRITERION, CM-SPHERE-DEGREE-FIFTEEN-AND-NINETEEN-DIRECT-STRIPS | Proof and exact finite replay coverage for this part of the CM Newton campaign. |
