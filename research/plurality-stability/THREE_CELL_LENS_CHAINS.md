@@ -41,8 +41,8 @@ Thus under the stated assumptions a nonsimplex maximizer
 requires a passage failing the long test with a **trivalent
 vertex away from the attachments**. If both attachments are
 trivalent, there must be at least two such additional vertices.
-This leaves such pieces, cycles through the central tie and the
-existence and location of that tie unresolved.
+[NP1](THREE_CELL_NESTED_PASSAGES.md) handles the smallest
+such trivalent passage as well.
 
 The key estimate bounds the total Gaussian mass in the short
 lenses by testing stability with a different constant on each
@@ -304,9 +304,11 @@ As in CP, patches can include points beyond a stop and the
 first points used in each realization are a subset of the
 fixed physical patch. No allocation uses the same first point
 twice for the exterior payment. Touching vertices are null
-for arclength. The long-route accounting uses only fair
-selection, membership in the patch and the tag lower bound,
-all unchanged.
+for arclength. The long-route accounting uses the
+selection probabilities and weighted endpoint estimates of
+NP3, with the .92 patch within the .958 allowance. The
+cross-arm argument also works for biased routes, since each
+specified route has probability at most .8.
 
 Split the chosen path at its long intervals. In a remaining
 interval \(I\) let \(U\) be the union of selected lens sides

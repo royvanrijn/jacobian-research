@@ -23,14 +23,11 @@ def common():
     assert 1/A(3)-A(".19")*h.asin() > A(".331")
     assert (-(42*p+p*p)/(1+r)-21**2*(1-r)/(2*(1+r))).exp() > A(".995")
     # Outgoing cross-arm tangent charges on a patch and incoming on a passage.
-    assert 2*A(24).log()*A(".446") < A("3.25")
     assert A(24).log()/2 < A("1.6")
     assert (1/A(".96")).log()/2 < A(".021")
-    assert 2*A(200).log() < 11
-    assert 44*tail(A("3.915"))/A(".995") < A(".003")
     assert (A(".46")*r.sqrt()-theta)*(-(A(".66")+2)**2/2).exp() > (
         A("1.642")*(-(5*r)**2/2).exp()+20*tail(A("5.915")))/A(".995")
-    print("Stability, weight, support, cross-arm and terminal bounds passed")
+    print("Stability, weight, support, and cross-arm bounds passed")
 
 
 def row(lens):

@@ -28,8 +28,8 @@ satisfies any one of the following conditions.
   most \(.6h\).
 * Every passage has outer boundary length at most \(.2h\).
   The internal network may have arbitrary complexity.
-* The branch satisfies the [separated lens test LP2](THREE_CELL_LENS_PERIMETER.md),
-  including the ordinary two-route option of RA2.
+* The branch satisfies the [lens test LP2](THREE_CELL_LENS_PERIMETER.md),
+  using the long test with patches of NP3.
 
 The first two conditions have **no minimum spacing**, no
 bound on the number of passages and no bound on their total
@@ -39,19 +39,15 @@ to the unbounded face of the individual piece.
 **CP2.** One can also divide a branch into consecutive groups
 and apply the three conditions separately, with at least \(8h\)
 of ordinary stretch between groups. Cut such a stretch in the
-middle, leaving at least \(4h\) on each side. In the LP2
-condition measure distances to other passages on the original
-branch. The last group may end at branching with no gap.
+middle, leaving at least \(4h\) on each side.
+The last group may end at branching with no gap.
 
 In CP1 and CP2 only passages on the initial branches are
 tested. There are no restrictions on later branches, on
 other components or outside the cut. Both conclusions allow
 the usual symmetries and changes on null sets.
-In particular arbitrarily many sufficiently small cycles off
-the root cannot by themselves obstruct this rigidity argument.
-We still need to handle cycles through the root, larger or
-mixed closely spaced passages outside these conditions, and
-the absence of a central tie.
+[NP1](THREE_CELL_NESTED_PASSAGES.md) further allows
+four-vertex trivalent passages.
 
 ## Two ingredients of the comparison
 
@@ -197,11 +193,11 @@ of OA2, scaled by \(h\). Retain \(Q=H+.04E\) of
 [the LP2 recovery proof](THREE_CELL_LENS_PERIMETER.md#the-surface-amount-needed-for-rigidity).
 Choose the shorter of the two routes through each passage,
 breaking ties once. Mark only ordinary stretches. Continue to
-20, stopping even within a passage. If the first branching
+20, finishing any short passage entered before 20. If the first branching
 is reached earlier, choose the final continuation fairly
 as in RA3 and take it through length 21. For LP2 groups
-use their original choices and stopping convention instead,
-including their terminal exception. All choices remain
+use the [NP3 selection and stopping rule](THREE_CELL_NESTED_PASSAGES.md).
+All choices remain
 embedded triples. Unchosen routes can meet the chosen ones
 at vertices. Surface allocations ignore vertices.
 
@@ -231,7 +227,7 @@ dropping the nonnegative chord gain as in [BA1](THREE_CELL_BRANCHING_ARMS.md#rec
 We use (4) only for the pairs involving \(U\) within this
 interval. On marked same-arm pairs use the original linear
 comparison with its full remainder. All other pairs can
-still use the logarithmic tangent of LP2.
+use the cross-arm tangent and the same-arm bounds in NP3.
 
 ### Using both sides without matching their lengths
 
@@ -324,94 +320,32 @@ at least
 with a possible additional debit of \(.003\int_U w_s^2\,ds\)
 for CP2. The details follow.
 
-Use the LP2 tangent on remaining ordered pairs. Relative
-to the original density \(hc(x,y)K(x,y)\) the base
-coefficient is 1 on marked pairs and .96 on pairs involving
-an unmarked point. In the latter case double it when a
-fair choice is needed for either point to be selected, as
-in LP2. Absent pairs still contribute to the .04 reserve.
-For the .92 exterior charge reduce the coefficient by a
-factor \(1/24\) on affected pairs. This is feasible since
-\(.96/24=.04\), and also \(.04(1-b_0)+b_0/24\le1-.92\)
-when marked pairs occur with probability \(b_0\).
-For a first point on an LP2 patch use its own activation
-discount instead, exactly as in LP2. The two sets of
-first points are disjoint.
-
-In our scaled units the straight same-ray marginal on a set
-of second parameters is at most \(w_s^2/.995\) times their
-probability under \(N(rs,h^2)\). Indeed the full-line
-marginal is \(\sqrt r\,\phi(s)/f\) and
-\(w_s^2\ge .995\,\phi(s)/f\) for \(s\le21\).
-Each other ray has marginal at most
+Use the cross-arm tangent of [NP3](THREE_CELL_NESTED_PASSAGES.md).
+For clarity, the full-line reference marginal in these units
+is \(\sqrt r\,\phi(s)/f\), and \(w_s^2\ge .995\phi(s)/f\)
+for \(s\le21\). Each other ray has marginal at most
 \(\tfrac12e^{-(rs/h)^2/2}w_s^2/.995\) by comparison to an
-orthogonal ray. Use these bounds as follows.
-
-1. For different arms the .92 charge costs at most
-   \(\tfrac12\log(24)<1.6\) in units of the untagged
-   reference kernel, with the first point on the patch.
-   If a deterministic unmarked passage point is used,
-   the .96 coefficient without doubling may itself cost
-   \(\tfrac12\log(1/.96)<.021\). Charge this loss to such
-   a point, using symmetry if it is second. Across both
-   orders it is safe to allow .042. A first point on an
-   LP2 patch has its additional activation loss covered by
-   LP (5), which only needs the reference marginal and
-   applies also to a deterministic partner.
-2. On the same arm a selected pair charged in (3) cannot
-   be internal to the group. If the partner is on a final
-   continuation immediately following this group, use
-   the terminal surplus from LP2. At a split \(d<20\) the
-   terminal self-square after its ordinary exit losses
-   contributes at least \(3.25\) in units
-   \(h\phi(d)/(2\pi)\) before the common scaling. The
-   .92 charge takes only the order pointing **toward** the
-   continuation. Its extra cost in those units is at most
-   \(2\log(24)(.446)<3.25\) by the one-way exit estimate.
-   The continuation always needs a fair choice. No LP2
-   lens uses this terminal payment in this case.
-3. For CP2, on same-arm pairs between different groups
-   with at least one selected passage point of a lens or
-   general group, allocate just \(.02c(x,y)\) relative
-   to the untagged kernel for the tangent. This fits even
-   after the larger .94 charge and the .04 reserve. It costs
-   at most \(2\log(200)<11\) against coefficient 2.
-   Charge the whole loss in both orders to a passage point
-   of the new group. Its distance in arclength to the
-   other group is at least \(4h\), so
-   \(44\bar\Phi(4-.085)/.995<.003\) suffices. Here the
-   conditional shift \((1-r)s/h\) is below .085. This
-   argument includes a terminal continuation of another
-   group. It leaves intact the old estimates that already
-   charged losses against the rest of the arm.
-4. The remaining same-arm .92 charges can start at an
-   ordinary patch point and end at an unmarked point of
-   another group. Their parameter separation is at least
-   \(6h\). The ordinary tangent loss against a fair route
-   was already included in LP2. Allow an extra
-   \(20\bar\Phi(6-.085)/.995\) times \(w_s^2\) for this
-   charge. A marked partner on the same arm has tag \(ij\)
-   and cannot be on \(\partial^*F\). All original LP2
-   first-point charges not covered in item 3 keep the
-   LP2 estimate, since other groups are farther than the
-   required \(5.5h\) from a lens using that estimate.
-
-For the local costs in items 1 and 4 use the distance to
-the **full** group passage set along the selected path,
-before stopping, or the distance to an adjacent attachment
-along the ordinary stretch. At such a charged point the
-profile in (3) is at least \(e^{-(.66+2)^2/2}\), even if
-\(P(s)=0\) because the path stopped early. Also \(s\ge5h\)
-since [UC1](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md) puts every
-attachment at distance greater than \(.1-5.2h/r-|p|>7h\)
-from \(p\).
-Thus the reduction from \(.46\sqrt r\) to \(\eta\)
-covers both costs, by
+orthogonal ray. The discount \(1/24\) suffices on our .92
+patch since \(.96/24=.04\). The log cost per order and unit
+of untagged density is at most \(\log(24)/2<1.6\).
+Additionally charge \(\log(1/.96)/2<.021\) per order to a
+deterministic unmarked endpoint if no random choice is
+required. First points on other kinds of patches use their
+own discount. By [UC1](THREE_CELL_UNIQUE_CENTRAL_PREIMAGE.md)
+each charged point has \(s\ge5h\), since attachments are
+more than \(7h\) from the central tie. Even on the full
+patch beyond an interval end the reduction to \(\eta\)
+covers these costs by
 \[
- \frac{1.642e^{-(5r)^2/2}+20\bar\Phi(5.915)}{.995}
-   <(.46\sqrt r-\eta)e^{-(.66+2)^2/2}.
+ 1.642e^{-(5r)^2/2}/.995
+ <(.46\sqrt r-\eta)e^{-(.66+2)^2/2}.
 \]
-This proves (6) with the stated CP2 allowance.
+The same-arm interactions touching or straddling long or
+terminal routes use NP (3), splitting the patch payment
+equally between orders for a long partner. For CP2 the
+[separate group bound of NP3](THREE_CELL_NESTED_PASSAGES.md#other-short-groups)
+costs below .001 per unit of squared weight on a selected
+short side, within the .003 allowance. This proves (6).
 
 ## A Gaussian square on the whole group
 

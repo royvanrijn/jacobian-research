@@ -34,8 +34,8 @@ The conclusion holds with four-valent vertices away from the root.
 In particular arbitrary networks beyond the first branching in the
 tree are harmless for this test. [BA1](THREE_CELL_BRANCHING_ARMS.md)
 had forced a cycle somewhere along the traced paths. Here many cycles
-can be passed, including repeated splits on the same arm. We have no
-general exclusion of the two alternatives or proof of a central tie.
+can be passed, including repeated splits on the same arm. The [nested passage test](THREE_CELL_NESTED_PASSAGES.md)
+further restricts the second alternative.
 
 ## A test on an arbitrary finite family of paths (RA1)
 
@@ -226,104 +226,21 @@ continuing separately to total length at least 21 from \(p\).
 Require that all choices give simple embedded triples, that
 distinct pieces, stretches and arms use disjoint edges, and
 that every choice reaches length at least 20. The two
-alternatives in one piece may share vertices. Choose fairly
-and independently in each piece. Stop at 20 on ordinary
-stretches or at a piece boundary if first reaching 20 there.
-If 20 is reached inside a piece finish that route or stop at
-21, whichever comes first. At a final split take the chosen
-route to 21.
+alternatives in one piece may share vertices. Use the
+stopping and selection rules of [NP3](THREE_CELL_NESTED_PASSAGES.md#path-comparison-and-corrected-normalization-np3).
 
-**RA2.** It suffices that each returning piece admit routes
-satisfying the following table, testing each route separately,
-or that both routes have constant tag individually and their
-lengths sum to at least \(5h\).
-
-| Number of different tags on the route | Sufficient route length |
-| --- | ---: |
-| 1 | \(2.25h\) |
-| 2 | \(4h\) |
-| 3 | \(6h\) |
-
-There is no tag condition on final splits. More generally one
-may sum the bounds (4) below in expectation over the whole triple
-and require a nonnegative total. This permits individual losses.
-
-Indeed on every unmarked pair \(b=0,\ v\le1/2\), since even
-one specified unmarked point requires one particular choice.
-Across arms the logarithm in (1) is positive. Within an arm,
-the log term **including** the multiplier \(c_{ii}=2\) is at
-least \(-1.65\), since \(2\log(.88/2)>-1.65\). On the square
-of one chosen route the lower bound is
-\(2\log(.88)+2\log(4)\,1_{\rm equal\ tags}\).
-At least \(1/n\) of the \(J_d\) mass there has equal tags if
-there are at most \(n\) types. In fact \(J_d\) is a positive
-semidefinite kernel, by removing positive one-point factors and
-expanding \(\exp(rst/h^2)\) in powers. Apply the squared norm
-inequality for a sum of \(n\) vectors to the tag indicators.
-
-For a chosen route interval \(I=[a,d]\), write
-\[
- M=\int_I\phi,\qquad C=2\pi h\int_{I\times(\mathbb R\setminus I)}J_d .
-\]
-The square has scaled mass \(M-C\) in these units. Charging
-both orders of every other same-arm pair involving the route
-gives the lower bound, in units of \(1/(2\pi)\),
-\[
- g_n(M-C)-3.30 C,\qquad
- (g_1,g_2,g_3)=(2.51,1.13,.66).                              \tag{4}
-\]
-Between two distinct routes in that realization we have charged
-the potential loss twice, which is safe. Every relevant interval
-starts at \(a<20\), ends at \(d\le21\), and truncation at 21
-leaves at least a full unit if applied.
-
-### The two exits from an interval
-
-For either boundary \(w\in[0,21]\), the one-way crossing
-probability of a standard correlated normal pair is at most
-\(.445h\phi(w)\). Condition on the variable above \(w\),
-bound its density by \(\phi(w)\), and integrate to obtain
-\[
- \frac{h\phi(w)}r[\phi(\alpha)+\alpha\Phi(\alpha)],
- \qquad \alpha=hw/(1+r).
-\]
-Use exchangeability at the upper exit. Therefore
-\(C\le .445h(\phi(a)+\phi(d))\).
-
-If \(d-a\ge lh\) for \(l\le6\), replace \(d\) by \(a+lh\)
-in this upper bound and in a lower bound for \(M\).
-Set \(c=h(a+lh/2)\le .161\). By log concavity of \(\phi\),
-\[
- M\ge h\phi(a)(1-e^{-cl})/c,\quad
- C\le .445 h\phi(a)(1+e^{-cl}),\quad
- \frac C M\le .445 c\coth(cl/2).
-\]
-The last expression increases with \(c\), by \(\sinh u\ge u\).
-Substitution at .161 and the three indicated lengths gives
-\(C/M<g_n/(g_n+3.30)\). This proves the table.
-
-### Unequal lengths
-
-Condition on the preceding choices, so \(a\) is common to
-the two alternatives. For constant tags with total length
-at least \(5h\), use lower lengths \(xh,(5-x)h\) in increasing
-order with \(0\le x\le2.5\), taking \(x\) to be the smaller
-actual length in units of \(h\) capped at 2.5. Truncation does
-not affect either lower bound. In units \(h\phi(a)\), (4) at
-a lower length \(l\) is at least
-\[
- B(l)=2.51(1-e^{-.161l})/.161-5.81(.445)\,2 .
-\]
-For \(l\ge2.5\) replace the last 2 by \(1+e^{-.161l}\),
-calling the result \(B_+(l)\). Indeed the derivative in \(c\)
-of \(2.51\int_0^l e^{-ct}dt-5.81(.445)(1+e^{-cl})\) is at most
-\(le^{-cl}(5.81(.445)-2.51l/2)<0\).
-If \(x\le1\), the actual short interval loses at most \(3.30\)
-since \(C\le M\le h\phi(a)\), and \(B_+(4)>3.30\).
-For \(1\le x\le2.5\), \(B(x)+B_+(5-x)\) is concave and
-positive at both ends. Fair averaging proves the assertion.
-This proves RA2, including arbitrarily many successive pieces
-in a finite graph.
+**RA2.** Require each terminal continuation to use at most
+two tags. For each returning piece require either two routes
+each of at most two tags and length at least \(6h\), or two
+routes of combined length at least \(5h\) using at most two
+tags in union with one route constant-tag. These conditions
+suffice for rigidity. Apply NP3 without any short patches,
+using the smaller LP reserve. The proof uses the allocation
+and recovery of RA1, independently of RA3. The logarithmic
+gain in the earlier length table omitted the reference
+divisor 2. That table and its aggregate test are withdrawn.
+The [new checker](check_three_cell_nested_passages.py)
+verifies the replacement margins.
 
 ## Reading the test from the graph (RA3)
 
@@ -362,30 +279,17 @@ boundary leaf or a piece with at least two outgoing bridges.
   components are disjoint and can be avoided by taking the
   neighborhood sufficiently thin. This also covers coincident
   attachment vertices, where one may continue directly.
-* For distinct attachments there are two edge-disjoint simple
-  routes through the piece. At a branching piece there are
-  two such routes from the entry to distinct outgoing bridges,
-  allowing a route of length zero inside the piece. To see the
-  latter, add a sink joined by one edge for each outgoing bridge
-  at its attachment. Every separating cut has size at least two:
-  a proper split of the piece crosses at least two edges since
-  every internal edge lies on a cycle there. A cut leaving the
-  whole piece together crosses all sink edges. The same cut
-  argument works for two distinct attachments without the sink.
-  For completeness, send one unit along a simple path. Allow
-  traversal of unused edges and reversal of used edges. If the
-  target cannot be reached, the reachable set has only saturated
-  outward edges on its cut, whose total flow is one, impossible.
-  Augment along a second path, cancel reversals and discard cycles
-  to obtain two edge-disjoint paths.
-* At the branching piece continue the two routes through their
-  different outgoing bridges to boundary leaves, selecting any
-  simple continuation in each subtree. Each completed path
-  has length greater than 21 by the radius of the cut. Since
-  only one alternative at a time is taken, shared internal
-  vertices of the alternatives do not matter. Distinct branches
-  of the tree are disjoint. In particular no condition on later
-  two-attachment pieces is needed.
+* For distinct attachments take the two exterior walks
+  between stubs, erasing loops. They are edge-disjoint since
+  edges of the piece are on cycles. Each keeps one label,
+  hence uses at most two tags. At a branching piece take the
+  two exterior walks from the incoming stub in opposite
+  directions up to the nearest outgoing stubs. The latter
+  are distinct and a walk may have length zero. Continue
+  while retaining the same label in each disjoint subtree
+  to a cut leaf by the even incidence argument above.
+  The completed simple routes have length greater than 21
+  from \(p\). Distinct initial branches are disjoint.
 
 This realizes RA2 whenever each two-attachment piece encountered
 before branching passes its test. Internal distance at least

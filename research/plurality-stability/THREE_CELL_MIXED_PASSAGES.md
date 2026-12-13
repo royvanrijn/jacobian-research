@@ -116,177 +116,27 @@ either short under that condition or long as specified here.
 
 * Short passages are all two-edge lenses of perimeter at most
   \(.6h\), or all have outer boundary length at most \(.2h\).
-* A long passage admits two edge-disjoint simple routes between
-  the attachments. If their tags are individually constant it
-  suffices that the two lengths sum to at least \(6h\).
-  Alternatively require each route separately to have length
-  at least \(2.5h,5h,7h\) when it uses one, two, three tags,
-  respectively.
+* A long passage admits the two routes of [NP3](THREE_CELL_NESTED_PASSAGES.md#path-comparison-and-corrected-normalization-np3)
+  with patches. Require either length at least \(10h\) on
+  each route with at most two tags per route, or total length
+  at least \(5h\) with at most two tags in union and one
+  route constant-tag.
 
-There is no spacing, count or order condition in this new test.
-In particular, if all tested passages are two-edge lenses,
-a nonsimplex witness under these assumptions requires a lens
-of perimeter **strictly between \(.6h\) and \(2.9h\)**.
-Indeed the two exterior bridges lead out of the Jordan domain
-and the interior trace has the common third label by RA3, so
-MP1 applies. Larger lenses pass the unequal length test.
-[LCH1–LCH2](THREE_CELL_LENS_CHAINS.md) cover the remaining
-lens interval under the same assumptions, using a collective
-flux estimate. More complex passages, cycles through the tie
-and the existence of the central tie remain open.
-
-### One removal and several intervals
-
-Use the [LP2 surface comparison and recovery](THREE_CELL_LENS_PERIMETER.md#the-surface-amount-needed-for-rigidity).
-Keep its reserve \(H+.04E\), with the full exponential remainder
-on same-arm marked pairs and .04 of the actual positive energy
-of all pairs not both marked, including absent points. All
-allocations below refer to the remaining comparison in expectation.
-Use the previous CP construction on branches passing its test.
-
-On a new branch mark the ordinary stretches and take the shorter
-outer route at each short passage as in CP1. At each long passage
-choose the two routes fairly and independently. At first branching
-choose fairly between two edge-disjoint terminal continuations as
-in RA3. Stop at length 20 except that a long passage entered before
-20 is finished up to a cap of 21 and a terminal continuation entered
-before 20 is taken to 21. A truncated long route retains at least
-\(1\ge125h\). Treat the terminal interval as a long route of at
-most three tags. These choices give the required embedded triples.
-
-Remove the fills of **all short passages** on this branch together
-from the missing label \(k\) of the ordinary stretches, leaving
-\(F\). The ordered sides of the stretches agree even across a
-long passage by RA3. Thus [CP (1)–(3)](THREE_CELL_CLUSTER_PERIMETER.md#removing-many-interiors-at-once)
-apply unchanged to this union. Take both short routes and ordinary
-points within \(2h\) along an adjacent ordinary stretch of a short
-passage as the physical patch. Stop the patch at any intervening
-long passage or branching. Take .92 of the actual interaction from
-the patch to \(\partial^*F\). These sets can be fixed before
-sampling, including beyond a stop.
-
-Split the selected parameter interval at the long routes, leaving
-intervals of ordinary stretches and short passages. Apply CP (4)–(8)
-**separately on each such interval**. The first-point sets in (6)
-are disjoint up to endpoints for each realization and contained in
-the physical patch. No ordinary or short route here lies on
-\(\partial^*F\) in positive length. The two-side maps in CP use
-only pairs belonging to that interval, including the square used
-in its general-case positive semidefinite estimate. The convolution
-proof works at both interval ends by its initial-integral bound,
-even if the path ends inside a short passage. Thus no ordinary
-buffer is needed at an end. The cross-arm charges of CP, item 1
-after (6), are unchanged. In particular deterministic short points
-still have the .96 allowance and another arm using LP2 keeps its
-own first-point discount. The same-arm charges involving long
-routes are accounted for next in place of CP items 2–4 on this arm.
+The two short types may also be used in groups separated as
+in CP2. The lens type extends to **all** two-edge lenses by
+NP2 and NP3. There is no spacing requirement relative to long
+passages.
 
 ### Pairs touching or straddling a long route
 
-As in RA1 write \(c(x,y)=2\) for equal physical tags and \(1/2\)
-otherwise. The straight same-ray coefficient is 2. With available
-coefficient \(v\) the logarithmic tangent adds \(2\log(v/2)\)
-times the untagged straight density to its linear comparison.
-For each chosen long interval the following bounds suffice.
-
-1. On its square the available coefficient is \(2(.96)c\) per
-   unit selection probability. Neither point starts a patch charge.
-   The straight density on the square is positive semidefinite,
-   so at least \(1/n\) of its mass has equal tags for \(n\) tags,
-   as in [RA (4)](THREE_CELL_REJOINING_ARMS.md). The integrated
-   gain per unit mass is at least
-   \(2\log(.96)+2\log(4)/n\ge g_n\), where
-   \((g_1,g_2,g_3)=(2.68,1.30,.84)\).
-2. On pairs between the interval and the rest of the same arm
-   split any .92 patch charge equally between the two orders.
-   This preserves its value by symmetry of the actual density.
-   Only the partner outside the long interval can start such a
-   charge, and the long route is never on a patch. Thus after
-   the reserve each order has at least \(.50c\) available before
-   selection. A specified point on the long route requires its fair
-   choice, so \(v\ge 2(.50)c\ge .5\). Both orders together lose at
-   most \(4\log4<5.55\) per unit of one-way straight mass.
-3. For pairs in different remaining intervals, both endpoints
-   off long routes, no patch payment on this arm is needed between
-   them. Marked pairs retain their usual remainder. Otherwise use
-   just the selected points with \(v\ge .96c\ge .48\). The loss
-   in both orders is below \(4\log(2/.48)<5.72\). Charge it to
-   each intervening long interval.
-
-These are disjoint uses of the actual pairs. The order of the
-physical pieces along the branch fixes whether two non-long
-points are separated by a long passage, even if a stop depends
-on earlier choices. Splitting the charge in item 2 uses only
-physical pairs on this arm with a long-route partner, leaving
-every cross-arm allocation intact. Charging losses more than
-once gives a lower bound.
-
-### Crossing the two ends together
-
-For a selected long interval \([a,d]\) let \((S,T')\) be a
-standard scalar normal pair of correlation \(r\). Divide the
-following probabilities by \(h\phi(a)\). Let \(M\) be the mass
-of \(S\in[a,d]\), \(C\) the mass of \(S\in[a,d],T'\notin[a,d]\),
-and \(J\) the mass of \(S<a,T'>d\), all after this division.
-The sum \(P\) of the two one-way threshold crossing masses,
-one at \(a\) and one at \(d\), satisfies
-\[
-              P=C+2J,\qquad
-              P\le .4(1+\phi(d)/\phi(a)).                     \tag{2}
-\]
-The identity follows by exchangeability. For the bound realize
-the pair by rotating a standard planar normal through angle
-\(\theta=\arcsin h\). At threshold \(w\ge0\), conditional on
-radius greater than \(w\), the starting angles giving a crossing
-from below to above have length at most \(\theta\). Thus the
-probability is at most \(\theta e^{-w^2/2}/(2\pi)
-=\theta f\phi(w)<.4h\phi(w)\).
-
-In units \(h\phi(a)/(2\pi)\) of the scaled LP2 comparison,
-the three items give at least
-\[
- g_n(M-C)-5.55 C-5.72J
- \ \ge\ g_n M-(g_n+5.55)P .
-\]
-They also give at least \(-5.55P\ge-4.44\), since \(M\ge C\).
-Here \(J\) covers all straddling pairs even when the path on
-one side stops early. This is the reason no gap estimate needs
-to be summed over the intervening passages.
-
-For any lower length \(uh\le d-a\) put \(c=h(a+uh/2)\le .17\).
-Log concavity gives \(M\ge\int_0^u e^{-ct}dt\) and (2) gives
-\(P\le .4(1+e^{-cu})\). Consequently with \(g=g_n\) a lower
-bound is
-\[
- B_g(u)=\min_{c\in\{0,.17\}}
- \left[g\int_0^u e^{-ct}\,dt-.4(g+5.55)(1+e^{-cu})\right].
-\]
-Indeed for \(u>0\) the derivative of the bracket in \(c\)
-divided by \(u e^{-cu}\) is
-\(.4(g+5.55)-gu\int_0^1 t e^{cu(1-t)}dt\), decreasing.
-Any interior turn is a maximum. The minimum of the two
-increasing concave functions of \(u\) is increasing and concave.
-The directed check gives positive bounds at the three individual
-lengths in MP2, including for a terminal interval.
-
-For the constant-tag sum condition, condition on arrival at
-\(a\) before the fair choice. Use the smaller retained length
-in units of \(h\) capped at 3 as \(x\), so the larger is at
-least \(6-x\). Write \(B=B_{2.68}\). For \(x\le .8\) use
-\(-4.44+B(5.2)>0\). For \(.8\le x\le3\) the sum
-\(B(x)+B(6-x)\) is concave and positive at both ends.
-The alternatives have the same unit \(h\phi(a)/(2\pi)\),
-so the expected contribution is positive. Summing and taking
-expectations now provides the linear comparison and reserve
-of LP2. Its balance and diagonal argument proves MP2.
-
-## Evidence
-
-Run [check_three_cell_mixed_passages.py](check_three_cell_mixed_passages.py)
-with the repository Python environment and assertions enabled.
-It checks the two closed-curve intervals, the conversion to
-physical lengths, the crossing and tangent constants and the
-concavity endpoint values using Arb balls. The geometric,
-allocation and expectation arguments are analytic. The checks
-for [CP](check_three_cell_cluster_perimeter.py) and
-[LP](check_three_cell_lens_perimeter.py) cover their own inputs.
+Apply NP (3) and (4) and the long and terminal estimates
+there. The earlier logarithmic test used the equal-tag
+coefficient without dividing by the reference coefficient
+2. Its length table is withdrawn. The replacement uses both
+squares together on bounded returning walks, and the actual
+weighted end costs on longer routes. A terminal branch keeps
+one adjacent label on each continuation by RA3. This gives
+the stated MP2 using NP3 and the within-group proof in CP.
+The [boundary checker](check_three_cell_mixed_passages.py)
+covers MP1. Run [the NP checker](check_three_cell_nested_passages.py)
+for the route margins, with assertions enabled in both cases.

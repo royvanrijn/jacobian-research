@@ -36,28 +36,6 @@ def diagonal():
     print("RA1 omitted squares and strict reserve passed")
 
 
-def routes():
-    assert 2*(2/a(".88")).log() < a("1.65")
-    alpha = 21*h/(1+r)
-    assert (f+alpha*(a(".5")+alpha*f))/r < a(".445")
-    c = a(".161")
-    assert h*(20+3*h) < c and 6*h < 1
-    for n, length, gain in [(1, "2.25", "2.51"), (2, "4", "1.13"), (3, "6", ".66")]:
-        assert 2*(a(".88").log()+a(4).log()/n) > a(gain)
-        ratio = a(".445")*c/(c*a(length)/2).tanh()
-        assert a(gain)*(1-ratio) > a("3.30")*ratio
-
-    def savings(x, refined):
-        z = (-c*a(x)).exp()
-        return a("2.51")*(1-z)/c-a("5.81")*a(".445")*(1+z if refined else 2)
-
-    assert a("2.51")*a("2.5")/2 > a("5.81")*a(".445")
-    assert savings(4, True) > a("3.30")
-    for x in [a(1), a("2.5")]:
-        assert savings(x, False)+savings(5-x, True) > 0
-    print("RA2–RA3 logarithmic costs, exits and unequal routes passed")
-
-
 def short_lens():
     lower = 1/a(3)-a(".19")*h.asin()
     assert lower > a(".331")
@@ -72,5 +50,4 @@ if __name__ == "__main__":
         raise RuntimeError("Run with assertions enabled")
     path_charges()
     diagonal()
-    routes()
     short_lens()
