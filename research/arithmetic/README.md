@@ -1811,6 +1811,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An explicit polynomial range for simple primes | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Sharper all-width cutoff and Ramanujan minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Necessary radical multipliers for a primitive example in #364 or #939 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| The scaled count for #137 and occupancy between squares in #942 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Four-level cutoff for powerful blocks and the exact minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Uniform effective abc cutoff for primitive full triples | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
 | Effective abc cutoff for primitive 4-full triples in Erdős #939 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |

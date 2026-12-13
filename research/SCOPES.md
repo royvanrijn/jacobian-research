@@ -86415,6 +86415,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument using the Pell index parity, elementary descent and two bounded searches. The larger reported search for #364 is not used.
 
+### ARITH-ERDOS137-942-SCALED-OCCUPANCY
+
+[The scaled count for #137 and occupancy between squares in #942](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+
+**Exact scope:** For C(X) the maximum occupancy up to X by integers without simple primes above 13 in a span at most sqrt(minimum)/16, and H(X) the maximal truncated powerful occupancy between squares, H(X)/32<=C(X)<=128H(X). For all large X, log X/log log X << C(X) <<_epsilon X^(24/211+epsilon). The fixed-cap and fixed-prime-cutoff approaches to (SD) both have limits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument by splitting into 64 classes and simultaneous approximation. The quantitative upper bound imports the internal two-cubic estimate.
+
 ### ARITH-ERDOS137-FOUR-LEVEL-CUTOFF
 
 [Four-level cutoff for powerful blocks and the exact minimum](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)

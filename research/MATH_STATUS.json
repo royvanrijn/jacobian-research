@@ -120335,6 +120335,24 @@
           "graph_scope_note": "A #364 example at center t has c=t^2, R=rad(t(t^2-1)) and c/R^(11/10)>14^(11/20)t^(7/20)>19070866. A primitive #939 example has c/rad(abc)^(11/10)>12541. Both c<T_4(12800003). These are necessary conditions. Neither required upper estimate nor nonexistence is established."
         },
         {
+          "id": "ARITH-ERDOS137-942-SCALED-OCCUPANCY",
+          "title": "The scaled count for #137 and occupancy between squares in #942",
+          "state": "proved",
+          "scope": "For C(X) the maximum occupancy up to X by integers without simple primes above 13 in a span at most sqrt(minimum)/16, and H(X) the maximal truncated powerful occupancy between squares, H(X)/32<=C(X)<=128H(X). For all large X, log X/log log X << C(X) <<_epsilon X^(24/211+epsilon). The fixed-cap and fixed-prime-cutoff approaches to (SD) both have limits.",
+          "canonical_source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument by splitting into 64 classes and simultaneous approximation. The quantitative upper bound imports the internal two-cubic estimate.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For C(X) the maximum occupancy up to X by integers without simple primes above 13 in a span at most sqrt(minimum)/16, and H(X) the maximal truncated powerful occupancy between squares, H(X)/32<=C(X)<=128H(X). For all large X, log X/log log X << C(X) <<_epsilon X^(24/211+epsilon). The fixed-cap and fixed-prime-cutoff approaches to (SD) both have limits."
+        },
+        {
           "id": "ARITH-ERDOS137-FOUR-LEVEL-CUTOFF",
           "title": "Four-level cutoff for powerful blocks and the exact minimum",
           "state": "proved",
@@ -257289,12 +257307,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "A uniform cutoff for primitive full triples"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Multiplier targets for the two primitive questions"
           }
         ],
@@ -277742,7 +277760,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Imported height bound"
           }
         ],
@@ -329405,12 +329423,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Multiplier targets for the two primitive questions"
           }
         ],
@@ -333787,7 +333805,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Erdős #365 and the Pell periods"
           }
         ],
@@ -396542,22 +396560,22 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Erdős #137 with growing width"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Explicit consequences for all widths"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "The all-width exclusion through ten to the nineteenth"
           },
           {
@@ -396601,7 +396619,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Five entries and one square target"
           }
         ]
@@ -396621,7 +396639,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Explicit consequences for all widths"
           }
         ],
@@ -396642,7 +396660,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Five entries and one square target"
           }
         ],
@@ -397279,7 +397297,7 @@
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
             "locator": "Scope and replay of the external input",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f"
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
           }
         ],
         "audit_boundary": "The challenge contains placeholders. Both local verified-mode kernel checks accepted the pinned solution export, with three foundational axiom declarations. The narrow interface comparison and Sutherland’s full comparator report support this import. No local source rebuild, Appendix A audit or formal proof of our applications."
@@ -397738,7 +397756,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
             "locator": "Enumeration and replay"
           },
           {
@@ -627225,7 +627243,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -627239,7 +627257,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -627253,7 +627271,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -627267,7 +627285,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -627281,7 +627299,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -627296,7 +627314,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -627311,7 +627329,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #365 and the Pell periods"
         }
       },
@@ -627325,7 +627343,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Imported height bound"
         }
       },
@@ -627339,7 +627357,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -627353,7 +627371,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -627367,7 +627385,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Five entries and one square target"
         }
       },
@@ -627381,7 +627399,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -627396,7 +627414,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -627411,7 +627429,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -627427,7 +627445,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -627442,7 +627460,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -627456,7 +627474,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -627472,7 +627490,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -627486,7 +627504,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -628084,7 +628102,7 @@
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
           "locator": "From the checked log inequality to the maximum",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f"
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
         }
       },
       {
@@ -628743,7 +628761,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "The all-width exclusion through ten to the nineteenth"
         },
         "dependency_coverage": "complete"
@@ -628806,7 +628824,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "locator": "Multiplier targets for the two primitive questions"
         },
         "dependency_coverage": "complete"
@@ -628846,6 +628864,21 @@
           "locator": "IS92, common angular alignment and tail estimate"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-942-SCALED-OCCUPANCY",
+        "premises": [
+          "ARITH-ERDOS942-UNIFORM-UPPER-48-211",
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-942-SCALED-OCCUPANCY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "locator": "How the density test depends on Erdős 942"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -639558,6 +639591,15 @@
               "nodes": [
                 "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
                 "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+              "locator": "How the density test depends on Erdős 942",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS137-942-SCALED-OCCUPANCY",
+                "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
               ]
             }
           ],
@@ -733894,12 +733936,12 @@
           "proof_sources": [
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
               "locator": "Erdős #364 and width three in #137"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
               "locator": "Erdős #137 with growing width"
             },
             {
@@ -733939,17 +733981,17 @@
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
               "locator": "Five entries and one square target"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
               "locator": "The complementary range and the exact minimum"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
               "locator": "Explicit consequences for all widths"
             }
           ]
@@ -734067,7 +734109,7 @@
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
               "locator": "From the checked log inequality to the maximum",
-              "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f"
+              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
@@ -1014773,7 +1014815,7 @@
         },
         {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "ea92a3122924f62b2aaf6f93f7373687e73a64604e42de46b01e559f0896fc1f",
+          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
           "role": "proof",
           "explanation": "Applies the checked integer log radical bound and distinguishes the separate paper audit and remaining existence problems.",
           "claims": [
@@ -1014792,7 +1014834,8 @@
             "ARITH-ERDOS137-EXPLICIT-RAMANUJAN-MINIMUM",
             "ARITH-ABC-LOG-TO-MAXIMUM",
             "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19",
-            "ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS"
+            "ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS",
+            "ARITH-ERDOS137-942-SCALED-OCCUPANCY"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
@@ -1014804,7 +1014847,8 @@
             "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
             "SRC-ARITH-ERDOS137-SCALED-ENUMERATION",
             "ERDOS-364-PELL-MINIMAL-REPAIR",
-            "ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-BOUNDS"
+            "ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-BOUNDS",
+            "ARITH-ERDOS942-UNIFORM-UPPER-48-211"
           ],
           "gaps": [
             "GAP-ARITH-ABC-CONJECTURE",
@@ -1014904,6 +1014948,12 @@
               "locator": "Multiplier targets for the two primitive questions",
               "nodes": [
                 "ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS"
+              ]
+            },
+            {
+              "locator": "How the density test depends on Erdős 942",
+              "nodes": [
+                "ARITH-ERDOS137-942-SCALED-OCCUPANCY"
               ]
             }
           ]

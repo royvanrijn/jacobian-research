@@ -222,6 +222,53 @@ This is an internal finite computation. Together with the
 [two-determinant cutoff](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md#a-sharper-explicit-cutoff-in-every-width)
 it confines any witness to \(10^{19}<M\le4T_4(20329453)^{1/6}\).
 
+### How the density test depends on Erdős 942
+
+Let \(C(X)\) be the largest size of a subset of
+\(\mathcal A\cap[1,X]\) with minimum \(z\) and span at most
+\(\sqrt z/16\). Let \(H(X)\) be the maximum, over integers \(q\ge1\),
+of the number of powerful integers in
+\([q^2,(q+1)^2)\cap[1,X]\). For \(X\ge1\),
+\[
+ \frac{H(X)}{32}\le C(X)\le128H(X).
+\]
+Indeed the integer points of a square interval lie in
+\([q^2,q^2+2q]\), covered by 32 intervals of length \(q/16\).
+Conversely in a set counted by \(C(X)\), split by the 64 possible
+values of \(d\) in the enumeration. Dividing by \(d\) leaves powerful
+integers with square roots in an interval of length at most
+\(1/(32\sqrt d)\). Each class therefore meets at most two square
+intervals. Thus a uniform logarithmic upper bound of a given power
+for \(C(X)\) is equivalent to that power for the occupancy in #942.
+
+For every \(\varepsilon>0\) and all sufficiently large \(X\),
+\[
+ \frac{\log X}{\log\log X}\ll C(X)
+       \ll_\varepsilon X^{24/211+\varepsilon}.
+\]
+The upper bound follows from the
+[two-cubic estimate](ERDOS_942_COPRIME_SQUARE_INTERVALS.md#uniform-upper-bound-from-two-local-cubics).
+For the lower bound use simultaneous approximation as in the
+[occupancy problem](ERDOS_942_COPRIME_SQUARE_INTERVALS.md).
+For large \(r\), take \(r\) distinct primes \(p_i\le r^2\) by Dusart,
+and put \(Q=128r^3\). Partition the unit cube in dimension \(r\)
+into \(Q^r\) equal boxes. Two of the fractional-part vectors of
+\(j(p_i^{-3/2})_i\), \(0\le j\le Q^r\), occupy one box.
+Their index difference \(1\le q\le Q^r\) gives positive integers
+\(a_i\) with \(|q-a_i p_i^{3/2}|<1/128\).
+The powerful numbers \(a_i^2p_i^3\) are distinct by their squarefree
+parts. Their span is at most \(q/32\), less than \((q-1/128)/16\).
+They lie below \((Q^r+1)^2\), which is at most \(X\) for
+\(r=\lfloor\log X/(10\log\log X)\rfloor\) and large \(X\).
+
+In (SD) one may use \(C(M)\) in the first term involving the cap
+and \(C(M/p)\) inside each minimum. No constant works at all heights.
+There is also a separate width obstruction. Even without the cap
+terms, \(\sum_{13<p<k} h_p\ge k\sum_{13<p<k}1/p>2k\) eventually
+by divergence of the reciprocal prime sum. Thus extending this
+test to all widths requires more information about overlaps between
+the prime divisibilities, or a growing cutoff in place of 13.
+
 ## Multiplier targets for the two primitive questions
 
 A restricted inequality \(c\le K\operatorname{rad}(abc)^{11/10}\)

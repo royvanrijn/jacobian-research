@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18095 claim/source nodes, 14753 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 738; proved: 17282.
+The graph contains 18096 claim/source nodes, 14754 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 738; proved: 17283.
 
 The complete endpoint inventory contains 795 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -10491,6 +10491,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-SIXTH-ROOT-CUTOFF](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS137-942-SCALED-OCCUPANCY](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-FOUR-LEVEL-CUTOFF](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS939-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
@@ -11750,7 +11751,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5438 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5439 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
