@@ -6,7 +6,8 @@ covers use those same sites. Here **one binary mask pays the middle
 digits and supplies a final-digit alternative**. The first block can
 send five different carries to the second block. At the prescribed
 labels in this calculation any three suffice, even after eleven individual
-masks are removed.
+masks are removed. A [second calculation](#two-fixed-lower-requests-with-three-free-middle-digits)
+prescribes three middle digits jointly for two fixed lower requests.
 
 ## The prescribed requests
 
@@ -252,6 +253,145 @@ every 26-term progression, yet the sum misses zero. This concerns
 only those two statistics. No such omission has been shown for the
 actual factorial pairs.
 
+## Using one witness site to pay a lower digit
+
+**Proposition (One insertion or removal with the middle payment).**
+At the same boundaries \(N=p^{18}(2+p^8v)\) there is a menu of
+**2,734** shifts \(s\), distinct already modulo \(p^{12}\).
+The menu includes zero. Every other shift inserts one nonanchor
+factorial on layers 3 through 10 into a witness that omits it, or
+removes one from a witness that contains it. For each fixed external
+payment \(c\), every extension of
+\[
+           c+s+B_z\bmod p^{25}
+\]
+is attainable through precision 29. This gives **702,638 distinct
+labels** through precision 25 for that \(c\). Each shift is specified
+by a site and sign independent of \(v,z\). Its numerical value is
+the signed weight at the actual boundary.
+
+In particular, choose **one** of layers 3 through 10. Assign arbitrary
+bits to the seven anchor sites other than the two indicated in its row.
+Every prescribed first 16 digits can still be paid, with all 257
+choices of \(z\) and all four upper digits available after the
+resulting payment. The table gives the number of local first digits
+from the shift menu in that layer, including zero, before using
+the indicated anchors.
+
+| Layer | Shift digits | Two anchor offsets |
+|---:|---:|:---|
+| 10 | 189 | 9, 43 |
+| 9 | 178 | 143, 234 |
+| 8 | 192 | 4, 43 |
+| 7 | 182 | 4, 43 |
+| 6 | 185 | 4, 234 |
+| 5 | 176 | 4, 43 |
+| 4 | 183 | 4, 43 |
+| 3 | 195 | 4, 43 |
+
+**Proof.** Fix a site and a direction. For insertion restrict the
+earlier catalogue to masks with bit zero there. For removal restrict
+to bit one. For each \(z,v\bmod p\) count distinct final digits
+before editing under the restriction, using all five carries.
+Retain the direction only when the minimum over these requests is
+at least 116. For every retained direction the edit is legal and
+translates every earlier value by the same \(s\) at the actual
+boundary. All earlier values still agree through precision 28.
+After subtracting \(c+s+R_z\) the terminal set is common, so
+\(116+142>257\) gives coverage. The quotient lemma also gives an
+exactly uniform matched digit when one takes the uniform law on
+the distinct earlier digits after restriction. This law can depend
+on the boundary. The three-carry deletion guarantee is separate.
+
+The [edit verifier](verify_erdos404_joint_edits.py) checks all
+\(257^2\) requests. At each attainable final digit it takes the union
+of the signed edits allowed by at least one of its witnesses. It adds
+these indicators across distinct digits using binary column sums and
+intersects the sets passing the threshold over all requests. Among
+nonanchors, 1,350 sites allow insertion, 1,383 allow removal and
+899 allow both. It checks distinctness of the resulting shifts,
+including zero, modulo \(p^{12}\) by the factorial products at
+\(2p^{18}\), valid since every boundary change is divisible by
+\(p^{26}\). With the shift fixed, different \(z\) differ at digit 21.
+
+For the lower payment first subtract the seven assigned bits.
+Pay successive ordinary digits starting at layer 12. On the chosen
+layer \(j\), the local residue of the weight at offset \(i\) is
+\(i!\bmod p\) after removing the common starting weight. The
+verifier checks that the signed local residues and zero, added to
+the subset sums of the two indicated offsets, cover this digit.
+Choose one shift and the two anchor bits now. Subtract their
+full contribution before proceeding with the remaining anchors
+and the payment through precision 16 on layers 11 and 12. The
+chosen shift can be implemented later because it passed for every
+\(z,v\). This avoids any reuse of a site. In particular a removal
+is implemented by omitting the site from a containing mask.
+
+The 702,638 labels for fixed \(c\) vary in their **first** twelve
+digits. This count cannot be used as a multiplicity above a prescribed
+16-digit label. Likewise two separately admissible edits may rely
+on different witnesses. The calculation does not justify combining
+them.
+
+## Two fixed lower requests with three free middle digits
+
+**Theorem (Three prescribed middle digits above each of two fixed lower labels).**
+Let \(N=p^{18}(2+p^8v)>0\) as before. Prescribe the first 16 digits
+to be either all zero or all \(p-1\). Above either fixed label,
+the digits in positions **16, 17 and 21** can be prescribed jointly
+and independently. For each such choice there is a payment through
+precision 25 with **all** extensions through precision 29. Thus
+each fixed lower request admits at least \(p^3=16\,974\,593\)
+distinct labels modulo \(p^{25}\) with all their final lifts.
+The six other middle digits can depend on the chosen payment.
+
+**Proof.** Write \(\ell=0\) or \(p^{16}-1\), and take \(0\le t<p^2\).
+The [lower table](erdos404_joint_lower_indices.bin.xz) supplies a
+payment \(c\) on the anchors and the nonanchors of layers 11 and 12,
+and one allowed shift \(s\) including the option zero, satisfying
+\[
+             c+s+R_0\equiv\ell+t p^{16}\pmod{p^{18}}.
+\]
+Only the sites at offsets 0, 1 and 2 of layer 10 are needed as possible
+edits. The [verifier](verify_erdos404_joint_edits.py) checks all
+132,098 entries by direct factorial products at zero. This computes
+the required congruence at every boundary since \(p^{18}\mid N\).
+It tests each edit against the signed menu certified for all \(z,v\).
+
+Now compute \(c+s+R_0\) at the actual boundary. Adding \(zp^{21}\)
+to this expression lets us set digit 21 to the requested value.
+Use the joint witnesses for this \(z\) and the preselected edit.
+They supply every extension of the resulting label modulo \(p^{25}\).
+The digits already specified distinguish all \(p^3\) labels.
+The terminal choice can still give an exactly uniform last digit.
+The proof uses the freedom to choose \(c\) together with \(s\).
+No assertion is made for an arbitrary \(\ell\).
+
+To find the table, fix a signed edit, branch over the nine-bit anchor
+choices paying each successive digit through precision 12, and subtract
+the resulting anchor sum, the edit and \(R_0\) from \(\ell\).
+The two nonanchor lists on layers 11 and 12 have guard \(p^{12}\).
+Divide by this guard and join the lists on the four requested digits,
+recording the next two with the carry. Stop when every \(t\) has a
+witness. Search order and completeness of the individual lists play
+no role in verification.
+
+The table contains two blocks in the displayed order of \(\ell\),
+each indexed by increasing \(t\). Each 20-byte little-endian record
+has these fields starting at the least significant bit.
+
+| Bits | Contents |
+|---:|:---|
+| 21 | Index in the integer-sorted list of 2,010,233 masks of layer 11 |
+| 18 | Index in the integer-sorted list of 145,159 masks of layer 12 |
+| 13 | Signed edit code plus \(8p\) |
+| 108 | Twelve nine-bit anchor masks, starting at layer 12, then 11 down to 1 |
+
+In each anchor mask the least significant bit is the first offset in
+the original list. The edit code is zero for no change. On the earlier
+eight-layer mask with bit zero at \(N-10p\), code \(i+1\) inserts
+site \(i\) and code \(-(i+1)\) removes it.
+
 ## Search and replay
 
 The proof uses the [stored indices](erdos404_joint_payment_indices.bin.xz)
@@ -300,7 +440,7 @@ the binary choices.
 
 Run the Bash block under [Earlier shifts](ERDOS_404_DEPTH17_UNIFORM.md#earlier-shifts)
 from the repository root through its first loop ending in the line
-starting with “done”, with the loop restricted to layers 3, 4, 7 and 8.
+starting with “done”, using all six layers 3, 4, 7, 8, 11 and 12.
 Keep the same shell and its variables. No GPU is required for these
 earlier masks. Use Linux, GCC 13 with OpenMP, Python 3.12 and
 approximately 40 GiB of RAM.
@@ -312,6 +452,7 @@ export OMP_NUM_THREADS=10
 "$d/pairs" 10 15 > "$d/masks10"
 "$d/pairs" 10 14 >> "$d/masks10"
 python3 "$src/verify_erdos404_joint_payment.py" "$d"
+python3 "$src/verify_erdos404_joint_edits.py" "$d"
 ~~~
 
 The terminal enumeration is a separate input to the proof. Its
