@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18073 claim/source nodes, 14731 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 739; proved: 17259.
+The graph contains 18075 claim/source nodes, 14734 implication rules and 138 documented equivalence components. conditional: 33; falsified: 42; open: 739; proved: 17261.
 
 The complete endpoint inventory contains 794 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8680,6 +8680,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
+**Authored scope assessment:** The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -9088,6 +9090,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ABC-COMPLETE-LETTER-ADDITIVE-MOMENTS-AND-EDGE-DENSITY](arithmetic/ABC_COMPLETE_LETTER_ADDITIVE_ENERGY.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS943-CRITICAL-RECTANGULAR-CYCLE-CRITERION](arithmetic/ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-COMPARABLE-POWERFUL-PRIMITIVE-QUOTIENT-SAVING](arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) | proved | partial | none in declared routes |
+| [ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR](arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) | proved | partial | none in declared routes |
+| [ARITH-POWERFUL-TRIPLES-UNRESTRICTED-RATIOS](arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-COMPARABLE-POWERFUL-TRIPLES-ASYMPTOTIC-EXPANSION](arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-LARGE-STEP-VALUATION-RESIDUE-MASS-OBSTRUCTION](arithmetic/POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-LARGE-STEP-VALUATION-RESIDUE-COUNT-SAVING](arithmetic/POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) | proved | partial | none in declared routes |
@@ -11733,7 +11737,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5424 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5426 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

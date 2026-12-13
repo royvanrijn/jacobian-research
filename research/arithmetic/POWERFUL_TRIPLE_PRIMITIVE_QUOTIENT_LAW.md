@@ -1,7 +1,7 @@
 # Quantitative law of the primitive quotient of a full triple
 
-Use the fixed-order and comparability hypotheses of the
-[full-triple expansion](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#asymptotic-expansion-for-comparable-orders).
+Use the fixed orders at least six and admissible truncations of the
+[full-triple expansion](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#unrestricted-ratios-from-six-onwards).
 Write \(M=\max(s_A,s_B,s_C)\), and let \(q=(u,v,w)\) run over
 ordered positive primitive triples \(u+v=w\). Let \(a_q(X)\) count the
 triples with quotient \(q\) after division by their common divisor.
@@ -32,7 +32,7 @@ is bounded by
                       (X/(wf))^\sigma\right)
 \]
 for \(\sigma>1/(M+J+1)\) sufficiently close to that endpoint.
-The [dyadic estimate for summing the common factors](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#summing-the-quotient-and-common-factors)
+The [dyadic estimate for summing the common factors](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#unrestricted-ratios-from-six-onwards)
 proves that the sum of these majorants is \(O(X^\sigma)\).
 The triangle inequality applies before any sum over quotients.
 
@@ -51,8 +51,8 @@ same bound, and \(A(X)\asymp_{\boldsymbol s}X^{1/M}\).
 ## Uniform tail in the primitive height
 
 The dyadic summability proof has a fixed negative exponent of the
-height scale \(W\), uniformly in each of its two ranges of the
-deficient factor \(H\). Consequently, restricting the majorant sum
+height scale \(W\), uniformly over the boxes of radicals, simple-prime
+products and exact repair costs. Consequently, restricting the majorant sum
 to \(w>Y\) gives \(O_{\boldsymbol s,J,\sigma}(Y^{-\delta})\) times
 \(X^\sigma\) for some \(\delta>0\). The same tail estimate holds for the
 coefficient sums since \(1/(M+j)>\sigma\). With \(J=0\) and

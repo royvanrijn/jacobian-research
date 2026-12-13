@@ -4,24 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "An alternating expansion and a quantitative primitive-quotient law for full triples under a stated quotient count, with an unconditional expansion in the large-deficiency sector.",
+  "summary": "An alternating asymptotic expansion and a quantitative primitive-quotient law for triples of arbitrary fixed fullness orders at least six.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-11-25",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. Assuming a stated bound for primitive quotients with a small product of deficient primes, we obtain an expansion in powers \\(X^{1/(M+j)}\\), where \\(M\\) is the largest prescribed order, for sufficiently large comparable fixed orders. The coefficients have strictly alternating signs, and the positive leading coefficient is an absolutely convergent sum over primitive quotients. The expansion holds in \\(\\ell^1\\) over those quotients and gives a limiting law with a power-saving error in total variation. The contribution from quotients with a large product of deficient primes has an unconditional expansion. The proof combines a coprimality-uniform full-integer count with the cost of restoring divisibility after taking out the common divisor.",
+  "abstract": "We count ordered positive triples \\(a+b=c\\le X\\) with prescribed fullness orders and arbitrary common divisor. For any three fixed orders at least six we prove an asymptotic formula with positive leading term of order \\(X^{1/M}\\), where \\(M\\) is the largest order. The orders need not be comparable. For \\(J\\ge1\\) and \\(M\\ge\\max\\{8(J+1),2(J+1)^2\\}\\) we obtain strictly alternating terms through \\(X^{1/(M+J)}\\) with error \\(O_\\varepsilon(X^{1/(M+J+1)+\\varepsilon})\\) at fixed orders and truncation. The expansion holds in \\(\\ell^1\\) over primitive quotients and gives a limiting law with a power saving in total variation. The proof combines the \\(abc\\) theorem with a count of the primes occurring exactly once and the minimum common divisor needed to restore fullness.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Written common-divisor factorization, coprimality-uniform full-integer expansion, error summation, quotient-law normalization, scoped primary-source inspection and rendered PDF review.",
-    "limits": "The full expansion assumes a dyadic quotient count. Making it unconditional requires a citable proof of the small-budget endpoint inputs. External review and formal verification remain unperformed."
+    "scope": "Written proof from the external abc logarithmic inequality, including elementary quotient counts, the exact repair exponents, uniform hyperbola summation and normalization. Section 6 separately uses BBLT Theorem 1.2.",
+    "limits": "The local EffectiveABC replay covers only the external inequality. No formal verification of the transfer, independent reader review of this edition or specialist review."
   },
   "next_steps": [
-    "Obtain specialist review of the uniform degree dependence in the signed monomial estimates and the endpoint nonatomic-mass theorem.",
-    "Supply a citable proof of the exact endpoint input before claiming an unconditional full expansion in the paper.",
-    "Review the mathematical statements and exact edition with the author before submission."
+    "Obtain an isolated reading of this PDF and independent mathematical review of Proposition 3.1, the truncation range in Lemma 4.1 and the infinite summation in Section 5.",
+    "Review the exact edition with the author before any submission."
   ]
 }

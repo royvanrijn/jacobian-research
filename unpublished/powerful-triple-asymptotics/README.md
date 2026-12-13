@@ -3,22 +3,18 @@
 [PDF](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) ·
 [Verification record](verification.json)
 
-The paper studies ordered positive triples with large comparable fixed
-fullness orders. Under an explicit dyadic bound for primitive quotients,
-it gives a positive main term at exponent \(1/M\), where \(M\) is the
-largest prescribed order. It also gives strictly alternating lower-order
-terms and quantitative convergence of the primitive quotient law. The
-portion with deficient-prime product \(D>w^{20/M}\), where \(w\) is the
-primitive height, has an unconditional expansion in the same powers.
+For three fixed fullness orders at least six, the count of ordered positive
+triples \(a+b=c\le X\) has a positive leading term of order \(X^{1/M}\),
+where \(M\) is the largest order. No ratio condition is required.
+Theorem 1.1 gives the expansion in absolute sum over primitive quotients,
+including two terms for \(M\ge16\). Corollary 1.2 gives the quotient law.
 
-The full expansion uses the small-budget count and an endpoint restriction on
-the scaled valuation measures. The paper proves the transfer from those inputs
-to the required primitive quotient count. The supporting research contains
-written arguments for the [limiting one-third count](../../research/arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md#a-limiting-small-budget-coefficient-of-13)
-and [nonatomic endpoint mass](../../research/arithmetic/ABC_WIDE_COFACTOR_CONGRUENCES.md#nonatomic-mass-in-the-scaled-degrees).
-The [common-divisor expansion](../../research/arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#asymptotic-expansion-for-comparable-orders)
-and [primitive quotient law](../../research/arithmetic/POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md)
-give the corresponding research statements and evidence.
+Section 3 uses the [logarithmic radical inequality](../../research/arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
+It combines the [exact cost of the common divisor](../../research/arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md#an-arbitrary-order-upper-bound-with-common-divisors)
+with elementary counts, including the valuation-one argument of
+Bernert, Browning, Lichtman and Teräväinen. Section 6 gives a shorter
+argument using their Theorem 1.2 in a narrower range that includes
+\((6,6,100)\).
 
 ## Build
 
@@ -28,12 +24,8 @@ Run the following command from this directory with TeX Live and `latexmk`.
 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-The bibliography is included in the LaTeX source.
-
 ## Review
 
-The full expansion is stated as a conditional result in this edition. To
-prepare an unconditional edition, verify the uniformity in growing valuation
-degrees in the signed monomial counts and the limiting passage to the
-nonatomic endpoint restriction, and include the complete checked proof or a
-precise citable source for those inputs.
+The external kernel checks concern the radical inequality. The transfer,
+summation, and quotient law are written proofs. Independent mathematical
+review and a fresh PDF-only reading of this edition remain outstanding.

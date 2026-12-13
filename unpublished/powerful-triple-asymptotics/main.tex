@@ -10,7 +10,6 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{hypothesis}[theorem]{Hypothesis}
 \DeclareMathOperator{\rad}{rad}
 \newcommand{\eps}{\varepsilon}
 \newcommand{\sord}{\boldsymbol{s}}
@@ -24,17 +23,16 @@
 \begin{document}
 \begin{abstract}
 We count ordered positive triples \(a+b=c\le X\) with prescribed fullness
-orders and arbitrary common divisor. Assuming a stated bound for primitive
-quotients with a small product of deficient primes, we obtain an expansion in powers
-\(X^{1/(M+j)}\), where \(M\) is the largest prescribed order, for sufficiently
-large comparable fixed orders. The coefficients have strictly alternating
-signs, and the positive leading coefficient is an absolutely convergent sum over
-primitive quotients. The expansion holds in \(\ell^1\) over those quotients
-and gives a limiting law with a power-saving error in total variation.
-The contribution from quotients with a large product of deficient primes
-has an unconditional expansion. The proof combines a coprimality-uniform
-full-integer count with the cost of restoring divisibility after taking out
-the common divisor.
+orders and arbitrary common divisor. For any three fixed orders at least
+six we prove an asymptotic formula with positive leading term of order
+\(X^{1/M}\), where \(M\) is the largest order. The orders need not be
+comparable. For \(J\ge1\) and \(M\ge\max\{8(J+1),2(J+1)^2\}\) we obtain
+strictly alternating terms through \(X^{1/(M+J)}\) with error
+\(O_\varepsilon(X^{1/(M+J+1)+\varepsilon})\) at fixed orders and truncation.
+The expansion holds in \(\ell^1\) over primitive quotients and gives a
+limiting law with a power saving in total variation. The proof combines
+the \(abc\) theorem with a count of the primes occurring exactly once
+and the minimum common divisor needed to restore fullness.
 \end{abstract}
 \maketitle
 
@@ -72,31 +70,19 @@ estimates for the number of \(M\)-full integers. We use a related expansion
 with a variable coprimality restriction and an error that can be summed
 over primitive quotients.
 
-Write \((q_1,q_2,q_3)=(u,v,w)\) and call a prime \(p\) deficient for
-\(q\) if \(0<v_p(q_i)<s_i\) for some \(i\). Let \(D(q)\) be the product
-of the deficient primes, with an empty product equal to one. For powers
-of two \(Y,H\), let \(Q(Y,H)\) count primitive quotients satisfying
-\(Y\le w<2Y\) and \(H\le D(q)<2H\).
-
-\begin{hypothesis}[Primitive quotient count]\label{hyp:quotient}
-For the prescribed orders there is \(0<\kappa<1\) such that, for every
-\(\eps>0\),
-\begin{equation}\label{eq:quotient}
-  Q(Y,H)\ll_{\sord,\eps}Y^{(1-\kappa)/M+\eps}H^{m/M}
-   \qquad (Y\ge2,\ 1\le H\le Y^{20/M}).
-\end{equation}
-\end{hypothesis}
-
-The hypothesis is needed only for the displayed range of \(H\). A simple
-radical count suffices above it. Section~\ref{sec:endpoint} derives
-\eqref{eq:quotient} from two further hypotheses about small-budget
-\(abc\) triples.
+The \(abc\) theorem forces the radical of a large primitive quotient
+to be at least \(w^{1-o(1)}\). If its prime factors occur mostly to high
+powers, its entries are too large for this radical. If many occur to the
+first power, fixing everything except those primes leaves a linear
+equation with few primitive solutions. The important asymmetry is that
+a prime deficient in either of the two entries outside a chosen
+maximum-order entry costs a full \(M\) powers in the common divisor.
+We combine these observations in Section~\ref{sec:cost}.
 
 \begin{theorem}\label{thm:main}
-Assume Hypothesis~\ref{hyp:quotient}, \(M/m\le 11/10\), and let \(J\ge0\) be
-an integer with
+Let \(m\ge6\). Take \(J=0\), or an integer \(J\ge1\) satisfying
 \begin{equation}\label{eq:range}
-  M\ge 16(J+1)^2,\qquad M\ge 100(J+1)/\kappa.
+  M\ge\max\{8(J+1),2(J+1)^2\}.
 \end{equation}
 Then there are absolutely summable real functions \(\mu_j\) on the ordered
 primitive quotients, with \((-1)^j\mu_j(q)>0\) for every \(q\), such that,
@@ -117,9 +103,15 @@ In particular
 
 The leading exponent is \(1/M\), including when the orders differ. For
 equal orders \(k\), this gives \(A_{(k,k,k)}(X)\sim C_{(k,k,k),0}X^{1/k}\).
-For a fixed \(\kappa>0\) the admissible number of terms grows at least
-as a constant multiple of \(\sqrt M\) as \(M\) tends to infinity. The
-orders are fixed when taking the limit in \(X\).
+The orders are fixed as \(X\) grows. In particular, at orders \((6,6,100)\)
+the choice \(J=1\) gives, with \(c_0,c_1>0\),
+\[
+ A_{(6,6,100)}(X)=c_0X^{1/100}-c_1X^{1/101}
+                      +O_\eps(X^{1/102+\eps}).
+\]
+Here and throughout the constants may depend on the fixed orders and
+the truncation. For large \(M\), the number of admissible terms grows
+at least as a constant times \(\sqrt M\).
 
 \begin{corollary}\label{cor:law}
 Assume the hypotheses of Theorem~\ref{thm:main} with \(J=0\). For sufficiently
@@ -135,15 +127,10 @@ There is \(\delta>0\), depending on the orders, such that
 uniformly for sufficiently large \(X\) and all \(T\ge1\).
 \end{corollary}
 
-\begin{proposition}\label{prop:sector}
-Suppose \(M/m\le11/10\), \(M>20\), and \(M\ge16(J+1)^2\). The expansion
-\eqref{eq:main} holds unconditionally with the sum restricted to
-\(q\) with \(D(q)>w^{20/M}\). The corresponding scalar expansion has
-strictly alternating coefficients and a positive leading coefficient.
-\end{proposition}
-
 \section{The common divisor}\label{sec:divisor}
 
+Write \((q_1,q_2,q_3)=(u,v,w)\). A prime \(p\) is deficient if
+\(0<v_p(q_i)<s_i\) for some \(i\). Let \(D(q)\) be their product.
 Put \(P(q)=\rad(uvw)\). The three entries of a primitive additive quotient
 are pairwise coprime, so a prime of \(P(q)\) divides exactly one entry.
 Split the common divisor uniquely as \(g=fb\), where all primes of \(f\)
@@ -165,40 +152,143 @@ For the quotient \(1+1=2\), for example, \(K_2=\max(s_1,s_2,s_3-1)\),
 and \(\mathcal F(q)=\{2^e:e\ge K_2\}\). This gives a full description of
 the triples in that quotient, including the family in the introduction.
 
-For every \(\sigma>0\) and \(\eps>0\) the Euler product of the local sums
-gives
+Define \(Z(q)=\prod_{p\mid D(q)}p^{K_p}\), the least allowed \(f\).
+For every \(\sigma>0\), the Euler product of the local sums gives
 \begin{equation}\label{eq:repair}
   \sum_{f\in\mathcal F(q)} f^{-\sigma}
-    \le D(q)^{-m\sigma}\prod_{p\mid P(q)}(1-p^{-\sigma})^{-1}
-    \ll_{\sigma,\eps} D(q)^{-m\sigma}w^\eps.
+    \le Z(q)^{-\sigma}\prod_{p\mid P(q)}(1-p^{-\sigma})^{-1}
+    \ll_{\sigma,\eps} Z(q)^{-\sigma}w^\eps.
 \end{equation}
-For the last inequality, all but finitely many of the local factors are
-at most \(p^{\eps/3}\), and \(P(q)\le w^3\). The same comparison gives
-\(C^{\omega(P(q))}\ll_{C,\eps} w^\eps\) for any fixed \(C\ge1\), where
-\(\omega(P)\) is the number of distinct prime divisors of \(P\).
+Indeed, after removing each compulsory power, every local sum is at
+most a geometric series. All but finitely many of the remaining factors
+are at most \(p^{\eps/3}\), and \(P(q)\le w^3\). Likewise
+\(C^{\omega(P(q))}\ll_{C,\eps}w^\eps\) for any fixed \(C\ge1\).
 
-Set \(\lambda_0=\sum_i s_i^{-1}\). At a nondeficient prime the valuation
-already pays for its contribution to the radical. Thus
-\begin{equation}\label{eq:radical}
-  P(q)\le D(q)\prod_i q_i^{1/s_i}\le D(q)w^{\lambda_0}.
+\section{Counting quotients by the cost of restoring fullness}\label{sec:cost}
+
+Our main proof uses the following consequence of
+OpenAI's \(abc\) theorem \cite{ABC}. For every \(0<\eta<1/2\),
+\begin{equation}\label{eq:abc}
+ P(q)>w^{1-\eta}\qquad\text{for all sufficiently large }w.
 \end{equation}
-This gives the unconditional bound
-\begin{equation}\label{eq:two}
- Q(Y,H)\ll_{\sord,\eps}Y^{2\lambda_0/3+\eps}H^{2/3}.
+Indeed \(u,v\) are coprime positive integers with \(u+v=w\), so the
+logarithmic radical inequality applies. No uniformity in \(\eta\) is needed.
+
+\begin{proposition}\label{prop:cost}
+Let \(m\ge6\), and set
+\[
+ b_M=\begin{cases}7/6& M=6,7,\\9/8&M\ge8.\end{cases}
+\]
+For every \(\sigma>1/(M b_M)\) there exists \(\delta>0\) such that
+\begin{equation}\label{eq:cost}
+ \sum_{q:\,w>T}(wZ(q))^{-\sigma}\ll_{\sord,\sigma}T^{-\delta}
+ \qquad(T\ge1).
 \end{equation}
-Indeed, the two entries with smallest radicals have radical product at
-most \(P(q)^{2/3}\). Those two radicals are coprime, so fixing their
-product leaves at most \(2^{\omega(P')}\) assignments, where \(P'\) is
-the product. There are three choices of the omitted entry and the two
-retained values determine it. For a fixed radical \(R\) and \(n\le 2Y\),
-Rankin's inequality bounds the number of possible values of \(n\) by
-\((2Y)^\alpha\prod_{p\mid R}(1-p^{-\alpha})^{-1}\) for every
-\(\alpha>0\). If \(R\le 2Y\), the product is \(O_{\alpha,\beta}(Y^\beta)\)
-for each \(\beta>0\) by the same local comparison as in
-\eqref{eq:repair}. Summing over \(P'\ll_{\sord}Y^{2\lambda_0/3}H^{2/3}\)
-then proves \eqref{eq:two}, since \(H\ll Y^3\) and all allowances can
-be chosen arbitrarily small. This is the two-smallest-radicals argument
-used in \cite[Proposition~1.1]{BBLT}, here applied to \eqref{eq:radical}.
+\end{proposition}
+
+\begin{proof}
+Choose an index \(h\) with \(s_h=M\), and let \(L\) consist of the other
+two indices. Split \(Y\le w<2Y\) into dyadic boxes for the radicals
+\(R_i=\rad(q_i)\), the products \(S_i=\prod_{p\parallel q_i}p\) of
+the primes occurring exactly once, and \(Z\). There are \(O((\log(2Y))^7)\) boxes since \(Z\le P^M\). In any sequence of nonempty
+boxes with \(Y\to\infty\), pass to a subsequence so that the base-\(Y\)
+logarithms of all these quantities and the box count have limits. The
+limits are unchanged by any choice of representatives inside the boxes.
+Denote by
+\[
+ \lambda,\quad t,\quad s,\quad y,\quad d
+\]
+the limiting logarithms of \(P\), \(\prod_{i\in L}R_i\),
+\(\prod_i S_i\), \((wZ)^{1/M}\), and the number of quotients in the box,
+respectively. By \eqref{eq:abc}, \(1\le\lambda\le3\).
+
+\smallskip
+\noindent\emph{Counting the quotients.}
+We claim that
+\begin{equation}\label{eq:d}
+ d\le t,\qquad d\le 2\lambda/3,\qquad
+ d\le\max\{\lambda-s,\lambda-1\}.
+\end{equation}
+For a fixed radical \(R\le 2Y\), there are \(Y^{o(1)}\) possibilities
+for a positive integer at most \(2Y\) with that radical. Indeed for any
+\(\alpha>0\) the count is at most
+\((2Y)^\alpha\prod_{p\mid R}(1-p^{-\alpha})^{-1}\), and we use the
+same comparison as in \eqref{eq:repair}. Any two values determine the
+third, so taking the two indices in \(L\), or the two smallest radicals,
+gives the first two bounds, as in \cite[Proposition~1.1]{BBLT}.
+
+For the third bound we give the valuation-one case of the geometry
+argument in \cite[Proposition~4.1]{BBLT}. Fix \(n_i=q_i/S_i\). Their
+radicals are \(R_i/S_i\), so there are at most
+\(Y^{\lambda-s+o(1)}\) choices in total. The \(n_i\) are pairwise coprime.
+Write \(S_i\in[U_i,2U_i)\). The distinct solutions to
+\(n_1 S_1+n_2 S_2=n_3 S_3\) have distinct slopes \(S_2/S_1\) by
+coprimality. For two such solutions the nonzero determinant
+\(S_1 S'_2-S'_1 S_2\) is divisible by \(n_3\), by elimination modulo
+\(n_3\). The slopes therefore have spacing at least \(n_3/(4U_1^2)\)
+in an interval of length at most \(2U_2/U_1\). This gives
+\(O(1+U_1U_2/n_3)=O(1+U_1U_2U_3/Y)\) solutions, since
+\(n_3 S_3=w\ge Y\). This proves \eqref{eq:d}.
+
+\smallskip
+\noindent\emph{Lower bounds on the common divisor.}
+Write \(s_L,s_h'\) for the limiting logarithms of
+\(\prod_{i\in L} S_i\) and \(S_h\), so that \(s_L+s_h'=s\).
+For \(i\in L\), let \(D_i\) be the product of primes deficient in
+\(q_i\). Each costs \(M\) in the exponent of \(Z\), since it misses
+\(q_h\). Furthermore
+\[
+ R_i^6\le q_i D_i^4 S_i .
+\]
+This follows prime by prime, with \(1+4+1=6\) for valuation one,
+\(e+4\ge6\) for deficient valuations \(e\ge2\), and \(e\ge6\)
+otherwise. Thus these two entries contribute at least
+\((6t-2-s_L)/4\) to the limiting logarithm of \(Z^{1/M}\).
+
+Let \(Z_h\) be the part of \(Z\) on primes of \(q_h\). Since
+\(K_p\ge M-v_p(q_h)\), we have \(wZ_h\ge q_h Z_h\ge R_h^M\).
+Adding the contributions gives
+\begin{equation}\label{eq:y}
+ y\ge \lambda+\tfrac12 t-\tfrac12-\tfrac14 s.
+\end{equation}
+For \(M=6,7\) we also have
+\[
+ R_h^{6M}\le (q_h Z_h)^5 q_h S_h^M .
+\]
+For valuation one the exponent on the right is at least \(5M+1+M\).
+For \(2\le e<M\), it is at least \(6e+30\ge6M\), since \(K_p\ge6\).
+For \(e\ge M\) it is \(6e\). Hence the contribution from
+\((w Z_h)^{1/M}\) is at least
+\(6(\lambda-t)/5-1/(5M)-s_h'/5\). This gives
+\begin{equation}\label{eq:small}
+ y\ge \tfrac65\lambda+\tfrac3{10}t-\tfrac8{15}-\tfrac14 s
+ \qquad(M=6,7),
+\end{equation}
+using \(1/(5M)\le1/30\).
+
+\smallskip
+\noindent\emph{Comparison.}
+We show \(y\ge b_M d\). If \(d\le\lambda-1\), use
+\(y\ge\lambda-1/2\) from the proof of \eqref{eq:y}, since
+\(s_L\le t\). This suffices as \(\lambda\le3\).
+Otherwise \eqref{eq:d} gives \(s\le\lambda-d\) and \(t\ge d\).
+By \eqref{eq:y},
+\[
+ y-\tfrac98 d\ge\tfrac34\lambda-\tfrac38d-\tfrac12
+                 \ge\tfrac12(\lambda-1)\ge0 .
+\]
+For \(M=6,7\), \eqref{eq:small} similarly gives
+\[
+ y-\tfrac76 d\ge \tfrac{19}{20}\lambda-\tfrac{37}{60}d-\tfrac8{15}
+ \ge \tfrac{97}{180}\lambda-\tfrac8{15}\ge\tfrac1{180}.
+\]
+Also \(y\ge1/M\). Thus the limiting exponent of a box contribution
+in \eqref{eq:cost} is
+\(d-M\sigma y\le-(M\sigma-1/b_M)/M<0\).
+The margin is uniform, since a sequence violating half this margin
+would admit a subsequence as above. Summing over boxes and then dyadic
+heights proves the proposition.
+\end{proof}
 
 \section{Full integers subject to a coprimality restriction}\label{sec:single}
 
@@ -215,7 +305,7 @@ define \(G(t;P)\) by
 \end{equation}
 
 \begin{lemma}\label{lem:single}
-If \(M\ge16(J+1)^2\) and \(1/(M+J+1)<\sigma<1/(M+J)\), then uniformly
+If \(M\ge2(J+1)^2\) and \(1/(M+J+1)<\sigma<1/(M+J)\), then uniformly
 for squarefree \(P\) and \(U>0\),
 \begin{align}
  B_M(U;P)&=\sum_{j=0}^J b_j(P)U^{1/a_j}
@@ -329,33 +419,18 @@ Choose \(\sigma\) just above \(1/(M+J+1)\) and below
                  \sum_{f\in\mathcal F(q)} f^{-\sigma}
     \ll_{\sord,J,\sigma}T^{-\delta}\qquad(T\ge1).
 \end{equation}
-For \(w\) and \(D(q)\) in their respective dyadic bins \(Y,H\), the
-contribution is bounded by the bin count times
-\(O_{\sord,J,\sigma,\eps}(Y^{-\sigma+\eps}H^{-m\sigma})\) by
-\eqref{eq:repair}. Write \(h=\log H/\log Y\). For \(h\le20/M\),
-Hypothesis~\ref{hyp:quotient} bounds the exponent of \(Y\) by
-\[
- -\frac{\kappa}{M}+(1/M-\sigma)(1+mh)+O(\eps)
- \le -\frac{\kappa}{M}+\frac{21(J+1)}{M^2}+O(\eps).
-\]
-This is negative with a fixed margin at fixed orders by \eqref{eq:range}.
-For \(h>20/M\), use \eqref{eq:two}. The exponent becomes at most
-\[
-  \frac{2\lambda_0}{3}-\sigma-(m\sigma-2/3)h+O(\eps).
-\]
-Here \(\lambda_0\le 33/(10M)\) and
-\(m\sigma>(10/11)(16/17)>5/6\), by the order ratio and the bound
-\(M\ge16(J+1)^2\). These estimates give a fixed negative margin
-of order \(1/M\), since \(2\lambda_0/3\le 11/(5M)\) whereas
-\((m\sigma-2/3)h>10/(3M)\). The number of \(H\)-bins is
-\(O(1+\log Y)\) because \(D(q)\le w^3\). Taking the exponent
-allowances sufficiently small and summing the resulting geometric
-bound over dyadic \(Y\) proves \eqref{eq:majorant}.
+Indeed \eqref{eq:range} gives \(M+J+1\le M b_M\) for \(J\ge1\),
+and this also holds for \(J=0\) by the definition of \(b_M\).
+Choose \(\sigma'\) strictly between \(1/(M b_M)\) and \(\sigma\).
+By \eqref{eq:repair} the summand is
+\(O_\eps(w^\eps(wZ)^{-\sigma})\), which is
+\(O((wZ)^{-\sigma'})\) on taking \(\eps<\sigma-\sigma'\).
+Apply Proposition~\ref{prop:cost} at \(\sigma'\).
 
 By \eqref{eq:fibres} and Lemma~\ref{lem:single} the coefficient at an
 individual quotient is
 \begin{equation}\label{eq:mu}
- \mu_j(q)= b_j(P(q)),w^{-1/a_j}
+ \mu_j(q)= b_j(P(q))\,w^{-1/a_j}
                     \sum_{f\in\mathcal F(q)}f^{-1/a_j}.
 \end{equation}
 The local exponent ranges defining \(\mathcal F(q)\) are nonempty. The
@@ -368,13 +443,6 @@ by \(X^\sigma\) times the convergent series in \eqref{eq:majorant}
 at \(T=1\). We can choose \(\sigma<1/(M+J+1)+\eps\), completing the
 proof of Theorem~\ref{thm:main}.
 
-For Proposition~\ref{prop:sector}, restrict to \(D(q)>w^{20/M}\).
-The same second exponent estimate applies, with
-\(h\ge20/M-\log 2/\log Y\) in the dyadic bins. The difference costs
-only a constant factor in the summation. The quotient \(1+1=2\) lies
-in this sector when \(M>20\). This proves nonvanishing of all the
-sector coefficients from \eqref{eq:mu}.
-
 For Corollary~\ref{cor:law}, take \(J=0\) in \eqref{eq:main}, and divide
 by \(A_{\sord}(X)\asymp_{\sord}X^{1/M}\). The error made by replacing
 \(X^{1/M}/A_{\sord}(X)\) with \(1/C_{\sord,0}\) is bounded in
@@ -385,131 +453,64 @@ by \eqref{eq:majorant}. Use that bound and the coefficient tail from
 \eqref{eq:mu}, then divide by \(A_{\sord}(X)\) to obtain the asserted
 uniform tail.
 
-\section{The small-budget counting input}\label{sec:endpoint}
+The same expansion applies on any fixed nonempty set of quotients by
+restricting the sum in \eqref{eq:main}. For instance, when \(M>20\)
+the set \(D(q)>w^{20/M}\) contains \(1+1=2\), so all its scalar
+coefficients are nonzero.
 
-The upper bound \eqref{eq:quotient} can be reduced to two statements about
-primitive additive triples of small radical. To state the second, use
-boxes of factorizations \(q_i=c_i\prod_{e=1}^E x_{i,e}^e\) with positive
-\(c_i\) fixed within each box, pairwise coprime roots within each entry, and primitive
-totals satisfying \(q_1+q_2=q_3\) and \(Y\le q_3<2Y\). The integer
-\(x_{i,e}\) lies in \([B_{i,e},2B_{i,e})\), where \(B_{i,e}\) is a power
-of two. Define the count exponent \(d_0\) as the logarithm of the number of
-solutions divided by \(\log Y\). The logarithmic root sizes are
-\[
- L_{i,e}=\frac{\log B_{i,e}}{\log Y},\qquad L=\sum_{i,e}L_{i,e}.
-\]
-We need the following inputs.
+\section{Comparison with a cumulative radical count}
 
-\begin{hypothesis}[Small-budget counts and endpoint profiles]\label{hyp:endpoint}
-\leavevmode
-\begin{enumerate}
-\item For every \(\eta>0\) and all sufficiently small fixed \(\lambda>0\),
-the number of ordered positive primitive \(u+v=w\le X\) with
-\(\rad(uvw)<w^\lambda\) is
-\(O_{\lambda,\eta,\eps}(X^{(1/3+\eta)\lambda+\eps})\) for every \(\eps>0\).
-\item A profile is obtained by fixing \(E\) and taking height limits of
-\(d_0\), \(L_{i,e}\), and \(\log c_i/\log Y\) through populated boxes
-as \(Y\to\infty\). The cutoff \(E\) may vary between profiles. Retain
-the same notation for the limiting exponents and the total root mass \(L\). Along
-any sequence of the resulting profiles with \(L>0\) tending to zero and
-total coefficient exponent \(o(L)\), one has \(\limsup d_0/L\le1/3\).
-When \(d_0/L\to1/3\), every simultaneous
-weak limit of the finite measures
-\begin{equation}\label{eq:measures}
-  \nu_i=\sum_e\frac{L_{i,e}}{L}\,\delta_{eL}
+For some orders a shorter argument suffices. First observe that
+\begin{equation}\label{eq:crude}
+ P(q)\le D(q)\prod_i q_i^{1/s_i}\le D(q)w^{\lambda_0},
+ \qquad \lambda_0=\sum_i 1/s_i .
 \end{equation}
-has total nonatomic mass at least \(1/2\) summed over the three entries.
-Here \(\delta_r\) is unit point mass at \(r\).
-\end{enumerate}
-\end{hypothesis}
+This holds prime by prime, separating the deficient primes. Thus for
+fixed \(C>0\) the sector \(D(q)\le Cw^\theta\) contains only finitely
+many quotients if \(\theta+\lambda_0<1\), by \eqref{eq:abc}.
+In particular the dyadic range \(Y\le w<2Y\), \(H\le D(q)<2H\),
+\(H\le Y^{20/M}\) is empty for large \(Y\) if \(M/m\le11/10\)
+and \(M\ge24\), since then \(\lambda_0+20/M\le 23.3/M<1\).
+This explains why the quotients with a small deficient-prime product
+pose no difficulty at large comparable orders.
 
-The exponent \(1/3\) in the second input alone would permit three point
-masses at scaled degree three. The nonatomic mass condition rules out
-that profile, which is forced when the quotients are almost full.
-
-\begin{proposition}\label{prop:endpoint}
-Hypothesis~\ref{hyp:endpoint} implies that there are absolute
-\(\kappa,\theta>0\) such that \eqref{eq:quotient} holds for all sufficiently
-large fixed orders with \(M/m\le1+\theta\). In fact the same bound holds
-for all \(H\ge1\).
-\end{proposition}
-
-\begin{proof}
-Suppose no such constants exist. For each integer \(n\ge2\) one can
-choose a triple of fixed orders with \(m\ge n\), \(M/m\le1+1/n\), for
-which the assertion with \(\kappa=1/n\) fails for some \(\eps>0\).
-For each fixed triple of orders there are unbounded heights in dyadic
-bins witnessing the failure. Select a height subsequence on which
-\(\log H/\log Y\to h\). This is possible by \(D(q)\le w^3\).
-The lower count exponent along that subsequence is at least
-\((1-1/n)/M+(m/M)h\).
-
-By \eqref{eq:two},
-\((m/M-2/3)h\le (2/3)\lambda_0-(1-1/n)/M\), so \(h=O(1/M)\) as
-\(n\to\infty\). By \eqref{eq:radical}, any fixed budget strictly
-larger than \(\lambda_0+h\) applies at sufficiently large heights in
-that subsequence. For a fixed \(\eta\in(0,1/3)\) and sufficiently large
-\(n\), apply Hypothesis~\ref{hyp:endpoint}(1) at these fixed budgets
-and decrease the budget to \(\lambda_0+h\), after taking the height
-limit and letting the exponent allowance tend to zero. This gives
+For arbitrary ratios, keep \(Z\) in place of \(D\). With the notation
+of Section~\ref{sec:cost}, we have
 \[
- (m/M-1/3-\eta)Mh\le(1/3+\eta)M\lambda_0-(1-1/n).
+ P(q)\le (wZ)^{1/M}\prod_{i\in L}q_i^{1/s_i},
+ \qquad y\ge\lambda-1/3 .
 \]
-As \(n\to\infty\), \(m/M\to1\) and \(M\lambda_0\to3\). Letting
-\(\eta\downarrow0\) shows that \(Mh\to0\).
-
-For these bins we use the valuation factorization of
-Bernert, Browning, Lichtman and Ter\"av\"ainen \cite[Lemma~2.2]{BBLT}.
-It preserves prime valuations through a cutoff \(E\) in their own
-coordinates. A valuation \(j>E\) is written as
-\(j=k\lfloor j/k\rfloor+r\) with \(0\le r<k\), and contributes to
-coordinate \(k\) and to the exceptional coefficient \(c_i\). For an
-arbitrarily small fixed \(\rho>0\), their construction takes
-\(k=\lceil1/\rho\rceil\) and \(E=6\lceil\rho^{-2}\rceil\), and gives
-\(c_i\le q_i^\rho\). Thus \(\rho\) can be taken sufficiently small at
-each fixed triple of orders that \(k\ge M\) and \(\rho=o(1/M)\) as
-\(n\to\infty\). Every root at an index below its entry's required order
-then consists of primes occurring to exactly that index in the quotient.
-In particular the product of these roots equals \(D(q)\). This equality
-includes the case in which a letter has no deficient primes.
-
-Freeze the three coefficients and split the roots dyadically, keeping
-one box with at least the average count. The coefficient choices cost
-\(Y^{3\rho+o(1)}\), and the number \(O((1+\log Y)^{3E})\) of dyadic
-boxes costs \(Y^{o(1)}\) at fixed \(n\). Along a further height
-subsequence take limits of all the box exponents. In the resulting
-profile,
-\begin{align*}
- d_0&\ge (1-1/n)/M+(m/M)h-3\rho,\\
- L&\le\lambda_0+h+3\rho,\qquad \sum_i\sum_{e<s_i} L_{i,e}\le h.
-\end{align*}
-The total root mass bound follows from \eqref{eq:radical}, since the
-product of the roots is bounded by the radical times the product of the
-exceptional coefficients. This last comparison follows prime by prime
-from the valuation construction, or from \cite[Lemma~2.2]{BBLT}.
-Counting all root tuples gives \(d_0\le L\) in the height limit. Thus
-\(L\gg1/M\), and the total coefficient exponent is at most
-\(3\rho=o(L)\) as \(n\to\infty\). The exponent bound
-in Hypothesis~\ref{hyp:endpoint}(2) now forces \(ML\to3\) and
-\(d_0/L\to1/3\).
-
-The measures \eqref{eq:measures} have first moments at most one
-by \(q_i\le2Y\) and the height limit. They are tight,
-and their total mass, summed over \(i\), is one. Their mass at indices
-below a required order tends to zero by the bound for the low roots.
-At every other index \(eL\ge s_i L\to3\). Every simultaneous weak
-limit is therefore supported on \([3,\infty)\). The moment bound
-gives each limiting measure mass at most \(1/3\), and hence each has
-mass exactly \(1/3\). The same moment bound then forces all three
-measures to be \(\tfrac13\delta_3\). This contradicts the nonatomic
-mass condition and proves the proposition.
-\end{proof}
+Indeed the primes deficient in \(L\) cost \(M\) each and
+\(R_h^M\le wZ_h\). Theorem~1.2 of \cite{BBLT} counts primitive
+positive triples of height at most \(2Y\) and radical strictly below
+\(w^\nu\) by \(O_{\nu,\eps}(Y^{(23\nu+3)/40+\eps})\) for each fixed
+\(0<\nu\le2\). If \(1\le\lambda<2\), use any fixed
+\(\lambda<\nu\le2\), take the height limit, then let \(\eps\) and
+\(\nu-\lambda\) decrease to zero. This yields
+\[
+ d\le (23\lambda+3)/40\le (39/40)(\lambda-1/3).
+\]
+The last comparison is sharp at \(\lambda=1\). For \(2\le\lambda\le3\)
+the elementary bound \(d\le2\lambda/3\) is even smaller than
+\((39/40)(\lambda-1/3)\). Thus \(d\le(39/40)y\) throughout.
+The same summation proves \eqref{eq:cost} for \(\sigma>39/(40M)\),
+which suffices whenever \(M\ge39(J+1)\) and \(M\ge2(J+1)^2\).
+In particular, at \((6,6,100)\) the exponent \(1/102\) exceeds
+\(39/4000\) by \(11/204000\). The finer comparison in
+Section~\ref{sec:cost} removes this extra restriction on \(M\).
+The estimate of \cite[Theorem~1.3]{BBLT} for \(\nu<1\) alone would
+not cover these boxes.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
 \begin{thebibliography}{9}
+\bibitem{ABC}
+OpenAI, \emph{The \(abc\) conjecture}, 2026.
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC/Effective/Main.lean}{Effective ABC, logarithmic radical bound},
+revision \texttt{0a7d702b}, theorem \texttt{log\_radical\_bound}.
+
 \bibitem{BBLT}
 C.~Bernert, T.~Browning, J.~D. Lichtman, and J.~Ter\"av\"ainen,
 \emph{Bounds on the exceptional set in the \(abc\) conjecture},

@@ -414,6 +414,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Higher additive moments and density of complete additive triples | Internal result | proved | [Source](ABC_COMPLETE_LETTER_ADDITIVE_ENERGY.md) |
 | Critical rectangular cycle criterion and coefficient-sensitive bounds | Internal result | proved | [Source](ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md) |
 | A weighted primitive quotient saving for comparable fullness orders | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| Full triples via the cumulative radical count | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
+| Full-triple asymptotics at arbitrary ratios from six onwards | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
 | Alternating asymptotic terms for comparable powerful triples | Internal result | proved | [Source](POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md) |
 | Large-step valuation spectra force atomic mass | Internal result | proved | [Source](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) |
 | Strict small-budget saving from captured radical mass in valuation classes | Internal result | proved | [Source](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) |
@@ -2437,6 +2439,7 @@ Scope limits:
 - The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 - Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
 - At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
+- The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.
 
 Tracked obligations (computed states):
 

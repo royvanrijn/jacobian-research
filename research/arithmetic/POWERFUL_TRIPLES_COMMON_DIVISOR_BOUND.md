@@ -3,6 +3,66 @@
 An integer is \(s\)-full if each of its nonzero prime valuations
 is at least \(s\).
 
+## Unrestricted ratios from six onwards
+
+For any three fixed orders \(s_i\ge6\), write \(M=\max_i s_i\).
+The [manuscript, Theorem 1.1 and Corollary 1.2](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=2)
+give the signed expansion (PA) below, in absolute sum over ordered
+primitive quotients, for \(J=0\) and for all \(J\ge1\) satisfying
+\(M\ge\max(8(J+1),2(J+1)^2)\). In particular at \((6,6,100)\)
+the first two terms are \(c_0 X^{1/100}-c_1 X^{1/101}\) with
+\(c_0,c_1>0\) and error \(O_\varepsilon(X^{1/102+\varepsilon})\).
+The [quotient law and height tail](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md)
+apply throughout. The later comparable-order proof retains a separate
+route without the [external radical inequality](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
+
+Here is the argument and its dependence on the two radical estimates.
+Use the [exact repair cost](#an-arbitrary-order-upper-bound-with-common-divisors)
+\(Z\) from (GU1)–(GU3), rather than replacing it by \(D^m\).
+Let \(h\) select an order \(M\), \(L\) the other two indices,
+\(R_i=\operatorname{rad}(q_i)\), \(S_i=\prod_{p\parallel q_i}p\).
+In dyadic boxes of these six products and \(Z\) at height \(w\asymp Y\),
+pass to limiting base-\(Y\) logarithms \(\lambda,t,s,y,d\) of
+\(\prod R_i,\prod_{i\in L}R_i,\prod S_i,(wZ)^{1/M}\) and the box count.
+The external log bound gives \(1\le\lambda\le3\).
+
+* **Cumulative count.** By (GU1), \(y\ge\lambda-1/3\).
+  [BBLT Theorem 1.2](sources/bernert-browning-lichtman-teravainen-2410.12234v2.pdf#page=2)
+  gives \(d\le(23\lambda+3)/40\le39y/40\) for \(1\le\lambda<2\),
+  taking fixed strict budgets above \(\lambda\) before taking their limit.
+  At \(\lambda\ge2\) use \(d\le2\lambda/3\le39y/40\).
+  Thus \(M\ge39(J+1)\) suffices for summability alongside the
+  single-integer condition. In the former small-deficiency range
+  \(H\le Y^{20/M}\), \(D<2H\), even the crude bound
+  \(P\le D w^{\sum 1/s_i}\) gives eventual emptiness if
+  \(20/M+\sum 1/s_i<1\). This includes \(M/m\le11/10,\ M\ge24\).
+* **Valuation-one argument.** [Proposition 3.1](../../unpublished/powerful-triple-asymptotics/main.tex)
+  proves \(d\le\min(t,2\lambda/3,\max(\lambda-s,\lambda-1))\).
+  Fixing \(q_i/S_i\) leaves a linear equation. Distinct primitive
+  slopes are separated by the modulus \(q_3/S_3\) divided by the product
+  of their denominators. This is the special case of
+  [BBLT Proposition 4.1](sources/bernert-browning-lichtman-teravainen-2410.12234v2.pdf#page=7)
+  needed here. On \(L\), \(R_i^6\le q_i D_i^4 S_i\), with \(D_i\)
+  the deficient-prime product on that entry. Each such deficiency costs
+  \(M\) powers. Combining with \(R_h^M\le w Z_h\) on the chosen entry
+  gives \(y\ge\lambda+t/2-1/2-s/4\). For \(M=6,7\) the stronger
+  \(R_h^{6M}\le(q_h Z_h)^5 q_h S_h^M\) gives
+  \(y\ge6\lambda/5+3t/10-8/15-s/4\).
+  If \(d\le\lambda-1\), keep the simple-prime sum on \(L\) alone
+  in the first inequality to get \(y\ge\lambda-1/2\).
+  Otherwise substitute \(s\le\lambda-d,\ t\ge d,\ d\le2\lambda/3\).
+  Thus \(y\ge b_M d\), where \(b_6=b_7=7/6\) and \(b_M=9/8\) for \(M\ge8\).
+
+For every \(\sigma>1/(M b_M)\) the exponent \(d-M\sigma y\)
+is uniformly negative since \(y\ge1/M\). A violating sequence
+would yield a limiting box contradicting this inequality.
+This gives a power tail for \(\sum_q(wZ)^{-\sigma}\). For
+\(\sigma>1/(M+J+1)\) just above the error exponent, the same
+estimate at a slightly smaller exponent absorbs the \(w^\varepsilon\)
+losses in (GU3) and the coprimality factor in the single-integer error.
+The [full summation](../../unpublished/powerful-triple-asymptotics/paper.pdf#page=6)
+then applies the triangle inequality before summing over \(q\).
+
 ## Theorem. The sharp exponent with arbitrary common divisor
 
 For all sufficiently large fixed \(s\), the
@@ -245,7 +305,7 @@ for each \(j\in K\). Indeed, for \(b=|B|\),
 \[
  a_j e_B\le(1-1/b)(1+J/M)^2<1
 \]
-under \(M\ge16(J+1)^2\). Summing these errors over
+under \(M\ge2(J+1)^2\). Summing these errors over
 the small coordinates gives \(U^{|K|+e_B\sum_{i\in B}a_i}\),
 at most \(U^{(d-1)(1+J/M)}\), with the stated
 \(2^{d\omega(P)}\) factor.
@@ -284,7 +344,7 @@ then contributes an exponent at most \(1+J/M\).
 This gives the same \(U^{(d-1)(1+J/M)}\) bound for
 the remainder in the main-term calculation. This proves (DH).
 Finally \(e_I<1/(M+J+1)\) for the full \(I\) under
-\(M\ge16(J+1)^2\), using
+\(M\ge2(J+1)^2\), using
 \((1-1/d)(1+(J+1)/M)^2<1\).
 
 Convolve (DH) with the absolutely summable coefficients
