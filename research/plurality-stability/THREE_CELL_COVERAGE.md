@@ -11,10 +11,10 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le11283/12500=.90264\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) |
-| \(1-\tfrac12\,10^{-170}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) |
+| \(1-\tfrac12\,10^{-130}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) |
 
 The open unrestricted interval is
-\((.90264,1-\tfrac12\,10^{-170})\).
+\((.90264,1-\tfrac12\,10^{-130})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -476,15 +476,16 @@ partition. The integrated correction remains open.
    [Latent angular reserve](THREE_CELL_LATENT_TRIPLE_ANGULAR.md#explicit-radial-scale-for-distinct-group-triangles)
 3. **Extend automatic near-one entry.** [MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md)
    charge pairs of triple mixing regions to the tilt of a single
-   rounding. Every planar maximizer has linear regret at most
-   \(2\cdot10^{36}e\) for \(e=\sqrt{2(1-r)}\le10^{-85}\).
-   In this range all triple mixing points in \(B_5\) form a single
-   cluster of diameter at most \(3\cdot10^{30}e\), containing
-   exactly one regular adjusted triple tie by
-   [RJ1](THREE_CELL_ONE_REGULAR_JUNCTION.md). The common fit
-   uses force and torque at three crossings. The
-   [translation price estimate and uniform comparison UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
-   now give exact uniqueness throughout \(e\le10^{-85}\).
+   rounding. [JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md)
+   test the local fit on winner disks and apply the common crossing
+   fit of [RJ1](THREE_CELL_ONE_REGULAR_JUNCTION.md) to all points
+   where every label has score above \(1/3000\). For
+   \(e=\sqrt{2(1-r)}\le10^{-65}\) these points in \(B_5\) lie
+   within \(10e\) of the unique regular adjusted triple tie there.
+   Repeating the rounding estimate gives linear regret at most
+   \(10^8 e\) before the derivative comparison. The
+   [translation and surface estimates UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
+   then give exact uniqueness on this whole interval.
    For every \(.9\le r<1\), UA1 excludes a nonsimplex rightmost
    failure with three simple proper arms of distinct tags at a
    junction within \(2\cdot10^{-13}\) of the origin and only
