@@ -3284,3 +3284,115 @@ path. It makes no claim that such a path is realized by
 factorial witnesses. Excluding that possibility at the
 actual boundary, or guaranteeing the required digit
 there by another argument, remains necessary.
+
+## Keeping many actual carries for every digit
+
+**Corollary (A uniform matched digit law with dispersed carries on the successful subtrees).**
+Choose the width with the polynomial resultant separation
+at \(N_0\). In the growing boundary comparison let
+\(u=|\mathcal E|\). Choose \(1\le a<u\), set \(s=97a\)
+and use the cut \(E\). Except on a proportion at most
+\[
+             V(257)(256/257)^{u-a}
+\]
+of the parameters, **each** final digit at the translated
+target is available from at least \(\lceil 2^s/257\rceil\)
+distinct coarse carry requests. In particular taking
+\(a=\lfloor u/2\rfloor\) gives exponentially many choices
+per digit with an exponentially small exceptional fraction
+under the earlier cover assumptions.
+
+At depth seventeen use instead the cut after 128 layers,
+\(s=2560\), and the fixed target in the 256-position
+corollary. Keep all 256 positions active. On more than
+\(54.1\%\) of the parameters each digit has at least
+\(\lceil 2^{2560}/257\rceil\) distinct requests. With
+no deletions one may use \(s=128\cdot132\).
+
+In both cases the law on compatible carry and witness
+pairs may be chosen so that the final-digit law \(\mu_b\)
+in the corresponding target coordinates and the carry
+law \(\eta\) satisfy
+\[
+ \sum_z\mu_b(z)^2=1/257,\qquad
+ \max_x\eta(x)\le 2^{-\lfloor s/4\rfloor}.
+\]
+It also satisfies the prefix moment estimate below. These
+are selectable laws at the successful parameters. They do
+not impose a given marginal on all the original carries.
+
+**Many witnesses on each line.**
+In the growing construction use the first \(u-a\) eligible
+layers in forward order for the line argument. For every
+slope at a tested node use the same reference prefix and
+active layer as before. In each of the last \(a\) eligible
+layers freely choose 97 bits, leaving at least 48 sites
+for ordinary payment by the
+[209-deletion theorem](ERDOS_404_PROJECTED_TERMINAL_ROWS.md).
+These layers avoid every protected window, so prescribing
+all these bits permits the same subsequent completion,
+with the correction masks chosen in response to the bits.
+The derivative through the tested position is unchanged.
+At depth seventeen use the 20 free bits in each of the
+first 128 layers, or 132 without deletions. The layer update
+works for every assignment, even when the tested position
+comes later than the cut.
+
+Thus each slope gives \(2^s\) matches at the node's base
+continuation. Keep a most common intercept. At least
+\(\lceil2^s/257\rceil\) words give the same entire line.
+Their prefix masks are distinct on the free sites, inside
+the first \(m_r\) positions. At every descendant these
+prefixes pay the same low target through the chosen cut.
+Their differences are nonzero modulo \(p^g\) by resultant
+separation, which persists since \(F-T\ge g\) for the
+parameter block in question (use \(T=256\) for the
+depth-seventeen block). Hence they give different coarse
+requests. Apply the tree lemma to the digits with such
+a whole bank of requests. This proves the claimed proportions
+and retains a bank indexed by distinct free words for each
+digit on a successful leaf.
+
+**A law with prefix moments.**
+Each retained bank realizes all assignments on some
+\(d=\lfloor s/4\rfloor\) of its free coordinates. Indeed
+the number of coordinate sets on which a binary family
+realizes all assignments is at least the family size.
+To see this inductively, split at the last coordinate.
+Sets realized by the union of the two sections work
+without that coordinate, and those realized by the
+intersection also work with it. The two family sizes
+sum to the original size. The empty and zero-dimensional
+cases start the induction. Now
+\[
+  \sum_{j\le s/4}\binom{s}{j}
+       \le 3^{s/4}(4/3)^s <2^s/257
+             \qquad(s\ge97),
+\]
+where the last comparison follows from \((27/16)^{97}>257^4\).
+Take one match per assignment. Choose the digit uniformly,
+then the assignment uniformly in its bank. Different banks
+can use different coordinates. The conditional atom bound
+in each bank passes to the mixture.
+
+Let \(T_0\) be the valuation cost to the carry cut,
+equal to \(T\) in the growing case and 128 at depth
+seventeen. The carry group has order \(p^{F-T_0}\).
+For every frequency class \(v\equiv v_0\bmod p^j\),
+\(0\le j\le F-g\), and every \(1\le k\le H_0\)
+in the polynomial signed box,
+\[
+ \mathbb E_{v\equiv v_0\bmod p^j}
+              |\widehat\eta(v)|^{2k}
+      \le \left(\binom{2k}{k}/4^k\right)^d.
+\]
+Within a bank, orthogonality requires the two \(k\)-fold
+physical prefix counts to agree in value modulo \(p^{F-j}\)
+after restoring the normalization. The common target
+cancels. By the signed-box choice of width they must agree
+coordinate by coordinate. Equality on the selected \(d\)
+independent coordinates alone gives the displayed probability.
+Convexity passes the bound to the mixture. No representation
+uses two alternatives on the same sites. What is still
+missing is such a law, or just a witness for the required
+digit, on a specified exceptional path.
