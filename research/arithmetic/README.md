@@ -2454,7 +2454,7 @@ Scope limits:
 - At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 - The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.
 - Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.
-- Assuming the stated product form of truncated Vojta, the primitive square-full triple count has the Browning–Van Valckenborgh conic constant. The unrestricted count grows as (C/2)sqrt(X) log X with C from the primitive-root conics, and the rescaled logarithm of the gcd has a uniform limit.
+- Assuming the stated product form of truncated Vojta, the primitive and root-primitive square-full triple counts have power saving 1/132 up to epsilon. The unrestricted count is (C/2)sqrt(X) log X + D sqrt(X) with saving 1/134 up to epsilon. The rescaled logarithm of the gcd has a uniform limit.
 - Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
 Tracked obligations (computed states):

@@ -1,48 +1,145 @@
-# Square-full triples from truncated Vojta
+# A second term for square-full triples
 
-Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. Write \(a_i=x_i^2y_i^3\) with \(x_i>0\) and \(y_i\) squarefree. Let \(A(X)\) count all such triples, \(P(X)\) those with \(\gcd(\mathbf a)=1\), and \(Q(X)\) those with \(\gcd(\mathbf x)=1\).
+Let \(a_1+a_2=a_3\le X\) be an ordered triple of positive square-full integers. Write \(a_i=x_i^2y_i^3\) uniquely with \(x_i>0\) and \(y_i\) squarefree. Let \(A(X)\) count all such triples, \(P(X)\) those with \(\gcd(\mathbf a)=1\), and \(Q(X)\) those with \(\gcd(\mathbf x)=1\).
 
-Assume the product case of Theorem A of the December 11 preprint, as used in the [shared radical divisor estimate and the pointwise square-full bound](ERDOS_943_TRUNCATED_VOJTA.md). Then
+**Conditional theorem.** Assume the [pointwise sum and bounded-height difference bounds](ERDOS_943_TRUNCATED_VOJTA.md) \(R_\pm(N;X)\ll_\varepsilon X^\varepsilon\) uniformly for \(1\le N\le 2X\). These follow from the product case of [Theorem A, §1.1 of the December 11 preprint](sources/openai-vojta-2026-12-11.pdf#page=2). Its proof remains outside this review. For every \(\varepsilon>0\),
 \[
- P(X)\sim c_{\mathrm{BVV}}\sqrt X,\qquad
- Q(X)\sim C\sqrt X,\qquad A(X)\sim \tfrac12 C\sqrt X\log X.
+\begin{aligned}
+ P(X)&=c_{\rm BVV}\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
+ Q(X)&=C\sqrt X+O_\varepsilon(X^{1/2-1/132+\varepsilon}),\\
+ A(X)&=\tfrac12 C\sqrt X\log X+D\sqrt X
+       +O_\varepsilon(X^{1/2-1/134+\varepsilon}),\\
+ D&=C\gamma+\tfrac12\int_1^\infty (Q(t)-C\sqrt t)t^{-3/2}\,dt .
+\end{aligned}
 \]
-The constant \(c_{\mathrm{BVV}}\) is the positive ordered conic series in equation (3) of Browning and Van Valckenborgh, and \(C\) is the sum of the fixed-conic constants for \(Q\). For a uniform draw among the \(A(X)\) triples, \(\log\gcd(\mathbf a)/\log X\) converges in law to the uniform distribution on \([0,1]\). These deductions use the theorem as stated. Review of the preprint's proof remains outstanding.
+Here \(\gamma\) is Euler's constant. The integral is absolutely convergent. Whether \(D\ne0\) is left open. The positive constants \(c_{\rm BVV}\) and \(C\) sum the fixed-vector coefficients \(p_{\mathbf y}\) and \(q_{\mathbf y}\) defined below. The first is the ordered conic series in Browning and Van Valckenborgh (3). For a uniform draw among the \(A(X)\) triples, \(\log\gcd(\mathbf a)/\log X\) converges in law to the uniform distribution on \([0,1]\).
+
+The lcm of the cube factors keeps the small conics few enough for a uniform error while giving a summable tail even at primes shared by all three factors. The resulting power saving for \(Q\) makes the second term accessible by splitting off the common square. Only \(P\) needs the extra coprimality inversion.
+
+## Uniform conic estimate
+
+For positive integers \(d_i\), let \(H=\max d_i\) and let \(F_{\mathbf d}(U)\) count positive primitive vectors \(\mathbf z\) with \(d_1z_1^2+d_2z_2^2=d_3z_3^2\le U\). Uniformly for \(U>0\),
+\[
+ F_{\mathbf d}(U)=f_{\mathbf d}\sqrt U+
+ O(H^5 U^{1/4}\log(2+U)),\qquad
+ f_{\mathbf d}=\lim_{U\to\infty}F_{\mathbf d}(U)/\sqrt U. \tag{1}
+\]
+Indeed the form is nonsingular, and without a rational point both quantities vanish. Otherwise use [Sofos, Theorem 1.1 and (1.3)](sources/sofos-uniform-conics-1305.0374v4.pdf#page=2) with \(B=\sqrt U\ge2\) and \(\|\mathbf z\|=\max_i\sqrt{d_i}|z_i|\). This invertible diagonal transform of the maximum norm has \(K_0=1+1/\sqrt{\min d_i}\le2\). On the conic the height bound is exactly \(\|\mathbf z\|\le B\).
+
+There is a normalization issue in [Sofos, (3.1) and Lemma 3.1](sources/sofos-uniform-conics-1305.0374v4.pdf#page=6). Coprime parameters with \(t>0\) count a projective point once up to \(O(1)\) exceptions. Each point gives **two** primitive integer vectors in the opening definition of \(N\). Off the coordinate lines there are four projective points or eight signed vectors per positive solution. Each coordinate line contributes at most two projective points. Thus the projective parameter count divided by four suffices. We [verify the error directly](#verification-of-the-projective-error) without using a density normalization or a smaller coefficient exponent. At \(U=4\) there are at most eight positive vectors, so \(f_{\mathbf d}\ll H^5\). This gives (1) also for \(1\le U<4\) and for \(0<U<1\), where the count is zero.
+
+## Primitive entries and primitive roots
+
+Subscripts \(\mathbf y\) restrict the counts to this fixed vector. Put \(R=\max_i y_i\) and \(W=y_1y_2y_3\). Always \(Q_{\mathbf y}(X)=F_{(y_i^3)}(X)\), allowing overlaps, and \(q_{\mathbf y}=f_{(y_i^3)}\).
+
+For \(P\) the entries must be pairwise coprime by the equation. Set \(p_{\mathbf y}=0\) if the \(y_i\) are not pairwise coprime. Otherwise \(W\) is squarefree and the exact condition is \(\gcd(x_1y_1,x_2y_2,x_3y_3)=1\). Retain primitivity of the roots only outside \(W\) initially. At \(p\mid y_i\) exclude the event that \(p\) divides both other roots. Selecting these events by \(k_i\mid y_i\), put \(k=k_1k_2k_3\) and substitute \(x_i=(k/k_i)v_i\). Dividing by \(k^2\) gives coefficients \(d_i=y_i^3/k_i^2\). Outside \(W\) all the multipliers are units, so \(L=\gcd(\mathbf v)\) has prime support in \(W\). Conversely, any such \(L\) times a primitive vector gives an admissible \(\mathbf v\) for the selected events, with further events allowed. Inclusion-exclusion gives
+\[
+ P_{\mathbf y}(X)=\sum_{k_i\mid y_i}\mu(k)
+ \sum_{L\mid W^\infty} F_{(y_i^3/k_i^2)}\!\left(\frac{X}{(kL)^2}\right). \tag{2}
+\]
+The inner sum includes \(1\). Inserting (1) for every argument gives the coefficient \(p_{\mathbf y}=\sum_{k_i\mid y_i}\mu(k) f_{(y_i^3/k_i^2)} k^{-1}\prod_{p\mid W}(1-p^{-1})^{-1}\). The errors are absolutely summable since
+\(\tau(W)\prod_{p\mid W}(1-p^{-1/2})^{-1}\ll_\varepsilon W^\varepsilon\)
+by absorbing the bounded small primes separately. Thus for \(X\ge2\),
+\[
+ |P_{\mathbf y}(X)-p_{\mathbf y}\sqrt X|+
+ |Q_{\mathbf y}(X)-q_{\mathbf y}\sqrt X|
+ \ll_\varepsilon R^{15}X^{1/4}\log(2X)W^\varepsilon. \tag{3}
+\]
+
+**Finite check.** With \(\mathbf y=(1,1,5)\) and \(X=30000\), the \(L=1\) terms give \(14-8=6\), the \(L=5\) terms give \(4-2=2\), and larger powers give zero. The direct count is eight. In particular one cannot use only primitive transformed roots in the Möbius step of [Browning and Van Valckenborgh, §3](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=7). Running [the integer check](verify_squarefull_triple_inversion.py) with `python3 research/arithmetic/verify_squarefull_triple_inversion.py` from the repository root (Python 3.12.3, standard library) compared (2) to direct addition of square-full entries for all 1,075 ordered pairwise coprime vectors with squarefree coordinates through 19 at this height. All agreed. Keeping only \(L=1\) failed in 25 cases. The check tests the identity on this finite domain only.
 
 ## Fixed conics and the uniform majorant
 
-For fixed \(\mathbf y\), write \(P_{\mathbf y}(X),Q_{\mathbf y}(X)\) for the corresponding counts on \(y_1^3x_1^2+y_2^3x_2^2=y_3^3x_3^2\). Fixing the conic, the two ratios to \(\sqrt X\) have limits \(p_{\mathbf y},q_{\mathbf y}\). For a conic with a rational point, parametrize it by three integral binary quadratics \(F_i\) with no common projective zero, as an isomorphism from \(\mathbf P^1\). On coprime parameter pairs the gcd of their values divides a fixed integer \(L\). Indeed, homogeneous Bézout identities express a nonzero multiple of a power of each parameter in the ideal generated by the \(F_i\). The residue class modulo \(L\) determines the gcd. The additional tests for \(P_{\mathbf y}\) are \(\gcd(x_1y_1,x_2y_2,x_3y_3)=1\), which are automatic outside the primes of \(y_1y_2y_3\) for primitive roots. A modulus of \(L\operatorname{rad}(y_1y_2y_3)\) determines these tests after dividing by the gcd of the values.
+For pairwise coprime \(y_i\) the limit defining \(p_{\mathbf y}\) uses the local restrictions in [Browning and Van Valckenborgh, (2)–(9)](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=3) and [Shute, (4.5)–(4.7)](sources/shute-campana-leading-constant-2104.14946v2.pdf#page=17). To check the coefficient independently of the Möbius step there, fix a soluble conic and parametrize it by integral binary quadratics \(\mathbf F\) giving an isomorphism from \(\mathbf P^1\). For coprime parameter pairs the content of \(\mathbf F\) divides a fixed integer by the adjugate identity for the invertible matrix on \((s^2,st,t^2)\). Thus its valuation and the extra tests after division are determined by finitely many residue classes at finitely many primes.
 
-In each class the height and positive sign conditions define a region dilated by \(X^{1/4}\). The absence of common zeros on the unit circle makes the region bounded, and its semialgebraic boundary has area zero. Each projective parameter has two coprime integral representatives. Lattice counting with Möbius inversion gives the limits. In a parameter box of radius \(T\), the contribution from divisors \(d>D\) in the inversion is \(O(T^2/D+T\log(2T))\), by summing the counts of nonzero vectors divisible by \(d\) up to \(O(T)\). A conic without a rational point has zero contribution.
+Write \(H_\infty=\|\mathbf F\|\) in the weighted norm and \(H_p=\max_i|F_i|_p\). On primitive \(p\)-adic pairs let \(I_p\) indicate the additional condition \(\min_i v_p(x_i y_i)=0\) after making the image primitive. Ordinary lattice counting on each class gives the projective coefficient
+\[
+ \operatorname{area}\{t>0:H_\infty(s,t)\le1\}
+ \prod_p\int_{\mathbf Z_p^2\setminus p\mathbf Z_p^2} I_p H_p^{-1}\,ds\,dt.
+\]
+Indeed the real area scales by the content \(\prod_p H_p^{-1}\) and by the height bound \(\sqrt X\). The region is bounded with piecewise algebraic boundary. Primitivity elsewhere contributes \(1-p^{-2}\) with the Möbius tail beyond \(m>M\) bounded by \(O_{\mathbf y}(\sqrt X/M)\) by counting nonzero multiples in a box of radius \(O_{\mathbf y}(X^{1/4})\).
 
-For \(P\), the original entries are coprime in pairs by the equation, so the \(y_i\) are pairwise coprime. The four sign choices modulo global sign on a conic away from its coordinate axes give the factor \(1/4\) for positive triples. The axes contain only finitely many points on each conic. The height is \(H_{\mathbf y}(\mathbf x)=\max_i(y_i^3x_i^2)^{1/2}\) on primitive roots and the local conditions are those of the adelic subset in equation (3). Thus \(\sum p_{\mathbf y}=c_{\mathrm{BVV}}\) by the fixed-conic asymptotic with these local conditions. The series uses the individual conic coefficients. [Browning and Van Valckenborgh, equations (2)–(4) and §3](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=3) · [Shute, equations (4.4)–(4.7)](sources/shute-campana-leading-constant-2104.14946v2.pdf#page=16)
+For clarity, set \(s=rt\). The real area becomes \(\tfrac12\int_{\mathbf R}H_\infty(r,1)^{-1}\,dr\). Each finite factor becomes \((1-1/p)\int_{\mathbf Q_p} I_p(r)H_p(r,1)^{-1}\,dr\), with Haar mass one on \(\mathbf Z_p\). Indeed primitivity fixes \(|t|_p=1/\max(1,|r|_p)\), and the Jacobian and shell volume cancel the quadratic scaling. These are precisely the factors of the restricted Peyre constant in (4)–(8). On \(\mathbf P^1\) the pulled-back anticanonical bundle is \(\mathcal O(2)\), so in the chart \(r\) its local measure is \(|dr|_v/H_v(r,1)\) by the metric in the frame \(\partial/\partial r\) (a rational scalar in the bundle identification cancels by the product formula). The factor \(1/2\) is the Picard volume and \(1-1/p\) the convergence factor. An insoluble conic has an empty local factor by Hasse–Minkowski. Dividing by four for signs gives exactly the individual summand in (3) of Browning and Van Valckenborgh.
 
 Repeated primes in the \(y_i\) are allowed for \(Q\). Let \(h_0\) be the product of primes in all three \(y_i\), \(h_i\) the product of primes occurring exactly in the other two components, and \(b_i\) the product of primes occurring only in \(y_i\). The seven factors are pairwise coprime. With \(h=h_0h_1h_2h_3\), one has \(y_i=(h/h_i)b_i\). For each prime \(p\mid h_i\), the other two terms are divisible by \(p^3\), so \(p^3\mid x_i^2\) and \(p^2\mid x_i\). Substitute \(x_i=h_i^2u_i\) and divide by \(h^3\). The new conic has coefficients \((D_1,D_2,-D_3)\), where \(D_i=h_i b_i^3\) are pairwise coprime, and \(\gcd(\mathbf x)=1\) implies \(\gcd(\mathbf u)=1\). All the new variables satisfy \(0<u_i\le Z_i=\sqrt{X/(h^3D_i)}\).
 
-Writing \(D=D_1D_2D_3\), the degree-two box bound for primitive solutions has terms \(2^{\omega(D)}\) and \(2^{\omega(D)}(Z_1Z_2Z_3/D)^{1/3}\). Consequently
+Writing \(D_0=D_1D_2D_3\), the degree-two box bound for primitive solutions has terms \(2^{\omega(D_0)}\) and \(2^{\omega(D_0)}(Z_1Z_2Z_3/D_0)^{1/3}\). Consequently
 \[
  P_{\mathbf y}(X)\le Q_{\mathbf y}(X)
- \ll 2^{\omega(D)}\left(1+\frac{\sqrt X}{h^{3/2}\sqrt D}\right).
+ \ll 2^{\omega(D_0)}\left(1+\frac{\sqrt X}{h^{3/2}\sqrt{D_0}}\right).
 \]
-The coefficient of \(\sqrt X\) is summable over \(\mathbf y\). After removing \(2^{\omega(D)}\) it is \(h_0^{-3/2}(h_1h_2h_3)^{-2}(b_1b_2b_3)^{-3/2}\), and inserting \(D^\varepsilon\) for a sufficiently small fixed \(\varepsilon>0\) leaves a convergent product of seven series. [Browning and Van Valckenborgh, Lemma 3](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=8)
+If any \(Z_i<1\) the positive count is zero. [Browning and Van Valckenborgh, Lemma 3](sources/browning-van-valckenborgh-squareful-1106.4472v1.pdf#page=8)
+
+By taking limits, \(0\le p_{\mathbf y}\le q_{\mathbf y}\ll M_{\mathbf y}\), where
+\[
+ M_{\mathbf y}=\frac{2^{\omega(D_0)}}{h_0^{3/2}(h_1h_2h_3)^2(b_1b_2b_3)^{3/2}},
+ \qquad L_0=\operatorname{lcm}(y_1,y_2,y_3)=h b_1b_2b_3 .
+\]
+For \(0<\alpha<1/2\), \(\sum_{\mathbf y}M_{\mathbf y} L_0^\alpha<\infty\). Bound \(2^{\omega(D_0)}\ll_\eta D_0^\eta\) with \(3\eta<1/2-\alpha\) and drop coprimality to get seven convergent series. The product \(W=h_0^3(h_1h_2h_3)^2b_1b_2b_3\) charges the shared primes three times. Both leading series converge and are positive from the primitive Pythagorean triples at \((1,1,1)\).
 
 ## Summing the conics
 
-Fix \(0<\theta<1/6\). The number of square-full entries \(a\le X\) with \(y>X^\theta\) is \(O(X^{1/2-\theta/2})\), by summing \(\sqrt X/y^{3/2}\). Fixing that entry leaves a bounded-height sum or difference equation. The [pointwise bound](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) gives a total of \(O_{\theta,\varepsilon}(X^{1/2-\theta/2+\varepsilon})=o(\sqrt X)\) for all these triples if \(\varepsilon<\theta/2\).
+Take \(T=X^{1/66}\), \(V=X^{1/10}\). For each squarefree \(L_0\le T\) there are \(7^{\omega(L_0)}\) vectors, since each prime chooses a nonempty subset of the coordinates. As \(R\le L_0\) and \(W\le L_0^3\), (3) summed here costs \(O_\varepsilon(X^{1/4+\varepsilon}T^{16})\), using a sufficiently small exponent in (3).
 
-For \(\max y_i\le X^\theta\), the constant terms in the conic bound total \(O(X^{3\theta+o(1)})\) since \(D\le(y_1y_2y_3)^3\). Start with fixed \(\max y_i\le T\) and take the limit after division by \(\sqrt X\). The intervening range \(T<\max y_i\le X^\theta\) contributes at most the tail of the summable majorant plus \(o(1)\). Sending \(T\to\infty\) gives both asymptotics. Both constants are positive from the \((1,1,1)\) conic of primitive Pythagorean triples.
+For all \(L_0>T\) the tail of either coefficient sum is \(O_\varepsilon(T^{-1/2+\varepsilon})\) by the moment bound. In the part with \(R\le V\), the box bound gives
+\[
+ \sum_{L_0>T,\ R\le V}Q_{\mathbf y}(X)\ll_\varepsilon V^{3+\varepsilon}+\sqrt X\,T^{-1/2+\varepsilon}.
+\]
+Indeed \(D_0\le W^3\le V^9\) here, so the first term covers the additive terms in the box bound. For \(R>V\) there are at most \(\sqrt X\sum_{y>V}y^{-3/2}\ll\sqrt X\, V^{-1/2}\) choices of an entry with this large cube factor. Fixing \(a_3\) leaves a sum and fixing either summand leaves a positive difference with both terms bounded by \(X\). The [pointwise estimate](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound) therefore bounds this part by \(O_\varepsilon(X^{1/2+\varepsilon}V^{-1/2})\).
+
+Since \(X^{1/4}T^{16}=\sqrt X\,T^{-1/2}=X^{1/2-1/132}\), even the sum over all \(\mathbf y\) of the two absolute errors on the left of (3) is \(O_\varepsilon(X^{1/2-1/132+\varepsilon})\). This proves the formulas for \(P\) and \(Q\).
 
 ## A direct tail bound for primitive triples
 
-There is a second proof of the tail for \(P\) using the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate). Work on dyadic shells \(Y\le a_3<2Y\) and fix \(0<\alpha<1/12\). If at most one \(y_i>Y^\alpha\), then \(y_1y_2y_3\le 2^{1/3}Y^{1/3+2\alpha}\). The number of ordered factorizations of a given product is subpower. The constant terms in the conic estimate therefore contribute \(O(Y^{1/3+2\alpha+o(1)})\) on this shell, while the volume terms for \(\max y_i>T\) are bounded by \(O(\sqrt Y)\) times the tail of the summable majorant.
+For \(P\) one can replace the pointwise step for \(R>V\) by the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate). Work on dyadic shells \(Y\le a_3<2Y\), \(Y\le X\), with \(\alpha=1/24\). If at most one \(y_i>Y^\alpha\), then \(W\le 2^{1/3}Y^{1/3+2\alpha}\). The number of ordered factorizations of a given product is subpower. The additive terms in the box bound cost \(O_\varepsilon(Y^{5/12+\varepsilon})\) per shell. The volume terms cost \(O_\varepsilon(\sqrt Y\,V^{-1/2+\varepsilon})\) since \(L_0\ge R>V\).
 
-If \(y_i,y_j>Y^\alpha\) for distinct indices, fix their indices and \(B=\operatorname{rad}(a_i)\). Always \(\operatorname{rad}(a_\ell)\le\sqrt{a_\ell/y_\ell}\), so \(B\le\sqrt{2}\,Y^{1/2-\alpha/2}\) and the product of the other two radicals is at most \(2Y^{1-\alpha/2}\). By pairwise coprimality that product is the full radical divided by \(B\). The shared divisor estimate at \(\delta=\alpha/4\) gives \(O_\alpha(1)\) triples per \(B\), including bounded \(Y\) after enlarging the constant. Thus the shell count here is \(O_\alpha(Y^{1/2-\alpha/2})\). The power savings and the volume bounds sum geometrically over shells. After division by \(\sqrt X\), take \(X\to\infty\) and then \(T\to\infty\). This proves the claimed primitive asymptotic directly from the shared radical divisor estimate and conic theory.
+If \(y_i,y_j>Y^\alpha\) for distinct indices, fix their indices and \(B=\operatorname{rad}(a_i)\). Always \(\operatorname{rad}(a_\ell)\le\sqrt{a_\ell/y_\ell}\), so \(B\le\sqrt{2}\,Y^{1/2-\alpha/2}\) and the product of the other two radicals is at most \(2Y^{1-\alpha/2}\). By pairwise coprimality that product is the full radical divided by \(B\). The shared divisor estimate at \(\delta=\alpha/4\) gives \(O_\alpha(1)\) triples per \(B\), including bounded \(Y\) after enlarging the constant. Thus the shell count here is \(O(Y^{1/2-1/48})\). Summing geometrically leaves the saving \(1/132\) intact.
 
 ## Common squares and the gcd distribution
 
-Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves their squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplying by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\). For any fixed \(U_0\), the terms with \(X/k^2<U_0\) total \(O_{U_0}(\sqrt X)\). On the rest use \(Q(U)=C\sqrt U+o(\sqrt U)\), choosing \(U_0\) to make the error uniformly small in units of \(\sqrt U\). Since \(\sum_{k\le\sqrt X}k^{-1}=\tfrac12\log X+O(1)\), this proves the formula for \(A\).
+Put \(k=\gcd(\mathbf x)\). Dividing all entries by \(k^2\) preserves the squarefree cube factors and leaves a triple counted by \(Q\). Conversely multiplication by \(k^2\) restores the original triple with that root gcd. Thus \(A(X)=\sum_{k\le\sqrt X}Q(X/k^2)\).
 
-For \(0<t<1\) the same sum over \(k\le X^{t/2}\) has main term \(\tfrac12 tC\sqrt X\log X\), since \(X/k^2\ge X^{1-t}\) there. Thus \(2\log k/\log X\) has the uniform limit law. For each fixed \(\mathbf y\), replace \(Q\) by \(Q_{\mathbf y}\) in the harmonic sum to obtain a limiting proportion \(q_{\mathbf y}/C\), also when \(q_{\mathbf y}=0\) by using the absolute \(o(\sqrt U)\) error. These masses sum to one, so the squarefree cube factors are tight. After dividing out \(k^2\), at each prime some normalized root is a unit. Therefore \(\gcd(\mathbf a/k^2)\mid(y_1y_2y_3)^3\). Tightness implies that the logarithm of this remaining gcd divided by \(\log X\) tends to zero in probability, giving the gcd law.
+Let \(\delta=1/132\), \(E(t)=Q(t)-C\sqrt t\), \(K=\lfloor X^{1/134}\rfloor\), \(U=X/K^2\). The bound on \(E(t)\) with any \(0<\varepsilon<\delta\) proves absolute convergence in \(D\). Put \(q_n=Q(n)-Q(n-1)\) with \(Q(0)=0\). Counting the part with \(k>K\) by the height \(n\) after division gives exactly
+\[
+ A(X)=\sum_{k\le K}Q(X/k^2)
+  +\sum_{n\le U}q_n\left(\left\lfloor\sqrt{X/n}\right\rfloor-K\right).
+\]
+The first sum is \(C\sqrt X(\log K+\gamma)\) up to
+\(O_\varepsilon(\sqrt X/K+X^{1/2-\delta+\varepsilon}K^{2\delta})\)
+by the harmonic sum estimate and \(\sum_{k\le K}k^{-1+2\delta}\ll K^{2\delta}\). Removing the floor in the second sum costs at most \(Q(U)\ll\sqrt X/K\). Partial summation gives
+\[
+ \sqrt X\sum_{n\le U}q_n n^{-1/2}-KQ(U)
+ =\tfrac12\sqrt X\int_1^U Q(t)t^{-3/2}\,dt,
+\]
+because \(\sqrt{X/U}=K\), also for nonintegral \(U\). The main logarithms combine by \(\log K+\tfrac12\log U=\tfrac12\log X\). Extending the \(E\) integral costs \(O_\varepsilon(\sqrt X\, U^{-\delta+\varepsilon})\). Now \(U\asymp X^{132/134}\), so both errors give the stated saving \(1/134\). A little-oh estimate for \(E(t)/\sqrt t\) alone would not ensure convergence.
+
+For \(0<t<1\) the convolution restricted to \(k\le X^{t/2}\) has main term \(\tfrac12 tC\sqrt X\log X\), since \(X/k^2\ge X^{1-t}\) there. Thus \(2\log k/\log X\) has the uniform limit law. For each fixed \(\mathbf y\), summing (1) over all \(k\le\sqrt X\) gives \(\tfrac12 q_{\mathbf y}\sqrt X\log X+O_{\mathbf y}(\sqrt X)\). Indeed \(\sum_{k\le Z}k^{-1/2}\log(2+(Z/k)^2)\ll\sqrt Z\) by dyadic subdivision. Thus the limiting proportion is \(q_{\mathbf y}/C\), including when \(q_{\mathbf y}=0\). These masses sum to one, so the squarefree cube factors are tight. After dividing out \(k^2\), at each prime some normalized root is a unit. Therefore \(\gcd(\mathbf a/k^2)\mid(y_1y_2y_3)^3\). Tightness implies that the logarithm of this remaining gcd divided by \(\log X\) tends to zero in probability, giving the gcd law.
+
+## Verification of the projective error
+
+Here are details of the specialization of [Sofos, §§2–6](sources/sofos-uniform-conics-1305.0374v4.pdf#page=4) used in (1). For a soluble form, [Cassels' small-zero theorem, as stated by Fukshansky, Theorem 1.1](sources/fukshansky-cassels-1204.1938.pdf#page=2) gives a primitive zero of size \(O(H)\). Complete it to the second column of an integral unimodular matrix \(M\) of size \(O(H)\) as in Sofos, Lemma 6.1. Indeed, for the zero \(\xi\), take \(w\cdot\xi=1\) and reduce the other two coordinates of \(w\) modulo the largest \(|\xi_i|\), adjusting \(w_i\). Then \(w=O(H)\). Permute so \(w=(la_0,lb_0,c)\) with \(l>0,\ (a_0,b_0)=1\). Choose \(a_0u+b_0v=c\) with \(u,v=O(H)\) by reducing one variable modulo the larger coefficient. The cross product of \((b_0,-a_0,0)\) and \((u,v,-l)\) is \(w\), so these supply the other columns.
+
+In these coordinates the form is \(G(x,z)+yL(x,z)\), where \(G(s,t)=As^2+Dst+Ft^2\) and \(L(s,t)=bs+et\), with coefficients \(O(H^3)\). Set
+\[
+ g=\gcd(b,e),\qquad \Delta=|Ae^2-Dbe+Fb^2|=4d_1d_2d_3 .
+\]
+The determinant identity follows by congruence of the symmetric matrices. In particular \(g^2\mid\Delta\). The parametrization
+\(\mathbf F=M(sL,-G,tL)^{\mathsf T}\)
+is an invertible linear transform of \((s^2,st,t^2)\) with determinant of absolute value \(\Delta\). It maps into the conic by substitution, hence is an isomorphism onto it. Its matrix entries are \(O(H^4)\). By the adjugate, the region \(\mathcal V=\{t>0:\|\mathbf F(s,t)\|\le1\}\) lies in a box of radius \(J\ll H^4/\sqrt\Delta\). Its boundary lies on a fixed number of lines and quadratics. Splitting at vertical and horizontal tangencies and singularities gives \(O(1)\) monotone arcs of total length \(O(J)\), including any straight components.
+
+For a primitive parameter pair its content \(\lambda=\gcd(\mathbf F(s,t))\) divides \(\Delta/g\). Indeed \(\lambda\mid L,G\) by unimodularity and primitivity. Both \(b^2G(s,t)-G(-et,t)\) and \(e^2G(s,t)-G(es,-bs)\) are multiples of \(gL\) by expansion. Thus \(g\lambda\) divides \(\Delta t^2\) and \(\Delta s^2\). For any \(n\), there are at most \(ng\) primitive classes modulo \(n\) with \(n\mid\mathbf F\), since \(L=0\bmod n\) alone has \(n\gcd(n,b,e)\) solutions.
+
+For each candidate \(\lambda\), impose exact content by summing \(\mu(k)\) over \(n=k\lambda\mid\Delta/g\) with \(n\mid\mathbf F\). In each such primitive residue class, impose primitive parameters by Möbius inversion with divisor \(m\) coprime to \(n\). After division by \(m\) we count a translated lattice of spacing \(n\) in \((\sqrt{B\lambda}/m)\mathcal V\). Write \(Z=J\sqrt{B\lambda}/n\). Counting boundary squares gives
+\[
+ \frac{B\lambda\,\operatorname{area}(\mathcal V)}{m^2 n^2}
+ +O(1+Z/m).
+\]
+The count vanishes for \(m>\sqrt{B/k}\), since the divided pair has nonzero integral image divisible by \(n\) and norm at most \(B\lambda/m^2\). Apply the estimate up to \(m\le\max(1,Z,\sqrt{B/k})\), extending the main term thereafter at cost \(O(Z)\) by the area bound. The resulting absolutely convergent main term is linear in \(B\). Writing \(\mathcal E_{k,\lambda}\) for the error summed over classes gives
+\[
+ |\mathcal E_{k,\lambda}|\ll ng\big(\sqrt B+ Z\log(2BH)\big)
+ \ll \sqrt B\big(\Delta+H^4\sqrt g\log(2BH)\big),
+\]
+since \(ng\le\Delta\) and \(\lambda\le\Delta/g\). Now \(\sqrt g\le\Delta^{1/4}\ll H^{3/4}\), and there are at most \(\tau(\Delta)^2\) pairs. Absorb this divisor factor and \(\log(2H)\) into \(O(H^{1/4})\). This proves the projective error \(O(H^5\sqrt B\log(2B))\) with absolute constant.
 
 ## Comparison with previous bounds
 
