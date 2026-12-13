@@ -17,13 +17,23 @@ or another number-theoretic conjecture as a parameter.
 
 ## Formal Conjectures
 
-The [Lean proof](SquareFull/Erdos943.lean) gives `Erdos943.erdos_943` with
-the signature from [Google DeepMind's Formal Conjectures, problem 943](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean).
-It imports the upstream [`Nat.Powerful`](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Data/Nat/Full.lean)
-and [`AdditiveCombinatorics.sumRep`](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean)
-definitions. Both definitions and their imports compile unchanged under
-the project's Lean 4.34.1 and Mathlib pins. The upstream project specifies
-Lean 4.33.1. We do not import the upstream problem module.
+The [immutable benchmark question](https://github.com/google-deepmind/formal-conjectures/blob/bench-v1-lean4.27.0/FormalConjectures/ErdosProblems/943.lean)
+has the form `answer(sorry) ↔ P`. We give the affirmative answer.
+[check.py](check.py) extracts `P` from that tag, checks that the later
+[problem statement cited in the paper](https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean)
+has the same proposition, and compiles it before importing the local proofs.
+Lean checks `Erdos943.erdos_943 : P`, the resulting `True ↔ P`, and
+the later file's separate \(7/18+\varepsilon\) variant. The replay never
+imports either problem module or elaborates the answer placeholder.
+
+The benchmark used Lean 4.27.0. Its prime-factor simplifier uses
+`fromExpr?`, which no longer resolves there under Lean 4.34.1.
+For the imported [Nat.Powerful](https://github.com/google-deepmind/formal-conjectures/blob/v4.33.1/FormalConjecturesForMathlib/Data/Nat/Full.lean)
+and [sumRep](https://github.com/google-deepmind/formal-conjectures/blob/v4.33.1/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean)
+we use the compatible `v4.33.1` tag. The checker compares the defining
+lines of `Full`, `Powerful`, `sumConv`, `sumRep` and `indicatorOne` with
+the benchmark. It also checks that all three imported definition files
+match the later revision cited in the paper.
 
 The convolution allows zero because `Nat.Powerful 0` holds.
 For positive n, `SquareFull.sumRep_exact` proves
@@ -37,56 +47,104 @@ Only the ordered endpoints (0,n) and (n,0) can be extra. Let r(n)
 denote that convolution. For each ε > 0 the bound with exponent ε/2
 gives r(n) + 1 ≤ n^ε eventually. Thus o(n) = log(1 + r(n)) / log n
 tends to zero and r(n) ≤ n^o(n) for n > 1, including when r(n) = 0.
-The same proof gives the file's separate 7/18 + ε variant.
-
-On each replay the script compares both signatures with the pinned file
-and compiles the two upstream propositions before importing any local
-proof. A second Lean module checks the local proofs against those types.
-It carries no claim of upstream acceptance or independent review.
 
 ## Replay
 
-Use Linux or WSL with Git, Bash, GNU coreutils, Python 3 and Elan.
-From this directory (the extracted `erdos943-lean` directory in the ZIP)
-run the commands below. Allow network access for the pinned Lean compiler,
-Mathlib, its dependencies and their build caches. A first build needs
-several GB of storage. Set `LEAN_NUM_THREADS` lower if memory is limited.
+### Pinned inputs
 
-```sh
-bash replay.sh --kernel
-LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull
-```
+| Input | Tag or revision |
+|---|---|
+| Lean | `leanprover/lean4:v4.34.1` |
+| [Mathlib](https://github.com/leanprover-community/mathlib4/tree/d13f23b723b8a846827a245b89c10fc7d3f11612) | `d13f23b723b8a846827a245b89c10fc7d3f11612` |
+| [OpenAI math](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean) | `0a7d702ba75db81ba09de7600adeefcd637588c1`, subdirectory `lean` |
+| Formal Conjectures benchmark | `bench-v1-lean4.27.0` at `7a41db3d761324599812d6ca6cb6a9f311046dc7` |
+| Formal Conjectures definitions | `v4.33.1` at `fd5c0ab5d1a77c2dfc6bd1102e40a350e6a02965` |
+| Later signatures including the \(7/18\) variant | `dafc97c41c5b3807281840878d096534769e7876` |
 
-The ZIP supplies the imported OpenAI and Formal Conjectures modules as
-source under `vendor/`, each with the upstream LICENSE and Git revision.
-It also includes the Formal Conjectures problem file for signature checks.
-Running the script in the archive verifies the files against `SHA256SUMS`
-before the build. In a repository checkout the script obtains the same
-sources using Git. Success requires exit code zero. Look for
-`Checked both pinned Formal Conjectures signatures for problem 943`
-and `All selected declarations replayed` in the first command's output.
-
-The [script](replay.sh) checks the source revisions, Lean version and shared
-package revisions, runs Lake, and runs an audit that fails on any transitive
-axiom outside `propext`, `Classical.choice` and `Quot.sound`.
-The `--kernel` option also runs the standalone [replay driver](Replay.lean).
-It collects the declarations used by the selected endpoints, checks the
-axiom names, and sends their transitive closure to Lean's kernel in an
-empty environment. The driver uses Lean's import API and is separate
-from the proof modules. The second command replays the local modules in
-Lean's kernel over their imports. For a longer replay of all imports
-in an empty environment, use `bash replay.sh --fresh`. Lean's own checker is an internal
-check. Independent verification and external review are separate.
-
-Lean 4.34.1 and Mathlib revision
-`d13f23b723b8a846827a245b89c10fc7d3f11612` match the
-[OpenAI source revision](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean).
-Lake builds the imported modules from the pinned sources under
-`.lake/openai`. The two mathematical inputs are the
-[joint radical theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean)
+[Lake](lakefile.toml) requires OpenAI's `OAI` package directly.
+The two inputs are the [joint radical theorem](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean)
 with its [affine statement](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean)
 and the [divisor power bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Ostmann/Arithmetic/DivisorGrowth.lean).
-The comparator challenges are unnecessary for this build.
+OpenAI's [Lean licence](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/LICENSE)
+is Apache 2.0. Sections 1 and 2 permit this use through imported names.
+Section 4 sets the conditions for redistributing upstream code. The ZIP
+contains the local project and dependency pins only. All upstream packages
+are fetched from their repositories.
+
+### Build instructions
+
+Use Linux or WSL with Git, Bash, GNU coreutils, Python 3 and Elan.
+From this directory or the extracted `erdos943-lean` directory run
+
+~~~sh
+bash replay.sh --kernel
+LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull
+~~~
+
+Allow network access and several GB of storage on the first run. Set
+`LEAN_NUM_THREADS` lower if memory is limited. The [script](replay.sh)
+verifies `SHA256SUMS` when present. [pins.py](pins.py) stages shallow Git
+checkouts from the [Lake manifest](lake-manifest.json), checks the 61
+revisions, verifies both tags against their commits and compares the
+shared dependencies and toolchain with OpenAI's pins. The script runs
+`lake build SquareFull`, the signature and deletion tests, and the axiom
+audit. Rebuild just the proofs with `lake build SquareFull`.
+
+Use the supplied manifest. `lake update` attempts to regenerate it and
+runs an upstream OAI hook that expects the `iut` checkout under OAI's
+own package directory. The locked build uses the downstream package
+directory and needs no update. For an older checkout with local OAI
+objects, start in a fresh directory to avoid stale build products.
+
+### Axiom audit
+
+Run `lake env lean Audit.lean` after building. The following is the
+`#print axioms` output from the pinned build.
+
+~~~text
+'Erdos943.erdos_943' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos943.erdos_943.variants.upper_bound_seven_eighteenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareFull.realHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareFull.radical_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareFull.realTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareFull.rootTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.jointRadicalBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.Ostmann.Arithmetic.divisors_card_pow_le_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+~~~
+
+[Audit.lean](Audit.lean) also checks the transitive axiom lists of the
+other advertised endpoints and fails on any additional axiom, including
+`sorryAx`. The [kernel replay](Replay.lean) checks the selected proofs
+and their transitive declarations in an empty Lean environment. Look for
+`All selected declarations replayed` and exit code zero. The second
+command above checks the local modules over their imports. These are
+internal Lean checks. They do not establish independent review.
+
+### Deletion tests
+
+Run `lake env python3 -B check.py` after the build to repeat the two
+negative controls. They compile temporary source files under fresh module
+names and require the specific missing declaration in each diagnostic.
+An unrelated compilation error fails the test.
+
+| Change in a temporary module | Observed result |
+|---|---|
+| Delete the `Bounds` import from `Product.lean` and keep the rational specialization. | Lean rejects the missing `jointRadicalBound`. |
+| Delete the `erdos_943` declaration from `Erdos943.lean` and check the same target. | Lean rejects the missing `Erdos943.erdos_943`. |
+
+The original modules passed. The two failures were expected.
+
+~~~text
+Checked bench-v1-lean4.27.0 with answer True and both later Formal Conjectures signatures
+Deletion test passed. Lean rejected missing OAI.NumberTheory.Vojta.Unbounded.LinearForms.jointRadicalBound
+Deletion test passed. Lean rejected missing Erdos943.erdos_943
+~~~
+
+The clean build also excludes the upstream problem file from the
+working tree. The checker reads the specification from Git objects.
+It imports only the tagged definition modules.
 
 ## Proof
 

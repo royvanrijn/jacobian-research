@@ -92902,7 +92902,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Lean 4.34.1 built the pinned joint radical and divisor theorems from source and the local formalization. Transitive axioms are limited to propext, Classical.choice and Quot.sound. This assurance covers the formal pointwise result. The full triple asymptotics are outside that scope.
+**Verification limits:** Lean 4.34.1 built OpenAI’s pinned joint radical and divisor theorems through Lake. Checked the affirmative answer to bench-v1-lean4.27.0, both later problem signatures, deletion controls and transitive axiom lists. Only propext, Classical.choice and Quot.sound occur. The formal pointwise result does not certify the entire paper.
 
 ### Supporting statements and targets
 

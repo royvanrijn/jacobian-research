@@ -3,7 +3,7 @@
   "edition_sha256": {
     "main.tex": "3f995a6776363245bbe0ad885818969cf053f9372acad7223cab166299f69afb",
     "paper.pdf": "b9ab95b80a26e6445e8374c03cfb0599b038a1ed82f7acb1ede8b9aa2f17e874",
-    "erdos943-lean.zip": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b"
+    "erdos943-lean.zip": "0c2527c10b4345c6fc4e9e6a9de17686c5c30538bcb5b00bc5089630821a9a9e"
   },
   "proof_status": "Theorem 1.1 uses OpenAI’s joint radical theorem [11] specialized to rational tuples. Corollary 3.1 gives T(1/7,1/14). Combining this with Theorem 1.3 gives Theorem 1.2 with savings 1/14 and 1/16. Theorem 5.4 gives alternate savings 1/22 and 1/24 from four factors. Corollary 5.5 isolates a remaining family for a proof with only three factors. Reference [7] gives geometric context.",
   "internal_checks": [
@@ -59,11 +59,11 @@
     },
     {
       "reference": "[11]",
-      "scope": "OpenAI, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1. Compiled LinearForms.jointRadicalBound and Ostmann.Arithmetic.divisors_card_pow_le_rpow from source. Checked the rational specializations and downstream uses in the selected kernel replay."
+      "scope": "OpenAI, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1. Compiled LinearForms.jointRadicalBound and Ostmann.Arithmetic.divisors_card_pow_le_rpow from source. Checked the rational specializations and downstream uses in the selected kernel replay. The pinned Lake requirement uses subdirectory lean. Its LICENSE at that commit is Apache-2.0. The archive excludes third-party sources."
     },
     {
       "reference": "[12]",
-      "scope": "The Formal Conjectures Authors, Google DeepMind, dafc97c41c5b3807281840878d096534769e7876. Imported the definitions, compiled both problem signatures separately and checked the local proofs against them. The problem module itself is excluded from imports."
+      "scope": "The Formal Conjectures Authors, Google DeepMind. Checked problem 943 at bench-v1-lean4.27.0 with the explicit affirmative answer, using definitions from v4.33.1. The definition lines agree with the benchmark. The three imported definition files match the later dafc97c41c5b3807281840878d096534769e7876 revision cited in [12]. Checked both later signatures directly. The problem module was absent during the clean build."
     },
     {
       "reference": "[13]",
@@ -130,14 +130,14 @@
   },
   "lean_check": {
     "source": "../../research/arithmetic/formal/square-full/README.md",
-    "command": "From the extracted erdos943-lean directory run bash replay.sh --kernel && LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull",
-    "environment": "Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, google-deepmind/formal-conjectures dafc97c41c5b3807281840878d096534769e7876",
-    "result": "Built the packaged sources in an empty project build directory with pinned Mathlib dependencies and cache. Checked both problem 943 signatures. Lean replayed 104007 declarations from the selected transitive proof closure in an empty kernel environment. The axiom audit allows only propext, Classical.choice and Quot.sound. Local leanchecker module replay over imports also passed. All checks were internal."
+    "command": "From the Lean project directory run bash replay.sh --kernel && LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull",
+    "environment": "Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1, google-deepmind/formal-conjectures bench-v1-lean4.27.0 at 7a41db3d761324599812d6ca6cb6a9f311046dc7 for the question and v4.33.1 at fd5c0ab5d1a77c2dfc6bd1102e40a350e6a02965 for the definition modules.",
+    "result": "Checked 61 Lake revisions, the immutable benchmark with answer True and the two later signatures. Deleting the Bounds import made jointRadicalBound unavailable. Deleting the local erdos_943 declaration broke the pinned target check. The intact build passed. Only propext, Classical.choice and Quot.sound occurred. Kernel replay of 104007 declarations in the selected proof closure and local module replay over imports passed internally."
   },
   "lean_supplement": {
     "file": "erdos943-lean.zip",
-    "sha256": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b",
+    "sha256": "0c2527c10b4345c6fc4e9e6a9de17686c5c30538bcb5b00bc5089630821a9a9e",
     "command": "From research/arithmetic/formal/square-full run python3 bundle.py ../../../../unpublished/square-full-sums-and-triples/erdos943-lean.zip",
-    "result": "Two builds were byte-identical. Archive integrity and SHA256SUMS passed. Includes 648 OpenAI and three Formal Conjectures imported modules as source, the problem specification for signature comparison, licenses and dependency pins. The Lean toolchain and Mathlib are fetched separately."
+    "result": "The ZIP contains local sources, the project manifest, checksums and instructions. It reproduced its own bytes from an extracted copy. The clean build used identical sources with an empty project build directory and the Mathlib cache. First use requires network access. The supplied manifest avoids the upstream post-update hook that assumes a top-level OAI package."
   }
 }

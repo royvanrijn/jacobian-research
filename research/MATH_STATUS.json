@@ -129938,7 +129938,7 @@
           "scope": "For every real epsilon>0 a common C>0 bounds the sum of the ordered positive square-full pair counts a+b=N and a=N+b by C X^epsilon for real X>=2, 1<=N<=2X and a,b<=X. The explicit sum statement holds for all positive integers N with X=N. Erdos943.erdos_943 also gives the pinned Formal Conjectures statement with Nat.Powerful, sumRep and an exponent tending to zero. The product bound is derived for all dimensions. The fixed-m estimate retains the factor rad(N)^(2/m).",
           "canonical_source": "arithmetic/formal/square-full/README.md",
           "checker": "arithmetic/formal/square-full/replay.sh",
-          "artifact_hash": "sha256:239eb12b8dc988345a5181a1055f844ca4971abcbd3deeb005831abf3b362c23",
+          "artifact_hash": "sha256:06505e0a8fe9159fbbcb464cb2a358808da3d0a058cd026e62655a61721e7025",
           "evidence": [
             "arithmetic/formal/square-full/Audit.lean",
             "arithmetic/formal/square-full/Replay.lean",
@@ -129948,13 +129948,16 @@
             "arithmetic/formal/square-full/SquareFull/Rational.lean",
             "arithmetic/formal/square-full/SquareFull/Product.lean",
             "arithmetic/formal/square-full/lake-manifest.json",
-            "arithmetic/formal/square-full/lean-toolchain"
+            "arithmetic/formal/square-full/lean-toolchain",
+            "arithmetic/formal/square-full/check.py",
+            "arithmetic/formal/square-full/pins.py",
+            "arithmetic/formal/square-full/lakefile.toml"
           ],
           "proof_type": "formal",
           "independent_replay": false,
           "formal_verification": true,
           "external_review": false,
-          "verification_note": "Lean 4.34.1 built the pinned joint radical and divisor theorems from source and the local formalization. Transitive axioms are limited to propext, Classical.choice and Quot.sound. This assurance covers the formal pointwise result. The full triple asymptotics are outside that scope.",
+          "verification_note": "Lean 4.34.1 built OpenAI’s pinned joint radical and divisor theorems through Lake. Checked the affirmative answer to bench-v1-lean4.27.0, both later problem signatures, deletion controls and transitive axiom lists. Only propext, Classical.choice and Quot.sound occur. The formal pointwise result does not certify the entire paper.",
           "dependency_coverage": "partial",
           "graph_scope_note": "The external Lean proof and Mathlib imports are pinned at the package boundary. The formal theorem uses the joint radical bound directly."
         }
@@ -403539,17 +403542,17 @@
         "sources": [
           {
             "path": "arithmetic/formal/square-full/README.md",
-            "sha256": "c9d055fd1865bc57e07381b54531de2bdfde6dc1ce7d0add57499b80fc075cc8",
+            "sha256": "eace6aa26736f8d176f3afb6ff95862610da3b7e4f356001990eb48e55ade47e",
             "locator": "Replay, exact input declarations and links"
           },
           {
             "path": "arithmetic/formal/square-full/replay.sh",
-            "sha256": "239eb12b8dc988345a5181a1055f844ca4971abcbd3deeb005831abf3b362c23",
-            "locator": "Pinned checkout and manifest comparison"
+            "sha256": "06505e0a8fe9159fbbcb464cb2a358808da3d0a058cd026e62655a61721e7025",
+            "locator": "Locked Lake build and axiom audit"
           },
           {
             "path": "arithmetic/formal/square-full/lake-manifest.json",
-            "sha256": "d65a77997958130bc9a0745d94b3b1bd22016aec4e7a35ee680238e2dc64398c",
+            "sha256": "7b1f742373b3139442d6f05fc62d368f63b007c2511a4ac2fcab257a00b010ee",
             "locator": "Mathlib and shared dependency revisions"
           },
           {
@@ -403559,8 +403562,13 @@
           },
           {
             "path": "arithmetic/formal/square-full/lakefile.toml",
-            "sha256": "95c6da6794f4a5fcc33ea3ee6f56f1b2843d80892e09aa089b8b8206a49ef154",
-            "locator": "OAI and SquareFull build targets"
+            "sha256": "be12824e9863151284d07008232ba5824dba2d18afb86c2e459633fef96fc212",
+            "locator": "OAI Git requirement at the pinned revision in subdirectory lean"
+          },
+          {
+            "path": "arithmetic/formal/square-full/pins.py",
+            "sha256": "7fbba080549bfd9f82a3f4457fa2eb3855623a3bb2cb30b76d41d8c1bd41c099",
+            "locator": "prepare checks revisions and compares toolchains and shared manifest entries"
           }
         ],
         "independent_replay": false,
@@ -735489,7 +735497,8 @@
             "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean",
             "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean",
             "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean",
-            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Ostmann/Arithmetic/DivisorGrowth.lean"
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Ostmann/Arithmetic/DivisorGrowth.lean",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/LICENSE"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -735523,11 +735532,14 @@
           "id": "REF-ARITH-FORMAL-CONJECTURES-ERDOS943",
           "title": "Formal Conjectures, Erdős problem 943 and the definitions of powerful numbers and sum representations",
           "title_status": "descriptive",
-          "citation": "The Formal Conjectures Authors, Google DeepMind, formal-conjectures, revision dafc97c41c5b3807281840878d096534769e7876.",
+          "citation": "The Formal Conjectures Authors, Google DeepMind, formal-conjectures. Benchmark bench-v1-lean4.27.0 at 7a41db3d761324599812d6ca6cb6a9f311046dc7. Definition modules from v4.33.1 at fd5c0ab5d1a77c2dfc6bd1102e40a350e6a02965. Later statements at dafc97c41c5b3807281840878d096534769e7876.",
           "urls": [
             "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/943.lean",
             "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Data/Nat/Full.lean",
-            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean"
+            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/bench-v1-lean4.27.0/FormalConjectures/ErdosProblems/943.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/v4.33.1/FormalConjecturesForMathlib/Data/Nat/Full.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/v4.33.1/FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -735541,7 +735553,7 @@
               "nodes": [
                 "FORMAL-ARITH-SQUAREFULL-POINTWISE"
               ],
-              "application_locator": "The two propositions are specifications. Erdos943.lean imports Nat.Powerful, AdditiveCombinatorics.sumRep and sumRep_def, then proves both propositions without importing the problem module."
+              "application_locator": "Compare the benchmark proposition with explicit answer True, the definition lines at the tagged release and the later problem signatures. Neither problem module is imported."
             },
             {
               "path": "../unpublished/square-full-sums-and-triples/main.tex",
@@ -753970,7 +753982,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/README.md",
-          "sha256": "f8019642a684ba68f0510a70016bd34565c4191a4acd8457dd90c1b2cc2cc0b3",
+          "sha256": "1078d5901cfa42cceecb45f73318def920c3e5f22f9353fd863ecbfc20fbc2fc",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -754162,7 +754174,7 @@
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/verification.json",
-          "sha256": "a67117b177ae2fbed5fdac08b1f8dc31b9b91fec16f026b9523df5e9cd6eeae4",
+          "sha256": "720e7a53c3df547d73cbac8dd93b398bde059ad1815dff28eeea8f9fe363a6db",
           "claims": [],
           "dependencies": [],
           "gaps": [],
@@ -1028887,7 +1028899,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "ce82a3edc278accb765134ccaa05c733676fb1eaffd58d67e40f35f40415d816"
+          "sha256": "d5ddfc469206f3f4f1bf09404d07b67497944ca64304bbaa3ce7f4605f6d0c2e"
         },
         {
           "path": "arithmetic/formal/square-full/README.md",
@@ -1028900,7 +1028912,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "c9d055fd1865bc57e07381b54531de2bdfde6dc1ce7d0add57499b80fc075cc8"
+          "sha256": "eace6aa26736f8d176f3afb6ff95862610da3b7e4f356001990eb48e55ade47e"
         },
         {
           "path": "arithmetic/formal/square-full/SquareFull.lean",
@@ -1030415,7 +1030427,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "d65a77997958130bc9a0745d94b3b1bd22016aec4e7a35ee680238e2dc64398c"
+          "sha256": "7b1f742373b3139442d6f05fc62d368f63b007c2511a4ac2fcab257a00b010ee"
         },
         {
           "path": "arithmetic/formal/square-full/lakefile.toml",
@@ -1030429,7 +1030441,7 @@
           "statements": [],
           "role": "formal-support",
           "explanation": "Lean source, build pin or scope record for the square-full formalization. Conditional transfer statements retain their hypotheses.",
-          "sha256": "95c6da6794f4a5fcc33ea3ee6f56f1b2843d80892e09aa089b8b8206a49ef154"
+          "sha256": "be12824e9863151284d07008232ba5824dba2d18afb86c2e459633fef96fc212"
         },
         {
           "path": "arithmetic/formal/square-full/lean-toolchain",
@@ -1030939,8 +1030951,8 @@
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Reproducible source archive builder. Checks the revisions of all packaged dependency sources.",
-          "sha256": "d6b0487671a5aa94a9100330274f5823661ef0ecbb325129dd9aed96206087a0"
+          "explanation": "Reproducible ZIP of the local sources, manifest, pins and replay scripts. No upstream dependency tree is bundled.",
+          "sha256": "0bd1c55c1e6774cbd5644abe68753c0d1340bd3f76475b3322c3a0751fda510b"
         },
         {
           "path": "../unpublished/square-full-sums-and-triples/erdos943-lean.zip",
@@ -1030954,8 +1030966,8 @@
           ],
           "gaps": [],
           "statements": [],
-          "explanation": "Source supplement with locally proved statements, imported Lean sources, licenses, checksums and replay scripts. Toolchain and Mathlib are fetched separately.",
-          "sha256": "eae0df9e85a4428c60a0a56a7a6dc1216920111bde6b5f9f6182958c4b03ef3b"
+          "explanation": "Local Lean source supplement with SHA256SUMS, build instructions, axiom output, deletion controls and pinned Git requirements.",
+          "sha256": "0c2527c10b4345c6fc4e9e6a9de17686c5c30538bcb5b00bc5089630821a9a9e"
         },
         {
           "path": "plurality-stability/THREE_CELL_RATIO_REGRET.md",
@@ -1031200,6 +1031212,35 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed constants for NI1–NI3 including all fifteen depth tests."
+        },
+        {
+          "path": "arithmetic/formal/square-full/pins.py",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE",
+            "FORMAL-ARITH-SQUAREFULL-TRIPLE-REDUCTIONS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "sha256": "7fbba080549bfd9f82a3f4457fa2eb3855623a3bb2cb30b76d41d8c1bd41c099",
+          "explanation": "Shallow checkout of the locked Lake dependency graph. Checks both Formal Conjectures tags, the toolchain and the shared OpenAI revisions."
+        },
+        {
+          "path": "arithmetic/formal/square-full/check.py",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "sha256": "04366a2aad14bfbda4d0e1ffed48d4aedf4cf63575a3fdfe57e0b9bac07b206a",
+          "explanation": "Checks the pinned affirmative benchmark answer and both later signatures, source definitions and the missing-declaration controls."
         }
       ]
     },

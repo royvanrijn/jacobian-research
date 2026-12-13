@@ -71,10 +71,13 @@ bash replay.sh --kernel
 LEAN_NUM_THREADS=3 lake env leanchecker -v SquareFull
 ~~~
 
-The ZIP includes the imported OpenAI and Formal Conjectures sources
-and licenses. Lean and Mathlib require network access on first use.
-The proof checks both signatures in Google DeepMind's problem 943
-and accounts for the two possible extra representations involving zero.
+The ZIP contains local sources, checksums and a locked Lake manifest.
+The first run downloads the compiler and dependencies, including OpenAI's
+Lean package at the commit in [11]. The [benchmark check](../../research/arithmetic/formal/square-full/README.md#formal-conjectures)
+uses the immutable Formal Conjectures tag `bench-v1-lean4.27.0` and
+the definition modules from tag `v4.33.1`. These modules match the
+revision in [12], which also supplies the later 7/18 statement.
+The proof accounts for the two possible extra representations involving zero.
 The pointwise theorem and the real-height tail are fully proved in Lean.
 The finite conic decompositions, common-square sum and gcd inequalities
 are also checked. The formal transfer theorems take estimates for the

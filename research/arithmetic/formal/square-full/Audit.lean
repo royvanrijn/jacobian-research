@@ -27,6 +27,13 @@ run_cmd do
     logInfo m!"{decl} uses {axs}"
 
 #print axioms Erdos943.erdos_943
+#print axioms Erdos943.erdos_943.variants.upper_bound_seven_eighteenths
+#print axioms SquareFull.realHeight
+#print axioms SquareFull.radical_uniform
+#print axioms SquareFull.realTail
+#print axioms SquareFull.rootTail
+#print axioms OAI.NumberTheory.Vojta.Unbounded.LinearForms.jointRadicalBound
+#print axioms OAI.Ostmann.Arithmetic.divisors_card_pow_le_rpow
 #check Erdos943.erdos_943
 #check SquareFull.sumRep_exact
 #check SquareFull.erdos943_explicit
