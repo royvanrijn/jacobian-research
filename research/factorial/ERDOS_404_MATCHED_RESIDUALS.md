@@ -3820,3 +3820,362 @@ It says nothing adverse about the true digit law.
 A contradiction from the simultaneous exclusions is still
 open. Counting signed relations as independent switches
 would reuse sites across different alternatives.
+
+## Disjoint copies from one pooled correction error
+
+There is a way to add changes across different witnesses while
+using each factorial site at most once. Build a positive mask and
+a second, disjoint binary mask paying its negative on ordinary
+digits. Record only the **total unpaid error** of all the pairs.
+Two tuples with the same total give opposite copies of the
+difference of their positive sums. The individual errors can
+differ. The word “negative” below describes a requested residue.
+Every physical mask is binary.
+
+**Theorem (Eight disjoint pairs with one common error at a prescribed boundary).**
+Use the all-divisible covers through [sixteen](ERDOS_404_DEPTH16_UNIFORM.md).
+For this construction use separate width caps in sites given by
+\[
+ U_j=pj\ (1\le j\le15),\quad U_{16}=8p,\quad
+ U_r=p^2\,192^{r-17}\quad(r\ge17),\qquad p=257.
+\]
+At a fixed \(r\ge17\) assume the all-divisible local covers
+at earlier depths within these caps at aligned starts. No
+inherited deletions are needed on this separate schedule. Fix any
+\(N>0\) divisible by \(p^r\) and any coarse target \(b\).
+Choose the aligned width \(W\le U_r\) below and write
+\[
+ A=N-W,\quad D=J(W-1),\quad F=D+r,\quad
+ q=p^{F-1},\quad G=\mathbb Z/p^F\mathbb Z.
+\]
+Use \(A!\) units throughout. There are eight disjoint pairs
+of binary mask maps \(P_i(x_i),Q_i(x_i)\), with **all sixteen**
+site pools disjoint, and a separate reserve covering modulo \(q\).
+We use the same letters for mask values in \(G\). Put
+\[
+ P(x)=\sum_iP_i(x_i),\quad Q(x)=\sum_i Q_i(x_i),\quad
+ T(x)=P(x)+Q(x).
+\]
+Each input alphabet has \(p^m\) words, with \(P_i\) injective
+even modulo \(q\). If the range of \(T\) has size \(R\), then
+
+* at depth seventeen, \(m=232,\ R\le p^{24}\), so some
+  **single** error class contains at least \(p^{1832}\) tuples,
+* at every \(r\ge18\), \(m>0.964D\) and \(R<p^{0.025D}\).
+
+The counts are for input tuples. They do not measure the number
+of distinct sums in a fibre.
+
+For every occurring error \(\tau\), use one reserve mask of
+value \(H_\tau\) paying \(b-\tau\bmod q\), and define \(z_\tau\)
+by \(H_\tau+\tau=b+qz_\tau\). Then for **every** \(x,y\)
+with \(T(y)=\tau\) there is the physical identity
+\[
+ H_\tau+P(x)+Q(y)=b+qz_\tau+P(x)-P(y).                    \tag{6}
+\]
+It does not require \(T(x)=\tau\). If also \(T(x)=\tau\),
+both signs of the difference work with the same reserve.
+In particular, writing \(B=\{P(x)\}\), \(B_\tau=\{P(y):T(y)=\tau\}\),
+a missing \(z_*\) forces, simultaneously for every such \(\tau\),
+\[
+ q(z_*-z_\tau)\notin B-B_\tau,\qquad
+ \pm q(z_*-z_\tau)\notin B_\tau-B_\tau.                  \tag{7}
+\]
+For \(x,y\) in the same class these last two values are also
+forbidden for **every signed restriction** of the difference
+of their two diagonal masks. Indeed both diagonal masks give
+\(b+qz_\tau\), so exchange the bits on the chosen sites.
+In particular one can switch the positive components of any
+subset of the eight pairs independently. This is a joint
+restriction on actual witnesses. No product of eight
+independent error-class losses is needed.
+
+### Placement and digit counts
+
+Initially use the entire cap \(U_r\), with temporary start
+\(A_0=N-U_r\). Number layers of \(p\) sites from the left.
+Set aside the last \(U_{r-1}\) sites and mark all layers
+in any interior interval \([Y-U_j,Y)\) with
+\(A_0<Y<N\) and \(j=v_p(Y)\ge2\). Use only unmarked layers
+outside the set-aside tail. Since \(U_r<p^r\), every interior
+\(Y=N-d\) has \(j=v_p(d)<r\) including when \(v_p(N)>r\).
+Let \(u=U_r/p\). Counting possible reverse distances divisible
+by \(p^j\), the marked fraction is at most
+\[
+ \sum_{j\ge2} U_j/p^j
+ \le (2p-1)/(p-1)^2+8/p^{15}+p^{-15}/(1-192/p)<0.008 .
+\]
+Start at the first unmarked layer outside the tail. No marked
+interval ending strictly inside the resulting window crosses
+this start. In each usable layer keep the nine ordinary anchors
+for the reserve. Leave all other layers to the reserve, including
+the full tail. The reserve covers modulo \(q\) by induction along
+the \(p\)-grid. At an ordinary step pay one digit with the nine
+anchors or an intact layer. At a deeper interior step use the
+earlier aligned window ending there, recomputing the prefix
+only up to its start. At \(N\) use the preceding all-divisible
+depth \(r-1\) in the tail. These are disjoint concatenations
+in a given representation. No second terminal cover or erasure
+hypothesis occurs.
+
+Let \(I\) be the starting valuations \(J(n)-J(A)\) of the
+usable layers \([n,n+p)\). Each advances one digit. Put
+\(L=|I|,\ E=F-L,\ I_*=\{e\in I:e+r\in I\},\ m=|I_*|\).
+All positions \(0,\ldots,F-1\) outside \(I\) are called skipped.
+Since \(I\subseteq[0,D-1]\) and translation by \(r\) is
+injective, \(m\ge L-E\). At depth seventeen no interior
+endpoint has depth two or more, and
+\[
+ W=p^2,\quad D=256,\quad F=273,\quad I=[0,248],\quad
+ E=24,\quad I_*=[0,231].
+\]
+At larger depths \(u\ge192p\) and
+\(D\ge L>(1-0.008-1/192)u,\ D\le257u/256\).
+Here \(D\ge L\) follows by counting the increments from
+\(J(A)\) to \(J(N-1)\). Hence
+\[
+ E/D \le \frac{1/256+0.008+1/192+18/(192p)}
+                    {1-0.008-1/192}<0.018,\qquad
+ m\ge D-2E>0.964D .
+\]
+The term \(r/u\) decreases after eighteen.
+
+### Paying an integer recurrence with binary masks
+
+In a usable layer use the 24 disjoint ten-site lists of the
+[checker](verify_erdos404_recurrence_copies.py), grouped in
+eight triples. They avoid the nine reserve sites. In each
+triple the first list consists of offsets \(j\ge1\) whose
+**predecessor** residues \((j-1)!\) have all subset sums
+modulo \(p\). For the two other lists the same holds for
+\(j!\). Indeed the layer starts at a multiple of \(p\).
+The predecessor indices are inputs to arithmetic only.
+They need not be free physical sites.
+
+In either ordinary correction list any request \(v\in G\)
+can be paid with error \(\epsilon(v)\) having digits only at
+skipped positions. Process the \(F\) digits upwards. At an
+active position use one mask to match the current digit of
+the residual in the layer's units. At a skipped position record
+that digit in the error. In both cases subtract the chosen
+contribution before continuing. This gives
+\(C(v)=v-\epsilon(v)\) in \(G\). The error is a bookkeeping
+integer and is never spent as a mask.
+
+For one triple choose a raw letter at each \(e\in I_*\),
+one of the \(p\) predecessor residues with a fixed realizing
+subset in the first list. Write \(X\) for the corresponding
+sum of predecessor weights and \(V\) for the **physical** sum
+one site later. For a selected physical index \(n\), put
+\(d=N-n,\ w_d=(n-1)!/A!\), so
+\[
+ n!/A!+d w_d=Nw_d.
+\]
+Take \(c=0\) at exact depth and \(c=1\) at higher valuations,
+so \(a=N+c p^r\) always has valuation \(r\). The first
+correction request is the integer
+\[
+ \sum_{\text{selected }n}(d+c p^r) w_d=aX-V.
+\]
+Using the two correction lists in order gives
+\[
+ P_i=V+C_1(aX-V)=aX-\epsilon_1,\qquad
+ Q_i=C_2(-P_i)=-P_i-\epsilon_2,\qquad T_i=-\epsilon_2 .
+                                                               \tag{8}
+\]
+Thus the only cost in the **total** is the second error.
+The large coefficients have not been treated as physical
+multiplicities. At overdivisible boundaries dropping the
+\(c p^r\) term would lose the asserted valuation.
+
+The first differing raw letter at \(e\) makes the difference
+of the two \(X\)'s have valuation exactly \(e\). Hence the
+difference of the two \(aX\)'s has valuation \(e+r\in I\).
+Two first errors either coincide or first differ at a skipped
+digit. They cannot cancel this leading difference. This
+proves injectivity of \(P_i\) even modulo \(q\). In particular
+one can vary the raw words after fixing the boundary without
+assuming any equidistribution of their higher digits.
+
+Each total \(T=-\sum_i\epsilon_{2,i}\) has at most
+\((8(p-1)+1)^E\) possibilities, by counting uncarried digit
+sums. Since \(8<p^{3/8}\), this is below \(p^{0.025D}\)
+for \(r\ge18\). At seventeen all skipped digits form the
+terminal interval, so \(T\in p^{249}G\), giving the better
+\(R\le p^{24}\). There are \(p^{8\cdot232}\) tuples.
+Pigeonholing, then substituting \(Q(y)=T(y)-P(y)\), proves
+the theorem.
+
+If the actual recurrence multiple itself is needed, also
+group the inputs by the sum of their first errors. At depth
+seventeen some joint class has at least \(p^{1808}\)
+tuples. On it the disjoint signed changes are exactly
+\[
+ P(x)-P(y)=a\sum_i(X_i(x_i)-X_i(y_i))=Q(y)-Q(x).
+\]
+Without fixing the first error sum, the first equality need
+not hold. The smaller conditioning in (6) retains the second
+equality on each total-error class.
+
+
+## The spectrum of the matched pairs
+
+**Proposition (A missing digit forces simultaneous ordinary and error-dependent frequencies).**
+Use the preceding theorem with independent uniform raw words.
+Take \(\mathcal K\le G\) containing all \(T_i\), of order \(K\).
+Use \(p^{249}G\) at seventeen and allow \(G\) itself in general.
+Write \(\chi_h(v)=\exp(2\pi i h v/p^F)\). For
+\(\psi\in\widehat{\mathcal K}\) set
+\[
+ f_i(h,\psi)=\mathbb E[\chi_h(P_i)\psi(T_i)],\qquad
+ f(h,\psi)=\prod_i f_i(h,\psi),\qquad f_0(h)=f(h,1).
+\]
+Here \(1\) denotes the trivial character. Define
+\[
+ L_0=\sum_{p\mid h}|f_0(h)|^2,\quad
+ A_1=\sum_{p\nmid h}|f_0(h)|^2,\quad
+ A_2=\frac RK\sum_{p\nmid h,\psi}|f(h,\psi)|^2 .
+\]
+At a missing digit it is necessary that
+\[
+                         L_0^2\le A_1 A_2 .                \tag{9}
+\]
+In particular at depth seventeen put
+\[
+ M_1=\max_{p\nmid h}\prod_{i=1}^{7}|f_i(h,1)|,\qquad
+ M_2=\max_{p\nmid h,\psi}\prod_{i=1}^{7}|f_i(h,\psi)|.
+\]
+Failure requires \(M_1M_2\ge p^{-36}\). Any seven of the
+eight triples may be used. The frequencies maximizing the two
+products can differ. Inside either product the frequency
+must be common to all seven factors.
+
+**Proof.**
+Choose independent tuples \(x,y\) conditioned on
+\(P(x)\equiv P(y)\bmod q\), an event of probability \(L_0/q\).
+Use (6) at the given \(b\). The actual digit is
+\[
+              Z=z_{T(y)}+(P(x)-P(y))/q\bmod p .
+\]
+This choice uses every input tuple before matching. In
+particular \(T(x)\) is free. For \(0<t<p\) expand the
+function \(\exp(2\pi i t z_\tau/p)\) on \(\mathcal K\),
+extended by zero off the occurring totals, in the basis
+\(\overline{\psi(\tau)}\) with coefficients \(c_t(\psi)\).
+Parseval gives \(\sum_\psi|c_t(\psi)|^2=R/K\).
+Inserting the coarse equality indicator gives the **exact**
+conditional coefficient
+\[
+ L_0\,\mathbb E e^{2\pi i t Z/p}=
+ \sum_\psi c_t(\psi)
+       \sum_{h\equiv t\bmod p} f_0(h)\overline{f(h,\psi)} . \tag{10}
+\]
+Indeed the \(x\)-expectation uses the trivial error character,
+and the \(y\)-expectation uses the conjugate of the same full
+frequency together with the error character. Thus one may
+retain the cancellation inside each inner sum. In particular
+the following is sufficient for collision strictly below \(1/256\):
+\[
+ \frac R K \sum_{t=1}^{p-1}\sum_\psi
+    \left|\sum_{h\equiv t\bmod p} f_0(h)\overline{f(h,\psi)}\right|^2
+               < L_0^2/256 .                              \tag{11}
+\]
+This follows from Cauchy–Schwarz in (10) and digit Parseval.
+If even one digit is missing, inversion at that digit forces
+the sum of the absolute nonprincipal digit amplitudes to be
+at least one. Apply Cauchy–Schwarz first in \(\psi\) for
+each \(h\) and then across all \(p\nmid h\). This proves
+(9), which tests support directly.
+
+At depth seventeen each \(P_i\) is a multiple of \(p^{17}\)
+by (8). Divide the \(P_i\)'s by \(p^{17}\) and use only
+frequencies modulo \(p^{256}\). This removes a common
+factor \(p^{17}\) from \(L_0,A_1,A_2\) and from both sides
+of (10). For every \(\psi\), injectivity gives
+\[
+             \sum_{h\bmod p^{256}} |f_i(h,\psi)|^2
+                           =p^{256-232}=p^{24}.
+\]
+In the reduced sums \(L_0\ge1,\ A_1\le p^{24}M_1^2\)
+and \(A_2\le R p^{24}M_2^2\), giving the stated bound.
+Without reduction the same proof at larger depths requires
+\(M_1M_2\ge p^{m-F}/\sqrt R\) at failure. The proof uses
+no estimates on nearby boundary parameters.
+
+**Limit of counting the words.**
+Even the exact number of input tuples and the separate
+projections of the two arms do not prove the missing
+spectral bound. For instance in the reduced group of order
+\(p^{256}\), replace each \(P_i/p^{17}\) by
+\(0,\ldots,p^{232}-1\), and use its negative in the other
+arm. These sections cover all low \(232\) digits, as the
+actual arms do by (8), and now the total error is zero.
+But \(8(p^{232}-1)<p^{255}\), so coarse matching produces
+only the zero difference. This model does not assert the
+factorial recurrence. The estimate still needed concerns
+the actual high digits of the two ordered corrections in
+(8), or their conditional supports in (7).
+
+
+## A fixed-error replay with physical factorials
+
+**Proposition (Multiplicity and support give different matched collision tests in five disjoint pairs).**
+Take \(r=2,\ W=4p,\ p=257\) and separately \(N=p^2,p^3,p^5\).
+For each of these boundaries, five of the pairs above and a
+single reserve give a matched law of collision below \(1/256\)
+for **any** \(b\). In the same finite test uniform matching
+words fail this strict inequality despite full support.
+
+Here \(F=5,\ q=p^4\). Use the first three layers for the
+pairs and set aside the last layer. The nine ordinary anchors
+in each layer cover modulo \(q\). Thus \(I=[0,2]\),
+\(I_*=\{0\}\). Use the first five triples. Each has 257
+choices and satisfies \(P_i\in p^2G,\ T_i\in p^3G\).
+Retain exactly those tuples with
+\[
+           \sum_i P_i/p^2\equiv\sum_i T_i/p^3\equiv0
+                                    \pmod{p^2}.
+\]
+The two sums here are in their own units. To enumerate,
+index the first two inputs by this pair of residues, keeping
+all their full positive sums. For each of the \(257^3\)
+remaining triples look up the opposite pair. This counts
+every matching five-tuple once.
+
+For the resulting counts \(n_j\) of \(P(x)/q=j\bmod p\)
+use either \(w_j=n_j\) or \(w_j=1_{n_j>0}\). In the latter
+case choose a single actual tuple at each distinct value.
+Draw two tuples independently with these weights. The
+positive arms of one and negative arms of the other give
+the signed difference in (6) since \(T=0\). The reserve
+adds the same translation at any chosen \(b\). With
+\(C_h=\sum_j w_jw_{j+h}\), collision is
+\(\sum_h C_h^2/(\sum_j w_j)^4\).
+
+| \(N\) | Tuples | Distinct \(j\) | Uniform tuples | Uniform distinct \(j\) |
+|---|---:|---:|---:|---:|
+| \(p^2\) | 241 | 155 | \(13269759/3373402561\) | \(2253999/577200625\) |
+| \(p^3\) | 260 | 161 | \(17907840/4569760000\) | \(2620401/671898241\) |
+| \(p^5\) | 280 | 172 | \(24059954/6146560000\) | \(3412564/875213056\) |
+
+All three supports exceed \(257/2\), so subtracting each
+from itself already gives every digit by intersection.
+The last column passes by cross-multiplication. The first
+collision column fails in all three cases. This is a test
+of the witness weighting at fixed inputs.
+
+Run with CPython 3.12 from the repository root.
+
+~~~sh
+python3 research/factorial/verify_erdos404_recurrence_copies.py
+~~~
+
+The checker also tests both orders of the physical exchange
+at depth seventeen on deterministic words at \(N=p^{17}u\)
+for \(u=1,2,p,p^{256}\). It retains the full errors and checks
+that ignoring a changed first error would give the wrong
+recurrence value. This part checks individual identities and
+the placement, without enumerating a depth-seventeen fibre.
+The all-divisible claim at seventeen is the construction and
+its necessary restrictions. The support conclusion at growing
+depths, starting at seventeen, remains open.
