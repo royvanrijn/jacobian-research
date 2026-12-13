@@ -17,10 +17,9 @@
   "verification_record": "verification.json",
   "verification": {
     "scope": "Theorem 1.3, the conic calculation, Lemmas 5.1 and 5.2 and identities (8) and (11) are unconditional. Theorem 1.2 requires the stated tail estimate. Theorem 5.4 deduces T(1/7,1/30) under V_4. Theorem 1.1 uses product Vojta and Corollary C.1 uses V_7. The conic argument uses Browning and Van Valckenborgh, Cassels and the method of Sofos.",
-    "limits": "The product inequality and tail are hypotheses. Reference [7] records a claimed proof only. Section 5.1 compares two preprints of [3]. The journal text remains unchecked. The numerical comparisons use finite counts and partial sums. There is no certified numerical evaluation of the full constants, independent specialist review, formal verification or nonvanishing assertion for D."
+    "limits": "The product inequality and tail are hypotheses. Reference [7] records a claimed proof only. Section 5.1 compares the published inversion on p. 209 of [3] and gives a separate proof of its Theorem 1.2. The numerical comparisons use finite counts and partial sums. There is no certified numerical evaluation of the full constants, independent specialist review, formal verification or nonvanishing assertion for D."
   },
   "next_steps": [
-    "Check the corresponding display in the published 2012 version of [3].",
     "Obtain independent specialist review, particularly of Section 4.2, equation (8), the four-dimensional tail, the joint law and Appendices A and B.",
     "Arrange a fully isolated PDF-only reading and author approval of the exact edition before submission."
   ]

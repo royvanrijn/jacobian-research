@@ -124,7 +124,7 @@ For every \(\eps>0\), as \(X\to\infty\),
 \]
 The positive constants \(\cB\) and \(C\) are the convergent series
 in~\eqref{eq:series}. The first is the conic series of Browning and
-Van Valckenborgh \cite[(3)]{BVV}. The real constant \(D\) is
+Van Valckenborgh \cite[(2--2)]{BVV}. The real constant \(D\) is
 given by~\eqref{eq:second}.
 For a uniformly chosen triple in \(A(X)\), uniformly in \(0\le t\le1\)
 and in all sets \(S\) of cube-factor vectors,
@@ -143,7 +143,7 @@ In dimension four the product hypothesis already gives
 \(\theta<1/12\) gives a power saving, and the subpower bound gives
 \(\mathrm T(1/7,1/14)\) (Corollary~\ref{cor:tail}).
 The formula for \(P\) gives
-\cite[Conjecture~1]{BVV} with the constant defined by the series.
+\cite[Conjecture~1.1]{BVV} with the constant defined by the series.
 
 The contribution below the cutoff can be evaluated without
 either hypothesis. In particular, the same \(C\) gives a lower
@@ -166,8 +166,8 @@ Thus \(\beta=1/132\) for \(1/66\le v\le65/396\). As \(X\to\infty\),
 \end{theorem}
 
 For \(P\), Browning and Van Valckenborgh
-\cite[Theorems~1 and~2]{BVV} stated the lower bound with constant
-\(\cB\) and an upper bound \(O(X^{3/5}\log^{12}X)\). Heath-Brown
+\cite[Theorems~1.2 and~1.3]{BVV} stated the lower bound with constant
+\(\cB\) and an upper bound \(O_\eps(X^{3/5+\eps})\). Heath-Brown
 \cite[Theorem~1.1]{HB} obtained
 \(A(X)\ll_\eps X^{3/5-3/1555+\eps}\), allowing arbitrary common
 divisor. The distinction between the conic series and another
@@ -180,8 +180,8 @@ ordered convention of \cite{BVV}. We do not determine whether
 Section~\ref{sec:conics}, Lemmas~\ref{lem:uniform} and~\ref{lem:least}
 and identities \eqref{eq:inversion} and \eqref{eq:common} are
 unconditional. Section~5.1 explains how the lower bound in
-\cite[Theorem~1]{BVV} follows despite a problem with the displayed
-inversion in the preprint. Section~\ref{sec:remove} uses the tail hypothesis
+\cite[Theorem~1.2]{BVV} follows independently of the inversion
+on p.~209 of that article. Section~\ref{sec:remove} uses the tail hypothesis
 to prove~\eqref{eq:absolute}, which supplies the conditional input
 for Section~\ref{sec:gcd}. The following product hypotheses suffice.
 
@@ -565,7 +565,7 @@ give \(\gg\sqrt X\) distinct primitive Pythagorean triples by the
 usual parametrization and lattice count.
 
 We check the normalization of \(p_{\by}\) directly against
-\cite[(2)--(8)]{BVV}. Suppose \(y_1y_2y_3\) is squarefree and
+\cite[(2--1) to (2--8)]{BVV}. Suppose \(y_1y_2y_3\) is squarefree and
 \(\mathcal C_{\by}\) has a rational point.
 In the parameter \(u=r/s\), put \(f_\infty=1\) and interpret
 \(f_p(u,1)\) by scaling to \(U_p\). The test is invariant under
@@ -586,12 +586,12 @@ has norm \(1/M_v(u,1)\) for the height defined above.
 Identifying this frame with \(\partial/\partial u\) gives the
 local measure \(du/M_v(u,1)\), up to a common rational scalar
 whose absolute values cancel by the product formula. For \(p\nmid 2y_1y_2y_3\)
-the inverse convergence factor of \cite[(6)--(7)]{BVV} is
+the inverse convergence factor of \cite[(2--5), (2--6)]{BVV} is
 \(1-p^{-1}\). At the excluded primes it is one, but the residue
-in \cite[(8)]{BVV} is precisely \(\prod_{p\mid 2y_1y_2y_3}(1-p^{-1})\).
+in \cite[(2--7)]{BVV} is precisely \(\prod_{p\mid 2y_1y_2y_3}(1-p^{-1})\).
 Thus every finite prime supplies the factor in \(I_p\) exactly once.
 The volume factor of
-\cite[(5)]{BVV} is \(1/2\), the same factor as for opposite
+\cite[(2--4)]{BVV} is \(1/2\), the same factor as for opposite
 parameter pairs. Consequently
 \[
  p_{\by}=\tfrac14 c_{H_{\by}}
@@ -599,12 +599,12 @@ parameter pairs. Consequently
 \]
 where the superscript \(+\) imposes~\eqref{eq:local} on locally
 primitive coordinates. This proves the identification with
-\cite[(3)]{BVV} term by term.
+\cite[(2--2)]{BVV} term by term.
 
 \subsection{A uniform bound when primes are shared}
 The box estimate of Browning and Van Valckenborgh
-\cite[Lemma~3, \(d=2\)]{BVV} requires pairwise coprime
-coefficients. The count \(Q_{\by}\) allows every pattern of
+\cite[arXiv version, Lemma~3, \(d=2\)]{BVV} requires pairwise
+coprime coefficients. The count \(Q_{\by}\) allows every pattern of
 overlap among the \(y_i\). We remove the shared primes before
 applying that estimate.
 
@@ -636,6 +636,13 @@ with \(D_0=D_1D_2D_3\) gives
  w(\by)=\frac{2^{\omega(D_0)}}{h^{3/2}\sqrt{D_0}}.
  \end{aligned}
 \end{equation}
+The journal version \cite[Lemma~4.1]{BVV} gives \(D_0^\rho\)
+in place of \(2^{\omega(D_0)}\) for any \(\rho>0\). This also
+suffices for our asymptotics. Since \(D_0\le\ell^3\) for
+\(\ell=\operatorname{lcm}(y_1,y_2,y_3)\), we may take
+\(3\rho<1/2-\alpha\) for the moment of order \(\alpha\)
+in Section~5.2 and \(9\rho<\eps\) for the additive errors.
+
 The weight \(w\) is summable. Its denominator is
 \(h_0^{3/2}(h_1h_2h_3)^2(b_1b_2b_3)^{3/2}\), and bounding
 \(2^{\omega(D_0)}\ll_\eps D_0^\eps\) with \(0<\eps<1/6\) leaves
@@ -702,17 +709,22 @@ identity, valid for every \(X\ge1\),
 \end{equation}
 where \(l\mid W^\infty\) means that every prime of \(l\)
 divides \(W\), and includes \(l=1\).
-The inversion for \(N^+_{\mathcal C_{\by},H_{\by}}\) on
-page~7 of \cite[\S3]{BVV}, immediately before the application
-of their (15), counts primitive projective points on the
-transformed conics. In our notation, restricting to nonzero
-coordinates and dividing by four for signs gives the proposed sum
-\(\sum_{k_i\mid y_i}\mu(k)F_{(y_i^3/k_i^2)}(X/k^2)\).
-Denote this expression by \(J_{\by}(X)\). It retains only
-the \(l=1\) terms of~\eqref{eq:inversion}. We find the same display in the July 2011
-manuscript \cite[p.~7]{BVV}. Our comparison is limited to these
-two preprints.
+
+The M\"obius inversion for \(N^+_{\mathcal C_{\by},H_{\by}}\)
+in \cite[\S3, p.~209, right column]{BVV}, just before the
+application of (3--1), uses projective counts on the transformed
+conics. Their height is evaluated on primitive coordinates
+\cite[p.~206]{BVV}. Restricting to nonzero coordinates and
+dividing by four for signs therefore gives
+\[
+ J_{\by}(X)=\sum_{k_i\mid y_i}\mu(k)F_{(y_i^3/k_i^2)}(X/k^2).
+\]
+This retains only \(l=1\) in~\eqref{eq:inversion}. Each primitive
+projective representative must instead be counted once for every
+allowed multiple \(l\) within the height bound.
 For example, take \(\by=(1,1,5)\) and \(X=3125\).
+Neither conic has a rational point on an axis, since
+\(125\) and \(5\) are nonsquares.
 The \(l=5\) terms contribute
 \[
            F_{(1,1,125)}(125)-F_{(1,1,5)}(5)=4-2=2 .
@@ -720,7 +732,11 @@ The \(l=5\) terms contribute
 Indeed the third root is one in both counts. The first two roots
 are \((2,11),(5,10)\) and their reversals in the first count,
 and \((1,2),(2,1)\) in the second. Higher powers of \(5\)
-contribute nothing, so the \(l=1\) truncation undercounts by two.
+contribute nothing. Hence \(P_{\by}(3125)-J_{\by}(3125)=2\).
+For instance, the negative term with \(k=5\) counts \((2,11,5)\)
+on \(v_1^2+v_2^2=5v_3^2\), yet its inverse image
+\((10,55,5)\) has common divisor five. The positive term with
+\(l=5\) restores the cancellation.
 
 The discrepancy affects the leading term on a fixed conic.
 Indeed~\eqref{eq:inversion} gives
@@ -732,8 +748,8 @@ Inverting on these primes and taking the fixed-conic limit yields
        =p_{\by}\prod_{p\mid W}(1-p^{-1}).
 \]
 Thus the displayed per-conic step fails when \(W>1\) and
-\(p_{\by}>0\). The lower bound of \cite[Theorem~1]{BVV}
-nevertheless holds with the series \cite[(3)]{BVV}. For every
+\(p_{\by}>0\). The lower bound of \cite[Theorem~1.2]{BVV}
+nevertheless holds with the series \cite[(2--2)]{BVV}. For every
 fixed \(T\), positivity and Section~4.2 give
 \(\liminf_{X\to\infty}P(X)/\sqrt X\ge\sum_{R\le T}p_{\by}\).
 Let \(T\to\infty\). This argument needs neither the disputed
@@ -1460,7 +1476,7 @@ For \(n\ge3\), changing the first odd coordinate with odd coefficient
 by \(2^{n-1}\) pairs solutions modulo \(2^n\) with opposite next bit
 of the form. Exactly half lift, each in eight ways, so the normalized
 density is stable. For \(d=1\) this calculation recovers
-\cite[(13)]{BVV}, using \(\prod_{p>2}(1-p^{-2})=8/\pi^2\).
+\cite[(2--12)]{BVV}, using \(\prod_{p>2}(1-p^{-2})=8/\pi^2\).
 
 For each \(W\le T\) assign every prime to one of the three positions.
 Sum \(b_{\by,1}\) for \(c_{\mathrm{BVV},T}\), and sum all
@@ -1560,9 +1576,9 @@ V.~Blomer and A.~Sch\"obel, \emph{Twins of powerful numbers},
 \bibitem{BVV}
 T.~D.~Browning and K.~Van Valckenborgh, \emph{Sums of three squareful
 numbers}, \href{https://doi.org/10.1080/10586458.2011.605733}{Exp. Math.
-\textbf{21} (2012), 204--211}. Numbering follows
-\href{https://arxiv.org/abs/1106.4472v1}{arXiv:1106.4472v1}.
-See also the \href{https://lirias.kuleuven.be/retrieve/935875c2-6a09-467c-9870-7ea388fc264d}{July 2011 author manuscript}.
+\textbf{21} (2012), 204--211}.
+For the sharper box estimate see
+\href{https://arxiv.org/abs/1106.4472v1}{arXiv:1106.4472v1}, Lemma~3.
 
 \bibitem{Chan}
 T.~H.~Chan, \emph{Twin squareful numbers},

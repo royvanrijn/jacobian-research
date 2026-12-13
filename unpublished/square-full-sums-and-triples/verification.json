@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "edition_sha256": {
-    "main.tex": "30f75cae5ccf97ec89a55882c44ece25f2f82d65abcb52cec85a2747d28b69ed",
-    "paper.pdf": "529d93e2a9fd84691e9531eb840de977a5b1c447afc3acf1fad45eaca9df6d09"
+    "main.tex": "490fb9e8043cd707175954ddf57d1264b84e5184bfd897872ba0964759f190fe",
+    "paper.pdf": "4d1148902bf130fe26d7bf6b440c2414554605e709c162932ad164cd3fd53411"
   },
   "proof_status": "Theorem 1.3 and Lemmas 5.1 and 5.2 are unconditional. Theorem 1.1 and Corollary C.1 assume the stated product inequalities. Theorem 1.2 assumes a saving in the large-cube tail for primitive roots. Theorem 5.4 gives that saving and both numerical rates under V_4. Reference [7] is context only.",
   "internal_checks": [
@@ -10,7 +10,7 @@
     "Checked gcd reduction at valuation one, coprimality with the target, modulus one, prime powers of two, proportional solutions and the strict determinant bound in a dyadic denominator interval.",
     "Checked the primitive parameter content and the two sign quotients. The real radial integral gives the full area, finite primitive shells give 1-1/p, and the two parameter representatives account for the Picard factor 1/2.",
     "For 0 < v < 1/6 take T = min(X^v, X^(1/66)). The absolute error sum saves min(v/2,1/132,1/2-3v), equal to 1/132 throughout [1/66,65/396]. Enlarging v to 1/66 when needed preserves the conditional saving. Identity (11) sums the lower bound for Q with error O(sqrt X).",
-    "Checked the support restriction on the transformed gcd and the signed correction at X=3125 for y=(1,1,5) by listing the solutions. The paper derives equation (8) without using the displayed inversion from Section 3 of arXiv:1106.4472v1.",
+    "For y=(1,1,5) and X=3125 there are no rational axis points. Direct listing gave J=6-4=2, with 4-2=2 more from l=5. The k=5 vector (2,11,5) maps back to (10,55,5) and exhibits the cancellation restored by (8).",
     "Checked the small zero and completion, determinant 4d1d2d3, inverse matrix bound, the two content identities, primitive residue classes, exact double inversion, the cutoff m>sqrt(B/k), the H^5 estimate and small U in Appendix A.",
     "Checked that (10) uses only the omitted Q count beyond the unconditional estimate. Partial summation with kappa=delta/(1+2delta) gives the second term.",
     "Checked the cutoff rad(n)^(2/m)(2X)^eta and (ST)^(1/m-1/2)<=1. The generic threshold is theta<1/12. For square-full targets the tail savings are 1/158 and 1/86 in dimensions 11 and 12. Using only 2/m gives 1/350 and 1/126 at m=25 and 27.",
@@ -21,7 +21,8 @@
     "Checked the median inequalities, X^(-1/12) and delta=1/48, the conic moment for squarefree W, the factor tau(d) and the b sums on both sides of X^(1/7). Exact fractions give T(1/7,1/30), delta=1/132 and kappa=1/134.",
     "Checked k^2 | gcd | k^2 lcm(y)^3. Summing the absolute error (10) at each k costs O(sqrt X) for arbitrary subsets. The two harmonic cutoffs use positive logarithms, including empty sums. The log moment controls their difference uniformly. At t=0, P/A witnesses sharpness. At t=1 the squarefree product condition gives the square-gcd proportion.",
     "Inverting (8) over W-supported divisors gives the factor product (1-1/p) in the truncated per-conic main term. Theorem 1 of [3] follows without the inversion from Section 4.2 and a finite positive subsum followed by a limit.",
-    "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails."
+    "Checked the reduced conic for each d dividing W, unit conditions, real and finite measures, odd-prime lifting, the modulo-eight count and the weight sum for C in Appendix B. The two tables make no numerical claim about the infinite tails.",
+    "At p. 207 of [3] the two displayed counts in the proof of Lemma 2.1 print p(1-p). The preceding count of 2p(p-1) and the lemma statement use the positive sign, as does the direct computation in Appendix B. This is separate from the inversion on p. 209."
   ],
   "source_checks": [
     {
@@ -34,8 +35,9 @@
     },
     {
       "reference": "[3] and [8]",
-      "scope": "Browning and Van Valckenborgh, arXiv:1106.4472v1, Conjecture 1, Theorems 1 and 2, (2)–(9), Section 3 and Lemma 3 with d=2. Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). The paper checks the conic series directly and makes no claim about the quoted decimal. Checked the residue and convergence factors in (6)–(8) and the unnumbered inversion on p. 7 before the application of (15). Rechecked the pairwise coprimality required on p. 8 and translated the p. 7 projective sum into the positive convention beside (8). Confirmed the display before (15) in the July 2011 KU Leuven manuscript on p. 7 and checked Table 1 against direct counts. The journal bibliographic record matches DOI 10.1080/10586458.2011.605733. Access to the journal text was unavailable, so no assessment of its display is made.",
-      "leuven_sha256": "3a93e3006109efb0de01b9ba94adf896fa6f29e30822b2ba9027efc4e2a3f3ab"
+      "scope": "Browning and Van Valckenborgh, Experimental Mathematics 21 (2012), 204–211, DOI 10.1080/10586458.2011.605733. Inspected the supplied journal PDF. Page 205 contains Table 1, Conjecture 1.1 and Theorems 1.2 and 1.3. Equations (2–1) to (2–8) on pp. 206–207 fix the primitive height, signs and local factors. The product in (2–12) on p. 208 agrees with Appendix B for d=1. The unnumbered inversion in the right column of p. 209 before applying (3–1) retains just l=1, as in arXiv:1106.4472v1 and the July 2011 KU Leuven text, p. 7 before applying (15). Theorem 1.2 follows separately from fixed-conic limits and positivity. Lemma 4.1 on p. 210 has a coefficient factor D^epsilon. Equation (7) uses the sharper arXiv Lemma 3 with d=2. Theorem 1.3 in print gives O(X^(3/5+epsilon)). Checked Shute, arXiv:2104.14946v2, Theorem 1.2 and (4.5)–(4.7). No certification of the quoted decimal.",
+      "leuven_sha256": "3a93e3006109efb0de01b9ba94adf896fa6f29e30822b2ba9027efc4e2a3f3ab",
+      "journal_sha256": "4d43f2f9d511e045936d574e7a3951ba05e633576f2f0601c013da4b5f14caf1"
     },
     {
       "reference": "[5] and [9]",
@@ -73,20 +75,20 @@
   "build": {
     "command": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
     "environment": "Ubuntu 24.04 WSL, latexmk 4.83, pdfTeX 1.40.25, TeX Live 2023/Debian",
-    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All nineteen pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]."
+    "result": "Two builds, one from main.tex alone in a clean directory, produced identical PDF bytes. The final log had no warnings, unresolved references, overfull or underfull boxes. All nineteen pages were rendered with pdftoppm and visually inspected. The PDF contains links for the July copy of [3], [7], [11] and [12]. The DOI and the arXiv version of [3] are linked separately."
   },
   "pdf_reader": {
     "reviewer": "Separate internal AI reader in a fresh conversation",
-    "context": "The reader reported receiving general repository instructions and the workspace path. It read only layout-preserving text extracted from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
-    "pdf_sha256": "59526fa2062eaf236b018ee7a02bfe6a12f7c9d3668ff9ae8b5e6fb0f6196195",
+    "context": "The reader reported receiving repository instructions, environment details and the workspace path. It read only layout-preserving text from the supplied PDF, with the five reviewer questions and no prior mathematical findings or review notes. This limits isolation.",
+    "pdf_sha256": "4d1148902bf130fe26d7bf6b440c2414554605e709c162932ad164cd3fd53411",
     "answers": [
-      "Identified the truncated counts, the preprint inversion, full asymptotics and joint distribution under a tail bound, the four-factor argument and the pointwise subpower bound.",
-      "Explained the single charge for common primes, grid interpolation, fixed conics and the harmonic sum from restoring squares.",
-      "Identified the least-representative median argument on pages 10–12 and uniformity in Appendix A on pages 14–17.",
-      "Distinguished the hypotheses, dimensions two and three, ordinary abc, the unconditional tail, the unknown D and the uncertified full constants.",
-      "Found no internal obstruction. Priority, external theorem statements and displays, the claimed proof and numerical reproducibility could not be verified from the PDF. Recommended clarifying the product in the abstract and how (10) is used."
+      "Identified the truncated counts, the correction to the published inversion, conditional unrestricted asymptotics, the joint law and the distinct dimensions for the tail and pointwise bounds.",
+      "Explained the single charge for common primes, interpolation, removal of shared primes in conics and the harmonic sum from restoring squares.",
+      "Identified the median argument for least representatives in Lemma 5.3 and Theorem 5.4 on pages 11–12, and the unconditional estimate of Appendix A.",
+      "Distinguished the open tail under weaker assumptions, the unknown vanishing of D and the uncertified full constants.",
+      "Found no internal obstruction. The published inversion, box estimate, external conjectural input and computations could not be authenticated from the PDF. Suggested distinguishing the necessary inequalities on page 12 from sufficient conditions for the full median argument."
     ],
-    "response": "Specified the product of four marked projective lines in the abstract and explained the role of (10) on page 3. Clarified the two manuscript copies and the local-factor derivation. The final 19-page edition was rebuilt and inspected internally. The separate reader saw the preceding PDF."
+    "response": "Checked the inversion and box estimates against the published and arXiv versions and reran both numerical checkers. Page 12 states necessary conditions only for the two indicated errors. Counting possible radicals by the median also uses s>1/3, which holds at s=7/15 in Lemma 5.3. No sufficiency claim for the general interval is made."
   },
   "fully_isolated_blind_review": "unperformed",
   "independent_pdf_only_review": "unperformed",
