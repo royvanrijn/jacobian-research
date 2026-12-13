@@ -369243,7 +369243,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "7398a46183bcdabb48aba4135e37891058481f55f935abbcc6b3aee985658a21",
+            "sha256": "30fa5f8473c6ba1fd9e155772d18eb85c8e7179995176c43ed5a7dc32210b74c",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -375393,7 +375393,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "7398a46183bcdabb48aba4135e37891058481f55f935abbcc6b3aee985658a21",
+            "sha256": "30fa5f8473c6ba1fd9e155772d18eb85c8e7179995176c43ed5a7dc32210b74c",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -376085,9 +376085,14 @@
             "path": "plurality-stability/THREE_CELL_D900_CONTACT_9025.md",
             "sha256": "6d1c876f892aee3114f9656199c806dd6a5b139a4240706ce8caae4f87ca0a51",
             "locator": "CT1–CT2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE1–AE3"
           }
         ],
-        "next_action": "At .9025 bound the gain on the two D900 norm ranges (.01675,.039) and (.044,.097). A cap of .00000234 implies uniqueness through .9016 by CT2. Alternatively price G(.9025)+(9/11)G(.9005) on common moment boxes with target <=-.0000023634. A zero cap gives all smaller rates than .9025. Alternatively test CR4 with p1<=9/(8 pi)-.0000473 or exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9025). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Seek a separating line at a worst witness. In the separated class use AE1–AE3 to exclude the paired even extrema at the junction height, then prove rigidity of the reflected graph. At .9025 bound the gain on the two D900 norm ranges (.01675,.039) and (.044,.097). A cap of .00000234 implies uniqueness through .9016 by CT2. Alternatively price G(.9025)+(9/11)G(.9005) on common moment boxes with target <=-.0000023634. A zero cap gives all smaller rates than .9025. Alternatively test CR4 with p1<=9/(8 pi)-.0000473 or exclude the common minimum-ratio witness on 10^-90 < theta < acos(.9025). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -396626,6 +396631,77 @@
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
             "sha256": "fe916838698cabadadef70dd5ea0d8c79b01245e0c9cf18f4f44964ab437cc3b",
             "locator": "Sections 2, 4 and 5"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
+        "title": "Analytic dilation limits without an asymptotic direction",
+        "kind": "claim",
+        "scope": "For any 0<r<1 an affine-separated balanced planar three-cell maximizer has bounded outward height slopes. The rescaled heights r^n h(r^(-n)z) converge on complex neighborhoods of compact positive intervals at rate O(r^n) to analytic limits satisfying H(rz)=rH(z).",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE1 slope recursion and complex continuation"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATED_ASYMPTOTIC_SLOPE.md",
+            "sha256": "97620fa367e6da514aefc2991a62ea1988b393c8144fc71bff2fd0d77203d5ce",
+            "locator": "AP2–AP5 up to constancy of the translated limiting derivative"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height distribution and axis prices"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SEPARATED-COMMON-ANALYTIC-PHASE",
+        "title": "A common analytic profile and Gaussian decay of asymmetry",
+        "kind": "claim",
+        "scope": "In the same affine-separated class at any 0<r<1 both dilation limits coincide. The height difference is O(exp(-c x^2)) for some c>0. This estimate alone does not assert exact reflection.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE2 first occurrence of a high level"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height distribution"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+        "title": "A reflection criterion without properness at the junction height",
+        "kind": "claim",
+        "scope": "For an affine-separated balanced planar three-cell maximizer at any 0<r<1, both nonhorizontal arms imply reflection. Asymmetry forces one positive slope and an even endpoint order m on the other arm. At the junction level both graphs then have extrema of the same type and same order N an odd multiple of m, with an interior extremum on the positive-slope arm.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE3 rescaled jets, tail distribution and junction germ"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Density germ at the junction level, including the slope sum"
           }
         ]
       }
@@ -626790,6 +626866,54 @@
           "path": "plurality-stability/THREE_CELL_D900_CONTACT_9025.md",
           "sha256": "6d1c876f892aee3114f9656199c806dd6a5b139a4240706ce8caae4f87ca0a51",
           "locator": "CT2 real powers"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+          "PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-REFLECTION",
+          "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "locator": "AE1 slope recursion and complex continuation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SEPARATED-COMMON-ANALYTIC-PHASE",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+          "PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-REFLECTION",
+          "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SEPARATED-COMMON-ANALYTIC-PHASE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "locator": "AE2 first occurrence of a high level"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-GRAPH-PROPER-JUNCTION-REFLECTION",
+          "PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-REFLECTION",
+          "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "locator": "AE3 rescaled jets, tail distribution and junction germ"
         },
         "dependency_coverage": "partial"
       }
@@ -1005773,7 +1005897,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "7398a46183bcdabb48aba4135e37891058481f55f935abbcc6b3aee985658a21",
+          "sha256": "30fa5f8473c6ba1fd9e155772d18eb85c8e7179995176c43ed5a7dc32210b74c",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1005909,7 +1006033,10 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1441-1600",
             "PIS-THREE-CELL-ROTATION-SLOPE-9025",
             "PIS-THREE-CELL-CONTACT-TEST-9025",
-            "PIS-THREE-CELL-REAL-POWER-CONTACT-9025"
+            "PIS-THREE-CELL-REAL-POWER-CONTACT-9025",
+            "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
+            "PIS-THREE-CELL-SEPARATED-COMMON-ANALYTIC-PHASE",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1012704,6 +1012831,27 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact prices, recipes, inner schedules and intercept ceilings at .9005 and .9025."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+          "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SEPARATED-ANALYTIC-ENDS",
+            "PIS-THREE-CELL-SEPARATED-COMMON-ANALYTIC-PHASE",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+            "PIS-THREE-CELL-AFFINE-GRAPH-PROPER-JUNCTION-REFLECTION",
+            "PIS-THREE-CELL-AFFINE-SEPARATED-LIMITING-SLOPE-REFLECTION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL"
+          ],
+          "statements": [],
+          "explanation": "AE1–AE3. Analytic continuation of rescaled graph ends, Gaussian comparison of first hitting branches and removal of the compact-preimage condition."
         }
       ]
     },

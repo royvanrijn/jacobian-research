@@ -397,6 +397,15 @@ The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a
 
 ## Routes tested against the whole remaining interval
 
+- **A geometric test at all positive correlations.** If an affine line
+  separates two cells of a maximizer, the two outward height profiles
+  have a common analytic limit under rescaling by powers of the
+  correlation. Their difference decays at a Gaussian rate. Two
+  nonhorizontal arms force exact reflection. Asymmetry requires an
+  even-order horizontal departure and a matching interior extremum
+  on the opposite arm at the junction height. A separating line and
+  rigidity within the reflected class remain open.
+  [Analytic ends and the junction test](THREE_CELL_SEPARATED_ANALYTIC_ENDS.md)
 - **Coefficientwise certificates for all correlations fail.** No fixed
   power series \(g\ne0\) with nonnegative coefficients makes every
   coefficient of \(g(\rho)(S_\rho(T)-S_\rho(A))\) nonnegative for all
