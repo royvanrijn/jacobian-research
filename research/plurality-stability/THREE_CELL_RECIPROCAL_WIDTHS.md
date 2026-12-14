@@ -303,7 +303,9 @@ equality forces the sectors to align across almost every pair of
 radii. [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 then gives the balanced low-influence voting bound at each fixed
 rate, with arbitrary additive error. The extra RW1 ranges alone
-do not establish unrestricted optimality past .928.
+do not establish unrestricted optimality past .928. The
+[local rounding argument](THREE_CELL_LOCAL_ROUNDING.md) extends
+unrestricted optimality through .93.
 
 ## Replay
 

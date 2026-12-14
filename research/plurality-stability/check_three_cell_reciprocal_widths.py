@@ -68,7 +68,7 @@ def positive(matrix):
     )
 
 
-def small(r, params, sq, fee):
+def small(r, params, sq, fee, perturbation=None):
     _, _, _, y, tags, h, m, _ = params
     L = len(y)
     debit, tab, W = tables(r, params)
@@ -95,18 +95,21 @@ def small(r, params, sq, fee):
     raw = (W * V).table()
     W = W.table()
     t = [(mi / hi).sqrt() for mi, hi in zip(m, h)]
-    Rnorm = arb_mat(
-        [
+    if perturbation is not None:
+        pert = perturbation(sq, tags, h, t, c, tab, D, er)
+    else:
+        Rnorm = arb_mat(
             [
-                sum(tab[i][j][k] ** 2 * t[j] ** 2 for j in range(L)).sqrt()
-                for k in range(M + 1)
+                [
+                    sum(tab[i][j][k] ** 2 * t[j] ** 2 for j in range(L)).sqrt()
+                    for k in range(M + 1)
+                ]
+                for i in range(L)
             ]
-            for i in range(L)
-        ]
-    )
-    pert = (
-        Rnorm * arb_mat([[abs(v) + err for v in row] for err, row in zip(er, D)])
-    ).table()
+        )
+        pert = (
+            Rnorm * arb_mat([[abs(v) + err for v in row] for err, row in zip(er, D)])
+        ).table()
     B = []
     z2 = [v**2 for v in z]
     for i in range(L):
@@ -191,7 +194,7 @@ def large(n):
         )
 
 
-def interpolation(rate, budget):
+def interpolation(rate, budget, radius_fee=0):
     T = R("3.5")
     g = 1 - rate**2
     k = rate / g
@@ -219,7 +222,10 @@ def interpolation(rate, budget):
     )
     err = (2 * A + A * A * ex) / g + f
     mixed = (1 + T**2) * err
-    assert 2 * (T**2 / 2).exp() * err + mixed < budget
+    # For y >= 1, exp(y^2/2)/y is increasing.
+    assert radius_fee >= 0
+    assert 2 * R(".5").exp() * err + mixed < budget
+    assert 2 * (T**2 / 2).exp() * err + mixed < budget + T * radius_fee
     for edges in (mesh()[0], compact(False)[1]):
         for l, u in itertools.pairwise(edges):
             if l < 1:

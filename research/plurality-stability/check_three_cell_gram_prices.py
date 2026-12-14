@@ -142,6 +142,7 @@ def check_knot(
     path=None,
     checks=((".007", 195), (".00925", 125)),
     max_charge=32,
+    error_units=5,
 ):
     K = len(z)
     ctx.prec = 384 if grid is not None else 256
@@ -189,8 +190,13 @@ def check_knot(
     assert all(t.flags.c_contiguous and t.dtype.isnative for t in args)
     assert lib.corrections(*[t.ctypes.data for t in args]) == 0
     print(n, "largest correction", extra.max() / 2**14, flush=True)
-    # Add 5 / 2^14 to each side for all approximation errors.
-    H = H.astype(np.int64) + extra + 5
+    # GPW1 uses five units. The same coefficient error permits two.
+    delta = R(1) / 2**24 + R(1) / 2**36
+    assert 2 <= error_units <= 5
+    assert R(".00005") + (250 + 2 * 64) * (2 * delta + delta**2) < (
+        error_units / R(1 << 14) * (1 - delta) ** 2
+    )
+    H = H.astype(np.int64) + extra + error_units
     assert 0 <= H.min() and H.max() <= 64 << 14
     total = np.zeros((L, K), dtype=np.int64)
     for t, (i, j) in enumerate(zip(*np.triu_indices(L))):
@@ -204,7 +210,13 @@ def check_knot(
     for slope, minimum in checks:
         least = 1 << 62
         for i, row in enumerate(residual):
-            charge = fixed(R(slope) * tags[i] / h[i]) + 1
+            if isinstance(slope, list):
+                assert len(slope) == K
+                charge = np.array(
+                    [fixed(R(x) * tags[i] / h[i]) + 1 for x in slope], dtype=np.int64
+                )
+            else:
+                charge = fixed(R(slope) * tags[i] / h[i]) + 1
             values = np.append(row - charge, 0)
             assert np.abs(values).max() < 512 * UNIT
             val = (values[idx] * weight).sum(axis=0).min()
@@ -214,7 +226,7 @@ def check_knot(
         print(
             n,
             "slope",
-            slope,
+            slope if not isinstance(slope, list) else "local",
             "reserve lower bound",
             least / (1 << 52) - 4 * 512 / (1 << 28),
             "index",
