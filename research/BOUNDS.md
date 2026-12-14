@@ -1120,6 +1120,12 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | CM-RM-DICKSON-DELANNOY-VALUATIONS | proved | v_p(D_{⌊rp^(2m+1)/14⌋}) | Prime p≡±1 mod 14, failed Dickson label r, m≥0 | lower: m+1 |  |
 | CM-RM-W13-W17-HASSE-DEGREES | proved | (deg H₁, deg H₂) | For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at split primes | exact: (⌊3(p−1)/4⌋, ⌊(p−1)/4⌋) |  |
 | CM-RM-W13-W17-HASSE-DEGREES | proved | (deg H₁, deg H₂) | For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at inert primes | exact: (⌊(p−3)/4⌋, ⌊(3p−1)/4⌋) |  |
+| CM-RM-QUARTER-HEIGHT-BARRIER | proved | fixed-place absolute majorant B | D=13, fixed b in K with U(b)V(b)≠0 in the normalized quotient coordinate | lower: 4 log 2 |  |
+| CM-RM-QUARTER-HEIGHT-BARRIER | proved | fixed-place absolute majorant B | D=17, fixed b in K with U(b)V(b)≠0 in the normalized quotient coordinate | lower: 2 log 2 |  |
+| CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among split rational primes for D=13 | exact: 1 |  |
+| CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among inert rational primes for D=13 | exact: 1 |  |
+| CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among split rational primes for D=17 | exact: 1 |  |
+| CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among inert rational primes for D=17 | exact: 1 |  |
 | EXT-JC2-DEGREE-100 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 101 |  |
 | EXT-JC2-DEGREE-104 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 105 |  |
 | EXT-JC2-DEGREE-107 | conditional | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 108 | Exhaustiveness of the GGHV arXiv:2204.14178v1 Theorem 2.1 and Section 2 reduction below degree 125 |
