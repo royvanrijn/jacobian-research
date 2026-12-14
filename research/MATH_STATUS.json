@@ -130263,6 +130263,56 @@
           "graph_scope_note": "At Gaussian mean spacing (10) and (11) give bounded reciprocal mass of exceptional inert labels relative to the actual window statistics. With g(z)=(z)_2+tau z, the difference between the split and inert averages is M3-tau^3+o(1) unconditionally. Equation (16) gives the same approximation in mean square on a common cofactor for matched split q and 3p with p inert. Vanishing of that difference remains open."
         },
         {
+          "id": "ARITH-HEIMRATH-SMALL-INERT-LABELS",
+          "title": "Concentration for small inert labels in every fixed genus",
+          "state": "proved",
+          "scope": "For each fixed genus, arbitrary subsets of the inert labels r p_n up to p_n<=exp(sqrt(log log X)) obey the normalized short interval moment limits (4) whenever their reciprocal mass A and h A/s diverge and h=O(s).",
+          "canonical_source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+            "arithmetic/HEIMRATH_CORRELATION_BRIDGES.md",
+            "arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf",
+            "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof extending the short-interval argument to variable primes that may divide several sites. The label partition accounts for each distinct modulus only once. The extracted primes lie in a fixed progression.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each fixed genus, arbitrary subsets of the inert labels r p_n up to p_n<=exp(sqrt(log log X)) obey the normalized short interval moment limits (4) whenever their reciprocal mass A and h A/s diverge and h=O(s)."
+        },
+        {
+          "id": "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON",
+          "title": "Fixed prime comparisons for the third moment, voids and gaps",
+          "state": "proved",
+          "scope": "For every fixed genus or class the common-cofactor statistic on a deterministic list of pairs approximates the difference D_X in (1) with bounded exceptional reciprocal mass (2). The signed test (7) takes X to infinity first. With the corrected quadratic test it characterizes the third moment. With the void test on small unions it characterizes the Poisson process and joint exponential gaps.",
+          "canonical_source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+            "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "arithmetic/sources/green-roth-primes-2005.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The end-piece estimate and transfer to a single class are uniform in the indicated small multipliers. No individual fixed-pair limit or signed cancellation is proved.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every fixed genus or class the common-cofactor statistic on a deterministic list of pairs approximates the difference D_X in (1) with bounded exceptional reciprocal mass (2). The signed test (7) takes X to infinity first. With the corrected quadratic test it characterizes the third moment. With the void test on small unions it characterizes the Poisson process and joint exponential gaps."
+        },
+        {
           "id": "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
           "title": "The maximal-three-rank example has a complete degree18 torsion field and field-growth classification",
           "state": "proved",
@@ -134257,6 +134307,51 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search."
+        },
+        {
+          "id": "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+          "title": "Recovering exact Gaussian returns from sparse positive misses",
+          "state": "proved",
+          "scope": "If a fixed A_M has no positive translate into the sums of two squares, every positive shift misses at least a constant depending on M times sqrt(N/log N) of the positive positions through N for all sufficiently large N. Achieving little-oh of this threshold on any unbounded sequence is equivalent to exact recurrence.",
+          "canonical_source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md",
+            "arithmetic/sources/green-roth-primes-2005.pdf",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using many distinct witnesses when an inert prime power is missing and many square dilations otherwise. A positive translate for each length recovers every negative condition by forced valuations.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "If a fixed A_M has no positive translate into the sums of two squares, every positive shift misses at least a constant depending on M times sqrt(N/log N) of the positive positions through N for all sufficiently large N. Achieving little-oh of this threshold on any unbounded sequence is equivalent to exact recurrence."
+        },
+        {
+          "id": "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS",
+          "title": "Successful prime-square dilations with no divisor of the shift",
+          "state": "proved",
+          "scope": "For fixed M>=2 and any t>=1 the primes p=3 mod 8 up to Y not dividing t with t+p^2 A_M contained in E have reciprocal sum at most log log log Y divided by twice floor(sqrt(M/2)), plus O_M(1). The excess test (1) for every M is equivalent to exact recurrence.",
+          "canonical_source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md",
+            "arithmetic/sources/richert-sieve-methods-1976.pdf",
+            "arithmetic/sources/green-roth-primes-2005.pdf",
+            "arithmetic/sources/williams-mertens-ap-1974.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed M>=2 and any t>=1 the primes p=3 mod 8 up to Y not dividing t with t+p^2 A_M contained in E have reciprocal sum at most log log log Y divided by twice floor(sqrt(M/2)), plus O_M(1). The excess test (1) for every M is equivalent to exact recurrence."
         }
       ],
       "open_questions": [
@@ -135123,6 +135218,30 @@
           "kind": "mathematical",
           "question": "For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.",
           "source": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md"
+        },
+        {
+          "node": "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+          "kind": "mathematical",
+          "question": "For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.",
+          "source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md"
+        },
+        {
+          "node": "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+          "kind": "mathematical",
+          "question": "For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.",
+          "source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md"
+        },
+        {
+          "node": "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+          "kind": "mathematical",
+          "question": "Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).",
+          "source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md"
+        },
+        {
+          "node": "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+          "kind": "mathematical",
+          "question": "For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.",
+          "source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md"
         }
       ],
       "scope_notes": [
@@ -135222,7 +135341,7 @@
         "Every fixed nonempty prime coset now has an unfiltered self-sum asymptotic. All negative/complex branches are retained for centering; generated residue group H and prime density rho remain distinct. The order-four class3 modulo10 has Gamma5/2 when5 divides the even target and15/8 otherwise. Arbitrary mixed/disjoint prime pairs, whole-value state filters and uniform intermediate growing shifts remain outside the theorem.",
         "One quadratic-character Euler-indicator theorem now covers the fixed-shift ordinary pair conjectures for x^2+d y^2,d=1,2,3,4,7 under the same explicit ZF/G imports, including d=2,h=1 coefficient1/sqrt2. The coupled bad-prime Haar factor and finite valuation masks prevent unsupported principal-form generalization; the d=3 inert2 and d=4,7 order restrictions are explicit. This is one coherent extension with no additional analytic hypothesis. Internal written application review, exact local checks and scoped primary-source inspection. ZF and G remain explicit imported analytic inputs; this extension does not independently revalidate their complete preprints. Finite checks certify only their stated domains. No independent whole-proof replay, formal verification, external human review, numerical onset, growing-shift uniformity or priority claim is asserted.",
         "The full squared-Delta shift-one asymptotic remains open. The hyperbolic truncation de<=X^(1+kappa) has a power-saving error for every fixed 0<kappa<1/20. The combined residual in (H.15i) also requires both divisors to exceed a logarithmically reduced square-root cutoff. A fixed-box Gaussian argument bounds the full pair below by X(log X)^(-2) exp(B sqrt(log log X)) for each fixed B. The weighted marked route has separate bank, tail and frequency obligations.",
-        "Erdos675 now distinguishes a reviewed prior positive-density prime-partition construction from the OPEN fixed sums-of-two-squares translation question. A polynomial-norm reduction and an infinite initial-eight-bit Pell family are elementary partial results; local positivity does not prove all-N recurrence.",
+        "Erdős #675 remains open for sums of two squares. Exact returns are equivalent to missing o(sqrt(N/log N)) positive positions along an unbounded sequence, or to sufficient reciprocal mass of successful prime-square dilations. The prior prime-partition construction concerns a different set.",
         "Erdős #675: integral points on every fixed curve of the position-nine Pell norm surface are finite. For any fixed algebraic parameter variety, at most O(sqrt(A) log(2A)) offsets through A admit a function-field Gaussian norm identity. No fixed finite collection of such families supplies all positive positions. The arbitrary-prefix translation problem remains open.",
         "Erdos675 is deferred as a separate stretch goal for later research. Its notes, exact checks and partial results are retained outside the current norm-counting and binary-correlation papers; no paper result depends on this programme.",
         "Fix one imaginary quadratic field and two fixed orders of discriminantsDelta_i=f_i²D0. LetQ_i,Q_i_prime be primitive positive definite integral forms in the same genus for each sloti separately; the two slot genera may differ. Mixed primitive numerical-value counts have sharp order N J_S(N)/logN on every sufficiently large common locally admissible target and vanish outside it, S|2Delta1Delta2. Their ratio is1+O(log^-etaN), every0<eta<min_i delta_star(2Pic_i), with delta_star(0)=infinity encoding an exact zero class error. Constants/onsets depend on fixed forms/orders andeta; exponent1/5 works if any doubled group is nontrivial. Both-trivial groups give equal counts for every target. This classical assertion uses no ZF/G and no joint ring-class prime theorem. No genus is identified across discriminants, no different-field or varying-order theorem, no endpoint or quantitative full-leading remainder is asserted.",
@@ -135314,7 +135433,7 @@
         "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4.",
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
-        "Heimrath correlations. A corrected neighbour statistic reduces the Gaussian third factorial limit unconditionally to comparing a split prime with three times an inert prime. The comparison remains open. The original uncorrected product test uses G. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets."
+        "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -135401,6 +135520,8 @@
         "ARITH-SQUARED-HECKE-FIXED-SHIFT",
         "HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER",
         "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+        "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+        "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
         "HYP-ERDOS675-PRESCRIBED-NORM-TUPLES",
         "GAP-ERDOS675-HR-NUMERICAL-CHOICE",
         "GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY",
@@ -135575,6 +135696,7 @@
         "GAP-HEIMRATH-AVERAGED-ALL-ORDERS",
         "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
         "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+        "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
         "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
         "GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS",
         "GOAL-HEIMRATH-GAUSSIAN-POISSON",
@@ -135590,6 +135712,7 @@
         "GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS",
         "GAP-HEIMRATH-FINITE-UNION-VOIDS",
         "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+        "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
         "GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER",
         "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
         "GAP-HEIMRATH-ANCHORED-MIXED-BOXES",
@@ -391748,7 +391871,7 @@
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Prove common-cofactor cancellation in (16) of HEIMRATH_INERT_SHORT_INTERVALS.md. This corrected test requires no pair asymptotic. The uncorrected two-prime test (4) remains available under G."
+        "next_action": "Estimate (7) of HEIMRATH_FIXED_PRIME_COMPARISONS.md for the corrected quadratic test, or (16) of HEIMRATH_INERT_SHORT_INTERVALS.md for varying primes. Neither comparison needs a pair asymptotic."
       },
       {
         "id": "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
@@ -423794,6 +423917,82 @@
             "locator": "Geometric rounding allowance"
           }
         ]
+      },
+      {
+        "id": "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+        "title": "Cancel the Gaussian third-moment difference on a fixed list of prime pairs",
+        "scope": "For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+            "locator": "Remaining cancellation tests, first test in (7)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "It suffices to prove cancellation separately for fixed pairs on any sublist of divergent reciprocal mass. No uniform error in the pair is needed."
+      },
+      {
+        "id": "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+        "title": "Cancel the fixed prime void comparison on small unions",
+        "scope": "For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+            "locator": "Remaining cancellation tests, second test in (7)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Compare the two omitted-site void probabilities on the same cofactor for a finite set of fixed prime pairs before increasing the prime cutoff."
+      },
+      {
+        "id": "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+        "title": "Find Gaussian translations missing few positive positions",
+        "scope": "Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+            "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+            "locator": "Theorem (two criteria for exact returns), condition 2"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "It suffices to control the missed positive positions. No constraints on the original negative positions or height bound on t_N are needed."
+      },
+      {
+        "id": "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+        "title": "Exceed the reciprocal bound for successful prime-square dilations",
+        "scope": "For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+            "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+            "locator": "Theorem (two criteria for exact returns), condition 3 and (1)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Obtain a lower bound for successful dilations with t allowed to depend on M and Y. The sieve in (2) bounds the mass from primes not dividing t."
       }
     ],
     "implications": [
@@ -664330,6 +664529,78 @@
           "locator": "BWP2"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-SMALL-INERT-LABELS",
+        "premises": [
+          "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL",
+          "EXT-HEIMRATH-LOCAL-DENSITIES",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+          "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+          "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION"
+        ],
+        "conclusion": "ARITH-HEIMRATH-SMALL-INERT-LABELS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+          "locator": "Short intervals with small inert labels, (4) and the repeated-prime partition"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-FIXED-PRIME-COMPARISON",
+        "premises": [
+          "ARITH-HEIMRATH-SMALL-INERT-LABELS",
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+        ],
+        "conclusion": "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+          "locator": "Comparing the two centers through Remaining cancellation tests, (2)–(3) and (5)–(7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ERDOS675-APPROXIMATE-POSITIVES",
+        "premises": [
+          "ARITH-ERDOS675-RETURN-VALUATIONS",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+        ],
+        "conclusion": "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+          "locator": "Recovering the missing positions and Allowing errors among the positives, (2)–(3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ERDOS675-PRIME-SQUARE-DILATIONS",
+        "premises": [
+          "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+          "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+        ],
+        "conclusion": "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+          "locator": "Counting successful prime-square dilations, second bound of (2) and equivalence in (1)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -673624,7 +673895,8 @@
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND",
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
           "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
-          "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON"
+          "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+          "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION"
         ],
         "directions": [
           {
@@ -673746,6 +674018,36 @@
               "locator": "(16), the third factorial limit implies mean-square cancellation"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-GAUSSIAN-THIRD-FROM-FIXED-PRIMES",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "locator": "Remaining cancellation tests, first test of (7), converse by (3)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-FIXED-PRIMES-FROM-GAUSSIAN-THIRD",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "locator": "Remaining cancellation tests, first test of (7), forward implication by (3)"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -673859,7 +674161,8 @@
           "GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS",
           "GAP-HEIMRATH-FINITE-UNION-VOIDS",
           "GAP-HEIMRATH-ANCHORED-MIXED-BOXES",
-          "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY"
+          "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+          "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION"
         ],
         "directions": [
           {
@@ -673982,6 +674285,36 @@
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
               "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
               "locator": "(15) with cap one, thinning and the Poisson count laws"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-SMALL-UNIONS-FROM-FIXED-PRIMES",
+            "premises": [
+              "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "locator": "Remaining cancellation tests, second test of (7), converse by (3)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-FIXED-PRIMES-FROM-SMALL-UNIONS",
+            "premises": [
+              "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "locator": "Remaining cancellation tests, second test of (7), forward implication by (3)"
             },
             "dependency_coverage": "partial"
           }
@@ -674240,6 +674573,75 @@
               "path": "jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md",
               "sha256": "c6f207d192bc358d200aecf835e06935807f0fd472a6f2eadf8799cf0993d930",
               "locator": "Conditional extensions beyond four sheets"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "ERDOS675-FULL-APPROXIMATE-AND-DILATED-RETURNS",
+        "members": [
+          "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+          "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+          "GAP-ERDOS675-PRIME-SQUARE-EXCESS"
+        ],
+        "directions": [
+          {
+            "id": "DERIVE-ERDOS675-FULL-FROM-APPROXIMATE",
+            "premises": [
+              "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+              "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS"
+            ],
+            "conclusion": "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "locator": "First inequality of (2) and Recovering the missing positions"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-ERDOS675-APPROXIMATE-FROM-FULL",
+            "premises": [
+              "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION"
+            ],
+            "conclusion": "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "locator": "Theorem, condition 1 immediately gives zero errors in condition 2"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-ERDOS675-FULL-FROM-DILATIONS",
+            "premises": [
+              "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+              "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+            ],
+            "conclusion": "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "locator": "Second inequality of (2) and Recovering the missing positions"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-ERDOS675-DILATIONS-FROM-FULL",
+            "premises": [
+              "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+              "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES"
+            ],
+            "conclusion": "GAP-ERDOS675-PRIME-SQUARE-EXCESS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
+              "locator": "After (2), a return through MY squared gives all the primes in (1)"
             },
             "dependency_coverage": "partial"
           }
@@ -677073,6 +677475,15 @@
               "nodes": [
                 "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
                 "ARITH-HEIMRATH-INERT-SHORT-INTERVALS"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "locator": "(29) and Lemmas 3.1 and 4.1 via the short-interval proof, with primes one modulo W",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
               ]
             }
           ],
@@ -697859,6 +698270,15 @@
                 "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
                 "ARITH-HEIMRATH-INERT-SHORT-INTERVALS"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "locator": "Theorem 1.1 (1.2) with fixed modulus W for the last prime pool",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -701266,6 +701686,25 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HEIMRATH-MIXED-FIELD-DIAGONAL-SIEVE"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "locator": "Theorem 1 for the extraction pools modulo W",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "Theorem 1 with moduli four and eight for (1) and (3)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+                "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+                "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
               ]
             }
           ],
@@ -705396,6 +705835,25 @@
                 "EXT-HL-SIEGEL-WALFISZ",
                 "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "locator": "Proposition 4.2 (4.4) for the two fixed lists of primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HL-SIEGEL-WALFISZ",
+                "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "Proposition 4.2 (4.4) for the last prime in (3) and the elementary weighted prime estimate",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HL-SIEGEL-WALFISZ",
+                "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+                "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -705906,6 +706364,15 @@
               "nodes": [
                 "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
                 "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "Theorem 11.1 and (11.4) for the forbidden prime-square classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION",
+                "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
               ]
             }
           ],
@@ -711700,6 +712167,14 @@
               "nodes": [
                 "ARITH-ERDOS675-RETURN-EXP-TWO-THIRDS",
                 "ARITH-ERDOS675-SMALL-NORM-RESIDUE-WITNESSES"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+              "locator": "Lemmas 6 and 7 for the earlier local witness argument",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS"
               ]
             }
           ],
@@ -757601,6 +758076,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "locator": "Propositions 5.5 and 5.6 on split and inert primes in the genus invariance argument",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HEIMRATH-LOCAL-DENSITIES",
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
               ]
             }
           ],
@@ -1067675,6 +1068159,84 @@
           "gaps": [],
           "statements": [],
           "explanation": "Scaled integer pair and balance prices at the six BWP1 knots."
+        },
+        {
+          "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "claims": [
+            "ARITH-HEIMRATH-SMALL-INERT-LABELS",
+            "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+          ],
+          "dependencies": [
+            "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+            "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+            "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+            "ARITH-HEIMRATH-INTEGRAL-GENUS-LOCAL-GLOBAL",
+            "EXT-HEIMRATH-LOCAL-DENSITIES",
+            "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+            "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+            "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+          ],
+          "gaps": [
+            "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
+            "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+            "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma (small inert labels).** If \\(A\\to\\infty\\), \\(1\\le h\\le C_0s\\)",
+              "nodes": [
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
+              ]
+            },
+            {
+              "locator": "Theorem (fixed prime comparison).** Put",
+              "nodes": [
+                "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+              ]
+            },
+            {
+              "locator": "Corollary (third moment and voids).** Use either of the following",
+              "nodes": [
+                "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Small inert labels for every fixed genus and the common-cofactor comparison on fixed prime lists, including class transfer.",
+          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df"
+        },
+        {
+          "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
+          "claims": [
+            "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+            "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+          ],
+          "dependencies": [
+            "ARITH-ERDOS675-RETURN-VALUATIONS",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+            "EXT-ARITH-RICHERT-UPPER-SIEVE-FIXED-DIMENSION"
+          ],
+          "gaps": [
+            "ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION",
+            "GAP-ERDOS675-SPARSE-POSITIVE-MISSES",
+            "GAP-ERDOS675-PRIME-SQUARE-EXCESS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (two criteria for exact returns).** The following are equivalent.",
+              "nodes": [
+                "ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS",
+                "ARITH-ERDOS675-PRIME-SQUARE-DILATIONS"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Two equivalent reductions of the Gaussian translation problem using square dilations and their uniform bounds under failure of recurrence.",
+          "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0"
         }
       ]
     },

@@ -61177,7 +61177,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 214 open; 83 proved / discharged.
+**Computed obligation progress:** 218 open; 83 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -61371,7 +61371,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The full squared-Delta shift-one asymptotic remains open. The hyperbolic truncation de<=X^(1+kappa) has a power-saving error for every fixed 0<kappa<1/20. The combined residual in (H.15i) also requires both divisors to exceed a logarithmically reduced square-root cutoff. A fixed-box Gaussian argument bounds the full pair below by X(log X)^(-2) exp(B sqrt(log log X)) for each fixed B. The weighted marked route has separate bank, tail and frequency obligations.
 
-**Authored scope assessment:** Erdos675 now distinguishes a reviewed prior positive-density prime-partition construction from the OPEN fixed sums-of-two-squares translation question. A polynomial-norm reduction and an infinite initial-eight-bit Pell family are elementary partial results; local positivity does not prove all-N recurrence.
+**Authored scope assessment:** Erdős #675 remains open for sums of two squares. Exact returns are equivalent to missing o(sqrt(N/log N)) positive positions along an unbounded sequence, or to sufficient reciprocal mass of successful prime-square dilations. The prior prime-partition construction concerns a different set.
 
 **Authored scope assessment:** Erdős #675: integral points on every fixed curve of the position-nine Pell norm surface are finite. For any fixed algebraic parameter variety, at most O(sqrt(A) log(2A)) offsets through A admit a function-field Gaussian norm identity. No fixed finite collection of such families supplies all positive positions. The arbitrary-prefix translation problem remains open.
 
@@ -61555,7 +61555,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.
 
-**Authored scope assessment:** Heimrath correlations. A corrected neighbour statistic reduces the Gaussian third factorial limit unconditionally to comparing a split prime with three times an inert prime. The comparison remains open. The original uncorrected product test uses G. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets.
+**Authored scope assessment:** Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -92801,6 +92801,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The linear term cancels the second factorial moment. The split calculation and the small-union criterion use only the unconditional parts of the earlier prime note. Matching requires the modulus to be coprime to 3 in the one-prime version.
 
+### ARITH-HEIMRATH-SMALL-INERT-LABELS
+
+[Concentration for small inert labels in every fixed genus](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
+
+**Exact scope:** For each fixed genus, arbitrary subsets of the inert labels r p_n up to p_n<=exp(sqrt(log log X)) obey the normalized short interval moment limits (4) whenever their reciprocal mass A and h A/s diverge and h=O(s).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof extending the short-interval argument to variable primes that may divide several sites. The label partition accounts for each distinct modulus only once. The extracted primes lie in a fixed progression.
+
+### ARITH-HEIMRATH-FIXED-PRIME-COMPARISON
+
+[Fixed prime comparisons for the third moment, voids and gaps](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
+
+**Exact scope:** For every fixed genus or class the common-cofactor statistic on a deterministic list of pairs approximates the difference D_X in (1) with bounded exceptional reciprocal mass (2). The signed test (7) takes X to infinity first. With the corrected quadratic test it characterizes the third moment. With the void test on small unions it characterizes the Poisson process and joint exponential gaps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The end-piece estimate and transfer to a single class are uniform in the indicated small multipliers. No individual fixed-pair limit or signed cancellation is proved.
+
 ### ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD
 
 [The maximal-three-rank example has a complete degree18 torsion field and field-growth classification](arithmetic/GENUS_THREE_THREE_TORSION_FIELD.md)
@@ -94788,6 +94816,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search.
+
+### ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS
+
+[Recovering exact Gaussian returns from sparse positive misses](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+
+**Exact scope:** If a fixed A_M has no positive translate into the sums of two squares, every positive shift misses at least a constant depending on M times sqrt(N/log N) of the positive positions through N for all sufficiently large N. Achieving little-oh of this threshold on any unbounded sequence is equivalent to exact recurrence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using many distinct witnesses when an inert prime power is missing and many square dilations otherwise. A positive translate for each length recovers every negative condition by forced valuations.
+
+### ARITH-ERDOS675-PRIME-SQUARE-DILATIONS
+
+[Successful prime-square dilations with no divisor of the shift](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+
+**Exact scope:** For fixed M>=2 and any t>=1 the primes p=3 mod 8 up to Y not dividing t with t+p^2 A_M contained in E have reciprocal sum at most log log log Y divided by twice floor(sqrt(M/2)), plus O_M(1). The excess test (1) for every M is equivalent to exact recurrence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.
 
 ### Supporting statements and targets
 
@@ -97478,6 +97534,8 @@ Tracked obligations from the catalogue:
 - **ARITH-SQUARED-HECKE-FIXED-SHIFT** (mathematical; open): Prove sum_{n<=X}|lambda_Delta(n)|^2|lambda_Delta(n+1)|^2=C_Delta,Delta(1)X+o(X). The full linear upper bound and the fixed-box Gaussian lower bound are unconditional. The signed residual in (H.15i) has both divisors above a logarithmically reduced square-root cutoff and product exceeding X^(1+kappa), 0<kappa<1/20.
 - **HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER** (mathematical; open): For f=g=Delta, fixed 0<kappa<1/20 and Z=sqrt(X)/(log(2X))^L for fixed sufficiently large L, prove o(X) for the signed divisor pairs d,e>Z with de>X^(1+kappa). Equivalently use k*d=n, ell*e=n+1 with k*ell<=2X^(1-kappa) and the two divisor cutoffs. The absolute Cauchy–Schwarz bound from individual tail second moments cannot prove this saving.
 - **ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION** (mathematical; open): For every N, there exists t>=1 preserving membership and nonmembership in E for 1<=a<=N. Existential prime partitions, positive local densities and Pell examples leave this fixed-set target open. Every return satisfies the stretched-exponential lower bound. A two-squareclass Pell curve with a square at one of offsets 1,4,9 cannot uniformly certify the initial block through 9 when it has an integer seed preserving those positives.
+- **GAP-ERDOS675-SPARSE-POSITIVE-MISSES** (mathematical; open): Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).
+- **GAP-ERDOS675-PRIME-SQUARE-EXCESS** (mathematical; open): For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.
 - **HYP-ERDOS675-PRESCRIBED-NORM-TUPLES** (mathematical; open): OPEN: for A_N=E intersect[1,N], M_N=4*lcm(1,...,N)^2 and Q_N(U)=product_(a in A_N)(1+(M_N/a)U), prove for every N that some positive integer u has Q_N(u) in E. Pairwise coprimality makes this equivalent to all prescribed positive positions in that progression being represented. It is not implied by local admissibility.
 - **GAP-ERDOS675-HR-NUMERICAL-CHOICE** (verification; open): The exact numerical R_r formula quoted in the retained Price proof is attributed there to Halberstam-Richert1974 Theorem10.11, printedpp310-311. The original book pages were not inspected in this audit. This is a source-verification limitation, not a required premise of the independently reconstructed qualitative theorem.
 - **GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY** (mathematical; open): Prove C.2 for the original unrestricted actual centered-model coefficients on Z<|t|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate.
@@ -97652,6 +97710,7 @@ Tracked obligations from the catalogue:
 - **GAP-HEIMRATH-AVERAGED-ALL-ORDERS** (mathematical; open): For every fixed d, genus, positive window length and fixed k>=2, the single span-weighted average in (7) tends to zero; only net signed cancellation is required.
 - **GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL** (mathematical; open): For each fixed tau>0 the average third falling factorial at the Gaussian mean spacing tends to tau^3. The existing all-centered triangular sum is sufficient and necessary with the lower moments already proved along the ZF and G route.
 - **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON** (mathematical; open): For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert. Use the reciprocal laws and any coupling satisfying (15), for fixed bands and D>3. It suffices to take R=1.
+- **GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION** (mathematical; open): For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON** (mathematical; open): For fixed bands 0<a<b0<c<e<1/8 and each fixed tau>0 prove (4) for g(z)=(z)_2 and U=(0,tau]. The distinguished site is omitted from both counts. The averages use weights proportional to 1/(pq) within each sign.
 - **GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS** (mathematical; open): For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route.
 - **GOAL-HEIMRATH-GAUSSIAN-POISSON** (mathematical; open): For every fixed tau>0 the number of positive sums of two squares in a uniformly based mean-spacing window tends in law to Poisson(tau).
@@ -97667,6 +97726,7 @@ Tracked obligations from the catalogue:
 - **GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS** (mathematical; open): For all fixed d, genus and class, at a uniform represented start each fixed finite block of normalized consecutive gaps converges to independent Exp(1) variables.
 - **GAP-HEIMRATH-FINITE-UNION-VOIDS** (mathematical; open): For all fixed d, genus and class, every finite union U of bounded intervals with rational endpoints has scaled integer-start void probability tending to exp(-|U|).
 - **GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY** (mathematical; open): For every fixed genus and class and each finite union U of bounded half-open intervals with rational endpoints and total length strictly between zero and one, show that the singleton probability minus |U| times the empty probability tends to zero at the mean spacing.
+- **GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION** (mathematical; open): For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.
 - **GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER** (mathematical; open): For every fixed N, let k_N count the positive positions in the initial Gaussian block and let S_N(X) count all untranslated-start all-positive occurrences at those prescribed positions. Prove limsup (log X)^((k_N+1)/2) S_N(X)/X=infinity. A natural-scale fixed tuple lower bound is sufficient.
 - **GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE** (mathematical; open): For each fixed lambda>0, sample a uniformly chosen positive sum of two squares a<=X. The variance of the count of further sums of two squares in the next floor(lambda*sqrt(log X)/K) integers tends to lambda.
 - **GAP-HEIMRATH-ANCHORED-MIXED-BOXES** (mathematical; open): For every fixed genus, each fixed order and disjoint bounded future windows, the signed averaged anchored error in (9) of the factorial-moment note is o(rho), with rho the density of represented values.
@@ -97838,6 +97898,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT — mathematical; open.** [Under V_3, can the restricted family E_eta(X) in Corollary 5.5 be bounded by O(X^(1/2-lambda)) for some 0<eta<1/200 and lambda>0? This would give power savings for the full triple counts.](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md)
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON — mathematical; open.** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
 - **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON — mathematical; open.** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md)
+- **GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION — mathematical; open.** [For each tau>0 prove (7) with U=(0,tau\], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
+- **GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION — mathematical; open.** [For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.](arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md)
+- **GAP-ERDOS675-SPARSE-POSITIVE-MISSES — mathematical; open.** [Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
+- **GAP-ERDOS675-PRIME-SQUARE-EXCESS — mathematical; open.** [For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.](arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md)
 
 ## Formal verification
 
