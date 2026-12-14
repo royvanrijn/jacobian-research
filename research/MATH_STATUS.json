@@ -134095,6 +134095,114 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-RETURN-PAIRS",
+          "title": "Pair criterion for Brownian rounding with arbitrary returns",
+          "scope": "For T distinct shortcut inputs above two and budgets uniform from zero to N minus one with N at least the maximum input times exp(cT) for fixed c positive, the full-period Brownian path law holds exactly when (2) holds. At each fixed pair of harmonics, fixed exponential height cutoff and fixed residual bound, the maximum pair count over all lags must be sublinear.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "locator": "Theorem (pair criterion)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-RETURN-DEPTH",
+          "title": "A polynomial dip forced between high stretches",
+          "scope": "Under (1) the square-height condition (3) is necessary. If it holds but Brownian path convergence fails, linearly many pairs at a common lag on a subsequence have heights within polynomial factors of the square scale and an intervening polynomially low input. Superpolynomial growth of N divided by the squared maximum suffices without a height envelope.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "locator": "Corollary (width and return depth)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-RESIDUAL-CENTRES",
+          "title": "Localization of clusters of residual frequencies",
+          "scope": "Under (1), a linear-size cluster in (2) with a moving unit neighbourhood has bounded centres. If (3) also holds, a positive fraction on a subsequence meet (4), including the interior dip.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "locator": "Lemma (centres and dips)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-SIMULTANEOUS-PHASE",
+          "title": "One auxiliary phase for disjoint high stretches",
+          "scope": "Under (1) and the spread and block hypotheses in (10)–(11), one common integer system preserves fixed-degree products in bounded moments up to exponentially small integration error, including the stated lower frequencies. Small combinations become exact integer relations.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "locator": "Lemma (simultaneous phase)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search."
         }
       ],
       "open_questions": [
@@ -423515,6 +423623,24 @@
           }
         ],
         "next_action": "Resolve the uniform second residue class and verify the external geometric and first-residue inputs."
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-FELDMAN",
+        "title": "Fixed-base estimate for a product of integer powers",
+        "scope": "Fel'dman as stated by Waldschmidt, Diophantine Approximation on Linear Algebraic Groups, section 1.2, p. 10. For fixed multiplicatively independent positive integers greater than one, a product of their integer powers with exponents not all zero differs from one by at least an inverse power of the maximum of two and the absolute exponents.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+            "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+            "locator": "Arithmetic of repeated pairs, fixed-base estimate"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -663916,6 +664042,73 @@
           "locator": "Transfer to Orevkov maps, the same division into residue classes for all e"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RETURN-PAIRS",
+        "conclusion": "ARITH-COLLATZ-RETURN-PAIRS",
+        "premises": [
+          "ARITH-COLLATZ-RESIDUAL-CENTRES",
+          "ARITH-COLLATZ-SIMULTANEOUS-PHASE",
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "ARITH-COLLATZ-AUXILIARY-PHASE",
+          "EXT-ARITH-COLLATZ-EVERTSE-SUMS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "locator": "Theorem (pair criterion)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RETURN-DEPTH",
+        "conclusion": "ARITH-COLLATZ-RETURN-DEPTH",
+        "premises": [
+          "ARITH-COLLATZ-RETURN-PAIRS",
+          "ARITH-COLLATZ-RESIDUAL-CENTRES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "locator": "Corollary (width and return depth)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RESIDUAL-CENTRES",
+        "conclusion": "ARITH-COLLATZ-RESIDUAL-CENTRES",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "EXT-ARITH-COLLATZ-FELDMAN"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "locator": "Lemma (centres and dips)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SIMULTANEOUS-PHASE",
+        "conclusion": "ARITH-COLLATZ-SIMULTANEOUS-PHASE",
+        "premises": [
+          "EXT-ARITH-COLLATZ-EVERTSE-SUMS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "locator": "Lemma (simultaneous phase)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -764294,6 +764487,15 @@
               ],
               "locator": "Theorem 2, p. 228, (13)–(14), norms on pp. 225–226 and proof in Section 2",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "nodes": [
+                "ARITH-COLLATZ-RETURN-PAIRS",
+                "ARITH-COLLATZ-SIMULTANEOUS-PHASE"
+              ],
+              "locator": "Theorem 2, p. 228, (13)–(14), rational specialization for low frequencies and determinants",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -764445,6 +764647,27 @@
           ],
           "resource_type": "paper",
           "verification_basis": "Read the indicated theorem statements and application conditions. Geometric reductions and computations in the preprint have not been independently verified here."
+        },
+        {
+          "id": "REF-ARITH-WALDSCHMIDT-DALAG",
+          "title": "Diophantine Approximation on Linear Algebraic Groups",
+          "citation": "Michel Waldschmidt, Springer, Grundlehren der mathematischen Wissenschaften 326 (2000).",
+          "urls": [
+            "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/dalag.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "book",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-FELDMAN",
+                "ARITH-COLLATZ-RESIDUAL-CENTRES"
+              ],
+              "locator": "Section 1.2, p. 10, Fel'dman (1968) estimate for multiplicatively independent positive integers",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1067074,6 +1067297,70 @@
           "statements": [],
           "role": "imported-source",
           "explanation": null
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-RETURN-PAIRS",
+            "ARITH-COLLATZ-RETURN-DEPTH",
+            "ARITH-COLLATZ-RESIDUAL-CENTRES",
+            "ARITH-COLLATZ-SIMULTANEOUS-PHASE"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-BROWNIAN-BUDGET",
+            "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+            "ARITH-COLLATZ-AUXILIARY-PHASE",
+            "EXT-ARITH-COLLATZ-EVERTSE-SUMS",
+            "EXT-ARITH-COLLATZ-FELDMAN"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (pair criterion).** The process linearly interpolated at",
+              "kind": "theorem",
+              "line": 36,
+              "title": "Theorem (pair criterion).** The process linearly interpolated at",
+              "nodes": [
+                "ARITH-COLLATZ-RETURN-PAIRS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (width and return depth).** A necessary condition is",
+              "kind": "corollary",
+              "line": 50,
+              "title": "Corollary (width and return depth).** A necessary condition is",
+              "nodes": [
+                "ARITH-COLLATZ-RETURN-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (centres and dips).** In (2) one may replace the bound",
+              "kind": "lemma",
+              "line": 134,
+              "title": "Lemma (centres and dips).** In (2) one may replace the bound",
+              "nodes": [
+                "ARITH-COLLATZ-RESIDUAL-CENTRES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (simultaneous phase).** Fix a moment order bound \\(k\\)",
+              "kind": "lemma",
+              "line": 353,
+              "title": "Lemma (simultaneous phase).** Fix a moment order bound \\(k\\)",
+              "nodes": [
+                "ARITH-COLLATZ-SIMULTANEOUS-PHASE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "A common auxiliary integer phase for separated high stretches, an exact-frequency argument at low states and a two-date comparison give the criterion and depth bound. The fixed-base estimate and Evertse inequality are external inputs."
         }
       ]
     },

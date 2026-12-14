@@ -2377,6 +2377,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An auxiliary independent phase for a strip of heights | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
 | An explicit balanced parity family with a non-Gaussian endpoint | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
 | Exponential budget intervals for subexponential heights | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
+| Pair criterion for Brownian rounding with arbitrary returns | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
+| A polynomial dip forced between high stretches | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
+| Localization of clusters of residual frequencies | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
+| One auxiliary phase for disjoint high stretches | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 
 **Computed obligations:** 214 unresolved; 83 resolved within their exact scope.
 

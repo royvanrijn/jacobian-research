@@ -94703,6 +94703,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
 
+### ARITH-COLLATZ-RETURN-PAIRS
+
+[Pair criterion for Brownian rounding with arbitrary returns](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** For T distinct shortcut inputs above two and budgets uniform from zero to N minus one with N at least the maximum input times exp(cT) for fixed c positive, the full-period Brownian path law holds exactly when (2) holds. At each fixed pair of harmonics, fixed exponential height cutoff and fixed residual bound, the maximum pair count over all lags must be sublinear.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search.
+
+### ARITH-COLLATZ-RETURN-DEPTH
+
+[A polynomial dip forced between high stretches](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** Under (1) the square-height condition (3) is necessary. If it holds but Brownian path convergence fails, linearly many pairs at a common lag on a subsequence have heights within polynomial factors of the square scale and an intervening polynomially low input. Superpolynomial growth of N divided by the squared maximum suffices without a height envelope.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search.
+
+### ARITH-COLLATZ-RESIDUAL-CENTRES
+
+[Localization of clusters of residual frequencies](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** Under (1), a linear-size cluster in (2) with a moving unit neighbourhood has bounded centres. If (3) also holds, a positive fraction on a subsequence meet (4), including the interior dip.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search.
+
+### ARITH-COLLATZ-SIMULTANEOUS-PHASE
+
+[One auxiliary phase for disjoint high stretches](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** Under (1) and the spread and block hypotheses in (10)–(11), one common integer system preserves fixed-degree products in bounded moments up to exponentially small integration error, including the stated lower frequencies. Small combinations become exact integer relations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
