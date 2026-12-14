@@ -36,6 +36,16 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(remaining[six]["state"], "conditional")
         self.assertEqual(remaining[eight]["state"], "open")
         self.assertEqual(remaining["JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"]["state"], "conditional")
+        separation = "GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION"
+        genus = "JAC-NINE-SHEET-GENUS"
+        self.assertEqual(remaining[separation]["state"], "conditional")
+        self.assertEqual(remaining[genus]["state"], "open")
+        without_roots = self.graph.evaluate(
+            {"EXT-JASWAL-V1-GENERAL-SPLIT-AND-ROOT-ESTIMATES": "open"}, distinct_blockers=True)
+        self.assertEqual(without_roots[separation]["state"], "conditional")
+        self.assertEqual(without_roots[genus]["state"], "open")
+        self.assertEqual(without_roots["JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"]["state"], "open")
+        self.assertEqual(self.graph.evaluate()[genus]["state"], "conditional")
         rows = [row for row in bounds_records(self.graph, remaining)
                 if row.get("domain_excluded_by") == six]
         self.assertTrue(rows)
@@ -44,7 +54,7 @@ class RetainedDependencyTests(unittest.TestCase):
             {node: "open" for node in self.graph.nodes if node.startswith("EXT-JASWAL-V1-")},
             distinct_blockers=True)
         self.assertEqual(withdrawn["JC2-GENERIC-DEGREE-THROUGH-FOUR"]["state"], "proved")
-        for claim in (six, eight, "HESS-HC4-GENERIC-DEGREE-THROUGH-EIGHT",
+        for claim in (six, eight, separation, genus, "HESS-HC4-GENERIC-DEGREE-THROUGH-EIGHT",
                       "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-EIGHT"):
             self.assertEqual(withdrawn[claim]["state"], "open", claim)
 

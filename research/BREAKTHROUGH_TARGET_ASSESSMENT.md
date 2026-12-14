@@ -72,10 +72,14 @@ combines his earlier pole and genus data with the repository's
 primitivity theorem. Check the edge propagation and approximate-root
 estimates before relying on this input. At nine sheets the
 [pole-divisor test](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-nine-sheet-test-and-the-ratio-three-to-eight)
-bounds the genus by seven under the indicated separation and
-factorization hypotheses and conditionally excludes the normalized
-ratio \(3/8\). The three-vertex configuration is the first place
-to test a zero-root edge for failure of separation.
+conditionally excludes the normalized ratio \(3/8\). The
+[three-vertex argument](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#separation-for-three-pole-vertices-at-nine-sheets)
+now gives separation in the last row using just the pole and split
+data. With the additional ramification, approximate-root and
+factorization inputs, the genus is at most seven and \(k-l\le48\)
+across all six rows. For the three equal vertices impose this last
+bound at each merge and trace the surviving splits to the terminal
+condition \(z<1\).
 
 [Gao, Theorem 1.1](https://arxiv.org/pdf/2608.00222) gives useful
 higher-dimensional controls. In particular \(F_6\) splits off an

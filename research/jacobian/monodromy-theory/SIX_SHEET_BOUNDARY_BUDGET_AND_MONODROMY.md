@@ -393,8 +393,8 @@ the single residual simple pole as \(E\), giving \(p\le4\) and
 \(k-l\le36\). For \(\beta=8\) only \(m=1\) is possible, giving
 \(p=0\) and \(k-l\le18\).
 
-The separation can be checked for five of the six rows by the general
-split relations. In §5 notation we have
+First check separation in the five rows with at most two vertices
+using the general split relations. In §5 notation we have
 \[
  \kappa_G(u_G-u_F)=\nu_G K_F/\varepsilon-K_G>0,\quad
  K_G=t_G(\alpha+\beta),\quad z_G=t_G(\alpha+\beta-1/s)/\nu_G.
@@ -444,10 +444,73 @@ Thus \(z_G=4/3,\ \Delta_G=j_Gz_G=12\) and
 
 Lemma 5.5(d) now gives \(k-l\ge21\), contradicting 18.
 This conditionally eliminates the normalized ratio \(3/8\) at nine
-sheets. In the three-vertex row, failure of separation would require a
-direct edge from a merge through zero to a pole vertex with
-\(5\nu_F/2<K_F<3\nu_F\), since the separation is \(2K_F/\nu_F-5\).
-An arm with one direction has no such edge, by the same \(M=1\)
-argument. The other five arithmetic possibilities after removing
-\(3/8\) still require exclusion or realization. None of these
-restrictions proves plane inversion.
+sheets.
+
+### Separation for three pole vertices at nine sheets
+
+Assume the pole data and split relations through Lemma 5.7 of Jaswal.
+For three copies of \((2,3,1,1,2)\), **every pole vertex satisfies
+(6.1)**. This step uses neither the approximate-root estimate nor
+the all-fibers obstruction.
+
+Each pole vertex \(G\) has \(j_G=2,\ M_G=1,\ z_G=2,\ t_G=1\).
+On an arm leading to a single such vertex, the first split after
+the merge (possibly the vertex itself) has \(M=1,\ z\le2,\ j\ge2\).
+Indeed the incoming multiplicity divides \(M\) by Lemma 5.1.
+At each preceding one-direction split Corollary 5.2(a) then gives
+\(M=1,\ a=\nu\ge2\), with just a nonzero orbit of simple roots.
+Reading towards the merge multiplies \(j\) by \(\nu\) and \(z\)
+by \(e/(1+(e-1)\nu)\le1\) by Lemma 5.7(a).
+
+Write \(F\) for the split immediately before \(G\). If the edge
+has \(\varepsilon=1\), its separation \(2K_F-5\) is a positive
+integer, as required. Otherwise the root is zero and
+\(\varepsilon=\nu_F>1\). Its multiplicity is one, so \(i_F=j_G=2\),
+\(\rho_F=a_F/b_F<1\), and Lemma 5.5(a) gives
+\[
+  K_F(1-\rho_F)=2\nu_F.
+\]
+There are no sides because their positive multiplicities would be
+less than \(\rho_F\). There is at least one other direction since
+\(F\) is a split. For every other orbit the root is nonzero, so its
+next split \(L\) with incoming multiplicity \(q\ge1\) satisfies
+\[
+ z_L=K_F(1-\rho_F/q)\ge2\nu_F\ge4.
+\]
+This excludes any arm leading to a single vertex. By Lemmas 4.2
+and 5.3 each direction leads to a pole vertex and distinct directions
+give disjoint classes up to conjugacy. Thus there is just one other
+direction, leading to both remaining vertices.
+
+Let \(B\) be the merge of those two paths and \(J=j/M\).
+Both outgoing multiplicities at \(B\) equal one by the arm argument.
+There are no sides. Both next splits have \(j=i_B\ge2\).
+A zero root with \(\nu_B>1\) is impossible here as well. In fact,
+on every single-vertex arm \(z=2\) exactly. Backwards induction in
+Lemma 5.7(a) gives \(K(1+(e-1)\nu)=2(1+e\nu)\), so coprimality
+forces \(1+(e-1)\nu\mid2\) and \(e=1\). Thus at \(B\) both
+values of \(\varepsilon\) agree by Lemma 5.5(a), and at most one
+orbit could be zero. Consequently \(a_B=2\nu_B\), also when
+\(\nu_B=1\). As \(b_B\equiv1\bmod\nu_B\),
+\(M_B=\gcd(a_B,b_B)\le2\). Now Lemma 5.6 gives
+\[
+ 2=i_F\ge J_L\ge J_B=i_B\,2\nu_B/M_B\ge2.
+\]
+Each intervening one-direction split would introduce a factor
+of at least two in the middle inequality. Hence \(L=B\),
+\(\nu_B=1,\ M_B=2,\ a_B=2\). The even integer \(b_B\) exceeds two
+because \(1>\rho_B\). Using \(K_B(1-2/b_B)=2\) gives
+\[
+ z_L=z_B=2(b_B-1)/(b_B-2)\le3,
+\]
+contradicting \(z_L\ge4\). This finishes the separation proof.
+
+Combining the six rows, the earlier bounds \(p\le7,\ k-l\le48\)
+therefore hold for every normalized nine-sheet candidate under the
+stated Puiseux, ramification, approximate-root and factorization
+inputs. The exclusion of \(3/8\) needs no all-fibers obstruction.
+The other five rows still require exclusion or realization. One
+test for the three equal vertices is to impose \(\Delta\le48\)
+at both merges in the binary tree and at the sole merge in the
+three-direction tree, then enforce \(z=1-l/k<1\) at the terminal
+split. These restrictions do not establish plane inversion.
