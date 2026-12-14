@@ -72,12 +72,14 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Jones trace of Bigelow’s specialized witness powers | Internal result | proved | [Source](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) |
 | Oriented link bands and Jones counterexamples of unknotting number one | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Homology obstruction to unknot bands in the EKT families | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
-| A four-bridge link for a three-meridian constructive test | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
+| Independent four-bridge benchmark for the interleaved plat | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | The EKT clasp with two unknot numerators reduces to an input banding | Internal result | proved | [Source](../jones-unknot/EKT_BAND_HOMOLOGY.md) |
 | Hyperbolic prime augmentation gaps for every b≥5 and k≥0 | Internal result | proved | [Source](representations/EFFECTIVE_PROTECTED_FILLINGS.md) |
 | Pairwise distinct protected knots by minimal-braid writhe | Internal result | proved | [Source](representations/EFFECTIVE_PROTECTED_FILLINGS.md) |
+| No meridian triple generates the interleaved link group | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
+| Independent box period shifts preserve meridional rank four | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 
-**Computed obligations:** 11 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 10 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -124,6 +126,7 @@ Scope limits:
 - Every preferred odd-slope two-cable of K_n or K_(b,k) has bridge number and braid index 2b. Its complex augmentation rank and meridional rank lie between 2b-1 and 2b. Meridional rank equality is equivalent to excluding generation by 2b-1 meridians.
 - The five-dimensional finite-field certificate for T(5,19;2,1) gives mr=b=5 and meridional generating number five in every even-order meridian quotient. A common fixed vector would survive any four meridian images in dimension five, but the displayed rows have determinant 31 modulo 37. The same colors prove the stated delta^(19r) sigma1^(2s) corollary.
 - Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence.
+- The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open.
 
 **Verification:** Current exact replays include both modes of the new generic-fold/Q(phi) package; the independent symmetric unit-16 certificate; the main finite, topology and Sage interval modes; and earlier named/generic packages. Isolated internal PDF reviews retain exact edition hashes. Original theorem/software imports, formal verification and external specialist review remain separate. [Replay record](representations/new17_generic_kch_verification.json).
 
@@ -137,6 +140,5 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.](LINK_COMPONENT_COVER_BOUNDS.md) — GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](../jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
-- **mathematical / open:** [Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.](INTERLEAVED_PLAT_GENERATION_TARGET.md) — GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -60016,7 +60016,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 2 falsified; 11 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 10 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -60101,6 +60101,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The five-dimensional finite-field certificate for T(5,19;2,1) gives mr=b=5 and meridional generating number five in every even-order meridian quotient. A common fixed vector would survive any four meridian images in dimension five, but the displayed rows have determinant 31 modulo 37. The same colors prove the stated delta^(19r) sigma1^(2s) corollary.
 
 **Authored scope assessment:** Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence.
+
+**Authored scope assessment:** The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open.
 
 ### MRC-NAMED-EXAMPLES
 
@@ -61000,9 +61002,9 @@ Tracked obligations from the catalogue:
 
 ### MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK
 
-[A four-bridge link for a three-meridian constructive test](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md)
+[Independent four-bridge benchmark for the interleaved plat](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md)
 
-**Exact scope:** The specified 33-row eight-strand plat of an unknot and a trefoil has bridge number four. The four cap meridians generate. The attempted cap triples with one unknot and two trefoil meridians did not certify generation within the bounded coset runs.
+**Exact scope:** The 33-row eight-strand plat of an unknot and a trefoil has bridge number four by the distance theorem. Its four cap meridians generate. The separate F_7 proof P1 now determines meridional rank.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -61010,7 +61012,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal exact strand check and GAP 4.15.1 coset test. The four-cap control closed at index one. Both tested triples reached the 20000-coset limit, leaving their indices undetermined.
+**Verification limits:** The strand restriction and published distance theorem give this independent bridge calculation. The earlier bounded GAP test left both triple indices undetermined. P1 excludes index one without computing the indices.
 
 ### JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION
 
@@ -61053,6 +61055,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal mathematical argument using the uniform coloring and minimal-braid writhe. No geometric verification is needed for distinctness.
+
+### MRC-INTERLEAVED-PLAT-SHARP-FOUR
+
+[No meridian triple generates the interleaved link group](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md)
+
+**Exact scope:** For the interleaved 33-row 8-plat, mr=br=4. Four independent displacement lines over F_7 exclude arbitrary triples, including conjugates and inverses. This proof is independent of bridge distance.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python integer replay modulo seven. The dimension argument and box induction prove the unrestricted conclusions. No independent review or formal verification.
+
+### MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS
+
+[Independent box period shifts preserve meridional rank four](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md)
+
+**Exact scope:** All integer changes by multiples of the respective 115 ordered-pair periods preserve mr=br=4. Varying just the first box by 2n gives infinitely many distinct links of an unknot and a trefoil by absolute linking number.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python integer replay modulo seven. The dimension argument and box induction prove the unrestricted conclusions. No independent review or formal verification.
 
 ### Supporting statements and targets
 
@@ -61571,7 +61601,7 @@ Tracked obligations from the catalogue:
 - **GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION** (mathematical; open): Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT** (mathematical; open): Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here.
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.
-- **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; open): Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.
+- **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 
 Tracked obligations from the catalogue:
 
@@ -61583,7 +61613,6 @@ Tracked obligations from the catalogue:
 - **GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION — mathematical; open.** [Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.](meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md)
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
-- **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE — mathematical; open.** [Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md)
 
 ## Arithmetic fibres, discriminants and restricted-prime sums
 

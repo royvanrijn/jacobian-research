@@ -4087,7 +4087,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 
 [Topic guide](meridional-rank/README.md)
 
-**Computed obligations:** 11 unresolved; 3 resolved within their exact scope.
+**Computed obligations:** 10 unresolved; 4 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -4155,10 +4155,12 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | [Jones trace of Bigelow’s specialized witness powers](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) | proved | proved | For the closure of beta^j sigma1 sigma2 sigma3, where beta is the specified q=2 Burau-kernel commutator, the normalized Jones trace has second Taylor coefficient -384j at A=1. Every nonzero integral j gives a nonunit Jones polynomial. |
 | [Oriented link bands and Jones counterexamples of unknotting number one](jones-unknot/EKT_BAND_HOMOLOGY.md) | proved | proved | A nonsplit oriented two-component link with the unlink Jones polynomial admitting an oriented band to the unknot gives a Jones counterexample of unknotting number one and infinitely many distinct unit-Jones full-twist bandings. Its double branched cover is zero surgery on a knot in S³. Conversely, a counterexample of unknotting number one has such a nonsplit smoothing. |
 | [Homology obstruction to unknot bands in the EKT families](jones-unknot/EKT_BAND_HOMOLOGY.md) | proved | proved | The named EKT two-component examples and all nonzero paired twists from a determinant-one numerator and auxiliary ∞+2 have nontrivial cyclic cover torsion. For arbitrary two-string Hopf-clasp insertions with unlink Jones polynomial the cover homology is Z plus a cyclic group of order \|epsilon−12 y_T y_U\|, with epsilon=±1 and denominator determinants \|y_T\|, \|y_U\|. A nonsplit candidate passing the test therefore requires a nonrational tangle of denominator determinant zero. |
-| [A four-bridge link for a three-meridian constructive test](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | The specified 33-row eight-strand plat of an unknot and a trefoil has bridge number four. The four cap meridians generate. The attempted cap triples with one unknot and two trefoil meridians did not certify generation within the bounded coset runs. |
+| [Independent four-bridge benchmark for the interleaved plat](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | The 33-row eight-strand plat of an unknot and a trefoil has bridge number four by the distance theorem. Its four cap meridians generate. The separate F_7 proof P1 now determines meridional rank. |
 | [The EKT clasp with two unknot numerators reduces to an input banding](jones-unknot/EKT_BAND_HOMOLOGY.md) | proved | proved | If an EKT Hopf clasp is nonsplit with the unlink Jones polynomial and both numerator closures are unknots, one denominator closure is a nonsplit unlink-polynomial link admitting an oriented band to the unknot. |
 | [Hyperbolic prime augmentation gaps for every b≥5 and k≥0](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md) | proved | proved | For all b>=5 and k>=0 the uniform protected braid K_(b,k) is hyperbolic and prime with ar_C<=b−1<mr=br=b. B=5 and k0(b)=0 suffice. The exact augmentation rank and gap two remain undecided. |
 | [Pairwise distinct protected knots by minimal-braid writhe](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md) | proved | proved | All pairs b>=5, k>=0 give different knot types even up to reversal and mirroring. The braid index is b and the absolute minimal-braid writhe is 4+(d²−1)(1+d²k) with d=b−2. |
+| [No meridian triple generates the interleaved link group](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | For the interleaved 33-row 8-plat, mr=br=4. Four independent displacement lines over F_7 exclude arbitrary triples, including conjugates and inverses. This proof is independent of bridge distance. |
+| [Independent box period shifts preserve meridional rank four](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | All integer changes by multiples of the respective 115 ordered-pair periods preserve mr=br=4. Varying just the first box by 2n gives infinitely many distinct links of an unknot and a trefoil by absolute linking number. |
 
 Tracked obligations (computed states):
 
@@ -4170,7 +4172,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number.](meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md) — GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
-- **mathematical / open:** [Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) — GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE
 
 ## Arithmetic fibres, discriminants and restricted-prime sums
 

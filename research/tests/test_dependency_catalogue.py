@@ -373,6 +373,29 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(no_writhe[distinct]["state"], "open")
         self.assertEqual(no_writhe[effective]["state"], "proved")
 
+    def test_interleaved_plat_refutes_the_tuple_without_deciding_link_separation(self):
+        triple = "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE"
+        strict = "GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION"
+        benchmark = "MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK"
+        sharp = "MRC-INTERLEAVED-PLAT-SHARP-FOUR"
+        periods = "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS"
+        matrices = "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (sharp, periods, benchmark):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state[triple]["state"], "falsified")
+        self.assertEqual(state[strict]["state"], "open")
+        self.assertEqual(set(self.graph.rules["MRC-INTERLEAVED-TRIPLE-WOULD-SEPARATE"]["premises"]),
+                         {triple, benchmark})
+        without_matrices = self.graph.evaluate({matrices: "open"})
+        for key in (sharp, periods):
+            self.assertEqual(without_matrices[key]["state"], "open")
+        self.assertEqual(without_matrices[benchmark]["state"], "proved")
+        no_distance = self.graph.evaluate({"MRC-MORIAH-PURCELL-HIGHLY-TWISTED-BRIDGE": "open"})
+        self.assertEqual(no_distance[benchmark]["state"], "open")
+        self.assertEqual(no_distance[sharp]["state"], "proved")
+        self.assertEqual(no_distance[periods]["state"], "proved")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

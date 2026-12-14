@@ -85632,21 +85632,21 @@
         },
         {
           "id": "MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK",
-          "title": "A four-bridge link for a three-meridian constructive test",
+          "title": "Independent four-bridge benchmark for the interleaved plat",
           "state": "proved",
-          "scope": "The specified 33-row eight-strand plat of an unknot and a trefoil has bridge number four. The four cap meridians generate. The attempted cap triples with one unknot and two trefoil meridians did not certify generation within the bounded coset runs.",
+          "scope": "The 33-row eight-strand plat of an unknot and a trefoil has bridge number four by the distance theorem. Its four cap meridians generate. The separate F_7 proof P1 now determines meridional rank.",
           "canonical_source": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
           "checker": "meridional-rank/verify_interleaved_plat.py",
-          "artifact_hash": "sha256:89ed71ef466ca13fce2d0d5e3b44d9119c774da460382ede60b53baf84c4f946",
+          "artifact_hash": "sha256:2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
           "evidence": [],
           "proof_type": "exact strand restrictions and published bridge distance theorem",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal exact strand check and GAP 4.15.1 coset test. The four-cap control closed at index one. Both tested triples reached the 20000-coset limit, leaving their indices undetermined.",
+          "verification_note": "The strand restriction and published distance theorem give this independent bridge calculation. The earlier bounded GAP test left both triple indices undetermined. P1 excludes index one without computing the indices.",
           "dependency_coverage": "partial",
-          "graph_scope_note": "The specified 33-row eight-strand plat of an unknot and a trefoil has bridge number four. The four cap meridians generate. The attempted cap triples with one unknot and two trefoil meridians did not certify generation within the bounded coset runs."
+          "graph_scope_note": "The 33-row eight-strand plat of an unknot and a trefoil has bridge number four by the distance theorem. Its four cap meridians generate. The separate F_7 proof P1 now determines meridional rank."
         },
         {
           "id": "JONES-EKT-TWO-UNKNOT-NUMERATOR-REDUCTION",
@@ -85749,6 +85749,82 @@
               "locator": "Proposition E4, minimality, writhe and orientations"
             }
           ]
+        },
+        {
+          "id": "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+          "title": "No meridian triple generates the interleaved link group",
+          "scope": "For the interleaved 33-row 8-plat, mr=br=4. Four independent displacement lines over F_7 exclude arbitrary triples, including conjugates and inverses. This proof is independent of bridge distance.",
+          "proof_type": "written proof with exact finite-field calculation",
+          "evidence": [],
+          "verification_note": "Internal Python integer replay modulo seven. The dimension argument and box induction prove the unrestricted conclusions. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For the interleaved 33-row 8-plat, mr=br=4. Four independent displacement lines over F_7 exclude arbitrary triples, including conjugates and inverses. This proof is independent of bridge distance.",
+          "sources": [
+            {
+              "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+              "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+              "locator": "Theorem P1, the four top lines and displacement of a product"
+            },
+            {
+              "path": "meridional-rank/verify_interleaved_plat.py",
+              "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+              "locator": "cap_matrices, check_presentation, periods and verify_reflections"
+            }
+          ],
+          "checker": "meridional-rank/verify_interleaved_plat.py",
+          "artifact_hash": "sha256:2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+          "bounds": [
+            {
+              "quantity": "Meridional rank",
+              "sense": "exact",
+              "expression": "4",
+              "domain": "The 33-row interleaved eight-strand plat of P1"
+            }
+          ]
+        },
+        {
+          "id": "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS",
+          "title": "Independent box period shifts preserve meridional rank four",
+          "scope": "All integer changes by multiples of the respective 115 ordered-pair periods preserve mr=br=4. Varying just the first box by 2n gives infinitely many distinct links of an unknot and a trefoil by absolute linking number.",
+          "proof_type": "written proof with exact finite-field calculation",
+          "evidence": [],
+          "verification_note": "Internal Python integer replay modulo seven. The dimension argument and box induction prove the unrestricted conclusions. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "All integer changes by multiples of the respective 115 ordered-pair periods preserve mr=br=4. Varying just the first box by 2n gives infinitely many distinct links of an unknot and a trefoil by absolute linking number.",
+          "sources": [
+            {
+              "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+              "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+              "locator": "Corollary P2, box induction and mixed first box linking variation"
+            },
+            {
+              "path": "meridional-rank/verify_interleaved_plat.py",
+              "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+              "locator": "cap_matrices, check_presentation, periods and verify_reflections"
+            }
+          ],
+          "checker": "meridional-rank/verify_interleaved_plat.py",
+          "artifact_hash": "sha256:2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+          "bounds": [
+            {
+              "quantity": "Meridional rank",
+              "sense": "exact",
+              "expression": "4",
+              "domain": "All integer shifts by the respective ordered pair periods in P2"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -85799,12 +85875,6 @@
           "kind": "mathematical",
           "question": "Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.",
           "source": "jones-unknot/EKT_BAND_HOMOLOGY.md"
-        },
-        {
-          "node": "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
-          "kind": "mathematical",
-          "question": "Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.",
-          "source": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md"
         }
       ],
       "verification_note": "Current exact replays include both modes of the new generic-fold/Q(phi) package; the independent symmetric unit-16 certificate; the main finite, topology and Sage interval modes; and earlier named/generic packages. Isolated internal PDF reviews retain exact edition hashes. Original theorem/software imports, formal verification and external specialist review remain separate.",
@@ -85851,7 +85921,8 @@
         "In a protected-U knot closure, cohomology certificates exceeding c=b-k need an irreducible factor of meridian displacement at least two. Displacement two reduces to its unique nontrivial irreducible factor and requires cocycle defect at least 2c-1 to exceed c or 2c+1 to certify meridional rank at least c+2.",
         "Every preferred odd-slope two-cable of K_n or K_(b,k) has bridge number and braid index 2b. Its complex augmentation rank and meridional rank lie between 2b-1 and 2b. Meridional rank equality is equivalent to excluding generation by 2b-1 meridians.",
         "The five-dimensional finite-field certificate for T(5,19;2,1) gives mr=b=5 and meridional generating number five in every even-order meridian quotient. A common fixed vector would survive any four meridian images in dimension five, but the displayed rows have determinant 31 modulo 37. The same colors prove the stated delta^(19r) sigma1^(2s) corollary.",
-        "Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence."
+        "Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence.",
+        "The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open."
       ],
       "gap_ids": [
         "GOAL-MRC",
@@ -330023,6 +330094,11 @@
             "path": "meridional-rank/LINK_COMPONENT_COVER_BOUNDS.md",
             "sha256": "52710c5fdfb3ae03ec72f5377bb11187c21e10ce294120edabfdb580db861ea3",
             "locator": "Component counts and plain spheres; final paragraph"
+          },
+          {
+            "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+            "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+            "locator": "Changes of twist exponents, final paragraph on the conditional separation test"
           }
         ],
         "gap_kind": "mathematical"
@@ -330482,7 +330558,7 @@
         "sources": [
           {
             "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
-            "sha256": "d817136becf4634ed2ea5d0009a89173bddcfeab753e73b2e2951528b94036b3",
+            "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
             "locator": "Independent bridge number"
           }
         ]
@@ -330499,12 +330575,12 @@
         "sources": [
           {
             "path": "meridional-rank/verify_interleaved_plat.py",
-            "sha256": "89ed71ef466ca13fce2d0d5e3b44d9119c774da460382ede60b53baf84c4f946",
+            "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
             "locator": "twist_rows and trace_components"
           },
           {
             "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
-            "sha256": "d817136becf4634ed2ea5d0009a89173bddcfeab753e73b2e2951528b94036b3",
+            "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
             "locator": "The plat and its components"
           }
         ]
@@ -330512,20 +330588,26 @@
       {
         "id": "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
         "kind": "gap",
-        "title": "Three-meridian generation for the interleaved four-bridge link",
-        "scope": "Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link.",
-        "status": "open",
+        "title": "Three-meridian generation is impossible for the interleaved plat",
+        "scope": "The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.",
+        "status": "falsified",
         "topic": "meridional-rank",
         "origin": "internal",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
-            "sha256": "d817136becf4634ed2ea5d0009a89173bddcfeab753e73b2e2951528b94036b3",
-            "locator": "Constructive generation"
+            "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+            "locator": "Theorem P1, the four top lines and displacement of a product"
+          },
+          {
+            "path": "meridional-rank/verify_interleaved_plat.py",
+            "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+            "locator": "cap_matrices, check_presentation, periods and verify_reflections"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "assessment": "The four independent displacement lines in MRC-INTERLEAVED-PLAT-SHARP-FOUR exclude every triple. The general strict link separation problem remains open."
       },
       {
         "id": "IMAGE2-PROPER-VOLUME-NO-POLYNOMIAL-EXPONENTIAL-PERIOD",
@@ -433590,6 +433672,28 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS",
+        "title": "Exact reflection assignment and ordered pair periods for the interleaved plat",
+        "scope": "The four specified F_7 involutions extend to all 452 signed relations. Their displacement images are the four coordinate lines. Of 115 ordered box inputs, the least periods 1, 2, 3, 4 and 7 occur 15, 30, 59, 5 and 6 times.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/verify_interleaved_plat.py",
+            "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
+            "locator": "cap_matrices, check_presentation, periods and verify_reflections"
+          },
+          {
+            "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+            "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+            "locator": "Theorem P1 matrices and Corollary P2 period table"
+          }
+        ]
       }
     ],
     "implications": [
@@ -581888,7 +581992,7 @@
         "status": "proved",
         "proof": {
           "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
-          "sha256": "d817136becf4634ed2ea5d0009a89173bddcfeab753e73b2e2951528b94036b3",
+          "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
           "locator": "The plat and its components; Independent bridge number; Constructive generation test"
         },
         "dependency_coverage": "partial"
@@ -678863,6 +678967,51 @@
           "locator": "Theorem E1 and Section 3, both ranges and the prime and rank conclusions"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-INTERLEAVED-PLAT-SHARP-FOUR-PROOF",
+        "premises": [
+          "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS"
+        ],
+        "conclusion": "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+          "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+          "locator": "Theorem P1, the four top lines and displacement of a product"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS-PROOF",
+        "premises": [
+          "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+          "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS",
+          "MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS"
+        ],
+        "conclusion": "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+          "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+          "locator": "Corollary P2, box induction and mixed first box linking variation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-INTERLEAVED-TRIPLE-WOULD-SEPARATE",
+        "premises": [
+          "MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK",
+          "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE"
+        ],
+        "conclusion": "GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+          "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
+          "locator": "Changes of twist exponents, final paragraph on the conditional separation test"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -695444,6 +695593,12 @@
             {
               "path": "meridional-rank/representations/sources.json",
               "locator": "Current sources[BBK21]",
+              "role": "context",
+              "nodes": []
+            },
+            {
+              "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
+              "locator": "The reflection obstruction, Proposition 1 as motivation. P1 uses a direct displacement argument over F_7.",
               "role": "context",
               "nodes": []
             }
@@ -965953,18 +966108,45 @@
         },
         {
           "path": "meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md",
-          "sha256": "d817136becf4634ed2ea5d0009a89173bddcfeab753e73b2e2951528b94036b3",
+          "sha256": "51abfc3137a69636b1e39ffef60fcdb95e15eed0e57681904c684a8ceae9aa8f",
           "role": "proof",
-          "explanation": "Geometric bridge benchmark and scope of meridional generation attempts.",
+          "explanation": "Interleaved plat, independent distance benchmark, meridional rank obstruction over F_7 and full twist-period family.",
           "claims": [
             "MRC-INTERLEAVED-PLAT-BRIDGE-BENCHMARK",
-            "MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS"
+            "MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS",
+            "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS",
+            "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+            "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS"
           ],
           "dependencies": [
             "MRC-MORIAH-PURCELL-HIGHLY-TWISTED-BRIDGE"
           ],
           "gaps": [
-            "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE"
+            "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
+            "GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem P1.** The interleaved plat has meridional rank and bridge number four. No generating triple of meridians exists, even with arbitrary conjugations and choices of signs.",
+              "kind": "theorem",
+              "line": 37,
+              "title": "Theorem P1.** The interleaved plat has meridional rank and bridge number four. No generating triple of meridians exists, even with arbitrary conjugations and choices of signs.",
+              "nodes": [
+                "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+                "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary P2.** At each of the 115 boxes take the least positive period \\(p\\) of the **ordered input pair** under \\(H\\) in the original diagram. Independently change that box's signed exponent \\(z\\) to \\(z+np\\) for any integer \\(n\\). All resulting plats have meridional rank and bridge number four.",
+              "kind": "corollary",
+              "line": 66,
+              "title": "Corollary P2.** At each of the 115 boxes take the least positive period \\(p\\) of the **ordered input pair** under \\(H\\) in the original diagram. Independently change that box's signed exponent \\(z\\) to \\(z+np\\) for any integer \\(n\\). All resulting plats have meridional rank and bridge number four.",
+              "nodes": [
+                "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
           ]
         },
         {
@@ -975034,11 +975216,14 @@
         },
         {
           "path": "meridional-rank/verify_interleaved_plat.py",
-          "sha256": "89ed71ef466ca13fce2d0d5e3b44d9119c774da460382ede60b53baf84c4f946",
+          "sha256": "2dcda7af5c3ee2a2653847e7ded13020921432af8e05350defdcce23c93d189b",
           "role": "evidence",
-          "explanation": "Exact braid specification, component restriction, and presentation input for the bounded coset test.",
+          "explanation": "Exact strand and cap controls, all signed Wirtinger equations in GL(4,7), least pair periods, positive and negative controls.",
           "claims": [
-            "MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS"
+            "MRC-INTERLEAVED-PLAT-COMPONENT-RESTRICTIONS",
+            "SRC-MRC-INTERLEAVED-PLAT-REFLECTIONS",
+            "MRC-INTERLEAVED-PLAT-SHARP-FOUR",
+            "MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS"
           ],
           "dependencies": [],
           "gaps": [
