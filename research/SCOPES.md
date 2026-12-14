@@ -95016,6 +95016,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed.
 
+### ARITH-COLLATZ-BOUNDARY-PRICE
+
+[Rarity of smaller Collatz starts with different outcomes](arithmetic/COLLATZ_BUDGET_BOUNDARY.md)
+
+**Exact scope:** With D free high bits, k editable bits and at most k fixed low bits, sqrt(D) << k << D in the little-o sense, every fixed interior quantile of minus log uniform edit mass for a smaller different arm has order D/k. Applies to counted classes after half the high bits and to a fixed eventually invariant binary label of nontrivial natural density. Only the permanent supply and two-point limit use the outcome field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result.
+
+### ARITH-COLLATZ-BOUNDARY-REUSE
+
+[One selection pays for a full common parity segment](arithmetic/COLLATZ_BUDGET_BOUNDARY.md)
+
+**Exact scope:** In the same range, constant success probability strictly between zero and one costs order D/k in expected relative entropy against uniform edits. A fixed bounded menu suffices with access to outcomes. Transport through all fixed low bits preserves the success set and the cost exactly.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

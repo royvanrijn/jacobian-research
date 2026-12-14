@@ -134649,6 +134649,66 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-BOUNDARY-PRICE",
+          "title": "Rarity of smaller Collatz starts with different outcomes",
+          "scope": "With D free high bits, k editable bits and at most k fixed low bits, sqrt(D) << k << D in the little-o sense, every fixed interior quantile of minus log uniform edit mass for a smaller different arm has order D/k. Applies to counted classes after half the high bits and to a fixed eventually invariant binary label of nontrivial natural density. Only the permanent supply and two-point limit use the outcome field.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+              "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+              "locator": "Theorem (cost of avoiding agreement), (1) to (7)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_budget_boundary.py",
+              "sha256": "f73645ac145dd1ca2daef0c2987872a34d8d69d1425d6cce0a3d23cc30320678",
+              "locator": "check_progression and check_comparison for exact finite identities only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+          "checker": "arithmetic/verify_collatz_budget_boundary.py",
+          "artifact_hash": "sha256:f73645ac145dd1ca2daef0c2987872a34d8d69d1425d6cce0a3d23cc30320678",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result."
+        },
+        {
+          "id": "ARITH-COLLATZ-BOUNDARY-REUSE",
+          "title": "One selection pays for a full common parity segment",
+          "scope": "In the same range, constant success probability strictly between zero and one costs order D/k in expected relative entropy against uniform edits. A fixed bounded menu suffices with access to outcomes. Transport through all fixed low bits preserves the success set and the cost exactly.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+              "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+              "locator": "Corollary (selection and reuse)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_budget_boundary.py",
+              "sha256": "f73645ac145dd1ca2daef0c2987872a34d8d69d1425d6cce0a3d23cc30320678",
+              "locator": "check_progression and check_comparison for exact finite identities only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+          "checker": "arithmetic/verify_collatz_budget_boundary.py",
+          "artifact_hash": "sha256:f73645ac145dd1ca2daef0c2987872a34d8d69d1425d6cce0a3d23cc30320678",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result."
         }
       ],
       "open_questions": [
@@ -425773,6 +425833,42 @@
             "units": "sheets"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-SCALAR-PAIR",
+        "title": "Counted merger tail with a logarithmic offset loss",
+        "scope": "Weaver 124 v1, Lemma 2 (5) for arbitrary integer canonical offsets, fresh Haar source and a nonnegative odd count gap.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+            "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+            "locator": "Inputs, equation (3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-OUTCOME-FIELD",
+        "title": "Large count windows and two-point law for Collatz labels",
+        "scope": "Lean Assurance Lab 355 v1, C1356 definitions and C1357 (1) and (2) for binary labels of natural density invariant above a fixed threshold and uniform real scale on nonshrinking compact intervals.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+            "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+            "locator": "Inputs, item 2 and application in (6) and (7)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -667198,6 +667294,35 @@
           "locator": "Implications for maps, remove ten and eleven from the lower interval"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BOUNDARY-PRICE",
+        "conclusion": "ARITH-COLLATZ-BOUNDARY-PRICE",
+        "premises": [
+          "EXT-ARITH-COLLATZ-SCALAR-PAIR",
+          "EXT-ARITH-COLLATZ-OUTCOME-FIELD"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+          "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+          "locator": "Theorem (cost of avoiding agreement), (1) to (7)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BOUNDARY-REUSE",
+        "conclusion": "ARITH-COLLATZ-BOUNDARY-REUSE",
+        "premises": [
+          "ARITH-COLLATZ-BOUNDARY-PRICE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+          "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+          "locator": "Corollary (selection and reuse)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -766273,6 +766398,15 @@
               ],
               "locator": "Theorem 1 for the fourth-power alternative",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+              "nodes": [
+                "ARITH-COLLATZ-BOUNDARY-PRICE",
+                "EXT-ARITH-COLLATZ-SCALAR-PAIR"
+              ],
+              "locator": "Lemma 2 (5) for conditional counted merger at arbitrary count gap and integer offset",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -768281,6 +768415,27 @@
           "resource_type": "paper",
           "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
           "title_status": "source_title"
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-OUTCOME-FIELD",
+          "title": "The asymptotic frequency of permanent disagreements between affine Collatz starts",
+          "citation": "Lean Assurance Lab, rStation Collatz paper 355 v1, 13 December 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/355"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+              "nodes": [
+                "ARITH-COLLATZ-BOUNDARY-PRICE",
+                "EXT-ARITH-COLLATZ-OUTCOME-FIELD"
+              ],
+              "locator": "C1356 clock definitions and C1357 (1) and (2) for the supply of different labels and pair limit. C1358 concluding application for reach-one and visiting 5.",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1071846,6 +1072001,58 @@
           "gaps": [],
           "statements": [],
           "explanation": "Finite integer enumeration with exact checks of the data through 120. Transferring the numerical filters to maps requires separate geometric premises."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_BOUNDARY.md",
+          "sha256": "1271c5f6634a28d379049912e2d89bedecca0d8c9352badc9f64d260a90405be",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-BOUNDARY-PRICE",
+            "ARITH-COLLATZ-BOUNDARY-REUSE"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-SCALAR-PAIR",
+            "EXT-ARITH-COLLATZ-OUTCOME-FIELD"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (cost of avoiding agreement).** For \\(1\\le k=o(D)\\) and",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem (cost of avoiding agreement).** For \\(1\\le k=o(D)\\) and",
+              "nodes": [
+                "ARITH-COLLATZ-BOUNDARY-PRICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (selection and reuse).** In the range of (2), for any",
+              "kind": "corollary",
+              "line": 251,
+              "title": "Corollary (selection and reuse).** In the range of (2), for any",
+              "nodes": [
+                "ARITH-COLLATZ-BOUNDARY-REUSE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The observed count range controls mergers of random lists. Reweighting central counts supplies smaller alternatives for counted classes by a martingale and for permanent labels by the external field. Common parity preserves every transported choice."
+        },
+        {
+          "path": "arithmetic/verify_collatz_budget_boundary.py",
+          "sha256": "f73645ac145dd1ca2daef0c2987872a34d8d69d1425d6cce0a3d23cc30320678",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-BOUNDARY-PRICE",
+            "ARITH-COLLATZ-BOUNDARY-REUSE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite checks of the conditional binomial counts, transported success sets and rounded slopes."
         }
       ]
     },

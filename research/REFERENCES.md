@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2282 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2283 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-259 scoped comparisons name 632 DAG nodes, including 211 of 6562 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+259 scoped comparisons name 632 DAG nodes, including 211 of 6564 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2184,7 +2184,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Symmetric power functoriality for Hilbert modular forms](https://arxiv.org/pdf/2212.03595) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES, EXT-CM-NEWTON-THORNE-HILBERT-SYMMETRIC-POWERS |
 | [Symmetric quotients of knot groups and a filtration of the Gordian graph](https://arxiv.org/abs/1711.08144) | paper | application_pending | not retained; citation/application boundary recorded | 4 uses;  |
 | [Symplectic structure on colorings, Lagrangian tangles and Tits buildings](https://www.impan.pl/shop/en/publication/transaction/download/product/114131) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
-| [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-COLLATZ-ALIGNED-FAILURE, ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-PRESCRIBED-CLOCKS, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS |
+| [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-COLLATZ-ALIGNED-FAILURE, ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-BOUNDARY-PRICE, ARITH-COLLATZ-PRESCRIBED-CLOCKS, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS, EXT-ARITH-COLLATZ-SCALAR-PAIR |
 | [Sárközy–Szemerédi, Theorem II](https://real-j.mtak.hu/9363/1/MTA_MatematikaiLapok_1965.pdf#page=78) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Séminaire de Géométrie Algébrique du Bois Marie 1960–61](https://grothendiecksga.com/read/sga1/en/XII.html) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE |
 | [Takasaki, Sections 2--3](https://arxiv.org/html/nlin/0610073v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
@@ -2212,6 +2212,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The Amazing Image Conjecture](https://arxiv.org/abs/1006.5801v1) | paper | citation_only | not retained; citation/application boundary recorded | 5 uses; FACTORIAL-FC2-PRODUCT-EXPONENTIAL-INTEGRAL, FACTORIAL-FC2-PRODUCT-LAGUERRE-IMAGE |
 | [The Arithmetic of Elliptic Curves](https://www.math.ens.psl.eu/~obenoist/refs/Silverman.pdf) | book | source_read | not retained; citation/application boundary recorded | 7 uses; ARITH-ABC-AVERAGED-SQUARE-CUBE-SIXTH-HEIGHT, ARITH-ABC-CUBIC-TANGENT-FIELD-MULTIPLICITY-VIA-HEIGHT, ARITH-ABC-EUCLIDEAN-TWISTS-RANK-HEIGHT, ARITH-ABC-LOCAL-MORDELL-PACKING-RESIDUAL, FACTORIAL-SMOOTH-TERNARY-CUBIC-LOWEST-PART-WINDOW, PROOF-ARITH-ABC-CUBIC-TANGENT-FIXED-ELLIPTIC-HEIGHT-COMPARISON |
 | [The arithmetic of elliptic curves](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-LEGENDRE-PROJECTIVE-DISCRIMINANT-UNIFORM-LEVEL |
+| [The asymptotic frequency of permanent disagreements between affine Collatz starts](https://rstation.ai/problems/collatz/papers/355) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BOUNDARY-PRICE, EXT-ARITH-COLLATZ-OUTCOME-FIELD |
 | [The asymptotic sieve](https://media.accademiaxl.it/memorie/S5-VI-II-1975-1976/Bombieri243-269.pdf) | paper | source_read | [arithmetic/sources/bombieri-asymptotic-sieve-1976.pdf](arithmetic/sources/bombieri-asymptotic-sieve-1976.pdf) :: Main Theorem and the twin-prime discussion, §I, pp. 245–247 | 1 uses; ARITH-SQUAREFREE-TWIN-DOUBLING-CRITERION |
 | [The asymptotics for the shifted convolutions of a class of multiplicative functions](https://doi.org/10.1016/j.jnt.2025.04.017) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-SQUARED-HECKE-FIXED-SHIFT |
 | [The average 5-torsion in class groups of imaginary quadratic fields](https://github.com/google-deepmind/superhuman/blob/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra/average_5_torsion.pdf) | paper | source_read | [arithmetic/sources/pagano-imaginary-5-torsion-2026-12-03.pdf](arithmetic/sources/pagano-imaginary-5-torsion-2026-12-03.pdf) :: Theorem 1.1 and Corollary 1.2, p. 4, §6.7, pp. 57–58 | 1 uses; EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN |
