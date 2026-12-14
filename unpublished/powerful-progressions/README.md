@@ -44,7 +44,7 @@ enters the main paper.
 
 See the [research proof](../../research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
 for the shorter one-term argument and the
-[companion paper on Erdős 943](../square-full-sums-and-triples/) for the
+[companion paper on Erdős 943](../../results/square-full-sums-and-triples/) for the
 pointwise estimates and the additive triple problem.
 
 ## Counting supplement

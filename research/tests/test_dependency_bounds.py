@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from dependency_bounds import bound_comparisons, bounds_records
+from dependency_bounds import _number, bound_comparisons, bounds_records
 
 
 class BoundsTests(unittest.TestCase):
@@ -59,6 +59,33 @@ class BoundsTests(unittest.TestCase):
                     rows[0].update(change)
                 with self.assertRaisesRegex(AssertionError, "matching intersecting bound"):
                     bounds_records(graph)
+
+    def test_literal_notation_is_compared_exactly(self):
+        def number(text):
+            return _number({"expression": text})
+
+        self.assertEqual(number(".3"), number("1/10 + 1/5"))
+        self.assertEqual(number("3"), number("3/1"))
+        self.assertEqual(number("393/500+1/700000"), number("550201/700000"))
+        self.assertLess(number("197/250 + 1/20000000"), number("0.788000051"))
+        for text in ("1/0", "1/2 + 1/0", "1/2 + f(x)", "2.0e3", "1/2 + 1/3 + 1/6", "1" * 101):
+            self.assertIsNone(number(text))
+
+    def test_range_overlap_preserves_both_ranges_and_rejects_point_values(self):
+        graph = self.graph([("early", "ordinary", "range", 12, "proved", []),
+                            ("all", "ordinary", "range", 2, "proved", [])])
+        for node, expression in (("early", "2 <= N <= 12"), ("all", "N >= 2")):
+            row = graph.nodes[node]["bounds"][0]
+            del row["value"]
+            row["expression"] = expression
+        graph.nodes["early"]["bounds"][0]["also_bounded_by"] = "all"
+        row = bounds_records(graph)[0]
+        self.assertEqual(row["expression"], "2 <= N <= 12")
+        self.assertEqual(row["intersection"]["bound"], "N >= 2")
+        self.assertEqual(bound_comparisons(graph), [])
+        graph.nodes["all"]["bounds"][0]["sense"] = "exact"
+        with self.assertRaisesRegex(AssertionError, "matching intersecting bound"):
+            bounds_records(graph)
 
     def test_stronger_bound_reports_consumers_without_changing_status(self):
         graph = self.graph([("old", "cubic-linear", "upper", 90, "proved", []),

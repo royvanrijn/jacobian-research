@@ -113,7 +113,7 @@ This exceeds both the point bound and \(\exp(\max(h(E),e))\).
 The resulting \(B^{O(1)/\log\log B}\) is subpower in \(X\).
 The ratio \(t\) recovers the coprime \(u,v\).
 
-We also use [Theorem 1.1 of the paper on Erdős 943](../../unpublished/square-full-sums-and-triples/paper.pdf#page=1)
+We also use [Theorem 1.1 of the paper on Erdős 943](../../results/square-full-sums-and-triples/paper.pdf#page=1)
 for sums and bounded differences. Its Lean declaration for real heights is
 `SquareFull.realHeight`. In particular for fixed positive
 integers \(b,c\le X^{O(1)}\) and fixed nonzero integer \(n\) of

@@ -4,8 +4,8 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "The Lean proof gives the Erdős 943 upper bound, uniform bounded differences and the large-cube estimate. Combining it with the conic calculation gives error exponents 3/7 for both primitive triple counts and 7/16 for the unrestricted two-term formula, up to epsilon.",
-  "status": "draft",
+  "summary": "Proves the subpower bound for sums and bounded differences of square-full numbers in Lean and derives asymptotics for square-full triples.",
+  "status": "submission-pending",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
@@ -21,7 +21,38 @@
   },
   "next_steps": [
     "Obtain independent specialist review, particularly of Section 4.2, equation (8), both choices of divisor and the three-dimensional reduction, the joint law and Appendices A and B.",
-    "Obtain author approval of the exact edition and supplement before submission or deposit."
+    "After publication, verify the public Hexagon version and archive its exact files, metadata and checksums."
   ],
-  "lean_supplement": "erdos943-lean.zip"
+  "lean_supplement": "erdos943-lean.zip",
+  "source_bundle": "Erdos-943-source.zip",
+  "source_bundle_members": [
+    "main.tex"
+  ],
+  "submission": {
+    "venue": "Hexagon",
+    "reserved_identifier": "hexagon:2612.02061",
+    "status": "pending",
+    "received_at_utc": "2026-12-14T15:20Z",
+    "public_record_verified": false,
+    "license": "CC-BY-4.0",
+    "primary_subject": "math.NT",
+    "msc2020": [
+      "11D45",
+      "11N37",
+      "11G50"
+    ],
+    "original_upload_sha256": "f9464ad65ab1aab2309a5dc4c1818d92b77884cd8fc277ae038353ce6e38887c",
+    "source_package_sha256": "27ff87ae2471f599ec1e18cb5f287ad08a9b59d92ed15eac14252c777f12c610",
+    "source_commit": "813a219a92ca92625d619446be9630dd6271ff19",
+    "source_sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
+    "files": "Only main.tex was submitted. The Lean and Palomar archives are separate repository supplements.",
+    "text": "Primarily AI-generated",
+    "human_understanding": "Some parts",
+    "tools": [
+      "OpenAI ChatGPT",
+      "OpenAI Codex",
+      "Lean"
+    ],
+    "provenance": "Roy van Rijn directed the research and checked the logic and exponents in parts of the argument. OpenAI’s ChatGPT and Codex assisted with the proofs, literature searches, drafting, review, computations and Lean formalization. Lean verifies the pointwise bound for sums and differences and the estimate for triples with a large cube factor. The conic estimates, the triple asymptotics and the joint limit law are proved in the paper and are outside the scope of the Lean formalization."
+  }
 }

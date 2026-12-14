@@ -20,8 +20,13 @@ def _number(bound):
     if "value" in bound:
         return Fraction(str(bound["value"]))
     expression = bound.get("expression", "")
-    if re.fullmatch(r"-?[0-9]{1,100}/[1-9][0-9]{0,99}", expression):
+    if re.fullmatch(r"-?(?:[0-9]{1,100}|[0-9]{0,100}\.[0-9]{1,100})", expression):
         return Fraction(expression)
+    # Some certified endpoints are recorded as an anchor plus a rational
+    # increment. Keep that notation in reports and compare the exact sum.
+    rational = r"[0-9]{1,100}/[1-9][0-9]{0,99}"
+    if re.fullmatch(rf"-?{rational}(?: *\+ *{rational})?", expression):
+        return sum(Fraction(term.strip()) for term in expression.split("+"))
     # The near-one widths would underflow as floats. Keep the exponent
     # compact, even for the first cutoff at one half of 10^(-750000).
     half = re.fullmatch(r"10\^\(-([0-9]{1,7})\)/2", expression)
@@ -101,8 +106,9 @@ def bounds_records(graph, evaluation=None):
             assert isinstance(other, str) and other != row["id"], (
                 "invalid intersecting bound: " + row["id"])
             matches = [candidate for candidate in by_claim.get(other, [])
-                       if row["sense"] in {"upper", "lower"}
-                       and candidate["sense"] in {row["sense"], "exact"}
+                       if ((row["sense"] in {"upper", "lower"}
+                            and candidate["sense"] in {row["sense"], "exact"})
+                           or row["sense"] == candidate["sense"] == "range")
                        and candidate["quantity"] == row["quantity"]
                        and candidate.get("units") == row.get("units")
                        and candidate.get("parameters", {}) == row.get("parameters", {})]

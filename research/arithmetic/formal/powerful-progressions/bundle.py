@@ -5,9 +5,9 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import json
 
 HERE = Path(__file__).resolve().parent
-PAPERS = HERE.parents[3] / "unpublished"
-BASE = PAPERS / "square-full-sums-and-triples/erdos943-palomar.zip"
-TARGET = PAPERS / "powerful-progressions/erdos937-lean.zip"
+ROOT = HERE.parents[3]
+BASE = ROOT / "results" / "square-full-sums-and-triples/erdos943-palomar.zip"
+TARGET = ROOT / "unpublished" / "powerful-progressions/erdos937-lean.zip"
 
 
 def project():

@@ -2,6 +2,11 @@
 
 [Paper](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
 
+Hexagon received [the source archive](Erdos-943-source.zip) on 14 December
+2026 at 15:20 UTC and assigned `hexagon:2612.02061`. Publication is pending.
+The archive contains only `main.tex` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The Lean supplements below are separate from the Hexagon submission.
+
 For an ordered positive square-full triple \(a_1+a_2=a_3\le X\), write
 \(a_i=x_i^2y_i^3\) with \(y_i\) squarefree. Let \(P\) impose primitive
 entries, \(Q\) primitive roots \(x_i\), and \(A\) no gcd condition.
@@ -88,7 +93,7 @@ written proofs.
 To rebuild the ZIP after replay in the repository, run
 ~~~sh
 cd research/arithmetic/formal/square-full
-python3 bundle.py ../../../../unpublished/square-full-sums-and-triples/erdos943-lean.zip
+python3 bundle.py ../../../../results/square-full-sums-and-triples/erdos943-lean.zip
 ~~~
 
 ## Palomar project for Erdős problem 943
@@ -102,9 +107,11 @@ the isolated source snapshot only.
 
 Use the contents of the extracted `erdos943-palomar` directory as the
 root of a standalone Git snapshot. Its Comparator path is `comparator.json`.
-The full research checkout exceeds Palomar's size limit. Registration
-requires a public commit of the isolated tree. The [local checks](verification.json)
-are complete for the proof, and no submission has been made.
+The full research checkout exceeds Palomar's size limit. The author submitted the
+[isolated snapshot](https://github.com/royvanrijn/jacobian-research/commit/6f4b70168ca5613fe06c02062d35f09acc12c220)
+to Palomar on 13 December 2026 and reported successful automated checks
+for the selected theorem. The [verification record](verification.json)
+separates this report from local checks and independent human review.
 
 Rebuild the archive from this paper directory with `python3 palomar/export.py`.
 The script derives the solution from the canonical Lean development.
@@ -127,7 +134,7 @@ distinguish finite checks from the asymptotic claims.
 
 The [pointwise proof](../../research/arithmetic/ERDOS_943_TRUNCATED_VOJTA.md)
 and [triple estimates](../../research/arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md)
-record the supporting arguments. The [higher-order paper](../powerful-triple-asymptotics/)
+record the supporting arguments. The [higher-order paper](../../unpublished/powerful-triple-asymptotics/)
 is separate.
 
 ## Build and review
