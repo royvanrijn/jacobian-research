@@ -2,10 +2,18 @@
 
 [Paper](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
 
-Hexagon received [the source archive](Erdos-943-source.zip) on 14 December
-2026 at 15:20 UTC and assigned `hexagon:2612.02061`. Publication is pending.
+## Draft and submission history
+
+| Date and time (UTC) | Event |
+|---|---|
+| 2026-12-13 10:01:03 | [First standalone draft committed](https://github.com/royvanrijn/jacobian-research/commit/43ddef08fa3a3c3b3784b1de0d875fd815898803). This draft assumed the truncated Vojta inequality on products of projective lines. |
+| 2026-12-13 22:44:50 | Palomar received the [Lean proof of the Erdős 943 upper bound](https://github.com/royvanrijn/jacobian-research/commit/6f4b70168ca5613fe06c02062d35f09acc12c220). The time comes from the submission receipt. |
+| 2026-12-14 15:20 | Hexagon received [the paper’s source archive](Erdos-943-source.zip) and assigned `hexagon:2612.02061`. Publication is pending. |
+
 The archive contains only `main.tex` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 The Lean supplements below are separate from the Hexagon submission.
+
+## Counts and notation
 
 For an ordered positive square-full triple \(a_1+a_2=a_3\le X\), write
 \(a_i=x_i^2y_i^3\) with \(y_i\) squarefree. Let \(P\) impose primitive
@@ -107,10 +115,9 @@ the isolated source snapshot only.
 
 Use the contents of the extracted `erdos943-palomar` directory as the
 root of a standalone Git snapshot. Its Comparator path is `comparator.json`.
-The full research checkout exceeds Palomar's size limit. The author submitted the
-[isolated snapshot](https://github.com/royvanrijn/jacobian-research/commit/6f4b70168ca5613fe06c02062d35f09acc12c220)
-to Palomar on 13 December 2026 and reported successful automated checks
-for the selected theorem. The [verification record](verification.json)
+The full research checkout exceeds Palomar's size limit. The author reported
+successful automated checks for the selected theorem in Palomar.
+The [verification record](verification.json)
 separates this report from local checks and independent human review.
 
 Rebuild the archive from this paper directory with `python3 palomar/export.py`.
