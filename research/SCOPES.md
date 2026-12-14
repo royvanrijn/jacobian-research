@@ -93076,6 +93076,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
+### ARITH-COLLATZ-SIMULTANEOUS-DESCENT
+
+[Strict Collatz descent with every higher word allowed](arithmetic/COLLATZ_DANGLING_BITS.md)
+
+**Exact scope:** Outside an exponentially small fraction of middle words, every nonempty positive higher word and every assignment of the lowest k bits give strict descent after L steps when k <= L/20 for large L. The higher word lies above all L low bits. This is a first descent only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-APPEND-BUDGET
+
+[Polynomial capacity of append rules with bounded odd counts](arithmetic/COLLATZ_DANGLING_BITS.md)
+
+**Exact scope:** From bounded seeds, appending arbitrary blocks and requiring parent mergers with at most B odd inputs on each path permits at most max(seed length minus one,5B+3) odd inputs through the first D-1 steps of a D-bit result. This excludes universal coverage by such fixed budgets even with unlimited halvings.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-UNIFORM-WINDOWS
+
+[Uniform lower density in shrinking relative windows for Collatz basins](arithmetic/COLLATZ_DANGLING_BITS.md)
+
+**Exact scope:** For each forward merging class the proportion is bounded below on windows at exponential scale in D of relative width at least D^(-0.12), using Mazur, Weaver and the cited two-logarithm bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-UNIFORM-COMPLETIONS
+
+[Prescribed linear suffixes and separated variable bits in Collatz basins](arithmetic/COLLATZ_DANGLING_BITS.md)
+
+**Exact scope:** At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c D^(1/6) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -2274,6 +2274,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Counting simultaneous Collatz ancestors with prescribed leading bits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 | A cubic logarithmic bound for simultaneous Collatz merger tails | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 | Simultaneous termination for growing blocks of variable digits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| Strict Collatz descent with every higher word allowed | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
+| Polynomial capacity of append rules with bounded odd counts | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
+| Uniform lower density in shrinking relative windows for Collatz basins | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
+| Prescribed linear suffixes and separated variable bits in Collatz basins | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

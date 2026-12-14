@@ -130199,6 +130199,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
+          "title": "Strict Collatz descent with every higher word allowed",
+          "scope": "Outside an exponentially small fraction of middle words, every nonempty positive higher word and every assignment of the lowest k bits give strict descent after L steps when k <= L/20 for large L. The higher word lies above all L low bits. This is a first descent only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "locator": "Proposition (simultaneous descent)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_dangling_bits.py",
+              "sha256": "e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+              "locator": "Entropy comparison, bounded odd counts, suffix lifts and separated bit variations"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "checker": "arithmetic/verify_collatz_dangling_bits.py",
+          "artifact_hash": "sha256:e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-APPEND-BUDGET",
+          "title": "Polynomial capacity of append rules with bounded odd counts",
+          "scope": "From bounded seeds, appending arbitrary blocks and requiring parent mergers with at most B odd inputs on each path permits at most max(seed length minus one,5B+3) odd inputs through the first D-1 steps of a D-bit result. This excludes universal coverage by such fixed budgets even with unlimited halvings.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "locator": "Theorem (odd budget for appended blocks)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_dangling_bits.py",
+              "sha256": "e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+              "locator": "Entropy comparison, bounded odd counts, suffix lifts and separated bit variations"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "checker": "arithmetic/verify_collatz_dangling_bits.py",
+          "artifact_hash": "sha256:e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-UNIFORM-WINDOWS",
+          "title": "Uniform lower density in shrinking relative windows for Collatz basins",
+          "scope": "For each forward merging class the proportion is bounded below on windows at exponential scale in D of relative width at least D^(-0.12), using Mazur, Weaver and the cited two-logarithm bound.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "locator": "Lemma (uniform leading windows)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_dangling_bits.py",
+              "sha256": "e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+              "locator": "Entropy comparison, bounded odd counts, suffix lifts and separated bit variations"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "checker": "arithmetic/verify_collatz_dangling_bits.py",
+          "artifact_hash": "sha256:e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-UNIFORM-COMPLETIONS",
+          "title": "Prescribed linear suffixes and separated variable bits in Collatz basins",
+          "scope": "At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c D^(1/6) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "locator": "Theorem (uniform binary completions)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_dangling_bits.py",
+              "sha256": "e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+              "locator": "Entropy comparison, bounded odd counts, suffix lifts and separated bit variations"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "checker": "arithmetic/verify_collatz_dangling_bits.py",
+          "artifact_hash": "sha256:e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
         }
       ],
       "open_questions": [
@@ -645997,6 +646117,64 @@
           "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
           "locator": "Corollary (growing aligned blocks)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
+        "conclusion": "ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "locator": "Proposition (simultaneous descent)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-APPEND-BUDGET",
+        "conclusion": "ARITH-COLLATZ-APPEND-BUDGET",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "locator": "Theorem (odd budget for appended blocks)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-UNIFORM-WINDOWS",
+        "conclusion": "ARITH-COLLATZ-UNIFORM-WINDOWS",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "locator": "Lemma (uniform leading windows)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-UNIFORM-COMPLETIONS",
+        "conclusion": "ARITH-COLLATZ-UNIFORM-COMPLETIONS",
+        "premises": [
+          "ARITH-COLLATZ-UNIFORM-WINDOWS",
+          "ARITH-COLLATZ-BLOCK-TAIL",
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "locator": "Theorem (uniform binary completions)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -743924,6 +744102,14 @@
               ],
               "locator": "Lemma 17 and proof of Theorem 20",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "nodes": [
+                "ARITH-COLLATZ-APPEND-BUDGET"
+              ],
+              "locator": "Theorem 20 and Corollary 21 on automatic sets",
+              "role": "context"
             }
           ]
         },
@@ -744017,6 +744203,14 @@
               ],
               "locator": "predecessors_positive_lower_density, ordinary Collatz input applied to an odd unit",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "nodes": [
+                "ARITH-COLLATZ-UNIFORM-WINDOWS"
+              ],
+              "locator": "predecessors_positive_lower_density for a fixed odd unit on a path",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -744036,6 +744230,15 @@
                 "ARITH-COLLATZ-BLOCK-TAIL"
               ],
               "locator": "Lemma 2 equation (6) for the adjacent pair on every prefix, Lemma 3 and the proof of Theorem 1",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "nodes": [
+                "ARITH-COLLATZ-UNIFORM-WINDOWS",
+                "ARITH-COLLATZ-UNIFORM-COMPLETIONS"
+              ],
+              "locator": "Lemma 2 equation (5) with zero count gap, integer offset",
               "role": "mathematical_input"
             }
           ]
@@ -744077,6 +744280,26 @@
               ],
               "locator": "Theorem 1, fixed additional odd count after a merger",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LOG-TWO-THREE-ALL-HEIGHTS",
+          "title": "Explicit all-height bounds and best-possible prefactors for π and for linear forms in the logarithms of 2, 3, 5 and 7",
+          "citation": "GPT-6.2 Astra, Gemini 4 Neon and Claude Fable 5.2, aiXiv:2612.00003, November 30, 2026.",
+          "urls": [
+            "https://aixiv.online/pdf/2612.00003"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+              "nodes": [
+                "ARITH-COLLATZ-UNIFORM-WINDOWS"
+              ],
+              "locator": "Theorem 1.6, the lower bound for k log 2 minus m log 3",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1042634,6 +1042857,81 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Finite examples of forced counts, mergers and target completion."
+        },
+        {
+          "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
+          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
+            "ARITH-COLLATZ-APPEND-BUDGET",
+            "ARITH-COLLATZ-UNIFORM-WINDOWS",
+            "ARITH-COLLATZ-UNIFORM-COMPLETIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-PRESCRIBED-ENDS",
+            "ARITH-COLLATZ-BLOCK-TAIL"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (simultaneous descent).** Let \\(1/2<p<1/\\log_2 3\\)",
+              "kind": "proposition",
+              "line": 37,
+              "title": "Proposition (simultaneous descent).** Let \\(1/2<p<1/\\log_2 3\\)",
+              "nodes": [
+                "ARITH-COLLATZ-SIMULTANEOUS-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (odd budget for appended blocks).** Every generated",
+              "kind": "theorem",
+              "line": 83,
+              "title": "Theorem (odd budget for appended blocks).** Every generated",
+              "nodes": [
+                "ARITH-COLLATZ-APPEND-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (uniform leading windows).** Write \\(F(x)=f(\\lfloor x\\rfloor)\\)",
+              "kind": "lemma",
+              "line": 172,
+              "title": "Lemma (uniform leading windows).** Write \\(F(x)=f(\\lfloor x\\rfloor)\\)",
+              "nodes": [
+                "ARITH-COLLATZ-UNIFORM-WINDOWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (uniform binary completions).** Fix a basin. There are",
+              "kind": "theorem",
+              "line": 225,
+              "title": "Theorem (uniform binary completions).** Fix a basin. There are",
+              "nodes": [
+                "ARITH-COLLATZ-UNIFORM-COMPLETIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Uniform higher-word descent, limits on recursive append certificates, leading windows and completions in each merging class."
+        },
+        {
+          "path": "arithmetic/verify_collatz_dangling_bits.py",
+          "sha256": "e51590ad3060cb7bf4468b76c5d42c4360ea393d20b0fabac7b5f36a570da94b",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
+            "ARITH-COLLATZ-APPEND-BUDGET",
+            "ARITH-COLLATZ-UNIFORM-COMPLETIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Entropy, finite append costs, grouped variations, explicit mergers and residue lifts."
         }
       ]
     },
