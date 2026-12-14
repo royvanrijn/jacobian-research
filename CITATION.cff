@@ -1,0 +1,177 @@
+cff-version: 1.2.0
+message: >-
+  For a Lean formalization, cite this repository and include the project path
+  and commit SHA you used. For a paper, cite the edition you consulted.
+  The references below identify the deposited preprints.
+type: software
+title: "jacobian-research: Lean formalizations and mathematical research software"
+authors:
+  - family-names: van Rijn
+    given-names: Roy
+    orcid: "https://orcid.org/0009-0000-2808-0645"
+repository-code: "https://github.com/royvanrijn/jacobian-research"
+url: "https://github.com/royvanrijn/jacobian-research"
+
+# Deposited editions from results/<paper>/published/metadata.json, in README order.
+references:
+  - type: article
+    status: preprint
+    title: "Asymptotically Optimal Partitions for Agreement of Many Gaussian Samples"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01282v1"
+
+  - type: article
+    status: preprint
+    title: "Quantitative Gaussian Simplex Stability at Small Positive Correlations"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01281v1"
+
+  - type: article
+    status: preprint
+    title: "A genus-three hyperelliptic curve with rational Jacobian three-torsion of rank three"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01278v1"
+
+  - type: article
+    status: preprint
+    title: "The Strong Factorial Conjecture for Univariate Binomials"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01063v1"
+
+  - type: article
+    status: preprint
+    title: "The primitive balanced-degree spectrum in the two-pair Image problem"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01080v1"
+
+  - type: article
+    status: preprint
+    title: "The Mathieu Property over Fields of Characteristic Zero: Classification and Ground-Field Obstructions"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01051v1"
+
+  - type: article
+    status: preprint
+    title: "The Mathieu property for quadratic complements"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01050v1"
+
+  - type: article
+    status: preprint
+    title: "Additive basis thresholds for random prime semigroups"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.01049v1"
+
+  - type: article
+    status: preprint
+    title: "Pointwise Correlations of Quadratic Form Values and Splitting Semigroups"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.00672v1"
+
+  - type: article
+    status: preprint
+    title: "Exact Sumsets of Primitive Quadratic Norms"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.00673v1"
+
+  - type: article
+    status: preprint
+    title: "The Dimension-Degree Boundary for Gaussian Moment Vanishing"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.00596v1"
+
+  - type: article
+    status: preprint
+    title: "Prime Knots with Augmentation-Rank Gaps at Unbounded Bridge Number"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.00595v1"
+
+  - type: article
+    status: preprint
+    title: "Pointwise representation counts for Eisenstein restricted sums"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    url: "https://hexagonmath.org/2611.00593v1"
+
+  - type: article
+    status: preprint
+    title: "Counterexamples to the Mathieu Property: From Explicit Quotient Constructions to a General Classification"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    doi: "10.5281/zenodo.24310836"
+
+  - type: article
+    status: preprint
+    title: "The Generalized Vanishing Conjecture: The Two-Variable Theorem and the First Failing Dimension"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    doi: "10.5281/zenodo.21803325"
+
+  - type: article
+    status: preprint
+    title: "The Gaussian Moments Conjecture in Two Variables"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    doi: "10.5281/zenodo.21534699"
+
+  - type: article
+    status: preprint
+    title: "A Four-Term Counterexample to the Special Image Conjecture in Three Pairs"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    doi: "10.5281/zenodo.21634058"
+
+  - type: article
+    status: preprint
+    title: "Sparse Minimality of Gaussian-Moments Counterexamples in Dimension Three"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+    year: 2026
+    doi: "10.5281/zenodo.21534917"

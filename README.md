@@ -27,6 +27,12 @@ Current PDFs and sources are linked below. The [paper catalogue](results/) recor
 | **A Four-Term Counterexample to the Special Image Conjecture in Three Pairs** | An explicit four-term three-pair construction, with the later two-pair boundary proved in the current edition. | [Paper and verification](results/three-pair-image-counterexample/) · [Zenodo](https://zenodo.org/records/21634058) |
 | **Sparse Minimality of Gaussian-Moments Counterexamples in Dimension Three** | Excludes degree-at-most-four counterexamples with at most four monomials in Gaussian Witt coordinates. | [Paper and verification](results/sparse-minimality-gaussian-moments-dimension-three/) · [Zenodo](https://zenodo.org/records/21534917) |
 
+## How to cite
+
+**Papers.** Use the Zenodo DOI or versioned Hexagon link for the edition you read. [CITATION.cff](CITATION.cff) lists the deposited preprints. If you rely on a later repository revision, cite its title and link to the exact commit.
+
+**Lean formalizations.** Use GitHub’s **Cite this repository** for the software citation. Include the [foundations](research/foundations/formal/) or [arithmetic](research/arithmetic/formal/) project path and commit SHA. If you use the accompanying paper, cite it separately.
+
 ## In preparation
 
 [Manuscripts in preparation](unpublished/) include drafts and standalone notes.
