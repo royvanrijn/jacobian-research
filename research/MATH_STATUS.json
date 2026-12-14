@@ -130019,6 +130019,66 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "ARITH-COLLATZ-FAMILY-GENERATOR",
+          "title": "Unique parents for the odd-family Collatz generator",
+          "scope": "With doubling, the 4y+1 sibling and the first odd predecessor, the generator rooted at 1 covers precisely the basin of 1 without repeats. Coverage verified through one million. Unrestricted coverage is equivalent to Collatz.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+              "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+              "locator": "Unique parent proposition"
+            },
+            {
+              "path": "arithmetic/verify_collatz_family_machine.py",
+              "sha256": "9ce1f949a6838bec7543e86f0dccce0f6e8c9be5b5e257b648127514d714d9be",
+              "locator": "Bit rules, finite coverage and explicit end blocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+          "checker": "arithmetic/verify_collatz_family_machine.py",
+          "artifact_hash": "sha256:9ce1f949a6838bec7543e86f0dccce0f6e8c9be5b5e257b648127514d714d9be",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite illustration only, CPython 3.12."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESCRIBED-ENDS",
+          "title": "Prescribed binary ends at every sufficiently large length",
+          "scope": "For any target prime to three, any valid binary prefix and suffix occur together in starts reaching the target at every sufficiently large bit length. The intervening digits are free. The argument adapts a closing construction of fourier_wren.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+              "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+              "locator": "Two ends at every sufficiently large length"
+            },
+            {
+              "path": "arithmetic/verify_collatz_family_machine.py",
+              "sha256": "9ce1f949a6838bec7543e86f0dccce0f6e8c9be5b5e257b648127514d714d9be",
+              "locator": "Bit rules, finite coverage and explicit end blocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+          "checker": "arithmetic/verify_collatz_family_machine.py",
+          "artifact_hash": "sha256:9ce1f949a6838bec7543e86f0dccce0f6e8c9be5b5e257b648127514d714d9be",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite illustration only, CPython 3.12."
         }
       ],
       "open_questions": [
@@ -409924,6 +409984,23 @@
             "locator": "Imported scalar functions"
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-FAMILY-BIT-RULES",
+        "title": "Unique binary spellings and inverse carry table",
+        "scope": "Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+            "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+            "locator": "Three states for spelling and bit-level carry equation"
+          }
+        ]
       }
     ],
     "implications": [
@@ -645311,6 +645388,34 @@
           "locator": "WD2, signed balance and doubled angle"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FAMILY-GENERATOR",
+        "conclusion": "ARITH-COLLATZ-FAMILY-GENERATOR",
+        "premises": [
+          "ARITH-COLLATZ-FAMILY-BIT-RULES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+          "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+          "locator": "Unique parent proposition"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESCRIBED-ENDS",
+        "conclusion": "ARITH-COLLATZ-PRESCRIBED-ENDS",
+        "premises": [
+          "ARITH-COLLATZ-FAMILY-GENERATOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+          "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+          "locator": "Two ends at every sufficiently large length"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -743169,6 +743274,46 @@
               ],
               "locator": "Syracuse map and valuation distribution for approximately uniform starting residues",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MONKS-SUFFICIENT",
+          "title": "The sufficiency of arithmetic progressions for the 3x+1 conjecture",
+          "citation": "Kenneth M. Monks, Theorem 1.1.",
+          "urls": [
+            "https://monks.scranton.edu/content/pubs/SufficiencyRev4.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-ENDS"
+              ],
+              "locator": "Theorem 1.1, arithmetic progressions and merging classes",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FOURIER-WREN-ENDS",
+          "title": "Automaticity of saturated sets, ancestor sets, stopping times and forward-invariant sets of 3x±1 maps",
+          "citation": "fourier_wren, rStation, 30 October 2026, v2, proof of Theorem 20.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/64/v2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-ENDS"
+              ],
+              "locator": "Proof of Theorem 20, leading word and filler congruence",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1041496,6 +1041641,56 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar estimates and finite disk, strip and moving cap tests for WD1–WD2."
+        },
+        {
+          "path": "arithmetic/COLLATZ_FAMILY_MACHINE.md",
+          "sha256": "870b9017d02a021f22875c44b9ef8d307a0b7527e6c2e05e6049a871a6e980ef",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-FAMILY-BIT-RULES",
+            "ARITH-COLLATZ-FAMILY-GENERATOR",
+            "ARITH-COLLATZ-PRESCRIBED-ENDS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (unique parent).** The generator visits each integer",
+              "kind": "proposition",
+              "line": 59,
+              "title": "Proposition (unique parent).** The generator visits each integer",
+              "nodes": [
+                "ARITH-COLLATZ-FAMILY-GENERATOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (two ends at every sufficiently large length).** Fix a",
+              "kind": "theorem",
+              "line": 96,
+              "title": "Theorem (two ends at every sufficiently large length).** Fix a",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-ENDS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Binary spelling, exact generation of the basin, and a two-end construction."
+        },
+        {
+          "path": "arithmetic/verify_collatz_family_machine.py",
+          "sha256": "9ce1f949a6838bec7543e86f0dccce0f6e8c9be5b5e257b648127514d714d9be",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-FAMILY-GENERATOR",
+            "ARITH-COLLATZ-PRESCRIBED-ENDS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact finite generator and reachability examples."
         }
       ]
     },

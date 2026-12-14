@@ -92990,6 +92990,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. Finite local check only, CPython 3.12.3.
 
+### ARITH-COLLATZ-FAMILY-GENERATOR
+
+[Unique parents for the odd-family Collatz generator](arithmetic/COLLATZ_FAMILY_MACHINE.md)
+
+**Exact scope:** With doubling, the 4y+1 sibling and the first odd predecessor, the generator rooted at 1 covers precisely the basin of 1 without repeats. Coverage verified through one million. Unrestricted coverage is equivalent to Collatz.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite illustration only, CPython 3.12.
+
+### ARITH-COLLATZ-PRESCRIBED-ENDS
+
+[Prescribed binary ends at every sufficiently large length](arithmetic/COLLATZ_FAMILY_MACHINE.md)
+
+**Exact scope:** For any target prime to three, any valid binary prefix and suffix occur together in starts reaching the target at every sufficiently large bit length. The intervening digits are free. The argument adapts a closing construction of fourier_wren.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite illustration only, CPython 3.12.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93121,6 +93149,7 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-FIXED-AP-IDEAL-KERNELS | claim | proved / partial | Foridentity-classprimebanks chooseonecharacterperrestrictionclassmodfixedL. ConditionalcharacterGramhasnorm<=2,PSDframeandreproducesalllowconductor rationalphases. Fullsignedprobeconstructionandparameterordercarrywithtarget-prime deletion. ClassicalSWsuffices; noZF neededforthisnewAPlemma. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleI,AP1-AP14 |
 | ARITH-BINARY-LARGE-SHIFT-TRANSFER | claim | proved / partial | IFtheimportedk1graphmomentGholdsthenallnonzerokcoprimebankprimeshaveidenticalindependent-residuemoments. Interval-by-modkGramblocksremovekloss; contributingedgecutoffbeforeMellinallowsk=O(x),negativefirstendpointandunchangedshared-labelremoval. Thisisconditionaltransfer,notvalidationofG. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleG,LG1-LG3andparameterorder |
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
+| ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-CONNORS-KEATING-LOCAL-MODEL | claim | proved / partial | For b the sums-of-two-squares indicator, the projected rough model has principal and chi4 branches. Its fixed-h model product is asymptotic to C(h)x/log x by finite inert square/dyadic prefixes and a dimension-one fundamental-lemma sieve; delta2=W2/4 and delta_p=p/(p+1)(1-p^(-v_p(h)-1)). This arithmetic/model evaluation is independent of the centered graph comparison. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16 |
 | ARITH-COUPLED-GAUSSIAN-PROFILE-ARITHMETIC | claim | proved / partial | P_G=C4 disjointunion2C4 byGaussianUF. At2 its valueclosure is(1+4Z2)union(2+8Z2); atoddinertp onlyunits. Sharedtriplemod8rootcountR8 has exactly45positivepairs: bothcoordinates!=2 andexcluding(6,3),(6,7),(3,6),(7,6). Everymod8rootlifts byunitminor; Γrelativec4^5 is2R8. Exactsymboliclocalproof; finitechecks areauxiliary. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section5 GaussianUF, qtable, 45classes, 2-adic lifts and finite-factor evaluation |

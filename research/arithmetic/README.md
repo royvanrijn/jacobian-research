@@ -2268,6 +2268,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Erdős 943 upper bound and uniform bounded differences in Lean | Internal result | proved | [Source](formal/square-full/README.md) |
 | Two terms for arithmetic progressions of powerful numbers | Internal result | proved | [Source](ERDOS_937_POWERFUL_PROGRESSIONS.md) |
 | Prime valuations and descent between Collatz peaks | Internal result | proved | [Source](COLLATZ_PEAK_HEIGHTS.md) |
+| Unique parents for the odd-family Collatz generator | Internal result | proved | [Source](COLLATZ_FAMILY_MACHINE.md) |
+| Prescribed binary ends at every sufficiently large length | Internal result | proved | [Source](COLLATZ_FAMILY_MACHINE.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
