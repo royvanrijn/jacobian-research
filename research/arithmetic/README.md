@@ -2327,6 +2327,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Continuous cost down to the actual minimum | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
 | Distinct subsequence laws for continuous costs | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
 | Exactness at one and a deterministic deadline | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Integer excess and its finite test | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Four classes for the least deadline failure | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Separation of the terminal excess and record weight | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Natural law of the excess without records | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Positive densities from stabilized doublings | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Recovering the start from the integer response | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Large last requirements and the real terminal correction | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Almost linear growth of the number of observable charges | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

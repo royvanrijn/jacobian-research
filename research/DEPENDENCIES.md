@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18523 claim/source nodes, 15132 implication rules and 138 documented equivalence components. conditional: 28; falsified: 42; open: 734; proved: 17719.
+The graph contains 18531 claim/source nodes, 15140 implication rules and 138 documented equivalence components. conditional: 28; falsified: 42; open: 734; proved: 17727.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11015,6 +11015,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-COLLATZ-TERMINAL-CONTINUOUS](arithmetic/COLLATZ_RECORD_COMPARISON.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-RECORD-LAWS](arithmetic/COLLATZ_RECORD_COMPARISON.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-EXACTNESS-DEADLINE](arithmetic/COLLATZ_RECORD_COMPARISON.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-INTEGER-EXCESS](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-LINEAR-DEADLINE](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-EXCESS-FACTORIZATION](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-EXCESS-LAW](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-EXCESS-ATOMS](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-INTEGER-RESPONSE](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-LARGE-REQUIREMENT](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-MANY-CHARGES](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11827,7 +11835,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5583 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5591 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

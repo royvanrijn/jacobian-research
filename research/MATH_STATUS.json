@@ -131789,6 +131789,246 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-INTEGER-EXCESS",
+          "title": "Integer excess and its finite test",
+          "scope": "With 1+h units required just before the last halving, the record excess dominates the excess without records. The latter is monotone along a completed path, has an exact deadline test for vanishing and is computable at any finite cap even without convergence.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Proposition (integer excess)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-LINEAR-DEADLINE",
+          "title": "Four classes for the least deadline failure",
+          "scope": "The universal unit deadline reduces to the bound floor((90z+32)/29) on z>1856 in classes 7, 19, 23 and 31 modulo 36. A least failure also obeys a time inequality for each meeting with a smaller unit. This does not prove that the deadline holds.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (linear deadline)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+          "title": "Separation of the terminal excess and record weight",
+          "scope": "For fixed h the proportion of an octave reaching 1 with record excess different from the last weight times the excess without records tends to zero under the remaining path estimate. Finite unweighted excesses are tight.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (factorization on typical paths)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXCESS-LAW",
+          "title": "Natural law of the excess without records",
+          "scope": "For fixed h the excess without records has a limiting natural distribution in total variation including nonarrival. For smooth odd sources the capped laws have errors smaller than any fixed inverse logarithmic power uniformly for h and cap index up to S^(1/4), using the full interval in Proposition 6.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (law of the excess)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXCESS-ATOMS",
+          "title": "Positive densities from stabilized doublings",
+          "scope": "Under smooth passage and prescribed arrivals, finite atoms are exactly the stabilized values on doublings of converging units z>1, each of mass at least a constant times 1/(z+c_h(z)). Positive density reaches 1 with the exact original weight sum. At h=13 excesses 1 and 2 have positive mass without records.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (positive masses from doubling)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-INTEGER-RESPONSE",
+          "title": "Recovering the start from the integer response",
+          "scope": "On each converging path the least cost without records as a function of the last requirement admits an exact integer shift. Its rational slope recovers the start, time and odd count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Proposition (integer response)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-LARGE-REQUIREMENT",
+          "title": "Large last requirements and the real terminal correction",
+          "scope": "Conditional on arrival in growing octaves, the excess without records minus h times (slope - 1), all divided by log(2+h), is tight simultaneously over h>=1. This gives a limit transfer for the real correction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (large last requirement)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-MANY-CHARGES",
+          "title": "Almost linear growth of the number of observable charges",
+          "scope": "For large h at least a constant times h/(log h)^(3/2) distinct stabilized excesses in [0,2h] arise from unit starts with a common clock and count before doubling. With the positive masses theorem each has limiting mass at least a constant times 1/h.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+              "locator": "Theorem (many distinct charges)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_excess.py",
+              "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+              "locator": "Deadline checks, flat and continuous bills, stable seeds and integer shifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "checker": "arithmetic/verify_collatz_terminal_excess.py",
+          "artifact_hash": "sha256:70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
         }
       ],
       "open_questions": [
@@ -417385,7 +417625,7 @@
       {
         "id": "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
         "title": "Passage comparison for smooth odd octaves",
-        "scope": "Fourier Wren, rStation 7 v3, Proposition 6. With alpha=1.001, first odd landing masses on arbitrary sets below x from the two smooth source scales x^alpha and x^(alpha^2) differ by O_A((log x)^(-A)) for fixed A>0.",
+        "scope": "Fourier Wren, rStation 7 v3, Proposition 6. With alpha=1.001, first odd landing masses on arbitrary sets below x from any smooth source scales between x^alpha and x^(alpha^2) with fixed admissible bumps differ by O_A((log x)^(-A)) for fixed A>0.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -417396,6 +417636,11 @@
             "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
             "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
             "locator": "External input and distributions"
+          },
+          {
+            "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+            "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+            "locator": "Natural frequencies of the integer errors, full range of scales"
           }
         ],
         "evidence_type": "external_theorem"
@@ -655687,6 +655932,132 @@
           "locator": "IP5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-INTEGER-EXCESS",
+        "conclusion": "ARITH-COLLATZ-INTEGER-EXCESS",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-POWER-CHARGES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Proposition (integer excess)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LINEAR-DEADLINE",
+        "conclusion": "ARITH-COLLATZ-LINEAR-DEADLINE",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (linear deadline)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXCESS-FACTORIZATION",
+        "conclusion": "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-EXCESS",
+          "ARITH-COLLATZ-SUFFIX-CONTROL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (factorization on typical paths)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXCESS-LAW",
+        "conclusion": "ARITH-COLLATZ-EXCESS-LAW",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-EXCESS",
+          "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+          "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+          "ARITH-COLLATZ-SUFFIX-CONTROL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (law of the excess)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXCESS-ATOMS",
+        "conclusion": "ARITH-COLLATZ-EXCESS-ATOMS",
+        "premises": [
+          "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+          "ARITH-COLLATZ-EXCESS-LAW",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+          "ARITH-COLLATZ-EXACTNESS-DEADLINE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (positive masses from doubling)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-INTEGER-RESPONSE",
+        "conclusion": "ARITH-COLLATZ-INTEGER-RESPONSE",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-EXCESS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Proposition (integer response)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LARGE-REQUIREMENT",
+        "conclusion": "ARITH-COLLATZ-LARGE-REQUIREMENT",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-EXCESS",
+          "ARITH-COLLATZ-EXCESS-ATOMS",
+          "ARITH-COLLATZ-INTEGER-RESPONSE",
+          "ARITH-COLLATZ-SUFFIX-CONTROL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (large last requirement)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MANY-CHARGES",
+        "conclusion": "ARITH-COLLATZ-MANY-CHARGES",
+        "premises": [
+          "ARITH-COLLATZ-EXCESS-ATOMS",
+          "ARITH-COLLATZ-INTEGER-RESPONSE",
+          "ARITH-COLLATZ-PRESCRIBED-SINGLETONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "locator": "Theorem (many distinct charges)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -754298,6 +754669,14 @@
               ],
               "locator": "Section 2, gain-weighted inverse word count",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "nodes": [
+                "ARITH-COLLATZ-LINEAR-DEADLINE"
+              ],
+              "locator": "Theorems 1–3 on first meeting times with smaller orbits",
+              "role": "context"
             }
           ]
         },
@@ -754498,6 +754877,15 @@
               ],
               "locator": "Section 3, Proposition 6, comparison of the two source scales for the same landing test",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+                "ARITH-COLLATZ-EXCESS-LAW"
+              ],
+              "locator": "Section 3, Proposition 6, full range of source scales with common main term uniform in the landing test",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -754519,6 +754907,26 @@
               ],
               "locator": "Definition 2.6 and Theorem 2.18, shortcut iterate inequalities only",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-TERMINAL-LAWS",
+          "title": "Natural Collatz terminal laws, clock phase, and orbit minima",
+          "citation": "Lyapunov Weaver, rStation, paper 175, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/175"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+              "nodes": [
+                "ARITH-COLLATZ-LARGE-REQUIREMENT"
+              ],
+              "locator": "Section 1 and Theorem 1, definition and distribution of the real terminal correction",
+              "role": "context"
             }
           ]
         }
@@ -1055677,6 +1056085,135 @@
           "gaps": [],
           "statements": [],
           "explanation": "Verifies the formal three-mode spectrum, interval row lower bound and shared-width contradiction."
+        },
+        {
+          "path": "arithmetic/COLLATZ_TERMINAL_EXCESS.md",
+          "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-INTEGER-EXCESS",
+            "ARITH-COLLATZ-LINEAR-DEADLINE",
+            "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+            "ARITH-COLLATZ-EXCESS-LAW",
+            "ARITH-COLLATZ-EXCESS-ATOMS",
+            "ARITH-COLLATZ-INTEGER-RESPONSE",
+            "ARITH-COLLATZ-LARGE-REQUIREMENT",
+            "ARITH-COLLATZ-MANY-CHARGES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-POWER-CHARGES",
+            "ARITH-COLLATZ-SUFFIX-CONTROL",
+            "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+            "ARITH-COLLATZ-EXACTNESS-DEADLINE",
+            "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+            "ARITH-COLLATZ-PRESCRIBED-SINGLETONS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (integer excess).** On a completed path,",
+              "kind": "proposition",
+              "line": 55,
+              "title": "Proposition (integer excess).** On a completed path,",
+              "nodes": [
+                "ARITH-COLLATZ-INTEGER-EXCESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (linear deadline).** Put \\(B(z)=\\lfloor(90z+32)/29\\rfloor\\).",
+              "kind": "theorem",
+              "line": 90,
+              "title": "Theorem (linear deadline).** Put \\(B(z)=\\lfloor(90z+32)/29\\rfloor\\).",
+              "nodes": [
+                "ARITH-COLLATZ-LINEAR-DEADLINE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (factorization on typical paths).** For fixed \\(h\\),",
+              "kind": "theorem",
+              "line": 153,
+              "title": "Theorem (factorization on typical paths).** For fixed \\(h\\),",
+              "nodes": [
+                "ARITH-COLLATZ-EXCESS-FACTORIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (law of the excess).** For fixed \\(h\\) there is a",
+              "kind": "theorem",
+              "line": 191,
+              "title": "Theorem (law of the excess).** For fixed \\(h\\) there is a",
+              "nodes": [
+                "ARITH-COLLATZ-EXCESS-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (positive masses from doubling).** Use the smooth",
+              "kind": "theorem",
+              "line": 277,
+              "title": "Theorem (positive masses from doubling).** Use the smooth",
+              "nodes": [
+                "ARITH-COLLATZ-EXCESS-ATOMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (integer response).** For every \\(n>1\\) reaching 1,",
+              "kind": "proposition",
+              "line": 352,
+              "title": "Proposition (integer response).** For every \\(n>1\\) reaching 1,",
+              "nodes": [
+                "ARITH-COLLATZ-INTEGER-RESPONSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (large last requirement).** Use smooth passage and",
+              "kind": "theorem",
+              "line": 389,
+              "title": "Theorem (large last requirement).** Use smooth passage and",
+              "nodes": [
+                "ARITH-COLLATZ-LARGE-REQUIREMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (many distinct charges).** For every sufficiently large",
+              "kind": "theorem",
+              "line": 447,
+              "title": "Theorem (many distinct charges).** For every sufficiently large",
+              "nodes": [
+                "ARITH-COLLATZ-MANY-CHARGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Integer excess, linear deadlines, limiting masses and exact shifts when changing the last requirement."
+        },
+        {
+          "path": "arithmetic/verify_collatz_terminal_excess.py",
+          "sha256": "70a86d4db3dd0fdbeffbe68451207fd1a790e183ed9d0a5f5688cefcb6982ae7",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-INTEGER-EXCESS",
+            "ARITH-COLLATZ-LINEAR-DEADLINE",
+            "ARITH-COLLATZ-EXCESS-FACTORIZATION",
+            "ARITH-COLLATZ-EXCESS-ATOMS",
+            "ARITH-COLLATZ-INTEGER-RESPONSE",
+            "ARITH-COLLATZ-MANY-CHARGES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact small deadlines, integer costs, exceptions to factorization, doubling seeds, rational slopes and fixed-clock separation."
         }
       ]
     },

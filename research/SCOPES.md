@@ -93887,6 +93887,118 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
 
+### ARITH-COLLATZ-INTEGER-EXCESS
+
+[Integer excess and its finite test](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** With 1+h units required just before the last halving, the record excess dominates the excess without records. The latter is monotone along a completed path, has an exact deadline test for vanishing and is computable at any finite cap even without convergence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-LINEAR-DEADLINE
+
+[Four classes for the least deadline failure](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** The universal unit deadline reduces to the bound floor((90z+32)/29) on z>1856 in classes 7, 19, 23 and 31 modulo 36. A least failure also obeys a time inequality for each meeting with a smaller unit. This does not prove that the deadline holds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-EXCESS-FACTORIZATION
+
+[Separation of the terminal excess and record weight](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** For fixed h the proportion of an octave reaching 1 with record excess different from the last weight times the excess without records tends to zero under the remaining path estimate. Finite unweighted excesses are tight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-EXCESS-LAW
+
+[Natural law of the excess without records](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** For fixed h the excess without records has a limiting natural distribution in total variation including nonarrival. For smooth odd sources the capped laws have errors smaller than any fixed inverse logarithmic power uniformly for h and cap index up to S^(1/4), using the full interval in Proposition 6.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-EXCESS-ATOMS
+
+[Positive densities from stabilized doublings](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** Under smooth passage and prescribed arrivals, finite atoms are exactly the stabilized values on doublings of converging units z>1, each of mass at least a constant times 1/(z+c_h(z)). Positive density reaches 1 with the exact original weight sum. At h=13 excesses 1 and 2 have positive mass without records.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-INTEGER-RESPONSE
+
+[Recovering the start from the integer response](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** On each converging path the least cost without records as a function of the last requirement admits an exact integer shift. Its rational slope recovers the start, time and odd count.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-LARGE-REQUIREMENT
+
+[Large last requirements and the real terminal correction](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** Conditional on arrival in growing octaves, the excess without records minus h times (slope - 1), all divided by log(2+h), is tight simultaneously over h>=1. This gives a limit transfer for the real correction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
+### ARITH-COLLATZ-MANY-CHARGES
+
+[Almost linear growth of the number of observable charges](arithmetic/COLLATZ_TERMINAL_EXCESS.md)
+
+**Exact scope:** For large h at least a constant times h/(log h)^(3/2) distinct stabilized excesses in [0,2h] arise from unit starts with a common clock and count before doubling. With the positive masses theorem each has limiting mass at least a constant times 1/h.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
