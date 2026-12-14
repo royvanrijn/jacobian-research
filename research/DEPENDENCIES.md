@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18503 claim/source nodes, 15113 implication rules and 138 documented equivalence components. conditional: 28; falsified: 42; open: 734; proved: 17699.
+The graph contains 18506 claim/source nodes, 15116 implication rules and 138 documented equivalence components. conditional: 28; falsified: 42; open: 734; proved: 17702.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11006,6 +11006,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-COLLATZ-BUDGET-MINIMUM](arithmetic/COLLATZ_TERMINAL_BUDGET.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-EXPENSIVE-ARRIVALS](arithmetic/COLLATZ_TERMINAL_BUDGET.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-TERMINAL-BUDGET](arithmetic/COLLATZ_TERMINAL_BUDGET.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-POWER-CHARGES](arithmetic/COLLATZ_POWER_CHARGES.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-DETERMINISTIC-PHASE](arithmetic/COLLATZ_POWER_CHARGES.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-MATCHING-CHARGES](arithmetic/COLLATZ_POWER_CHARGES.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11818,7 +11821,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5573 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5576 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

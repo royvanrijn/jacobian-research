@@ -93751,6 +93751,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs.
 
+### ARITH-COLLATZ-POWER-CHARGES
+
+[Exact power-of-five charges on Collatz prefixes](arithmetic/COLLATZ_POWER_CHARGES.md)
+
+**Exact scope:** Every first-descent prefix has integer cost at least the sum of its record weights. Equality is characterized by a running threshold and holds through weight sum a/3 for leg start a. With small balances the update is subtract one then divide by the record factor with rounding down.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only.
+
+### ARITH-COLLATZ-DETERMINISTIC-PHASE
+
+[A deterministic guarantee for a linear halving budget](arithmetic/COLLATZ_POWER_CHARGES.md)
+
+**Exact scope:** Budget floor(b/6) pays exactly according to the record weights until halving or exhaustion. It funds at least floor(log base 1.5 of (1+b/120)) steps unless halving comes first. Failure at step s requires a prior peak above b^2/(60s).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only.
+
+### ARITH-COLLATZ-MATCHING-CHARGES
+
+[Large costs on converging paths and matching charge histories](arithmetic/COLLATZ_POWER_CHARGES.md)
+
+**Exact scope:** For some absolute epsilon>0 an arrival at 1 in every sufficiently large octave of exponent d incurs first-leg cost above 2^(epsilon*d). If a nonconvergent start exists, every parity word of a small linear length admits nearby lifts with matching exact charges, records and cuts over the word but opposite eventual outcomes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

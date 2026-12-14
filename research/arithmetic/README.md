@@ -2318,6 +2318,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Typical cost to the smallest integer ever visited | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
 | Large early costs on guaranteed first arrivals | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
 | Sharp cost to bit length and typical budget among converging starts | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
+| Exact power-of-five charges on Collatz prefixes | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
+| A deterministic guarantee for a linear halving budget | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
+| Large costs on converging paths and matching charge histories | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

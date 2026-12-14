@@ -131519,6 +131519,96 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-POWER-CHARGES",
+          "title": "Exact power-of-five charges on Collatz prefixes",
+          "scope": "Every first-descent prefix has integer cost at least the sum of its record weights. Equality is characterized by a running threshold and holds through weight sum a/3 for leg start a. With small balances the update is subtract one then divide by the record factor with rounding down.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "locator": "Theorem (exact power charges)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_power_charges.py",
+              "sha256": "4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+              "locator": "Exact ceiling tests, phase budgets and nearby parity lifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "checker": "arithmetic/verify_collatz_power_charges.py",
+          "artifact_hash": "sha256:4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only."
+        },
+        {
+          "id": "ARITH-COLLATZ-DETERMINISTIC-PHASE",
+          "title": "A deterministic guarantee for a linear halving budget",
+          "scope": "Budget floor(b/6) pays exactly according to the record weights until halving or exhaustion. It funds at least floor(log base 1.5 of (1+b/120)) steps unless halving comes first. Failure at step s requires a prior peak above b^2/(60s).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "locator": "Theorem (deterministic phase test)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_power_charges.py",
+              "sha256": "4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+              "locator": "Exact ceiling tests, phase budgets and nearby parity lifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "checker": "arithmetic/verify_collatz_power_charges.py",
+          "artifact_hash": "sha256:4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only."
+        },
+        {
+          "id": "ARITH-COLLATZ-MATCHING-CHARGES",
+          "title": "Large costs on converging paths and matching charge histories",
+          "scope": "For some absolute epsilon>0 an arrival at 1 in every sufficiently large octave of exponent d incurs first-leg cost above 2^(epsilon*d). If a nonconvergent start exists, every parity word of a small linear length admits nearby lifts with matching exact charges, records and cuts over the word but opposite eventual outcomes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "locator": "Theorem (matching charge histories)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_power_charges.py",
+              "sha256": "4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+              "locator": "Exact ceiling tests, phase budgets and nearby parity lifts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "checker": "arithmetic/verify_collatz_power_charges.py",
+          "artifact_hash": "sha256:4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only."
         }
       ],
       "open_questions": [
@@ -654393,6 +654483,51 @@
           "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
           "locator": "Corollary (sharp tail and the reach-one test)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-POWER-CHARGES",
+        "conclusion": "ARITH-COLLATZ-POWER-CHARGES",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-INTEGER-COST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "locator": "Theorem (exact power charges)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DETERMINISTIC-PHASE",
+        "conclusion": "ARITH-COLLATZ-DETERMINISTIC-PHASE",
+        "premises": [
+          "ARITH-COLLATZ-POWER-CHARGES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "locator": "Theorem (deterministic phase test)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MATCHING-CHARGES",
+        "conclusion": "ARITH-COLLATZ-MATCHING-CHARGES",
+        "premises": [
+          "ARITH-COLLATZ-POWER-CHARGES",
+          "ARITH-COLLATZ-DETERMINISTIC-PHASE",
+          "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "locator": "Theorem (matching charge histories)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1053998,6 +1054133,73 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact landing decompositions, finite floor charges and gain crossings on complete parity words."
+        },
+        {
+          "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
+          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-POWER-CHARGES",
+            "ARITH-COLLATZ-DETERMINISTIC-PHASE",
+            "ARITH-COLLATZ-MATCHING-CHARGES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST",
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (exact power charges).** For every such prefix,",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem (exact power charges).** For every such prefix,",
+              "nodes": [
+                "ARITH-COLLATZ-POWER-CHARGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (deterministic phase test).** With \\(K=\\lfloor b/6\\rfloor\\),",
+              "kind": "theorem",
+              "line": 93,
+              "title": "Theorem (deterministic phase test).** With \\(K=\\lfloor b/6\\rfloor\\),",
+              "nodes": [
+                "ARITH-COLLATZ-DETERMINISTIC-PHASE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (matching charge histories).** There is an absolute",
+              "kind": "theorem",
+              "line": 145,
+              "title": "Theorem (matching charge histories).** There is an absolute",
+              "nodes": [
+                "ARITH-COLLATZ-MATCHING-CHARGES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Sharp deterministic integer cost test, a guaranteed prefix and limits of finite charge histories."
+        },
+        {
+          "path": "arithmetic/verify_collatz_power_charges.py",
+          "sha256": "4f33531dbb4a2b80b3b68299b5c73ec00e8b9d8708abc5cd2bb6429b66250316",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-POWER-CHARGES",
+            "ARITH-COLLATZ-DETERMINISTIC-PHASE",
+            "ARITH-COLLATZ-MATCHING-CHARGES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Reverse recursion versus the running threshold, phase bounds and nearby lifts on complete parity words."
         }
       ]
     },
