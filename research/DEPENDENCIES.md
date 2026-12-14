@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18669 claim/source nodes, 15349 implication rules and 141 documented equivalence components. conditional: 63; falsified: 42; open: 675; proved: 17889.
+The graph contains 18680 claim/source nodes, 15355 implication rules and 141 documented equivalence components. conditional: 70; falsified: 42; open: 677; proved: 17891.
 
-The complete endpoint inventory contains 805 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 807 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,14 +32,14 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 129 | 27 | 17 | 85 | 24 | 70 |
-| Jacobian and Keller maps | 45 | 9 | 0 | 36 | 8 | 21 |
+| Jacobian and Keller maps | 47 | 9 | 0 | 38 | 8 | 21 |
 | Hessian and Schur reductions | 24 | 4 | 0 | 20 | 9 | 13 |
 | Factorial moments and rigidity | 174 | 77 | 2 | 95 | 6 | 44 |
 | Dixmier and Weyl algebras | 33 | 5 | 0 | 28 | 1 | 11 |
 | Meridional rank | 16 | 2 | 2 | 12 | 1 | 9 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 372 | 115 | 0 | 257 | 43 | 136 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 805 | 241 | 21 | 543 | 93 | 313 |
+| **Distinct endpoints** | 807 | 241 | 21 | 545 | 93 | 313 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -3118,7 +3118,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 27 open; 8 proved / discharged.
+**Computed obligation progress:** 1 conditional; 29 open; 8 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -3543,6 +3543,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) | proved | complete | none in declared routes |
 | [JAC-PLANE-SIX-MIXED-LEADING-FACTOR-RESIDUE-PASSPORT](jacobian/planar-degree-frontier/PLANAR_PARTIAL_DEGREE_TWENTY_FOUR_PASSPORTS.md) | proved | complete | none in declared routes |
+| [JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS](jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -3550,6 +3551,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION | mathematical | open | partial | For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10). | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION (open) |
 | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES | mathematical | open | partial | Decide existence of any determinant-one Witt lift at p=3, modulus 81 and maximum ordinary total degree at most 81, allowing every first correction. All Frobenius shifts of the radial first lift are excluded, with sharp scoped degree 109. The unrestricted degree lies in [81,109] and the all-branch kernel-to-cokernel test at cap 81 remains unresolved. | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES (open) |
 | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT | verification | open | partial | Check the Puiseux normalization, propagation of multiplicities, general-fiber root estimate, and the individual cases in Sections 8–10 of hexagon:2612.01596v1. No full proof replay is claimed. | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT (open) |
+| GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE | mathematical | open | partial | Exclude (1) for every e>=2 congruent to 2 modulo 3. The first untested index after the finite theorem is 20. | GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE (open) |
 | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM | mathematical | open | partial | Cubic eventual shuffle membership holds forp<=3 and fails for everyp>=17. Determine the least failing length in[4,17], particularly whether fixedp4 has a finite dimension-uniform inverse bound or an unbounded inverse family. The58-variable index4 example gives only a lower bound207; the7/9 fibre obstructions and scalar restart barriers do not decide this alternative. | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM (open) |
 | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION | mathematical | open | partial | Prove inversion for three-variable characteristic-zero polynomial Keller maps of ordinary degree six all of whose nonzero linear combinations of target components have degree at least four. Degrees through five and sextic maps admitting a component of degree at most three are settled. A scalar of the form r=g(x)+A(x)v with A nonconstant in an affine source frame is also excluded. A quartic target combination of degree exactly one in an affine source direction also forces inversion. This closes the triple-line, parabolic, tangent-conic and squarefree forms in the quartic affine-source reduction. The ordinary minimum is seven for maps with a nontrivial one-parameter torus action diagonal in affine source and target coordinates. Independent sextic leading parts satisfy the closed-pencil restrictions from the rational leading-pair slice. Line pencils with birational outer map of degree at least four are settled. Cubic outer maps of a line pencil reduce to degree at most five or leading rank at most one. Coprime binary sextic parts reduce to leading rank at most one. For a line pencil with quadratic outer map, a binary quartic common factor reduces sextic leading rank to at most one. Closed pencils of ordinary degree three are excluded. A common divisor regularity argument excludes both ordinary cubic cube pencils and the weighted cube pencil in weights (2,2,3). Coprime leading pairs of mixed degrees satisfy the higher-member singular basepoint restriction and the disjoint tangent obstruction. For cubic outer maps of a tangent-conic pencil, the reduced singular member, immersive square branch and both cusps away from the square are excluded. The last cubic case in the classification has its cusp at the square, where the degree-five corrections are divisible by x^2 and x^3 in the second and third components, respectively. The highest tuple (P^3,P*x^4,x^6) persists in weights (4,5,6), and the next binary reduction in weights (10,15,18) is (y^6,x^4*y^2,x^6+k*x^3*y^2+e*y^4). In weights (10,15,20) the tuple returns to (P^3,P*x^4,x^6+k*x^3*P+e*P^2). The cubic-outer square-cusp sector with k nonzero is invertible. For e nonzero the exceptional constant affine-scalar plane is excluded by its planar degree pair. For e=0 the third component is affine in z. Two affine outputs give a bounded fibre completion; a quadratic middle output is excluded in the noninvertible branch by a residue and a signed weight on the generic fixed-third fibre. The k=0 sector is also invertible when e is nonzero, by axial descent to an affine middle output and the simple-component residue obstruction to its transverse parameter. For k=e=0 the (2,3,5) tuple is uncorrected and at (2,3,6) it is (x^3*z^3,x^5*z+sigma*x^2*z^2,x^6+delta*x^3*z). In particular the first and third z-degrees are 3 and at most 1. The k=e=0 sector with delta nonzero is invertible by the prime-support lift and the affine-coefficient residue analysis. The final k=e=delta=0 cases are settled by excluding the binary and repeated affine third outputs. Thus every tangent-conic cubic outer map in the stated class is invertible. For quadratic outer maps on a tangent-conic pencil, every squarefree common factor outside the pencil is excluded. The reduced in-pencil case g=q=xy is also excluded by a conic reference through degree five, weighted analysis and a collapsed affine line. The doubled common factor g=x^2 with a transverse binary member q(0,y) nonzero has no Keller completion by the transverse Veronese exclusion. The doubled common factor g=x^2 with the reduced binary member q=xy is also excluded, by comparing the quadratic transverse coefficient with the original sextic. The remaining normalized quadratic outer tangent-conic cases have p=xz+y^2, q=x^2, and g=p or g=q. The two binomial axial ties are excluded. The first possible axial ties are at z-weight two for g=p and at z-weight 3/2 for g=q. At these weights the highest tuples are binary of the recorded forms or yield the same complete highest z-tuple (y*z^4,x*y*z^3,x^2*y*z^2) after affine changes. In the shared nonbinary case the first lower z coefficients a,b,c satisfy x^2*a-2*x*b+c proportional to x^3*y, and the highest tuple in (0,-1,1) is (W*z^3,x*W*z^2,x^2*W*z) with W=y*z+a(x,0). For g=p a nontrivial binary tie at weight two is excluded by an elliptic relative differential and the divisorial regularity of a rational slice. When the weight-two tuple is binary, the original ordinary tuple returns in weights (2,3,4). The same binary branch has no tie at z-weight 5/2. The only candidate axial tie at weight three is i*x^2*z^2 in the third output, and i is forced to vanish by the transverse reduction, cusp exclusion and exact quadratic-level bracket. Hence the binary smooth-common-factor branch has no tie through axial weight three, and the tuple at (1,2,3) is (P^3,P^2*x^2,P*x^4). The binary smooth-common-factor branch is invertible. Its affine-in-z reduction has complete z-degrees (3,2,1); distinct quadratic parameters force inversion by restriction to a common-root plane. Coincident parameters have no Keller completion by the generic-level bracket and a critical-plane obstruction. A nontrivial binary tie for g=q would require the mixed tuple (x^2*P^2,x^4*P,x^6+j*x*P^2), with j nonzero, in weights (4,5,6). That tuple is excluded by a transverse-weight calculation and the generic-level bracket of the resulting affine-in-z output. The nonbinary doubled tie at weight 3/2 is also excluded by a divisor-regular slice. The doubled square-member frame with ordinary tuple (x^2*P^2,x^4*P,x^6) is invertible. The remaining axial weight-five corrections are excluded by the transverse lift, and the final transverse degree argument forces a bounded coordinate completion or a squarefree-factor contradiction. The third axial residue excludes the nonbinary smooth-common-factor branch. Together with the binary inversion theorem and the other exclusions, this proves inversion for all quadratic outer maps on a tangent-conic pencil. A nonbinary quartic common factor on a line pencil has transverse degree one, since the transverse-degree-three case collapses an affine line. Profile (6,5,4) is invertible with coprime squarefree lower leading forms, and profile (6,5,5) has no completion with coprime quintic leading forms. Profile (6,4,4) with coprime lower forms is invertible in the binary case or when the projective quartic ratio is closed. The closed-ratio case passes through (x^6,x^4,C) and the first weighted square. The coprime nonbinary case with nonclosed ratio reduces to quadratic outer forms on a closed conic pencil. In the reduced tangent-conic frame, the p^2*q term of the sextic vanishes. Profile (6,5,4) with an irreducible quintic leading form coprime to the quartic is invertible. The squarefree cusp argument excludes its shared quadratic-power alternative and the weighted boundary (W^2,W^3,y^3 z^2) with W=x^2+y. The weighted-square component has a coordinate completion of inverse degree at most four and forces inversion up to ordinary map degree 25 under the same weighted-square hypothesis. In binary profiles (6,5,4) and (6,5,5), ordinary cusps cannot account for all common derivative lines. A separate exclusion applies when both lower components give the fixed-level quadratic chart at every common line and the sextic first has odd contact of order three or five. Any simultaneous reduction of the retained degree-seven example to ordinary degree at most six requires a source automorphism outside the specified flag-triangular class and algebraically dependent highest forms of x_1, y_1, and 2-3*x_1*y_1-x_1^2*z_1. The unrestricted minimum is six or seven. In the shared nonbinary axial frame the leading-field differentials and the first ordinary axial correction are exact. The second correction requires the two recorded scalar residue equations. A full-rank polynomial generic-fibre parametrization of degree at most three in one chart variable suffices with unrestricted coefficient degrees in the other variable. Constructing such a chart for a surviving family is a separate obligation. A quartic polynomial rank-two generic-fibre chart also suffices if the sextic leading forms evaluated at its top coefficient vector have degrees below 84 in the other chart variable. | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION (open) |
 | GAP-JACOBIAN-1 | mathematical | open | partial | A complete classification of Keller-map monodromy remains open. | GAP-JACOBIAN-1 (open) |
@@ -3570,6 +3572,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION | goal | open | partial | No complex polynomial plane Keller counterexample of minimum generic degree among all such counterexamples has trivial generic rational deck group. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
 | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE | verification | open | partial | Obtain and inspect the original Theorem 6.12 and its precise reduction hypotheses before importing the reported complex plane exclusion through generic sheet degree five. The natural A5 action is already excluded by a separate written proof, which leaves S5 as the five-sheet candidate. | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE (open) |
 | JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION | mathematical | open | partial | Construct a polynomial plane Keller map with generic geometric alternating group, or prove a universal exclusion in dimension two. Every faithful transitive A4 action and the natural five-sheet A5 action are excluded. The six-sheet census leaves the sole-3-cycle-curve A6 case. Even alternating realization in dimension three is already known. | JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION (open) |
+| JAC-OREVKOV-SERIES-EXCLUSION | goal | open | partial | No complex plane Keller map is an Orevkov map with the full data S(e), for any positive e prime to three. | GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE (open); Validity of Adachi II v1 Theorem 1.1 including its geometric inputs (open); Validity of the Orevkov geometric reduction through Adachi II v1 equation (6.1) (open) |
 | GAP-CANONICAL-ATOMIC-COUPLING | mathematical | open | partial | Construct a canonical degree-controlled atomic coupling for the presentation-free vector-bundle receiver; current trace-filter receiver is explicitly non-atomic. An automorphism-invariant fixed frame is obstructed rather than simply awaiting construction. | JAC-GAP-CANONICAL-ATOMIC (open) |
 | JAC-GAP-TRIVIAL-DECK-COVERAGE | mathematical | open | partial | Exclude every hypothetical minimal-generic-degree complex plane Keller counterexample with trivial generic deck, or give a complete alternative normal form; finite source-jet field generation is insufficient. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
 | GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION | mathematical | conditional | partial | For three copies of the vertex (2,3,1,1,2) in the nine-sheet pole count, each closest preceding edge has epsilon=1 and satisfies (6.1). | Validity in general degree of the split and descent relations through Jaswal v1 Lemma 5.7 (open); Validity of the normalization and pole-count inputs through Jaswal v1 Lemma 5.3 (open) |
@@ -3591,12 +3594,12 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 ```mermaid
 flowchart LR
   subgraph e119["JC2-HC4-POSITIONAL-<br/>DIX-A4-EXCLUSION-EQUIVALENCE<br/>independent grounding required"]
-  n32["DIX-POSITIONAL-<br/>RANK2-GEOMETRIC-A4-EXCLUDED<br/>proved"]
-  class n32 proved
-  n33["HESS-HC4-GEOMETRIC-A4-EXCLUDED<br/>proved"]
+  n33["DIX-POSITIONAL-<br/>RANK2-GEOMETRIC-A4-EXCLUDED<br/>proved"]
   class n33 proved
-  n34["JAC-PLANE-A4-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
+  n34["HESS-HC4-GEOMETRIC-A4-EXCLUDED<br/>proved"]
   class n34 proved
+  n35["JAC-PLANE-A4-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
+  class n35 proved
   r0{"AND<br/>DIX-POSITIONAL-A4-TO-JC2-A4<br/>+1 omitted proof premise<br/>proved"}
   class r0 proved
   r1{"AND<br/>HC4-A4-TO-JC2-A4<br/>+1 omitted proof premise<br/>proved"}
@@ -3652,41 +3655,41 @@ flowchart LR
   class n21 proved
   n22["JAC-KELLER-REPEATED-PARALLEL-<br/>SCALAR-AFFINE-MATE-EXCLUSION<br/>proved"]
   class n22 proved
-  n23["JAC-KELLER-SINGLETON-LINE-<br/>NONPROPER-CONTROL<br/>proved"]
+  n23["JAC-OREVKOV-SIX-POLYNOMIAL-<br/>OBSTRUCTIONS<br/>proved"]
   class n23 proved
-  n24["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-PLANAR-MATE<br/>proved"]
+  n24["JAC-KELLER-SINGLETON-LINE-<br/>NONPROPER-CONTROL<br/>proved"]
   class n24 proved
-  n25["JAC-KELLER-OREVKOV-INVARIANT-<br/>OBSTRUCTION<br/>proved"]
+  n25["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-PLANAR-MATE<br/>proved"]
   class n25 proved
-  n26["JAC-KELLER-FORMAL-FIXED-LEVEL-<br/>DENSITY<br/>proved"]
+  n26["JAC-KELLER-OREVKOV-INVARIANT-<br/>OBSTRUCTION<br/>proved"]
   class n26 proved
-  n27["JAC-MARKED-DOUBLE-ZERO-EXCESS-<br/>ONE-EXCLUSION<br/>proved"]
+  n27["JAC-KELLER-FORMAL-FIXED-LEVEL-<br/>DENSITY<br/>proved"]
   class n27 proved
-  n28["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>AFFINE-POWER-LEADING-EXCLUSION<br/>proved"]
+  n28["JAC-MARKED-DOUBLE-ZERO-EXCESS-<br/>ONE-EXCLUSION<br/>proved"]
   class n28 proved
-  n29["JAC-KELLER-QUARTIC-MILD-<br/>BOUNDARY-EXCLUSION<br/>proved"]
+  n29["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>AFFINE-POWER-LEADING-EXCLUSION<br/>proved"]
   class n29 proved
-  n30["JAC-KELLER-QUARTIC-TRANSVERSE-<br/>REPEATED-SUPPORT-EXCLUSION<br/>proved"]
+  n30["JAC-KELLER-QUARTIC-MILD-<br/>BOUNDARY-EXCLUSION<br/>proved"]
   class n30 proved
-  n31["JAC-KELLER-REPEATED-PARALLEL-<br/>SCALAR-QUADRATIC-MATE<br/>proved"]
+  n31["JAC-KELLER-QUARTIC-TRANSVERSE-<br/>REPEATED-SUPPORT-EXCLUSION<br/>proved"]
   class n31 proved
-  n35["JAC-ALPOGE-GALLAGHER-SEPARATE-<br/>COORDINATE-DEGREE-OBSTRUCTIONS<br/>proved"]
-  class n35 proved
-  n36["JAC-PLANE-FIVE-SIX-SHEET-<br/>MONODROMY<br/>proved"]
+  n32["JAC-KELLER-REPEATED-PARALLEL-<br/>SCALAR-QUADRATIC-MATE<br/>proved"]
+  class n32 proved
+  n36["JAC-ALPOGE-GALLAGHER-SEPARATE-<br/>COORDINATE-DEGREE-OBSTRUCTIONS<br/>proved"]
   class n36 proved
-  n37["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-SIMULTANEOUS-AFFINE-MATES<br/>proved"]
+  n37["JAC-PLANE-FIVE-SIX-SHEET-<br/>MONODROMY<br/>proved"]
   class n37 proved
-  n38["JAC-CUBIC-CUBE-ZERO-GRADE29<br/>proved"]
+  n38["JAC-KELLER-SQUAREFREE-QUARTIC-<br/>NO-SIMULTANEOUS-AFFINE-MATES<br/>proved"]
   class n38 proved
-  n39["JAC-CUBIC-INDEX-FOUR-FIBRE-<br/>OBSTRUCTIONS<br/>proved"]
+  n39["JAC-CUBIC-CUBE-ZERO-GRADE29<br/>proved"]
   class n39 proved
-  n40["JAC-KELLER-HIGHER-CONTACT-<br/>QUARTIC-LOCAL-TESTS<br/>proved"]
+  n40["JAC-CUBIC-INDEX-FOUR-FIBRE-<br/>OBSTRUCTIONS<br/>proved"]
   class n40 proved
-  n41["JAC-KELLER-QUARTIC-ORDINARY-<br/>TRIPLE-BOUNDARY-EXCLUSION<br/>proved"]
+  n41["JAC-KELLER-HIGHER-CONTACT-<br/>QUARTIC-LOCAL-TESTS<br/>proved"]
   class n41 proved
-  n42["JAC-KELLER-QUADRATIC-MATE-<br/>FULL-EXCEPTIONAL-FIBRE<br/>proved"]
+  n42["JAC-KELLER-QUARTIC-ORDINARY-<br/>TRIPLE-BOUNDARY-EXCLUSION<br/>proved"]
   class n42 proved
-  n43["JAC-PLANE-FULL-NEWTON-<br/>BOUNDARY-RATIONAL-SLICE<br/>proved"]
+  n43["JAC-KELLER-QUADRATIC-MATE-<br/>FULL-EXCEPTIONAL-FIBRE<br/>proved"]
   class n43 proved
   n44["JAC-ALPOGE-GALLAGHER-FLAG-<br/>TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"]
   class n44 proved
@@ -3764,26 +3767,26 @@ flowchart LR
   class n80 proved
   n81["JAC-PLANE-EIGHT-TWENTY-EIGHT-<br/>LAURENT-BANDS-EXCLUDED<br/>proved"]
   class n81 proved
-  n32 --> r0
-  r0 --> n34
-  n33 --> r1
-  r1 --> n34
-  n34 --> r2
-  r2 --> n32
-  n34 --> r3
-  r3 --> n33
+  n33 --> r0
+  r0 --> n35
+  n34 --> r1
+  r1 --> n35
+  n35 --> r2
+  r2 --> n33
+  n35 --> r3
+  r3 --> n34
   r4{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>FLAG-TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"}
   class r4 proved
-  n35 --> r4
+  n36 --> r4
   r4 --> n44
   r5{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"}
   class r5 proved
-  n35 --> r5
+  n36 --> r5
   r5 --> n45
   r6{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>SEPARATE-COORDINATE-DEGREE-<br/>OBSTRUCTIONS<br/>proved"}
   class r6 proved
-  n23 --> r6
-  r6 --> n35
+  n24 --> r6
+  r6 --> n36
   r7{"AND<br/>DERIVE-JAC-ALTERNATING-<br/>GENERIC-ARCHITECTURE-AUDIT<br/>+3 omitted proof premises<br/>proved"}
   class r7 proved
   r7 --> n46
@@ -3807,7 +3810,7 @@ flowchart LR
   r13 --> n47
   r14{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>GRADE29<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r14 proved
-  r14 --> n38
+  r14 --> n39
   r15{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>ONE-GENERATOR-ALGEBRA<br/>+5 omitted proof premises<br/>proved"}
   class r15 proved
   r15 --> n62
@@ -3825,7 +3828,7 @@ flowchart LR
   r19 --> n48
   r20{"AND<br/>DERIVE-JAC-ENGEL-FOUR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r20 proved
-  r20 --> n39
+  r20 --> n40
   r21{"AND<br/>DERIVE-JAC-JOINT-SCALAR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+11 omitted proof premises<br/>proved"}
   class r21 proved
   r21 --> n57
@@ -3877,12 +3880,12 @@ flowchart LR
   r37{"AND<br/>DERIVE-JAC-KELLER-FORMAL-<br/>FIXED-LEVEL-DENSITY<br/>proved"}
   class r37 proved
   n6 --> r37
-  r37 --> n26
+  r37 --> n27
   r38{"AND<br/>DERIVE-JAC-KELLER-HIGHER-<br/>CONTACT-QUARTIC-LOCAL-TESTS<br/>proved"}
   class r38 proved
-  n29 --> r38
+  n30 --> r38
   n17 --> r38
-  r38 --> n40
+  r38 --> n41
   r39{"AND<br/>DERIVE-JAC-KELLER-LEADING-<br/>PAIR-BASEPOINT-OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r39 proved
   r39 --> n5
@@ -3897,17 +3900,17 @@ flowchart LR
   r42 --> n19
   r43{"AND<br/>DERIVE-JAC-KELLER-MONOMIAL-<br/>COEFFICIENT-QUADRATIC-SHEET-<br/>DEGREE<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  n31 --> r43
+  n32 --> r43
   r43 --> n66
   r44{"AND<br/>DERIVE-JAC-KELLER-OREVKOV-<br/>INVARIANT-OBSTRUCTION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r44 proved
-  r44 --> n25
+  r44 --> n26
   r45{"AND<br/>DERIVE-JAC-KELLER-PARABOLIC-<br/>SHEAR-QUADRATIC-MATE-EXCLUSION<br/>proved"}
   class r45 proved
   n66 --> r45
-  n31 --> r45
+  n32 --> r45
   n22 --> r45
-  n42 --> r45
+  n43 --> r45
   r45 --> n68
   r46{"AND<br/>DERIVE-JAC-KELLER-PARALLEL-<br/>SCALAR-SEXTIC-QUARTIC-LEADING-<br/>POWER-EXCLUSION<br/>+2 pinned sources<br/>proved"}
   class r46 proved
@@ -3923,8 +3926,8 @@ flowchart LR
   r49 --> n77
   r50{"AND<br/>DERIVE-JAC-KELLER-QUADRATIC-<br/>MATE-FULL-EXCEPTIONAL-FIBRE<br/>proved"}
   class r50 proved
-  n31 --> r50
-  r50 --> n42
+  n32 --> r50
+  r50 --> n43
   r51{"AND<br/>DERIVE-JAC-KELLER-QUADRATIC-<br/>SUSPENSION-PLANE-MATE<br/>+1 pinned source<br/>proved"}
   class r51 proved
   r51 --> n20
@@ -3935,24 +3938,24 @@ flowchart LR
   r53{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>CONTACT-FOUR-CONIC-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r53 proved
   n54 --> r53
-  n40 --> r53
+  n41 --> r53
   r53 --> n58
   r54{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>DOUBLE-LINE-IRREDUCIBLE-CONIC<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r54 proved
-  n40 --> r54
+  n41 --> r54
   r54 --> n73
   r55{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>MILD-BOUNDARY-EXCLUSION<br/>proved"}
   class r55 proved
   n17 --> r55
-  r55 --> n29
+  r55 --> n30
   r56{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>ORDINARY-TRIPLE-BOUNDARY-<br/>EXCLUSION<br/>proved"}
   class r56 proved
-  n29 --> r56
+  n30 --> r56
   n19 --> r56
-  r56 --> n41
+  r56 --> n42
   r57{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>REDUCED-LINE-PAIR-CUBIC-<br/>VANISHING<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r57 proved
-  n40 --> r57
+  n41 --> r57
   r57 --> n71
   r58{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TANGENT-LINE-CONIC-SCALAR-<br/>RESTRICTION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r58 proved
@@ -3968,11 +3971,11 @@ flowchart LR
   r60{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TRANSVERSE-REPEATED-SUPPORT-<br/>EXCLUSION<br/>proved"}
   class r60 proved
   n17 --> r60
-  r60 --> n30
+  r60 --> n31
   r61{"AND<br/>DERIVE-JAC-KELLER-REDUCED-<br/>QUARTIC-REQUIRED-JET<br/>+1 omitted proof premise<br/>proved"}
   class r61 proved
-  n40 --> r61
   n41 --> r61
+  n42 --> r61
   n17 --> r61
   r61 --> n54
   r62{"AND<br/>DERIVE-JAC-KELLER-REPEATED-<br/>PARALLEL-COEFFICIENT-RESIDUE<br/>+1 pinned source<br/>proved"}
@@ -3984,14 +3987,14 @@ flowchart LR
   r64{"AND<br/>DERIVE-JAC-KELLER-REPEATED-<br/>PARALLEL-SCALAR-QUADRATIC-MATE<br/>proved"}
   class r64 proved
   n22 --> r64
-  r64 --> n31
+  r64 --> n32
   r65{"AND<br/>DERIVE-JAC-KELLER-SINGLETON-<br/>LINE-NONPROPER-CONTROL<br/>+1 omitted proof premise<br/>proved"}
   class r65 proved
-  r65 --> n23
+  r65 --> n24
   r66{"AND<br/>DERIVE-JAC-KELLER-SQUAREFREE-<br/>QUARTIC-AFFINE-POWER-LEADING-<br/>EXCLUSION<br/>proved"}
   class r66 proved
   n11 --> r66
-  r66 --> n28
+  r66 --> n29
   r67{"AND<br/>DERIVE-JAC-KELLER-SQUAREFREE-<br/>QUARTIC-CONSTANT-LEADING-MATE-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r67 proved
   r67 --> n11
@@ -4001,11 +4004,11 @@ flowchart LR
   r69{"AND<br/>DERIVE-JAC-KELLER-SQUAREFREE-<br/>QUARTIC-NO-PLANAR-MATE<br/>+1 pinned source<br/>proved"}
   class r69 proved
   n2 --> r69
-  r69 --> n24
+  r69 --> n25
   r70{"AND<br/>DERIVE-JAC-KELLER-SQUAREFREE-<br/>QUARTIC-NO-SIMULTANEOUS-<br/>AFFINE-MATES<br/>+1 pinned source<br/>proved"}
   class r70 proved
-  n24 --> r70
-  r70 --> n37
+  n25 --> r70
+  r70 --> n38
   r71{"AND<br/>DERIVE-JAC-KELLER-WEIGHTED-<br/>CUSP-NONPURE-QUINTIC-EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r71 proved
   r71 --> n9
@@ -4018,43 +4021,43 @@ flowchart LR
   r74{"AND<br/>DERIVE-JAC-MARKED-DOUBLE-ZERO-<br/>EXCESS-ONE-EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r74 proved
   n10 --> r74
-  r74 --> n27
-  r75{"AND<br/>DERIVE-JAC-PLANE-A4-ALL-<br/>ACTIONS-EXCLUDED<br/>+2 omitted proof premises<br/>proved"}
+  r74 --> n28
+  r75{"AND<br/>DERIVE-JAC-OREVKOV-SIX-<br/>POLYNOMIAL-OBSTRUCTIONS<br/>+1 pinned source<br/>proved"}
   class r75 proved
-  r75 --> n34
-  r76{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-FOURTEEN-<br/>RESIDUAL<br/>+3 pinned sources<br/>+4 omitted proof premises<br/>proved"}
+  r75 --> n23
+  r76{"AND<br/>DERIVE-JAC-PLANE-A4-ALL-<br/>ACTIONS-EXCLUDED<br/>+2 omitted proof premises<br/>proved"}
   class r76 proved
-  r76 --> n65
-  r77{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-SEVENTEEN<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r76 --> n35
+  r77{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-FOURTEEN-<br/>RESIDUAL<br/>+3 pinned sources<br/>+4 omitted proof premises<br/>proved"}
   class r77 proved
-  n65 --> r77
-  r77 --> n67
-  r78{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
+  r77 --> n65
+  r78{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-SEVENTEEN<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r78 proved
-  n67 --> r78
-  r78 --> n70
-  r79{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-FOUR-<br/>RESIDUAL<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
+  n65 --> r78
+  r78 --> n67
+  r79{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r79 proved
-  n72 --> r79
-  r79 --> n79
-  r80{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-THREE<br/>+7 pinned sources<br/>+6 omitted proof premises<br/>proved"}
+  n67 --> r79
+  r79 --> n70
+  r80{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-FOUR-<br/>RESIDUAL<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r80 proved
-  n70 --> r80
-  r80 --> n72
-  r81{"AND<br/>DERIVE-JAC-PLANE-EIGHT-TWENTY-<br/>EIGHT-LAURENT-BANDS-EXCLUDED<br/>+1 pinned source<br/>proved"}
+  n72 --> r80
+  r80 --> n79
+  r81{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-THREE<br/>+7 pinned sources<br/>+6 omitted proof premises<br/>proved"}
   class r81 proved
-  n80 --> r81
-  r81 --> n81
-  r82{"AND<br/>DERIVE-JAC-PLANE-EIGHT-TWENTY-<br/>EIGHT-LEADING-PASSPORTS<br/>+2 pinned sources<br/>+4 omitted proof premises<br/>proved"}
+  n70 --> r81
+  r81 --> n72
+  r82{"AND<br/>DERIVE-JAC-PLANE-EIGHT-TWENTY-<br/>EIGHT-LAURENT-BANDS-EXCLUDED<br/>+1 pinned source<br/>proved"}
   class r82 proved
-  n79 --> r82
-  r82 --> n80
-  r83{"AND<br/>DERIVE-JAC-PLANE-FIVE-SIX-<br/>SHEET-MONODROMY<br/>+2 omitted proof premises<br/>proved"}
+  n80 --> r82
+  r82 --> n81
+  r83{"AND<br/>DERIVE-JAC-PLANE-EIGHT-TWENTY-<br/>EIGHT-LEADING-PASSPORTS<br/>+2 pinned sources<br/>+4 omitted proof premises<br/>proved"}
   class r83 proved
-  r83 --> n36
-  r84{"AND<br/>DERIVE-JAC-PLANE-FULL-NEWTON-<br/>BOUNDARY-RATIONAL-SLICE<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n79 --> r83
+  r83 --> n80
+  r84{"AND<br/>DERIVE-JAC-PLANE-FIVE-SIX-<br/>SHEET-MONODROMY<br/>+2 omitted proof premises<br/>proved"}
   class r84 proved
-  r84 --> n43
+  r84 --> n37
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -4063,7 +4066,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (1032 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (1043 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

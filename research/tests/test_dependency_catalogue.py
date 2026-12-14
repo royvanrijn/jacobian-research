@@ -58,6 +58,25 @@ class RetainedDependencyTests(unittest.TestCase):
                       "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-EIGHT"):
             self.assertEqual(withdrawn[claim]["state"], "open", claim)
 
+    def test_orevkov_series_is_separate_from_general_plane_degree(self):
+        finite = "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"
+        series = "JAC-OREVKOV-SERIES-DEGREE-180"
+        ten = "JAC-OREVKOV-TEN-SHEETS"
+        first = "EXT-ADACHI-OREVKOV-SERIES-ONE-MOD-THREE"
+        state = self.graph.evaluate(distinct_blockers=True)
+        self.assertEqual(state[finite]["state"], "proved")
+        self.assertEqual(state[series]["state"], "conditional")
+        self.assertEqual(state["JAC-OREVKOV-SERIES-EXCLUSION"]["state"], "open")
+        self.assertEqual(state["GOAL-JC2"]["state"], "open")
+        for node in (first, "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION"):
+            remaining = self.graph.evaluate({node: "open"}, distinct_blockers=True)
+            self.assertEqual(remaining[finite]["state"], "proved")
+            self.assertEqual(remaining[series]["state"], "open")
+            self.assertEqual(remaining[ten]["state"], "conditional")
+        lost = self.graph.evaluate({first: "open", "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES": "open"},
+                                   distinct_blockers=True)
+        self.assertEqual(lost[ten]["state"], "open")
+
     def test_fermat_large_prime_example_survives_without_all_prime_formula(self):
         changed = self.graph.evaluate({"EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP": "open"},
                                       distinct_blockers=True)
