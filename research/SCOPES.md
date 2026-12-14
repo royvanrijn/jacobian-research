@@ -103356,6 +103356,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded.
 
+### CM-FIXED-ELLIPTIC-LEVELS
+
+[Square-root scale for all levels of the elliptic hypergeometric list](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md)
+
+**Exact scope:** For p>3, every prime-field level count in the five rows of the elliptic levels table, with b in {2,3,4,6}, is O(sqrt(p) log p (log log p)^2), including nonsplit arguments. For nonzero levels rows 3 and 5 give O(sqrt(p)) when p is -1 mod b with b>2, and row 4 does so when floor(p/b) is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded.
+
+### CM-FIXED-LEGENDRE-OBSTRUCTION
+
+[An absolute square-root bound fails for the fixed Legendre zero level](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md)
+
+**Exact scope:** For infinitely many primes F(1/2,1/2;t) has at least a constant times sqrt(p) log log p distinct prime-field zeros. This uses the ordinary class number.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-FIXED-INTEGRAL-UPPER
+
+[Uniform square-root bound for a Gauss family with integral upper parameter](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md)
+
+**Exact scope:** For fixed m>=2, p>m and nonzero prime-field alpha, every level of 2F1(m,alpha;1;x) has O_m(sqrt(p)) prime-field inputs. For a fixed nonintegral rational alpha the bound is O_{m,alpha}(1) at large p.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded.
+
+### CM-FIXED-FULL-DEGREE
+
+[Full parameter degree in the exponent for Gauss and Kummer levels](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md)
+
+**Exact scope:** For the stated fixed integral m Gauss and Kummer truncations with actual extension parameter degree D, bound (4) gives exponent (D+1)/(2D+1) for fixed D, including 3/5 for D=2, and O_m(sqrt(p log p)) for D at least log_2 p. No normality test is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded.
+
+### CM-FIXED-QUADRATIC-AVERAGE
+
+[Quadratic parameters have square-root largest level in root mean square](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md)
+
+**Exact scope:** The average squared maximum prime-field fiber size is O(p) separately for each of the three allowed quadratic parameter ensembles, counting parameters afresh for each p.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -103432,6 +103502,10 @@ Tracked obligations from the catalogue:
 | EXT-CM-DAVID-WESTON-ORDINARY-KUMMER-EXTENSIONS | claim | proved / partial | David and Weston describe the ordinary local order-p extension for elliptic curves using unit Kummer classes. The rank-two coefficient-factor argument in the note uses the same description, with its finite-flat proof given directly. | [foundations/extended-geometry/CM_NEWTON_RESIDUE_PRIME_TORSION_RAMIFICATION.md](foundations/extended-geometry/CM_NEWTON_RESIDUE_PRIME_TORSION_RAMIFICATION.md): The full torsion field, David–Weston Lemma 3.2 |
 | EXT-CM-FALTINGS-P-ADIC-HODGE-THEORY | claim | proved / partial | Abelian Hodge–Tate comparison and exact de Rham comparison recover the component Hodge multiplicities. | [foundations/extended-geometry/CM_NEWTON_PROJECTIVE_SPECTRUM_FIELDS.md](foundations/extended-geometry/CM_NEWTON_PROJECTIVE_SPECTRUM_FIELDS.md): Hodge–Tate comparison of relative abelian multiplicities |
 | EXT-CM-FITE-RELATIVE-DETERMINANT-INFINITY-TYPE | claim | proved / partial | The infinity types of the relative determinant Hecke characters of an abelian variety with geometric coefficient multiplication, after defining the action, are given by the Hodge signature with the conjugation convention. | [foundations/extended-geometry/CM_NEWTON_RANK_FOUR_PFAFFIAN.md](foundations/extended-geometry/CM_NEWTON_RANK_FOUR_PFAFFIAN.md): Ordinary density and imaginary quadratic coefficients, Fité Proposition 14 |
+| EXT-CM-FIXED-AUER-TOP | claim | proved / partial | There are 3h(-p) roots of the Deuring polynomial in the prime field when p>3 is congruent to 3 modulo 4. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Why the logarithms matter, Auer and Top, Proposition 3.2(c) |
+| EXT-CM-FIXED-CLASS-ESTIMATES | claim | proved / partial | The weighted count H of classes of positive forms for negative discriminant of magnitude at most 12p is O(sqrt(p) log p (log log p)^2). For p>3 congruent to 3 mod 4 the ordinary class number h(-p) is sqrt(p) L(1,chi_-p)/pi. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): A counting principle for elliptic curves and Why the logarithms matter, Lenstra, pages 655–656, (1.7) and Proposition 1.8 |
+| EXT-CM-FIXED-DEURING-LIFT | claim | proved / partial | Over a finite field the pair of an elliptic curve and an endomorphism admits a lift to characteristic zero. Only one map at a time is used. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): A counting principle for elliptic curves, Deuring lifting as stated in Oort, Theorem 1.1 |
+| EXT-CM-FIXED-LARGE-L | claim | proved / partial | For large x there are primes p at most x congruent to 3 modulo 4 with L(1,(./p)) above exp(Euler constant) times (log log x)/3. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Why the logarithms matter, Lamzouri, Theorem 1.10 (1.8) |
 | EXT-CM-FONTAINE-FINITE-FLAT-DIFFERENT | claim | proved / partial | For finite flat groups killed by p^n over an unramified base, the full coordinate field has normalized different less than n+1/(p−1). | [foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md](foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md): Full division-field discriminants, Fontaine Théorème 1 |
 | EXT-CM-GRAHAM-KOLESNIK-SECOND-DERIVATIVE | claim | proved / partial | Theorem 2.2 supplies the second derivative estimate for the differenced Type II bilinear sum. | [foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md](foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md): Square-root phase in a fixed Chebotarev class, Type II |
 | EXT-CM-HEATH-BROWN-K-DERIVATIVE | claim | proved / partial | Theorem 1 bounds one-dimensional exponential sums on intervals with uniform nonzero kth derivative size for k at least three. | [foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md](foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md): Square-root phase in a fixed Chebotarev class, Type I |
@@ -103531,10 +103605,12 @@ Tracked obligations from the catalogue:
 | CM-RM-DELANNOY-BLOCKS | claim | proved / partial | For any odd prime p, D_n is the sum over partitions of the base-p digits into consecutive blocks of products of weights c(w) divisible by p^(length(w)−1). In low-to-high order c(a)=D_a and c(a,b)=D_{a+pb}−D_aD_b. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts |
 | CM-RM-DELANNOY-TWO-DIGITS | claim | proved / partial | For an odd prime p, if p divides D_a and D_b with 0≤a,b<p then both F′_a(2), F′_b(2) are units and D_{a+pb}/p ≡ −F′_b(2)/F′_a(2) mod p. Equal or complementary digits give −1. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Lemma (two digits), factorial expansion and Wronskian in (2); [foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py](foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py): check_digits, 115 ordered pairs at odd primes through 109 |
 | CM-RM-QUARTER-RESIDUAL-TEST | claim | proved / partial | For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, if U,V and the normalized cusp solution Y are integral and m≥n, the valuation of the residual of the truncation before n is at most 2 floor(log_p m)+v([u^m]Y). The residual uses the Gauss valuation at zero. | [foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md): Lemma (two integrations) |
+| CM-FIXED-INDIVIDUAL-EXPONENTS | claim | proved / partial | Under the particular solution and minor hypotheses of the separated products lemma, any downward closed monomial list works if the individual additive exponent vectors are nonzero and pairwise distinct. Their sums may coincide. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Lemma (individual exponents) |
 | CM-SQRT-SIMULTANEOUS-VALUES | claim | proved / partial | For the systems and height test (2), any number of rational targets of height at most h has O(L+p/M) common prime-field inputs under (5), using M distinct sums in degree at most c. The constant is absolute. | [foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md): Proposition (simultaneous values) and (6) |
 | CM-TRUNCATED-TWO-VARIABLES | claim | proved / partial | For (4) with κ≠0 every bounded-degree nonzero polynomial condition on H,H′ has O_s(p^(4/5)) solutions on a fractional linear Frobenius graph. The homogeneous case holds under the nonzero residue and height hypotheses of the proposition with the coefficient degree also fixed. | [foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md): Proposition (two variables) |
 | CM-SQRT-ORBIT-SUMS | claim | proved / partial | Over F_p with p at least 17, for every positive integer b there is a positive integer c at most C_0^b such that the c-fold sumset of any length-D orbit under a linear automorphism has size at least min(D^b,sqrt(p)). | [foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md): Lemma (orbit sums) |
 | EXT-CM-NOOT-MUMFORD-COCHARACTER-COMPARISON | claim | proved / partial | The Hodge–Tate cocharacter for the absolute Hodge realization is conjugate to a splitting of the de Rham Hodge filtration after scalar extension. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors, Noot Proposition 2.2 |
+| CM-FIXED-SMALL-ENDOMORPHISMS | claim | proved / partial | For d in {1,2,3}, characteristic p>3, an endomorphism of degree dp with leading term c z^p has trace r satisfying (1). For each such trace and d the number of geometric j-invariants is O(X_p). | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Lemma (small endomorphisms), including the scalar calculation (2) |
 | CM-NEWTON-ADJOINT-PROJECTIVE-T-VALUATIONS | claim | proved / partial | With all tensors defined and R_i unramified, T_i=1+Tr(Ad) at Frobenius is R_i-rational, with archimedean conjugates in [0,4] and integral away from p. Its valuations are −1 at nonflat active factors, ≥1 at flat active factors of odd residue degree, and ≥0 at the other factors. | [foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md](foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md): Simultaneous local and global Frobenius classes and The local trace at a flat active factor; [../unpublished/cm-newton-polygon-constraints/adjoint.tex](../unpublished/cm-newton-polygon-constraints/adjoint.tex): Determinant parity and the local valuation |
 | CM-RANK-FOUR-TYPE-C2-REAL-DESCENT | claim | proved / partial | The explicit anti-symplectic involution provides canonical real descent and a real point for a Hodge-type component, with the descended polarized family carrying coefficient complex conjugation. | [foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md](foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md): Real descent with the labeled coefficient action |
 | CM-MU-ORDINARY-DIRECTED-COHERENT-PATH | claim | proved / partial | In arbitrary relative rank on a mu-ordinary coefficient orbit, the rank of a consecutive undivided coherent Frobenius composite equals the smallest coherent quotient dimension along the segment. Zeros outside the selected segment do not force its rank to drop. | [foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md](foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md): Lemma, divided exterior crystalline Frobenius |
@@ -103637,6 +103713,7 @@ Tracked obligations from the catalogue:
 | CM-ODE-TRANSLATIONS | claim | proved / partial | When the Lie algebra generated over K contains all coordinate translations, no nonzero polynomial condition of bounded weight over K can be an identity for large p. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): Checking whether a condition is exceptional |
 | CM-GW-VALUE-RELATION | claim | proved / partial | For the rescaled Kummer series S with N>2L and (6M+1)L+2M<p, M<p, no nonzero W of x,U degrees bounded by L,M vanishes on (x,x^p,S). | [foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md](foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md): Lemma (no relation in the value alone) |
 | CM-NEWTON-TENSOR-SINGLE-ACTIVE-DERIVED-COMPARISON | claim | proved / partial | If an abelian variety has adjoint factors of type A1 and its Hodge cocharacter is nontrivial on exactly one geometric factor, filtered absolute Hodge tensors and the supported Sen projections provide a short derived comparison for every auxiliary prime. Vasiu’s established theorem covers a broader class. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors |
+| CM-FIXED-BOTH-FROBENIUS-ACTIONS | claim | proved / partial | For b in {2,3,4,6}, P_floor(p/b)(v) takes O(sqrt(p)) values with fibers of size O(X_p) on each of v^p=v and v^p=-v. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Four curves with a common symmetry and Proposition (two Frobenius actions) |
 | CM-RANK-FOUR-TYPE-C2-SPECIALIZATION | claim | proved / partial | At an auxiliary prime, a real Frattini specialization retains the full product of standard Sp4 factors, and the definite Hodge–Tate places distinguish conjugate blocks for Faltings’s endomorphism comparison. | [foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md](foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md): A number-field fiber with connected type C2 |
 | CM-NEWTON-TENSOR-A1-QUADRATIC-SUPPORT | claim | proved / partial | With irreducible relative blocks and one balanced pair, geometric adjoint type A1 forces the standard two-factor tensors. Each simple factor supports exactly one conjugate coefficient pair, giving the inclusion F⊂R of degree two. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Support incidence in type A1 |
 | CM-SPLIT-CUBIC-COMPATIBLE-AUXILIARY-FROBENIUS | claim | proved / partial | Varying prime-field real-cubic threefolds realize one failed pair while approximating arbitrary normalized trace targets in (−2,2)³ and realizing any compatible fixed finite auxiliary Frobenius matrices. This is a varying-variety realizability statement. | [foundations/extended-geometry/CM_NEWTON_THREE_BALANCED_GLOBAL.md](foundations/extended-geometry/CM_NEWTON_THREE_BALANCED_GLOBAL.md): Proposition 4, simultaneous archimedean and auxiliary Frobenius data |

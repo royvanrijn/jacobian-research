@@ -146689,6 +146689,146 @@
           "verification_note": "Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded."
         },
         {
+          "id": "CM-FIXED-ELLIPTIC-LEVELS",
+          "title": "Square-root scale for all levels of the elliptic hypergeometric list",
+          "scope": "For p>3, every prime-field level count in the five rows of the elliptic levels table, with b in {2,3,4,6}, is O(sqrt(p) log p (log log p)^2), including nonsplit arguments. For nonzero levels rows 3 and 5 give O(sqrt(p)) when p is -1 mod b with b>2, and row 4 does so when floor(p/b) is odd.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "Theorem (elliptic levels) and Removing the substitutions"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+              "sha256": "01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+              "locator": "check_maps, check_polynomials, check_trace, check_integral and check_pivots"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+          "artifact_hash": "sha256:01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+          "evidence": [],
+          "proof_type": "Theorem (elliptic levels) and Removing the substitutions",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded."
+        },
+        {
+          "id": "CM-FIXED-LEGENDRE-OBSTRUCTION",
+          "title": "An absolute square-root bound fails for the fixed Legendre zero level",
+          "scope": "For infinitely many primes F(1/2,1/2;t) has at least a constant times sqrt(p) log log p distinct prime-field zeros. This uses the ordinary class number.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "Proposition (obstruction at zero)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Proposition (obstruction at zero)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-FIXED-INTEGRAL-UPPER",
+          "title": "Uniform square-root bound for a Gauss family with integral upper parameter",
+          "scope": "For fixed m>=2, p>m and nonzero prime-field alpha, every level of 2F1(m,alpha;1;x) has O_m(sqrt(p)) prime-field inputs. For a fixed nonintegral rational alpha the bound is O_{m,alpha}(1) at large p.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "Theorem (prime-field binomial family)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+              "sha256": "01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+              "locator": "check_maps, check_polynomials, check_trace, check_integral and check_pivots"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+          "artifact_hash": "sha256:01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+          "evidence": [],
+          "proof_type": "Theorem (prime-field binomial family)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded."
+        },
+        {
+          "id": "CM-FIXED-FULL-DEGREE",
+          "title": "Full parameter degree in the exponent for Gauss and Kummer levels",
+          "scope": "For the stated fixed integral m Gauss and Kummer truncations with actual extension parameter degree D, bound (4) gives exponent (D+1)/(2D+1) for fixed D, including 3/5 for D=2, and O_m(sqrt(p log p)) for D at least log_2 p. No normality test is required.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "Theorem (full degree), including the earlier systems (9)–(10) and shortened orbit proof"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+              "sha256": "01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+              "locator": "check_maps, check_polynomials, check_trace, check_integral and check_pivots"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+          "artifact_hash": "sha256:01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+          "evidence": [],
+          "proof_type": "Theorem (full degree), including the earlier systems (9)–(10) and shortened orbit proof",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 identities, 160 endomorphism tests, 2092 integral-parameter cases and three ranks of 50. The asymptotic claims rely on written arguments. No independent review recorded."
+        },
+        {
+          "id": "CM-FIXED-QUADRATIC-AVERAGE",
+          "title": "Quadratic parameters have square-root largest level in root mean square",
+          "scope": "The average squared maximum prime-field fiber size is O(p) separately for each of the three allowed quadratic parameter ensembles, counting parameters afresh for each p.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "Proposition (quadratic average)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Proposition (quadratic average)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -432627,6 +432767,161 @@
         "origin": "internal"
       },
       {
+        "id": "EXT-CM-FIXED-DEURING-LIFT",
+        "title": "Lift one endomorphism of an elliptic curve",
+        "scope": "Over a finite field the pair of an elliptic curve and an endomorphism admits a lift to characteristic zero. Only one map at a time is used.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "A counting principle for elliptic curves, Deuring lifting as stated in Oort, Theorem 1.1"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-FIXED-CLASS-ESTIMATES",
+        "title": "Kronecker class number upper estimate and class number formula",
+        "scope": "The weighted count H of classes of positive forms for negative discriminant of magnitude at most 12p is O(sqrt(p) log p (log log p)^2). For p>3 congruent to 3 mod 4 the ordinary class number h(-p) is sqrt(p) L(1,chi_-p)/pi.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "A counting principle for elliptic curves and Why the logarithms matter, Lenstra, pages 655–656, (1.7) and Proposition 1.8"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-FIXED-AUER-TOP",
+        "title": "Exact count of prime-field supersingular Legendre parameters",
+        "scope": "There are 3h(-p) roots of the Deuring polynomial in the prime field when p>3 is congruent to 3 modulo 4.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "Why the logarithms matter, Auer and Top, Proposition 3.2(c)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-FIXED-LARGE-L",
+        "title": "Large values of the Legendre-symbol L-function along primes",
+        "scope": "For large x there are primes p at most x congruent to 3 modulo 4 with L(1,(./p)) above exp(Euler constant) times (log log x)/3.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "Why the logarithms matter, Lamzouri, Theorem 1.10 (1.8)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "CM-FIXED-SMALL-ENDOMORPHISMS",
+        "title": "A trace class bound for elliptic endomorphisms of degree dp",
+        "scope": "For d in {1,2,3}, characteristic p>3, an endomorphism of degree dp with leading term c z^p has trace r satisfying (1). For each such trace and d the number of geometric j-invariants is O(X_p).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "Lemma (small endomorphisms), including the scalar calculation (2)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+        "title": "Four Legendre polynomials on rational and Frobenius-negated inputs",
+        "scope": "For b in {2,3,4,6}, P_floor(p/b)(v) takes O(sqrt(p)) values with fibers of size O(X_p) on each of v^p=v and v^p=-v.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "Four curves with a common symmetry and Proposition (two Frobenius actions)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-FIXED-INDIVIDUAL-EXPONENTS",
+        "title": "Individual exponents suffice for separation of all products",
+        "scope": "Under the particular solution and minor hypotheses of the separated products lemma, any downward closed monomial list works if the individual additive exponent vectors are nonzero and pairwise distinct. Their sums may coincide.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "Lemma (individual exponents)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "SRC-CM-FIXED-COLLISION-POLYNOMIAL",
+        "title": "An input collision imposes a nonzero polynomial condition on the parameters",
+        "scope": "For two distinct inputs the cleared difference in each of the three ensembles is a nonzero parameter polynomial of total degree at most p-m, by its rising-product or leading coefficient.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "A mean-square version for quadratic parameters, first part of the proof"
+          }
+        ]
+      },
+      {
+        "id": "SRC-CM-FIXED-BINOMIAL-FACTORIZATION",
+        "title": "Factorization and degree of the binomial residual polynomial",
+        "scope": "For N at least l=m-1 the differentiated polynomial factors as (1-x)^(N-l) R with R(1) nonzero. Its degree-l coefficient is (-1)^l binomial(N+l,l), nonzero when N<=p-m.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+            "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+            "locator": "One fixed integral upper parameter, product rule and coefficient comparison"
+          }
+        ]
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -680094,6 +680389,124 @@
         }
       },
       {
+        "id": "DERIVE-CM-FIXED-SMALL-ENDOMORPHISMS",
+        "conclusion": "CM-FIXED-SMALL-ENDOMORPHISMS",
+        "premises": [
+          "EXT-CM-FIXED-DEURING-LIFT",
+          "EXT-CM-FIXED-CLASS-ESTIMATES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Lemma (small endomorphisms), including the scalar calculation (2)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+        "conclusion": "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+        "premises": [
+          "CM-FIXED-SMALL-ENDOMORPHISMS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Four curves with a common symmetry and Proposition (two Frobenius actions)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-ELLIPTIC-LEVELS",
+        "conclusion": "CM-FIXED-ELLIPTIC-LEVELS",
+        "premises": [
+          "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+          "CM-GW-SQUARE-IDENTITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Theorem (elliptic levels) and Removing the substitutions"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-LEGENDRE-OBSTRUCTION",
+        "conclusion": "CM-FIXED-LEGENDRE-OBSTRUCTION",
+        "premises": [
+          "EXT-CM-FIXED-AUER-TOP",
+          "EXT-CM-FIXED-LARGE-L",
+          "EXT-CM-FIXED-CLASS-ESTIMATES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Proposition (obstruction at zero)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-INDIVIDUAL-EXPONENTS",
+        "conclusion": "CM-FIXED-INDIVIDUAL-EXPONENTS",
+        "premises": [
+          "CM-SQRT-SEPARATED-PRODUCTS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Lemma (individual exponents)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-FULL-DEGREE",
+        "conclusion": "CM-FIXED-FULL-DEGREE",
+        "premises": [
+          "CM-FIXED-INDIVIDUAL-EXPONENTS",
+          "CM-SQRT-SIMULTANEOUS-VALUES",
+          "CM-SQRT-HYPERGEOMETRIC-LEVELS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Theorem (full degree), including the earlier systems (9)–(10) and shortened orbit proof"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-QUADRATIC-AVERAGE",
+        "conclusion": "CM-FIXED-QUADRATIC-AVERAGE",
+        "premises": [
+          "SRC-CM-FIXED-COLLISION-POLYNOMIAL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Proposition (quadratic average)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-FIXED-INTEGRAL-UPPER",
+        "conclusion": "CM-FIXED-INTEGRAL-UPPER",
+        "premises": [
+          "SRC-CM-FIXED-BINOMIAL-FACTORIZATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "locator": "Theorem (prime-field binomial family)"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -787010,6 +787423,14 @@
               "nodes": [
                 "CM-SQRT-HYPERGEOMETRIC-LEVELS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Elliptic list, v3 Theorem 1.6 and Corollary 1.7, withdrawal in v4",
+              "role": "context",
+              "nodes": [
+                "CM-FIXED-ELLIPTIC-LEVELS"
+              ]
             }
           ]
         },
@@ -787150,6 +787571,111 @@
               "role": "context",
               "nodes": [
                 "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-FIXED-OORT",
+          "title": "CM Liftings",
+          "citation": "F. Oort, BIRS notes, 2015.",
+          "urls": [
+            "https://webspace.science.uu.nl/~oort0109/Aug2015CMlift.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-FIXED-DEURING-LIFT",
+                "CM-FIXED-SMALL-ENDOMORPHISMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-FIXED-LENSTRA",
+          "title": "Factoring Integers with Elliptic Curves",
+          "citation": "H. W. Lenstra, Jr., Annals of Mathematics 126 (1987), 649–673.",
+          "urls": [
+            "https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Pages 655–656, (1.7), Proposition 1.8 and the weighted class number formula",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-FIXED-CLASS-ESTIMATES",
+                "CM-FIXED-SMALL-ENDOMORPHISMS",
+                "CM-FIXED-LEGENDRE-OBSTRUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-FIXED-AUER-TOP",
+          "title": "Legendre elliptic curves over finite fields",
+          "citation": "R. Auer and J. Top, arXiv:math/0106273.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0106273"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Proposition 3.2(c)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-FIXED-AUER-TOP",
+                "CM-FIXED-LEGENDRE-OBSTRUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-FIXED-LAMZOURI",
+          "title": "The distribution of large quadratic character sums and applications",
+          "citation": "Y. Lamzouri, arXiv:2212.03227.",
+          "urls": [
+            "https://arxiv.org/pdf/2212.03227"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Theorem 1.10, (1.8)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-FIXED-LARGE-L",
+                "CM-FIXED-LEGENDRE-OBSTRUCTION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-FIXED-CHENU-SMITH",
+          "title": "Higher-degree supersingular group actions",
+          "citation": "M. Chenu and B. Smith, arXiv:2107.08832.",
+          "urls": [
+            "https://arxiv.org/pdf/2107.08832"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "locator": "Section 2, Proposition 1",
+              "role": "context",
+              "nodes": [
+                "CM-FIXED-BOTH-FROBENIUS-ACTIONS"
               ]
             }
           ]
@@ -796697,6 +797223,60 @@
               "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
               "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
               "locator": "Selecting products by their exponents through A prime-field consequence"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-FIXED",
+          "title": "Small endomorphisms and the fixed elliptic level problem",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-FIXED-ELLIPTIC-LEVELS",
+            "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+            "CM-FIXED-SMALL-ENDOMORPHISMS",
+            "CM-FIXED-LEGENDRE-OBSTRUCTION"
+          ],
+          "application": "Compose relative Frobenius with explicit degree at most three maps before lifting. The leading coefficient of the endomorphism recovers the Hasse coefficient on both parameter sets. Use the independent class-number lower bound for the Legendre obstruction.",
+          "novelty_limit": "Class-number bounds, small isogenies to the conjugate and prior special cases are classical. No priority claim.",
+          "remaining_obligation": "Independent review of the lift, scalars and all residue classes remains open. A uniform quadratic-parameter square-root theorem for the separate extension families is unresolved here.",
+          "inspection_scope": "Compared the withdrawn statements and isogeny construction. Inspected precise lifting, class-number, Legendre root count and L-function estimates and their parameter ranges.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-CM-FIXED-OORT",
+              "locator": "Theorem 1.1",
+              "statement": "Deuring lifts an elliptic curve with one endomorphism over a finite field."
+            },
+            {
+              "paper_id": "EXT-PAPER-CM-FIXED-LENSTRA",
+              "locator": "Pages 655–656, (1.7), Proposition 1.8 and the weighted class number formula",
+              "statement": "The upper bound is uniform including the exceptional discriminant in the lower bound. The ordinary fundamental class count uses weight one half at discriminant -p."
+            },
+            {
+              "paper_id": "EXT-PAPER-CM-FIXED-AUER-TOP",
+              "locator": "Proposition 3.2(c)",
+              "statement": "For primes above three congruent to three modulo four there are three times the field class number of prime-field roots."
+            },
+            {
+              "paper_id": "EXT-PAPER-CM-FIXED-LAMZOURI",
+              "locator": "Theorem 1.10, (1.8)",
+              "statement": "The positive tail in progression three modulo four applies at one third of the iterated logarithm."
+            },
+            {
+              "paper_id": "EXT-PAPER-CM-FIXED-CHENU-SMITH",
+              "locator": "Section 2, Proposition 1",
+              "statement": "A small isogeny to the conjugate curve produces an associated endomorphism after composing with Frobenius."
+            },
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+              "locator": "Theorem 1.6 and Corollary 1.7 in v3",
+              "statement": "These statements specify the elliptic families, with substitutions or progression conditions for some of the estimates. The preprint was withdrawn."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+              "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+              "locator": "The elliptic list through Why the logarithms matter"
             }
           ]
         }
@@ -1092917,6 +1093497,118 @@
           "explanation": "Separation of selected conjugate products, orbit sumsets, uniform simultaneous targets and applications to truncations and progressions."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
+          "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
+          "role": "proof",
+          "claims": [
+            "CM-FIXED-SMALL-ENDOMORPHISMS",
+            "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+            "CM-FIXED-ELLIPTIC-LEVELS",
+            "CM-FIXED-LEGENDRE-OBSTRUCTION",
+            "CM-FIXED-INTEGRAL-UPPER",
+            "CM-FIXED-INDIVIDUAL-EXPONENTS",
+            "CM-FIXED-FULL-DEGREE",
+            "CM-FIXED-QUADRATIC-AVERAGE",
+            "SRC-CM-FIXED-BINOMIAL-FACTORIZATION",
+            "SRC-CM-FIXED-COLLISION-POLYNOMIAL"
+          ],
+          "dependencies": [
+            "EXT-CM-FIXED-DEURING-LIFT",
+            "EXT-CM-FIXED-CLASS-ESTIMATES",
+            "CM-GW-SQUARE-IDENTITY",
+            "EXT-CM-FIXED-AUER-TOP",
+            "EXT-CM-FIXED-LARGE-L",
+            "CM-SQRT-SEPARATED-PRODUCTS",
+            "CM-SQRT-SIMULTANEOUS-VALUES",
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (elliptic levels).** For \\(b=2,3,4,6\\), set \\(a=1/b\\)",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem (elliptic levels).** For \\(b=2,3,4,6\\), set \\(a=1/b\\)",
+              "nodes": [
+                "CM-FIXED-ELLIPTIC-LEVELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (small endomorphisms).** Suppose \\(E/k\\) has an endomorphism",
+              "kind": "lemma",
+              "line": 66,
+              "title": "Lemma (small endomorphisms).** Suppose \\(E/k\\) has an endomorphism",
+              "nodes": [
+                "CM-FIXED-SMALL-ENDOMORPHISMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (two Frobenius actions).** On each of the sets",
+              "kind": "proposition",
+              "line": 185,
+              "title": "Proposition (two Frobenius actions).** On each of the sets",
+              "nodes": [
+                "CM-FIXED-BOTH-FROBENIUS-ACTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (obstruction at zero).** Along infinitely many primes",
+              "kind": "proposition",
+              "line": 266,
+              "title": "Proposition (obstruction at zero).** Along infinitely many primes",
+              "nodes": [
+                "CM-FIXED-LEGENDRE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (prime-field binomial family).** Fix \\(m\\ge2\\).",
+              "kind": "theorem",
+              "line": 289,
+              "title": "Theorem (prime-field binomial family).** Fix \\(m\\ge2\\).",
+              "nodes": [
+                "CM-FIXED-INTEGRAL-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (individual exponents).** Keep the hypotheses and notation",
+              "kind": "lemma",
+              "line": 337,
+              "title": "Lemma (individual exponents).** Keep the hypotheses and notation",
+              "nodes": [
+                "CM-FIXED-INDIVIDUAL-EXPONENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (full degree).** Fix \\(m\\ge1\\). Take the truncations",
+              "kind": "theorem",
+              "line": 389,
+              "title": "Theorem (full degree).** Fix \\(m\\ge1\\). Take the truncations",
+              "nodes": [
+                "CM-FIXED-FULL-DEGREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (quadratic average).** Over the allowed degree-two",
+              "kind": "proposition",
+              "line": 440,
+              "title": "Proposition (quadratic average).** Over the allowed degree-two",
+              "nodes": [
+                "CM-FIXED-QUADRATIC-AVERAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The elliptic list, the obstruction at zero, a binomial estimate and all-products separation for fixed-degree parameters."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1093069,6 +1093761,26 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact small cases of the rank, affine shifts, differential equations, exponent sums and dimension inequalities."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_fixed_degree_levels.py",
+          "sha256": "01458627552487232a6cd0365819eb3499c120f7beca2d3a41d558aa8bbcd516",
+          "role": "evidence",
+          "claims": [
+            "CM-FIXED-BOTH-FROBENIUS-ACTIONS",
+            "CM-FIXED-ELLIPTIC-LEVELS",
+            "CM-FIXED-INTEGRAL-UPPER",
+            "CM-FIXED-INDIVIDUAL-EXPONENTS",
+            "CM-FIXED-FULL-DEGREE"
+          ],
+          "dependencies": [
+            "CM-FIXED-SMALL-ENDOMORPHISMS",
+            "CM-SQRT-SEPARATED-PRODUCTS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Checks rational maps, Frobenius and its composition with an isogeny, hypergeometric identities, integral upper parameters and ranks with colliding sums."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",

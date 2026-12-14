@@ -286,6 +286,11 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | An exact matrix criterion without a splitting field | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
 | Square-root bounds for Gauss and Kummer levels with growing parameter degree | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md) |
 | Square-root bounds on progressions for the finite exponential | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md) |
+| Square-root scale for all levels of the elliptic hypergeometric list | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
+| An absolute square-root bound fails for the fixed Legendre zero level | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
+| Uniform square-root bound for a Gauss family with integral upper parameter | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
+| Full parameter degree in the exponent for Gauss and Kummer levels | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
+| Quadratic parameters have square-root largest level in root mean square | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
