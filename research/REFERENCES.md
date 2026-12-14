@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6541 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6543 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -835,7 +835,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Differentielles non commutatives et theorie de Galois differentielle ou aux differences](https://www.numdam.org/item/ASENS_2001_4_34_5_685_0/) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-QFC1-S3, DIX-QFC1-S5, DIXMIER-CENTRALIZER-COMPLETION |
 | [Dimensionally-regulated pentagon integrals](https://arxiv.org/pdf/hep-ph/9306240) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-HOMOGENEOUS-QUADRATIC-UNIFORM-WINDOW-ALL-DIMENSIONS |
 | [Diophantine Approximation and Nevanlinna Theory](https://math.berkeley.edu/~vojta/cime/cime.pdf) | paper | source_read | [arithmetic/sources/vojta-diophantine-approximation-nevanlinna-cime.pdf](arithmetic/sources/vojta-diophantine-approximation-nevanlinna-cime.pdf) :: Sections 23–24, normalized field discriminant and Conjecture 24.1(b) | 1 uses; ARITH-ABC-SPLIT-QUARTIC-CYCLIC-FIELD-DISCRIMINANT-IDENTITY, GAP-ARITH-ABC-CYCLIC-FIBRE-FIELD-DISCRIMINANT |
-| [Diophantine Approximation on Linear Algebraic Groups](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/dalag.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-RESIDUAL-CENTRES, EXT-ARITH-COLLATZ-FELDMAN |
+| [Diophantine Approximation on Linear Algebraic Groups](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/dalag.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-CYCLE-LAPS, ARITH-COLLATZ-RESIDUAL-CENTRES, EXT-ARITH-COLLATZ-FELDMAN |
 | [Diophantine properties of sets definable in o-minimal structures](https://doi.org/10.2178/jsl/1096901771) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-OPPOSED-DIFFUSE-PUISEUX-HEIGHT-BRANCHES |
 | [Directed separation and the size of positive witnesses for signed Collatz branches](https://rstation.ai/problems/collatz/papers/225) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-DIRECTED-CLUSTERS |
 | [Dirichlet L-functions, primes in arithmetic progressions](https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_lec18.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |

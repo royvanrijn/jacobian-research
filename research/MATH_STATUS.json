@@ -134104,7 +134104,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
               "locator": "Theorem (pair criterion)"
             }
           ],
@@ -134131,7 +134131,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
               "locator": "Corollary (width and return depth)"
             }
           ],
@@ -134158,7 +134158,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
               "locator": "Lemma (centres and dips)"
             }
           ],
@@ -134185,7 +134185,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-              "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
               "locator": "Lemma (simultaneous phase)"
             }
           ],
@@ -134203,6 +134203,60 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-DIP-TIME",
+          "title": "The square-height test at exponential budget widths",
+          "scope": "If liminf log(N)/T is at least 2 log(2) log(3/2) divided by log(3), the square-height test (3) implies Brownian rounding for any T distinct shortcut inputs above two. The resolution condition (1) then follows automatically. This includes N equal to two to the power T.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
+              "locator": "Corollary (time needed for a dip)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-CYCLE-LAPS",
+          "title": "Asymptotically independent rounding on successive hypothetical cycle laps",
+          "scope": "For any sequence of nontrivial positive shortcut cycles of least period P tending to infinity and a fixed number of laps, the path law is Brownian at widths satisfying (4a) with P in place of T. Standardized incremental errors of the laps tend jointly to independent standard normals under one initial budget. No existence of such cycles is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+              "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
+              "locator": "Corollary (successive laps)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RETURNS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search."
         }
       ],
       "open_questions": [
@@ -423636,7 +423690,7 @@
         "sources": [
           {
             "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-            "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+            "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
             "locator": "Arithmetic of repeated pairs, fixed-base estimate"
           }
         ],
@@ -664059,7 +664113,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
           "locator": "Theorem (pair criterion)"
         }
       },
@@ -664074,7 +664128,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
           "locator": "Corollary (width and return depth)"
         }
       },
@@ -664090,7 +664144,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
           "locator": "Lemma (centres and dips)"
         }
       },
@@ -664106,8 +664160,41 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
           "locator": "Lemma (simultaneous phase)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DIP-TIME",
+        "conclusion": "ARITH-COLLATZ-DIP-TIME",
+        "premises": [
+          "ARITH-COLLATZ-RETURN-DEPTH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
+          "locator": "Corollary (time needed for a dip)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-CYCLE-LAPS",
+        "conclusion": "ARITH-COLLATZ-CYCLE-LAPS",
+        "premises": [
+          "ARITH-COLLATZ-RETURN-DEPTH",
+          "ARITH-COLLATZ-RETURN-PAIRS",
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "EXT-ARITH-COLLATZ-FELDMAN"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
+          "locator": "Corollary (successive laps)"
         }
       }
     ],
@@ -764662,7 +764749,8 @@
               "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
               "nodes": [
                 "EXT-ARITH-COLLATZ-FELDMAN",
-                "ARITH-COLLATZ-RESIDUAL-CENTRES"
+                "ARITH-COLLATZ-RESIDUAL-CENTRES",
+                "ARITH-COLLATZ-CYCLE-LAPS"
               ],
               "locator": "Section 1.2, p. 10, Fel'dman (1968) estimate for multiplicatively independent positive integers",
               "role": "mathematical_input"
@@ -1067300,11 +1067388,13 @@
         },
         {
           "path": "arithmetic/COLLATZ_BUDGET_RETURNS.md",
-          "sha256": "3d567c795c7340aa1c156a6e1e3907ffa4856a3e938ac6bf96c4d56c48fbf44f",
+          "sha256": "676aa77d797c925322cb4d8b2a8fd3d301c4623d9f4b3b37f86a2245b16be64e",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-RETURN-PAIRS",
             "ARITH-COLLATZ-RETURN-DEPTH",
+            "ARITH-COLLATZ-DIP-TIME",
+            "ARITH-COLLATZ-CYCLE-LAPS",
             "ARITH-COLLATZ-RESIDUAL-CENTRES",
             "ARITH-COLLATZ-SIMULTANEOUS-PHASE"
           ],
@@ -1067340,9 +1067430,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Corollary (time needed for a dip).** If",
+              "kind": "corollary",
+              "line": 81,
+              "title": "Corollary (time needed for a dip).** If",
+              "nodes": [
+                "ARITH-COLLATZ-DIP-TIME"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (successive laps).** Take any sequence of nontrivial",
+              "kind": "corollary",
+              "line": 107,
+              "title": "Corollary (successive laps).** Take any sequence of nontrivial",
+              "nodes": [
+                "ARITH-COLLATZ-CYCLE-LAPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (centres and dips).** In (2) one may replace the bound",
               "kind": "lemma",
-              "line": 134,
+              "line": 225,
               "title": "Lemma (centres and dips).** In (2) one may replace the bound",
               "nodes": [
                 "ARITH-COLLATZ-RESIDUAL-CENTRES"
@@ -1067352,7 +1067462,7 @@
             {
               "locator": "Lemma (simultaneous phase).** Fix a moment order bound \\(k\\)",
               "kind": "lemma",
-              "line": 353,
+              "line": 444,
               "title": "Lemma (simultaneous phase).** Fix a moment order bound \\(k\\)",
               "nodes": [
                 "ARITH-COLLATZ-SIMULTANEOUS-PHASE"

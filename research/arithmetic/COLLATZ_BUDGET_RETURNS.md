@@ -79,6 +79,97 @@ since adjacent heights change by a factor at most two.
 The powers in (4) may depend on the failing sequence. We do
 not establish that such returns are realizable.
 
+**Corollary (time needed for a dip).** If
+\[
+ \liminf_{T\to\infty}\frac{\log N}{T}\ \ge\
+           \frac{2\log 2\,\log(3/2)}{\log 3},                \tag{4a}
+\]
+then (3) alone suffices for the Brownian law, even without
+assuming (1) separately. Thus for \(N=2^T\) the sufficient
+test simply counts inputs on the scale \(2^{T/2}\) and above.
+Under (1) the test is also necessary.
+
+Indeed (3) gives \(\log X\le\tfrac12\log N+o(T)\) by the
+factor-two bound applied on the longer side of a maximum.
+Together with (4a) this implies (1) for some fixed \(c>0\).
+In a pair from (4) take the indicated low date \(h\) and put
+\(m=\tfrac12\log N\). Since each step at most halves and
+\(x_{t+1}+1\le(3/2)(x_t+1)\), we have
+\[
+ h-i\ge\frac{m-O(\log T)}{\log 2},\qquad
+ j-h\ge\frac{m-O(\log T)}{\log(3/2)}.
+\]
+Adding shows \(D\ge T-o(T)\), leaving at most \(T-D=o(T)\)
+starting indices. This contradicts the linear count even at
+equality in (4a). No optimality of the constant is claimed.
+
+## A consequence for hypothetical cycles
+
+**Corollary (successive laps).** Take any sequence of nontrivial
+positive shortcut cycles with least periods \(P\to\infty\), any
+starting points on them and any fixed number \(l\) of laps.
+Choose the initial budget only once, without restarting it, and
+assume
+\[
+        \liminf \frac{\log N}{P}\ge
+                   \frac{2\log 2\,\log(3/2)}{\log 3}.
+\]
+Then the same standard Brownian path limit holds through all
+\(T=lP\) steps. In particular with \(\rho=Q_P\), the \(l\)
+variables
+\[
+     \frac{\rho I_{sP}-I_{(s+1)P}-m_P}
+                       {\rho\sqrt{L_P/12}},\quad 0\le s<l,
+\]
+converge jointly to independent standard normals. This includes
+\(N=2^P\) even though each lap uses exactly the same multipliers.
+
+Here are the changes needed to apply the proof. The pair criterion
+and width and return depth corollary hold if the multiplicity
+of each input is bounded by a fixed constant. Packing still
+holds by splitting at the first repetition and into individual
+periods thereafter, including a possible partial period. This
+uses only boundedly many distinct pieces. In the full-period
+argument used below, the sparse valuation bound is unchanged
+since its proof uses only the local affine maps. The bounded
+separation proof there counts possible values of \(B_i\) for
+each word and prescribed frequency, so its count of indices
+is multiplied by at most the multiplicity bound. This suffices
+for the same full-period moment comparison. All other estimates
+below use packing, the affine step formulas and the number of
+dates, without requiring distinctness.
+
+Write \(b\) for the cycle minimum. Since the cycle omits 1 and
+2, \(0<\rho=3^{k_P}/2^P<1\). The fixed-base estimate below gives
+\[
+           P^{-C}\ll 1-\rho\le\sum_{i<P}e_i\ll P/b ,
+\]
+so \(b\) is at most polynomial in \(P\). To count heights,
+measure \(j\) forward from this minimum in a lap. Climbing to
+\(x_j\) and returning gives
+\[
+           x_j+1\le (b+1)(3/2)^j,\qquad x_j\le b\,2^{P-j}.
+\]
+Put \(h=\log 2\,\log(3/2)/\log 3\). Thus \(\log X\le hP+O(\log P)\),
+giving (1) with \(T=lP\). For any fixed \(A>0\), an input at
+least \(\sqrt N/T^A\) requires both
+\[
+        j\ge hP/\log(3/2)-o(P),\qquad
+        P-j\ge hP/\log 2-o(P).
+\]
+The two main terms sum to \(P\), so only \(o(P)\) dates qualify
+per lap. Apply the first sufficient condition after (4).
+
+Finally the displayed lap variables are precisely the increments
+of the normalized process divided by the square roots of their
+clock lengths. Indeed \(Q_{sP+j}=\rho^s Q_j\) and
+\(L_{(s+1)P}-L_{sP}=\rho^{-2s}L_P\). These deterministic clock
+lengths after division by \(L_T\) are bounded below for fixed
+\(l\) by packing. Extract converging clock endpoints and use
+independence of disjoint Brownian increments. Every subsequence
+gives the same joint limit. This conditional statement neither
+asserts the existence of such cycles nor allows \(l\) to grow.
+
 ## Arithmetic of repeated pairs
 
 By [balance](COLLATZ_BALANCE.md) and

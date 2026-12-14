@@ -94759,6 +94759,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. Distinct shortcut inputs and exponentially resolved minimum frequency are required. No numerical search.
 
+### ARITH-COLLATZ-DIP-TIME
+
+[The square-height test at exponential budget widths](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** If liminf log(N)/T is at least 2 log(2) log(3/2) divided by log(3), the square-height test (3) implies Brownian rounding for any T distinct shortcut inputs above two. The resolution condition (1) then follows automatically. This includes N equal to two to the power T.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search.
+
+### ARITH-COLLATZ-CYCLE-LAPS
+
+[Asymptotically independent rounding on successive hypothetical cycle laps](arithmetic/COLLATZ_BUDGET_RETURNS.md)
+
+**Exact scope:** For any sequence of nontrivial positive shortcut cycles of least period P tending to infinity and a fixed number of laps, the path law is Brownian at widths satisfying (4a) with P in place of T. Standardized incremental errors of the laps tend jointly to independent standard normals under one initial budget. No existence of such cycles is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Uses imported bounds for sums and products where indicated. The resolution estimate follows from the hypotheses in each application. The number of cycle laps is fixed. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

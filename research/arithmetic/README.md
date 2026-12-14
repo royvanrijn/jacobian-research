@@ -2381,6 +2381,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A polynomial dip forced between high stretches | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 | Localization of clusters of residual frequencies | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 | One auxiliary phase for disjoint high stretches | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
+| The square-height test at exponential budget widths | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
+| Asymptotically independent rounding on successive hypothetical cycle laps | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 
 **Computed obligations:** 214 unresolved; 83 resolved within their exact scope.
 
