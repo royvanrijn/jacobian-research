@@ -1,0 +1,465 @@
+\documentclass[11pt,reqno]{amsart}
+\ifdefined\pdfinfoomitdate
+  \pdfinfoomitdate=1
+  \pdftrailerid{}
+  \pdfsuppressptexinfo=15
+\fi
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amssymb,mathtools,microtype}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Counting Arithmetic Progressions of Powerful Numbers},
+  pdfauthor={Roy van Rijn}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\DeclareMathOperator{\rad}{rad}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\title[Progressions of powerful numbers]{Counting Arithmetic Progressions of Powerful Numbers}
+\author{Roy van Rijn}
+\urladdr{\url{https://orcid.org/0009-0000-2808-0645}}
+\subjclass[2020]{11N37, 11D45, 11G50}
+\keywords{powerful numbers, square-full numbers, arithmetic progressions, elliptic curves}
+\begin{document}
+\begin{abstract}
+For each fixed \(k\ge4\) the number of increasing \(k\)-term arithmetic
+progressions of positive powerful integers at most \(X\) is
+\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{3/10+\eps})\), with
+\(C_k,B_k>0\). Both constants are absolutely convergent sums over
+reduced progressions. Only \(O_\eps(X^\eps)\) progressions have
+coprime first term and common difference. We bound the number of
+least powerful multiples by combining a joint radical estimate for
+rational points with a uniform elliptic curve bound. This leaves both
+terms of the ordinary square-full counting function visible in the sum
+over multiples.
+\end{abstract}
+\maketitle
+
+\section{The two counts}
+
+A positive integer \(n\) is \emph{powerful}, or square-full, if \(p\mid n\) implies
+\(p^2\mid n\) for every prime \(p\). We include 1. Erd\H{o}s asked
+whether there are infinitely many four-term arithmetic progressions of
+coprime powerful numbers \cite{Erdos}. Bajpai, Bennett and Chan
+\cite[Theorem~1.2 and Proposition~5.2]{BBC} gave an affirmative answer.
+How many progressions occur up to a given height, and how much of
+the count comes from scaling?
+
+Let \(A_k(X)\) count pairs of positive integers \(a,d\) with
+\(a+(k-1)d\le X\) for which all \(a+id\), \(0\le i<k\), are powerful.
+Let \(P_k(X)\) count those with \(\gcd(a,d)=1\).
+
+\begin{theorem}\label{thm:count}
+For fixed \(k\ge4\), every \(\eps>0\) and real \(X\ge2\),
+\[
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{3/10+\eps}).
+\]
+The two constants in \eqref{eq:constants} are strictly positive. In
+particular \((C_k\sqrt X-A_k(X))/X^{1/3}\to B_k\).
+\end{theorem}
+
+\begin{theorem}\label{thm:coprime}
+For \(k\ge4\) we have \(P_k(X)\ll_\eps X^\eps\).
+This also bounds the count with pairwise coprime entries.
+\end{theorem}
+
+To see where the two powers come from, start with \(1,2,3,4\).
+The multiplier must itself be powerful and must contain both
+\(2^2\) and \(3^2\). The least choice gives \(36,72,108,144\).
+After this first multiplication every further multiplier powerful
+away from 2 and 3 is allowed. The same description holds for any
+reduced progression with a suitable finite set of exceptional primes.
+The powers \(1/2\) and \(1/3\) are those in the classical count of
+powerful numbers.
+
+The difficulty is to sum the second term over infinitely many
+reduced progressions. We prove that only \(O_\eps(X^{3/10+\eps})\)
+of them have even one powerful multiple up to \(X\).
+Bennett and Walsh \cite[\S\S2 and 5]{BW} call these least multiples
+primitive and use genus-one curves to search for examples with
+specified cube factors. We use a single elliptic curve for each
+squareclass of the product of four entries. To control the number
+of squareclasses we turn the four entries into a sum of two integers.
+We group the resulting triples by a common divisor of their radicals.
+This uses the joint radical estimate of OpenAI \cite{OAILean}.
+The same estimate gives the pointwise bound on sums of powerful
+numbers in Erd\H{o}s problem~943. We include the argument for both
+signs because the linear relations among three selected entries
+can require either sign.
+
+\section{Least multiples}
+
+Write \(q=(u+iv)_{0\le i<k}\) with \(u,v>0\) coprime and put
+\[
+ D_k(q)=\prod_{\substack{p\ \mathrm{prime}\\
+                 v_p(q_i)=1\ \mathrm{for\ some}\ i}}p,\qquad
+ L_k(q)=D_k(q)^2 q_{k-1},\qquad F_k(X)=\#\{q:L_k(q)\le X\}.
+\]
+The valuation test is entrywise. For the example above the product
+of the terms has 2-adic valuation three, yet 2 must divide \(D_4\).
+
+For every prime at least one of the first two entries is a unit.
+Thus \(gq\) is powerful entrywise precisely when \(g\) is powerful
+and \(D_k^2\mid g\). Necessity follows by testing a unit and then
+each entry of valuation one. Conversely, every prime dividing \(g\)
+has exponent at least two, and no other prime can occur just once
+in any entry. Equivalently \(g=D_k^2m\), with \(m\) powerful away
+from the primes of \(D_k\). Let \(N_D(U)\) count these \(m\le U\)
+for a squarefree integer \(D\). Dividing \(a,d\) by their gcd gives
+\begin{equation}\label{eq:sum}
+ A_k(X)=\sum_{L_k(q)\le X}N_{D_k(q)}(X/L_k(q)).
+\end{equation}
+The first four terms determine \(q\), and \(D_4\mid D_k\). Hence
+\(F_k(X)\le F_4(X)\). The central estimate is the following.
+
+\begin{theorem}\label{thm:least}
+For every \(\eps>0\), \(F_4(X)\ll_\eps X^{3/10+\eps}\).
+\end{theorem}
+
+We first give the two consequences of the joint radical estimate,
+then count the possible reduced progressions. Section~\ref{sec:sum}
+returns to \eqref{eq:sum}.
+
+\section{Two applications of a common radical}\label{sec:rad}
+
+For positive coprime \(a,b\) with \(a+b=c\) put \(R=\rad(abc)\),
+the product of the distinct primes dividing \(abc\).
+We use the following specialization of the joint radical theorem
+\cite{OAILean}. For each \(m\ge1\) and rational \(0<\rho<1\)
+there are a nonzero polynomial \(f\) over \(\Q\) in \(m\) variables
+and a constant \(K\) such that, for any \(m\) such triples,
+\begin{equation}\label{eq:grid}
+ (1-\rho)\sum_j\log c_j\le
+ \log\rad\Bigl(\prod_j a_jb_jc_j\Bigr)+K
+ \quad\text{if }f(a_1/c_1,\ldots,a_m/c_m)\ne0.
+\end{equation}
+Indeed, take the base field \(\Q\), degree parameter one and
+coordinates \(a_j/c_j\) in the cited theorem. Their logarithmic heights
+are \(\log c_j\). A finite prime contributes once if some coordinate
+or its complement is a nonunit. These are precisely the prime divisors
+of the product in \eqref{eq:grid}. The archimedean contribution to
+the radical vanishes and the field cost is constant.
+
+\begin{lemma}\label{lem:grid}
+Fix \(0<\alpha<1\). Uniformly in squarefree \(E\ge1\), only
+\(O_\alpha(1)\) positive coprime triples as above satisfy
+\(E\mid R\) and \(R/E\le c^{1-\alpha}\).
+\end{lemma}
+\begin{proof}
+Choose \(m>6/\alpha\) and rational \(0<\rho<\alpha/2\).
+Since \(E\le c^3\), we have \(E^{1/m}R/E\le c^{1-\alpha/2}\).
+On any tuple of solutions the joint radical divides
+\(E\prod_j(R_j/E)\). Thus \eqref{eq:grid} forces
+\((\alpha/2-\rho)\sum_j\log c_j\le K\) wherever \(f\ne0\).
+Discarding bounded heights leaves a set of fractions whose entire
+Cartesian \(m\)-th power lies in the zero set of \(f\).
+It has at most the maximum individual degree of \(f\) elements,
+by interpolation in one variable at a time. Each reduced fraction
+recovers its triple.
+\end{proof}
+
+\subsection{Sums and bounded differences}
+For \(1\le n\le2X\) the number of pairs of positive powerful integers
+\(a,b\le X\) with \(a+b=n\) or \(a-b=n\) is \(\ll_\eps X^\eps\).
+Here and below the bound on differences requires the height cutoff.
+
+To prove this, fix \(g=\gcd(a,b)\mid n\) and write
+\(a=gU,\ b=gV,\ n=gN\). Then \(U,V,N\) are pairwise coprime.
+Write
+\[
+ U=s x^2 y^3,\qquad V=t z^2 w^3
+\]
+where \(s,t\) collect exactly the primes of valuation one in the
+respective entries, and \(y,w\) are squarefree. The factorization
+is unique by taking a cube at each odd valuation at least three.
+Both \(s,t\) divide \(\rad(g)\), since \(a,b\) are powerful.
+Fix them and put \(H=\max(U,V,N)\), \(E=st\rad(N)\).
+Then \(E\mid R=\rad(UVN)\) and
+\[
+ R/E\le xyzw=\sqrt{UV/(st yw)}\le H/\sqrt{yw}.
+\]
+For \(yw>(2X)^\eta\), where \(0<\eta<1\), apply
+Lemma~\ref{lem:grid} with \(\alpha=\eta/2\) to \(U+V=N\)
+or \(V+N=U\). This gives \(O_\eta(1)\) possibilities.
+
+Otherwise there are \(O((2X)^\eta\log(2X))\) pairs \(y,w\).
+Fix one and put \(A=sy^3,\ B=tw^3\). In \(Ax^2\pm Bz^2=N\)
+the factors on the left are units modulo \(N\) when \(N>1\).
+Thus \(x/z\) occupies \(O(2^{\omega(N)})\) classes, by the bound
+of two unit square roots at each odd prime power and four at powers
+of two. Use one class if \(N=1\). For two solutions in a class,
+\(N\mid xz'-x'z\). For sums both cross products are less than \(N\).
+For differences restrict \(z\le z'<2z\) in a dyadic interval. Then
+\[
+ |xz'-x'z|=\frac{N(z'^2-z^2)}{A(xz'+x'z)}
+ \le\frac{N}{2\sqrt{AB}}(z'/z-z/z')<N.
+\]
+Thus the determinant vanishes, and the fixed nonzero right side
+forces equality. There are \(O(\log(2X))\) intervals. The choices
+of \(g,s,t\) cost at most \(\tau(n)^3\), and \(2^{\omega(N)}\le\tau(n)\).
+The divisor bound and an arbitrarily small \(\eta\) prove the assertion.
+
+In particular, for \(b,c\ge1\) of polynomial size in \(X\) and
+nonzero fixed target \(n\), the number of powerful \(h,j\le X\)
+with \(bh\pm cj=n\) is \(\ll_\eps X^\eps\), uniformly for a fixed
+polynomial growth exponent. Multiply by \((bc)^2\) to make both
+coefficients powerful and use height \((bc)^2(b+c)X\), reversing
+a negative difference. Reduce the exponent in the pointwise bound
+to absorb this polynomial change of height.
+
+\subsection{A four-term radical}
+Take \(a,b,c,d\) to be the four entries of a reduced progression,
+\(H=d\) and \(P=\rad(abcd)\). The useful identity is
+\begin{equation}\label{eq:quartic}
+ 16a^3c+d^2(4a^2+4ab+3b^2)=27b^4.
+\end{equation}
+Indeed \(c=2b-a,\ d=3b-2a\). The repeated factor \(d\) arises
+because \(16t^3(2-t)\) takes the value 27 at its critical point
+\(t=3/2\). Apart from 2 and 3, only the quadratic factor can introduce new primes.
+\begin{lemma}\label{lem:four}
+For fixed \(0<\delta<1\), uniformly in squarefree \(E\ge1\),
+only \(O_\delta(1)\) reduced progressions satisfy
+\(E\mid P,\ P/E\le H^{2-\delta}\).
+\end{lemma}
+\begin{proof}
+The common factor of the three terms of \eqref{eq:quartic} divides
+\(16\cdot27\), since \((ac,b)=1\). After reduction the largest
+term \(Z\asymp H^4\), since \(b\ge H/3\). For the new radical \(R\)
+and \(E'=E/(E,6)\) we have
+\(E'\mid R\) and \(R/E'\ll (P/E)H^2\ll H^{4-\delta}\).
+For large \(H\) this is at most \(Z^{1-\delta/8}\).
+Lemma~\ref{lem:grid} bounds the number of reduced triples. Each
+determines \(16(a/b)^3(2-a/b)/27\), strictly increasing as a function
+of \(a/b\) on \((0,1)\). Coprimality recovers \(a,b\), hence all
+four entries. Bounded heights add only a constant.
+\end{proof}
+
+\section{Four factors and a choice of divisor}
+
+\subsection{One squareclass}
+Suppose \(H=q_3\le X\) and \(\prod_{i=0}^3 q_i=Mr^2\) for
+\(r\in\Q\) and fixed \(1\le M\le X^4\). For \(t=v/u\),
+\[
+ (1+t)(1+2t)(1+3t)=M(r/u^2)^2.
+\]
+Thus \(x=6Mt,\ y=6M^2r/u^2\) give a rational point on
+\[
+ y^2=(x+6M)(x+3M)(x+2M).
+\]
+The three distinct roots give full rational 2-torsion. The exponential
+height of \(x\) is at most \(6MX\), and the projective height of
+the coefficient vector with leading 1 is at most \(36M^3\).
+Apply Dujella \cite[Corollary~1.3]{Dujella} over \(\Q\) with
+\(\ell=2,\ B=100X^{12}\). This exceeds the height of \(x\) and the
+required threshold \(\exp(\max(h(E),e))\), where \(h(E)\) is the
+logarithmic coefficient height. The resulting bound
+\(B^{O(1)/\log\log B}\) is \(O_\eps(X^\eps)\) uniformly in \(M\).
+Each \(x\) recovers the reduced \(v/u\). We have therefore bounded
+the number of progressions in any one product squareclass.
+
+\subsection{Why the first four terms suffice}
+Already the pointwise pair count and the elliptic estimate give
+\(F_4(X)\ll_\eps X^{4/9+\eps}\). Write each entry of the least
+powerful multiple as \(x_i^2 y_i^3\), with \(y_i\) squarefree.
+If some \(y_i>T\), there are \(O(\sqrt{X/T})\) choices for this entry
+by summing \(\sqrt X y^{-3/2}\). In a consecutive triple containing
+it, the other two satisfy a prescribed weighted sum or difference.
+That triple determines the progression. Otherwise the product
+squareclass is represented by \(\prod y_i\), since reduction removes
+a fourth power. There are at most \(T^4\) choices of the four factors.
+Balancing at \(T=X^{1/9}\) proves the estimate. It is enough for the
+leading term in \eqref{eq:sum}, but the exponent exceeds \(1/3\).
+
+\subsection{Primes of exponent one}
+For the reduced entries write
+\[
+ q_i=e_i s_i h_i,\qquad h_i=x_i^2 y_i^3,\qquad
+ S=\prod_{i=0}^3s_i,\quad Y=\prod_{i=0}^3 y_i .
+\]
+Here \(e_i\) collects the primes at most 3 of valuation one, \(s_i\)
+collects those greater than 3 of valuation one, and \(y_i\) is
+squarefree. The \(s_i\) are pairwise coprime. A common prime would
+divide the index difference, since it is prime to \(v\).
+Consequently \(S\mid D_4\), \(S\mid P\), and
+\begin{equation}\label{eq:rad}
+ P\le\prod_{i=0}^3 e_i s_i x_i y_i\ll H^2\sqrt{S/Y}.
+\end{equation}
+
+Fix \(0<\lambda<1/100\). For any fixed divisor \(E\) of \(S\)
+with \(E\ge S^{1/2}X^\lambda\), \eqref{eq:rad} and
+Lemma~\ref{lem:four} give \(O_\lambda(1)\) possibilities across
+\emph{all} such \(S\) with \(H\le X\). Indeed
+\(P/E\ll H^2 X^{-\lambda}\), so for large \(X\) one may take
+\(\delta=\lambda/2\).
+
+For each fixed \(S\) there are \(O_\eps(X^\eps)\) progressions.
+When \(SY\ge X^\lambda\), use \(P/S\ll H^2 X^{-\lambda/2}\)
+and the same lemma with \(E=S,\ \delta=\lambda/4\). Otherwise
+\(M=\prod e_i s_i y_i\le6^4X^\lambda\) represents the product
+squareclass and satisfies \(M\le H^4\). Sum the elliptic estimate
+over these integers with \(\lambda<\eps/2\) and exponent \(\eps/2\).
+Powerful reduced progressions have \(S=1\), proving
+Theorem~\ref{thm:coprime}.
+
+\subsection{Counting the least multiples}
+\begin{proof}[Proof of Theorem~\ref{thm:least}]
+Now \(H\le X/S^2\). Order the four factors as
+\(A\le B\le C\le W\), recording their positions. Split the factors
+and \(S\) into dyadic intervals. In estimates of the count in a box
+we may use the actual values for their scales, at a cost of absolute
+factors. The number of boxes is \(O(\log^5(2X))\). Summing the
+fixed-\(S\) bound gives \(O_\eps(SX^\eps)\) in one box.
+
+We need two more estimates. The entries at the positions of \(A,B\)
+determine the progression. There are \(O(\sqrt{XA}/S)\) possibilities
+for the first of them, since for fixed \(s_i\asymp A\) the powerful
+part has \(O(\sqrt X/(S\sqrt A))\) choices, by convergence of
+\(\sum y^{-3/2}\). The \(e_i\) have boundedly many choices.
+Multiplying the two bounds gives
+\begin{equation}\label{eq:pair}
+ \ll X S^{-2}\sqrt{AB}\le X S^{-7/4}
+\end{equation}
+since \(AB\le\sqrt S\). Alternatively, fix \(A,B,C\), all the
+\(e_i\), and the entry at \(C\). Any three entries at positions
+\(i<j<l\) satisfy
+\((l-j)q_i+(j-i)q_l=(l-i)q_j\).
+This gives a weighted sum or difference for the other two powerful
+parts with nonzero target and polynomially bounded coefficients.
+Section~\ref{sec:rad} bounds the number of completions by
+\(O_\eps(X^\eps)\). The fourth entry is then determined. Summing
+over the \(O(ABC)\) choices of the three factors gives
+\begin{equation}\label{eq:triple}
+ \ll_\eps X^{1/2+\eps}S^{-1} AB\sqrt C .
+\end{equation}
+
+Suppose first that \(S\) admits a divisor in the interval
+\begin{equation}\label{eq:window}
+ S^{1/2}X^\lambda\le E\le S^{3/4}X^{3\lambda}.
+\end{equation}
+Each possible \(E\) contributes \(O_\lambda(1)\), so this part
+costs \(O_\lambda(S^{3/4}X^{3\lambda})\). Use this up to
+\(S=X^{2/5}\) and \eqref{eq:pair} above it. The resulting bound is
+\(O_\lambda(X^{3/10+3\lambda})\).
+
+If the interval contains no divisor, we claim that
+\(AB\sqrt C\le S^{1/4}X^{5\lambda/2}\).
+If \(W\) exceeds the upper endpoint, then
+\(AB\sqrt C\le ABC=S/W<S^{1/4}\).
+Otherwise \(W\) and \(ABC\) are both at most the upper endpoint,
+since \(W\ge S^{1/4}\). Both divisors must be below the lower one.
+Consequently
+\[
+ S^{1/2}X^{-\lambda}<W<S^{1/2}X^\lambda,\qquad
+ B^2\le ABC<S^{1/2}X^\lambda .
+\]
+The divisor \(WB\) is therefore below the upper endpoint as well.
+It follows that \(WB<S^{1/2}X^\lambda\), whence \(B<X^{2\lambda}\).
+Now \(AB\sqrt C=\sqrt{AB}\sqrt{ABC}<S^{1/4}X^{5\lambda/2}\).
+
+Use the fixed-\(S\) count summed over the box up to \(S=X^{2/7}\).
+Above this cutoff, \eqref{eq:triple} gives
+\(\ll_\eps X^{1/2+5\lambda/2+\eps}S^{-3/4}\).
+Thus this part costs \(O_\eps(X^{2/7+5\lambda/2+\eps})\).
+Taking \(\lambda\) and the internal exponents sufficiently small
+absorbs the logarithms and proves the theorem.
+\end{proof}
+
+\section{Summing the multipliers}\label{sec:sum}
+
+For squarefree \(D\) put
+\[
+ R_D(s)=\prod_{p\mid D}\frac{1+p^{-s}}{1+p^{-3s}},\qquad
+ K_D=\frac{\zeta(3/2)}{\zeta(3)}R_D(1/2),\qquad
+ J_D=\frac{\zeta(2/3)}{\zeta(2)}R_D(1/3).
+\]
+The ordinary estimate of Suryanarayana and Sita Rama Chandra Rao
+\cite[Theorem~3.1]{SR} gives
+\(N_1(U)=K_1\sqrt U+J_1 U^{1/3}+O(U^{1/6})\).
+The estimate holds also for \(0<U<1\) by setting \(N_1(U)=0\).
+At \(p\mid D\) the local series changes from
+\((1+p^{-3s})/(1-p^{-2s})\) to \(1/(1-p^{-s})\).
+Expanding their ratios gives \(R_D(s)=\sum_n c_D(n)n^{-s}\) with
+\[
+ \sum_n |c_D(n)| n^{-1/6}
+ \le\prod_{p\mid D}\frac{1+p^{-1/6}}{1-p^{-1/2}}\ll_\eta D^\eta
+\]
+for every \(\eta>0\), since each large-prime factor is at most
+\(p^\eta\). Coefficient comparison gives
+\(N_D(U)=\sum_n c_D(n)N_1(U/n)\), hence uniformly
+\[
+ N_D(U)=K_D\sqrt U+J_D U^{1/3}+O_\eta(D^\eta U^{1/6}),\qquad
+ K_D+|J_D|\ll_\eta D^\eta.
+\]
+We have \(K_D>0>J_D\) by the alternating zeta series.
+
+\begin{proof}[Proof of Theorem~\ref{thm:count}]
+With \(D=D_k(q)\) and \(L=L_k(q)\) in each summand, put
+\begin{equation}\label{eq:constants}
+ C_k=\sum_q K_D L^{-1/2},\qquad B_k=-\sum_q J_D L^{-1/3}.
+\end{equation}
+On \(T\le L<2T\) the sum of \(D^\eta\) is
+\(O_\eta(T^{3/10+3\eta/2})\) by Theorem~\ref{thm:least}
+and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,1/30)\).
+Both series converge absolutely, and \(u=v=1\) alone gives
+strict positivity. Above \(X\), summing the dyadic bound times
+\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{3/10+\eps})\).
+Below \(X\) the same holds with \(s=1/6\) for the remainder.
+Substitution in \eqref{eq:sum} proves the assertion.
+\end{proof}
+
+\paragraph{A finite comparison.}
+The two counts at height \(10^5\) give
+\[
+\begin{array}{c|rrrr}
+ k&4&5&6&7\\ \hline
+ F_k(10^5)&18&4&1&0\\
+ A_k(10^5)&142&31&13&0
+\end{array}
+\]
+For example, the thirteen progressions of length six are all multiples
+of one reduced progression. To reproduce the counts,
+form the set of all \(x^2y^3\le X\) for positive integers \(x,y\).
+Take each increasing pair as the first two entries and test membership
+of the remaining terms. Grouping by the reduced pair \((u,v)\) gives
+the first count. For each group trial division of the reduced entries
+and of all \(m\le X/L_k\) recovers its size from \eqref{eq:sum}.
+These checks illustrate how few reduced pairs account for the total.
+
+\paragraph{Formal verification.}
+Lean checks the common factor criterion, the quartic and elliptic
+identities, the inequality for the three test divisors and the weighted
+pair estimate. The elliptic count, the application of the joint
+radical bound to four terms and the asymptotic summations are written
+arguments.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{9}
+\bibitem{BBC}
+P.~Bajpai, M.~A.~Bennett and T.~H.~Chan, \emph{Arithmetic progressions in
+squarefull numbers}, \href{https://arxiv.org/pdf/2302.03113}{arXiv:2302.03113},
+Theorem~1.2 and Proposition~5.2.
+\bibitem{BW}
+M.~A.~Bennett and P.~G.~Walsh, \emph{Computing four-term arithmetic
+progressions of powerful numbers},
+\href{https://math.colgate.edu/~integers/a3Proc23/a3Proc23.pdf#page=2}{Integers
+\textbf{24A} (2024), A3}.
+\bibitem{Erdos}
+T.~Bloom, \href{https://www.erdosproblems.com/937}{Erd\H{o}s problem 937}.
+\bibitem{Dujella}
+M.~Dujella, \emph{Uniform bounds for the number of rational points
+of bounded height on certain elliptic curves},
+\href{https://arxiv.org/pdf/2312.03655v1}{arXiv:2312.03655v1}, Corollary~1.3.
+\bibitem{OAILean}
+OpenAI, \emph{Lean formalizations}, \texttt{openai/math}, revision
+\texttt{0a7d702ba75d}. See the
+\href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean}{joint radical statement}
+and \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean}{its proof}.
+\bibitem{SR}
+D.~Suryanarayana and R.~Sita Rama Chandra Rao,
+\emph{The distribution of square-full integers},
+\href{https://doi.org/10.1007/BF02388516}{Ark. Mat. \textbf{11} (1973), 195--201}.
+\end{thebibliography}
+\end{document}

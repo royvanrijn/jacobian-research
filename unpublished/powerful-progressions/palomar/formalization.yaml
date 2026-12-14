@@ -1,0 +1,36 @@
+version: "v0.4"
+project:
+  name: "Erdős 937, local replay of the coprime existence theorem"
+  description: "Port of the existing plby/lean-proofs proof of infinitude of four-term progressions of pairwise coprime powerful numbers."
+  authors: ["Codex and GPT-5.6 Sol as credited by plby/lean-proofs"]
+  license: "NOASSERTION"
+classification:
+  arxiv: [math.NT]
+  msc2020: ["11D45", "11G05"]
+sources:
+  - title: "Arithmetic Progressions in Squarefull Numbers"
+    authors: ["Prajeet Bajpai", "Michael A. Bennett", "Tsz Ho Chan"]
+    type: paper
+    relationship: formalizes
+    location: "https://arxiv.org/pdf/2302.03113"
+    note: "The four-term existence problem in Theorem 1.2 and Proposition 5.2."
+related_formalizations:
+  - id: "https://github.com/plby/lean-proofs/tree/dfe2d78128b493c572cf525b1b8edf4897fb7664/src/latest/ErdosProblems"
+    relationship: adapts
+    note: "The two upstream files supply the entire mathematical proof. The elliptic module credits Boris Alexeev and OpenAI Codex. Both source headers are preserved."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/937.lean"
+    relationship: adapts
+    note: "The Formal Conjectures Authors supply the definitions and target, Apache-2.0."
+status:
+  scope: "Local comparison only. The generated proof establishes existence. No counting theorem is a target."
+  sorry_count: 0
+  sorry_in_definitions: 0
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT (OpenAI)", "Codex (OpenAI)"]
+      framework: "ChatGPT and Codex"
+      tool_setup: "Prepared a toolchain compatibility adapter, source comparison and axiom checks for Roy van Rijn."
+review:
+  status: "agent-reviewed"
+  notes: "Local replay of an existing proof. No registration. The adapter does not assert a licence for the complete upstream project."

@@ -13,6 +13,7 @@ Drafts and standalone notes with their current review status.
 | [Nonzero sphere moments from nonordinary cyclic covers](cm-newton-cyclic-cover-moments/) | draft |
 | [Primitive sums of powerful integers and the \(abc\) endpoint](powerful-number-representations/) | draft |
 | [Asymptotic counts for powerful triples with arbitrary common divisor](powerful-triple-asymptotics/) | draft |
+| [Counting Arithmetic Progressions of Powerful Numbers](powerful-progressions/) | draft |
 | [Erdős Problem 943 and the Asymptotics of Square-Full Triples](square-full-sums-and-triples/) | draft |
 
 ## Parked

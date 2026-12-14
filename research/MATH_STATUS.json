@@ -129969,14 +129969,26 @@
           "canonical_source": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
           "checker": null,
           "artifact_hash": null,
-          "evidence": [],
+          "evidence": [
+            "../unpublished/powerful-progressions/main.tex",
+            "../unpublished/powerful-progressions/paper.pdf",
+            "../unpublished/powerful-progressions/verification.json",
+            "arithmetic/formal/powerful-progressions/check.py"
+          ],
           "proof_type": "written",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written argument using the joint radical estimate, the pointwise sum and difference bounds, Corollary 1.3 of Dujella and the uniform multiplier count. The Lean proof of the pointwise input does not cover progressions.",
-          "dependency_coverage": "complete"
+          "verification_note": "Written counting proof. Lean checks the pointwise input and five reductions. The separate replay of the existing Erdős 937 proof establishes infinitude only. The finite check illustrates the counts through 100000.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+              "locator": "thm:count"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -258109,6 +258121,11 @@
             "path": "../unpublished/square-full-sums-and-triples/main.tex",
             "sha256": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1",
             "locator": "lem:grid"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/main.tex",
+            "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+            "locator": "lem:grid (uniform exponent specialization)"
           }
         ],
         "independent_replay": false,
@@ -407828,6 +407845,11 @@
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
             "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
             "locator": "A shared divisor for four terms, (4) and (5)"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/main.tex",
+            "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+            "locator": "lem:four"
           }
         ],
         "independent_replay": false,
@@ -407848,6 +407870,11 @@
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
             "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
             "locator": "A shared divisor for four terms, (6) and fixed S"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/main.tex",
+            "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+            "locator": "thm:coprime (powerful case of the fixed simple prime bound)"
           }
         ],
         "independent_replay": false,
@@ -407868,6 +407895,11 @@
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
             "sha256": "888fd090b1bf14aa2ae389ea4f2afe91ce174d91ac7c024104a630d7992dc2c4",
             "locator": "Counting least multiples, (7) to (9), and first-four restriction before (2)"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/main.tex",
+            "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+            "locator": "thm:least"
           }
         ],
         "independent_replay": false,
@@ -408443,6 +408475,117 @@
             "locator": "First block theorem, output space and leading logarithmic polynomials"
           }
         ]
+      },
+      {
+        "id": "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY",
+        "title": "Local Lean replay of the existing Erdős 937 existence proof",
+        "scope": "Infinitely many pairs (a,d) of naturals with d positive have four powerful entries a+id, i=0,...,3, with all six pairwise coprimalities. Comparator replay of plby/lean-proofs at dfe2d78128b493c572cf525b1b8edf4897fb7664 against the Formal Conjectures target. No counting bound or registry submission.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "../unpublished/powerful-progressions/palomar/prepare.py",
+            "sha256": "3f1cda61194d11d02a22ba1ead1591d829e709c2e4a6ebe9a61b827cc212efc7",
+            "locator": "Erdos937.erdos_937 pinned proof and compatibility changes"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/Erdos937Challenge.lean",
+            "sha256": "655b85f63db409bfa569fa94a81ed6a0927105a16927e980d26ed768e0f5be14",
+            "locator": "Erdos937.erdos_937 challenge only"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/Audit.lean",
+            "sha256": "c408f6974eb327a87372d6bd00903ce812e8bfcc53af6445c15165dfa71008a7",
+            "locator": "Erdos937.erdos_937 axiom audit"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/check.py",
+            "sha256": "b4186e49bdd91d0cbd3c0ed8a18cc2c29e085fe44a332e6787cbe05c34f2ae6c",
+            "locator": "Erdos937.erdos_937 statement comparison"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/lakefile.toml",
+            "sha256": "2ed07dd1fee05efd9a7b1e68a535911e00e25add77a8471272259a3a651934ec",
+            "locator": "Erdos937.erdos_937 project"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/lean-toolchain",
+            "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+            "locator": "Erdos937.erdos_937 toolchain"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/lake-manifest.json",
+            "sha256": "9e79a62ab1407c718d44e3d83b4f99df048928544c536e8b47e8fed342ac3044",
+            "locator": "Erdos937.erdos_937 dependencies"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/palomar/comparator.json",
+            "sha256": "a2d5ec77947d452870f7823480b71c6f2cb4041410d4f26af94f88875f0ea8a4",
+            "locator": "Erdos937.erdos_937 comparison"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/erdos937-palomar.zip",
+            "sha256": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02",
+            "locator": "Replay recipe"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/verification.json",
+            "sha256": "2038d6ef85ec6eff8c4b759296ff69fdbd002b3beb145c2054223dc988e16ea2",
+            "locator": "palomar, hashes of generated modules"
+          }
+        ],
+        "formal_verification": true,
+        "external_review": false,
+        "independent_replay": false,
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS",
+        "title": "Formal reductions for counting powerful progressions",
+        "scope": "Lean verifies the common multiplier criterion for a positive family with a unit at every prime, two polynomial identities, an ordered factor inequality and the weighted sum and bounded difference estimate. These declarations do not establish the elliptic count, the four-term radical application or either final counting theorem.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/formal/powerful-progressions/Counting.lean",
+            "sha256": "fd0496a59349adbf993fc881251148cc5a20655c7d4951226575c7b49e663e01",
+            "locator": "PowerfulAP.admissible, quartic, elliptic, outside and weighted_bound"
+          },
+          {
+            "path": "arithmetic/formal/powerful-progressions/Audit.lean",
+            "sha256": "17d6ddbe9a90c6bada4c58561097c379994159df7437346e47e3d40928f84d97",
+            "locator": "Transitive axiom audit"
+          },
+          {
+            "path": "arithmetic/formal/powerful-progressions/bundle.py",
+            "sha256": "c0758865b4b1a7872cac26e61754ab4c826627df1e027a29f688461e40e4ccb8",
+            "locator": "SquareFull project inputs"
+          },
+          {
+            "path": "arithmetic/formal/powerful-progressions/replay.sh",
+            "sha256": "8f8c33f35d6c5fe01cde387deb8b47b331890723758cee8dc3ab0b89f58d0d31",
+            "locator": "Build and audit"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/erdos937-lean.zip",
+            "sha256": "ed2564cf57d2dbdf001743b93305e40bb31d4ace37323434ea0a217293514c30",
+            "locator": "Counting project with pinned dependencies"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/verification.json",
+            "sha256": "2038d6ef85ec6eff8c4b759296ff69fdbd002b3beb145c2054223dc988e16ea2",
+            "locator": "counting"
+          }
+        ],
+        "formal_verification": true,
+        "external_review": false,
+        "independent_replay": false
       }
     ],
     "implications": [
@@ -643472,6 +643615,20 @@
           "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
           "locator": "Moving the pole in the linked example"
         }
+      },
+      {
+        "id": "DERIVE-FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS",
+        "premises": [
+          "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+        ],
+        "conclusion": "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/formal/powerful-progressions/Counting.lean",
+          "sha256": "fd0496a59349adbf993fc881251148cc5a20655c7d4951226575c7b49e663e01",
+          "locator": "weighted_bound uses the pointwise estimate, other reductions local"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -701564,6 +701721,15 @@
                 "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
                 "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION"
               ]
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem Dujella",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS"
+              ],
+              "application_locator": "Section 4, rational points with rational two-torsion"
             }
           ],
           "title_status": "source_title",
@@ -702081,6 +702247,15 @@
               "nodes": [
                 "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
               ]
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem BBC",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+              ],
+              "application_locator": "Section 1, infinitude for length four"
             }
           ],
           "title_status": "source_title",
@@ -726078,6 +726253,16 @@
                 "ARITH-ERDOS937-TWO-TERM",
                 "EXT-ARITH-SQUAREFULL-COUNT-SIXTH-REMAINDER"
               ]
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem SR",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
+                "ARITH-ERDOS937-TWO-TERM"
+              ],
+              "application_locator": "Section 5, uniform multiplier count"
             }
           ],
           "verification": "source_read",
@@ -740587,6 +740772,17 @@
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
               ],
               "application_locator": "Section 2 specializes jointRadicalBound to positive rational tuples. The Lean proof also uses divisor growth."
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem OAILean",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+                "ARITH-ERDOS937-SHARED-DIVISOR",
+                "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+              ],
+              "application_locator": "Section 3, joint radical estimate"
             }
           ]
         },
@@ -741013,6 +741209,15 @@
               "nodes": [
                 "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
               ]
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem Erdos",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+              ],
+              "application_locator": "Section 1, coprime question"
             }
           ],
           "resource_type": "web_reference",
@@ -741039,6 +741244,15 @@
                 "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
                 "ARITH-ERDOS937-LEAST-MULTIPLES"
               ]
+            },
+            {
+              "path": "../unpublished/powerful-progressions/main.tex",
+              "locator": "bibitem BW",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS937-LEAST-MULTIPLES"
+              ],
+              "application_locator": "Section 1, search and least progressions"
             }
           ],
           "resource_type": "paper",
@@ -741109,6 +741323,56 @@
               ],
               "locator": "Regular singular solutions, exponents and indicial equations",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PLBY-ERDOS937",
+          "title": "Lean proof of Erdős problem 937",
+          "title_status": "descriptive",
+          "citation": "plby/lean-proofs, dfe2d78128b493c572cf525b1b8edf4897fb7664. Proof credited to Codex and GPT-5.6 Sol. Elliptic module credits Boris Alexeev and OpenAI Codex.",
+          "urls": [
+            "https://github.com/plby/lean-proofs/blob/dfe2d78128b493c572cf525b1b8edf4897fb7664/src/latest/ErdosProblems/Erdos937.lean",
+            "https://github.com/plby/lean-proofs/blob/dfe2d78128b493c572cf525b1b8edf4897fb7664/src/latest/ErdosProblems/Erdos937/Erdos937Elliptic.lean"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "../unpublished/powerful-progressions/palomar/prepare.py",
+              "locator": "Pinned solution and elliptic module with compatibility changes",
+              "role": "mathematical_input",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ],
+              "application_locator": "Erdos937.erdos_937 in the local Comparator replay"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-FORMAL-CONJECTURES-ERDOS937",
+          "title": "Formal Conjectures, Erdős problem 937",
+          "title_status": "descriptive",
+          "citation": "The Formal Conjectures Authors, Google DeepMind, formal-conjectures. Statement and definitions at v4.33.1 and dafc97c41c5b3807281840878d096534769e7876.",
+          "urls": [
+            "https://github.com/google-deepmind/formal-conjectures/blob/v4.33.1/FormalConjectures/ErdosProblems/937.lean",
+            "https://github.com/google-deepmind/formal-conjectures/blob/dafc97c41c5b3807281840878d096534769e7876/FormalConjectures/ErdosProblems/937.lean"
+          ],
+          "local_sources": [],
+          "identifiers": {},
+          "resource_type": "software",
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "../unpublished/powerful-progressions/palomar/check.py",
+              "locator": "Two statement revisions and comparison of definitions",
+              "role": "mathematical_input",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ],
+              "application_locator": "Erdos937.erdos_937 in the local Comparator replay"
             }
           ]
         }
@@ -741690,6 +741954,11 @@
           "path": "../results/gaussian-many-sample-agreement/main.tex",
           "sha256": "6efcfbc4ec6c8b322de7d53383ebba09aed59acea1925a3fb9397fd8514a9c3f",
           "bibitems": 3
+        },
+        {
+          "path": "../unpublished/powerful-progressions/main.tex",
+          "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+          "bibitems": 6
         }
       ],
       "metadata_sources": [
@@ -756254,14 +756523,15 @@
           "claims": [
             "IMAGE2-PRIMITIVE-BALANCED-DEGREE-SPECTRUM",
             "CM-SPLIT-RELATIVE-FROBENIUS-NORM-BOUNDS",
-            "CM-RANK-TWO-ALL-BALANCED-FINITE-FIELD-SHARPNESS"
+            "CM-RANK-TWO-ALL-BALANCED-FINITE-FIELD-SHARPNESS",
+            "ARITH-ERDOS937-TWO-TERM"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "11e125323e52cac849017627acaaa6b44394929ed58d20e44bceadba110b8fc2",
+          "sha256": "2e88961addc53284034075e9d32caeb55f70c01e76c32d3f8eca5327658f7816",
           "unmapped_statements": []
         },
         {
@@ -1038500,6 +1038770,501 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact Legendre substitution and finite block ranks."
+        },
+        {
+          "path": "../unpublished/powerful-progressions/README.md",
+          "sha256": "931713150b8a7010bcc3f0df80a76b7c338422a1149d03d14c6d667f7a556e0a",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY",
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "role": "documentation",
+          "explanation": "Counting paper and local evidence for the two-term asymptotic and coprime upper bound.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/erdos937-lean.zip",
+          "sha256": "ed2564cf57d2dbdf001743b93305e40bb31d4ace37323434ea0a217293514c30",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Lean counting reductions using the pointwise estimate from Erdős 943.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/erdos937-palomar.zip",
+          "sha256": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/main.tex",
+          "sha256": "56bb24d1ec62cfe6326a47a8379e1cc79c07a9e638292cbfbd810e6256f3a136",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "role": "manuscript",
+          "explanation": "Counting paper and local evidence for the two-term asymptotic and coprime upper bound.",
+          "statements": [
+            {
+              "locator": "thm:count",
+              "kind": "theorem",
+              "line": 52,
+              "title": "thm:count",
+              "nodes": [
+                "ARITH-ERDOS937-TWO-TERM"
+              ]
+            },
+            {
+              "locator": "thm:coprime",
+              "kind": "theorem",
+              "line": 61,
+              "title": "thm:coprime",
+              "nodes": [
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+              ]
+            },
+            {
+              "locator": "thm:least",
+              "kind": "theorem",
+              "line": 115,
+              "title": "thm:least",
+              "nodes": [
+                "ARITH-ERDOS937-LEAST-MULTIPLES"
+              ]
+            },
+            {
+              "locator": "lem:grid",
+              "kind": "lemma",
+              "line": 143,
+              "title": "lem:grid",
+              "nodes": [
+                "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+              ]
+            },
+            {
+              "locator": "lem:four",
+              "kind": "lemma",
+              "line": 219,
+              "title": "lem:four",
+              "nodes": [
+                "ARITH-ERDOS937-SHARED-DIVISOR"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/powerful-progressions/metadata.json",
+          "sha256": "ebaf4f9fcc39bb95862b0875fffb1d7694a344162af05c91b886703f2bbcd98c",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "role": "evidence",
+          "explanation": "Counting paper and local evidence for the two-term asymptotic and coprime upper bound.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/Apache-2.0.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "reference",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/Audit.lean",
+          "sha256": "c408f6974eb327a87372d6bd00903ce812e8bfcc53af6445c15165dfa71008a7",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/Erdos937Challenge.lean",
+          "sha256": "655b85f63db409bfa569fa94a81ed6a0927105a16927e980d26ed768e0f5be14",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": [
+            {
+              "locator": "Full",
+              "kind": "def",
+              "line": 27,
+              "title": "Full",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ]
+            },
+            {
+              "locator": "Powerful",
+              "kind": "abbrev",
+              "line": 29,
+              "title": "Powerful",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ]
+            },
+            {
+              "locator": "IsCoprimePowerfulAP4",
+              "kind": "def",
+              "line": 35,
+              "title": "IsCoprimePowerfulAP4",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ]
+            },
+            {
+              "locator": "erdos_937",
+              "kind": "theorem",
+              "line": 41,
+              "title": "erdos_937",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/README.md",
+          "sha256": "f81078b6637e77bc89aab75c4e70a5f2922283a054b135c05026449821ac0b76",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "documentation",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/check.py",
+          "sha256": "b4186e49bdd91d0cbd3c0ed8a18cc2c29e085fe44a332e6787cbe05c34f2ae6c",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/comparator.json",
+          "sha256": "a2d5ec77947d452870f7823480b71c6f2cb4041410d4f26af94f88875f0ea8a4",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/export.py",
+          "sha256": "f0d7ca8e34d758c8570d263a23e35adff379140bb58401e7f8edc735d5894f24",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/formalization.yaml",
+          "sha256": "e2f0c6b81979c9ba73b60f9cf366a5806e0d27cb66baa4c2919f9649307164cc",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/lake-manifest.json",
+          "sha256": "9e79a62ab1407c718d44e3d83b4f99df048928544c536e8b47e8fed342ac3044",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/lakefile.toml",
+          "sha256": "2ed07dd1fee05efd9a7b1e68a535911e00e25add77a8471272259a3a651934ec",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/lean-toolchain",
+          "sha256": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/palomar/prepare.py",
+          "sha256": "3f1cda61194d11d02a22ba1ead1591d829e709c2e4a6ebe9a61b827cc212efc7",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Local Comparator replay of the existing coprime existence proof. The challenge contains the question only.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/paper.pdf",
+          "sha256": "671c5720739b31869fabfd6dabd035449a249f14baa9eb14813b7f3e708ad3f7",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "role": "manuscript",
+          "explanation": "Counting paper and local evidence for the two-term asymptotic and coprime upper bound.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/powerful-progressions/verification.json",
+          "sha256": "2038d6ef85ec6eff8c4b759296ff69fdbd002b3beb145c2054223dc988e16ea2",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+            "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY",
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER"
+          ],
+          "gaps": [],
+          "role": "evidence",
+          "explanation": "Counting paper and local evidence for the two-term asymptotic and coprime upper bound.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/formal/powerful-progressions/Audit.lean",
+          "sha256": "17d6ddbe9a90c6bada4c58561097c379994159df7437346e47e3d40928f84d97",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Lean counting reductions using the pointwise estimate from Erdős 943.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/formal/powerful-progressions/Counting.lean",
+          "sha256": "fd0496a59349adbf993fc881251148cc5a20655c7d4951226575c7b49e663e01",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Lean counting reductions using the pointwise estimate from Erdős 943.",
+          "statements": [
+            {
+              "locator": "admissible",
+              "kind": "theorem",
+              "line": 11,
+              "title": "admissible",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "quartic",
+              "kind": "theorem",
+              "line": 45,
+              "title": "quartic",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "elliptic",
+              "kind": "theorem",
+              "line": 49,
+              "title": "elliptic",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "outside",
+              "kind": "theorem",
+              "line": 57,
+              "title": "outside",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "weighted",
+              "kind": "def",
+              "line": 126,
+              "title": "weighted",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "scale",
+              "kind": "lemma",
+              "line": 132,
+              "title": "scale",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            },
+            {
+              "locator": "weighted_bound",
+              "kind": "theorem",
+              "line": 143,
+              "title": "weighted_bound",
+              "nodes": [
+                "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/formal/powerful-progressions/README.md",
+          "sha256": "32221e870c466744e3ff360b640c4e9883b19f0d8fa6ea759b587428930153c8",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "documentation",
+          "explanation": "Lean counting reductions using the pointwise estimate from Erdős 943.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/formal/powerful-progressions/bundle.py",
+          "sha256": "c0758865b4b1a7872cac26e61754ab4c826627df1e027a29f688461e40e4ccb8",
+          "claims": [
+            "FORMAL-ARITH-ERDOS937-COUNTING-REDUCTIONS"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SQUAREFULL-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "formal-support",
+          "explanation": "Lean counting reductions using the pointwise estimate from Erdős 943.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/formal/powerful-progressions/check.py",
+          "sha256": "2e113b0f84d5da94d8e68d218b6bb6393b68f31fb639fea7cab96629bbcc9fa3",
+          "claims": [
+            "ARITH-ERDOS937-TWO-TERM",
+            "ARITH-ERDOS937-LEAST-MULTIPLES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "evidence",
+          "explanation": "Exact finite illustration through 100000 for lengths four to seven.",
+          "statements": []
         }
       ]
     },
@@ -1050564,6 +1051329,34 @@
           "proof_locator": "proof of cor:three beginning at ../unpublished/square-full-sums-and-triples/main.tex:971",
           "routes": [
             "DERIVE-ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-progressions/main.tex",
+          "source_path": "../unpublished/powerful-progressions/main.tex",
+          "locator": "proof of lem:four; reference lem:grid at line 231",
+          "conclusion": "ARITH-ERDOS937-SHARED-DIVISOR",
+          "conclusion_path": "../unpublished/powerful-progressions/main.tex",
+          "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+          "dependency_path": "../unpublished/powerful-progressions/main.tex",
+          "reference": "lem:grid",
+          "proof_locator": "proof of lem:four beginning at ../unpublished/powerful-progressions/main.tex:224",
+          "routes": [
+            "DERIVE-ARITH-ERDOS937-SHARED-DIVISOR"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/powerful-progressions/main.tex",
+          "source_path": "../unpublished/powerful-progressions/main.tex",
+          "locator": "proof of thm:count; reference thm:least at line 401",
+          "conclusion": "ARITH-ERDOS937-TWO-TERM",
+          "conclusion_path": "../unpublished/powerful-progressions/main.tex",
+          "dependency": "ARITH-ERDOS937-LEAST-MULTIPLES",
+          "dependency_path": "../unpublished/powerful-progressions/main.tex",
+          "reference": "thm:least",
+          "proof_locator": "proof of thm:count beginning at ../unpublished/powerful-progressions/main.tex:395",
+          "routes": [
+            "DERIVE-ARITH-ERDOS937-TWO-TERM"
           ]
         }
       ],

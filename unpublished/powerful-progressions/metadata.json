@@ -1,0 +1,28 @@
+{
+  "title": "Counting Arithmetic Progressions of Powerful Numbers",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "For fixed k>=4 the unrestricted count is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(3/10+epsilon)) with positive constants. Coprimality of first term and difference gives a subpower upper bound.",
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-14",
+  "source": "main.tex",
+  "pdf": "paper.pdf",
+  "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
+  "abstract": "For each fixed \\(k\\ge4\\) the number of increasing \\(k\\)-term arithmetic progressions of positive powerful integers at most \\(X\\) is \\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\\eps}(X^{3/10+\\eps})\\), with \\(C_k,B_k>0\\). Both constants are absolutely convergent sums over reduced progressions. Only \\(O_\\eps(X^\\eps)\\) progressions have coprime first term and common difference. We bound the number of least powerful multiples by combining a joint radical estimate for rational points with a uniform elliptic curve bound. This leaves both terms of the ordinary square-full counting function visible in the sum over multiples.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification_record": "verification.json",
+  "verification": {
+    "scope": "Written counting proof. Lean checks the weighted estimate, the admissibility criterion, the two polynomial identities and the inequality when three test divisors miss the interval. A separate local Comparator replay checks the upstream existence proof.",
+    "limits": "No formalization of the full asymptotics or coprime upper bound. No independent review, priority claim, registry submission or deposit."
+  },
+  "next_steps": [
+    "Obtain a PDF-only reading and independent specialist review of the shared radical and divisor arguments, the elliptic heights and both tails of the multiplier sum.",
+    "Recheck the source archive, attribution and distribution terms before any authorized release."
+  ],
+  "lean_supplement": "erdos937-lean.zip",
+  "palomar_replay": "erdos937-palomar.zip"
+}
