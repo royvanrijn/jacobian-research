@@ -130022,6 +130022,54 @@
           "graph_scope_note": "Auxiliary deterministic triangular arrays with the finite CRT masks satisfy the uniform U(2) analogue, positive occupancy at every finite level, bounded critical moments and growing-window relative moment concentration. Their critical third factorial moment tends to 1+3 epsilon with either small sign of epsilon, while the mixed triples involving their periodic model tend to one."
         },
         {
+          "id": "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS",
+          "title": "A reduction of the Gaussian third factorial moment to split and inert prime products",
+          "state": "proved",
+          "scope": "Under G, (3) bounds the reciprocal mean squares for two primes in disjoint bands below the first dilation banks. For g(z)=(z)_2 the split centre is the actual third factorial moment up to o(1) and the inert centre tends to tau^3. At starts pqm with m represented and both primes inert, the forward second factorial moment differs from tau^2 by any fixed tolerance on products of bounded total reciprocal mass. The desired third factorial limit is equivalent to (4), also to (14) with congruent, close products. Both estimates remain open.",
+          "canonical_source": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md",
+            "arithmetic/SPARSE_ARITHMETIC_MODEL_COMPARISON.md",
+            "arithmetic/PRIMITIVE_NORM_BINARY_IMPORTED_INPUTS.md",
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/sources/green-roth-primes-2005.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The inert estimate uses the second-pool comparison with G, including uniformity for bounded functions of the small-prime record. The split bound uses the sieve and the one-point remainder.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Under G, (3) bounds the reciprocal mean squares for two primes in disjoint bands below the first dilation banks. For g(z)=(z)_2 the split centre is the actual third factorial moment up to o(1) and the inert centre tends to tau^3. At starts pqm with m represented and both primes inert, the forward second factorial moment differs from tau^2 by any fixed tolerance on products of bounded total reciprocal mass. The desired third factorial limit is equivalent to (4), also to (14) with congruent, close products. Both estimates remain open."
+        },
+        {
+          "id": "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION",
+          "title": "A singleton and void criterion on small unions for Poisson processes and joint gaps",
+          "state": "proved",
+          "scope": "For each fixed genus or class and any positive cap, convergence to the unit Poisson process and joint independent exponential limits of all fixed consecutive gap blocks are equivalent to P(Y(U)=1)-|U|P(Y(U)=0) tending to zero on every bounded finite rational interval union of length below the cap.",
+          "canonical_source": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_PALM_TRANSFER.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof by thinning finite partitions of a simple subsequential limit. The probabilistic equivalence is independent of G.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each fixed genus or class and any positive cap, convergence to the unit Poisson process and joint independent exponential limits of all fixed consecutive gap blocks are equivalent to P(Y(U)=1)-|U|P(Y(U)=0) tending to zero on every bounded finite rational interval union of length below the cap."
+        },
+        {
           "id": "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
           "title": "The maximal-three-rank example has a complete degree18 torsion field and field-growth classification",
           "state": "proved",
@@ -134573,6 +134621,12 @@
           "kind": "mathematical",
           "question": "Under V_3, can the restricted family E_eta(X) in Corollary 5.5 be bounded by O(X^(1/2-lambda)) for some 0<eta<1/200 and lambda>0? This would give power savings for the full triple counts.",
           "source": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md"
+        },
+        {
+          "node": "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+          "kind": "mathematical",
+          "question": "For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.",
+          "source": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md"
         }
       ],
       "scope_notes": [
@@ -134763,7 +134817,8 @@
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.",
         "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4.",
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
-        "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate."
+        "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
+        "Heimrath correlations. Under G the Gaussian third factorial limit reduces to a comparison between split and inert prime products. The estimate for typical inert products does not reach represented starts. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -135023,6 +135078,7 @@
         "GAP-HEIMRATH-U2-ALL-GENERA",
         "GAP-HEIMRATH-AVERAGED-ALL-ORDERS",
         "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+        "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
         "GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS",
         "GOAL-HEIMRATH-GAUSSIAN-POISSON",
         "GOAL-HEIMRATH-GENUS-AND-CLASS-POISSON",
@@ -135036,6 +135092,7 @@
         "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
         "GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS",
         "GAP-HEIMRATH-FINITE-UNION-VOIDS",
+        "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
         "GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER",
         "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
         "GAP-HEIMRATH-ANCHORED-MIXED-BOXES",
@@ -391163,7 +391220,62 @@
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Prove the signed all-centered triangular sum in equation (1) of AVERAGED_GAUSSIAN_NORM_TRIPLES.md."
+        "next_action": "Prove the comparison (4) in HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md under G, or the centered triangular cancellation (1) in AVERAGED_GAUSSIAN_NORM_TRIPLES.md."
+      },
+      {
+        "id": "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
+        "title": "Uniform correlations with two prescribed odd inert valuations per site",
+        "scope": "Under G, for the bands in (1), all bounded real arrays on pairs of inert primes and 1<=h<=C sqrt(log X), the weighted counts c_w,c_v obey (7)–(8), with error uniform in both arrays. Their counts in each fixed rescaled finite interval union have variance tau sum w_d^2/d+o(1).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "locator": "Odd valuations at two specified inert primes and The variance and duality, (7)–(10)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+        "title": "Compare Gaussian neighbour pairs at split and inert products",
+        "scope": "For fixed bands 0<a<b0<c<e<1/8 and each fixed tau>0 prove (4) for g(z)=(z)_2 and U=(0,tau]. The distinguished site is omitted from both counts. The averages use weights proportional to 1/(pq) within each sign.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "locator": "Two families of multipliers, (1) and (4). Comparing congruent multipliers on the same cofactor, (13)–(14)."
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Bound the same-cofactor difference (14) for the coupling matching opposite prime classes in short logarithmic intervals. Only convergence in probability is needed under G."
+      },
+      {
+        "id": "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+        "title": "Singleton and void balance on small disconnected windows",
+        "scope": "For every fixed genus and class and each finite union U of bounded half-open intervals with rational endpoints and total length strictly between zero and one, show that the singleton probability minus |U| times the empty probability tends to zero at the mean spacing.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "locator": "A bounded test for Poisson statistics and gaps, (15) with cap one"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "For the Gaussian case under G use (11) with the indicator of zero. The thinning average (16) isolates the cubic coefficient on a single interval."
       },
       {
         "id": "GAP-HEIMRATH-AVERAGED-ALL-ORDERS",
@@ -661575,6 +661687,63 @@
           "locator": "PMT3"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-WEIGHTED-INERT-PAIRS",
+        "premises": [
+          "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+          "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE",
+          "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
+          "EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT",
+          "EXT-SPARSE-ADDITIVE-MELLIN-PLANCHEREL",
+          "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+          "ARITH-CONNORS-KEATING-LOCAL-MODEL",
+          "HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "ARITH-HEIMRATH-PAIR-SERIES-POWER-SAVING"
+        ],
+        "conclusion": "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "locator": "(7)–(10), weighted record envelope, second-pool energy, local factor (9) and variance"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS",
+        "premises": [
+          "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
+          "ARITH-CONNORS-KEATING-POISSON-VARIANCE",
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-HL-SIEGEL-WALFISZ"
+        ],
+        "conclusion": "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "locator": "(1)–(6), (10)–(14) and (16), duality, anchored sandwich, prime coupling and thinning"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION",
+        "premises": [
+          "ARITH-HEIMRATH-UNCONDITIONAL-PROCESS-STRUCTURE",
+          "ARITH-HEIMRATH-FINITE-UNION-VOID-CRITERION",
+          "ARITH-HEIMRATH-PROCESS-PALM-EQUIVALENCE"
+        ],
+        "conclusion": "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+          "locator": "(15), independent thinning of partitions below an arbitrary positive cap"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -670867,7 +671036,8 @@
         "members": [
           "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND",
-          "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE"
+          "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
+          "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON"
         ],
         "directions": [
           {
@@ -670929,6 +671099,36 @@
               "sha256": "e75c9e009e434ac79cbe784dc3dfafab15978d6c5c0e8ed540548fd41dc2c267",
               "locator": "Variance identity after (P.2), using the known represented-start Gaussian first moment"
             }
+          },
+          {
+            "id": "DERIVE-HEIMRATH-THIRD-FROM-PRIME-COMPARISON",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+              "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "locator": "(11) with the second falling factorial and (CK.18), giving (4)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-PRIME-COMPARISON-FROM-THIRD",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+              "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "locator": "(11) with the second falling factorial and (CK.18), giving (4)"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -671041,7 +671241,8 @@
           "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
           "GOAL-HEIMRATH-JOINT-EXPONENTIAL-GAPS",
           "GAP-HEIMRATH-FINITE-UNION-VOIDS",
-          "GAP-HEIMRATH-ANCHORED-MIXED-BOXES"
+          "GAP-HEIMRATH-ANCHORED-MIXED-BOXES",
+          "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY"
         ],
         "directions": [
           {
@@ -671136,6 +671337,36 @@
               "sha256": "d2539149f2bcac184d7adc3826bdcd1ea0cbe1146ea9dacefe844ea401781b10",
               "locator": "(9), joint right-hand process via factorial moments, following gaps, and class transfer"
             }
+          },
+          {
+            "id": "DERIVE-HEIMRATH-PROCESS-FROM-SMALL-UNION-SINGLETONS",
+            "premises": [
+              "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+              "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+            ],
+            "conclusion": "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "locator": "(15) with cap one, thinning and the Poisson count laws"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-SMALL-UNION-SINGLETONS-FROM-PROCESS",
+            "premises": [
+              "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
+              "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+            ],
+            "conclusion": "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+              "locator": "(15) with cap one, thinning and the Poisson count laws"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -701201,6 +701432,14 @@
               "nodes": [
                 "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "locator": "Theorem 1.2 and §4, averaged correlations and gap laws",
+              "role": "context",
+              "nodes": [
+                "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -702288,6 +702527,15 @@
               "nodes": [
                 "EXT-HL-SIEGEL-WALFISZ"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "locator": "Proposition 4.2, (4.4), opposite reduced classes in the coupling (13)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HL-SIEGEL-WALFISZ",
+                "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -702789,6 +703037,15 @@
               "nodes": [
                 "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
                 "ARITH-HL-GAUSSIAN-NEAR-SQUARE-ROOT-TAIL"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "locator": "Theorem 11.7 applied to the weighted valuation prefixes in (8)–(9)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+                "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS"
               ]
             }
           ],
@@ -754476,6 +754733,14 @@
               "role": "context",
               "nodes": [
                 "GAP-HL-DEPENDENT-SPARSE-CORRELATIONS"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+              "locator": "Theorem 8.1 and (8.4), conditional third factorial moment",
+              "role": "context",
+              "nodes": [
+                "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
               ]
             }
           ],
@@ -1063654,6 +1063919,51 @@
           "gaps": [],
           "statements": [],
           "explanation": "Integer prices for PMT1 at the additional correlation knots on four and eight panels."
+        },
+        {
+          "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+          "claims": [
+            "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
+            "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS",
+            "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+          ],
+          "dependencies": [
+            "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY",
+            "ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE",
+            "ARITH-MS-FLAGSHIP-PROP-GR-ARITHMETIC-REDUCTION",
+            "EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT",
+            "EXT-SPARSE-ADDITIVE-MELLIN-PLANCHEREL",
+            "EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA",
+            "ARITH-CONNORS-KEATING-LOCAL-MODEL",
+            "HYP-BINARY-WEIGHTED-DILATION-ROOT-MOMENT",
+            "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+            "ARITH-HEIMRATH-PAIR-SERIES-POWER-SAVING",
+            "ARITH-CONNORS-KEATING-POISSON-VARIANCE",
+            "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "ARITH-HEIMRATH-UNCONDITIONAL-PROCESS-STRUCTURE",
+            "ARITH-HEIMRATH-FINITE-UNION-VOID-CRITERION",
+            "ARITH-HEIMRATH-PROCESS-PALM-EQUIVALENCE"
+          ],
+          "gaps": [
+            "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+            "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+            "GAP-HEIMRATH-FINITE-UNION-VOIDS",
+            "GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND",
+            "GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (mean squares over prime products).",
+              "nodes": [
+                "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Reciprocal mean squares for prime multipliers, the third factorial comparison and a bounded test on small disconnected windows.",
+          "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7"
         }
       ]
     },
