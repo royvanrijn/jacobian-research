@@ -1,13 +1,14 @@
-# A polynomial obstruction for six members of the Orevkov series
+# A uniform polynomial obstruction for the Orevkov series
 
-Adachi [II, §7(a)](sources/adachi-2612.01005v1.pdf) asks about the
-data \(\mathfrak S(e)\) for \(e\equiv2\bmod3\), and mentions rank
-experiments for \(e=2,5,8,11,14\). We prove a finite algebraic
-obstruction for those five values and \(17\). The argument uses the
-first six homogeneous equations, with a separate parity argument at
-one exceptional parameter. The transfer from boundary geometry is
-conditional on the cited preprint inputs. No formal verification,
-independent replay or external review is claimed.
+The [uniform theorem](#uniform-obstruction) excludes the polynomial
+system (1) at every positive index, even with no degree bound on the
+polynomial \(g\). It covers the
+second residue class raised in [Adachi II, §7(a)](sources/adachi-2612.01005v1.pdf)
+and gives a separate proof for the first class at the polynomial level.
+The finite calculation below is a second route for six small indices,
+including the five rank experiments mentioned there. The application
+to maps requires the geometric reduction in the preprint. No formal
+verification, independent replay or external review is claimed.
 
 ## The polynomial equations
 
@@ -122,6 +123,272 @@ another nonzero odd coefficient down to degree one. Indeed \(3i-2k\)
 never vanishes for odd \(i\). Row zero then fails. This finishes
 the proof.
 
+## Uniform obstruction
+
+**Theorem (all positive indices).** For every integer \(e>0\),
+equation (1) is impossible with \(g\in\mathbb C[x,z]\) of arbitrary
+degree, \(C\ne0\) and \(\psi\) monic of degree \(e\). No other scalar
+is constrained. Keep \(d=4e,\ n=3e+1\).
+
+The proof uses weight zero alone for multiples of three. It treats
+the two remaining residue classes together up to weight two.
+At weights one and two, respectively, two independent residues become
+available in the two classes. In the second class we use one more
+weight than in the finite calculation, eliminating a coefficient by
+minors so that its pivot need never be assumed nonzero.
+
+### Necessary conditions from a differential
+
+Put \(y=x/z,\ s=1/z,\ L=y-u,\ D=y^2-1,\ \delta=u^2-1,\ V=v-um\).
+Then \(t=z^3 P,\ \beta=z^4 Q\), where
+\[
+ P=D+2s(cy-\lambda)+s^2(V-mL),\qquad Q=L^3-ms^2 L^2-bs^3 L.
+\]
+Use \(w=0\) for \(3\mid e\), \(0\le w\le3\) for \(e\equiv1\pmod3\) and \(0\le w\le6\)
+for \(e\equiv2\pmod3\). Write \(w=3l+r,\ 0\le r<3\) and set
+\[
+ A=A_r=1+(4e-r)/3,\qquad \alpha=A-l,\qquad
+ R=L(Q^e+h s^4 Q^{e-1}),\qquad h=[T^{e-1}]\psi(T).
+\]
+The coefficient
+\[
+                   [s^w]\, R P^{-\alpha}                         \tag{2}
+\]
+must be the \(y\)-derivative of an element of
+\(D^{-A}\mathbb C[y,1/D]\). Indeed
+\[
+ d(g t^{-\alpha}\,dt)=J(g,t)t^{-\alpha}\,dx\wedge dz,\qquad
+ dx\wedge dz=z\,dy\wedge dz .
+\]
+Expand formally at \(z=\infty\), differentiating the symbol \(D^{-A}\)
+by the power rule. All powers of \(z\) are integral since \(3\alpha\)
+is an integer. The coefficient of \(z^{-1}dy\wedge dz\) on the left
+comes solely from the \(y\)-derivative, since a Laurent derivative
+in \(z\) has zero residue. On the right the initial power is
+\(4e+2-3\alpha=w-1\). Terms omitted from \(R\) enter at weight
+at least eight or at \(4e+1\) for the constant \(-C\). Both exceed
+the weights used, including when \(e=1\). This proves the assertion.
+Only finiteness of the positive powers in the Laurent expansion was
+needed from polynomiality of \(g\).
+
+### Functionals and their ranks
+
+For integral \(A\), use both residues \(I_B(F)\) of \(F D^{-B}dy\)
+at \(y=1,-1\), separately, for \(B\in A+\mathbb Z\).
+For nonintegral \(A\), first put \(I_A(1)=1\) and define the
+functional on polynomials by
+\[
+ I_A(D F'+2(1-A)yF)=0.                                      \tag{3}
+\]
+Taking \(F=y^k\) determines the next moment since \(k+2-2A\ne0\).
+Odd moments vanish and every even moment is nonzero. Extend by
+\[
+ 2B I_{B+1}(F)= I_B(yF'+(1-2B)F),\qquad B=A,A+1,\ldots .    \tag{4}
+\]
+Indeed (3) at \(B\) applied to \(yF\) gives
+\(I_{B+1}(DF)=I_B(F)\). Now
+\(I_{B+1}(DF'-2ByF)=-I_B(DF'+2(1-B)yF)=0\), proving (3)
+at the next exponent. Thus this gives a consistent functional on
+the indicated space, killing every derivative there by writing the
+primitive as \(F D^{1-B}\) with \(B\) sufficiently large. Lower
+indices use multiplication by \(D\). Residues satisfy the same
+relations by differentiation. Consequently (2) evaluates to zero
+for every functional of its class.
+
+Write \(M_k=I_A(L^k)\), \(X_r=M_n,\ Y_r=M_{n-1}\). Equation (3)
+becomes
+\[
+ (k+2-2A)M_{k+1}+2u(k+1-A)M_k+k\delta M_{k-1}=0,             \tag{5}
+\]
+where the last term is absent at zero. Weight zero requires \(X_0=0\).
+
+First exclude \(u=\pm1\). For nonintegral \(A_0\), (5) propagates a
+nonzero value from \(M_0=1\) at every step. For integral \(A_0\),
+the weight-zero integrand is
+\((y-u)^{5e/3}(y+u)^{-1-4e/3}\). Its residue at \(-u\) is
+\({5e/3\choose 4e/3}(-2u)^{e/3}\ne0\). Thus \(\delta\ne0\).
+
+For the integral class \(r\equiv e\pmod3\) the two residue vectors
+span \(\mathbb C^2\). At powers \(2A-2,2A-1\) the sums of the two
+residues are respectively zero and one by the coefficient at infinity.
+At power \(2A-2\) the residue at \(+1\) is
+\[
+ 2^{1-2A}{2A-2\choose A-1}(1-u^2)^{A-1}\ne0
+\]
+by substituting \((y-1)/(y+1)\) as local parameter. This proves
+independence there. Since \(n\ge2A-1\), the steps of (5) from
+\(k=2A-1\) to \(n-1\) are invertible and preserve independence. If \(3\mid e\) this
+contradicts the vanishing of \(X_0\) for both residues. This includes,
+for instance, \(e=3\) with \(A_0=5,\ n=10\) and initial powers
+eight and nine.
+
+Henceforth \(3\nmid e\). For either nonintegral class the vector
+\((X_r,Y_r)\) is nonzero, since two successive zeros would propagate
+back to \(M_0\). Scale the class-zero functional to \(Y_0=1\).
+
+### The coefficient rule
+
+For the given class abbreviate
+\(T(j,t)=(A)_t I_{A+t}(L^{n+j})\), where \((A)_0=1\) and
+\((A)_{t+1}=(A+t)(A)_t\), also for negative shifts used below.
+Here the second argument is an integer shift. With \(k=n+j\),
+(4) and multiplication by \(D=L^2+2uL+\delta\) give
+\[
+\begin{aligned}
+ 2T(j,t+1)&=(k+1-2A-2t)T(j,t)+kuT(j-1,t),\\
+ (A+t)T(j,t)&=T(j+2,t+1)+2uT(j+1,t+1)+\delta T(j,t+1).
+\end{aligned}                                                    \tag{6}
+\]
+The first formula moves up from zero, the second down. At shift zero
+use (5) from \(X_r,Y_r\), dividing only by \(k\delta\) going
+backwards and \(k+2-2A\) for \(k\ge n\) going forwards.
+
+For nonnegative \(j,i,s',p,q\) with \(j\le1\) and
+\(4j+2i+3s'+p+2q=w\), expand
+\[
+ {e-j\choose i}{e-j-i\choose s'}h^j(-m)^i(-b)^{s'}
+ \frac{(-2)^p(-1)^q}{p!q!}
+ L^{n-3j-i-2s'}(cL+uc-\lambda)^p(V-mL)^q.                     \tag{7}
+\]
+Terms with \(i+s'>e-j\) count as zero. Replace each \(L^{n+a}\)
+by \(T(a,p+q-l)\) and sum over all choices. The result must vanish.
+Indeed expanding \(P^{-\alpha}\) introduces
+\((A-l)_{p+q}\) and the exponent \(A-l+p+q\) on the denominator.
+Multiplication by the common nonzero factor \((A)_{-l}\) gives (7)
+with exactly the substitution above.
+
+### Exceptional parameters and the first class
+
+At weight one, applying (5) to eliminate \(M_{n+1}\) gives
+\[
+             (e+2)\lambda X_1+3n(u\lambda-c)Y_1=0.            \tag{8}
+\]
+If \(u=0\), weight zero forces \(n\) odd. Then either \(X_1=0\)
+and \(Y_1\ne0\) by parity, or the two vectors span, so \(c=0\).
+At weight two choose the functional killing odd powers of \(y\).
+For integral \(A_2\) this is the difference of the residues, nonzero
+on \(y^{n-1}\) by independence. The terms in \(v,\lambda^2\) vanish,
+leaving
+\[
+ m\{-eI_{A_2}(y^{n-1})+A_2 I_{A_2+1}(y^{n+1})\}
+   =m(n/2-e) I_{A_2}(y^{n-1})=0
+\]
+by differentiating \(y^nD^{-A_2}\). Thus \(m=0\), and the parity
+argument in [The zero root](#the-zero-root) applies without any
+restriction on \(e\).
+
+Take \(u\ne0\). At weight three the coefficient of \(b\) is
+\(-eT(-2,-1)=-2eu/(n-1)\) by (5) at \(k=n-1\) and (6) in
+class zero. If \(e\equiv1\pmod3\), (8) gives \(c=\lambda=0\)
+by the two residues. The only weight-three term left forces \(b=0\).
+Under simultaneous negation of \(x,z\), \(t\) is now odd and
+\(\beta\) even. The odd part of \(g\) in total degree must have
+Jacobian \(-C\) with \(t\). If its top degree \(k\) lies in the
+kernel described in the triangular calculation, subtract the matching
+multiple of \(t^{k/3}\), which is odd. Descent ends at zero or with
+a Jacobian of degree \(k+1\ge2\). Neither is a nonzero constant.
+
+### Elimination in the second class
+
+Let \(e\equiv2\pmod3,\ u\delta\ne0\). Use (7) over the rational
+function field with indeterminates \(e,u\), keeping the two moment
+coordinates of classes one and two separate. The following arithmetic
+claims are verified by [the exact checker](verify_orevkov_uniform.py).
+Each condition is cleared of its denominator and made monic in
+lexicographic order \(e,u,c,\lambda,V,m,b,h,X,Y\). Every denominator
+introduced is checked to have only nonzero constant factors, powers of
+\(u,u-1,u+1\), and linear factors in \(e\) nonvanishing for \(e\ge2\).
+
+1. At weight two both coefficients of \(X_2,Y_2\) must vanish.
+   They are affine in \(V,m\) with determinant proportional to
+   \((e+1)(e+4)\delta^2\). Solving gives quadratic forms in
+   \(c,\lambda\), in particular
+   \[
+        m=\frac{n}{3\delta}\{u(c^2+\lambda^2)-2c\lambda\}.
+   \]
+   If both \(c,\lambda\) vanish then \(V=m=v=0\), so \(dt=0\)
+   at the origin where the right side of (1) is \(-C\). Hence
+   \([c:\lambda]\) is a projective point. Solve weight three for
+   \(b\) using the nonzero coefficient found above.
+2. Form four rows \(A',B',C',D'\) as follows. The first is the
+   determinant of the weight-one and weight-four coefficient rows
+   in \(X_1,Y_1\), since they kill the same nonzero vector. The
+   next two are the coefficients of \(X_2,Y_2\) at weight five.
+   The last is weight six with \(X_0=0,Y_0=1\). Substitute the
+   solutions for \(V,m,b\). Each resulting row is \(f+ah=0\).
+   Form the minors \(f_i a_j-f_j a_i\) for the row pairs
+   \(AB,AC,BC,BD\), dropping primes on the labels. This imposes
+   necessary equations even when some or all \(a_i\) vanish.
+3. The four minors are homogeneous in \(c,\lambda\) of degrees
+   \(6,6,6,7\), each with full degree in \(c\). Put \(\lambda=1\)
+   and take the two resultants in \(c\) of \((AB,AC)\) and
+   \((BC,BD)\) with those fixed degrees. Both must vanish. If
+   \(\lambda=0\) the leading coefficients in each pair both vanish,
+   which also kills the Sylvester determinant. No specialized degree
+   is used to discard this point.
+4. In simplifying the substitutions, minors and resultants discard
+   only nonzero constants and factors from the list
+   \[
+          u,\ u-1,\ u+1,\ e,\ e+1,\ e+2,\ e+4,\ 3e-1,\ 3e+1 .
+   \]
+   The first remaining resultant factors into two polynomials in
+   \(e,U=u^2\) of bidegrees \((6,6),(39,21)\). The second has
+   bidegrees \((9,5),(55,28)\) for its factors. The checker multiplies
+   the factors back. A solution must give a common \(U\) for one
+   of the four cross pairs at the **same** \(e\). We use only this
+   necessary direction, so extra roots introduced by the minors
+   or resultants cause no problem.
+
+At \(e=2\), (5) with \(A_0=11/3\) makes the weight-zero condition
+proportional to
+\(u(13u^6-63u^4+135u^2-405)\). After removal of \(u\) the gcd in
+\(\mathbb Q[u]\) with the first remaining resultant specialized
+at two is constant.
+
+For the other indices take a pair \(G,H\) from step 4, clearing
+rational constants. Its resultant \(W(e)=\operatorname{Res}_U(G,H)\)
+has integer coefficients and degree at most
+\[
+      d_*=(\deg_e G)(\deg_U H)+(\deg_e H)(\deg_U G)
+\]
+by the two blocks of the Sylvester matrix. The following table gives
+the start \(s_0\) used in each exact calculation.
+
+| Bidegree of \(G\) | Bidegree of \(H\) | \(d_*\) | \(s_0\) | Nonzero forward differences including order 0 |
+|---|---|---:|---:|---:|
+| (6,6) | (9,5) | 84 | 5 | 85 |
+| (6,6) | (55,28) | 498 | 182 | 479 |
+| (39,21) | (9,5) | 384 | 22 | 385 |
+| (39,21) | (55,28) | 2247 | 354 | 2102 |
+
+The checker computes the integer resultants at every integer from
+\(5\) to \(s_0+d_*\), verifying preservation of both \(U\)-degrees
+at each evaluation. The values below \(s_0\) and at \(s_0\) are
+nonzero. All nonzero entries \(\Delta^j W(s_0)\), \(0\le j\le d_*\),
+have the same sign as \(W(s_0)\), where \(\Delta W(i)=W(i+1)-W(i)\).
+For an integer \(a\ge0\), expanding the shift \((1+\Delta)^a\)
+and using \(\Delta^{d_*+1} W=0\) gives
+\[
+         W(s_0+a)=\sum_{j=0}^{d_*}{a\choose j}\Delta^j W(s_0).
+\]
+The term of order zero is nonzero and the others cannot cancel it.
+Thus no cross pair has a common root for **any integer** \(e\ge5\).
+This exhausts the second class and proves the theorem.
+
+The internal run with Python 3.12 and python-flint 0.9.0 returned
+the four rows above and a constant gcd at two. As a control, the
+checker also computes (2) directly at two for three parameter tuples
+per weight, using ordinary powers of \(y\) and the two local Laurent
+expansions when applicable. It compares with (7) up to a common
+nonzero scale per functional and weight. It rejects a denominator
+\(e-20\) and the pair \(U-e,U-20\) with a planted common root.
+These controls test the implementation separately from the degree
+and sign argument.
+
+~~~sh
+.venv/bin/python research/jacobian/monodromy-theory/verify_orevkov_uniform.py
+~~~
+
 ## Transfer to Orevkov maps
 
 Use [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf).
@@ -139,7 +406,8 @@ alone does not supply these hypotheses.
   Proposition 8.2 the component degrees in suitable coordinates are
   \(64,48\). The retained plane theorem through degree 104 excludes
   these. Alternatively use [II, Theorem 1.1](sources/adachi-2612.01005v1.pdf)
-  at \(e=1\). Thus the conditional floor is ten for Orevkov maps.
+  at \(e=1\), or the series exclusion below together with the small
+  enumeration. Thus the conditional floor is ten for Orevkov maps.
   The enumeration and the geometric reduction have separate proof
   obligations. We have not replayed the author's Lean development.
 * **Series.** Use the full data \(\mathfrak S(e)\) of II, Definition
@@ -151,9 +419,27 @@ alone does not supply these hypotheses.
   The coordinate change has determinant one. Drop the constant of
   \(t\) and divide \(g\) by \(2\varepsilon\), which is nonzero.
   This derivation precedes the residue restriction \(e\equiv1\bmod3\).
-  The six obstructions above cover the other class through \(17\).
-  With II, Theorem 1.1, the first possible index is therefore **20**,
-  giving **\(N\ge180\)** in this series. Existence at 20 is undecided.
+  The uniform theorem therefore excludes **every** such datum,
+  conditional on the reduction. This argument needs no separate
+  invocation of II, Theorem 1.1. In particular it excludes the six
+  finite indices and implies the weaker lower bound \(N\ge180\).
+  The earlier route to that bound still works without the uniform
+  proof. Combine the six finite obstructions with II, Theorem 1.1,
+  to rule out all eligible indices below 20.
+* **Intermediate models.** The range of [II, Definitions 3.6 and
+  4.1](sources/adachi-2612.01005v1.pdf) is larger. Both allow every
+  positive \(e\), with \(d_2=3e+1,\ d_D=4e\). Given all six
+  conditions \((\mathrm{Cf}_e)\), the affine calculation in §5
+  through (6.1) yields (1) without using Proposition 3.7 or Theorem
+  4.3. Thus §5 and the uniform theorem alone exclude these tuples.
+  Given all four conditions \((\mathrm A_e)\) **and**
+  \(J(P,Q)\) a nonzero constant on the affine plane, Theorem 4.3
+  produces such a tuple, so these compactifications are excluded as
+  well. Both conclusions retain their respective geometric premises.
+  This gives a test for other boundary data as in II, §7(b). One
+  must verify the whole list, including the pole orders and the
+  specified germ, before using it. A fiber of type \(\mathrm{IV}^*\)
+  by itself is insufficient.
 * **Local tests.** [III, Theorem 1.1](sources/adachi-2612.01330v1.pdf)
   excludes three precise tuples \((N,n,d_H,\Gamma_D)\). They are
   \((16,5,3,\langle6,9,5\rangle)\), \((21,5,2,\langle8,12,7\rangle)\)
@@ -168,10 +454,11 @@ alone does not supply these hypotheses.
   In the series \(\mathfrak S(e)\), \(d_\Lambda=1\), so that
   positive-genus obstruction does not apply.
 
-**Open question (uniform obstruction).** For \(e\equiv2\bmod3\)
-prove that the weight-one through weight-four pivots are units off the
-zero branch and the two final residuals have no common zero there, or
-derive a later obstruction on the exceptional factors. A possible
-approach uses the three-term recurrence of II, Lemma 6.3, for the
-shifted moments defining \(f\) to control the gcds. The finite proof
-does not settle this question.
+**Open question (geometric reduction).** Can one verify the full
+implication from the boundary data of II, Definition 3.1 to (1)?
+Check the contractions and their hypotheses in Proposition 3.7
+and Theorem 4.3, the degree normalization in Lemma 5.4 and the
+affine chart and nonzero constants through (6.1), including the
+inputs from I. The coordinate substitution above checks only the
+last step. Extending the exclusion beyond this series would further
+require a reason the other boundary data reduce to the same system.

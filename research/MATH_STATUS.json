@@ -56735,6 +56735,26 @@
           "scope_limits": [
             "Only the six indicated exponents. The interpretation for Orevkov maps uses Adachi II."
           ]
+        },
+        {
+          "id": "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+          "title": "Uniform Jacobian obstruction for every positive Orevkov normal form index",
+          "scope": "For every integer e>0 over C there are no polynomials g of arbitrary degree and monic psi of degree e with J(g,t)=a psi(a^3 z-m a^2-b a)-C, where a=x-u z, t=z(x^2-z^2)+2z(cx-lambda z)+v z-m x and C nonzero. All other scalar parameters are unrestricted.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "checker": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
+          "artifact_hash": "sha256:c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
+          "evidence": [],
+          "proof_type": "written+exact_certificate",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "verification_note": "Internal run with Python 3.12 and python-flint 0.9.0. All four forward difference sign certificates, the e=2 gcd, direct expansion and negative controls passed. Multiples of three, the first residue class and exceptional parameters are handled in writing.",
+          "scope_limits": [
+            "Only the displayed polynomial system. Its geometric applications require the respective reductions in Adachi II. The series S(e) itself is defined only for indices prime to three."
+          ]
         }
       ],
       "open_questions": [
@@ -56823,9 +56843,9 @@
           "node": "GAP-JC2-MAX11-COMMON-SOURCE-FRAME"
         },
         {
-          "node": "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
-          "question": "Can the six homogeneous equations exclude the entire Orevkov series in the class e congruent to two modulo three? The first remaining index is 20.",
-          "kind": "mathematical",
+          "node": "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
+          "question": "Does the full geometric reduction from Adachi II Definition 3.1 to equation (1) hold for every admissible index?",
+          "kind": "verification",
           "source": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md"
         }
       ],
@@ -56905,7 +56925,8 @@
         "GAP-JC2-EXTERNAL-MINIMAL-RAMIFICATION-POSITIVITY",
         "GAP-JC2-EXTERNAL-SIX-SHEET-GENUS-ONE-SOURCE",
         "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
-        "JAC-OREVKOV-SERIES-EXCLUSION"
+        "JAC-OREVKOV-SERIES-EXCLUSION",
+        "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
       ]
     },
     {
@@ -423611,7 +423632,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
             "locator": "The polynomial equations through The zero root"
           },
           {
@@ -423689,7 +423710,7 @@
         "title": "Reduction to the polynomial system before the residue step",
         "scope": "For e positive and prime to 3, Orevkov data S(e) force a complex solution of (1) with g of degree 4e, psi monic of degree e and C nonzero.",
         "kind": "claim",
-        "status": "proved",
+        "status": "open",
         "topic": "jacobian",
         "origin": "external",
         "dependency_coverage": "partial",
@@ -423700,10 +423721,7 @@
             "locator": "Definition 3.1, Proposition 3.7, Theorem 4.3, Lemmas 5.4 and 5.5, Proposition 5.7, (5.5) and (6.1)"
           }
         ],
-        "evidence_type": "external_theorem",
-        "assumptions": [
-          "Validity of the Orevkov geometric reduction through Adachi II v1 equation (6.1)"
-        ]
+        "evidence_type": "external_theorem"
       },
       {
         "id": "JAC-OREVKOV-TEN-SHEETS",
@@ -423717,7 +423735,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
             "locator": "Transfer to Orevkov maps"
           }
         ],
@@ -423743,7 +423761,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
             "locator": "Transfer to Orevkov maps"
           }
         ]
@@ -423760,7 +423778,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
             "locator": "Transfer to Orevkov maps"
           }
         ],
@@ -423770,14 +423788,15 @@
             "domain": "Full series S(e) of Adachi II Definition 3.1, e>0 and 3 not dividing e",
             "sense": "lower",
             "value": 180,
-            "units": "sheets"
+            "units": "sheets",
+            "domain_excluded_by": "JAC-OREVKOV-SERIES-EXCLUSION"
           }
         ]
       },
       {
         "id": "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
         "title": "Uniform Jacobian obstruction in the second residue class",
-        "scope": "Exclude (1) for every e>=2 congruent to 2 modulo 3. The first untested index after the finite theorem is 20.",
+        "scope": "Exclude (1) for every positive e congruent to two modulo three, over C with C nonzero and the indicated degrees.",
         "kind": "gap",
         "status": "open",
         "topic": "jacobian",
@@ -423786,12 +423805,11 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
-            "locator": "Open question (uniform obstruction)"
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "locator": "Uniform obstruction, Elimination in the second class"
           }
         ],
-        "gap_kind": "mathematical",
-        "next_action": "Use the recurrence in Adachi II Lemma 6.3 to control the gcd of the last residuals with the weight-zero polynomial, treating nonunit pivot factors separately."
+        "gap_kind": "mathematical"
       },
       {
         "id": "JAC-OREVKOV-SERIES-EXCLUSION",
@@ -423805,11 +423823,11 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
             "locator": "Transfer to Orevkov maps"
           }
         ],
-        "next_action": "Resolve the uniform second residue class and verify the external geometric and first-residue inputs."
+        "next_action": "Check the geometric reduction from the full boundary data to (1), including the prerequisites from Adachi I."
       },
       {
         "id": "EXT-ARITH-COLLATZ-FELDMAN",
@@ -423915,6 +423933,144 @@
             "path": "plurality-stability/check_three_cell_bernstein_width_prices.py",
             "sha256": "abcf2d17fbeac1ec776d1d543eb867a05da2f5777effc3ab6b959be5a5311fd2",
             "locator": "Geometric rounding allowance"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+        "title": "Shifted moments and integer resultants for the Orevkov equations",
+        "scope": "Exact differentiation, rank, parity and elimination through weight six with all exceptional parameters treated. Cross resultants have degree at most 84, 498, 384 and 2247 and no integer zeros from five on. Index two uses the leading moment gcd.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "locator": "Uniform obstruction and the parity argument in The zero root"
+          },
+          {
+            "path": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
+            "sha256": "c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
+            "locator": "condition, rows, projective_pair, split_resultant, certify_pair, controls and check"
+          }
+        ]
+      },
+      {
+        "id": "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
+        "title": "Geometric reduction of Orevkov data to the polynomial equation",
+        "scope": "Establish from the full hypotheses of Adachi II Definition 3.1, for every positive index prime to three, the reduction to (1) with g of degree 4e, psi monic of degree e and C nonzero, including the geometric prerequisites from Adachi I.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "locator": "Open question (geometric reduction)"
+          }
+        ],
+        "gap_kind": "verification",
+        "next_action": "Check the contractions in Proposition 3.7 and Theorem 4.3, then the degree normalization, affine chart and constants through equation (6.1)."
+      },
+      {
+        "id": "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+        "title": "From Orevkov series data to the eleven boundary curves",
+        "scope": "For e positive and prime to three a complex Orevkov map with full data S(e) gives a compactification satisfying (A_e) with the same P,Q.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/sources/adachi-2612.01005v1.pdf",
+            "sha256": "faf730152b18f57520bfa562f957112761c876e05999a71800a32d094fdaea61",
+            "locator": "Definition 3.1 and Proposition 3.7 including its inputs from Adachi I"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "Validity of Adachi II v1 Definition 3.1 and Proposition 3.7 including its inputs from Adachi I"
+        ]
+      },
+      {
+        "id": "EXT-ADACHI-OREVKOV-A-TO-CF",
+        "title": "From the eleven boundary curves to an elliptic surface",
+        "scope": "For every positive e, conditions (A_e) of Definition 3.6 and a nonzero constant Jacobian on the affine plane give a tuple satisfying (Cf_e) of Definition 4.1.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/sources/adachi-2612.01005v1.pdf",
+            "sha256": "faf730152b18f57520bfa562f957112761c876e05999a71800a32d094fdaea61",
+            "locator": "Theorem 4.3 with Definitions 3.6 and 4.1"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "Validity of Adachi II v1 Theorem 4.3 with Definitions 3.6 and 4.1"
+        ]
+      },
+      {
+        "id": "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM",
+        "title": "From the elliptic surface to the polynomial form",
+        "scope": "For every positive e a tuple satisfying all of (Cf_e) yields equation (1) in affine coordinates, with deg g=4e, psi monic of degree e and C nonzero.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/sources/adachi-2612.01005v1.pdf",
+            "sha256": "faf730152b18f57520bfa562f957112761c876e05999a71800a32d094fdaea61",
+            "locator": "Section 5, in particular Lemmas 5.4 and 5.5, Proposition 5.7 and equations (5.5) and (6.1)"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "Validity of Adachi II v1 Section 5, in particular Lemmas 5.4 and 5.5, Proposition 5.7 and equations (5.5) and (6.1)"
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-CF-EXCLUSION",
+        "title": "Exclusion of the six elliptic surface conditions",
+        "scope": "For every positive integer e, no tuple over C satisfies all of (Cf1) through (Cf6) of Adachi II Definition 4.1.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "locator": "Transfer to Orevkov maps, Intermediate models"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-A-EXCLUSION",
+        "title": "Exclusion of Keller compactifications with the eleven prescribed boundary curves",
+        "scope": "For every positive integer e, no complex plane Keller pair P,Q admits a compactification satisfying all of (A1) through (A4) of Adachi II Definition 3.6.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "locator": "Transfer to Orevkov maps, Intermediate models"
           }
         ]
       },
@@ -664340,7 +664496,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "The polynomial equations, exact pivots, scaling and parity at zero"
         },
         "dependency_coverage": "partial"
@@ -664356,7 +664512,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "Transfer to Orevkov maps, exclude degrees 64 and 48 in the indicated coordinates"
         },
         "dependency_coverage": "partial"
@@ -664371,7 +664527,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "Transfer to Orevkov maps, apply the elliptic obstruction to e=1"
         },
         "dependency_coverage": "partial"
@@ -664386,7 +664542,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "Transfer to Orevkov maps, substitute x=alpha+y0 rho, z=rho and divide g by twice epsilon"
         },
         "dependency_coverage": "partial"
@@ -664401,7 +664557,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "Transfer to Orevkov maps, partition the eligible positive integers below twenty by residue modulo three"
         },
         "dependency_coverage": "partial"
@@ -664417,7 +664573,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "locator": "Transfer to Orevkov maps, the same division into residue classes for all e"
         },
         "dependency_coverage": "partial"
@@ -664554,6 +664710,168 @@
           "path": "plurality-stability/THREE_CELL_BERNSTEIN_WIDTH_PRICES.md",
           "sha256": "2056e5781b4a77255c84430ec50a49a785b22e579500039d4f2edc3c2cc1b539",
           "locator": "BWP2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+        "premises": [
+          "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Uniform obstruction, weights zero through six, all three residue classes and exceptional cases"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+        ],
+        "conclusion": "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Uniform obstruction, restrict to e congruent to two modulo three"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "UNIFORM-TO-JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Uniform obstruction, restrict to the six indices in the finite calculation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "UNIFORM-TO-JAC-OREVKOV-SERIES-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+          "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, apply the uniform theorem to (1) for every eligible index"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "EXCLUSION-TO-JAC-OREVKOV-SERIES-DEGREE-180",
+        "premises": [
+          "JAC-OREVKOV-SERIES-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-DEGREE-180",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, full exclusion implies the weaker lower bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SERIES-TO-JAC-OREVKOV-TEN-SHEETS",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-SMALL-DATA",
+          "JAC-OREVKOV-SERIES-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-TEN-SHEETS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, S(1) belongs to the excluded series"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "AUDITED-REDUCTION-TO-JAC-OREVKOV-SERIES-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+          "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, the uniform proof after a verification of the full geometric implication"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+          "EXT-ADACHI-OREVKOV-A-TO-CF",
+          "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
+        ],
+        "conclusion": "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, Series. Compose the three geometric inputs using the nonzero constant Jacobian of the Keller map."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-CF-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+          "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
+        ],
+        "conclusion": "JAC-OREVKOV-CF-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, Intermediate models. Apply the polynomial obstruction for every positive e."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-A-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-CF-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-A-TO-CF"
+        ],
+        "conclusion": "JAC-OREVKOV-A-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, Intermediate models. The constant Jacobian supplies the extra hypothesis of Theorem 4.3."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BOUNDARY-TO-JAC-OREVKOV-SERIES-EXCLUSION",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+          "JAC-OREVKOV-A-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "locator": "Transfer to Orevkov maps, use the eleven-curve exclusion for the compactification in Proposition 3.7."
         },
         "dependency_coverage": "partial"
       },
@@ -765307,7 +765625,7 @@
           "uses": [
             {
               "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-              "locator": "Transfer to Orevkov maps, Theorem 1.1, Definition 3.1, Proposition 3.7, Theorem 4.3, Lemmas 5.4 and 5.5, Proposition 5.7, equations (5.5) and (6.1), Sections 6 and 7(a)",
+              "locator": "Transfer to Orevkov maps, Theorem 1.1, Definitions 3.1, 3.6 and 4.1, Proposition 3.7, Theorem 4.3, Lemmas 5.4 and 5.5, Proposition 5.7, equations (5.5) and (6.1), Sections 6 and 7(a)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION",
@@ -765315,16 +765633,23 @@
                 "JAC-OREVKOV-TEN-SHEETS",
                 "JAC-OREVKOV-SIX-SERIES-EXCLUSIONS",
                 "JAC-OREVKOV-SERIES-DEGREE-180",
-                "JAC-OREVKOV-SERIES-EXCLUSION"
+                "JAC-OREVKOV-SERIES-EXCLUSION",
+                "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
+                "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+                "EXT-ADACHI-OREVKOV-A-TO-CF",
+                "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM",
+                "JAC-OREVKOV-CF-EXCLUSION",
+                "JAC-OREVKOV-A-EXCLUSION"
               ]
             },
             {
               "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
               "role": "context",
-              "locator": "The zero root and the uniform problem, Lemmas 6.1 and 6.3, Proposition 6.5 and Section 7(a)",
+              "locator": "The zero root and Uniform obstruction, compare Lemmas 6.1 and 6.3, Proposition 6.5 and Section 7(a)",
               "nodes": [
                 "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
-                "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE"
+                "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
+                "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
               ]
             }
           ],
@@ -1067939,7 +1068264,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "90897d3704e860162f83e260ab0d18c0aefa9d04724bbdd18183dbc69f9b0d0f",
+          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
           "role": "proof",
           "claims": [
             "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
@@ -1067951,7 +1068276,14 @@
             "JAC-OREVKOV-TEN-SHEETS",
             "JAC-OREVKOV-SIX-SERIES-EXCLUSIONS",
             "JAC-OREVKOV-SERIES-DEGREE-180",
-            "JAC-OREVKOV-SERIES-EXCLUSION"
+            "JAC-OREVKOV-SERIES-EXCLUSION",
+            "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+            "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+            "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+            "EXT-ADACHI-OREVKOV-A-TO-CF",
+            "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM",
+            "JAC-OREVKOV-CF-EXCLUSION",
+            "JAC-OREVKOV-A-EXCLUSION"
           ],
           "dependencies": [
             "EXT-ADACHI-OREVKOV-SMALL-DATA",
@@ -1067959,32 +1068291,46 @@
             "EXT-ADACHI-OREVKOV-SERIES-ONE-MOD-THREE",
             "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION",
             "EXT-JC2-DEGREE-104",
-            "SRC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"
+            "SRC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
+            "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+            "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+            "EXT-ADACHI-OREVKOV-A-TO-CF",
+            "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
           ],
           "gaps": [
-            "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE"
+            "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
+            "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
           ],
           "statements": [
             {
               "locator": "Theorem (six finite Jacobian obstructions).** Work over \\(\\mathbb C\\).",
               "kind": "theorem",
-              "line": 13,
+              "line": 14,
               "title": "Theorem (six finite Jacobian obstructions).** Work over \\(\\mathbb C\\).",
               "nodes": [
                 "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"
               ]
             },
             {
-              "locator": "Open question (uniform obstruction).** For \\(e\\equiv2\\bmod3\\)",
-              "kind": "open question",
-              "line": 170,
-              "title": "Open question (uniform obstruction).** For \\(e\\equiv2\\bmod3\\)",
+              "locator": "Theorem (all positive indices).** For every integer \\(e>0\\),",
+              "kind": "theorem",
+              "line": 127,
+              "title": "Theorem (all positive indices).** For every integer \\(e>0\\),",
               "nodes": [
-                "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE"
+                "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+              ]
+            },
+            {
+              "locator": "Open question (geometric reduction).** Can one verify the full",
+              "kind": "open question",
+              "line": 456,
+              "title": "Open question (geometric reduction).** Can one verify the full",
+              "nodes": [
+                "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
               ]
             }
           ],
-          "explanation": "Finite polynomial system in six degrees over the rationals. The geometric applications require additional preprint inputs."
+          "explanation": "Uniform polynomial obstruction over C with exact resultant and forward difference checks. The geometric application depends on the reduction in Adachi II."
         },
         {
           "path": "jacobian/monodromy-theory/verify_orevkov_series.py",
@@ -1068016,7 +1068362,10 @@
           "sha256": "faf730152b18f57520bfa562f957112761c876e05999a71800a32d094fdaea61",
           "claims": [
             "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION",
-            "EXT-ADACHI-OREVKOV-SERIES-ONE-MOD-THREE"
+            "EXT-ADACHI-OREVKOV-SERIES-ONE-MOD-THREE",
+            "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
+            "EXT-ADACHI-OREVKOV-A-TO-CF",
+            "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1068203,6 +1068552,18 @@
           "gaps": [],
           "statements": [],
           "explanation": "Scaled integer pair and balance prices at the six BWP1 knots."
+        },
+        {
+          "path": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
+          "sha256": "c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
+          "role": "evidence",
+          "claims": [
+            "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact shifted moments, projective elimination, integer resultants and finite differences for the second residue class. Includes small direct expansion and rejection controls."
         },
         {
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",

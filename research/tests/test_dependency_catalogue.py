@@ -63,19 +63,48 @@ class RetainedDependencyTests(unittest.TestCase):
         series = "JAC-OREVKOV-SERIES-DEGREE-180"
         ten = "JAC-OREVKOV-TEN-SHEETS"
         first = "EXT-ADACHI-OREVKOV-SERIES-ONE-MOD-THREE"
+        geometry = "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION"
+        normal = "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
+        boundary = "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A"
+        surface = "JAC-OREVKOV-CF-EXCLUSION"
+        compactification = "JAC-OREVKOV-A-EXCLUSION"
+        uniform = "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+        gap = "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE"
+        goal = "JAC-OREVKOV-SERIES-EXCLUSION"
         state = self.graph.evaluate(distinct_blockers=True)
         self.assertEqual(state[finite]["state"], "proved")
+        self.assertEqual(state[uniform]["state"], "proved")
+        self.assertEqual(state[gap]["state"], "proved")
         self.assertEqual(state[series]["state"], "conditional")
-        self.assertEqual(state["JAC-OREVKOV-SERIES-EXCLUSION"]["state"], "open")
+        self.assertEqual(state[goal]["state"], "conditional")
+        self.assertEqual(state[goal]["assumptions"], state[geometry]["assumptions"])
         self.assertEqual(state["GOAL-JC2"]["state"], "open")
-        for node in (first, "EXT-ADACHI-OREVKOV-ELLIPTIC-REDUCTION"):
-            remaining = self.graph.evaluate({node: "open"}, distinct_blockers=True)
-            self.assertEqual(remaining[finite]["state"], "proved")
-            self.assertEqual(remaining[series]["state"], "open")
-            self.assertEqual(remaining[ten]["state"], "conditional")
-        lost = self.graph.evaluate({first: "open", "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES": "open"},
-                                   distinct_blockers=True)
+        self.assertEqual(len(state[goal]["assumptions"]), 3)
+        inner = self.graph.evaluate({boundary: "open"}, distinct_blockers=True)
+        self.assertEqual(inner[goal]["state"], "open")
+        for node, count in ((surface, 1), (compactification, 2)):
+            self.assertEqual(inner[node]["state"], "conditional")
+            self.assertEqual(len(inner[node]["assumptions"]), count)
+        remaining = self.graph.evaluate({normal: "open"}, distinct_blockers=True)
+        for node in (geometry, surface, compactification):
+            self.assertEqual(remaining[node]["state"], "open", node)
+        self.assertEqual(remaining[uniform]["state"], "proved")
+        self.assertEqual(remaining[finite]["state"], "proved")
+        self.assertEqual(remaining[series]["state"], "open")
+        self.assertEqual(remaining[goal]["state"], "open")
+        self.assertEqual(remaining[ten]["state"], "conditional")
+        other = {first: "open", "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES": "open"}
+        new_route = self.graph.evaluate(other, distinct_blockers=True)
+        for node in (ten, series, goal):
+            self.assertEqual(new_route[node]["state"], "conditional", node)
+        lost = self.graph.evaluate({**other, normal: "open"}, distinct_blockers=True)
         self.assertEqual(lost[ten]["state"], "open")
+        original = self.graph.evaluate({"SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION": "open"},
+                                       distinct_blockers=True)
+        self.assertEqual(original[finite]["state"], "proved")
+        self.assertEqual(original[series]["state"], "conditional")
+        for node in (uniform, gap, goal):
+            self.assertEqual(original[node]["state"], "open", node)
 
     def test_fermat_large_prime_example_survives_without_all_prime_formula(self):
         changed = self.graph.evaluate({"EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP": "open"},
