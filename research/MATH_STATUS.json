@@ -137881,6 +137881,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-INDEPENDENT-FIBER",
+          "title": "An independent cubic fiber with fractional exponents",
+          "scope": "The Jacobian of Y²=D₇(X)−6 has geometric endomorphism algebra the real seventh cyclotomic subfield and three independent derived factors. The exact single failures at 13 and 127189 give incompatible CM fields of reduction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+              "locator": "The three failure tests and independence"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+              "sha256": "aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+              "locator": "Two Cartier matrices, recurrence, nonsplit support and rational bounds"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+          "artifact_hash": "sha256:aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+          "evidence": [],
+          "proof_type": "The three failure tests and independence",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+          "title": "Fractional termination at split failures of the Dickson family",
+          "scope": "At z=2 the failed horizontal vector terminates modulo p before the pole at degree k+2 with k=r p/14+O(1). The first coordinate has valuation-one adjacent pairs on the asserted subinterval. Ramification at infinity persists on neat level covers.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+              "locator": "Termination and the arithmetic cost, first block"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+              "sha256": "aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+              "locator": "Two Cartier matrices, recurrence, nonsplit support and rational bounds"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+          "artifact_hash": "sha256:aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+          "evidence": [],
+          "proof_type": "Termination and the arithmetic cost, first block",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-NONSPLIT-SUPPORT",
+          "title": "Short support of denominator blocks including nonsplit places",
+          "scope": "For r=1 and 2√(n+2)<p≤n+1 a denominator in u_m for m=n,n+1 requires m mod p≤k₁(p)+1. Split failed primes in this range cost nothing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+              "locator": "Support at the other primes"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+              "sha256": "aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+              "locator": "Two Cartier matrices, recurrence, nonsplit support and rational bounds"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+          "artifact_hash": "sha256:aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+          "evidence": [],
+          "proof_type": "Support at the other primes",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+          "title": "Positive lower density for one specified ordinary factor",
+          "scope": "For the fixed independent Jacobian Y²=D₇(X)−6 the r=1 differential has ordinary reduction at relative lower density greater than 0.01525 among rational primes p≡±1 modulo 7. The result is unconditional and does not give simultaneous ordinarity or transfer to a further prescribed level field.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+              "locator": "One specified label and proof of the density bound"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+              "sha256": "aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+              "locator": "Two Cartier matrices, recurrence, nonsplit support and rational bounds"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+          "artifact_hash": "sha256:aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+          "evidence": [],
+          "proof_type": "One specified label and proof of the density bound",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
         }
       ],
       "open_questions": [
@@ -137981,7 +138101,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -323015,7 +323135,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -323191,10 +323311,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
             "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
             "locator": "First block theorem and simple-pole obstruction"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+            "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+            "locator": "Fractional termination and one-label lower density"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For a long initial gap with unipotent monodromy investigate ramified poles and the allowed fractional indicial degrees."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber control the other two labels jointly. Their shorter ranges do not pay for the current bad-place estimates."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -408586,6 +408711,23 @@
         "formal_verification": true,
         "external_review": false,
         "independent_replay": false
+      },
+      {
+        "id": "CM-RM-DICKSON-HASSE-EQUATION",
+        "title": "Differential equation and partial Hasse test for the degree-seven Dickson family",
+        "scope": "For the minus family at z=2 the three Hodge labels have hypergeometric parameters r/14 and 1−r/14, r=1,3,5. The split failures are detected by the stated Legendre polynomial values.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+            "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+            "locator": "The family and the parameter, Cartier calculation"
+          }
+        ]
       }
     ],
     "implications": [
@@ -643629,6 +643771,67 @@
           "sha256": "fd0496a59349adbf993fc881251148cc5a20655c7d4951226575c7b49e663e01",
           "locator": "weighted_bound uses the pointwise estimate, other reductions local"
         }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-INDEPENDENT-FIBER",
+        "conclusion": "CM-RM-DICKSON-INDEPENDENT-FIBER",
+        "premises": [
+          "CM-RM-DICKSON-HASSE-EQUATION",
+          "CM-RM-DEGREE-ONE-SINGLE-FAILURE-FROBENIUS-WEYL",
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+          "locator": "The three failure tests and independence"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+        "conclusion": "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+        "premises": [
+          "CM-RM-DICKSON-HASSE-EQUATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+          "locator": "Termination and the arithmetic cost, first block"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-NONSPLIT-SUPPORT",
+        "conclusion": "CM-RM-DICKSON-NONSPLIT-SUPPORT",
+        "premises": [
+          "CM-RM-DICKSON-HASSE-EQUATION",
+          "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+          "locator": "Support at the other primes"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+        "conclusion": "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+        "premises": [
+          "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+          "CM-RM-DICKSON-NONSPLIT-SUPPORT",
+          "CM-RM-DICKSON-INDEPENDENT-FIBER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+          "locator": "One specified label and proof of the density bound"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -655564,7 +655767,8 @@
             "arxiv": "1710.10726"
           },
           "urls": [
-            "https://arxiv.org/abs/1710.10726v5"
+            "https://arxiv.org/abs/1710.10726v5",
+            "https://arxiv.org/pdf/1710.10726v5"
           ],
           "local_sources": [],
           "uses": [
@@ -655579,6 +655783,15 @@
               "locator": "citation AchterHowe at line 1241",
               "role": "application_unverified",
               "nodes": []
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-HASSE-EQUATION",
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "locator": "§3.1, hyperelliptic Cartier formula",
+              "role": "mathematical_input"
             }
           ],
           "verification": "citation_only",
@@ -710003,6 +710216,14 @@
               ],
               "locator": "Theorem 1.4",
               "role": "mathematical_input"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "locator": "Theorem 1.4 on large auxiliary images",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -710170,6 +710391,14 @@
               "nodes": [
                 "CM-RM-LEVEL-97-SPLIT-FAILURE-WITH-FULL-JOINT-IMAGE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "locator": "Lemma 2.11 on specialization",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -710531,6 +710760,14 @@
               "nodes": [
                 "CM-RM-HECKE-BOUNDED-DEGREE-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION"
+              ],
+              "locator": "Equations (10)–(13), degree comparison",
+              "role": "context"
             }
           ]
         },
@@ -731318,7 +731555,8 @@
             "doi": "10.4153/CJM-1991-061-x"
           },
           "urls": [
-            "https://research.rug.nl/files/1054394337/explicit-hyperelliptic-curves-with-real-multiplication-and-permutation-polynomials.pdf"
+            "https://research.rug.nl/files/1054394337/explicit-hyperelliptic-curves-with-real-multiplication-and-permutation-polynomials.pdf",
+            "https://doi.org/10.4153/CJM-1991-061-x"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -731341,6 +731579,15 @@
               "nodes": [
                 "ARITH-ODD-PRIME-POWER-NORM-CROSS-ISOGENY-FIELDS-AND-MINIMUM-DEGREE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-HASSE-EQUATION",
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "locator": "Theorem 1 and §3.1, real multiplication and the double cover",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -741373,6 +741620,27 @@
                 "FORMAL-ARITH-ERDOS937-EXISTENCE-REPLAY"
               ],
               "application_locator": "Erdos937.erdos_937 in the local Comparator replay"
+            }
+          ]
+        },
+        {
+          "id": "REF-CM-DARMON-RIGID",
+          "title": "Rigid local systems, Hilbert modular forms, and Fermat’s last theorem",
+          "citation": "H. Darmon, Duke Math. J. 102 (2000), (3)–(5) and proof of Theorem 1.10.",
+          "urls": [
+            "https://www.math.mcgill.ca/darmon/pub/Articles/Research/24.Rigid-local/pub24.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+              "nodes": [
+                "CM-RM-DICKSON-HASSE-EQUATION",
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "locator": "Minus family, descent of real multiplication and monodromy at infinity",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1039265,6 +1039533,81 @@
           "role": "evidence",
           "explanation": "Exact finite illustration through 100000 for lengths four to seven.",
           "statements": []
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
+          "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
+          "role": "proof",
+          "claims": [
+            "CM-RM-DICKSON-HASSE-EQUATION",
+            "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+            "CM-RM-DICKSON-NONSPLIT-SUPPORT",
+            "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+            "CM-RM-DICKSON-INDEPENDENT-FIBER"
+          ],
+          "dependencies": [
+            "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+            "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+            "CM-RM-DEGREE-ONE-SINGLE-FAILURE-FROBENIUS-WEYL",
+            "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+            "CM-RM-SPLIT-PROJECTIVE-PCURVATURE-FIRST-DENOMINATORS",
+            "CM-RM-LEVEL-97-SPLIT-FAILURE-WITH-FULL-JOINT-IMAGE",
+            "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (one specified label).** The geometric endomorphism",
+              "kind": "theorem",
+              "line": 21,
+              "title": "Theorem (one specified label).** The geometric endomorphism",
+              "nodes": [
+                "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+                "CM-RM-DICKSON-INDEPENDENT-FIBER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (first block).** At a large split prime with a failure",
+              "kind": "proposition",
+              "line": 206,
+              "title": "Proposition (first block).** At a large split prime with a failure",
+              "nodes": [
+                "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (support at the other primes).** Fix \\(r=1\\), hence",
+              "kind": "lemma",
+              "line": 238,
+              "title": "Lemma (support at the other primes).** Fix \\(r=1\\), hence",
+              "nodes": [
+                "CM-RM-DICKSON-NONSPLIT-SUPPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Ramified parameter, exact first blocks, two reductions and an unconditional one-label density estimate."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_fractional_termination.py",
+          "sha256": "aeacda1518370f9e89e0504d11c95dde42818c02e7b9cc253269d07aac8eb49e",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+            "CM-RM-DICKSON-NONSPLIT-SUPPORT",
+            "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+            "CM-RM-DICKSON-INDEPENDENT-FIBER"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact Cartier, Taylor coefficient and rational inequality checks."
         }
       ]
     },
