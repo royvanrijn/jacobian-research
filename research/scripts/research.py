@@ -549,6 +549,8 @@ def render_bounds(data: dict, graph: DependencyGraph, evaluation=None) -> str:
              "Bounds retain their exact domains and assumptions. Numeric comparisons use identical "
              "quantities, domains and parameter restrictions; conditional bounds stay separate. "
              "Symbolic criteria are displayed without guessing implication or asymptotic order. "
+             "An additional bound applies only on the intersection with its stated domain. "
+             "It leaves the original estimate and its proof intact. "
              "Bounds on an explicitly excluded domain remain visible as intermediate proof steps. "
              "A current proof of exclusion removes those rows from comparisons. "
              "A superseded bound remains available as a fallback. Its recorded replacement must "
@@ -557,6 +559,13 @@ def render_bounds(data: dict, graph: DependencyGraph, evaluation=None) -> str:
              "| Claim | State | Quantity | Domain | Bound | Assumptions |", "|---|---|---|---|---|---|"]
     for row in rows:
         value = str(row["value"]) if "value" in row else row["expression"]
+        if "intersection" in row:
+            extra = row["intersection"]
+            if extra["available"]:
+                value += " (also " + str(extra["bound"]) + " when " + extra["domain"]
+            else:
+                value += " (additional bound unavailable"
+            value += " via " + row["also_bounded_by"] + ")"
         domain = row["domain"]
         if row.get("parameters"):
             domain += "; " + json.dumps(row["parameters"], ensure_ascii=False, sort_keys=True)

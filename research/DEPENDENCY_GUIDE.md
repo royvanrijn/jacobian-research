@@ -136,6 +136,16 @@ set `domain_excluded_by` to the graph node proving exclusion for that entire dom
 The bounds table retains the intermediate result. Comparisons omit it only while
 the referenced exclusion has an available unconditional proof.
 
+For an additional estimate on an overlapping domain, set `also_bounded_by`
+on the original row to the ID of the other claim. It must have a unique
+bound for the same quantity, units and parameters with the same direction
+or an exact value. Check the shared hypotheses and counting conventions in
+the two proofs. The bounds view shows both restrictions and supplies the
+additional estimate only while it is unconditionally proved and neither
+domain is excluded. This annotation leaves the original proof and domain
+unchanged. It makes no claim of strict improvement or containment. Record
+any actual proof implication separately in the graph.
+
 The phrase *complete scheme-theoretic fibre* denotes the entire fibre scheme.
 The common-arithmetic-fibres manuscript separately uses *full-degree finite-etale
 fibre* for rank equal to generic map degree. Its rank classification applies in

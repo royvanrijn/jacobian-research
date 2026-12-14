@@ -18,6 +18,48 @@ class BoundsTests(unittest.TestCase):
             evaluation[node_id] = {"state": state, "assumptions": assumptions, "dependency_coverage": "partial"}
         return SimpleNamespace(nodes=nodes, evaluate=lambda: evaluation, impact=lambda node_id: [node_id + "-consumer"])
 
+    def test_intersection_retains_the_original_domain_and_symbolic_estimate(self):
+        graph = self.graph([("wide", "0<t<=1", "upper", 20, "proved", []),
+                            ("strict", "0<t<=u<1 fixed", "upper", 10, "proved", [])])
+        wide = graph.nodes["wide"]["bounds"][0]
+        strict = graph.nodes["strict"]["bounds"][0]
+        wide["also_bounded_by"] = "strict"
+        for bound, expression in ((wide, "O(X)"), (strict, "O_u(1)")):
+            del bound["value"]
+            bound["expression"] = expression
+        first = bounds_records(graph)[0]
+        self.assertEqual((first["domain"], first["expression"]), ("0<t<=1", "O(X)"))
+        self.assertEqual(first["intersection"]["domain"], "0<t<=u<1 fixed")
+        self.assertEqual(first["intersection"]["bound"], "O_u(1)")
+        self.assertFalse(bound_comparisons(graph))
+        self.assertNotIn("intersection", wide)
+        for state, assumptions in (("conditional", ["H"]), ("stale", []), ("proved", ["H"])):
+            graph.evaluate()["strict"].update(state=state, assumptions=assumptions)
+            updated = bounds_records(graph)[0]
+            self.assertFalse(updated["intersection"]["available"])
+            self.assertNotIn("bound", updated["intersection"])
+            self.assertEqual(updated["state"], "proved")
+        graph.evaluate()["strict"].update(state="proved", assumptions=[])
+        strict["domain_excluded_by"] = "wide"
+        self.assertFalse(bounds_records(graph)[0]["intersection"]["available"])
+
+    def test_intersection_requires_a_unique_compatible_quantity(self):
+        for change in ({"quantity": "other"}, {"sense": "lower"}, {"units": "degrees"},
+                       {"parameters": {"x": 1}}, {"duplicate": True}, {"missing": True}):
+            with self.subTest(change=change):
+                graph = self.graph([("wide", "all", "upper", 20, "proved", []),
+                                    ("strict", "some", "upper", 10, "proved", [])])
+                graph.nodes["wide"]["bounds"][0]["also_bounded_by"] = "strict"
+                rows = graph.nodes["strict"]["bounds"]
+                if "duplicate" in change:
+                    rows.append(rows[0].copy())
+                elif "missing" in change:
+                    rows.clear()
+                else:
+                    rows[0].update(change)
+                with self.assertRaisesRegex(AssertionError, "matching intersecting bound"):
+                    bounds_records(graph)
+
     def test_stronger_bound_reports_consumers_without_changing_status(self):
         graph = self.graph([("old", "cubic-linear", "upper", 90, "proved", []),
                             ("new", "cubic-linear", "upper", 89, "proved", [])])

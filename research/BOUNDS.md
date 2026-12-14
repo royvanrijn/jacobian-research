@@ -2,7 +2,7 @@
 
 <!-- Generated from MATH_STATUS.json; run make render-navigation. -->
 
-Bounds retain their exact domains and assumptions. Numeric comparisons use identical quantities, domains and parameter restrictions; conditional bounds stay separate. Symbolic criteria are displayed without guessing implication or asymptotic order. Bounds on an explicitly excluded domain remain visible as intermediate proof steps. A current proof of exclusion removes those rows from comparisons. A superseded bound remains available as a fallback. Its recorded replacement must attain the best available value under the same assumptions.
+Bounds retain their exact domains and assumptions. Numeric comparisons use identical quantities, domains and parameter restrictions; conditional bounds stay separate. Symbolic criteria are displayed without guessing implication or asymptotic order. An additional bound applies only on the intersection with its stated domain. It leaves the original estimate and its proof intact. Bounds on an explicitly excluded domain remain visible as intermediate proof steps. A current proof of exclusion removes those rows from comparisons. A superseded bound remains available as a fallback. Its recorded replacement must attain the best available value under the same assumptions.
 
 [Dependency graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Exact scopes](SCOPES.md)
 

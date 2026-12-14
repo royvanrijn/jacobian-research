@@ -93,6 +93,27 @@ def bounds_records(graph, evaluation=None):
                 "invalid bound replacement: " + row["id"])
             assert any(_strictly_improves(new, row) for new in by_claim.get(replacement, [])), (
                 "bound replacement must strictly improve the same numeric assertion: " + row["id"])
+        # Restriction to an intersection is always valid for the same
+        # quantity. Never infer containment, strict improvement or a new
+        # proof of the original claim from a cross-domain annotation.
+        other = row.get("also_bounded_by")
+        if other is not None:
+            assert isinstance(other, str) and other != row["id"], (
+                "invalid intersecting bound: " + row["id"])
+            matches = [candidate for candidate in by_claim.get(other, [])
+                       if row["sense"] in {"upper", "lower"}
+                       and candidate["sense"] in {row["sense"], "exact"}
+                       and candidate["quantity"] == row["quantity"]
+                       and candidate.get("units") == row.get("units")
+                       and candidate.get("parameters", {}) == row.get("parameters", {})]
+            assert len(matches) == 1, "need one matching intersecting bound: " + row["id"]
+            target = matches[0]
+            available = (target["state"] == "proved" and not target["assumptions"]
+                         and not target["domain_excluded"] and not row["domain_excluded"])
+            row["intersection"] = {"domain": target["domain"], "state": target["state"],
+                                   "assumptions": target["assumptions"], "available": available}
+            if available:
+                row["intersection"]["bound"] = _literal(target)
     return rows
 
 
