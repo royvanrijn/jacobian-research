@@ -398,6 +398,18 @@ between \(\delta b\) and \(25b\). The lower scale \(\delta>0\)
 is existential. Paired paths pay for both span and opening in
 the GP1 budget. Networks with intermediate edges remain possible.
 
+[CF1–CF4](THREE_CELL_COLLECTIVE_RELABELING.md) use the
+interactions of disjoint disks in a single finite relabeling.
+For \(h\le .008\) in the same disk, chains joining adjusted
+triple ties by chords of length at most \(.10b\) have diameter
+below \(23.24b\) and cannot wind around an omitted disk of
+radius \(.90b\). Even with steps up to \(.12b\), three such
+paths from one start cannot all reach distance \(1.68b\)
+while staying pairwise separated by \(.28b\) outside its
+open \(.28b\) disk. These exclusions require only maximality.
+The numerical step bounds do not supply the ordered-chain
+conclusion of SJ2.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same

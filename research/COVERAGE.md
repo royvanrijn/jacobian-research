@@ -6,9 +6,15 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9528/9528 documents; 9328 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9530/9533 documents; 9328 explicit source declarations indexed. 3 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
+
+## Coverage issues
+
+- unmapped retained document: factorial/erdos404_depth19_shifts.txt
+- unmapped retained document: factorial/generate_erdos404_depth19_middle.cpp
+- unmapped retained document: factorial/verify_erdos404_depth19_shifts.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -7413,6 +7419,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md](plurality-stability/THREE_CELL_CLIPPED_REFERENCE_COMPARISON.md) | proof | 0 | PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Written proof and retained directed scope. |
 | [plurality-stability/THREE_CELL_CLUSTER_PERIMETER.md](plurality-stability/THREE_CELL_CLUSTER_PERIMETER.md) | proof | 0 | PIS-THREE-CELL-CLUSTER-PERIMETER-BRANCH, PIS-THREE-CELL-CLUSTER-PERIMETER-GROUPS, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY, GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION | CP1–CP2. A local stability test bounds the mass of all removed regions. A convolution square pays for arbitrary overlap of passage neighborhoods. |
 | [plurality-stability/THREE_CELL_COHERENT_CAP_AND_RADIAL_ALIGNMENT.md](plurality-stability/THREE_CELL_COHERENT_CAP_AND_RADIAL_ALIGNMENT.md) | proof | 0 | PIS-THREE-CELL-COHERENT-CAP-AND-SATURATED-ANGULAR-ALIGNMENT, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Sharp cap phase reserve, saturated angular disagreement, and the integrated pressure budget. |
+| [plurality-stability/THREE_CELL_COLLECTIVE_RELABELING.md](plurality-stability/THREE_CELL_COLLECTIVE_RELABELING.md) | proof | 0 | PIS-THREE-CELL-COLLECTIVE-WINDOW-RELABELING, PIS-THREE-CELL-SHORT-STEP-DIAMETER, PIS-THREE-CELL-SHORT-STEP-WINDING, PIS-THREE-CELL-SHORT-STEP-BRANCHING, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY, GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION | CF1–CF4. Collective finite relabeling for chains, winding and separated branches. |
 | [plurality-stability/THREE_CELL_COMMON_MOMENT_ANGULAR_SCHUR.md](plurality-stability/THREE_CELL_COMMON_MOMENT_ANGULAR_SCHUR.md) | proof | 0 | PIS-THREE-CELL-COMMON-MOMENT-ANGULAR-SCHUR, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Positive harmonic Schur gauges and an exact common-moment price, AS1–AS5. |
 | [plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md](plurality-stability/THREE_CELL_COMMON_MOMENT_SLICES.md) | proof | 0 | PIS-THREE-CELL-DV6-COMMON-MOMENT-SLICE-COST, PIS-THREE-CELL-DV6-SCALAR-SLICE-RAY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Common response sign, uniform cost on scalar slices and common-coordinate constraints, CM1–CM5 and CM7–CM8. |
 | [plurality-stability/THREE_CELL_COMMON_WEDGE_DEFICIT.md](plurality-stability/THREE_CELL_COMMON_WEDGE_DEFICIT.md) | proof | 0 | PIS-THREE-CELL-COMMON-WEDGE-DEFICIT-0944-095, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Exact common-wedge radial certificate and width neighborhood. |
@@ -8275,6 +8282,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/check_three_cell_circular_recoloring.py](plurality-stability/check_three_cell_circular_recoloring.py) | evidence | 0 | PIS-THREE-CELL-NEAR-ONE-QUANTITATIVE-PAIR-TRANSVERSALITY, GAP-PIS-THREE-CELL-NEAR-ONE-EFFECTIVE-JUNCTION | Directed arithmetic checker or retained certificate receipt. |
 | [plurality-stability/check_three_cell_clipped_reference_comparison.py](plurality-stability/check_three_cell_clipped_reference_comparison.py) | evidence | 0 | PIS-THREE-CELL-CLIPPED-REFERENCE-ARC-SECTOR-AT-3-4, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Checker or retained replay evidence for the scoped comparison. |
 | [plurality-stability/check_three_cell_cluster_perimeter.py](plurality-stability/check_three_cell_cluster_perimeter.py) | evidence | 0 | PIS-THREE-CELL-CLUSTER-PERIMETER-BRANCH, PIS-THREE-CELL-CLUSTER-PERIMETER-GROUPS | Directed bounds on conditional mass, surface coefficients and cross terms, and both one-dimensional convolution margins. |
+| [plurality-stability/check_three_cell_collective_relabeling.py](plurality-stability/check_three_cell_collective_relabeling.py) | evidence | 0 | PIS-THREE-CELL-COLLECTIVE-WINDOW-RELABELING, PIS-THREE-CELL-SHORT-STEP-DIAMETER, PIS-THREE-CELL-SHORT-STEP-WINDING, PIS-THREE-CELL-SHORT-STEP-BRANCHING | Directed scalar comparisons for the six window rows and two branch tests. |
 | [plurality-stability/check_three_cell_combined_phase_cap_core_basin.py](plurality-stability/check_three_cell_combined_phase_cap_core_basin.py) | evidence | 0 | PIS-THREE-CELL-COMPATIBLE-SPARSE-CORE-097, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Combined angular cap and two-mode reserve with directed Gaussian Gram. |
 | [plurality-stability/check_three_cell_common_moment_angular_schur.py](plurality-stability/check_three_cell_common_moment_angular_schur.py) | evidence | 0 | PIS-THREE-CELL-COMMON-MOMENT-ANGULAR-SCHUR, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Positive harmonic Schur gauges and an exact common-moment price, AS1–AS5. |
 | [plurality-stability/check_three_cell_common_moment_axis.py](plurality-stability/check_three_cell_common_moment_axis.py) | evidence | 0 | PIS-THREE-CELL-DV6-COMMON-MOMENT-SLICE-COST, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Common response sign, uniform cost on scalar slices and common-coordinate constraints, CM1–CM5 and CM7–CM8. |

@@ -263,13 +263,9 @@ density of the group is needed.
 
 ### Selection on a path
 
-Starting from one end, repeatedly take the **last** future
-point at distance \(s\), stopping if the remaining path
-stays at distance strictly below \(s\) or if the endpoint
-is reached. If the endpoint is closer than \(s\) at some
-stage one can simply stop there without selecting it.
-For precision, continue only while the endpoint is at
-distance at least \(s\) from the current center. Every
+Select the start. While the final endpoint is at distance
+at least \(s\) from the current center, take the **last**
+future point at distance \(s\) as the next center. Every
 later selection then stays at distance at least \(s\)
 from every earlier center by continuity. If a last contact
 is the endpoint, stop upon selecting it. With fewer than

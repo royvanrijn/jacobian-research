@@ -89,6 +89,8 @@ def verify():
         line, ring = chain(n, 0), chain(m, 1)
         assert line > bound and ring > bound
         assert A(radius)*(pi/m).sin() > a
+        if (h, delta) == (".008", ".10"):
+            assert bound < A(".391107") and line > A(".391437") and ring > A(".391260")
         print(h, delta, "cost, line, ring", *(z.str(9) for z in (bound, line, ring)))
 
     def fork(degree, n, delta):
@@ -107,7 +109,9 @@ def verify():
                     if q < 4*(i+j)**2:
                         residual += 6*(-k*s*(i+j)/2).exp()*(
                             (-s*s*q/8).exp()-(-s*s*(i+j)**2/2).exp())
-            assert base < 0
+            assert A("-5.72") < base < A("-5.71") and residual > 1
+        else:
+            assert residual > A("1.58")
         assert residual > 0
         print("arms", degree, "steps", n, "base, final",
               base.str(8), residual.str(8))
