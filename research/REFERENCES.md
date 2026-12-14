@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2221 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2222 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2096,6 +2096,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Strong approximation for a family of norm varieties](https://arxiv.org/abs/1803.11003v5) | preprint | source_read | [arithmetic/sources/cao-wei-xu-norm-varieties-1803.11003v5.pdf](arithmetic/sources/cao-wei-xu-norm-varieties-1803.11003v5.pdf) :: Theorems1.2-1.3p3 and Corollary4.6p23; linear-root embedding/exponent hypotheses fail for Gaussian norms; other route conditional on Schinzel | 1 uses; EXT-ERDOS675-CAO-WEI-XU-NORM-APPROX |
 | [Strong Malle Asymptotics Hold with Power Savings for Concentrated Abelian-Kernel Extensions and Critical Products](https://hexagonmath.org/pdf/2612.00875v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-INVOLUTION-INDEX-LOWER-BOUND |
 | [Strongly compatible systems associated to semistable abelian varieties](https://arxiv.org/abs/2505.02165) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; CM-NEWTON-A1-MULTI-ACTIVE-INCIDENCE-DENSITY, CM-NEWTON-ADJOINT-PROJECTIVE-T-VALUATIONS, EXT-CM-KISIN-ZHOU-STRONG-G-COMPATIBILITY, VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY |
+| [Structure of sparse Boolean functions over Abelian groups, and its application to testing](https://arxiv.org/pdf/2406.18700v4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-SINGLE-SECTION-TAIL |
 | [Structure of the free interfaces near triple junction singularities in harmonic maps and optimal partition problems](https://arxiv.org/pdf/2412.00781) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY |
 | [Subconvexity for the Riemann zeta-function and the divisor problem](https://emis.de/ft/41261) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS942-RATIONAL-SLOPE-PROJECTION |
 | [Subgroups of inertia groups arising from abelian varieties](https://arxiv.org/abs/alg-geom/9706002) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-FINITE-PROJECTIVE-LIFTING |
