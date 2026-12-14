@@ -105,6 +105,32 @@ class RetainedDependencyTests(unittest.TestCase):
                     "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42"):
             self.assertEqual(state[key]["state"], "open", key)
 
+    def test_linked_coprimality_prefix_and_remaining_orders(self):
+        prefix = "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-"
+        previous, current = prefix + "10", prefix + "13"
+        regular = "FACTORIAL-LINKED-BETA-CHAIN-THROUGH-9"
+        goal = "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY"
+        residual = "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL"
+        self.assertEqual(self.graph.nodes[previous]["bounds"][0]["superseded_by"], current)
+        self.assertEqual(self.graph.nodes[current]["bounds"][0]["expression"], "13")
+        self.assertEqual(self.graph.nodes[regular]["bounds"][0]["expression"], "9")
+        state = self.graph.evaluate(distinct_blockers=True)
+        self.assertEqual(state[current]["state"], "proved")
+        for key in (goal, residual):
+            self.assertEqual(state[key]["state"], "open")
+        for premise in (residual, "GOAL-FACTORIAL-SFC-TWO-VARIABLES",
+                        "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS"):
+            state = self.graph.evaluate({premise: "proved"}, distinct_blockers=True)
+            self.assertEqual(state[goal]["assumptions"], [premise])
+            self.assertEqual(state["GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN"]["state"], "open")
+        state = self.graph.evaluate({
+            residual: "proved",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE": "open",
+        }, distinct_blockers=True)
+        self.assertEqual(state[previous]["state"], "proved")
+        for key in (current, goal):
+            self.assertEqual(state[key]["state"], "open", key)
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

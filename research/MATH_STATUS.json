@@ -79054,8 +79054,8 @@
         {
           "kind": "mathematical",
           "node": "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY",
-          "question": "Can the actual consecutive factorial moments of X^r Y^u(aX+bY) share a root for integers r,u>0 with r != u? The exponent axes and diagonal are closed. Any strip approach must retain the physical annulus.",
-          "source": "factorial/image-rigidity/canonical-density/moment_pair_obstructions.md"
+          "question": "Can the linked factorial moments at orders n and n+1 share a root for 1<=r<u and 15<=n+1<J_ang? The fully shared cutoff J_ang is unevaluated. The remaining profiles have unbounded exponents.",
+          "source": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md"
         },
         {
           "question": "Separate infinite-profile project: prove ordinary coprimality at 15<=N<N_ang for fully shared profiles with S_sh<12 and one-private-side profiles with P=1,2,3,4 and strict S_sh caps 11, 73/9, 37/6, 38/9. P=5 is proved. Uniform control at exceptional Gaussian limits must retain the original integer-row arithmetic; finitely many terminal orders do not bound the exponent profiles.",
@@ -120840,6 +120840,13 @@
               "units": "count",
               "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
+          ],
+          "sources": [
+            {
+              "path": "arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md",
+              "sha256": "4932c63be92adf3c3044c8edcb2069ce8720f770adf8c33dee34c0e0deda1549",
+              "locator": "Opening bound for C(X) under the fixed-shift inputs and Counting intervals with small leading forms"
+            }
           ]
         },
         {
@@ -121230,6 +121237,13 @@
               "expression": "O_epsilon(X^((6/25-10^-7)+epsilon))",
               "units": "count",
               "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
+            }
+          ],
+          "sources": [
+            {
+              "path": "arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md",
+              "sha256": "4932c63be92adf3c3044c8edcb2069ce8720f770adf8c33dee34c0e0deda1549",
+              "locator": "Opening bound for C(X) under the fixed-shift inputs and Counting intervals with small leading forms"
             }
           ]
         },
@@ -147030,7 +147044,13 @@
         "kind": "goal",
         "status": "open",
         "scope": "Unrestricted higher-dimensional Factorial conjecture beyond the stated proven families.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+            "sha256": "b4e42a5cddf59b133521146a34678803b49f5c4dea1a630a4dfb433459cd0a85",
+            "locator": "Factorial windows and exceptional scales, first-window implication to the unrestricted factorial conjecture"
+          }
+        ],
         "dependency_coverage": "partial",
         "assessment": "Internally claimed; source-level or bounded checks only. No new independent replay, formal build or external review.",
         "topic": "factorial",
@@ -147050,7 +147070,13 @@
         "kind": "goal",
         "status": "open",
         "scope": "Strong Factorial for arbitrary nonzero polynomial supports with correct term-count windows, beyond listed families.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/UNRESTRICTED_SFC_MECHANISMS.tex",
+            "sha256": "f8b3dfc5947601fb002aee0ba942b0fc20b7ef46ca8e0d4f69b5a3e5e1361785",
+            "locator": "Target and significance, support size s and all positive starts"
+          }
+        ],
         "dependency_coverage": "partial",
         "assessment": "Internally claimed; source-level or bounded checks only. No new independent replay, formal build or external review.",
         "topic": "factorial",
@@ -237227,7 +237253,14 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "gap_class": "mathematical",
-        "endpoint_role": "stronger_theorem"
+        "endpoint_role": "stronger_theorem",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/GLOBAL_SPHERE_PURITY_RECOGNITION.md",
+            "sha256": "a1019817f4bf1957753be955e4a4daff954e9679b9487b360c3bf91c700c97f2",
+            "locator": "Sections 4, 6 and 8, computable prefixes and the remaining quantitative telescope problem"
+          }
+        ]
       },
       {
         "id": "SRC-IMAGE-SHIFTED-GAUSSIAN",
@@ -270225,8 +270258,20 @@
         "kind": "gap",
         "status": "open",
         "title": "Coprimality on every linked binary factorial orbit",
-        "scope": "For every fixed pair of nonnegative integers r,u and every n>=1, prove coprimality of the actual consecutive J_n,J_(n+1) of X^rY^u(aX+bY). Only unequal positive r,u remain; axes and diagonal have all-order proofs. At positive r,u the physical root annulus and any Jacobi strip constraint are simultaneous.",
-        "dependency_coverage": "partial"
+        "scope": "For every fixed pair of nonnegative integers r,u and every n>=1, prove coprimality of the actual consecutive J_n,J_(n+1) of X^rY^u(aX+bY). It suffices to handle 1<=r<u and 15<=n+1<J_ang. The exponent axes and the diagonal are settled at every order. The physical root annulus and Jacobi strip must both be retained.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/canonical-density/moment_pair_obstructions.md",
+            "sha256": "2f40b43023e38b83f160420c44983305f810225964a29696ae6340711da91322",
+            "locator": "Section 1, identity (1) and the projective endpoints z=0,1"
+          },
+          {
+            "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+            "locator": "Section 5, Consequences of the two-monomial bounds, exact remaining orders"
+          }
+        ]
       },
       {
         "id": "EXT-MAO-WANG-ZHENG-INTERLACING-INPUT",
@@ -270280,7 +270325,19 @@
         "title": "Regular Euclidean chains for linked factorial Beta laws",
         "scope": "For every common integer profile r,u ≥ 0 and every n ≥ 1, the monic Euclidean chain of the actual J_(n+1), J_n has consecutive degrees down to zero and every required multiplier is nonzero. This is a sufficient condition for coprimality. The first four remainders are proved in all eligible orders, and the full chains are proved through starting order 9.",
         "dependency_coverage": "partial",
-        "endpoint_role": "alternative_method"
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/canonical-density/moment_pair_obstructions.md",
+            "sha256": "2f40b43023e38b83f160420c44983305f810225964a29696ae6340711da91322",
+            "locator": "Section 2, regular monic chain and the distinction between degree drops and a common factor"
+          },
+          {
+            "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+            "locator": "Sections 1–3, four universal steps and regular chains through start nine"
+          }
+        ]
       },
       {
         "id": "SRC-QUADRATIC-UNIFORM-NORMALIZER-WRITTEN-PROOF",
@@ -286595,7 +286652,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-            "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
             "locator": "Sections 1 and 2, fraction-free recurrence and all-order exact coefficient checks"
           }
         ]
@@ -286613,7 +286670,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-            "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
             "locator": "Section 3, exact projective change and the direct resultants at starts nine and ten"
           }
         ]
@@ -286639,7 +286696,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-            "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
             "locator": "Sections 2–4, all-order initial steps and fixed-start exact coefficient checks"
           }
         ]
@@ -286659,13 +286716,14 @@
             "quantity": "coprime starting-order prefix",
             "domain": "All nonnegative integer exponent profiles for actual linked beta pairs",
             "sense": "lower",
-            "expression": "10"
+            "expression": "10",
+            "superseded_by": "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13"
           }
         ],
         "sources": [
           {
             "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-            "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
             "locator": "Section 3, direct Sylvester resultants and the all-order axis reference"
           }
         ]
@@ -325168,7 +325226,13 @@
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
         "scope": "For every nonzero f in C[x,y,z] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-three conjecture.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
+          }
+        ],
         "context_references": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
@@ -325186,7 +325250,13 @@
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
         "scope": "For every nonzero f in C[x,y] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-two conjecture, not the two-monomial family.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
+          }
+        ],
         "context_references": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
@@ -325296,7 +325366,13 @@
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
         "scope": "For every nonzero f in C[x,y] of total degree at most two, with its actual number s of nonzero monomials, and every n>=1, at least one moment from n through n+s-1 is nonzero. Constant and linear terms are included; homogeneous quadratic closure alone does not prove this.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
+          }
+        ],
         "context_references": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
@@ -327627,7 +327703,13 @@
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
         "scope": "Optional stronger property, still OPEN and no longer needed for universal forcing: OPEN HypothesisH, with FULL quantifiers: for EVERY M>=2,M1or2mod4, every cubic half root z,v2z1/2, K=Q2z and coefficient Anti=(a-sigma(a))/2, choose odd p=M ifModd elseM-1. For EVERY higher binary degree e>=4 occurring in p, S=pmod e,ell=s2S, and EVERY j<e in the ACTUAL native MONIC whole packetg_e(V)=V^e Q_e(1/V)/Q_e0, require v2Anti(a_j)>=ell+2. Not only one selected root, highest packet, bounded sample, formal quotient or arbitrarily scaled factor. This strong sufficient statement is NOT proved and has no converse from U. The universal three-forcing theorem is now proved independently by native backward valuations; no converse from that theorem to this coefficient property is known here.",
-        "sources": [],
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/QUADRATIC_HALF_VALUATION_MONIC_ANTI_GATE_CONDITIONAL_CLOSURE.md",
+            "sha256": "5d06a4870dc431cc9deb9689e41a5a95acefc39d19e7080e83571dc3a2e7b71d",
+            "locator": "Hypothesis H, the monic native factors and coefficient inequality (H)"
+          }
+        ],
         "endpoint_role": "stronger_theorem"
       },
       {
@@ -397315,7 +397397,14 @@
         "origin": "internal",
         "dependency_coverage": "partial",
         "gap_kind": "mathematical",
-        "next_action": "Prove the primitive marked contact estimate on a nonlinear polynomial seed in the residual beyond the maximal-seed bounds."
+        "next_action": "Prove the primitive marked contact estimate on a nonlinear polynomial seed in the residual beyond the maximal-seed bounds.",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/COMPOSITION_RIGIDITY_CONSEQUENCES.md",
+            "sha256": "deae5e44bff139406306a364a896e30650d9b9fe78631a081e713327aa0390bb",
+            "locator": "Factorial windows and simplex Taylor coefficients, and Maximal descent and the resulting moment windows, final paragraph"
+          }
+        ]
       },
       {
         "id": "FACT-EIT-VI-ELLIPTIC-REMAINDER-AND-DIMENSION-WINDOW",
@@ -430078,6 +430167,62 @@
             }
           }
         ]
+      },
+      {
+        "id": "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13",
+        "title": "Linked beta coprimality through starting order thirteen",
+        "scope": "For all nonnegative integer r,u, the linked J_n and J_(n+1) are coprime over every characteristic-zero field for 1<=n<=13. The ordinary two-monomial specialization transfers coprimality only. The full regular chain prefix is still nine.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+            "locator": "Section 5, Consequences of the two-monomial bounds, first corollary"
+          },
+          {
+            "path": "factorial/image-rigidity/canonical-density/moment_pair_obstructions.md",
+            "sha256": "2f40b43023e38b83f160420c44983305f810225964a29696ae6340711da91322",
+            "locator": "Section 1, the linked polynomial and factorial identity (1)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "coprime starting-order prefix",
+            "domain": "All nonnegative integer exponent profiles for actual linked beta pairs",
+            "sense": "lower",
+            "expression": "13"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL",
+        "title": "Unequal positive linked beta profiles at intermediate terminals",
+        "scope": "For every 1<=r<u, exclude a common root of the actual linked J_n and J_(n+1) at terminals 15<=n+1<J_ang from the fully shared angular theorem. The endpoint J_ang is computable but unevaluated. The exponents remain unbounded.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+            "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+            "locator": "Section 5, Consequences of the two-monomial bounds, second corollary"
+          },
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_SHARED_EFFECTIVE_EVENTUAL_ANGLES.md",
+            "sha256": "bfd5410831d869d60d6f176395555663199bca39fc5e190fde521cd68e3edd7b",
+            "locator": "Opening theorem, terminal index J_ang for fully shared rows"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
       }
     ],
     "implications": [
@@ -522315,7 +522460,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-          "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
           "locator": "Sections 1, 2 and 4, denominator sign proof and exact replay"
         },
         "dependency_coverage": "complete"
@@ -522329,7 +522474,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-          "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
           "locator": "Sections 3 and 4, Sylvester certificates and axis premise"
         },
         "dependency_coverage": "complete"
@@ -522344,7 +522489,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-          "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
           "locator": "Section 3, fixed-start chains and the final constant at start nine"
         },
         "dependency_coverage": "complete"
@@ -522359,7 +522504,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
-          "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
           "locator": "Sections 3 and 4, exact resultants outside the full-chain prefix"
         },
         "dependency_coverage": "complete"
@@ -673598,6 +673743,52 @@
           "locator": "AR4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13",
+        "premises": [
+          "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-10",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-TWELVE-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE"
+        ],
+        "conclusion": "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+          "locator": "Section 5, Consequences of the two-monomial bounds, use the two distinct columns (r+1,u),(r,u+1) at terminals 12 through 14 and exclude z=0,1"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BINARY-SFC-TO-LINKED-BETA",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-TWO-VARIABLES"
+        ],
+        "conclusion": "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+          "locator": "Two other sufficient window hypotheses, nonzero endpoints leave exactly two monomials"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "POLYNOMIAL-PRIMITIVE-AND-AXES-TO-LINKED-BETA",
+        "premises": [
+          "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
+          "FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY"
+        ],
+        "conclusion": "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+          "locator": "Two other sufficient window hypotheses, H prime is polynomial when r,u are positive and the axes are settled separately"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -683855,6 +684046,47 @@
               "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
               "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
               "locator": "Monodromy of the square and rapid-decay tail, specialize fixed entries and substitute U and Ein(1)-U"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "FACTORIAL-LINKED-BETA-ALL-AND-INTERMEDIATE",
+        "members": [
+          "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL",
+          "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY"
+        ],
+        "directions": [
+          {
+            "id": "ALL-LINKED-BETA-TO-SHARED-RESIDUAL",
+            "premises": [
+              "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY"
+            ],
+            "conclusion": "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+              "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+              "locator": "Section 5, Consequences of the two-monomial bounds, direct restriction to positive ordered profiles and these terminals"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "SHARED-RESIDUAL-TO-ALL-LINKED-BETA",
+            "premises": [
+              "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL",
+              "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13",
+              "FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY",
+              "FACTORIAL-LINKED-BETA-DIAGONAL-REGULAR-EUCLIDEAN-CHAIN",
+              "FACTORIAL-MULTIVARIATE-SHARED-EFFECTIVE-EVENTUAL-ANGLES"
+            ],
+            "conclusion": "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
+              "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
+              "locator": "Section 5, Consequences of the two-monomial bounds, swap variables, apply the prefix and use the fully shared angular theorem at and above J_ang"
             },
             "dependency_coverage": "partial"
           }
@@ -843563,20 +843795,51 @@
             "FACTORIAL-LINKED-BETA-THIRD-FOURTH-EUCLIDEAN-PIVOTS",
             "FACTORIAL-LINKED-BETA-DIRECT-RESULTANTS-NINE-TEN",
             "FACTORIAL-LINKED-BETA-CHAIN-THROUGH-9",
-            "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-10"
+            "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-10",
+            "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13"
           ],
           "dependencies": [
             "FACTORIAL-LINKED-BETA-FIRST-TWO-EUCLIDEAN-PIVOTS",
-            "FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY"
+            "FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY",
+            "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-10",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-TWELVE-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE",
+            "FACTORIAL-LINKED-BETA-DIAGONAL-REGULAR-EUCLIDEAN-CHAIN",
+            "FACTORIAL-MULTIVARIATE-SHARED-EFFECTIVE-EVENTUAL-ANGLES",
+            "GOAL-FACTORIAL-SFC-TWO-VARIABLES",
+            "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS"
           ],
           "gaps": [
             "GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN",
-            "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY"
+            "GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY",
+            "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL"
           ],
-          "statements": [],
+          "statements": [
+            {
+              "locator": "Corollary (linked coprimality through start thirteen).** For all",
+              "kind": "corollary",
+              "line": 184,
+              "title": "Corollary (linked coprimality through start thirteen).** For all",
+              "nodes": [
+                "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (remaining orders).** Let \\(J_{\\rm ang}\\) be the terminal",
+              "kind": "corollary",
+              "line": 208,
+              "title": "Corollary (remaining orders).** Let \\(J_{\\rm ang}\\) be the terminal",
+              "nodes": [
+                "GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
           "role": "proof",
           "explanation": "Exact integer coefficient certificates for later pivots, full chains, and direct shifted resultants.",
-          "sha256": "9482576e0130d7b750f896295d4ef957878d029c00c9e8f76eb578f2108584c1"
+          "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39"
         },
         {
           "path": "factorial/image-rigidity/LINKED_BETA_ONE_PRIVATE_BOUNDARY_ALL_ORDERS.md",
@@ -867361,7 +867624,8 @@
           "role": "proof",
           "claims": [
             "FACTORIAL-INDEPENDENT-BETA-MIXTURE-COLLISION",
-            "FACTORIAL-OBSTRUCTION-MOMENT-PAIRS-COPRIME"
+            "FACTORIAL-OBSTRUCTION-MOMENT-PAIRS-COPRIME",
+            "FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13"
           ],
           "dependencies": [
             "GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC",

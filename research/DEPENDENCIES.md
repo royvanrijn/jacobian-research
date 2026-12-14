@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18890 claim/source nodes, 15565 implication rules and 146 documented equivalence components. conditional: 108; falsified: 42; open: 693; proved: 18047.
+The graph contains 18892 claim/source nodes, 15570 implication rules and 147 documented equivalence components. conditional: 108; falsified: 42; open: 694; proved: 18048.
 
-The complete endpoint inventory contains 828 records. Curated topic obligation lists omit 103 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 829 records. Curated topic obligation lists omit 104 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -34,12 +34,12 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Moments and vanishing | 129 | 27 | 17 | 85 | 24 | 70 |
 | Jacobian and Keller maps | 53 | 15 | 0 | 38 | 8 | 20 |
 | Hessian and Schur reductions | 24 | 4 | 0 | 20 | 9 | 13 |
-| Factorial moments and rigidity | 176 | 77 | 2 | 97 | 8 | 42 |
+| Factorial moments and rigidity | 177 | 77 | 2 | 98 | 9 | 42 |
 | Dixmier and Weyl algebras | 33 | 5 | 0 | 28 | 1 | 11 |
 | Meridional rank | 17 | 2 | 2 | 13 | 2 | 7 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 384 | 115 | 0 | 269 | 50 | 123 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 828 | 247 | 21 | 560 | 103 | 295 |
+| **Distinct endpoints** | 829 | 247 | 21 | 561 | 104 | 295 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -193,6 +193,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | SPLIT-PRIME-BASIS-AT-SIX | GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN; GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET | MOD-SIX-REPRESENTATION-TO-BASIS-ORDER-SEVEN: ARITH-PRIME-BASIS-DICHOTOMY; BASIS-ORDER-SEVEN-TO-MOD-SIX-REPRESENTATION: none |
 | JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND | GAP-JONES-UNKNOTTING-NUMBER-ONE; GAP-JONES-NONSPLIT-UNKNOT-BAND | BAND-TO-UNKNOTTING-ONE: JONES-UNKNOT-BAND-SKEIN-TRANSFER; UNKNOTTING-ONE-TO-BAND: JONES-UNKNOT-BAND-SKEIN-TRANSFER |
 | EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE | GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE; GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | EULER-SHEAR-TO-GAMMA: FACT-EIT-EULER-SCALE-MONODROMY; GAMMA-TO-EULER-SHEAR: FACT-EIT-EULER-SCALE-MONODROMY |
+| FACTORIAL-LINKED-BETA-ALL-AND-INTERMEDIATE | GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL; GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY | ALL-LINKED-BETA-TO-SHARED-RESIDUAL: none; SHARED-RESIDUAL-TO-ALL-LINKED-BETA: FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13, FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY, FACTORIAL-LINKED-BETA-DIAGONAL-REGULAR-EUCLIDEAN-CHAIN, FACTORIAL-MULTIVARIATE-SHARED-EFFECTIVE-EVENTUAL-ANGLES |
 
 ## Moments and vanishing
 
@@ -6424,7 +6425,8 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-MULTIVARIATE-PRIVATE-FIVE-RESIDUAL | goal | proved | partial | For actual ordinary profiles with exactly one private side, P=5 and S_sh<41/18, the consecutive factorial moments are coprime over every characteristic-zero field at 15 <= N < N_ang. | none in declared routes |
 | GAP-FACTORIAL-MULTIVARIATE-TWO-MONOMIAL-RESIDUAL | goal | open | partial | Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=5 part is proved. The remaining obligation covers fully shared profiles and P<=4, subject to the existing special-family exclusions. Finitely many terminal orders still permit infinitely many exponent profiles; no finite global profile reduction is claimed. | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open) |
 | GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC | goal | open | partial | Every nonzero ordinary two-monomial polynomial in any finite dimension and over every characteristic-zero field has a nonzero factorial moment in every consecutive pair of positive orders. The exact remaining sufficient domain is the fixed-terminal residual starting at N=15, below the computable absolute angular cutoff, with the support and curvature caps in the residual implication. | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open); FACTORIAL-GENERAL-SFC (open) |
-| GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY | mathematical | open | partial | For every fixed pair of nonnegative integers r,u and every n>=1, prove coprimality of the actual consecutive J_n,J_(n+1) of X^rY^u(aX+bY). Only unequal positive r,u remain; axes and diagonal have all-order proofs. At positive r,u the physical root annulus and any Jacobi strip constraint are simultaneous. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open); GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open); FACTORIAL-GENERAL-SFC (open) |
+| GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY | mathematical | open | partial | For every fixed pair of nonnegative integers r,u and every n>=1, prove coprimality of the actual consecutive J_n,J_(n+1) of X^rY^u(aX+bY). It suffices to handle 1<=r<u and 15<=n+1<J_ang. The exponent axes and the diagonal are settled at every order. The physical root annulus and Jacobi strip must both be retained. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open); GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open); FACTORIAL-GENERAL-SFC (open); GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open); FACTORIAL-LINKED-BETA-ALL-AND-INTERMEDIATE (open) |
+| GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL | mathematical | open | partial | For every 1<=r<u, exclude a common root of the actual linked J_n and J_(n+1) at terminals 15<=n+1<J_ang from the fully shared angular theorem. The endpoint J_ang is computable but unevaluated. The exponents remain unbounded. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open); GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open); FACTORIAL-GENERAL-SFC (open); GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT (open); FACTORIAL-LINKED-BETA-ALL-AND-INTERMEDIATE (open) |
 
 ```mermaid
 flowchart LR
@@ -6889,7 +6891,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3876 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3878 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

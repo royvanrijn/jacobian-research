@@ -275,3 +275,62 @@ points and the signs of all pivots on 245 fixed-profile samples
 counted by step. An independently formed physical resultant at
 start \(8\) in the sorted positive chart also had 5,329 positive
 coefficients and no negatives.
+
+## 5. Consequences of the two-monomial bounds
+
+**Corollary (linked coprimality through start thirteen).** For all
+integers \(r,u\ge0\), the actual \(J_n,J_{n+1}\) are coprime through
+\(n=13\). This extends the coprimality conclusion of §3. The full regular Euclidean
+chains have been verified through start nine.
+
+Indeed take \(a=(r+1,u)\), \(b=(r,u+1)\) in the ordinary two-monomial
+moment polynomials \(Q_j\), with \(b\) carrying the variable coefficient.
+For \(z\ne1\),
+\[
+ \mathcal L\big((X^rY^u((z-1)X+zY))^j\big)
+        =(z-1)^j Q_j\!\left(\frac z{z-1}\right).
+\]
+By the [linked moment identity (1)](canonical-density/moment_pair_obstructions.md)
+the left side is a nonzero rational multiple of \(J_j(z;r,u)\).
+At \(z=1\) the polynomial in \(X,Y\) is a monomial and its moment
+is nonzero, as it is at \(z=0\). Thus a common root would give a
+common root of \(Q_n,Q_{n+1}\), over the algebraic closure.
+For starts \(11,12,13\), apply the all-profile results at terminals
+[twelve](MULTIVARIATE_TERMINAL_TWELVE_ALL_PROFILES.md),
+[thirteen](MULTIVARIATE_TERMINAL_THIRTEEN_ALL_PROFILES.md) and
+[fourteen](MULTIVARIATE_TERMINAL_FOURTEEN_ALL_PROFILES.md).
+Coprimality transfers under the change of variable. No preservation
+of root arguments or of intermediate remainder degrees is needed.
+
+**Corollary (remaining orders).** Let \(J_{\rm ang}\) be the terminal
+cutoff of the [fully shared angular theorem](MULTIVARIATE_SHARED_EFFECTIVE_EVENTUAL_ANGLES.md).
+All-order linked coprimality is equivalent to coprimality for
+\[
+             1\le r<u,\qquad 15\le n+1<J_{\rm ang}.
+\]
+Restriction is immediate. Conversely, the
+[axis and diagonal results](GAMMA_QUOTIENT_TRANSFER_AUDIT.md)
+remove the profiles with \(ru=0\) or \(r=u\). Swapping \(X,Y\)
+sends \(z\) to \(1-z\) up to an overall sign of the polynomial,
+so it suffices to take \(r<u\). Both rows in the displayed columns
+are then shared with positive smaller exponent and gap one. The
+same root transfer works at every terminal \(n+1\ge J_{\rm ang}\).
+The preceding corollary covers \(n+1\le14\). The cutoff is computable
+but unevaluated, and the remaining exponent profiles are unbounded.
+
+### Two other sufficient window hypotheses
+
+Full [Strong Factorial in two variables](BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md#6-implications-and-the-remaining-targets)
+would give the two consecutive moments immediately because \(z=0,1\)
+are excluded and the support has two terms. A common root can always
+be tested over \(\mathbb C\) since the polynomials are rational.
+It also suffices to prove the [support-size window for frames with
+polynomial primitive](COMPOSITION_RIGIDITY_CONSEQUENCES.md#maximal-descent-and-the-resulting-moment-windows)
+and use the axis result. For \(r,u\ge1\) the
+[primitive derivative](SFC_MONOMIAL_LINEAR_CONTACT_BOUND.md#1-setup-and-exact-identities)
+is
+\[
+ H'(w)=(1-(z-1)w)^{r-1}(1-zw)^{u-1},
+\]
+so the primitive is polynomial and the window applies. Neither
+specialization requires all moment pairs in arbitrary dimension.

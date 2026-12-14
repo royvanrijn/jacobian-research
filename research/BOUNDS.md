@@ -1797,6 +1797,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION | proved | Twin count on (X^(1/3),X] by smaller prime | Restricted cofactor polynomial U of (2), t>0, 0<delta<=1/6 | lower: D_U(t)/(4t^2) |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-373-400 | proved | Global balanced three-cell Gaussian simplex positive-correlation cutoff | Every ordinary balanced measurable Gaussian three-cell partition in d>=2; {"k": 3} | lower: 373/400 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-373-400 | proved | Unrestricted three-cell balanced simplex optimality endpoint | All d>=2 and ordinary balanced Gaussian three-cell partitions, including uniqueness and fixed-rate voting transfer; {"k": 3} | lower: 373/400 |  |
+| FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13 | proved | coprime starting-order prefix | All nonnegative integer exponent profiles for actual linked beta pairs | lower: 13 |  |
 
 ## Comparable improvements
 
@@ -2089,6 +2090,7 @@ No unrecorded improvement in an identical domain.
 - ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT has bound 2300089/10392564. ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT improves it to 2081912199403/9893175318390 under the same assumptions.
 - ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT has bound 116302241/531619620. ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT improves it to 2081912199403/9893175318390 under the same assumptions.
 - DIX-LONG-COMPOSITE-COMMON-DIVISOR-ORDERS has bound 4. DIX-LONG-SCALAR-LARGER-ORDER-AT-LEAST-SIX improves it to 6 under the same assumptions.
+- FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-10 has bound 10. FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13 improves it to 13 under the same assumptions.
 - DIX-RANK2-POSITIONAL-DEGREE-100 has bound 101. DIX-RANK2-POSITIONAL-DEGREE-104 improves it to 105 under the same assumptions.
 - PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO has bound 18073/20000. PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092 improves it to 23/25 under the same assumptions.
 - JAC-OREVKOV-TEN-SHEETS has bound 10. JAC-OREVKOV-FIFTEEN-SHEETS improves it to 15 under the same assumptions.
