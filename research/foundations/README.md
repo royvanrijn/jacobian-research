@@ -264,6 +264,10 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | The unique CM exception on the two affine quadratic-field loci | Internal result | proved | [Source](extended-geometry/CM_NEWTON_CM_CENTERS.md) |
 | Simultaneous ordinary reduction for every smooth rational center | Internal result | proved | [Source](extended-geometry/CM_NEWTON_CM_CENTERS.md) |
 | Quantitative Taylor prefix denominators and surviving blocks | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md) |
+| Supersingular rational primes of any prescribed residue degree | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
+| CM detected by supersingularity above rational primes | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
+| A genus-two Jacobian with supersingular densities 5/8 and 3/8 | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
+| Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 

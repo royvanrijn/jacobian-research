@@ -144772,6 +144772,111 @@
           "verification_note": "Internal written proof. Uses the cited external theorems under their stated hypotheses."
         },
         {
+          "id": "CM-SS-RATIONAL-DEGREE-BOUND",
+          "title": "Supersingular rational primes of any prescribed residue degree",
+          "scope": "For a non-CM positive-dimensional abelian variety or projective K3 surface over a number field, rational primes through x with at least one supersingular place of degree f number O(Li(x)/E(x)^(2/(1+fB))) for E=log x/((log log x)^2 log log log x). Here B is the weighted diagram cycle maximum, bounded by the dimension of the derived monodromy group. The reciprocal sum over all such rational primes converges. The square-root scale is conditional on Serre’s GRH hypothesis.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+              "locator": "Theorem (residue-degree bound) and proof under The exponent"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (residue-degree bound) and proof under The exponent",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-SS-RATIONAL-CM-CRITERION",
+          "title": "CM detected by supersingularity above rational primes",
+          "scope": "For positive-dimensional abelian varieties and projective K3 surfaces over number fields, geometric CM, positive rational prime density of supersingularity at every place, and divergence of the sum of 1/p for supersingularity at some place are equivalent.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+              "locator": "Theorem (rational-prime CM criterion) and Why CM gives positive density"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (rational-prime CM criterion) and Why CM gives positive density",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE",
+          "title": "A genus-two Jacobian with supersingular densities 5/8 and 3/8",
+          "scope": "The Bouyer–Streng Jacobian [8,10,17] over Q(√17) has supersingular reduction at some place over a proportion 5/8 of rational primes and at every place over a proportion 3/8. The mixed class has one ordinary and one supersingular place and includes 13.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+              "locator": "Example (dihedral quartic) and count table"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_supersingular_rational.py",
+              "sha256": "77ca2a6c10949f98444803b27ec68cb219f2f47a48f4cdcd620bdf168aeb3397",
+              "locator": "check_dihedral and check_split_example"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_supersingular_rational.py",
+          "artifact_hash": "sha256:77ca2a6c10949f98444803b27ec68cb219f2f47a48f4cdcd620bdf168aeb3397",
+          "evidence": [],
+          "proof_type": "Example (dihedral quartic) and count table",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof and Python 3 checks of the four CM types, the dihedral class calculation and both point counts at 13. The CM identification is imported."
+        },
+        {
+          "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
+          "title": "Ordinary primes with only geometric real multiplication",
+          "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+              "locator": "Corollary (geometric real multiplication)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (geometric real multiplication)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
           "id": "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
           "title": "The nearby cusps force denominator growth in every complete Taylor block",
           "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, the minimum valuation is −n+O(log n) with the explicit two-sided bounds (2) at all places over 5, also over 3 for 17, and at the place with v(4−1/L)=1 over 5119 for 13 or 15241 for 17.",
@@ -429920,6 +430025,193 @@
         "origin": "internal"
       },
       {
+        "id": "EXT-CM-SS-HUI-COHOMOLOGY",
+        "title": "Semisimple Frobenius and supersingular slopes in degrees one and two",
+        "scope": "For the number-field abelian varieties and K3 surfaces in Hui §§2.1, 2.5 the indicated rational ℓ-adic representations and good Frobenius elements away from ℓ are semisimple. Supersingularity gives a root of unity upon dividing an eigenvalue by the half-weight norm power.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "From supersingularity to finite order, Hui §§2.1 and 2.5"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-SS-K3-HODGE",
+        "title": "The K3 transcendental representation and Mumford–Tate theorem",
+        "scope": "For K3 surfaces over number fields the Mumford–Tate conjecture holds in degree two. The transcendental Hodge structure is simple with endomorphism field totally real or CM. Tankeev and Zarhin as recalled by Charles §2.2.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "From supersingularity to finite order, Charles §2.2"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-SS-BLAKE-SLOPES",
+        "title": "Decomposition orbits and slopes of CM abelian varieties",
+        "scope": "Blake Theorem 1.2 gives each slope by the fraction of a decomposition orbit in the CM type, with multiplicity the orbit length. The action may be defined over a finite extension.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Why CM gives positive density, Blake Theorem 1.2 and remark"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-SS-ITO-K3",
+        "title": "CM K3 supersingularity at nonsplit primes",
+        "scope": "For a CM K3 surface over a number field containing the CM field in the holomorphic embedding, at good reduction the height is infinite exactly at nonsplit primes of the CM field over its real subfield.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Why CM gives positive density, Ito Theorem 1.1"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-SS-BOUYER-STRENG-QUARTIC",
+        "title": "The quartic CM Jacobian with row [8,10,17]",
+        "scope": "Bouyer–Streng Theorem 1.1 and Table 2b identify the geometric CM of the displayed genus-two Jacobian by the field of X^4+10X²+17.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "One prime, two Newton polygons, Table 2b"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "CM-SS-RATIONAL-ADJOINT-ORDER",
+        "title": "Uniform finite order on the semisimple adjoint quotient",
+        "scope": "For non-CM abelian varieties or K3 surfaces the derived Lie algebra is nonzero and the induced conjugation action at a good supersingular place away from ℓ has order dividing the stated fixed M.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "From supersingularity to finite order, (1)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SS-RATIONAL-ISOLATE-CYCLE",
+        "title": "Recover one residue-degree cycle over a degree-one prime",
+        "scope": "For a degree-f place use the field fixed by a decomposition group in the normal closure. Over this field the relevant base extension is cyclic of degree f with a single Frobenius cycle. A supersingular place maps into the finite order locus of the induced image.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Lemma (degree-one counting field)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE",
+        "title": "A diagram bound for the fixed dimensions on induced images",
+        "scope": "With diagram parameter B for the original adjoint action and N the induced compact Lie dimension, a full f-cycle fixes dimension at least N/(fB), allowing diagonal identifications of isomorphic factors.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Lemma (fixed dimensions)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+        "title": "Tests for some and every place in the CM case",
+        "scope": "Both densities are finite Chebotarev proportions for CM abelian varieties and CM K3 surfaces. Test all conjugates of rational Frobenius with the indicated quantifier. The complex conjugation class always passes and the identity fails.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Why CM gives positive density"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SS-RATIONAL-SIMULTANEOUS",
+        "title": "A common supersingular prime test for finite lists",
+        "scope": "A finite nonempty list of such varieties over possibly different number fields consists entirely of CM objects exactly when they are simultaneously supersingular at every place for a positive density of rational primes. Equivalently the sum of 1/p for simultaneous existence of a supersingular place for each member diverges.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Corollary (simultaneous test)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SS-RATIONAL-TOTALLY-REAL",
+        "title": "The supersingular bound with totally real multiplication of full degree",
+        "scope": "For non-CM g-dimensional abelian varieties with a totally real degree-g field acting over the number field of definition, the diagram parameter is 3 and the supersingular residue-degree exponent is 2/(1+3f). This leaves single-label nonordinary reductions open in dimension three.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+            "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+            "locator": "Back to ordinary reduction, last application"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -675695,6 +675987,162 @@
         }
       },
       {
+        "id": "DERIVE-CM-SS-RATIONAL-ADJOINT-ORDER",
+        "conclusion": "CM-SS-RATIONAL-ADJOINT-ORDER",
+        "premises": [
+          "EXT-CM-SS-HUI-COHOMOLOGY",
+          "EXT-CM-SS-K3-HODGE",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "From supersingularity to finite order, (1)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-ISOLATE-CYCLE",
+        "conclusion": "CM-SS-RATIONAL-ISOLATE-CYCLE",
+        "premises": [
+          "CM-SS-RATIONAL-ADJOINT-ORDER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Lemma (degree-one counting field)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE",
+        "conclusion": "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE",
+        "premises": [
+          "CM-SS-RATIONAL-ISOLATE-CYCLE",
+          "EXT-CM-RM-REDUCTIVE-CHAMBERS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Lemma (fixed dimensions)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-DEGREE-BOUND",
+        "conclusion": "CM-SS-RATIONAL-DEGREE-BOUND",
+        "premises": [
+          "CM-SS-RATIONAL-ISOLATE-CYCLE",
+          "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE",
+          "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Theorem (residue-degree bound) and proof under The exponent"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+        "conclusion": "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+        "premises": [
+          "EXT-CM-SS-BLAKE-SLOPES",
+          "EXT-CM-SS-ITO-K3",
+          "EXT-CM-SS-K3-HODGE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Why CM gives positive density"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-CM-CRITERION",
+        "conclusion": "CM-SS-RATIONAL-CM-CRITERION",
+        "premises": [
+          "CM-SS-RATIONAL-DEGREE-BOUND",
+          "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Theorem (rational-prime CM criterion) and Why CM gives positive density"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-SIMULTANEOUS",
+        "conclusion": "CM-SS-RATIONAL-SIMULTANEOUS",
+        "premises": [
+          "CM-SS-RATIONAL-CM-CRITERION",
+          "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Corollary (simultaneous test)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-DIHEDRAL-EXAMPLE",
+        "conclusion": "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE",
+        "premises": [
+          "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+          "EXT-CM-SS-BOUYER-STRENG-QUARTIC",
+          "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Example (dihedral quartic) and count table"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
+        "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
+        "premises": [
+          "CM-SS-RATIONAL-DEGREE-BOUND",
+          "CM-RM-PROJECTIVE-FACTORS",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES",
+          "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Corollary (geometric real multiplication)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SS-RATIONAL-TOTALLY-REAL",
+        "conclusion": "CM-SS-RATIONAL-TOTALLY-REAL",
+        "premises": [
+          "CM-SS-RATIONAL-DEGREE-BOUND"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "locator": "Back to ordinary reduction, last application"
+        }
+      },
+      {
         "id": "DERIVE-ARITH-COLLATZ-PRESSURE-MINIMUM",
         "conclusion": "ARITH-COLLATZ-PRESSURE-MINIMUM",
         "premises": [
@@ -736387,6 +736835,15 @@
                 "CM-RM-W13-W17-NONCM-OUTSIDE-LIST",
                 "CM-RM-W13-W17-CM-CENTERS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Part I on abelian varieties and III Theorem 11.1 on curve counts",
+              "role": "mathematical_input",
+              "nodes": [
+                "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+                "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE"
+              ]
             }
           ],
           "resource_type": "book",
@@ -746187,6 +746644,15 @@
                 "CM-RM-QUADRATIC-RATIONAL-PRIME-BOUND",
                 "CM-RM-W13-W17-QUANTITATIVE-PREFIX",
                 "CM-RM-ORDINARY-PRIME-FACTORS"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Theorems 8, 10 and 12",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV",
+                "CM-SS-RATIONAL-DEGREE-BOUND"
               ]
             }
           ]
@@ -780177,6 +780643,15 @@
                 "CM-RM-W13-W17-FOUR-LONG-ROOTS",
                 "CM-RM-W13-W17-EXCHANGING-COMPONENTS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "15.20, 18.8, 19.11, 19.22 and 21.4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-RM-REDUCTIVE-CHAMBERS",
+                "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -780499,6 +780974,113 @@
                 "ARITH-ERDOS943-BLOCK-TELESCOPE"
               ],
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-HUI-2504-08088",
+          "title": "On distribution of supersingular primes of abelian varieties and K3 surfaces",
+          "citation": "C.-Y. Hui, arXiv:2504.08088v2.",
+          "urls": [
+            "https://arxiv.org/pdf/2504.08088v2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Introduction, (1), Theorems 1.1–1.2 and §§2.1, 2.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SS-HUI-COHOMOLOGY",
+                "CM-SS-RATIONAL-ADJOINT-ORDER",
+                "CM-SS-RATIONAL-DEGREE-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CHARLES-1111-4117",
+          "title": "On the Picard number of K3 surfaces over number fields",
+          "citation": "F. Charles, arXiv:1111.4117.",
+          "urls": [
+            "https://arxiv.org/pdf/1111.4117"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "§2.2, Theorem 12 and discussion preceding Theorem 13",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SS-K3-HODGE",
+                "CM-SS-RATIONAL-ADJOINT-ORDER",
+                "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-BLAKE-1311-5454",
+          "title": "A Deuring criterion for abelian varieties",
+          "citation": "C. Blake, arXiv:1311.5454v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1311.5454v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Theorem 1.2 and following remark",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SS-BLAKE-SLOPES",
+                "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-ITO-1710-00225",
+          "title": "On the supersingular reduction of K3 surfaces with complex multiplication",
+          "citation": "K. Ito, arXiv:1710.00225v3.",
+          "urls": [
+            "https://arxiv.org/pdf/1710.00225v3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SS-ITO-K3",
+                "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-BOUYER-STRENG-1307-0486",
+          "title": "Examples of CM curves of genus two defined over the reflex field",
+          "citation": "F. Bouyer and M. Streng, arXiv:1307.0486v4.",
+          "urls": [
+            "https://arxiv.org/pdf/1307.0486v4"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "locator": "Theorem 1.1 and Table 2b, row [8,10,17]",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-SS-BOUYER-STRENG-QUARTIC",
+                "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE"
+              ]
             }
           ]
         }
@@ -789803,6 +790385,55 @@
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
               "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
               "locator": "What the telescope preserves and Uniform weighted sums and differences"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-SS-RATIONAL",
+          "title": "Supersingular primes by residue degree and geometric CM",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-SS-RATIONAL-DEGREE-BOUND",
+            "CM-SS-RATIONAL-CM-CRITERION",
+            "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE",
+            "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY"
+          ],
+          "application": "Use the fixed field of a Frobenius cyclic subgroup to isolate a full cycle, apply the semisimple adjoint quotient and Serre’s rank estimate, and combine the CM orbit tests with finite Chebotarev.",
+          "novelty_limit": "Hui proves the norm-counted theorem. Serre supplies the counting estimate. The two CM tests and the example curve are imported. No priority claim is made for the rational formulation or exponents.",
+          "remaining_obligation": "Independent review of the induced compact image, diagram argument, citations and density tests remains open.",
+          "inspection_scope": "Compared Hui’s norm and semisimplicity statements, Serre’s dimension and rank formula, Blake’s orbit test, Ito’s nonsplit test and the Bouyer–Streng row.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-HUI-2504-08088",
+              "locator": "(1), Theorems 1.1–1.2 and §2.5",
+              "statement": "Hui counts prime ideals by norm and uses semisimple Frobenius with a root-of-unity condition."
+            },
+            {
+              "paper_id": "EXT-CM-NEWTON-SERRE-CHEBOTAREV-1981",
+              "locator": "Theorems 8, 10 and 12",
+              "statement": "Closed analytic dimension and adjoint rank control the prime counts."
+            },
+            {
+              "paper_id": "EXT-PAPER-BLAKE-1311-5454",
+              "locator": "Theorem 1.2",
+              "statement": "The CM type determines slopes by decomposition orbits."
+            },
+            {
+              "paper_id": "EXT-PAPER-ITO-1710-00225",
+              "locator": "Theorem 1.1",
+              "statement": "Nonsplitting gives supersingular reduction for CM K3 surfaces."
+            },
+            {
+              "paper_id": "EXT-PAPER-BOUYER-STRENG-1307-0486",
+              "locator": "Theorem 1.1 and Table 2b",
+              "statement": "The displayed curve is a CM example with quartic polynomial X^4+10X²+17."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+              "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+              "locator": "Isolating one cycle through Back to ordinary reduction"
             }
           ]
         }
@@ -1085437,6 +1086068,103 @@
           "explanation": "Quantitative exceptional prime bounds for non-CM surfaces with real multiplication over their quadratic field, reciprocal summability and Taylor prefix asymptotics."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
+          "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
+          "role": "proof",
+          "claims": [
+            "CM-SS-RATIONAL-ADJOINT-ORDER",
+            "CM-SS-RATIONAL-ISOLATE-CYCLE",
+            "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE",
+            "CM-SS-RATIONAL-DEGREE-BOUND",
+            "CM-SS-RATIONAL-CM-FROBENIUS-TEST",
+            "CM-SS-RATIONAL-CM-CRITERION",
+            "CM-SS-RATIONAL-SIMULTANEOUS",
+            "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE",
+            "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
+            "CM-SS-RATIONAL-TOTALLY-REAL"
+          ],
+          "dependencies": [
+            "EXT-CM-SS-HUI-COHOMOLOGY",
+            "EXT-CM-SS-K3-HODGE",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+            "EXT-CM-RM-REDUCTIVE-CHAMBERS",
+            "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV",
+            "EXT-CM-SS-BLAKE-SLOPES",
+            "EXT-CM-SS-ITO-K3",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-CM-SS-BOUYER-STRENG-QUARTIC",
+            "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES",
+            "CM-RM-PROJECTIVE-FACTORS"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (rational-prime CM criterion).** The following are equivalent.",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (rational-prime CM criterion).** The following are equivalent.",
+              "nodes": [
+                "CM-SS-RATIONAL-CM-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (residue-degree bound).** Suppose \\(X\\) is non-CM.",
+              "kind": "theorem",
+              "line": 25,
+              "title": "Theorem (residue-degree bound).** Suppose \\(X\\) is non-CM.",
+              "nodes": [
+                "CM-SS-RATIONAL-DEGREE-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (degree-one counting field).** For fixed \\(f\\), the count",
+              "kind": "lemma",
+              "line": 106,
+              "title": "Lemma (degree-one counting field).** For fixed \\(f\\), the count",
+              "nodes": [
+                "CM-SS-RATIONAL-ISOLATE-CYCLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (fixed dimensions).** If \\(N=\\dim\\Gamma\\) and \\(g\\) acts",
+              "kind": "lemma",
+              "line": 162,
+              "title": "Lemma (fixed dimensions).** If \\(N=\\dim\\Gamma\\) and \\(g\\) acts",
+              "nodes": [
+                "CM-SS-RATIONAL-DIAGRAM-FIXED-SPACE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (simultaneous test).** For a nonempty finite list of",
+              "kind": "corollary",
+              "line": 319,
+              "title": "Corollary (simultaneous test).** For a nonempty finite list of",
+              "nodes": [
+                "CM-SS-RATIONAL-SIMULTANEOUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (geometric real multiplication).** Let \\(K\\) be real",
+              "kind": "corollary",
+              "line": 383,
+              "title": "Corollary (geometric real multiplication).** Let \\(K\\) be real",
+              "nodes": [
+                "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rational-prime CM criterion, quantitative counting by residue degree for non-CM varieties and an ordinary-prime extension for geometric real multiplication."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1085476,6 +1086204,22 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact reduction at three cusps, lattice certificates, complete bounded unit enumeration, split point counts and the surviving CM identity."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_supersingular_rational.py",
+          "sha256": "77ca2a6c10949f98444803b27ec68cb219f2f47a48f4cdcd620bdf168aeb3397",
+          "role": "evidence",
+          "claims": [
+            "CM-SS-RATIONAL-DIHEDRAL-EXAMPLE"
+          ],
+          "dependencies": [
+            "EXT-CM-SS-BOUYER-STRENG-QUARTIC",
+            "CM-SS-RATIONAL-CM-FROBENIUS-TEST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Checks the four CM types and all conjugacy classes in the dihedral example and both reductions over 13 with exact character sums."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
