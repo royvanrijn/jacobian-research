@@ -5,25 +5,31 @@
 For every fixed \(k\ge4\), the count of increasing progressions of
 positive powerful integers through \(X\) is
 \[
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\varepsilon}(X^{1/4+\varepsilon}).
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\varepsilon}(X^{3/11+\varepsilon}).
 \]
 Both constants are positive. [Theorems 1.1 and 1.2](paper.pdf#page=1)
 distinguish this total from the subpower count with coprime first term
 and difference. The latter includes all pairwise coprime progressions.
 
 [Theorem 2.1](paper.pdf#page=2) counts reduced progressions whose least
-powerful multiple fits below \(X\). The [three counts](paper.pdf#page=4)
+powerful multiple fits below \(X\). The [three counts](paper.pdf#page=5)
 use the first four entries at every length. If all three are too large,
 [Lemma 4.1](paper.pdf#page=5) selects a divisor or leaves two cases for
-the limiting exponents. A lattice count handles the first. In
-[Section 5](paper.pdf#page=6) matching the squarefree parts of two
-entries puts their ratio in the rational squares. This lets us count
-matches on curves using the two small factors in each entry.
-[Lemma 5.1](paper.pdf#page=7) gives the needed uniformity, using
-OpenAI's Vojta and strong Bombieri–Lang preprint and results of
-Caporaso, Harris and Mazur and of Goel. The [second moment](paper.pdf#page=9)
-gives the quarter-power exponent. Both constants in the
-[multiplier sum](paper.pdf#page=10) are unchanged.
+the limiting exponents. The [proof on page 6](paper.pdf#page=6) uses a direct count in
+one case and selects three root factors in the other. The exact
+limiting cost is \(12/11\) in base \(X^{1/4}\). The [multiplier
+sum](paper.pdf#page=6) proves Theorem 1.1 with the two constants.
+For Theorem 1.2 the one-variable \(abc\) inequality suffices alongside
+Dujella's bound.
+
+[Theorem 6.1](paper.pdf#page=7) gives the **conditional refinement**
+to \(1/4+\varepsilon\) with the same constants. It assumes (U) on
+rational points of curves of fixed genus at least two and (E) on
+elliptic points avoiding the origin outside specified places of good
+reduction. Section 6 explains the dependence on Caporaso, Harris and
+Mazur and the OpenAI and Goel preprints. [Lemma 6.2](paper.pdf#page=8)
+treats uniformity as the matching curves vary. Neither hypothesis
+enters Theorems 1.1 or 1.2.
 
 See the [research proof](../../research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
 for the shorter one-term argument and the
@@ -35,15 +41,15 @@ pointwise estimates and the additive triple problem.
 [Lean archive](erdos937-lean.zip) · [Source and replay guide](../../research/arithmetic/formal/powerful-progressions/README.md)
 
 After extraction run `bash replay.sh` in the erdos937-lean directory. The
-five audited declarations cover the common factor criterion, two
-polynomial identities, the selection lemma with both alternatives and
+seven audited declarations cover the common factor criterion, two
+polynomial identities, the selection lemma, its exact bound and obstruction, and
 the weighted consequence of the pointwise bound. The elliptic estimate,
 radical applications, matching argument and final asymptotic are written arguments.
 The proof of #943 is reused through its isolated SquareFull modules.
 
 The [finite check](../../research/arithmetic/formal/powerful-progressions/check.py)
 runs separately with Python 3.10 or later. Its rows give the length,
-number of reduced pairs and total count from page 10 at \(X=10^5\).
+number of reduced pairs and total count from page 7 at \(X=10^5\).
 To regenerate the archive run `python3 bundle.py` in the counting source
 directory. The builder checks the digest of the companion archive first.
 

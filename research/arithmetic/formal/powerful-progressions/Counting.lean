@@ -112,6 +112,75 @@ theorem narrow {a b c d h u : ℝ}
     unfold t at acC
     rcases acC with small | large <;> exfalso <;> linarith
 
+/-- Positions 0 through 3 are the ordered simple factors, 4 through 7
+the root factors in the same order. Equal weights keep distinct positions. -/
+def weights (a b c d h : ℝ) : Fin 8 → ℝ :=
+  ![a, b, c, d, (h-a)/2, (h-b)/2, (h-c)/2, (h-d)/2]
+
+set_option maxHeartbeats 1500000 in
+/-- The direct bounds or a genuine subset of positions suffice at 12/11
+in base X^(1/4). Only the displayed point can require equality. -/
+theorem threeElevenths {a b c d h u : ℝ}
+    (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hd : d ≤ h)
+    (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 4) :
+    2*u < 12/11 ∨ h+(a+b)/2 < 12/11 ∨ h/2+a+b+c/2 < 12/11 ∨
+    ∃ I : Finset (Fin 8), u < ∑ i ∈ I, weights a b c d h i ∧
+      (∑ i ∈ I, weights a b c d h i) ≤ 12/11 ∧
+      ((∑ i ∈ I, weights a b c d h i) < 12/11 ∨
+        (a = 4/11 ∧ b = a ∧ c = a ∧ d = a ∧ h = 12/11)) := by
+  by_cases f : 2*u < 12/11
+  · exact Or.inl f
+  right
+  by_cases p : h+(a+b)/2 < 12/11
+  · exact Or.inl p
+  right
+  by_cases q : h/2+a+b+c/2 < 12/11
+  · exact Or.inl q
+  right
+  have H := narrow ha hab hbc hcd hd hs hx (by linarith) (by linarith) (by linarith)
+  dsimp only at H
+  rcases H with ⟨T, mem, lo, hi⟩ | ⟨ab, bc, da, dh⟩ | ⟨ad, tlo, thi⟩
+  · have witness : ∃ I : Finset (Fin 8), (∑ i ∈ I, weights a b c d h i) = T := by
+      simp only [mem_insert, mem_singleton] at mem
+      rcases mem with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+      · exact ⟨{3}, by norm_num [weights]⟩
+      · exact ⟨{4}, by norm_num [weights]⟩
+      · exact ⟨{0,3}, by norm_num [weights]⟩
+      · exact ⟨{1,4}, by norm_num [weights]⟩
+      · exact ⟨{1,2,4}, by norm_num [weights]; ring⟩
+      · exact ⟨{2,3}, by norm_num [weights]⟩
+      · exact ⟨{0,1,2}, by norm_num [weights]; ring⟩
+      · exact ⟨{0,1,4}, by norm_num [weights]; ring⟩
+      · exact ⟨{1,3}, by norm_num [weights]⟩
+      · exact ⟨{0,2,6}, by norm_num [weights]; ring⟩
+      · exact ⟨{0,4}, by norm_num [weights]⟩
+      · exact ⟨{0,4,5}, by norm_num [weights]; ring⟩
+      · exact ⟨{4,5,6}, by norm_num [weights]; ring⟩
+    obtain ⟨I, eq⟩ := witness
+    exact ⟨I, by rw [eq]; exact lo, by linarith, Or.inl (by linarith)⟩
+  · exfalso
+    linarith
+  · have eq : (∑ i ∈ ({4,5,6} : Finset (Fin 8)), weights a b c d h i) =
+        3*((h-a)/2) := by norm_num [weights]; linarith
+    refine ⟨{4,5,6}, by linarith, by linarith, ?_⟩
+    apply or_iff_not_imp_left.mpr
+    intro tight
+    exact ⟨by linarith, by linarith, by linarith, by linarith, by linarith⟩
+
+/-- At the balanced point every admissible subset needs at least three
+positions to exceed the half-sum of the simple weights. -/
+theorem balancedFloor (I : Finset (Fin 8))
+    (ok : 8/11 < ∑ i ∈ I, weights (4/11) (4/11) (4/11) (4/11) (12/11) i) :
+    (12/11 : ℝ) ≤ ∑ i ∈ I, weights (4/11) (4/11) (4/11) (4/11) (12/11) i := by
+  have eq : weights (4/11) (4/11) (4/11) (4/11) (12/11) = fun _ => 4/11 := by
+    funext i
+    fin_cases i <;> norm_num [weights]
+  simp only [eq, sum_const, nsmul_eq_mul] at ok ⊢
+  have bound : 2 < (I.card : ℝ) := by linarith
+  have nat : 2 < I.card := by exact_mod_cast bound
+  have three : (3 : ℝ) ≤ I.card := by exact_mod_cast Nat.succ_le_of_lt nat
+  linarith
+
 /-- Encode a weighted sum or difference by multiplying through by (bc)².
 The scaled height is explicit so the estimate also applies to moving coefficients. -/
 def weighted (plus : Bool) (b c N X : ℕ) : Finset (ℕ × ℕ) :=

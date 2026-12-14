@@ -14,6 +14,12 @@ transitive axioms and runs a separate exact illustration.
   holds. The first has a=b=c and d=h=3a. The second has a=b=c=d
   and 1/3 < (h-a)/2 <= a. Ties are allowed. The passage to limiting
   exponents, the lattice count and the arguments on curves are written proofs.
+* `threeElevenths` gives the main exponent over the reals. Either a
+  direct count costs strictly less than 12/11 or a subset of the eight
+  positions has weight in (u,12/11]. Equality is needed only at
+  a=b=c=d=4/11 and h=12/11. The positions in `weights` distinguish ties.
+* `balancedFloor` proves that every admissible subset at that point
+  costs at least 12/11. This is a limitation of the selection method.
 * `weighted_bound` proves the weighted sum and bounded difference estimate
   with an explicit rescaled height, using the pointwise theorem from #943.
 

@@ -4,23 +4,23 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "For fixed k>=4 the unrestricted count is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(1/4+epsilon)) with positive constants. Coprimality of first term and difference gives a subpower upper bound.",
+  "summary": "For fixed k>=4 the unrestricted count is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(3/11+epsilon)) with positive constants. Coprimality of first term and difference gives a subpower upper bound. Under the two additional uniformity hypotheses (U) and (E) the error exponent improves to 1/4+epsilon.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-14",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "For each fixed \\(k\\ge4\\) the number of increasing \\(k\\)-term arithmetic progressions of positive powerful integers at most \\(X\\) is \\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\\eps}(X^{1/4+\\eps})\\), with \\(C_k,B_k>0\\). Both constants are absolutely convergent sums over reduced progressions. Only \\(O_\\eps(X^\\eps)\\) progressions have coprime first term and common difference. We bound the number of least powerful multiples using a joint radical estimate and a uniform elliptic curve bound. Matching squarefree parts puts pairs of entries on curves with a distinguished square ratio. We count the integral points using the Vojta and strong Bombieri--Lang results of OpenAI and uniform bounds of Caporaso, Harris and Mazur and of Goel.",
+  "abstract": "For each fixed \\(k\\ge4\\) the number of increasing \\(k\\)-term arithmetic progressions of positive powerful integers at most \\(X\\) is \\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\\eps}(X^{3/11+\\eps})\\), with \\(C_k,B_k>0\\). Both constants are absolutely convergent sums over reduced progressions. Only \\(O_\\eps(X^\\eps)\\) progressions have coprime first term and common difference. We bound the number of least powerful multiples by selecting a divisor of the radical of the first four reduced entries. The proof uses a joint radical estimate and Dujella's elliptic curve bound. Under two additional uniformity hypotheses on curves we improve the error exponent to \\(1/4+\\eps\\) by matching squarefree parts.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
   "verification": {
-    "scope": "Written counting proof. Lean checks the weighted estimate, the admissibility criterion, the two polynomial identities and the eight-weight reduction to two limiting configurations. The lattice, matching and integral point arguments are written proofs. A separate local Comparator replay checks the upstream existence proof.",
+    "scope": "Written proof of the 3/11 estimate and two-term count. Lean checks the weighted estimate, the admissibility criterion, the two identities, the selection lemma, the 12/11 exponent bound over subsets and the equal-weight obstruction. The 1/4 refinement is conditional on (U) and (E). A separate local Comparator replay checks the upstream existence proof.",
     "limits": "No formalization of the full asymptotics or coprime upper bound. No independent review, priority claim, registry submission or deposit."
   },
   "next_steps": [
-    "Obtain a PDF-only reading and specialist review of the varying curves in Lemma 5.1, the one-pole parameterization, the second moment and the external preprint inputs.",
+    "Obtain a PDF-only reading and specialist review of the main radical and multiplier arguments. Check the conditional refinement separately, especially the varying curves in Lemma 6.2, the one-pole argument and the preprint inputs.",
     "Recheck the source archive, attribution and distribution terms before any authorized release."
   ],
   "lean_supplement": "erdos937-lean.zip",

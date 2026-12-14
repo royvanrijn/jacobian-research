@@ -6,13 +6,16 @@ to exponent one. We include 1. For each fixed \(k\ge4\) and every
 \(\varepsilon>0\),
 \[
  A_k(X)=C_k X^{1/2}-B_k X^{1/3}
-         +O_{k,\varepsilon}(X^{1/4+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
+         +O_{k,\varepsilon}(X^{3/11+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
 \]
 Both constants are absolutely convergent series given below. In particular
 the error after the first term alone has exact order \(X^{1/3}\).
 With the additional restriction \(\gcd(a,d)=1\) the count is
 \(O_\varepsilon(X^\varepsilon)\), also an upper bound under pairwise
 coprimality.
+The main estimate uses the joint radical bound, Dujella's bound
+and classical inputs. A separate [conditional refinement](#conditional-refinement)
+gives the error exponent \(1/4+\varepsilon\).
 
 [Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2](https://arxiv.org/pdf/2302.03113#page=19)
 give infinitude in the four-term coprime problem [Erdős 937](https://www.erdosproblems.com/937).
@@ -64,7 +67,7 @@ and the local series ratio \(R_D\). No triple-count asymptotic enters it.
 Put \(F_k(X)=\#\{q:L_k(q)\le X\}\). The first four entries determine
 \(q\), and \(D_4\mid D_k\), so \(F_k(X)\le F_4(X)\). We will show
 \[
- F_4(X)\ll_\varepsilon X^{1/4+\varepsilon}. \tag{2}
+ F_4(X)\ll_\varepsilon X^{3/11+\varepsilon}. \tag{2}
 \]
 It follows that
 \[
@@ -72,9 +75,9 @@ It follows that
  B_k=-\sum_q J_{D_k(q)}L_k(q)^{-1/3}. \tag{3}
 \]
 Indeed on \(T\le L_k<2T\) the sum of \(D_k^\eta\) is
-\(O_\eta(T^{1/4+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,1/12)\).
+\(O_\eta(T^{3/11+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,2/33)\).
 For either \(s=1/2,1/3\), summing this bound times \((X/T)^s\)
-above \(X\) costs \(O_\varepsilon(X^{1/4+\varepsilon})\).
+above \(X\) costs \(O_\varepsilon(X^{3/11+\varepsilon})\).
 Below \(X\) the same holds with \(s=1/6\) for the remainder.
 This proves convergence and (1), with strict signs already from \(u=v=1\).
 
@@ -179,6 +182,15 @@ with \(\lambda\) and the exponent in that bound each smaller than
 \(\varepsilon/2\). This proves the assertion. For powerful reduced
 entries \(S=1\), giving the coprime bound directly.
 
+**Only ordinary \(abc\) is needed in the coprime case.** For
+\(Y\ge X^\lambda\) take \(E=1\) and \(\delta=\lambda/4\). Then
+\(P\le H^{2-\delta}\) for large \(X\). The reduced triple in (5)
+satisfies \(R\le w^{1-\delta/8}\) for large heights. The one-variable
+case of the radical estimate with tolerance below \(\delta/8\) bounds
+\(w\) away from finitely many exceptional fractions. Each fraction
+determines at most one progression. The small-\(Y\) case uses Dujella
+as before. Uniformity in an arbitrary \(E\) enters the unrestricted count.
+
 ## Counting least multiples
 
 ### Three direct counts
@@ -213,9 +225,10 @@ the three factors and \(O(\sqrt{H/C})\) for the specified entry, giving
 
 ### Choosing part of the radical
 
-Put \(Z=X^{1/4}\). Suppose (2) fails. Along a
-sequence tending to infinity we can choose boxes containing at least
-\(Z^{1+\delta}\) progressions for some fixed \(\delta>0\), even after
+Put \(Z=X^{1/4}\). Suppose the bound \(F_4(X)\ll_\varepsilon
+Z^{\theta+\varepsilon}\) fails at a fixed \(\theta\ge1\).
+Along a sequence tending to infinity we can choose boxes containing
+at least \(Z^{\theta+\delta}\) progressions for some fixed \(\delta>0\), even after
 dyadically subdividing by the four \(r_i\) in
 \[
  q_i=f_i r_i^2,\qquad f_i=e_i s_i y_i,\qquad r_i=x_i y_i.
@@ -229,7 +242,7 @@ Write \(a,b,c,d,h\) for the limits for \(A,B,C,W,H\). Then
  2\sigma=a+b+c+d,\quad h+4\sigma\le4. \tag{9}
 \]
 All \(o(1)\) in exponents are uniform within the chosen boxes.
-The three counts force
+The three limiting direct exponents are at least \(\theta+\delta\). Hence
 \[
  2\sigma>1,\quad h+(a+b)/2>1,\quad h/2+a+b+c/2>1. \tag{10}
 \]
@@ -245,7 +258,7 @@ Then
  P/E\le 6H^2 Z^{\sigma-T+o(1)}. \tag{11}
 \]
 The last bound uses only the omitted factors, which account for every
-prime of \(P/E\) above 3. If \(\sigma<T\le1\), the shared divisor estimate (4)
+prime of \(P/E\) above 3. If \(\sigma<T\le\theta\), the shared divisor estimate (4)
 gives \(O(1)\) progressions per \(E\), since \(H\le Z^4\) and
 \(T-\sigma\) is fixed. This contradicts the size of our boxes.
 
@@ -288,6 +301,44 @@ So \(2m+t\) is high. This forces \(2t>m\), since otherwise
 If \(3t\le2m\), then \(m>3/7\) and
 \(9m+2t>8m+1>4\). Thus \(3t\) is high, giving (II).
 
+### The cost of three factors
+
+Take \(\theta=12/11\). A counterexample to (2) would give the
+boxes above, in which no sum in \((\sigma,12/11]\) can occur.
+In (I), \(15m\le4\), so the second direct exponent is
+\(4m\le16/15<12/11\). In (II) put \(t=t_m\). Since \(9m+2t\le4\)
+and \(1/3<t\le m\), we have \(m\le10/27\) and \(11t\le4\). Choose
+any three roots. Their weight satisfies
+\[
+ \sigma=2m\le20/27<1<3t\le12/11 .
+\]
+This contradiction proves (2) since \(Z^{12/11}=X^{3/11}\).
+The multiplier sum above now proves (1).
+
+Equality in the last bound requires \(m=t=4/11\). There every
+weight equals \(4/11\). A sum exceeding \(\sigma=8/11\) costs at
+least \(12/11\) and all three direct counts cost \(16/11\).
+This gives the exact limit of these estimates, without asserting a
+lower bound on the number of progressions.
+
+## Conditional refinement
+
+Assume the following two uniformity hypotheses.
+
+* (U) For each fixed genus at least two, smooth projective geometrically
+  integral curves over the rationals have uniformly bounded rational point counts.
+* (E) Over every number field of degree at most \(D\), the number of
+  elliptic curve points avoiding the origin on reduction at every good
+  finite place outside a finite set \(\mathcal S\) is
+  \(O_{D,\eta}(\exp(\eta|\mathcal S|))\) for each \(\eta>0\),
+  uniformly in the field and the elliptic curve.
+
+Under these hypotheses [Theorem 6.1](../../unpublished/powerful-progressions/paper.pdf#page=7)
+improves (2) to \(F_4(X)\ll_\varepsilon X^{1/4+\varepsilon}\) and
+the error in (1) to \(O_{k,\varepsilon}(X^{1/4+\varepsilon})\).
+Use the same argument with \(\theta=1\), now assuming boxes
+of size at least \(Z^{1+\delta}\).
+
 ### The plane in case (I)
 
 In either case select weight exactly \(\sigma\) using \(W\) in (I)
@@ -312,9 +363,9 @@ unit circle gives only \(Z^{o(1)}\) rays. Each ray has boundedly many
 solutions by the same gcd bound on the \(f_i\). The three entries
 determine the progression. This contradicts the box size.
 
-## Matching squarefree parts
+### Matching squarefree parts
 
-The [complete proof in Section 5](../../unpublished/powerful-progressions/paper.pdf#page=6)
+The [complete proof in Section 6](../../unpublished/powerful-progressions/paper.pdf#page=8)
 treats (II). Here are its estimates and the uniformity inputs.
 Write \(t=t_m\), so
 \[
@@ -348,11 +399,11 @@ at a time while preserving nonvanishing gives a nonzero polynomial
 \(F(U,V)\) of bounded degree and polynomial height vanishing on all
 matches of the two rows.
 
-**Integral values on curves.** [Lemma 5.1](../../unpublished/powerful-progressions/paper.pdf#page=7)
+**Integral values on curves.** [Lemma 6.2](../../unpublished/powerful-progressions/paper.pdf#page=8)
 applies to the components of \(F(z^2V,V)=0\) with the two integral
 functions \(U,V\). The coefficients and point heights are polynomial
 in \(Z\), and all degrees bounded. Singularities and intersections of
-conjugates cost \(O(1)\). On the smooth projective model we use
+conjugates cost \(O(1)\). The proposed sources of (U) and (E) and the genus-zero argument are as follows.
 
 * [Caporaso, Harris and Mazur, Theorem 1.1](https://doi.org/10.1090/S0894-0347-97-00195-1)
   over the rationals for genus at least two, using weak Lang from
@@ -371,7 +422,10 @@ conjugates cost \(O(1)\). On the smooth projective model we use
   bounds uniform by working over the generic curve on finitely many
   strata.
 
-The first two applications rely on recent preprints. Only genus zero
+We take (U) and (E) as explicit assumptions. The varying-curve
+argument in Section 6.3 gives separate controls for the algebraic
+data over each parameter stratum, their specialized heights and
+the excluded places. Only genus zero
 with a single pole remains. Taking that pole at infinity gives
 \(U=A(s)P(s)^2,\ V=A(s)Q(s)^2,\ z=P(s)/Q(s)\) with coprime
 polynomials \(P,Q\). Put \(w=\gcd(r,r')\). The quotient
@@ -405,12 +459,16 @@ with a multiple root at zero. Of \(P_j(y)=jP_1(x)+(1-j)n\),
 \(j=2,3\), at least one has no linear component. Otherwise \(P_1\)
 would have critical values \(0,n/2,2n/3\). Count only that pair of
 lines. Its irreducible cubic has three distinct poles at infinity,
-so Lemma 5.1 gives \(Z^{o(1)}\) integral pairs. The contribution
+so Lemma 6.2 gives \(Z^{o(1)}\) integral pairs. The contribution
 rich at all three indices is \(O((M/L)^2 Z^{o(1)})=o(M)\).
-Together with (13) this contradicts the assumed box size and proves (2).
+Together with (13) this contradicts the assumed box size for
+\(\theta=1\). This proves the conditional bound for \(F_4\).
+The multiplier summation works with \(1/4\) and the gap \(1/12\)
+in place of \(3/11\) and \(2/33\), with the same two series.
 
 The [Lean supplement](formal/powerful-progressions/README.md)
-checks the selection lemma over the reals, the multiplier criterion,
+checks the real selection lemma, the exact 12/11 bound using subsets of
+positions, the balanced obstruction, the multiplier criterion,
 the quartic and elliptic identities and the weighted pointwise bound.
 The limiting argument, four-term radical application, elliptic count,
 lattice and curve arguments and summations are written proofs.

@@ -24,15 +24,15 @@
 \begin{abstract}
 For each fixed \(k\ge4\) the number of increasing \(k\)-term arithmetic
 progressions of positive powerful integers at most \(X\) is
-\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps})\), with
+\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{3/11+\eps})\), with
 \(C_k,B_k>0\). Both constants are absolutely convergent sums over
 reduced progressions. Only \(O_\eps(X^\eps)\) progressions have
 coprime first term and common difference. We bound the number of
-least powerful multiples using a joint radical estimate and a uniform
-elliptic curve bound. Matching squarefree parts puts pairs of
-entries on curves with a distinguished square ratio. We count the
-integral points using the Vojta and strong Bombieri--Lang results
-of OpenAI and uniform bounds of Caporaso, Harris and Mazur and of Goel.
+least powerful multiples by selecting a divisor of the radical of
+the first four reduced entries. The proof uses a joint radical
+estimate and Dujella's elliptic curve bound. Under two additional
+uniformity hypotheses on curves we improve the error exponent to
+\(1/4+\eps\) by matching squarefree parts.
 \end{abstract}
 \maketitle
 
@@ -53,7 +53,7 @@ Let \(P_k(X)\) count those with \(\gcd(a,d)=1\).
 \begin{theorem}\label{thm:count}
 For fixed \(k\ge4\), every \(\eps>0\) and real \(X\ge2\),
 \[
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps}).
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{3/11+\eps}).
 \]
 The two constants in \eqref{eq:constants} are strictly positive. In
 particular \((C_k\sqrt X-A_k(X))/X^{1/3}\to B_k\).
@@ -74,26 +74,26 @@ The powers \(1/2\) and \(1/3\) are those in the classical count of
 powerful numbers.
 
 The difficulty is to sum the second term over infinitely many
-reduced progressions. We prove that only \(O_\eps(X^{1/4+\eps})\)
+reduced progressions. We prove that only \(O_\eps(X^{3/11+\eps})\)
 of them have even one powerful multiple up to \(X\).
 Bennett and Walsh \cite[\S\S2 and 5]{BW} call these least multiples
 primitive and use genus-one curves to search for examples with
 specified cube factors. We use one elliptic curve per product
 squareclass. A quartic identity lets us group progressions by a shared
 radical divisor and apply OpenAI's joint radical estimate \cite{OAILean}.
-When the factors have comparable sizes, a single divisor costs too much.
-Instead we match squarefree parts in two progressions. A second use
-of the joint estimate confines the matched entries to a curve.
-Their square ratio lets us lift the curve to one on which we can
-recover the small factors of an entry. The key inequality in the
-resulting second moment is \(7m/4+t\le1\), where \(m,t\) measure
-the squarefree part and the square root of the remaining factor
-on the scale \(X^{1/4}\).
+The key choice is how much of the radical to prescribe. Three
+direct counts and a selection among eight factors give the exponent
+\(3/11\). At the limiting configuration all eight factors have the
+same weight. Prescribing two gives no saving in the omitted product,
+and prescribing three costs exactly \(X^{3/11}\).
 
-The quarter-power bound uses the recent preprints \cite{Vojta,Goel}
-through the uniform estimates in Section~\ref{sec:match}.
-The coprime count needs only the joint radical estimate and the
-elliptic bound in Section~4.
+Sections~2--5 prove both theorems. For the coprime count the
+one-variable \(abc\) inequality suffices in place of the joint
+estimate. Section~\ref{sec:match} gives a separate conditional
+refinement. Matching two squarefree parts makes the ratio of
+the corresponding entries a rational square. This lets us count
+matches on curves in smaller coordinates. We state the two
+additional uniformity hypotheses explicitly there.
 
 \section{Least multiples}
 
@@ -121,7 +121,7 @@ The first four terms determine \(q\), and \(D_4\mid D_k\). Hence
 \(F_k(X)\le F_4(X)\). The central estimate is the following.
 
 \begin{theorem}\label{thm:least}
-For every \(\eps>0\), \(F_4(X)\ll_\eps X^{1/4+\eps}\).
+For every \(\eps>0\), \(F_4(X)\ll_\eps X^{3/11+\eps}\).
 \end{theorem}
 
 We first give the two consequences of the joint radical estimate,
@@ -300,8 +300,18 @@ and Lemma~\ref{lem:four} with \(E=S,\ \delta=\lambda/4\). Otherwise
 \(M=\prod e_i s_i y_i\le6^4X^\lambda\) represents the product
 squareclass and satisfies \(M\le H^4\). Sum the elliptic estimate
 over these integers with exponent \(\eps/2\).
-Powerful reduced progressions have \(S=1\), proving
-Theorem~\ref{thm:coprime}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:coprime}]
+When the first term and step are coprime, the entries are already
+reduced. Hence \(S=1\) and the preceding estimate applies. In fact
+only \(E=1\) is needed. For \(Y\ge X^\lambda\) we have
+\(P\le H^{2-\delta}\) with \(\delta=\lambda/4\) for large \(X\).
+Thus the reduced triple from \eqref{eq:quartic} has
+\(R\le w^{1-\delta/8}\) for large \(H\), with largest entry \(w\). Taking \(m=1\) and \(0<\rho<\delta/8\)
+in \eqref{eq:grid} bounds \(w\) outside finitely many roots of one
+polynomial. Each exceptional fraction determines one reduced triple.
+The small-\(Y\) part still uses Dujella's bound.
+\end{proof}
 
 \subsection{Three direct counts}
 Assume \(L_4\le X\), so \(HS^2\le X\). Order the four \(s_i\) as
@@ -333,9 +343,12 @@ the three factors and \(O(\sqrt{H/C})\) for the specified entry, giving
 \end{equation}
 
 \subsection{Limiting exponents}
-Put \(Z=X^{1/4}\). Suppose Theorem~\ref{thm:least} fails. Along a
-sequence tending to infinity we can choose boxes containing at least
-\(Z^{1+\delta}\) progressions for some fixed \(\delta>0\), even after
+Put \(Z=X^{1/4}\). We will use the argument for two different
+targets \(\theta\ge1\). If the estimate
+\(F_4(X)\ll_\eps Z^{\theta+\eps}\) fails for some \(\eps>0\),
+then along a sequence tending to infinity we can choose boxes
+containing at least \(Z^{\theta+\delta}\) progressions for some
+fixed \(\delta>0\), even after
 dyadically subdividing by the four \(r_i\) in
 \[
  q_i=f_i r_i^2,\qquad f_i=e_i s_i y_i,\qquad r_i=x_i y_i.
@@ -349,7 +362,8 @@ Write \(a,b,c,d,h\) for the limits for \(A,B,C,W,H\). Then
  2\sigma=a+b+c+d,\quad h+4\sigma\le4.
 \end{equation}
 All \(o(1)\) in exponents are uniform within the chosen boxes.
-The three counts force
+Each direct exponent is at least \(\theta+\delta\), since the
+losses can be made arbitrarily small. In particular
 \begin{equation}\label{eq:direct}
  2\sigma>1,\quad h+(a+b)/2>1,\quad h/2+a+b+c/2>1.
 \end{equation}
@@ -365,7 +379,7 @@ Then
  P/E\le 6H^2 Z^{\sigma-T+o(1)}.
 \end{equation}
 The last bound uses only the omitted factors, which account for every
-prime of \(P/E\) above 3. If \(\sigma<T\le1\), Lemma~\ref{lem:four}
+prime of \(P/E\) above 3. If \(\sigma<T\le\theta\), Lemma~\ref{lem:four}
 gives \(O(1)\) progressions per \(E\), since \(H\le Z^4\) and
 \(T-\sigma\) is fixed. This contradicts the size of our boxes.
 
@@ -411,6 +425,129 @@ If \(3t\le2m\), then \(m>3/7\) and
 \(9m+2t>8m+1>4\). Thus \(3t\) is high, giving (II).
 \end{proof}
 
+\subsection{The cost of three factors}
+\begin{proof}[Proof of Theorem~\ref{thm:least}]
+Take \(\theta=12/11\), so that \(Z^\theta=X^{3/11}\).
+If the estimate fails, the preceding argument with
+Lemma~\ref{lem:four} rules out every selection in
+\((\sigma,12/11]\). Apply Lemma~\ref{lem:select}.
+
+In (I), \(15m\le4\), so the second direct exponent is
+\(4m\le16/15<12/11\), a contradiction. In (II) put \(t=t_m\).
+Then \(h=m+2t,\ \sigma=2m\) and \(9m+2t\le4\). Since
+\(1/3<t\le m\), we have \(m\le10/27\) and \(11t\le4\).
+Select the root factors at any three distinct positions. Their sum
+satisfies
+\[
+ \sigma=2m\le20/27<1<3t\le12/11 .
+\]
+This is the forbidden selection.
+\end{proof}
+
+Equality in \(3t\le12/11\) requires \(m=t=4/11\). At that point
+\(h=12/11\), all three direct counts have exponent \(16/11\), and
+every weight equals \(4/11\). The lightest sum strictly exceeding
+\(\sigma=8/11\) is \(12/11\). This establishes the exact limit of
+these counts and whole-factor selections. It gives no lower bound
+for \(F_4\).
+
+\section{Summing the multipliers}\label{sec:sum}
+
+For squarefree \(D\) put
+\[
+ R_D(s)=\prod_{p\mid D}\frac{1+p^{-s}}{1+p^{-3s}},\qquad
+ K_D=\frac{\zeta(3/2)}{\zeta(3)}R_D(1/2),\qquad
+ J_D=\frac{\zeta(2/3)}{\zeta(2)}R_D(1/3).
+\]
+The ordinary estimate of Suryanarayana and Sita Rama Chandra Rao
+\cite[Theorem~3.1]{SR} gives
+\(N_1(U)=K_1\sqrt U+J_1 U^{1/3}+O(U^{1/6})\).
+The estimate holds also for \(0<U<1\) by setting \(N_1(U)=0\).
+At \(p\mid D\) the local series changes from
+\((1+p^{-3s})/(1-p^{-2s})\) to \(1/(1-p^{-s})\).
+Expanding their ratios gives \(R_D(s)=\sum_n c_D(n)n^{-s}\) with
+\[
+ \sum_n |c_D(n)| n^{-1/6}
+ \le\prod_{p\mid D}\frac{1+p^{-1/6}}{1-p^{-1/2}}\ll_\eta D^\eta
+\]
+for every \(\eta>0\), since each large-prime factor is at most
+\(p^\eta\). Coefficient comparison gives
+\(N_D(U)=\sum_n c_D(n)N_1(U/n)\), hence uniformly
+\[
+ N_D(U)=K_D\sqrt U+J_D U^{1/3}+O_\eta(D^\eta U^{1/6}),\qquad
+ K_D+|J_D|\ll_\eta D^\eta.
+\]
+We have \(K_D>0>J_D\) by the alternating zeta series.
+
+\begin{proof}[Proof of Theorem~\ref{thm:count}]
+With \(D=D_k(q)\) and \(L=L_k(q)\) in each summand, put
+\begin{equation}\label{eq:constants}
+ C_k=\sum_q K_D L^{-1/2},\qquad B_k=-\sum_q J_D L^{-1/3}.
+\end{equation}
+On \(T\le L<2T\) the sum of \(D^\eta\) is
+\(O_\eta(T^{3/11+3\eta/2})\) by Theorem~\ref{thm:least}
+and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,2/33)\).
+Both series converge absolutely, and \(u=v=1\) alone gives
+strict positivity. Above \(X\), summing the dyadic bound times
+\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{3/11+\eps})\).
+Below \(X\) the same holds with \(s=1/6\) for the remainder.
+Substitution in \eqref{eq:sum} proves the assertion.
+\end{proof}
+
+\paragraph{A finite comparison.}
+The two counts at height \(10^5\) give
+\[
+\begin{array}{c|rrrr}
+ k&4&5&6&7\\ \hline
+ F_k(10^5)&18&4&1&0\\
+ A_k(10^5)&142&31&13&0
+\end{array}
+\]
+For example, the thirteen progressions of length six are all multiples
+of one reduced progression. To reproduce the counts,
+form the set of all \(x^2y^3\le X\) for positive integers \(x,y\).
+Take each increasing pair as the first two entries and test membership
+of the remaining terms. Grouping by the reduced pair \((u,v)\) gives
+the first count. For each group trial division of the reduced entries
+and of all \(m\le X/L_k\) recovers its size from \eqref{eq:sum}.
+These checks illustrate how few reduced pairs account for the total.
+
+\section{A conditional refinement by matching squarefree parts}\label{sec:match}
+
+Two uniform estimates on curves will be used in this section only.
+In both, all curves and fields may vary subject to the given bounds.
+\begin{itemize}
+\item[(U)] For each \(g\ge2\) there is a uniform bound on the number
+of rational points of a smooth projective geometrically integral
+curve of genus \(g\) over \(\Q\).
+\item[(E)] For every \(D\) and \(\eta>0\), every number field \(K\)
+of degree at most \(D\), every elliptic curve \(E\) over \(K\) and every finite
+set \(\mathcal S\) of finite places, at most
+\(O_{D,\eta}(\exp(\eta|\mathcal S|))\) points in \(E(K)\) avoid the
+origin on reduction at every good finite place outside \(\mathcal S\).
+\end{itemize}
+
+Caporaso, Harris and Mazur \cite[Theorem~1.1]{CHM} deduce (U) from
+weak Lang, which would follow from OpenAI \cite[Theorem~C(i)]{Vojta}.
+Goel \cite[Theorem~1.1, (1.2)]{Goel} gives (E) assuming his premise
+\((\mathrm{V_A})\), the projective case of OpenAI
+\cite[Theorem~A]{Vojta}. We treat (U) and (E) as hypotheses here.
+Neither application of these preprints is covered by the Lean supplement.
+
+\begin{theorem}[Conditional refinement]\label{thm:refine}
+Assume \textup{(U)} and \textup{(E)}. For every fixed \(k\ge4\),
+\[
+ F_4(X)\ll_\eps X^{1/4+\eps},\qquad
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps})
+\]
+with the same constants as in \eqref{eq:constants}.
+\end{theorem}
+
+Return to Section~4.5 with \(\theta=1\). Suppose that the asserted
+bound for \(F_4\) fails. We now have boxes of size at least
+\(Z^{1+\delta}\). The same argument leaves (I) and (II), but neither
+the cost \(4m\) in (I) nor the cost \(3t\) in (II) suffices in general.
+
 \subsection{The plane in case (I)}
 In either case select weight exactly \(\sigma\) using \(W\) in (I)
 or two of the \(s_i\) in (II). All \(r_i\) are omitted. If even one
@@ -434,7 +571,7 @@ unit circle gives only \(Z^{o(1)}\) rays. Each ray has boundedly many
 solutions by the same gcd bound on the \(f_i\). The three entries
 determine the progression. This contradicts the box size.
 
-\section{Matching squarefree parts}\label{sec:match}
+\subsection{The balanced case}
 In case (II) put \(t=t_m\). We have
 \begin{equation}\label{eq:balanced}
  1/3<t\le m,\quad 9m+2t\le4,\quad h=m+2t,\quad
@@ -447,7 +584,7 @@ whose entries at a given position have the same squarefree part.
 The ratio of these entries is a rational square. This will let us
 count points in the small coordinates \(r_i,f_i\).
 
-\subsection{Rows and matches}
+\paragraph{Rows and matches.}
 Choose \(0<\kappa<\min(\delta/4,1/8)\).
 Discard progressions for which some \(r_i\) has a divisor
 \(Z^\kappa<D\le Z^{1/4}\). Take \(E=\rad(s_j s_l D)\)
@@ -499,20 +636,13 @@ after that pair gives \(F\). Degrees are bounded and all substitutions
 have polynomial height. An empty set needs no argument.
 
 \subsection{Integral values on varying curves}
-We give the uniformity details needed twice below. We use two
-consequences of the preprint \cite{Vojta}. For genus at least two
-use the uniform bound of Caporaso, Harris and Mazur
-\cite[Theorem~1.1]{CHM} over \(\Q\). Its weak Lang hypothesis follows
-from \cite[Theorem~C(i)]{Vojta}. For genus one use Goel's
-\cite[Theorem~1.1, (1.2)]{Goel}, with its premise supplied by
-\cite[Theorem~A]{Vojta}. Over any field of degree at most \(D\)
-over \(\Q\), the number of points on an elliptic curve avoiding the
-origin on reduction at every good finite place outside a finite set
-\(\mathcal S\) is \(O_{D,\eta}(\exp(\eta|\mathcal S|))\) for each
-\(\eta>0\). Uniformity in the field and the curve matters here.
+We need the following statement for the equation in the variables
+\(z,V\) obtained by putting \(U=z^2 V\), and later for a cubic in
+two root factors. Heights below are absolute Weil heights. All
+implicit constants may depend on the fixed degree and height exponents.
 
 \begin{lemma}\label{lem:integral}
-Consider an absolutely irreducible plane curve over \(\Q\) and two
+Assume \textup{(U)} and \textup{(E)}. Consider an absolutely irreducible plane curve over \(\Q\) and two
 polynomial functions \(U,V\) on it over \(\Q\), at least one nonconstant.
 All degrees are bounded and rational coefficients have multiplicative
 height \(Z^{O(1)}\). Count rational points of height \(Z^{O(1)}\)
@@ -529,8 +659,7 @@ at the points, apart from \(O(1)\) exceptional points.
 \begin{proof}
 Singularities cost \(O(1)\) by B\'ezout. The remaining points lift
 rationally to the smooth projective model. The genus is bounded in
-terms of the degree, so the quoted uniform bound handles genus at
-least two.
+terms of the degree, so (U) handles genus at least two.
 
 In genus one choose a pole as origin over a finite extension and
 take a short Weierstrass equation. In genus zero send a pole to infinity
@@ -544,34 +673,93 @@ one the Weierstrass coordinates satisfy monic equations over this
 algebra. In genus zero the same holds for \(s\), and also \(1/s\)
 when a second pole is available.
 
-Here is why these data have uniform bounds. Parameterize the plane
-equation and the two functions by their coefficients in the finitely
-many degrees allowed, restricting to geometrically integral curves.
-On each irreducible parameter space make the preceding choices on the
-generic curve over a finite extension of its function field. Record
-rational expressions for the birational maps in both directions,
-the monic relations and, in the one-pole case, the polynomials in \(s\).
-After shrinking to an affine open, the extension is represented by
-a finite surjective cover, obtained by adjoining a root of a monic
-polynomial. Localize further so that all recorded coefficients are
-regular on this cover. The identities, including the inverse identities,
-hold on specialization by clearing denominators. A denominator required
-to be nonzero in the function field stays so by keeping a nonzero
-remainder coefficient in polynomial division. Keep the Weierstrass
-discriminant nonzero as well. Bad closed sets on the cover can be
-removed downstairs since the map is finite. The same argument for
-genus at least two uses the smooth projective generic model with its
-birational maps, shrinking so the projective family is smooth with
-geometrically integral fibres of the same genus. Noetherian induction
-on the remaining parameter spaces gives finitely many such descriptions.
+\smallskip
+\noindent\emph{Uniformity of the algebraic data.}
+Fix the degree bounds. We need a single bound on the number and
+degrees of the rational expressions just used, including the inverse
+maps and the monic equations. The heights will then follow from the
+construction. We give the specialization argument in detail.
 
-A rational parameter tuple of logarithmic height \(O(\log Z)\) lifts
-to a point of bounded degree and logarithmic height \(O(\log Z)\)
-by the root bound for the fixed monic equation at all places.
-Evaluation of the fixed rational expressions preserves these bounds
-over the resulting field \(K\). The exceptional sets for the inverse
-maps and their denominators cost \(O(1)\) points by B\'ezout.
-This proves the asserted control, including for the monic equations.
+Parameterize the defining equation and \(U,V\) by their coefficients
+over \(\Q\). This is a finite union of locally closed parameter spaces.
+Indeed, stratify by actual degrees and leading monomials. Reducibility
+over the algebraic closure is closed in each fixed degree by homogenizing
+and taking the images of the projective multiplication maps. Constancy
+of both functions on the curve is tested by remainders modulo its
+equation. On each irreducible piece it suffices to obtain the required
+description over a nonempty open subset. The complement is a finite
+union of pieces of strictly smaller dimension, so induction gives a
+finite list.
+
+Let \(L\) be the function field of such a piece. The smooth projective
+model of the generic plane curve is defined over \(L\). First suppose
+its genus is at least two. Embed the model projectively and extend
+its equations over an affine open in the base. After shrinking,
+the resulting projective family is smooth with the same Hilbert
+polynomial. Indeed one can extend a homogeneous Gr\"obner basis of
+the generic ideal and the reductions of its finitely many critical
+pairs, inverting the leading coefficients and denominators. Standard
+monomials then give free modules in each degree, hence flatness and
+the Hilbert polynomial. The nonsmooth locus has closed image by
+properness and misses the generic point. Geometric irreducibility
+holds after another shrinking by \cite[Tag 0559]{Stacks}.
+The constant term of the Hilbert polynomial now gives the same
+genus on every fibre. The generic birational isomorphism between
+dense opens of this model and the plane curve persists after
+shrinking, as detailed below. Thus these fibres really do have
+genus at least two.
+
+In genus zero or one the choices above use finitely many algebraic
+elements over \(L\). Adjoin them in one finite extension \(L'/L\),
+including the coefficients of both birational maps, the monic
+equations and, in the one-pole case, the two polynomials in \(s\).
+Write \(L'=L[\xi]\). Localize the affine coordinate ring \(R\)
+so that the monic minimal polynomial \(p\) of \(\xi\) has coefficients
+in \(R\). Then \(R[T]/(p)\) is a domain finite free over \(R\).
+Its spectrum covers the base. Write each recorded coefficient
+as a polynomial in \(\xi\) of degree below \(\deg p\) with coefficients
+in \(L\). Inverting finitely many more elements of \(R\) makes them
+all regular. Keep the Weierstrass discriminant nonzero in genus one.
+A nonzero element upstairs can be made a unit by inverting its
+nonzero norm downstairs.
+
+For clarity, take affine charts for the two birational maps.
+Record the identities defining the images, the identities for the two
+compositions, and all monic relations after substitution.
+Clearing denominators gives ideal memberships over the generic field.
+Each membership has a finite expression in the ideal generators,
+which survives on inverting its coefficient denominators. Each
+function-field denominator that must stay nonzero has a nonzero
+normal form modulo the defining ideal. Keep one nonzero coefficient
+of that normal form and the same leading monomials of the basis,
+using the preceding Gr\"obner basis argument also on the affine charts.
+This preserves the inverse maps on dense opens. The Weierstrass
+model is smooth, and in genus zero the target is the projective line.
+In the one-pole case the specialized polynomial identities for
+\(U,V\) still hold. In the two-pole case the two monic equations for
+\(s,1/s\) suffice. All excluded points on the affine plane curve
+lie on the zero sets of boundedly many
+denominators or chart equations that are nonzero at the generic point
+of the fibre, so B\'ezout bounds their number.
+
+\smallskip
+\noindent\emph{Heights and places.}
+At a rational coefficient tuple of logarithmic height \(O(\log Z)\)
+on one of these pieces, choose any root of the specialized \(p\).
+It generates a field \(K\) of degree at most \(\deg p\).
+For a monic polynomial \(T^l+\sum_{j<l}c_j T^j\) each root has
+absolute value at most \(\max(1,\max_j |c_j|)\) at a finite place
+and at most twice this quantity at an infinite place, with the
+usual absolute values. Summing the logarithmic bounds with local
+degree weights gives height at most \(\log 2+\sum_j h(c_j)\),
+where here \(h\) denotes absolute logarithmic height. Thus the
+root has height \(O(\log Z)\). Fixed rational expressions in this
+root and the input coefficients have the same height bound by the
+sum, product and inverse inequalities. This applies also to \(s\)
+at the rational points under consideration, using their given
+height bound. There are finitely many pieces, so all bounds are
+uniform. In particular the field and the monic equations can be
+chosen once per curve and pair of functions, before choosing a point.
 
 Exclude the finite places \(\mathcal S\) of \(K\) dividing denominators
 of these coefficients and, in genus one, the discriminant and 6.
@@ -580,7 +768,7 @@ The product of the norms is \(Z^{O(1)}\), so
 places lie over each rational prime. At the points counted, the monic
 relations give integrality outside \(\mathcal S\). In genus one the
 Weierstrass equation there has good reduction and integral affine
-coordinates avoid the origin. Goel's estimate gives \(Z^{o(1)}\).
+coordinates avoid the origin. Hypothesis (E) gives \(Z^{o(1)}\).
 
 In genus zero with two chosen poles, \(s\) is an \(\mathcal S\)-unit.
 There are only \(Z^{o(1)}\) such units of logarithmic height
@@ -701,79 +889,23 @@ only \(Z^{o(1)}\) integral pairs per choice. Each pair fixes the
 progression. We never need to enumerate the third line. The row
 contributes at most \(O((M/L)^2 Z^{o(1)})=o(M)\), uniformly.
 
-\begin{proof}[Proof of Theorem~\ref{thm:least}]
+\begin{proof}[Proof of Theorem~\ref{thm:refine}]
 Lemmas~\ref{lem:four} and~\ref{lem:select} and the plane count leave
 only case (II). There Lemma~\ref{lem:integral} gives a vanishing fraction
 rich everywhere and, via Cauchy--Schwarz at each index, at most
 \(Z^{1+\kappa+o(1)}\) others. This contradicts the remaining size
-\(Z^{1+\delta}/2\).
+\(Z^{1+\delta}/2\), proving the estimate for \(F_4\). Repeat the
+summation in Section~\ref{sec:sum} with \(1/4\) in place of \(3/11\)
+and \(3\eta/2<\min(\eps,1/12)\). Since \(1/6<1/4<1/3\), both
+tails and the remainder have the claimed order.
 \end{proof}
-
-\section{Summing the multipliers}\label{sec:sum}
-
-For squarefree \(D\) put
-\[
- R_D(s)=\prod_{p\mid D}\frac{1+p^{-s}}{1+p^{-3s}},\qquad
- K_D=\frac{\zeta(3/2)}{\zeta(3)}R_D(1/2),\qquad
- J_D=\frac{\zeta(2/3)}{\zeta(2)}R_D(1/3).
-\]
-The ordinary estimate of Suryanarayana and Sita Rama Chandra Rao
-\cite[Theorem~3.1]{SR} gives
-\(N_1(U)=K_1\sqrt U+J_1 U^{1/3}+O(U^{1/6})\).
-The estimate holds also for \(0<U<1\) by setting \(N_1(U)=0\).
-At \(p\mid D\) the local series changes from
-\((1+p^{-3s})/(1-p^{-2s})\) to \(1/(1-p^{-s})\).
-Expanding their ratios gives \(R_D(s)=\sum_n c_D(n)n^{-s}\) with
-\[
- \sum_n |c_D(n)| n^{-1/6}
- \le\prod_{p\mid D}\frac{1+p^{-1/6}}{1-p^{-1/2}}\ll_\eta D^\eta
-\]
-for every \(\eta>0\), since each large-prime factor is at most
-\(p^\eta\). Coefficient comparison gives
-\(N_D(U)=\sum_n c_D(n)N_1(U/n)\), hence uniformly
-\[
- N_D(U)=K_D\sqrt U+J_D U^{1/3}+O_\eta(D^\eta U^{1/6}),\qquad
- K_D+|J_D|\ll_\eta D^\eta.
-\]
-We have \(K_D>0>J_D\) by the alternating zeta series.
-
-\begin{proof}[Proof of Theorem~\ref{thm:count}]
-With \(D=D_k(q)\) and \(L=L_k(q)\) in each summand, put
-\begin{equation}\label{eq:constants}
- C_k=\sum_q K_D L^{-1/2},\qquad B_k=-\sum_q J_D L^{-1/3}.
-\end{equation}
-On \(T\le L<2T\) the sum of \(D^\eta\) is
-\(O_\eta(T^{1/4+3\eta/2})\) by Theorem~\ref{thm:least}
-and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,1/12)\).
-Both series converge absolutely, and \(u=v=1\) alone gives
-strict positivity. Above \(X\), summing the dyadic bound times
-\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{1/4+\eps})\).
-Below \(X\) the same holds with \(s=1/6\) for the remainder.
-Substitution in \eqref{eq:sum} proves the assertion.
-\end{proof}
-
-\paragraph{A finite comparison.}
-The two counts at height \(10^5\) give
-\[
-\begin{array}{c|rrrr}
- k&4&5&6&7\\ \hline
- F_k(10^5)&18&4&1&0\\
- A_k(10^5)&142&31&13&0
-\end{array}
-\]
-For example, the thirteen progressions of length six are all multiples
-of one reduced progression. To reproduce the counts,
-form the set of all \(x^2y^3\le X\) for positive integers \(x,y\).
-Take each increasing pair as the first two entries and test membership
-of the remaining terms. Grouping by the reduced pair \((u,v)\) gives
-the first count. For each group trial division of the reduced entries
-and of all \(m\le X/L_k\) recovers its size from \eqref{eq:sum}.
-These checks illustrate how few reduced pairs account for the total.
 
 \paragraph{Formal verification.}
 Lean checks the common factor criterion, the quartic and elliptic
-identities, the selection of weights in Lemma~\ref{lem:select} and the weighted
-pair estimate. The elliptic count, the radical applications,
+identities, the selection of weights in Lemma~\ref{lem:select}, the \(12/11\)
+bound with actual subsets of the eight positions, the obstruction
+at equal weights and the weighted pair estimate. The elliptic count,
+the radical applications,
 lattice and curve arguments and asymptotic summations
 are written arguments.
 
@@ -818,6 +950,9 @@ OpenAI, \emph{Lean formalizations}, \texttt{openai/math}, revision
 \texttt{0a7d702ba75d}. See the
 \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean}{joint radical statement}
 and \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean}{its proof}.
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/0559}{Tag 0559}.
 \bibitem{SR}
 D.~Suryanarayana and R.~Sita Rama Chandra Rao,
 \emph{The distribution of square-full integers},

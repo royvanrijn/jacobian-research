@@ -1,9 +1,9 @@
 {
   "edition_sha256": {
-    "main.tex": "7bd55f9a9a69530dddca19070f5b561ca79e1b2052a24862a2664cf80e7c4913",
-    "paper.pdf": "ea62a872cd191125afedc9f8469c31869b3eaabbb7714ef85fb06d7a23e6a1cd",
-    "metadata.json": "85b55ae19318f68c656149c4bbf22b05b8a8091624f43933aacecfb5ca4fe5cb",
-    "erdos937-lean.zip": "f0ac55ab65d9780bf671796d7638dec1ab5f564e04e77e24122cd5cd79eb093d",
+    "main.tex": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+    "paper.pdf": "e59f5e13e9ec25e7ac4038ebd16f304653594160779cef222be14d51b6df618a",
+    "metadata.json": "5c4eda269f5591476504d0a9306e2923a518e1246670bd3eb4550b1c8642d50b",
+    "erdos937-lean.zip": "730ce2b80bfdb3104c62236fcb3bef5af704279d68449d6fb06066f52b467ba4",
     "erdos937-palomar.zip": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02"
   },
   "status": "Draft. Local checks and internal mathematical review only.",
@@ -15,17 +15,21 @@
       "Section 4.1 uses three distinct rational roots and exponential height B=100X^12, above both bounds in Dujella, Corollary 1.3. The first four terms determine any continuation.",
       "Section 4.4 uses actual H and the four ordered factors. Within a dyadic box the three monomials change by bounded factors. The weighted target is nonzero for every position of the fixed entry.",
       "Lemma 4.1 treats limiting logarithms in base X^(1/4). The Lean check includes equality at sigma, 1 and tied positions. A subsequence with a fixed excess in box size permits a strict saving without an effective margin.",
-      "Section 4.6 fixes weight sigma using only simple prime factors. Any shortfall in a root exponent saves on the omitted product. In case (I) the primitive normal has length Z^(2m+o(1)) by the pairwise gcd bound and 3m<=4/5.",
-      "Section 5.1 excludes divisors in (Z^kappa,Z^(1/4)] since 2m+1/4<=107/108. At 16 matches including repetitions the per-match saving 2t-m>=8/27 exceeds 8h/100+2(m+t)/16. Clearing separate nonconstant substitutions preserves nonvanishing.",
-      "Lemma 5.1 counts rational points on the normalization away from singularities. The finite map to the image gives monic equations. The generic data specialize over a finite cover on each stratum with logarithmic coefficient height O(log Z). The excluded primes and unit count are uniform in bounded field degree.",
-      "Section 5.3 treats the single pole after adjoining the square ratio. A polynomial Bezout identity bounds the support of lambda/w even for a constant ratio. Each first point fixes the squarefree part for the second row. The diagonal is included. The two exponents after Cauchy are at most 12/11-1/8 and 1+kappa, with 7m/4+t=1 at m=t=4/11.",
-      "Section 5.4 counts two rich lines. The cubic without a line has three distinct geometric poles. Uniformly M/L^2<=Z^(-2 kappa+o(1)), so the total rich at all indices is negligible.",
-      "Section 6 uses 1/3-1/4=1/12 and 1/4>1/6 for the accumulated error. Both coefficient series are unchanged.",
+      "Theorem 1.2 uses E=1. In dimension one the exceptional fractions are finite and the ordinary abc inequality suffices for the large-Y part.",
+      "Section 4.6 takes theta=12/11. Case (I) gives 4m<=16/15. Case (II) gives sigma<=20/27<1<3t<=12/11. Equality requires m=t=4/11. Three equal weights are necessary there and the direct costs are 16/11. This obstruction only concerns the method.",
+      "Section 5 uses 1/3-3/11=2/33 and 1/6<3/11. Theorem 1.1 is complete before Section 6. The uniformity assumptions (U) and (E) enter only the conditional refinement.",
+      "Section 6.3 separates generic models, specialization of the two inverse maps and monic certificates, height estimates over finite extensions and the bad places. The Stacks Project Tag 0559 supplies a dense open with geometrically irreducible fibres for the finite type projective family over an irreducible base.",
+      "Section 6.1 fixes weight sigma using only simple prime factors. Any shortfall in a root exponent saves on the omitted product. In case (I) the primitive normal has length Z^(2m+o(1)) by the pairwise gcd bound and 3m<=4/5.",
+      "Section 6.2 excludes divisors in (Z^kappa,Z^(1/4)] since 2m+1/4<=107/108. At 16 matches including repetitions the per-match saving 2t-m>=8/27 exceeds 8h/100+2(m+t)/16. Clearing separate nonconstant substitutions preserves nonvanishing.",
+      "Lemma 6.2 counts rational points on the normalization away from singularities. The finite map to the image gives monic equations. The generic data specialize over a finite cover on each stratum with logarithmic coefficient height O(log Z). The excluded primes and unit count are uniform in bounded field degree.",
+      "Section 6.4 treats the single pole after adjoining the square ratio. A polynomial Bezout identity bounds the support of lambda/w even for a constant ratio. Each first point fixes the squarefree part for the second row. The diagonal is included. The two exponents after Cauchy are at most 12/11-1/8 and 1+kappa, with 7m/4+t=1 at m=t=4/11.",
+      "Section 6.5 counts two rich lines. The cubic without a line has three distinct geometric poles. Uniformly M/L^2<=Z^(-2 kappa+o(1)), so the total rich at all indices is negligible.",
+      "The conditional summation uses 1/3-1/4=1/12 and 1/4>1/6 for the accumulated error. Both coefficient series are unchanged.",
       "Theorem 1.1 uses the negative sign of zeta(2/3). The error bound alone would not give the second term without convergence of the two series."
     ],
     "prior_work": "Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2 give infinitude. Bennett and Walsh, Sections 2 and 5 give a signature search and the divisibility convention for least quadruples. The counting argument bounds all reduced shapes before summing the multipliers. No priority determination.",
-    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Corollary 1.3 and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 6. Bombieri and Pila, Theorem 5, coefficient-uniform integral point bound in a square for fixed degree, applied to absolutely irreducible components. Caporaso, Harris and Mazur, Theorem 1.1 for fixed genus over Q under weak Lang. OpenAI, Vojta’s conjecture and strong Bombieri–Lang (11 December 2026), Theorems C(i) and A. Dave Goel, Hexagon 2612.01636v1, Theorem 1.1 (1.2), good-place bound under premise (VA), Section 2 and proof in Section 5.3. The latter two preprints are imported inputs. Their full proofs have not been independently verified here.",
-    "layout": "TeX Live 2023/Debian, latexmk 4.83, latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex. Eleven pages rendered with Poppler and inspected. No typesetting warnings. A clean rebuild gave identical PDF bytes. Lemma 4.1 is on page 5, Lemma 5.1 spans pages 7 and 8 and the finite comparison is on page 10.",
+    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Corollary 1.3 and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 5. Conditional refinement only. Bombieri and Pila, Theorem 5, coefficient-uniform integral point bound in a square for fixed degree, applied to absolutely irreducible components. Caporaso, Harris and Mazur, Theorem 1.1 for fixed genus over Q under weak Lang. OpenAI, Vojta’s conjecture and strong Bombieri–Lang (11 December 2026), Theorems C(i) and A. Dave Goel, Hexagon 2612.01636v1, Theorem 1.1 (1.2), good-place bound under premise (VA), Section 2 and proof in Section 5.3. The OpenAI and Goel preprints are proposed sources of the explicit assumptions (U) and (E). Their full proofs have not been independently verified here.",
+    "layout": "TeX Live 2023/Debian, latexmk 4.83, latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex. Twelve pages rendered and inspected. No typesetting warnings. A clean rebuild gave identical PDF bytes. The main exponent proof is on page 6. Theorem 6.1 on page 7 states the separate conditional result. Lemma 6.2 spans pages 8 through 10.",
     "blind_reader": "Unperformed. The internal review had access to the repository and conversation. Obtain a PDF-only review of the exact edition.",
     "external_review": false,
     "independent_replay": false
@@ -67,8 +71,8 @@
     "command": "bash replay.sh --cached in the extracted erdos937-lean directory with pinned dependencies already available",
     "toolchain": "Lean 4.35.0-rc2, Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55",
     "modules": "SquareFull modules from the 943 Comparator archive. The OAI library enters via the compatibility port at 9b28466e157ed400f12ef1a4721d5a193a9690aa.",
-    "result": "Build and transitive axiom guard passed for PowerfulAP.admissible, quartic, elliptic, narrow and weighted_bound. Only propext, Classical.choice and Quot.sound appeared. No formal check of the analytic asymptotic or the coprime upper bound.",
-    "selection": "PowerfulAP.narrow uses real exponents and u for sigma. It certifies the selection and two exceptional cases of Lemma 4.1. The association of weights to primes and all subsequent counting arguments are written steps."
+    "result": "Build and transitive axiom guard passed for PowerfulAP.admissible, quartic, elliptic, narrow, threeElevenths, balancedFloor and weighted_bound. Only propext, Classical.choice and Quot.sound appeared. No formal check of the analytic asymptotic or the coprime upper bound.",
+    "selection": "PowerfulAP.narrow uses limiting real exponents and u for sigma. PowerfulAP.threeElevenths selects actual subsets of Fin 8 or gives a strict direct count, with equality possible only at the balanced point. PowerfulAP.balancedFloor gives the lower bound for all admissible subsets there. Associating these weights to primes and passing to a sequence of boxes are written arguments."
   },
   "palomar": {
     "target": "Erdos937.erdos_937",
