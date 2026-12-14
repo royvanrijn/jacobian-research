@@ -2290,6 +2290,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribed leading bits and synchronous first arrival at growing targets | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
 | Separated short intervals for ancestors of adjacent Collatz roots | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
 | A clock obstruction for the directed Collatz pair in narrow real windows | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| Exact affine cancellation for the directed Collatz pair | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
+| Steering the sum and difference of Collatz counts on two sign sequences | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
+| Many simultaneous first returns to the directed pair at central clocks | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
+| Polynomial losses for paired ancestors on many ternary target classes | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
+| Local clusters for a hypothetical failed directed test | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

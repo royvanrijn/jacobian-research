@@ -93328,6 +93328,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
+### ARITH-COLLATZ-DIRECTED-RETURNS
+
+[Exact affine cancellation for the directed Collatz pair](arithmetic/COLLATZ_PAIRED_RETURNS.md)
+
+**Exact scope:** Simultaneous equal-count returns to A(m),B(m) from A(t),B(t) on three explicit binary classes. The 36-step word has 18 odd inputs on each arm and every nonempty suffix contracts with fixed point below 62. Its iterates route a specified ternary class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
+
+### ARITH-COLLATZ-TWO-SIGN-WALKS
+
+[Steering the sum and difference of Collatz counts on two sign sequences](arithmetic/COLLATZ_PAIRED_RETURNS.md)
+
+**Exact scope:** For the directed pair with positive adjusted gap between s and 2s, in s^2 to 10s^2 steps the gap can stay positive and reach the doubled or halved band while the centered sum reaches within the new scale of any target O(s) away, with uniformly positive probability for large s.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
+
+### ARITH-COLLATZ-PAIRED-RETURN-COUNT
+
+[Many simultaneous first returns to the directed pair at central clocks](arithmetic/COLLATZ_PAIRED_RETURNS.md)
+
+**Exact scope:** For N large, |H-2N|<=sqrt(N), fixed j0<=j<=N/36, at least 2^(H-36j) N^(-C) binary parameter classes realize exact equal-count returns with j terminal record words and bounded intercepts. For sufficiently large target parameters these are simultaneous first arrivals from above.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
+
+### ARITH-COLLATZ-PAIRED-TARGET-CLASSES
+
+[Polynomial losses for paired ancestors on many ternary target classes](arithmetic/COLLATZ_PAIRED_RETURNS.md)
+
+**Exact scope:** At central clocks a fraction at least N^(-C) of target classes modulo 3^N have at least (2^H/3^N) N^(-C) exact paired starts for all large representatives. Further localization on the indicated ternary subcylinder. No assertion for any predetermined failure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
+
+### ARITH-COLLATZ-DIRECTED-CLUSTERS
+
+[Local clusters for a hypothetical failed directed test](arithmetic/COLLATZ_PAIRED_RETURNS.md)
+
+**Exact scope:** If the reach-one indicator is nonconstant, for each sufficiently large Z some arbitrarily distant intervals of Z consecutive parameters contain at least Z/(log Z)^C failures all reaching the same failed pair at a shared central time and count. Every interval has O(Z/sqrt(log Z)) failures. Uses directed separation from paper 225, with no bound on cluster location.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93459,6 +93529,7 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-FIXED-AP-IDEAL-KERNELS | claim | proved / partial | Foridentity-classprimebanks chooseonecharacterperrestrictionclassmodfixedL. ConditionalcharacterGramhasnorm<=2,PSDframeandreproducesalllowconductor rationalphases. Fullsignedprobeconstructionandparameterordercarrywithtarget-prime deletion. ClassicalSWsuffices; noZF neededforthisnewAPlemma. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleI,AP1-AP14 |
 | ARITH-BINARY-LARGE-SHIFT-TRANSFER | claim | proved / partial | IFtheimportedk1graphmomentGholdsthenallnonzerokcoprimebankprimeshaveidenticalindependent-residuemoments. Interval-by-modkGramblocksremovekloss; contributingedgecutoffbeforeMellinallowsk=O(x),negativefirstendpointandunchangedshared-labelremoval. Thisisconditionaltransfer,notvalidationofG. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleG,LG1-LG3andparameterorder |
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
+| ARITH-COLLATZ-DIRECTED-PARITY | claim | proved / partial | For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit. | [arithmetic/COLLATZ_PAIRED_RETURNS.md](arithmetic/COLLATZ_PAIRED_RETURNS.md): A finite set of exact returns, opening paragraph and equation (2) |
 | ARITH-COLLATZ-ENDPOINT-WORDS | claim | proved / partial | For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target. | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md): Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities |
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |

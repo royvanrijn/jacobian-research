@@ -130679,6 +130679,156 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-DIRECTED-RETURNS",
+          "title": "Exact affine cancellation for the directed Collatz pair",
+          "scope": "Simultaneous equal-count returns to A(m),B(m) from A(t),B(t) on three explicit binary classes. The 36-step word has 18 odd inputs on each arm and every nonempty suffix contracts with fixed point below 62. Its iterates route a specified ternary class.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+              "locator": "Lemma (return words)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_paired_returns.py",
+              "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+              "locator": "Finite parity words, exact suffix records, padding and closing transitions"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "checker": "arithmetic/verify_collatz_paired_returns.py",
+          "artifact_hash": "sha256:b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
+        },
+        {
+          "id": "ARITH-COLLATZ-TWO-SIGN-WALKS",
+          "title": "Steering the sum and difference of Collatz counts on two sign sequences",
+          "scope": "For the directed pair with positive adjusted gap between s and 2s, in s^2 to 10s^2 steps the gap can stay positive and reach the doubled or halved band while the centered sum reaches within the new scale of any target O(s) away, with uniformly positive probability for large s.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+              "locator": "Lemma (two sign sequences)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_paired_returns.py",
+              "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+              "locator": "Finite parity words, exact suffix records, padding and closing transitions"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "checker": "arithmetic/verify_collatz_paired_returns.py",
+          "artifact_hash": "sha256:b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
+        },
+        {
+          "id": "ARITH-COLLATZ-PAIRED-RETURN-COUNT",
+          "title": "Many simultaneous first returns to the directed pair at central clocks",
+          "scope": "For N large, |H-2N|<=sqrt(N), fixed j0<=j<=N/36, at least 2^(H-36j) N^(-C) binary parameter classes realize exact equal-count returns with j terminal record words and bounded intercepts. For sufficiently large target parameters these are simultaneous first arrivals from above.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+              "locator": "Theorem (paired returns)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_paired_returns.py",
+              "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+              "locator": "Finite parity words, exact suffix records, padding and closing transitions"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "checker": "arithmetic/verify_collatz_paired_returns.py",
+          "artifact_hash": "sha256:b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
+        },
+        {
+          "id": "ARITH-COLLATZ-PAIRED-TARGET-CLASSES",
+          "title": "Polynomial losses for paired ancestors on many ternary target classes",
+          "scope": "At central clocks a fraction at least N^(-C) of target classes modulo 3^N have at least (2^H/3^N) N^(-C) exact paired starts for all large representatives. Further localization on the indicated ternary subcylinder. No assertion for any predetermined failure.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+              "locator": "Corollary (target classes)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_paired_returns.py",
+              "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+              "locator": "Finite parity words, exact suffix records, padding and closing transitions"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "checker": "arithmetic/verify_collatz_paired_returns.py",
+          "artifact_hash": "sha256:b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
+        },
+        {
+          "id": "ARITH-COLLATZ-DIRECTED-CLUSTERS",
+          "title": "Local clusters for a hypothetical failed directed test",
+          "scope": "If the reach-one indicator is nonconstant, for each sufficiently large Z some arbitrarily distant intervals of Z consecutive parameters contain at least Z/(log Z)^C failures all reaching the same failed pair at a shared central time and count. Every interval has O(Z/sqrt(log Z)) failures. Uses directed separation from paper 225, with no bound on cluster location.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+              "locator": "Corollary (local clusters)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_paired_returns.py",
+              "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+              "locator": "Finite parity words, exact suffix records, padding and closing transitions"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "checker": "arithmetic/verify_collatz_paired_returns.py",
+          "artifact_hash": "sha256:b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
         }
       ],
       "open_questions": [
@@ -413676,6 +413826,23 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "ARITH-COLLATZ-DIRECTED-PARITY",
+        "title": "Binary cylinders for the directed Collatz pair",
+        "scope": "For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+            "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+            "locator": "A finite set of exact returns, opening paragraph and equation (2)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -650022,6 +650189,78 @@
           "sha256": "d0a31b6b064c935ea009845045e6d07bca2f305c776abccdaeb9c0dddcf6a4ea",
           "locator": "Theorem (Squared residual for any single section)."
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DIRECTED-RETURNS",
+        "conclusion": "ARITH-COLLATZ-DIRECTED-RETURNS",
+        "premises": [
+          "ARITH-COLLATZ-DIRECTED-PARITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "locator": "Lemma (return words)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TWO-SIGN-WALKS",
+        "conclusion": "ARITH-COLLATZ-TWO-SIGN-WALKS",
+        "premises": [
+          "ARITH-COLLATZ-DIRECTED-PARITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "locator": "Lemma (two sign sequences)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PAIRED-RETURN-COUNT",
+        "conclusion": "ARITH-COLLATZ-PAIRED-RETURN-COUNT",
+        "premises": [
+          "ARITH-COLLATZ-DIRECTED-RETURNS",
+          "ARITH-COLLATZ-TWO-SIGN-WALKS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "locator": "Theorem (paired returns)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PAIRED-TARGET-CLASSES",
+        "conclusion": "ARITH-COLLATZ-PAIRED-TARGET-CLASSES",
+        "premises": [
+          "ARITH-COLLATZ-PAIRED-RETURN-COUNT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "locator": "Corollary (target classes)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DIRECTED-CLUSTERS",
+        "conclusion": "ARITH-COLLATZ-DIRECTED-CLUSTERS",
+        "premises": [
+          "ARITH-COLLATZ-PAIRED-TARGET-CLASSES",
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "locator": "Corollary (local clusters)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -748252,6 +748491,14 @@
               ],
               "locator": "Lemma 7, equation (25) on the clock given survival, and Theorem 10 for comparison",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "nodes": [
+                "ARITH-COLLATZ-TWO-SIGN-WALKS"
+              ],
+              "locator": "Transition table and Theorem 3 on excursion clocks",
+              "role": "context"
             }
           ]
         },
@@ -748354,6 +748601,15 @@
               ],
               "locator": "Directed implication and smaller witnesses",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "nodes": [
+                "ARITH-COLLATZ-DIRECTED-RETURNS",
+                "ARITH-COLLATZ-PAIRED-TARGET-CLASSES"
+              ],
+              "locator": "Directed test and power-smaller witnesses",
+              "role": "context"
             }
           ]
         },
@@ -748373,6 +748629,15 @@
                 "ARITH-COLLATZ-SEPARATED-WINDOWS"
               ],
               "locator": "A shared short interval for the two colors",
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PAIRED-RETURN-COUNT",
+                "ARITH-COLLATZ-PAIRED-TARGET-CLASSES"
+              ],
+              "locator": "A shared short interval for the two colors and the counting limitation in the following section",
               "role": "context"
             }
           ]
@@ -748470,6 +748735,26 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Inspected the title page, the group exponent convention, the concentration assumption in Theorem 1.4 and the argument in section 3.4 of version 4. The cyclic section result here is proved directly by translations."
+        },
+        {
+          "id": "REF-ARITH-DIRECTED-SEPARATION",
+          "title": "Directed separation and the size of positive witnesses for signed Collatz branches",
+          "citation": "Lean Assurance Lab, rStation, paper 225, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/225"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+              "nodes": [
+                "ARITH-COLLATZ-DIRECTED-CLUSTERS"
+              ],
+              "locator": "Directed separation, plus sign, nonconstant exactly invariant coloring, distinct affine branches at equal binary length",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1048079,6 +1048364,91 @@
             }
           ],
           "explanation": "Translation tests for a matched Fourier tail, the distinction between physical paths and distinct outputs, and a sharp squared-mass obstruction for one coarse section."
+        },
+        {
+          "path": "arithmetic/COLLATZ_PAIRED_RETURNS.md",
+          "sha256": "154853fb74e2308066831fdf547b7148d67084b0702864845ddd004a9b20c595",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-DIRECTED-PARITY",
+            "ARITH-COLLATZ-DIRECTED-RETURNS",
+            "ARITH-COLLATZ-TWO-SIGN-WALKS",
+            "ARITH-COLLATZ-PAIRED-RETURN-COUNT",
+            "ARITH-COLLATZ-PAIRED-TARGET-CLASSES",
+            "ARITH-COLLATZ-DIRECTED-CLUSTERS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-BLOCK-TAIL"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (return words).** Each row gives the simultaneous identity",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (return words).** Each row gives the simultaneous identity",
+              "nodes": [
+                "ARITH-COLLATZ-DIRECTED-RETURNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (two sign sequences).** Fix \\(D>0\\). Start a block with",
+              "kind": "lemma",
+              "line": 139,
+              "title": "Lemma (two sign sequences).** Fix \\(D>0\\). Start a block with",
+              "nodes": [
+                "ARITH-COLLATZ-TWO-SIGN-WALKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (paired returns).** There are absolute \\(C,F,\\epsilon>0\\)",
+              "kind": "theorem",
+              "line": 222,
+              "title": "Theorem (paired returns).** There are absolute \\(C,F,\\epsilon>0\\)",
+              "nodes": [
+                "ARITH-COLLATZ-PAIRED-RETURN-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (target classes).** Under the same conditions, put",
+              "kind": "corollary",
+              "line": 353,
+              "title": "Corollary (target classes).** Under the same conditions, put",
+              "nodes": [
+                "ARITH-COLLATZ-PAIRED-TARGET-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (local clusters).** If \\(R\\) is nonconstant, for all",
+              "kind": "corollary",
+              "line": 388,
+              "title": "Corollary (local clusters).** If \\(R\\) is nonconstant, for all",
+              "nodes": [
+                "ARITH-COLLATZ-DIRECTED-CLUSTERS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Finite directed returns, steering both parity counts, and paired multiplicities for selected target classes."
+        },
+        {
+          "path": "arithmetic/verify_collatz_paired_returns.py",
+          "sha256": "b0b2f1cefde969d07f297321fbf770914515fa94a38604d84e6b15432d6b5a55",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-DIRECTED-RETURNS",
+            "ARITH-COLLATZ-PAIRED-RETURN-COUNT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite return words and suffix inequalities, closing transitions and short-time enumeration."
         }
       ]
     },
