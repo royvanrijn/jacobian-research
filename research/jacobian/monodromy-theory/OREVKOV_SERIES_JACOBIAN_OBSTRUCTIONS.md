@@ -442,8 +442,10 @@ alone does not supply these hypotheses.
   these. Alternatively use [II, Theorem 1.1](sources/adachi-2612.01005v1.pdf)
   at \(e=1\), or the series exclusion below together with the small
   enumeration. Thus the conditional floor is ten for Orevkov maps.
-  The enumeration remains a separate input. We have not replayed
-  the author's Lean development.
+  The [integer enumeration](OREVKOV_SMALL_BOUNDARY_DATA.md)
+  also follows from a separate divisor calculation. The boundary
+  theorem giving the integer system remains a preprint input.
+  We have not replayed the author's Lean development.
 * **Series.** Use the full data \(\mathfrak S(e)\) of II, Definition
   3.1, with \(e>0,\ 3\nmid e,\ N=9e\). The degree alone does not
   specify the data. The [series reduction](OREVKOV_BOUNDARY_REDUCTION.md)

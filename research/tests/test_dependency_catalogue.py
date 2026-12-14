@@ -134,6 +134,35 @@ class RetainedDependencyTests(unittest.TestCase):
         for node in (uniform, gap, goal):
             self.assertEqual(original[node]["state"], "open", node)
 
+    def test_ten_sheet_row_and_twelve_sheet_target_have_distinct_inputs(self):
+        arithmetic = "JAC-OREVKOV-INTEGER-ROWS-120"
+        relations = "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS"
+        coprime = "EXT-ADACHI-OREVKOV-COPRIMALITY"
+        pencil = "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM"
+        formula = "EXT-ADACHI-OREVKOV-DEGREE-FORMULA"
+        row = "JAC-OREVKOV-TEN-SHEET-PROFILE"
+        gap = "GAP-JAC-OREVKOV-TEN-SHEET-REALIZATION"
+        ten = "JAC-OREVKOV-TEN-SHEETS"
+        eleven = "JAC-OREVKOV-NO-ELEVEN-SHEETS"
+        twelve = "JAC-OREVKOV-TWELVE-SHEETS"
+        state = self.graph.evaluate(distinct_blockers=True)
+        self.assertEqual(state[arithmetic]["state"], "proved")
+        for node in (ten, eleven):
+            self.assertEqual(state[node]["state"], "conditional")
+            self.assertEqual(state[node]["assumptions"], state[relations]["assumptions"])
+        self.assertEqual(state[row]["state"], "conditional")
+        self.assertEqual(set(state[row]["assumptions"]),
+                         set(state[relations]["assumptions"] + state[coprime]["assumptions"]))
+        self.assertEqual(state[twelve]["state"], "open")
+        scenario = self.graph.evaluate({gap: "proved", pencil: "open", formula: "open"},
+                                       distinct_blockers=True)
+        self.assertEqual(scenario[twelve]["state"], "conditional")
+        self.assertEqual(set(scenario[twelve]["assumptions"]),
+                         set(state[row]["assumptions"]) | {gap})
+        self.assertEqual(scenario["JAC-OREVKOV-TEN-SHEET-DEGREES"]["state"], "open")
+        self.assertEqual(scenario["JAC-OREVKOV-PROFILE-COUNT-120"]["state"], "open")
+        self.assertEqual(scenario["GOAL-JC2"]["state"], "open")
+
     def test_elliptic_hasse_bounds_compare_only_after_normalization(self):
         aggregate = "ARITH-ELLIPTIC-LOCAL-GLOBAL-COUNT-BOUNDS"
         six = "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"

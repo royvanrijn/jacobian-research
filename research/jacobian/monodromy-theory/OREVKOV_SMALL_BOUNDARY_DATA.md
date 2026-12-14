@@ -1,0 +1,145 @@
+# Small Orevkov data and the remaining ten-sheet profile
+
+The ten-sheet case reduces to one explicit row if the boundary
+relations of [Adachi I](sources/adachi-2612.00809v3.pdf) and the
+coprimality theorem of [Adachi IV](sources/adachi-2612.01169v1.pdf)
+hold. This reduction concerns complex plane Orevkov maps in I,
+Definition 1.1. We separate the arithmetic from both geometric inputs.
+
+## Finite calculation
+
+**Theorem (integer rows through 120).** There are 857 labeled
+solutions of the following positive integer system with \(N\le120\).
+Only \(\mathfrak S(1)\) occurs for \(N\le9\), two rows occur for
+\(N=10\) and none for \(N=11\). The coprimality and minimum tests
+below leave 501 rows. Deleting the rows \(\mathfrak S(e)\) from
+these leaves 492. The three local tests below then leave 490.
+Exactly one of the 490 has \(N\le11\).
+
+Use I, Definition 5.17, Proposition 6.1(a), Lemma 6.2 and (6.2).
+Write \(x=-d_\infty,\ t_1=\tilde d'_1,\ p_2=d'_2,\ L=d_\Lambda\),
+\(t_j=\tilde d_j\) for \(j=D,2,Q\), and \(i_j=\iota_j\) for
+\(j=D,Q,2,\Lambda\). In the checker the subscript L stands for
+\(\Lambda\). In particular \(n\) here is the transverse index.
+Require positivity of all displayed variables, \(d_R,d_D,d_2\ge2\),
+\(N=n_1m_1\) and
+\[
+\begin{aligned}
+ \gcd(d_D,d_R)&=\gcd(d_2,p_2)=1,& p_2+d_Q&=d_Rd_Dd_2,\\
+ t_1+x t_Q&=L t_Dt_2,& x&=d_H+n,\\
+ d_D&=i_Dt_D,& d_2&=i_2t_2,\\
+ t_Q/d_Q&=n_1/m_2=n_2/i_Q,& L&=n_2/m=n/i_\Lambda,\\
+ m_1&=k_Rd_R=i_D+k_Dd_D=i_Q+k_Q,& m_2&=i_2+k_2d_2,\\
+ i_Q&=k_R+k_D,& i_\Lambda&=k_2+1,\\
+ t_Dt_1/x&=n_1d_Rd_D/m_1,& t_2t_QL/t_1&=n_2d_Qd_2/m_2,\\
+ m i_2t_1&=n_1,& m i_D i_2 x&=k_R .
+\end{aligned}
+\]
+The two labels on the first twigs are retained even when an exchange
+is possible. The claims concern this explicit system, including the
+positivity and (6.2) conditions.
+
+Here is the exhaustion argument for the [integer checker](verify_orevkov_boundary_data.py).
+
+1. Since \(n=L(k_2+1)\ge2\), we have \(x\ge3\), hence
+   \(3\le k_R\le60\). Loop over all \(d_R\ge2,n_1\ge1\)
+   with \(n_1 k_R d_R\le120\). This fixes \(N,m_1\).
+2. The product \(m i_2\) divides \(\gcd(n_1,k_R)\). Enumerate
+   both factors by successive divisor lists, then all divisors
+   \(i_D\) of \(k_R/(m i_2)\). Now \(t_1,x\) are known.
+3. Choose \(d_D\) dividing \(m_1-i_D\), subject to \(i_D\mid d_D\),
+   the lower bound and coprimality. This gives \(k_D,t_D,i_Q,k_Q\).
+   Choose \(L\mid n_1i_Q/m\). The ratio in the fourth line gives
+   \(n_2=mL,\ m_2=n_1 i_Q/n_2\).
+4. Choose \(k_2\mid m_2-i_2\), which determines \(d_2,t_2,i_\Lambda\)
+   and \(n,d_H\). A nonpositive dividend gives no choice.
+   Finally \(t_Q=(L t_Dt_2-t_1)/x,\ d_Q=t_Q m_2/n_1\), and the
+   first line gives \(p_2\). Reject failed divisions, signs or gcds.
+   The checker verifies the original equations again on every output
+   and checks for duplicates. Every choice is forced or ranges over
+   the complete finite set just described.
+
+Use the numerical tests in IV, Theorem 1.1 and Corollary 1.4.
+Put \(a=(L-d_H t_2)/x\) and \(b=t_Dt_2a-t_Q\). All 857 values of
+\(a\) are integral. The conditions
+\(\gcd(t_2,a)=\gcd(t_D,b)=\gcd(d_H,n)=1\) fail respectively
+156, 117 and 7 times, with 270 rows in their union.
+Among the remaining 587, when \(t_1\in\{1,2\},\ x<t_D,\ L\ge2\),
+require \(t_1\min(k_R,k_D)\ge\min(t_2,L)\).
+
+| \(t_1\) | \(x<t_D\) | Also \(L\ge2\) | Removed by the minimum test |
+|---|---:|---:|---:|
+| 1 | 235 | 81 | 78 |
+| 2 | 41 | 9 | 8 |
+
+These counts agree with IV, Table 4. We apply only the stated
+minimum test from the pencil argument. The checker compares entire
+rows with [Adachi II, Definition 3.1](sources/adachi-2612.01005v1.pdf).
+All nine indices \(1,2,4,5,7,8,10,11,13\) occur after the two tests.
+Removing them gives \(587-86-9=492\). This subtraction does not
+remove every multiple of nine. For instance there are other rows
+of degree eighteen. The result is a count after specified filters,
+with no realization assertion.
+
+For a further comparison take the seven entries
+\((N,n,d_H,d_R,d_D,p_2,d_2)\) in
+[Adachi III, Corollary 3.3](sources/adachi-2612.01330v1.pdf).
+Each listed pattern occurs exactly once in the original enumeration.
+
+| Pattern | Among the 492 |
+|---|---|
+| \((16,5,3,2,3,5,3)\) | yes |
+| \((21,5,2,3,2,7,4)\) | yes |
+| \((22,10,1,2,3,3,2)\) | no, failed coprimality |
+
+Thus deleting the three patterns leaves \(492-2=490\). In the
+last row \(a=0,\ t_2=2\), so subtracting all three again would
+double-count the exclusion at 22.
+
+~~~sh
+python3 research/jacobian/monodromy-theory/verify_orevkov_boundary_data.py
+~~~
+
+## Implications for maps
+
+The route from a map to the positive integer system requires I's
+boundary theorem, including the interpretation of the entries.
+For \(N\le9\) the arithmetic now gives I, (9.1) directly. The
+[series exclusion](OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md#transfer-to-orevkov-maps)
+then gives \(N\ge10\) under that geometric input alone. No replay
+of the author's Lean formalization is claimed. Under I and the
+two tests of IV, at most 492 labeled profiles through 120 can occur
+after applying the same exclusion. If III, Corollary 3.3 also
+holds, at most 490 can occur.
+
+For \(N=10\) the complete rows are given below. Both have
+\(m=n_1=i_D=i_2=k_2=t_1=1,\ m_1=10,\ k_R=5,\ d_R=i_\Lambda=2\),
+\(t_D=d_D,\ t_2=d_2,\ L=n_2\).
+
+| Row | \(n\) | \(d_H\) | \(n_2\) | \(m_2\) | \(d_D\) | \(d_2\) | \(d_Q\) | \(k_D\) | \(i_Q\) | \(k_Q\) | \(t_Q\) | \(p_2\) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 2 | 3 | 1 | 8 | 3 | 7 | 32 | 3 | 8 | 2 | 4 | 10 |
+| B | 4 | 1 | 2 | 3 | 9 | 2 | 21 | 1 | 6 | 4 | 7 | 15 |
+
+For B, \(a=0\) gives \(\gcd(t_2,a)=2\). For A,
+\(a=-4,\ b=-88\), so all three gcds are one. In particular
+**the reduction at ten needs only the coprimality theorem of IV**.
+The pencil hypothesis \(x<t_D\) fails for A since \(5>3\).
+If I, Theorem 8.1(c) and Proposition 8.2 hold, in the indicated
+polynomial coordinates with two points at infinity for \(P\), row A
+gives
+\[
+ (\deg P,\deg Q)=m d_2(n+2d_H)(d_D,d_R)=56(3,2)=(168,112).
+\]
+The degrees alone cannot recover the row.
+
+**Open question (ten sheets).** Can row A occur for a complex
+plane Orevkov map? One possible approach is to test the simultaneous
+restrictions on the curve above \(L_1\). Its three partitions are
+\((2,2,2,2,2),(1,3,3,3),(8,1,1)\). The index-eight point must
+also be compatible with the degree-eight restriction above \(L_2\),
+where the partition over \(q_2\) is \((1,7)\). The affine tail has
+determinant three and the dicritical index is two. A local
+permutation model by itself would not give a Keller map.
+Excluding A would give **at least twelve sheets** in this class under
+the boundary and coprimality inputs, since there is no row at eleven.
