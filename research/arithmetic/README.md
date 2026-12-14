@@ -2401,6 +2401,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An obstruction to escape with deadlines beyond the lift bit length | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
 | The fixed multiplier comes within three steps | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
 | Many successful visitor dates at a linear excess deadline | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
+| Weighted parity bound for the minimum of an integer cycle | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
+| A cycle minimum below 83.52 percent of the balanced minimum | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
+| Fixed prime parts of forms in reduced cycle counts | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

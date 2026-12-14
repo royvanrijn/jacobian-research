@@ -95170,6 +95170,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
 
+### ARITH-COLLATZ-PRESSURE-MINIMUM
+
+[Weighted parity bound for the minimum of an integer cycle](arithmetic/COLLATZ_CYCLE_PRESSURE.md)
+
+**Exact scope:** Using the all-height logarithm estimate, over positive integer Collatz cycles of growing least shortcut period, the limsup of bD/n is below 0.231420 and that of the minimum relative to the balanced rational minimum is below 0.96245. No curve-period input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion.
+
+### ARITH-COLLATZ-PERIOD-MINIMUM
+
+[A cycle minimum below 83.52 percent of the balanced minimum](arithmetic/COLLATZ_CYCLE_PRESSURE.md)
+
+**Exact scope:** Using the Family 382 irrationality exponent for log(2)/log(3), b is at most T^(2+o(1)) on positive integer cycles of growing least shortcut period T. The limsup of bD/n is below 0.200823 and that of b/b_bal is below 0.83520. No effective onset.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion.
+
+### ARITH-COLLATZ-PERIOD-FIXED-FORMS
+
+[Fixed prime parts of forms in reduced cycle counts](arithmetic/COLLATZ_CYCLE_PRESSURE.md)
+
+**Exact scope:** With the Family 382 integer subspace theorem, b times gcd(T,n)^2 times the S-part of any fixed squarefree homogeneous binary form with distinct projective roots at the reduced counts is at most T^(2+o(1)), for each fixed finite S on growing least periods.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

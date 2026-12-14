@@ -134975,6 +134975,91 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESSURE-MINIMUM",
+          "title": "Weighted parity bound for the minimum of an integer cycle",
+          "scope": "Using the all-height logarithm estimate, over positive integer Collatz cycles of growing least shortcut period, the limsup of bD/n is below 0.231420 and that of the minimum relative to the balanced rational minimum is below 0.96245. No curve-period input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+              "locator": "Theorem (cycle minimum), first row and exact pressure certificate"
+            },
+            {
+              "path": "arithmetic/verify_collatz_cycle_pressure.py",
+              "sha256": "80407d67cb5a7594255c301e3aa0915be495d9be4ab45ec5a592b40871a2c5fd",
+              "locator": "original, split_bound and conclusions for the pressure and decimal inequalities"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "checker": "arithmetic/verify_collatz_cycle_pressure.py",
+          "artifact_hash": "sha256:80407d67cb5a7594255c301e3aa0915be495d9be4ab45ec5a592b40871a2c5fd",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion."
+        },
+        {
+          "id": "ARITH-COLLATZ-PERIOD-MINIMUM",
+          "title": "A cycle minimum below 83.52 percent of the balanced minimum",
+          "scope": "Using the Family 382 irrationality exponent for log(2)/log(3), b is at most T^(2+o(1)) on positive integer cycles of growing least shortcut period T. The limsup of bD/n is below 0.200823 and that of b/b_bal is below 0.83520. No effective onset.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+              "locator": "Corollary (exponent two), last two rows and exact pressure certificate"
+            },
+            {
+              "path": "arithmetic/verify_collatz_cycle_pressure.py",
+              "sha256": "80407d67cb5a7594255c301e3aa0915be495d9be4ab45ec5a592b40871a2c5fd",
+              "locator": "original, split_bound and conclusions for the pressure and decimal inequalities"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "checker": "arithmetic/verify_collatz_cycle_pressure.py",
+          "artifact_hash": "sha256:80407d67cb5a7594255c301e3aa0915be495d9be4ab45ec5a592b40871a2c5fd",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion."
+        },
+        {
+          "id": "ARITH-COLLATZ-PERIOD-FIXED-FORMS",
+          "title": "Fixed prime parts of forms in reduced cycle counts",
+          "scope": "With the Family 382 integer subspace theorem, b times gcd(T,n)^2 times the S-part of any fixed squarefree homogeneous binary form with distinct projective roots at the reduced counts is at most T^(2+o(1)), for each fixed finite S on growing least periods.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+              "locator": "Proposition (fixed forms), equation (3)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion."
         }
       ],
       "open_questions": [
@@ -427895,6 +427980,42 @@
         "status": "proved",
         "topic": "foundations",
         "origin": "internal"
+      },
+      {
+        "id": "EXT-ARITH-CURVE-PERIOD-EXPONENT",
+        "title": "Irrationality exponent of real curve periods",
+        "scope": "Family 382 irrationality_exponent for irrational real elements of the field generated by iterated integrals on smooth affine curves. Imported statement at openai/math 0a7d702b, no local Lean replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+            "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+            "locator": "Arithmetic inputs and exact normalization, solution declaration and membership of log(2)/log(3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-CURVE-PERIOD-SUBSPACE",
+        "title": "Integer subspace theorem with curve periods at infinity",
+        "scope": "Family 382 integer_subspace for independent rows over the curve-period field at infinity and algebraic coefficients at a fixed finite set of primes. Imported statement at openai/math 0a7d702b, no local Lean replay.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+            "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+            "locator": "Fixed prime divisibility in the counts, solution declaration and hypotheses"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -670314,6 +670435,48 @@
           "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
           "locator": "Corollary (prefix denominators)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESSURE-MINIMUM",
+        "conclusion": "ARITH-COLLATZ-PRESSURE-MINIMUM",
+        "premises": [
+          "EXT-ARITH-COLLATZ-LOG-GAP"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+          "locator": "Theorem (cycle minimum), first row and exact pressure certificate"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PERIOD-MINIMUM",
+        "conclusion": "ARITH-COLLATZ-PERIOD-MINIMUM",
+        "premises": [
+          "EXT-ARITH-CURVE-PERIOD-EXPONENT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+          "locator": "Corollary (exponent two), last two rows and exact pressure certificate"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PERIOD-FIXED-FORMS",
+        "conclusion": "ARITH-COLLATZ-PERIOD-FIXED-FORMS",
+        "premises": [
+          "EXT-ARITH-CURVE-PERIOD-SUBSPACE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+          "locator": "Proposition (fixed forms), equation (3)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -769548,6 +769711,14 @@
               ],
               "locator": "Theorem 1.6 for rounding in (1), displayed bound (3)",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESSURE-MINIMUM"
+              ],
+              "locator": "Theorem 1.6 for the minimum exponent in the first row",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -771361,6 +771532,15 @@
               ],
               "locator": "Theorems 1 and 2, sections 2 and 4–6 on folded levels, integer capacity, tree coding, reciprocal losses and the balanced comparison, rederived here",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESSURE-MINIMUM",
+                "ARITH-COLLATZ-PERIOD-MINIMUM"
+              ],
+              "locator": "Theorems 1 and 2, earlier cycle bounds",
+              "role": "context"
             }
           ]
         },
@@ -771692,6 +771872,37 @@
           "resource_type": "lecture_notes",
           "verification_basis": "Checked the torus conjugacy, Lie root spaces and Weyl chamber statements.",
           "title_status": "source_title"
+        },
+        {
+          "id": "REF-ARITH-CURVE-PERIOD-APPROXIMATION",
+          "title": "Curve periods, approximation and subspace theorem",
+          "citation": "OpenAI, Family 382, ApproximationAndSubspace.lean, openai/math commit 0a7d702ba75db81ba09de7600adeefcd637588c1.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean#L60-L65",
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean#L186-L200"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PERIOD-MINIMUM",
+                "EXT-ARITH-CURVE-PERIOD-EXPONENT"
+              ],
+              "locator": "Definition of curvePeriodField and irrationality_exponent, lines 14–65",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-PERIOD-FIXED-FORMS",
+                "EXT-ARITH-CURVE-PERIOD-SUBSPACE"
+              ],
+              "locator": "integer_subspace, lines 186–200",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1076113,6 +1076324,70 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Cusp residue identities, exact point counts and Frobenius tests, with finite Taylor pole and valuation checks."
+        },
+        {
+          "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
+          "sha256": "27a95d21208331b2ad81f8891aeabbe253efa12d7b3840d1337f612e2183229f",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-PRESSURE-MINIMUM",
+            "ARITH-COLLATZ-PERIOD-MINIMUM",
+            "ARITH-COLLATZ-PERIOD-FIXED-FORMS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-LOG-GAP",
+            "EXT-ARITH-CURVE-PERIOD-EXPONENT",
+            "EXT-ARITH-CURVE-PERIOD-SUBSPACE"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (cycle minimum).** Under the all-height logarithm estimate",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (cycle minimum).** Under the all-height logarithm estimate",
+              "nodes": [
+                "ARITH-COLLATZ-PRESSURE-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (exponent two).** If \\(\\alpha\\) has irrationality",
+              "kind": "corollary",
+              "line": 19,
+              "title": "Corollary (exponent two).** If \\(\\alpha\\) has irrationality",
+              "nodes": [
+                "ARITH-COLLATZ-PERIOD-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (fixed forms).** Assume the Family 382 integer",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition (fixed forms).** Assume the Family 382 integer",
+              "nodes": [
+                "ARITH-COLLATZ-PERIOD-FIXED-FORMS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The two arithmetic inputs to the weighted parity bounds are separate. Fixed prime parts use the integer subspace theorem independently of the finite certificate."
+        },
+        {
+          "path": "arithmetic/verify_collatz_cycle_pressure.py",
+          "sha256": "80407d67cb5a7594255c301e3aa0915be495d9be4ab45ec5a592b40871a2c5fd",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-PRESSURE-MINIMUM",
+            "ARITH-COLLATZ-PERIOD-MINIMUM"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Integer certificates for the weighted sums at lengths 400 and 30000 and rigorous comparison of the constants."
         }
       ]
     },
