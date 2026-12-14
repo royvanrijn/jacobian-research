@@ -115,6 +115,38 @@ def replay(ds, r, s):
     return checks
 
 
+def stress(p, r, ds):
+    """Exhaust numerator and boundary classes able to fail at the first site."""
+    D, n = 0, ds[0]
+    while n:
+        n //= p
+        D += n
+    assert ds[0]+1 < p**r and D <= r
+    terms = gaps(ds)
+    assert abs(prod(b for b, c in terms)) >= p**(r+D)
+    B = max(abs(z) for pair in terms for z in pair)
+    C = 8*B**3
+    count = 0
+    for u in range(1, p**D+1):
+        N = p**r * u
+        ratios = [prod(range(N-x, N-y)) for x, y in zip(ds, ds[1:])]
+        for t in range(1, r+1):
+            q = p**(t+D)
+            # In first-site units the initial phase is a/q. Negation is harmless.
+            for a in range(1, (q-1)//C+1):
+                if a % p == 0:
+                    continue
+                count += 1
+                v = a
+                for mul in ratios:
+                    v = v * mul % q
+                    if C * min(v, q-v) >= q:
+                        break
+                else:
+                    raise AssertionError((p, r, ds, u, t, a))
+    return count
+
+
 def main():
     assert __debug__
     last, total = 12, 0
@@ -129,6 +161,15 @@ def main():
             for r in (R, 4*R-1):
                 total += sum(replay(ds, r, R-1) for ds in chains)
     print("phase tests", total)
+
+    # Include tests where the reciprocal denominator alone is too small.
+    challenge = 0
+    for p, r, d in ((3, 6, 12), (5, 7, 12), (7, 7, 14), (11, 6, 14)):
+        ds = list(range(d, -1, -1))
+        challenge += stress(p, r, ds)
+        challenge += stress(p, r, [x for x in ds if x not in (2, 4, 6)])
+    assert challenge == 110019
+    print("first-site challenges", challenge)
 
 
 if __name__ == "__main__":

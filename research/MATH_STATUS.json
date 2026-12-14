@@ -351107,22 +351107,22 @@
           },
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Lemma (Escape across sparse factorial sites)."
           },
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Proposition (A signed filter and the residual at a missing target)."
           },
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Theorem (Growing lists on compatible short intervals at 257)."
           },
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Proposition (Limits of the interval and a test against replacement weights)."
           }
         ],
@@ -413518,12 +413518,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Lemma (Escape across sparse factorial sites)."
           },
           {
             "path": "factorial/verify_erdos404_sparse_phase.py",
-            "sha256": "8398d8a7d0785b35fbcd3a0fccc4a1c12febe58c1d560e558773d15b72213d35",
+            "sha256": "2d7f2d3b29f986634f4e492d7b0d1cfd4d26e45f3214c3a349313d1b3bbf3883",
             "locator": "Integer regression tests of the phase relations and the first nine placements. The analytical bounds are proved in the note."
           }
         ],
@@ -413544,7 +413544,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Proposition (A signed filter and the residual at a missing target)."
           }
         ],
@@ -413565,12 +413565,12 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Theorem (Growing lists on compatible short intervals at 257)."
           },
           {
             "path": "factorial/verify_erdos404_sparse_phase.py",
-            "sha256": "8398d8a7d0785b35fbcd3a0fccc4a1c12febe58c1d560e558773d15b72213d35",
+            "sha256": "2d7f2d3b29f986634f4e492d7b0d1cfd4d26e45f3214c3a349313d1b3bbf3883",
             "locator": "Integer regression tests of the phase relations and the first nine placements. The analytical bounds are proved in the note."
           }
         ],
@@ -413591,7 +413591,7 @@
         "sources": [
           {
             "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-            "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+            "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
             "locator": "Proposition (Limits of the interval and a test against replacement weights)."
           }
         ],
@@ -649870,7 +649870,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-          "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+          "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
           "locator": "Proposition (A signed filter and the residual at a missing target)."
         }
       },
@@ -649896,7 +649896,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-          "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+          "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
           "locator": "Theorem (Growing lists on compatible short intervals at 257)."
         }
       },
@@ -649911,7 +649911,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-          "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+          "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
           "locator": "Proposition (Limits of the interval and a test against replacement weights)."
         }
       }
@@ -1047834,7 +1047834,7 @@
         },
         {
           "path": "factorial/verify_erdos404_sparse_phase.py",
-          "sha256": "8398d8a7d0785b35fbcd3a0fccc4a1c12febe58c1d560e558773d15b72213d35",
+          "sha256": "2d7f2d3b29f986634f4e492d7b0d1cfd4d26e45f3214c3a349313d1b3bbf3883",
           "role": "evidence",
           "claims": [
             "FACT-ERDOS404-SPARSE-FACTORIAL-PHASE-ESCAPE",
@@ -1047847,7 +1047847,7 @@
         },
         {
           "path": "factorial/ERDOS_404_SPARSE_PHASE.md",
-          "sha256": "ef360e357b855c4368cbddee32aed27460cabb7cd7bef857611488315e361b0f",
+          "sha256": "8b47df1abd514bb98144d99435b48479ee842cf24fb908fab65b4304438c33ee",
           "role": "proof",
           "claims": [
             "FACT-ERDOS404-SPARSE-FACTORIAL-PHASE-ESCAPE",

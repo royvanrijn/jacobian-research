@@ -383,3 +383,14 @@ each sequence, the extreme fine conductors, three unit numerators and
 270 phase tests. Direct products verify the affine specialization,
 the three-site congruence and (1) with integers. These checks do not
 enumerate all boundaries or verify the residual sum in (4).
+
+The coefficient bound in (1) can be weaker than the reciprocal
+denominator on a short finite example. A second check therefore
+isolates precisely the cases where the first site does **not** by
+itself certify (1). For \((p,r,d_0)=(3,6,12),(5,7,12),(7,7,14)\)
+and \((11,6,14)\) it uses distances from \(d_0\) down to zero, both
+in full and omitting \(2,4,6\). It enumerates \(N/p^r\bmod p^D\)
+including zero, \(1\le t\le r\), and all positive unit numerators
+\(a<p^{t+D}/(8B^3)\) in first-site units. These exhaust possible
+violations up to sign. In all 110019 such tests a later site
+supplied the bound by direct integer multiplication.
