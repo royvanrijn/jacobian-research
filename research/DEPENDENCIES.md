@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18950 claim/source nodes, 15640 implication rules and 147 documented equivalence components. conditional: 108; falsified: 44; open: 695; proved: 18103.
+The graph contains 18961 claim/source nodes, 15649 implication rules and 147 documented equivalence components. conditional: 108; falsified: 44; open: 695; proved: 18114.
 
 The complete endpoint inventory contains 839 records. Curated topic obligation lists omit 109 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -6902,7 +6902,11 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 
 **Computed obligation progress:** 2 falsified; 22 open; 8 proved / discharged.
 
-**Authored scope assessment:** The six polynomial commutator identities for Kiselev’s family were checked with h indeterminate in the Laurent coefficient ring. At h=1 the reducible first position rules out surjectivity. No rank-one consequence, independent Lean replay or assertion on division-ring indices is included.
+**Authored scope assessment:** Kiselev’s family has division index four in characteristic zero and every prime above five. On r=0 it induces a rank-one automorphism on x=0 and an index-two pair on the Laurent component. A bounded exact-r Long lift with a proper polynomial component would need index at least seven.
+
+**Authored scope assessment:** For a bounded scalar canonical Long lift, the rational-position intersection has transcendence degree at most one. With exact r the only longitudinal elements of order at most one are in k((h))(r). A nontrivial involution fixing the image would have to change the Gauss valuation and force index at least six.
+
+**Authored scope assessment:** All four order-at-most-one images reduce by a linear symplectic change to the positional class equivalent to JC2. The rank-one division-index transfer uses only the established plane exclusion through four sheets. No external Lean replay is claimed.
 
 **Authored scope assessment:** All-order formal lifting has polynomial coefficients, but supplies no common finite spatial-degree bound. Evaluation of an unbounded h-adic series at one is unavailable.
 
@@ -7214,6 +7218,15 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 | [DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY](dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) | proved | partial | none in declared routes |
 | [DIX-KISELEV-PROPER-SELF-EMBEDDING](dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) | proved | partial | none in declared routes |
 | [DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE](dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) | proved | partial | none in declared routes |
+| [DIX-WEYL-INDEX-SPECIALIZATION](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) | proved | partial | none in declared routes |
+| [DIX-DC1-EXACT-INDEX-TRANSFER](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) | proved | partial | none in declared routes |
+| [DIX-LOW-INDEX-COORDINATE-DESCENT](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) | proved | partial | none in declared routes |
+| [DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) | proved | partial | none in declared routes |
+| [DIX-KISELEV-UNIFORM-QUARTIC-INDEX](dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md) | proved | partial | none in declared routes |
+| [DIX-EXACT-R-COMPONENT-INDEX-BOUND](dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md) | proved | partial | none in declared routes |
+| [DIX-LONG-FILTERED-CLASSICAL-INTERSECTION](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) | proved | partial | none in declared routes |
+| [DIX-LONG-FILTERED-DIVISION-IMAGE](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) | proved | partial | none in declared routes |
+| [DIX-LONG-INVOLUTION-INDEX-BOUND](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -7272,75 +7285,75 @@ flowchart LR
   class n9 proved
   n10["DIX-PLANE-WEIGHTED-<br/>HAMILTONIAN-SLICE-POSITIVE-<br/>EDGE-COMPATIBILITY<br/>proved"]
   class n10 proved
-  n11["DIX-POLYNOMIAL-FOUR-SIX-<br/>HIGHER-ROOT-LOCAL-GATE<br/>proved"]
+  n11["DIX-AFFINE-MOMENTUM-<br/>JC2-EQUIVALENCE<br/>proved"]
   class n11 proved
-  n12["DIX-POLYNOMIAL-FOUR-SIX-<br/>LEADING-FACTOR-RESIDUE<br/>proved"]
+  n12["DIX-LONG-FILTERED-CLASSICAL-<br/>INTERSECTION<br/>proved"]
   class n12 proved
-  n13["DIX-MIXED-NEGATIVE-WEIGHT-<br/>SLICE-MULTIPLICITY-EXISTENCE<br/>proved"]
+  n13["DIX-KISELEV-UNIFORM-QUARTIC-<br/>INDEX<br/>proved"]
   class n13 proved
-  n14["DIX-PLANE-NEGATIVE-DEGREE-<br/>HAMILTONIAN-SLICE-SATURATED-<br/>ROOTS<br/>proved"]
+  n14["DIX-POLYNOMIAL-FOUR-SIX-<br/>HIGHER-ROOT-LOCAL-GATE<br/>proved"]
   class n14 proved
-  n15["DIX-PLANE-HAMILTONIAN-SLICE-<br/>BOUNDARY-GLUING<br/>proved"]
+  n15["DIX-POLYNOMIAL-FOUR-SIX-<br/>LEADING-FACTOR-RESIDUE<br/>proved"]
   class n15 proved
-  n16["DIX-PLANE-WEYL-WEIGHTED-<br/>HAMILTONIAN-SLICE-CLASSICAL-<br/>JET<br/>proved"]
+  n16["DIX-MIXED-NEGATIVE-WEIGHT-<br/>SLICE-MULTIPLICITY-EXISTENCE<br/>proved"]
   class n16 proved
-  n17["DIX-POLYNOMIAL-GCD-TWO-<br/>LEADING-FACTOR<br/>proved"]
+  n17["DIX-PLANE-NEGATIVE-DEGREE-<br/>HAMILTONIAN-SLICE-SATURATED-<br/>ROOTS<br/>proved"]
   class n17 proved
-  n18["DIX-MIXED-POSITIVE-WEIGHT-<br/>SLICE-TREE-CLASSIFICATION<br/>proved"]
+  n18["DIX-PLANE-HAMILTONIAN-SLICE-<br/>BOUNDARY-GLUING<br/>proved"]
   class n18 proved
-  n19["DIX-PLANE-HAMILTONIAN-SLICE-<br/>ARBITRARILY-MANY-MIXED-EDGES<br/>proved"]
+  n19["DIX-PLANE-WEYL-WEIGHTED-<br/>HAMILTONIAN-SLICE-CLASSICAL-<br/>JET<br/>proved"]
   class n19 proved
-  n20["DIX-PLANE-WEYL-HAMILTONIAN-<br/>SLICE-FIXED-CYCLIC-JETS<br/>proved"]
+  n20["DIX-LONG-FILTERED-DIVISION-<br/>IMAGE<br/>proved"]
   class n20 proved
-  n21["DIX-POLYNOMIAL-GCD-TWO-LOW-<br/>DEGREE-LEADING-FACTOR<br/>proved"]
+  n21["DIX-LONG-INVOLUTION-INDEX-<br/>BOUND<br/>proved"]
   class n21 proved
-  n22["DIX-POLYNOMIAL-GCD-THREE-<br/>LEADING-FACTOR<br/>proved"]
+  n22["DIX-POLYNOMIAL-GCD-TWO-<br/>LEADING-FACTOR<br/>proved"]
   class n22 proved
-  n23["DIX-LEADING-FACTOR-SLICE-TREE-<br/>CLASSIFICATION<br/>proved"]
+  n23["DIX-MIXED-POSITIVE-WEIGHT-<br/>SLICE-TREE-CLASSIFICATION<br/>proved"]
   class n23 proved
-  n24["DIX-PLANE-HAMILTONIAN-SLICE-<br/>MIXED-CHAIN-GLOBAL-OBSTRUCTION<br/>proved"]
+  n24["DIX-PLANE-HAMILTONIAN-SLICE-<br/>ARBITRARILY-MANY-MIXED-EDGES<br/>proved"]
   class n24 proved
-  n25["DIX-PLANE-WEYL-BOUNDARY-<br/>ADMISSIBLE-SLICE-JET-EXCLUSION<br/>proved"]
+  n25["DIX-PLANE-WEYL-HAMILTONIAN-<br/>SLICE-FIXED-CYCLIC-JETS<br/>proved"]
   class n25 proved
-  n26["DIX-JAC-AXIS-LEADING-FACTOR-<br/>ROOT-TRANSLATION<br/>proved"]
+  n26["DIX-DC1-EXACT-INDEX-TRANSFER<br/>proved"]
   class n26 proved
-  n27["DIX-POLYNOMIAL-GCD-TWO-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"]
+  n27["DIX-POLYNOMIAL-GCD-TWO-LOW-<br/>DEGREE-LEADING-FACTOR<br/>proved"]
   class n27 proved
-  n28["DIX-POLYNOMIAL-GCD-THREE-<br/>INFINITY-DEGREE-BOUND<br/>proved"]
+  n28["DIX-POLYNOMIAL-GCD-THREE-<br/>LEADING-FACTOR<br/>proved"]
   class n28 proved
-  n29["DIX-POLYNOMIAL-GCD-THREE-<br/>MULTI-ROOT-MULTIPLICITIES<br/>proved"]
+  n29["DIX-LEADING-FACTOR-SLICE-TREE-<br/>CLASSIFICATION<br/>proved"]
   class n29 proved
-  n30["DIX-POLYNOMIAL-GCD-THREE-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"]
+  n30["DIX-PLANE-HAMILTONIAN-SLICE-<br/>MIXED-CHAIN-GLOBAL-OBSTRUCTION<br/>proved"]
   class n30 proved
-  n31["DIX-JAC-AXIS-CORNER-TOTAL-<br/>DEGREE-NORMALIZATION<br/>proved"]
+  n31["DIX-PLANE-WEYL-BOUNDARY-<br/>ADMISSIBLE-SLICE-JET-EXCLUSION<br/>proved"]
   class n31 proved
-  n32["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THROUGH-FIFTEEN<br/>proved"]
+  n32["DIX-JAC-AXIS-LEADING-FACTOR-<br/>ROOT-TRANSLATION<br/>proved"]
   class n32 proved
-  n33["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THROUGH-THIRTY-ONE<br/>proved"]
+  n33["DIX-LOW-INDEX-COORDINATE-<br/>DESCENT<br/>proved"]
   class n33 proved
-  n34["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THIRTY-TWO-FACES<br/>proved"]
+  n34["DIX-POLYNOMIAL-GCD-TWO-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"]
   class n34 proved
-  n35["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THIRTY-TWO<br/>proved"]
+  n35["DIX-POLYNOMIAL-GCD-THREE-<br/>INFINITY-DEGREE-BOUND<br/>proved"]
   class n35 proved
-  n36["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>GCD-SIXTEEN-QUOTIENTS<br/>proved"]
+  n36["DIX-POLYNOMIAL-GCD-THREE-<br/>MULTI-ROOT-MULTIPLICITIES<br/>proved"]
   class n36 proved
-  n37["DIX-POLYNOMIAL-FOUR-SIX-<br/>INFINITY-DEGREE-GATE<br/>proved"]
+  n37["DIX-POLYNOMIAL-GCD-THREE-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"]
   class n37 proved
-  n38["DIX-POLYNOMIAL-FOUR-SIX-<br/>STRING-EXCLUSION<br/>proved"]
+  n38["DIX-JAC-AXIS-CORNER-TOTAL-<br/>DEGREE-NORMALIZATION<br/>proved"]
   class n38 proved
-  n39["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>DEGREE-THROUGH-THIRTY-THREE<br/>proved"]
+  n39["DIX-EXACT-R-COMPONENT-INDEX-<br/>BOUND<br/>proved"]
   class n39 proved
-  n40["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>DEGREE-THROUGH-FORTY-ONE<br/>proved"]
+  n40["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THROUGH-FIFTEEN<br/>proved"]
   class n40 proved
-  n41["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>FORTY-TWO-RESIDUAL<br/>proved"]
+  n41["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THROUGH-THIRTY-ONE<br/>proved"]
   class n41 proved
-  n42["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>THROUGH-FIFTY-THREE<br/>proved"]
+  n42["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THIRTY-TWO-FACES<br/>proved"]
   class n42 proved
-  n43["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>THROUGH-FIFTY-FIVE<br/>proved"]
+  n43["DIX-MONIC-POLYNOMIAL-ORDER-<br/>THIRTY-TWO<br/>proved"]
   class n43 proved
-  n44["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>FIFTY-SIX-PLANAR-SYSTEMS<br/>proved"]
+  n44["DIX-POLYNOMIAL-FOUR-SIX-<br/>INFINITY-DEGREE-GATE<br/>proved"]
   class n44 proved
-  n45["DIX-POLYNOMIAL-WEYL-BERNSTEIN-<br/>THROUGH-FIFTY-NINE<br/>proved"]
+  n45["DIX-POLYNOMIAL-FOUR-SIX-<br/>STRING-EXCLUSION<br/>proved"]
   class n45 proved
   n46["DIX-ORDER-TWELVE-LEADING-<br/>FACTOR-TREE-CLASSIFICATION<br/>proved"]
   class n46 proved
@@ -7410,375 +7423,368 @@ flowchart LR
   class n78 proved
   n79["DIX-ORDER-TWELVE-FORTY-TWO-<br/>PLANAR-GLOBAL-EXCHANGE-FIXED-<br/>POINTS<br/>proved"]
   class n79 proved
-  r0{"AND<br/>DERIVE-DIX-JAC-AXIS-CORNER-<br/>TOTAL-DEGREE-NORMALIZATION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r0{"AND<br/>DIX-AFFINE-MOMENTUM-<br/>JC2-EQUIVALENCE-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r0 proved
-  n26 --> r0
-  n10 --> r0
-  r0 --> n31
-  r1{"AND<br/>DERIVE-DIX-JAC-AXIS-LEADING-<br/>FACTOR-ROOT-TRANSLATION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r0 --> n11
+  r1{"AND<br/>DIX-DC1-EXACT-INDEX-TRANSFER-<br/>PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r1 proved
   r1 --> n26
-  r2{"AND<br/>DERIVE-DIX-KF-FAITHFUL-<br/>BOUNDED-GRAPH-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r2{"AND<br/>DIX-EXACT-R-COMPONENT-INDEX-<br/>BOUND-PROOF<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r2 proved
-  r2 --> n0
-  r3{"AND<br/>DERIVE-DIX-KF-JC2-TO-<br/>GENERALIZED-DC1<br/>+1 pinned source<br/>proved"}
+  n13 --> r2
+  n26 --> r2
+  n33 --> r2
+  r2 --> n39
+  r3{"AND<br/>DERIVE-DIX-JAC-AXIS-CORNER-<br/>TOTAL-DEGREE-NORMALIZATION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r3 proved
-  r3 --> n1
-  r4{"AND<br/>DERIVE-DIX-KF-UNIFORM-BOUND-<br/>TO-FAITHFUL-FAMILIES<br/>+1 omitted proof premise<br/>proved"}
+  n32 --> r3
+  n10 --> r3
+  r3 --> n38
+  r4{"AND<br/>DERIVE-DIX-JAC-AXIS-LEADING-<br/>FACTOR-ROOT-TRANSLATION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r4 proved
-  r4 --> n6
-  r5{"AND<br/>DIX-KISELEV-POLYNOMIAL-WEYL-<br/>FAMILY-PROOF<br/>+1 pinned source<br/>proved"}
+  r4 --> n32
+  r5{"AND<br/>DERIVE-DIX-KF-FAITHFUL-<br/>BOUNDED-GRAPH-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r5 proved
-  r5 --> n2
-  r6{"AND<br/>DIX-KISELEV-PROPER-SELF-<br/>EMBEDDING-PROOF<br/>proved"}
+  r5 --> n0
+  r6{"AND<br/>DERIVE-DIX-KF-JC2-TO-<br/>GENERALIZED-DC1<br/>+1 pinned source<br/>proved"}
   class r6 proved
-  n2 --> r6
-  r6 --> n7
-  r7{"AND<br/>DERIVE-DIX-LEADING-FACTOR-<br/>SLICE-TREE-CLASSIFICATION<br/>+3 omitted proof premises<br/>proved"}
+  r6 --> n1
+  r7{"AND<br/>DERIVE-DIX-KF-UNIFORM-BOUND-<br/>TO-FAITHFUL-FAMILIES<br/>+1 omitted proof premise<br/>proved"}
   class r7 proved
-  r7 --> n23
-  r8{"AND<br/>DERIVE-DIX-MIXED-NEGATIVE-<br/>WEIGHT-SLICE-MULTIPLICITY-<br/>EXISTENCE<br/>+1 omitted proof premise<br/>proved"}
+  r7 --> n6
+  r8{"AND<br/>DIX-KISELEV-POLYNOMIAL-WEYL-<br/>FAMILY-PROOF<br/>+1 pinned source<br/>proved"}
   class r8 proved
-  n9 --> r8
-  r8 --> n13
-  r9{"AND<br/>DERIVE-DIX-MIXED-POSITIVE-<br/>WEIGHT-SLICE-TREE-<br/>CLASSIFICATION<br/>+1 omitted proof premise<br/>proved"}
+  r8 --> n2
+  r9{"AND<br/>DIX-KISELEV-PROPER-SELF-<br/>EMBEDDING-PROOF<br/>proved"}
   class r9 proved
-  n8 --> r9
-  n15 --> r9
-  r9 --> n18
-  r10{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THIRTY-TWO<br/>+1 pinned source<br/>proved"}
+  n2 --> r9
+  r9 --> n7
+  r10{"AND<br/>DIX-KISELEV-UNIFORM-QUARTIC-<br/>INDEX-PROOF<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r10 proved
-  n34 --> r10
-  n33 --> r10
-  r10 --> n35
-  r11{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THIRTY-TWO-FACES<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n2 --> r10
+  r10 --> n13
+  r11{"AND<br/>DERIVE-DIX-LEADING-FACTOR-<br/>SLICE-TREE-CLASSIFICATION<br/>+3 omitted proof premises<br/>proved"}
   class r11 proved
-  n33 --> r11
-  r11 --> n34
-  r12{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THROUGH-FIFTEEN<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r11 --> n29
+  r12{"AND<br/>DIX-LONG-FILTERED-CLASSICAL-<br/>INTERSECTION-PROOF<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r12 proved
-  n27 --> r12
-  n21 --> r12
-  n22 --> r12
-  r12 --> n32
-  r13{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THROUGH-THIRTY-ONE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r12 --> n12
+  r13{"AND<br/>DIX-LONG-FILTERED-DIVISION-<br/>IMAGE-PROOF<br/>+1 omitted proof premise<br/>proved"}
   class r13 proved
-  n22 --> r13
-  r13 --> n33
-  r14{"AND<br/>DERIVE-DIX-MONIC-SCALAR-<br/>COMMUTATOR-RESIDUE<br/>+1 pinned source<br/>proved"}
+  n12 --> r13
+  r13 --> n20
+  r14{"AND<br/>DIX-LONG-INVOLUTION-INDEX-<br/>BOUND-PROOF<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r14 proved
-  r14 --> n5
-  r15{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>CUSP-DOUBLE-BRANCHES<br/>+2 omitted proof premises<br/>proved"}
+  r14 --> n21
+  r15{"AND<br/>DIX-LOW-INDEX-COORDINATE-<br/>DESCENT-PROOF<br/>+1 pinned source<br/>proved"}
   class r15 proved
-  n76 --> r15
-  n72 --> r15
-  r15 --> n78
-  r16{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>OUTER-PROFILES<br/>+2 omitted proof premises<br/>proved"}
+  n26 --> r15
+  r15 --> n33
+  r16{"AND<br/>DERIVE-DIX-MIXED-NEGATIVE-<br/>WEIGHT-SLICE-MULTIPLICITY-<br/>EXISTENCE<br/>+1 omitted proof premise<br/>proved"}
   class r16 proved
-  n63 --> r16
-  n57 --> r16
-  r16 --> n76
-  r17{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DIFFERENTIAL-ORDER-<br/>ALGEBRA<br/>+2 omitted proof premises<br/>proved"}
+  n9 --> r16
+  r16 --> n16
+  r17{"AND<br/>DERIVE-DIX-MIXED-POSITIVE-<br/>WEIGHT-SLICE-TREE-<br/>CLASSIFICATION<br/>+1 omitted proof premise<br/>proved"}
   class r17 proved
-  n48 --> r17
-  r17 --> n49
-  r18{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DISTINCT-SIMPLE-<br/>DOUBLE-ENDS<br/>proved"}
+  n8 --> r17
+  n18 --> r17
+  r17 --> n23
+  r18{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THIRTY-TWO<br/>+1 pinned source<br/>proved"}
   class r18 proved
-  n70 --> r18
-  n50 --> r18
-  n53 --> r18
-  r18 --> n77
-  r19{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-POINT-<br/>RESULTANTS<br/>proved"}
+  n42 --> r18
+  n41 --> r18
+  r18 --> n43
+  r19{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THIRTY-TWO-FACES<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r19 proved
-  n49 --> r19
-  n61 --> r19
-  n62 --> r19
-  r19 --> n65
-  r20{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-RESULTANT-<br/>CONTENT<br/>proved"}
+  n41 --> r19
+  r19 --> n42
+  r20{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THROUGH-FIFTEEN<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r20 proved
-  n65 --> r20
-  n50 --> r20
-  n52 --> r20
-  n53 --> r20
-  r20 --> n69
-  r21{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-EXACT-DEGREE-AND-<br/>GENUS<br/>proved"}
+  n34 --> r20
+  n27 --> r20
+  n28 --> r20
+  r20 --> n40
+  r21{"AND<br/>DERIVE-DIX-MONIC-POLYNOMIAL-<br/>ORDER-THROUGH-THIRTY-ONE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r21 proved
-  n55 --> r21
-  n52 --> r21
-  n53 --> r21
-  r21 --> n57
-  r22{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-FULL-GEOMETRIC-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
+  n28 --> r21
+  r21 --> n41
+  r22{"AND<br/>DERIVE-DIX-MONIC-SCALAR-<br/>COMMUTATOR-RESIDUE<br/>+1 pinned source<br/>proved"}
   class r22 proved
-  n66 --> r22
-  n57 --> r22
-  n53 --> r22
-  r22 --> n74
-  r23{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GENERIC-POSITION-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
+  r22 --> n5
+  r23{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>CUSP-DOUBLE-BRANCHES<br/>+2 omitted proof premises<br/>proved"}
   class r23 proved
-  n52 --> r23
-  n50 --> r23
-  n47 --> r23
-  r23 --> n53
-  r24{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GLOBAL-EXCHANGE-<br/>FIXED-POINTS<br/>proved"}
+  n76 --> r23
+  n72 --> r23
+  r23 --> n78
+  r24{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DEGREE-SIXTEEN-<br/>OUTER-PROFILES<br/>+2 omitted proof premises<br/>proved"}
   class r24 proved
-  n70 --> r24
-  n71 --> r24
-  n78 --> r24
-  r24 --> n79
-  r25{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>BRANCHES<br/>proved"}
+  n63 --> r24
+  n57 --> r24
+  r24 --> n76
+  r25{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DIFFERENTIAL-ORDER-<br/>ALGEBRA<br/>+2 omitted proof premises<br/>proved"}
   class r25 proved
-  n54 --> r25
-  n65 --> r25
-  n50 --> r25
-  n52 --> r25
-  r25 --> n70
-  r26{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>LEADING-PAIRS<br/>proved"}
+  n48 --> r25
+  r25 --> n49
+  r26{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DISTINCT-SIMPLE-<br/>DOUBLE-ENDS<br/>proved"}
   class r26 proved
-  n47 --> r26
-  n49 --> r26
-  n52 --> r26
-  r26 --> n54
-  r27{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-ROOT-FIBRE-<br/>POLES<br/>+1 omitted proof premise<br/>proved"}
+  n70 --> r26
+  n50 --> r26
+  n53 --> r26
+  r26 --> n77
+  r27{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-POINT-<br/>RESULTANTS<br/>proved"}
   class r27 proved
-  n50 --> r27
-  n47 --> r27
-  r27 --> n52
-  r28{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-ROOT-TRANSFER<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n49 --> r27
+  n61 --> r27
+  n62 --> r27
+  r27 --> n65
+  r28{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-DOUBLE-RESULTANT-<br/>CONTENT<br/>proved"}
   class r28 proved
-  r28 --> n47
-  r29{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-MULTIPLICITY-TWO-<br/>OUTER-PROFILES<br/>+1 omitted proof premise<br/>proved"}
+  n65 --> r28
+  n50 --> r28
+  n52 --> r28
+  n53 --> r28
+  r28 --> n69
+  r29{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-EXACT-DEGREE-AND-<br/>GENUS<br/>proved"}
   class r29 proved
-  n63 --> r29
-  n60 --> r29
-  r29 --> n67
-  r30{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-NONHIGH-DOUBLE-ENDS<br/>proved"}
+  n55 --> r29
+  n52 --> r29
+  n53 --> r29
+  r29 --> n57
+  r30{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-FULL-GEOMETRIC-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
   class r30 proved
-  n65 --> r30
-  n62 --> r30
-  r30 --> n71
-  r31{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-BRANCH-<br/>SEMIGROUP<br/>proved"}
+  n66 --> r30
+  n57 --> r30
+  n53 --> r30
+  r30 --> n74
+  r31{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GENERIC-POSITION-<br/>MONODROMY<br/>+1 omitted proof premise<br/>proved"}
   class r31 proved
-  n59 --> r31
+  n52 --> r31
   n50 --> r31
-  n49 --> r31
-  r31 --> n60
-  r32{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-DOUBLE-<br/>ALGEBRA<br/>proved"}
+  n47 --> r31
+  r31 --> n53
+  r32{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-GLOBAL-EXCHANGE-<br/>FIXED-POINTS<br/>proved"}
   class r32 proved
-  n65 --> r32
-  n60 --> r32
-  n63 --> r32
-  r32 --> n72
-  r33{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-FIBRE-PROFILE<br/>+2 omitted proof premises<br/>proved"}
+  n70 --> r32
+  n71 --> r32
+  n78 --> r32
+  r32 --> n79
+  r33{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>BRANCHES<br/>proved"}
   class r33 proved
-  n51 --> r33
-  n49 --> r33
-  r33 --> n55
-  r34{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-LOCAL-DEGREES<br/>proved"}
+  n54 --> r33
+  n65 --> r33
+  n50 --> r33
+  n52 --> r33
+  r33 --> n70
+  r34{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-DOUBLE-<br/>LEADING-PAIRS<br/>proved"}
   class r34 proved
-  n61 --> r34
-  n60 --> r34
-  r34 --> n63
-  r35{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-RANK-ZERO-<br/>OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
+  n47 --> r34
+  n49 --> r34
+  n52 --> r34
+  r34 --> n54
+  r35{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-ROOT-FIBRE-<br/>POLES<br/>+1 omitted proof premise<br/>proved"}
   class r35 proved
-  n63 --> r35
-  r35 --> n68
-  r36{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POLAR-NORM<br/>proved"}
+  n50 --> r35
+  n47 --> r35
+  r35 --> n52
+  r36{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-HIGH-ROOT-TRANSFER<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r36 proved
-  n59 --> r36
-  n53 --> r36
-  n50 --> r36
-  r36 --> n61
-  r37{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POSITION-LIFT-<br/>UNSATURATED<br/>proved"}
+  r36 --> n47
+  r37{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-MULTIPLICITY-TWO-<br/>OUTER-PROFILES<br/>+1 omitted proof premise<br/>proved"}
   class r37 proved
-  n65 --> r37
-  n49 --> r37
-  n53 --> r37
-  r37 --> n73
-  r38{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-QUADRATIC-CHARTS<br/>proved"}
+  n63 --> r37
+  n60 --> r37
+  r37 --> n67
+  r38{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-NONHIGH-DOUBLE-ENDS<br/>proved"}
   class r38 proved
-  n48 --> r38
-  r38 --> n50
-  r39{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-COVER<br/>+1 omitted proof premise<br/>proved"}
+  n65 --> r38
+  n62 --> r38
+  r38 --> n71
+  r39{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-BRANCH-<br/>SEMIGROUP<br/>proved"}
   class r39 proved
   n59 --> r39
+  n50 --> r39
   n49 --> r39
-  r39 --> n62
-  r40{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-<br/>PERMUTATION-LIFTING<br/>+1 omitted proof premise<br/>proved"}
+  r39 --> n60
+  r40{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-DOUBLE-<br/>ALGEBRA<br/>proved"}
   class r40 proved
-  n62 --> r40
+  n65 --> r40
   n60 --> r40
-  n50 --> r40
-  r40 --> n66
-  r41{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-SHARED-RESULTANT<br/>+1 omitted proof premise<br/>proved"}
+  n63 --> r40
+  r40 --> n72
+  r41{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-FIBRE-PROFILE<br/>+2 omitted proof premises<br/>proved"}
   class r41 proved
-  n47 --> r41
-  r41 --> n48
-  r42{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-THREE-WEIGHT-<br/>PROPAGATION<br/>proved"}
+  n51 --> r41
+  n49 --> r41
+  r41 --> n55
+  r42{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-LOCAL-DEGREES<br/>proved"}
   class r42 proved
-  n48 --> r42
-  r42 --> n51
-  r43{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>POLES<br/>+1 omitted proof premise<br/>proved"}
+  n61 --> r42
+  n60 --> r42
+  r42 --> n63
+  r43{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-OUTER-RANK-ZERO-<br/>OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
-  n52 --> r43
-  n57 --> r43
-  r43 --> n58
-  r44{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
+  n63 --> r43
+  r43 --> n68
+  r44{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POLAR-NORM<br/>proved"}
   class r44 proved
-  n58 --> r44
-  n66 --> r44
+  n59 --> r44
+  n53 --> r44
   n50 --> r44
-  r44 --> n75
-  r45{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-POLAR-<br/>NORM<br/>proved"}
+  r44 --> n61
+  r45{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-POSITION-LIFT-<br/>UNSATURATED<br/>proved"}
   class r45 proved
-  n61 --> r45
-  n59 --> r45
-  r45 --> n64
-  r46{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-UNSPLIT-OUTER-<br/>PROFILE<br/>proved"}
+  n65 --> r45
+  n49 --> r45
+  n53 --> r45
+  r45 --> n73
+  r46{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-QUADRATIC-CHARTS<br/>proved"}
   class r46 proved
-  n55 --> r46
-  n57 --> r46
-  n49 --> r46
-  r46 --> n59
-  r47{"AND<br/>DERIVE-DIX-ORDER-TWELVE-<br/>LEADING-FACTOR-TREE-<br/>CLASSIFICATION<br/>+2 omitted proof premises<br/>proved"}
+  n48 --> r46
+  r46 --> n50
+  r47{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-COVER<br/>+1 omitted proof premise<br/>proved"}
   class r47 proved
-  n23 --> r47
-  n18 --> r47
-  r47 --> n46
-  r48{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-ARBITRARILY-MANY-MIXED-<br/>EDGES<br/>proved"}
+  n59 --> r47
+  n49 --> r47
+  r47 --> n62
+  r48{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-RESIDUE-<br/>PERMUTATION-LIFTING<br/>+1 omitted proof premise<br/>proved"}
   class r48 proved
-  n15 --> r48
-  n8 --> r48
-  r48 --> n19
-  r49{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-BOUNDARY-GLUING<br/>proved"}
+  n62 --> r48
+  n60 --> r48
+  n50 --> r48
+  r48 --> n66
+  r49{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-SHARED-RESULTANT<br/>+1 omitted proof premise<br/>proved"}
   class r49 proved
-  n3 --> r49
-  n10 --> r49
-  r49 --> n15
-  r50{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-MIXED-CHAIN-GLOBAL-<br/>OBSTRUCTION<br/>proved"}
+  n47 --> r49
+  r49 --> n48
+  r50{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-THREE-WEIGHT-<br/>PROPAGATION<br/>proved"}
   class r50 proved
-  n19 --> r50
-  r50 --> n24
-  r51{"AND<br/>DERIVE-DIX-PLANE-MIXED-WEIGHT-<br/>HAMILTONIAN-SLICE-ROOT-<br/>INTERPOLATION<br/>proved"}
+  n48 --> r50
+  r50 --> n51
+  r51{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>POLES<br/>+1 omitted proof premise<br/>proved"}
   class r51 proved
-  n3 --> r51
-  r51 --> n8
-  r52{"AND<br/>DERIVE-DIX-PLANE-NEGATIVE-<br/>DEGREE-HAMILTONIAN-SLICE-<br/>INTERPOLATION<br/>proved"}
+  n52 --> r51
+  n57 --> r51
+  r51 --> n58
+  r52{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-FIBRE-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
   class r52 proved
-  n3 --> r52
-  r52 --> n9
-  r53{"AND<br/>DERIVE-DIX-PLANE-NEGATIVE-<br/>DEGREE-HAMILTONIAN-SLICE-<br/>SATURATED-ROOTS<br/>proved"}
+  n58 --> r52
+  n66 --> r52
+  n50 --> r52
+  r52 --> n75
+  r53{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-TRIANGULAR-POLAR-<br/>NORM<br/>proved"}
   class r53 proved
-  n9 --> r53
-  r53 --> n14
-  r54{"AND<br/>DERIVE-DIX-PLANE-WEIGHTED-<br/>HAMILTONIAN-SLICE-POLE-TEST<br/>+1 pinned source<br/>proved"}
+  n61 --> r53
+  n59 --> r53
+  r53 --> n64
+  r54{"AND<br/>DERIVE-DIX-ORDER-TWELVE-FORTY-<br/>TWO-PLANAR-UNSPLIT-OUTER-<br/>PROFILE<br/>proved"}
   class r54 proved
-  r54 --> n3
-  r55{"AND<br/>DERIVE-DIX-PLANE-WEIGHTED-<br/>HAMILTONIAN-SLICE-POSITIVE-<br/>EDGE-COMPATIBILITY<br/>+1 pinned source<br/>proved"}
+  n55 --> r54
+  n57 --> r54
+  n49 --> r54
+  r54 --> n59
+  r55{"AND<br/>DERIVE-DIX-ORDER-TWELVE-<br/>LEADING-FACTOR-TREE-<br/>CLASSIFICATION<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
-  n3 --> r55
-  r55 --> n10
-  r56{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>BOUNDARY-ADMISSIBLE-SLICE-JET-<br/>EXCLUSION<br/>proved"}
+  n29 --> r55
+  n23 --> r55
+  r55 --> n46
+  r56{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-ARBITRARILY-MANY-MIXED-<br/>EDGES<br/>proved"}
   class r56 proved
-  n16 --> r56
-  n19 --> r56
-  r56 --> n25
-  r57{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>HAMILTONIAN-SLICE-FIXED-<br/>CYCLIC-JETS<br/>proved"}
+  n18 --> r56
+  n8 --> r56
+  r56 --> n24
+  r57{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-BOUNDARY-GLUING<br/>proved"}
   class r57 proved
   n3 --> r57
-  n16 --> r57
-  r57 --> n20
-  r58{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>WEIGHTED-HAMILTONIAN-SLICE-<br/>CLASSICAL-JET<br/>+1 pinned source<br/>proved"}
+  n10 --> r57
+  r57 --> n18
+  r58{"AND<br/>DERIVE-DIX-PLANE-HAMILTONIAN-<br/>SLICE-MIXED-CHAIN-GLOBAL-<br/>OBSTRUCTION<br/>proved"}
   class r58 proved
-  n3 --> r58
-  n10 --> r58
-  r58 --> n16
-  r59{"AND<br/>DERIVE-DIX-PLANE-WEYL-ZERO-<br/>SUM-WEIGHT-RATIONAL-SLICE<br/>+1 pinned source<br/>proved"}
+  n24 --> r58
+  r58 --> n30
+  r59{"AND<br/>DERIVE-DIX-PLANE-MIXED-WEIGHT-<br/>HAMILTONIAN-SLICE-ROOT-<br/>INTERPOLATION<br/>proved"}
   class r59 proved
-  r59 --> n4
-  r60{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-HIGHER-ROOT-LOCAL-GATE<br/>+1 omitted proof premise<br/>proved"}
+  n3 --> r59
+  r59 --> n8
+  r60{"AND<br/>DERIVE-DIX-PLANE-NEGATIVE-<br/>DEGREE-HAMILTONIAN-SLICE-<br/>INTERPOLATION<br/>proved"}
   class r60 proved
-  r60 --> n11
-  r61{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-INFINITY-DEGREE-GATE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n3 --> r60
+  r60 --> n9
+  r61{"AND<br/>DERIVE-DIX-PLANE-NEGATIVE-<br/>DEGREE-HAMILTONIAN-SLICE-<br/>SATURATED-ROOTS<br/>proved"}
   class r61 proved
-  n11 --> r61
-  r61 --> n37
-  r62{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-LEADING-FACTOR-RESIDUE<br/>proved"}
+  n9 --> r61
+  r61 --> n17
+  r62{"AND<br/>DERIVE-DIX-PLANE-WEIGHTED-<br/>HAMILTONIAN-SLICE-POLE-TEST<br/>+1 pinned source<br/>proved"}
   class r62 proved
-  n5 --> r62
-  r62 --> n12
-  r63{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-STRING-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r62 --> n3
+  r63{"AND<br/>DERIVE-DIX-PLANE-WEIGHTED-<br/>HAMILTONIAN-SLICE-POSITIVE-<br/>EDGE-COMPATIBILITY<br/>+1 pinned source<br/>proved"}
   class r63 proved
-  n12 --> r63
-  n11 --> r63
-  r63 --> n38
-  r64{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-DEGREE-PAIR-BOUNDS<br/>+2 omitted proof premises<br/>proved"}
+  n3 --> r63
+  r63 --> n10
+  r64{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>BOUNDARY-ADMISSIBLE-SLICE-JET-<br/>EXCLUSION<br/>proved"}
   class r64 proved
-  n28 --> r64
-  n45 --> r64
-  r64 --> n56
-  r65{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-INFINITY-DEGREE-BOUND<br/>+1 pinned source<br/>proved"}
+  n19 --> r64
+  n24 --> r64
+  r64 --> n31
+  r65{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>HAMILTONIAN-SLICE-FIXED-<br/>CYCLIC-JETS<br/>proved"}
   class r65 proved
-  n22 --> r65
-  r65 --> n28
-  r66{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-LEADING-FACTOR<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n3 --> r65
+  n19 --> r65
+  r65 --> n25
+  r66{"AND<br/>DERIVE-DIX-PLANE-WEYL-<br/>WEIGHTED-HAMILTONIAN-SLICE-<br/>CLASSICAL-JET<br/>+1 pinned source<br/>proved"}
   class r66 proved
-  n17 --> r66
-  r66 --> n22
-  r67{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-MULTI-ROOT-<br/>MULTIPLICITIES<br/>+2 omitted proof premises<br/>proved"}
+  n3 --> r66
+  n10 --> r66
+  r66 --> n19
+  r67{"AND<br/>DERIVE-DIX-PLANE-WEYL-ZERO-<br/>SUM-WEIGHT-RATIONAL-SLICE<br/>+1 pinned source<br/>proved"}
   class r67 proved
-  n22 --> r67
-  r67 --> n29
-  r68{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-NONDIVIDING-ORDERS-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r67 --> n4
+  r68{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-HIGHER-ROOT-LOCAL-GATE<br/>+1 omitted proof premise<br/>proved"}
   class r68 proved
-  n22 --> r68
-  r68 --> n30
-  r69{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>LEADING-FACTOR<br/>+1 omitted proof premise<br/>proved"}
+  r68 --> n14
+  r69{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-INFINITY-DEGREE-GATE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r69 proved
-  r69 --> n17
-  r70{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>LOW-DEGREE-LEADING-FACTOR<br/>+1 omitted proof premise<br/>proved"}
+  n14 --> r69
+  r69 --> n44
+  r70{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-LEADING-FACTOR-RESIDUE<br/>proved"}
   class r70 proved
-  r70 --> n21
-  r71{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"}
+  n5 --> r70
+  r70 --> n15
+  r71{"AND<br/>DERIVE-DIX-POLYNOMIAL-FOUR-<br/>SIX-STRING-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r71 proved
-  n17 --> r71
-  n21 --> r71
-  r71 --> n27
-  r72{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-DEGREE-THROUGH-<br/>FORTY-ONE<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n15 --> r71
+  n14 --> r71
+  r71 --> n45
+  r72{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-DEGREE-PAIR-BOUNDS<br/>+3 omitted proof premises<br/>proved"}
   class r72 proved
-  n39 --> r72
   n35 --> r72
-  r72 --> n40
-  r73{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-DEGREE-THROUGH-<br/>THIRTY-THREE<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r72 --> n56
+  r73{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-INFINITY-DEGREE-BOUND<br/>+1 pinned source<br/>proved"}
   class r73 proved
-  n36 --> r73
-  r73 --> n39
-  r74{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-FIFTY-SIX-PLANAR-<br/>SYSTEMS<br/>+6 pinned sources<br/>+3 omitted proof premises<br/>proved"}
+  n28 --> r73
+  r73 --> n35
+  r74{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-LEADING-FACTOR<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r74 proved
-  n43 --> r74
-  r74 --> n44
-  r75{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-FORTY-TWO-RESIDUAL<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n22 --> r74
+  r74 --> n28
+  r75{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-MULTI-ROOT-<br/>MULTIPLICITIES<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
-  n40 --> r75
-  r75 --> n41
-  r76{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-GCD-SIXTEEN-<br/>QUOTIENTS<br/>+3 pinned sources<br/>proved"}
+  n28 --> r75
+  r75 --> n36
+  r76{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-<br/>THREE-NONDIVIDING-ORDERS-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r76 proved
-  n34 --> r76
-  n35 --> r76
-  r76 --> n36
-  r77{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-THROUGH-FIFTY-FIVE<br/>+5 pinned sources<br/>+3 omitted proof premises<br/>proved"}
+  n28 --> r76
+  r76 --> n37
+  r77{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>LEADING-FACTOR<br/>+1 omitted proof premise<br/>proved"}
   class r77 proved
-  n42 --> r77
-  r77 --> n43
-  r78{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-THROUGH-FIFTY-NINE<br/>+4 pinned sources<br/>+2 omitted proof premises<br/>proved"}
+  r77 --> n22
+  r78{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>LOW-DEGREE-LEADING-FACTOR<br/>+1 omitted proof premise<br/>proved"}
   class r78 proved
-  n44 --> r78
-  n43 --> r78
-  n42 --> r78
-  r78 --> n45
-  r79{"AND<br/>DERIVE-DIX-POLYNOMIAL-WEYL-<br/>BERNSTEIN-THROUGH-FIFTY-THREE<br/>+3 pinned sources<br/>+3 omitted proof premises<br/>proved"}
+  r78 --> n27
+  r79{"AND<br/>DERIVE-DIX-POLYNOMIAL-GCD-TWO-<br/>NONDIVIDING-ORDERS-EXCLUSION<br/>proved"}
   class r79 proved
-  n41 --> r79
-  r79 --> n42
+  n22 --> r79
+  n27 --> r79
+  r79 --> n34
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -7787,7 +7793,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (723 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (734 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

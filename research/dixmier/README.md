@@ -4,7 +4,7 @@
 
 Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstructions, finite centralizers and quantum division spectra.
 
-**Authored assessment:** Kiselev’s proper self-embedding falsifies DC2. K1–K3 verify a polynomial family of degree at most 68, settle bounded rank-two realization and refute unrestricted bounded inversion near the identity. DC1, the JC2-equivalent cotangent case and the specified Long lift remain open. All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open.
+**Authored assessment:** Kiselev’s proper self-embedding falsifies DC2. K1–K3 verify a polynomial family of degree at most 68, settle bounded rank-two realization and refute unrestricted bounded inversion near the identity. The classical degree is four, whereas Long’s prescribed frame has degree three. Its bounded lift remains open. A proper rank-one Weyl endomorphism would give a plane Keller counterexample of the same division index, at least five. DC1 and JC2 remain open. All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open.
 
 | Current result | Evidence / publication | Graph status | Main source |
 |---|---|---|---|
@@ -204,13 +204,24 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 | A bounded rank-two polynomial lift from Kiselev’s operators | Internal result | proved | [Source](dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) |
 | Kiselev’s proper self-embedding of the second Weyl algebra | Internal result | proved | [Source](dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) |
 | Rank-two identity lifts with no finite inverse at any prescribed precision | Internal result | proved | [Source](dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md) |
+| Weyl division index is preserved by good reduction | Internal result | proved | [Source](dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) |
+| Rank-one Weyl index transfers to the exact plane sheet degree | Internal result | proved | [Source](dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) |
+| Proper rank-two maps of index at most four cannot match Weyl coordinates | Internal result | proved | [Source](dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) |
+| All four images of order at most one reduce to the plane Jacobian question | Internal result | proved | [Source](dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md) |
+| Kiselev’s family has index four in characteristic zero and every prime above five | Internal result | proved | [Source](dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md) |
+| Division indices on the two components of the exact first position | Internal result | proved | [Source](dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md) |
+| The finite momentum filtration inside Long’s classical image field | Internal result | proved | [Source](dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) |
+| Rational positions and finite orders in a bounded Long division image | Internal result | proved | [Source](dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) |
+| A localized involution fixing a Long lift would force index at least six | Internal result | proved | [Source](dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md) |
 
 **Computed obligations:** 22 unresolved; 10 resolved within their exact scope.
 
 
 Scope limits:
 
-- The six polynomial commutator identities for Kiselev’s family were checked with h indeterminate in the Laurent coefficient ring. At h=1 the reducible first position rules out surjectivity. No rank-one consequence, independent Lean replay or assertion on division-ring indices is included.
+- Kiselev’s family has division index four in characteristic zero and every prime above five. On r=0 it induces a rank-one automorphism on x=0 and an index-two pair on the Laurent component. A bounded exact-r Long lift with a proper polynomial component would need index at least seven.
+- For a bounded scalar canonical Long lift, the rational-position intersection has transcendence degree at most one. With exact r the only longitudinal elements of order at most one are in k((h))(r). A nontrivial involution fixing the image would have to change the Gauss valuation and force index at least six.
+- All four order-at-most-one images reduce by a linear symplectic change to the positional class equivalent to JC2. The rank-one division-index transfer uses only the established plane exclusion through four sheets. No external Lean replay is claimed.
 - All-order formal lifting has polynomial coefficients, but supplies no common finite spatial-degree bound. Evaluation of an unbounded h-adic series at one is unavailable.
 - A proved bounded-realization criterion would produce a finite nonsurjective Weyl endomorphism from the specified noninvertible classical frame and common degree bound; that bound is not supplied.
 - The F1 cotangent transfer supplies finite nonsurjective Weyl endomorphisms in ranks at least three, with generator total degree at most twelve at rank three. This route does not provide a rank-two endomorphism or settle DC1/DC2.

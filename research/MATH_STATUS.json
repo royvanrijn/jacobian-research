@@ -79521,7 +79521,7 @@
       "id": "dixmier",
       "title": "Dixmier and Weyl algebras",
       "summary": "Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstructions, finite centralizers and quantum division spectra.",
-      "status": "Kiselev’s proper self-embedding falsifies DC2. K1–K3 verify a polynomial family of degree at most 68, settle bounded rank-two realization and refute unrestricted bounded inversion near the identity. DC1, the JC2-equivalent cotangent case and the specified Long lift remain open. All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open.",
+      "status": "Kiselev’s proper self-embedding falsifies DC2. K1–K3 verify a polynomial family of degree at most 68, settle bounded rank-two realization and refute unrestricted bounded inversion near the identity. The classical degree is four, whereas Long’s prescribed frame has degree three. Its bounded lift remains open. A proper rank-one Weyl endomorphism would give a plane Keller counterexample of the same division index, at least five. DC1 and JC2 remain open. All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open.",
       "readme": "dixmier/README.md",
       "results": [
         {
@@ -83574,6 +83574,273 @@
               "domain": "K3 over C[[h]] for every N>=2, forward generator images"
             }
           ]
+        },
+        {
+          "id": "DIX-WEYL-INDEX-SPECIALIZATION",
+          "title": "Weyl division index is preserved by good reduction",
+          "scope": "For any polynomial Weyl endomorphism over a characteristic-zero field, both division indices equal the generic degree of the centre map at every closed point of a suitable localized finite-type integral model. The reductions are injective.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any polynomial Weyl endomorphism over a characteristic-zero field, both division indices equal the generic degree of the centre map at every closed point of a suitable localized finite-type integral model. The reductions are injective.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+              "locator": "W1, the coefficient matrices (1), recovery of a basis and the two towers over the centre"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "DIX-DC1-EXACT-INDEX-TRANSFER",
+          "title": "Rank-one Weyl index transfers to the exact plane sheet degree",
+          "scope": "For a polynomial first Weyl endomorphism in characteristic zero there exists a complex plane Keller pair with the same component Bernstein degrees and generic degree equal to the division index. A nonsurjective endomorphism has index at least five.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For a polynomial first Weyl endomorphism in characteristic zero there exists a complex plane Keller pair with the same component Bernstein degrees and generic degree equal to the division index. A nonsurjective endomorphism has index at least five.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+              "locator": "W2, exact fibre cardinality, constructibility, four-sheet inversion and birational Weyl inversion"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Weyl division index",
+              "sense": "lower",
+              "value": 5,
+              "domain": "Nonsurjective polynomial first Weyl endomorphisms over characteristic-zero fields"
+            }
+          ]
+        },
+        {
+          "id": "DIX-LOW-INDEX-COORDINATE-DESCENT",
+          "title": "Proper rank-two maps of index at most four cannot match Weyl coordinates",
+          "scope": "No proper polynomial second Weyl endomorphism in characteristic zero of division index at most four carries a polynomial Weyl coordinate to another. Coordinate means an automorphic image of a generator.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "No proper polynomial second Weyl endomorphism in characteristic zero of division index at most four carries a polynomial Weyl coordinate to another. Coordinate means an automorphic image of a generator.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+              "locator": "W3, the second pair over k(x1), transverse Ore extension and index comparison"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE",
+          "title": "All four images of order at most one reduce to the plane Jacobian question",
+          "scope": "Over every characteristic-zero field a rank-two Weyl assignment of differential orders at most one becomes positional by a linear symplectic change of input generators. Surjectivity throughout this class is equivalent to JC2, also at equal maximum Bernstein and plane degree cutoffs.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over every characteristic-zero field a rank-two Weyl assignment of differential orders at most one becomes positional by a linear symplectic change of input generators. Surjectivity throughout this class is equivalent to JC2, also at equal maximum Bernstein and plane degree cutoffs.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+              "locator": "W4, the commuting vector fields and Lagrangian kernel"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+          "title": "Kiselev’s family has index four in characteristic zero and every prime above five",
+          "scope": "K1 over a field of characteristic zero or p>5 has division index four on both sides at every nonzero h and is injective. The positive-characteristic centre map has generic degree four. At h=0 the commutative map also has degree four. Regular birational changes cannot give Long’s degree-three reduction.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+          "proof_type": "written proof with exact arithmetic",
+          "evidence": [],
+          "verification_note": "Internal proof and exact parameter-dependent Ore identities. No independent or formal replay.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "K1 over a field of characteristic zero or p>5 has division index four on both sides at every nonzero h and is injective. The positive-characteristic centre map has generic degree four. At h=0 the commutative map also has degree four. Regular birational changes cannot give Long’s degree-three reduction.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+              "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b",
+              "locator": "K4, weighted symbols, spanning identities (1), transverse order and classical elimination"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+              "sha256": "634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c",
+              "locator": "check(), exact Laurent identities and two component restrictions"
+            }
+          ],
+          "checker": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+          "artifact_hash": "sha256:634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c",
+          "bounds": [
+            {
+              "quantity": "Weyl division index",
+              "sense": "exact",
+              "value": 4,
+              "domain": "K1 for nonzero parameter over fields of characteristic zero or p>5"
+            }
+          ]
+        },
+        {
+          "id": "DIX-EXACT-R-COMPONENT-INDEX-BOUND",
+          "title": "Division indices on the two components of the exact first position",
+          "scope": "In characteristic zero the full index for a polynomial rank-two tuple with r=x(2−3xq) is at least the sum of its two right component indices. For K1 the polynomial component is an automorphism and the Laurent component has index two with no polynomial Weyl chart of the whole division ring. For a bounded exact-r Long lift the Laurent index is at least two, so a proper polynomial component requires full index at least seven.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+          "proof_type": "written proof with exact arithmetic",
+          "evidence": [],
+          "verification_note": "Internal proof and exact parameter-dependent Ore identities. No independent or formal replay.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In characteristic zero the full index for a polynomial rank-two tuple with r=x(2−3xq) is at least the sum of its two right component indices. For K1 the polynomial component is an automorphism and the Laurent component has index two with no polynomial Weyl chart of the whole division ring. For a bounded exact-r Long lift the Laurent index is at least two, so a proper polynomial component requires full index at least seven.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+              "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b",
+              "locator": "K5, (2)–(3), component lifting, rank-one obstruction and Long specialization"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+              "sha256": "634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c",
+              "locator": "check(), exact Laurent identities and two component restrictions"
+            }
+          ],
+          "checker": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+          "artifact_hash": "sha256:634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c",
+          "bounds": [
+            {
+              "quantity": "Weyl division index",
+              "sense": "lower",
+              "value": 7,
+              "domain": "Bounded exact-r canonical Long lifts over characteristic-zero k[[h]] with nonsurjective x=0 component over k((h))"
+            }
+          ]
+        },
+        {
+          "id": "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION",
+          "title": "The finite momentum filtration inside Long’s classical image field",
+          "scope": "Over k(r) in characteristic zero the rational-position finite momentum part of the full Long classical image field is k(r)[s,t,u]. Its filtered basis is s^i t^j Δ^b u^ℓ with j=0,1 and weight 2i+3j+2b+ℓ, where u is the affine transverse correction and Δ the cubic discriminant.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over k(r) in characteristic zero the rational-position finite momentum part of the full Long classical image field is k(r)[s,t,u]. Its filtered basis is s^i t^j Δ^b u^ℓ with j=0,1 and weight 2i+3j+2b+ℓ, where u is the affine transverse correction and Δ the cubic discriminant.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+              "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+              "locator": "L1, vertical denominator exclusion and the basis (1)"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "DIX-LONG-FILTERED-DIVISION-IMAGE",
+          "title": "Rational positions and finite orders in a bounded Long division image",
+          "scope": "For any bounded scalar lift of the canonical Long tuple the rational-position intersection of its image division ring has transcendence degree at most one over k((h)). With exact r it equals k((h))(r), and even order-one longitudinal operators in that ring are scalars over this field. At every order L1 bounds the finite rational differential part.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any bounded scalar lift of the canonical Long tuple the rational-position intersection of its image division ring has transcendence degree at most one over k((h)). With exact r it equals k((h))(r), and even order-one longitudinal operators in that ring are scalars over this field. At every order L1 bounds the finite rational differential part.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+              "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+              "locator": "L2, minimum-valuation minor, commuting subspace and differential dependence after formal approximation"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "DIX-LONG-INVOLUTION-INDEX-BOUND",
+          "title": "A localized involution fixing a Long lift would force index at least six",
+          "scope": "No nontrivial Gauss-valuation-preserving involution of the Weyl division ring fixes a bounded scalar canonical Long lift pointwise. With no valuation assumption, a nontrivial involution fixing the image forces both uncompleted indices to be at least six.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof. Scope and dependencies are stated in the cited section.",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "No nontrivial Gauss-valuation-preserving involution of the Weyl division ring fixes a bounded scalar canonical Long lift pointwise. With no valuation assumption, a nontrivial involution fixing the image forces both uncompleted indices to be at least six.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+              "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+              "locator": "L3, anti-invariants, fixed division ring and the cubic residue field"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Weyl division index",
+              "sense": "lower",
+              "value": 6,
+              "domain": "Bounded scalar canonical Long lifts admitting a nonidentity ambient division involution fixing the image pointwise"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -83687,7 +83954,9 @@
         }
       ],
       "scope_notes": [
-        "The six polynomial commutator identities for Kiselev’s family were checked with h indeterminate in the Laurent coefficient ring. At h=1 the reducible first position rules out surjectivity. No rank-one consequence, independent Lean replay or assertion on division-ring indices is included.",
+        "Kiselev’s family has division index four in characteristic zero and every prime above five. On r=0 it induces a rank-one automorphism on x=0 and an index-two pair on the Laurent component. A bounded exact-r Long lift with a proper polynomial component would need index at least seven.",
+        "For a bounded scalar canonical Long lift, the rational-position intersection has transcendence degree at most one. With exact r the only longitudinal elements of order at most one are in k((h))(r). A nontrivial involution fixing the image would have to change the Gauss valuation and force index at least six.",
+        "All four order-at-most-one images reduce by a linear symplectic change to the positional class equivalent to JC2. The rank-one division-index transfer uses only the established plane exclusion through four sheets. No external Lean replay is claimed.",
         "All-order formal lifting has polynomial coefficients, but supplies no common finite spatial-degree bound. Evaluation of an unbounded h-adic series at one is unavailable.",
         "A proved bounded-realization criterion would produce a finite nonsurjective Weyl endomorphism from the specified noninvertible classical frame and common degree bound; that bound is not supplied.",
         "The F1 cotangent transfer supplies finite nonsurjective Weyl endomorphisms in ranks at least three, with generator total degree at most twelve at rank three. This route does not provide a rank-two endomorphism or settle DC1/DC2.",
@@ -148060,6 +148329,11 @@
             "path": "jacobian/planar-degree-frontier/SHAPE_EXCLUSION_BUNDLE.md",
             "sha256": "d0c01cce9f51baa2228f83a8df48fd0f6c9cf7f86e8998d72c8467c3049b5f9e",
             "locator": "Normalized shape exclusions and exhaustive census obligation"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+            "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+            "locator": "W4, the four first-order generator images"
           }
         ],
         "dependency_coverage": "partial",
@@ -148493,6 +148767,11 @@
             "path": "dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_ORDER_TWELVE_FORTY_TWO_RESULTANT.md",
             "locator": "PolynomialWeylOrderTwelveFortyTwoRootCount",
             "sha256": "eb4d78149d5391b4201fea033bab61399c16f67d711194ce60eea6057cafcb42"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+            "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+            "locator": "W2, necessary division index of a counterexample"
           }
         ],
         "dependency_coverage": "partial",
@@ -149331,6 +149610,11 @@
             "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
             "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
             "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+            "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+            "locator": "L2–L3, no normalization of the first image assumed in the transcendence-degree or involution test"
           }
         ],
         "dependency_coverage": "partial",
@@ -149338,7 +149622,7 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "origin": "internal",
-        "next_action": "Pursue an all-degree structural obstruction or a bounded full Long construction in the stated scalar or nonscalar scope. A numerical cutoff extension alone does not address the remaining all-degree obligation."
+        "next_action": "For Long, test a mixed construction with at most one independent rational position and no valuation-preserving involution. Separately, a proper rank-one polynomial endomorphism requires a plane Keller map of its exact division index, at least five."
       },
       {
         "id": "GAP-MERIDIONAL-RANK-3",
@@ -172865,6 +173149,11 @@
             "path": "dixmier/dixmier-formal-lifting/SKEWADJOINT_PRIME_ORDER_AND_POLYNOMIAL_46_ADMISSION.md",
             "sha256": "eb18f8f1b371fdf96fd9f4a2238b2cc5a97aacd9241785129fc49d392daa2632",
             "locator": "SelfAdjointSixRegularLongMateFloor and Remaining admissions"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+            "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+            "locator": "L2, first-order longitudinal exclusion"
           }
         ],
         "dependency_coverage": "partial",
@@ -221821,10 +222110,21 @@
             "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
             "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
             "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+            "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+            "locator": "L2, order bounds when r is exact"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+            "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b",
+            "locator": "K5, component bound"
           }
         ],
         "gap_kind": "mathematical",
-        "assessment": "K1 realizes the same first coordinate. Its fourth coordinate has classical momentum degree four, so literal agreement with the canonical Long S fails. A full bounded lift with the required classical tuple remains open."
+        "assessment": "K1 realizes the same first coordinate. Its fourth coordinate has classical momentum degree four, so literal agreement with the canonical Long S fails. A full bounded lift with the required classical tuple remains open.",
+        "next_action": "Test genuinely higher-order longitudinal pairs against the filtered dimensions in L2 and the two component indices in K5. A proper x=0 restriction would require full index at least seven. Construct one common finite tuple or exclude the remaining mixed operators."
       },
       {
         "id": "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES",
@@ -432102,6 +432402,45 @@
             "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
             "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
             "locator": "SB4 arithmetic"
+          }
+        ]
+      },
+      {
+        "id": "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL",
+        "title": "Birational Weyl endomorphisms are automorphisms",
+        "scope": "A unital endomorphism of a polynomial Weyl algebra in any finite rank over a characteristic-zero field inducing an isomorphism of fraction division rings is an automorphism.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/sources/lauritzen-thomsen-1508.02499v1.pdf",
+            "sha256": "945958d01f79f79b7b69790b6d0fddfd7e06a4eacc9a34480a9f7a0e3fb9fdfc",
+            "locator": "Theorem 4.3, p. 12, rational inverse identities and reduction via Lemma 4.1 and Proposition 3.4"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-DIX-KISELEV-FIBRES",
+        "title": "Symbolic quartic and component identities",
+        "scope": "Over Q[h] the four right spanning identities, classical quartic, both component evaluations and their commutators hold in the K1 recurrence. Omitting the h term of T on the Laurent component fails.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+            "sha256": "634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c",
+            "locator": "check(), using the K1 operators and Laurent multiplication"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+            "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+            "locator": "Poly, operators, polynomial_form, bracket"
           }
         ]
       }
@@ -676637,6 +676976,150 @@
           "locator": "CSB4–CSB5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-WEYL-INDEX-SPECIALIZATION-PROOF",
+        "premises": [
+          "EXT-LAURITZEN-THOMSEN-WEYL-CENTER-POISSON-TRANSFER"
+        ],
+        "conclusion": "DIX-WEYL-INDEX-SPECIALIZATION",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+          "locator": "W1, the coefficient matrices (1), recovery of a basis and the two towers over the centre"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-DC1-EXACT-INDEX-TRANSFER-PROOF",
+        "premises": [
+          "DIX-WEYL-INDEX-SPECIALIZATION",
+          "JC2-GENERIC-DEGREE-THROUGH-FOUR",
+          "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL"
+        ],
+        "conclusion": "DIX-DC1-EXACT-INDEX-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+          "locator": "W2, exact fibre cardinality, constructibility, four-sheet inversion and birational Weyl inversion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-LOW-INDEX-COORDINATE-DESCENT-PROOF",
+        "premises": [
+          "DIX-DC1-EXACT-INDEX-TRANSFER",
+          "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL"
+        ],
+        "conclusion": "DIX-LOW-INDEX-COORDINATE-DESCENT",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+          "locator": "W3, the second pair over k(x1), transverse Ore extension and index comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE-PROOF",
+        "premises": [
+          "DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION",
+          "DIX-COTANGENT-TRANSFER"
+        ],
+        "conclusion": "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24",
+          "locator": "W4, the commuting vector fields and Lagrangian kernel"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-KISELEV-UNIFORM-QUARTIC-INDEX-PROOF",
+        "premises": [
+          "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+          "EVIDENCE-DIX-KISELEV-FIBRES",
+          "DIX-QEP1",
+          "DIX-WEYL-INDEX-SPECIALIZATION",
+          "SOURCE-DIX-LONG-CUBIC-CHART"
+        ],
+        "conclusion": "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+          "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b",
+          "locator": "K4, weighted symbols, spanning identities (1), transverse order and classical elimination"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-EXACT-R-COMPONENT-INDEX-BOUND-PROOF",
+        "premises": [
+          "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+          "EVIDENCE-DIX-KISELEV-FIBRES",
+          "DIX-DC1-EXACT-INDEX-TRANSFER",
+          "DIX-LOW-INDEX-COORDINATE-DESCENT",
+          "DIX-QEP1",
+          "DIX-QPH1-S1"
+        ],
+        "conclusion": "DIX-EXACT-R-COMPONENT-INDEX-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+          "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b",
+          "locator": "K5, (2)–(3), component lifting, rank-one obstruction and Long specialization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION-PROOF",
+        "premises": [
+          "DIX-QPH1-S1",
+          "SOURCE-DIX-LONG-CUBIC-CHART"
+        ],
+        "conclusion": "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+          "locator": "L1, vertical denominator exclusion and the basis (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-LONG-FILTERED-DIVISION-IMAGE-PROOF",
+        "premises": [
+          "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION",
+          "DIX-QDI1-S1"
+        ],
+        "conclusion": "DIX-LONG-FILTERED-DIVISION-IMAGE",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+          "locator": "L2, minimum-valuation minor, commuting subspace and differential dependence after formal approximation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-LONG-INVOLUTION-INDEX-BOUND-PROOF",
+        "premises": [
+          "DIX-QDI1-S1",
+          "DIX-QRG1-HENSEL",
+          "SOURCE-DIX-LONG-CUBIC-CHART",
+          "DIX-QRG1-LONG"
+        ],
+        "conclusion": "DIX-LONG-INVOLUTION-INDEX-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803",
+          "locator": "L3, anti-invariants, fixed division ring and the cubic residue field"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -689312,6 +689795,11 @@
               "path": "dixmier/dixmier-formal-lifting/sources/lauritzen-thomsen-1508.02499v1.pdf",
               "sha256": "945958d01f79f79b7b69790b6d0fddfd7e06a4eacc9a34480a9f7a0e3fb9fdfc",
               "locator": "Theorem 1.7(iii)(a) and Propositions 1.11–1.12, Section 1"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/sources/lauritzen-thomsen-1508.02499v1.pdf",
+              "sha256": "945958d01f79f79b7b69790b6d0fddfd7e06a4eacc9a34480a9f7a0e3fb9fdfc",
+              "locator": "Lemma 4.1 and Proposition 4.2, pp. 11–12, and Theorem 4.3, p. 12"
             }
           ],
           "uses": [
@@ -689385,6 +689873,18 @@
               "role": "mathematical_input",
               "nodes": [
                 "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+              ]
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "locator": "W1–W3, Theorem 1.7, Propositions 1.11–1.12, Lemma 4.1 and Theorem 4.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-LAURITZEN-THOMSEN-WEYL-CENTER-POISSON-TRANSFER",
+                "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL",
+                "DIX-WEYL-INDEX-SPECIALIZATION",
+                "DIX-DC1-EXACT-INDEX-TRANSFER",
+                "DIX-LOW-INDEX-COORDINATE-DESCENT"
               ]
             }
           ],
@@ -778799,7 +779299,8 @@
           "citation": "Daniil Kiselev, December 2026 preprint. Source commit 50e34dff92d16033adadd4f8f899552b3b240c81, TeX blob 2d50f1a84fda0a741d92be5ed9a56a6742ba0c11.",
           "urls": [
             "https://doi.org/10.5281/zenodo.24897505",
-            "https://github.com/DaniilKi/a2-weyl-self-embedding/blob/50e34dff92d16033adadd4f8f899552b3b240c81/sources/01-A2-self-embedding.tex"
+            "https://github.com/DaniilKi/a2-weyl-self-embedding/blob/50e34dff92d16033adadd4f8f899552b3b240c81/sources/01-A2-self-embedding.tex",
+            "https://github.com/DaniilKi/a2-weyl-self-embedding/blob/50e34dff92d16033adadd4f8f899552b3b240c81/checks/modular-index/README.md"
           ],
           "verification": "source_read",
           "uses": [
@@ -778811,6 +779312,24 @@
                 "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
                 "DIX-KISELEV-PROPER-SELF-EMBEDDING",
                 "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION"
+              ]
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+              "locator": "K4, §§4–5 weighted symbols and four spanning identities, adapted here without factorial extraction",
+              "role": "mathematical_input",
+              "nodes": [
+                "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+                "EVIDENCE-DIX-KISELEV-FIBRES"
+              ]
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+              "locator": "§§7–8 on coordinates and reduction. The companion modular-index README reports 29,31,37.",
+              "role": "context",
+              "nodes": [
+                "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+                "DIX-EXACT-R-COMPONENT-INDEX-BOUND"
               ]
             }
           ]
@@ -778874,6 +779393,53 @@
               "nodes": [
                 "EXT-CM-RM-VAN-WAMELEN-CYCLIC-CM",
                 "CM-RM-W13-W17-CM-CENTERS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DIX-KISELEV-POSITION-ADDENDUM",
+          "title": "Position descent in every degree on the longitudinal chart",
+          "citation": "Daniil Kiselev, addendum to Paper 07, commit 50e34dff92d16033adadd4f8f899552b3b240c81.",
+          "urls": [
+            "https://github.com/DaniilKi/a2-weyl-self-embedding/blob/50e34dff92d16033adadd4f8f899552b3b240c81/notes/cubic-position-covers/07-all-degree-position-addendum.md"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+              "locator": "Consequence without a preselected position generator. Comparison only, no import of the position-cover theorem.",
+              "role": "context",
+              "nodes": [
+                "DIX-LONG-FILTERED-DIVISION-IMAGE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DIX-PETKOV-QUADRATIC-MOMENTUM",
+          "title": "Minimal Quadratic-Momentum Counterexamples to the Two-Dimensional Dixmier Conjecture, Four-Variable Jacobian Conjecture, and Poisson Conjecture with Full Lean 4 Kernel Verification",
+          "citation": "Samuil Petkov, Hexagon 2612.01605v1, 14 December 2026.",
+          "urls": [
+            "https://hexagonmath.org/2612.01605v1",
+            "https://hexagonmath.org/pdf/2612.01605v1"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+              "locator": "L3, comparison with Theorems 1.3–1.5 and formula (14). No data or Lean replay.",
+              "role": "context",
+              "nodes": [
+                "DIX-LONG-INVOLUTION-INDEX-BOUND"
+              ]
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+              "locator": "W4, positional hypotheses of Theorem 1.5, compared with four arbitrary first-order images.",
+              "role": "context",
+              "nodes": [
+                "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE"
               ]
             }
           ]
@@ -994743,7 +995309,8 @@
           "sha256": "945958d01f79f79b7b69790b6d0fddfd7e06a4eacc9a34480a9f7a0e3fb9fdfc",
           "role": "evidence",
           "claims": [
-            "EXT-LAURITZEN-THOMSEN-WEYL-CENTER-POISSON-TRANSFER"
+            "EXT-LAURITZEN-THOMSEN-WEYL-CENTER-POISSON-TRANSFER",
+            "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1085013,6 +1085580,198 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed integral check of the signed three-arm comparison (4) in CSB2."
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md",
+          "claims": [
+            "DIX-WEYL-INDEX-SPECIALIZATION",
+            "DIX-DC1-EXACT-INDEX-TRANSFER",
+            "DIX-LOW-INDEX-COORDINATE-DESCENT",
+            "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE"
+          ],
+          "dependencies": [
+            "DIX-COTANGENT-TRANSFER",
+            "DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION",
+            "EXT-LAURITZEN-THOMSEN-BIRATIONAL-WEYL",
+            "EXT-LAURITZEN-THOMSEN-WEYL-CENTER-POISSON-TRANSFER",
+            "JC2-GENERIC-DEGREE-THROUGH-FOUR"
+          ],
+          "gaps": [
+            "GOAL-DC1",
+            "GOAL-JC2"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W1 (index specialization).** After choosing a finitely generated",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem W1 (index specialization).** After choosing a finitely generated",
+              "nodes": [
+                "DIX-WEYL-INDEX-SPECIALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem W2 (exact degree transfer).** For \\(n=1\\) there is a complex",
+              "kind": "theorem",
+              "line": 103,
+              "title": "Theorem W2 (exact degree transfer).** For \\(n=1\\) there is a complex",
+              "nodes": [
+                "DIX-DC1-EXACT-INDEX-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary W3 (coordinate descent).** A proper polynomial rank-two",
+              "kind": "corollary",
+              "line": 160,
+              "title": "Corollary W3 (coordinate descent).** A proper polynomial rank-two",
+              "nodes": [
+                "DIX-LOW-INDEX-COORDINATE-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition W4 (all images of order at most one).** Over a",
+              "kind": "proposition",
+              "line": 194,
+              "title": "Proposition W4 (all images of order at most one).** Over a",
+              "nodes": [
+                "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Matrix proof of specialization, exact transfer to the plane, and separate coordinate and first-order restrictions.",
+          "sha256": "476839946d8a4aacd07c399f4df9fe40a44a73ce98e8ea58405302c65b2c1f24"
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md",
+          "claims": [
+            "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+            "DIX-EXACT-R-COMPONENT-INDEX-BOUND"
+          ],
+          "dependencies": [
+            "DIX-DC1-EXACT-INDEX-TRANSFER",
+            "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+            "DIX-LOW-INDEX-COORDINATE-DESCENT",
+            "DIX-QEP1",
+            "DIX-QPH1-S1",
+            "DIX-WEYL-INDEX-SPECIALIZATION",
+            "EVIDENCE-DIX-KISELEV-FIBRES",
+            "SOURCE-DIX-LONG-CUBIC-CHART"
+          ],
+          "gaps": [
+            "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT",
+            "GOAL-DC1",
+            "GAP-DIXMIER-2"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem K4 (uniform quartic index).** Over a field \\(k\\) of",
+              "kind": "theorem",
+              "line": 13,
+              "title": "Theorem K4 (uniform quartic index).** Over a field \\(k\\) of",
+              "nodes": [
+                "DIX-KISELEV-UNIFORM-QUARTIC-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem K5 (component indices).** Let \\(k\\) have characteristic",
+              "kind": "theorem",
+              "line": 108,
+              "title": "Theorem K5 (component indices).** Let \\(k\\) have characteristic",
+              "nodes": [
+                "DIX-EXACT-R-COMPONENT-INDEX-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Characteristic-uniform Ore calculation and the rank-one tests on the two components.",
+          "sha256": "054266f4bdf3773b95ce6646de4c1f34b31c5346e9902a7b8aa170dad68b213b"
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md",
+          "claims": [
+            "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION",
+            "DIX-LONG-FILTERED-DIVISION-IMAGE",
+            "DIX-LONG-INVOLUTION-INDEX-BOUND"
+          ],
+          "dependencies": [
+            "DIX-QDI1-S1",
+            "DIX-QPH1-S1",
+            "DIX-QRG1-HENSEL",
+            "DIX-QRG1-LONG",
+            "SOURCE-DIX-LONG-CUBIC-CHART"
+          ],
+          "gaps": [
+            "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT",
+            "DIX-GAP-EXACT-R-INDIVIDUAL-MATES",
+            "GAP-DIXMIER-2"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition L1 (filtered intersection).** In the commutative",
+              "kind": "proposition",
+              "line": 37,
+              "title": "Proposition L1 (filtered intersection).** In the commutative",
+              "nodes": [
+                "DIX-LONG-FILTERED-CLASSICAL-INTERSECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem L2 (finite-order bounds).** If the first image is exactly",
+              "kind": "theorem",
+              "line": 89,
+              "title": "Theorem L2 (finite-order bounds).** If the first image is exactly",
+              "nodes": [
+                "DIX-LONG-FILTERED-DIVISION-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition L3 (involution test).** An involution of \\(Q\\) fixing",
+              "kind": "proposition",
+              "line": 151,
+              "title": "Proposition L3 (involution test).** An involution of \\(Q\\) fixing",
+              "nodes": [
+                "DIX-LONG-INVOLUTION-INDEX-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Classical filtration, its valuation bounds for finite operators and the involution obstruction.",
+          "sha256": "74215d138b20368a8d511ea193f1bc49fd495affb73e5ed1206ffdce2ad31803"
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/check_kiselev_fibres.py",
+          "claims": [
+            "EVIDENCE-DIX-KISELEV-FIBRES",
+            "DIX-KISELEV-UNIFORM-QUARTIC-INDEX",
+            "DIX-EXACT-R-COMPONENT-INDEX-BOUND"
+          ],
+          "dependencies": [
+            "DIX-DC1-EXACT-INDEX-TRANSFER",
+            "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+            "DIX-LOW-INDEX-COORDINATE-DESCENT",
+            "DIX-QEP1",
+            "DIX-QPH1-S1",
+            "DIX-WEYL-INDEX-SPECIALIZATION",
+            "SOURCE-DIX-LONG-CUBIC-CHART"
+          ],
+          "gaps": [
+            "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT",
+            "GOAL-DC1"
+          ],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "K1 arithmetic for both component evaluations, quantum correction and quartic spanning identities.",
+          "sha256": "634f7c876d3db96e43b024db3f55d17caf731b6ca46601c47cc68315d04d518c"
         }
       ]
     },

@@ -319,6 +319,36 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(plane[gauge]["assumptions"], ["GOAL-JC2"])
         self.assertEqual(plane[identity]["state"], "falsified")
 
+    def test_long_image_obstructions_and_rank_one_index_have_separate_inputs(self):
+        transfer = "DIX-DC1-EXACT-INDEX-TRANSFER"
+        specialization = "DIX-WEYL-INDEX-SPECIALIZATION"
+        longitudinal = "DIX-LONG-FILTERED-DIVISION-IMAGE"
+        involution = "DIX-LONG-INVOLUTION-INDEX-BOUND"
+        quartic = "DIX-KISELEV-UNIFORM-QUARTIC-INDEX"
+        components = "DIX-EXACT-R-COMPONENT-INDEX-BOUND"
+        first_order = "DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (transfer, specialization, longitudinal, involution, quartic,
+                    components, first_order, "DIX-LOW-INDEX-COORDINATE-DESCENT"):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in ("GOAL-DC1", "GOAL-JC2", "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT",
+                    "DIX-GAP-GENERAL-CARRIER"):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual(state["GOAL-DC2"]["state"], "falsified")
+        self.assertEqual(self.graph.nodes[transfer]["bounds"][0]["value"], 5)
+        without_plane = self.graph.evaluate(
+            {"JC2-GENERIC-DEGREE-THROUGH-FOUR": "open"}, distinct_blockers=True)
+        for key in (transfer, components):
+            self.assertEqual(without_plane[key]["state"], "open", key)
+        for key in (specialization, quartic, longitudinal, involution):
+            self.assertEqual(without_plane[key]["state"], "proved", key)
+        without_kiselev = self.graph.evaluate(
+            {"EVIDENCE-DIX-KISELEV-FIBRES": "open"}, distinct_blockers=True)
+        for key in (quartic, components):
+            self.assertEqual(without_kiselev[key]["state"], "open", key)
+        for key in (transfer, longitudinal, involution, first_order):
+            self.assertEqual(without_kiselev[key]["state"], "proved", key)
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

@@ -56597,7 +56597,11 @@ Tracked obligations from the catalogue:
 
 **Computed obligation progress:** 2 falsified; 22 open; 8 proved / discharged.
 
-**Authored scope assessment:** The six polynomial commutator identities for Kiselev’s family were checked with h indeterminate in the Laurent coefficient ring. At h=1 the reducible first position rules out surjectivity. No rank-one consequence, independent Lean replay or assertion on division-ring indices is included.
+**Authored scope assessment:** Kiselev’s family has division index four in characteristic zero and every prime above five. On r=0 it induces a rank-one automorphism on x=0 and an index-two pair on the Laurent component. A bounded exact-r Long lift with a proper polynomial component would need index at least seven.
+
+**Authored scope assessment:** For a bounded scalar canonical Long lift, the rational-position intersection has transcendence degree at most one. With exact r the only longitudinal elements of order at most one are in k((h))(r). A nontrivial involution fixing the image would have to change the Gauss valuation and force index at least six.
+
+**Authored scope assessment:** All four order-at-most-one images reduce by a linear symplectic change to the positional class equivalent to JC2. The rank-one division-index transfer uses only the established plane exclusion through four sheets. No external Lean replay is claimed.
 
 **Authored scope assessment:** All-order formal lifting has polynomial coefficients, but supplies no common finite spatial-degree bound. Evaluation of an unbounded h-adic series at one is unavailable.
 
@@ -59454,6 +59458,132 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal calculation using the parameter-dependent recurrence. Kiselev is credited for the original embedding. No external Lean replay, independent verification or division-index result is asserted.
+
+### DIX-WEYL-INDEX-SPECIALIZATION
+
+[Weyl division index is preserved by good reduction](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md)
+
+**Exact scope:** For any polynomial Weyl endomorphism over a characteristic-zero field, both division indices equal the generic degree of the centre map at every closed point of a suitable localized finite-type integral model. The reductions are injective.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-DC1-EXACT-INDEX-TRANSFER
+
+[Rank-one Weyl index transfers to the exact plane sheet degree](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md)
+
+**Exact scope:** For a polynomial first Weyl endomorphism in characteristic zero there exists a complex plane Keller pair with the same component Bernstein degrees and generic degree equal to the division index. A nonsurjective endomorphism has index at least five.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-LOW-INDEX-COORDINATE-DESCENT
+
+[Proper rank-two maps of index at most four cannot match Weyl coordinates](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md)
+
+**Exact scope:** No proper polynomial second Weyl endomorphism in characteristic zero of division index at most four carries a polynomial Weyl coordinate to another. Coordinate means an automorphic image of a generator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-AFFINE-MOMENTUM-JC2-EQUIVALENCE
+
+[All four images of order at most one reduce to the plane Jacobian question](dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md)
+
+**Exact scope:** Over every characteristic-zero field a rank-two Weyl assignment of differential orders at most one becomes positional by a linear symplectic change of input generators. Surjectivity throughout this class is equivalent to JC2, also at equal maximum Bernstein and plane degree cutoffs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-KISELEV-UNIFORM-QUARTIC-INDEX
+
+[Kiselev’s family has index four in characteristic zero and every prime above five](dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md)
+
+**Exact scope:** K1 over a field of characteristic zero or p>5 has division index four on both sides at every nonzero h and is injective. The positive-characteristic centre map has generic degree four. At h=0 the commutative map also has degree four. Regular birational changes cannot give Long’s degree-three reduction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact parameter-dependent Ore identities. No independent or formal replay.
+
+### DIX-EXACT-R-COMPONENT-INDEX-BOUND
+
+[Division indices on the two components of the exact first position](dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md)
+
+**Exact scope:** In characteristic zero the full index for a polynomial rank-two tuple with r=x(2−3xq) is at least the sum of its two right component indices. For K1 the polynomial component is an automorphism and the Laurent component has index two with no polynomial Weyl chart of the whole division ring. For a bounded exact-r Long lift the Laurent index is at least two, so a proper polynomial component requires full index at least seven.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact parameter-dependent Ore identities. No independent or formal replay.
+
+### DIX-LONG-FILTERED-CLASSICAL-INTERSECTION
+
+[The finite momentum filtration inside Long’s classical image field](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md)
+
+**Exact scope:** Over k(r) in characteristic zero the rational-position finite momentum part of the full Long classical image field is k(r)[s,t,u]. Its filtered basis is s^i t^j Δ^b u^ℓ with j=0,1 and weight 2i+3j+2b+ℓ, where u is the affine transverse correction and Δ the cubic discriminant.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-LONG-FILTERED-DIVISION-IMAGE
+
+[Rational positions and finite orders in a bounded Long division image](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md)
+
+**Exact scope:** For any bounded scalar lift of the canonical Long tuple the rational-position intersection of its image division ring has transcendence degree at most one over k((h)). With exact r it equals k((h))(r), and even order-one longitudinal operators in that ring are scalars over this field. At every order L1 bounds the finite rational differential part.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
+
+### DIX-LONG-INVOLUTION-INDEX-BOUND
+
+[A localized involution fixing a Long lift would force index at least six](dixmier/dixmier-formal-lifting/LONG_FILTERED_DIVISION_IMAGE.md)
+
+**Exact scope:** No nontrivial Gauss-valuation-preserving involution of the Weyl division ring fixes a bounded scalar canonical Long lift pointwise. With no valuation assumption, a nontrivial involution fixing the image forces both uncompleted indices to be at least six.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Scope and dependencies are stated in the cited section.
 
 ### Supporting statements and targets
 
