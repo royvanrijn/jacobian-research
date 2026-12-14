@@ -7,12 +7,14 @@ positive powerful integers through \(X\) is
 \[
  A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\varepsilon}(X^{3/11+\varepsilon}).
 \]
-Both constants are positive. [Theorems 1.1 and 1.2](paper.pdf#page=1)
+Both constants are positive. We take [equation (2)](paper.pdf#page=2)
+from OpenAI's Lean development. All asymptotic statements may be read
+conditionally on it. [Theorems 1.1 and 1.2](paper.pdf#page=1)
 distinguish this total from the subpower count with coprime first term
 and difference. The latter includes all pairwise coprime progressions.
 
 [Theorem 2.1](paper.pdf#page=2) counts reduced progressions whose least
-powerful multiple fits below \(X\). The [three counts](paper.pdf#page=5)
+powerful multiple fits below \(X\). The [three counts](paper.pdf#page=4)
 use the first four entries at every length. If all three are too large,
 [Lemma 4.1](paper.pdf#page=5) selects a divisor or leaves two cases for
 the limiting exponents. The [proof on page 6](paper.pdf#page=6) uses a direct count in
@@ -22,14 +24,23 @@ sum](paper.pdf#page=6) proves Theorem 1.1 with the two constants.
 For Theorem 1.2 the one-variable \(abc\) inequality suffices alongside
 Dujella's bound.
 
-[Theorem 6.1](paper.pdf#page=7) gives the **conditional refinement**
+[Section 6](paper.pdf#page=7) compares exact counts through \(10^{12}\)
+with truncated coefficients and tests the second term on a fixed family.
+See the [code and reproduction commands](../../research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md#numerical-check-of-the-second-term).
+The partial sums have no certified error bars for the full constants.
+
+## Companion note
+
+[PDF](refinement.pdf) · [LaTeX source](refinement.tex)
+
+[Theorem 1.1 of the note](refinement.pdf#page=1) gives the **conditional refinement**
 to \(1/4+\varepsilon\) with the same constants. It assumes (U) on
 rational points of curves of fixed genus at least two and (E) on
 elliptic points avoiding the origin outside specified places of good
-reduction. Section 6 explains the dependence on Caporaso, Harris and
-Mazur and the OpenAI and Goel preprints. [Lemma 6.2](paper.pdf#page=8)
+reduction. Section 1 of the note explains the dependence on Caporaso, Harris and
+Mazur and the OpenAI and Goel preprints. [Lemma 3.1](refinement.pdf#page=3)
 treats uniformity as the matching curves vary. Neither hypothesis
-enters Theorems 1.1 or 1.2.
+enters the main paper.
 
 See the [research proof](../../research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
 for the shorter one-term argument and the
@@ -49,7 +60,7 @@ The proof of #943 is reused through its isolated SquareFull modules.
 
 The [finite check](../../research/arithmetic/formal/powerful-progressions/check.py)
 runs separately with Python 3.10 or later. Its rows give the length,
-number of reduced pairs and total count from page 7 at \(X=10^5\).
+number of reduced pairs and total count for lengths four through seven at \(X=10^5\).
 To regenerate the archive run `python3 bundle.py` in the counting source
 directory. The builder checks the digest of the companion archive first.
 
@@ -75,8 +86,9 @@ Run in this directory with TeX Live and latexmk.
 
 ~~~sh
 latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
+latexmk -pdf -interaction=nonstopmode -halt-on-error refinement.tex
 ~~~
 
-The bibliography is included. The paper is a draft. The review record
+Both drafts include their bibliographies. The review record
 distinguishes local tests from independent review. A PDF-only reading
 and specialist review of the counting proof remain outstanding.

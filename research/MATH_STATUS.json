@@ -129980,12 +129980,12 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written count using the joint radical estimate, Dujella and the classical square-full estimate. Lean checks the pointwise input and seven reductions including the exact 12/11 weight bound and obstruction. The separate quarter-power refinement assumes (U) and (E). The existence replay covers infinitude only.",
+          "verification_note": "The argument can be read conditionally on (2) in the paper, taken from the OpenAI Lean development. It uses Dujella and the classical square-full estimate. Lean checks the pointwise input and seven reductions including the exact 12/11 weight bound and obstruction. The numerical comparison is separate finite evidence. The companion note assumes (U) and (E).",
           "dependency_coverage": "complete",
           "sources": [
             {
               "path": "../unpublished/powerful-progressions/main.tex",
-              "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+              "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
               "locator": "thm:count"
             }
           ]
@@ -132303,7 +132303,7 @@
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
         "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.",
-        "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of Section 6, matching squarefree parts improves the exponent to 1/4."
+        "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -259324,7 +259324,7 @@
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "lem:grid (uniform exponent specialization)"
           }
         ],
@@ -409323,7 +409323,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Four entries and one elliptic curve"
           }
         ],
@@ -409343,12 +409343,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "A shared divisor for four terms, (4) and (5)"
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "lem:four"
           }
         ],
@@ -409368,12 +409368,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "A shared divisor for four terms, (6) and fixed S"
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "Section 4.3, fixed S"
           }
         ],
@@ -409393,12 +409393,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Counting least multiples, (7) to (11), The cost of three factors and first-four restriction before (2)"
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "thm:least"
           }
         ],
@@ -409418,7 +409418,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
           }
         ],
@@ -410033,7 +410033,7 @@
           },
           {
             "path": "../unpublished/powerful-progressions/verification.json",
-            "sha256": "7046f7ae4ed57da5849c7e655d0115e722e4c7e26c1b745eb2da7d23507c1027",
+            "sha256": "04c03377b4e2c140c731876054bc314f3d44b02eb86cbbeb45fa9d150c1b5f3c",
             "locator": "palomar, hashes of generated modules"
           }
         ],
@@ -410079,7 +410079,7 @@
           },
           {
             "path": "../unpublished/powerful-progressions/verification.json",
-            "sha256": "7046f7ae4ed57da5849c7e655d0115e722e4c7e26c1b745eb2da7d23507c1027",
+            "sha256": "04c03377b4e2c140c731876054bc314f3d44b02eb86cbbeb45fa9d150c1b5f3c",
             "locator": "counting"
           }
         ],
@@ -410488,12 +410488,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Selection lemma and The cost of three factors"
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "lem:select"
           },
           {
@@ -410523,7 +410523,7 @@
           },
           {
             "path": "../unpublished/powerful-progressions/verification.json",
-            "sha256": "7046f7ae4ed57da5849c7e655d0115e722e4c7e26c1b745eb2da7d23507c1027",
+            "sha256": "04c03377b4e2c140c731876054bc314f3d44b02eb86cbbeb45fa9d150c1b5f3c",
             "locator": "counting"
           }
         ],
@@ -410872,7 +410872,7 @@
       {
         "id": "ARITH-ERDOS937-INTEGRAL-VALUES",
         "title": "Integral values on curves of bounded degree and polynomial height",
-        "scope": "Assume (U) and (E) of Section 6. For absolutely irreducible plane curves over Q of bounded degree and polynomial coefficient height in Z, and two polynomial functions of the same complexity, at least one nonconstant, at most Z^o(1) rational points of polynomial height have both values integral unless the smooth model is rational over the algebraic closure with one geometric pole in the union. In that case a bounded-degree parameterization with polynomial coefficient height is available over a field of bounded degree.",
+        "scope": "Assume (U) and (E) of the companion note. For absolutely irreducible plane curves over Q of bounded degree and polynomial coefficient height in Z, and two polynomial functions of the same complexity, at least one nonconstant, at most Z^o(1) rational points of polynomial height have both values integral unless the smooth model is rational over the algebraic closure with one geometric pole in the union. In that case a bounded-degree parameterization with polynomial coefficient height is available over a field of bounded degree.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -410881,12 +410881,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Integral values on curves"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
             "locator": "lem:integral"
           }
         ],
@@ -410910,13 +410910,13 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Matching squarefree parts, Matches"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-            "locator": "Section 6.2, sixteen matches and specialization"
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+            "locator": "Section 2.3, sixteen matches and specialization"
           }
         ],
         "formal_verification": false,
@@ -410926,7 +410926,7 @@
       {
         "id": "ARITH-ERDOS937-BALANCED",
         "title": "The quarter-power count for balanced powerful progressions",
-        "scope": "Assume (U) and (E) of Section 6. In any sequence of boxes satisfying (12) with 1/3<t<=m, 9m+2t<=4, h=m+2t, the number of reduced positive increasing four-term progressions with f_i=Z^(m+o(1)) and r_i=Z^(t+o(1)) at all indices is at most Z^(1+o(1)).",
+        "scope": "Assume (U) and (E) of the companion note. In any sequence of boxes satisfying (12) with 1/3<t<=m, 9m+2t<=4, h=m+2t, the number of reduced positive increasing four-term progressions with f_i=Z^(m+o(1)) and r_i=Z^(t+o(1)) at all indices is at most Z^(1+o(1)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -410935,13 +410935,13 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Matching squarefree parts, (12) and (13)"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-            "locator": "Sections 6.2 to 6.5, matches and three critical values"
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+            "locator": "Sections 2 to 4, matches and three critical values"
           }
         ],
         "formal_verification": false,
@@ -411501,13 +411501,13 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Integral values on curves, Goel (1.2)"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-            "locator": "Section 6, Goel and bibitem Goel"
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+            "locator": "Section 1, Goel and bibitem Goel"
           }
         ]
       },
@@ -411528,9 +411528,9 @@
             "locator": "Section 1.4, application of CHM Theorem 1.1"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-            "locator": "Section 6 and bibitem CHM"
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+            "locator": "Section 1 and bibitem CHM"
           }
         ]
       },
@@ -415092,12 +415092,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Only ordinary abc is needed in the coprime case"
           },
           {
             "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
             "locator": "thm:coprime"
           }
         ],
@@ -415108,7 +415108,7 @@
       {
         "id": "ARITH-ERDOS937-QUARTER-POWER",
         "title": "Conditional quarter-power refinement for powerful progressions",
-        "scope": "Under (U) and (E) of Section 6, F_4(X) is O_epsilon(X^(1/4+epsilon)) and the unrestricted count for fixed k>=4 has error O_{k,epsilon}(X^(1/4+epsilon)) with the same two constants.",
+        "scope": "Under (U) and (E) of the companion note, F_4(X) is O_epsilon(X^(1/4+epsilon)) and the unrestricted count for fixed k>=4 has error O_{k,epsilon}(X^(1/4+epsilon)) with the same two constants.",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -415117,12 +415117,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-            "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
             "locator": "Conditional refinement and (12) to (13)"
           },
           {
-            "path": "../unpublished/powerful-progressions/main.tex",
-            "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+            "path": "../unpublished/powerful-progressions/refinement.tex",
+            "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
             "locator": "thm:refine"
           }
         ],
@@ -416000,6 +416000,46 @@
             "locator": "spectrum"
           }
         ]
+      },
+      {
+        "id": "ARITH-ERDOS937-FINITE-COUNTS",
+        "title": "Four-term counts and truncated coefficients through 10^12",
+        "scope": "At the powers of ten from 10^5 through 10^12, finite enumeration gives the recorded F_4 and A_4 counts. The first-pair and endpoint searches agree through 10^9. Euler sums are rounded and truncated at the listed heights. No estimate of the missing digits of the limiting constants is certified.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
+            "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
+            "locator": "Numerical check of the second term"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/main.tex",
+            "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
+            "locator": "Section 6"
+          },
+          {
+            "path": "arithmetic/verify_powerful_progressions.cpp",
+            "sha256": "92d486a6b7ebb7ac392aa518881ac5491d44b8568c77bf3c0319bac6bdfe2727",
+            "locator": "main"
+          },
+          {
+            "path": "arithmetic/verify_powerful_progressions.py",
+            "sha256": "5433e6b47bf733826cd9142d310a050a0065af632777cd0f25a4213c982ff75f",
+            "locator": "compare"
+          },
+          {
+            "path": "../unpublished/powerful-progressions/verification.json",
+            "sha256": "04c03377b4e2c140c731876054bc314f3d44b02eb86cbbeb45fa9d150c1b5f3c",
+            "locator": "second_term"
+          }
+        ],
+        "formal_verification": false,
+        "external_review": false,
+        "independent_replay": false
       }
     ],
     "implications": [
@@ -650659,7 +650699,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "Four entries and one elliptic curve"
         }
       },
@@ -650673,7 +650713,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "A shared divisor for four terms, (4) and (5)"
         }
       },
@@ -650688,7 +650728,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "A shared divisor for four terms, (6) and fixed S"
         }
       },
@@ -650705,7 +650745,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "Counting least multiples, (7) to (11), The cost of three factors and first-four restriction before (2)"
         }
       },
@@ -650721,7 +650761,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "A shorter route to the one-term estimate and Least multiples and the two constants"
         }
       },
@@ -650736,7 +650776,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "locator": "Least multiples and the two constants, (1) to (3)"
         }
       },
@@ -651283,9 +651323,9 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-          "locator": "Section 6.2, sixteen matches and specialization"
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+          "locator": "Section 2.3, sixteen matches and specialization"
         }
       },
       {
@@ -651300,9 +651340,9 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-          "locator": "Sections 6.2 to 6.5, matches and three critical values"
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+          "locator": "Sections 2 to 4, matches and three critical values"
         }
       },
       {
@@ -651477,8 +651517,8 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
           "locator": "lem:integral"
         }
       },
@@ -652592,7 +652632,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+          "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
           "locator": "thm:coprime"
         }
       },
@@ -652611,8 +652651,8 @@
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
-          "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
           "locator": "thm:refine"
         }
       },
@@ -675787,14 +675827,14 @@
               ]
             },
             {
-              "path": "../unpublished/powerful-progressions/main.tex",
+              "path": "../unpublished/powerful-progressions/refinement.tex",
               "locator": "bibitem Stacks",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Lemma 6.2, Tag 0559, geometric irreducibility on an open for a smooth projective family over an irreducible base"
+              "application_locator": "Lemma 3.1, Tag 0559, geometric irreducibility on an open for a smooth projective family over an irreducible base"
             }
           ],
           "verification": "citation_only",
@@ -701734,13 +701774,13 @@
               "application_locator": "Section 6.4, Theorem 5 for nonlinear images"
             },
             {
-              "path": "../unpublished/powerful-progressions/main.tex",
+              "path": "../unpublished/powerful-progressions/refinement.tex",
               "locator": "bibitem BP",
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-ERDOS937-BALANCED"
               ],
-              "application_locator": "Section 6.4, Theorem 5 for nonlinear images"
+              "application_locator": "Section 4, Theorem 5 for nonlinear images"
             }
           ],
           "resource_type": "paper",
@@ -711024,7 +711064,7 @@
               "nodes": [
                 "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS"
               ],
-              "application_locator": "Section 4, rational points with rational two-torsion"
+              "application_locator": "Section 4.1, Theorem 1.1 and Corollary 1.3 with exact order two and B=100X^12"
             }
           ],
           "title_status": "source_title",
@@ -711513,7 +711553,8 @@
           "urls": [
             "https://arxiv.org/pdf/2302.03113",
             "https://arxiv.org/abs/2302.03113",
-            "https://arxiv.org/pdf/2302.03113#page=19"
+            "https://arxiv.org/pdf/2302.03113#page=19",
+            "https://arxiv.org/pdf/2302.03113#page=3"
           ],
           "local_sources": [],
           "identifiers": {},
@@ -711537,10 +711578,11 @@
             },
             {
               "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-              "locator": "Introduction, Theorem 1.2 and Proposition 5.2 on infinitude",
+              "locator": "Introduction, Theorem 1.1 (1.2) and (1.8) on the exceptional case, Theorem 1.2 and Proposition 5.2 on infinitude",
               "role": "context",
               "nodes": [
-                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+                "ARITH-ERDOS937-COPRIME"
               ]
             },
             {
@@ -711548,9 +711590,10 @@
               "locator": "bibitem BBC",
               "role": "context",
               "nodes": [
-                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES"
+                "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+                "ARITH-ERDOS937-COPRIME"
               ],
-              "application_locator": "Section 1, infinitude for length four"
+              "application_locator": "Section 1, Theorem 1.1 (1.2) and (1.8) at the exceptional length four, Theorem 1.2 and Proposition 5.2 on infinitude"
             }
           ],
           "title_status": "source_title",
@@ -749315,17 +749358,17 @@
                 "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorems A and C(i) for Goel premise (VA) and weak Lang"
+              "application_locator": "Conditional refinement, proposed inputs for (U) and (E), Theorems A and C(i) for Goel premise (VA) and weak Lang"
             },
             {
-              "path": "../unpublished/powerful-progressions/main.tex",
+              "path": "../unpublished/powerful-progressions/refinement.tex",
               "locator": "bibitem Vojta",
               "role": "context",
               "nodes": [
                 "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorems A and C(i) for Goel premise (VA) and weak Lang"
+              "application_locator": "Section 1, proposed inputs for (U) and (E), Theorems A and C(i) for Goel premise (VA) and weak Lang"
             }
           ],
           "verification": "source_read",
@@ -750139,10 +750182,19 @@
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
                 "ARITH-ERDOS937-SHARED-DIVISOR",
                 "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
-                "ARITH-ERDOS937-MATCH-CURVE",
                 "ARITH-ERDOS937-COPRIME"
               ],
-              "application_locator": "Sections 3, 4.3 and 6.2, joint estimate, one-variable abc and sixteen simultaneous matches"
+              "application_locator": "Sections 1, 3 and 4.3, joint estimate and one-variable abc"
+            },
+            {
+              "path": "../unpublished/powerful-progressions/refinement.tex",
+              "locator": "bibitem OAILean",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEAN-JOINT-RADICAL",
+                "ARITH-ERDOS937-MATCH-CURVE"
+              ],
+              "application_locator": "Sections 1 and 2.3, joint radical estimate for sixteen simultaneous matches"
             }
           ]
         },
@@ -750856,17 +750908,17 @@
                 "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorem 1.1 (1.2) under premise (VA) for bounded degree fields, proof in Section 5.3"
+              "application_locator": "Conditional refinement, proposed inputs for (U) and (E), Theorem 1.1 (1.2) under premise (VA) for bounded degree fields, proof in Section 5.3"
             },
             {
-              "path": "../unpublished/powerful-progressions/main.tex",
+              "path": "../unpublished/powerful-progressions/refinement.tex",
               "locator": "bibitem Goel",
               "role": "context",
               "nodes": [
                 "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorem 1.1 (1.2) under premise (VA) for bounded degree fields, proof in Section 5.3"
+              "application_locator": "Section 1, proposed inputs for (U) and (E), Theorem 1.1 (1.2) under premise (VA) for bounded degree fields, proof in Section 5.3"
             }
           ],
           "verification": "source_read",
@@ -750892,17 +750944,17 @@
                 "EXT-ARITH-CHM-UNIFORMITY",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorem 1.1 under weak Lang with K=Q and fixed genus at least two"
+              "application_locator": "Conditional refinement, proposed inputs for (U) and (E), Theorem 1.1 under weak Lang with K=Q and fixed genus at least two"
             },
             {
-              "path": "../unpublished/powerful-progressions/main.tex",
+              "path": "../unpublished/powerful-progressions/refinement.tex",
               "locator": "bibitem CHM",
               "role": "context",
               "nodes": [
                 "EXT-ARITH-CHM-UNIFORMITY",
                 "ARITH-ERDOS937-INTEGRAL-VALUES"
               ],
-              "application_locator": "Section 6, proposed inputs for (U) and (E), Theorem 1.1 under weak Lang with K=Q and fixed genus at least two"
+              "application_locator": "Section 1, proposed inputs for (U) and (E), Theorem 1.1 under weak Lang with K=Q and fixed genus at least two"
             }
           ],
           "verification": "source_read",
@@ -751752,6 +751804,16 @@
           "path": "../results/primitive-balanced-image-spectrum/main.tex",
           "locator": "bibitem cubicsphere",
           "title": "Cubic sphere moments"
+        },
+        {
+          "path": "../unpublished/powerful-progressions/main.tex",
+          "locator": "bibitem Pairs",
+          "title": "Erdős Problem 943 and the Asymptotics of Square-Full Triples"
+        },
+        {
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "locator": "bibitem AP",
+          "title": "Counting Arithmetic Progressions of Powerful Numbers"
         }
       ],
       "scanned_bibliographies": [
@@ -752097,8 +752159,13 @@
         },
         {
           "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-          "bibitems": 11
+          "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
+          "bibitems": 7
+        },
+        {
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+          "bibitems": 7
         }
       ],
       "metadata_sources": [
@@ -1048572,7 +1048639,7 @@
         },
         {
           "path": "arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md",
-          "sha256": "615b4d3ff80dbf7d13bb7e1831d1551ac0678ba867885fd4c84b99a9a3e21340",
+          "sha256": "a1e3d6daf4cfea809901d8b3d6ba84cfbe648a9650a019f3fedf0dfd719befc0",
           "claims": [
             "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
             "ARITH-ERDOS937-SHARED-DIVISOR",
@@ -1048585,7 +1048652,8 @@
             "ARITH-ERDOS937-INTEGRAL-VALUES",
             "ARITH-ERDOS937-BALANCED",
             "ARITH-ERDOS937-COPRIME",
-            "ARITH-ERDOS937-QUARTER-POWER"
+            "ARITH-ERDOS937-QUARTER-POWER",
+            "ARITH-ERDOS937-FINITE-COUNTS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
@@ -1048974,7 +1049042,7 @@
         },
         {
           "path": "../unpublished/powerful-progressions/README.md",
-          "sha256": "1e3e353f1d87fe469fa63b044e6166fb04f9b47fe0e0c1a9fc53d569c88d6acf",
+          "sha256": "08148ca07d2aa1dccaab00be7abb1fa3a1039571395784f41307a6367e387df4",
           "claims": [
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
@@ -1048989,7 +1049057,8 @@
             "ARITH-ERDOS937-INTEGRAL-VALUES",
             "ARITH-ERDOS937-BALANCED",
             "ARITH-ERDOS937-COPRIME",
-            "ARITH-ERDOS937-QUARTER-POWER"
+            "ARITH-ERDOS937-QUARTER-POWER",
+            "ARITH-ERDOS937-FINITE-COUNTS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
@@ -1049036,7 +1049105,7 @@
         },
         {
           "path": "../unpublished/powerful-progressions/main.tex",
-          "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
+          "sha256": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
           "claims": [
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
@@ -1049045,22 +1049114,14 @@
             "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS937-WEIGHT-SELECTION",
-            "ARITH-ERDOS937-MATCH-CURVE",
-            "ARITH-ERDOS937-INTEGRAL-VALUES",
-            "ARITH-ERDOS937-BALANCED",
             "ARITH-ERDOS937-COPRIME",
-            "ARITH-ERDOS937-QUARTER-POWER"
+            "ARITH-ERDOS937-FINITE-COUNTS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
-            "EXT-BOMBIERI-PILA-UNIFORM-AFFINE-CURVE-COUNT",
-            "EXT-ARITH-LEAN-JOINT-RADICAL",
-            "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
-            "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
-            "EXT-ARITH-CHM-UNIFORMITY",
-            "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN"
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
           ],
           "gaps": [],
           "role": "manuscript",
@@ -1049069,7 +1049130,7 @@
             {
               "locator": "thm:count",
               "kind": "theorem",
-              "line": 53,
+              "line": 60,
               "title": "thm:count",
               "nodes": [
                 "ARITH-ERDOS937-TWO-TERM"
@@ -1049078,7 +1049139,7 @@
             {
               "locator": "thm:coprime",
               "kind": "theorem",
-              "line": 62,
+              "line": 69,
               "title": "thm:coprime",
               "nodes": [
                 "ARITH-ERDOS937-COPRIME"
@@ -1049087,7 +1049148,7 @@
             {
               "locator": "thm:least",
               "kind": "theorem",
-              "line": 123,
+              "line": 133,
               "title": "thm:least",
               "nodes": [
                 "ARITH-ERDOS937-LEAST-MULTIPLES"
@@ -1049096,7 +1049157,7 @@
             {
               "locator": "lem:grid",
               "kind": "lemma",
-              "line": 151,
+              "line": 161,
               "title": "lem:grid",
               "nodes": [
                 "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
@@ -1049105,7 +1049166,7 @@
             {
               "locator": "lem:four",
               "kind": "lemma",
-              "line": 227,
+              "line": 205,
               "title": "lem:four",
               "nodes": [
                 "ARITH-ERDOS937-SHARED-DIVISOR"
@@ -1049114,35 +1049175,17 @@
             {
               "locator": "lem:select",
               "kind": "lemma",
-              "line": 386,
+              "line": 372,
               "title": "lem:select",
               "nodes": [
                 "ARITH-ERDOS937-WEIGHT-SELECTION"
-              ]
-            },
-            {
-              "locator": "thm:refine",
-              "kind": "theorem",
-              "line": 537,
-              "title": "Conditional refinement",
-              "nodes": [
-                "ARITH-ERDOS937-QUARTER-POWER"
-              ]
-            },
-            {
-              "locator": "lem:integral",
-              "kind": "lemma",
-              "line": 644,
-              "title": "lem:integral",
-              "nodes": [
-                "ARITH-ERDOS937-INTEGRAL-VALUES"
               ]
             }
           ]
         },
         {
           "path": "../unpublished/powerful-progressions/metadata.json",
-          "sha256": "5c4eda269f5591476504d0a9306e2923a518e1246670bd3eb4550b1c8642d50b",
+          "sha256": "c8af443797c51dcd8f4239d6f97e8325a1fae00a527589184c18e81ad7e6e2ca",
           "claims": [
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
@@ -1049356,7 +1049399,7 @@
         },
         {
           "path": "../unpublished/powerful-progressions/paper.pdf",
-          "sha256": "e59f5e13e9ec25e7ac4038ebd16f304653594160779cef222be14d51b6df618a",
+          "sha256": "758f7190e325f8559080ef47081d4b32ac67b8e00946ca3639f769f0975b94dc",
           "claims": [
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
@@ -1049365,22 +1049408,14 @@
             "ARITH-ERDOS937-ELLIPTIC-SQUARECLASS",
             "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
             "ARITH-ERDOS937-WEIGHT-SELECTION",
-            "ARITH-ERDOS937-MATCH-CURVE",
-            "ARITH-ERDOS937-INTEGRAL-VALUES",
-            "ARITH-ERDOS937-BALANCED",
             "ARITH-ERDOS937-COPRIME",
-            "ARITH-ERDOS937-QUARTER-POWER"
+            "ARITH-ERDOS937-FINITE-COUNTS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
             "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
-            "EXT-BOMBIERI-PILA-UNIFORM-AFFINE-CURVE-COUNT",
-            "EXT-ARITH-LEAN-JOINT-RADICAL",
-            "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
-            "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
-            "EXT-ARITH-CHM-UNIFORMITY",
-            "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN"
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
           ],
           "gaps": [],
           "role": "manuscript",
@@ -1049389,7 +1049424,7 @@
         },
         {
           "path": "../unpublished/powerful-progressions/verification.json",
-          "sha256": "7046f7ae4ed57da5849c7e655d0115e722e4c7e26c1b745eb2da7d23507c1027",
+          "sha256": "04c03377b4e2c140c731876054bc314f3d44b02eb86cbbeb45fa9d150c1b5f3c",
           "claims": [
             "ARITH-ERDOS937-TWO-TERM",
             "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
@@ -1049404,7 +1049439,8 @@
             "ARITH-ERDOS937-INTEGRAL-VALUES",
             "ARITH-ERDOS937-BALANCED",
             "ARITH-ERDOS937-COPRIME",
-            "ARITH-ERDOS937-QUARTER-POWER"
+            "ARITH-ERDOS937-QUARTER-POWER",
+            "ARITH-ERDOS937-FINITE-COUNTS"
           ],
           "dependencies": [
             "EXT-ABC-DUJELLA-BOUNDED-HEIGHT-ELLIPTIC-TORSION",
@@ -1051732,6 +1051768,105 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks radial corrections, two covers, inner comparisons, endpoint propagation and spectral tails."
+        },
+        {
+          "path": "../unpublished/powerful-progressions/refinement.tex",
+          "sha256": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+          "claims": [
+            "ARITH-ERDOS937-MATCH-CURVE",
+            "ARITH-ERDOS937-INTEGRAL-VALUES",
+            "ARITH-ERDOS937-BALANCED",
+            "ARITH-ERDOS937-QUARTER-POWER"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-WEIGHT-SELECTION",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
+            "EXT-BOMBIERI-PILA-UNIFORM-AFFINE-CURVE-COUNT",
+            "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+            "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
+            "EXT-ARITH-CHM-UNIFORMITY",
+            "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "manuscript",
+          "explanation": "Conditional quarter-power refinement under (U) and (E).",
+          "statements": [
+            {
+              "locator": "thm:refine",
+              "kind": "theorem",
+              "line": 68,
+              "title": "Conditional refinement",
+              "nodes": [
+                "ARITH-ERDOS937-QUARTER-POWER"
+              ]
+            },
+            {
+              "locator": "lem:integral",
+              "kind": "lemma",
+              "line": 204,
+              "title": "lem:integral",
+              "nodes": [
+                "ARITH-ERDOS937-INTEGRAL-VALUES"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/powerful-progressions/refinement.pdf",
+          "sha256": "daf6be37ac612636bd6c0028e8246a21097ed4f94205f9877f7d500eabf10dee",
+          "claims": [
+            "ARITH-ERDOS937-MATCH-CURVE",
+            "ARITH-ERDOS937-INTEGRAL-VALUES",
+            "ARITH-ERDOS937-BALANCED",
+            "ARITH-ERDOS937-QUARTER-POWER"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL",
+            "ARITH-ERDOS937-SHARED-DIVISOR",
+            "ARITH-ERDOS937-WEIGHT-SELECTION",
+            "ARITH-SQUAREFULL-RATIOS-MULTIPLIER-REMAINDER",
+            "EXT-BOMBIERI-PILA-UNIFORM-AFFINE-CURVE-COUNT",
+            "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+            "EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC",
+            "EXT-ARITH-CHM-UNIFORMITY",
+            "EXT-STACKS-GEOMETRICALLY-INTEGRAL-FIBRES-ON-OPEN",
+            "ARITH-ERDOS937-LEAST-MULTIPLES",
+            "ARITH-ERDOS937-FIXED-SIMPLE-PRIMES",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
+          ],
+          "gaps": [],
+          "role": "manuscript",
+          "explanation": "Conditional quarter-power refinement under (U) and (E).",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/verify_powerful_progressions.cpp",
+          "sha256": "92d486a6b7ebb7ac392aa518881ac5491d44b8568c77bf3c0319bac6bdfe2727",
+          "claims": [
+            "ARITH-ERDOS937-FINITE-COUNTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "evidence",
+          "explanation": "Finite four-term counts and numerical test of the second term.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/verify_powerful_progressions.py",
+          "sha256": "5433e6b47bf733826cd9142d310a050a0065af632777cd0f25a4213c982ff75f",
+          "claims": [
+            "ARITH-ERDOS937-FINITE-COUNTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "role": "evidence",
+          "explanation": "Finite four-term counts and numerical test of the second term.",
+          "statements": []
         }
       ]
     },
@@ -1063801,13 +1063936,13 @@
         {
           "entrypoint": "../unpublished/powerful-progressions/main.tex",
           "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:least; reference lem:four at line 432",
+          "locator": "proof of thm:least; reference lem:four at line 418",
           "conclusion": "ARITH-ERDOS937-LEAST-MULTIPLES",
           "conclusion_path": "../unpublished/powerful-progressions/main.tex",
           "dependency": "ARITH-ERDOS937-SHARED-DIVISOR",
           "dependency_path": "../unpublished/powerful-progressions/main.tex",
           "reference": "lem:four",
-          "proof_locator": "proof of thm:least beginning at ../unpublished/powerful-progressions/main.tex:429",
+          "proof_locator": "proof of thm:least beginning at ../unpublished/powerful-progressions/main.tex:415",
           "routes": [
             "DERIVE-ARITH-ERDOS937-LEAST-MULTIPLES"
           ]
@@ -1063815,27 +1063950,27 @@
         {
           "entrypoint": "../unpublished/powerful-progressions/main.tex",
           "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:least; reference lem:select at line 433",
+          "locator": "proof of thm:least; reference lem:select at line 419",
           "conclusion": "ARITH-ERDOS937-LEAST-MULTIPLES",
           "conclusion_path": "../unpublished/powerful-progressions/main.tex",
           "dependency": "ARITH-ERDOS937-WEIGHT-SELECTION",
           "dependency_path": "../unpublished/powerful-progressions/main.tex",
           "reference": "lem:select",
-          "proof_locator": "proof of thm:least beginning at ../unpublished/powerful-progressions/main.tex:429",
+          "proof_locator": "proof of thm:least beginning at ../unpublished/powerful-progressions/main.tex:415",
           "routes": [
             "DERIVE-ARITH-ERDOS937-LEAST-MULTIPLES"
           ]
         },
         {
-          "entrypoint": "../unpublished/powerful-progressions/main.tex",
-          "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:refine; reference lem:integral at line 894",
+          "entrypoint": "../unpublished/powerful-progressions/refinement.tex",
+          "source_path": "../unpublished/powerful-progressions/refinement.tex",
+          "locator": "proof of thm:refine; reference lem:integral at line 454",
           "conclusion": "ARITH-ERDOS937-QUARTER-POWER",
-          "conclusion_path": "../unpublished/powerful-progressions/main.tex",
+          "conclusion_path": "../unpublished/powerful-progressions/refinement.tex",
           "dependency": "ARITH-ERDOS937-INTEGRAL-VALUES",
-          "dependency_path": "../unpublished/powerful-progressions/main.tex",
+          "dependency_path": "../unpublished/powerful-progressions/refinement.tex",
           "reference": "lem:integral",
-          "proof_locator": "proof of thm:refine beginning at ../unpublished/powerful-progressions/main.tex:892",
+          "proof_locator": "proof of thm:refine beginning at ../unpublished/powerful-progressions/refinement.tex:452",
           "routes": [
             "DERIVE-ARITH-ERDOS937-QUARTER-POWER"
           ]
@@ -1063843,41 +1063978,13 @@
         {
           "entrypoint": "../unpublished/powerful-progressions/main.tex",
           "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:refine; reference lem:four at line 893",
-          "conclusion": "ARITH-ERDOS937-QUARTER-POWER",
-          "conclusion_path": "../unpublished/powerful-progressions/main.tex",
-          "dependency": "ARITH-ERDOS937-SHARED-DIVISOR",
-          "dependency_path": "../unpublished/powerful-progressions/main.tex",
-          "reference": "lem:four",
-          "proof_locator": "proof of thm:refine beginning at ../unpublished/powerful-progressions/main.tex:892",
-          "routes": [
-            "DERIVE-ARITH-ERDOS937-QUARTER-POWER"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/powerful-progressions/main.tex",
-          "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:refine; reference lem:select at line 893",
-          "conclusion": "ARITH-ERDOS937-QUARTER-POWER",
-          "conclusion_path": "../unpublished/powerful-progressions/main.tex",
-          "dependency": "ARITH-ERDOS937-WEIGHT-SELECTION",
-          "dependency_path": "../unpublished/powerful-progressions/main.tex",
-          "reference": "lem:select",
-          "proof_locator": "proof of thm:refine beginning at ../unpublished/powerful-progressions/main.tex:892",
-          "routes": [
-            "DERIVE-ARITH-ERDOS937-QUARTER-POWER"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/powerful-progressions/main.tex",
-          "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of lem:four; reference lem:grid at line 239",
+          "locator": "proof of lem:four; reference lem:grid at line 217",
           "conclusion": "ARITH-ERDOS937-SHARED-DIVISOR",
           "conclusion_path": "../unpublished/powerful-progressions/main.tex",
           "dependency": "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
           "dependency_path": "../unpublished/powerful-progressions/main.tex",
           "reference": "lem:grid",
-          "proof_locator": "proof of lem:four beginning at ../unpublished/powerful-progressions/main.tex:232",
+          "proof_locator": "proof of lem:four beginning at ../unpublished/powerful-progressions/main.tex:210",
           "routes": [
             "DERIVE-ARITH-ERDOS937-SHARED-DIVISOR"
           ]
@@ -1063885,13 +1063992,13 @@
         {
           "entrypoint": "../unpublished/powerful-progressions/main.tex",
           "source_path": "../unpublished/powerful-progressions/main.tex",
-          "locator": "proof of thm:count; reference thm:least at line 488",
+          "locator": "proof of thm:count; reference thm:least at line 474",
           "conclusion": "ARITH-ERDOS937-TWO-TERM",
           "conclusion_path": "../unpublished/powerful-progressions/main.tex",
           "dependency": "ARITH-ERDOS937-LEAST-MULTIPLES",
           "dependency_path": "../unpublished/powerful-progressions/main.tex",
           "reference": "thm:least",
-          "proof_locator": "proof of thm:count beginning at ../unpublished/powerful-progressions/main.tex:482",
+          "proof_locator": "proof of thm:count beginning at ../unpublished/powerful-progressions/main.tex:468",
           "routes": [
             "DERIVE-ARITH-ERDOS937-TWO-TERM"
           ]

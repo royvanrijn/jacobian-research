@@ -4,14 +4,14 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "For fixed k>=4 the unrestricted count is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(3/11+epsilon)) with positive constants. Coprimality of first term and difference gives a subpower upper bound. Under the two additional uniformity hypotheses (U) and (E) the error exponent improves to 1/4+epsilon.",
+  "summary": "For fixed k>=4 the unrestricted count is C_k sqrt(X)-B_k X^(1/3)+O_{k,epsilon}(X^(3/11+epsilon)) with positive constants. Coprimality of first term and difference gives a subpower upper bound. Both results can be read conditionally on the joint radical estimate (2) from the OpenAI Lean development. Section 6 tests the second term through 10^12.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-14",
   "source": "main.tex",
   "pdf": "paper.pdf",
   "build": "latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex",
-  "abstract": "For each fixed \\(k\\ge4\\) the number of increasing \\(k\\)-term arithmetic progressions of positive powerful integers at most \\(X\\) is \\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\\eps}(X^{3/11+\\eps})\\), with \\(C_k,B_k>0\\). Both constants are absolutely convergent sums over reduced progressions. Only \\(O_\\eps(X^\\eps)\\) progressions have coprime first term and common difference. We bound the number of least powerful multiples by selecting a divisor of the radical of the first four reduced entries. The proof uses a joint radical estimate and Dujella's elliptic curve bound. Under two additional uniformity hypotheses on curves we improve the error exponent to \\(1/4+\\eps\\) by matching squarefree parts.",
+  "abstract": "For each fixed \\(k\\ge4\\) the number of increasing \\(k\\)-term arithmetic progressions of positive powerful integers at most \\(X\\) is \\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\\eps}(X^{3/11+\\eps})\\), with \\(C_k,B_k>0\\). Both constants are absolutely convergent sums over reduced progressions. Only \\(O_\\eps(X^\\eps)\\) progressions have coprime first term and common difference. We bound the number of least powerful multiples by selecting a divisor of the radical of the first four reduced entries. The argument uses the joint radical estimate from OpenAI's Lean development and Dujella's bound on rational points of bounded height. We compare the two terms with exact four-term counts through \\(10^{12}\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification_record": "verification.json",
@@ -20,9 +20,16 @@
     "limits": "No formalization of the full asymptotics or coprime upper bound. No independent review, priority claim, registry submission or deposit."
   },
   "next_steps": [
-    "Obtain a PDF-only reading and specialist review of the main radical and multiplier arguments. Check the conditional refinement separately, especially the varying curves in Lemma 6.2, the one-pole argument and the preprint inputs.",
+    "Obtain a PDF-only reading and specialist review of the main radical and multiplier arguments. Check the conditional refinement separately, especially the varying curves in companion Lemma 3.1, the one-pole argument and the preprint inputs.",
     "Recheck the source archive, attribution and distribution terms before any authorized release."
   ],
   "lean_supplement": "erdos937-lean.zip",
-  "palomar_replay": "erdos937-palomar.zip"
+  "palomar_replay": "erdos937-palomar.zip",
+  "companion_note": {
+    "source": "refinement.tex",
+    "pdf": "refinement.pdf",
+    "status": "draft",
+    "scope": "Quarter-power refinement under additional assumptions (U) and (E).",
+    "build": "latexmk -pdf -interaction=nonstopmode -halt-on-error refinement.tex"
+  }
 }

@@ -1,35 +1,38 @@
 {
   "edition_sha256": {
-    "main.tex": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
-    "paper.pdf": "e59f5e13e9ec25e7ac4038ebd16f304653594160779cef222be14d51b6df618a",
-    "metadata.json": "5c4eda269f5591476504d0a9306e2923a518e1246670bd3eb4550b1c8642d50b",
+    "main.tex": "931a9436492df458a93b220a1b4033ed7a4dd5b6d231da1b18d7abf9a5949b34",
+    "paper.pdf": "758f7190e325f8559080ef47081d4b32ac67b8e00946ca3639f769f0975b94dc",
+    "metadata.json": "c8af443797c51dcd8f4239d6f97e8325a1fae00a527589184c18e81ad7e6e2ca",
     "erdos937-lean.zip": "730ce2b80bfdb3104c62236fcb3bef5af704279d68449d6fb06066f52b467ba4",
-    "erdos937-palomar.zip": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02"
+    "erdos937-palomar.zip": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02",
+    "refinement.tex": "5255b8504166a8ff73a520f5883d17a55b9e26693427ce7fb33fc4521ffca1de",
+    "refinement.pdf": "daf6be37ac612636bd6c0028e8246a21097ed4f94205f9877f7d500eabf10dee"
   },
   "status": "Draft. Local checks and internal mathematical review only.",
   "review": {
     "mathematics": [
       "Section 2 tests valuation one entrywise, including at the repeated prime 2 in (1,2,3,4). The divisor condition is both necessary and sufficient.",
-      "Lemma 3.1 fixes the polynomial before the prime divisor and permits repeated grid entries. For differences the determinant argument requires bounded height.",
+      "Lemma 3.1 fixes the polynomial before choosing the prime divisor and permits repeated entries. Section 3.1 cites the pointwise theorem from the 943 manuscript (Theorem 1.1, SquareFull.realHeight), with positive target at most twice the real height. Multiplication by (bc)^2 and reversing a negative difference preserve the required bounds.",
       "In Lemma 3.2 the gcd divides 432. Removing both 2 and 3 from the shared divisor preserves the divisibility after reduction. The fraction in the proof is strictly increasing on (0,1).",
-      "Section 4.1 uses three distinct rational roots and exponential height B=100X^12, above both bounds in Dujella, Corollary 1.3. The first four terms determine any continuation.",
+      "Section 4.1 checks Dujella, Theorem 1.1 and Corollary 1.3. Over Q the roots -6M,-3M,-2M are distinct and give exact order two. H(x)<=6MX and h(E)=log(36M^3). For X>=2 and M<=X^4, B=100X^12 exceeds both 6MX and exp(max(h(E),e)). The fixed field and fixed prime give uniformity.",
       "Section 4.4 uses actual H and the four ordered factors. Within a dyadic box the three monomials change by bounded factors. The weighted target is nonzero for every position of the fixed entry.",
       "Lemma 4.1 treats limiting logarithms in base X^(1/4). The Lean check includes equality at sigma, 1 and tied positions. A subsequence with a fixed excess in box size permits a strict saving without an effective margin.",
       "Theorem 1.2 uses E=1. In dimension one the exceptional fractions are finite and the ordinary abc inequality suffices for the large-Y part.",
       "Section 4.6 takes theta=12/11. Case (I) gives 4m<=16/15. Case (II) gives sigma<=20/27<1<3t<=12/11. Equality requires m=t=4/11. Three equal weights are necessary there and the direct costs are 16/11. This obstruction only concerns the method.",
       "Section 5 uses 1/3-3/11=2/33 and 1/6<3/11. Theorem 1.1 is complete before Section 6. The uniformity assumptions (U) and (E) enter only the conditional refinement.",
-      "Section 6.3 separates generic models, specialization of the two inverse maps and monic certificates, height estimates over finite extensions and the bad places. The Stacks Project Tag 0559 supplies a dense open with geometrically irreducible fibres for the finite type projective family over an irreducible base.",
-      "Section 6.1 fixes weight sigma using only simple prime factors. Any shortfall in a root exponent saves on the omitted product. In case (I) the primitive normal has length Z^(2m+o(1)) by the pairwise gcd bound and 3m<=4/5.",
-      "Section 6.2 excludes divisors in (Z^kappa,Z^(1/4)] since 2m+1/4<=107/108. At 16 matches including repetitions the per-match saving 2t-m>=8/27 exceeds 8h/100+2(m+t)/16. Clearing separate nonconstant substitutions preserves nonvanishing.",
-      "Lemma 6.2 counts rational points on the normalization away from singularities. The finite map to the image gives monic equations. The generic data specialize over a finite cover on each stratum with logarithmic coefficient height O(log Z). The excluded primes and unit count are uniform in bounded field degree.",
-      "Section 6.4 treats the single pole after adjoining the square ratio. A polynomial Bezout identity bounds the support of lambda/w even for a constant ratio. Each first point fixes the squarefree part for the second row. The diagonal is included. The two exponents after Cauchy are at most 12/11-1/8 and 1+kappa, with 7m/4+t=1 at m=t=4/11.",
-      "Section 6.5 counts two rich lines. The cubic without a line has three distinct geometric poles. Uniformly M/L^2<=Z^(-2 kappa+o(1)), so the total rich at all indices is negligible.",
+      "Companion note, Section 3 separates generic models, specialization of the two inverse maps and monic certificates, height estimates over finite extensions and the bad places. The Stacks Project Tag 0559 supplies a dense open with geometrically irreducible fibres for the finite type projective family over an irreducible base.",
+      "Companion note, Section 2.1 fixes weight sigma using only simple prime factors. Any shortfall in a root exponent saves on the omitted product. In case (I) the primitive normal has length Z^(2m+o(1)) by the pairwise gcd bound and 3m<=4/5.",
+      "Companion note, Section 2.3 excludes divisors in (Z^kappa,Z^(1/4)] since 2m+1/4<=107/108. At 16 matches including repetitions the per-match saving 2t-m>=8/27 exceeds 8h/100+2(m+t)/16. Clearing separate nonconstant substitutions preserves nonvanishing.",
+      "Companion note, Lemma 3.1 counts rational points on the normalization away from singularities. The finite map to the image gives monic equations. The generic data specialize over a finite cover on each stratum with logarithmic coefficient height O(log Z). The excluded primes and unit count are uniform in bounded field degree.",
+      "Companion note, Section 4 treats the single pole after adjoining the square ratio. A polynomial Bezout identity bounds the support of lambda/w even for a constant ratio. Each first point fixes the squarefree part for the second row. The diagonal is included. The two exponents after Cauchy are at most 12/11-1/8 and 1+kappa, with 7m/4+t=1 at m=t=4/11.",
+      "Companion note, Section 4.1 counts two rich lines. The cubic without a line has three distinct geometric poles. Uniformly M/L^2<=Z^(-2 kappa+o(1)), so the total rich at all indices is negligible.",
       "The conditional summation uses 1/3-1/4=1/12 and 1/4>1/6 for the accumulated error. Both coefficient series are unchanged.",
-      "Theorem 1.1 uses the negative sign of zeta(2/3). The error bound alone would not give the second term without convergence of the two series."
+      "Theorem 1.1 uses the negative sign of zeta(2/3). The error bound alone would not give the second term without convergence of the two series.",
+      "Section 6 cancels the leading term by differencing at consecutive decades. The denominator is positive and the coefficient of the surviving term is B_4. The fixed 18-shape test removes the truncation tails. The finite computations do not bound either infinite series tail numerically."
     ],
-    "prior_work": "Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2 give infinitude. Bennett and Walsh, Sections 2 and 5 give a signature search and the divisibility convention for least quadruples. The counting argument bounds all reduced shapes before summing the multipliers. No priority determination.",
-    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Corollary 1.3 and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 5. Conditional refinement only. Bombieri and Pila, Theorem 5, coefficient-uniform integral point bound in a square for fixed degree, applied to absolutely irreducible components. Caporaso, Harris and Mazur, Theorem 1.1 for fixed genus over Q under weak Lang. OpenAI, Vojta’s conjecture and strong Bombieri–Lang (11 December 2026), Theorems C(i) and A. Dave Goel, Hexagon 2612.01636v1, Theorem 1.1 (1.2), good-place bound under premise (VA), Section 2 and proof in Section 5.3. The OpenAI and Goel preprints are proposed sources of the explicit assumptions (U) and (E). Their full proofs have not been independently verified here.",
-    "layout": "TeX Live 2023/Debian, latexmk 4.83, latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex. Twelve pages rendered and inspected. No typesetting warnings. A clean rebuild gave identical PDF bytes. The main exponent proof is on page 6. Theorem 6.1 on page 7 states the separate conditional result. Lemma 6.2 spans pages 8 through 10.",
+    "prior_work": "Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2 give infinitude. Bennett and Walsh, Sections 2 and 5 give a signature search and the divisibility convention for least quadruples. The counting argument bounds all reduced shapes before summing the multipliers. No priority determination. Checked abc and powerful progression searches, including signature and Campana point terminology. Bajpai, Bennett and Chan, Theorem 1.1 (1.2) and (1.8) give finiteness for k>=5 with gcd one under abc. The exponent vanishes for (4,2). No subpower count at length four was located in those sources.",
+    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Theorem 1.1 and Corollary 1.3, pp. 2–3, and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 5. The remaining inputs concern only the companion note. Bombieri and Pila, Theorem 5, coefficient-uniform integral point bound in a square for fixed degree, applied to absolutely irreducible components. Caporaso, Harris and Mazur, Theorem 1.1 for fixed genus over Q under weak Lang. OpenAI, Vojta’s conjecture and strong Bombieri–Lang (11 December 2026), Theorems C(i) and A. Dave Goel, Hexagon 2612.01636v1, Theorem 1.1 (1.2), good-place bound under premise (VA), Section 2 and proof in Section 5.3. The OpenAI and Goel preprints are proposed sources of the explicit assumptions (U) and (E). Their full proofs have not been independently verified here.",
+    "layout": "TeX Live 2023/Debian and latexmk 4.83, commands in metadata.json. Both clean builds reproduced the PDF bytes without typesetting warnings. Rendered and inspected all eight pages of the main paper and seven pages of the companion. The numerical table is on page 7 of the main paper and the uniformity lemma starts on page 3 of the note.",
     "blind_reader": "Unperformed. The internal review had access to the repository and conversation. Obtain a PDF-only review of the exact edition.",
     "external_review": false,
     "independent_replay": false
@@ -85,5 +88,124 @@
     },
     "result": "The extracted adapter regenerated both tested modules byte for byte. Both statement comparisons, two deletion controls, lake build, lake env lean Audit.lean and sandboxed lake comparator succeeded with Lean 4.35.0-rc2. Only propext, Classical.choice and Quot.sound. One intentional placeholder in the challenge, none in the solution. Upstream style, deprecated import and unused simp warnings remain.",
     "limits": "Local Comparator replay only. The archive fetches proof sources at pinned hashes. No project-wide upstream licence asserted, no hosted review, additional kernels, submission or registration."
+  },
+  "second_term": {
+    "method": "Reproduction commands in research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md. Sorted first term and step as decimal integers separated by a single space, with LF. Both loops use the same powerful list generator. Endpoint enumeration agrees byte for byte with the filtered list at 10^9. All 2912 grouped multiplicities checked at all eight cutoffs.",
+    "versions": "g++ 13.3.0 -O3 -std=c++17 -fopenmp, Python 3.12.3, mpmath 1.3.0 at 50 decimal digits",
+    "sha256": {
+      "pairs_1e12": "409c5110cac3c15bdc52f08b4c2f5517174ce11809ace934451d14136dda2c7f",
+      "endpoints_1e9": "6a0736cdf8f178ae429b82c38aafae379d55d9a77f822f804f7595c0a2bcc4a8"
+    },
+    "scope": "Integer counts are exact within this computation. All other columns are rounded. T=10^12 for the two approximations. The fixed family has L<=10^5. B_difference denotes Delta(X). No certified digits for the limiting coefficients.",
+    "columns": [
+      "X",
+      "F4",
+      "A4",
+      "C(X)",
+      "B(X)",
+      "one_term(T)",
+      "two_terms(T)",
+      "fixed_A",
+      "fixed_residual",
+      "B_difference"
+    ],
+    "rows": [
+      [
+        100000,
+        18,
+        142,
+        "0.7954396820744",
+        "2.064479003984",
+        "400.8771956136",
+        "21.88814236104",
+        142,
+        "2.359970208267",
+        null
+      ],
+      [
+        1000000,
+        42,
+        636,
+        "0.9784803319098",
+        "3.042910934339",
+        "1267.68500016",
+        "451.1778366902",
+        573,
+        "2.224396820744",
+        "3.996512718082"
+      ],
+      [
+        10000000,
+        86,
+        2498,
+        "1.075028138255",
+        "3.869359623432",
+        "4008.771956136",
+        "2249.660598498",
+        2064,
+        "2.095218475286",
+        "4.83003228238"
+      ],
+      [
+        100000000,
+        186,
+        9145,
+        "1.153438094478",
+        "4.828735762062",
+        "12676.8500016",
+        "8886.959469074",
+        7010,
+        "2.034641271766",
+        "5.736711322605"
+      ],
+      [
+        1000000000,
+        385,
+        31905,
+        "1.204380502166",
+        "5.762490296005",
+        "40087.71956136",
+        "31922.64792667",
+        23082,
+        "2.072011366352",
+        "6.383017256394"
+      ],
+      [
+        10000000000,
+        766,
+        108419,
+        "1.235741739529",
+        "6.624493280162",
+        "126768.500016",
+        "109177.3864396",
+        75059,
+        "2.081737835074",
+        "7.467960263005"
+      ],
+      [
+        100000000000,
+        1507,
+        360824,
+        "1.255558272797",
+        "7.432860993372",
+        "400877.1956136",
+        "362978.2902884",
+        241932,
+        "2.070005338245",
+        "8.277416602413"
+      ],
+      [
+        1000000000000,
+        2912,
+        1182546,
+        "1.26768500016",
+        "8.165071634697",
+        "1267685.00016",
+        "1186034.283813",
+        774789,
+        "2.065068207435",
+        "8.875671344776"
+      ]
+    ]
   }
 }

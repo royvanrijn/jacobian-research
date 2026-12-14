@@ -13,12 +13,20 @@ the error after the first term alone has exact order \(X^{1/3}\).
 With the additional restriction \(\gcd(a,d)=1\) the count is
 \(O_\varepsilon(X^\varepsilon)\), also an upper bound under pairwise
 coprimality.
-The main estimate uses the joint radical bound, Dujella's bound
+The [paper, equation (2)](../../unpublished/powerful-progressions/paper.pdf#page=2)
+takes the joint radical estimate from OpenAI's Lean development. All the
+asymptotic results may also be read conditionally on that estimate.
+Only ordinary \(abc\) is needed from it in the coprime case.
+The main estimate also uses Dujella's bound
 and classical inputs. A separate [conditional refinement](#conditional-refinement)
 gives the error exponent \(1/4+\varepsilon\).
 
 [Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2](https://arxiv.org/pdf/2302.03113#page=19)
 give infinitude in the four-term coprime problem [Erdős 937](https://www.erdosproblems.com/937).
+[Their Theorem 1.1, (1.2) and (1.8)](https://arxiv.org/pdf/2302.03113#page=3)
+give finiteness under \(abc\) with coprime first term and step for
+\(k\ge5\). For powerful numbers the numerator \(k/2-2\) of the
+exponent vanishes precisely at the exceptional length four.
 [Bennett and Walsh, §§2 and 5](https://math.colgate.edu/~integers/a3Proc23/a3Proc23.pdf#page=2)
 use a genus-one curve for a prescribed signature in a search for small examples.
 Their §5 calls a quadruple primitive if no common integer divisor
@@ -96,15 +104,18 @@ Consequently
 \]
 The three distinct roots give rational 2-torsion. The exponential
 height of \(x\) is at most \(6MX\) and the projective coefficient
-height of the monic model is at most \(36M^3\).
+height of the monic model is \(H(1:11M:36M^2:36M^3)=36M^3\).
+Thus the logarithmic height is \(\log(36M^3)\), and a point with
+\(x=-6M,y=0\) has exact order two.
 Apply [Marta Dujella, Corollary 1.3](sources/dujella-bounded-height-2312.03655v1.pdf#page=3)
 over \(\mathbb Q\) with \(\ell=2\) and \(B=100X^{12}\), \(X\ge2\).
 This exceeds both the point bound and \(\exp(\max(h(E),e))\).
 The resulting \(B^{O(1)/\log\log B}\) is subpower in \(X\).
 The ratio \(t\) recovers the coprime \(u,v\).
 
-We also use the [pointwise bound for Erdős 943](ERDOS_943_TRUNCATED_VOJTA.md#proof-of-the-pointwise-bound)
-for sums and bounded differences. In particular for fixed positive
+We also use [Theorem 1.1 of the paper on Erdős 943](../../unpublished/square-full-sums-and-triples/paper.pdf#page=1)
+for sums and bounded differences. Its Lean declaration for real heights is
+`SquareFull.realHeight`. In particular for fixed positive
 integers \(b,c\le X^{O(1)}\) and fixed nonzero integer \(n\) of
 polynomial size, there are \(O_\varepsilon(X^\varepsilon)\) pairs of
 powerful numbers \(h,j\le X\) with \(bh\pm cj=n\). Multiply by
@@ -321,6 +332,48 @@ least \(12/11\) and all three direct counts cost \(16/11\).
 This gives the exact limit of these estimates, without asserting a
 lower bound on the number of progressions.
 
+## Numerical check of the second term
+
+The [table in Section 6](../../unpublished/powerful-progressions/paper.pdf#page=7)
+uses the exact counts at each power of ten from \(10^5\) to \(10^{12}\).
+Let \(C(T),B(T)\) truncate (3) at \(L_4\le T\). At \(T=10^{12}\),
+we obtain 2,912 reduced progressions and 1,182,546 total progressions, with
+\(C(T)\simeq 1.26768500\) and \(B(T)\simeq 8.16507163\). These are rounded
+partial sums. The two tails are bounded only up to implicit constants
+by \(T^{-5/22+\varepsilon}\) and \(T^{-2/33+\varepsilon}\), respectively.
+
+For the whole family, subtracting \(\sqrt{10}\,A_4(X/10)\) from \(A_4(X)\)
+cancels the square-root term. After division by
+\((\sqrt{10}-10^{1/3})(X/10)^{1/3}\) the difference tends to \(B_4\)
+by (1). The values are positive but still drift. For just the 18 reduced
+progressions with \(L_4\le10^5\), write \(A^*(X)\) for their contribution.
+Then \((C(10^5)\sqrt X-A^*(X))/X^{1/3}\) is 2.07201 at \(10^9\)
+and 2.06507 at \(10^{12}\), compared with \(B(10^5)\simeq2.06448\).
+
+From this directory, compile the [enumerator](verify_powerful_progressions.cpp)
+and run the [multiplier and series check](verify_powerful_progressions.py)
+with Python and mpmath. The output files below are temporary.
+
+~~~sh
+work=$(mktemp -d)
+g++ -O3 -std=c++17 -fopenmp verify_powerful_progressions.cpp -o "$work/ap4"
+"$work/ap4" 1000000000000 > "$work/pairs.txt"
+"$work/ap4" 1000000000 endpoints > "$work/endpoints.txt"
+awk '$1+3*$2<=1000000000' "$work/pairs.txt" | cmp - "$work/endpoints.txt"
+sha256sum "$work/pairs.txt" "$work/endpoints.txt"
+python3 verify_powerful_progressions.py "$work/pairs.txt" 12
+~~~
+
+Both searches generate all powerful integers as \(x^2y^3\) and remove
+duplicates. One loops over the first two terms and confirms the last
+two by binary search after a residue filter. The other tests both middle
+terms with a bitmap for each admissible endpoint pair. For every reduced
+pair and cutoff the Python check recomputes the least height and the
+number of multiples by the unique decomposition \(b x^2 y^3\) of the
+remaining multiplier, with \(b\mid D\), \(y\) squarefree and \((y,D)=1\).
+See [the verification record](../../unpublished/powerful-progressions/verification.json)
+for both output digests and the full comparison.
+
 ## Conditional refinement
 
 Assume the following two uniformity hypotheses.
@@ -333,7 +386,7 @@ Assume the following two uniformity hypotheses.
   \(O_{D,\eta}(\exp(\eta|\mathcal S|))\) for each \(\eta>0\),
   uniformly in the field and the elliptic curve.
 
-Under these hypotheses [Theorem 6.1](../../unpublished/powerful-progressions/paper.pdf#page=7)
+Under these hypotheses [companion Theorem 1.1](../../unpublished/powerful-progressions/refinement.pdf#page=1)
 improves (2) to \(F_4(X)\ll_\varepsilon X^{1/4+\varepsilon}\) and
 the error in (1) to \(O_{k,\varepsilon}(X^{1/4+\varepsilon})\).
 Use the same argument with \(\theta=1\), now assuming boxes
@@ -365,7 +418,7 @@ determine the progression. This contradicts the box size.
 
 ### Matching squarefree parts
 
-The [complete proof in Section 6](../../unpublished/powerful-progressions/paper.pdf#page=8)
+The [proof in Sections 2–4 of the companion note](../../unpublished/powerful-progressions/refinement.pdf#page=2)
 treats (II). Here are its estimates and the uniformity inputs.
 Write \(t=t_m\), so
 \[
@@ -399,7 +452,7 @@ at a time while preserving nonvanishing gives a nonzero polynomial
 \(F(U,V)\) of bounded degree and polynomial height vanishing on all
 matches of the two rows.
 
-**Integral values on curves.** [Lemma 6.2](../../unpublished/powerful-progressions/paper.pdf#page=8)
+**Integral values on curves.** [Lemma 3.1](../../unpublished/powerful-progressions/refinement.pdf#page=3)
 applies to the components of \(F(z^2V,V)=0\) with the two integral
 functions \(U,V\). The coefficients and point heights are polynomial
 in \(Z\), and all degrees bounded. Singularities and intersections of
@@ -423,7 +476,7 @@ conjugates cost \(O(1)\). The proposed sources of (U) and (E) and the genus-zero
   strata.
 
 We take (U) and (E) as explicit assumptions. The varying-curve
-argument in Section 6.3 gives separate controls for the algebraic
+argument in Section 3 of the companion note gives separate controls for the algebraic
 data over each parameter stratum, their specialized heights and
 the excluded places. Only genus zero
 with a single pole remains. Taking that pole at infinity gives
@@ -459,7 +512,7 @@ with a multiple root at zero. Of \(P_j(y)=jP_1(x)+(1-j)n\),
 \(j=2,3\), at least one has no linear component. Otherwise \(P_1\)
 would have critical values \(0,n/2,2n/3\). Count only that pair of
 lines. Its irreducible cubic has three distinct poles at infinity,
-so Lemma 6.2 gives \(Z^{o(1)}\) integral pairs. The contribution
+so Lemma 3.1 gives \(Z^{o(1)}\) integral pairs. The contribution
 rich at all three indices is \(O((M/L)^2 Z^{o(1)})=o(M)\).
 Together with (13) this contradicts the assumed box size for
 \(\theta=1\). This proves the conditional bound for \(F_4\).

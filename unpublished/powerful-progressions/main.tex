@@ -29,10 +29,10 @@ progressions of positive powerful integers at most \(X\) is
 reduced progressions. Only \(O_\eps(X^\eps)\) progressions have
 coprime first term and common difference. We bound the number of
 least powerful multiples by selecting a divisor of the radical of
-the first four reduced entries. The proof uses a joint radical
-estimate and Dujella's elliptic curve bound. Under two additional
-uniformity hypotheses on curves we improve the error exponent to
-\(1/4+\eps\) by matching squarefree parts.
+the first four reduced entries. The argument uses the joint radical estimate
+from OpenAI's Lean development and Dujella's bound on rational points
+of bounded height. We compare the two terms with exact four-term
+counts through \(10^{12}\).
 \end{abstract}
 \maketitle
 
@@ -50,6 +50,13 @@ Let \(A_k(X)\) count pairs of positive integers \(a,d\) with
 \(a+(k-1)d\le X\) for which all \(a+id\), \(0\le i<k\), are powerful.
 Let \(P_k(X)\) count those with \(\gcd(a,d)=1\).
 
+\paragraph{Status of the input.}
+We take the joint radical estimate~\eqref{eq:grid} from OpenAI's
+Lean development \cite{OAILean}. All asymptotic results in this paper
+can also be read as conditional on~\eqref{eq:grid}. The coprime
+bound requires only its one-variable case, the ordinary \(abc\)
+inequality.
+
 \begin{theorem}\label{thm:count}
 For fixed \(k\ge4\), every \(\eps>0\) and real \(X\ge2\),
 \[
@@ -63,6 +70,14 @@ particular \((C_k\sqrt X-A_k(X))/X^{1/3}\to B_k\).
 For \(k\ge4\) we have \(P_k(X)\ll_\eps X^\eps\).
 This also bounds the count with pairwise coprime entries.
 \end{theorem}
+
+For five or more terms, Bajpai, Bennett and Chan
+\cite[Theorem~1.1, (1.2)]{BBC} already give finiteness under \(abc\).
+Indeed the exponent in their lower bound on the common divisor is
+positive for squarefull numbers at these lengths. At length four
+the numerator of that exponent is \(4(1-1/2)-2=0\), their
+exceptional case \((4,2)\) in (1.8). Theorem~\ref{thm:coprime}
+bounds the growth of the infinite family in this case.
 
 To see where the two powers come from, start with \(1,2,3,4\).
 The multiplier must itself be powerful and must contain both
@@ -87,13 +102,8 @@ direct counts and a selection among eight factors give the exponent
 same weight. Prescribing two gives no saving in the omitted product,
 and prescribing three costs exactly \(X^{3/11}\).
 
-Sections~2--5 prove both theorems. For the coprime count the
-one-variable \(abc\) inequality suffices in place of the joint
-estimate. Section~\ref{sec:match} gives a separate conditional
-refinement. Matching two squarefree parts makes the ratio of
-the corresponding entries a rational square. This lets us count
-matches on curves in smaller coordinates. We state the two
-additional uniformity hypotheses explicitly there.
+Sections~2--5 give the proofs. Section~6 tests the second term
+by cancelling the leading term between consecutive powers of ten.
 
 \section{Least multiples}
 
@@ -167,45 +177,13 @@ recovers its triple.
 \end{proof}
 
 \subsection{Sums and bounded differences}
-For \(1\le n\le2X\) the number of pairs of positive powerful integers
-\(a,b\le X\) with \(a+b=n\) or \(a-b=n\) is \(\ll_\eps X^\eps\).
-Here and below the bound on differences requires the height cutoff.
-
-To prove this, fix \(g=\gcd(a,b)\mid n\) and write
-\(a=gU,\ b=gV,\ n=gN\). Then \(U,V,N\) are pairwise coprime.
-Write
-\[
- U=s x^2 y^3,\qquad V=t z^2 w^3
-\]
-where \(s,t\) collect exactly the primes of valuation one in the
-respective entries, and \(y,w\) are squarefree. The factorization
-is unique by taking a cube at each odd valuation at least three.
-Both \(s,t\) divide \(\rad(g)\), since \(a,b\) are powerful.
-Fix them and put \(H=\max(U,V,N)\), \(E=st\rad(N)\).
-Then \(E\mid R=\rad(UVN)\) and
-\[
- R/E\le xyzw=\sqrt{UV/(st yw)}\le H/\sqrt{yw}.
-\]
-For \(yw>(2X)^\eta\), where \(0<\eta<1\), apply
-Lemma~\ref{lem:grid} with \(\alpha=\eta/2\) to \(U+V=N\)
-or \(V+N=U\). This gives \(O_\eta(1)\) possibilities.
-
-Otherwise there are \(O((2X)^\eta\log(2X))\) pairs \(y,w\).
-Fix one and put \(A=sy^3,\ B=tw^3\). In \(Ax^2\pm Bz^2=N\)
-the factors on the left are units modulo \(N\) when \(N>1\).
-Thus \(x/z\) occupies \(O(2^{\omega(N)})\) classes, by the bound
-of two unit square roots at each odd prime power and four at powers
-of two. Use one class if \(N=1\). For two solutions in a class,
-\(N\mid xz'-x'z\). For sums both cross products are less than \(N\).
-For differences restrict \(z\le z'<2z\) in a dyadic interval. Then
-\[
- |xz'-x'z|=\frac{N(z'^2-z^2)}{A(xz'+x'z)}
- \le\frac{N}{2\sqrt{AB}}(z'/z-z/z')<N.
-\]
-Thus the determinant vanishes, and the fixed nonzero right side
-forces equality. There are \(O(\log(2X))\) intervals. The choices
-of \(g,s,t\) cost at most \(\tau(n)^3\), and \(2^{\omega(N)}\le\tau(n)\).
-The divisor bound and an arbitrarily small \(\eta\) prove the assertion.
+We use \cite[Theorem~1.1]{Pairs}. For \(X\ge2\) and \(1\le n\le2X\)
+the total number of ordered pairs of positive powerful integers
+\(a,b\le X\) with \(a+b=n\) or \(a-b=n\) is \(O_\eps(X^\eps)\),
+uniformly in \(n\). Its proof uses the same estimate~\eqref{eq:grid}.
+The Lean supplement to \cite{Pairs} verifies this bound for real
+heights in \texttt{SquareFull.realHeight}. The height restriction
+on differences is essential here.
 
 In particular, for \(b,c\ge1\) of polynomial size in \(X\) and
 nonzero fixed target \(n\), the number of powerful \(h,j\le X\)
@@ -254,14 +232,22 @@ Thus \(x=6Mt,\ y=6M^2r/u^2\) give a rational point on
 \[
  y^2=(x+6M)(x+3M)(x+2M).
 \]
-The three distinct roots give full rational 2-torsion. The exponential
-height of \(x\) is at most \(6MX\), and the projective height of
-the coefficient vector with leading 1 is at most \(36M^3\).
-Apply Dujella \cite[Corollary~1.3]{Dujella} over \(\Q\) with
-\(\ell=2,\ B=100X^{12}\). This exceeds the height of \(x\) and the
-required threshold \(\exp(\max(h(E),e))\), where \(h(E)\) is the
-logarithmic coefficient height. The resulting bound
-\(B^{O(1)/\log\log B}\) is \(O_\eps(X^\eps)\) uniformly in \(M\).
+Dujella \cite[Theorem~1.1 and Corollary~1.3]{Dujella} requires
+a point of exact prime order \(\ell\) over the ground field.
+Over \(\Q\) we may take \(\ell=2\). The three distinct roots
+give nonsingularity and the three nonidentity rational points
+of order two. In the notation of that corollary the logarithmic
+height of the displayed monic equation is
+\[
+ h(E)=h(1:11M:36M^2:36M^3)=\log(36M^3).
+\]
+The exponential height of \(x=6Mv/u\) is at most \(6MX\).
+For \(B=100X^{12}\) and \(X\ge2\), we have
+\(B\ge\max(6MX,36M^3,e^e)\) since \(M\le X^4\).
+This checks both \(H(x)\le B\) and
+\(B\ge\exp(\max\{h(E),e\})\). The corollary counts points
+by \(H(x)\), giving \(B^{O(1)/\log\log B}\ll_\eps X^\eps\)
+uniformly in \(M\) with the field and prime fixed.
 Each \(x\) recovers the reduced \(v/u\). We have therefore bounded
 the number of progressions in any one product squareclass.
 
@@ -494,468 +480,116 @@ Below \(X\) the same holds with \(s=1/6\) for the remainder.
 Substitution in \eqref{eq:sum} proves the assertion.
 \end{proof}
 
-\paragraph{A finite comparison.}
-The two counts at height \(10^5\) give
+\section{Seeing the second term}
+
+Let \(C(T),B(T)\) be the sums in \eqref{eq:constants} for \(k=4\)
+restricted to \(L_4(q)\le T\). Both increase to their respective
+limits. The tail bounds from Section~5 are
 \[
-\begin{array}{c|rrrr}
- k&4&5&6&7\\ \hline
- F_k(10^5)&18&4&1&0\\
- A_k(10^5)&142&31&13&0
+ C_4-C(T)\ll_\eps T^{-5/22+\eps},\qquad
+ B_4-B(T)\ll_\eps T^{-2/33+\eps}.
+\]
+In particular the second sum may converge quite slowly. To test its
+sign and scale without estimating \(C_4\), put
+\[
+ \Delta(X)=
+ \frac{A_4(X)-\sqrt{10}\,A_4(X/10)}
+ {(\sqrt{10}-10^{1/3})(X/10)^{1/3}} .
+\]
+The leading terms cancel, so Theorem~\ref{thm:count} gives
+\(\Delta(X)=B_4+O_\eps(X^{-2/33+\eps})\).
+The following are exact counts and rounded numerical evaluations.
+\[
+\begin{array}{c|rr|rr|r}
+ X & F_4(X)& A_4(X)& C(X)&B(X)&\Delta(X)\\ \hline
+ 10^{5} & 18 & 142 & 0.795440 & 2.064479 & -- \\
+ 10^{6} & 42 & 636 & 0.978480 & 3.042911 & 3.9965 \\
+ 10^{7} & 86 & 2\,498 & 1.075028 & 3.869360 & 4.8300 \\
+ 10^{8} & 186 & 9\,145 & 1.153438 & 4.828736 & 5.7367 \\
+ 10^{9} & 385 & 31\,905 & 1.204381 & 5.762490 & 6.3830 \\
+ 10^{10} & 766 & 108\,419 & 1.235742 & 6.624493 & 7.4680 \\
+ 10^{11} & 1\,507 & 360\,824 & 1.255558 & 7.432861 & 8.2774 \\
+ 10^{12} & 2\,912 & 1\,182\,546 & 1.267685 & 8.165072 & 8.8757
 \end{array}
 \]
-For example, the thirteen progressions of length six are all multiples
-of one reduced progression. To reproduce the counts,
-form the set of all \(x^2y^3\le X\) for positive integers \(x,y\).
-Take each increasing pair as the first two entries and test membership
-of the remaining terms. Grouping by the reduced pair \((u,v)\) gives
-the first count. For each group trial division of the reduced entries
-and of all \(m\le X/L_k\) recovers its size from \eqref{eq:sum}.
-These checks illustrate how few reduced pairs account for the total.
 
-\section{A conditional refinement by matching squarefree parts}\label{sec:match}
+At \(X=10^9\), taking both sums through \(T=10^{12}\) gives
+\(C(T)\sqrt X\simeq 40\,088\) and
+\(C(T)\sqrt X-B(T)X^{1/3}\simeq 31\,923\), compared with \(31\,905\).
+These are partial sums evaluated from the reduced progressions,
+without fitting either coefficient. The positive values of \(\Delta\)
+show the direction of the correction. Their drift and the changes
+in \(B(T)\) preclude reading off stable digits of \(B_4\).
 
-Two uniform estimates on curves will be used in this section only.
-In both, all curves and fields may vary subject to the given bounds.
-\begin{itemize}
-\item[(U)] For each \(g\ge2\) there is a uniform bound on the number
-of rational points of a smooth projective geometrically integral
-curve of genus \(g\) over \(\Q\).
-\item[(E)] For every \(D\) and \(\eta>0\), every number field \(K\)
-of degree at most \(D\), every elliptic curve \(E\) over \(K\) and every finite
-set \(\mathcal S\) of finite places, at most
-\(O_{D,\eta}(\exp(\eta|\mathcal S|))\) points in \(E(K)\) avoid the
-origin on reduction at every good finite place outside \(\mathcal S\).
-\end{itemize}
-
-Caporaso, Harris and Mazur \cite[Theorem~1.1]{CHM} deduce (U) from
-weak Lang, which would follow from OpenAI \cite[Theorem~C(i)]{Vojta}.
-Goel \cite[Theorem~1.1, (1.2)]{Goel} gives (E) assuming his premise
-\((\mathrm{V_A})\), the projective case of OpenAI
-\cite[Theorem~A]{Vojta}. We treat (U) and (E) as hypotheses here.
-Neither application of these preprints is covered by the Lean supplement.
-
-\begin{theorem}[Conditional refinement]\label{thm:refine}
-Assume \textup{(U)} and \textup{(E)}. For every fixed \(k\ge4\),
+We can remove both series tails by following only the 18 reduced
+progressions with \(L_4\le T_0=10^5\). Write \(A^*(X)\) for their
+total contribution. For this fixed set, the multiplier estimate gives
 \[
- F_4(X)\ll_\eps X^{1/4+\eps},\qquad
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps})
+ \frac{C(T_0)\sqrt X-A^*(X)}{X^{1/3}}
+ =B(T_0)+O_{T_0}(X^{-1/6}).
 \]
-with the same constants as in \eqref{eq:constants}.
-\end{theorem}
+The left side is \(2.07201\) at \(10^9\) and \(2.06507\) at
+\(10^{12}\), compared with \(B(T_0)\simeq2.06448\).
 
-Return to Section~4.5 with \(\theta=1\). Suppose that the asserted
-bound for \(F_4\) fails. We now have boxes of size at least
-\(Z^{1+\delta}\). The same argument leaves (I) and (II), but neither
-the cost \(4m\) in (I) nor the cost \(3t\) in (II) suffices in general.
-
-\subsection{The plane in case (I)}
-In either case select weight exactly \(\sigma\) using \(W\) in (I)
-or two of the \(s_i\) in (II). All \(r_i\) are omitted. If even one
-has limiting exponent strictly below \(t_j\), the last bound in
-\eqref{eq:omit} gains a fixed power of \(Z\), again impossible.
-Therefore at each position
+\paragraph{Reproduction.}
+Generate all \(x^2y^3\le10^{12}\) for positive \(x,y\), removing
+duplicates. For each increasing first pair \(a,a+d\) with
+\(a+3d\le10^{12}\), test membership of the two remaining terms.
+A residue table only rejects candidates. Confirm survivors by exact
+search. Through \(10^9\) a second enumeration by endpoint pairs with
+difference divisible by three gave the identical list.
+Group by \((a,d)/\gcd(a,d)\), recompute \(D,L\) by trial division,
+and check each multiplicity at each cutoff using
 \[
- r_i=Z^{t_j+o(1)},\qquad y_i=Z^{o(1)},\qquad f_i=Z^{j+o(1)} .
+ N_D(U)=\sum_{b\mid D}
+ \sum_{\substack{y\ \mathrm{squarefree}\\(y,D)=1\\by^3\le U}}
+ \left\lfloor\sqrt{\frac{U}{by^3}}\right\rfloor .
 \]
+Indeed each permitted multiplier is uniquely \(b x^2 y^3\),
+with \(b\) recording the odd valuations at primes dividing \(D\).
+The supplied programs also evaluate the finite sums at 50 decimal
+digits of working precision.
 
-In (I) fix the three \(r_i\) at the small positions. This costs
-\(Z^{3m+o(1)}\), where \(15m\le4\). The three corresponding \(f_i\)
-lie in a plane through zero whose normal has entries \(c_i r_i^2\),
-with \(1\le |c_i|\le3\) from the progression relation.
-Since \(\gcd(q_i,q_j)\mid i-j\) for distinct indices, the primitive
-integer normal has length \(Z^{2m+o(1)}\). The cross product of any
-two independent solution vectors is a nonzero integral multiple of
-this normal. Both vectors have length \(O(Z^{m+o(1)})\), so the sine
-of their angle is at least \(Z^{-o(1)}\). Packing directions on the
-unit circle gives only \(Z^{o(1)}\) rays. Each ray has boundedly many
-solutions by the same gcd bound on the \(f_i\). The three entries
-determine the progression. This contradicts the box size.
-
-\subsection{The balanced case}
-In case (II) put \(t=t_m\). We have
-\begin{equation}\label{eq:balanced}
- 1/3<t\le m,\quad 9m+2t\le4,\quad h=m+2t,\quad
- f_i=Z^{m+o(1)},\quad r_i=Z^{t+o(1)} .
-\end{equation}
-In particular \(m\le10/27,\ t\le4/11,\ h\le12/11\).
-A pair of squarefree parts costs less than \(Z\), but its weight
-is exactly \(\sigma=2m\). We will instead compare two progressions
-whose entries at a given position have the same squarefree part.
-The ratio of these entries is a rational square. This will let us
-count points in the small coordinates \(r_i,f_i\).
-
-\paragraph{Rows and matches.}
-Choose \(0<\kappa<\min(\delta/4,1/8)\).
-Discard progressions for which some \(r_i\) has a divisor
-\(Z^\kappa<D\le Z^{1/4}\). Take \(E=\rad(s_j s_l D)\)
-at distinct positions \(j,l\) different from \(i\). Use \(D,r_i/D\)
-in place of \(r_i\) in the omitted product. Then
-\[
- E\le Z^{2m+1/4+o(1)},\qquad P/E\le6H^2 Z^{-\kappa+o(1)} .
-\]
-As \(2m+1/4<1\), Lemma~\ref{lem:four} discards at most \(O(Z)\)
-progressions. The remaining set still has size at least \(Z^{1+\delta}/2\).
-
-Group it into rows by \(n=q_0\). There are at most \(Z^{m+t+o(1)}\)
-rows. Fixing any entry and either factor \(f_j\) or \(r_j\) at a
-different position leaves \(O(1)\) possibilities. Indeed take the
-radical of the product of the fixed quantities. The omitted product
-has exponent at most \(3m+2t+o(1)\), strictly below \(2h\) since
-\(2t>m\). Apply Lemma~\ref{lem:four}. In particular any one entry
-has at most \(Z^{t+o(1)}\) completions, by enumerating another root.
-
-Fix \(i\in\{1,2,3\}\) and rows \(n,n'\). In a match write
-\[
- U=q_i=f r^2,\qquad V=q'_i=f {r'}^2,\qquad z=r/r'.
-\]
-Here \(f=f_i=f'_i\). The pair \(U,V\) determines the two progressions
-for these rows. There is a nonzero polynomial \(F(U,V)\) of bounded
-degree and integer coefficients \(Z^{O(1)}\) vanishing on all matches.
-
-Indeed, take sixteen matches with repetitions allowed and apply
-\eqref{eq:grid} in dimension 32 with \(\rho=1/100\) to the triples
-from \eqref{eq:quartic}. The product of their largest entries has
-exponent \(16\cdot8h+o(1)\). The joint radical has exponent at most
-\[
- 2(m+t)+16(5m+6t+4h)+o(1).
-\]
-The two fixed entries are paid for once. Per match the six other
-entries use five squarefree factors and six roots. The two extra
-quadratics cost \(4h\). The saving per match before the fixed cost is
-\(2t-m\ge8/27\), greater than \(8h/100+2(m+t)/16\).
-Thus the exceptional polynomial vanishes for every such tuple.
-
-Each fraction in \eqref{eq:quartic} is nonconstant in its own entry
-\(U\) or \(V\), since the second term is \(n+(U-n)/i\) or its primed
-analogue. Substitution in separate variables and clearing denominators
-preserves nonvanishing. The resulting polynomial vanishes on the
-sixteenth Cartesian power of the match set. Specialize one pair at
-a time to actual points as long as some choice keeps the polynomial
-nonzero. At the first failure a nonzero coefficient in the variables
-after that pair gives \(F\). Degrees are bounded and all substitutions
-have polynomial height. An empty set needs no argument.
-
-\subsection{Integral values on varying curves}
-We need the following statement for the equation in the variables
-\(z,V\) obtained by putting \(U=z^2 V\), and later for a cubic in
-two root factors. Heights below are absolute Weil heights. All
-implicit constants may depend on the fixed degree and height exponents.
-
-\begin{lemma}\label{lem:integral}
-Assume \textup{(U)} and \textup{(E)}. Consider an absolutely irreducible plane curve over \(\Q\) and two
-polynomial functions \(U,V\) on it over \(\Q\), at least one nonconstant.
-All degrees are bounded and rational coefficients have multiplicative
-height \(Z^{O(1)}\). Count rational points of height \(Z^{O(1)}\)
-at which \(U,V\) are integers. There are at most \(Z^{o(1)}\) such
-points unless the smooth projective model has genus zero and the union
-of the geometric poles of \(U,V\) is a singleton. In this last case
-there is a parameter \(s\) with the pole at infinity, for which
-\(U,V\) are polynomials of bounded degree. The parameter and polynomial
-coefficients can be taken over a field of bounded degree with logarithmic
-heights \(O(\log Z)\) for the coefficients and for the parameter values
-at the points, apart from \(O(1)\) exceptional points.
-\end{lemma}
-
-\begin{proof}
-Singularities cost \(O(1)\) by B\'ezout. The remaining points lift
-rationally to the smooth projective model. The genus is bounded in
-terms of the degree, so (U) handles genus at least two.
-
-In genus one choose a pole as origin over a finite extension and
-take a short Weierstrass equation. In genus zero send a pole to infinity
-and, if available, another to zero. Write \(s\) for this coordinate.
-These choices can first be made over the algebraic closure.
-Any function with poles only among the indicated poles is integral
-over the algebra generated by \(U,V\). Indeed the map to the projective
-image in \(\mathbb P^1\times\mathbb P^1\) is finite, being nonconstant
-on a projective curve. Restrict over the affine plane. Thus in genus
-one the Weierstrass coordinates satisfy monic equations over this
-algebra. In genus zero the same holds for \(s\), and also \(1/s\)
-when a second pole is available.
-
-\smallskip
-\noindent\emph{Uniformity of the algebraic data.}
-Fix the degree bounds. We need a single bound on the number and
-degrees of the rational expressions just used, including the inverse
-maps and the monic equations. The heights will then follow from the
-construction. We give the specialization argument in detail.
-
-Parameterize the defining equation and \(U,V\) by their coefficients
-over \(\Q\). This is a finite union of locally closed parameter spaces.
-Indeed, stratify by actual degrees and leading monomials. Reducibility
-over the algebraic closure is closed in each fixed degree by homogenizing
-and taking the images of the projective multiplication maps. Constancy
-of both functions on the curve is tested by remainders modulo its
-equation. On each irreducible piece it suffices to obtain the required
-description over a nonempty open subset. The complement is a finite
-union of pieces of strictly smaller dimension, so induction gives a
-finite list.
-
-Let \(L\) be the function field of such a piece. The smooth projective
-model of the generic plane curve is defined over \(L\). First suppose
-its genus is at least two. Embed the model projectively and extend
-its equations over an affine open in the base. After shrinking,
-the resulting projective family is smooth with the same Hilbert
-polynomial. Indeed one can extend a homogeneous Gr\"obner basis of
-the generic ideal and the reductions of its finitely many critical
-pairs, inverting the leading coefficients and denominators. Standard
-monomials then give free modules in each degree, hence flatness and
-the Hilbert polynomial. The nonsmooth locus has closed image by
-properness and misses the generic point. Geometric irreducibility
-holds after another shrinking by \cite[Tag 0559]{Stacks}.
-The constant term of the Hilbert polynomial now gives the same
-genus on every fibre. The generic birational isomorphism between
-dense opens of this model and the plane curve persists after
-shrinking, as detailed below. Thus these fibres really do have
-genus at least two.
-
-In genus zero or one the choices above use finitely many algebraic
-elements over \(L\). Adjoin them in one finite extension \(L'/L\),
-including the coefficients of both birational maps, the monic
-equations and, in the one-pole case, the two polynomials in \(s\).
-Write \(L'=L[\xi]\). Localize the affine coordinate ring \(R\)
-so that the monic minimal polynomial \(p\) of \(\xi\) has coefficients
-in \(R\). Then \(R[T]/(p)\) is a domain finite free over \(R\).
-Its spectrum covers the base. Write each recorded coefficient
-as a polynomial in \(\xi\) of degree below \(\deg p\) with coefficients
-in \(L\). Inverting finitely many more elements of \(R\) makes them
-all regular. Keep the Weierstrass discriminant nonzero in genus one.
-A nonzero element upstairs can be made a unit by inverting its
-nonzero norm downstairs.
-
-For clarity, take affine charts for the two birational maps.
-Record the identities defining the images, the identities for the two
-compositions, and all monic relations after substitution.
-Clearing denominators gives ideal memberships over the generic field.
-Each membership has a finite expression in the ideal generators,
-which survives on inverting its coefficient denominators. Each
-function-field denominator that must stay nonzero has a nonzero
-normal form modulo the defining ideal. Keep one nonzero coefficient
-of that normal form and the same leading monomials of the basis,
-using the preceding Gr\"obner basis argument also on the affine charts.
-This preserves the inverse maps on dense opens. The Weierstrass
-model is smooth, and in genus zero the target is the projective line.
-In the one-pole case the specialized polynomial identities for
-\(U,V\) still hold. In the two-pole case the two monic equations for
-\(s,1/s\) suffice. All excluded points on the affine plane curve
-lie on the zero sets of boundedly many
-denominators or chart equations that are nonzero at the generic point
-of the fibre, so B\'ezout bounds their number.
-
-\smallskip
-\noindent\emph{Heights and places.}
-At a rational coefficient tuple of logarithmic height \(O(\log Z)\)
-on one of these pieces, choose any root of the specialized \(p\).
-It generates a field \(K\) of degree at most \(\deg p\).
-For a monic polynomial \(T^l+\sum_{j<l}c_j T^j\) each root has
-absolute value at most \(\max(1,\max_j |c_j|)\) at a finite place
-and at most twice this quantity at an infinite place, with the
-usual absolute values. Summing the logarithmic bounds with local
-degree weights gives height at most \(\log 2+\sum_j h(c_j)\),
-where here \(h\) denotes absolute logarithmic height. Thus the
-root has height \(O(\log Z)\). Fixed rational expressions in this
-root and the input coefficients have the same height bound by the
-sum, product and inverse inequalities. This applies also to \(s\)
-at the rational points under consideration, using their given
-height bound. There are finitely many pieces, so all bounds are
-uniform. In particular the field and the monic equations can be
-chosen once per curve and pair of functions, before choosing a point.
-
-Exclude the finite places \(\mathcal S\) of \(K\) dividing denominators
-of these coefficients and, in genus one, the discriminant and 6.
-The product of the norms is \(Z^{O(1)}\), so
-\(|\mathcal S|=O(\log Z/\log\log Z)\), since only boundedly many
-places lie over each rational prime. At the points counted, the monic
-relations give integrality outside \(\mathcal S\). In genus one the
-Weierstrass equation there has good reduction and integral affine
-coordinates avoid the origin. Hypothesis (E) gives \(Z^{o(1)}\).
-
-In genus zero with two chosen poles, \(s\) is an \(\mathcal S\)-unit.
-There are only \(Z^{o(1)}\) such units of logarithmic height
-\(O(\log Z)\) uniformly here. Indeed the numerator and denominator
-ideals have norms \(Z^{O(1)}\). At primes of norm at most
-\(\sqrt{\log Z}\) there are \(O(\log Z)\) choices per exponent.
-At larger primes the total of the absolute exponents is
-\(O(\log Z/\log\log Z)\), giving \(\exp(O(\log Z/\log\log Z))\)
-lists by stars and bars. For a fixed ideal the ratios are units.
-Their archimedean logarithms lie in a box of side \(O(\log Z)\)
-and are uniformly separated modulo roots of unity by Northcott's
-theorem in bounded degree applied to quotients. The torsion is uniformly
-bounded for the same reason. This leaves only a power of \(\log Z\)
-choices per ideal, as required.
-\end{proof}
-
-\subsection{Matches away from lines}
-In each row consider the points \((r_i,f_i)\) at index \(i\). Call a
-point rich if it lies on a line containing at least
-\(L=Z^{m/2+\kappa}\) points of that row at that index.
-For fixed \(i,n,n'\) we claim there are at most
-\begin{equation}\label{eq:small}
- Z^{m/2+2\kappa+o(1)}
-\end{equation}
-matches with first point not rich and \(w=\gcd(r,r')\le Z^\kappa\).
-
-Use the plane equation \(F(z^2V,V)=0\), which is nonzero by substitution
-of algebraically independent functions. Factor over \(\Q\). The factors
-have polynomial height, for example by encoding the two variables by
-sufficiently separated powers of one variable and using the univariate
-factor bound. A rational point on a component not defined over \(\Q\)
-also lies on a distinct conjugate, costing \(O(1)\) by B\'ezout.
-Ignore \(V=0\) and \(z=0\). Apply Lemma~\ref{lem:integral} with
-\(U=z^2V,V=V\), which cannot both be constant. The pair determines
-the match and \(z=r/r'\) has polynomial height.
-
-Only the one-pole case needs attention. In its parameter \(s\) write
-\[
- z=P(s)/Q(s),\qquad U=A(s)P(s)^2,\qquad V=A(s)Q(s)^2
-\]
-with \(P,Q\) coprime polynomials. This follows by cancellation from
-\(U/V=z^2\). The rational expression for \(z\) comes from the inverse
-map. Euclidean division in bounded degree keeps all coefficient heights
-polynomial. At a match put
-\[
- \lambda=r/P(s)=r'/Q(s),\qquad
- (r,f)=\bigl(\lambda P(s),A(s)/\lambda^2\bigr).
-\]
-Outside the places already excluded in the lemma, exclude also
-denominators of these polynomial coefficients and primes of the
-nonzero resultant of \(P,Q\) (or use a polynomial B\'ezout identity).
-The norm product is still \(Z^{O(1)}\). At all other places \(s\) is
-integral and \(P(s),Q(s)\) are integral with at least one a unit.
-Thus \(\lambda\) has valuation equal to that of \(w\), even at ramified
-places. The ratio \(\lambda/w\) is an \(\mathcal S\)-unit of logarithmic
-height \(O(\log Z)\). By the unit count there are at most
-\(Z^{\kappa+o(1)}\) choices for \(\lambda\).
-
-For each choice the displayed polynomial image in \((r,f)\) is a
-point or lies on an absolutely irreducible curve of bounded degree,
-as is seen by intersecting with a general line. A point fixes \(U\)
-and admits \(O(1)\) partners since \(f\) is fixed in the second row.
-A line gives fewer than \(L\) first points if any is not rich.
-For degree at least two use Bombieri and Pila \cite[Theorem~5]{BP}
-in a square of side \(Z^{m+o(1)}\), giving \(Z^{m/2+o(1)}\) points
-uniformly in the coefficients. Again nonrational components can be
-intersected with a conjugate. Each first point has bounded multiplicity
-by the row bound. This proves \eqref{eq:small}.
-
-Let \(M_f\) count progressions whose point at \(i\) is not rich
-and has squarefree part \(f\). The sum of \(M_f^2\) counts ordered
-matches. For \(w>Z^\kappa\) the divisor exclusion forces \(w>Z^{1/4}\).
-Summing over \(f,r,r'\) and the two completions bounds this part by
-\[
- Z^{m+2t+o(1)}\sum_{w>Z^{1/4}}\left(\frac{Z^{t+o(1)}}{w}\right)^2
- \ll Z^{m+4t-1/4+o(1)} .
-\]
-For the rest apply \eqref{eq:small} to the at most \(Z^{2(m+t)+o(1)}\)
-ordered pairs of rows. Cauchy--Schwarz over \(f\) gives
-\[
- \sum_f M_f\ll Z^{m+2t-1/8+o(1)}
-       +Z^{7m/4+t+\kappa+o(1)}
- \ll Z^{1+\kappa+o(1)} .
-\]
-Indeed \(m+2t\le12/11\) and
-\(7m/4+t\le(9m+2t)/4\le1\) since \(t\le m\).
-
-\subsection{Three critical values}
-We must still bound progressions rich at all three indices.
-In a row of size \(M\le Z^{t+o(1)}=o(L^2)\) there are \(O(M/L)\)
-rich lines at each index. Indeed any \(\lfloor L/2\rfloor\) such
-lines would cover \(\gg L^2\) points by pairwise intersections.
-With fewer lines the same argument gives the stated bound.
-Vertical and horizontal lines have bounded occupancy. Each rich line
-therefore gives
-\[
- q_i=P_i(r_i),\qquad P_i(x)=x^2(\alpha_i x+\beta_i),\qquad
- \alpha_i\ne0 ,
-\]
-with rational coefficients of polynomial height by two of its points.
-
-For any three such lines consider
-\[
- P_j(y)=jP_1(x)+(1-j)n,\qquad j=2,3 .
-\]
-A linear component over the algebraic closure must have the form
-\(y=ax+b\) with \(a\ne0\). Substituting \(x=-b/a\) and differentiating
-the identity shows that \((j-1)n/j\) is a critical value of \(P_1\).
-Both equations cannot have such components, since \(0,n/2,2n/3\)
-would be three distinct critical values of a cubic.
-
-Count by the pair of lines at indices \(1,j\) for which the equation
-has no linear component. This plane cubic is absolutely irreducible
-and has three distinct smooth points at infinity by its leading form
-\(\alpha_j y^3-j\alpha_1 x^3\). All three are poles of \(x\).
-Thus Lemma~\ref{lem:integral} with the two coordinate functions gives
-only \(Z^{o(1)}\) integral pairs per choice. Each pair fixes the
-progression. We never need to enumerate the third line. The row
-contributes at most \(O((M/L)^2 Z^{o(1)})=o(M)\), uniformly.
-
-\begin{proof}[Proof of Theorem~\ref{thm:refine}]
-Lemmas~\ref{lem:four} and~\ref{lem:select} and the plane count leave
-only case (II). There Lemma~\ref{lem:integral} gives a vanishing fraction
-rich everywhere and, via Cauchy--Schwarz at each index, at most
-\(Z^{1+\kappa+o(1)}\) others. This contradicts the remaining size
-\(Z^{1+\delta}/2\), proving the estimate for \(F_4\). Repeat the
-summation in Section~\ref{sec:sum} with \(1/4\) in place of \(3/11\)
-and \(3\eta/2<\min(\eps,1/12)\). Since \(1/6<1/4<1/3\), both
-tails and the remainder have the claimed order.
-\end{proof}
 
 \paragraph{Formal verification.}
 Lean checks the common factor criterion, the quartic and elliptic
 identities, the selection of weights in Lemma~\ref{lem:select}, the \(12/11\)
 bound with actual subsets of the eight positions, the obstruction
-at equal weights and the weighted pair estimate. The elliptic count,
-the radical applications,
-lattice and curve arguments and asymptotic summations
-are written arguments.
+at equal weights and the weighted pair estimate. The application of the radical bound to four terms, the
+elliptic count and the asymptotic summations are written arguments.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{99}
+\begin{thebibliography}{9}
 \bibitem{BBC}
 P.~Bajpai, M.~A.~Bennett and T.~H.~Chan, \emph{Arithmetic progressions in
 squarefull numbers}, \href{https://arxiv.org/pdf/2302.03113}{arXiv:2302.03113},
-Theorem~1.2 and Proposition~5.2.
+Theorems~1.1--1.2 and Proposition~5.2.
 \bibitem{BW}
 M.~A.~Bennett and P.~G.~Walsh, \emph{Computing four-term arithmetic
 progressions of powerful numbers},
 \href{https://math.colgate.edu/~integers/a3Proc23/a3Proc23.pdf#page=2}{Integers
 \textbf{24A} (2024), A3}.
-\bibitem{Erdos}
-T.~Bloom, \href{https://www.erdosproblems.com/937}{Erd\H{o}s problem 937}.
-\bibitem{BP}
-E.~Bombieri and J.~Pila, \emph{The number of integral points on arcs and ovals},
-\href{https://people.maths.ox.ac.uk/pila/Ovals.pdf}{Duke Math. J.
-\textbf{59} (1989), 337--357}, Theorem~5.
-\bibitem{CHM}
-L.~Caporaso, J.~Harris and B.~Mazur, \emph{Uniformity of rational points},
-\href{https://doi.org/10.1090/S0894-0347-97-00195-1}{J. Amer. Math. Soc.
-\textbf{10} (1997), 1--35}, Theorem~1.1.
-\bibitem{Goel}
-D.~Goel, \emph{\(S\)-unit counts are subexponential, minimal elliptic
-integral points are uniformly bounded},
-\href{https://hexagonmath.org/pdf/2612.01636v1}{Hexagon 2612.01636v1}
-(2026), Theorem~1.1.
-\bibitem{Vojta}
-OpenAI, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{\emph{Vojta's conjecture and strong Bombieri--Lang}},
-11 December 2026, Theorems~A and C.
 \bibitem{Dujella}
 M.~Dujella, \emph{Uniform bounds for the number of rational points
 of bounded height on certain elliptic curves},
-\href{https://arxiv.org/pdf/2312.03655v1}{arXiv:2312.03655v1}, Corollary~1.3.
+\href{https://arxiv.org/pdf/2312.03655v1}{arXiv:2312.03655v1}, Theorem~1.1 and Corollary~1.3.
+\bibitem{Erdos}
+T.~Bloom, \href{https://www.erdosproblems.com/937}{Erd\H{o}s problem 937}.
 \bibitem{OAILean}
 OpenAI, \emph{Lean formalizations}, \texttt{openai/math}, revision
 \texttt{0a7d702ba75d}. See the
 \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean}{joint radical statement}
 and \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean}{its proof}.
-\bibitem{Stacks}
-The Stacks Project Authors, \emph{The Stacks Project},
-\href{https://stacks.math.columbia.edu/tag/0559}{Tag 0559}.
 \bibitem{SR}
 D.~Suryanarayana and R.~Sita Rama Chandra Rao,
 \emph{The distribution of square-full integers},
 \href{https://doi.org/10.1007/BF02388516}{Ark. Mat. \textbf{11} (1973), 195--201}.
+\bibitem{Pairs}
+R.~van Rijn, \emph{Erd\H{o}s Problem 943 and the Asymptotics of
+Square-Full Triples}, manuscript and Lean supplement (2026),
+Theorem~1.1.
 \end{thebibliography}
 \end{document}
