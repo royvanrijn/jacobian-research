@@ -5,19 +5,21 @@
 For every fixed \(k\ge4\), the count of increasing progressions of
 positive powerful integers through \(X\) is
 \[
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\varepsilon}(X^{3/10+\varepsilon}).
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\varepsilon}(X^{3/11+\varepsilon}).
 \]
 Both constants are positive. [Theorems 1.1 and 1.2](paper.pdf#page=1)
 distinguish this total from the subpower count with coprime first term
 and difference. The latter includes all pairwise coprime progressions.
 
 [Theorem 2.1](paper.pdf#page=2) counts reduced progressions whose least
-powerful multiple fits below \(X\). The [proof](paper.pdf#page=4) uses
-the first four entries at every length. A divisor in (7) lets us apply
-the shared radical argument. If none exists, the three smaller factors
-give a weighted sum or difference to which the pointwise estimate
-applies. The resulting exponent \(3/10<1/3\) permits summation of
-both terms of the multiplier count in [Section 5](paper.pdf#page=5).
+powerful multiple fits below \(X\). The [three counts](paper.pdf#page=4)
+use the first four entries at every length. If all three are too large,
+[Lemma 4.1](paper.pdf#page=5) selects a divisor using both the primes of
+exponent one and radicals of powerful parts. The omitted factors control
+the complementary radical. The [proof of Theorem 2.1](paper.pdf#page=6)
+then gives exponent \(3/11\). At the balanced point all eight weights
+equal 1, which limits this argument. Since \(1/6<3/11<1/3\), both
+terms survive the [multiplier sum](paper.pdf#page=6).
 
 See the [research proof](../../research/arithmetic/ERDOS_937_POWERFUL_PROGRESSIONS.md)
 for the shorter one-term argument and the
@@ -30,14 +32,14 @@ pointwise estimates and the additive triple problem.
 
 After extraction run `bash replay.sh` in the erdos937-lean directory. The
 five audited declarations cover the common factor criterion, two
-polynomial identities, the inequality outside the divisor interval and
+polynomial identities, the selection lemma with explicit margin and
 the weighted consequence of the pointwise bound. The elliptic estimate,
 shared radical application and final asymptotic are written arguments.
 The proof of #943 is reused through its isolated SquareFull modules.
 
 The [finite check](../../research/arithmetic/formal/powerful-progressions/check.py)
 runs separately with Python 3.10 or later. Its rows give the length,
-number of reduced pairs and total count from page 6 at \(X=10^5\).
+number of reduced pairs and total count from page 7 at \(X=10^5\).
 To regenerate the archive run `python3 bundle.py` in the counting source
 directory. The builder checks the digest of the companion archive first.
 

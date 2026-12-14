@@ -9,8 +9,9 @@ transitive axioms and runs a separate exact illustration.
 * `admissible` classifies the common factor prime by prime for a positive
   family that has a unit at every prime.
 * `quartic` and `elliptic` verify the two polynomial transformations.
-* `outside` proves the ordered-factor inequality when three test divisors
-  miss the intermediate interval.
+* `select_weights` proves that if the three direct exponents exceed
+  3 + 4g for g positive, one of eight specified sums lies above u + g
+  and at most 3 + 4g. It works over the reals and includes ties.
 * `weighted_bound` proves the weighted sum and bounded difference estimate
   with an explicit rescaled height, using the pointwise theorem from #943.
 

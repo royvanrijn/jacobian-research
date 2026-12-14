@@ -55,74 +55,46 @@ theorem elliptic (u v M r : ℚ) (hu : u ≠ 0)
   field_simp
   linear_combination -6*M^3*h
 
-/-- If no product of the selected factors lies in the middle interval,
-the three smaller factors have small weighted product. R represents √S,
-T represents S^(1/4) and L represents X^λ. -/
-theorem outside {A B C W R T L : ℝ} (ha : 1 ≤ A) (hab : A ≤ B)
-    (hbc : B ≤ C) (hcw : C ≤ W) (ht : 1 ≤ T) (hl : 1 ≤ L)
-    (hr : R = T^2) (hs : A*B*C*W = R^2)
-    (miss : ∀ e ∈ ({W,A*B*C,W*B} : Finset ℝ), e < R*L ∨ R*T*L^3 < e) :
-    (A*B)^2*C ≤ R*L^5 := by
-  have hb := ha.trans hab
-  have hc := hb.trans hbc
-  have hw := hc.trans hcw
-  have rp : 0 < R := by rw [hr]; positivity
-  have tp : 0 < T := by linarith
-  have lp : 0 < L := by linarith
-  have wp : 0 < W := by linarith
-  have ap : 0 < A := by linarith
-  have bp : 0 < B := by linarith
-  have cp : 0 < C := by linarith
-  have abp : 0 < A*B := by positivity
-  have abc : 0 < A*B*C := mul_pos abp (by linarith)
-  have tw : T ≤ W := by
-    by_contra! h
-    have : A*B*C*W < T*T*T*T := by gcongr <;> linarith
-    rw [hs,hr] at this
-    nlinarith
-  have top : A*B*C ≤ R*T*L^3 := by
-    have lt : 1 ≤ L^3 := one_le_pow₀ hl
-    apply le_trans _ (le_mul_of_one_le_right (by positivity) lt)
-    apply le_of_mul_le_mul_right _ wp
-    rw [hs]
-    calc R^2 = R*T*T := by rw [hr]; ring
-         _ ≤ R*T*W := by gcongr
-  have ac := (miss (A*B*C) (by simp)).resolve_right (not_lt.mpr top)
-  rcases miss W (by simp) with small | big
-  · have bt : B*B < R*L := by
-      have aux : B ≤ A*B := le_mul_of_one_le_left bp.le ha
-      exact lt_of_le_of_lt (mul_le_mul aux hbc bp.le abp.le) ac
-    have b : B ≤ T*L := by
-      apply le_of_sq_le_sq _ (by positivity)
-      calc B^2 ≤ R*L := by nlinarith
-           _ ≤ (T*L)^2 := by rw [hr,mul_pow]; gcongr; nlinarith
-    have wb : W*B ≤ R*T*L^3 := by
-      calc W*B ≤ R*L*(T*L) := by gcongr
-           _ = R*T*L^2 := by ring
-           _ ≤ R*T*L^3 := by gcongr; norm_num
-    have b2 : B ≤ L^2 := by
-      have m := (miss (W*B) (by simp)).resolve_right (not_lt.mpr wb)
-      apply le_of_mul_le_mul_left _ (sq_pos_of_pos rp)
-      calc R^2*B = A*B*C*(W*B) := by rw [← hs]; ring
-           _ ≤ R*L*(R*L) := by gcongr
-           _ = R^2*L^2 := by ring
-    calc (A*B)^2*C = A*B*(A*B*C) := by ring
-         _ ≤ L^2*L^2*(R*L) := by gcongr; linarith
-         _ = R*L^5 := by ring
-  · have wa : R*T ≤ W := le_trans (le_mul_of_one_le_right (by positivity)
-        (one_le_pow₀ hl)) big.le
-    have at' : A*B*C ≤ T := by
-      apply le_of_mul_le_mul_right _ wp
-      rw [hs]
-      calc R^2 = T*(R*T) := by rw [hr]; ring
-           _ ≤ T*W := by gcongr
-    calc (A*B)^2*C ≤ (A*B*C)^2 := by
-           rw [mul_pow (A*B)]
-           gcongr
-           nlinarith
-         _ ≤ T^2 := by gcongr
-         _ = R := hr.symm
-         _ ≤ R*L^5 := le_mul_of_one_le_right rp.le (one_le_pow₀ hl)
+/-- Logarithms in base X^(1/11). If all three direct counts exceed
+3 + 4g, one of eight sums crosses u with a uniform margin g. -/
+theorem select_weights {a b c d h u g : ℝ}
+    (hg : 0 < g) (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c)
+    (hcd : c ≤ d) (_hd : d ≤ h) (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 11)
+    (fixedS : 3+4*g < 2*u) (pair : 3+4*g < h+(a+b)/2)
+    (triple : 3+4*g < h/2+a+b+c/2) :
+    let t := fun j : ℝ => (h-j)/2
+    let T₁ := d+t d
+    let T₂ := T₁+t c
+    let T₃ := T₂+t b
+    let T₄ := T₃+t a
+    ∃ T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ),
+      u+g < T ∧ T ≤ 3+4*g := by
+  intro t T₁ T₂ T₃ T₄
+  have large : u/2 ≤ d := by linarith
+  by_cases small : u < 2
+  · by_cases lo : d < u-g
+    · exact ⟨a+b+c, by simp, by linarith, by linarith⟩
+    by_cases hi : u+g < d
+    · exact ⟨d, by simp, hi, by linarith⟩
+    by_cases bigB : 2*g < b
+    · exact ⟨d+b, by simp, by linarith, by linarith⟩
+    by_cases bigT : u+g < t a
+    · exact ⟨t a, by simp, bigT, by unfold t; linarith⟩
+    unfold t at bigT
+    exact ⟨T₁, by simp, by unfold T₁ t; linarith, by unfold T₁ t; linarith⟩
+  have ulim : u < 16/7 := by linarith
+  by_cases one : u+g < T₁
+  · exact ⟨T₁, by simp, one, by unfold T₁ t; linarith⟩
+  unfold T₁ t at one
+  by_cases two : u+g < T₂
+  · exact ⟨T₂, by simp, two, by unfold T₂ T₁ t; linarith⟩
+  unfold T₂ T₁ t at two
+  by_cases three : u+g < T₃
+  · exact ⟨T₃, by simp, three, by unfold T₃ T₂ T₁ t; linarith⟩
+  unfold T₃ T₂ T₁ t at three
+  have last : 9*h+a ≤ 8*u+6*g := by linarith
+  have lower : 9+12*g-3*h-u < a := by linarith
+  refine ⟨T₄, by simp, ?_, ?_⟩ <;> unfold T₄ T₃ T₂ T₁ t <;> linarith
 
 /-- Encode a weighted sum or difference by multiplying through by (bc)².
 The scaled height is explicit so the estimate also applies to moving coefficients. -/

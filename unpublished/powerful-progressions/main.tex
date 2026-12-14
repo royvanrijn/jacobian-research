@@ -24,7 +24,7 @@
 \begin{abstract}
 For each fixed \(k\ge4\) the number of increasing \(k\)-term arithmetic
 progressions of positive powerful integers at most \(X\) is
-\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{3/10+\eps})\), with
+\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{3/11+\eps})\), with
 \(C_k,B_k>0\). Both constants are absolutely convergent sums over
 reduced progressions. Only \(O_\eps(X^\eps)\) progressions have
 coprime first term and common difference. We bound the number of
@@ -52,7 +52,7 @@ Let \(P_k(X)\) count those with \(\gcd(a,d)=1\).
 \begin{theorem}\label{thm:count}
 For fixed \(k\ge4\), every \(\eps>0\) and real \(X\ge2\),
 \[
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{3/10+\eps}).
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{3/11+\eps}).
 \]
 The two constants in \eqref{eq:constants} are strictly positive. In
 particular \((C_k\sqrt X-A_k(X))/X^{1/3}\to B_k\).
@@ -73,19 +73,18 @@ The powers \(1/2\) and \(1/3\) are those in the classical count of
 powerful numbers.
 
 The difficulty is to sum the second term over infinitely many
-reduced progressions. We prove that only \(O_\eps(X^{3/10+\eps})\)
+reduced progressions. We prove that only \(O_\eps(X^{3/11+\eps})\)
 of them have even one powerful multiple up to \(X\).
 Bennett and Walsh \cite[\S\S2 and 5]{BW} call these least multiples
 primitive and use genus-one curves to search for examples with
 specified cube factors. We use a single elliptic curve for each
-squareclass of the product of four entries. To control the number
-of squareclasses we turn the four entries into a sum of two integers.
-We group the resulting triples by a common divisor of their radicals.
-This uses the joint radical estimate of OpenAI \cite{OAILean}.
-The same estimate gives the pointwise bound on sums of powerful
-numbers in Erd\H{o}s problem~943. We include the argument for both
-signs because the linear relations among three selected entries
-can require either sign.
+squareclass of the product of four entries. A quartic identity lets us group
+progressions by a common divisor of their radicals. We select primes
+from the factors of exponent one and the powerful parts, then bound
+the remaining radical using the omitted factors. OpenAI's joint
+radical estimate \cite{OAILean} bounds each group. It also gives
+the pointwise estimate for sums in Erd\H{o}s problem~943 and
+the bounded differences needed for three-term relations.
 
 \section{Least multiples}
 
@@ -113,7 +112,7 @@ The first four terms determine \(q\), and \(D_4\mid D_k\). Hence
 \(F_k(X)\le F_4(X)\). The central estimate is the following.
 
 \begin{theorem}\label{thm:least}
-For every \(\eps>0\), \(F_4(X)\ll_\eps X^{3/10+\eps}\).
+For every \(\eps>0\), \(F_4(X)\ll_\eps X^{3/11+\eps}\).
 \end{theorem}
 
 We first give the two consequences of the joint radical estimate,
@@ -285,84 +284,147 @@ Consequently \(S\mid D_4\), \(S\mid P\), and
  P\le\prod_{i=0}^3 e_i s_i x_i y_i\ll H^2\sqrt{S/Y}.
 \end{equation}
 
-Fix \(0<\lambda<1/100\). For any fixed divisor \(E\) of \(S\)
-with \(E\ge S^{1/2}X^\lambda\), \eqref{eq:rad} and
-Lemma~\ref{lem:four} give \(O_\lambda(1)\) possibilities across
-\emph{all} such \(S\) with \(H\le X\). Indeed
-\(P/E\ll H^2 X^{-\lambda}\), so for large \(X\) one may take
-\(\delta=\lambda/2\).
-
-For each fixed \(S\) there are \(O_\eps(X^\eps)\) progressions.
+For \(H\le X\) each fixed \(S\) gives \(O_\eps(X^\eps)\) progressions.
+Take \(0<\lambda<\min(1/100,\eps/2)\).
 When \(SY\ge X^\lambda\), use \(P/S\ll H^2 X^{-\lambda/2}\)
-and the same lemma with \(E=S,\ \delta=\lambda/4\). Otherwise
+and Lemma~\ref{lem:four} with \(E=S,\ \delta=\lambda/4\). Otherwise
 \(M=\prod e_i s_i y_i\le6^4X^\lambda\) represents the product
 squareclass and satisfies \(M\le H^4\). Sum the elliptic estimate
-over these integers with \(\lambda<\eps/2\) and exponent \(\eps/2\).
+over these integers with exponent \(\eps/2\).
 Powerful reduced progressions have \(S=1\), proving
 Theorem~\ref{thm:coprime}.
 
-\subsection{Counting the least multiples}
-\begin{proof}[Proof of Theorem~\ref{thm:least}]
-Now \(H\le X/S^2\). Order the four factors as
-\(A\le B\le C\le W\), recording their positions. Split the factors
-and \(S\) into dyadic intervals. In estimates of the count in a box
-we may use the actual values for their scales, at a cost of absolute
-factors. The number of boxes is \(O(\log^5(2X))\). Summing the
-fixed-\(S\) bound gives \(O_\eps(SX^\eps)\) in one box.
+\subsection{Three direct counts}
+Assume \(L_4\le X\), so \(HS^2\le X\). Order the four \(s_i\) as
+\(A\le B\le C\le W\), remembering their positions. Split \(H\) and
+these four factors into dyadic intervals. There are \(O(\log^5(2X))\)
+boxes, including the assignments to positions. We may use the values
+at any one point of the box for its scales, up to absolute factors.
 
-We need two more estimates. The entries at the positions of \(A,B\)
-determine the progression. There are \(O(\sqrt{XA}/S)\) possibilities
-for the first of them, since for fixed \(s_i\asymp A\) the powerful
-part has \(O(\sqrt X/(S\sqrt A))\) choices, by convergence of
-\(\sum y^{-3/2}\). The \(e_i\) have boundedly many choices.
-Multiplying the two bounds gives
+The fixed-\(S\) bound summed over the possible \(S\) gives
+\(O_\eps(SX^\eps)\) progressions per box. A second bound comes from
+the entries in the positions of \(A,B\), which determine the progression.
+For each \(s_i\asymp A\) there are \(O(\sqrt{H/A})\) choices for the
+powerful part, by convergence of \(\sum y^{-3/2}\). Summing over
+\(s_i\) and the boundedly many \(e_i\) gives \(O(\sqrt{HA})\)
+choices for that entry. Pairing gives
 \begin{equation}\label{eq:pair}
- \ll X S^{-2}\sqrt{AB}\le X S^{-7/4}
+ O(H\sqrt{AB}).
 \end{equation}
-since \(AB\le\sqrt S\). Alternatively, fix \(A,B,C\), all the
-\(e_i\), and the entry at \(C\). Any three entries at positions
-\(i<j<l\) satisfy
+Alternatively, fix \(A,B,C\), all the \(e_i\), and the entry in
+the position of \(C\). Any three entries at positions \(i<j<l\) satisfy
 \((l-j)q_i+(j-i)q_l=(l-i)q_j\).
 This gives a weighted sum or difference for the other two powerful
 parts with nonzero target and polynomially bounded coefficients.
-Section~\ref{sec:rad} bounds the number of completions by
-\(O_\eps(X^\eps)\). The fourth entry is then determined. Summing
-over the \(O(ABC)\) choices of the three factors gives
+Section~\ref{sec:rad} gives \(O_\eps(X^\eps)\) completions, since
+the fourth entry is determined. There are \(O(ABC)\) choices for
+the three factors and \(O(\sqrt{H/C})\) for the specified entry, giving
 \begin{equation}\label{eq:triple}
- \ll_\eps X^{1/2+\eps}S^{-1} AB\sqrt C .
+ O_\eps(X^\eps\sqrt H AB\sqrt C).
 \end{equation}
 
-Suppose first that \(S\) admits a divisor in the interval
-\begin{equation}\label{eq:window}
- S^{1/2}X^\lambda\le E\le S^{3/4}X^{3\lambda}.
+\subsection{Choosing part of the radical}
+Put \(Z=X^{1/11}\). Write \(a,b,c,d,h\) for the logarithms to base
+\(Z\) of \(A,B,C,W,H\), respectively. Thus
+\begin{equation}\label{eq:domain}
+ 0\le a\le b\le c\le d\le h,\quad
+ 2\sigma=a+b+c+d,\quad h+4\sigma\le11.
 \end{equation}
-Each possible \(E\) contributes \(O_\lambda(1)\), so this part
-costs \(O_\lambda(S^{3/4}X^{3\lambda})\). Use this up to
-\(S=X^{2/5}\) and \eqref{eq:pair} above it. The resulting bound is
-\(O_\lambda(X^{3/10+3\lambda})\).
+The three direct counts have exponents in base \(Z\), apart from
+arbitrarily small losses, given by
+\begin{equation}\label{eq:direct}
+ 2\sigma,\qquad h+(a+b)/2,\qquad h/2+a+b+c/2.
+\end{equation}
 
-If the interval contains no divisor, we claim that
-\(AB\sqrt C\le S^{1/4}X^{5\lambda/2}\).
-If \(W\) exceeds the upper endpoint, then
-\(AB\sqrt C\le ABC=S/W<S^{1/4}\).
-Otherwise \(W\) and \(ABC\) are both at most the upper endpoint,
-since \(W\ge S^{1/4}\). Both divisors must be below the lower one.
-Consequently
+For each position with \(s_i=Z^j\) assign the weights \(j\) and
+\(t_j=(h-j)/2\) to \(s_i\) and \(\rad(h_i)\), respectively.
+The second is an upper bound on the logarithm since
+\(\rad(h_i)\le\sqrt{h_i}\le\sqrt{H/s_i}\). The eight weights total
+\(2h+\sigma\). Select any subset of the eight positions in this list,
+counting ties separately. Let \(T\) be its total weight and \(E\)
+the radical of the product of the selected factors. Then
+\begin{equation}\label{eq:omit}
+ E\mid P,\qquad E\le Z^T,\qquad
+ P/E\le 6 Z^{2h+\sigma-T}=6H^2 Z^{\sigma-T}.
+\end{equation}
+The last bound uses the omitted factors. Every prime of \(P/E\)
+above 3 divides one of them, even if different factors share primes.
+Thus an upper bound on a selected factor need never be reversed.
+
+\begin{lemma}\label{lem:select}
+Assume \eqref{eq:domain} and let \(g>0\). If the three exponents
+in \eqref{eq:direct} all exceed \(3+4g\), some selection satisfies
+\(\sigma+g<T\le3+4g\).
+\end{lemma}
+\begin{proof}
+Put \(T_1=d+t_d\), \(T_2=T_1+t_c\), \(T_3=T_2+t_b\) and
+\(T_4=T_3+t_a\). We use these four sums and \(a+b+c,d,d+b,t_a\).
+
+First suppose \(\sigma<2\). Then \(2\sigma>3+4g\) gives \(h<5\)
+and \(g<1/4\). If \(d<\sigma-g\), take
+\(a+b+c=2\sigma-d\le3\sigma/2\), since \(d\ge\sigma/2\).
+If \(d>\sigma+g\), take \(d\), since
+\(3+4g<h/2+a+b+c/2\le11/2-d\).
+
+It remains that \(|d-\sigma|\le g\). If \(b>2g\), take \(d+b\),
+which is at most \(\sigma+d/2<3+g/2\) by \(2b\le2\sigma-d\).
+Otherwise \(a\le b\le2g\), so the second exponent gives \(h>3+2g\).
+Take \(t_a\) if it exceeds \(\sigma+g\), since \(t_a<5/2\).
+If it does not, then \(h\le2\sigma+4g\), and
 \[
- S^{1/2}X^{-\lambda}<W<S^{1/2}X^\lambda,\qquad
- B^2\le ABC<S^{1/2}X^\lambda .
+ \sigma+g<(3+\sigma+g)/2<T_1=(h+d)/2
+ \le(3\sigma+5g)/2<3+4g .
 \]
-The divisor \(WB\) is therefore below the upper endpoint as well.
-It follows that \(WB<S^{1/2}X^\lambda\), whence \(B<X^{2\lambda}\).
-Now \(AB\sqrt C=\sqrt{AB}\sqrt{ABC}<S^{1/4}X^{5\lambda/2}\).
 
-Use the fixed-\(S\) count summed over the box up to \(S=X^{2/7}\).
-Above this cutoff, \eqref{eq:triple} gives
-\(\ll_\eps X^{1/2+5\lambda/2+\eps}S^{-3/4}\).
-Thus this part costs \(O_\eps(X^{2/7+5\lambda/2+\eps})\).
-Taking \(\lambda\) and the internal exponents sufficiently small
-absorbs the logarithms and proves the theorem.
+Now suppose \(\sigma\ge2\). Then \(h\le3\). Since \(a+b\le\sigma\),
+we have \(3+4g-\sigma/2<h\le11-4\sigma\), so \(\sigma<16/7\).
+The nondecreasing list \(T_1,\ldots,T_4\) ends above the threshold, as
+\[
+ T_4-\sigma=d+2h-2\sigma>6+8g-5\sigma/2>g .
+\]
+Use the first term above \(\sigma+g\). We check its upper bound.
+
+If it is \(T_1\), use \(T_1\le h\le3\).
+If \(T_1\le\sigma+g\), then \(d\le2\sigma+2g-h\) and
+\(c\ge(2\sigma-d)/3\ge(h-2g)/3\). Thus
+\[
+ T_2\le\sigma+h/3+4g/3\le(11-\sigma+4g)/3\le3+4g .
+\]
+If \(T_2\le\sigma+g\), then \(h\le T_2\le\sigma+g\), hence
+\(5(\sigma+h)\le22+3g\). Since \(b\ge(a+b)/2>3+4g-h\),
+\[
+ T_3<\sigma+h-3/2-g\le29/10-2g/5 .
+\]
+Finally if \(T_3=(3h+2d+a-2\sigma)/2\le\sigma+g\),
+use \(3d\ge2\sigma-a\) to get \(9h+a\le8\sigma+6g\).
+Thus \(4h+3\sigma\le59/4+8g/3\), using \(h\le(8\sigma+6g)/9\)
+for \(\sigma\le9/4\) and \(h\le11-4\sigma\) otherwise.
+Also \(3b\le2\sigma-a\), so the second exponent gives
+\(a>9+12g-3h-\sigma\). Consequently
+\[
+ T_4\le\sigma+g+(h-a)/2
+ <(4h+3\sigma-9)/2-5g\le23/8-11g/3 .\qedhere
+\]
 \end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:least}]
+Fix \(0<g<1/4\). If any progression in a box has a direct exponent
+at most \(3+4g\), use that bound for the whole box. Otherwise apply
+Lemma~\ref{lem:select} separately to each progression. By
+\eqref{eq:omit}, for sufficiently large \(X\),
+\[
+ E\le Z^{3+4g},\qquad P/E\le 6H^2 X^{-g/11}\le H^{2-g/22},
+\]
+since \(H\le X\). Lemma~\ref{lem:four} gives \(O_g(1)\) progressions
+per integer \(E\), across all remaining boxes. Summing over \(E\)
+and taking \(g\) and the internal losses sufficiently small to absorb
+the logarithms proves the theorem.
+\end{proof}
+
+At \(a=b=c=d=1,\ h=3\) the direct exponents are all 4 and
+\(\sigma=2\). Every weight is 1, so a selection above \(\sigma\)
+costs at least 3. This limits the argument with these eight weights.
+It gives no lower bound for the number of progressions.
 
 \section{Summing the multipliers}\label{sec:sum}
 
@@ -398,15 +460,16 @@ With \(D=D_k(q)\) and \(L=L_k(q)\) in each summand, put
  C_k=\sum_q K_D L^{-1/2},\qquad B_k=-\sum_q J_D L^{-1/3}.
 \end{equation}
 On \(T\le L<2T\) the sum of \(D^\eta\) is
-\(O_\eta(T^{3/10+3\eta/2})\) by Theorem~\ref{thm:least}
-and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,1/30)\).
+\(O_\eta(T^{3/11+3\eta/2})\) by Theorem~\ref{thm:least}
+and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,2/33)\).
 Both series converge absolutely, and \(u=v=1\) alone gives
 strict positivity. Above \(X\), summing the dyadic bound times
-\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{3/10+\eps})\).
+\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{3/11+\eps})\).
 Below \(X\) the same holds with \(s=1/6\) for the remainder.
 Substitution in \eqref{eq:sum} proves the assertion.
 \end{proof}
 
+\newpage
 \paragraph{A finite comparison.}
 The two counts at height \(10^5\) give
 \[
@@ -427,7 +490,7 @@ These checks illustrate how few reduced pairs account for the total.
 
 \paragraph{Formal verification.}
 Lean checks the common factor criterion, the quartic and elliptic
-identities, the inequality for the three test divisors and the weighted
+identities, the selection of weights in Lemma~\ref{lem:select} and the weighted
 pair estimate. The elliptic count, the application of the joint
 radical bound to four terms and the asymptotic summations are written
 arguments.

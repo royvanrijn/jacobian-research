@@ -6,7 +6,7 @@ to exponent one. We include 1. For each fixed \(k\ge4\) and every
 \(\varepsilon>0\),
 \[
  A_k(X)=C_k X^{1/2}-B_k X^{1/3}
-         +O_{k,\varepsilon}(X^{3/10+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
+         +O_{k,\varepsilon}(X^{3/11+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
 \]
 Both constants are absolutely convergent series given below. In particular
 the error after the first term alone has exact order \(X^{1/3}\).
@@ -64,7 +64,7 @@ and the local series ratio \(R_D\). No triple-count asymptotic enters it.
 Put \(F_k(X)=\#\{q:L_k(q)\le X\}\). The first four entries determine
 \(q\), and \(D_4\mid D_k\), so \(F_k(X)\le F_4(X)\). We will show
 \[
- F_4(X)\ll_\varepsilon X^{3/10+\varepsilon}. \tag{2}
+ F_4(X)\ll_\varepsilon X^{3/11+\varepsilon}. \tag{2}
 \]
 It follows that
 \[
@@ -72,9 +72,9 @@ It follows that
  B_k=-\sum_q J_{D_k(q)}L_k(q)^{-1/3}. \tag{3}
 \]
 Indeed on \(T\le L_k<2T\) the sum of \(D_k^\eta\) is
-\(O_\eta(T^{3/10+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,1/30)\).
+\(O_\eta(T^{3/11+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,2/33)\).
 For either \(s=1/2,1/3\), summing this bound times \((X/T)^s\)
-above \(X\) costs \(O_\varepsilon(X^{3/10+\varepsilon})\).
+above \(X\) costs \(O_\varepsilon(X^{3/11+\varepsilon})\).
 Below \(X\) the same holds with \(s=1/6\) for the remainder.
 This proves convergence and (1), with strict signs already from \(u=v=1\).
 
@@ -169,9 +169,6 @@ Then \(S\mid D_4,\ S\mid P\), and
 \[
  P\le\prod_i e_i s_i x_i y_i\ll H^2\sqrt{S/Y}. \tag{6}
 \]
-In particular, for fixed \(\lambda>0\) and \(H\le X\), each fixed
-\(E\mid S\) with \(E\ge\sqrt S X^\lambda\) admits \(O_\lambda(1)\)
-progressions by (4), absorbing the constant for large \(X\).
 
 **Fixed \(S\).** Uniformly for \(H\le X\), each value of \(S\) gives
 \(O_\varepsilon(X^\varepsilon)\) progressions. If \(SY\ge X^\lambda\)
@@ -184,65 +181,139 @@ entries \(S=1\), giving the coprime bound directly.
 
 ## Counting least multiples
 
-Assume \(L_4\le X\), so \(H\le X/S^2\). After one of finitely many
-permutations write the four \(s_i\) in order as \(A\le B\le C\le W\),
-keeping track of their original positions. Use dyadic intervals for
-these four variables and for \(S\). In the next estimates write \(S\)
-also for the size of its interval, up to absolute factors. All
-case conditions use actual values. The logarithmic number of boxes
-can be absorbed in \(X^\varepsilon\).
+### Three direct counts
 
-For every box the fixed-\(S\) result gives \(\ll_\varepsilon S X^\varepsilon\)
-progressions. Two further bounds will suffice.
+Assume \(L_4\le X\), so \(HS^2\le X\). Order the four \(s_i\) as
+\(A\le B\le C\le W\), remembering their positions. Split \(H\) and
+these four factors into dyadic intervals. There are \(O(\log^5(2X))\)
+boxes, including the assignments to positions. We may use the values
+at any one point of the box for its scales, up to absolute factors.
 
-* The entries in positions with factors \(A,B\) determine the progression.
-  For \(s_i\asymp A\) there are \(O(\sqrt{XA}/S)\) possible entries,
-  by summing \(O(\sqrt{X/(S^2 s_i)})\) over \(s_i\) and the bounded
-  choices of \(e_i\). This uses \(\sum y^{-3/2}<\infty\).
-  Pairing gives
-  \[
-    \ll X S^{-2}\sqrt{AB}\le X S^{-7/4}, \tag{7}
-  \]
-  up to absolute constants, since \(AB\le\sqrt S\).
-* Fix all \(e_i\) and the three smaller factors, then the entry
-  in position \(C\). There are \(O(\sqrt X/(S\sqrt C))\) choices for
-  that entry. The three indexed entries satisfy a linear relation
-  with nonzero coefficients of absolute value at most 3, obtained by
-  eliminating \(u,v\). Substituting \(e_i s_i h_i\) leaves a weighted
-  sum or difference of the two remaining powerful \(h_i\) with nonzero
-  fixed target. The pointwise estimate above and the \(O(ABC)\)
-  choices of factors give
-  \[
-    \ll_\varepsilon X^{1/2+\varepsilon} S^{-1} AB\sqrt C . \tag{8}
-  \]
-
-Fix \(0<\lambda<1/100\). If a divisor \(E\mid S\) exists with
+The fixed-\(S\) bound summed over the possible \(S\) gives
+\(O_\varepsilon(SX^\varepsilon)\) progressions per box. A second bound comes from
+the entries in the positions of \(A,B\), which determine the progression.
+For each \(s_i\asymp A\) there are \(O(\sqrt{H/A})\) choices for the
+powerful part, by convergence of \(\sum y^{-3/2}\). Summing over
+\(s_i\) and the boundedly many \(e_i\) gives \(O(\sqrt{HA})\)
+choices for that entry. Pairing gives a bound of
 \[
- S^{1/2}X^\lambda\le E\le S^{3/4}X^{3\lambda}, \tag{9}
+ O(H\sqrt{AB}). \tag{7}
 \]
-sum (4) via (6) over the possible \(E\). This costs
-\(O_\lambda(S^{3/4}X^{3\lambda})\) per box. Taking the smaller
-of this and (7), splitting at \(S=X^{2/5}\), gives
-\(O_\lambda(X^{3/10+3\lambda})\).
-
-If (9) fails we show \(AB\sqrt C\le S^{1/4}X^{4\lambda}\).
-For \(W>S^{3/4}X^{3\lambda}\) use \(AB\sqrt C\le ABC=S/W\).
-Otherwise both \(W\) and \(ABC\) are at most the upper endpoint
-of (9), since \(W\ge S^{1/4}\). Hence both are below its lower endpoint,
-so \(S^{1/2}X^{-\lambda}<W<S^{1/2}X^\lambda\).
-Now \(B^2\le ABC<S^{1/2}X^\lambda\), so \(WB\) is below the upper
-endpoint as well. It must be below the lower endpoint, giving
-\(B<X^{2\lambda}\). Consequently
+Alternatively, fix \(A,B,C\), all the \(e_i\), and the entry in
+the position of \(C\). Any three entries at positions \(i<j<l\) satisfy
+\((l-j)q_i+(j-i)q_l=(l-i)q_j\).
+This gives a weighted sum or difference for the other two powerful
+parts with nonzero target and polynomially bounded coefficients.
+The weighted pointwise bound gives \(O_\varepsilon(X^\varepsilon)\) completions, since
+the fourth entry is determined. There are \(O(ABC)\) choices for
+the three factors and \(O(\sqrt{H/C})\) for the specified entry, giving
 \[
- AB\sqrt C=\sqrt{AB}\sqrt{ABC}<S^{1/4}X^{5\lambda/2}.
+ O_\varepsilon(X^\varepsilon\sqrt H AB\sqrt C). \tag{8}
 \]
-Thus (8) costs \(\ll_\varepsilon X^{1/2+4\lambda+\varepsilon}S^{-3/4}\).
-Taking the smaller of this and the fixed-\(S\) bound, splitting at
-\(S=X^{2/7}\), gives \(\ll_\varepsilon X^{2/7+4\lambda+\varepsilon}\).
-Taking arbitrarily small \(\lambda\) and internal error exponents proves (2).
 
-The proof uses the shared divisor argument in arbitrarily large fixed
-dimensions. The shorter one-term route uses the pointwise estimate,
-Dujella's bound and the multiplier estimate. The progression estimates
-are written deductions. The Lean verification of the inputs in the
-square-full project does not cover these deductions.
+### Choosing part of the radical
+
+Put \(Z=X^{1/11}\). Write \(a,b,c,d,h\) for the logarithms to base
+\(Z\) of \(A,B,C,W,H\), respectively. Thus
+\[
+ 0\le a\le b\le c\le d\le h,\quad
+ 2\sigma=a+b+c+d,\quad h+4\sigma\le11. \tag{9}
+\]
+The three direct counts have exponents in base \(Z\), apart from
+arbitrarily small losses, given by
+\[
+ 2\sigma,\qquad h+(a+b)/2,\qquad h/2+a+b+c/2. \tag{10}
+\]
+
+For each position with \(s_i=Z^j\) assign the weights \(j\) and
+\(t_j=(h-j)/2\) to \(s_i\) and \(\operatorname{rad}(h_i)\), respectively.
+The second is an upper bound on the logarithm since
+\(\operatorname{rad}(h_i)\le\sqrt{h_i}\le\sqrt{H/s_i}\). The eight weights total
+\(2h+\sigma\). Select any subset of the eight positions in this list,
+counting ties separately. Let \(T\) be its total weight and \(E\)
+the radical of the product of the selected factors. Then
+\[
+ E\mid P,\qquad E\le Z^T,\qquad
+ P/E\le 6 Z^{2h+\sigma-T}=6H^2 Z^{\sigma-T}. \tag{11}
+\]
+The last bound uses the omitted factors. Every prime of \(P/E\)
+above 3 divides one of them, even if different factors share primes.
+Thus an upper bound on a selected factor need never be reversed.
+
+**Selection lemma.** Assume (9) and let \(g>0\). If the three exponents
+in (10) all exceed \(3+4g\), some selection satisfies
+\(\sigma+g<T\le3+4g\).
+
+**Proof.** Put \(T_1=d+t_d\), \(T_2=T_1+t_c\), \(T_3=T_2+t_b\) and
+\(T_4=T_3+t_a\). We use these four sums and \(a+b+c,d,d+b,t_a\).
+
+First suppose \(\sigma<2\). Then \(2\sigma>3+4g\) gives \(h<5\)
+and \(g<1/4\). If \(d<\sigma-g\), take
+\(a+b+c=2\sigma-d\le3\sigma/2\), since \(d\ge\sigma/2\).
+If \(d>\sigma+g\), take \(d\), since
+\(3+4g<h/2+a+b+c/2\le11/2-d\).
+
+It remains that \(|d-\sigma|\le g\). If \(b>2g\), take \(d+b\),
+which is at most \(\sigma+d/2<3+g/2\) by \(2b\le2\sigma-d\).
+Otherwise \(a\le b\le2g\), so the second exponent gives \(h>3+2g\).
+Take \(t_a\) if it exceeds \(\sigma+g\), since \(t_a<5/2\).
+If it does not, then \(h\le2\sigma+4g\), and
+\[
+ \sigma+g<(3+\sigma+g)/2<T_1=(h+d)/2
+ \le(3\sigma+5g)/2<3+4g .
+\]
+
+Now suppose \(\sigma\ge2\). Then \(h\le3\). Since \(a+b\le\sigma\),
+we have \(3+4g-\sigma/2<h\le11-4\sigma\), so \(\sigma<16/7\).
+The nondecreasing list \(T_1,\ldots,T_4\) ends above the threshold, as
+\[
+ T_4-\sigma=d+2h-2\sigma>6+8g-5\sigma/2>g .
+\]
+Use the first term above \(\sigma+g\). We check its upper bound.
+
+If it is \(T_1\), use \(T_1\le h\le3\).
+If \(T_1\le\sigma+g\), then \(d\le2\sigma+2g-h\) and
+\(c\ge(2\sigma-d)/3\ge(h-2g)/3\). Thus
+\[
+ T_2\le\sigma+h/3+4g/3\le(11-\sigma+4g)/3\le3+4g .
+\]
+If \(T_2\le\sigma+g\), then \(h\le T_2\le\sigma+g\), hence
+\(5(\sigma+h)\le22+3g\). Since \(b\ge(a+b)/2>3+4g-h\),
+\[
+ T_3<\sigma+h-3/2-g\le29/10-2g/5 .
+\]
+Finally if \(T_3=(3h+2d+a-2\sigma)/2\le\sigma+g\),
+use \(3d\ge2\sigma-a\) to get \(9h+a\le8\sigma+6g\).
+Thus \(4h+3\sigma\le59/4+8g/3\), using \(h\le(8\sigma+6g)/9\)
+for \(\sigma\le9/4\) and \(h\le11-4\sigma\) otherwise.
+Also \(3b\le2\sigma-a\), so the second exponent gives
+\(a>9+12g-3h-\sigma\). Consequently
+\[
+ T_4\le\sigma+g+(h-a)/2
+ <(4h+3\sigma-9)/2-5g\le23/8-11g/3 .
+\]
+
+### Proof of (2)
+
+Fix \(0<g<1/4\). If any progression in a box has a direct exponent
+at most \(3+4g\), use that bound for the whole box. Otherwise apply
+the selection lemma separately to each progression. By
+(11), for sufficiently large \(X\),
+\[
+ E\le Z^{3+4g},\qquad P/E\le 6H^2 X^{-g/11}\le H^{2-g/22},
+\]
+since \(H\le X\). The shared divisor bound (4) gives \(O_g(1)\) progressions
+per integer \(E\), across all remaining boxes. Summing over \(E\)
+and taking \(g\) and the internal losses sufficiently small to absorb
+the logarithms proves the theorem.
+
+At \(a=b=c=d=1,\ h=3\) the direct exponents are all 4 and
+\(\sigma=2\). Every weight is 1, so a selection above \(\sigma\)
+costs at least 3. This limits the argument with these eight weights.
+It gives no lower bound for the number of progressions.
+
+The [Lean supplement](formal/powerful-progressions/README.md) checks
+the selection lemma over the reals (\(u\) there denotes \(\sigma\)),
+the common multiplier criterion, the two polynomial identities and
+the weighted pair estimate. The four-term radical application, elliptic
+estimate, passage from weights to counts and summation are written proofs.
