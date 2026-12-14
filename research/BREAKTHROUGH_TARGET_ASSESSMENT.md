@@ -64,8 +64,14 @@ theorem and relations of Adachi I. The [pencil arguments](jacobian/monodromy-the
 exclude the marked rows at twelve and fourteen. The [quartic square](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_SQUARE.md)
 excludes profile F at fifteen. The remaining fifteen-sheet profile
 and the surviving sixteen-sheet row are excluded under the additional
-degree formula and conditional plane inversion through 124. With those
-inputs the floor is eighteen and two labelings remain at that degree.
+degree formula and conditional plane inversion through 124. The
+[ruled surface argument](jacobian/monodromy-theory/OREVKOV_EIGHTEEN_RULED_SURFACE.md)
+eliminates both labelings at eighteen. The [common-axis formula](jacobian/monodromy-theory/OREVKOV_PARTIAL_DEGREES.md)
+turns the row at twenty into partial degrees \(21,14\), within the
+internal inversion range even though its total degrees are \(126,84\).
+Thus the same assumptions give at least twenty-one sheets.
+At twenty-one the pencil minimum of Adachi IV would leave G and H.
+Their common-axis primitive corners are \((4,12)\) and \((7,21)\).
 
 [Enrich Lucas and Planas-Vilanova, Theorem 2.4](https://arxiv.org/pdf/2611.29705)
 bounds the number of rational base points by the number of maximal

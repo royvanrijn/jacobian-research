@@ -141,6 +141,14 @@ def check_fans():
         chain(2*n1, [(-1, -1), w], [])
         chain(n2*d2, [W, b], [])
         chain(n1, [(n1, 0), b], [])
+    # Eighteen sheets, with the smaller determinant first in either labeling.
+    w, W = (3, 1), (13, 56)
+    chain(2, [(-1, -1), w], [])
+    chain(3, [w, (3, 2), (3, 3), b], [2, 1])
+    chain(14, [(1, 0), (4, 14), (7, 28), (10, 42), W], [2]*3)
+    chain(1, [W, (3, 13), (2, 9), (1, 5), b], [5, 2, 2])
+    chain(13, [W, b], [])
+    chain(2, [(1, 0), (0, 2)], [])
     # F has two full lifts on the index-seven first arm and index-three second arm.
     w, W = (7, 4), (3, 28)
     chain(3, [(-1, -1), w], [])
@@ -202,6 +210,42 @@ def check_overlap(rows, good, retained, removed, remaining, hits):
                  1, 1, 2, 1, 1, 13, 4, 1, 22) for dr, dd, kr, kd in [(2, 3, 9, 5), (3, 2, 6, 8)]}
     require({v for v in basic if v.N == 18} == pair and pair <= last, "eighteen labels")
     require({degrees(v) for v in pair} == {(156, 104), (104, 156)}, "eighteen degrees")
+    stages = [data - {f} - pair for data in (basic, pencil, final, last)]
+    require(list(map(len, stages)) == [391, 354, 352, 351], "ruled surface overlap")
+    twenty = Data(20, 4, 1, 1, 2, 10, 2, 8, 2, 3, 7, 32, 1, 5, 3, 8, 2, 1, 1, 2,
+                  2, 3, 7, 8, 2, 10)
+    require({v for v in stages[0] if v.N == 20} == {twenty}, "twenty")
+    require({v for v in stages[3] if v.N <= 20} == {twenty}, "twenty with degree test")
+
+    def partial(v):
+        factor = v.m * v.dH * v.d2
+        return factor*v.dD, factor*v.dR
+
+    def small(v):
+        x = max(partial(v))
+        return x <= 23 or (x == 24 and max(degrees(v))-x < 84)
+
+    failures = {v for v in stages[0] if small(v)}
+    require(failures <= stages[3] and twenty in failures and len(failures) == 3,
+            "partial overlap")
+    require({(v.N, v.n, v.m, v.dH, v.dD, v.dR, v.d2, v.dQ) for v in failures-{twenty}}
+            == {(36, 5, 1, 1, 2, 3, 7, 29), (36, 5, 1, 1, 3, 2, 7, 29)}, "thirty-six")
+    require(all(sorted(partial(v)) == [14, 21] for v in failures), "small partial degrees")
+    require([len(data-failures) for data in stages] == [388, 351, 349, 348], "partial counts")
+    possible = {v for v in stages[0]-failures if max(degrees(v)) >= 125}
+    require(min(v.N for v in possible) == 21, "next floor")
+    at21 = [v for v in possible if v.N == 21]
+    require(len(at21) == 3 and all(v.m == v.n1 == v.iD == v.i2 == v.t1 == 1 for v in at21),
+            "twenty-one shared inputs")
+    require({(v.n, v.dH, v.n2, v.m2, v.dR, v.dD, v.d2, v.dQ, v.p2,
+              partial(v), degrees(v), v in stages[3]) for v in at21} == {
+        (2, 1, 1, 5, 7, 10, 4, 65, 215, (40, 28), (160, 112), True),
+        (2, 1, 1, 8, 7, 4, 7, 72, 124, (28, 49), (112, 196), True),
+        (4, 3, 2, 4, 3, 20, 3, 68, 112, (180, 27), (600, 90), False)}, "twenty-one rows")
+    require({v for v in stages[1] if v in at21} == {v for v in at21 if v.n == 2}, "minimum")
+    old, = [v for v in stages[0] if v.N == 21 and v not in at21]
+    require(degrees(old) == (72, 108) and max(partial(old)) == 24 and not small(old),
+            "strict cap at 84")
 
 
 def check():
@@ -248,9 +292,9 @@ def check():
     require(len(remaining - hits) == 490, "combined count")
     check_fans()
     check_overlap(rows, good, retained, removed, remaining, hits)
-    print("PASS 857 rows through 120 and fans C, D, F. After the gcd, affine tail, series "
-          "and C, D, F tests, 393 remain. With the pencil minimum, 356. "
-          "With the local patterns too, 354. With the degree cutoff, 353.")
+    print("PASS 857 rows through 120 and fans C, D, F and both markings at eighteen. "
+          "The ruling leaves 391, 354, 352, 351 under successive filters. "
+          "With the partial-degree test the counts are 388, 351, 349, 348.")
 
 
 if __name__ == "__main__":

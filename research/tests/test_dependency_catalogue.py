@@ -162,13 +162,34 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(set(state[eighteen]["assumptions"]), set(
             state[relations]["assumptions"] + state[formula]["assumptions"]
             + state["JC2-DEGREE-124"]["assumptions"]))
-        self.assertEqual(state[twenty]["state"], "open")
-        self.assertEqual(state[pair]["state"], "open")
+        self.assertEqual(state[pair]["state"], "proved")
+        self.assertEqual(state[twenty]["state"], "conditional")
+        self.assertEqual(state[twenty]["assumptions"], state[eighteen]["assumptions"])
+        twenty_one = "JAC-OREVKOV-TWENTY-ONE-SHEETS"
+        self.assertEqual(state[twenty_one]["state"], "conditional")
+        self.assertEqual(state[twenty_one]["assumptions"], state[eighteen]["assumptions"])
+        next_profile = "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES"
+        next_bound = "JAC-OREVKOV-TWENTY-TWO-SHEETS"
+        self.assertEqual(state[next_profile]["state"], "open")
+        self.assertEqual(state[next_bound]["state"], "open")
+        self.assertEqual(state["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "conditional")
+        filtered = "JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-348"
+        self.assertEqual(state[filtered]["state"], "conditional")
+        no_cap = self.graph.evaluate({"JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE": "open"},
+                                     distinct_blockers=True)
+        self.assertEqual(no_cap["JAC-OREVKOV-COMMON-PARTIAL-DEGREE-FORMULA"]["state"], "conditional")
+        self.assertEqual(no_cap[twenty]["state"], "conditional")
+        self.assertEqual(no_cap[twenty_one]["state"], "open")
+        self.assertEqual(no_cap[filtered]["state"], "open")
         scenario = self.graph.evaluate({coprime: "open", pencil: "open", formula: "open"},
                                        distinct_blockers=True)
         self.assertEqual(scenario[fifteen]["assumptions"], state[relations]["assumptions"])
         self.assertEqual(scenario[fifteen]["state"], "conditional")
         self.assertEqual(scenario[eighteen]["state"], "open")
+        self.assertEqual(scenario[twenty]["state"], "open")
+        self.assertEqual(scenario[pair]["state"], "proved")
+        self.assertEqual(scenario["JAC-OREVKOV-AFTER-RULING-COUNT-120-391"]["state"], "conditional")
+        self.assertEqual(scenario["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "open")
         self.assertEqual(scenario["JAC-OREVKOV-AFTER-SQUARE-COUNT-120-393"]["state"], "conditional")
         self.assertEqual(scenario[count + "357"]["state"], "open")
         self.assertEqual(scenario["JAC-OREVKOV-TEN-SHEET-DEGREES"]["state"], "open")
@@ -187,9 +208,15 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(withdrawn[fifteen]["state"], "conditional")
         self.assertEqual(withdrawn[profile_f]["state"], "open")
         self.assertEqual(withdrawn[eighteen]["state"], "open")
-        extended = self.graph.evaluate({pair: "proved"}, distinct_blockers=True)
-        self.assertEqual(extended[twenty]["state"], "conditional")
-        self.assertIn(pair, extended[twenty]["assumptions"])
+        for source in ("SRC-OREVKOV-RULED-SURFACE", "SRC-OREVKOV-QUARTIC-GRAPH"):
+            missing = self.graph.evaluate({source: "open"}, distinct_blockers=True)
+            self.assertEqual(missing[eighteen]["state"], "conditional")
+            self.assertEqual(missing[pair]["state"], "open")
+            self.assertEqual(missing[twenty]["state"], "open")
+            self.assertEqual(missing["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "open")
+        extended = self.graph.evaluate({next_profile: "proved"}, distinct_blockers=True)
+        self.assertEqual(extended[next_bound]["state"], "conditional")
+        self.assertIn(next_profile, extended[next_bound]["assumptions"])
         self.assertEqual(extended["GOAL-JC2"]["state"], "open")
 
     def test_elliptic_hasse_bounds_compare_only_after_normalization(self):

@@ -3,7 +3,7 @@
 For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
 the boundary theorem and numerical relations of I imply \(N\ge15\).
 With the extra coordinate and inversion hypotheses
-[below](#the-next-two-profiles) one gets \(N\ge18\).
+[below](#the-next-two-profiles) one gets \(N\ge21\), using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md).
 The key steps are a strict determinant bound on the contracted affine
 chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
 We separate the integer calculation, the exclusions of marked
@@ -267,7 +267,7 @@ of degrees \(99,66\) under I, §8. The degree route therefore removes
 it without III. There is no row at seventeen. This argument for
 eighteen uses neither III nor the minimum test of IV.
 
-## The eighteen-sheet question
+## The eighteen-sheet profiles
 
 At eighteen, after the chain and gcd tests and the series exclusion,
 two labeled rows remain. Both have
@@ -286,10 +286,65 @@ The index fourteen must fit the second restriction of degree
 fourteen with partitions \((14),(13,1),(2,1^{12})\).
 The degrees in I, §8 are \(156,104\) up to order.
 
-**Open question (eighteen sheets).** Can one exclude both labeled
-profiles using their common ramification data? In particular, try
-to construct the same compactification after choosing the smaller
-first determinant as the \(Q\)-pole order. The labeling of the
-marked twig must be accounted for. A permutation triple alone does
-not settle geometric realization. No row occurs at nineteen, so
-these exclusions would raise the conditional floor to twenty.
+**Corollary (conditional twenty sheets).** The [ruled surface
+argument](OREVKOV_EIGHTEEN_RULED_SURFACE.md) excludes both
+markings. Since there is no row at nineteen, the hypotheses of
+the eighteen-sheet corollary give \(N\ge20\). Removing the two
+markings lowers the counts \(393,356,354,353\) to \(391,354,352,351\),
+respectively. These are counts of labeled rows throughout.
+
+## The partial-degree filter
+
+The sole row at twenty after the chain and gcd tests has
+\[
+ \begin{aligned}
+ &(n,m,d_H,n_1,m_1,n_2,m_2)=(4,1,1,2,10,2,8),\\
+ &(d_R,d_D,d_2,d_Q,p_2)=(2,3,7,32,10),\\
+ &(i_D,k_R,k_D,i_Q,k_Q,i_2,k_2,i_\Lambda)=(1,5,3,8,2,1,1,2),\\
+ &(t_1,t_D,t_2,t_Q,L)=(2,3,7,8,2).
+ \end{aligned}
+\]
+It passes the pencil minimum and local tests. Its total degrees
+\(126,84\) exceed the limit of the preceding inversion argument.
+
+**Corollary (conditional twenty-one sheets).** Under the same
+boundary, coordinate and plane inversion hypotheses, \(N\ge21\).
+Indeed the [partial-degree test](OREVKOV_PARTIAL_DEGREES.md)
+excludes the row at twenty since \(m d_H d_2 d_D=21\) and
+\(m d_H d_2 d_R=14\). Like the bound of eighteen this conclusion
+requires neither the minimum test of IV nor the local tests of III.
+
+Among the 391, the other failures of the partial-degree test are
+the two labelings at thirty-six with
+\(m=d_H=1,\ n=5,\ d_2=7,\ d_Q=29,\ \{d_D,d_R\}=\{2,3\}\).
+All three failures also occur among the 351, so the counts become
+388 with the coordinate input added to the 391, and 348 with all
+filters. The checker includes the strict leading-coefficient test
+at partial degree 24. No extra row is removed by that test.
+
+## At twenty-one sheets
+
+Under the twenty-one-sheet hypotheses the remaining rows are as
+follows. Here \(m=n_1=i_D=i_2=t_1=1\) and \(m_1=21\).
+
+| Row | \(n,d_H\) | \(n_2,m_2\) | \(d_R,d_D,d_2,d_Q,p_2\) | Common partial degrees | Total degrees |
+|---|---|---|---|---|---|
+| G | 2,1 | 1,5 | 7,10,4,65,215 | 40,28 | 160,112 |
+| H | 2,1 | 1,8 | 7,4,7,72,124 | 28,49 | 112,196 |
+| J | 4,3 | 2,4 | 3,20,3,68,112 | 180,27 | 600,90 |
+
+The fourth row after the chain and gcd tests has total degrees
+\(72,108\) and is already removed by the degree route. Its larger
+partial degree is 24 with complementary exponent exactly 84,
+so the strict partial-degree test alone would miss it. Row J fails
+the minimum test of IV since \(t_1=1,\ x=7<t_D=20,\ L=2\) and
+\(k_D=1<\min(3,2)\). The other two survive all listed tests.
+
+**Open question (twenty-one sheets).** Can one exclude G and H
+using the common leading factor on the partial-degree axis?
+The two primitive corners are \((4,12)\) and \((7,21)\) in the
+order small exponent, large exponent. The reduced exponent pairs
+are \((10,7)\) and \((4,7)\), so a calculation confined to
+\((3,2)\) would not suffice. Excluding both would imply \(N\ge22\)
+with the additional pencil minimum. Without it, J also needs an
+exclusion.
