@@ -299,8 +299,9 @@ mesh by zero deviation and, on each side, magnitudes starting
 at \(4\cdot10^{-6}\) and multiplying by \(1.055\) until the
 corresponding endpoint \(1/3\) or \(2/3\), clipping the last
 value. There are at most 452 nonzero scalar states. Seek any
-prices obeying (4) with the same bounds and (5) with the following
-change. Test all choices of two knots, using the **linear interpolant
+prices obeying (4) with the same bounds. In (5) replace the
+reserve .049 by **.043** and make the following change.
+Test all choices of two knots, using the **linear interpolant
 of \(S_i\)** at the forced third deviation whenever it belongs
 to the domain. The simplex slice argument now applies with no
 arithmetic restriction on the knots.
@@ -315,12 +316,108 @@ is at most
  5.001\frac{.055^2}{4(1.055)}
      +\frac{3(4\cdot10^{-6})^2}{4\cdot10^{-7}}<.004.
 \]
+To use the smaller reserve, sharpen the estimate on the one
+panel crossing 1. Its Bernstein average of \(h_i\) is concave
+because the control polygon is concave (differentiate twice).
+At 1 its value is
+\[
+ 1-\sum_{i=7}^9 \frac{i-6}{30}{9\choose i}
+                      \frac{2^i}{3^9}>.97.
+\]
+By the chords to both endpoints this gives at least \(.97h\)
+throughout. Replace \(.049/1.1\) in (6) by \(.043\cdot.97\).
+Even after curvature, the reserve exceeds \(.018 E\) before
+rounding, more than \(4.17\cdot.004 E\).
+
 Thus feasibility of these six finite systems suffices to exclude
 every nonconstant balanced profile through .92 on the band,
 using IB92 below the threshold. Only the .92 system is needed
 for the corresponding high-energy row 16 test. The finer systems
 are **open**. Uniform grid feasibility does not imply their
 feasibility.
+
+## BWP3. An obstruction to carrying over the coarse margin
+
+At .92 no prices with \(|\lambda|\le3\) can pass (4) and the
+BWP2 triple test on the geometric mesh with reserve .04754 or
+larger. In particular the .049 used for the uniform grid fails.
+The obstruction is a family of pair laws. A single partition
+realizing them is neither required nor asserted.
+
+Use the [witness](three_cell_bernstein_obstruction.json). Take the
+positive magnitudes \(x_i=4\cdot10^{-6}(1.055)^{n_i}<1/3\)
+from the listed exponents. Both signs occur on the mesh. Use the
+triple \((x_i,-x_i,0)\) in deviations at each index, swapping
+the two nonzero entries with probability one half. For each
+pair \(i,j\) give its two swaps signs \(\epsilon_i,\epsilon_j\)
+with fair marginals and correlation \(\tau_{ij}\), independently
+of how we couple any other pair. Even on a self-pair this is
+allowed in (4), which must hold for every pair of states. Read
+\(\tau\) symmetrically in upper triangular order from the bit
+string (one means \(+1\), zero means \(-1\)), overriding the
+indicated zero-based positions by the given integers divided by
+\(10^9\). The correlation belongs to \([-1,1]\), so give each
+sign pair probability \((1+\tau_{ij}\epsilon_i\epsilon_j)/4\).
+
+Write \(b_i=m_i x_i,\ E_0=\sum_i b_i h_i x_i\) and
+\[
+ e_{im}=\tfrac12(F_m(x_i)+F_m(-x_i)),\qquad
+ o_{im}=\tfrac12(F_m(x_i)-F_m(-x_i)),\qquad
+ \bar U_i=\tfrac12(U_i(x_i)+U_i(-x_i)).
+\]
+Per nonzero label the expected gain of these pair laws is
+\[
+ G=\sum_{ij} b_i b_j\sum_m K_{ij,m}
+       (\tau_{ij}e_{im}e_{jm}+o_{im}o_{jm})
+                 -\sum_i b_i h_i x_i\bar U_i .
+\]
+Indeed \(\epsilon_i F_m(\epsilon_i x_i)=\epsilon_i e_{im}+o_{im}\).
+Sum (4) as in BWP1 and apply (5) with reserve \(\eta\). The
+\(H\) charges depend only on marginals. The surviving balance
+price uses the average of \(\lambda_i\) at the two signs since
+\(\mathbb E[\epsilon_j\mid\epsilon_i]=\tau_{ij}\epsilon_i\).
+Consequently
+\[
+ G+\eta E_0\le 3\sum_i b_i\left|\sum_j \tau_{ij} b_j\right|.
+\]
+The replay bounds the implied ceiling on \(\eta\) between
+.04753035 and .04753036, including the cost of the nonzero row
+residuals. To find the witness we linearized the sine increments
+at equal widths, searched for a diagonal scaling via the largest
+eigenvalue of the entrywise absolute centered kernel, and clipped
+and rounded trial amplitudes to the mesh. With amplitudes fixed,
+the objective is linear in the sign correlations under zero row
+constraints. The directed check uses the full nonlinear coefficients
+and does not rely on optimality of either search.
+
+### A shared Gram constraint that separates the witness
+
+There is a way to strengthen the test without increasing the
+number of scalar width states. In (4) allow \(Q_{ij}(x,w)\) to
+be replaced by
+\[
+             Q_{ij}(x,w)+\langle g_i(x),g_j(w)\rangle
+\]
+for any one list of vectors indexed by control index and scalar
+state. Use the same list in every pair. The extra charge in the
+BWP1 proof per label is
+\(\|\sum_i m_i\mathbb E[xg_i(x)]\|^2\ge0\), by the product law
+including the diagonal. Thus a certificate with this change
+still suffices. Equivalently optimize a single positive
+semidefinite matrix linearly in the pair inequalities.
+
+This excludes the specific obstruction from the dual of the
+strengthened test. With zero-based indices \(40,45,51\), the
+witness has correlations \(+1,+1,-1\) on the successive edges
+and the closing edge (bit positions 4665, 5136, 4671, none
+overridden). Even the three signs cannot have a joint law.
+For a direct separation take \(t=(1,-1,1)\) on these indices
+and zero elsewhere, with scalar \(g_i(x)=t_i/b_i\) using the
+witness masses \(b_i=m_i x_i\). Its extra charge under the pair
+laws is \(t^\top\tau t\le3-6=-3\) per nonzero label. Scaling
+this vector makes the witness bound on the reserve arbitrarily
+weak. This separates one witness. Feasibility of the strengthened
+system at .043 remains open.
 
 ## Directed replay
 
@@ -350,5 +447,5 @@ using the backward Bessel recurrence from orders 145 and 144.
 It checks (4) and prints the minimum triple reserve before
 subtracting .049, normalized by the sum of squared deviations.
 All six minima exceed .04946. It also checks the analytic
-allowances and the proposed finer mesh's rounding cost. It does
-not verify prices for that mesh.
+allowances and the proposed finer mesh's rounding cost. It verifies
+the BWP3 ceiling at .92. Feasibility at .043 remains open.

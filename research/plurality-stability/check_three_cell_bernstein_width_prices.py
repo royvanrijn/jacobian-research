@@ -1,4 +1,4 @@
-"""Directed replay of BWP1 and BWP2 with python-flint. Run with assertions enabled."""
+"""Directed replay of BWP1 through BWP3 with python-flint. Run with assertions enabled."""
 
 import itertools
 import json
@@ -95,7 +95,7 @@ def features(z):
 
 def kernels(y, inv, r, z):
     # Evaluate all mixed and one-sided coefficients at the Lobatto nodes.
-    feat = features(z)
+    feat = features(z) if z is not None else None
     g = 1 - r * r
     tab = [[None] * L for _ in y]
     for i, u in enumerate(y):
@@ -110,7 +110,7 @@ def kernels(y, inv, r, z):
                 row.append(b)
             row[-1] /= 2
             rows.append(row[::-1])
-        prod = (arb_mat(rows) * feat).table()
+        prod = (arb_mat(rows) * feat).table() if feat is not None else rows
         for j, row in enumerate(prod, i):
             tab[i][j] = tab[j][i] = row
     # Change basis along one axis and transpose, twice.
@@ -184,6 +184,79 @@ def replay(n, price):
     assert margin > R(".049")
 
 
+def obstruction():
+    """Correlate the signs separately on each edge. No joint law is needed."""
+    ctx.prec = 256
+    edges, y, tag, m, inv = mesh()
+    ctx.prec = 112
+    r = R(".92")
+    debit = loss(edges, r)
+    data = json.loads(
+        Path(__file__).with_name("three_cell_bernstein_obstruction.json").read_text()
+    )
+    indices = data["exponents"]
+    assert len(indices) == L and all(type(n) == int and 0 <= n <= 211 for n in indices)
+    x = [R("4e-6") * R("1.055") ** n for n in indices]
+    assert max(x) < R(1) / 3
+    sign = data["positive"]
+    assert len(sign) == L * (L + 1) // 2 and set(sign) == {"0", "1"}
+    tau = [R(1 if c == "1" else -1) for c in sign]
+    for j, value in data["exceptions"]:
+        assert type(value) == int and abs(value) <= 10**9
+        tau[j] = R(value) / 10**9
+    assert tau[4665] == tau[5136] == 1 and tau[4671] == -1
+    # F_m of a random signed amplitude is even_m + sign * odd_m.
+    even = []
+    odd = []
+    unary = []
+    for a in x:
+        e = [R(1)]
+        o = [R(0)]
+        u = [R(0)]
+        for n in range(1, M + 1):
+            t = R(n) / 3
+            phi = R.pi() * n
+            c = t.cos_pi()
+            s = t.sin_pi()
+            e.append(c * (n * a).sin_pi() / (phi * a))
+            o.append(s * ((n * a).cos_pi() - 1) / (phi * a))
+            u.append(-2 * s * o[-1] / (phi * a))
+        even.append(e)
+        odd.append(o)
+        unary.append(u)
+    K = kernels(y, inv, r, None)
+    b = [v * a for v, a in zip(m, x)]
+    E = sum(w * a * t.min(1) for w, a, t in zip(b, x, tag))
+    value = sum(w * a * d for w, a, d in zip(b, x, debit))
+    rows = [R(0) for _ in x]
+    corr = iter(tau)
+    for i in range(L):
+        for j in range(i, L):
+            t = next(corr)
+            rows[i] += t * b[j]
+            if j != i:
+                rows[j] += t * b[i]
+            factor = 1 if i == j else 2
+            value += (
+                factor
+                * m[i]
+                * m[j]
+                * sum(
+                    q
+                    * (
+                        x[i]
+                        * x[j]
+                        * (t * even[i][n] * even[j][n] + odd[i][n] * odd[j][n])
+                        - (x[i] ** 2 * unary[i][n] + x[j] ** 2 * unary[j][n]) / 2
+                    )
+                    for n, q in enumerate(K[i][j])
+                )
+            )
+    penalty = 3 * sum(v * abs(t) for v, t in zip(b, rows))
+    print("BWP3 maximum possible reserve bounded by", (penalty - value) / E, flush=True)
+    assert R(".04753035") < (penalty - value) / E < R(".04753036")
+
+
 def constants():
     ctx.prec = 256
     d = R(".92")
@@ -244,6 +317,13 @@ def constants():
         ".019"
     )
     assert R(".2") - R(".1") - R(".00086") - R(".0039") - R(".0000039") > R(".019")
+    # Sharper Bernstein weight on [.8,1.1] at the kink
+    assert 1 - sum(R(i - 6) * comb(9, i) * 2**i for i in range(7, 10)) / (
+        30 * 3**9
+    ) > R(".97")
+    assert R(".043") * R(".97") - R(".008") - R(".00186") - R(".0039") * T - R(
+        ".0000039"
+    ) > R(".018")
     delta = R("4e-6")
     ratio = R("1.055")
     assert delta * ratio**225 > R(2) / 3
@@ -256,6 +336,8 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     constants()
+    if not sys.argv[1:] or "9200" in sys.argv[1:]:
+        obstruction()
     with lzma.open(
         Path(__file__).with_name("three_cell_bernstein_width_prices.json.xz"), "rt"
     ) as f:
