@@ -1,7 +1,7 @@
 # One fixed physical moment through .95 and an antipodal test
 
 For the unrestricted problem the contiguous interval still ends at
-[.9035](THREE_CELL_JOINT_ANGULAR_MIXTURES.md). We give a common
+[.90365](THREE_CELL_RADIAL_MIXTURES.md). We give a common
 necessary condition for a counterexample from there through .95.
 It uses one fixed radial polynomial and allows arbitrary width
 excursions. A second result tests what is lost if the spectrum and
@@ -219,6 +219,8 @@ satisfies every angular triangle inequality, has deficit exceeding
 .000062 at .9025 and lies below the tripod for \(0<x\le.9035\)
 and \(.999\le x<1\). Yet its gain exceeds .000003 on the **whole**
 interval \([.92,.95]\). Inequality (4) excludes this combination.
+The [CRM3 comparison](THREE_CELL_RADIAL_MIXTURES.md#a-necessary-spectral-condition-at-the-two-longer-targets)
+also rules out its family at these moments through .92.
 The example concerns a relaxation. It does not assert a violation
 of Gaussian stability by a partition.
 

@@ -357,6 +357,5 @@ The default checks the three new later prices, three inner tests,
 common Gram, pair obstruction, cover, secant, scalar bounds and JAM3.
 The option `--cover-only` assumes the six new continuum tests.
 Both runs use the inherited starting intercepts, slab estimates
-and reductions. This internal computer-assisted argument leaves
-the unrestricted comparison above .9035 open up to the separate
-[near-one interval](THREE_CELL_PERIMETER_BEFORE_TILT.md).
+and reductions. The [shared radial estimate](THREE_CELL_RADIAL_MIXTURES.md)
+uses JAM4 and strengthens this interval through .90365.

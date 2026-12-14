@@ -297,8 +297,10 @@ def spectral_obstruction(target):
     print("verified mixture floor and normalized spectral obstruction", flush=True)
 
 
-def cover(rows, dist, count):
-    pair_obstruction(rows, dist)
+def cover(rows, dist, count, *, cutoff=Q(".012"), rel=REL, absolute=ABS,
+          alpha=ALPHA, gamma=GAMMA, correction=None):
+    if correction is None:
+        pair_obstruction(rows, dist)
     counts = Counter()
     table = np.array(rows, float)
     distances_float = dist.astype(float) / 10**13
@@ -319,7 +321,7 @@ def cover(rows, dist, count):
             return
         xy = list(ms.corners(x, y, s))
         high = max(e for _, _, e in xy)
-        if high * 1000**2 <= (12 * scale) ** 2:
+        if high * cutoff.denominator**2 <= (cutoff.numerator * scale) ** 2:
             counts["inner"] += 1
             return
         joint = 250 * s <= scale and high * 1000**2 > (84 * scale) ** 2
@@ -353,17 +355,26 @@ def cover(rows, dist, count):
                 )
 
             norm = Q(high, scale**2)
-            upper = maximum(p)
-            case = None
-            if upper + REL * norm < 0:
-                case = "relative"
-            elif upper + ABS < 0:
-                case = "absolute"
-            elif n == count and norm < Q(".0025"):
-                for k, r in enumerate(right):
-                    if upper + ALPHA * maximum(r) + GAMMA * norm < 0:
-                        case = "short " + str(k)
-                        break
+
+            def accept(row):
+                upper = maximum(row)
+                if rel is None:
+                    return "absolute" if upper + absolute < 0 else None
+                if upper + rel * norm < 0:
+                    return "relative"
+                if upper + absolute < 0:
+                    return "absolute"
+                if n == count and norm < Q(".0025"):
+                    for k, r in enumerate(right):
+                        if upper + alpha * maximum(r) + gamma * norm < 0:
+                            return "short " + str(k)
+
+            case = accept(p)
+            if case is None and correction is not None and n == count and 1400 * s < scale:
+                delta = correction(weights, Q(x, scale), Q(y, scale))
+                case = accept([v + d for v, d in zip(p, delta, strict=True)])
+                if case is not None:
+                    counts["radial"] += 1
             if case is not None:
                 counts[case] += 1
                 counts["size", len(weights)] += 1
