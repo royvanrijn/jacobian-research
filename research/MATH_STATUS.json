@@ -137561,6 +137561,216 @@
           "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim."
+        },
+        {
+          "id": "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION",
+          "title": "All three-primary groups of the Mordell cover relative to its companion",
+          "scope": "On nonsingular MCT16 targets the extra Selmer summand beyond A is Z/3^j plus F3^(2r) at every level j, and Q3/Z3 plus F3^(2r) at infinity. The extra three-primary Sha summand is F3^(2r) plus (Q3/Z3)^(1−rank E). This uses MCT19 without a rank converse.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "On nonsingular MCT16 targets the extra Selmer summand beyond A is Z/3^j plus F3^(2r) at every level j, and Q3/Z3 plus F3^(2r) at infinity. The extra three-primary Sha summand is F3^(2r) plus (Q3/Z3)^(1−rank E). This uses MCT19 without a rank converse.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+              "locator": "MC1, direct limits and the elliptic summand"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY",
+          "title": "The precise rank offset and elementary Sha summand on the selected primes",
+          "scope": "On every nonsingular target with MCT20, rank J=1+rank A and Sha(J)[3^infinity]=Sha(A)[3^infinity] plus F3^(2r). The MCT21 density counts the selected primes for fixed data. The rank identity uses the accepted all-prime converse.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "On every nonsingular target with MCT20, rank J=1+rank A and Sha(J)[3^infinity]=Sha(A)[3^infinity] plus F3^(2r). The MCT21 density counts the selected primes for fixed data. The rank identity uses the accepted all-prime converse.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+              "locator": "MC2, selected density and pointwise rank identity"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "title": "A two-Selmer bound from the companion residue matrix",
+          "scope": "In MC3 let m=omega(|R|), n the number of active primes, s=dim Sel2 E_R, d=m−1+s, rho the rank of the MC4 matrix. Then c=dim Cl(Q(cuberoot(2R²)))[2] satisfies c<=s<=c+1. The dimension of Sel2 A minus 2 lies between d−rho and d+n−1−2rho. Only the upper bound transfers to rank. The forced row dependence and the extra condition at 5 hold even with repeated factors of B.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In MC3 let m=omega(|R|), n the number of active primes, s=dim Sel2 E_R, d=m−1+s, rho the rank of the MC4 matrix. Then c=dim Cl(Q(cuberoot(2R²)))[2] satisfies c<=s<=c+1. The dimension of Sel2 A minus 2 lies between d−rho and d+n−1−2rho. Only the upper bound transfers to rank. The forced row dependence and the extra condition at 5 hold even with repeated factors of B.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+              "locator": "MC4, kernel, two reciprocity calculations and independent condition at 5"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Companion rank over Q",
+              "sense": "upper",
+              "domain": "MC3 parameters, d=m−1+dim Sel2(E_R), n active primes, rho the MC4 matrix rank",
+              "expression": "d+n−1−2rho",
+              "also_bounded_by": "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR",
+          "title": "Forcing the rational columns at any prescribed Mordell block",
+          "scope": "For each MCT16 target and fixed data a positive-density prime set has a full rational minor, n>=m and rank A<=s+n−m<=c+1+n−m. No control on the extra active primes or c is inferred.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each MCT16 target and fixed data a positive-density prime set has a full rational minor, n>=m and rank A<=s+n−m<=c+1+n−m. No control on the extra active primes or c is inferred.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+              "locator": "MC6, prescribed simple factors and compatible cyclotomic restriction"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Companion rank over Q",
+              "sense": "upper",
+              "domain": "MC6 full rational minor for an MCT16 target with s=dim Sel2(E_R)",
+              "expression": "s+n−m"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615",
+          "title": "A rank-zero companion at a nonsingular Mordell block",
+          "scope": "At R=785615 the companion has dim Sel2=2, rank zero and Sha[2]=0. The ordered 5,71 entry is 2. No elliptic rank converse is needed.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At R=785615 the companion has dim Sel2=2, rank zero and Sha[2]=0. The ordered 5,71 entry is 2. No elliptic rank converse is needed.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+              "locator": "MC8, cubic unit, matrix and the separate (48) calculation"
+            },
+            {
+              "path": "arithmetic/verify_genus_three_companion.py",
+              "sha256": "2a902412726893d0ddf83b8f3fb05c80a600b168208eac62aaa342bf0f354089",
+              "locator": "Internal finite computation in the proof"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Companion rank over Q",
+              "sense": "exact",
+              "domain": "R=785615 in MC8",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS",
+          "title": "Finitely many common-linear marked tuples per geometric class",
+          "scope": "On the smooth HG23e chart with three independent marked order-three classes coming from the three displayed divisors, the map to geometric genus-three moduli has finite fibers. Infinite rational tuples suffice.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "On the smooth HG23e chart with three independent marked order-three classes coming from the three displayed divisors, the map to geometric genus-three moduli has finite fibers. Infinite rational tuples suffice.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+              "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+              "locator": "ML1, degree exclusion, normalization by the first divisor and anti-invariant part"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION",
+          "title": "Excluding the smooth 5-integral common-linear septic chart",
+          "scope": "In the ML1 chart over Q5 independent marked classes are impossible when the displayed monic septic is integral and squarefree modulo 5. This includes the v=1 reduction boundary. No integrality assumption on the auxiliary parameters is needed. Other models and bad reductions remain possible.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "In the ML1 chart over Q5 independent marked classes are impossible when the displayed monic septic is integral and squarefree modulo 5. This includes the v=1 reduction boundary. No integrality assumption on the auxiliary parameters is needed. Other models and bad reductions remain possible.",
+          "sources": [
+            {
+              "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+              "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+              "locator": "ML2, specialization of the cubic divisors, nine reductions and two signed dependencies"
+            },
+            {
+              "path": "arithmetic/verify_genus_three_common_linear.py",
+              "sha256": "b03c29044a36bcd9e470ab287d587cd4d62d0514a86d669f5b91706d2b6a14ef",
+              "locator": "Internal finite computation in the proof"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
         }
       ],
       "open_questions": [
@@ -138622,7 +138832,7 @@
         "LY8 proves the LYW infinity difference nontorsion using good reductions59,71 and a finite polynomial-CF obstruction through degree2187. Thus the original curve, LY4 and all squarefree polynomial substitutions have no polynomial Pell unit; individual-field units remain possible. LY9 builds integral noncube norm-minus-one units on P^2+1 when P(n)=3 or6 mod9. Five simultaneous independent virtual locally cubic classes remain a separate open construction problem. Degree7 avoids the infinity three-torsion unit direction, but P=t^7+3 has no rational three-torsion and is rejected. These are internal results; real rank-five infinitude is not established.",
         "HG6 gives eight rational points and full finite group [3,6,12] of order 216, with conductor 243000. HG7 has five local coefficient dimensions. Geometric simplicity with exact [3,3,3], infinitely many geometric classes with three independent directions and the specific HG8 companion-rank bound remain open.",
         "W1–W4 give simultaneous virtuality and paired class ranks from rational three-torsion and a rational Weierstrass point. HG11 gives two directions. A single rationally branched genus-three curve with three directions would give ≫ X^(1/4)/(log X)^2 pairs of class three-rank at least three on both sides. A reducible septic would remove the logarithmic loss and force additional rational two-torsion.",
-        "HG8 supplies an explicit genus-three hyperelliptic family with rational Weierstrass points and unbounded elementary three-primary Sha by a degree-eight isogeny to E_R times a genus-two Jacobian and MCT16. Only the elliptic rank is controlled; bounding the genus-two companion rank remains open. This classical two-quotient construction does not require the MCT20 external converse.",
+        "HG8 supplies an explicit genus-three hyperelliptic family with rational Weierstrass points and unbounded elementary three-primary Sha by a degree-eight isogeny to E_R times a genus-two Jacobian and MCT16. Only the elliptic rank is controlled; bounding the genus-two companion rank remains open. This classical two-quotient construction does not require the MCT20 external converse. MC1–MC2 identify the elliptic summand. MC4–MC6 give a companion rank test and MC8 proves rank zero at R=785615. Uniform control remains open.",
         "Pagano’s linear quadratic 3-torsion second moment closes the degree-nine scalar mirror and common-fundamental-discriminant cubic-pair endpoints and gives the MP7 degree-36 and degree-54 exponents 1/18 and 1/24, up to epsilon. The full cubic minimum moment admits separation 1/81 in the cyclic packing at the conditional record costs. Exact valuation, retention and chart extraction on enough genuine abc rows remains open. The 2gamma-th conductor moment is O_epsilon(Q^(1+epsilon)); the pointwise elliptic count remains open.",
         "The fixed-projection argument establishes pure-DT extraction for every odd N>=15, and the retained degree-thirteen base and two-leaf absorption establish residual pure-DT connectivity. The one-T theorem and arbitrary-mixture collective isolation now give all minimal index-two mixture connectivity, with the pure-DT degree-seven exceptions retained. Independent mathematical review is pending.",
         "SP1 reduces septic Pell rows to degree profiles (2,3) and (5,4), with individual nonzero torsion but no automatic independence. SP2 exhausts all15625 normalized F5 polynomials and bounds every smooth septic square-plus-one Jacobian three-rank by four. A degree-preserving integral rank-five candidate must therefore be bad at five. The explicit bad-at-five S7 control meets the unit/local-cube congruences for one section and has exactly one rational direction. The five-class endpoint stays open.",
@@ -372385,9 +372595,14 @@
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
             "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+            "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+            "locator": "ML1–ML2, finite fibers and the necessary exclusion at five"
           }
         ],
-        "next_action": "Use a non-diagonal HLP parameter curve or a different two-torsion marking, and certify a rational quotient conic and nonconstant geometric moduli. HG10 exhausts and excludes the repeated marked-factor chart; its only two nondegenerate rational images have definite conics. Alternatively construct a global rational family on HG7."
+        "next_action": "Use a non-diagonal HLP parameter curve or a different two-torsion marking, and certify a rational quotient conic and nonconstant geometric moduli. HG10 exhausts and excludes the repeated marked-factor chart; its only two nondegenerate rational images have definite conics. Alternatively construct a global rational family on HG7. On the HG23e route with marked divisors, restrict to f with denominator at 5 or singular reduction by ML2. ML1 makes infinite tuples sufficient for infinite geometric classes."
       },
       {
         "id": "GAP-ARITH-GENUS-THREE-WEIERSTRASS-THREE-VIRTUAL-DIRECTIONS",
@@ -372432,9 +372647,14 @@
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
             "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "Remaining uniform bound, sufficient conditions for unbounded r"
           }
         ],
-        "next_action": "Retain the original MCT/HG8 compatibility task as a separate open branch. Prove a uniform rank bound for its genus-two companions on an infinite eligible Mordell parameter subfamily; do not infer one from the different HG14 HLP family."
+        "next_action": "Use the two defects of MC4 or control c+n−m on the full-minor subfamilies of MC6 for unbounded r. MC8 gives one rank-zero companion and MC2 identifies the exact rank offset on the selected primes. The HG14 family is different."
       },
       {
         "id": "JAC-SEXTIC-KELLER-TANGENT-CONIC-NONBINARY-AXIAL-FIRST-CORRECTION",
@@ -400632,7 +400852,7 @@
         "evidence_type": "open_obligation",
         "dependency_coverage": "partial",
         "scope": "Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences.",
-        "next_action": "Separate known-row components, determine viable residual components and their dimensions/genus, then prove rational nonemptiness or a scoped obstruction. Verify all global class and simplicity/torsion conditions on any solution.",
+        "next_action": "Separate known-row components, determine viable residual components and their dimensions/genus, then prove rational nonemptiness or a scoped obstruction. Verify all global class and simplicity/torsion conditions on any solution. On the HG23e route with marked divisors, restrict to f with denominator at 5 or singular reduction by ML2. ML1 makes infinite tuples sufficient for infinite geometric classes.",
         "sources": [
           {
             "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
@@ -400643,6 +400863,11 @@
             "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
             "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
             "locator": "Corollary W4, applications and the remaining genus-three problem"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+            "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+            "locator": "ML1–ML2, finite fibers and the necessary exclusion at five"
           }
         ]
       },
@@ -435283,11 +435508,17 @@
             "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
             "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
             "locator": "HG23e, equations (8) and (9), retain smoothness and independence"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+            "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+            "locator": "ML1–ML2, finite fibers and the necessary exclusion at five"
           }
         ],
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "endpoint_role": "alternative_method"
+        "endpoint_role": "alternative_method",
+        "next_action": "On the HG23e route with marked divisors, restrict to f with denominator at 5 or singular reduction by ML2. ML1 makes infinite tuples sufficient for infinite geometric classes."
       },
       {
         "id": "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT",
@@ -437249,6 +437480,226 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS",
+        "title": "Odd-degree Kummer coordinates, root evaluation and local dimensions",
+        "scope": "For separable monic odd-degree hyperelliptic equations, use the norm-square kernel, evaluation on closed points and at rational roots, local image dimensions, good odd-prime unramified image and the even-valuation exact sequence for units and ideal classes.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf",
+            "sha256": "b4854a404601da748a687c64a3d72a36033590a4ba911b7021db53340c5aa9d1",
+            "locator": "Section 4, Lemmas 4.1, 4.3–4.4, 4.8–4.9 and Propositions 4.2, 4.6"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+        "title": "Quadratic Hilbert symbol product formula over number fields",
+        "scope": "For classes over a number field the quadratic Hilbert symbols have product one. The local pairing is bilinear and pairing a unit with a class at odd residue characteristic evaluates its residue character to the valuation power.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "III §4, Theorem 4.4 and Remark 4.8, V Example 5.4, local norm criterion and global product formula"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615",
+        "title": "Mordell companion arithmetic at 785615",
+        "scope": "The odd class number bound, dyadic norm-one unit and residue matrix at R=785615 and the four zero values of the symbol at 2213 using (47). Internal CPython 3.12.3 and PARI/GP 2.15.4 execution.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_genus_three_companion.py",
+            "sha256": "2a902412726893d0ddf83b8f3fb05c80a600b168208eac62aaa342bf0f354089",
+            "locator": "COMPUTATION and main, odd quotient certificate and raw pairing symbols"
+          },
+          {
+            "path": "arithmetic/verify_mordell_one_prime_points.py",
+            "sha256": "1eaa1051213db81e5aba28ae5b0582d4027fe9ffa5cd2162f117be8e9c978650",
+            "locator": "Import or input to the symbol calculation at 2213 using (47)"
+          },
+          {
+            "path": "arithmetic/verify_mordell_ray_pairing.py",
+            "sha256": "9be13e0e5b532f4bf9324ce8c8b1a91417e87aada868ca0d20b11143bb92e2d0",
+            "locator": "Import or input to the symbol calculation at 2213 using (47)"
+          },
+          {
+            "path": "arithmetic/mordell_one_prime_point_certificates.json",
+            "sha256": "d5bd100f08fd3ab5a5deea05288f358ddcd2e8de363de259009b260e7dd4f59a",
+            "locator": "Import or input to the symbol calculation at 2213 using (47)"
+          }
+        ]
+      },
+      {
+        "id": "EVIDENCE-ARITH-GENUS-THREE-COMMON-LINEAR-FIVE",
+        "title": "Nine smooth reductions of the HG23e equations at five",
+        "scope": "Complete enumeration over F5 including the v=1 residue boundary, degree-three effective divisor counts, all 125 cubic tests per surviving polynomial and signed identities. Internal CPython 3.12.3 and PARI/GP 2.15.4 execution.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_genus_three_common_linear.py",
+            "sha256": "b03c29044a36bcd9e470ab287d587cd4d62d0514a86d669f5b91706d2b6a14ef",
+            "locator": "jacorder, relation and complete triple enumeration"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES",
+        "title": "Local Kummer images of the genus-two Mordell companion",
+        "scope": "For odd squarefree R divisible by 5 and congruent to ±4 mod 9, MC3 computes the local images for x(x+1)(x³−2R²), using the slice b=1 at 2, and for E_R. Among primes ell>3 of B=1+2R² the active ones have odd depth or (−3/ell)=1.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "MC3, including the dyadic line and arbitrary collision depth"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RAY-CHARACTER-COMPARISON",
+        "title": "Comparison with pure-cubic ray characters",
+        "scope": "In MC3 the finite ray two-character dimension s-prime from TD2 differs from s by at most one. The dyadic lines in the two descents are distinct.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "MC5, the two distinct local tests"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN",
+        "title": "Small elliptic Selmer dimension and large prescribed minors after relaxing primality",
+        "scope": "There are acceptable sign-symmetric squarefree families with arbitrarily large fixed rational minors and lower relative density at least one third of s<=1. This mean supplies no estimate on the required moving primes.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "MC7, compatible conditions and Theorem 1.4"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-MORDELL-RANK-ONE-785615",
+        "title": "A Mordell cover of rank one at 785615",
+        "scope": "With MCT20 the genus-three Jacobian at R=785615 has rank one and a direct summand F3² in three-primary Sha, complementary to the companion contribution.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "MC9, rank and remaining unknown summand"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-COMPANION-TWO-MATRIX-DEFECTS",
+        "title": "Bound both companion matrix defects together",
+        "scope": "For nonsingular MCT16 data with r unbounded, find members with d+n−1−2rho bounded by an absolute constant in MC4.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "Remaining uniform bound, sufficient conditions for unbounded r"
+          }
+        ],
+        "next_action": "Control the two nullities after removing the universal dependence. A lower bound on Selmer dimension alone cannot rule out bounded rank.",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK",
+        "title": "Control additional active divisors and the pure cubic class rank together",
+        "scope": "For unbounded r find nonsingular MCT16 members with the MC6 full rational minor and uniformly bounded c+n−m on those same members.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+            "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+            "locator": "Remaining uniform bound, sufficient conditions for unbounded r"
+          }
+        ],
+        "next_action": "Keep the prescribed prime conditions while bounding extra active factors of 1+2R² and the two-rank of the ordinary cubic class group. MC7 alone does not control this thin set.",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES",
+        "title": "Find infinitely many independent rational common-linear tuples",
+        "scope": "Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+            "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+            "locator": "Remaining construction and ML1, infinite parameter tuples"
+          }
+        ],
+        "next_action": "Use the singular or nonintegral reductions at 5 remaining after ML2. Exclude duplicate and dependent rows.",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
       }
     ],
     "implications": [
@@ -684329,6 +684780,241 @@
           "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "Induced matchings after changing the target, (28)–(29)"
         }
+      },
+      {
+        "id": "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-MORDELL-COVER-UNBOUNDED-THREE-SHA",
+          "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC1, direct limits and the elliptic summand"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION",
+          "ARITH-MORDELL-NONSINGULAR-TARGET-RANK-ONE-UNDER-RAMIFIED-CM-CONVERSE",
+          "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC2, selected density and pointwise rank identity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES-PROOF",
+        "premises": [
+          "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC3, including the dyadic line and arbitrary collision depth"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES",
+          "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC4, kernel, two reciprocity calculations and independent condition at 5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RAY-CHARACTER-COMPARISON-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "ARITH-MORDELL-PURE-CUBIC-TWO-SELMER-EXACT-LOCAL-IMAGES",
+          "ARITH-MORDELL-PURE-CUBIC-TWO-SELMER-RAY-CHARACTERS"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-RAY-CHARACTER-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC5, the two distinct local tests"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "ARITH-MORDELL-RAY-JOINT-TAME-GOVERNING-GROUP",
+          "ARITH-MORDELL-RAY-ONE-MOVING-PRIME-ARBITRARY-BLOCK",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC6, prescribed simple factors and compatible cyclotomic restriction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR",
+          "EXT-ARITH-ALPOGE-BHARGAVA-SHNIDMAN-CUBIC-TWIST-TWO-SELMER-MEAN"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC7, compatible conditions and Theorem 1.4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615",
+          "ARITH-MORDELL-RAY-NORMALIZED-TAME-PAIRWISE-VARIATION",
+          "ARITH-MORDELL-RAY-RANK-ZERO-71-355",
+          "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC8, cubic unit, matrix and the separate (48) calculation"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-MORDELL-RANK-ONE-785615-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY",
+          "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-MORDELL-RANK-ONE-785615",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "MC9, rank and remaining unknown summand"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+          "locator": "ML1, degree exclusion, normalization by the first divisor and anti-invariant part"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION-PROOF",
+        "premises": [
+          "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS",
+          "EVIDENCE-ARITH-GENUS-THREE-COMMON-LINEAR-FIVE",
+          "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND"
+        ],
+        "conclusion": "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+          "locator": "ML2, specialization of the cubic divisors, nine reductions and two signed dependencies"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-MC6-FULL-MINOR-TO-MATRIX-DEFECTS",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK",
+          "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-COMPANION-TWO-MATRIX-DEFECTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "Remaining uniform bound, sufficient conditions for unbounded r"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-MC4-DEFECTS-TO-COMPANION-RANK",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-COMPANION-TWO-MATRIX-DEFECTS",
+          "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+          "ARITH-GENUS-THREE-MORDELL-COVER-UNBOUNDED-THREE-SHA",
+          "ARITH-MORDELL-RAY-ONE-MOVING-PRIME-ARBITRARY-BLOCK"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-UNBOUNDED-THREE-SHA-GLUING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f",
+          "locator": "Remaining uniform bound, sufficient conditions for unbounded r"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-ML1-FINITE-FIBERS-TO-INFINITE-THREE-RANK",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES",
+          "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-INFINITE-MAXIMAL-THREE-TORSION-FAMILY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+          "locator": "Remaining construction and ML1, infinite parameter tuples"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-ML1-INFINITE-TO-SINGLE-TUPLE",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES",
+          "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29",
+          "locator": "Remaining construction and ML1, infinite parameter tuples"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -716282,6 +716968,15 @@
               "nodes": [
                 "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
                 "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "locator": "MC4, III §4 and V Example 5.4, Hilbert symbols and product formula",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+                "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND"
               ]
             }
           ],
@@ -770197,6 +770892,15 @@
                 "ARITH-ABC-CUBIC-TANGENT-ROOT-SIGN-AND-SPLIT-RAY-HASSE-CRITERION",
                 "ARITH-MORDELL-PURE-CUBIC-RAY-TWO-TORSION-ACCEPTABLE-MEAN"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "locator": "MC7, Theorem 1.4, sign-symmetric acceptable squarefree sets",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-BHARGAVA-SHNIDMAN-CUBIC-TWIST-TWO-SELMER-MEAN",
+                "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -771617,6 +772321,16 @@
                 "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT",
                 "ARITH-MORDELL-DOUBLED-SIMULTANEOUS-NEGATIVE-TWIST-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "locator": "MC3–MC4, §4, local dimensions, Kummer evaluations, units and class group",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS",
+                "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES",
+                "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND"
+              ]
             }
           ],
           "verification": "source_read",
@@ -772165,6 +772879,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS"
+              ]
+            },
+            {
+              "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+              "locator": "ML2, Section 1.1, reduction on three-torsion at 5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND",
+                "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION"
               ]
             }
           ],
@@ -787807,6 +788530,27 @@
               "role": "context",
               "nodes": [
                 "CM-FIXED-BOTH-FROBENIUS-ACTIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-PARI-BNFCERTIFY-QUOTIENT",
+          "title": "PARI/GP general number fields function catalogue",
+          "citation": "The PARI Group, bnfcertify, quotient-only flag 1. Checked against the local GP 2.15.4 help.",
+          "urls": [
+            "https://pari.math.u-bordeaux.fr/dochtml/html-stable/General_number_fields.html#bnfcertify"
+          ],
+          "verification": "source_read",
+          "resource_type": "documentation",
+          "uses": [
+            {
+              "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+              "locator": "MC8, odd quotient bound and exact unit checks",
+              "role": "mathematical_input",
+              "nodes": [
+                "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615",
+                "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615"
               ]
             }
           ]
@@ -840824,7 +841568,8 @@
           "claims": [
             "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
             "EXT-ODD-IDEAL-CLASS-PRIME-POOLS",
-            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1006992,7 +1007737,8 @@
           "role": "evidence",
           "claims": [
             "EVIDENCE-ARITH-MORDELL-RAY-PAIRING-EXACT",
-            "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES"
+            "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES",
+            "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1009319,7 +1010065,9 @@
           "path": "arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf",
           "sha256": "b4854a404601da748a687c64a3d72a36033590a4ba911b7021db53340c5aa9d1",
           "role": "reference",
-          "claims": [],
+          "claims": [
+            "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS"
+          ],
           "dependencies": [
             "EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT"
           ],
@@ -1010789,7 +1011537,8 @@
           "role": "evidence",
           "claims": [
             "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES",
-            "ARITH-MORDELL-ONE-PRIME-QUADRATIC-POINT-FAMILY-AND-RANK-ONE-CONTROLS"
+            "ARITH-MORDELL-ONE-PRIME-QUADRATIC-POINT-FAMILY-AND-RANK-ONE-CONTROLS",
+            "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1010802,7 +1011551,8 @@
           "role": "evidence",
           "claims": [
             "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES",
-            "ARITH-MORDELL-ONE-PRIME-QUADRATIC-POINT-FAMILY-AND-RANK-ONE-CONTROLS"
+            "ARITH-MORDELL-ONE-PRIME-QUADRATIC-POINT-FAMILY-AND-RANK-ONE-CONTROLS",
+            "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1096209,6 +1096959,207 @@
           "role": "evidence",
           "explanation": "Complete word enumeration for the twelve finite cases of C4.",
           "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5"
+        },
+        {
+          "path": "arithmetic/GENUS_THREE_MORDELL_COMPANION_DESCENT.md",
+          "claims": [
+            "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION",
+            "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY",
+            "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES",
+            "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND",
+            "ARITH-GENUS-THREE-COMPANION-RAY-CHARACTER-COMPARISON",
+            "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR",
+            "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN",
+            "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615",
+            "ARITH-GENUS-THREE-MORDELL-RANK-ONE-785615"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-MORDELL-COVER-UNBOUNDED-THREE-SHA",
+            "ARITH-MORDELL-NONSINGULAR-BLOCK-THREE-PRIMARY-DICHOTOMY-AND-CORANK-ONE",
+            "ARITH-MORDELL-NONSINGULAR-TARGET-RANK-ONE-UNDER-RAMIFIED-CM-CONVERSE",
+            "ARITH-MORDELL-NONSINGULAR-FIXED-BLOCK-PRIME-DENSITY",
+            "EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "ARITH-MORDELL-PURE-CUBIC-TWO-SELMER-EXACT-LOCAL-IMAGES",
+            "ARITH-MORDELL-PURE-CUBIC-TWO-SELMER-RAY-CHARACTERS",
+            "ARITH-MORDELL-RAY-JOINT-TAME-GOVERNING-GROUP",
+            "ARITH-MORDELL-RAY-ONE-MOVING-PRIME-ARBITRARY-BLOCK",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-ALPOGE-BHARGAVA-SHNIDMAN-CUBIC-TWIST-TWO-SELMER-MEAN",
+            "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615",
+            "ARITH-MORDELL-RAY-NORMALIZED-TAME-PAIRWISE-VARIATION",
+            "ARITH-MORDELL-RAY-RANK-ZERO-71-355",
+            "EVIDENCE-ARITH-MORDELL-ONE-PRIME-POINT-CERTIFICATES"
+          ],
+          "gaps": [
+            "GAP-ARITH-GENUS-THREE-COMPANION-TWO-MATRIX-DEFECTS",
+            "GAP-ARITH-GENUS-THREE-COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK",
+            "GAP-ARITH-GENUS-THREE-UNBOUNDED-THREE-SHA-GLUING"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition MC1.** On each nonsingular fixed-block target of",
+              "kind": "proposition",
+              "line": 11,
+              "title": "Proposition MC1.** On each nonsingular fixed-block target of",
+              "nodes": [
+                "ARITH-GENUS-THREE-MORDELL-PRIMARY-DECOMPOSITION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MC2.** With the accepted all-prime converse input of MCT20,",
+              "kind": "corollary",
+              "line": 30,
+              "title": "Corollary MC2.** With the accepted all-prime converse input of MCT20,",
+              "nodes": [
+                "ARITH-GENUS-THREE-MORDELL-SELECTED-PRIME-RANK-IDENTITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma MC3.** In coordinates \\((\\alpha,b,\\beta)\\) the following",
+              "kind": "lemma",
+              "line": 75,
+              "title": "Lemma MC3.** In coordinates \\((\\alpha,b,\\beta)\\) the following",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-TWO-DESCENT-LOCAL-IMAGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem MC4.** Let \\(c=\\dim\\mathrm{Cl}(K)[2]\\). Then \\(c\\le s\\le c+1\\),",
+              "kind": "theorem",
+              "line": 174,
+              "title": "Theorem MC4.** Let \\(c=\\dim\\mathrm{Cl}(K)[2]\\). Then \\(c\\le s\\le c+1\\),",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MC5.** Let \\(s'\\) be the two-Selmer dimension of",
+              "kind": "corollary",
+              "line": 261,
+              "title": "Corollary MC5.** Let \\(s'\\) be the two-Selmer dimension of",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-RAY-CHARACTER-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem MC6.** Fix any MCT16 data \\(r,R_0\\) and any target block.",
+              "kind": "theorem",
+              "line": 274,
+              "title": "Theorem MC6.** Fix any MCT16 data \\(r,R_0\\) and any target block.",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MC7.** If the moving prime requirement and the block",
+              "kind": "corollary",
+              "line": 308,
+              "title": "Corollary MC7.** If the moving prime requirement and the block",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition MC8.** For \\(R=5\\cdot71\\cdot2213=785615\\),",
+              "kind": "proposition",
+              "line": 327,
+              "title": "Proposition MC8.** For \\(R=5\\cdot71\\cdot2213=785615\\),",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary MC9.** For this \\(R\\), MC1 applies with \\(r=1\\).",
+              "kind": "corollary",
+              "line": 353,
+              "title": "Corollary MC9.** For this \\(R\\), MC1 applies with \\(r=1\\).",
+              "nodes": [
+                "ARITH-GENUS-THREE-MORDELL-RANK-ONE-785615"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "MC1–MC9, exact elliptic contribution, local images, companion matrix and one rank-zero companion.",
+          "sha256": "1545a90870b7913aee7df85b128350fb663b7ca18c27fe774028200a7120461f"
+        },
+        {
+          "path": "arithmetic/GENUS_THREE_COMMON_LINEAR_THIRD_NORM.md",
+          "claims": [
+            "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS",
+            "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION",
+            "EVIDENCE-ARITH-GENUS-THREE-COMMON-LINEAR-FIVE",
+            "EXT-ARITH-MULLER-REITSMA-GOOD-REDUCTION-TORSION-BOUND"
+          ],
+          "gaps": [
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES",
+            "GAP-ARITH-GENUS-THREE-INFINITE-MAXIMAL-THREE-TORSION-FAMILY",
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition ML1.** On this locus with independent \\(P_i\\), there",
+              "kind": "proposition",
+              "line": 21,
+              "title": "Proposition ML1.** On this locus with independent \\(P_i\\), there",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMMON-LINEAR-FINITE-MODULI-FIBERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem ML2.** On the same locus over \\(\\mathbb Q_5\\), three",
+              "kind": "theorem",
+              "line": 55,
+              "title": "Theorem ML2.** On the same locus over \\(\\mathbb Q_5\\), three",
+              "nodes": [
+                "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "ML1–ML2, finite fibers in moduli and exclusion at five in the common linear chart.",
+          "sha256": "6b960ab8d1255ca13c03c0b3213d609df4739323a97772ecc86154bdf9599f29"
+        },
+        {
+          "path": "arithmetic/verify_genus_three_companion.py",
+          "claims": [
+            "EVIDENCE-ARITH-GENUS-THREE-MORDELL-785615",
+            "ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact odd class-number bound, dyadic unit, two residue ranks and four raw symbols at q=2213.",
+          "sha256": "2a902412726893d0ddf83b8f3fb05c80a600b168208eac62aaa342bf0f354089"
+        },
+        {
+          "path": "arithmetic/verify_genus_three_common_linear.py",
+          "claims": [
+            "EVIDENCE-ARITH-GENUS-THREE-COMMON-LINEAR-FIVE",
+            "ARITH-GENUS-THREE-COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Complete F5 reduction table, cubic lists and signed dependence certificates.",
+          "sha256": "b03c29044a36bcd9e470ab287d587cd4d62d0514a86d669f5b91706d2b6a14ef"
         }
       ]
     },

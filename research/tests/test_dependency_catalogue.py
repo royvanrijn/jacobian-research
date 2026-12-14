@@ -538,6 +538,40 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(classified[goal]["assumptions"], [diagonal])
         self.assertEqual(classified["GAP-" + prefix + "IMPRIMITIVE-LIFT-GLUING"]["state"], "open")
 
+    def test_mordell_companion_and_common_linear_limits(self):
+        a = "ARITH-GENUS-THREE-"
+        gap = "GAP-" + a
+        rank = gap + "UNBOUNDED-THREE-SHA-GLUING"
+        family = gap + "INFINITE-MAXIMAL-THREE-TORSION-FAMILY"
+        example = a + "COMPANION-RANK-ZERO-785615"
+        elliptic = a + "MORDELL-RANK-ONE-785615"
+        obstruction = a + "COMMON-LINEAR-SMOOTH-FIVE-OBSTRUCTION"
+        base = self.graph.evaluate()
+        for key in (rank, family, gap + "THIRD-NORM-INDEPENDENT-ONLY"):
+            self.assertEqual(base[key]["state"], "open")
+        for key in (example, elliptic, obstruction):
+            self.assertEqual(base[key]["state"], "proved")
+        without = self.graph.evaluate({
+            "ARITH-MORDELL-NONSINGULAR-TARGET-RANK-ONE-UNDER-RAMIFIED-CM-CONVERSE": "open"
+        })
+        self.assertEqual(without[elliptic]["state"], "open")
+        for key in (example, a + "MORDELL-PRIMARY-DECOMPOSITION"):
+            self.assertEqual(without[key]["state"], "proved")
+        controls = self.graph.evaluate({
+            "EVIDENCE-" + a + "MORDELL-785615": "open",
+            "EVIDENCE-" + a + "COMMON-LINEAR-FIVE": "open",
+        })
+        for key in (example, elliptic, obstruction):
+            self.assertEqual(controls[key]["state"], "open")
+        self.assertEqual(controls[a + "COMPANION-RESIDUE-MATRIX-BOUND"]["state"], "proved")
+        route = self.graph.evaluate({
+            gap + "COMPANION-ACTIVE-PRIMES-AND-CLASS-RANK": "proved",
+            gap + "THIRD-NORM-INFINITE-RATIONAL-TUPLES": "proved",
+        })
+        for key in (rank, family, gap + "THIRD-NORM-INDEPENDENT-ONLY"):
+            self.assertEqual(route[key]["state"], "conditional")
+        self.assertEqual(route[gap + "THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"]["state"], "open")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
