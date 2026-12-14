@@ -32539,7 +32539,8 @@
               "parameters": {
                 "k": 3
               },
-              "units": "correlation"
+              "units": "correlation",
+              "superseded_by": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000"
             }
           ]
         },
@@ -32571,7 +32572,8 @@
               "parameters": {
                 "k": 3
               },
-              "units": "correlation"
+              "units": "correlation",
+              "superseded_by": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000"
             }
           ]
         },
@@ -33614,7 +33616,8 @@
               "parameters": {
                 "k": 3
               },
-              "units": "correlation"
+              "units": "correlation",
+              "superseded_by": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000"
             }
           ]
         },
@@ -61304,6 +61307,13 @@
               "sense": "exact",
               "value": 0,
               "units": "lower exponent a"
+            },
+            {
+              "quantity": "terminal order covered for every ordinary binomial",
+              "domain": "a ≥ 0, d ≥ 1, ordinary factorial moments, characteristic zero",
+              "sense": "range",
+              "expression": "N ≥ 2",
+              "units": "terminal order"
             }
           ],
           "replay_commands": [
@@ -61551,7 +61561,8 @@
               "domain": "a ≥ 0, d ≥ 1, ordinary factorial moments, characteristic zero",
               "sense": "range",
               "expression": "2 ≤ N ≤ 12",
-              "units": "terminal order"
+              "units": "terminal order",
+              "also_bounded_by": "FACTORIAL-ORDINARY-BINOMIAL-SFC"
             }
           ]
         },
@@ -61787,7 +61798,8 @@
               "domain": "a ≥ 0, d ≥ 1, ordinary factorial moments, characteristic zero",
               "sense": "range",
               "expression": "2 ≤ N ≤ 24",
-              "units": "terminal order"
+              "units": "terminal order",
+              "also_bounded_by": "FACTORIAL-ORDINARY-BINOMIAL-SFC"
             }
           ]
         },
@@ -119171,7 +119183,8 @@
               "domain": "Positive powerful triples n-1,n,n+1 with 2<=n<=X and nonfundamental outer-kernel Pell index.",
               "sense": "upper",
               "expression": "O(X^(1/6))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -119239,7 +119252,8 @@
               "domain": "Positive powerful triples n-1,n,n+1 with 2<=n<=X and nonfundamental outer-kernel Pell index.",
               "sense": "upper",
               "expression": "O_epsilon(X^(293/3660+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -119269,7 +119283,8 @@
               "domain": "All positive powerful triples n-1,n,n+1 with 2<=n<=X.",
               "sense": "upper",
               "expression": "O_epsilon(X^(293/1220+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -120484,7 +120499,8 @@
               "domain": "All positive powerful triples n-1,n,n+1 with 2<=n<=X.",
               "sense": "upper",
               "expression": "O_epsilon(X^(6/25+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -120874,7 +120890,8 @@
               "domain": "Powerful triples n-1,n,n+1 with 2<=n<=X.",
               "sense": "upper",
               "expression": "O_epsilon(X^((6/25-10^-7)+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -121034,7 +121051,8 @@
               "domain": "Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon.",
               "sense": "upper",
               "expression": "O_epsilon(Y^((6/25-10^-7)+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE"
             }
           ]
         },
@@ -121064,7 +121082,8 @@
               "domain": "Positive n<=X admitting a width k>=3.",
               "sense": "upper",
               "expression": "O_epsilon(X^((6/25-10^-7)+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS"
             }
           ]
         },
@@ -121520,6 +121539,13 @@
               "sense": "upper",
               "expression": "O(1)",
               "units": "count"
+            },
+            {
+              "quantity": "nonfundamental consecutive powerful centers",
+              "domain": "Positive powerful triples n-1,n,n+1 with 2<=n<=X and nonfundamental outer-kernel Pell index.",
+              "sense": "upper",
+              "expression": "O(1)",
+              "units": "count"
             }
           ],
           "graph_scope_note": "Only finitely many m>=1 have m, m+1 and m+2 all powerful."
@@ -121713,7 +121739,8 @@
               "domain": "Powerful triples with 2<=n<=X and Pell index k>1.",
               "sense": "upper",
               "expression": "O_epsilon(X^((6/25-10^-7)/3+epsilon))",
-              "units": "count"
+              "units": "count",
+              "also_bounded_by": "ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS"
             }
           ]
         },
@@ -216990,7 +217017,8 @@
             "domain": "Unbuffered full-cycle D5 bouquet T_t on 4t+1 sheets, t an integer at least 2",
             "units": "ordinary signed adjacent Hurwitz moves with common sheet relabelings free",
             "sense": "lower",
-            "expression": "t-1"
+            "expression": "t-1",
+            "also_bounded_by": "ARITH-D5-UNBUFFERED-BOUQUET-QUADRATIC-LOWER"
           }
         ]
       },
@@ -281872,7 +281900,8 @@
             "quantity": "exponent error after the leading 2/r^2 saving",
             "domain": "Primitive triples with all fixed offsets u>=v>=0, p=r+u, q=r+v",
             "sense": "upper",
-            "expression": "O_(u,v)(r^(-17/8)*(log r)^(1/8))"
+            "expression": "O_(u,v)(r^(-17/8)*(log r)^(1/8))",
+            "also_bounded_by": "ARITH-POWERFUL-ALL-FIXED-OFFSETS-TAYLOR-ERROR"
           }
         ],
         "sources": [
