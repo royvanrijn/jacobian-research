@@ -478,8 +478,10 @@ neighborhood up to correlation one.
 
 On \(2\cdot10^{-41}<e\le2\cdot10^{-24}\) a nonsimplex contact
 must have two genuine junctions in \(B_{15.5}\) at distance in
-\((.001h,10^9 e)\). The extension down to \(1-2\cdot10^{-48}\)
-is **conditional** on excluding such pairs. At larger noise even the global estimates
+\((.001h,10^9 e)\). [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md)
+excludes all such pairs throughout this range and gives the
+unrestricted extension down to \(1-2\cdot10^{-48}\).
+At larger noise even the global estimates
 here require further work. The aligned-arc method alone has a
 [positive witness at .9613](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md).
 
