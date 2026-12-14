@@ -2302,6 +2302,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact integer merger test for two bounded clocks | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
 | An exact six-step delay for smaller Collatz visitors | Internal result | proved | [Source](COLLATZ_SIX_STEPS.md) |
 | Arbitrary zero extensions with a strictly smaller ternary visitor | Internal result | proved | [Source](COLLATZ_SIX_STEPS.md) |
+| Delay decomposition after optimizing a long odd run | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
+| Unbounded finite delays for smaller visitors to Mersenne orbits | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
+| Smaller visitors can fail through a linear window beyond the input bits | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

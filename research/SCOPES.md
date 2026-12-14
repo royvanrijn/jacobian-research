@@ -93517,6 +93517,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used.
 
+### ARITH-COLLATZ-DELAY-CUT
+
+[Delay decomposition after optimizing a long odd run](arithmetic/COLLATZ_LONG_DELAYS.md)
+
+**Exact scope:** For a 12m-step odd rise and r<=2m following steps, replace the suffix by one maximizing its odd count at fixed shifted offset and shorten the rise. Every no-larger source reaching that endpoint with at most 3m/5 extra steps has the same suffix offset and a nonnegative delay given by the three terms in (2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used.
+
+### ARITH-COLLATZ-FINITE-DELAYS
+
+[Unbounded finite delays for smaller visitors to Mersenne orbits](arithmetic/COLLATZ_LONG_DELAYS.md)
+
+**Exact scope:** For every a>=1 and L>=0, infinitely many b=2^n-1 have minimum smaller-visitor delay strictly above a log_2(3) and at most 2a+ceil(3a/4) simultaneously at all native dates from zero through n+3+L.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used.
+
+### ARITH-COLLATZ-LINEAR-DELAY-WINDOW
+
+[Smaller visitors can fail through a linear window beyond the input bits](arithmetic/COLLATZ_LONG_DELAYS.md)
+
+**Exact scope:** For every sufficiently large multiple m of ten at least c 2^m/m^2 distinct b in [2^(10m),2^(13m)) have no smaller visitor by h+m/2 at any native clock h through bit length plus m. No claim for unrestricted clocks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93653,6 +93695,7 @@ Tracked obligations from the catalogue:
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-MERGER-CODING | claim | proved / partial | A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset. | [arithmetic/COLLATZ_MERGER_TREE.md](arithmetic/COLLATZ_MERGER_TREE.md): Finite tests, first three paragraphs |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
+| ARITH-COLLATZ-SHIFTED-OFFSET | claim | proved / partial | The shifted offset of a length r parity word with p odd letters is between zero and 3^r, and divided by 3^p is at most 2^(r-p)-1. Integral endpoints force the prescribed parities. | [arithmetic/COLLATZ_LONG_DELAYS.md](arithmetic/COLLATZ_LONG_DELAYS.md): Reduction to a long odd run, shifted coordinate and offset bounds |
 | ARITH-CONNORS-KEATING-LOCAL-MODEL | claim | proved / partial | For b the sums-of-two-squares indicator, the projected rough model has principal and chi4 branches. Its fixed-h model product is asymptotic to C(h)x/log x by finite inert square/dyadic prefixes and a dimension-one fundamental-lemma sieve; delta2=W2/4 and delta_p=p/(p+1)(1-p^(-v_p(h)-1)). This arithmetic/model evaluation is independent of the centered graph comparison. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16 |
 | ARITH-COUPLED-GAUSSIAN-PROFILE-ARITHMETIC | claim | proved / partial | P_G=C4 disjointunion2C4 byGaussianUF. At2 its valueclosure is(1+4Z2)union(2+8Z2); atoddinertp onlyunits. Sharedtriplemod8rootcountR8 has exactly45positivepairs: bothcoordinates!=2 andexcluding(6,3),(6,7),(3,6),(7,6). Everymod8rootlifts byunitminor; Γrelativec4^5 is2R8. Exactsymboliclocalproof; finitechecks areauxiliary. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section5 GaussianUF, qtable, 45classes, 2-adic lifts and finite-factor evaluation |
 | ARITH-COUPLED-MIXED-FINITE-CONTROLS | claim | proved / partial | The retained standard-library checker passes 11,534 exact diagnostic controls at limit 2400, covering coefficient identities, residues, separate prime-multiplicity parity, target-prime vanishing, content extraction, local factors and averaging domains, with deliberately false alternatives rejected. These finite ranges do not certify an analytic asymptotic, a distribution remainder, eventual coverage or a cutoff. | [arithmetic/eisenstein-restricted-prime-sums/verify_coupled_gaussian_eisenstein_sieve.py](arithmetic/eisenstein-restricted-prime-sums/verify_coupled_gaussian_eisenstein_sieve.py): Exact deterministic diagnostics with assertion and output guards; [arithmetic/eisenstein-restricted-prime-sums/coupled_gaussian_eisenstein_sieve_checks.json](arithmetic/eisenstein-restricted-prime-sums/coupled_gaussian_eisenstein_sieve_checks.json): PASS, limit 2400 and total_checks 11534 |

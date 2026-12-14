@@ -131039,6 +131039,96 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used."
+        },
+        {
+          "id": "ARITH-COLLATZ-DELAY-CUT",
+          "title": "Delay decomposition after optimizing a long odd run",
+          "scope": "For a 12m-step odd rise and r<=2m following steps, replace the suffix by one maximizing its odd count at fixed shifted offset and shorten the rise. Every no-larger source reaching that endpoint with at most 3m/5 extra steps has the same suffix offset and a nonnegative delay given by the three terms in (2).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+              "locator": "Lemma (cut and delay)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_long_delays.py",
+              "sha256": "8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+              "locator": "Inverse enumeration, Mersenne congruences, signed cuts and selection of minima"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "checker": "arithmetic/verify_collatz_long_delays.py",
+          "artifact_hash": "sha256:8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used."
+        },
+        {
+          "id": "ARITH-COLLATZ-FINITE-DELAYS",
+          "title": "Unbounded finite delays for smaller visitors to Mersenne orbits",
+          "scope": "For every a>=1 and L>=0, infinitely many b=2^n-1 have minimum smaller-visitor delay strictly above a log_2(3) and at most 2a+ceil(3a/4) simultaneously at all native dates from zero through n+3+L.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+              "locator": "Theorem (finite delays)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_long_delays.py",
+              "sha256": "8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+              "locator": "Inverse enumeration, Mersenne congruences, signed cuts and selection of minima"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "checker": "arithmetic/verify_collatz_long_delays.py",
+          "artifact_hash": "sha256:8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used."
+        },
+        {
+          "id": "ARITH-COLLATZ-LINEAR-DELAY-WINDOW",
+          "title": "Smaller visitors can fail through a linear window beyond the input bits",
+          "scope": "For every sufficiently large multiple m of ten at least c 2^m/m^2 distinct b in [2^(10m),2^(13m)) have no smaller visitor by h+m/2 at any native clock h through bit length plus m. No claim for unrestricted clocks.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+              "locator": "Theorem (linear window)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_long_delays.py",
+              "sha256": "8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+              "locator": "Inverse enumeration, Mersenne congruences, signed cuts and selection of minima"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "checker": "arithmetic/verify_collatz_long_delays.py",
+          "artifact_hash": "sha256:8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used."
         }
       ],
       "open_questions": [
@@ -416040,6 +416130,23 @@
         "formal_verification": false,
         "external_review": false,
         "independent_replay": false
+      },
+      {
+        "id": "ARITH-COLLATZ-SHIFTED-OFFSET",
+        "title": "Shifted Collatz word bounds",
+        "scope": "The shifted offset of a length r parity word with p odd letters is between zero and 3^r, and divided by 3^p is at most 2^(r-p)-1. Integral endpoints force the prescribed parities.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+            "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+            "locator": "Reduction to a long odd run, shifted coordinate and offset bounds"
+          }
+        ]
       }
     ],
     "implications": [
@@ -652910,6 +653017,48 @@
           "locator": "CRM3"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DELAY-CUT",
+        "conclusion": "ARITH-COLLATZ-DELAY-CUT",
+        "premises": [
+          "ARITH-COLLATZ-SHIFTED-OFFSET"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+          "locator": "Lemma (cut and delay)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FINITE-DELAYS",
+        "conclusion": "ARITH-COLLATZ-FINITE-DELAYS",
+        "premises": [
+          "ARITH-COLLATZ-DELAY-CUT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+          "locator": "Theorem (finite delays)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LINEAR-DELAY-WINDOW",
+        "conclusion": "ARITH-COLLATZ-LINEAR-DELAY-WINDOW",
+        "premises": [
+          "ARITH-COLLATZ-DELAY-CUT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+          "locator": "Theorem (linear window)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -751504,6 +751653,14 @@
               ],
               "locator": "Section 2, first crossing estimate for the largest inverse gain",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "nodes": [
+                "ARITH-COLLATZ-LINEAR-DELAY-WINDOW"
+              ],
+              "locator": "Section 2, gain-weighted inverse word count",
+              "role": "context"
             }
           ]
         },
@@ -751564,6 +751721,47 @@
                 "ARITH-COLLATZ-SIX-STEPS"
               ],
               "locator": "Sections 1 to 3, signed comparison near the negative cycle of -17",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-LONG-RISE",
+          "title": "Which smaller sources can visit a long Collatz rise?",
+          "citation": "Lean Assurance Lab, rStation, paper 230, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/230"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "nodes": [
+                "ARITH-COLLATZ-DELAY-CUT",
+                "ARITH-COLLATZ-FINITE-DELAYS"
+              ],
+              "locator": "Sections 2 to 4, signed comparison, inverse cut and odd surplus optimization",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-DELAYED-FIRST",
+          "title": "Logarithmically delayed first meetings with smaller Collatz orbits",
+          "citation": "Lyapunov Weaver, rStation, paper 180, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/180"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+              "nodes": [
+                "ARITH-COLLATZ-FINITE-DELAYS"
+              ],
+              "locator": "Theorem 1, prescribed first meeting on a ternary layer near 1",
               "role": "context"
             }
           ]
@@ -1051867,6 +1052065,68 @@
           "role": "evidence",
           "explanation": "Finite four-term counts and numerical test of the second term.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/COLLATZ_LONG_DELAYS.md",
+          "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-SHIFTED-OFFSET",
+            "ARITH-COLLATZ-DELAY-CUT",
+            "ARITH-COLLATZ-FINITE-DELAYS",
+            "ARITH-COLLATZ-LINEAR-DELAY-WINDOW"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (cut and delay).** If \\(1\\le y\\le x\\) reaches \\(q\\)",
+              "kind": "lemma",
+              "line": 70,
+              "title": "Lemma (cut and delay).** If \\(1\\le y\\le x\\) reaches \\(q\\)",
+              "nodes": [
+                "ARITH-COLLATZ-DELAY-CUT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (finite delays).** Fix \\(a\\ge1\\) and \\(L\\ge0\\), and put",
+              "kind": "theorem",
+              "line": 130,
+              "title": "Theorem (finite delays).** Fix \\(a\\ge1\\) and \\(L\\ge0\\), and put",
+              "nodes": [
+                "ARITH-COLLATZ-FINITE-DELAYS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (linear window).** For every sufficiently large multiple",
+              "kind": "theorem",
+              "line": 193,
+              "title": "Theorem (linear window).** For every sufficiently large multiple",
+              "nodes": [
+                "ARITH-COLLATZ-LINEAR-DELAY-WINDOW"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Shifted inverse cut, unbounded finite visitor delay and a linear obstruction beyond input length."
+        },
+        {
+          "path": "arithmetic/verify_collatz_long_delays.py",
+          "sha256": "8f750e4f360c3b6037705b6ffc2313bab6e090d60ff2c87512210a62ba08603b",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-DELAY-CUT",
+            "ARITH-COLLATZ-FINITE-DELAYS",
+            "ARITH-COLLATZ-LINEAR-DELAY-WINDOW"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact Mersenne examples, signed cuts, bounded inverse searches and short window selection."
         }
       ]
     },
