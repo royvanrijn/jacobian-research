@@ -133611,6 +133611,114 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+          "title": "Ordinary budgets and the distribution of heights",
+          "scope": "For T distinct inputs above two and a uniform initial integer budget below N with N/T tending to infinity, every limiting scaled distribution of single-step losses gives an explicit limit of the normalized accumulated error in second norm. The full-period first-order mean is attained exactly when all but a vanishing fraction of heights are small compared to N. Vanishing variance has a separate band criterion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+              "locator": "Theorem (finite interval law)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WINDOWS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-PARITY-MEASURES",
+          "title": "Recovering both parity distributions from budget means",
+          "scope": "For the same growing initial windows, convergence of the normalized mean at every fixed multiple of the width determines the limiting distribution of scaled single-step losses and determines separately the two parity measures of the weighted log heights in the interior. No parity split at the endpoints or stability of inversion is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+              "locator": "Theorem (recovery of both parity distributions)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WINDOWS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-TRANSLATED-BUDGETS",
+          "title": "Brownian convergence without a full period",
+          "scope": "On any translated interval of N consecutive nonnegative budgets the full-period mean and variance predictions hold up to o(sqrt(T)) and o(T) at the stated fifth-power bound on N. The full Brownian limit holds when log N dominates T plus log of the maximum input or endpoint. Both widths are sufficient.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+              "locator": "Theorem (translated intervals)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WINDOWS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-HALVING-THRESHOLDS",
+          "title": "The two budget thresholds for pure halvings",
+          "scope": "For T halvings from two to the power T+1 and a uniform budget below N with N/T tending to infinity, the centered process has a piecewise Brownian clock at each limiting log width. The full-period leading mean holds exactly at liminf log2(N)/T at least one, the full-period Brownian limit exactly at liminf at least two.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+              "sha256": "8c211b9d04df208449528a912b2d690c0db25a9c9a01e6180a257eeed4ef60d0",
+              "locator": "Theorem (halving paths)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_HALVING.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search."
         }
       ],
       "open_questions": [
@@ -661169,6 +661277,68 @@
           "locator": "A uniform depth bound for a fixed degree cap, contrapositive and integrality of degree"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+        "conclusion": "ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+          "locator": "Theorem (finite interval law)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PARITY-MEASURES",
+        "conclusion": "ARITH-COLLATZ-PARITY-MEASURES",
+        "premises": [
+          "ARITH-COLLATZ-FINITE-INTERVAL-LAW"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+          "locator": "Theorem (recovery of both parity distributions)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TRANSLATED-BUDGETS",
+        "conclusion": "ARITH-COLLATZ-TRANSLATED-BUDGETS",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+          "locator": "Theorem (translated intervals)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-HALVING-THRESHOLDS",
+        "conclusion": "ARITH-COLLATZ-HALVING-THRESHOLDS",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+          "ARITH-COLLATZ-FRANEL-SEGMENT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+          "sha256": "8c211b9d04df208449528a912b2d690c0db25a9c9a01e6180a257eeed4ef60d0",
+          "locator": "Theorem (halving paths)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -760877,6 +761047,14 @@
               ],
               "locator": "Theorem 1.1, two-frequency equations with Hadamard gaps",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+              "nodes": [
+                "ARITH-COLLATZ-HALVING-THRESHOLDS"
+              ],
+              "locator": "Theorem 1.1, integer frequencies compared with near cancellations on real intervals",
+              "role": "context"
             }
           ]
         },
@@ -760896,6 +761074,14 @@
                 "ARITH-COLLATZ-BROWNIAN-BUDGET"
               ],
               "locator": "Theorems 2.1 and 2.3, the characteristic function method and the martingale difference criterion",
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+              "nodes": [
+                "ARITH-COLLATZ-HALVING-THRESHOLDS"
+              ],
+              "locator": "Theorem 2.3, martingale differences with converging sums of squares, bounded case proved in place",
               "role": "context"
             }
           ]
@@ -760979,6 +761165,66 @@
             }
           ],
           "resource_type": "paper"
+        },
+        {
+          "id": "REF-ARITH-BENFORD-COLLATZ",
+          "title": "Benford’s law for the 3x+1 function",
+          "citation": "Jeffrey C. Lagarias and K. Soundararajan, Journal of the London Mathematical Society 74 (2006), 289–303.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0509175"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "nodes": [
+                "ARITH-COLLATZ-FINITE-INTERVAL-LAW"
+              ],
+              "locator": "Theorem 2.1, discrepancy for most seeds as context for the special base 3 calculation",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BALAZARD-SAIAS",
+          "title": "The Nyman–Beurling equivalent form for the Riemann hypothesis",
+          "citation": "Michel Balazard and Éric Saias, ESI 623 (1998).",
+          "urls": [
+            "https://www.esi.ac.at/preprints/esi623.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PARITY-MEASURES"
+              ],
+              "locator": "Introduction, equation (1), fractional parts and Mellin transformation as context",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PRUSS-TUPLEWISE",
+          "title": "A bounded N-tuplewise independent and identically distributed counterexample to the CLT",
+          "citation": "Alexander R. Pruss, Probability Theory and Related Fields 111 (1998), 323–332.",
+          "urls": [
+            "https://web.williams.edu/Mathematics/sjmiller/public_html/342/studentHW/surveys/Pruss_BoundedNTuplewiseIIDCounterCLT.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+              "nodes": [
+                "ARITH-COLLATZ-TRANSLATED-BUDGETS"
+              ],
+              "locator": "Summary, fixed tuplewise independence and failure of a central limit theorem",
+              "role": "context"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1063030,6 +1063276,85 @@
           "statements": [],
           "role": "imported-source",
           "explanation": null
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_WINDOWS.md",
+          "sha256": "60336ddeb47258ee6c6bc8ec99d88842b177ab0bb476a6871acf9fe5e1722639",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+            "ARITH-COLLATZ-PARITY-MEASURES",
+            "ARITH-COLLATZ-TRANSLATED-BUDGETS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+            "ARITH-COLLATZ-BROWNIAN-BUDGET",
+            "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (finite interval law).** Set \\(p_i=a_i/S_T\\) and",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem (finite interval law).** Set \\(p_i=a_i/S_T\\) and",
+              "nodes": [
+                "ARITH-COLLATZ-FINITE-INTERVAL-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (recovery of both parity distributions).** Suppose along",
+              "kind": "theorem",
+              "line": 160,
+              "title": "Theorem (recovery of both parity distributions).** Suppose along",
+              "nodes": [
+                "ARITH-COLLATZ-PARITY-MEASURES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (translated intervals).** Write \\(X=\\max_{i\\le T}x_i\\)",
+              "kind": "theorem",
+              "line": 227,
+              "title": "Theorem (translated intervals).** Write \\(X=\\max_{i\\le T}x_i\\)",
+              "nodes": [
+                "ARITH-COLLATZ-TRANSLATED-BUDGETS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Initial interval limits, recovery of parity measures on bounded log-height bands and moment transfer to arbitrary translated intervals."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_HALVING.md",
+          "sha256": "8c211b9d04df208449528a912b2d690c0db25a9c9a01e6180a257eeed4ef60d0",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-HALVING-THRESHOLDS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-BROWNIAN-BUDGET",
+            "ARITH-COLLATZ-FINITE-INTERVAL-LAW",
+            "ARITH-COLLATZ-FRANEL-SEGMENT"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (halving paths).** Suppose \\(\\log_2 N/T\\to\\lambda\\)",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem (halving paths).** Suppose \\(\\log_2 N/T\\to\\lambda\\)",
+              "nodes": [
+                "ARITH-COLLATZ-HALVING-THRESHOLDS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "A second-order term in the real frequencies separates two scales on paths consisting only of even inputs."
         }
       ]
     },

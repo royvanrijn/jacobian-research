@@ -94462,6 +94462,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
 
+### ARITH-COLLATZ-FINITE-INTERVAL-LAW
+
+[Ordinary budgets and the distribution of heights](arithmetic/COLLATZ_BUDGET_WINDOWS.md)
+
+**Exact scope:** For T distinct inputs above two and a uniform initial integer budget below N with N/T tending to infinity, every limiting scaled distribution of single-step losses gives an explicit limit of the normalized accumulated error in second norm. The full-period first-order mean is attained exactly when all but a vanishing fraction of heights are small compared to N. Vanishing variance has a separate band criterion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search.
+
+### ARITH-COLLATZ-PARITY-MEASURES
+
+[Recovering both parity distributions from budget means](arithmetic/COLLATZ_BUDGET_WINDOWS.md)
+
+**Exact scope:** For the same growing initial windows, convergence of the normalized mean at every fixed multiple of the width determines the limiting distribution of scaled single-step losses and determines separately the two parity measures of the weighted log heights in the interior. No parity split at the endpoints or stability of inversion is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search.
+
+### ARITH-COLLATZ-TRANSLATED-BUDGETS
+
+[Brownian convergence without a full period](arithmetic/COLLATZ_BUDGET_WINDOWS.md)
+
+**Exact scope:** On any translated interval of N consecutive nonnegative budgets the full-period mean and variance predictions hold up to o(sqrt(T)) and o(T) at the stated fifth-power bound on N. The full Brownian limit holds when log N dominates T plus log of the maximum input or endpoint. Both widths are sufficient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search.
+
+### ARITH-COLLATZ-HALVING-THRESHOLDS
+
+[The two budget thresholds for pure halvings](arithmetic/COLLATZ_BUDGET_HALVING.md)
+
+**Exact scope:** For T halvings from two to the power T+1 and a uniform budget below N with N/T tending to infinity, the centered process has a piecewise Brownian clock at each limiting log width. The full-period leading mean holds exactly at liminf log2(N)/T at least one, the full-period Brownian limit exactly at liminf at least two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

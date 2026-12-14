@@ -6,14 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9676/9677 documents; 9483 explicit source declarations indexed. 2 coverage issues.
+**Inventory:** 9678/9678 documents; 9487 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- unmapped retained document: plurality-stability/three_cell_panel_moment_transfer.json
-- changed coverage source: plurality-stability/check_three_cell_joint_width_prices.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -941,7 +936,9 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md) | proof | 3 | ARITH-COLLATZ-BALANCE-UPDATE, ARITH-COLLATZ-RATIONAL-BALANCE, ARITH-COLLATZ-RESERVE-BOUND, ARITH-COLLATZ-LOCAL-LOSS | Rational encoding of the path state and record scale, summability, reserve and limitations of rational local spending. |
 | [arithmetic/COLLATZ_BUDGET_BROWNIAN.md](arithmetic/COLLATZ_BUDGET_BROWNIAN.md) | proof | 6 | ARITH-COLLATZ-BROWNIAN-BUDGET, ARITH-COLLATZ-SPARSE-VALUATIONS, ARITH-COLLATZ-TWO-FREQUENCIES, ARITH-COLLATZ-BUDGET-CORRIDORS, ARITH-COLLATZ-ORDINARY-BUDGET-SIZE, ARITH-COLLATZ-PROFINITE-ERROR | 2-adic separation, multiplicities of pairs of frequencies and the control of rounding feedback give a functional limit theorem. Finite simultaneous choices and compatible profinite choices have different scopes. |
 | [arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md) | proof | 4 | ARITH-COLLATZ-CONDITIONAL-GRIDS, ARITH-COLLATZ-ORIGINAL-ROUNDING, ARITH-COLLATZ-FRANEL-SEGMENT, ARITH-COLLATZ-FEW-LOW-VARIANCES | The original rational multipliers on every sufficiently large start admit a quantitative finite coupling. A separate correlation inequality limits cancellation on distinct segments without a restriction on length. |
+| [arithmetic/COLLATZ_BUDGET_HALVING.md](arithmetic/COLLATZ_BUDGET_HALVING.md) | proof | 1 | ARITH-COLLATZ-HALVING-THRESHOLDS | A second-order term in the real frequencies separates two scales on paths consisting only of even inputs. |
 | [arithmetic/COLLATZ_BUDGET_RESPONSE.md](arithmetic/COLLATZ_BUDGET_RESPONSE.md) | proof | 5 | ARITH-COLLATZ-SINGLE-CHANGE, ARITH-COLLATZ-RESPONSE-PROFILE, ARITH-COLLATZ-COMPLEMENTARY-BUDGETS, ARITH-COLLATZ-VARIANCE-HEIGHTS, ARITH-COLLATZ-ROUNDING-DEPENDENCE | The effect of a single perturbation, exact conservation for complementary inputs, and the difference between independent rounding and original spatial frequencies. |
+| [arithmetic/COLLATZ_BUDGET_WINDOWS.md](arithmetic/COLLATZ_BUDGET_WINDOWS.md) | proof | 3 | ARITH-COLLATZ-FINITE-INTERVAL-LAW, ARITH-COLLATZ-PARITY-MEASURES, ARITH-COLLATZ-TRANSLATED-BUDGETS | Initial interval limits, recovery of parity measures on bounded log-height bands and moment transfer to arbitrary translated intervals. |
 | [arithmetic/COLLATZ_BUDGET_WORD.md](arithmetic/COLLATZ_BUDGET_WORD.md) | proof | 7 | ARITH-COLLATZ-BUDGET-PERIODS, ARITH-COLLATZ-BUDGET-GROWTH, ARITH-COLLATZ-BUDGET-PATTERNS, ARITH-COLLATZ-BUDGET-AUTOMATA, ARITH-COLLATZ-MEAN-DISCREPANCY, ARITH-COLLATZ-WEIGHTED-OCCUPATION, ARITH-COLLATZ-REFLECTED-BUDGET | The binary response of individual orbits to one extra unit, its pattern frequencies, finite-state and analytic obstructions and recovery of weighted orbit sums. |
 | [arithmetic/COLLATZ_DANGLING_BITS.md](arithmetic/COLLATZ_DANGLING_BITS.md) | proof | 4 | ARITH-COLLATZ-SIMULTANEOUS-DESCENT, ARITH-COLLATZ-APPEND-BUDGET, ARITH-COLLATZ-UNIFORM-WINDOWS, ARITH-COLLATZ-UNIFORM-COMPLETIONS | Uniform higher-word descent, limits on recursive append certificates, leading windows and completions in each merging class. |
 | [arithmetic/COLLATZ_EARLY_FUSION.md](arithmetic/COLLATZ_EARLY_FUSION.md) | proof | 4 | ARITH-COLLATZ-EXTREME-COUNTS, ARITH-COLLATZ-RANGE-TIME-LAW, ARITH-COLLATZ-EARLY-FUSION, ARITH-COLLATZ-LARGE-BLOCKS | Range reduction and early fusion, the conditional clock law and its separate inputs, and a transfer to large aligned blocks. |

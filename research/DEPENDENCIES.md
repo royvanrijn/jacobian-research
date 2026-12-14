@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18611 claim/source nodes, 15287 implication rules and 138 documented equivalence components. conditional: 40; falsified: 42; open: 672; proved: 17857.
+The graph contains 18615 claim/source nodes, 15291 implication rules and 138 documented equivalence components. conditional: 40; falsified: 42; open: 672; proved: 17861.
 
 The complete endpoint inventory contains 799 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11092,6 +11092,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-COLLATZ-BUDGET-CORRIDORS](arithmetic/COLLATZ_BUDGET_BROWNIAN.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-ORDINARY-BUDGET-SIZE](arithmetic/COLLATZ_BUDGET_BROWNIAN.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-PROFINITE-ERROR](arithmetic/COLLATZ_BUDGET_BROWNIAN.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-FINITE-INTERVAL-LAW](arithmetic/COLLATZ_BUDGET_WINDOWS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-PARITY-MEASURES](arithmetic/COLLATZ_BUDGET_WINDOWS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-TRANSLATED-BUDGETS](arithmetic/COLLATZ_BUDGET_WINDOWS.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-HALVING-THRESHOLDS](arithmetic/COLLATZ_BUDGET_HALVING.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11904,7 +11908,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5640 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5644 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -12730,11 +12734,3 @@ flowchart LR
 Overview: 80 statements and 82 routes (865 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
-
-## Changed or missing evidence
-
-These declarations require inspection and revalidation. Updating a digest alone does not repair the supporting argument.
-
-| Owner | Source | Freshness |
-|---|---|---|
-| PIS-THREE-CELL-JOINT-WIDTH-ANNULAR-ROW | [plurality-stability/check_three_cell_joint_width_prices.py](plurality-stability/check_three_cell_joint_width_prices.py) | changed |

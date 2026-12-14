@@ -2364,6 +2364,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous deviations for a single ordinary budget | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
 | Two dates force a large ordinary budget | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
 | Profinite error growth and oscillation on escape | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Ordinary budgets and the distribution of heights | Internal result | proved | [Source](COLLATZ_BUDGET_WINDOWS.md) |
+| Recovering both parity distributions from budget means | Internal result | proved | [Source](COLLATZ_BUDGET_WINDOWS.md) |
+| Brownian convergence without a full period | Internal result | proved | [Source](COLLATZ_BUDGET_WINDOWS.md) |
+| The two budget thresholds for pure halvings | Internal result | proved | [Source](COLLATZ_BUDGET_HALVING.md) |
 
 **Computed obligations:** 211 unresolved; 83 resolved within their exact scope.
 
