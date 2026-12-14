@@ -554,6 +554,13 @@ under the stated tests and first-degree hypothesis. Uniform
 transfer for all measurable widths reduces a quantitative aligned
 bound to (5) on one finer partition satisfying (7). That finite
 price remains open.
+[PRC1–PRC3](THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md) replace
+that mesh by a different sufficient price in 15,656 weighted
+width triples through .92 or 31,118 through .95. The weights
+are fixed across the band. Conditional averaging controls all
+angular harmonics at once. The comparison excludes the DO5
+48-shell example and a neighborhood in the measured averages.
+The sign of (3) on the full realizable set remains open.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region
