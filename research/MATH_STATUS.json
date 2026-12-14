@@ -377820,7 +377820,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -378812,11 +378812,16 @@
             "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
             "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
             "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -384265,7 +384270,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -385257,9 +385262,14 @@
             "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
             "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
             "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -423603,7 +423613,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -423640,10 +423650,15 @@
             "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
             "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
             "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -430621,6 +430636,70 @@
             "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
             "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
             "locator": "LW1–LW3 for comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+        "title": "A finite-cutoff even Gaussian Dirichlet bound",
+        "kind": "claim",
+        "scope": "RC3 proves (7) for arbitrary half-line L2 functions supported up to T=max(5,.99/sqrt(1-r^2)) at .93 <= r < 1, with the specific boundary charge (4) and constant projection debit. Internal analytic proof with directed interval checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC1–RC4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_cutoff.py",
+            "sha256": "ba35df463658481293c470417ba09bdb754fdd98a8b9ade400f78ff728b56a16",
+            "locator": "Directed boundary grid and scalar inequalities"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+        "title": "A compatible width test on a finite radial interval through .98",
+        "kind": "claim",
+        "scope": "RC1–RC4 give (2) for ordinary balanced planar partitions at .93 <= r < 1 under the stated width and length conditions. Through .98 it suffices to have Euclidean circular width deviation at most .00005 on [0,5] in x=radius/sqrt(2), except for total length at most 1e-6. No restrictions on fragmentation or exterior widths. Entry for all maximizers is open. Internal analytic proof with directed checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+            "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+            "locator": "RC1–RC4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_cutoff.py",
+            "sha256": "ba35df463658481293c470417ba09bdb754fdd98a8b9ade400f78ff728b56a16",
+            "locator": "Directed boundary grid and scalar inequalities"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT2–WT4 up to the mixed terms and amplitude calculation"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md",
+            "sha256": "960c5eb9f4ebbdf10c44a3914e1a76a79ad4545a06918a481b8a632f58ddfc81",
+            "locator": "SD2 and degree-one lower bound"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BERNSTEIN_WIDTH_PRICES.md",
+            "sha256": "2056e5781b4a77255c84430ec50a49a785b22e579500039d4f2edc3c2cc1b539",
+            "locator": "BWP1 (2), angular integral bounds and tilted square"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
           }
         ]
       }
@@ -669450,7 +669529,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -669465,7 +669544,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -674369,6 +674448,26 @@
           "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
           "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
           "locator": "WT1 and WT4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+        "premises": [
+          "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+          "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+          "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+          "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+        ],
+        "conclusion": "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+          "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+          "locator": "RC1–RC4"
         },
         "dependency_coverage": "partial"
       }
@@ -1061116,7 +1061215,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
+          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1061454,7 +1061553,9 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-373-400",
             "PIS-THREE-CELL-ONE-CAP-TRANSFER",
             "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
-            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM",
+            "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1081724,6 +1081825,50 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks the numerical inequalities for cap transfer, radial errors and trace bounds in WT1–WT4."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
+          "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_radial_cutoff.py",
+          "sha256": "ba35df463658481293c470417ba09bdb754fdd98a8b9ade400f78ff728b56a16",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL",
+            "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Checks the finite-cutoff boundary and scalar estimates in RC1–RC4."
         }
       ]
     },

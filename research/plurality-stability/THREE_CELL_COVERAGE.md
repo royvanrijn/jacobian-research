@@ -738,6 +738,15 @@ The comparison retains angular compatibility across cap sizes,
 including on small-amplitude examples where independent centering
 loses the sign. Entry into either class remains open.
 
+[RC1–RC4](THREE_CELL_RADIAL_CUTOFF.md) localize the amplitude test.
+On the entire interval \([.93,.98]\) the bound .00005 is needed
+only for \(0\le x\le5\) outside a set of length \(10^{-6}\).
+The exterior is arbitrary. The proof pays the boundary cost from
+Hermite degrees six and above, controlling the three low modes
+separately. For higher rates RC1 gives a growing cutoff and
+a shrinking amplitude condition. This still leaves the unrestricted
+comparison open.
+
 ## Routes tested against the whole remaining interval
 
 - **A geometric test at all positive correlations.** If an affine line
