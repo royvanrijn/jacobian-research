@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schanuel’s conjecture: verification status</title>
+<style>
+  :root { --bg:#eef4fa; --fg:#18202a; --muted:#56616e; --line:#c9d7e6; --card:#ffffff; --accent:#1c4f8f; --ok:#1f6b3a; --wait:#8a5a00; --no:#9b2c2c; --code:#dfe9f4; --band:#1c4f8f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f161e; --fg:#e3e9f0; --muted:#98a5b3; --line:#2a3a4c; --card:#17212c; --accent:#8fbcf0; --ok:#7fd09a; --wait:#e3b55c; --no:#f08f8f; --code:#1d2a38; --band:#3d77bd; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.55 Georgia, "Times New Roman", serif; border-top: 8px solid var(--band); }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 10px; padding-top: 14px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1.05rem; margin: 26px 0 8px; }
+  p { margin: 10px 0; }
+  .sub { color: var(--muted); margin: 0 0 4px; }
+  .stamp { font: 14px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--muted); }
+  a { color: var(--accent); }
+  code, pre, .hash { font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 3px; }
+  pre { background: var(--code); padding: 12px 14px; border-radius: 6px; overflow-x: auto; margin: 10px 0; }
+  .hash { word-break: break-all; color: var(--muted); }
+  code { overflow-wrap: anywhere; }
+  code.name { font-size: 12.5px; }
+  table.thm td:first-child { width: 40%; } table.thm td { width: 30%; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font: 15px/1.45 ui-sans-serif, system-ui, sans-serif; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  td:first-child { width: 30%; }
+  .ok { color: var(--ok); font-weight: 600; white-space: nowrap; }
+  .wait { color: var(--wait); font-weight: 600; white-space: nowrap; }
+  .no { color: var(--no); font-weight: 600; white-space: nowrap; }
+  pre.elab { font-size: 12px; line-height: 1.4; }
+  details { margin: 4px 0 18px; }
+  summary { cursor: pointer; color: var(--accent); font: 15px/1.45 ui-sans-serif, system-ui, sans-serif; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 14px 0; }
+  ul { padding-left: 22px; } li { margin: 5px 0; }
+  @media (max-width: 640px) {
+    .wrap table, .wrap tbody, .wrap tr, .wrap td { display: block; width: auto !important; }
+    .wrap tr:first-child { display: none; }
+    .wrap tr { border-bottom: 2px solid var(--line); padding: 6px 0; }
+    .wrap td { border-bottom: none; padding: 4px 2px; }
+    .wrap td:first-child { font-weight: 600; }
+    .wrap td:not(:first-child)::before { content: attr(data-label); display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+    .ok, .wait, .no { white-space: normal; }
+  }
+</style>
+
+</head><body><main>
+<p class="sub"><a href="../index.html">Verification of OpenAI’s Lean proofs of 12 December 2026</a></p>
+<h1>Schanuel’s conjecture</h1>
+<p class="sub">openai/math family 382: complex Schanuel, algebraic independence of e and π, e^e, four exponentials, complex logarithms</p>
+<p class="stamp">Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-12 22:01 UTC. Checks still running are marked.</p>
+<p>Source: <a href="https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean">openai/math</a> at commit <code>0a7d702ba75d</code>, Lean v4.34.1, Mathlib <code>d13f23b7</code>. The solution modules for these challenges and everything they import from the repository come to <strong>5,993 modules and 1,410,020 lines of Lean</strong>, on top of Mathlib and nothing else. Scope document <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/382.md">docs/382.md</a>.
+The checks ran on a 192-core AWS machine (AMD EPYC 9R14). Every step that runs code from the proof runs in a sandbox without network access.
+The statements checked are those in OpenAI’s challenge files; whether they say what the papers claim is a separate question, not settled by these checks.</p>
+<p>Current state: <strong>running</strong>. <a href="logs/timeline.txt">Timeline of the run</a>; <a href="logs/env.txt">machine and versions</a>; <a href="logs/inputs.sha256">hashes of our scripts and tools</a>.</p>
+<div class="wrap"><table><tr><th>Challenge</th><th>Result</th><th>Checks</th></tr><tr><td><a href="#Schanuel">Schanuel</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#SchanuelDiscrepancies">SchanuelDiscrepancies</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#AlgebraicIndependenceEPi">AlgebraicIndependenceEPi</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#AlgebraicIndependenceExpPi">AlgebraicIndependenceExpPi</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#TranscendentalExpExp">TranscendentalExpExp</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#ExponentialPowers">ExponentialPowers</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#FourExponentials">FourExponentials</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#ComplexFourExponentials">ComplexFourExponentials</a></td><td><span class="ok">every check passes</span></td><td></td></tr><tr><td><a href="#ComplexLogarithms">ComplexLogarithms</a></td><td><span class="ok">every check passes</span></td><td></td></tr></table></div>
+
+<h2>The whole build</h2>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>Sandboxed build of the solution modules (no network; Lean v4.34.1)</td><td><span class="ok">pass</span></td><td>4891 s; 0 errors, 0 panics; source tree unchanged afterwards. <a href="logs/build.log">build.log</a></td></tr>
+<tr><td>OpenAI’s challenge files compiled by us against a separate, pristine Mathlib</td><td><span class="ok">pass</span></td><td>14 sorry warnings, 0 errors. <a href="logs/challenge-files.sha256">challenge-files.sha256</a></td></tr>
+<tr><td>The proof’s Mathlib and its dependencies are byte-identical to the pristine copy</td><td><span class="ok">pass</span></td><td>8 SAME package directories. <a href="logs/mathlib-identity.txt">mathlib-identity.txt</a></td></tr>
+<tr><td>Source scan of the modules built</td><td><span class="stamp">information</span></td><td>5993 modules; counts of <code>axiom</code>, <code>sorry</code>, <code>native_decide</code>, <code>run_cmd</code> and the like in <a href="logs/scan.txt">scan.txt</a>; <a href="logs/modules.txt">modules.txt</a></td></tr>
+<tr><td><code>#print axioms</code> for every theorem</td><td><span class="ok">pass</span></td><td>14 of 14 theorems depend on exactly <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>. <a href="logs/axioms.log">axioms.log</a></td></tr>
+<tr><td>Whole-closure replay with Lean v4.34.1’s kernel (<code>leanchecker --fresh</code>): one process rechecks from scratch every declaration the solution modules depend on, Mathlib included</td><td><span class="wait">running</span></td><td><a href="logs/fresh-leanchecker.log">fresh-leanchecker.log</a></td></tr>
+<tr><td>Whole-closure replay with lean4lean (<code>--fresh</code>, built with Lean v4.34.1), likewise</td><td><span class="ok">pass</span></td><td>exit 0, 1 h 5 min. <a href="logs/fresh-lean4lean.log">fresh-lean4lean.log</a> <a href="logs/FreshAll.lean">target module</a></td></tr></table></div>
+<h2 id="Schanuel">Schanuel</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/Schanuel.lean"><code>ComparatorChallenges/Schanuel.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Schanuel</code>, which with its imports from the repository is 5,984 modules and 1,409,397 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/Schanuel.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.schanuel</code></p><pre class="elab">/--
+Given any set of $n$ complex numbers $\{z_1, ..., z_n\}$ that are linearly independent over
+$\mathbb{Q}$, the field extension $\mathbb{Q}(z_1, ..., z_n, e^{z_1}, ..., e^{z_n})$
+has transcendence degree at least $n$ over $\mathbb{Q}$.
+-/
+theorem schanuel (n : ℕ) (z : Fin n → ℂ) (h : LinearIndependent ℚ z) :
+    n ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (cexp ∘ z)))</pre><details><summary>The whole challenge file, with the definitions the statements use (44 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+/-!
+# Schanuel&#x27;s Conjecture
+
+*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Schanuel%27s_conjecture)
+-/
+
+@[expose] public section
+
+open scoped Real Complex
+open IntermediateField
+
+namespace OAI.NumberTheory.Transcendence
+
+/--
+Given any set of $n$ complex numbers $\{z_1, ..., z_n\}$ that are linearly independent over
+$\mathbb{Q}$, the field extension $\mathbb{Q}(z_1, ..., z_n, e^{z_1}, ..., e^{z_n})$
+has transcendence degree at least $n$ over $\mathbb{Q}$.
+-/
+theorem schanuel (n : ℕ) (z : Fin n → ℂ) (h : LinearIndependent ℚ z) :
+    n ≤ Algebra.trdeg ℚ (adjoin ℚ (Set.range z ∪ Set.range (cexp ∘ z))) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,010 challenge declarations, 1 theorems justified by the solution (1,060,389 solution declarations). <a href="logs/Schanuel.olean-compare.log">Schanuel.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/Schanuel.challenge.ndjson.zst">Schanuel.challenge.ndjson.zst</a> (69 MB uncompressed, sha256 of the uncompressed file <span class="hash">9bfa6f50ceaf5420107453e7ed71a693e91cab78e1d8488b74f575a2f87cc400</span>); <a href="../exports/schanuel/Schanuel.solution.ndjson.zst">Schanuel.solution.ndjson.zst</a> (2,065 MB uncompressed, sha256 of the uncompressed file <span class="hash">b79c97f7d5e9717965b87f8d491e9661642ddad8f9949be8b7815ecffeb54556</span>). Targets: <a href="logs/Schanuel.targets.txt">Schanuel.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 26 s. <a href="logs/Schanuel.con-leche-compare.log">Schanuel.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 7 s. <a href="logs/Schanuel.con-ron-compare.log">Schanuel.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 33 s. <a href="logs/Schanuel.con-leche.log">Schanuel.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 6 min 9 s. <a href="logs/Schanuel.con-ron.log">Schanuel.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 42 s. <a href="logs/Schanuel.nanoda.log">Schanuel.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 10 min 56 s. <a href="logs/Schanuel.lean-default.log">Schanuel.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 12 min 40 s. <a href="logs/Schanuel.lean-paranoid.log">Schanuel.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/Schanuel.lean4lean.log">Schanuel.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 32 min 48 s. <a href="logs/Schanuel.judge.log">Schanuel.judge.log</a> <a href="logs/Schanuel.comparator.json">Schanuel.comparator.json</a></td></tr></table></div>
+<h2 id="SchanuelDiscrepancies">SchanuelDiscrepancies</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/SchanuelDiscrepancies.lean"><code>ComparatorChallenges/SchanuelDiscrepancies.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Schanuel.Discrepancy</code>, which with its imports from the repository is 5,984 modules and 1,409,472 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/SchanuelDiscrepancies.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Schanuel.finrank_span_discrepancy</code></p><pre class="elab">/-- The discrepancies of a finite tuple span a complex space of dimension
+equal to the rational rank of the tuple. -/
+theorem finrank_span_discrepancy (ι : Type) [Finite ι] (z : ι → ℂ) :
+    Module.finrank ℂ (Submodule.span ℂ (Set.range (discrepancy ∘ z))) =
+      Module.finrank ℚ (Submodule.span ℚ (Set.range z))</pre><p><code class="name">OAI.NumberTheory.Transcendence.Schanuel.exists_derivation_discrepancy_eq</code></p><pre class="elab">/-- One rational field derivation realizes the given additive map as its
+exponential discrepancy on all complex numbers. -/
+theorem exists_derivation_discrepancy_eq (f : ℂ →+ ℂ) :
+    ∃ δ : Derivation ℚ ℂ ℂ, ∀ z : ℂ, δ z - δ (Complex.exp z) / Complex.exp z = f z</pre><details><summary>The whole challenge file, with the definitions the statements use (29 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+public section
+
+namespace OAI.NumberTheory.Transcendence.Schanuel
+
+open KaehlerDifferential
+
+/-- The difference between the differential of `z` and the logarithmic differential of
+`Complex.exp z`. -/
+@[expose] noncomputable def discrepancy (z : ℂ) : Ω[ℂ⁄ℚ] :=
+  D ℚ ℂ z - (Complex.exp z)⁻¹ • D ℚ ℂ (Complex.exp z)
+
+/-- The discrepancies of a finite tuple span a complex space of dimension
+equal to the rational rank of the tuple. -/
+theorem finrank_span_discrepancy (ι : Type) [Finite ι] (z : ι → ℂ) :
+    Module.finrank ℂ (Submodule.span ℂ (Set.range (discrepancy ∘ z))) =
+      Module.finrank ℚ (Submodule.span ℚ (Set.range z)) := by
+  sorry
+
+/-- One rational field derivation realizes the given additive map as its
+exponential discrepancy on all complex numbers. -/
+theorem exists_derivation_discrepancy_eq (f : ℂ →+ ℂ) :
+    ∃ δ : Derivation ℚ ℂ ℂ, ∀ z : ℂ, δ z - δ (Complex.exp z) / Complex.exp z = f z := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Schanuel</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,015 challenge declarations, 2 theorems justified by the solution (1,060,404 solution declarations). <a href="logs/SchanuelDiscrepancies.olean-compare.log">SchanuelDiscrepancies.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/SchanuelDiscrepancies.challenge.ndjson.zst">SchanuelDiscrepancies.challenge.ndjson.zst</a> (77 MB uncompressed, sha256 of the uncompressed file <span class="hash">b611792cb8486f4f01e170ba2eea4515e02a89bfd6839ee3a33430b100ca14ce</span>); <a href="../exports/schanuel/SchanuelDiscrepancies.solution.ndjson.zst">SchanuelDiscrepancies.solution.ndjson.zst</a> (2,066 MB uncompressed, sha256 of the uncompressed file <span class="hash">20719a7cfe5f267dfc5856f0c91e33168684784f7f94d06031997bb006ee3b54</span>). Targets: <a href="logs/SchanuelDiscrepancies.targets.txt">SchanuelDiscrepancies.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 24 s. <a href="logs/SchanuelDiscrepancies.con-leche-compare.log">SchanuelDiscrepancies.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 8 s. <a href="logs/SchanuelDiscrepancies.con-ron-compare.log">SchanuelDiscrepancies.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 50 s. <a href="logs/SchanuelDiscrepancies.con-leche.log">SchanuelDiscrepancies.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 6 min 15 s. <a href="logs/SchanuelDiscrepancies.con-ron.log">SchanuelDiscrepancies.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 17 s. <a href="logs/SchanuelDiscrepancies.nanoda.log">SchanuelDiscrepancies.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 10 min 51 s. <a href="logs/SchanuelDiscrepancies.lean-default.log">SchanuelDiscrepancies.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 12 min 12 s. <a href="logs/SchanuelDiscrepancies.lean-paranoid.log">SchanuelDiscrepancies.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/SchanuelDiscrepancies.lean4lean.log">SchanuelDiscrepancies.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 32 min 27 s. <a href="logs/SchanuelDiscrepancies.judge.log">SchanuelDiscrepancies.judge.log</a> <a href="logs/SchanuelDiscrepancies.comparator.json">SchanuelDiscrepancies.comparator.json</a></td></tr></table></div>
+<h2 id="AlgebraicIndependenceEPi">AlgebraicIndependenceEPi</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/AlgebraicIndependenceEPi.lean"><code>ComparatorChallenges/AlgebraicIndependenceEPi.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.EulerPi</code>, which with its imports from the repository is 804 modules and 224,362 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/AlgebraicIndependenceEPi.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi</code></p><pre class="elab">/-- Are $e$ and $\pi$ algebraically independent? -/
+theorem algebraicIndependent_e_pi :
+    AlgebraicIndependent ℚ ![e, π]</pre><details><summary>The whole challenge file, with the definitions the statements use (35 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+@[expose] public section
+
+open Real
+
+local notation &quot;e&quot; =&gt; exp 1
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+/-- Are $e$ and $\pi$ algebraically independent? -/
+theorem algebraicIndependent_e_pi :
+    AlgebraicIndependent ℚ ![e, π] := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,013 challenge declarations, 1 theorems justified by the solution (832,596 solution declarations). <a href="logs/AlgebraicIndependenceEPi.olean-compare.log">AlgebraicIndependenceEPi.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/AlgebraicIndependenceEPi.challenge.ndjson.zst">AlgebraicIndependenceEPi.challenge.ndjson.zst</a> (70 MB uncompressed, sha256 of the uncompressed file <span class="hash">da06e490c0a4b0d1f9520f35e27a973bfca74d8991df671b0e9141de7657580b</span>); <a href="../exports/schanuel/AlgebraicIndependenceEPi.solution.ndjson.zst">AlgebraicIndependenceEPi.solution.ndjson.zst</a> (1,533 MB uncompressed, sha256 of the uncompressed file <span class="hash">7be9bb225571169267db9604515571ae848111d279dd1db10b8d940d2a5da13c</span>). Targets: <a href="logs/AlgebraicIndependenceEPi.targets.txt">AlgebraicIndependenceEPi.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 26 s. <a href="logs/AlgebraicIndependenceEPi.con-leche-compare.log">AlgebraicIndependenceEPi.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 27 s. <a href="logs/AlgebraicIndependenceEPi.con-ron-compare.log">AlgebraicIndependenceEPi.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 5 s. <a href="logs/AlgebraicIndependenceEPi.con-leche.log">AlgebraicIndependenceEPi.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 26 s. <a href="logs/AlgebraicIndependenceEPi.con-ron.log">AlgebraicIndependenceEPi.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 14 s. <a href="logs/AlgebraicIndependenceEPi.nanoda.log">AlgebraicIndependenceEPi.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 8 s. <a href="logs/AlgebraicIndependenceEPi.lean-default.log">AlgebraicIndependenceEPi.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 10 min 8 s. <a href="logs/AlgebraicIndependenceEPi.lean-paranoid.log">AlgebraicIndependenceEPi.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/AlgebraicIndependenceEPi.lean4lean.log">AlgebraicIndependenceEPi.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 24 min 49 s. <a href="logs/AlgebraicIndependenceEPi.judge.log">AlgebraicIndependenceEPi.judge.log</a> <a href="logs/AlgebraicIndependenceEPi.comparator.json">AlgebraicIndependenceEPi.comparator.json</a></td></tr></table></div>
+<h2 id="AlgebraicIndependenceExpPi">AlgebraicIndependenceExpPi</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/AlgebraicIndependenceExpPi.lean"><code>ComparatorChallenges/AlgebraicIndependenceExpPi.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.EulerPi</code>, which with its imports from the repository is 804 modules and 224,362 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/AlgebraicIndependenceExpPi.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_exp_pi</code></p><pre class="elab">theorem algebraicIndependent_exp_pi (β : ℂ) (hβ : β ∈ ℚ̄) (hne : β ≠ 0) :
+    AlgebraicIndependent ℚ̄ (![Complex.exp β, (Real.pi : ℂ)] : Fin 2 → ℂ)</pre><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi</code></p><pre class="elab">theorem algebraicIndependent_e_add_pi_e_mul_pi :
+    AlgebraicIndependent ℚ̄ ![↑(Real.exp 1 + Real.pi), (↑(Real.exp 1 * Real.pi) : ℂ)]</pre><details><summary>The whole challenge file, with the definitions the statements use (20 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+public section
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+/-- Algebraic numbers as a subfield of the complex numbers. -/
+local notation &quot;ℚ̄&quot; =&gt; algebraicClosure ℚ ℂ
+
+theorem algebraicIndependent_exp_pi (β : ℂ) (hβ : β ∈ ℚ̄) (hne : β ≠ 0) :
+    AlgebraicIndependent ℚ̄ (![Complex.exp β, (Real.pi : ℂ)] : Fin 2 → ℂ) := by
+  sorry
+
+theorem algebraicIndependent_e_add_pi_e_mul_pi :
+    AlgebraicIndependent ℚ̄ ![↑(Real.exp 1 + Real.pi), (↑(Real.exp 1 * Real.pi) : ℂ)] := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,014 challenge declarations, 2 theorems justified by the solution (832,596 solution declarations). <a href="logs/AlgebraicIndependenceExpPi.olean-compare.log">AlgebraicIndependenceExpPi.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/AlgebraicIndependenceExpPi.challenge.ndjson.zst">AlgebraicIndependenceExpPi.challenge.ndjson.zst</a> (125 MB uncompressed, sha256 of the uncompressed file <span class="hash">72fa201e5ad6f5d7cc072d910647297ae11a97c87931dc136853a05f0a35fd2e</span>); <a href="../exports/schanuel/AlgebraicIndependenceExpPi.solution.ndjson.zst">AlgebraicIndependenceExpPi.solution.ndjson.zst</a> (1,533 MB uncompressed, sha256 of the uncompressed file <span class="hash">24e306dde40d42d1c772b44c88482137a297ca26a8f6ac787866d36a8b426af1</span>). Targets: <a href="logs/AlgebraicIndependenceExpPi.targets.txt">AlgebraicIndependenceExpPi.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 27 s. <a href="logs/AlgebraicIndependenceExpPi.con-leche-compare.log">AlgebraicIndependenceExpPi.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 48 s. <a href="logs/AlgebraicIndependenceExpPi.con-ron-compare.log">AlgebraicIndependenceExpPi.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 4 s. <a href="logs/AlgebraicIndependenceExpPi.con-leche.log">AlgebraicIndependenceExpPi.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 28 s. <a href="logs/AlgebraicIndependenceExpPi.con-ron.log">AlgebraicIndependenceExpPi.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 18 s. <a href="logs/AlgebraicIndependenceExpPi.nanoda.log">AlgebraicIndependenceExpPi.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 8 min 59 s. <a href="logs/AlgebraicIndependenceExpPi.lean-default.log">AlgebraicIndependenceExpPi.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 51 s. <a href="logs/AlgebraicIndependenceExpPi.lean-paranoid.log">AlgebraicIndependenceExpPi.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/AlgebraicIndependenceExpPi.lean4lean.log">AlgebraicIndependenceExpPi.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 25 min 55 s. <a href="logs/AlgebraicIndependenceExpPi.judge.log">AlgebraicIndependenceExpPi.judge.log</a> <a href="logs/AlgebraicIndependenceExpPi.comparator.json">AlgebraicIndependenceExpPi.comparator.json</a></td></tr></table></div>
+<h2 id="TranscendentalExpExp">TranscendentalExpExp</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/TranscendentalExpExp.lean"><code>ComparatorChallenges/TranscendentalExpExp.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.Powers</code>, which with its imports from the repository is 807 modules and 225,082 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/TranscendentalExpExp.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.exp_exp_transcendental</code></p><pre class="elab">/--
+$e^e$ is transcendental.
+-/
+theorem exp_exp_transcendental : Transcendental ℚ (exp (exp 1))</pre><details><summary>The whole challenge file, with the definitions the statements use (34 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+@[expose] public section
+
+open Real
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+/--
+$e^e$ is transcendental.
+-/
+theorem exp_exp_transcendental : Transcendental ℚ (exp (exp 1)) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,010 challenge declarations, 1 theorems justified by the solution (625,473 solution declarations). <a href="logs/TranscendentalExpExp.olean-compare.log">TranscendentalExpExp.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/TranscendentalExpExp.challenge.ndjson.zst">TranscendentalExpExp.challenge.ndjson.zst</a> (55 MB uncompressed, sha256 of the uncompressed file <span class="hash">7aa75985c8f60415d673f78ca39afae7ec0318a2521d7c82bdea53c4410bb4e8</span>); <a href="../exports/schanuel/TranscendentalExpExp.solution.ndjson.zst">TranscendentalExpExp.solution.ndjson.zst</a> (1,533 MB uncompressed, sha256 of the uncompressed file <span class="hash">371df56a57f6de7671106c45af73a4475b44e9a73bf41287cd5b9a9c24ed92a3</span>). Targets: <a href="logs/TranscendentalExpExp.targets.txt">TranscendentalExpExp.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 27 s. <a href="logs/TranscendentalExpExp.con-leche-compare.log">TranscendentalExpExp.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 41 s. <a href="logs/TranscendentalExpExp.con-ron-compare.log">TranscendentalExpExp.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 6 s. <a href="logs/TranscendentalExpExp.con-leche.log">TranscendentalExpExp.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 26 s. <a href="logs/TranscendentalExpExp.con-ron.log">TranscendentalExpExp.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 22 s. <a href="logs/TranscendentalExpExp.nanoda.log">TranscendentalExpExp.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 9 s. <a href="logs/TranscendentalExpExp.lean-default.log">TranscendentalExpExp.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 47 s. <a href="logs/TranscendentalExpExp.lean-paranoid.log">TranscendentalExpExp.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/TranscendentalExpExp.lean4lean.log">TranscendentalExpExp.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 25 min 53 s. <a href="logs/TranscendentalExpExp.judge.log">TranscendentalExpExp.judge.log</a> <a href="logs/TranscendentalExpExp.comparator.json">TranscendentalExpExp.comparator.json</a></td></tr></table></div>
+<h2 id="ExponentialPowers">ExponentialPowers</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ExponentialPowers.lean"><code>ComparatorChallenges/ExponentialPowers.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.Powers</code>, which with its imports from the repository is 807 modules and 225,082 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/ExponentialPowers.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.transcendental_two_pow_e</code></p><pre class="elab">theorem transcendental_two_pow_e : Transcendental ℚ ((2 : ℝ) ^ Real.exp 1)</pre><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.transcendental_e_pow_e_mul_two_pow_e</code></p><pre class="elab">theorem transcendental_e_pow_e_mul_two_pow_e (m n : ℤ) (h : m ≠ 0 ∨ n ≠ 0) :
+    Transcendental ℚ ((Real.exp 1 ^ Real.exp 1) ^ m * ((2 : ℝ) ^ Real.exp 1) ^ n)</pre><details><summary>The whole challenge file, with the definitions the statements use (16 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+public section
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+theorem transcendental_two_pow_e : Transcendental ℚ ((2 : ℝ) ^ Real.exp 1) := by
+  sorry
+
+theorem transcendental_e_pow_e_mul_two_pow_e (m n : ℤ) (h : m ≠ 0 ∨ n ≠ 0) :
+    Transcendental ℚ ((Real.exp 1 ^ Real.exp 1) ^ m * ((2 : ℝ) ^ Real.exp 1) ^ n) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,011 challenge declarations, 2 theorems justified by the solution (625,473 solution declarations). <a href="logs/ExponentialPowers.olean-compare.log">ExponentialPowers.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/ExponentialPowers.challenge.ndjson.zst">ExponentialPowers.challenge.ndjson.zst</a> (74 MB uncompressed, sha256 of the uncompressed file <span class="hash">0ea8362a147dbe6a65be167f5cd02e5aa3e66fdce254b15c153367d2f103ed6b</span>); <a href="../exports/schanuel/ExponentialPowers.solution.ndjson.zst">ExponentialPowers.solution.ndjson.zst</a> (1,533 MB uncompressed, sha256 of the uncompressed file <span class="hash">d8e2fd36bc8c5c7c614774a4962ec98801169bc0f10c1a8c0ba985288e228c98</span>). Targets: <a href="logs/ExponentialPowers.targets.txt">ExponentialPowers.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 19 s. <a href="logs/ExponentialPowers.con-leche-compare.log">ExponentialPowers.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 50 s. <a href="logs/ExponentialPowers.con-ron-compare.log">ExponentialPowers.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 48 s. <a href="logs/ExponentialPowers.con-leche.log">ExponentialPowers.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 43 s. <a href="logs/ExponentialPowers.con-ron.log">ExponentialPowers.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 23 s. <a href="logs/ExponentialPowers.nanoda.log">ExponentialPowers.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 6 s. <a href="logs/ExponentialPowers.lean-default.log">ExponentialPowers.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 53 s. <a href="logs/ExponentialPowers.lean-paranoid.log">ExponentialPowers.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/ExponentialPowers.lean4lean.log">ExponentialPowers.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 25 min 42 s. <a href="logs/ExponentialPowers.judge.log">ExponentialPowers.judge.log</a> <a href="logs/ExponentialPowers.comparator.json">ExponentialPowers.comparator.json</a></td></tr></table></div>
+<h2 id="FourExponentials">FourExponentials</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/FourExponentials.lean"><code>ComparatorChallenges/FourExponentials.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.FourExponentials</code>, which with its imports from the repository is 4,807 modules and 1,161,974 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/FourExponentials.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture</code></p><pre class="elab">/--
+**Four exponentials conjecture**
+Let $x_0, x_1$ and $y_0, y_1$ be $\mathbb Q$-linearly independent pairs of complex numbers,
+then some $e^{x_i y_j}$ is transcendental.
+-/
+theorem four_exponentials_conjecture (x : Fin 2 → ℂ) (y : Fin 2 → ℂ)
+    (h1 : LinearIndependent ℚ x) (h2 : LinearIndependent ℚ y) :
+    ∃ i j : Fin 2, Transcendental ℚ (exp (x i * y j))</pre><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental</code></p><pre class="elab">/--
+The four exponential conjecture would imply that for any irrational number $t$,
+at least one of the numbers $2^t$ and $3^t$ is transcendental.
+-/
+theorem two_pow_three_pow_transcendental (t : ℝ) (h : Irrational t) :
+    Transcendental ℚ (2 ^ t : ℝ) ∨ Transcendental ℚ (3 ^ t : ℝ)</pre><details><summary>The whole challenge file, with the definitions the statements use (52 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+/-!
+# Exponentials conjectures and theorems
+
+*Reference:* [Wikipedia](https://en.wikipedia.org/wiki/Four_exponentials_conjecture)
+-/
+
+@[expose] public section
+
+open Complex
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+/--
+**Four exponentials conjecture**
+Let $x_0, x_1$ and $y_0, y_1$ be $\mathbb Q$-linearly independent pairs of complex numbers,
+then some $e^{x_i y_j}$ is transcendental.
+-/
+theorem four_exponentials_conjecture (x : Fin 2 → ℂ) (y : Fin 2 → ℂ)
+    (h1 : LinearIndependent ℚ x) (h2 : LinearIndependent ℚ y) :
+    ∃ i j : Fin 2, Transcendental ℚ (exp (x i * y j)) := by
+  sorry
+
+/--
+The four exponential conjecture would imply that for any irrational number $t$,
+at least one of the numbers $2^t$ and $3^t$ is transcendental.
+-/
+theorem two_pow_three_pow_transcendental (t : ℝ) (h : Irrational t) :
+    Transcendental ℚ (2 ^ t : ℝ) ∨ Transcendental ℚ (3 ^ t : ℝ) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,011 challenge declarations, 2 theorems justified by the solution (1,014,478 solution declarations). <a href="logs/FourExponentials.olean-compare.log">FourExponentials.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/FourExponentials.challenge.ndjson.zst">FourExponentials.challenge.ndjson.zst</a> (77 MB uncompressed, sha256 of the uncompressed file <span class="hash">6f5e99cbce51210bc1ed6f13d37413c658fcba9f2d8917453245a5826f55b06a</span>); <a href="../exports/schanuel/FourExponentials.solution.ndjson.zst">FourExponentials.solution.ndjson.zst</a> (1,426 MB uncompressed, sha256 of the uncompressed file <span class="hash">c6f576896a96c802a19c76ddf4357753ec233faff2b315e798f239bd3f0dcc53</span>). Targets: <a href="logs/FourExponentials.targets.txt">FourExponentials.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 22 s. <a href="logs/FourExponentials.con-leche-compare.log">FourExponentials.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 34 s. <a href="logs/FourExponentials.con-ron-compare.log">FourExponentials.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 3 s. <a href="logs/FourExponentials.con-leche.log">FourExponentials.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 34 s. <a href="logs/FourExponentials.con-ron.log">FourExponentials.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 11 s. <a href="logs/FourExponentials.nanoda.log">FourExponentials.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 8 min 47 s. <a href="logs/FourExponentials.lean-default.log">FourExponentials.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 31 s. <a href="logs/FourExponentials.lean-paranoid.log">FourExponentials.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/FourExponentials.lean4lean.log">FourExponentials.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 23 min 1 s. <a href="logs/FourExponentials.judge.log">FourExponentials.judge.log</a> <a href="logs/FourExponentials.comparator.json">FourExponentials.comparator.json</a></td></tr></table></div>
+<h2 id="ComplexFourExponentials">ComplexFourExponentials</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ComplexFourExponentials.lean"><code>ComparatorChallenges/ComplexFourExponentials.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.Exponential.FourExponentials</code>, which with its imports from the repository is 4,807 modules and 1,161,974 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/ComplexFourExponentials.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.Exponential.four_exponentials_logarithm</code></p><pre class="elab">/-- The algebraic-coefficient logarithm form of the four exponentials conjecture. -/
+theorem four_exponentials_logarithm (x y : Fin 2 → ℂ)
+    (hx : LinearIndependent ℚ̄ x) (hy : LinearIndependent ℚ̄ y) :
+    ∃ i j, x i * y j ∉ Submodule.span ℚ̄ (insert 1 {z | Complex.exp z ∈ ℚ̄})</pre><details><summary>The whole challenge file, with the definitions the statements use (17 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+public section
+
+namespace OAI.NumberTheory.Transcendence.Exponential
+
+local notation &quot;ℚ̄&quot; =&gt; algebraicClosure ℚ ℂ
+
+/-- The algebraic-coefficient logarithm form of the four exponentials conjecture. -/
+theorem four_exponentials_logarithm (x y : Fin 2 → ℂ)
+    (hx : LinearIndependent ℚ̄ x) (hy : LinearIndependent ℚ̄ y) :
+    ∃ i j, x i * y j ∉ Submodule.span ℚ̄ (insert 1 {z | Complex.exp z ∈ ℚ̄}) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.Exponential</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,013 challenge declarations, 1 theorems justified by the solution (1,014,478 solution declarations). <a href="logs/ComplexFourExponentials.olean-compare.log">ComplexFourExponentials.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/ComplexFourExponentials.challenge.ndjson.zst">ComplexFourExponentials.challenge.ndjson.zst</a> (112 MB uncompressed, sha256 of the uncompressed file <span class="hash">dda720e7f807b1f16ed0b1515c8b80ec9e28b4d0405591086e619ff44b88be4f</span>); <a href="../exports/schanuel/ComplexFourExponentials.solution.ndjson.zst">ComplexFourExponentials.solution.ndjson.zst</a> (1,426 MB uncompressed, sha256 of the uncompressed file <span class="hash">65319b4433bfc6c1d50b99ea19383b388f4d6402a6c239934e9e0a1291f9f6c2</span>). Targets: <a href="logs/ComplexFourExponentials.targets.txt">ComplexFourExponentials.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 26 s. <a href="logs/ComplexFourExponentials.con-leche-compare.log">ComplexFourExponentials.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 29 s. <a href="logs/ComplexFourExponentials.con-ron-compare.log">ComplexFourExponentials.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 44 s. <a href="logs/ComplexFourExponentials.con-leche.log">ComplexFourExponentials.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 33 s. <a href="logs/ComplexFourExponentials.con-ron.log">ComplexFourExponentials.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 17 s. <a href="logs/ComplexFourExponentials.nanoda.log">ComplexFourExponentials.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 8 min 31 s. <a href="logs/ComplexFourExponentials.lean-default.log">ComplexFourExponentials.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 35 s. <a href="logs/ComplexFourExponentials.lean-paranoid.log">ComplexFourExponentials.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/ComplexFourExponentials.lean4lean.log">ComplexFourExponentials.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 23 min 59 s. <a href="logs/ComplexFourExponentials.judge.log">ComplexFourExponentials.judge.log</a> <a href="logs/ComplexFourExponentials.comparator.json">ComplexFourExponentials.comparator.json</a></td></tr></table></div>
+<h2 id="ComplexLogarithms">ComplexLogarithms</h2>
+<p>Challenge file <a href="https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/ComplexLogarithms.lean"><code>ComparatorChallenges/ComplexLogarithms.lean</code></a> (statements, by OpenAI); solution module <code>OAI.NumberTheory.Transcendence.MixedTate.NumericalPeriods</code>, which with its imports from the repository is 857 modules and 241,185 lines. The statements, as written in the challenge file (they use the definitions made earlier in that file; <a href="logs/ComplexLogarithms.lean">full file as checked</a>):</p><p><code class="name">OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms</code></p><pre class="elab">/-- Rationally independent complex logarithms of algebraic numbers are algebraically independent. -/
+theorem algebraicIndependent_logarithms.{u} :
+    ∀ (ι : Type u) (ℓ : ι → ℂ), (∀ i, Complex.exp (ℓ i) ∈ ℚ̄) →
+      LinearIndependent ℚ ℓ → AlgebraicIndependent ℚ̄ ℓ</pre><p><code class="name">OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs</code></p><pre class="elab">/-- Joint algebraic independence of π and the real logarithms of all primes. -/
+theorem algebraicIndependent_pi_primeLogs :
+    AlgebraicIndependent ℚ̄ (fun i : Option Nat.Primes =&gt;
+      Option.elim i (Real.pi : ℂ) (fun p =&gt; ↑(Real.log (p.val : ℝ))))</pre><details><summary>The whole challenge file, with the definitions the statements use (26 lines)</summary><pre class="elab">module
+
+public import Mathlib
+
+@[expose] public noncomputable section
+
+namespace OAI.NumberTheory.Transcendence.MixedTate
+
+-- Match the complex normed-field instance used in the solution.
+attribute [-instance] instCommCStarAlgebraComplex
+
+local notation &quot;ℚ̄&quot; =&gt; algebraicClosure ℚ ℂ
+
+/-- Rationally independent complex logarithms of algebraic numbers are algebraically independent. -/
+theorem algebraicIndependent_logarithms.{u} :
+    ∀ (ι : Type u) (ℓ : ι → ℂ), (∀ i, Complex.exp (ℓ i) ∈ ℚ̄) →
+      LinearIndependent ℚ ℓ → AlgebraicIndependent ℚ̄ ℓ := by
+  sorry
+
+/-- Joint algebraic independence of π and the real logarithms of all primes. -/
+theorem algebraicIndependent_pi_primeLogs :
+    AlgebraicIndependent ℚ̄ (fun i : Option Nat.Primes =&gt;
+      Option.elim i (Real.pi : ℂ) (fun p =&gt; ↑(Real.log (p.val : ℝ)))) := by
+  sorry
+
+end OAI.NumberTheory.Transcendence.MixedTate</pre></details>
+<div class="wrap"><table><tr><th>Check</th><th>Result</th><th>Details</th></tr><tr><td>con-leche <code>--olean --compare</code>: challenge read through the pristine Mathlib only</td><td><span class="ok">pass</span></td><td>762,014 challenge declarations, 2 theorems justified by the solution (630,250 solution declarations). <a href="logs/ComplexLogarithms.olean-compare.log">ComplexLogarithms.olean-compare.log</a></td></tr>
+<tr><td>Exports (lean4export v4.34.0) of the challenge and the solution</td><td><span class="stamp">available</span></td><td><a href="../exports/schanuel/ComplexLogarithms.challenge.ndjson.zst">ComplexLogarithms.challenge.ndjson.zst</a> (127 MB uncompressed, sha256 of the uncompressed file <span class="hash">3c7cd890e67c2a6ada7ca8ef1bbe4a6232cd64ba9df79914a1fae1b9469a596b</span>); <a href="../exports/schanuel/ComplexLogarithms.solution.ndjson.zst">ComplexLogarithms.solution.ndjson.zst</a> (1,426 MB uncompressed, sha256 of the uncompressed file <span class="hash">2a0d61e55e74b4db84b2a4803384fc4fc0654ffc3912e96d6af113aa0e8462c9</span>). Targets: <a href="logs/ComplexLogarithms.targets.txt">ComplexLogarithms.targets.txt</a></td></tr>
+<tr><td>con-leche <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 25 s. <a href="logs/ComplexLogarithms.con-leche-compare.log">ComplexLogarithms.con-leche-compare.log</a></td></tr>
+<tr><td>con-ron <code>--compare</code> on the two exports</td><td><span class="ok">pass</span></td><td>exit 0, 42 s. <a href="logs/ComplexLogarithms.con-ron-compare.log">ComplexLogarithms.con-ron-compare.log</a></td></tr>
+<tr><td>con-leche (bundled with Lean v4.36.0) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 2 min 5 s. <a href="logs/ComplexLogarithms.con-leche.log">ComplexLogarithms.con-leche.log</a></td></tr>
+<tr><td>con-ron (bundled) on the solution export</td><td><span class="ok">pass</span></td><td>exit 0, 4 min 35 s. <a href="logs/ComplexLogarithms.con-ron.log">ComplexLogarithms.con-ron.log</a></td></tr>
+<tr><td>nanoda (bundled) on the solution export. OpenAI’s configuration for this challenge sets <code>"enable_nanoda": false</code>; we run it regardless</td><td><span class="ok">pass</span></td><td>exit 0, 1 min 13 s. <a href="logs/ComplexLogarithms.nanoda.log">ComplexLogarithms.nanoda.log</a></td></tr>
+<tr><td>Lean default kernel (v4.36.0 <code>leanchecker --from-export</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 8 min 36 s. <a href="logs/ComplexLogarithms.lean-default.log">ComplexLogarithms.lean-default.log</a></td></tr>
+<tr><td>Lean paranoid kernel (<code>leanchecker-paranoid</code>)</td><td><span class="ok">pass</span></td><td>exit 0, 9 min 43 s. <a href="logs/ComplexLogarithms.lean-paranoid.log">ComplexLogarithms.lean-paranoid.log</a></td></tr>
+<tr><td>lean4lean bundled with v4.36.0 on the export</td><td><span class="stamp">cannot run</span></td><td>this lean4lean cannot read exports of Lean v4.34 (“unknown constant”); the per-module lean4lean replay above is the lean4lean check. <a href="logs/ComplexLogarithms.lean4lean.log">ComplexLogarithms.lean4lean.log</a></td></tr>
+<tr><td><code>lake comparator</code> (Lean v4.36.0) on the exports, with Lean paranoid, nanoda, con-leche and con-ron as external kernels, then Lean’s default kernel</td><td><span class="ok">pass</span></td><td>“Your solution is okay!” exit 0, 23 min 58 s. <a href="logs/ComplexLogarithms.judge.log">ComplexLogarithms.judge.log</a> <a href="logs/ComplexLogarithms.comparator.json">ComplexLogarithms.comparator.json</a></td></tr></table></div>
+</main></body></html>

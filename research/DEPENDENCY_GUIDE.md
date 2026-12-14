@@ -111,7 +111,13 @@ The checker rejects unknown nodes/resources and changed inspected proof bytes.
 
 [Bounds](BOUNDS.md) retain the quantity, exact domain, direction, parameter
 restrictions and units. Numeric comparisons require all these to agree, and
-different conditional assumptions are kept separate. Recorded `superseded_by`
+different conditional assumptions are kept separate. A bound's own
+`assumptions` restrict that row even when its theorem is proved. They appear
+alongside route assumptions. In addition to numeric `value` fields, comparisons
+recognize literal fractions with positive denominator (up to 100 digits per
+integer) and the near-one widths `10^(-k)/2` and `2*10^(-k)` for a nonnegative
+integer k of up to seven digits. The original expression stays visible.
+Other formulas require an explicit mathematical comparison. Recorded `superseded_by`
 chains follow supported improvements in that same comparison group. Older bounds
 remain available as fallbacks; a stale or differently conditional intermediate
 cannot hide an improvement still needing propagation. Symbolic criteria and
@@ -158,7 +164,7 @@ explicitly mark required premises outside the view. Topic Mermaid overviews are
 bounded for readability. Use the structured export for all detailed entries.
 
 `gaps` and `gaps --all` enumerate the union of every explicit `goal` and `gap`
-node and every topic's curated `gap_ids`, once per ID. The JSON view exposes
+node and every topic's curated `gap_ids`, once per ID. The compact JSON view exposes
 all topic memberships in `topics` and the curated memberships in
 `listed_in_topics`. Untagged records remain in the unfiltered inventory. The
 topic guides track curated obligations, and the dependency report gives the
@@ -171,6 +177,15 @@ The JSON `state` is effective and `recorded_state` is authored. The text view
 shows the recorded state whenever it differs from the effective one.
 Record a concrete possible test in `next_action` when the proof obligation is
 already precise. The text view shows this field for unresolved endpoints.
+The `gaps`, `source` and `impact` JSON lists retain support, routes and blockers.
+Use `explain ID --json` for one expanded proof. Serializing every shared
+subproof as a separate tree can exhaust memory even on a small list of roots.
+
+Use `opportunities --json` to locate unlisted unresolved endpoints, isolated
+nodes and principal results recorded as proved without unconditional graph
+support. A standalone question can legitimately be isolated. Inspect the scope
+and proof before supplying an edge. A proof of a larger interval can establish
+a restricted conclusion while the original computation remains unverified.
 
 `--kind` selects the existing `gap_kind` and `--role` selects its purpose.
 Mathematical, verification, formalization and workflow records default to

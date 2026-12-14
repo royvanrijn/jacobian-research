@@ -1,25 +1,51 @@
 """Inspect quantitative claims without silently changing their domains."""
 
 from collections import defaultdict
+from decimal import Decimal
+from fractions import Fraction
 import json
 import math
+import re
 
 SENSES = {"upper", "lower", "exact", "range", "criterion"}
 
 
 def _scope_key(bound):
     return json.dumps([bound["quantity"], bound["domain"], bound.get("parameters", {}),
-                       bound.get("units")], sort_keys=True)
+                       bound.get("units"), bound.get("conditions", [])], sort_keys=True)
+
+
+def _number(bound):
+    """Order literal numbers exactly. Never evaluate arbitrary formula text."""
+    if "value" in bound:
+        return Fraction(str(bound["value"]))
+    expression = bound.get("expression", "")
+    if re.fullmatch(r"-?[0-9]{1,100}/[1-9][0-9]{0,99}", expression):
+        return Fraction(expression)
+    # The near-one widths would underflow as floats. Keep the exponent
+    # compact, even for the first cutoff at one half of 10^(-750000).
+    half = re.fullmatch(r"10\^\(-([0-9]{1,7})\)/2", expression)
+    if half:
+        return Decimal((0, (5,), -int(half[1]) - 1))
+    twice = re.fullmatch(r"2\*10\^\(-([0-9]{1,7})\)", expression)
+    if twice:
+        return Decimal((0, (2,), -int(twice[1])))
+    return None
+
+
+def _literal(bound):
+    return bound["value"] if "value" in bound else bound["expression"]
 
 
 def _strictly_improves(replacement, bound):
     sense = bound["sense"]
     if (sense not in {"upper", "lower"} or replacement["sense"] not in {sense, "exact"}
-            or "value" not in bound or "value" not in replacement
             or _scope_key(replacement) != _scope_key(bound)):
         return False
-    return (replacement["value"] < bound["value"] if sense == "upper"
-            else replacement["value"] > bound["value"])
+    new, old = _number(replacement), _number(bound)
+    if new is None or old is None:
+        return False
+    return new < old if sense == "upper" else new > old
 
 
 def bounds_records(graph, evaluation=None):
@@ -40,6 +66,13 @@ def bounds_records(graph, evaluation=None):
                 assert isinstance(bound.get("expression"), str) and bound["expression"].strip(), (
                     "bound needs finite value or explicit expression: " + node_id)
             assert isinstance(bound.get("parameters", {}), dict), "invalid bound parameters: " + node_id
+            conditions = bound.get("assumptions", [])
+            if isinstance(conditions, str):
+                conditions = [conditions]
+            assert isinstance(conditions, list) and all(
+                isinstance(value, str) and value.strip() for value in conditions
+            ), "invalid bound assumptions: " + node_id
+            conditions = sorted(set(conditions))
             exclusion = bound.get("domain_excluded_by")
             if exclusion is not None:
                 assert isinstance(exclusion, str) and exclusion in graph.nodes and exclusion != node_id, (
@@ -47,7 +80,8 @@ def bounds_records(graph, evaluation=None):
             domain_excluded = exclusion is not None and evaluated[exclusion]["state"] == "proved"
             rows.append({**bound, "id": node_id, "title": node.get("title", node.get("label", node_id)),
                          "domain_excluded": domain_excluded, "state": evaluated[node_id]["state"],
-                         "assumptions": evaluated[node_id]["assumptions"],
+                         "conditions": conditions,
+                         "assumptions": sorted(set(evaluated[node_id]["assumptions"]).union(conditions)),
                          "dependency_coverage": evaluated[node_id]["dependency_coverage"]})
     by_claim = defaultdict(list)
     for row in rows:
@@ -74,7 +108,7 @@ def bound_comparisons(graph, evaluation=None):
     for row in bounds_records(graph, evaluation):
         if row["domain_excluded"] or row["state"] not in {"proved", "conditional"}:
             continue
-        if not isinstance(row.get("value"), (int, float)):
+        if _number(row) is None:
             continue
         if row["sense"] not in {"upper", "lower", "exact"}:
             continue
@@ -84,11 +118,11 @@ def bound_comparisons(graph, evaluation=None):
     for rows in groups.values():
         upper = [row for row in rows if row["sense"] in {"upper", "exact"}]
         lower = [row for row in rows if row["sense"] in {"lower", "exact"}]
-        best_upper = min((row["value"] for row in upper), default=None)
-        best_lower = max((row["value"] for row in lower), default=None)
+        best_upper = min(upper, key=_number, default=None)
+        best_lower = max(lower, key=_number, default=None)
         opportunities, recorded_updates = [], []
         for sense, candidates, best in (("upper", upper, best_upper), ("lower", lower, best_lower)):
-            stronger_claims = sorted({row["id"] for row in candidates if row["value"] == best})
+            stronger_claims = sorted({row["id"] for row in candidates if _number(row) == _number(best)})
             by_claim = defaultdict(list)
             for candidate in candidates:
                 by_claim[candidate["id"]].append(candidate)
@@ -103,7 +137,7 @@ def bound_comparisons(graph, evaluation=None):
                     for candidate in by_claim.get(replacement, []):
                         if not _strictly_improves(candidate, previous):
                             continue
-                        if replacement in stronger_claims:
+                        if _number(candidate) == _number(best):
                             return replacement
                         key = id(candidate)
                         if key not in visited:
@@ -112,11 +146,11 @@ def bound_comparisons(graph, evaluation=None):
                 return None
 
             for row in candidates:
-                if row["value"] == best:
+                if _number(row) == _number(best):
                     continue
                 replacement = current_replacement(row)
-                update = {"weaker_claim": row["id"], "sense": sense, "old_value": row["value"],
-                          "stronger_value": best}
+                update = {"weaker_claim": row["id"], "sense": sense, "old_value": _literal(row),
+                          "stronger_value": _literal(best)}
                 if replacement in stronger_claims:
                     recorded_updates.append({**update, "replacement": replacement})
                 else:
@@ -125,9 +159,10 @@ def bound_comparisons(graph, evaluation=None):
         comparisons.append({"quantity": rows[0]["quantity"], "domain": rows[0]["domain"],
                             "parameters": rows[0].get("parameters", {}), "units": rows[0].get("units"),
                             "state": rows[0]["state"],
-                            "assumptions": rows[0]["assumptions"], "best_upper": best_upper,
-                            "best_lower": best_lower,
-                            "conflict": best_upper is not None and best_lower is not None and best_lower > best_upper,
+                            "assumptions": rows[0]["assumptions"], "best_upper": _literal(best_upper) if best_upper else None,
+                            "best_lower": _literal(best_lower) if best_lower else None,
+                            "conflict": (best_upper is not None and best_lower is not None
+                                         and _number(best_lower) > _number(best_upper)),
                             "claims": sorted({row["id"] for row in rows}),
                             "opportunities": opportunities, "recorded_updates": recorded_updates})
     return comparisons

@@ -55,7 +55,7 @@ If \(U=V\), the first reduced equation still imposes the diagonal cubic
 
 In the singular case there is also an exact factorization of the edge ratios. The rational relation \(U=V\) lets us write them as \(p_i/q_j\) with positive integers attached to left and right vertices after a common clearing of denominators. This follows by assigning a value at one vertex and propagating along the six edges; consistency at the return is exactly \(U=V\). Put \(g_{ij}=(p_i,q_j)\) on each edge. Coprimality of the original roots gives the labels \(p_i/g_{ij}\), \(q_j/g_{ij}\). The edge equations become \(b_i^3p_i^2+d_j^3q_j^2=N g_{ij}^2\), so the alternating sums of the three \(g_{ij}^2\) on either parity agree. This exact condition remains in addition to the rational product relation.
 
-**Open question.** Bound the number of simple six-cycles in each balanced kernel graph by \(O_\varepsilon(T^{2+\varepsilon})\). The uniform bound from the current codegree theorem is \(O_\varepsilon(T^{3+\varepsilon})\), by choosing three left kernels and their shared neighbors. In the nonsingular case the congruence and \(|m|\ll T\) leave the simultaneous perfect-cube tests in (1) and the right-kernel tests. In the singular case the exact ratio and square-sum identities remain. A bound of the requested size still needs to control the number of label tuples passing these tests.
+**Cycle target.** Bound the number of simple six-cycles in each balanced kernel graph by \(O_\varepsilon(T^{2+\varepsilon})\). The uniform bound from the current codegree theorem is \(O_\varepsilon(T^{3+\varepsilon})\), by choosing three left kernels and their shared neighbors. In the nonsingular case the congruence and \(|m|\ll T\) leave the simultaneous perfect-cube tests in (1) and the right-kernel tests. In the singular case the exact ratio and square-sum identities remain. The separate [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles) bounds the entire actual graph by a constant.
 
 ## Restricted sectors with pointwise counts
 
@@ -399,7 +399,7 @@ Orient a cycle from an edge attaining its minimum gcd. For each selected edge an
 - \(U\ne V\); or
 - \(U=V\) and \(g_*>T^{1/2}\).
 
-Then a uniform bound \(\#C_6(G)\ll_\varepsilon T^{2+\varepsilon}\) for all balanced targets is equivalent to the same uniform bound for \(\#\mathcal R_N(T)\). The equivalence still holds after excluding rational proper-power ratios and ratios of reduced height at most \(T^{5/2+\eta/4}\) on the nonsingular part of \(\mathcal R_N(T)\). The remaining bound is open.
+Then a uniform bound \(\#C_6(G)\ll_\varepsilon T^{2+\varepsilon}\) for all balanced targets is equivalent to the same uniform bound for \(\#\mathcal R_N(T)\). The equivalence still holds after excluding rational proper-power ratios and ratios of reduced height at most \(T^{5/2+\eta/4}\) on the nonsingular part of \(\mathcal R_N(T)\). Both counts follow from the joint radical estimate above by inclusion.
 
 The forward directions hold because these are subsets of the actual cycles. Conversely, all cycles outside \(\mathcal R_N(T)\) lie either in a low-lcm sector or in the small-coherent-gcd singular sector. Each has just been bounded by \(O_\varepsilon(T^{2+\varepsilon})\); adjoining a bound for the residual sector gives the full bound. FixedReducedCycleRatio bounds both further excluded nonsingular sectors for arbitrary \(N\). These implications do not establish the remaining estimate or an improved representation exponent.
 

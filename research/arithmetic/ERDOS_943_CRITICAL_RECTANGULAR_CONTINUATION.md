@@ -75,6 +75,6 @@ These estimates give powers of \(n\) in \(g_*^6\) of \(586/153\) and \(603/153\)
 
 **Corollary (Continuation residual equivalence).** In the [previous residual](ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md#7-both-directions-of-the-remaining-rectangular-cycle-problem) \(E_\kappa(n)\), keep only cycles with \(D_*>Y\). For singular cycles also require \(g_*<16n^{6059/9180}\) and failure of the two successive multiplier thresholds in both orientations. Call this subset \(E'_\kappa(n)\). Hypothesis (H) of the criterion is equivalent to the \(O_\varepsilon(n^{26/51+\varepsilon})\) count on \(E'_\kappa(n)\) in the same coefficient family. In the singular branch the extra inequality (1) also holds.
 
-The forward implication is subset inclusion. For the converse, the theorem counts every discarded sector pointwise in the target and coefficients. Proposition 10 of the criterion then yields (H). Both the surviving pointwise cycle count and the resulting \(5/17\) representation bound remain open.
+The forward implication is subset inclusion. For the converse, the theorem counts every discarded sector pointwise in the target and coefficients. Proposition 10 of the criterion then yields (H). The [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles) supplies the pointwise cycle count and hence the representation bound.
 
 The [joint continuation bounds](ERDOS_943_JOINT_RECTANGULAR_CONTINUATION.md) count reduced differences inside the continuation residue classes and give a narrower equivalent residual.

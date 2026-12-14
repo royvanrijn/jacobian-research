@@ -838,7 +838,7 @@ def main() -> None:
                 parser.error("impact requires either ID or --source PATH")
             affected = graph.source_impact(args.source) if args.source else graph.impact(args.id)
             evaluation = graph.evaluate(distinct_blockers=True)
-            records = [evaluation[node_id] for node_id in affected]
+            records = [summary_record(evaluation[node_id]) for node_id in affected]
             if args.json:
                 print(json.dumps(records, indent=2, ensure_ascii=False))
             else:
@@ -887,7 +887,7 @@ def main() -> None:
             evaluation = graph.evaluate(distinct_blockers=True)
             info = {"path": args.path, "current_sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
                     "mapping": mapping, "declarations": declarations(path),
-                    "affected": [evaluation[node_id] for node_id in impact]}
+                    "affected": [summary_record(evaluation[node_id]) for node_id in impact]}
             if args.json:
                 print(json.dumps(info, indent=2, ensure_ascii=False))
             else:
@@ -905,7 +905,19 @@ def main() -> None:
             comparisons = [row for row in bound_comparisons(graph, evaluated)
                            if row["opportunities"] or row["conflict"]]
             stale = graph.stale_evidence(evaluated)
-            report = {"changed_evidence": stale, "coverage_issues": covered["errors"],
+            endpoints = graph.endpoint_inventory(evaluated)
+            report = {"changed_evidence": stale,
+                      "unlisted_unresolved_endpoints": [
+                          row["id"] for row in endpoints
+                          if row["disposition"] == "unresolved" and not row["listed_in_topics"]],
+                      "isolated_nodes": [
+                          node_id for node_id in graph.order
+                          if not graph.incoming.get(node_id) and not graph.outgoing.get(node_id)],
+                      "proved_results_without_unconditional_support": [
+                          {"id": row["id"], "state": row["state"], "assumptions": row["assumptions"],
+                           "blockers": [item["id"] for item in row["blockers"]]}
+                          for row in evaluated.values() if row["kind"] == "result"
+                          and row["recorded_state"] == "proved" and row["state"] != "proved"], "coverage_issues": covered["errors"],
                       "reference_issues": cited["errors"],
                       "proof_link_issues": linked["issues"]
                       + tex_proof_registration_issues(data, graph, linked["links"]),
@@ -965,7 +977,7 @@ def main() -> None:
             assert graph is not None, "no dependency graph"
             if args.topic and args.topic not in {topic["id"] for topic in data["topics"]}:
                 parser.error("unknown topic: " + args.topic)
-            rows = [row for row in graph.endpoint_inventory()
+            rows = [summary_record(row) for row in graph.endpoint_inventory()
                     if (not args.topic or args.topic in row["topics"])
                     and (not args.kind or args.kind == row["kind"])
                     and (not args.role or args.role == row["role"])

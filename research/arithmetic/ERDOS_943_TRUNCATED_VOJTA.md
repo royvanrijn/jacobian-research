@@ -105,3 +105,77 @@ The following consequences use all dimensions.
 For fixed orders \(s_1,s_2,s_3\ge 2\) with maximum \(M\), the number of ordered positive \((s_1,s_2,s_3)\)-full triples \(a+b=c\le X\) with arbitrary common divisor is \(X^{1/M+o(1)}\). Fix one position of order \(M\). There are \(O_M(X^{1/M})\) choices for that entry. Indeed, an \(M\)-full number can be written as \(d^M\prod_{j=1}^{M-1}b_j^{M+j}\), assigning primes of exponent congruent to \(j\) modulo \(M\) to \(b_j\) once. Summing the upper bound for \(d\) uses the convergent series \(\sum_{b\ge 1} b^{-(M+j)/M}\). If the fixed entry is \(c\), use the sum bound, and if it is \(a\) or \(b\), use the difference bound. For the lower bound take \(a=b=(2k)^M,\ c=2(2k)^M\).
 
 For fixed \(\eta>0\), the square-full triples with an entry whose squarefree cube factor in its unique square-times-cube decomposition exceeds \(X^\eta\) contribute \(O_{\eta,\varepsilon}(X^{1/2-\eta/2+\varepsilon})\). There are at most \(\sqrt X\sum_{y>X^\eta}y^{-3/2}\ll X^{1/2-\eta/2}\) choices for that entry. For each of the three positions, fixing the entry gives the same sum or difference application as above.
+
+## Actual kernel graphs and six-cycles
+
+Fix positive integer coefficients \(k,l\) and a target \(n\ge2\). Count
+positive solutions
+\[
+             k a^2 b^3 + l c^2 d^3=n,\qquad b,d\ \text{squarefree}.
+\]
+An actual edge joins \(b\) to \(d\) when such a solution exists. The
+following bounds also count all choices of edge representatives.
+
+**All boxes.** The number of solutions is \(O_\varepsilon(n^\varepsilon)\)
+uniformly in \(k,l\), without coprimality. For a nonempty family both
+coefficients are at most \(n\). Set \(P=\operatorname{rad}(kl)\). Multiply both
+sides by \(P^2\), so every newly introduced prime occurs at least
+twice even in the term whose coefficient it does not divide. Both resulting
+summands are square-full and their sum is \(P^2n\le n^5\).
+For this fixed coefficient pair, division by \(P^2 k,P^2 l\) recovers
+the two products. In a product \(a^2 b^3\), the primes of \(b\) are
+exactly those of odd valuation, so the positive roots and kernels
+are unique. Apply the pointwise sum bound with exponent \(\varepsilon/5\).
+This gives a bound for one coefficient pair at a time.
+
+**Uniform constant in two boxes.** For coprime summands one can use
+much less of the radical input. Put \(u=k a^2 b^3,\ v=l c^2 d^3\).
+For \(D=\operatorname{rad}(kln)\) and \(L=\operatorname{rad}(uvn)\),
+we have \(D\mid L\) and \(L/D\le abcd\). Thus the shared radical
+divisor estimate above gives the following bounds.
+
+* In the [balanced box](ERDOS_943_SIX_CYCLES.md), \(k=l=1\),
+  \(a,b,c,d\asymp T\) and \(n\asymp T^5\). Using \(\mathrm V_6\),
+  \(D^{1/6}L/D\ll n^{1/6+4/5}=n^{29/30}\).
+* In the [critical rectangle (2s)](ERDOS_943_CRITICAL_RECTANGULAR_CYCLE_CRITERION.md),
+  the two root caps give \(ac\le4n^{22/51}/(kl)\) and the two
+  kernel caps give \(bd\le4n^{64/153}/(kl)^{2/3}\). Using \(\mathrm V_7\),
+  \[
+     D^{1/7}L/D\le16 n^{130/153+1/7}(kl)^{1/7-5/3}
+                  \le16 n^{1-8/1071}.
+  \]
+  No coefficient gate is needed for this estimate.
+
+Take \(\delta=1/60\) and \(4/1071\), respectively. The fixed factors
+are absorbed above a constant threshold, and the number of ordered
+pairs at any smaller target is at most \(n-1\). For fixed \(k,l,n\)
+the divisor \(D\) is fixed. Each primitive triple gives at most one
+solution by the recovery argument. Thus both boxes have \(O(1)\)
+solutions, uniformly in the target and coefficients, with constants
+depending on the fixed box constants and the indicated radical input.
+
+An ordered list of six oriented edges specifies at most one traversal.
+Consequently \(e\) actual edges give at most \((2e)^6\) simple six-cycles.
+This gives \(O(1)\) in the two boxes, including every subset selected
+by the lcm, ratio, continuation, norm-class and paired-product tests.
+Alternatively the all-box estimate with exponent \(\varepsilon/6\)
+gives \(O_\varepsilon(n^\varepsilon)\) cycles even without the caps.
+In particular the balanced \(T^{2+\varepsilon}\) and rectangular
+\(n^{26/51+\varepsilon}\) budgets follow. A congruence witness or a
+compatible pair of kernels without actual edges is outside the proof.
+
+## Weighted support of exact-five carriers
+
+Use the [actual support and weights (13)](ERDOS_943_THREE_FULL_EXACT_FIVE_CARRIERS.md#5-large-carriers-and-a-conditional-global-saving).
+Each ordered sum of two positive 3-full numbers determines one ordered
+carrier pair. Both summands are square-full, hence for every \(H,V\ge1\)
+\[
+ \#\mathcal C_N(H,V)\le r_3(N)\le R_+(N;N)\ll_\varepsilon N^\varepsilon
+ \quad(N\ge2).
+\]
+Since \(vw\ge1\), each weight in (13) is at most \(N^{3/14}\).
+Therefore \(\mathfrak C_N(H,V)\ll_\varepsilon N^{3/14+\varepsilon}\),
+including the empty case \(N=1\). This proves (15) throughout
+\(0<\eta\le1/28\), since \(1/4-1/28=3/14\). The decisive input is
+the subpower representation bound. A small power saving below \(1/4\)
+alone would leave the weight unpaid.

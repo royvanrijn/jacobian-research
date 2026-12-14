@@ -24,7 +24,7 @@ Use the coefficient-shaped upper cutoffs
 \]
 The rectangular graph G_kappa(n) has kernel vertices b<=B_(1,n), d<=B_(2,n), and an edge when (1) has a representation with a<=A_(1,n), c<=A_(2,n). Keep one selected actual representation per edge. All cycles below are simple six-cycles. Statements uniform in the coefficients are for each fixed coefficient pair, not an aggregate over varying pairs. Since kappa_i>=1, the shaped cutoffs are bounded by A_n,B_n. A cutoff below one makes the graph empty.
 
-Consider the following still OPEN hypothesis:
+The [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles) verifies the following hypothesis even without the coefficient gate.
 \[
 \begin{gathered}
  \#C_6(G_\kappa(n))\ll_\varepsilon n^{\Gamma+\varepsilon}
@@ -40,7 +40,7 @@ A fixed multiplicative change in the two cutoff constants in (2) is allowed if u
                          r(N)\ll_\varepsilon N^{5/17+\varepsilon}
                          \quad\hbox{for every }N\ge2.           \tag{3}
 \]
-No unconditional improvement on the current three-tenths exponent is asserted. The hypothesis is weaker than a full T^(2+epsilon) cycle estimate in the larger maximum box T=n^(11/50): the cycle exponent allowed in (H) is 26/51, rather than 22/50.
+This criterion isolates what the graph method needs. The hypothesis is weaker than a full T^(2+epsilon) cycle estimate in the larger maximum box T=n^(11/50): the cycle exponent allowed in (H) is 26/51, rather than 22/50.
 
 We prove both the reduction and exact counted sectors that can be removed from (H).
 
@@ -345,7 +345,7 @@ each kernel-side lcm exceeds n^(26/51); every opposite-root gcd is less than n^(
 \]
 for exactly the same targets and squarefree coefficient family in (H).
 
-The forward direction is subset inclusion. Conversely the cycles outside E_kappa(n) lie in the union of the low-lcm sector, the opposite-root-gcd sector, or the three singular sectors (19), (20), (20s). Lemma 6, Theorem 5, Lemma 7 and Corollaries 8--9 bound each by n^(26/51+epsilon); the union bound proves (H). Both cycle estimates remain OPEN, and hence (3) remains conditional on them.
+The forward direction is subset inclusion. Conversely the cycles outside E_kappa(n) lie in the union of the low-lcm sector, the opposite-root-gcd sector, or the three singular sectors (19), (20), (20s). Lemma 6, Theorem 5, Lemma 7 and Corollaries 8--9 bound each by n^(26/51+epsilon); the union bound proves (H). The separate constant bound for actual edges supplies both estimates.
 
 This equivalence concerns the specified rectangular graph and exponent 26/51. It is not an equivalence with the older balanced T^(2+epsilon) obligation, or with the representation bound (3). No prime-only sign choice, proper-power removal, or coefficient-dependent estimate is used in these two directions.
 
@@ -353,6 +353,6 @@ This equivalence concerns the specified rectangular graph and exponent 26/51. It
 
 The five box estimates, uniform three-tenths theorem, fixed-kernel multiplicity and gcd normalization are in the dual-graph source linked above. The cycle conversion uses Morris--Saxton's precise simple six-cycle supersaturation statement. The opposite-root-gcd frequency uses Heath-Brown's primitive diagonal-cubic theorem uniformly in nonzero signed integer coefficients. Primitivity follows from actual coprime summands; coefficients are fixed during each graph count.
 
-The new localization, coefficient gate, large-gcd split and rectangular-sector arithmetic are written in full here. The two cycle estimates in Section 7 remain mathematical obligations. No finite experiment, count for a fixed label tuple, or imported average over targets is substituted for their pointwise frequency bound.
+The new localization, coefficient gate, large-gcd split and rectangular-sector arithmetic are written in full here. The graph estimates alone leave the two cycle estimates in Section 7 unresolved. No finite experiment, count for a fixed label tuple, or imported average over targets is substituted for their pointwise frequency bound.
 
 The [rectangular continuation argument](ERDOS_943_CRITICAL_RECTANGULAR_CONTINUATION.md) proves further sectors at the same pointwise budget and gives a narrower equivalent cycle count within this coefficient family.

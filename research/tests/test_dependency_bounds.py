@@ -135,6 +135,48 @@ class BoundsTests(unittest.TestCase):
         self.assertEqual([row["weaker_claim"] for row in comparison["opportunities"]],
                          ["old", "middle"])
 
+    def test_exact_fractions_and_tiny_widths_keep_their_literals(self):
+        for old, new in (("9/11", "10/12"), ("10^(-750000)/2", "10^(-155702)/2"),
+                         ("10^(-98)/2", "2*10^(-96)")):
+            with self.subTest(old=old):
+                graph = self.graph([("A", "same", "lower", 0, "proved", []),
+                                    ("B", "same", "lower", 0, "proved", [])])
+                for name, expr in (("A", old), ("B", new)):
+                    bound = graph.nodes[name]["bounds"][0]
+                    del bound["value"]
+                    bound["expression"] = expr
+                report = bound_comparisons(graph)[0]
+                self.assertEqual(report["best_lower"], new)
+                self.assertEqual(report["opportunities"][0]["old_value"], old)
+                graph.nodes["A"]["bounds"][0]["superseded_by"] = "B"
+                self.assertEqual(bound_comparisons(graph)[0]["opportunities"], [])
+
+    def test_fraction_comparison_keeps_symbolic_and_parameter_cases_separate(self):
+        graph = self.graph([("A", "same", "lower", 0.1, "proved", []),
+                            ("B", "same", "upper", 1, "proved", [])])
+        bound = graph.nodes["B"]["bounds"][0]
+        del bound["value"]
+        bound["expression"] = "1/10"
+        self.assertFalse(bound_comparisons(graph)[0]["conflict"])
+        bound["expression"] = "1/11"
+        self.assertTrue(bound_comparisons(graph)[0]["conflict"])
+        bound["parameters"] = {"d": 3}
+        self.assertEqual(len(bound_comparisons(graph)), 2)
+        bound["expression"] = "1/11 + epsilon"
+        self.assertEqual(len(bound_comparisons(graph)), 1)
+
+    def test_local_hypotheses_survive_evaluation_and_partition_comparisons(self):
+        graph = self.graph([("A", "same", "lower", 1, "conditional", ["global"]),
+                            ("B", "same", "lower", 2, "conditional", ["global"])])
+        graph.nodes["B"]["bounds"][0]["assumptions"] = "local"
+        self.assertEqual(bounds_records(graph)[1]["assumptions"], ["global", "local"])
+        self.assertEqual(len(bound_comparisons(graph)), 2)
+        graph.nodes["A"]["bounds"][0]["superseded_by"] = "B"
+        with self.assertRaisesRegex(AssertionError, "strictly improve"):
+            bounds_records(graph)
+        graph.nodes["A"]["bounds"][0]["assumptions"] = ["local"]
+        self.assertEqual(len(bound_comparisons(graph)[0]["recorded_updates"]), 1)
+
     def test_inconsistent_bounds_are_exposed(self):
         graph = self.graph([("upper", "same", "upper", 3, "proved", []),
                             ("lower", "same", "lower", 4, "proved", [])])

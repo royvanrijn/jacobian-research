@@ -11,7 +11,38 @@ irreducible squarefree case the index of the displayed generator divides
 effective height ceiling for further points in the same branch and angular
 sector. A reduced binary cubic in the same root field gives an effective
 bound for the first point with separate dependence on \(d\) and \(m\).
-The desired uniform power bound on that first height remains open.
+The uniform power bound on the first height also follows from the
+[effective integer abc input](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum).
+The field and Padé estimates below have separate proofs.
+
+## Effective Hall bound from the radical inequality
+
+This is the classical [abc implication discussed by Everest and Ward, p. 6](https://arxiv.org/pdf/1005.0315#page=6).
+Here are the gcd and threshold details for both signs. Fix
+\(0<\epsilon<1/2\), put \(\delta=\epsilon/3\), and set
+\(B=T_4(10^7(1+\lceil1/\delta\rceil))\) in the notation of the linked
+height bound. Then
+\[
+ |k|\ \ge\ \min\{B^{-1},2^{-1/2}\}\,x^{1/2-\epsilon}.
+\]
+Indeed, put \(g=\gcd(x^3,y^2)\), \(h=\max(x^3,y^2)\), and
+\(R=\operatorname{rad}((x^3/g)(y^2/g)(|k|/g))\).
+The larger power divided by \(g\) is the sum of the smaller divided
+power and \(|k|/g\), a primitive positive sum. Each prime counted by
+\(R\) divides \(xy(|k|/g)\), so \(R\le xy|k|/g\).
+If \(h/g\le B\), then \(|k|\ge g\ge x^3/B\).
+Otherwise
+\[
+ x^3\le h\le g R^{1+\delta}\le (xy|k|)^{1+\delta}.
+\]
+When \(|k|\le x^3\) we have \(y\le\sqrt2 x^{3/2}\), and
+\(3/(1+\delta)-5/2\ge1/2-\epsilon\). Larger \(|k|\) is immediate.
+Thus \(x\ll_\epsilon |k|^{2+\epsilon}\) for every \(\epsilon>0\)
+by applying the displayed lower bound with loss
+\(\epsilon/(4+2\epsilon)\). Also \(y^2\le x^3+|k|\).
+No primitivity, irreducibility, squarefreeness or prior point on a
+branch is needed. This argument gives neither the lossless exponent
+nor a practical search threshold.
 
 ## Reducible cubics and the cyclic squareclass
 

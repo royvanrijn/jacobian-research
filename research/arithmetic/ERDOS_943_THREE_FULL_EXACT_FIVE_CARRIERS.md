@@ -5,7 +5,7 @@ Let \(\mathcal F_3\) be the positive integers whose nonzero prime valuations are
  \mathcal P_{3,4}=\{a^3b^4:a,b\ge1\},\qquad
  v(m)=\prod_{p:\,v_p(m)=5}p.
 \]
-The integer \(v(m)\) is the exact-five carrier of \(m\). The current [full-\(k\)-full theorem](POWERFUL_SUM_GRAPHS.md) gives \(r_3(N)\ll_\epsilon N^{1/4+\epsilon}\). The following result improves that exponent in restricted carrier sectors; it makes no unrestricted improvement claim.
+The integer \(v(m)\) is the exact-five carrier of \(m\). The [full-\(k\)-full theorem](POWERFUL_SUM_GRAPHS.md) gives \(r_3(N)\ll_\epsilon N^{1/4+\epsilon}\). The following result improves that exponent in restricted carrier sectors; it makes no unrestricted improvement claim.
 
 **Theorem 1.** For every \(N\ge2\), every \(H\ge1\), and every \(\epsilon>0\),
 \[
@@ -192,9 +192,9 @@ Both entries defining \(\rho_\eta\) are nonnegative. An additional estimate
                 \mathfrak C_N(H,V)
                         \ll_\epsilon N^{1/4-\eta+\epsilon}   \tag{15}
 \]
-would therefore imply \(r_3(N)\ll_\epsilon N^{1/4-\eta+\epsilon}\). Independent epsilon losses are divided in advance. Estimate (15), for any fixed positive \(\eta\) uniformly over all \(N\), remains open. It is only a sufficient condition: a saving for \(r_3(N)\) alone does not imply it, since the weights can substantially exceed their actual fiber sizes.
+would therefore imply \(r_3(N)\ll_\epsilon N^{1/4-\eta+\epsilon}\). Independent epsilon losses are divided in advance. The [subpower square-full estimate](ERDOS_943_TRUNCATED_VOJTA.md#weighted-support-of-exact-five-carriers) gives (15) for the full range \(0<\eta\le1/28\). It is only a sufficient condition: a saving for \(r_3(N)\) alone does not imply it, since the weights can substantially exceed their actual fiber sizes.
 
-The [coherent-cycle bound](ERDOS_943_THREE_FULL_COHERENT_CYCLES.md) gives the independent unconditional estimate \(r_3(N)\ll_\epsilon N^{33/134+\epsilon}\), and hence a saving of \(1/268\) below exponent \(1/4\). This resolves the uniform representation-saving question. It does not establish the support-capacity estimate (15), which remains open.
+The [coherent-cycle bound](ERDOS_943_THREE_FULL_COHERENT_CYCLES.md) gives the independent unconditional estimate \(r_3(N)\ll_\epsilon N^{33/134+\epsilon}\), and hence a saving of \(1/268\) below exponent \(1/4\). This resolves the uniform representation-saving question. The coherent-cycle saving alone does not establish (15).
 
 ## 6. The balanced limitation of independent carrier freezing
 

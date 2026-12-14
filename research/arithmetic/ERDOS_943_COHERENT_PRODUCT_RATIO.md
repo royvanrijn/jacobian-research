@@ -429,7 +429,7 @@ for all such actual balanced graphs is equivalent to
                                   \ll_\varepsilon T^{2+\varepsilon}.
                                                                \tag{29}
 \]
-Both unrestricted statements remain open.
+Both follow by inclusion from the [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles).
 
 The forward implication is the subset inclusion. For the converse use
 the established actual low-kernel-lcm and small-intrinsic-gcd sector
@@ -496,8 +496,7 @@ the same target bound holds under either of the exact choices
       T=N^{17/80} & H(\rho)\le T^{29/68}.
  \end{array}                                                   \tag{33}
 \]
-These are counted filtered sectors. The full coefficient-uniform
-six-cycle bound remains open.
+These are counted filtered sectors. The [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles) gives a separate subpower bound for actual cycles with fixed positive integral coefficients, uniformly in their sizes.
 
 We first count the possible reduced centers without a coefficient
 loss. Let \(K\) be the squarefree part of \(\kappa_1\kappa_2\), namely
