@@ -12,6 +12,13 @@ almost all of each normalized short gap supported on new primes.
 The [crossed sum estimate](#a-crossed-sum-from-two-fractions)
 counts three linked sums and excludes extra triangles from the
 remaining family after thinning.
+[Reconstruction modulo a cube](#reconstruction-from-an-incomplete-list-of-cube-factors)
+bounds the common square and the
+[change of marks](#two-lines-with-different-rational-marks)
+extends this exclusion to every pair of rows, even with
+different targets. Any prescribed fixed nonsingular bilinear
+form must then carry at least \(X^{1/4-o(1)}\) in new primes
+of valuation one on every distinct pair.
 **The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
@@ -1079,6 +1086,339 @@ In the balanced case the three parts each have size
 \(X^{1/2+o(1)}\), far below the product of two part sizes.
 Proving a power saving for the remaining families is open.
 
+### Reconstruction from an incomplete list of cube factors
+
+There is a way to strengthen (21) to **all pairs of rows**,
+including pairs with different targets. First we bound the
+common square. Then we charge a determinant after changing the
+three marks on one line. The final conclusion applies to every
+fixed nonsingular bilinear form.
+
+Write
+\[
+ c_i=\beta_i-\lambda_i,\qquad
+ S=\sum_i c_i=\tfrac12-\lambda,\qquad
+ h=2S,\qquad \rho_i=S-(3c_i+\lambda_i)/2 .
+\]
+Thus \(b_i=X^{c_i+o(1)},\ r_i=X^{\rho_i+o(1)}\) and
+\(q_i=X^{h+o(1)}\). The norm projections and (13) give
+\[
+   \tfrac1{10}-\tfrac15\lambda_i\le c_i
+         \le \tfrac15-\tfrac25\lambda-\tfrac15\lambda_i .
+\]
+For the upper bound use \(I_i=W r_i/b_i\ge X^{1/2-o(1)}\)
+from test 1.
+
+Fix just \(y_i,y_k,b_j\) with \(i,j,k\) different. The divisors
+\(d_i,d_k\) have subpower cost. The unrecorded \(d_j\) is the
+important omission. For suitable fixed signs the equation gives
+\[
+        (r_i/r_k)^2\equiv \pm d_k b_k^3/(d_i b_i^3)
+                                      \pmod {b_j^3}.
+\]
+All indicated factors are units by primitivity. There are
+\(X^{o(1)}\) possible residues by the square-root bound. In
+each class the reduced fractions in the dyadic box have
+separation at least \(b_j^3/O(X^{2\rho_k+o(1)})\) by the
+integer determinant. Their range has length at most
+\(X^{\rho_i-\rho_k+o(1)}\). Each fraction determines both
+roots by coprimality, then \(q_j\) and thus the entire row.
+This is the rational reconstruction step behind the
+[power graph codegree estimate](POWERFUL_SUM_GRAPHS.md#codegrees-for-any-omitted-exponent),
+here using a modulus known before the last label is fixed.
+
+The row exponent is therefore at most
+\[
+ \tfrac12-\lambda_j+
+        \max(0,\rho_i+\rho_k-3c_j).
+\]
+In particular
+\[
+ \lambda_j>0\ \Longrightarrow\
+      3c_j+\lambda_j\le\tfrac12-2\lambda,\qquad
+                     \boxed{\lambda\le 1/12}.                    \tag{25}
+\]
+Indeed the first inequality follows on inserting the \(\rho\)'s.
+It cannot hold at three positive indices, since summing would
+give \(3/2-2\lambda\le 3/2-6\lambda\). If two indices are
+positive and the remaining one is \(k\), summing gives
+\(3c_k\ge 1/2+2\lambda\). The norm upper bound gives
+\(\lambda\le1/32\). With only one positive index the lower
+bound on \(c_j\) gives \(\lambda\le1/12\).
+Thus the valuation-one labels can grow by fixed powers in at
+most two roles. In particular \(h\ge5/6\).
+
+The same argument permits an arbitrary divisor of \(b_j\)
+as modulus base, still recording \(y_i,y_k\). For any fixed
+\(\xi>0\) the rows admitting such a divisor of exponent \(t\)
+with
+\[
+     t\le \beta_j-\xi,\qquad 2t\ge \rho_i+\rho_k-\beta_j+\xi
+\]
+cost at most \(X^{1/2-\xi+o(1)}\). Indeed dyadically count
+the divisor in place of \(b_j\), giving exponent
+\(1/2-\beta_j+t+\max(0,\rho_i+\rho_k-3t)\).
+There is no need to specify a completion to \(b_j\).
+This also tests the case \(d=1\) when the cube scales are
+unequal. In the equal-scale case \(c_j=\beta_j=1/6\) for
+all \(j\), the two divisor requirements are incompatible.
+
+### Two lines with different rational marks
+
+Let \(P=(a,w)\), \(Q=(a',w')\) represent two reduced fractions
+in \((0,1)\) with denominators at most \(X\). Write
+\(n_0(P)=a,\ n_1(P)=w-a,\ n_\infty(P)=w\), and similarly
+for \(Q\). Put \(\mathcal L=\operatorname{lcm}(L,L')\),
+where the supports are the original three-letter radicals.
+Let \(M\) be any fixed nonsingular integral two-by-two matrix
+acting on the projective line, and put
+\[
+ D=|\det(MP,Q)|,\qquad
+ G_M=\prod_{\substack{i,j\in\{0,1,\infty\}\\M(i)=j}}
+             (n_i(P),n_j(Q)),\qquad
+ R_0(D)=\prod_{p\mid D,\ p\nmid\mathcal L}p .
+\]
+The product \(G_M\) divides \(D\) by reducing the two columns at
+each matched mark. Define its real counterpart
+\[
+ C_M=\min\left(\{1\}\cup
+   \left\{\max\left(\frac{n_i(P)}{w},\frac{n_j(Q)}{w'}\right):
+                                          M(i)=j\right\}\right).
+\]
+Under \(\mathrm V_2\), off a fixed proper algebraic set per
+\(M,\epsilon\), we have \(D\ne0\) and
+\[
+ \boxed{\quad \mathcal L\,G_M R_0(D)
+           \gg_{M,\epsilon} X^{-\epsilon}C_M(ww')^2 .\quad}       \tag{26}
+\]
+Thus only coincidences **between marked points** require a gcd
+price or a loss at the real place. If no marks match, \(C_M=G_M=1\).
+Replacing a mark on just one line in (12) without accounting
+for the new primes would give no such conclusion.
+
+**Common map.** Choose a rational function \(f\) of degree \(n\)
+whose critical values lie among the three marks and which takes
+both triples \(M(\{0,1,\infty\})\) and \(\{0,1,\infty\}\) to
+those marks. We can arrange \(f(MP),f(Q)\in(0,1)\) using a finite
+list. In fact start with \(t\mapsto 1/(t-\tau)\), choosing
+\(\tau\) among three fixed rational numbers separated by more than
+two and outside both triples. Some choice is at distance at least
+one from both finite inputs. Include the transformed marks and
+\(-1,1\) in the rational interval construction in the proof of
+(22). This maps the whole interval between its extreme points into
+\([0,1]\). Exclude the finitely many preimages of the marks and
+the coincidence of the two outputs. Both coordinate maps are
+nonconstant, so all exceptional pullbacks are proper.
+
+In homogeneous coordinates the reduced union of the three fibres
+of \(f\) has degree \(n+2\) by the root count in (22) and the
+single pole. Its squarefree equation is a product of distinct
+primitive homogeneous irreducible forms over the integers.
+After substitution of \(MP\) or \(Q\), remove the three original
+linear factors on that line. Call the remaining integral forms
+\(A(P)\), \(B(Q)\) of degree \(n-1\), clearing fixed constants.
+The heights of the two output fractions are
+\(\asymp_M w^n,(w')^n\) respectively. Indeed the two defining
+homogeneous forms have no common projective zero, so Bézout on
+both affine charts bounds the content at a primitive pair, and
+compactness gives the real lower bound. The map list is fixed.
+
+Let \(\widetilde L\) be the joint radical of the output rows
+and \(\widetilde E\) their determinant divided by the product of
+matching gcds, as for (12). Put
+\(\widetilde K=\widetilde E/
+ \prod_{p\mid\widetilde E,\ p\nmid\widetilde L}p\).
+Use the global version of (12) in the proof of (23), with
+\(u=f(MP),v=f(Q)\) and
+\(\delta=|u-v|/(\max(u,v)(1-\min(u,v)))\).
+After reducing the tolerance this gives
+\[
+ (ww')^n\widetilde K\ll_{M,\epsilon} X^\epsilon\delta\widetilde L .
+\]
+The two comparisons needed to finish are
+\[
+ \begin{split}
+ \frac{\widetilde L}{\widetilde K}\frac{D}{G_M}
+       &\ll_M \mathcal L\,|A(P)B(Q)|\, R_0(D),\\
+ C_M\delta\,\frac{|A(P)B(Q)|}{(ww')^{n-1}}
+       &\ll_M \frac{D}{ww'} .                                   \tag{27}
+ \end{split}
+\]
+Multiplying and cancelling \(D\) proves (26).
+
+**Real verification of (27).** The coordinate
+\(t\mapsto 1/(t-\tau)\) puts the two inputs in a fixed bounded
+interval, with distance comparable to \(D/(ww')\). Indeed
+their homogeneous norms are comparable to \(w,w'\) and the
+chosen denominators in this chart are comparable to those
+norms by the separation from \(\tau\). If the two chart points
+are separated by a fixed positive distance, use \(\delta\le1\).
+For nearby points away from preimages of 0 and 1, use the
+bounded derivative. It remains to consider a neighborhood of a
+common preimage \(\alpha\) of either endpoint. Let \(s\) be
+the larger distance to \(\alpha\) and \(r\) its multiplicity.
+Then the denominator in \(\delta\) is \(\gg_M s^r\) and the
+derivative on the intervening segment is \(O_M(s^{r-1})\).
+Thus the loss is at most \(1/s\). If \(\alpha\) is an original
+mark on both sides, \(C_M\ll_M s\), by the two linear forms
+defining the marks. Otherwise at least one normalized auxiliary
+form vanishes there and is \(O_M(s)\). This proves the second
+comparison. It is important to keep the real factor. For the
+identity map on both lines at \(1/w,2/w\) with \(w\) odd,
+\(\delta\) tends to \(1/2\) while \(D/(ww')=1/w\).
+This example concerns the real comparison, independently of
+any exceptional polynomial in the height estimate.
+
+**Local verification of (27).** Use orders at a prime \(p\),
+writing \(d=v_p(D)\). We first work away from a fixed finite set
+of primes. Exclude divisors of the fixed contents and determinant,
+and primes of bad reduction of the defining forms or of common
+zeros of distinct fibre factors (controlled by their resultants).
+The unreduced output rows are then primitive at \(p\), and
+\(\widetilde L\) has precisely the support of
+\(\mathcal L A(P)B(Q)\). If \(d=0\) this suffices.
+
+For \(d>0\) the two inputs \(MP,Q\) to the common map agree
+projectively modulo \(p^d\). Normalize by a common unit coordinate.
+The output determinant has order at least \(d\). If the common
+reduction misses the fibres, there is no matching output gcd,
+so \(\widetilde K\) pays at least \(d-1\) and \(R_0(D)\) pays one.
+
+Otherwise let \(H\) be the unique fibre factor at the reduction,
+of multiplicity \(r\) in the vanishing output letter. Write
+\(m=\min(v_p H(MP),v_p H(Q))\). The output determinant has order
+at least \(d+(r-1)m\). Indeed in this chart the vanishing letter
+is \(H^r\) times a unit. The difference of the two \(H\)'s is
+divisible by \(p^d\), and subtraction of the powers supplies
+\(r-1\) further factors of order at least \(m\). Differences
+of all other polynomial factors have order at least \(d\).
+The matching output gcd has order \(rm\). Thus \(\widetilde K\)
+pays at least \(d-m\), as \(p\mid\widetilde L\). If \(H\)
+is an original mark on both sides, \(G_M\) pays \(m\).
+If original on one side only, the other auxiliary form pays
+\(m\) and the old radical pays for \(\widetilde L\).
+If original on neither side, the two auxiliary forms together
+pay \(2m\ge m+1\).
+
+At each excluded prime the same estimates hold up to bounded
+additive errors in orders. Here are details to cover unbounded
+contact even at those primes. The content of \(MP\) divides
+\(|\det M|\). Make both inputs primitive locally, changing
+\(d\) and the factor orders by bounded amounts. For large \(d\)
+normalize by the same unit coordinate. Bézout on this chart
+bounds the smaller order of any two distinct factors at either
+input. If the matching output gcd has bounded order, the
+determinant estimate of order at least \(d-O_M(1)\) suffices.
+Otherwise one factor in its common letter has large order at
+both inputs, since the two evaluations agree modulo \(p^{d-O_M(1)}\)
+and all other factors have bounded order. More precisely choose
+the threshold above all pairwise Bézout bounds and take the
+normalized contact above that threshold. A factor over the
+threshold at either input is then over it at both. Apply the
+same subtraction to that factor. The other factors, the
+contents and all three radical indicators cost \(O_M(1)\).
+The term \(m\) is still paid by \(G_M\) or by at least one
+auxiliary factor up to a bounded error. Bounded \(d\) needs no
+estimate. This proves (27).
+
+### Induced matchings after changing the target
+
+The family from (13)–(15) can be required to satisfy the following
+for every **distinct pair of rows**, with no target or label
+held fixed. Fix any finite list of nonsingular integral matrices
+\(M\). For the primitive columns \(P=(q_1,w),Q=(q'_1,w')\),
+we can require simultaneously
+\[
+ D\ne0,\qquad
+ R_0(D)\ \ge\ X^{1/8-o(1)}\sqrt{D/G_M},\qquad
+ \prod_{\substack{p\parallel D\\p\nmid LL'}}p
+                    \ge X^{1/4-o(1)}.                            \tag{28}
+\]
+Every nonsingular bilinear form in two binary columns occurs
+as such a determinant. A product of single letters shows why
+singular forms cannot be included.
+
+Avoid the fixed exceptional sets from (26) before the same
+pruning as for (21), including the transposes. We have
+\[
+ \frac{\sqrt{G_M}}{(L,L')}\le X^{S/2+o(1)}.
+\]
+Indeed \((L,L')\) contains \(\operatorname{rad}(G_M)\).
+An order \(e\ge3\) in a matching gcd costs \(e-2\) in
+\(G_M/\operatorname{rad}(G_M)^2\). This is at most
+\(\mathbf1_{a\ {\rm odd}}+2(\lfloor a/2\rfloor-1)\) for
+the order \(a\ge e\) in the corresponding first-row letter.
+Each first-row role is used at most once, so the total cost
+is at most \(b_1b_2b_3 J^2\). By (13) every
+normalized letter is \(X^{-o(1)}\), so \(C_M\ge X^{-o(1)}\).
+Use (8), (13), \(D\ll_M ww'\),
+and (26) to obtain
+\[
+ \frac{R_0(D)}{\sqrt{D/G_M}}
+    \ge X^{h-1/2-o(1)}\frac{(L,L')}{\sqrt{G_M}}
+    \ge X^{1/4-3\lambda/2-o(1)} .
+\]
+Now use (25). Outside \(LL'\) every repeated prime in \(R_0(D)\)
+has its square in \(D/G_M\). Thus the valuation-one product
+is at least \(R_0(D)^2/(D/G_M)\), proving (28).
+
+There is also a counting statement before any exceptional
+pairs are removed. Given a fixed \(\delta>0\) and a fixed
+finite list, in **any** collection of \(N\) distinct least
+representatives satisfying the uniform estimates (13) with
+\(\lambda\le1/12\), only \(O_{\delta,\text{list}}(N)\) ordered
+pairs can have \(D=0\) or valuation-one product below
+\(X^{1/4-\delta}\) for some form on the list, once \(X\) is
+large enough. Indeed take a sufficiently small fixed tolerance
+in (26). Every such pair is a zero of a fixed nonzero
+polynomial in the two fractions. Apart from boundedly many
+vertical fibres there are boundedly many choices of the second
+fraction for each first fraction. Each fraction determines its
+least representative. This gives linear cost even if we keep
+all exceptional rows. For the form with the square-full
+diagonal below, the linear order cannot be improved when
+counting that diagonal.
+
+For the additive interpretation choose any permutation \(i,j,k\).
+For any fixed nonzero integer weights \(u,v\), the integer
+\[
+             |u\,a_i a'_k+v\,a'_j a_k|                            \tag{29}
+\]
+is nonzero and has at least \(X^{1/4-o(1)}\) in valuation-one
+primes outside the two rows. Indeed the divided expression in
+\(q,q'\) is a nonsingular bilinear form. In the two bases
+\((q_i,q_k),(q'_j,q'_k)\) its matrix has off-diagonal entries
+\(u,v\) and zero diagonal. Both changes of basis are unimodular.
+The extra factor \(d^2(d')^2\) is supported on \(LL'\).
+The assertion holds simultaneously for any prescribed finite
+list of weights. A multiplier making (29) square-full would
+itself have to contain all these new primes.
+
+For \(k=3\) and \(u=v=1\), form a matrix with entries
+\(a_1 a'_3+a'_2 a_3\) indexed by the rows. Its square-full
+entries are **exactly the diagonal**, where they equal
+\(a_3^2\). This is the induced matching after clearing the
+two denominators separately. The same holds for sums lifted
+to the least common target, since going to the product target
+only multiplies by the gcd of the targets, on old support.
+
+The difference version is stronger than excluding crossed
+sums. Taking \(M\) to be the identity gives the ordinary
+determinant of the two rows. Even at a single reduced vertex
+\(q_k=q'_k\) without the other labels fixed, it implies the same
+valuation-one lower bound for \(|q_i-q'_i|\), since the extra
+factor \(q_k\) is on old support. Thus a pair of rows cannot
+be joined by any of these square-full completions.
+
+The counting gap persists. At \(d=1,\ \beta_i=1/6,\ \rho_i=1/4\)
+the incomplete-label bound costs exactly \(X^{1/2+o(1)}\)
+and reaches the determinant threshold \(r_i r_k\) of exponent
+\(3c_j\). The matrix supplies just one square-full entry per
+row, and its other entries can have size up to \(2X^2\).
+A contradiction would follow from forcing even one distinct
+pair violating (28) for a fixed finite list in every family
+of critical size. No such inverse theorem is proved here.
+
 ## Why reweighting cannot supply the missing saving
 
 For any probabilities \(\pi_z\) on a family passing test 3 put
@@ -1202,6 +1542,28 @@ solubility at unrestricted height nor separation within each
 fibre provides that estimate.
 
 ## Exact controls
+
+For (25) the [determinant checker](verify_abc_diagonal.py) tests
+every primitive row through denominator 240, each omitted role
+and every divisor of its residual cube factor. Among 56,973
+tests, 4,344 used a modulus base above one and 2,486 of those
+also had \(d_j>1\). It checks the unit congruence and every
+determinant within each recorded residue.
+
+For (27) it compares all ordered pairs of primitive rows through
+denominator 22 using \(M(z)=-z,z-1,2z-1\) and
+\(f(t)=4t^2(1-t^2)\). The quadratic fibre factor \(1-2t^2\)
+is doubled. Skip zero inputs and coincident outputs. All 65,988
+comparisons satisfied divisibility of the first right side in
+(27) by its left side with the displayed integral factors in
+the code and no extra constant. The real inequality passed
+with constant 64 using exact integer arithmetic. Of these, 28,120 had \(G_M>1\), 37,876 had
+a common auxiliary prime, and 26,342 had \(\widetilde K>1\).
+Dropping \(\widetilde K\) failed this divisibility test 11,930
+times. On input pairs \(1/w,2/w\) for odd \(3\le w\le 511\),
+the identity chart was also checked with and without the real
+factor. These finite checks do not prove the uniform comparison
+or test the imported height inequality.
 
 For (17)–(22) the same determinant checker tests both rational
 comparisons using integer arithmetic, with \(2\le T\le40\),

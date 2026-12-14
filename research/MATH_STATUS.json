@@ -136961,7 +136961,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "The remaining family, (1)–(3), the three choices of norm and the two-factor comparison"
             }
           ],
@@ -136996,7 +136996,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "Why reweighting cannot supply the missing saving and A family that passes the size and overlap tests, (6)–(7)"
             }
           ],
@@ -137040,7 +137040,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "graph_scope_note": "For primitive positive a+b=c<=X, F squarefree <=X^A, B>=1, the count with L/gcd(L,F)<=Bc for L=rad(abc) is O_(A,epsilon)(B X^epsilon). At fixed dimension m>=2 the bound is X^epsilon (F B^m)^(1/(m-1)) up to a constant. Includes the local estimate (3) and primitive mixed powerful terms with arbitrary fixed integer coefficients. Uses geometric truncated Vojta on blowups.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -137075,7 +137075,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "graph_scope_note": "For every fixed 1<lambda<=3 the count of primitive positive ordered triples with c<=X and rad(abc)<c^lambda is X^(lambda-1+o(1)), also with weak inequality. The lower exponent holds on the top half of the height interval. The corresponding separate radical upper exponent for signed triples with 0<alpha_i<=1 is max(0,sum alpha_i-1). Kane supplies the signed lower exponent when the sum exceeds one. No constant or priority claim.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -137110,7 +137110,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "graph_scope_note": "For 1<=Z<=X the least representatives with H<=X and W>Z number O_epsilon(X^epsilon sqrt(X/Z)). At W comparable to X^(3/5) this gives O_epsilon(X^(1/5+epsilon)). Even the dimension-three blowup of the marked product together with the conic bound gives T(1/7,1/14). This is a geometric input beyond the unmodified V_m.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -137123,7 +137123,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "One determinant in two coordinates, (8)–(10)"
             }
           ],
@@ -137145,7 +137145,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "graph_scope_note": "Under V_2, for 1<=U<=X, K>=1, Z>0 and 0<u<=1/2 the least representatives of H<=U, W>=Z, J>=K, min(z,1-z) in [u,2u] number O_epsilon(1+X^epsilon U u^(2/3)/(Z K^(4/3))). In particular W comparable to X^(3/5) costs X^(2/5+epsilon).",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -137173,7 +137173,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "The finite checks examine the moving double roots and paired heights, including common high powers. The rational argument and the separate colored transfer are written only.",
           "bounds": [
@@ -137194,7 +137194,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "Charging the radical of the remaining determinant, (12), including the control of common roots"
             }
           ],
@@ -137208,7 +137208,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written implication under V_2. Finite checks of transformed determinants and fixed-entry gap identities only. No independent review, formal proof or priority claim."
         },
@@ -137221,7 +137221,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "Simultaneous replacements at the critical scale, (13)–(16), and Arithmetic progressions of possible replacements"
             }
           ],
@@ -137235,7 +137235,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written implication under V_2. Finite checks of transformed determinants and fixed-entry gap identities only. No independent review, formal proof or priority claim."
         },
@@ -137248,7 +137248,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "A crossed sum from two fractions, (17)–(18), and Removing all pairwise primitivity assumptions, (23) and the global form of (12)"
             }
           ],
@@ -137262,7 +137262,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using V_2. Finite tests of rational charts, residual determinants and six-letter inequalities only. No independent review, formal proof or priority claim."
         },
@@ -137275,7 +137275,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "A square-root count for three linked sums, (19)–(20), Removing all pairwise primitivity assumptions and What a common scale costs, (23)–(24)"
             }
           ],
@@ -137289,7 +137289,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using V_2. Finite tests of rational charts, residual determinants and six-letter inequalities only. No independent review, formal proof or priority claim.",
           "bounds": [
@@ -137316,7 +137316,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
               "locator": "Induced matchings in every direction and Other forms in the crossed entries, (21)–(22)"
             }
           ],
@@ -137330,7 +137330,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using V_2. Finite tests of two rational maps and six-letter inequalities only. No independent review, formal proof or priority claim."
         },
@@ -137480,6 +137480,87 @@
               "expression": "b−t−2"
             }
           ]
+        },
+        {
+          "id": "ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+          "title": "Recovery from two cube labels and a partial third label",
+          "scope": "In the critical families (13)–(15) preserving test 1, any positive lambda_j forces 3 c_j + lambda_j <= 1/2 - 2 lambda. Hence lambda <= 1/12, at most two lambda_j are positive and then lambda <= 1/32 if both are positive. Recording only a divisor of b_j gives the further power-saving test following (25).",
+          "graph_scope_note": "In the critical families (13)–(15) preserving test 1, any positive lambda_j forces 3 c_j + lambda_j <= 1/2 - 2 lambda. Hence lambda <= 1/12, at most two lambda_j are positive and then lambda <= 1/32 if both are positive. Recording only a divisor of b_j gives the further power-saving test following (25).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+              "locator": "Reconstruction from an incomplete list of cube factors, (25) and the residual divisor test"
+            }
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "state": "proved",
+          "canonical_source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_abc_diagonal.py"
+          ],
+          "checker": "arithmetic/verify_abc_diagonal.py",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim."
+        },
+        {
+          "id": "ARITH-ABC-MOVED-MARK-DETERMINANT",
+          "title": "Two rational lines with different marked points",
+          "scope": "Under V_2, for any fixed nonsingular integral two-by-two matrix M and reduced P=(a,w), Q=(a',w') in (0,1) with denominators at most X, off a proper algebraic set per M and epsilon, D=|det(MP,Q)| is nonzero and lcm(L,L') G_M R_0(D) is at least a constant times C_M (ww')^2 X^(-epsilon). The gcd product G_M and real proximity factor C_M use only marks carried to marks, and R_0 counts primes outside both original supports.",
+          "graph_scope_note": "Under V_2, for any fixed nonsingular integral two-by-two matrix M and reduced P=(a,w), Q=(a',w') in (0,1) with denominators at most X, off a proper algebraic set per M and epsilon, D=|det(MP,Q)| is nonzero and lcm(L,L') G_M R_0(D) is at least a constant times C_M (ww')^2 X^(-epsilon). The gcd product G_M and real proximity factor C_M use only marks carried to marks, and R_0 counts primes outside both original supports.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+              "locator": "Two lines with different rational marks, (26)–(27), the global version of (12) in the proof of (23) and the construction before (22)"
+            }
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "state": "proved",
+          "canonical_source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_abc_diagonal.py"
+          ],
+          "checker": "arithmetic/verify_abc_diagonal.py",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim."
+        },
+        {
+          "id": "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION",
+          "title": "Valuation-one primes on every pair of critical rows",
+          "scope": "Under V_2, failure of every power-saving tail forces the same family (13)–(15) with the following property for any prescribed fixed finite list of nonsingular integral bilinear forms in (q1,w) and (q1',w'). On every distinct pair each value is nonzero and primes occurring exactly once outside both original supports have product at least X^(1/4-o(1)). This excludes square-full crossed sums even with different targets (29). Before thinning, under (13) with lambda <= 1/12 only O_delta(N) of the N^2 pairs can fail the test with fixed loss delta. The power saving remains open.",
+          "graph_scope_note": "Under V_2, failure of every power-saving tail forces the same family (13)–(15) with the following property for any prescribed fixed finite list of nonsingular integral bilinear forms in (q1,w) and (q1',w'). On every distinct pair each value is nonzero and primes occurring exactly once outside both original supports have product at least X^(1/4-o(1)). This excludes square-full crossed sums even with different targets (29). Before thinning, under (13) with lambda <= 1/12 only O_delta(N) of the N^2 pairs can fail the test with fixed loss delta. The power saving remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+              "locator": "Induced matchings after changing the target, (28)–(29)"
+            }
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "state": "proved",
+          "canonical_source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_abc_diagonal.py"
+          ],
+          "checker": "arithmetic/verify_abc_diagonal.py",
+          "artifact_hash": "sha256:4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim."
         }
       ],
       "open_questions": [
@@ -138577,7 +138658,7 @@
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
         "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.",
         "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.",
-        "Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The same family can be required to have induced matchings at every labelled vertex. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.",
+        "Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.",
         "On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate."
       ],
       "gap_ids": [
@@ -435838,8 +435919,8 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
-            "locator": "The remaining family, tests 1–3, (2), and The critical window for two factors, (11), and Simultaneous replacements at the critical scale, (13)–(16), and Arithmetic progressions of possible replacements, with the additional restrictions in (21)–(22)"
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+            "locator": "The remaining family, tests 1–3, (2), and The critical window for two factors, (11), and Simultaneous replacements at the critical scale, (13)–(16), and Arithmetic progressions of possible replacements, with the additional restrictions in (21)–(22), (25)–(29)"
           },
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
@@ -435852,7 +435933,7 @@
         "external_review": false,
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Rule out simultaneous high occupancy in (13)–(15) with induced matchings at every labelled vertex and the crossed-form radical restrictions (21)–(22). Triangle exclusion alone does not close the power gap. The homogeneous four-entry frame for three shifts would reintroduce V_3."
+        "next_action": "Rule out X^(1/2+o(1)) simultaneous high occupancy in (13)–(15) with the incomplete cube restrictions (25) and the global exclusions (28)–(29). For d=1 and all beta_i=1/6, the two root exponents sum to the cube exponent 1/2, so the reconstruction count is still critical. The homogeneous four-entry frame for three shifts would reintroduce V_3."
       },
       {
         "id": "ARITH-ABC-MOVING-BUDGET-ONE-THIRD",
@@ -436275,7 +436356,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
             "locator": "The three choices of norm, (4) and (5), isolation in the real and imaginary cases"
           }
         ],
@@ -436295,7 +436376,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
             "locator": "Why reweighting cannot supply the missing saving, (6)"
           }
         ],
@@ -436315,7 +436396,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
             "locator": "A family that passes the size and overlap tests, solubility and height"
           }
         ],
@@ -436411,7 +436492,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
             "locator": "Measured occupancy of balanced fibres and Reproducing the scan"
           },
           {
@@ -436624,7 +436705,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+            "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
             "locator": "The critical window for two factors, (11) and the size obstruction"
           }
         ],
@@ -683083,7 +683164,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "The three choices of norm"
         }
       },
@@ -683100,7 +683181,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "The two-factor comparison, graph coloring, (2) and the multiplier transfer"
         }
       },
@@ -683116,7 +683197,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "A family that passes the size and overlap tests, (7), the local checks and the height cost"
         }
       },
@@ -683373,7 +683454,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "One determinant in two coordinates, (8)–(10)"
         }
       },
@@ -683390,7 +683471,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "The critical window for two factors, (11) and the size obstruction"
         }
       },
@@ -683461,7 +683542,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "Charging the radical of the remaining determinant, (12), including the control of common roots"
         }
       },
@@ -683477,7 +683558,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "Simultaneous replacements at the critical scale, (13)–(16), and Arithmetic progressions of possible replacements"
         }
       },
@@ -683953,7 +684034,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "A crossed sum from two fractions, (17)–(18), and Removing all pairwise primitivity assumptions, (23) and the global form of (12)"
         }
       },
@@ -683969,7 +684050,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "A square-root count for three linked sums, (19)–(20), Removing all pairwise primitivity assumptions and What a common scale costs, (23)–(24)"
         }
       },
@@ -683985,7 +684066,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "locator": "Induced matchings in every direction and Other forms in the crossed entries, (21)–(22)"
         }
       },
@@ -684201,6 +684282,53 @@
           "locator": "From the period classification to all polynomial passports, pure orbits and partial markings"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+        "premises": [
+          "ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS",
+          "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+          "locator": "Reconstruction from an incomplete list of cube factors, (25) and the residual divisor test"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MOVED-MARK-DETERMINANT",
+        "premises": [
+          "EXT-ARITH-LEAN-JOINT-RADICAL",
+          "ARITH-ABC-RESIDUAL-DETERMINANT-REPULSION"
+        ],
+        "conclusion": "ARITH-ABC-MOVED-MARK-DETERMINANT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+          "locator": "Two lines with different rational marks, (26)–(27), the global version of (12) in the proof of (23) and the construction before (22)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION",
+        "premises": [
+          "ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS",
+          "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION",
+          "ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+          "ARITH-ABC-MOVED-MARK-DETERMINANT"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
+          "locator": "Induced matchings after changing the target, (28)–(29)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -763464,10 +763592,11 @@
             },
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "locator": "Other forms in the crossed entries, Theorem 31.1 on prescribed marks, with the polynomial construction proved directly here",
+              "locator": "Other forms in the crossed entries, Theorem 31.1 on prescribed marks, with the polynomial construction proved directly here and the common map in (26)",
               "role": "context",
               "nodes": [
-                "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION"
+                "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION",
+                "ARITH-ABC-MOVED-MARK-DETERMINANT"
               ]
             }
           ]
@@ -783578,13 +783707,15 @@
             },
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "locator": "A crossed sum from two fractions and Other forms in the crossed entries, the two rational applications in (18) and (22)",
+              "locator": "A crossed sum from two fractions and Other forms in the crossed entries, the two rational applications in (18) and (22) and the change of marks in (26)–(28)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-LEAN-JOINT-RADICAL",
                 "ARITH-SQUAREFULL-CROSSED-SUM-RADICAL",
                 "ARITH-SQUAREFULL-THREE-LINKED-SUMS",
-                "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION"
+                "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION",
+                "ARITH-ABC-MOVED-MARK-DETERMINANT",
+                "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION"
               ]
             }
           ]
@@ -1095396,7 +1095527,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
+          "sha256": "4a1ac55c2cd36495f5f9cf839a904a6946feb044736e0cc80b00c6a9a3c439db",
           "claims": [
             "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
             "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
@@ -1095409,7 +1095540,10 @@
             "ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS",
             "ARITH-SQUAREFULL-CROSSED-SUM-RADICAL",
             "ARITH-SQUAREFULL-THREE-LINKED-SUMS",
-            "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION"
+            "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION",
+            "ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+            "ARITH-ABC-MOVED-MARK-DETERMINANT",
+            "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION"
           ],
           "dependencies": [
             "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
@@ -1095426,7 +1095560,7 @@
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Three norm orientations, a graph of exceptional pairs and a reduction of the two-factor problem. The nonadditive packing separates average support and local solubility from exact occupancy at the specified height. The measured occupancy table gives separate finite evidence for balanced boxes. The transformed pair has a common determinant, giving (9) and the remaining critical window (11). Tracking the residual determinant gives (12) and simultaneous restrictions (13)–(15) on any family preventing a power saving. The two ratios in (18) count three linked sums and (21)–(22) impose induced matchings and crossed-form restrictions on whole vertices. The residual determinant of the two squared differences removes pairwise primitivity in (23)–(24)."
+          "explanation": "Three norm orientations, a graph of exceptional pairs and a reduction of the two-factor problem. The nonadditive packing separates average support and local solubility from exact occupancy at the specified height. The measured occupancy table gives separate finite evidence for balanced boxes. The transformed pair has a common determinant, giving (9) and the remaining critical window (11). Tracking the residual determinant gives (12) and simultaneous restrictions (13)–(15) on any family preventing a power saving. The two ratios in (18) count three linked sums and (21)–(22) impose induced matchings and crossed-form restrictions on whole vertices. The residual determinant of the two squared differences removes pairwise primitivity in (23)–(24). Incomplete cube reconstruction bounds d in (25). Moving the marks gives determinant control and exclusions across targets in (26)–(29)."
         },
         {
           "path": "arithmetic/verify_squarefull_norm_spacing.py",
@@ -1095620,7 +1095754,7 @@
         },
         {
           "path": "arithmetic/verify_abc_diagonal.py",
-          "sha256": "62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
+          "sha256": "4c8476f6108f9c86bfccdbef210804d398f3863f659e9a5d647b75aaf837d820",
           "claims": [
             "ARITH-ABC-DIAGONAL-REPULSION",
             "ARITH-SQUAREFULL-TWO-FACTOR-SECANT",
@@ -1095629,13 +1095763,16 @@
             "ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS",
             "ARITH-SQUAREFULL-CROSSED-SUM-RADICAL",
             "ARITH-SQUAREFULL-THREE-LINKED-SUMS",
-            "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION"
+            "ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION",
+            "ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION",
+            "ARITH-ABC-MOVED-MARK-DETERMINANT",
+            "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Integer controls for the local contacts and the three ratio orientations, including high common powers. No test of the imported height theorem. Checks movable double roots, cancellation and telescope content for compatible pairs. Checks determinant loss after polynomial substitution and the fixed-entry normalizations. Tests two further charts, matching labels and the shared-prime price when only one representation is primitive. Checks squared differences, common scales and both types of valuation deficit."
+          "explanation": "Integer controls for the local contacts and the three ratio orientations, including high common powers. No test of the imported height theorem. Checks movable double roots, cancellation and telescope content for compatible pairs. Checks determinant loss after polynomial substitution and the fixed-entry normalizations. Tests two further charts, matching labels and the shared-prime price when only one representation is primitive. Checks squared differences, common scales and both types of valuation deficit. Checks modular recovery and the local determinant comparison with different sets of marks."
         },
         {
           "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",

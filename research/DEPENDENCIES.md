@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19143 claim/source nodes, 15805 implication rules and 149 documented equivalence components. conditional: 109; falsified: 45; open: 700; proved: 18289.
+The graph contains 19146 claim/source nodes, 15808 implication rules and 149 documented equivalence components. conditional: 109; falsified: 45; open: 700; proved: 18292.
 
 The complete endpoint inventory contains 852 records. Curated topic obligation lists omit 116 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8846,7 +8846,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The same family can be required to have induced matchings at every labelled vertex. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -11284,6 +11284,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER](arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md) | proved | partial | none in declared routes |
 | [ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE](arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md) | proved | partial | none in declared routes |
 | [ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD](arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-ABC-MOVED-MARK-DETERMINANT](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12123,7 +12126,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5797 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5800 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

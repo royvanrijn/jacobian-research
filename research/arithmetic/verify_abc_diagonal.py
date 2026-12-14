@@ -380,6 +380,94 @@ def check_scaled(cap=2500):
     print("deficit examples (T,U,V,m,p):", sample)
 
 
+def check_incomplete_labels(cap=240):
+    # Recover normalized rows directly from the valuation table.
+    sizes = {}
+    count = nontrivial = omitted = 0
+    for row in triples(cap):
+        info = [factors(q) for q in row]
+        d = [prod(p for p, e in fs if e == 1) for fs in info]
+        b = [prod(p for p, e in fs if e >= 3 and e % 2) for fs in info]
+        y = [d[i]*b[i] for i in range(3)]
+        r = [prod(p**((e-3)//2 if e % 2 else e//2) for p, e in fs if e > 1)
+             for fs in info]
+        for j in range(3):
+            i, k = [z for z in range(3) if z != j]
+            assert gcd(r[i], r[k]) == 1
+            sign = 1 if j != 2 else -1
+            for m in range(1, b[j]+1):
+                if b[j] % m:
+                    continue
+                q = m**3
+                residue = r[i]*pow(r[k], -1, q) % q
+                assert (residue**2*d[i]*b[i]**3-sign*d[k]*b[k]**3) % q == 0
+                key = j, y[i], y[k], d[i], d[k], m, residue
+                ls = sizes.setdefault(key, [])
+                for x, z in ls:
+                    det = abs(x*r[k]-z*r[i])
+                    assert det and det % q == 0
+                ls.append((r[i], r[k]))
+                count += 1
+                nontrivial += q > 1
+                omitted += q > 1 and d[j] > 1
+    assert min(nontrivial, omitted) > 0
+    print("incomplete labels, nonunit base, hidden d_j>1:", count, nontrivial, omitted)
+
+
+def check_moved_marks(cap=22):
+    # f(t)=4t^2(1-t^2). The auxiliary quadratic occurs with multiplicity two.
+    def lift(x, w):
+        y = 4*x*x*(w*w-x*x)
+        g = gcd(y, w**4)
+        return y//g, (w**4-y)//g, w**4//g
+
+    counts = [0]*5
+    for a, b, w in triples(cap):
+        for i, t in enumerate((-a, a-w, 2*a-w)):
+            if not t:
+                continue
+            U = lift(t, w)
+            A = abs((w+abs(t) if i < 2 else t)*(w*w-2*t*t))
+            for x, y, z in triples(cap):
+                V = lift(x, z)
+                if U == V:
+                    continue
+                B = (z+x)*abs(z*z-2*x*x)
+                D = abs(t*z-x*w)
+                g = gcd(w, z)*(gcd(a, x), gcd(b, x), gcd(b, y))[i]
+                assert D > 0 and D % g == 0
+                L = lcm(*(rad(n) for n in (a, b, w, x, y, z)))
+                new = rad(D)//gcd(rad(D), L)
+                delta = abs(U[0]*V[2]-V[0]*U[2])
+                G = prod(gcd(n, m) for n, m in zip(U, V))
+                assert delta % G == 0
+                E = delta//G
+                old = lcm(*(rad(n) for n in (*U, *V)))
+                K = E//(rad(E)//gcd(rad(E), old))
+                left, right = old*(D//g), K*L*A*B*new
+                assert right % left == 0
+                # Clear denominators in the second comparison of (27).
+                # The matched finite marks are (0,0), (1,0), (1,1).
+                c = max((a if i == 0 else b)*z, (x if i < 2 else y)*w)
+                high, low = sorted((U[0]*V[2], V[0]*U[2]), reverse=True)
+                assert delta == high-low
+                assert (c*delta*U[2]*V[2]*A*B
+                        <= 64*D*(w*z)**3*high*(U[2]*V[2]-low))
+                counts[0] += 1
+                counts[1] += g > 1
+                counts[2] += gcd(A, B) > 1
+                counts[3] += K > 1
+                counts[4] += (L*A*B*new) % left != 0
+    # Identity chart at 1/w, 2/w. D/(ww')=1/w, C=2/w and
+    # delta=w/(2(w-1)). Dropping C loses an unbounded factor.
+    for w in range(3, 512, 2):
+        assert 2*w <= 4*(w-1)
+        if w >= 129:
+            assert w*w > 128*(w-1)
+    assert min(counts) > 0
+    print("marked pairs, G_M>1, auxiliary gcd, K>1, failures without K:", *counts)
+
+
 if __name__ == "__main__":
     assert __debug__
     pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
@@ -396,3 +484,5 @@ if __name__ == "__main__":
     check_one_primitive()
     check_squared_rows()
     check_scaled()
+    check_incomplete_labels()
+    check_moved_marks()

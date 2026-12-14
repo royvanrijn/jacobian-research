@@ -62248,7 +62248,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The same family can be required to have induced matchings at every labelled vertex. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -96281,6 +96281,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal CPython 3.12.3 enumeration in C4 for t from three to five. Larger t use the written argument. No independent review or formal verification.
+
+### ARITH-SQUAREFULL-INCOMPLETE-CUBE-RECONSTRUCTION
+
+[Recovery from two cube labels and a partial third label](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** In the critical families (13)–(15) preserving test 1, any positive lambda_j forces 3 c_j + lambda_j <= 1/2 - 2 lambda. Hence lambda <= 1/12, at most two lambda_j are positive and then lambda <= 1/32 if both are positive. Recording only a divisor of b_j gives the further power-saving test following (25).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim.
+
+### ARITH-ABC-MOVED-MARK-DETERMINANT
+
+[Two rational lines with different marked points](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, for any fixed nonsingular integral two-by-two matrix M and reduced P=(a,w), Q=(a',w') in (0,1) with denominators at most X, off a proper algebraic set per M and epsilon, D=|det(MP,Q)| is nonzero and lcm(L,L') G_M R_0(D) is at least a constant times C_M (ww')^2 X^(-epsilon). The gcd product G_M and real proximity factor C_M use only marks carried to marks, and R_0 counts primes outside both original supports.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION
+
+[Valuation-one primes on every pair of critical rows](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, failure of every power-saving tail forces the same family (13)–(15) with the following property for any prescribed fixed finite list of nonsingular integral bilinear forms in (q1,w) and (q1',w'). On every distinct pair each value is nonzero and primes occurring exactly once outside both original supports have product at least X^(1/4-o(1)). This excludes square-full crossed sums even with different targets (29). Before thinning, under (13) with lambda <= 1/12 only O_delta(N) of the N^2 pairs can fail the test with fixed loss delta. The power saving remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite checks of modular recovery and moved-mark determinant inequalities only. No independent review, formal proof or priority claim.
 
 ### Supporting statements and targets
 
