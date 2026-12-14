@@ -201,8 +201,12 @@ shows the recorded state whenever it differs from the effective one.
 Record a concrete possible test in `next_action` when the proof obligation is
 already precise. The text view shows this field for unresolved endpoints.
 The `gaps`, `source` and `impact` JSON lists retain support, routes and blockers.
-Use `explain ID --json` for one expanded proof. Serializing every shared
-subproof as a separate tree can exhaust memory even on a small list of roots.
+Use `explain ID` to inspect a large proof. The text view reuses shared
+certificates while keeping distinct proofs inside equivalence groups
+separate. For machine-readable routes use
+`graph --focus ID --direction ancestors --format json`. The nested
+tree in `explain ID --json` repeats shared subproofs and can exhaust memory
+even for a single root with many converging paths.
 
 The single-hypothesis comparison in `opportunities --json` assumes each
 open mathematical endpoint separately. It reports other open mathematical

@@ -599,20 +599,31 @@ class DependencyGraph:
         return [node_id for node_id in self.order if node_id in impacted]
 
     def explain(self, node_id: str, evaluation: dict[str, dict] | None = None) -> dict:
-        """Include recursive proof provenance and all incoming alternatives."""
+        """Include recursive proof provenance, sharing repeated subproofs per call."""
         _require(node_id in self.nodes, f"unknown graph node: {node_id}")
         evaluated = evaluation if evaluation is not None else self.evaluate()
+        # A diamond may occur at every level. Expand each frozen certificate
+        # once, even when many paths lead to it. An equivalence can select
+        # different certificates for the same node in the same explanation.
+        expanded = {}
 
         def provenance(current: str, certificate: dict | None = None,
                        ancestors: frozenset[str] = frozenset()) -> dict:
             _require(current not in ancestors, f"circular selected proof provenance: {current}")
-            ancestors = ancestors | {current}
             preferred = evaluated[current]
+            certificate = certificate or preferred.get("proof_certificate")
+            # Only paths inside one component can revisit an ancestor, since
+            # the quotient is acyclic. Keep those paths distinct for validation.
+            component = self.component_of[current]
+            local = frozenset(a for a in ancestors if self.component_of[a] == component)
+            cache_key = (current, id(certificate), local)
+            if cache_key in expanded:
+                return expanded[cache_key]
+            ancestors = local | {current}
             # The expanded premise tree is itself the readable certificate; do
             # not duplicate the nested compact certificate at every tree node.
             record = deepcopy({key: value for key, value in preferred.items()
                                if key != "proof_certificate"})
-            certificate = certificate or preferred.get("proof_certificate")
             if certificate:
                 for key in ("state", "assumptions", "support", "hypothetical", "proof_depth"):
                     record[key] = deepcopy(certificate[key])
@@ -629,6 +640,8 @@ class DependencyGraph:
                     support["sources"] = deepcopy(record["sources"])
                 elif support["type"] == "implication":
                     rule = self.rules[support["id"]]
+                    _require(rule["conclusion"] == current,
+                             f"selected rule does not prove {current}: {support['id']}")
                     record["proof"] = deepcopy(rule["proof"])
                     _require(certificate is not None, f"missing selected proof certificate: {current}")
                     premises = certificate["premises"]
@@ -654,6 +667,7 @@ class DependencyGraph:
                                          assumptions=list(record["assumptions"]),
                                          hypothetical=record["hypothetical"], selected=True,
                                          selected_proof_depth=record["proof_depth"])
+            expanded[cache_key] = record
             return record
 
         return {**provenance(node_id), "impact": self.impact(node_id)}

@@ -239,6 +239,28 @@ class DependencyGraphTests(unittest.TestCase):
         self.assertTrue(scenario["nodes"]["CLAIM"]["hypothetical"])
         self.assertEqual({item["id"] for item in scenario["changes"]}, {"IMPORTED", "CLAIM"})
 
+    def test_explanation_shares_repeated_proofs_only_within_one_evaluation(self):
+        self.node("BASE")
+        previous = ["BASE"]
+        for i in range(10):
+            layer = [f"LEFT{i}", f"RIGHT{i}"]
+            for name in layer:
+                self.node(name, status="open", kind="claim")
+                self.rule("step-" + name, previous, name)
+            previous = layer
+        self.rule("finish", previous)
+        graph = self.graph()
+        state = graph.evaluate(distinct_blockers=True)
+        record = graph.explain("CLAIM", state)
+        for i in reversed(range(10)):
+            left, right = record["premise_provenance"]
+            self.assertEqual([left["id"], right["id"]], [f"LEFT{i}", f"RIGHT{i}"])
+            self.assertIs(left["premise_provenance"][0], right["premise_provenance"][0])
+            record = left
+        self.assertEqual(record["premise_provenance"][0]["id"], "BASE")
+        changed = graph.evaluate({"BASE": "open"}, distinct_blockers=True)
+        self.assertEqual(graph.explain("CLAIM", changed)["state"], "open")
+
     def test_explanation_has_exact_recursive_provenance_and_and_diamonds(self):
         self.node("IMPORT")
         self.node("OWN", source="own")
