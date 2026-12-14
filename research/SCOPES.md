@@ -93020,6 +93020,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite illustration only, CPython 3.12.
 
+### ARITH-COLLATZ-COMMON-EXTENSION
+
+[A common counted merger for any list of low binary words](arithmetic/COLLATZ_VARIATIONS.md)
+
+**Exact scope:** For m prescribed k-bit words a common extension merges every variation with equal odd counts for all further high bits, by horizon at most 53^(m-1) k. This guarantees a common fate only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-ANCESTOR-TRANSFER
+
+[Counting simultaneous Collatz ancestors with prescribed leading bits](arithmetic/COLLATZ_VARIATIONS.md)
+
+**Exact scope:** For a fixed list and prefix, the family count at bit length D dominates the ancestor count up to a constant times 2^D with bounded multiplicity. Applying Mazur to an odd predecessor gives a positive proportion for each fixed target prime to three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-BLOCK-TAIL
+
+[A cubic logarithmic bound for simultaneous Collatz merger tails](arithmetic/COLLATZ_VARIATIONS.md)
+
+**Exact scope:** Given Weaver Lemma 2 (6) on adjacent pairs after a fixed prefix, the failure probability for L consecutive Haar starts by time t is O((1+log L)^3/sqrt(t+1)). A second moment controls the stopped sum of inverse slopes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-GROWING-VARIATIONS
+
+[Simultaneous termination for growing blocks of variable digits](arithmetic/COLLATZ_VARIATIONS.md)
+
+**Exact scope:** Using the cited Mazur and Weaver estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times D^(1/6) at every large length D. Coverage of every higher word remains open for target one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

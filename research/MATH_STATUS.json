@@ -130079,6 +130079,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument and finite illustration only, CPython 3.12."
+        },
+        {
+          "id": "ARITH-COLLATZ-COMMON-EXTENSION",
+          "title": "A common counted merger for any list of low binary words",
+          "scope": "For m prescribed k-bit words a common extension merges every variation with equal odd counts for all further high bits, by horizon at most 53^(m-1) k. This guarantees a common fate only.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "locator": "Lemma (common extension)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_variations.py",
+              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
+          "checker": "arithmetic/verify_collatz_variations.py",
+          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-ANCESTOR-TRANSFER",
+          "title": "Counting simultaneous Collatz ancestors with prescribed leading bits",
+          "scope": "For a fixed list and prefix, the family count at bit length D dominates the ancestor count up to a constant times 2^D with bounded multiplicity. Applying Mazur to an odd predecessor gives a positive proportion for each fixed target prime to three.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "locator": "Theorem (transfer of ancestor counts)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_variations.py",
+              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
+          "checker": "arithmetic/verify_collatz_variations.py",
+          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-BLOCK-TAIL",
+          "title": "A cubic logarithmic bound for simultaneous Collatz merger tails",
+          "scope": "Given Weaver Lemma 2 (6) on adjacent pairs after a fixed prefix, the failure probability for L consecutive Haar starts by time t is O((1+log L)^3/sqrt(t+1)). A second moment controls the stopped sum of inverse slopes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "locator": "Proposition (block tail)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_variations.py",
+              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
+          "checker": "arithmetic/verify_collatz_variations.py",
+          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-GROWING-VARIATIONS",
+          "title": "Simultaneous termination for growing blocks of variable digits",
+          "scope": "Using the cited Mazur and Weaver estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times D^(1/6) at every large length D. Coverage of every higher word remains open for target one.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "locator": "Corollary (growing aligned blocks)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_variations.py",
+              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
+          "checker": "arithmetic/verify_collatz_variations.py",
+          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
         }
       ],
       "open_questions": [
@@ -645819,6 +645939,64 @@
           "sha256": "7bd55f9a9a69530dddca19070f5b561ca79e1b2052a24862a2664cf80e7c4913",
           "locator": "lem:integral"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-COMMON-EXTENSION",
+        "conclusion": "ARITH-COLLATZ-COMMON-EXTENSION",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "locator": "Lemma (common extension)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ANCESTOR-TRANSFER",
+        "conclusion": "ARITH-COLLATZ-ANCESTOR-TRANSFER",
+        "premises": [
+          "ARITH-COLLATZ-COMMON-EXTENSION",
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "locator": "Theorem (transfer of ancestor counts)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BLOCK-TAIL",
+        "conclusion": "ARITH-COLLATZ-BLOCK-TAIL",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-ENDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "locator": "Proposition (block tail)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-GROWING-VARIATIONS",
+        "conclusion": "ARITH-COLLATZ-GROWING-VARIATIONS",
+        "premises": [
+          "ARITH-COLLATZ-ANCESTOR-TRANSFER",
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "locator": "Corollary (growing aligned blocks)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -743737,6 +743915,15 @@
               ],
               "locator": "Proof of Theorem 20, leading word and filler congruence",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-COMMON-EXTENSION",
+                "ARITH-COLLATZ-ANCESTOR-TRANSFER"
+              ],
+              "locator": "Lemma 17 and proof of Theorem 20",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -743812,6 +743999,86 @@
           ],
           "verification": "source_read",
           "verification_basis": "Inspected the statement and hypotheses of Theorem 1.1 under weak Lang with K=Q and fixed genus at least two. No independent verification of the full proof."
+        },
+        {
+          "id": "REF-ARITH-MAZUR-PREDECESSORS",
+          "title": "Positive Lower Density of Collatz Predecessors",
+          "citation": "Lech Mazur, ProofAtlas, September 6, 2026, manuscript v1.0.",
+          "urls": [
+            "https://www.proofatlas.ai/proofs/artifact.collatz.predecessors_positive_lower_density.v001.html"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-ANCESTOR-TRANSFER"
+              ],
+              "locator": "predecessors_positive_lower_density, ordinary Collatz input applied to an odd unit",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-SYNCHRONIZATION",
+          "title": "Synchronization of growing Collatz blocks and selected references",
+          "citation": "Lyapunov Weaver, rStation, November 9, 2026, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/124/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-BLOCK-TAIL"
+              ],
+              "locator": "Lemma 2 equation (6) for the adjacent pair on every prefix, Lemma 3 and the proof of Theorem 1",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MAHLER-HORIZONS",
+          "title": "Deterministic Pair-Synchronization Horizons, All-Horizon Block Coalescence Capacity, and Sign-Separated Supercritical Mergers for Collatz Trajectories",
+          "citation": "cassian_mahler, rStation, December 3, 2026, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/287"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-COMMON-EXTENSION"
+              ],
+              "locator": "Theorem 1, pair horizons with selectable starting residue",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ORBIT-MARGIN-BLOCKS",
+          "title": "Counting consecutive Collatz blocks with a prescribed first arrival",
+          "citation": "orbit_margin, rStation, December 7, 2026, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/307"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-ANCESTOR-TRANSFER"
+              ],
+              "locator": "Theorem 1, fixed additional odd count after a merger",
+              "role": "context"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1042292,6 +1042559,81 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed variational estimates, matrix subdivision and scalar checks of the nested winner disk argument for CN1–CN2."
+        },
+        {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-COMMON-EXTENSION",
+            "ARITH-COLLATZ-ANCESTOR-TRANSFER",
+            "ARITH-COLLATZ-BLOCK-TAIL",
+            "ARITH-COLLATZ-GROWING-VARIATIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-PRESCRIBED-ENDS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (common extension).** Let \\(S\\) be a nonempty subset of",
+              "kind": "lemma",
+              "line": 39,
+              "title": "Lemma (common extension).** Let \\(S\\) be a nonempty subset of",
+              "nodes": [
+                "ARITH-COLLATZ-COMMON-EXTENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (transfer of ancestor counts).** There are constants",
+              "kind": "theorem",
+              "line": 114,
+              "title": "Theorem (transfer of ancestor counts).** There are constants",
+              "nodes": [
+                "ARITH-COLLATZ-ANCESTOR-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (block tail).** Uniformly for \\(L\\ge2\\) and integers",
+              "kind": "proposition",
+              "line": 216,
+              "title": "Proposition (block tail).** Uniformly for \\(L\\ge2\\) and integers",
+              "nodes": [
+                "ARITH-COLLATZ-BLOCK-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (growing aligned blocks).** Fix \\(P,b\\) as above. There",
+              "kind": "corollary",
+              "line": 292,
+              "title": "Corollary (growing aligned blocks).** Fix \\(P,b\\) as above. There",
+              "nodes": [
+                "ARITH-COLLATZ-GROWING-VARIATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Simultaneous extension and transfer of counts to binary patterns. External estimates used for the density and growing-width conclusions."
+        },
+        {
+          "path": "arithmetic/verify_collatz_variations.py",
+          "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-COMMON-EXTENSION",
+            "ARITH-COLLATZ-ANCESTOR-TRANSFER",
+            "ARITH-COLLATZ-BLOCK-TAIL",
+            "ARITH-COLLATZ-GROWING-VARIATIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite examples of forced counts, mergers and target completion."
         }
       ]
     },

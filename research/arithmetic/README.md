@@ -2270,6 +2270,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prime valuations and descent between Collatz peaks | Internal result | proved | [Source](COLLATZ_PEAK_HEIGHTS.md) |
 | Unique parents for the odd-family Collatz generator | Internal result | proved | [Source](COLLATZ_FAMILY_MACHINE.md) |
 | Prescribed binary ends at every sufficiently large length | Internal result | proved | [Source](COLLATZ_FAMILY_MACHINE.md) |
+| A common counted merger for any list of low binary words | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| Counting simultaneous Collatz ancestors with prescribed leading bits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| A cubic logarithmic bound for simultaneous Collatz merger tails | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| Simultaneous termination for growing blocks of variable digits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
