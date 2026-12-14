@@ -11,10 +11,16 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le23/25=.92\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) |
-| \(1-2\cdot10^{-96}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
+| \(1-2\cdot10^{-82}\le r<1\) | Same unrestricted scope and equality statement. | [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.92,1-2\cdot10^{-96})\).
+\((.92,1-2\cdot10^{-82})\).
+[STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) use the
+derivative at a rightmost contact and the tilt of the actual
+interfaces. Up to \(e=\sqrt{2(1-r)}=2\cdot10^{-24}\), any such
+nonsimplex contact in the gap requires two genuine junctions in
+\(B_{15.5}\) at distance in \((.001\sqrt{1-r^2},10^9 e)\).
+Local fitting excludes these pairs through \(2\cdot10^{-41}\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -794,8 +800,11 @@ partition. The integrated correction remains open.
    in the radius-21 disk. It also excludes a nonempty cluster
    there within .00007 of zero of diameter at most
    \(h/(1000\sqrt r)\), isolated in the same disk.
-   Establishing this geometry or excluding the other cases
-   remains open.
+   [STT2](THREE_CELL_SEPARATED_TRIPLE_TIES.md) obtains this
+   geometry from separation of clusters of arbitrary cardinality for
+   \(2\cdot10^{-48}<e\le2\cdot10^{-24}\). Extending STT1 to that
+   range would widen the unrestricted interval to \(1-2\cdot10^{-48}\le r<1\).
+   The required local exclusion above \(e=2\cdot10^{-41}\) remains open.
    The single-cell comparison drops
    the thinness requirement on one of the three arms. Under exact
    reflection, (RP8) propagates slope from a short intrinsic collar
