@@ -441,7 +441,9 @@ alone does not supply these hypotheses.
   \(64,48\). The retained plane theorem through degree 104 excludes
   these. Alternatively use [II, Theorem 1.1](sources/adachi-2612.01005v1.pdf)
   at \(e=1\), or the series exclusion below together with the small
-  enumeration. Thus the conditional floor is ten for Orevkov maps.
+  enumeration. This gives ten as a first conditional lower bound.
+  The [small profiles](OREVKOV_SMALL_BOUNDARY_DATA.md#implications-for-maps)
+  raise it to fifteen under the full boundary input of I.
   The [integer enumeration](OREVKOV_SMALL_BOUNDARY_DATA.md)
   also follows from a separate divisor calculation. The boundary
   theorem giving the integer system remains a preprint input.

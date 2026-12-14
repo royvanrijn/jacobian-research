@@ -134,7 +134,7 @@ class RetainedDependencyTests(unittest.TestCase):
         for node in (uniform, gap, goal):
             self.assertEqual(original[node]["state"], "open", node)
 
-    def test_ten_sheet_row_and_twelve_sheet_target_have_distinct_inputs(self):
+    def test_orevkov_profiles_keep_geometric_inputs_separate(self):
         arithmetic = "JAC-OREVKOV-INTEGER-ROWS-120"
         relations = "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS"
         coprime = "EXT-ADACHI-OREVKOV-COPRIMALITY"
@@ -142,26 +142,42 @@ class RetainedDependencyTests(unittest.TestCase):
         formula = "EXT-ADACHI-OREVKOV-DEGREE-FORMULA"
         row = "JAC-OREVKOV-TEN-SHEET-PROFILE"
         gap = "GAP-JAC-OREVKOV-TEN-SHEET-REALIZATION"
-        ten = "JAC-OREVKOV-TEN-SHEETS"
-        eleven = "JAC-OREVKOV-NO-ELEVEN-SHEETS"
+        tail = "JAC-OREVKOV-AFFINE-CHAIN-BOUND"
         twelve = "JAC-OREVKOV-TWELVE-SHEETS"
+        fourteen = "JAC-OREVKOV-FOURTEEN-SHEETS"
+        fifteen = "JAC-OREVKOV-FIFTEEN-SHEETS"
+        eighteen = "JAC-OREVKOV-EIGHTEEN-SHEETS"
+        left = "GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F"
+        count = "JAC-OREVKOV-PROFILE-COUNT-120-"
         state = self.graph.evaluate(distinct_blockers=True)
-        self.assertEqual(state[arithmetic]["state"], "proved")
-        for node in (ten, eleven):
-            self.assertEqual(state[node]["state"], "conditional")
-            self.assertEqual(state[node]["assumptions"], state[relations]["assumptions"])
-        self.assertEqual(state[row]["state"], "conditional")
-        self.assertEqual(set(state[row]["assumptions"]),
-                         set(state[relations]["assumptions"] + state[coprime]["assumptions"]))
-        self.assertEqual(state[twelve]["state"], "open")
-        scenario = self.graph.evaluate({gap: "proved", pencil: "open", formula: "open"},
+        for node in (arithmetic, gap, tail, "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS"):
+            self.assertEqual(state[node]["state"], "proved", node)
+        for node in (row, twelve, fourteen, fifteen, count + "394"):
+            self.assertEqual(state[node]["state"], "conditional", node)
+            self.assertEqual(state[node]["assumptions"], state[relations]["assumptions"], node)
+        self.assertEqual(state[eighteen]["state"], "open")
+        self.assertEqual(state[left]["state"], "open")
+        scenario = self.graph.evaluate({coprime: "open", pencil: "open", formula: "open"},
                                        distinct_blockers=True)
-        self.assertEqual(scenario[twelve]["state"], "conditional")
-        self.assertEqual(set(scenario[twelve]["assumptions"]),
-                         set(state[row]["assumptions"]) | {gap})
+        self.assertEqual(scenario[fifteen]["assumptions"], state[relations]["assumptions"])
+        self.assertEqual(scenario[fifteen]["state"], "conditional")
+        self.assertEqual(scenario[count + "357"]["state"], "open")
         self.assertEqual(scenario["JAC-OREVKOV-TEN-SHEET-DEGREES"]["state"], "open")
-        self.assertEqual(scenario["JAC-OREVKOV-PROFILE-COUNT-120"]["state"], "open")
-        self.assertEqual(scenario["GOAL-JC2"]["state"], "open")
+        weaker = self.graph.evaluate({"SRC-OREVKOV-TWELVE-PROFILE-EXCLUSION": "open",
+                                      "SRC-OREVKOV-AFFINE-CHAIN-BOUND": "open"})
+        # The index-two smoothness route survives without the new inequality.
+        self.assertEqual(weaker[gap]["state"], "proved")
+        self.assertEqual(weaker[twelve]["state"], "conditional")
+        self.assertEqual(weaker[fourteen]["state"], "open")
+        self.assertEqual(weaker[fifteen]["state"], "open")
+        self.assertEqual(weaker[count + "394"]["state"], "open")
+        independent = self.graph.evaluate({relations: "open"})
+        self.assertEqual(independent[fifteen]["state"], "open")
+        self.assertEqual(independent["JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS"]["state"], "proved")
+        extended = self.graph.evaluate({left: "proved"}, distinct_blockers=True)
+        self.assertEqual(extended[eighteen]["state"], "conditional")
+        self.assertIn(left, extended[eighteen]["assumptions"])
+        self.assertEqual(extended["GOAL-JC2"]["state"], "open")
 
     def test_elliptic_hasse_bounds_compare_only_after_normalization(self):
         aggregate = "ARITH-ELLIPTIC-LOCAL-GLOBAL-COUNT-BOUNDS"
@@ -223,6 +239,24 @@ class RetainedDependencyTests(unittest.TestCase):
             for group in groups:
                 self.assertGreaterEqual(Fraction(group["best_lower"]), Fraction(expected))
                 self.assertFalse(group["opportunities"])
+
+    def test_three_cell_summary_tracks_both_unrestricted_endpoints(self):
+        state = self.graph.evaluate()
+        groups = bound_comparisons(self.graph, state)
+
+        def best(node):
+            endpoints = {g["best_lower"] for g in groups if node in g["claims"]}
+            self.assertEqual(len(endpoints), 1)
+            return endpoints.pop()
+
+        lower = best("PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25")
+        width = best("PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-48")
+        self.assertEqual(width, best("PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-48"))
+        topic = next(t for t in self.data["topics"] if t["id"] == "moments")
+        for text in (topic["status"], " ".join(topic["scope_notes"])):
+            self.assertIn(f"0<rho<={lower} and 1-{width}<=rho<1", text)
+        gap = self.graph.nodes["GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"]
+        self.assertIn(f"{lower}<rho<1-{width}", gap["scope"])
 
     def test_fermat_large_prime_example_survives_without_all_prime_formula(self):
         changed = self.graph.evaluate({"EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP": "open"},

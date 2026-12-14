@@ -127,6 +127,66 @@ def series(e):
                 1, 4, 3*e+1, 4*e+1, 1, 24*e*e+e-2)
 
 
+def check_fans():
+    """Check the regular cones and negative squares, independently of existence."""
+    def chain(index, rays, squares):
+        require(len(rays) == len(squares) + 2, "fan length")
+        for (i, j), (k, l) in zip(rays, rays[1:]):
+            require(i*l - j*k == index, "lattice determinant")
+        for a, v, b, weight in zip(rays, rays[1:], rays[2:], squares):
+            require(all(i + k == weight*j for i, j, k in zip(a, v, b)), "neighbor sum")
+
+    b = (0, 1)
+    for w, W, n1, n2, d2 in [((10, 6), (7, 44), 2, 1, 7), ((13, 11), (6, 88), 1, 2, 3)]:
+        chain(2*n1, [(-1, -1), w], [])
+        chain(n2*d2, [W, b], [])
+        chain(n1, [(n1, 0), b], [])
+    w, W = (10, 6), (7, 44)
+    chain(2, [w, (8, 5), (6, 4), (4, 3), (2, 2), b], [2]*4)
+    chain(10, [w, (10, 7), (10, 8), (10, 9), (10, 10), b], [2, 2, 2, 1])
+    chain(8, [(2, 0), (1, 4), (4, 24), W], [6, 2])
+    chain(1, [W, (3, 19), (2, 13), (1, 7), b], [3, 2, 2])
+    chain(2, [(1, 0), (0, 2)], [])
+    w, W = (13, 11), (6, 88)
+    chain(1, [w, (7, 6), (1, 1), b], [2, 7])
+    chain(13, [w, (13, 12), (13, 13), b], [2, 1])
+    chain(8, [(1, 0)] + [(j, 16*j - 8) for j in range(1, 6)] + [W], [3, 2, 2, 2, 2])
+    chain(2, [W, (4, 59), (2, 30), b], [2, 2])
+    chain(4, [(2, 0), (1, 2), (0, 4)], [2])
+
+
+def check_overlap(rows, good, retained, removed, remaining, hits):
+    def degrees(v):
+        factor = v.m * v.d2 * (v.n + 2*v.dH)
+        return factor*v.dD, factor*v.dR
+
+    def tail(data):
+        return {v for v in data if v.n > v.dH and gcd(v.dH, v.n) == 1}
+
+    require([len(tail(data)) for data in (rows, good, retained, remaining, remaining - hits)]
+            == [581, 405, 367, 358, 356], "affine tail counts")
+    c = Data(12, 2, 1, 1, 2, 6, 1, 8, 2, 5, 7, 44, 1, 3, 1, 4, 2, 1, 1, 2,
+             2, 5, 7, 11, 1, 26)
+    d = Data(14, 4, 1, 3, 1, 14, 2, 4, 2, 13, 3, 44, 1, 7, 1, 8, 6, 1, 1, 2,
+             1, 13, 3, 11, 2, 34)
+    require({v for v in rows if 12 <= v.N <= 14} == {c, d}, "pencil profiles")
+    require(not any(v.N == 17 for v in rows), "seventeen")
+    e = Data(15, 2, 1, 1, 1, 15, 1, 5, 5, 7, 4, 45, 1, 3, 2, 5, 10, 1, 1, 2,
+             1, 7, 4, 9, 1, 95)
+    f = Data(15, 3, 1, 2, 1, 15, 1, 7, 3, 7, 3, 28, 1, 5, 2, 7, 8, 1, 2, 3,
+             1, 7, 3, 4, 1, 35)
+    basic = tail(good) - removed - {c, d}
+    pencil = tail(remaining) - {c, d}
+    final = pencil - hits
+    require(len(basic) == 394 and len(pencil) == 357 and len(final) == 355, "overlap")
+    require({v for v in basic if v.N <= 15} == {e, f}, "first two profiles")
+    require(degrees(e) == (112, 80) and degrees(f) == (147, 63), "component degrees")
+    sixteen, = [v for v in basic if v.N == 16]
+    require(sixteen in hits and degrees(sixteen) == (99, 66), "sixteen")
+    require({v for v in final if max(degrees(v)) < 125} == {e}, "degree overlap")
+    require({v for v in basic if v.N <= 17 and max(degrees(v)) >= 125} == {f}, "frontier")
+
+
 def check():
     rows = list(enumerate_data(120))
     require(len(rows) == len(set(rows)) == 857, "count or duplicates")
@@ -169,8 +229,11 @@ def check():
     require(sorted(v.N for v in hits & remaining) == [16, 21], "local overlap")
     require(all(any(obstructions(v)) for v in hits if v.N == 22), "degree 22 overlap")
     require(len(remaining - hits) == 490, "combined count")
-    print("PASS 857 rows through 120, 587 after coprimality, 501 after the pencil test, "
-          "492 after deleting the series, 490 after the three local tests. One row through eleven.")
+    check_fans()
+    check_overlap(rows, good, retained, removed, remaining, hits)
+    print("PASS 857 rows through 120 and both fans. After the gcd, affine tail, series "
+          "and two profile tests, 394 remain. With the pencil minimum, 357. "
+          "With the local patterns too, 355. With the degree cutoff, 354.")
 
 
 if __name__ == "__main__":

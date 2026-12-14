@@ -161,10 +161,12 @@ By the assumed failure the limiting interaction is at least two. Together with (
 
 ### Consequences at a global contact
 
-If a compact set of correlations in $(0,1)$ has the tripod as unique global maximizer at $q=2$, then the same holds throughout an open neighborhood of that set at exponent two in the parameter plane. Otherwise take a converging sequence of offending parameters and a nontripod maximizer at each. Work in the plane by Section 2. A subsequence converges weakly in the relaxed class and smoothing converges strongly by compactness and operator-norm continuity. The limiting maximizer is ordinary by strict convexity. Uniqueness forces a tripod, and weak convergence to indicators implies convergence in label distance, contradicting (7). This also applies to the compact subsets of the [near-one interval](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md)
-\(1-2\cdot10^{-96}\le\rho<1\), including those meeting its left endpoint.
-The [earlier interval](THREE_CELL_NEAR_ONE_CLOCK_165.md) gives the same
-conclusion on its smaller domain. No uniform exponent width up to $\rho=1$ follows from compactness.
+If a compact set of correlations in $(0,1)$ has the tripod as unique global maximizer at $q=2$, then the same holds throughout an open neighborhood of that set at exponent two in the parameter plane. Otherwise take a converging sequence of offending parameters and a nontripod maximizer at each. Work in the plane by Section 2. A subsequence converges weakly in the relaxed class and smoothing converges strongly by compactness and operator-norm continuity. The limiting maximizer is ordinary by strict convexity. Uniqueness forces a tripod, and weak convergence to indicators implies convergence in label distance, contradicting (7). Apply this to compact subsets of the [near-one interval](THREE_CELL_TRANSVERSE_REFITTING.md)
+\(1-2\cdot10^{-48}\le\rho<1\), including those meeting its left endpoint.
+The same reasoning applies to the narrower intervals from
+[separated triple ties](THREE_CELL_SEPARATED_TRIPLE_TIES.md),
+[matched weights](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) and the
+[earlier comparison](THREE_CELL_NEAR_ONE_CLOCK_165.md). No uniform exponent width up to $\rho=1$ follows from compactness.
 
 For any fixed $\rho$ at which the tripod wins uniquely at two, the first exponent above two with strict loss, interpreted as the infimum of such exponents, is greater than two and finite. Finiteness follows from the large-power comparison in Section 6. If this infimum lies in (1), at the infimum the tripod ties a distinct planar maximizer. Indeed strict loss is open and approaching maximizers admit a converging subsequence as above, separated by (7). This is a global contact test, without assuming monotonicity in $q$.
 

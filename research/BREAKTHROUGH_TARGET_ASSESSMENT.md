@@ -47,8 +47,8 @@ the radical of the prefix ideal on a chosen rotation chart. A change
 of axis may be necessary. Conditioning alone cannot supply these
 identities from unmixed moments.
 
-For balanced three-cell stability the gap is
-\(18073/20000<\rho<1-2\cdot10^{-96}\). The repaired \(39/50\) theorem
+For balanced three-cell stability the [unrestricted gap](plurality-stability/THREE_CELL_COVERAGE.md#unrestricted-intervals) is
+\(23/25<\rho<1-2\cdot10^{-48}\). The repaired \(39/50\) theorem
 proves earlier interval statements by restriction. The old weighted
 \(1/400\) reserve needs its own arithmetic. For the next extension,
 constrain measurements at adjacent radii to come from one partition.
@@ -57,6 +57,13 @@ saturate its radial price. A stronger cutoff for restricted arcs alone
 leaves the unrestricted interval open.
 
 ### Plane Jacobian maps
+
+The [small Orevkov profiles](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
+give a conditional lower bound of fifteen sheets under the boundary
+theorem and relations of Adachi I. The [pencil arguments](jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md)
+exclude the marked rows at twelve and fourteen. With the additional
+degree formula and conditional plane inversion through 124, profile F
+at fifteen is the only remaining case below eighteen in that class.
 
 [Enrich Lucas and Planas-Vilanova, Theorem 2.4](https://arxiv.org/pdf/2611.29705)
 bounds the number of rational base points by the number of maximal

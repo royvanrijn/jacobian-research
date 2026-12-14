@@ -1,10 +1,11 @@
-# Small Orevkov data and the remaining ten-sheet profile
+# Small Orevkov data and a conditional fifteen-sheet bound
 
-The ten-sheet case reduces to one explicit row if the boundary
-relations of [Adachi I](sources/adachi-2612.00809v3.pdf) and the
-coprimality theorem of [Adachi IV](sources/adachi-2612.01169v1.pdf)
-hold. This reduction concerns complex plane Orevkov maps in I,
-Definition 1.1. We separate the arithmetic from both geometric inputs.
+For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
+the boundary theorem and numerical relations of I imply \(N\ge15\).
+The key steps are a strict determinant bound on the contracted affine
+chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
+We separate the integer calculation, the exclusions of marked
+profiles and the geometric input needed to exhaust the class.
 
 ## Finite calculation
 
@@ -100,17 +101,107 @@ double-count the exclusion at 22.
 python3 research/jacobian/monodromy-theory/verify_orevkov_boundary_data.py
 ~~~
 
+## The affine chain and the twigs
+
+**Lemma (affine chain bound).** Suppose a smooth completion of a
+complex plane Keller map has the affine boundary of (Sh1) in
+[I, Definition 2.10](sources/adachi-2612.00809v3.pdf), with transverse
+index \(n\ge2\). Then
+\[
+                        d_H<n,\qquad \gcd(d_H,n)=1.
+\]
+Only the smooth rational chain, its transverse attachment to the
+dicritical and the map near it enter. This gives another argument
+for the third gcd in IV, Theorem 1.1.
+
+Use the minimal chain as in the
+[affine description](OREVKOV_BOUNDARY_REDUCTION.md#the-affine-part).
+Contracting a \((-1)\)-curve of the contracted tail preserves its
+determinant by elimination at the diagonal entry one. The map
+descends locally because its two regular functions there descend
+under a point blow-down. An empty chain has determinant one.
+Otherwise number its components \(H_1,\ldots,H_s\) from the
+dicritical, with \(H_j^2=-b_j,\ b_j\ge2\).
+Set \(\lambda_j=1+\operatorname{ord}_{H_j}(dP\wedge dQ)\).
+**Each \(\lambda_j\ge2\)** because both regular functions restrict
+to constants on the contracted curve, so their two differentials
+are dependent there.
+
+The canonical divisor of this form is supported on the boundary
+by the Keller condition. The dicritical coefficient is \(n-1\)
+by differentiating in a local normal parameter at a general point,
+where the restriction is unramified. No polar component meets the
+tail. Thus by adjunction \(K H_j=b_j-2\), or
+\[
+ b_j\lambda_j=\lambda_{j-1}+\lambda_{j+1},\qquad
+ \lambda_0=n,\quad \lambda_{s+1}=1.
+\]
+Compare the label formula in [Adachi III, (4.1)](sources/adachi-2612.01330v1.pdf).
+Let \(D_{-1}=0,D_0=1,D_j=b_jD_{j-1}-D_{j-2}\) be the initial
+determinants. They strictly increase, consecutive terms are coprime
+and substitution gives \(n=D_j\lambda_j-D_{j-1}\lambda_{j+1}\).
+At \(j=s\) this gives \(n\ge2d_H-D_{s-1}>d_H\) and coprimality.
+
+**Lemma (branch determinants).** For the full boundary shape of I
+with the branch determinants of Proposition 6.1(c,d), the other two
+gcd tests follow directly on the original tree.
+
+Indeed its negative intersection matrix is unimodular. The boundary
+curves freely generate the Picard group by localization and the units
+of the affine plane, and the intersection form on a smooth rational
+surface is unimodular by point blow-ups and blow-downs. Two different
+branches at a vertex have coprime determinants. Otherwise over a
+common prime field take a nonzero kernel vector on each branch and
+extend both by zero. Their images under the full matrix are supported
+at the common vertex, so some nonzero linear combination lies in
+the full kernel. At the distinguished lift of \(L_2\), the branches
+of determinants \(t_2,a\) give the first test by Proposition 6.1(d).
+The branch toward the lift of \(L_1\) has determinant one by (c).
+Within it, cut the edge from the lift of \(L_1\) toward the connector.
+If the connector is nonempty, determinant expansion gives
+\(1=u t_Q-t_D v\) for integers \(u,v\). Here \(u\) is the determinant
+on the first side, \(v\) that of the connector minus its adjacent
+vertex, and the other twigs at the first lift have product \(t_D\).
+The two terms come from omitting the edge or using its transposition.
+If the connector is empty then \(t_Q=1\). Hence
+\(\gcd(t_D,b)=\gcd(t_D,t_Q)=1\) in either case. Compare I,
+Remark 6.4 and IV, §3.2. These deductions use the actual branch
+determinants, beyond the integer system alone.
+
+## Overlap of the exclusions
+
+Applying \(d_H<n\) and \(\gcd(d_H,n)=1\) alone leaves 581 of 857
+rows. Starting after all three gcd tests, the strict inequality gives
+the following counts.
+
+| Other tests after the gcds | Before \(d_H<n\) | After \(d_H<n\) |
+|---|---:|---:|
+| None | 587 | 405 |
+| Pencil minimum | 501 | 367 |
+| Pencil minimum and series | 492 | 358 |
+| Pencil minimum, series and three local patterns | 490 | 356 |
+
+With no pencil or local test, remove the nine series rows from
+405, then the single rows at 12 and 14 to obtain 394. With the
+pencil test the row at 14 is already absent, so the additional
+removal at 12 leaves 357, or 355 with the local patterns.
+The checker compares the full tuples at 12 and 14 and verifies
+that 13 and 17 have no rows at all.
+
 ## Implications for maps
 
-The route from a map to the positive integer system requires I's
-boundary theorem, including the interpretation of the entries.
-For \(N\le9\) the arithmetic now gives I, (9.1) directly. The
+**Corollary (conditional floor).** Assuming the boundary shape and
+relations of Adachi I, every complex plane Orevkov map has topological
+degree at least fifteen. At most 394 labeled profiles through 120
+remain under these hypotheses. The two additional preprint tests
+give the respective bounds 357 and 355 as detailed above.
+
+We use I, Proposition 5.12 and Proposition 6.1 including (c,d),
+Lemma 6.2 and (6.2), with the geometric meaning of the entries.
+For \(N\le9\) the arithmetic gives I, (9.1) directly. The
 [series exclusion](OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md#transfer-to-orevkov-maps)
-then gives \(N\ge10\) under that geometric input alone. No replay
-of the author's Lean formalization is claimed. Under I and the
-two tests of IV, at most 492 labeled profiles through 120 can occur
-after applying the same exclusion. If III, Corollary 3.3 also
-holds, at most 490 can occur.
+then gives \(N\ge10\). No replay of the author's Lean formalization
+is claimed.
 
 For \(N=10\) the complete rows are given below. Both have
 \(m=n_1=i_D=i_2=k_2=t_1=1,\ m_1=10,\ k_R=5,\ d_R=i_\Lambda=2\),
@@ -121,25 +212,54 @@ For \(N=10\) the complete rows are given below. Both have
 | A | 2 | 3 | 1 | 8 | 3 | 7 | 32 | 3 | 8 | 2 | 4 | 10 |
 | B | 4 | 1 | 2 | 3 | 9 | 2 | 21 | 1 | 6 | 4 | 7 | 15 |
 
-For B, \(a=0\) gives \(\gcd(t_2,a)=2\). For A,
-\(a=-4,\ b=-88\), so all three gcds are one. In particular
-**the reduction at ten needs only the coprimality theorem of IV**.
-The pencil hypothesis \(x<t_D\) fails for A since \(5>3\).
-If I, Theorem 8.1(c) and Proposition 8.2 hold, in the indicated
-polynomial coordinates with two points at infinity for \(P\), row A
-gives
+For B, \(a=0\) gives \(\gcd(t_2,a)=2\). This contradicts either
+the branch determinant lemma or IV, Theorem 1.1. For A,
+\(a=-4,\ b=-88\), so all three gcds are one. But \(d_H=3>2=n\)
+contradicts the affine chain bound. There is also a separate proof
+against A. The [index-two endpoint proposition](KELLER_BOUNDARY_CUSP_PROFILES_AND_OREVKOV_INVARIANT.md#small-ramification-indices-at-a-contracted-endpoint)
+forces the full finite normalization to be smooth along this omitted
+prime. Its minimal resolution would have empty tail, of determinant
+one. The older necessary degree computation for A using I, Theorem
+8.1(c) and Proposition 8.2 gives
 \[
  (\deg P,\deg Q)=m d_2(n+2d_H)(d_D,d_R)=56(3,2)=(168,112).
 \]
 The degrees alone cannot recover the row.
 
-**Open question (ten sheets).** Can row A occur for a complex
-plane Orevkov map? One possible approach is to test the simultaneous
-restrictions on the curve above \(L_1\). Its three partitions are
-\((2,2,2,2,2),(1,3,3,3),(8,1,1)\). The index-eight point must
-also be compatible with the degree-eight restriction above \(L_2\),
-where the partition over \(q_2\) is \((1,7)\). The affine tail has
-determinant three and the dicritical index is two. A local
-permutation model by itself would not give a Keller map.
-Excluding A would give **at least twelve sheets** in this class under
-the boundary and coprimality inputs, since there is no row at eleven.
+There is no row at eleven, giving \(N\ge12\). The only rows at
+twelve and fourteen are [C and D](OREVKOV_TWO_SMALL_PENCILS.md),
+excluded by their respective pencils. D also fails IV, Corollary 1.4
+since \(t_1=1,\ x=7<13=t_D,\ L=2,\ k_D=1\).
+There is no row at thirteen. This proves the claimed floor and
+justifies the profile counts by the overlaps above. The transfer to
+all maps in the class remains conditional on I.
+
+## The next two profiles
+
+After the chain and gcd tests the only rows at fifteen have
+\(m=n_1=n_2=i_D=i_2=t_1=L=1,\ m_1=15,\ k_D=2,\ i_Q=m_2,\)
+\(k_Q=15-i_Q,\ i_\Lambda=n,\ k_2=n-1,\ d_D=t_D=7,\ t_2=d_2\).
+
+| Row | \(n,d_H\) | \(d_R,d_2\) | \(k_R,m_2\) | \(d_Q,t_Q,p_2\) | Degrees under I, §8 |
+|---|---|---|---|---|---|
+| E | 2,1 | 5,4 | 3,5 | 45,9,95 | 112,80 |
+| F | 3,2 | 3,3 | 5,7 | 28,4,35 | 147,63 |
+
+The degree formula in the indicated two-point coordinates and
+[plane inversion through 124](../../BREAKTHROUGH_TARGET_ASSESSMENT.md)
+would exclude E, with the hypotheses of that route. Of the 355,
+only E has maximum component degree below 125 by this formula, so
+these further inputs give 354. There is just one row at sixteen
+after the chain and gcd tests. It is the pattern at sixteen of III,
+Corollary 3.3, also of degrees \(99,66\) under I, §8. Thus the
+degree route alone suffices to remove it too, without III. There is
+no row at seventeen.
+
+**Open question (profile F).** Can one exclude the full profile F?
+The contracted chain has to be a single \((-2)\)-curve, with
+\(\lambda_1=2\). The index-three endpoint proposition above gives
+an even local degree at the singular point. The degree-one dicritical
+and the restriction partitions also make it possible to test a
+genus-one model for \(Q\), allowing for this extra exceptional curve.
+With E and the surviving sixteen-sheet profile removed by the degree
+route, excluding F would raise the conditional floor to eighteen.
