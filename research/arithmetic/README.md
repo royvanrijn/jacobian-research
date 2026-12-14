@@ -2390,6 +2390,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Weighted reciprocal loss on distinct odd Collatz inputs | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
 | A bound for the minimum relative to the balanced rational cycle | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
 | Deterministic bias for the budget chosen at a lower bound | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
+| Strict entropy bound for integer paths at a tight height scale | Internal result | proved | [Source](COLLATZ_BUDGET_ENTROPY.md) |
+| A strict gap from the entropy-constrained symbolic budget | Internal result | proved | [Source](COLLATZ_BUDGET_ENTROPY.md) |
+| The symbolic benchmark and the cycle minimum | Internal result | proved | [Source](COLLATZ_BUDGET_ENTROPY.md) |
+| Near-maximal numerator collisions force fair parity blocks | Internal result | proved | [Source](COLLATZ_BUDGET_ENTROPY.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

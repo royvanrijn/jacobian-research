@@ -134455,6 +134455,114 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-STRICT-ENTROPY",
+          "title": "Strict entropy bound for integer paths at a tight height scale",
+          "scope": "For T distinct shortcut inputs above a growing floor b with tight relative heights and liminf log(T)/log(b) at least d positive, every limiting empirical parity law has entropy rate strictly above d bits per step. No ergodicity assumption.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+              "locator": "Theorem (strict entropy)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_ENTROPY.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-SYMBOLIC-GAP",
+          "title": "A strict gap from the entropy-constrained symbolic budget",
+          "scope": "For 0 < d <= 1/5 the mean of b/x over T distinct shortcut inputs under (1) has limsup uniformly below the supremum for stationary symbolic height paths (3) with parity entropy at least d. No tightness assumption.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+              "locator": "Theorem (gap from the symbolic optimum)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_ENTROPY.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-ENTROPY-MINIMUM",
+          "title": "The symbolic benchmark and the cycle minimum",
+          "scope": "For hypothetical nontrivial positive integer cycles of growing least shortcut period, the limsup of the ratio of the minimum to the corresponding balanced rational minimum is below 0.965181. The normalized logarithmic gap is strictly below the symbolic supremum divided by four times log base three of two, as in (5).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+              "locator": "Corollary (cycle minimum)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_ENTROPY.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-FAIR-COLLISIONS",
+          "title": "Near-maximal numerator collisions force fair parity blocks",
+          "scope": "For fixed-count families with a common limiting empirical block law and log base two of the family size divided by the word length tending to e, modular or exact numerator energy within a subexponential factor of cubic forces that law to dominate e times fair independent bits.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+              "locator": "Lemma (a fair coin component)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_ENTROPY.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed."
         }
       ],
       "open_questions": [
@@ -424275,6 +424383,23 @@
             "locator": "Integer capacity and the passage to long paths, equation (8)"
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-NUMERATOR-PREFIX",
+        "title": "Triangular residue coding for odd-step numerators",
+        "scope": "For words of fixed length and count, mapping to the affine numerator modulo two to the length is a restriction of a binary tree permutation in low-bit order.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+            "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+            "locator": "Rigidity of additive collisions, opening paragraph"
+          }
+        ]
       }
     ],
     "implications": [
@@ -665104,6 +665229,67 @@
           "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
           "locator": "Theorem (deterministic rounding bias)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-STRICT-ENTROPY",
+        "conclusion": "ARITH-COLLATZ-STRICT-ENTROPY",
+        "premises": [
+          "ARITH-COLLATZ-FAIR-COLLISIONS",
+          "EXT-ARITH-COLLATZ-EVERTSE-SUMS",
+          "ARITH-COLLATZ-NUMERATOR-PREFIX"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+          "locator": "Theorem (strict entropy)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SYMBOLIC-GAP",
+        "conclusion": "ARITH-COLLATZ-SYMBOLIC-GAP",
+        "premises": [
+          "ARITH-COLLATZ-STRICT-ENTROPY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+          "locator": "Theorem (gap from the symbolic optimum)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ENTROPY-MINIMUM",
+        "conclusion": "ARITH-COLLATZ-ENTROPY-MINIMUM",
+        "premises": [
+          "ARITH-COLLATZ-SYMBOLIC-GAP",
+          "ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY",
+          "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+          "EXT-ARITH-COLLATZ-LOG-GAP"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+          "locator": "Corollary (cycle minimum)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FAIR-COLLISIONS",
+        "conclusion": "ARITH-COLLATZ-FAIR-COLLISIONS",
+        "premises": [
+          "ARITH-COLLATZ-NUMERATOR-PREFIX"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+          "locator": "Lemma (a fair coin component)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -764266,6 +764452,14 @@
               ],
               "locator": "Theorem 1.6 for k log 2 minus m log 3, giving a polynomial upper bound on the minimum",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "nodes": [
+                "ARITH-COLLATZ-ENTROPY-MINIMUM"
+              ],
+              "locator": "Theorem 1.6 for k log 2 minus m log 3, in the cycle minimum bound",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -764731,6 +764925,14 @@
               ],
               "locator": "Equations (24) and (25), distinct states of a single orbit",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "nodes": [
+                "ARITH-COLLATZ-STRICT-ENTROPY"
+              ],
+              "locator": "Theorem A and section 7 on the interval compression bound and arithmetic separation",
+              "role": "context"
             }
           ]
         },
@@ -765713,6 +765915,14 @@
               ],
               "locator": "Theorem 2, p. 228, (13)–(14), rational specialization for low frequencies and determinants",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "nodes": [
+                "ARITH-COLLATZ-STRICT-ENTROPY"
+              ],
+              "locator": "Theorem 2, equations (13)–(14), p. 228, using two terms for the separation in (7)",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -765932,6 +766142,26 @@
               ],
               "locator": "Theorems 1 and 2 on a gap below the mechanical cap and a positive density of defects",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-DESCENT-OCCUPATION",
+          "title": "Descent or positive occupation above the initial height in Collatz trajectories",
+          "citation": "Lyapunov Weaver, rStation Collatz paper 181 v1, 20 November 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/181/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+              "nodes": [
+                "ARITH-COLLATZ-STRICT-ENTROPY"
+              ],
+              "locator": "Theorem 2 and sections 4.1–4.3 on separation and four disjoint pieces, adapted and proved here for arbitrary families",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1068900,6 +1069130,69 @@
             }
           ],
           "explanation": "A weighted count of runs in the folded odd orbit bounds reciprocal loss on arbitrary distinct paths. An imported lower bound on linear forms in logarithms gives the cycle consequence. The original balance supplies the exact single-unit rule."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
+          "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-STRICT-ENTROPY",
+            "ARITH-COLLATZ-SYMBOLIC-GAP",
+            "ARITH-COLLATZ-ENTROPY-MINIMUM",
+            "ARITH-COLLATZ-FAIR-COLLISIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-NUMERATOR-PREFIX",
+            "EXT-ARITH-COLLATZ-EVERTSE-SUMS",
+            "ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY",
+            "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+            "EXT-ARITH-COLLATZ-LOG-GAP"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (strict entropy).** If \\(x_i/b\\) is tight at a uniform",
+              "kind": "theorem",
+              "line": 34,
+              "title": "Theorem (strict entropy).** If \\(x_i/b\\) is tight at a uniform",
+              "nodes": [
+                "ARITH-COLLATZ-STRICT-ENTROPY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (gap from the symbolic optimum).** For \\(0<d\\le1/5\\)",
+              "kind": "theorem",
+              "line": 61,
+              "title": "Theorem (gap from the symbolic optimum).** For \\(0<d\\le1/5\\)",
+              "nodes": [
+                "ARITH-COLLATZ-SYMBOLIC-GAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (cycle minimum).** In a sequence of nontrivial",
+              "kind": "corollary",
+              "line": 72,
+              "title": "Corollary (cycle minimum).** In a sequence of nontrivial",
+              "nodes": [
+                "ARITH-COLLATZ-ENTROPY-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (a fair coin component).** Let \\(A_l\\) be nonempty",
+              "kind": "lemma",
+              "line": 127,
+              "title": "Lemma (a fair coin component).** Let \\(A_l\\) be nonempty",
+              "nodes": [
+                "ARITH-COLLATZ-FAIR-COLLISIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Arithmetic separation across four interior pieces and rigidity in the entropy equality case give the path result. A comparison process handles escape of mass, and the weighted run estimate bounds the symbolic benchmark."
         }
       ]
     },

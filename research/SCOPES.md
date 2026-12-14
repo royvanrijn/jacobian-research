@@ -94908,6 +94908,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed.
 
+### ARITH-COLLATZ-STRICT-ENTROPY
+
+[Strict entropy bound for integer paths at a tight height scale](arithmetic/COLLATZ_BUDGET_ENTROPY.md)
+
+**Exact scope:** For T distinct shortcut inputs above a growing floor b with tight relative heights and liminf log(T)/log(b) at least d positive, every limiting empirical parity law has entropy rate strictly above d bits per step. No ergodicity assumption.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed.
+
+### ARITH-COLLATZ-SYMBOLIC-GAP
+
+[A strict gap from the entropy-constrained symbolic budget](arithmetic/COLLATZ_BUDGET_ENTROPY.md)
+
+**Exact scope:** For 0 < d <= 1/5 the mean of b/x over T distinct shortcut inputs under (1) has limsup uniformly below the supremum for stationary symbolic height paths (3) with parity entropy at least d. No tightness assumption.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed.
+
+### ARITH-COLLATZ-ENTROPY-MINIMUM
+
+[The symbolic benchmark and the cycle minimum](arithmetic/COLLATZ_BUDGET_ENTROPY.md)
+
+**Exact scope:** For hypothetical nontrivial positive integer cycles of growing least shortcut period, the limsup of the ratio of the minimum to the corresponding balanced rational minimum is below 0.965181. The normalized logarithmic gap is strictly below the symbolic supremum divided by four times log base three of two, as in (5).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed.
+
+### ARITH-COLLATZ-FAIR-COLLISIONS
+
+[Near-maximal numerator collisions force fair parity blocks](arithmetic/COLLATZ_BUDGET_ENTROPY.md)
+
+**Exact scope:** For fixed-count families with a common limiting empirical block law and log base two of the family size divided by the word length tending to e, modular or exact numerator energy within a subexponential factor of cubic forces that law to dominate e times fair independent bits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Evertse for signed numerator separation and the all-height logarithm bound in the cycle application. The additional gap is ineffective. No independent review, formal verification or cycle exclusion is claimed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -95046,6 +95102,7 @@ Tracked obligations from the catalogue:
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-LOCAL-LOSS | claim | proved / partial | If each of finitely many rational multipliers tends to one, every admissible product along a distinct-input segment has a uniform positive lower bound. On a hypothetical escape, vanishing requires and is implied by infinitely many uses of a member with limit below one. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Theorem (finite families of rational multipliers) |
 | ARITH-COLLATZ-MERGER-CODING | claim | proved / partial | A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset. | [arithmetic/COLLATZ_MERGER_TREE.md](arithmetic/COLLATZ_MERGER_TREE.md): Finite tests, first three paragraphs |
+| ARITH-COLLATZ-NUMERATOR-PREFIX | claim | proved / partial | For words of fixed length and count, mapping to the affine numerator modulo two to the length is a restriction of a binary tree permutation in low-bit order. | [arithmetic/COLLATZ_BUDGET_ENTROPY.md](arithmetic/COLLATZ_BUDGET_ENTROPY.md): Rigidity of additive collisions, opening paragraph |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-COLLATZ-SHIFTED-OFFSET | claim | proved / partial | The shifted offset of a length r parity word with p odd letters is between zero and 3^r, and divided by 3^p is at most 2^(r-p)-1. Integral endpoints force the prescribed parities. | [arithmetic/COLLATZ_LONG_DELAYS.md](arithmetic/COLLATZ_LONG_DELAYS.md): Reduction to a long odd run, shifted coordinate and offset bounds |
 | ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY | claim | proved / partial | For w equal to the ceiling of log base three of b, the sum of exp(-6.5 times the reciprocal loss) over distinct integer starts of admissible w-blocks beginning low is at most exp((0.0541+o(1))w) as b tends to infinity. | [arithmetic/COLLATZ_BUDGET_MINIMUM.md](arithmetic/COLLATZ_BUDGET_MINIMUM.md): Integer capacity and the passage to long paths, equation (8) |
