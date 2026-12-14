@@ -503,6 +503,16 @@ The second and the angular data must come from this same partition.
 · [Physical probe definitions](THREE_CELL_D900_JOINT_MOMENT_0920.md)
 · [First-probe support](THREE_CELL_D900_EXTERIOR_0892.md).
 
+On [.9025,.920], [SH1–SH5](THREE_CELL_SPECTRAL_HEADS.md) apply
+to every competing planar partition via its aligned arcs. The
+second-degree excess is at most .98 times the first-degree loss.
+A nontripod therefore needs higher-degree recovery in one of 16
+explicit inequalities. The unconditional CRM3 prefix cutoff fails
+for a balanced two-shell example. SH5 uses a shared radial and
+angular penalty to exclude the formal SH4 example for ordinary
+and aligned spectra at its moments. Controlling the 16 rows for
+a common width law remains open.
+
 Apply the following cases in order, taking any subsequent region
 only after removing earlier ones. A direct proof may remove a
 candidate by a direct comparison or a necessary winner test.

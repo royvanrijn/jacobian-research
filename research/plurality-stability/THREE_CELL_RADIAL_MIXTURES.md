@@ -224,7 +224,10 @@ at the JAM3 moment pair. The second row alone does not exclude it,
 since its \(c_2=.0235\).
 
 There is no sign assumption on the \(c_j\) in the necessary test.
-Bounding the prefixes for actual partitions remains open. The
+A blanket upper bound for actual partitions in the stated domain
+fails by [SH3](THREE_CELL_SPECTRAL_HEADS.md#two-limitations).
+The same note proves a joint first and second degree restriction
+for competitors and gives a different finite test. The
 restriction to the MS1 domain is explicit, especially at .95 where
 the earlier outer exclusions have not been used. CRM3 gives no
 unrestricted extension to either longer target.
