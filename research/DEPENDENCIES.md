@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18364 claim/source nodes, 15000 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17563.
+The graph contains 18367 claim/source nodes, 15002 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17566.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8692,7 +8692,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.
 
-**Authored scope assessment:** For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon. The gcd-one count is subpower. The proof uses a choice among eight sums of weights, the shared radical argument from Erdős 943 and a uniform elliptic point bound.
+**Authored scope assessment:** For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 2999/11000 up to epsilon. The gcd-one count is subpower. The proof uses an elliptic point bound, the joint radical estimate from Erdős 943 on eight matched pairs, and a determinant bound for cubics with a common square divisor.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -11767,7 +11767,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5498 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5501 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

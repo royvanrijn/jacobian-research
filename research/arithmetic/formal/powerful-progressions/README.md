@@ -9,9 +9,11 @@ transitive axioms and runs a separate exact illustration.
 * `admissible` classifies the common factor prime by prime for a positive
   family that has a unit at every prime.
 * `quartic` and `elliptic` verify the two polynomial transformations.
-* `select_weights` proves that if the three direct exponents exceed
-  3 + 4g for g positive, one of eight specified sums lies above u + g
-  and at most 3 + 4g. It works over the reals and includes ties.
+* `narrow` proves that if the three direct exponents exceed 2.999,
+  either one of eight sums lies above u + 0.001 and at most 2.999, or
+  all four exponents lie in [0.997,1.002] and h in [2.998,3.002].
+  This is a real inequality including ties. The subsequent argument
+  with pairs on plane curves is a written proof.
 * `weighted_bound` proves the weighted sum and bounded difference estimate
   with an explicit rescaled height, using the pointwise theorem from #943.
 

@@ -1,9 +1,9 @@
 {
   "edition_sha256": {
-    "main.tex": "ae69b0f20861c23f5fbcaf7e2037118010a67f266a78f2a2b49628601f971910",
-    "paper.pdf": "553d7b194f6455abaa3524cce9c66e2991b24f721f2ccdefb6716adcdf34fda9",
-    "metadata.json": "093d96909072f90c2ecf2bac3e445972d886fcf04040c8836ee866b2af647cb5",
-    "erdos937-lean.zip": "bb4c739e3cddf382c0590d81b4a1d5e21280171f6fa8cfa210ae8da2ef4d7978",
+    "main.tex": "8f9c2d40133c782138a54359b99f1e2529d78e79838744bc9d07d8866ac08ff9",
+    "paper.pdf": "75b94f24b979a1decb4c3e41cd61a7ecd11575ee60ccbe289bc2e16ec6a6a9dc",
+    "metadata.json": "6ce95d81df5bd9a88acb952cbea707da3dbf7a56c39da96728e67884adebcc6f",
+    "erdos937-lean.zip": "844912f378c7cd973669c9c10ef2d57d3fbca3a84e194caa23ed8e5b8bd88028",
     "erdos937-palomar.zip": "7677440ed339fa908539e5ff0579614fe038c07fd3c5b7f8c209f8cd324d3e02"
   },
   "status": "Draft. Local checks and internal mathematical review only.",
@@ -14,14 +14,18 @@
       "In Lemma 3.2 the gcd divides 432. Removing both 2 and 3 from the shared divisor preserves the divisibility after reduction. The fraction in the proof is strictly increasing on (0,1).",
       "Section 4.1 uses three distinct rational roots and exponential height B=100X^12, above both bounds in Dujella, Corollary 1.3. The first four terms determine any continuation.",
       "Section 4.4 uses actual H and the four ordered factors. Within a dyadic box the three monomials change by bounded factors. The weighted target is nonzero for every position of the fixed entry.",
-      "The proposed eight-weight argument bounds P/E by the omitted factors, allowing overlap and small actual radicals. Lemma 4.1 gives margin g for direct exponents above 3+4g using eight sums. The proof covers ties and the boundary sigma=2. No numerical optimization is assumed.",
-      "Theorem 2.1 sums over E once across all remaining boxes. H<=X absorbs the factor 6 for fixed g and large X. At a=b=c=d=1 and h=3 each weight equals one and the three direct exponents equal four. The obstruction concerns only these weight bounds.",
-      "Section 5 uses the gap 1/3-3/11=2/33 for absolute convergence and 3/11>1/6 for the accumulated error. The two coefficient series are unchanged.",
+      "Section 4.5 uses actual heights. Lemma 4.1 tests eight sums. If none costs at most 2.999 while exceeding sigma by more than 0.001, the direct counts or the balanced alternative apply. Ties are allowed.",
+      "Section 4.6 fixes CW when the cube product is large or a square root factor is small. The residual squarefree factors are at most 6 Z^1.004 and the root factors are between Z^0.99 and Z^1.0025.",
+      "Section 5.1 matches the roots in two rows. The simultaneous radical in the 16 triples costs at most exponent 188.524, below 189.95328 from the heights after tolerance. The substitutions are separate nonconstant rational functions. The Cartesian power uses all tuples, including repetitions.",
+      "Lemma 5.1 uses ranks 11,23,26,29,32,35,38,41,44,47,50 at degrees 10 through 20. The degree sum is 674. The integral determinant after row division has size exponent at most 1033.348, below 1041.25. Excluding the primes of the root and a nonzero derivative requires only boundedly many primes. Singular points are counted separately.",
+      "Section 5.3 counts large gcd and small ratios globally, using bounded multiplicity at either row coordinate. The other components use the divisor bound, Bombieri and Pila, Lemma 5.1 and the homogeneous resultant. Perpendicular coordinate lines and the diagonal pair are allowed. The second moment exponent 4.975 gives 2.99 after Cauchy–Schwarz.",
+      "Section 5.4 gives O(B/Z^0.9) rich lines per index by pairwise intersections. The two affine identities would give the impossible critical values 0,n/2,2n/3. Counting rows and three lines gives exponent at most 2.828 including the nonlinear curve bound.",
+      "Section 6 uses the gap 1/3-2999/11000=2003/33000 for convergence and 2999/11000>1/6 for the accumulated error. The two coefficient series are unchanged.",
       "Theorem 1.1 uses the negative sign of zeta(2/3). The error bound alone would not give the second term without convergence of the two series."
     ],
     "prior_work": "Bajpai, Bennett and Chan, Theorem 1.2 and Proposition 5.2 give infinitude. Bennett and Walsh, Sections 2 and 5 give a signature search and the divisibility convention for least quadruples. The counting argument bounds all reduced shapes before summing the multipliers. No priority determination.",
-    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Corollary 1.3 and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 5.",
-    "layout": "TeX Live 2023/Debian, latexmk 4.83, latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex. Seven pages rendered with Poppler and inspected. Lemma 4.1 and its proof fit on page 5. The finite comparison is on page 7. No missing references or box warnings. A fresh build from the retained source produced identical PDF bytes.",
+    "inputs": "OpenAI jointRadicalBound at 0a7d702ba75db81ba09de7600adeefcd637588c1 and its rational specialization in the 943 work. Dujella arXiv:2312.03655v1, Corollary 1.3 and proof. Suryanarayana and Sita Rama Chandra Rao, Theorem 3.1 and (2.2), with the local Euler factors proved in Section 5. Bombieri and Pila, Theorem 5, coefficient-uniform integral point bound in a square for fixed degree, applied to absolutely irreducible components. The smooth cubic refinement is proved separately in Lemma 5.1.",
+    "layout": "TeX Live 2023/Debian, latexmk 4.83, latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex. Ten pages rendered with Poppler and inspected. Lemma 4.1 and its proof fit on page 5. The matching proof occupies pages 6 to 8. The finite comparison is on page 9. No missing references or box warnings. A fresh build from the retained source produced identical PDF bytes.",
     "blind_reader": "Unperformed. The internal review had access to the repository and conversation. Obtain a PDF-only review of the exact edition.",
     "external_review": false,
     "independent_replay": false
@@ -63,8 +67,8 @@
     "command": "bash replay.sh --cached in the extracted erdos937-lean directory with pinned dependencies already available",
     "toolchain": "Lean 4.35.0-rc2, Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55",
     "modules": "SquareFull modules from the 943 Comparator archive. The OAI library enters via the compatibility port at 9b28466e157ed400f12ef1a4721d5a193a9690aa.",
-    "result": "Build and transitive axiom guard passed for PowerfulAP.admissible, quartic, elliptic, select_weights and weighted_bound. Only propext, Classical.choice and Quot.sound appeared. No formal check of the analytic asymptotic or the coprime upper bound.",
-    "selection": "PowerfulAP.select_weights uses real exponents and u for sigma. It certifies the strict lower and weak upper bounds for one of the eight listed sums. The association of weights to primes and the upper bound on the complementary radical are written steps."
+    "result": "Build and transitive axiom guard passed for PowerfulAP.admissible, quartic, elliptic, narrow and weighted_bound. Only propext, Classical.choice and Quot.sound appeared. No formal check of the analytic asymptotic or the coprime upper bound.",
+    "selection": "PowerfulAP.narrow uses real exponents and u for sigma. It certifies the selection or balanced alternative of Lemma 4.1. The association of weights to primes and all subsequent counting arguments are written steps."
   },
   "palomar": {
     "target": "Erdos937.erdos_937",

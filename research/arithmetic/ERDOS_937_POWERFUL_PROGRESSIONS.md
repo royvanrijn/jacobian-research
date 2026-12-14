@@ -6,7 +6,7 @@ to exponent one. We include 1. For each fixed \(k\ge4\) and every
 \(\varepsilon>0\),
 \[
  A_k(X)=C_k X^{1/2}-B_k X^{1/3}
-         +O_{k,\varepsilon}(X^{3/11+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
+         +O_{k,\varepsilon}(X^{2999/11000+\varepsilon}),\qquad C_k,B_k>0. \tag{1}
 \]
 Both constants are absolutely convergent series given below. In particular
 the error after the first term alone has exact order \(X^{1/3}\).
@@ -64,7 +64,7 @@ and the local series ratio \(R_D\). No triple-count asymptotic enters it.
 Put \(F_k(X)=\#\{q:L_k(q)\le X\}\). The first four entries determine
 \(q\), and \(D_4\mid D_k\), so \(F_k(X)\le F_4(X)\). We will show
 \[
- F_4(X)\ll_\varepsilon X^{3/11+\varepsilon}. \tag{2}
+ F_4(X)\ll_\varepsilon X^{2999/11000+\varepsilon}. \tag{2}
 \]
 It follows that
 \[
@@ -72,9 +72,9 @@ It follows that
  B_k=-\sum_q J_{D_k(q)}L_k(q)^{-1/3}. \tag{3}
 \]
 Indeed on \(T\le L_k<2T\) the sum of \(D_k^\eta\) is
-\(O_\eta(T^{3/11+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,2/33)\).
+\(O_\eta(T^{2999/11000+3\eta/2})\) by (2). Take \(3\eta/2<\min(\varepsilon,2003/33000)\).
 For either \(s=1/2,1/3\), summing this bound times \((X/T)^s\)
-above \(X\) costs \(O_\varepsilon(X^{3/11+\varepsilon})\).
+above \(X\) costs \(O_\varepsilon(X^{2999/11000+\varepsilon})\).
 Below \(X\) the same holds with \(s=1/6\) for the remainder.
 This proves convergence and (1), with strict signs already from \(u=v=1\).
 
@@ -240,80 +240,184 @@ The last bound uses the omitted factors. Every prime of \(P/E\)
 above 3 divides one of them, even if different factors share primes.
 Thus an upper bound on a selected factor need never be reversed.
 
-**Selection lemma.** Assume (9) and let \(g>0\). If the three exponents
-in (10) all exceed \(3+4g\), some selection satisfies
-\(\sigma+g<T\le3+4g\).
-
-**Proof.** Put \(T_1=d+t_d\), \(T_2=T_1+t_c\), \(T_3=T_2+t_b\) and
-\(T_4=T_3+t_a\). We use these four sums and \(a+b+c,d,d+b,t_a\).
-
-First suppose \(\sigma<2\). Then \(2\sigma>3+4g\) gives \(h<5\)
-and \(g<1/4\). If \(d<\sigma-g\), take
-\(a+b+c=2\sigma-d\le3\sigma/2\), since \(d\ge\sigma/2\).
-If \(d>\sigma+g\), take \(d\), since
-\(3+4g<h/2+a+b+c/2\le11/2-d\).
-
-It remains that \(|d-\sigma|\le g\). If \(b>2g\), take \(d+b\),
-which is at most \(\sigma+d/2<3+g/2\) by \(2b\le2\sigma-d\).
-Otherwise \(a\le b\le2g\), so the second exponent gives \(h>3+2g\).
-Take \(t_a\) if it exceeds \(\sigma+g\), since \(t_a<5/2\).
-If it does not, then \(h\le2\sigma+4g\), and
+**Selection lemma.** Assume (9) and suppose the three exponents in
+(10) exceed \(2.999\). Either there is a selection with
+\(\sigma+0.001<T\le2.999\), or
 \[
- \sigma+g<(3+\sigma+g)/2<T_1=(h+d)/2
- \le(3\sigma+5g)/2<3+4g .
+ 0.997\le a\le d\le1.002,\qquad 2.998\le h\le3.002.
 \]
 
-Now suppose \(\sigma\ge2\). Then \(h\le3\). Since \(a+b\le\sigma\),
-we have \(3+4g-\sigma/2<h\le11-4\sigma\), so \(\sigma<16/7\).
-The nondecreasing list \(T_1,\ldots,T_4\) ends above the threshold, as
-\[
- T_4-\sigma=d+2h-2\sigma>6+8g-5\sigma/2>g .
-\]
-Use the first term above \(\sigma+g\). We check its upper bound.
+**Proof.** Suppose every sum tested is either low, meaning at most
+\(\sigma+0.001\), or high, meaning greater than \(2.999\).
+Put \(T_1=d+t_d\), \(T_2=T_1+t_c\), \(T_3=T_2+t_b\) and
+\(T_4=T_3+t_a\). The other tests are \(d,a+b+c,d+b,t_a\).
+The third direct exponent is at most \(11/2-d\), so \(d<2.501\)
+and \(d\) is low. Since \(a+b\le\sigma\), the second exponent gives
+\(2.999-\sigma/2<h\le11-4\sigma\), hence \(\sigma<2.287\).
 
-If it is \(T_1\), use \(T_1\le h\le3\).
-If \(T_1\le\sigma+g\), then \(d\le2\sigma+2g-h\) and
-\(c\ge(2\sigma-d)/3\ge(h-2g)/3\). Thus
+If \(\sigma<1.997\), then \(a+b+c\le3\sigma/2\) and
+\(d+b\le\sigma+d/2\) are low. Thus \(d\ge\sigma-0.001\) and
+\(b\le0.002\). The second exponent gives \(h>2.997\).
+As \(2\sigma>2.999\), we have \(h<5.002\), so \(t_a\) is low and
+\(h\le2\sigma+0.004\). This gives
 \[
- T_2\le\sigma+h/3+4g/3\le(11-\sigma+4g)/3\le3+4g .
+ \sigma+0.001<(2.996+\sigma)/2<T_1
+ \le(3\sigma+0.005)/2<2.999,
 \]
-If \(T_2\le\sigma+g\), then \(h\le T_2\le\sigma+g\), hence
-\(5(\sigma+h)\le22+3g\). Since \(b\ge(a+b)/2>3+4g-h\),
-\[
- T_3<\sigma+h-3/2-g\le29/10-2g/5 .
-\]
-Finally if \(T_3=(3h+2d+a-2\sigma)/2\le\sigma+g\),
-use \(3d\ge2\sigma-a\) to get \(9h+a\le8\sigma+6g\).
-Thus \(4h+3\sigma\le59/4+8g/3\), using \(h\le(8\sigma+6g)/9\)
-for \(\sigma\le9/4\) and \(h\le11-4\sigma\) otherwise.
-Also \(3b\le2\sigma-a\), so the second exponent gives
-\(a>9+12g-3h-\sigma\). Consequently
-\[
- T_4\le\sigma+g+(h-a)/2
- <(4h+3\sigma-9)/2-5g\le23/8-11g/3 .
-\]
+a contradiction. Hence \(\sigma\ge1.997\), \(h\le3.012\), and
+\(T_1=(h+d)/2\) is low. In contrast
+\(T_4-\sigma=d+2h-2\sigma>5.998-5\sigma/2>0.001\),
+so \(T_4\) is high.
 
-### Proof of (2)
+If \(T_3=(3h+2d+a-2\sigma)/2\) were low, then \(3d\ge2\sigma-a\)
+would give \(9h+a\le8\sigma+0.006\). Hence \(4h+3\sigma<14.753\),
+using this bound up to \(\sigma=9/4\) and \(h\le11-4\sigma\) above it.
+By \(3b\le2\sigma-a\) and the second exponent, \(a>8.997-3h-\sigma\).
+Thus \(T_4\le\sigma+0.001+(h-a)/2<2.88\), impossible.
+So \(T_3\) is high. If \(T_2=h+(d-c)/2\) were low, then
+\(h\le\sigma+0.001\), giving \(5(\sigma+h)\le22.003\).
+Since \(b>2.999-h\), this gives \(T_3<\sigma+h-1.498<2.903\).
+Therefore \(T_2\) is high too.
 
-Fix \(0<g<1/4\). If any progression in a box has a direct exponent
-at most \(3+4g\), use that bound for the whole box. Otherwise apply
-the selection lemma separately to each progression. By
-(11), for sufficiently large \(X\),
+Now \(d\le2\sigma+0.002-h\) and \(3c\ge2\sigma-d\) imply
+\(2.999<T_2\le(11-\sigma+0.004)/3\), so \(\sigma<2.007\).
+The high value of \(T_2\) also gives
+\(h>3(2.999-\sigma)-0.004>2.972\). Thus \(d<1.044\).
+Consequently \(a+b+c\) is high and \(d+b\) is low.
+The latter gives \((d-c)+(b-a)\le0.002\), so \(h>2.998\).
+Now \(\sigma<2.0005\), whence \(d=2\sigma-(a+b+c)<1.002\)
+and \(2.999<a+b+c\le2a+0.002+d\) gives \(a>0.997\).
+Finally \(T_1\) low and \(d\ge\sigma/2\) give
+\(h\le\min(1.5\sigma+0.002,11-4\sigma)\le3.002\).
+
+### The remaining range
+
+If an exponent in (10) is at most \(2.999\) anywhere
+in a box, use that count throughout the box. In the other boxes,
+whenever the selection in the selection lemma exists,
+(11) gives \(E\le Z^{2.999}\) and
+\(P/E\le6H^2 Z^{-0.001}\). The shared divisor bound (4) bounds the number
+per \(E\) by a constant, since \(H\le Z^{11}\) and \(Z\) is large.
+
+At \(a=b=c=d=1,\ h=3\), all three direct exponents are 4 and
+\(\sigma=2\). Every weight is 1. We now use the square divisors
+of the entries to deal with the entire remaining neighborhood.
+Write
 \[
- E\le Z^{3+4g},\qquad P/E\le 6H^2 X^{-g/11}\le H^{2-g/22},
+ q_i=f_i r_i^2,\qquad f_i=e_i s_i y_i,\qquad r_i=x_i y_i,
+ \qquad B=Z^{1.005}.
 \]
-since \(H\le X\). The shared divisor bound (4) gives \(O_g(1)\) progressions
-per integer \(E\), across all remaining boxes. Summing over \(E\)
-and taking \(g\) and the internal losses sufficiently small to absorb
-the logarithms proves the theorem.
+Thus \(f_i\) is squarefree. If \(Y>Z^{0.002}\), take \(E=CW\)
+in (6). Since \(CW\ge\sqrt S\), we have
+\(P/E\ll H^2 Z^{-0.001}\). The same holds if any \(r_i<Z^{0.99}\).
+Indeed \(P\le6S\prod r_i\) and \(r_j\le\sqrt{H/s_j}\), with
+\(\sqrt{H/s_i}\ge Z^{0.998}\) at the small factor.
+In either case \(E\le Z^{2.004}\). This leaves only
+\[
+ Z^{2.998}\le H\le Z^{3.002},\qquad
+ f_i\le B,\qquad Z^{0.99}\le r_i\le B\quad(0\le i\le3), \tag{12}
+\]
+since \(f_i\le6Z^{1.004}\) for the remaining progressions.
 
-At \(a=b=c=d=1,\ h=3\) the direct exponents are all 4 and
-\(\sigma=2\). Every weight is 1, so a selection above \(\sigma\)
-costs at least 3. This limits the argument with these eight weights.
-It gives no lower bound for the number of progressions.
+## Matching square divisors
+
+The count in (12) is \(O_\varepsilon(Z^{2.99+\varepsilon})\), even
+if the restrictions on the \(s_i\) and on the least multiple are now
+dropped. Retain the reduced positive increasing progression and
+\(q_i=f_i r_i^2\) with \(f_i\) squarefree. The
+[full proof in Section 5](../../unpublished/powerful-progressions/paper.pdf#page=6)
+includes the determinant and the separate curve cases. Here are the
+bounds and the mechanism for passing from pairs back to progressions.
+
+Group by \(n=q_0\). There are at most \(B^2\) rows. At fixed \(n\),
+specifying either \(r_i\) or \(f_i\) for any \(1\le i\le3\) leaves
+\(O(1)\) choices by (4). In fact fix any one entry and one factor
+of a different entry. The omitted radical is at most \(B^5<H^{1.8}\).
+Thus each row and each fibre of one entry have size \(O(B)\).
+
+**Matches.** For fixed \(i,n,n'\) match a pair of rows at \(r_i=r'_i=r\).
+The pairs \(U=q_i,V=q'_i\) lie on a nonzero polynomial of bounded degree
+and coefficient height \(Z^{O(1)}\). Take eight matches with repetitions.
+Apply the [joint radical estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate)
+to the sixteen reduced triples in (5), with tolerance \(1/100\).
+The two fixed entries cost \(B^4\) once, the twelve other factors per
+match cost \(B^{11}\) by the equality of the two roots, and the extra
+quadratics cost \(O(Z^{4\cdot3.002})\) per match. Hence the radical
+exponent is at most \(188.524+o(1)<0.99\cdot16\cdot4\cdot2.998\).
+The exceptional polynomial vanishes on the eighth Cartesian power
+after substitution. Each fraction is nonconstant in its own entry.
+Specialize pairs one at a time until no specialization preserves a
+nonzero polynomial, then take a nonzero coefficient in the other
+variables. This gives the claimed plane curve.
+
+**The cubic estimate.** On an absolutely irreducible cubic through
+the origin smooth there, of the indicated coefficient height, the
+number of points \(U,V\le Z^{3.002}\) with a common square divisor
+\(r^2\), \(Z^{0.99}\le r\le B\), is \(O(Z^{0.85})\).
+[The determinant proof](../../unpublished/powerful-progressions/paper.pdf#page=7)
+uses the monomials of degrees 10 through 20 on the curve. Their
+successive ranks are 11 and then \(3l-10\) for \(11\le l\le20\).
+The basis has 50 elements with degree sum 674. Dividing evaluation
+rows by \(r^{20}\) preserves integrality and reduces the size exponent
+to \(3.002\cdot674-990=1033.348\), below \(0.85\binom{50}{2}\).
+At a nonsingular residue modulo \(p\asymp Z^{0.85}\) prime to the
+chosen roots, the determinant is divisible by \(p^{1225}\), hence
+zero. Bézout bounds each class. Boundedly many primes suffice by
+the height bound on the derivatives, with singular points handled
+separately.
+
+**Counting the matches.** Call a point \((r_i,f_i)\) rich if a line
+through it contains at least \(Z^{0.9}\) such points in its row.
+Let \(m_r\) count progressions with \(r_i=r\) whose point is not rich.
+Then
+\[
+ \sum_r m_r^2\ll_\varepsilon B^5 Z^{-0.05}+Z^{0.1}B^4+
+ B^4 Z^{0.95+\varepsilon}\ll_\varepsilon Z^{4.975+\varepsilon}.
+ \tag{13}
+\]
+To see the separation, put \(f_i=wz,f'_i=wz'\) with \((z,z')=1\).
+The first term includes \(w>Z^{0.05}\), by the divisor sum over \(w\)
+and the two completion bounds. On a line through the origin the ratio
+\(z:z'\) is fixed. For \(\max(z,z')>Z^{0.05}\) the \(O(BZ^{-0.05})\)
+choices of \(w\) per row pair also fit in the first term. For smaller
+ratios enumerate \(z,z',w,r\) and both completions globally, giving
+the second term.
+
+For the other components use
+[Bombieri and Pila, Theorem 5](sources/bombieri-pila-arcs-ovals-1989.pdf#page=17)
+in degree at least four, the constant term divisibility \(r^2\mid F(0,0)\)
+if nonzero, and the cubic estimate above. The remaining forms are
+\(G_D+G_{D-1}\), \(D=2,3\), with no common projective zero of the
+homogeneous parts. Then \(wr^2G_D(z,z')=-G_{D-1}(z,z')\), so the
+nonzero value of \(G_D\) divides a fixed resultant of polynomial
+height. For each of its \(Z^{o(1)}\) values and each \(w\le Z^{0.05}\),
+nonlinear components cost \(O_\varepsilon(B^{1/2+\varepsilon})\).
+On a line, parameterize by one coordinate \(v\), leaving \(r^2=Q(v)\)
+of degree at most two. The same bound handles nonlinear components
+again. A line maps to a line or point in \((r,f_i)\), with at most
+\(O(Z^{0.9})\) matches having first point not rich. This gives the
+third term. See [Sections 5.3 and 5.4](../../unpublished/powerful-progressions/paper.pdf#page=8)
+for the component and multiplicity details.
+
+By Cauchy–Schwarz, (13) costs \(O_\varepsilon(Z^{2.99+\varepsilon})\)
+at each index. For progressions rich at all three indices there are
+\(O(B/Z^{0.9})\) lines per row per index by pairwise intersections.
+Fixing the lines gives \(q_i=P_i(r_i)\) for cubics with a double
+or triple zero at zero. The two equations
+\(P_j(r_j)=jP_1(r_1)+(1-j)n\), \(j=2,3\), cannot both have linear
+components. They would give three distinct critical values
+\(0,n/2,2n/3\) of \(P_1\). Bombieri and Pila on the equation without
+a line now costs \(O_\varepsilon(B^{1/2+\varepsilon})\) per choice.
+This gives \(O_\varepsilon(Z^{2.828+\varepsilon})\) in total.
+
+Combining (12) with the direct and shared-divisor counts gives (2),
+since \(Z^{2.999}=X^{2999/11000}\). The factor \(1/11000\) saved in
+the exponent uses a neighborhood of the balanced point. The numerical
+cutoffs have not been optimized.
 
 The [Lean supplement](formal/powerful-progressions/README.md) checks
-the selection lemma over the reals (\(u\) there denotes \(\sigma\)),
-the common multiplier criterion, the two polynomial identities and
-the weighted pair estimate. The four-term radical application, elliptic
-estimate, passage from weights to counts and summation are written proofs.
+the selection lemma with its balanced alternative (\(u\) denotes
+\(\sigma\)), the common multiplier criterion, the two polynomial
+identities and the weighted pair estimate. The four-term radical
+application, elliptic estimate, matching and determinant arguments
+and analytic summations are written proofs.

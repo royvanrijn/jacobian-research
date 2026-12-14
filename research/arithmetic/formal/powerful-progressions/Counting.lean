@@ -55,46 +55,62 @@ theorem elliptic (u v M r : ℚ) (hu : u ≠ 0)
   field_simp
   linear_combination -6*M^3*h
 
-/-- Logarithms in base X^(1/11). If all three direct counts exceed
-3 + 4g, one of eight sums crosses u with a uniform margin g. -/
-theorem select_weights {a b c d h u g : ℝ}
-    (hg : 0 < g) (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c)
-    (hcd : c ≤ d) (_hd : d ≤ h) (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 11)
-    (fixedS : 3+4*g < 2*u) (pair : 3+4*g < h+(a+b)/2)
-    (triple : 3+4*g < h/2+a+b+c/2) :
+/-- If all three direct counts exceed 2.999 in base X^(1/11), either
+a sum costs at most 2.999 with margin 0.001, or the box is balanced. -/
+theorem narrow {a b c d h u : ℝ}
+    (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (_hd : d ≤ h)
+    (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 11)
+    (fixedS : 2.999 < 2*u) (pair : 2.999 < h+(a+b)/2)
+    (triple : 2.999 < h/2+a+b+c/2) :
     let t := fun j : ℝ => (h-j)/2
     let T₁ := d+t d
     let T₂ := T₁+t c
     let T₃ := T₂+t b
     let T₄ := T₃+t a
-    ∃ T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ),
-      u+g < T ∧ T ≤ 3+4*g := by
+    (∃ T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ),
+      u+0.001 < T ∧ T ≤ 2.999) ∨
+    (0.997 ≤ a ∧ d ≤ 1.002 ∧ 2.998 ≤ h ∧ h ≤ 3.002) := by
   intro t T₁ T₂ T₃ T₄
-  have large : u/2 ≤ d := by linarith
-  by_cases small : u < 2
-  · by_cases lo : d < u-g
-    · exact ⟨a+b+c, by simp, by linarith, by linarith⟩
-    by_cases hi : u+g < d
-    · exact ⟨d, by simp, hi, by linarith⟩
-    by_cases bigB : 2*g < b
-    · exact ⟨d+b, by simp, by linarith, by linarith⟩
-    by_cases bigT : u+g < t a
-    · exact ⟨t a, by simp, bigT, by unfold t; linarith⟩
-    unfold t at bigT
-    exact ⟨T₁, by simp, by unfold T₁ t; linarith, by unfold T₁ t; linarith⟩
-  have ulim : u < 16/7 := by linarith
-  by_cases one : u+g < T₁
-  · exact ⟨T₁, by simp, one, by unfold T₁ t; linarith⟩
-  unfold T₁ t at one
-  by_cases two : u+g < T₂
-  · exact ⟨T₂, by simp, two, by unfold T₂ T₁ t; linarith⟩
-  unfold T₂ T₁ t at two
-  by_cases three : u+g < T₃
-  · exact ⟨T₃, by simp, three, by unfold T₃ T₂ T₁ t; linarith⟩
+  apply or_iff_not_imp_left.mpr
+  push Not
+  intro miss
+  have gap (T : ℝ) (mem : T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ)) :
+      T ≤ u+0.001 ∨ 2.999 < T := by
+    exact le_or_gt T (u+0.001) |>.imp_right (miss T mem)
+  have hc : u/2 ≤ d := by linarith
+  have maxD : d < 2.501 := by linarith
+  have maxU : u < 2.287 := by linarith
+  have hd := (gap d (by simp)).resolve_right (by linarith)
+  have abc := gap (a+b+c) (by simp)
+  have db := gap (d+b) (by simp)
+  have one := gap T₁ (by simp)
+  have two := gap T₂ (by simp)
+  have three := gap T₃ (by simp)
+  have four := gap T₄ (by simp)
+  unfold T₄ T₃ T₂ T₁ t at four
   unfold T₃ T₂ T₁ t at three
-  have last : 9*h+a ≤ 8*u+6*g := by linarith
-  have lower : 9+12*g-3*h-u < a := by linarith
-  refine ⟨T₄, by simp, ?_, ?_⟩ <;> unfold T₄ T₃ T₂ T₁ t <;> linarith
+  unfold T₂ T₁ t at two
+  unfold T₁ t at one
+  have minU : 1.997 ≤ u := by
+    by_contra! hsmall
+    have low := abc.resolve_right (by linarith)
+    have sb := db.resolve_right (by linarith)
+    have sa := gap (t a) (by simp)
+    unfold t at sa
+    have hh := sa.resolve_right (by linarith)
+    rcases one with h1 | h1 <;> linarith
+  have h1 := one.resolve_right (by linarith)
+  have h4 := four.resolve_left (by linarith)
+  have h3 := three.resolve_left (by
+    intro bad
+    have last : 9*h+a ≤ 8*u+0.006 := by linarith
+    have lower : 8.997-3*h-u < a := by linarith
+    linarith)
+  have h2 := two.resolve_left (by linarith)
+  have near : u ≤ 2.007 := by linarith
+  have big := abc.resolve_left (by linarith)
+  have tiny := db.resolve_right (by linarith)
+  refine ⟨?_, ?_, ?_, ?_⟩ <;> linarith
 
 /-- Encode a weighted sum or difference by multiplying through by (bc)².
 The scaled height is explicit so the estimate also applies to moving coefficients. -/
