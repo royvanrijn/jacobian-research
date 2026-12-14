@@ -78895,6 +78895,39 @@
             ".venv/bin/python research/factorial/image-rigidity/verify_sfc_homogeneous_trinomial_residual.py --max-axis-offset 1999999999999999999999999999999 --plan-only"
           ],
           "verification_note": "Internal checks exercised plan mode at the proved full cap and exact enumeration and modular or integer Sylvester testing at small offsets. A cap-40 benchmark checked 1,096,451 mixed-axis cases. The full prescribed replay has not run."
+        },
+        {
+          "id": "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER",
+          "title": "Uniform complete-period Airy remainder by two finite integrations",
+          "scope": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4). In the original first-order representation (E15), |R_m|<10000 (|Ai(xi)|+|Ai_prime(xi)|)/m. All original nonlocal, tail, connector and endpoint terms are included. The calculation does not establish |G_t|<=2300 or cover the whole complex stationary-data polydisc.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written analytic proof with explicit inequalities. The existing numerical checks for the contour inputs do not verify the new analytic argument.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4). In the original first-order representation (E15), |R_m|<10000 (|Ai(xi)|+|Ai_prime(xi)|)/m. All original nonlocal, tail, connector and endpoint terms are included. The calculation does not establish |G_t|<=2300 or cover the whole complex stationary-data polydisc.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+              "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+              "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "m |R_m| / (|Ai(xi)|+|Ai_prime(xi)|)",
+              "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4)",
+              "sense": "upper",
+              "expression": "10000"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -79014,18 +79047,6 @@
           "source": "factorial/image-rigidity/GAP_SIX_DIGIT_NORMALIZATION_AND_FINITE_GAUGE.tex",
           "kind": "mathematical",
           "node": "GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION"
-        },
-        {
-          "question": "An explicit bound for the actual complete-period Airy vector remainder and its nonlocal constants.",
-          "source": "factorial/image-rigidity/QUANTITATIVE_GAP_TWO_ENDPOINT_DATA.md",
-          "kind": "mathematical",
-          "node": "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER"
-        },
-        {
-          "question": "Explicit complete-period contour connections, nonlocal contributions and compatible normalization strong enough for a numerical Airy remainder budget.",
-          "source": "factorial/image-rigidity/EXPLICIT_AIRY_CONTOUR_ENVELOPE.md",
-          "kind": "mathematical",
-          "node": "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS"
         },
         {
           "question": "Determine original-cycle saddle coefficients on cut cells, bound complete packets near active ties and branch values, and prove actual-zero exhaustion. The distinguished radial graph alone does not prove activation or finite-order SFC.",
@@ -79260,7 +79281,7 @@
         "For every prime p, every n, and the physical lower-one gap p-1, the reduced primitive moment polynomial W_n has unit residue multiplicities at most p-1. At odd p the bound p-2 is attained at common unit residues. An explicit Teichmuller trace formula modulo p^2 excludes every common residue of maximal multiplicity p-2. At p=2,3 the actual consecutive pair is coprime at every n>=2. For p>=5 all actual common roots have ramification index at most p-3 and distance at most p^(-1/(p-3)) from an unramified lift. At every unramified lift y_0 of such a residue a multiple root forces v_p(H_n(y_0))>=3+v_p(n). A further Eisenstein test excludes roots in specified residues where the lower polynomial has a first-valuation constant term. At p=7 the two tests certify every terminal 2<=n<=529, which narrowed the former degree-seven frontier to unexcluded terminals N>=530. Ordinary degree seven is now proved by the separate contour proof. On every fixed closed disk inside a unit residue class the actual pair admits joint analytic interpolation in index and phase on finitely many index branches. For each fixed unit residue, the indices with a multiple root there form finitely many full progressions and a finite set. The possible persistent branches and finite exceptions are separate questions for the general prime-total-degree problem.",
         "The original polynomial triangles give an equivalent ordinary binomial criterion. The sharp lower-exponent separation, both all-order support tails, terminal coverage through 12 and the support-uniform cutoff now confine every possible failure to the finite region (T5).",
         "LOCAL coalescing bridge: exact actual-pair critical circle/integral quadratic, amplitude jet and radial Airy transversality; uniform LOCAL Hermite branch/Gaussian bounds for a>=10000d²; exact two-order action drop. Full global contours, root localization and uniform endpoint/matching errors remain OPEN. The ordinary gap-two residual starts ata6 because retained lower-four/five results already close those families.",
-        "The quantitative gap-two package proves explicit matched stationary data and a true full inverse at the exact critical basepoint, together with a conditional Robin budget. The separate full-window theorem now supplies an inverse on the actual thin rectangle; the stronger uniform C_R<=10^10 optimization remains open. The separate effective theorem supplies the4*10^16 cutoff by a larger piecewise budget.",
+        "The gap-two matched data, uniform inverse and U1 now give a complete-period bound 10000 M/m across the actual thin window for m>=10^16. The larger complex matched-data polydisc is outside this conclusion.",
         "One unevaluated terminal cutoff now also gives individual squarefreeness at every ordinary binomial support. Fixed-terminal fiber finiteness makes the full repeated-root triple set finite; its emptiness and a numerical containing box remain open.",
         "Positive polynomial Gamma tilts are closed under the classical translated zero-bias remainder-law transform with explicit coefficientwise positivity. This enlarged class already has an exact consecutive Appell collision, realized by a degree89 positive tilt; it is outside pure Gamma powers/products. Positive formal cumulants exclude only a fixed finite-band recurrence in the same fixed-law Appell basis. The coupled pure Gamma ordered-resultant problem remains open.",
         "Every ordinary binomial is covered at every terminal. Finite prime and Newton checks on the former residual leave 64 pairs for modular Euclid. The uniform estimates alone apply from terminal 3150.",
@@ -79303,10 +79324,10 @@
         "Complete actual bulk contours and outside-endpoint estimates now reduce ordinarygap2 atalla>=4*10^16 to two compactendpointwindows; the retained exact soft-order criterion yields a genuine ALL-terminal equivalence. The separate effective theorem now resolves both fixed4*10^16 universal goals; the separate all-order ordinary theorem covers all smaller integer thresholds. The closed relative-gap-three family is unchanged.",
         "Ordinary exponentgap2 is now proved for ALLterminals at ALLsufficientlylarge lower exponents, with an UNCOMPUTEDthresholda0. The eventualtail and eventualendpoint-tail formulations are genuinelyequivalent and proved; the separate all-order ordinary theorem covers every lower exponent at gap two.",
         "Every FIXED ordinarygapd now has an all-terminal tailaboveanUNCOMPUTEDlowerthresholda0(d), equivalentlyBad_disFINITE. The separate all-order ordinary theorem gives an empty actual consecutive-collision set.",
-        "A true uniform cubic inverse is now proved on the actual thin endpoint rectangle, and a separate global Ai-contour envelope has explicit constant20000000. The separate effective theorem now controls actual complete-period pieces and supplies the4*10^16 cutoff using larger piecewise constants. The stronger uniform 10^10/2300 optimization remains open.",
-        "An explicit actual-period proof now gives ordinary gap-two Strong Factorial for every integer a>=4*10^16 and every terminal order. It uses piecewise compact10^14/large10^9 remainders. The separate all-order ordinary theorem covers all lower integer exponents. The stronger uniform 10^10/2300 optimization remains open.",
+        "Two finite integrations in U1 meet both uniform 10^10 remainder and connector budgets without the separate pointwise 2300 estimate. U2 and U3 give K<0.531 and |Im zeta|<1.062/m at every actual endpoint zero.",
+        "The original actual-period proof for integer a>=4*10^16 uses compact 10^14 and large 10^9 remainder constants. U1–U3 sharpen those estimates on the same window. The separate all-order ordinary theorem covers all lower integer exponents.",
         "Moving Grace-disc centres now give polynomial all-root real/imaginary bounds for every finite order and real a>=100*d^2, with explicit a>=C*d^4 thin-strip corollaries. On the integer domain, global coprimality and strip noncollision are equivalent. Both follow from the separate all-order ordinary binomial theorem.",
-        "The uniform quadratic ordinary-SFC tail a>=10^24*d^2 now holds for every integer d>=2 and every terminal order over every characteristic-zero field. Its exact Bad_d cap is equivalent. The Bell/homotopy route imports no400 Grace strip; the separately retained quartic10^20*d^4 route does. The separate all-order ordinary binomial theorem covers the smaller integer threshold. The stronger analytic remainder optimizations remain open.",
+        "The uniform quadratic ordinary-SFC tail a>=10^24*d^2 now holds for every integer d>=2 and every terminal order over every characteristic-zero field. Its exact Bad_d cap is equivalent. The Bell/homotopy route imports no400 Grace strip; the separately retained quartic10^20*d^4 route does. The separate all-order ordinary binomial theorem covers the smaller integer threshold. The gap-two uniform remainder budget is discharged separately on (E4).",
         "At integer quartic cusps a=s^2,d=2s+1, actual consecutive roots are eventually excluded from every fixed normalized compact field window with one uncomputed cutoff N0(H) independent of s. The complete stationary-cover classification and distinguished global radial graph are separate structural results. Full integer cusp SFC follows from the ordinary binomial theorem. Classifying active original cycles remains a separate analytic question.",
         "For every fixed ordinary support with sqrt(a+d)-sqrt(a)>=1, all sufficiently large consecutive moments are excluded uniformly in coefficients and characteristic-zero fields. The cutoff is unevaluated and may depend on the support. The above-critical fixed-support eventual tail is now proved separately by ALL_ORDINARY_BINOMIAL_EVENTUAL_STRONG_FACTORIAL.md; the separate all-order theorem covers the entire integer domain. The independent sharper positive-shape annulus improves only sufficient finite-terminal separation.",
         "Every fixed ordinary one-variable binomial support now has an eventual consecutive-moment exclusion theorem with one cutoff uniform over its coefficients and characteristic-zero fields. The cutoff is unevaluated and need not be uniform over supports. The separate all-order ordinary theorem covers every terminal order.",
@@ -135322,6 +135343,241 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using the prescribed-clock predecessor estimates with its external inputs. The transfer itself uses only parity coding. The required upper saving on losses and convergence are open."
+        },
+        {
+          "id": "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS",
+          "title": "Simultaneous independent cubic classes on a fixed set of local balls",
+          "scope": "For any fixed smooth projective hyperelliptic curve over Q of genus g>=2 with a rational Weierstrass point and r>=1 independent rational Jacobian three-torsion classes, one real interval and finitely many local balls give independent norm-cube virtual cubic classes for every rational parameter there. Any squareclasses of the imaginary quadratic radicand at a fixed finite set S containing three can be prescribed, with the marked values cubes above S. At most (3^r-1)/2 extra primes are needed to certify independence.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof. The explicit congruences use direct identities. No numerical search or verification flag is needed as a premise.",
+          "state": "proved",
+          "canonical_source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any fixed smooth projective hyperelliptic curve over Q of genus g>=2 with a rational Weierstrass point and r>=1 independent rational Jacobian three-torsion classes, one real interval and finitely many local balls give independent norm-cube virtual cubic classes for every rational parameter there. Any squareclasses of the imaginary quadratic radicand at a fixed finite set S containing three can be prescribed, with the marked values cubes above S. At most (3^r-1)/2 extra primes are needed to certify independence.",
+          "sources": [
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+              "locator": "Theorem W1, normalization, local equations and cubic trace test for each projective line"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+          "title": "Both mirror class groups retain every marked direction",
+          "scope": "For every W1 input with r independent classes the number of qualifying pairs is ≫ X^(1/(g+1))/(log X)^2. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof. The explicit congruences use direct identities. No numerical search or verification flag is needed as a premise.",
+          "state": "proved",
+          "canonical_source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every W1 input with r independent classes the number of qualifying pairs is ≫ X^(1/(g+1))/(log X)^2. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+          "sources": [
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+              "locator": "Theorem W2 through the discriminant comparison, excluding Q(sqrt(-3))"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Number of quadratic mirror pairs with the indicated class 3-ranks",
+              "domain": "Fixed W1 input of genus g. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+              "sense": "lower",
+              "expression": "≫ X^(1/(g+1))/(log X)^2",
+              "parameters": {
+                "X": "tends to infinity"
+              },
+              "units": "distinct pairs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO",
+          "title": "A sextic giving simultaneous real and imaginary class three-rank at least two",
+          "scope": "The curve y²=(x³-1)(x³-4) gives ≫ X^(1/3) pairs in W2 with r=2 for any fixed local prescriptions. For one explicit slice the cubic residue tests at 13 and 31 certify both directions on every parameter, independently of a search.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof. The explicit congruences use direct identities. No numerical search or verification flag is needed as a premise.",
+          "state": "proved",
+          "canonical_source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The curve y²=(x³-1)(x³-4) gives ≫ X^(1/3) pairs in W2 with r=2 for any fixed local prescriptions. For one explicit slice the cubic residue tests at 13 and 31 certify both directions on every parameter, independently of a search.",
+          "sources": [
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+              "locator": "Corollary W3a and the two explicit character evaluations"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Number of quadratic mirror pairs with the indicated class 3-ranks",
+              "domain": "W3a sextic, r=2. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+              "sense": "lower",
+              "expression": "≫ X^(1/3)",
+              "parameters": {
+                "X": "tends to infinity"
+              },
+              "units": "distinct pairs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-WEIERSTRASS-HG11-BOTH-RANK-TWO",
+          "title": "Each fixed HG11 curve gives paired three-rank at least two",
+          "scope": "For each fixed a=-9 mod 185 the HG11 curve gives ≫ X^(1/4)/(log X)^2 W2 pairs of rank at least two on each side under any fixed W1 prescriptions. This uses a new rational parameter slice, with no assertion of independence throughout the HG12 integer progression.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof. The explicit congruences use direct identities. No numerical search or verification flag is needed as a premise.",
+          "state": "proved",
+          "canonical_source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each fixed a=-9 mod 185 the HG11 curve gives ≫ X^(1/4)/(log X)^2 W2 pairs of rank at least two on each side under any fixed W1 prescriptions. This uses a new rational parameter slice, with no assertion of independence throughout the HG12 integer progression.",
+          "sources": [
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+              "locator": "Corollary W3b, applying W2 to the marked directions and the point at infinity"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Number of quadratic mirror pairs with the indicated class 3-ranks",
+              "domain": "Fixed HG11 curve, r=2. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+              "sense": "lower",
+              "expression": "≫ X^(1/4)/(log X)^2",
+              "parameters": {
+                "X": "tends to infinity"
+              },
+              "units": "distinct pairs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+          "title": "A fifth independent cubic class at fixed denominator in degree ten",
+          "scope": "For t=c n/b³ as in (1), every quadratic LY2 specialization has five independent virtual classes split at three. The fifth is distinguished from the four ratios by localization at seven. The real class three-rank is at least four, and the imaginary mirror has an everywhere unramified C3^5 quotient split over three. No unit-line separation or fifth Jacobian class is required.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof with the polynomial and residue data of LY1–LY2. The previous checker does not verify the new specialization or the field count.",
+          "state": "proved",
+          "canonical_source": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For t=c n/b³ as in (1), every quadratic LY2 specialization has five independent virtual classes split at three. The fifth is distinguished from the four ratios by localization at seven. The real class three-rank is at least four, and the imaginary mirror has an everywhere unramified C3^5 quotient split over three. No unit-line separation or fifth Jacobian class is required.",
+          "sources": [
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+              "locator": "Theorem LY9, (1)–(3), integral valuations, local independence at seven and unramified descent"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT",
+          "title": "Paired real rank four and imaginary rank five with exponent one tenth",
+          "scope": "There are ≫ X^(1/10)/log X pairs. Distinct pairs in the LY9 degree-ten progression with real fundamental discriminant D<=X, mirror discriminant -3D and class 3-ranks at least four and five respectively. Infinitude follows on the original degree-ten curve. The fifth-exponent count for real rank four remains open.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof with the polynomial and residue data of LY1–LY2. The previous checker does not verify the new specialization or the field count.",
+          "state": "proved",
+          "canonical_source": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "There are ≫ X^(1/10)/log X pairs. Distinct pairs in the LY9 degree-ten progression with real fundamental discriminant D<=X, mirror discriminant -3D and class 3-ranks at least four and five respectively. Infinitude follows on the original degree-ten curve. The fifth-exponent count for real rank four remains open.",
+          "sources": [
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+              "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Number of quadratic mirror pairs with the indicated class 3-ranks",
+              "domain": "Distinct pairs in the LY9 degree-ten progression with real fundamental discriminant D<=X, mirror discriminant -3D and class 3-ranks at least four and five respectively.",
+              "sense": "lower",
+              "expression": "≫ X^(1/10)/log X",
+              "parameters": {
+                "X": "tends to infinity"
+              },
+              "units": "distinct pairs"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-FOUR-CUT-TOWERS",
+          "title": "Four split primes in infinite mirror towers at the one-tenth exponent",
+          "scope": "The primes over 2,3,5,11 split completely in the indicated towers. There are ≫ X^(1/10)/log X such fields. Distinct imaginary mirrors of absolute discriminant <=X on LY9 with four specified split primes in an infinite unramified pro-3 extension Galois over Q retaining the full three-primary abelianization.",
+          "proof_type": "written",
+          "evidence": [],
+          "verification_note": "Written proof with the polynomial and residue data of LY1–LY2. The previous checker does not verify the new specialization or the field count.",
+          "state": "proved",
+          "canonical_source": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The primes over 2,3,5,11 split completely in the indicated towers. There are ≫ X^(1/10)/log X such fields. Distinct imaginary mirrors of absolute discriminant <=X on LY9 with four specified split primes in an infinite unramified pro-3 extension Galois over Q retaining the full three-primary abelianization.",
+          "sources": [
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+              "locator": "Corollary LY11, prime classes and four cuts at s=2/5"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Number of imaginary fields",
+              "domain": "Distinct imaginary mirrors of absolute discriminant <=X on LY9 with four specified split primes in an infinite unramified pro-3 extension Galois over Q retaining the full three-primary abelianization.",
+              "sense": "lower",
+              "expression": "≫ X^(1/10)/log X",
+              "parameters": {
+                "X": "tends to infinity"
+              },
+              "units": "distinct fields"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -135950,12 +136206,6 @@
           "source": "arithmetic/MORDELL_RAY_CASSELS_TATE_PAIRING.md"
         },
         {
-          "node": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
-          "kind": "mathematical",
-          "question": "Establish real class3-rank at least four on infinitely many distinct degree-ten LY2 fields, retaining their rank-four mirrors. Separation of the four-dimensional virtual space from the unit line suffices; a fundamental unit noncube in one completion above3 is a sufficient criterion. A bound at the existing X^(1/5)/(log X)^2 scale needs a uniform admissible slice or a separate count. The degree-thirty LY4–LY5 family does not resolve this faster degree-ten target.",
-          "source": "arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md"
-        },
-        {
           "node": "VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN",
           "kind": "verification",
           "question": "If further source assurance is pursued, complete OA1--OA4: uniform theta integrality/period comparison, full-Artin cusp lifting, local extension conditions including nilpotents, and companion irreducible trace/transfer plus uniform clearing. These tasks remain open but do not block use of the explicitly accepted external theorem.",
@@ -136224,6 +136474,30 @@
           "kind": "mathematical",
           "source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
           "node": "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
+        },
+        {
+          "question": "Find a smooth genus-three hyperelliptic curve over Q with a rational Weierstrass point and three independent rational Jacobian classes of order three. No requirement of geometric simplicity, exact full torsion or infinitely many curve classes.",
+          "kind": "mathematical",
+          "source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "node": "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT"
+        },
+        {
+          "question": "Prove ≫ X^(1/4)/(log X)^2 distinct quadratic mirror pairs as in W2 with r=3, for each fixed S containing three and each fixed collection of local squareclasses on the imaginary field. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+          "kind": "mathematical",
+          "source": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "node": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT"
+        },
+        {
+          "question": "Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. LY12 limits the original height box for the fifth individual function.",
+          "kind": "mathematical",
+          "source": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "node": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT"
+        },
+        {
+          "question": "For t=c n/(b v)^3 under the indicated coprimality and congruence conditions and n<<H, v<<H^(1/3), prove ≫ X^(2/15)/(log X)^2 distinct LY9-type pairs with the four LY11 splitting conditions for H of order X^(1/10). Parameter count alone does not control repeated squareclasses.",
+          "kind": "mathematical",
+          "source": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "node": "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
         }
       ],
       "scope_notes": [
@@ -136378,9 +136652,11 @@
         "CK2–CK3 exhaust rational three-torsion and cube-divisor norm functions on R²=F(cu³) for every c in Q×, by Chebotarev transport of the two quotient certificates. BS2–BS4 classify twelve virtual scales and two inequivalent locally cubic covers; these arithmetic restrictions do not restrict the torsion theorem. For every fixed scale and finite list of fixed functions, VB2 gives O_c(H^(3/2) log H) exceptional parameters. VB4 gives O(X^(1/16) log X) exceptional fields through MO4 construction-height witnesses, below the established lower count; no upper count at unrestricted witness height follows. Prioritize W intersect U=0 via fundamental units and three-adic regulators. Thinner families, field-dependent elements, different covers and independent markings in common fields remain possible, with their infinitude and independence obligations open.",
         "MO2a isolates the imaginary-quadratic class 3-rank-three count ≫ X^(1/4)/(log X)^2. MO2 fields with D<=X/3 have distinct mirrors of fundamental discriminant -3D. All three independent Kummer directions survive mirror descent; the real unit loss applies only to the real class quotient. The precise comparison is Kulkarni–Levin Theorem 1.5, with exponent 1/5 and the same log-squared loss. Specialist proof review and a broader current-record comparison remain open. MCT20 establishes infinite rank-one Mordell families for every r using the accepted external converse; the remaining source audit is separate from that theorem use.",
         "MP6–MP7 give every imaginary MP3 prime-ratio field, for fixed m=3^n≥9, an infinite unramified pro-3 extension with full 3-class abelianization and decomposition group C_m at all four primes above its two moving rational primes; count ≫_m X^(1/(2m))/(log X)^(B_m). MO4a gives every original MO3 imaginary mirror an infinite unramified pro-3 extension with full 3-class abelianization and complete splitting above ramified 3 and 5; count ≫ X^(1/12)/(log X)^2. Both extensions are Galois over Q. These are applications of Koch–Venkov and classical tower cuts, with no historical novelty or independent-review claim.",
-        "LY2–LY6 use the known LYW curves for two paired class-rank families. The degree-ten slice gives real rank>=3, mirror rank>=4 and count ≫ X^(1/5)/(log X)^2. The scale t=-2a u³ makes the five raw norms virtual and locally cubic at3, giving real rank>=4, mirror rank>=5 and count ≫ X^(1/15)/(log X)^2. Their imaginary mirrors admit infinite everywhere unramified pro3 extensions preserving the full three-primary class group as abelianization, split above2,3 in the first family and2,3,5,11 in the second. The faster degree-ten real rank-four target remains open. The MO3 unit question and specified elliptic twists remain separate; checks are internal only. The strongest unit-line target is now real rank five on infinitely many distinct LY4 fields, via LY7. Any integral noncube unit at3 suffices. The three bounded full-slice Pell probes give no separation verdict. The rank-four/rank-five exponent is already in Kulkarni-Levin Theorem1.5; paired local and splitting structure must carry any novelty.",
+        "LY2–LY6 give degree-ten paired ranks (3,4) at ≫ X^(1/5)/(log X)^2 and degree-thirty paired ranks (4,5) at ≫ X^(1/15)/(log X)^2. The real rank-five target on LY4, the MO3 unit-line question and the specified elliptic twists remain separate.",
+        "LY9–LY11 give paired ranks (4,5) on the original degree-ten curve at ≫ X^(1/10)/log X. The imaginary mirrors admit infinite unramified pro-3 towers preserving the full three-primary abelianization and splitting at 2,3,5,11. The fifth arithmetic class is detected at seven. LY12 limits the height box for this method. The real rank-four count at the LY3 exponent remains open.",
         "LY8 proves the LYW infinity difference nontorsion using good reductions59,71 and a finite polynomial-CF obstruction through degree2187. Thus the original curve, LY4 and all squarefree polynomial substitutions have no polynomial Pell unit; individual-field units remain possible. LY9 builds integral noncube norm-minus-one units on P^2+1 when P(n)=3 or6 mod9. Five simultaneous independent virtual locally cubic classes remain a separate open construction problem. Degree7 avoids the infinity three-torsion unit direction, but P=t^7+3 has no rational three-torsion and is rejected. These are internal results; real rank-five infinitude is not established.",
-        "HG6 determines all eight rational points and the full finite group [3,6,12] of order 216, with conductor 243000. HG7 gives a smooth five-dimensional marked-norm coefficient scheme with directions breaking the known involutions. Rational geometrically simple examples, rational infinite families, simultaneous virtual directions with a rational Weierstrass point and rank control in the large-Sha family remain open.",
+        "HG6 gives eight rational points and full finite group [3,6,12] of order 216, with conductor 243000. HG7 has five local coefficient dimensions. Geometric simplicity with exact [3,3,3], infinitely many geometric classes with three independent directions and the specific HG8 companion-rank bound remain open.",
+        "W1–W4 give simultaneous virtuality and paired class ranks from rational three-torsion and a rational Weierstrass point. HG11 gives two directions. A single rationally branched genus-three curve with three directions would give ≫ X^(1/4)/(log X)^2 pairs of class three-rank at least three on both sides. A reducible septic would remove the logarithmic loss and force additional rational two-torsion.",
         "HG8 supplies an explicit genus-three hyperelliptic family with rational Weierstrass points and unbounded elementary three-primary Sha by a degree-eight isogeny to E_R times a genus-two Jacobian and MCT16. Only the elliptic rank is controlled; bounding the genus-two companion rank remains open. This classical two-quotient construction does not require the MCT20 external converse.",
         "Pagano’s linear quadratic 3-torsion second moment closes the degree-nine scalar mirror and common-fundamental-discriminant cubic-pair endpoints and gives the MP7 degree-36 and degree-54 exponents 1/18 and 1/24, up to epsilon. The full cubic minimum moment admits separation 1/81 in the cyclic packing at the conditional record costs. Exact valuation, retention and chart extraction on enough genuine abc rows remains open. The 2gamma-th conductor moment is O_epsilon(Q^(1+epsilon)); the pointwise elliptic count remains open.",
         "The fixed-projection argument establishes pure-DT extraction for every odd N>=15, and the retained degree-thirteen base and two-leaf absorption establish residual pure-DT connectivity. The one-T theorem and arbitrary-mixture collective isolation now give all minimal index-two mixture connectivity, with the pure-DT degree-seven exceptions retained. Independent mathematical review is pending.",
@@ -136720,7 +136996,11 @@
         "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING",
         "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT",
         "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
-        "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
+        "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+        "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+        "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+        "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
+        "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -208107,7 +208387,7 @@
           }
         ],
         "dependency_coverage": "partial",
-        "assessment": "Open actual-family method context only. No unconditional residue-rank or SFC implication is added. The ordinary gap-six conclusion is now proved by a separate contour argument.",
+        "assessment": "The method remains open. Its conclusion on the required shell would suffice for the residual tests. The lower-one intermediate-shape theorem already excludes the roots independently for every N>=2. No converse to the eigensection method or rank assertion follows.",
         "endpoint_role": "alternative_method"
       },
       {
@@ -243481,8 +243761,8 @@
       },
       {
         "id": "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
-        "title": "The stronger uniform complete-period remainder constant10^10 remains open",
-        "scope": "Optimize the actual complete-period remainder to one UNIFORM constant C_R<=10^10 for all |xi| regimes in the stated endpoint window and m>=10^16. The effective theorem instead proves compact10^14 and large10^9, sufficient for its piecewise zero-band route. It does not settle this stronger uniform-constant target.",
+        "title": "Uniform complete-period remainder budget of 10^10",
+        "scope": "Bound the actual first-order complete-period remainder by 10^10 M/m for every |xi| regime of the actual endpoint window (E4) and m>=10^16.",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -243490,12 +243770,17 @@
           "factorial"
         ],
         "dependency_coverage": "partial",
-        "assessment": "Written proof and exact code audited internally. Finite controls have their stated scope; no external review, formal verification or independent-replay assurance is asserted.",
+        "assessment": "Discharged on the actual thin window by U1 with constant 10000. No pointwise 2300 estimate or extension to a larger complex disk is asserted.",
         "sources": [
           {
             "path": "factorial/image-rigidity/QUANTITATIVE_GAP_TWO_ENDPOINT_DATA.md",
             "sha256": "430906c5005baea67e0d133dcfa0b699cd4d0df842a92d95f671d3016a7f0d3d",
             "locator": "Section5 conditional hypothesis and remaining numerical obligations"
+          },
+          {
+            "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+            "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+            "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails"
           }
         ],
         "gap_kind": "mathematical",
@@ -243813,8 +244098,8 @@
       },
       {
         "id": "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS",
-        "title": "The stronger2300/local and uniform10^10 connector optimization remains open",
-        "scope": "Optimize the complete-period contour/amplitude route to the older uniform10^10 budget or the displayed2300 local sufficient target. General finite connectors, original nonlocal pieces and their normalization are now explicitly controlled in the effective theorem, using the larger actual amplitude bound1300000 and piecewise10^14/10^9 budgets. Those results do not settle this stronger optimization problem.",
+        "title": "Complete-period connectors and normalization within the uniform budget",
+        "scope": "Control the complete-period contour and actual amplitude within the uniform 10^10 budget or prove the local 2300 sufficient estimate with the necessary connector controls. U1 meets the first alternative on (E4).",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -243826,10 +244111,15 @@
             "path": "factorial/image-rigidity/EXPLICIT_AIRY_CONTOUR_ENVELOPE.md",
             "sha256": "81395bd9a4bf4d71016bd8ee8c189946ac53bceef4b5580d130209a403fba046",
             "locator": "Section5 remaining complete-period obligations"
+          },
+          {
+            "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+            "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+            "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails"
           }
         ],
         "dependency_coverage": "partial",
-        "assessment": "Exact scoped source statements and the written proof were audited internally. Finite controls support their stated inputs and do not replace analytic arguments or upgrade external assurance.",
+        "assessment": "Discharged on the actual thin window by U1 with constant 10000. No pointwise 2300 estimate or extension to a larger complex disk is asserted.",
         "gap_kind": "mathematical",
         "endpoint_role": "stronger_theorem"
       },
@@ -244216,7 +244506,16 @@
           }
         ],
         "dependency_coverage": "partial",
-        "assessment": "Whole written argument and exact source/code support audited internally. The finite programs certify their stated inputs and algebraic margins; they do not replace analytic proof or upgrade external assurance."
+        "assessment": "Whole written argument and exact source/code support audited internally. The finite programs certify their stated inputs and algebraic margins; they do not replace analytic proof or upgrade external assurance.",
+        "bounds": [
+          {
+            "quantity": "m |R_m| / (|Ai(xi)|+|Ai_prime(xi)|)",
+            "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4)",
+            "sense": "upper",
+            "expression": "100000000000000",
+            "superseded_by": "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER"
+          }
+        ]
       },
       {
         "id": "FACT-GAP-TWO-EFFECTIVE-PIECEWISE-ROBIN-ZERO-BAND",
@@ -244236,7 +244535,23 @@
           }
         ],
         "dependency_coverage": "partial",
-        "assessment": "Whole written argument and exact source/code support audited internally. The finite programs certify their stated inputs and algebraic margins; they do not replace analytic proof or upgrade external assurance."
+        "assessment": "Whole written argument and exact source/code support audited internally. The finite programs certify their stated inputs and algebraic margins; they do not replace analytic proof or upgrade external assurance.",
+        "bounds": [
+          {
+            "quantity": "m^(1/3) |Ai(xi)/Ai_prime(xi)|",
+            "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m",
+            "sense": "upper",
+            "expression": "2600",
+            "superseded_by": "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO"
+          },
+          {
+            "quantity": "m |Im zeta|",
+            "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m",
+            "sense": "upper",
+            "expression": "5200",
+            "superseded_by": "FACT-GAP-TWO-UNIFORM-ZERO-BAND"
+          }
+        ]
       },
       {
         "id": "FACT-GAP-TWO-EFFECTIVE-ADJACENT-ORDER-NONCOLLISION",
@@ -244253,6 +244568,11 @@
             "path": "factorial/image-rigidity/GAP_TWO_EFFECTIVE_LARGE_LOWER_EXPONENT_THEOREM.md",
             "sha256": "561a32a1c77f2070f18ba4f2ae3f2f583413eea2dcddbedca50b5c4325a9e035",
             "locator": "Section7 exact adjacent-order scaling, segment containment and contradiction"
+          },
+          {
+            "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+            "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+            "locator": "Corollary U3, 3.186/N versus (E21) on the hard range"
           }
         ],
         "dependency_coverage": "partial",
@@ -368170,8 +368490,8 @@
       },
       {
         "id": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
-        "title": "Raise the real rank on the faster degree-ten family to four",
-        "scope": "Establish real class3-rank at least four on infinitely many distinct degree-ten LY2 fields, retaining their rank-four mirrors. Separation of the four-dimensional virtual space from the unit line suffices; a fundamental unit noncube in one completion above3 is a sufficient criterion. A bound at the existing X^(1/5)/(log X)^2 scale needs a uniform admissible slice or a separate count. The degree-thirty LY4–LY5 family does not resolve this faster degree-ten target.",
+        "title": "Real rank at least four on infinitely many degree-ten LY2 fields",
+        "scope": "Infinitely many distinct LY2 fields have real class three-rank at least four with imaginary mirror rank at least four. LY9–LY10 give the stronger mirror rank five and ≫ X^(1/10)/log X distinct pairs. The full LY3 exponent and separation of the original unit line are separate.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -368185,9 +368505,14 @@
             "path": "arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md",
             "sha256": "9dd49205c9f1efcc40ddf3a0b49e7a12c88524b513cfa97346845790231d8b66",
             "locator": "Replay and limits, final degree-ten unit-line target"
+          },
+          {
+            "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+            "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+            "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
           }
         ],
-        "next_action": "Control the fundamental unit or its three-adic localization on infinitely many LY2 fields. The fifth direction on the degree-thirty cover supplies a slower-count alternative, not unit-line control here."
+        "assessment": "Discharged by a fifth virtual class distinguished at seven on the original degree-ten curve."
       },
       {
         "id": "JAC-KELLER-TRANSVERSE-VERONESE-LEADING-EXCLUSION",
@@ -369040,6 +369365,11 @@
             "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
             "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
             "locator": "HG23: exact restricted obstructions; no global independent marked point"
+          },
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
           }
         ],
         "next_action": "HG21 fixes geometric simplicity and full rational torsion upper certificates. HG22 supplies independent isotropic marked local solutions at5,13,17, uniformly on an explicit5^46 subfamily. Find a GLOBAL rational point on the24 HG18/HG21 polynomial equations in32variables with the stated integrality and independence conditions. Other local places and actual rational nonemptiness remain separate. This is one route, not a necessity theorem for every simple exact[3,3,3] example. HG23 excludes every quadratic twist of the fixed simple node curve and lines/conics through the original fixed-ell seed. Leave these restricted routes; varying marks, higher-degree curves and the explicit four-equation two-norm extension remain possible. Any global maximal-rank example must have bad curve reduction at2; no conclusion about its Jacobian's reduction follows."
@@ -369082,9 +369412,14 @@
             "path": "arithmetic/GENUS_THREE_MARKED_TORSION_DEFORMATIONS.md",
             "sha256": "473059b4d6b768a016efedbf6aaea2585d124344b10526afb7166e3b6aa55e6b",
             "locator": "Open construction targets after HG7"
+          },
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
           }
         ],
-        "next_action": "Extend the odd-degree norm chart g_i^2-f*l_i^2=-q_i^3 by a third independent rational marking while retaining rational cube anchors at a common rational abscissa. HG11 gives a rational Weierstrass point and two independent classes; HG12 implements simultaneous all-prime virtuality for both. The third direction, specialized ideal-class independence and quantitative improvement remain required."
+        "next_action": "Find one rationally branched genus-three hyperelliptic curve with three independent rational three-torsion classes, for instance on HG23e without the exact torsion condition. W1 and W2 then supply virtuality, specialization independence and the count. HG11 gives two directions."
       },
       {
         "id": "GAP-ARITH-GENUS-THREE-UNBOUNDED-THREE-SHA-GLUING",
@@ -397126,6 +397461,11 @@
             "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
             "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
             "locator": "HG23e and remaining obligations"
+          },
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
           }
         ]
       },
@@ -430702,6 +431042,300 @@
             "locator": "GPW2 equality"
           }
         ]
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT",
+        "title": "A bound without logarithmic loss for factor degrees through six",
+        "scope": "With all factors of the odd-degree polynomial of degree at most six, W2 gives ≫ X^(1/(g+1)) pairs. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Theorem W2, final paragraph, signed cone in the positive-coordinate theorem"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "Number of quadratic mirror pairs with the indicated class 3-ranks",
+            "domain": "Fixed W1 input with all factor degrees <=6. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+            "sense": "lower",
+            "expression": "≫ X^(1/(g+1))",
+            "parameters": {
+              "X": "tends to infinity"
+            },
+            "units": "distinct pairs"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SEPTIC-REDUCIBILITY-AND-TWO-TORSION",
+        "title": "Reducibility of a branch septic is equivalent to rational two-torsion",
+        "scope": "For a smooth genus-three curve y²=f(t) with f squarefree of degree seven over Q, the septic is reducible over Q if and only if the Jacobian has a nonzero rational point of order two. Thus exact full torsion C3³ requires an irreducible septic.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, finite branch subsets and pole orders at W"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SPLIT-GLUING-SEPTIC",
+        "title": "Split gluings with a rational Weierstrass point have reducible branch septic",
+        "scope": "In genus three the elliptic products in HG9 and their Q-isogeny class, if realized by hyperelliptic Jacobians with a rational Weierstrass point, have reducible branch septic. No example with three rational three-torsion classes and a rational branch point is asserted.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, last application of HG9"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+        "title": "Find a rational branch point and three independent torsion directions",
+        "scope": "Find a smooth genus-three hyperelliptic curve over Q with a rational Weierstrass point and three independent rational Jacobian classes of order three. No requirement of geometric simplicity, exact full torsion or infinitely many curve classes.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+        "title": "Find an independent third norm in HG23e without a full torsion condition",
+        "scope": "Solve the four equations in HG23e over Q on the stated chart with a smooth septic and three independent marked order-three classes. Extra torsion and split Jacobians are allowed.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
+          },
+          {
+            "path": "arithmetic/GENUS_THREE_GLOBAL_MARKED_OBSTRUCTIONS.md",
+            "sha256": "06a694685d35506ae1001ebf933dd6ebb8a9900b9ac836cafe339f6396fe4e8f",
+            "locator": "HG23e, equations (8) and (9), retain smoothness and independence"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT",
+        "title": "Find a reducible branch septic with three rational directions",
+        "scope": "Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
+          }
+        ],
+        "endpoint_role": "alternative_method",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+        "title": "Paired real and imaginary class three-rank at least three, X^(1/4)/(log X)^2",
+        "scope": "Prove ≫ X^(1/4)/(log X)^2 distinct quadratic mirror pairs as in W2 with r=3, for each fixed S containing three and each fixed collection of local squareclasses on the imaginary field. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT-WITHOUT-LOG-LOSS",
+        "title": "Paired real and imaginary class three-rank at least three, X^(1/4)",
+        "scope": "Prove ≫ X^(1/4) distinct quadratic mirror pairs as in W2 with r=3, for each fixed S containing three and each fixed collection of local squareclasses on the imaginary field. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+            "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+            "locator": "Corollary W4, applications and the remaining genus-three problem"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO",
+        "title": "A single Robin factor below 0.531",
+        "scope": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m. The Airy derivative is nonzero and the scaled quotient K is below 0.531. The product and cubic continuation guards hold.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+            "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+            "locator": "Corollary U2, true interpolation coefficients and (Q7)"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "m^(1/3) |Ai(xi)/Ai_prime(xi)|",
+            "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m",
+            "sense": "upper",
+            "expression": "0.531"
+          }
+        ]
+      },
+      {
+        "id": "FACT-GAP-TWO-UNIFORM-ZERO-BAND",
+        "title": "Uniform actual zero band below 1.062/m",
+        "scope": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m. The distance estimate to a real Airy zero implies m |Im zeta|<1.062.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+            "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+            "locator": "Corollary U3, continuation and the adjacent-order comparison"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "m |Im zeta|",
+            "domain": "Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), |Re z|<=10^(-5), 1.8999<=Im z<=2.1001, all |xi| in (E4) at a zero of P_m",
+            "sense": "upper",
+            "expression": "1.062"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND",
+        "title": "The fifth individual function restricts the degree-ten denominator",
+        "scope": "At most O(H^(4/3)) reduced rational parameters of height <=H can give a quadratic LY2 fibre with y-y_5 virtual. Outside the fixed bad set the reduced denominator must have cube exponents. This gives no upper bound for fields represented at unrestricted heights.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+            "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+            "locator": "Proposition LY12, negative branch at good denominator primes"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "Number of parameters",
+            "domain": "Reduced fractions t of height <=H on LY2 with quadratic field and virtual y-y_5",
+            "sense": "upper",
+            "expression": "O(H^(4/3))"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
+        "title": "Retain real rank four at the LY3 count",
+        "scope": "Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. LY12 limits the original height box for the fifth individual function.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+            "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+            "locator": "What remains open, first question and LY12"
+          },
+          {
+            "path": "arithmetic/LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md",
+            "sha256": "9dd49205c9f1efcc40ddf3a0b49e7a12c88524b513cfa97346845790231d8b66",
+            "locator": "LY3 and final quantitative degree-ten question"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS",
+        "title": "Count five-class specializations with variable cube denominators",
+        "scope": "For t=c n/(b v)^3 under the indicated coprimality and congruence conditions and n<<H, v<<H^(1/3), prove ≫ X^(2/15)/(log X)^2 distinct LY9-type pairs with the four LY11 splitting conditions for H of order X^(1/10). Parameter count alone does not control repeated squareclasses.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+            "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+            "locator": "After LY12, two height ranges and the distinct-pair problem"
+          }
+        ],
+        "endpoint_role": "stronger_theorem",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
       }
     ],
     "implications": [
@@ -674470,6 +675104,434 @@
           "locator": "RC1–RC4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS-PROOF",
+        "premises": [
+          "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Theorem W1, normalization, local equations and cubic trace test for each projective line"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT-PROOF",
+        "premises": [
+          "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS",
+          "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+          "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+          "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Theorem W2 through the discriminant comparison, excluding Q(sqrt(-3))"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT-PROOF",
+        "premises": [
+          "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+          "EXT-ARITH-STEWART-TOP-SQUAREFREE-BINARY-FORM-DISTINCT-VALUES"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Theorem W2, final paragraph, signed cone in the positive-coordinate theorem"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO-PROOF",
+        "premises": [
+          "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT",
+          "EXT-ARITH-GILLIBERT-LEVIN-EVEN-HYPERELLIPTIC-TORSION-TWO"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W3a and the two explicit character evaluations"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-HG11-BOTH-RANK-TWO-PROOF",
+        "premises": [
+          "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+          "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-HG11-BOTH-RANK-TWO",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W3b, applying W2 to the marked directions and the point at infinity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-WEIERSTRASS-SPLIT-GLUING-SEPTIC-PROOF",
+        "premises": [
+          "ARITH-WEIERSTRASS-SEPTIC-REDUCIBILITY-AND-TWO-TORSION",
+          "ARITH-GENUS-THREE-HLP-ISOGENY-ODD-TORSION-OBSTRUCTION"
+        ],
+        "conclusion": "ARITH-WEIERSTRASS-SPLIT-GLUING-SEPTIC",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, last application of HG9"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-FORGET-EXACT-TORSION-AND-SIMPLICITY",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Forget exact torsion and simplicity, retain the same three classes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-FULL-THIRD-NORM-TO-EXACT-TARGET",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
+          "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-THREE-TORSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Full third norm to exact target, HG23e gives three rational norm markings on the specified smooth simple curve"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-WEAK-THIRD-NORM-TO-BRANCH-POINT",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+          "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Weak third norm to branch point, degree seven gives rational Weierstrass infinity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-FORGET-REDUCIBILITY",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Forget reducibility, degree seven gives rational Weierstrass infinity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-SPECIALIZE-AT-THE-RATIONAL-BRANCH",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+          "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+        ],
+        "conclusion": "GAP-ARITH-GENUS-THREE-WEIERSTRASS-THREE-VIRTUAL-DIRECTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Specialize at the rational branch, simultaneous independent virtuality on fixed balls"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-PAIRED-THREE-RANKS",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+          "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Paired three ranks, g=3 r=3 in W2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-REDUCIBLE-SEPTIC-TO-PAIRED-THREE-RANKS",
+        "premises": [
+          "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT",
+          "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT-WITHOUT-LOG-LOSS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Reducible septic to paired three ranks, every irreducible factor has degree at most six"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "W4-RELAX-THE-PAIRED-LOWER-BOUND",
+        "premises": [
+          "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT-WITHOUT-LOG-LOSS"
+        ],
+        "conclusion": "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6",
+          "locator": "Corollary W4, applications and the remaining genus-three problem, Relax the paired lower bound, discard a factor of (log X)^2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER-PROOF",
+        "premises": [
+          "FACT-GAP-TWO-ACTUAL-PIECEWISE-COMPLETE-PERIOD-REMAINDER",
+          "SRC-FACTORIAL-GAP-TWO-EFFECTIVE-LARGE-LOWER-PROOF",
+          "FACT-GAP-TWO-UNIFORM-REGULAR-CUBIC-INVERSE",
+          "FACT-GAP-TWO-EFFECTIVE-TRUE-AMPLITUDE-ON-POINT41",
+          "FACT-GAP-TWO-PHYSICAL-CAUCHY-CYCLE-REPLACEMENT",
+          "FACT-GAP-TWO-EXPLICIT-FINITE-CONNECTOR-LOSSES",
+          "FACT-GAP-TWO-OPTIMIZED-CANONICAL-CUTS-AND-TAILS",
+          "FACT-AIRY-GLOBAL-CONTOUR-ENVELOPE-TWO-TEN-SEVEN"
+        ],
+        "conclusion": "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO-PROOF",
+        "premises": [
+          "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER",
+          "FACTORIAL-GAP-TWO-EXPLICIT-INNER-MATCHED-BOUNDS",
+          "EXT-DLMF-AIRY-EQUATION-AND-NEGATIVE-REAL-ZEROS"
+        ],
+        "conclusion": "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Corollary U2, true interpolation coefficients and (Q7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-GAP-TWO-UNIFORM-ZERO-BAND-PROOF",
+        "premises": [
+          "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO",
+          "FACTORIAL-GAP-TWO-AIRY-ROBIN-ZERO-FLOW"
+        ],
+        "conclusion": "FACT-GAP-TWO-UNIFORM-ZERO-BAND",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Corollary U3, continuation and the adjacent-order comparison"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "UNIFORM-AIRY-BAND-TO-ADJACENT-ORDER-EXCLUSION",
+        "premises": [
+          "FACT-GAP-TWO-UNIFORM-ZERO-BAND",
+          "SRC-FACTORIAL-GAP-TWO-EFFECTIVE-LARGE-LOWER-PROOF",
+          "FACTORIAL-GAP-TWO-ACTUAL-RADIAL-CUBIC-DRIFT",
+          "SRC-FACTORIAL-GAP-TWO-ENDPOINT-REDUCTION",
+          "FACTORIAL-GAP-TWO-EXPLICIT-INNER-MATCHED-BOUNDS"
+        ],
+        "conclusion": "FACT-GAP-TWO-EFFECTIVE-ADJACENT-ORDER-NONCOLLISION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Corollary U3, 3.186/N versus (E21) on the hard range"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RESOLVE-GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
+        "premises": [
+          "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER"
+        ],
+        "conclusion": "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails, 10000 < 10^10"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RESOLVE-GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS",
+        "premises": [
+          "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER"
+        ],
+        "conclusion": "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f",
+          "locator": "Theorem U1, analytic divisions, finite endpoints, connectors and tails, 10000 < 10^10"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAP-SIX-ACTUAL-EIGENSECTION-EXCLUSION-TO-RESIDUAL",
+        "premises": [
+          "GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION",
+          "FACT-PHYSICAL-PRIME-TOTAL-DEGREE-REDUCTION-THM-RADIUS",
+          "SRC-PHYSICAL-PRIME-TOTAL-DEGREE-REDUCTION"
+        ],
+        "conclusion": "GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/PHYSICAL_PRIME_TOTAL_DEGREE_REDUCTION.tex",
+          "sha256": "42c5fc615400a49dd3ae4f19a9a832381607e69ce4f6ff6d255b57ca4cfd156f",
+          "locator": "Proof of cor:pair, coefficient identities valid for every N, and thm:radius at p=7. A common phase forces a multiple root of T_(N,N,6) with v_7(-1/t)=1. Exclusion on this shell for the former residual indices suffices."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE-PROOF",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
+          "ARITH-LYW-DEGREE-TEN-FOUR-VIRTUAL-MIRROR-DIRECTIONS",
+          "ARITH-MARKED-OCTIC-REAL-UNIT-LINE-AND-FIFTH-CLASS-CRITERIA",
+          "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+          "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT"
+        ],
+        "conclusion": "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "Theorem LY9, (1)–(3), integral valuations, local independence at seven and unramified descent"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT-PROOF",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-FOUR-CUT-TOWERS-PROOF",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+          "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT",
+          "ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS"
+        ],
+        "conclusion": "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-FOUR-CUT-TOWERS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "Corollary LY11, prime classes and four cuts at s=2/5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND-PROOF",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS"
+        ],
+        "conclusion": "ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "Proposition LY12, negative branch at good denominator primes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LY10-TO-DEGREE-TEN-REAL-FOUR",
+        "premises": [
+          "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "Corollary LY10, splitting primes, two lifts and bounded discriminant multiplicity, the lower bound tends to infinity and five implies four"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LY3-FULL-COUNT-TO-DEGREE-TEN-REAL-FOUR",
+        "premises": [
+          "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT"
+        ],
+        "conclusion": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "What remains open, first question. The proposed full count implies infinitude."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LY12-VARIABLE-COUNT-TO-DEGREE-TEN-REAL-FOUR",
+        "premises": [
+          "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
+        ],
+        "conclusion": "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c",
+          "locator": "After LY12, even the proposed intermediate count implies infinitude."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -706221,6 +707283,24 @@
                 "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
                 "ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W2, Theorem 0.4 and the Hilbert class field paragraph, including infinite places",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "LY9, Theorem 0.4 and the unramified abelian quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+                "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -708914,6 +709994,24 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W1, Fact 2.1 and Theorem 3.1 for a three-cycle at a new prime",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "LY10, Fact 2.1 and Theorem 3.1 applied to the identity class in the splitting field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
               ]
             }
           ],
@@ -719491,6 +720589,15 @@
                 "FACT-INDIVIDUAL-SQ-CI-M-LARGETHERMAL",
                 "FACT-INDIVIDUAL-SQ-CI-M-SUPERCRITICAL"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+              "locator": "U2, Section 9.2 differential equation and Section 9.9 zeros, uniqueness precludes a common zero",
+              "nodes": [
+                "EXT-DLMF-AIRY-EQUATION-AND-NEGATIVE-REAL-ZEROS",
+                "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -719609,6 +720716,15 @@
               "nodes": [
                 "FACT-GLOBAL-BINOMIAL-S-BOUNDED"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+              "locator": "U2, Section 9.2 differential equation and Section 9.9 zeros, uniqueness precludes a common zero",
+              "nodes": [
+                "EXT-DLMF-AIRY-EQUATION-AND-NEGATIVE-REAL-ZEROS",
+                "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "verification": "source_read",
@@ -719640,6 +720756,14 @@
                 "FACTORIAL-GAP-TWO-EXPLICIT-INNER-MATCHED-BOUNDS",
                 "FACTORIAL-GAP-TWO-CONDITIONAL-ROBIN-BUDGET"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+              "locator": "Section 3, equations (3.2)–(3.4), classical division recursion. U1 retains finite endpoints and proves its own constants.",
+              "nodes": [
+                "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER"
+              ],
+              "role": "context"
             }
           ],
           "verification": "source_read",
@@ -757744,6 +758868,15 @@
                 "ARITH-LYW-DEGREE-TEN-MIRROR-RANK-FOUR-FIFTH-EXPONENT-COUNT",
                 "ARITH-LYW-DEGREE-THIRTY-REAL-FOUR-MIRROR-FIVE-FIFTEENTH-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W2, Theorem 1 and Section 6 with k=2, fixed coordinate congruences and positive coordinates",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-STEWART-TOP-SQUAREFREE-BINARY-FORM-DISTINCT-VALUES",
+                "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -759032,6 +760165,23 @@
               "nodes": [
                 "ARITH-GENUS-THREE-NODE-QUADRATIC-TORSION-AND-TWISTS",
                 "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "LY9, Theorem 9, degree-ten polynomial and the five marking functions as transcribed in LY1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+                "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "After LY11, Theorem 1, historical comparison of separate lower bounds",
+              "role": "context",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
               ]
             }
           ],
@@ -761886,6 +763036,32 @@
                 "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
                 "ARITH-DICKSON-PRESCRIBED-NONSPLIT-GLOBAL-EXACT-DISCRIMINANTS-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W1, Theorem 1.2 with a thin exceptional set. W2, same theorem in local balls with a fixed translation",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+                "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS",
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "Introduction, Theorem 1.3, separate counts at ranks r and r-1",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "After LY11, Theorem 1.5, separate counts at the one-fifteenth exponent",
+              "role": "context",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -762585,6 +763761,23 @@
               "nodes": [
                 "ARITH-PELL-VIRTUAL-SPECIALIZATION-SINGLE-AFFINE-FIBER-SUPPORT",
                 "ARITH-PELL-FIXED-VIRTUAL-ROWS-AFFINE-PICARD-RANK-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W3a, Lemma 3.3 with m=3, b=-5, c=2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-GILLIBERT-LEVIN-EVEN-HYPERELLIPTIC-TORSION-TWO",
+                "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "Introduction, Corollary 3.2 and the separate imaginary and real rank bounds",
+              "role": "context",
+              "nodes": [
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
               ]
             }
           ]
@@ -769099,6 +770292,24 @@
               "nodes": [
                 "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
                 "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD"
+              ]
+            },
+            {
+              "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+              "locator": "W2, Theorem 5.30, degree after adjoining cube roots",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+              "locator": "LY9, Theorem 5.30 for the five cube roots",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+                "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
               ]
             }
           ],
@@ -861005,7 +862216,8 @@
             "FACTORIAL-ORDINARY-DEGREE-SEVEN-SFC",
             "GAP-ORDINARY-DEGREE-SEVEN-FOUR-SUPPORT-FAMILIES",
             "GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS",
-            "GAP-ORDINARY-SUPPORT-FIVE-SEVEN-QUADRATIC-FACTOR"
+            "GAP-ORDINARY-SUPPORT-FIVE-SEVEN-QUADRATIC-FACTOR",
+            "GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION"
           ],
           "explanation": "Exact written proofs and primary internal imports were audited internally. Matching internal receipts and clean two-pass builds were checked. Universal claims come from written algebraic, valuation and conjugacy arguments, not finite profiles. No independent whole-proof replay, formal verification, external review, priority or novelty claim; dependency coverage remains partial.",
           "statements": [
@@ -1001516,7 +1002728,8 @@
             "GAP-ARITH-LYW-DEGREE-THIRTY-REAL-CLASS-RANK-FIVE",
             "GAP-ARITH-LYW-DEGREE-THIRTY-MARKED-SPACE-AVOIDS-UNIT-LINE",
             "GAP-ARITH-LYW-DEGREE-THIRTY-UNIT-NONCUBE-AT-THREE",
-            "GAP-ARITH-PELL-FIVE-CLASS-NONCUBE-UNIT-FAMILY"
+            "GAP-ARITH-PELL-FIVE-CLASS-NONCUBE-UNIT-FAMILY",
+            "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT"
           ],
           "statements": [
             {
@@ -1024665,7 +1025878,8 @@
             "EXT-ARITH-MILNE-WEIL-ABELIAN-FROBENIUS-BOUNDS"
           ],
           "gaps": [
-            "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS"
+            "VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS",
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY"
           ],
           "statements": [
             {
@@ -1081869,6 +1083083,238 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks the finite-cutoff boundary and scalar estimates in RC1–RC4."
+        },
+        {
+          "path": "arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md",
+          "claims": [
+            "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS",
+            "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+            "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT",
+            "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO",
+            "ARITH-WEIERSTRASS-HG11-BOTH-RANK-TWO",
+            "ARITH-WEIERSTRASS-SEPTIC-REDUCIBILITY-AND-TWO-TORSION",
+            "ARITH-WEIERSTRASS-SPLIT-GLUING-SEPTIC"
+          ],
+          "dependencies": [
+            "EXT-ARITH-KULKARNI-LEVIN-QUADRATIC-LOCAL-SPECIALIZATION-COUNT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+            "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+            "EXT-ARITH-STEWART-TOP-SQUAREFREE-BINARY-FORM-DISTINCT-VALUES",
+            "EXT-ARITH-GILLIBERT-LEVIN-EVEN-HYPERELLIPTIC-TORSION-TWO",
+            "ARITH-GENUS-THREE-TWO-NORM-SIMPLE-WEIERSTRASS-FAMILY",
+            "ARITH-GENUS-THREE-HLP-ISOGENY-ODD-TORSION-OBSTRUCTION",
+            "ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+            "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT",
+            "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+            "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT-WITHOUT-LOG-LOSS",
+            "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
+            "GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-THREE-TORSION",
+            "GAP-ARITH-GENUS-THREE-WEIERSTRASS-THREE-VIRTUAL-DIRECTIONS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem W1.** Let \\(C/\\mathbb Q\\) be a smooth projective",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem W1.** Let \\(C/\\mathbb Q\\) be a smooth projective",
+              "nodes": [
+                "ARITH-WEIERSTRASS-FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem W2.** Under W1, there are",
+              "kind": "theorem",
+              "line": 126,
+              "title": "Theorem W2.** Under W1, there are",
+              "nodes": [
+                "ARITH-WEIERSTRASS-MIRROR-RANK-PAIR-COUNT",
+                "ARITH-WEIERSTRASS-SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary W3a.** For any fixed \\(S\\) and prescriptions as in W1,",
+              "kind": "corollary",
+              "line": 201,
+              "title": "Corollary W3a.** For any fixed \\(S\\) and prescriptions as in W1,",
+              "nodes": [
+                "ARITH-WEIERSTRASS-SEXTIC-BOTH-RANK-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary W3b.** Each fixed",
+              "kind": "corollary",
+              "line": 242,
+              "title": "Corollary W3b.** Each fixed",
+              "nodes": [
+                "ARITH-WEIERSTRASS-HG11-BOTH-RANK-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary W4.** For a smooth genus-three hyperelliptic curve over",
+              "kind": "corollary",
+              "line": 251,
+              "title": "Corollary W4.** For a smooth genus-three hyperelliptic curve over",
+              "nodes": [
+                "ARITH-WEIERSTRASS-SEPTIC-REDUCIBILITY-AND-TWO-TORSION",
+                "ARITH-WEIERSTRASS-SPLIT-GLUING-SEPTIC",
+                "GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT",
+                "GAP-ARITH-GENUS-THREE-THIRD-NORM-INDEPENDENT-ONLY",
+                "GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT",
+                "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
+                "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT-WITHOUT-LOG-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Specialization on a fixed set of local balls and paired imaginary and real class ranks. Genus two gives an explicit example. The three-direction genus-three construction remains open.",
+          "sha256": "0114e09bc0fb63c6a13fcdb65e5f83e4c7306abcf3d89c568e0886931c4f41d6"
+        },
+        {
+          "path": "factorial/image-rigidity/GAP_TWO_UNIFORM_COMPLETE_PERIOD_REMAINDER.md",
+          "claims": [
+            "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER",
+            "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO",
+            "FACT-GAP-TWO-UNIFORM-ZERO-BAND",
+            "FACT-GAP-TWO-EFFECTIVE-ADJACENT-ORDER-NONCOLLISION"
+          ],
+          "dependencies": [
+            "FACT-GAP-TWO-ACTUAL-PIECEWISE-COMPLETE-PERIOD-REMAINDER",
+            "SRC-FACTORIAL-GAP-TWO-EFFECTIVE-LARGE-LOWER-PROOF",
+            "FACT-GAP-TWO-UNIFORM-REGULAR-CUBIC-INVERSE",
+            "FACT-GAP-TWO-EFFECTIVE-TRUE-AMPLITUDE-ON-POINT41",
+            "FACT-GAP-TWO-PHYSICAL-CAUCHY-CYCLE-REPLACEMENT",
+            "FACT-GAP-TWO-EXPLICIT-FINITE-CONNECTOR-LOSSES",
+            "FACT-GAP-TWO-OPTIMIZED-CANONICAL-CUTS-AND-TAILS",
+            "FACT-AIRY-GLOBAL-CONTOUR-ENVELOPE-TWO-TEN-SEVEN",
+            "FACTORIAL-GAP-TWO-EXPLICIT-INNER-MATCHED-BOUNDS",
+            "EXT-DLMF-AIRY-EQUATION-AND-NEGATIVE-REAL-ZEROS",
+            "FACTORIAL-GAP-TWO-AIRY-ROBIN-ZERO-FLOW",
+            "FACTORIAL-GAP-TWO-ACTUAL-RADIAL-CUBIC-DRIFT",
+            "SRC-FACTORIAL-GAP-TWO-ENDPOINT-REDUCTION"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
+            "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem U1.** For the actual integer orders \\(m\\ge10^{16}\\) and",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem U1.** For the actual integer orders \\(m\\ge10^{16}\\) and",
+              "nodes": [
+                "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER",
+                "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
+                "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary U2.** At any such period zero,",
+              "kind": "corollary",
+              "line": 116,
+              "title": "Corollary U2.** At any such period zero,",
+              "nodes": [
+                "FACT-GAP-TWO-UNIFORM-ROBIN-RATIO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary U3.** Every actual period zero in (E4) has",
+              "kind": "corollary",
+              "line": 134,
+              "title": "Corollary U3.** Every actual period zero in (E4) has",
+              "nodes": [
+                "FACT-GAP-TWO-UNIFORM-ZERO-BAND",
+                "FACT-GAP-TWO-EFFECTIVE-ADJACENT-ORDER-NONCOLLISION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Two integrations over the finite chain give a uniform bound for the actual remainder and sharpen the Robin and zero-band estimates on the actual endpoint rectangle.",
+          "sha256": "2b1b79c143794965b73611d26670b1b755e155d4c7b427a3c36a5b384cd1321f"
+        },
+        {
+          "path": "arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md",
+          "claims": [
+            "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE",
+            "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT",
+            "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-FOUR-CUT-TOWERS",
+            "ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND"
+          ],
+          "dependencies": [
+            "ARITH-LYW-DEGREE-TEN-EXACT-CUBE-NORM-AND-STURM-INPUTS",
+            "ARITH-LYW-DEGREE-TEN-FOUR-VIRTUAL-MIRROR-DIRECTIONS",
+            "ARITH-MARKED-OCTIC-REAL-UNIT-LINE-AND-FIFTH-CLASS-CRITERIA",
+            "EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP",
+            "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR",
+            "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
+            "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem LY9.** On a fixed arithmetic progression of degree-ten LY2",
+              "kind": "theorem",
+              "line": 17,
+              "title": "Theorem LY9.** On a fixed arithmetic progression of degree-ten LY2",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary LY10.** There are \\(\\gg X^{1/10}/\\log X\\) distinct LY9",
+              "kind": "corollary",
+              "line": 112,
+              "title": "Corollary LY10.** There are \\(\\gg X^{1/10}/\\log X\\) distinct LY9",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT",
+                "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary LY11.** On the same pairs the imaginary field admits",
+              "kind": "corollary",
+              "line": 139,
+              "title": "Corollary LY11.** On the same pairs the imaginary field admits",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-FOUR-CUT-TOWERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition LY12.** At most \\(O(H^{4/3})\\) reduced fractions",
+              "kind": "proposition",
+              "line": 168,
+              "title": "Proposition LY12.** At most \\(O(H^{4/3})\\) reduced fractions",
+              "nodes": [
+                "ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND",
+                "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
+                "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Arithmetic specialization with a fixed denominator preserves all five virtual classes. A simple-root prime count and four Frobenius cuts give paired ranks and infinite towers. LY12 limits the height box for this method.",
+          "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c"
         }
       ]
     },

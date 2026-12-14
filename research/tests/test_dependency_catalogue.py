@@ -186,6 +186,110 @@ class RetainedDependencyTests(unittest.TestCase):
                     "GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL"):
             self.assertEqual(state[key]["state"], "open", key)
 
+    def test_weierstrass_specialization_keeps_the_curve_construction_open(self):
+        main = "ARITH-WEIERSTRASS-"
+        marks = main + "FIXED-LOCAL-INDEPENDENT-VIRTUAL-CUBICS"
+        pairs = main + "MIRROR-RANK-PAIR-COUNT"
+        small = main + "SMALL-FACTORS-MIRROR-RANK-PAIR-COUNT"
+        genus_two = main + "SEXTIC-BOTH-RANK-TWO"
+        hg11 = main + "HG11-BOTH-RANK-TWO"
+        g = "GAP-ARITH-GENUS-THREE-"
+        weak = g + "THIRD-NORM-INDEPENDENT-ONLY"
+        full = g + "THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"
+        exact = g + "SIMPLE-EXACT-THREE-TORSION"
+        bare = g + "RATIONAL-BRANCH-THREE-INDEPENDENT"
+        split = g + "REDUCIBLE-SEPTIC-THREE-INDEPENDENT"
+        virtual = g + "WEIERSTRASS-THREE-VIRTUAL-DIRECTIONS"
+        count = "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT"
+        stronger = count + "-WITHOUT-LOG-LOSS"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (marks, pairs, small, genus_two, hg11):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in (weak, full, bare, split, virtual, exact, count, stronger):
+            self.assertEqual(state[key]["state"], "open", key)
+        for premise in (weak, full, split):
+            state = self.graph.evaluate({premise: "proved"}, distinct_blockers=True)
+            for key in (bare, virtual, count):
+                self.assertEqual(state[key]["assumptions"], [premise], key)
+            for key, needed in ((exact, full), (stronger, split)):
+                if needed == premise:
+                    self.assertEqual(state[key]["assumptions"], [premise], key)
+                else:
+                    self.assertEqual(state[key]["state"], "open", key)
+            self.assertEqual(state[g + "INFINITE-MAXIMAL-THREE-TORSION-FAMILY"]["state"], "open")
+        state = self.graph.evaluate({
+            split: "proved",
+            "EXT-ARITH-STEWART-TOP-SQUAREFREE-BINARY-FORM-DISTINCT-VALUES": "open",
+        }, distinct_blockers=True)
+        self.assertEqual(state[count]["assumptions"], [split])
+        self.assertEqual(state[hg11]["state"], "proved")
+        for key in (stronger, small, genus_two):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({
+            bare: "proved", "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT": "open",
+        }, distinct_blockers=True)
+        self.assertEqual(state[virtual]["assumptions"], [bare])
+        self.assertEqual(state[count]["state"], "open")
+
+    def test_uniform_gap_two_remainder_and_independent_gap_six_method(self):
+        uniform = "FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER"
+        limits = ("FACT-GAP-TWO-UNIFORM-ROBIN-RATIO", "FACT-GAP-TWO-UNIFORM-ZERO-BAND")
+        budgets = (
+            "GAP-FACTORIAL-GAP-TWO-EXPLICIT-COMPLETE-PERIOD-REMAINDER",
+            "GAP-FACTORIAL-GAP-TWO-QUANTITATIVE-COMPLETE-PERIOD-CONNECTORS",
+        )
+        earlier = "FACT-GAP-TWO-EFFECTIVE-PIECEWISE-ROBIN-ZERO-BAND"
+        adjacent = "FACT-GAP-TWO-EFFECTIVE-ADJACENT-ORDER-NONCOLLISION"
+        spectral = "GAP-SIX-ACTUAL-SPECTRAL-CRITICAL-EXCLUSION"
+        residual = "GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (uniform, *limits, *budgets, earlier, adjacent, residual):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state[spectral]["state"], "open")
+        self.assertTrue(any(spectral in self.graph.rules[key]["premises"]
+                            for key in self.graph.incoming[residual]))
+        for source in (uniform, "FACT-GAP-TWO-EFFECTIVE-TRUE-AMPLITUDE-ON-POINT41"):
+            state = self.graph.evaluate({source: "open"}, distinct_blockers=True)
+            for key in (uniform, *limits, *budgets):
+                self.assertEqual(state[key]["state"], "open", key)
+            if source == uniform:
+                for key in (earlier, adjacent):
+                    self.assertEqual(state[key]["state"], "proved", key)
+        state = self.graph.evaluate({earlier: "open"}, distinct_blockers=True)
+        self.assertEqual(state[adjacent]["state"], "proved")
+        state = self.graph.evaluate({"FACTORIAL-GAP-TWO-AIRY-ROBIN-ZERO-FLOW": "open"},
+                                    distinct_blockers=True)
+        self.assertEqual(state[limits[1]]["state"], "open")
+        for key in (*budgets, limits[0]):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+    def test_degree_ten_fifth_class_is_arithmetic_and_preserves_four_tower_cuts(self):
+        main = "ARITH-LYW-DEGREE-TEN-"
+        ly2 = main + "FOUR-VIRTUAL-MIRROR-DIRECTIONS"
+        ly9 = main + "FIVE-VIRTUAL-REAL-FOUR-MIRROR-FIVE"
+        ly10 = main + "TENTH-EXPONENT-PAIR-COUNT"
+        ly11 = main + "TENTH-EXPONENT-FOUR-CUT-TOWERS"
+        ly12 = main + "FIFTH-CLASS-DENOMINATOR-BOUND"
+        gap = "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (ly9, ly10, ly11, ly12, gap):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in (gap + "-FIFTH-EXPONENT", "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS",
+                    "GAP-ARITH-LYW-DEGREE-THIRTY-REAL-CLASS-RANK-FIVE",
+                    "GAP-ARITH-MARKED-OCTIC-REAL-AND-MIRROR-CLASS-RANK-FOUR"):
+            self.assertEqual(state[key]["state"], "open", key)
+        for source in (ly2, "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"):
+            state = self.graph.evaluate({source: "open"}, distinct_blockers=True)
+            self.assertEqual(state[ly9]["state"], "open" if source == ly2 else "proved")
+            for key in (ly10, ly11, gap):
+                self.assertEqual(state[key]["state"], "open", key)
+            self.assertEqual(state[ly12]["state"], "proved")
+        state = self.graph.evaluate({
+            "ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS": "open",
+        }, distinct_blockers=True)
+        self.assertEqual(state[ly11]["state"], "open")
+        self.assertEqual(state[gap]["state"], "proved")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
