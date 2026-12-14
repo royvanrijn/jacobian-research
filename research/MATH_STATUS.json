@@ -135168,33 +135168,6 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence."
-        },
-        {
-          "id": "ARITH-COLLATZ-ADJACENT-RETURNS",
-          "title": "Adjacent synchronization by returns to count equality",
-          "scope": "For Haar-adjacent starts, failure of counted fusion by time m has probability O(1/sqrt(1+m)). Direct proof by a holding-time estimate and contraction at returns.",
-          "dependency_coverage": "partial",
-          "sources": [
-            {
-              "path": "arithmetic/COLLATZ_TERMINAL_SUPPORT.md",
-              "sha256": "421ca6a293aaaa8a5d5892b70839089c994334b16baa2b39955fe08a7ac45e98",
-              "locator": "Lemma (adjacent pairs), equation (6) and contraction at returns"
-            }
-          ],
-          "assumptions": [],
-          "state": "proved",
-          "canonical_source": "arithmetic/COLLATZ_TERMINAL_SUPPORT.md",
-          "checker": null,
-          "artifact_hash": null,
-          "evidence": [
-            "arithmetic/COLLATZ_TERMINAL_SUPPORT.md"
-          ],
-          "proof_type": "written",
-          "independent_replay": false,
-          "formal_verification": false,
-          "external_review": false,
-          "review_status": "internal_only",
-          "verification_note": "Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence."
         }
       ],
       "open_questions": [
@@ -428535,6 +428508,23 @@
         "status": "proved",
         "topic": "foundations",
         "origin": "internal"
+      },
+      {
+        "id": "ARITH-COLLATZ-ADJACENT-RETURNS",
+        "title": "Adjacent synchronization by returns to count equality",
+        "scope": "For Haar-adjacent starts, failure of counted fusion by time m has probability O(1/sqrt(1+m)). Direct proof by a holding-time estimate and contraction at returns.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_TERMINAL_SUPPORT.md",
+            "sha256": "421ca6a293aaaa8a5d5892b70839089c994334b16baa2b39955fe08a7ac45e98",
+            "locator": "Lemma (adjacent pairs), equation (6) and contraction at returns"
+          }
+        ]
       }
     ],
     "implications": [

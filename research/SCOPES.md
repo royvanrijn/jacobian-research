@@ -95221,11 +95221,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** At first hits of any fixed odd target, and separately for the union at the first global orbit minimum, the closed set of logarithmic corrections has epsilon-neighborhood length O(log J / sqrt(J)) for J=log(1/epsilon). No restriction on first-hit depth. Zero gauge measure for t(log(1/t))^s with 0 <= s < 1/2.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
 
@@ -95235,11 +95235,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** The closed set of logarithmic corrections over all finite positive integer shortcut paths with distinct inputs has zero gauge measure for t(log(1/t))^s with 0 <= s < 1/2. Includes one-lap corrections and entire corrections on escapes.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
 
@@ -95249,11 +95249,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** Modulo log(4/3), all finite corrections have null closure exactly in the absence of extra cycles. The endpoint log base three plus normalized correction modulo one has pre-hit Fourier sums O_k(H/log H) uniformly over all starts and post-hit phases in a common compact null set.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
 
@@ -95263,25 +95263,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** For arbitrary moving initial laws and a uniform clock below H, each weak limit has a uniform component with mass the limiting expected fraction of pre-hit dates. The rest is supported on a fixed closed null set. For fixed full-support weights, zero mass of the uniform component is equivalent to convergence. No common gap established for the whole limit.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
-
-**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
-
-### ARITH-COLLATZ-ADJACENT-RETURNS
-
-[Adjacent synchronization by returns to count equality](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
-
-**Exact scope:** For Haar-adjacent starts, failure of counted fusion by time m has probability O(1/sqrt(1+m)). Direct proof by a holding-time estimate and contraction at returns.
-
-**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
 
@@ -95416,6 +95402,7 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-FIXED-AP-IDEAL-KERNELS | claim | proved / partial | Foridentity-classprimebanks chooseonecharacterperrestrictionclassmodfixedL. ConditionalcharacterGramhasnorm<=2,PSDframeandreproducesalllowconductor rationalphases. Fullsignedprobeconstructionandparameterordercarrywithtarget-prime deletion. ClassicalSWsuffices; noZF neededforthisnewAPlemma. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleI,AP1-AP14 |
 | ARITH-BINARY-LARGE-SHIFT-TRANSFER | claim | proved / partial | IFtheimportedk1graphmomentGholdsthenallnonzerokcoprimebankprimeshaveidenticalindependent-residuemoments. Interval-by-modkGramblocksremovekloss; contributingedgecutoffbeforeMellinallowsk=O(x),negativefirstendpointandunchangedshared-labelremoval. Thisisconditionaltransfer,notvalidationofG. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleG,LG1-LG3andparameterorder |
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
+| ARITH-COLLATZ-ADJACENT-RETURNS | claim | proved / partial | For Haar-adjacent starts, failure of counted fusion by time m has probability O(1/sqrt(1+m)). Direct proof by a holding-time estimate and contraction at returns. | [arithmetic/COLLATZ_TERMINAL_SUPPORT.md](arithmetic/COLLATZ_TERMINAL_SUPPORT.md): Lemma (adjacent pairs), equation (6) and contraction at returns |
 | ARITH-COLLATZ-BALANCE-UPDATE | claim | proved / partial | For B=30x+1 the next shifted state has twice its value equal to B+1 on an even step or 3B+29 on an odd step. The factor H(B) vanishes exactly at 1. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Definition and exact arithmetic, (1) and (3) |
 | ARITH-COLLATZ-DIRECTED-PARITY | claim | proved / partial | For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit. | [arithmetic/COLLATZ_PAIRED_RETURNS.md](arithmetic/COLLATZ_PAIRED_RETURNS.md): A finite set of exact returns, opening paragraph and equation (2) |
 | ARITH-COLLATZ-DRIFT-BRIDGES | claim | proved / partial | For fixed independent identically distributed two-valued steps of positive drift and both signs, any attainable endpoint within a fixed number of standard deviations of the mean has mass at least a constant times 1/sqrt(n) even with every proper nonempty prefix and suffix above a fixed positive margin smaller than the positive step. | [arithmetic/COLLATZ_POOLED_BUDGET.md](arithmetic/COLLATZ_POOLED_BUDGET.md): Lemma (positive drift bridges) |

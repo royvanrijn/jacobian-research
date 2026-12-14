@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18842 claim/source nodes, 15502 implication rules and 142 documented equivalence components. conditional: 95; falsified: 42; open: 685; proved: 18019; unmapped: 1.
+The graph contains 18842 claim/source nodes, 15502 implication rules and 142 documented equivalence components. conditional: 95; falsified: 42; open: 681; proved: 18024.
 
 The complete endpoint inventory contains 815 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11156,11 +11156,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-COLLATZ-PRESSURE-MINIMUM](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-PERIOD-MINIMUM](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-PERIOD-FIXED-FORMS](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
-| [ARITH-COLLATZ-TERMINAL-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
-| [ARITH-COLLATZ-SIMPLE-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
-| [ARITH-COLLATZ-PHASE-SEPARATION](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
-| [ARITH-COLLATZ-PHASE-MASS](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
-| [ARITH-COLLATZ-ADJACENT-RETURNS](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | unmapped | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
+| [ARITH-COLLATZ-TERMINAL-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-SIMPLE-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-PHASE-SEPARATION](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-PHASE-MASS](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
