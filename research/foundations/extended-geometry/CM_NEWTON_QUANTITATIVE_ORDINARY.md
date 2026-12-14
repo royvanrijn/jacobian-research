@@ -226,7 +226,8 @@ bad reduction. Then
  \operatorname{dens}\{n\ge1:\ p\mid n\Rightarrow p\notin\mathcal B\}
     =\prod_{p\in\mathcal B}(1-1/p)>0 .
 \]
-Indeed partial summation gives a reciprocal tail
+Serre’s Corollary 2 to Theorem 10 already gives convergence.
+Here partial summation gives a reciprocal tail
 \(O_\epsilon((\log X)^{-1/4+\epsilon})\) for \(0<\epsilon<1/4\).
 The finite products give the densities after truncation by the
 Chinese remainder theorem. The upper density of the remaining

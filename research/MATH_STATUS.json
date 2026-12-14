@@ -138184,7 +138184,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-              "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+              "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
               "locator": "A split-prime density theorem"
             }
           ],
@@ -144158,7 +144158,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-              "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+              "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
               "locator": "Theorem (rational primes), Split primes and Inert primes"
             }
           ],
@@ -144183,7 +144183,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-              "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+              "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
               "locator": "Corollary (avoiding bad prime factors)"
             }
           ],
@@ -144278,7 +144278,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-              "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+              "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
               "locator": "Corollary (Taylor prefixes)"
             }
           ],
@@ -330070,7 +330070,7 @@
           },
           {
             "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-            "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+            "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
             "locator": "The identity class and its explicit split-prime example"
           },
           {
@@ -330583,7 +330583,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-            "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+            "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
             "locator": "A fixed cubic example and the split identity-prime certificate"
           },
           {
@@ -330605,7 +330605,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-            "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+            "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
             "locator": "Intersecting coefficient actions on a fixed variety"
           }
         ],
@@ -330622,7 +330622,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-            "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+            "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
             "locator": "Weight-one tensor constructions from the independent system"
           }
         ],
@@ -429369,7 +429369,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-            "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+            "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
             "locator": "The counting input, Serre §§2–5, Theorems 8, 10, 12"
           }
         ],
@@ -429386,7 +429386,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-            "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+            "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
             "locator": "Lemma (projective factors)"
           }
         ],
@@ -429403,7 +429403,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-            "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+            "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
             "locator": "Lemma (finite order locus)"
           }
         ],
@@ -580957,7 +580957,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-          "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+          "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
           "locator": "A split-prime density theorem"
         }
       },
@@ -580973,7 +580973,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-          "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+          "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
           "locator": "A fixed cubic example and the split identity-prime certificate"
         }
       },
@@ -580988,7 +580988,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-          "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+          "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
           "locator": "Intersecting coefficient actions on a fixed variety"
         }
       },
@@ -581003,7 +581003,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-          "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+          "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
           "locator": "Weight-one tensor constructions from the independent system"
         }
       },
@@ -674569,7 +674569,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "locator": "Lemma (projective factors)"
         }
       },
@@ -674584,7 +674584,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "locator": "Lemma (finite order locus)"
         }
       },
@@ -674601,7 +674601,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "locator": "Theorem (rational primes), Split primes and Inert primes"
         }
       },
@@ -674615,7 +674615,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "locator": "Corollary (avoiding bad prime factors)"
         }
       },
@@ -674743,7 +674743,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "locator": "Corollary (Taylor prefixes)"
         }
       },
@@ -744701,7 +744701,7 @@
           "uses": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-              "locator": "Section 5.2, componentwise Chebotarev",
+              "locator": "§4.1, Theorem 10 and example for a closed analytic subspace of empty interior",
               "role": "context",
               "nodes": [
                 "CM-RM-CYCLIC-ENDOMORPHISM-GENERATOR-ORDINARITY"
@@ -744709,13 +744709,14 @@
             },
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-              "locator": "§§2–5, Theorems 8, 10 and 12, (65), (67), (100)–(102R)",
+              "locator": "§§2–5, Theorems 8, 10 and 12, Corollary 2 to Theorem 10, (65), (67), (100)–(102R)",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-CM-RM-SERRE-QUANTITATIVE-CHEBOTAREV",
                 "CM-RM-PROJECTIVE-FINITE-ORDER",
                 "CM-RM-QUADRATIC-RATIONAL-PRIME-BOUND",
-                "CM-RM-W13-W17-QUANTITATIVE-PREFIX"
+                "CM-RM-W13-W17-QUANTITATIVE-PREFIX",
+                "CM-RM-ORDINARY-PRIME-FACTORS"
               ]
             }
           ]
@@ -788144,7 +788145,7 @@
           "proof_sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-              "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+              "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
               "locator": "The counting input through Inert primes"
             },
             {
@@ -889905,7 +889906,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_DISCONNECTED_RM_ORDINARITY.md",
-          "sha256": "f07c68fc5802e43a43ebf659a7cdd8d18cfeaa028e2c5da4628b7766350cd304",
+          "sha256": "f1a4ca1d892aa99d4bb4d89e552fd11ee799826fae91208136a2145329395de6",
           "role": "proof",
           "claims": [
             "CM-RM-CYCLIC-ENDOMORPHISM-GENERATOR-ORDINARITY",
@@ -1083701,7 +1083702,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md",
-          "sha256": "8e6dba9deb3be2e52a8640cda30367a0215906b9b310bfbab3b309d3cd9a4a6c",
+          "sha256": "156b7dc10b1ebff6544223c59decf82c8780855f816a5524c1068dd5d3dfa5b7",
           "role": "proof",
           "claims": [
             "CM-RM-PROJECTIVE-FACTORS",
@@ -1083766,7 +1083767,7 @@
             {
               "locator": "Corollary (Taylor prefixes).** Use either",
               "kind": "corollary",
-              "line": 235,
+              "line": 236,
               "title": "Corollary (Taylor prefixes).** Use either",
               "nodes": [
                 "CM-RM-W13-W17-QUANTITATIVE-PREFIX"

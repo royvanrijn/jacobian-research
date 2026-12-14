@@ -117,7 +117,7 @@ density \(\varphi(d)/d\) by finite Chebotarev, and the omission
 of higher absolute degree primes preserves it.
 \(\square\)
 [Serre, Quelques applications du théorème de densité de
-Chebotarev, §5.2](https://www.numdam.org/item/PMIHES_1981__54__323_0/)
+Chebotarev, §4.1, Theorem 10 and example](https://www.numdam.org/item/PMIHES_1981__54__123_0.pdf)
 · [Sawin, Theorem 2.1](https://www.numdam.org/item/10.1016/j.crma.2016.01.025.pdf)
 · [Cantoral Farfán et al., Proposition 4.8](https://arxiv.org/html/2508.11174v1#S4.SS2).
 
