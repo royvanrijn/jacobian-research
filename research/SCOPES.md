@@ -94367,6 +94367,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search.
 
+### ARITH-COLLATZ-BROWNIAN-BUDGET
+
+[A Brownian limit for a single running budget](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** On every sequence of long distinct shortcut segments before the last halving, with an initial integer budget uniform over a full period, the centered accumulated error process in the stated clock and normalization converges to Brownian motion. Its normalized supremum has bounded fourth moments. At every large depth the spatial variance equals the independent uniform error prediction up to o(T).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
+### ARITH-COLLATZ-SPARSE-VALUATIONS
+
+[Sparsity of exceptional 2-adic valuations](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** In any H consecutive dates only boundedly many raw loss factors G have 2-adic valuation at least H. On each dyadic band of these valuations the integer loss frequencies have bounded multiplicity of each 2-adic valuation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
+### ARITH-COLLATZ-TWO-FREQUENCIES
+
+[Multiplicity of combinations of two loss frequencies](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** At fixed time separation and with two fixed nonzero integer coefficients, every value of the linear combination of integer loss frequencies occurs boundedly often on distinct inputs, except the same-date cancellation identity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
+### ARITH-COLLATZ-BUDGET-CORRIDORS
+
+[Simultaneous deviations for a single ordinary budget](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** For any fixed final positive fraction of the dates beginning at delta T with 0 < delta < 1 and any fixed c > 0, a positive spatial fraction of initial budgets have rounding error at least c sqrt(T) below the stated center throughout it, and likewise above. Uniform under prescribed residues modulo o(sqrt(T)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
+### ARITH-COLLATZ-ORDINARY-BUDGET-SIZE
+
+[Two dates force a large ordinary budget](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** For every long segment of T distinct inputs above two, every integer budget up to a small absolute multiple of T^(50/49) deviates from the spatial center by order T at halfway or at the end. Such deviations occupy an exponentially small spatial fraction, while a positive fraction stay within any fixed positive multiple of sqrt(T) throughout.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
+### ARITH-COLLATZ-PROFINITE-ERROR
+
+[Profinite error growth and oscillation on escape](arithmetic/COLLATZ_BUDGET_BROWNIAN.md)
+
+**Exact scope:** For a hypothetical escape, with one Haar profinite budget the error divided by t tends almost surely to one half and the centered error in square root units has infinite limsup and negative infinite liminf. Every fixed ordinary positive budget instead has error divided by t tending to zero.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

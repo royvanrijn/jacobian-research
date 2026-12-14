@@ -2358,6 +2358,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Spatial variance and a normal limit for the original multipliers | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
 | A lower variance bound from Franel correlations | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
 | Few dates with small accumulated rounding variance | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
+| A Brownian limit for a single running budget | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Sparsity of exceptional 2-adic valuations | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Multiplicity of combinations of two loss frequencies | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Simultaneous deviations for a single ordinary budget | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Two dates force a large ordinary budget | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
+| Profinite error growth and oscillation on escape | Internal result | proved | [Source](COLLATZ_BUDGET_BROWNIAN.md) |
 
 **Computed obligations:** 211 unresolved; 83 resolved within their exact scope.
 

@@ -133449,6 +133449,168 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "title": "A Brownian limit for a single running budget",
+          "scope": "On every sequence of long distinct shortcut segments before the last halving, with an initial integer budget uniform over a full period, the centered accumulated error process in the stated clock and normalization converges to Brownian motion. Its normalized supremum has bounded fourth moments. At every large depth the spatial variance equals the independent uniform error prediction up to o(T).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Theorem (one initial budget)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-SPARSE-VALUATIONS",
+          "title": "Sparsity of exceptional 2-adic valuations",
+          "scope": "In any H consecutive dates only boundedly many raw loss factors G have 2-adic valuation at least H. On each dyadic band of these valuations the integer loss frequencies have bounded multiplicity of each 2-adic valuation.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Lemma (sparse exceptional valuations)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-TWO-FREQUENCIES",
+          "title": "Multiplicity of combinations of two loss frequencies",
+          "scope": "At fixed time separation and with two fixed nonzero integer coefficients, every value of the linear combination of integer loss frequencies occurs boundedly often on distinct inputs, except the same-date cancellation identity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Lemma (bounded separation in time)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-CORRIDORS",
+          "title": "Simultaneous deviations for a single ordinary budget",
+          "scope": "For any fixed final positive fraction of the dates beginning at delta T with 0 < delta < 1 and any fixed c > 0, a positive spatial fraction of initial budgets have rounding error at least c sqrt(T) below the stated center throughout it, and likewise above. Uniform under prescribed residues modulo o(sqrt(T)).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Corollary (simultaneous deviations and fixed residues)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE",
+          "title": "Two dates force a large ordinary budget",
+          "scope": "For every long segment of T distinct inputs above two, every integer budget up to a small absolute multiple of T^(50/49) deviates from the spatial center by order T at halfway or at the end. Such deviations occupy an exponentially small spatial fraction, while a positive fraction stay within any fixed positive multiple of sqrt(T) throughout.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Proposition (two dates force a large budget)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
+        },
+        {
+          "id": "ARITH-COLLATZ-PROFINITE-ERROR",
+          "title": "Profinite error growth and oscillation on escape",
+          "scope": "For a hypothetical escape, with one Haar profinite budget the error divided by t tends almost surely to one half and the centered error in square root units has infinite limsup and negative infinite liminf. Every fixed ordinary positive budget instead has error divided by t tending to zero.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+              "locator": "Corollary (an infinite compatible choice)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_BROWNIAN.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The martingale calculation and the two polynomial residue lists are given in the proof. Only the budget varies. The infinite compatible choice need not be an ordinary positive integer."
         }
       ],
       "open_questions": [
@@ -660338,6 +660500,95 @@
           "locator": "Opening comparison and Section 7. Each count is a restriction of the all-caps solution count, and q>=1."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BROWNIAN-BUDGET",
+        "conclusion": "ARITH-COLLATZ-BROWNIAN-BUDGET",
+        "premises": [
+          "ARITH-COLLATZ-SPARSE-VALUATIONS",
+          "ARITH-COLLATZ-TWO-FREQUENCIES",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Theorem (one initial budget)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SPARSE-VALUATIONS",
+        "conclusion": "ARITH-COLLATZ-SPARSE-VALUATIONS",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Lemma (sparse exceptional valuations)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TWO-FREQUENCIES",
+        "conclusion": "ARITH-COLLATZ-TWO-FREQUENCIES",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Lemma (bounded separation in time)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-CORRIDORS",
+        "conclusion": "ARITH-COLLATZ-BUDGET-CORRIDORS",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Corollary (simultaneous deviations and fixed residues)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ORDINARY-BUDGET-SIZE",
+        "conclusion": "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Proposition (two dates force a large budget)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PROFINITE-ERROR",
+        "conclusion": "ARITH-COLLATZ-PROFINITE-ERROR",
+        "premises": [
+          "ARITH-COLLATZ-BROWNIAN-BUDGET",
+          "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "locator": "Corollary (an infinite compatible choice)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -759811,6 +760062,67 @@
               "nodes": [
                 "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST"
               ],
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GCD-DILATES",
+          "title": "GCD sums from Poisson integrals and systems of dilated functions",
+          "citation": "Christoph Aistleitner, István Berkes and Kristian Seip, arXiv:1210.0741.",
+          "urls": [
+            "https://arxiv.org/pdf/1210.0741"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "nodes": [
+                "ARITH-COLLATZ-BROWNIAN-BUDGET"
+              ],
+              "locator": "Lemma 4 and its following discussion of the Franel identity, maximal estimates for dilates",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HADAMARD-GAPS",
+          "title": "On the central limit theorem for f(n_k x)",
+          "citation": "Christoph Aistleitner and István Berkes, Probability Theory and Related Fields 146 (2010), 267–289.",
+          "urls": [
+            "https://doi.org/10.1007/s00440-008-0190-6"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "nodes": [
+                "ARITH-COLLATZ-BROWNIAN-BUDGET",
+                "ARITH-COLLATZ-TWO-FREQUENCIES"
+              ],
+              "locator": "Theorem 1.1, two-frequency equations with Hadamard gaps",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MCLEISH-CLT",
+          "title": "Dependent Central Limit Theorems and Invariance Principles",
+          "citation": "D. L. McLeish, Annals of Probability 2 (1974), 620–628.",
+          "urls": [
+            "https://doi.org/10.1214/aop/1176996608"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+              "nodes": [
+                "ARITH-COLLATZ-BROWNIAN-BUDGET"
+              ],
+              "locator": "Theorems 2.1 and 2.3, the characteristic function method and the martingale difference criterion",
               "role": "context"
             }
           ]
@@ -1061729,6 +1062041,89 @@
             }
           ],
           "explanation": "The original rational multipliers on every sufficiently large start admit a quantitative finite coupling. A separate correlation inequality limits cancellation on distinct segments without a restriction on length."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_BROWNIAN.md",
+          "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-BROWNIAN-BUDGET",
+            "ARITH-COLLATZ-SPARSE-VALUATIONS",
+            "ARITH-COLLATZ-TWO-FREQUENCIES",
+            "ARITH-COLLATZ-BUDGET-CORRIDORS",
+            "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE",
+            "ARITH-COLLATZ-PROFINITE-ERROR"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+            "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (one initial budget).** As \\(T\\to\\infty\\), along any",
+              "kind": "theorem",
+              "line": 49,
+              "title": "Theorem (one initial budget).** As \\(T\\to\\infty\\), along any",
+              "nodes": [
+                "ARITH-COLLATZ-BROWNIAN-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (sparse exceptional valuations).** In a block of at most",
+              "kind": "lemma",
+              "line": 97,
+              "title": "Lemma (sparse exceptional valuations).** In a block of at most",
+              "nodes": [
+                "ARITH-COLLATZ-SPARSE-VALUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (bounded separation in time).** Fix \\(d\\ge0\\) and nonzero",
+              "kind": "lemma",
+              "line": 190,
+              "title": "Lemma (bounded separation in time).** Fix \\(d\\ge0\\) and nonzero",
+              "nodes": [
+                "ARITH-COLLATZ-TWO-FREQUENCIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (simultaneous deviations and fixed residues).** For",
+              "kind": "corollary",
+              "line": 340,
+              "title": "Corollary (simultaneous deviations and fixed residues).** For",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-CORRIDORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (two dates force a large budget).** There are",
+              "kind": "proposition",
+              "line": 371,
+              "title": "Proposition (two dates force a large budget).** There are",
+              "nodes": [
+                "ARITH-COLLATZ-ORDINARY-BUDGET-SIZE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (an infinite compatible choice).** On a hypothetical",
+              "kind": "corollary",
+              "line": 423,
+              "title": "Corollary (an infinite compatible choice).** On a hypothetical",
+              "nodes": [
+                "ARITH-COLLATZ-PROFINITE-ERROR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "2-adic separation, multiplicities of pairs of frequencies and the control of rounding feedback give a functional limit theorem. Finite simultaneous choices and compatible profinite choices have different scopes."
         }
       ]
     },

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2255 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2258 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6517 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6523 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -812,6 +812,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Density of rational points on isotrivial rational elliptic surfaces](https://msp.org/ant/2011/5-5/ant-v5-n5-p04-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-CUBIC-TANGENT-COMPANION-CONDUCTOR-SELMER-LOWER-COUNT, ARITH-ABC-CUBIC-TANGENT-ROOT-SIGN-AND-SPLIT-RAY-HASSE-CRITERION, ARITH-MORDELL-PURE-CUBIC-RAY-TWO-TORSION-ACCEPTABLE-MEAN, EXT-ARITH-VARILLY-ALVARADO-MORDELL-LOCAL-ROOT-SIGNS |
 | [Density properties for certain subgroups of semi-simple groups without compact components](https://www.jstor.org/stable/1970150) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; CM-RANK-FOUR-TYPE-C2-SPECIALIZATION, CM-SIMPLE-SIGNATURE-REAL-BASE-DENSITY-HALF |
 | [Density properties for certain subgroups of semi-simple groups without compact components](https://doi.org/10.2307/1970150) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-A1-OVERLAPPING-TENSOR-SHIMURA-SURFACE, CM-NEWTON-A1-TWO-ACTIVE-SHIMURA-SURFACE, EXT-CM-BOREL-LATTICE-DENSITY |
+| [Dependent Central Limit Theorems and Invariance Principles](https://doi.org/10.1214/aop/1176996608) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BROWNIAN-BUDGET |
 | [Dependent random choice](https://people.math.ethz.ch/~sudakovb/dependent-random-choice.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-ACTUAL-MARKED-RESIDUE-CATALOGUE-PRICE-FOR-COMMON-QUERY-STARS, ARITH-ABC-GENERIC-ANCHOR-GROWING-PRIVATE-PRIMITIVE-RECTANGLES, ARITH-ABC-THREE-FULL-RECORD-ASPARSE-REGISTER-ASYMMETRIC-COMMON-QUERY-PRICE |
 | [Dependent rounding and its applications to approximation algorithms](https://www.cs.umd.edu/~srin/PDF/2005/depround-dec05.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-D900-CYCLIC-MEAN-MOMENT-FIBRE-0997 |
 | [Desingularization explains order-degree curves for Ore operators](https://arxiv.org/pdf/1301.0917) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-UNIVERSAL-EULER-WIDTH-BRANCH-OBSTRUCTIONS |
@@ -1063,6 +1064,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Gaussian Noise Sensitivity and Fourier Tails](https://www.cs.cmu.edu/~odonnell/papers/gaussian-noise-sensitivity.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; PIS-ALL-CELL-SMALL-NOISE-HERMITE-SPECTRUM, PIS-THREE-CELL-INTEGER-TRANSFER-ROTATION-RECURRENCE |
 | [Gaál–Pohst–Pohst, Lemmas 2–3](https://agag-fieker.math.rptu.de/~fieker/pub/gaal13.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [GCD sums and sum-product estimates](https://arxiv.org/html/1806.07849) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-THREE-CAP-RECIPROCAL-RELATION-SURPLUS-AND-ROLE-BALANCE |
+| [GCD sums from Poisson integrals and systems of dilated functions](https://arxiv.org/pdf/1210.0741) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BROWNIAN-BUDGET |
 | [Gelfand--Tsetlin bases for classical Lie algebras](https://arxiv.org/abs/math/0211289v2) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [General Hardy-Littlewood equation](https://www.mathnet.ru/php/getFT.phtml?jrnid=mzm&option_lang=eng&paperid=5372&what=fullt) | paper | source_read | [arithmetic/sources/vinogradov-hardy-littlewood-1967.pdf](arithmetic/sources/vinogradov-hardy-littlewood-1967.pdf) :: Theorem printedp190 gives prime-plus-one-norm angular counts. P192 retains all split allocations and inert square factors. Finalp196 discusses arbitrary well-distributed sequences conditional on further main-term and sum(14) estimates. | 2 uses; SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |
 | [Generalized explicit descent and its application to curves of genus 3](https://math.mit.edu/~poonen/papers/genus3.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-TWO-COPRIME-ORDER-QUOTIENTS-DUAL-BRANCH-ALGEBRA-DESCENT |
@@ -1597,6 +1599,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the calculation of some differential Galois groups](https://web.math.princeton.edu/~nmk/old/calcdiffgal.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-KATZ-AIRY-CONNECTED-GROUP, EXT-KATZ-AIRY-INFINITY-SLOPE, GAUSSIAN-AIRY-EXACT-RANK, GAUSSIAN-PURE-AIRY-REGULAR-CORE-IS-UNIT-LINE |
 | [On the cases of equality in Bobkov’s inequality and Gaussian rearrangement](https://doi.org/10.1007/PL00009921) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [On the Cayley–Bacharach Property](https://arxiv.org/abs/1804.09469) | paper | source_read | [arithmetic/sources/kreuzer-long-robbiano-cayley-bacharach-1804.09469.pdf](arithmetic/sources/kreuzer-long-robbiano-cayley-bacharach-1804.09469.pdf) :: Definition 3.6 and Proposition 3.7, separator degrees over a field | 1 uses; ARITH-ABC-FREY-SIGNED-CONGRUENCE-HIGHER-SEPARATORS |
+| [On the central limit theorem for f(n_k x)](https://doi.org/10.1007/s00440-008-0190-6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BROWNIAN-BUDGET, ARITH-COLLATZ-TWO-FREQUENCIES |
 | [On the character variety of periodic knots and links](https://doi.org/10.1017/S0305004100004679) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [On the Chebotarev–Sato–Tate phenomenon](https://www-math.nsysu.edu.tw/~pjwong/stuff/CST.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES |
 | [On the Chowla and twin primes conjectures over F_q[T]](https://arxiv.org/pdf/1808.04001#page=39) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY |
