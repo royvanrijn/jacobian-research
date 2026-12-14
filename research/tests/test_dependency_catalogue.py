@@ -290,6 +290,35 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[ly11]["state"], "open")
         self.assertEqual(state[gap]["state"], "proved")
 
+    def test_kiselev_family_solves_existence_but_preserves_the_long_and_plane_scopes(self):
+        family = "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"
+        check = "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION"
+        bounded = "GAP-BOUNDED-FULL-LIFT"
+        horizontal = "DIX-GAP-HORIZONTAL-NONINVERTIBLE-RANK2-POINT"
+        dc = "GOAL-DC2"
+        failure = "GOAL-DC2-FAILURE"
+        identity = "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES"
+        gauge = "DIX-GAP-RANK2-BOUNDED-GAUGE"
+        proper = "DIX-KISELEV-PROPER-SELF-EMBEDDING"
+        rescaled = "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE"
+        state = self.graph.evaluate(distinct_blockers=True)
+        for key in (family, proper, rescaled, bounded, horizontal, failure):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in (dc, identity):
+            self.assertEqual(state[key]["state"], "falsified", key)
+        for key in (gauge, "GOAL-JC2", "GOAL-DIX-RANK2-POSITIONAL",
+                    "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT", "DIX-GAP-EXACT-R-INDIVIDUAL-MATES",
+                    "DIX-GAP-GENERAL-CARRIER", "GAP-DIXMIER-2"):
+            self.assertEqual(state[key]["state"], "open", key)
+        no_calculation = self.graph.evaluate({check: "open"}, distinct_blockers=True)
+        for key in (family, proper, rescaled, bounded, horizontal, failure):
+            self.assertEqual(no_calculation[key]["state"], "open", key)
+        direct = self.graph.evaluate({"DIX-QFL2": "open"}, distinct_blockers=True)
+        self.assertEqual(direct[failure]["state"], "proved")
+        plane = self.graph.evaluate({"GOAL-JC2": "proved"}, distinct_blockers=True)
+        self.assertEqual(plane[gauge]["assumptions"], ["GOAL-JC2"])
+        self.assertEqual(plane[identity]["state"], "falsified")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

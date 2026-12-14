@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2292 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2293 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-262 scoped comparisons name 651 DAG nodes, including 220 of 6600 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+262 scoped comparisons name 651 DAG nodes, including 220 of 6603 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -382,6 +382,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [A proof of Chen's theorem](https://www.numdam.org/article/AST_1975__24-25__281_0.pdf) | paper | source_read | [arithmetic/sources/halberstam-chen-twin-1975.pdf](arithmetic/sources/halberstam-chen-twin-1975.pdf) :: Chen theorem, a=1 and h=2, printed pp. 281–282 | 2 uses; EXT-CHEN-QUANTITATIVE-TWIN-ALMOST-PRIMES |
 | [A proof of the Caffarelli contraction theorem via entropic regularization](https://arxiv.org/pdf/1904.06053#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING |
 | [A Proof of the Most Informative Boolean Function Conjecture](https://arxiv.org/abs/2609.24931v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-SIGNED-COMPATIBLE-ELLIPSOID-PRICED-COVER |
+| [A proper self-embedding of the second Weyl algebra](https://doi.org/10.5281/zenodo.24897505) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY, DIX-KISELEV-PROPER-SELF-EMBEDDING, EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION |
 | [A quadratic large sieve inequality over number fields](https://arxiv.org/abs/1112.1642v2) | paper | source_read | [arithmetic/sources/goldmakher-louvel-1112.1642.pdf](arithmetic/sources/goldmakher-louvel-1112.1642.pdf) :: Definition1 andTheorem1.1/Corollary1.2 fixed-family conditions and quadratic large sieve. | 1 uses; HYP-BINARY-DIRICHLET-FIXED-ZEROFREE |
 | [A Quaternionic Proof of the Representation Formula of a Quaternary Quadratic Form](https://arxiv.org/pdf/math/0406434v1) | paper | source_read | [arithmetic/sources/deutsch-math0406434v1.pdf](arithmetic/sources/deutsch-math0406434v1.pdf) :: Definitions27 and47, Lemma28, Theorems55-56 and Section7: quaternion ideal shell/parity counts and whole-vector primitive definition, not separate primitive components. | 1 uses; SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |
 | [A rank zero p-converse to a theorem of Gross-Zagier, Kolyvagin and Rubin](https://arxiv.org/html/2506.03465v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN |

@@ -79520,8 +79520,8 @@
     {
       "id": "dixmier",
       "title": "Dixmier and Weyl algebras",
-      "summary": "Formal Weyl lifts, scalar mate obstructions, finite centralizers and exact quantum division spectra.",
-      "status": "All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open. No bounded full Long lift or DC1/DC2 resolution is obtained.",
+      "summary": "Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstructions, finite centralizers and quantum division spectra.",
+      "status": "Kiselev’s proper self-embedding falsifies DC2. K1–K3 verify a polynomial family of degree at most 68, settle bounded rank-two realization and refute unrestricted bounded inversion near the identity. DC1, the JC2-equivalent cotangent case and the specified Long lift remain open. All-order formal lifting, low-order DC1 automorphisms and scoped obstructions remain internally established. Canonical graded scalar Long lifts require spatial degree at least 28 with arbitrary parity; degree 27 is the sharp minimum through h5. The admitted XQ Airy source datum gives a matrix jet through h4 at degree 25, but its entire prescribed-first-coefficient family fails at h5 through degree 26. Three crossing coordinates give a one-order covariant correction test without a uniform bound. Actual centered polynomial Weyl pairs have zero mixed symmetric Weyl coefficient, and their ordinary rational differential intertwiners are scalar. Differential orders ten and eleven force generation; proper pairs have composite orders at least twelve. Global polynomial admission, higher critical faces and arbitrary Weyl-division transport remain open.",
       "readme": "dixmier/README.md",
       "results": [
         {
@@ -83468,23 +83468,123 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written reduction and internal audit, with exact source certificates for the two admitted finite systems."
+        },
+        {
+          "id": "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+          "title": "A bounded rank-two polynomial lift from Kiselev’s operators",
+          "scope": "Over Q[h] the tuple r,T,D,S in K1 obeys all six rank-two Weyl relations exactly. All Laurent poles cancel, with spatial bounds 3,45,68,26. At h=0 it is symplectic and noninvertible. This supplies a bounded realization with h itself as parameter.",
+          "proof_type": "written proof with exact arithmetic",
+          "evidence": [],
+          "verification_note": "Internal calculation using the parameter-dependent recurrence. Kiselev is credited for the original embedding. No external Lean replay, independent verification or division-index result is asserted.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over Q[h] the tuple r,T,D,S in K1 obeys all six rank-two Weyl relations exactly. All Laurent poles cancel, with spatial bounds 3,45,68,26. At h=0 it is symplectic and noninvertible. This supplies a bounded realization with h itself as parameter.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+              "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+              "locator": "Theorem K1, operators, Laurent recurrence, six commutators, polynomiality, spatial bound and symplectic reduction"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+              "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+              "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
+            }
+          ],
+          "checker": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+          "artifact_hash": "sha256:2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+          "bounds": [
+            {
+              "quantity": "Maximum forward spatial PBW degree",
+              "sense": "upper",
+              "expression": "68",
+              "domain": "K1 over Q[h], all generator images"
+            }
+          ]
+        },
+        {
+          "id": "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+          "title": "Kiselev’s proper self-embedding of the second Weyl algebra",
+          "scope": "Over every characteristic-zero field and every nonzero specialization of h, the K1 map is injective and nonsurjective. At h=1 this verifies Kiselev’s counterexample to the rank-two Dixmier conjecture, also over C. No conclusion in rank one.",
+          "proof_type": "written proof with exact arithmetic",
+          "evidence": [],
+          "verification_note": "Internal calculation using the parameter-dependent recurrence. Kiselev is credited for the original embedding. No external Lean replay, independent verification or division-index result is asserted.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over every characteristic-zero field and every nonzero specialization of h, the K1 map is injective and nonsurjective. At h=1 this verifies Kiselev’s counterexample to the rank-two Dixmier conjecture, also over C. No conclusion in rank one.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+              "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+              "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+              "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+              "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
+            }
+          ],
+          "checker": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+          "artifact_hash": "sha256:2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955"
+        },
+        {
+          "id": "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE",
+          "title": "Rank-two identity lifts with no finite inverse at any prescribed precision",
+          "scope": "For every integer N>=2 an exact rank-two finite-PBW assignment over C[[h]] is the identity modulo h^N, has forward spatial degree <=68 and has no finite inverse even over C((h)). Its completed inverse has unbounded spatial degree. These examples lie outside the cotangent subclass.",
+          "proof_type": "written proof with exact arithmetic",
+          "evidence": [],
+          "verification_note": "Internal calculation using the parameter-dependent recurrence. Kiselev is credited for the original embedding. No external Lean replay, independent verification or division-index result is asserted.",
+          "state": "proved",
+          "canonical_source": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every integer N>=2 an exact rank-two finite-PBW assignment over C[[h]] is the identity modulo h^N, has forward spatial degree <=68 and has no finite inverse even over C((h)). Its completed inverse has unbounded spatial degree. These examples lie outside the cotangent subclass.",
+          "sources": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+              "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+              "locator": "Corollary K3, simultaneous scaling of generators and parameter, normalized first row and generic obstruction"
+            },
+            {
+              "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+              "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+              "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
+            }
+          ],
+          "checker": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+          "artifact_hash": "sha256:2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+          "bounds": [
+            {
+              "quantity": "Maximum forward spatial PBW degree",
+              "sense": "upper",
+              "expression": "68",
+              "domain": "K3 over C[[h]] for every N>=2, forward generator images"
+            }
+          ]
         }
       ],
       "open_questions": [
         {
-          "question": "Construct a full Weyl lift of a noninvertible polynomial symplectic map of affine four-space with one common finite ordinary spatial-degree bound. Canonical Long graded scalar lifts require degree at least 28 with arbitrary parity. Degree 27 is the sharp scalar minimum through h5 only. Matrix lifts with the prescribed Airy first coefficient require degree at least 27; the displayed scaled lower-family theorem remains at degree 25. Other matrix first data remain open. Finite positive jets and one-order covariant solvers do not establish bounded realization. The complete arbitrary-parity degree-27 scheme fails at h7. Canonical graded degree 28 and higher, nongraded scalar lifts, and changes to the first matrix datum or source/transport architecture remain open. The prescribed Airy first matrix coefficient has no fifth-order jet at degree at most 26. Polynomial source admission, formal acyclicity or position-flat composition alone cannot provide a common all-order bound.",
-          "source": "dixmier/dixmier-formal-lifting/GRADED_LONG_CAP27_FULL_OBSTRUCTION.md",
-          "kind": "mathematical",
-          "node": "GAP-BOUNDED-FULL-LIFT"
-        },
-        {
-          "question": "DC1/DC2 and a bounded full Long lift remain open. The exact scalar spectrum excludes the proposed Euler factorization in the actual scalar division ring; admission of the fixed shifted generic matrix representation is separately closed. The stated regular, cubic and Laurent-face families, small D0 deformation and exact polynomial reparametrizations of R remain subject to their scoped obstructions. Canonical graded scalar jets of degree at most 26 fail at h5; arbitrary-parity degree-at-most-27 jets fail at h7. The prescribed Airy first matrix datum also fails at h5 through degree 26, while the scaled displayed-family theorem remains at degree 25. These results do not classify nongraded scalar lifts or arbitrary nonscalar constructions. The affirmative DC2 assertion implies the unrestricted finite-PBW identity inverse property, which in turn implies JC2. The latter has an exact converse for the cotangent rescalings only. Exact-R bounded Long lifting and horizontal membership are tracked by their own quantifiers. For polynomial DC1, generation is proved through Bernstein degree 59 and constant-leading differential order 59 over every characteristic-zero field; each proper member has order plus leading-coefficient degree at least 60. The degree-42 residual is excluded by the direct certificate. These finite cutoffs leave the all-degree problem open.",
+          "question": "DC1 and a bounded lift with the canonical Long classical images remain open. K1–K3 settle existential bounded lifting and falsify DC2 and the unrestricted rank-two identity inverse assertion. The exact scalar spectrum excludes the proposed Euler factorization in the actual scalar division ring; admission of the fixed shifted generic matrix representation is separately closed. The stated regular, cubic and Laurent-face families, small D0 deformation and exact polynomial reparametrizations of R remain subject to their scoped obstructions. Canonical graded scalar jets of degree at most 26 fail at h5; arbitrary-parity degree-at-most-27 jets fail at h7. The prescribed Airy first matrix datum also fails at h5 through degree 26, while the scaled displayed-family theorem remains at degree 25. These results do not classify nongraded scalar lifts or arbitrary nonscalar constructions. The cotangent rescaling inverse property remains equivalent to JC2. Exact-R bounded Long lifting and horizontal membership are tracked by their own quantifiers. For polynomial DC1, generation is proved through Bernstein degree 59 and constant-leading differential order 59 over every characteristic-zero field; each proper member has order plus leading-coefficient degree at least 60. The degree-42 residual is excluded by the direct certificate. These finite cutoffs leave the all-degree problem open.",
           "source": "dixmier/dixmier-formal-lifting/GRADED_LONG_CAP27_FULL_OBSTRUCTION.md",
           "kind": "mathematical",
           "node": "GAP-DIXMIER-2"
         },
         {
-          "question": "No actual Long finite carrier or new Long radical certificate is supplied; bounded rank-two realization remains open.",
+          "question": "Supply the actual Long centralizer or radical certificate under the stated finiteness hypotheses. The bounded Kiselev family has different classical images.",
           "source": "dixmier/README.md",
           "kind": "mathematical",
           "node": "GAP-ACTUAL-LONG-CENTRALIZER"
@@ -83587,6 +83687,7 @@
         }
       ],
       "scope_notes": [
+        "The six polynomial commutator identities for Kiselev’s family were checked with h indeterminate in the Laurent coefficient ring. At h=1 the reducible first position rules out surjectivity. No rank-one consequence, independent Lean replay or assertion on division-ring indices is included.",
         "All-order formal lifting has polynomial coefficients, but supplies no common finite spatial-degree bound. Evaluation of an unbounded h-adic series at one is unavailable.",
         "A proved bounded-realization criterion would produce a finite nonsurjective Weyl endomorphism from the specified noninvertible classical frame and common degree bound; that bound is not supplied.",
         "The F1 cotangent transfer supplies finite nonsurjective Weyl endomorphisms in ranks at least three, with generator total degree at most twelve at rank three. This route does not provide a rank-two endomorphism or settle DC1/DC2.",
@@ -83627,9 +83728,9 @@
         "Actual polynomial Ore intertwiners are bijective on k[x] and obey a strict mixed-corner shift in the stated monomial rectangle. This constrains admitted polynomial normalizations; it neither fixes the corner of an unknown Weyl pair nor covers arbitrary division-ring or matrix gauges.",
         "The admitted Airy matrix point satisfies the relations through h4 at degree 25. The entire prescribed-first-coefficient family fails at h5 through degree 26, including all three new traceless second-coefficient directions. A separate degree-25 corollary concerns all scales of only the displayed lower family; other first data remain unclassified.",
         "A full canonical graded scalar Long lift requires spatial degree at least 28, allowing arbitrary parity. The degree-27 scheme is excluded through h7. Degree 27 is the exact scalar minimum for compatibility through h5. Complete degree-26 field strata retain both complex conic signs until proved zero and every declared Laurent boundary; this gives no normalization of nongraded lifts.",
-        "The rank-two bounded lift question allows ramified parameters. In that scope it is equivalent to horizontal membership of a noninvertible classical point in some finite-degree relation scheme.",
+        "K1 gives a horizontal noninvertible point in the degree-68 scheme with unramified parameter. The equivalence with bounded realization allowing ramification is unchanged. K1 and the canonical Long tuple have different fourth-coordinate momentum degrees.",
         "In the exact positional Long slice QEP1 makes both actual individual mates equivalent to a bounded full lift. The degree-nonincreasing normalized fourth image tests boundedness of a fixed completing triple. Arbitrary deformed first positions still require a bounded comparison.",
-        "DC2 implies bounded inversion of arbitrary finite-PBW identity assignments. On cotangent rescalings bounded inversion is equivalent to JC2, by differential-order detection and rescaling the polynomial inverse.",
+        "K3 gives forward degree at most 68 and unbounded inverse degree in rank two at every precision N>=2. For the cotangent rescalings alone, bounded inversion remains equivalent to JC2.",
         "For bounded full Long lifts the two finite uncompleted Weyl division indices agree by index symmetry. Their common value is three exactly when either valuation-lattice module is finite, equivalently when both completion comparison maps are injective. Finite generation of the ambient Weyl algebra over its image is excluded.",
         "For an irreducible affine-line connection with at most one finite singularity, finite-cover reducibility is equivalent to a nontrivial Kummer self-twist at that puncture. If the minimal-extension inverse-Fourier rank is exactly half the connection rank, an actual split must already occur on the quadratic power cover and imposes the indicated local type.",
         "The entire canonical graded scalar cap-27 scheme has no point through h7 over any characteristic-zero field, with arbitrary Moyal-symbol parity.",
@@ -147870,7 +147971,7 @@
         "title": "Bounded full lift of a noninvertible rank-two frame",
         "kind": "gap",
         "status": "open",
-        "scope": "Construct a full Weyl lift of a noninvertible polynomial symplectic map of affine four-space with one common finite ordinary spatial-degree bound. Canonical Long graded scalar lifts require degree at least 28 with arbitrary parity. Degree 27 is the sharp scalar minimum through h5 only. Matrix lifts with the prescribed Airy first coefficient require degree at least 27; the displayed scaled lower-family theorem remains at degree 25. Other matrix first data remain open. Finite positive jets and one-order covariant solvers do not establish bounded realization. As in QFL2, the admissible parameter may be ramified, h=t^e*u(t) with u(0)!=0. For this existential formulation one may pass to an algebraic closure of the coefficient field. The corresponding geometric condition is horizontal membership at some finite degree D.",
+        "scope": "A full polynomial rank-two Weyl lift of a noninvertible symplectic four-space frame exists with spatial degree at most 68, by K1 over Q[h]. This resolves the existential formulation allowing ramified parameters, already with exponent one. The bounded lift with all canonical Long classical images remains separate.",
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/BOUNDED_REALIZATION.md",
@@ -147956,6 +148057,11 @@
             "path": "dixmier/dixmier-formal-lifting/GRADED_LONG_CAP27_FULL_OBSTRUCTION.md",
             "sha256": "876e9bd7271373a35a67e19652dabb87e1b24707767e1986eeb373730f12826f",
             "locator": "Theorem GradedLongCap27FullExclusion."
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Theorem K1, operators, Laurent recurrence, six commutators, polynomiality, spatial bound and symplectic reduction"
           }
         ],
         "dependency_coverage": "partial",
@@ -147965,15 +148071,14 @@
         "topic": "dixmier",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "origin": "internal",
-        "next_action": "For the canonical graded Long tuple, identify which new coefficient directions at a larger spatial cap can absorb the h7 residual. Use a larger jet to test a uniform obstruction or an all-order recursion preserving one spatial cap. In nongraded or matrix routes, target an identified compatibility or transport condition."
+        "origin": "internal"
       },
       {
         "id": "GOAL-DC2-FAILURE",
-        "title": "Dixmier conjecture rank-two failure route",
+        "title": "Failure of the rank-two Dixmier conjecture",
         "kind": "goal",
         "status": "open",
-        "scope": "There exists a nonsurjective endomorphism of the second Weyl algebra over C.",
+        "scope": "A nonsurjective endomorphism of the second Weyl algebra over C exists. K2 gives it directly at h=1, and K1 also supplies the bounded-lift route.",
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/BOUNDED_REALIZATION.md",
@@ -147984,6 +148089,11 @@
             "path": "dixmier/dixmier-formal-lifting/EXACT_POSITION_CENTRALIZER_AND_COMPLETION.md",
             "sha256": "e1c0e0ec66951325c1abbef5ed9b467a1229f1c3e1b74e2aea9a1cb2b41f9f33",
             "locator": "QEP1, application of bounded-realization criterion"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
           }
         ],
         "dependency_coverage": "partial",
@@ -148251,8 +148361,8 @@
         "id": "GOAL-DC2",
         "title": "Dixmier conjecture in rank two",
         "kind": "goal",
-        "status": "open",
-        "scope": "Every endomorphism of the second Weyl algebra over C is an automorphism. It implies bounded inversion for finite-PBW identity lifts and implies JC2 by the exact cotangent transfer.",
+        "status": "falsified",
+        "scope": "Every endomorphism of the second Weyl algebra over C is an automorphism. Kiselev’s proper self-embedding falsifies this assertion. The historical forward implications do not decide their consequents.",
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/BOUNDED_REALIZATION.md",
@@ -148263,6 +148373,16 @@
             "path": "dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md",
             "sha256": "0a17128603665e2339d3fd8e21b42bb16723e317f0b81f788cfebeb45d11fdb0",
             "locator": "Equation (14) and the cotangent transfer"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+            "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+            "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
           }
         ],
         "dependency_coverage": "partial",
@@ -148270,7 +148390,8 @@
         "topic": "dixmier",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_goal",
-        "origin": "internal"
+        "origin": "internal",
+        "assessment": "Explicit counterexample in DIX-KISELEV-PROPER-SELF-EMBEDDING. The scoped implication from the affirmative hypothesis is retained for comparison. No disproof of JC2 is inferred."
       },
       {
         "id": "GOAL-MRC",
@@ -148904,7 +149025,7 @@
         "title": "Mixed Laurent faces, nonpositional images and nonscalar carriers remain open",
         "kind": "gap",
         "status": "open",
-        "scope": "DC1/DC2 and a bounded full Long lift remain open. The exact scalar spectrum excludes the proposed Euler factorization in the actual scalar division ring; admission of the fixed shifted generic matrix representation is separately closed. The stated regular, cubic and Laurent-face families, small D0 deformation and exact polynomial reparametrizations of R remain subject to their scoped obstructions. Canonical graded scalar jets of degree at most 26 fail at h5; arbitrary-parity degree-at-most-27 jets fail at h7. The prescribed Airy first matrix datum also fails at h5 through degree 26, while the scaled displayed-family theorem remains at degree 25. These results do not classify nongraded scalar lifts or arbitrary nonscalar constructions. The affirmative DC2 assertion implies the unrestricted finite-PBW identity inverse property, which in turn implies JC2. The latter has an exact converse for the cotangent rescalings only. Exact-R bounded Long lifting and horizontal membership are tracked by their own quantifiers. For polynomial DC1, generation is proved through Bernstein degree 59 and constant-leading differential order 59 over every characteristic-zero field; each proper member has order plus leading-coefficient degree at least 60. The degree-42 residual is excluded by the direct certificate. These finite cutoffs leave the all-degree problem open.",
+        "scope": "DC1 and a bounded lift with the canonical Long classical images remain open. K1–K3 settle existential bounded lifting and falsify DC2 and the unrestricted rank-two identity inverse assertion. The exact scalar spectrum excludes the proposed Euler factorization in the actual scalar division ring; admission of the fixed shifted generic matrix representation is separately closed. The stated regular, cubic and Laurent-face families, small D0 deformation and exact polynomial reparametrizations of R remain subject to their scoped obstructions. Canonical graded scalar jets of degree at most 26 fail at h5; arbitrary-parity degree-at-most-27 jets fail at h7. The prescribed Airy first matrix datum also fails at h5 through degree 26, while the scaled displayed-family theorem remains at degree 25. These results do not classify nongraded scalar lifts or arbitrary nonscalar constructions. The cotangent rescaling inverse property remains equivalent to JC2. Exact-R bounded Long lifting and horizontal membership are tracked by their own quantifiers. For polynomial DC1, generation is proved through Bernstein degree 59 and constant-leading differential order 59 over every characteristic-zero field; each proper member has order plus leading-coefficient degree at least 60. The degree-42 residual is excluded by the direct certificate. These finite cutoffs leave the all-degree problem open.",
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/ALL_CUBIC_ALGEBRAIC_STRING_OBSTRUCTION.md",
@@ -149060,6 +149181,11 @@
             "path": "dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_BERNSTEIN_FIFTY_SIX.md",
             "sha256": "5fda2b1e23844cd988d31208e420cd25f1f336698ddd41f4c1df3716dbba5631",
             "locator": "PolynomialWeylBernsteinThroughFiftyNine; Degrees fifty-seven through fifty-nine"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
           }
         ],
         "dependency_coverage": "partial",
@@ -159430,6 +159556,11 @@
             "path": "dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md",
             "sha256": "0a17128603665e2339d3fd8e21b42bb16723e317f0b81f788cfebeb45d11fdb0",
             "locator": "Section The rank-two comparison gap contains JC2"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
           }
         ],
         "dependency_coverage": "partial",
@@ -221496,7 +221627,7 @@
       {
         "id": "DIX-GAP-HORIZONTAL-NONINVERTIBLE-RANK2-POINT",
         "title": "Horizontal finite-degree relation-scheme point with noninvertible classical fibre",
-        "scope": "Find a noninvertible polynomial symplectic frame f of affine four-space over an algebraically closed characteristic-zero coefficient field and a finite degree D for which the classical point of M_(2,D) lies in H_D, the scheme-theoretic closure of h!=0. Its defining ideal in the coordinates of the normalized PBW relation scheme is I_D:h^infinity. The converse via curve selection gives h=t^e*u(t), with e>=1 and u(0)!=0; it does not assert e=1.",
+        "scope": "There is a noninvertible symplectic frame in the horizontal locus of M_(2,68) over C. The K1 polynomial section supplies an unramified witness. The general curve-selection equivalence still permits ramification.",
         "kind": "gap",
         "topic": "dixmier",
         "origin": "internal",
@@ -221507,6 +221638,11 @@
             "path": "dixmier/dixmier-formal-lifting/BOUNDED_REALIZATION.md",
             "sha256": "465bada29d2bd93842ed60e73cb34a460fb72c906a231199715bce84e95578a2",
             "locator": "Horizontal components and the all-degree question, equations (5) and (7)"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Theorem K1, operators, Laurent recurrence, six commutators, polynomiality, spatial bound and symplectic reduction"
           }
         ],
         "gap_kind": "mathematical"
@@ -221535,27 +221671,44 @@
             "path": "dixmier/dixmier-formal-lifting/SKEWADJOINT_PRIME_ORDER_AND_POLYNOMIAL_46_ADMISSION.md",
             "sha256": "eb18f8f1b371fdf96fd9f4a2238b2cc5a97aacd9241785129fc49d392daa2632",
             "locator": "SelfAdjointFourSixExclusion and SelfAdjointSixRegularLongMateFloor"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "assessment": "K1 realizes the same first coordinate. Its fourth coordinate has classical momentum degree four, so literal agreement with the canonical Long S fails. A full bounded lift with the required classical tuple remains open."
       },
       {
         "id": "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES",
         "title": "Bounded inverse for every finite-PBW rank-two identity lift",
-        "scope": "For every integer N>=2, prove that every exact finite-PBW assignment of the rank-two Weyl algebra with parameter h over C[[h]], having identity reduction modulo h^N, has a finite-PBW inverse over C[[h]]. The claim ranges over arbitrary such assignments; the cotangent rescaling subclass has the exact JC2 criterion. A fixed N already suffices for the implication to JC2; DC2 gives the full assertion by injective special reduction and the coefficient-field argument.",
+        "scope": "Universal assertion that for every N>=2 all exact finite-PBW rank-two assignments over C[[h]] congruent to the identity modulo h^N have a finite inverse. K3 falsifies it for every N>=2. The cotangent rescaling subclass retains its equivalence with JC2.",
         "kind": "gap",
         "topic": "dixmier",
         "origin": "internal",
-        "status": "open",
+        "status": "falsified",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md",
             "sha256": "0a17128603665e2339d3fd8e21b42bb16723e317f0b81f788cfebeb45d11fdb0",
             "locator": "Section The rank-two comparison gap contains JC2, statement P_(n,N) and (14)"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Corollary K3, simultaneous scaling of generators and parameter, normalized first row and generic obstruction"
+          },
+          {
+            "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+            "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+            "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "assessment": "Explicit counterexample in DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE. The scoped implication from the affirmative hypothesis is retained for comparison. No disproof of JC2 is inferred."
       },
       {
         "id": "DIX-EXACT-R-COMPLETION-BOUNDEDNESS-NORMAL-FORM",
@@ -431336,6 +431489,41 @@
         "endpoint_role": "stronger_theorem",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION",
+        "title": "Exact symbolic verification of the Kiselev family with parameter",
+        "scope": "All six Weyl relations, cancellation of every Laurent pole, degrees and controls hold in the displayed finite recurrence with h indeterminate. The program supplies no independent formal verification.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "dixmier",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+            "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955",
+            "locator": "operators(), d0(), polynomial_form() and check(), exact rational arithmetic with negative controls"
+          }
+        ]
+      },
+      {
+        "id": "DIX-KISELEV-AND-CANONICAL-LONG-DISTINCT",
+        "title": "Kiselev and the retained Long frame have different classical images",
+        "scope": "The same r=x(2-3xq) occurs in both. K1 has fourth-coordinate classical momentum degree four and the canonical Long tuple has fourth-coordinate momentum degree at most three. K1 therefore does not realize the prescribed Long reduction.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "dixmier",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+            "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+            "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -675532,6 +675720,91 @@
           "locator": "After LY12, even the proposed intermediate count implies infinitude."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY-PROOF",
+        "premises": [
+          "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION"
+        ],
+        "conclusion": "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Theorem K1, operators, Laurent recurrence, six commutators, polynomiality, spatial bound and symplectic reduction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-KISELEV-PROPER-SELF-EMBEDDING-PROOF",
+        "premises": [
+          "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"
+        ],
+        "conclusion": "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE-PROOF",
+        "premises": [
+          "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"
+        ],
+        "conclusion": "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Corollary K3, simultaneous scaling of generators and parameter, normalized first row and generic obstruction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DIX-KISELEV-AND-CANONICAL-LONG-DISTINCT-PROOF",
+        "premises": [
+          "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+          "DIX-LONG-GLOBAL-CLASSICAL-FRAME"
+        ],
+        "conclusion": "DIX-KISELEV-AND-CANONICAL-LONG-DISTINCT",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Scope of the comparison, momentum degrees and the canonical S coordinate"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "KISELEV-POLYNOMIAL-FAMILY-TO-BOUNDED-REALIZATION",
+        "premises": [
+          "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"
+        ],
+        "conclusion": "GAP-BOUNDED-FULL-LIFT",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Theorem K1, operators, Laurent recurrence, six commutators, polynomiality, spatial bound and symplectic reduction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "KISELEV-SPECIALIZATION-TO-DC2-FAILURE",
+        "premises": [
+          "DIX-KISELEV-PROPER-SELF-EMBEDDING"
+        ],
+        "conclusion": "GOAL-DC2-FAILURE",
+        "status": "proved",
+        "proof": {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
+          "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -777608,6 +777881,28 @@
               ],
               "locator": "Density from dyadic siblings, unweighted summability for invariant labels",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-DIX-KISELEV-SECOND-WEYL-SELF-EMBEDDING",
+          "title": "A proper self-embedding of the second Weyl algebra",
+          "citation": "Daniil Kiselev, December 2026 preprint. Source commit 50e34dff92d16033adadd4f8f899552b3b240c81, TeX blob 2d50f1a84fda0a741d92be5ed9a56a6742ba0c11.",
+          "urls": [
+            "https://doi.org/10.5281/zenodo.24897505",
+            "https://github.com/DaniilKi/a2-weyl-self-embedding/blob/50e34dff92d16033adadd4f8f899552b3b240c81/sources/01-A2-self-embedding.tex"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+              "locator": "Sections 1–3, choice of b, formulas for A,B and the descent expression for D, properness at h=1. K1 verifies a parameter-dependent version directly.",
+              "role": "mathematical_input",
+              "nodes": [
+                "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+                "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+                "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION"
+              ]
             }
           ]
         }
@@ -1083315,6 +1083610,87 @@
           "role": "proof",
           "explanation": "Arithmetic specialization with a fixed denominator preserves all five virtual classes. A simple-root prime count and four Frobenius cuts give paired ranks and infinite towers. LY12 limits the height box for this method.",
           "sha256": "950e0954c2f095144bf398149de1bade2b0acce41931509205fe8e4fd009f64c"
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
+          "claims": [
+            "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+            "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+            "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE",
+            "DIX-KISELEV-AND-CANONICAL-LONG-DISTINCT"
+          ],
+          "dependencies": [
+            "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION",
+            "DIX-LONG-GLOBAL-CLASSICAL-FRAME"
+          ],
+          "gaps": [
+            "GAP-BOUNDED-FULL-LIFT",
+            "DIX-GAP-HORIZONTAL-NONINVERTIBLE-RANK2-POINT",
+            "GOAL-DC2",
+            "GOAL-DC2-FAILURE",
+            "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES",
+            "DIX-GAP-RANK2-BOUNDED-GAUGE",
+            "DIX-GAP-EXACT-R-BOUNDED-LONG-LIFT",
+            "GAP-DIXMIER-2"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem K1.** In the finite PBW algebra over \\(\\mathbb Q[h]\\) on",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem K1.** In the finite PBW algebra over \\(\\mathbb Q[h]\\) on",
+              "nodes": [
+                "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+                "GAP-BOUNDED-FULL-LIFT",
+                "DIX-GAP-HORIZONTAL-NONINVERTIBLE-RANK2-POINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary K2.** Over every characteristic-zero field and every",
+              "kind": "corollary",
+              "line": 111,
+              "title": "Corollary K2.** Over every characteristic-zero field and every",
+              "nodes": [
+                "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+                "GOAL-DC2",
+                "GOAL-DC2-FAILURE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary K3.** For every \\(N\\ge2\\) there is a rank-two assignment",
+              "kind": "corollary",
+              "line": 127,
+              "title": "Corollary K3.** For every \\(N\\ge2\\) there is a rank-two assignment",
+              "nodes": [
+                "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE",
+                "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Parameter-dependent exact calculation of the six rank-two Weyl relations and polynomiality in the original coordinates. The proof derives the failure of both unrestricted inverse claims.",
+          "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119"
+        },
+        {
+          "path": "dixmier/dixmier-formal-lifting/check_kiselev_polynomial_family.py",
+          "claims": [
+            "EVIDENCE-DIX-KISELEV-SYMBOLIC-ORE-CALCULATION",
+            "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY",
+            "DIX-KISELEV-PROPER-SELF-EMBEDDING",
+            "DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GOAL-DC2",
+            "DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES"
+          ],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Full Laurent and Ore coefficient arithmetic in x,y,V,h, including pole, degree and bracket controls. Python 3.12 standard library.",
+          "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955"
         }
       ]
     },

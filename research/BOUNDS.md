@@ -827,6 +827,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-NINE | proved | Bernstein degree | Members of proper characteristic-zero polynomial Weyl pairs with nonzero scalar commutator | lower: 60 |  |
 | DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-NINE | proved | differential order when the leading coefficient is constant | Members of proper characteristic-zero polynomial Weyl pairs with nonzero scalar commutator | lower: 60 |  |
 | DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-NINE | proved | differential order plus leading-coefficient degree | Members of proper characteristic-zero polynomial Weyl pairs with nonzero scalar commutator | lower: 60 |  |
+| DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY | proved | Maximum forward spatial PBW degree | K1 over Q[h], all generator images | upper: 68 |  |
+| DIX-RANK-TWO-IDENTITY-WITHOUT-FINITE-INVERSE | proved | Maximum forward spatial PBW degree | K3 over C[[h]] for every N>=2, forward generator images | upper: 68 |  |
 | MRC-TWO-CABLE-ACTUAL-GAP-AT-MOST-ONE | proved | complex-augmentation-gap | Preferred winding-two cables C_(2,Q)(K) for every odd Q, where K is the explicit four-bridge K_n (n>=0) or uniform K_(b,k) (b>=5,k>=0) companion | upper: 1 |  |
 | MRC-TWO-CABLE-ACTUAL-GAP-AT-MOST-ONE | proved | bridge number | Preferred winding-two cables C_(2,Q)(K) for every odd Q, where K is the explicit four-bridge K_n (n>=0) or uniform K_(b,k) (b>=5,k>=0) companion | exact: 2b |  |
 | MRC-TWO-CABLE-ACTUAL-GAP-AT-MOST-ONE | proved | braid index | Preferred winding-two cables C_(2,Q)(K) for every odd Q, where K is the explicit four-bridge K_n (n>=0) or uniform K_(b,k) (b>=5,k>=0) companion | exact: 2b |  |
