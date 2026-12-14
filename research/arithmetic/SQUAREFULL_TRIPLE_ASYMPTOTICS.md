@@ -31,6 +31,12 @@ Here \(\gamma\) is Euler's constant. The integral is absolutely convergent. Whet
 
 The lcm of the cube factors keeps the small conics few enough for a uniform error while giving a summable tail even at primes shared by all three factors. The resulting power saving for \(Q\) makes the second term accessible by splitting off the common square. Only \(P\) needs the extra coprimality inversion.
 
+The [three-factor argument](#a-remaining-family-in-dimension-three)
+now gives a separate power saving. The only new arithmetic input
+beyond that reduction is a quadratic class-group mean. The
+[comparison with Chey Loveday's telescope](ERDOS_943_RADICAL_AMPLIFICATION.md#which-inequality-is-needed)
+explains why the rational five-term height inequality also suffices.
+
 ## Uniform conic estimate
 
 For positive integers \(d_i\), put \(\Delta=4d_1d_2d_3\) and let \(F_{\mathbf d}(U)\) count positive primitive vectors \(\mathbf z\) with \(d_1z_1^2+d_2z_2^2=d_3z_3^2\le U\). For every \(\varepsilon>0\), uniformly for all coefficients and \(U>0\),
@@ -193,9 +199,172 @@ Now \(W\mid L\). A divisor \(g\mid W\) in \([X^{2\eta},X^{1/8-3\eta}]\) would pu
 
 The full pointwise bound gives \(E_\eta(X)\ll_{\eta,\varepsilon} X^{3/8+3\eta/2+\varepsilon}\) by taking the cutoff \(\tfrac12 X^{1/4-3\eta}\) below the lower bound for \(y_+\).
 
-**Open problem using only three factors.** Using at most \(\mathrm V_3\), obtain \(E_\eta(X)\ll X^{1/2-\lambda}\) for some fixed \(0<\eta<1/200\) and \(\lambda>0\). With this input and \(\mathrm V_3\), the multiplier sum above gives \(\mathrm T(1/7,\sigma)\) for \(\sigma=\min(\eta,\lambda)\), since \(1/2-\sigma>3/7\). The general transfer then gives savings \(\sigma\) for \(P,Q\) and \(\sigma/(1+2\sigma)\) for \(A\). This gives no specific four-factor rate under \(\mathrm V_3\).
+**Resolution by quadratic norm spacing.** For the same range of \(\eta\),
+without any product height inequality,
+\[
+                 E_\eta(X)\ll_\varepsilon X^{3/8+17\eta/2+\varepsilon}.
+                 \tag{4}
+\]
+Only the first two size conditions are needed. Thus under \(\mathrm V_3\)
+the preceding reduction gives \(\mathrm T(1/7,\eta)\), since
+\(3/8+17\eta/2<1/2-\eta\). The multiplier sum converges because
+\(3(1/2-\eta)>1\), just as for four factors. The transfer gives
+savings \(\eta\) for \(P,Q\) and \(\eta/(1+2\eta)\) for \(A\), up to
+epsilon. These are sufficient savings. The stronger rates with more
+factors above remain useful.
 
-The two roots associated to \(y_0,y_+\) are at most \(X^{1/8+9\eta/2}\). A starting case is \(y_-=1\) with \(y_0,y_+\) prime near \(X^{1/4}\), averaging the signed equation over these two short roots. Restricting to primes alone saves only logarithms. To see the limitation of size estimates, model the nonunit cube factors by distinct primes of exponent \(1/4\) on the \(X\) scale and the three roots by further distinct primes of exponents \(1/2,1/8,1/8\). Then \(L/w\) has exponent \(1/4\) and all divisor exponents are multiples of \(1/8\). Saving a power both in \(G_3(B)\) and in counting the possible \(B\)'s by size would require a divisor exponent strictly between \(3/8\) and \(1/2\). This model asserts no additive solution.
+Why is a separate argument needed? At the level of sizes take cube
+factors \(1,p,q\) with primes of exponent \(1/4\) on the \(X\) scale
+and three further prime roots of exponents \(1/2,1/8,1/8\).
+Then \(L/w\) has exponent \(1/4\), and a strict saving in \(G_3(B)\)
+at cost below \(X^{1/2}\) requires a divisor exponent strictly between
+\(3/8\) and \(1/2\). All subset sums are multiples of \(1/8\).
+This is a limitation of that test, without asserting an additive
+solution. The norm calculation instead retains divisibility **after
+taking a cube root** in a quadratic field.
+
+### Spacing for two square terms and a varying cube
+
+Write each reduced entry as
+\[
+ q_i=d_i b_i^3 r_i^2,\qquad y_i=d_i b_i,\qquad
+ x_i=(d/d_i)r_i,\qquad d=d_1d_2d_3 .
+\]
+Here \(d_i\) collects exactly the valuation-one primes of \(q_i\),
+and \(b_i\) the odd valuations at least three. In particular
+\(d_i b_i\) is squarefree, the \(y_i\) are pairwise coprime,
+and \((d_i,r_i)=1\). Permute the terms so that \(y_1=y_-\)
+and \(d_3\le d_2\), allowing either order for the two large factors.
+Use signs \(\sigma,\tau\in\{1,-1\}\) such that
+\(q_1+\sigma q_2=\tau q_3\).
+
+Fix \(s=y_1,t=y_2,d_1\mid s,d_2\mid t,d_3,r_3\), and the signs,
+with \(st>1\). Put \(D=-\sigma st\), \(K=\mathbb Q(\sqrt D)\) and
+\(h_3(K)=|\mathrm{Cl}(K)[3]|\). For \(y_3\le U\) the number of
+possibilities at height \(H\le X\) is
+\[
+ \ll_\varepsilon X^\varepsilon h_3(K)
+       \left(1+\frac{U}{d_3 b_1 b_2\sqrt{st}}\right).
+                                                         \tag{5}
+\]
+The term 1 counts a possible isolated direction. In applying this
+estimate it matters which root is fixed.
+
+Fix also \(e=(2,b_3)\) and write \(b=b_3/e\). Set
+\[
+ \alpha=d_1 b_1^2 r_1 + b_2 r_2\sqrt D,\qquad
+ M=s e^3 d_3 r_3^2,\qquad N_{K/\mathbb Q}\alpha=\tau M b^3 .
+\]
+We can write \((\alpha)=\mathfrak f\mathfrak a^3\) with integral
+ideals of norms \(M,b\) respectively, with \(X^{o(1)}\)
+choices for \(\mathfrak f\). Indeed each \(p\mid b\) is odd and prime to \(st\).
+The rational and irrational coefficients of \(\alpha\) are units at
+\(p\) by pairwise coprimality of the \(q_i\). Hence \(p\) splits,
+and only one prime above it occurs, to exponent at least three. Put
+that prime once in \(\mathfrak a\), including when \(p\mid r_3\).
+The residual ideal has norm \(M\), so there are at most \(\tau_{\rm div}(M)\)
+possibilities by quadratic prime factorization, with \(\tau_{\rm div}\)
+the divisor function.
+
+For fixed \(\mathfrak f\), the class of \(\mathfrak a\) has at most
+\(h_3(K)\) choices by cubing. Within one class choose a reference
+solution. The ratio of any \(\alpha\) to the reference has principal
+ideal the cube of a principal fractional ideal. Partition by the
+resulting unit modulo cubes. This costs a bounded factor by the
+quadratic unit theorem. Within each part, every two solutions satisfy
+\(\alpha/\alpha'=\xi^3\) for some \(\xi\in K^\times\). Thus
+\(\gamma=b'\xi\) satisfies
+\[
+ \gamma^3=\frac{\alpha\overline{\alpha'}}{\tau M},\qquad
+ (\gamma)=\mathfrak a\overline{\mathfrak a'},\qquad N\gamma=bb'.
+\]
+In particular \(\gamma=(l+j\sqrt D)/2\) is integral with \(l,j\in\mathbb Z\).
+The coefficient of \(\sqrt D\) in the displayed cube is
+\[
+ \frac{j(3l^2+D j^2)}8
+ = \frac{b_1 b_2(r_2r_1'-r_1r_2')}{\tau e^3 d_3 r_3^2}.
+\]
+At every \(p\mid b_1 b_2\) outside \(2,3\), the denominator on the
+right is a unit, \(p\mid D\) and \(p\nmid bb'\), hence \(p\nmid l\).
+So \(b_1b_2/(b_1b_2,6)\mid j\). If \(j=0\) the ratio of the two
+\(\alpha\)'s is rational. Its norm forces \(b/b'\) to be a square,
+so \(b=b'\) by squarefreeness. Positivity of the rational coefficients
+gives \(\alpha=\alpha'\), recovering the same solution.
+
+For the archimedean count put \(z(\alpha)=\alpha/\bar\alpha\) in
+one embedding. For different solutions in the same part,
+\[
+ |j|\sqrt{st}=|\gamma-\bar\gamma|,\qquad
+ z(\alpha)/z(\alpha')=(\gamma/\bar\gamma)^3 .
+\]
+In the imaginary case a small angular separation of the **cubes**
+alone would allow different cube roots. Instead choose
+\(\xi_\alpha^3=\alpha/\alpha_*\) relative to a fixed member of the
+part, so we may always take \(\xi=\xi_\alpha/\xi_{\alpha'}\).
+On the unit circle the points \(\xi_\alpha/\bar\xi_\alpha\)
+are separated in chord distance by at least
+\(b_1 b_2\sqrt{st}/(6\sqrt{bb'})\), since \(|\gamma|=\sqrt{bb'}\).
+In the real case the ratios \(\xi_\alpha/\bar\xi_\alpha\) are positive
+and their logs lie in an interval of length \(O(\log(2X))\) by the
+polynomial size of both embeddings of \(\alpha\) and its nonzero
+integer norm. For log distance \(h\) we have
+\(|\gamma-\bar\gamma|=2\sqrt{bb'}\sinh(h/2)\).
+Within any unit interval the separation is therefore
+\(\gg b_1 b_2\sqrt{st}/\sqrt{bb'}\). In both cases
+\(\sqrt{bb'}\le U/d_3\). Packing proves (5).
+
+For example let \(s=1,t=5,d_1=d_2=d_3=r_3=1\) and
+\(\alpha=(a+5\sqrt D)^3\). With \(D=-5\) and \(a=22,24\)
+the triples \((r_1,r_2,b_3)\) are \((2398,1327,609)\) and
+\((4824,1603,701)\), satisfying \(r_1^2+125r_2^2=b_3^3\).
+For \(D=5\) the corresponding triples are \((18898,1577,359)\)
+and \((22824,1853,451)\), with a minus sign. In both fields
+the comparison element \((22+5\sqrt D)(24-5\sqrt D)\) has
+\(j=20\), divisible by 5. This illustrates the spacing step only.
+
+### Summing the norm estimate
+
+Put \(y_i\in[Y_i,2Y_i)\) and \(d_3\in[J,2J)\) in dyadic intervals.
+For each fixed \(s,t\) the divisors \(d_1,d_2\) cost \(X^{o(1)}\).
+There are at most \(J\) choices for \(d_3\) and
+\[
+ r_3\le\frac{\sqrt X}{Y_3^{3/2}d_1d_2}.
+\]
+The product \(J/(d_1d_2)\le1\) by orientation, and in the second
+term of (5) all three \(d_i\) cancel up to a constant.
+For either sign,
+\[
+ \sum_{s,t}h_3(\mathbb Q(\sqrt{-\sigma st}))
+ \ll_\varepsilon X^\varepsilon Y_1 Y_2
+\]
+over these coprime squarefree parameters with \(st>1\).
+Each radicand occurs with divisor multiplicity, gives a distinct field
+for a fixed sign, and has absolute discriminant at most \(16 Y_1Y_2\).
+Use [Davenport–Heilbronn, as stated by Bhargava, Shankar and Tsimerman,
+Theorem 2, p. 440](sources/bst-2013-davenport-heilbronn.pdf#page=2).
+Consequently the box count is
+\[
+ \ll_\varepsilon X^{1/2+\varepsilon}
+ \left(\frac{Y_1Y_2}{Y_3^{3/2}}+
+       \frac1{\sqrt{Y_1Y_2Y_3}}\right).                   \tag{6}
+\]
+For \(E_\eta\) we have \(st>1\) for \(X>1\),
+\(Y_1Y_2Y_3\asymp W\) and \(Y_3\gg X^{1/4-3\eta}\).
+The first exponent is at most \(1/2+1/2+\eta-(5/2)(1/4-3\eta)\),
+the second at most \(1/4+\eta/2\). This proves (4) after absorbing
+the dyadic choices. At the balanced sizes \(Y_i\asymp X^{1/6}\),
+the first term still costs \(X^{7/12+\varepsilon}\). Thus the
+spacing argument by itself does not give the full asymptotics.
+
+The ideal-class partition also occurs in the
+[fixed-trace argument for consecutive powerful numbers](ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md#fixed-fibers-from-a-trace-equation)
+and the [fixed square–cube estimate](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#a-uniform-fixed-coefficient-estimate).
+Here both coefficients of \(\alpha\) move. A fixed trace or a fixed
+right side for a binary cubic is unavailable. The divisibility of \(j\)
+supplies the separation instead. [Heath-Brown, Theorems 1.1–1.2](sources/heath-brown-squarefull-2601.07817v1.pdf#page=3)
+give a global exponent \(3/5-3/1555\) for the unrestricted and specified
+coefficient counts. That global estimate does not give (4). These
+comparisons establish no priority.
 
 ## Common squares and the gcd distribution
 

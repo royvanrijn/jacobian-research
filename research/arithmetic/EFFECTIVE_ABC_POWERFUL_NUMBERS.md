@@ -59,7 +59,12 @@ and \(Y=\min(X,\exp H_q)\). We have \(\lambda\le\lambda_q\), so
  \ll_\varepsilon Y^{1070000267/2000000686+\varepsilon}.
 \]
 The last step uses the [two-tall-term bound at unit budget](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#exceptional-set-bounds-from-the-two-tall-terms).
-Its constant is independent of \(\lambda\). This gives a saving in the
+Its constant is independent of \(\lambda\). With the additional
+[two-factor estimate](ERDOS_943_RADICAL_AMPLIFICATION.md#the-unit-radical-budget),
+the same inclusion gives \(N_\lambda(X)\ll_\varepsilon Y^{1/3+\varepsilon}\)
+uniformly even for moving \(\lambda<1\). This changes the counting
+exponent only. The cutoff \(Y\) stays the same and the new implied
+constant is not evaluated. Either estimate gives a saving in the
 exponent of \(X\) for moving budgets when \(H_q\le\theta\log X\) with
 fixed \(0<\theta<1\). If \(H_q=o(\log X)\) the count is \(X^{o(1)}\).
 Independently, for any fixed \(0<u<1\), just counting all ordered

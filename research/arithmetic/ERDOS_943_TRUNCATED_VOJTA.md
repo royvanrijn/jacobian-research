@@ -15,6 +15,11 @@ A positive integer is square-full if its nonzero prime valuations are at least t
 In particular the exponent of \(X\) is at most \(2/m+\varepsilon\), since \(\operatorname{rad}(N)\le 2X\). Choosing the dimension sufficiently large, the bound is \(O_\varepsilon(X^\varepsilon)\).
 For sums, \(X=N\) gives the upper-bound form of [Erdős #943](https://www.erdosproblems.com/943). The difference bound concerns pairs of bounded height.
 
+The [amplification argument](ERDOS_943_RADICAL_AMPLIFICATION.md)
+compares Chey Loveday's independent proof and gives a signed
+weighted version uniform in real coefficients, a mixed-order
+all-height bound, and an application at unit radical budget.
+
 ## The shared radical divisor estimate
 
 For a positive primitive triple \(q=(u,v,w)\), \(u+v=w\), put \(L(q)=\operatorname{rad}(uvw)\). Under \(\mathrm V_m\), for fixed \(0<\delta<1\) and any squarefree \(D\ge1\), there are \(O_{m,\delta}(1)\) such triples over all heights with
