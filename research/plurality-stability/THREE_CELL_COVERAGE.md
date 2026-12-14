@@ -519,6 +519,13 @@ through .92, and [.16,.23] through .95, starting at .9025.
 All two-shell width laws and the stated relative neighborhoods
 are excluded through .95. The asymmetric bound alone still admits
 a losing 48-shell profile.
+[DP1–DP5](THREE_CELL_DISK_POLYNOMIAL.md) force the same signed
+Laguerre projection above .108 times the square root of the weighted
+width energy through .92 and .010 through .95. The bound also
+prices the gain. A signed fifth-degree test excludes one formal
+rank-one spectrum, but another passes the row-16 relaxation.
+A two-cut angular price excludes the DO5 example at .92.
+Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region
 only after removing earlier ones. A direct proof may remove a
