@@ -279,3 +279,89 @@ by at least \(m\) even though their ratio tends to one as \(n\)
 grows. The [prime-square test for Erdős #675](ERDOS_675_SCALED_POSITIVE_RETURNS.md)
 instead dilates prescribed offsets while keeping a common translation.
 The window averages above do not give that test.
+
+## Testing unions of one prescribed total length
+
+**Theorem (one total length).** Fix a genus or class as above and
+a single rational \(a>0\), for example \(a=1/2\). Either one of the
+following tests is equivalent to convergence to the unit Poisson
+process. In each test take **every** bounded finite union \(U\) of
+half-open intervals with rational endpoints and total length exactly
+\(a\), in units of the mean spacing.
+\[
+\begin{aligned}
+ \Pr(Y_X(U)=0)&\longrightarrow e^{-a},                         &&\text{(8)}\\
+ \Pr(Y_X(U)=1)-a\Pr(Y_X(U)=0)&\longrightarrow0.               &&\text{(9)}
+\end{aligned}
+\]
+Only the total length is fixed. The number of components and their
+separations are unrestricted. A single interval law would not give
+this hypothesis. Neither test requires a convergence rate.
+
+**Proof.** Necessity follows by convergence of counts on continuity
+sets. For sufficiency, take any subsequential limit \(\Xi\), using
+[tightness, simplicity and Lebesgue intensity](HEIMRATH_POISSON_MOMENTS.md#joint-poisson-laws-point-processes-and-gaps).
+It has no point at any fixed endpoint almost surely. Thus the chosen
+test holds exactly for the limiting counts. The remaining limits in
+the proof are taken **after** passage to this point process.
+
+For a finite rational union \(I\) of length \(T\), select length
+\(b\) from \(I\), where \(0<b<T\) is rational. Subdivide into \(m\)
+cells of equal length respecting the component boundaries, and
+choose exactly \(mb/T\) cells uniformly without replacement, independently
+of \(\Xi\). Take \(m\) through suitable multiples. Almost surely the
+\(N=\Xi(I)\) points eventually occupy distinct cells. For any specified
+\(j\) of them, the probability of including just those points is
+\[
+ \binom{m-N}{mb/T-j}\big/\binom m{mb/T}
+       \longrightarrow (b/T)^j(1-b/T)^{N-j}.
+\]
+Thus the selected count has limiting conditional law
+\(\operatorname{Bin}(N,b/T)\). One can average any bounded test of
+this count together with counts on a fixed disjoint set by bounded
+convergence. Every selection has the required exact length.
+
+First take \(I=I_T\) an interval of integer length \(T>a\) and select
+\(b=a\). Put \(R_T=\Xi(I_T)/T\), so \(\mathbb E R_T=1\). As
+\(T\to\infty\), the conditional probabilities of zero and one from
+the binomial law differ from \(e^{-aR_T}\) and \(aR_T e^{-aR_T}\)
+by \(o(1)\) in mean. Indeed the binomial formulas converge uniformly
+for bounded \(R_T\), and \(\Pr(R_T>K)\le1/K\). Under (8) this gives
+\[
+ \mathbb E\big[e^{-aR_T}-e^{-a}+ae^{-a}(R_T-1)\big]\to0.
+\]
+Under (9) it gives
+\[
+ \mathbb E\big[(R_T-1)(e^{-a}-e^{-aR_T})\big]\to0.
+\]
+Each integrand is nonnegative, vanishes only at \(1\), and is bounded
+away from zero outside every neighborhood of \(1\) on \([0,\infty)\).
+Hence \(R_T\to1\) in probability in either case.
+
+Next fix any finite rational union \(V\) of length \(0<v<a\).
+Take \(I_T\) disjoint from \(V\) and now select \(b=a-v\) in it.
+The two conditional probabilities converge in mean to \(e^{-b}\)
+and \(be^{-b}\), by the same binomial formulas and the concentration
+just proved. Write \(p_j=\Pr(\Xi(V)=j)\). For the union of \(V\)
+with the selected cells, the limiting probabilities are therefore
+\(e^{-b}p_0\) and \(e^{-b}(p_1+bp_0)\). This calculation uses no
+independence between \(\Xi(V)\) and \(\Xi(I_T)\). It yields
+\(p_0=e^{-v}\) under (8), or \(p_1=vp_0\) under (9).
+
+In the void case take any finite rational union \(W\) of length
+\(w>0\). Select length \(uw\) in \(W\) by the same construction
+for rational \(0<u<\min(1,a/w)\). The last paragraph gives
+\(\mathbb E(1-u)^{\Xi(W)}=e^{-uw}\). Analyticity of the probability
+generating function on the open unit disk gives the Poisson law,
+in particular the void probability, for all such \(W\). Apply
+[the finite-union void criterion (P.6)](HEIMRATH_PALM_TRANSFER.md#a-criterion-using-voids-in-finite-unions).
+In the singleton case use [the small-union criterion (15)](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md#a-bounded-test-for-poisson-statistics-and-gaps)
+with cap \(a\). Thus every subsequential limit is unit Poisson. This
+proves sufficiency.
+
+**Arithmetic consequence.** In (7) for \(g(z)=\mathbf1_{\{z=0\}}\)
+it suffices to take just the unions of length \(1/2\). Indeed for
+each fixed union of that length the limiting error in (7) is the
+limsup of the absolute discrepancy in (9), by (3). Conversely
+process convergence gives (9) and hence (7) there. The order of
+limits in (7) is unchanged. The cancellation itself remains open.

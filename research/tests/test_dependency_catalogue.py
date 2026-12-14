@@ -131,6 +131,32 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (current, goal):
             self.assertEqual(state[key]["state"], "open", key)
 
+    def test_one_total_length_only_transfers_a_supplied_limit(self):
+        test = "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION"
+        process = "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS"
+        prime = "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
+        singleton = "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY"
+        void = "GAP-HEIMRATH-HALF-LENGTH-VOIDS"
+        group = self.graph.components["HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES"]
+        state = self.graph.evaluate(distinct_blockers=True)
+        self.assertEqual(state[test]["state"], "proved")
+        for key in group:
+            self.assertEqual(state[key]["state"], "open", key)
+        for premise in (prime, void):
+            state = self.graph.evaluate({premise: "proved"}, distinct_blockers=True)
+            for key in group:
+                if key != premise:
+                    self.assertEqual(state[key]["assumptions"], [premise], key)
+            for key in ("GAP-HEIMRATH-U-ALL-ORDERS", "HYP-ERDOS675-PRESCRIBED-NORM-TUPLES"):
+                self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({prime: "proved", test: "open"}, distinct_blockers=True)
+        self.assertEqual(state[singleton]["assumptions"], [prime])
+        self.assertEqual(state[process]["state"], "open")
+        state = self.graph.evaluate({prime: "proved", "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON": "open"},
+                                    distinct_blockers=True)
+        self.assertEqual(state[singleton]["state"], "open")
+        self.assertEqual(state[process]["state"], "open")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

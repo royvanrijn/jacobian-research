@@ -2411,7 +2411,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Square-root exponent for finite certificate losses forced by nonconvergence | Internal result | proved | [Source](COLLATZ_SCALE_TRANSFER.md) |
 | Every large cutoff requires at least square root of log cumulative losses | Internal result | proved | [Source](COLLATZ_SCALE_TRANSFER.md) |
 
-**Computed obligations:** 219 unresolved; 83 resolved within their exact scope.
+**Computed obligations:** 220 unresolved; 83 resolved within their exact scope.
 
 
 Scope limits:
@@ -2753,9 +2753,10 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) — GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON
 - **mathematical / open:** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](HEIMRATH_INERT_SHORT_INTERVALS.md) — GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON
 - **mathematical / open:** [For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION
-- **mathematical / open:** [For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION
+- **mathematical / open:** [For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant. By the one-length criterion it suffices to treat total length exactly 1/2.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION
 - **mathematical / open:** [Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)).](ERDOS_675_SCALED_POSITIVE_RETURNS.md) — GAP-ERDOS675-SPARSE-POSITIVE-MISSES
 - **mathematical / open:** [For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.](ERDOS_675_SCALED_POSITIVE_RETURNS.md) — GAP-ERDOS675-PRIME-SQUARE-EXCESS
 - **mathematical / open:** [For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed.](PRIME_SPLITTING_DECOMPOSITIONS.md) — GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET
+- **mathematical / open:** [For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove (7) for the indicator of zero on the fixed list (1), with one admissible r per discriminant. Take X to infinity before the prime cutoff Y.](HEIMRATH_FIXED_PRIME_COMPARISONS.md) — GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

@@ -136198,7 +136198,7 @@
         {
           "node": "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
           "kind": "mathematical",
-          "question": "For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant.",
+          "question": "For every genus and class of every fixed negative discriminant prove (7) with g the indicator of zero on every bounded finite rational interval union of length strictly between zero and one. Use the fixed list (1) with any one admissible r per discriminant. By the one-length criterion it suffices to treat total length exactly 1/2.",
           "source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md"
         },
         {
@@ -136218,6 +136218,12 @@
           "kind": "mathematical",
           "source": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
           "node": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
+        },
+        {
+          "question": "For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove (7) for the indicator of zero on the fixed list (1), with one admissible r per discriminant. Take X to infinity before the prime cutoff Y.",
+          "kind": "mathematical",
+          "source": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "node": "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
         }
       ],
       "scope_notes": [
@@ -136713,7 +136719,8 @@
         "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
         "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING",
         "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT",
-        "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
+        "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -426179,7 +426186,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-            "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
             "locator": "Remaining cancellation tests, first test in (7)"
           }
         ],
@@ -426198,7 +426205,7 @@
         "sources": [
           {
             "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-            "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
             "locator": "Remaining cancellation tests, second test in (7)"
           }
         ],
@@ -430218,6 +430225,99 @@
             "path": "factorial/image-rigidity/MULTIVARIATE_SHARED_EFFECTIVE_EVENTUAL_ANGLES.md",
             "sha256": "bfd5410831d869d60d6f176395555663199bca39fc5e190fde521cd68e3edd7b",
             "locator": "Opening theorem, terminal index J_ang for fully shared rows"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION",
+        "title": "Testing Poisson convergence at one prescribed total length",
+        "scope": "For any fixed rational a>0 and each fixed genus or class, either the void limit exp(-a) or the vanishing singleton discrepancy on all finite rational interval unions of total length exactly a characterizes unit Poisson process convergence at the mean spacing. The number of components and their separations are unrestricted.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+            "locator": "Testing unions of one prescribed total length, theorem and proof"
+          },
+          {
+            "path": "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "sha256": "d2539149f2bcac184d7adc3826bdcd1ea0cbe1146ea9dacefe844ea401781b10",
+            "locator": "Joint Poisson laws, point processes and gaps, tightness, intensity and simplicity"
+          },
+          {
+            "path": "arithmetic/HEIMRATH_PALM_TRANSFER.md",
+            "sha256": "e75c9e009e434ac79cbe784dc3dfafab15978d6c5c0e8ed540548fd41dc2c267",
+            "locator": "A criterion using voids in finite unions, (P.6)"
+          },
+          {
+            "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
+            "locator": "A bounded test for Poisson statistics and gaps, (15)"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-HEIMRATH-HALF-LENGTH-VOIDS",
+        "title": "Void probability for unions of total length one half",
+        "scope": "For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove the probability of zero represented values tends to exp(-1/2).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+            "locator": "Testing unions of one prescribed total length, (8) at a=1/2"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+        "title": "Singleton identity for unions of total length one half",
+        "scope": "For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove the probability of one represented value minus half the probability of zero tends to zero.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+            "locator": "Testing unions of one prescribed total length, (9) at a=1/2"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+        "title": "Fixed prime cancellation for unions of total length one half",
+        "scope": "For every fixed negative discriminant and each genus or class, take every fixed bounded finite union of half-open intervals with rational endpoints and total length exactly 1/2 at the mean spacing. Prove (7) for the indicator of zero on the fixed list (1), with one admissible r per discriminant. Take X to infinity before the prime cutoff Y.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+            "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+            "locator": "Testing unions of one prescribed total length, arithmetic consequence and (7)"
           }
         ],
         "endpoint_role": "active_goal",
@@ -670932,7 +671032,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+          "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
           "locator": "Short intervals with small inert labels, (4) and the repeated-prime partition"
         },
         "dependency_coverage": "partial"
@@ -670950,7 +671050,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+          "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
           "locator": "Comparing the two centers through Remaining cancellation tests, (2)–(3) and (5)–(7)"
         },
         "dependency_coverage": "partial"
@@ -673787,6 +673887,22 @@
           "path": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md",
           "sha256": "4c0ee13ba4cd9b458642592a7cc882653af3fd656708f1c54dd557378453aa39",
           "locator": "Two other sufficient window hypotheses, H prime is polynomial when r,u are positive and the axes are settled separately"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION",
+        "premises": [
+          "ARITH-HEIMRATH-UNCONDITIONAL-PROCESS-STRUCTURE",
+          "ARITH-HEIMRATH-FINITE-UNION-VOID-CRITERION",
+          "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+        ],
+        "conclusion": "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+          "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+          "locator": "Testing unions of one prescribed total length, exact sampling without replacement, concentration from either identity, completion to length a and thinning"
         },
         "dependency_coverage": "partial"
       }
@@ -683217,7 +683333,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
               "locator": "Remaining cancellation tests, first test of (7), converse by (3)"
             },
             "dependency_coverage": "partial"
@@ -683232,7 +683348,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
               "locator": "Remaining cancellation tests, first test of (7), forward implication by (3)"
             },
             "dependency_coverage": "partial"
@@ -683350,7 +683466,10 @@
           "GAP-HEIMRATH-FINITE-UNION-VOIDS",
           "GAP-HEIMRATH-ANCHORED-MIXED-BOXES",
           "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
-          "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION"
+          "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
+          "GAP-HEIMRATH-HALF-LENGTH-VOIDS",
+          "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+          "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES"
         ],
         "directions": [
           {
@@ -683486,7 +683605,7 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
               "locator": "Remaining cancellation tests, second test of (7), converse by (3)"
             },
             "dependency_coverage": "partial"
@@ -683501,8 +683620,110 @@
             "status": "proved",
             "proof": {
               "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
-              "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
               "locator": "Remaining cancellation tests, second test of (7), forward implication by (3)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-HALF-VOIDS-FROM-UNION-VOIDS",
+            "premises": [
+              "GAP-HEIMRATH-FINITE-UNION-VOIDS"
+            ],
+            "conclusion": "GAP-HEIMRATH-HALF-LENGTH-VOIDS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, restrict the void probability to length 1/2 in (8)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-PROCESS-FROM-HALF-VOIDS",
+            "premises": [
+              "GAP-HEIMRATH-HALF-LENGTH-VOIDS",
+              "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION"
+            ],
+            "conclusion": "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, sufficiency of (8) at a=1/2"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-HALF-SINGLETONS-FROM-SMALL-UNIONS",
+            "premises": [
+              "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY"
+            ],
+            "conclusion": "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, restrict the singleton discrepancy to length 1/2 in (9)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-PROCESS-FROM-HALF-SINGLETONS",
+            "premises": [
+              "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+              "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION"
+            ],
+            "conclusion": "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, sufficiency of (9) at a=1/2"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-HALF-PRIMES-FROM-FIXED-PRIMES",
+            "premises": [
+              "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION"
+            ],
+            "conclusion": "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, restriction of (7) to length 1/2"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-HALF-PRIMES-FROM-HALF-SINGLETONS",
+            "premises": [
+              "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, arithmetic consequence, (9) gives (7) at the same length by (3)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-HALF-SINGLETONS-FROM-HALF-PRIMES",
+            "premises": [
+              "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+              "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
+              "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
+              "locator": "Testing unions of one prescribed total length, arithmetic consequence, (7) gives (9) at the same length by (3)"
             },
             "dependency_coverage": "partial"
           }
@@ -1078781,7 +1079002,8 @@
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
           "claims": [
             "ARITH-HEIMRATH-SMALL-INERT-LABELS",
-            "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
+            "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON",
+            "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION"
           ],
           "dependencies": [
             "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
@@ -1078793,21 +1079015,22 @@
             "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
             "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
             "EXT-HL-SIEGEL-WALFISZ",
-            "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+            "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION",
+            "ARITH-HEIMRATH-UNCONDITIONAL-PROCESS-STRUCTURE",
+            "ARITH-HEIMRATH-FINITE-UNION-VOID-CRITERION"
           ],
           "gaps": [
             "GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION",
             "GAP-HEIMRATH-FIXED-PRIME-VOID-CANCELLATION",
             "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
-            "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY"
+            "GAP-HEIMRATH-SMALL-UNION-SINGLETON-IDENTITY",
+            "GAP-HEIMRATH-HALF-LENGTH-VOIDS",
+            "GAP-HEIMRATH-HALF-LENGTH-SINGLETON-IDENTITY",
+            "GAP-HEIMRATH-HALF-LENGTH-FIXED-PRIMES",
+            "GAP-HEIMRATH-FINITE-UNION-VOIDS",
+            "GOAL-HEIMRATH-QUADRATIC-POISSON-PROCESS"
           ],
           "statements": [
-            {
-              "locator": "Lemma (small inert labels).** If \\(A\\to\\infty\\), \\(1\\le h\\le C_0s\\)",
-              "nodes": [
-                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
-              ]
-            },
             {
               "locator": "Theorem (fixed prime comparison).** Put",
               "nodes": [
@@ -1078815,15 +1079038,31 @@
               ]
             },
             {
+              "locator": "Lemma (small inert labels).** If \\(A\\to\\infty\\), \\(1\\le h\\le C_0s\\)",
+              "nodes": [
+                "ARITH-HEIMRATH-SMALL-INERT-LABELS"
+              ]
+            },
+            {
               "locator": "Corollary (third moment and voids).** Use either of the following",
               "nodes": [
                 "ARITH-HEIMRATH-FIXED-PRIME-COMPARISON"
               ]
+            },
+            {
+              "locator": "Theorem (one total length).** Fix a genus or class as above and",
+              "kind": "theorem",
+              "line": 284,
+              "title": "Theorem (one total length).** Fix a genus or class as above and",
+              "nodes": [
+                "ARITH-HEIMRATH-ONE-TOTAL-LENGTH-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
             }
           ],
           "role": "proof",
           "explanation": "Small inert labels for every fixed genus and the common-cofactor comparison on fixed prime lists, including class transfer.",
-          "sha256": "5e6ddd9197b3515e0c23d01ae79720500c96975711b10e70585cf74a652082df"
+          "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473"
         },
         {
           "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
