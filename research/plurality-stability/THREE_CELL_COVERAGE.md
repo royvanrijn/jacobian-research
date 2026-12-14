@@ -756,6 +756,15 @@ horizontal coordinate \(\max(2,10\sqrt{1-r^2})\), equal to
 The common height law forces reflection and a signed slope
 comparison gives exact rigidity.
 
+The [cyclic slope comparison CSB1–CSB5](THREE_CELL_CYCLIC_SLOPE_BARRIER.md)
+removes affine separation and the junction assumption. At \(.93\le r<1\)
+it suffices that every oriented interface normal lie in its reference
+cone of slope .04. Alternatively, in the coordinates of CSB4 it
+suffices to have disagreement area at most .01 inside radius 10 and
+the sector test of tolerance \(.07|X|\) from radius 5 to \(10/(1-r)\).
+A signed flux estimate allows arbitrary exterior component counts.
+It remains to force one of these conditions for an arbitrary maximizer.
+
 ## Routes tested against the whole remaining interval
 
 - **A geometric test at all positive correlations.** If an affine line

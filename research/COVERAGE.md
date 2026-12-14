@@ -6,16 +6,15 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9774/9778 documents; 9614 explicit source declarations indexed. 4 coverage issues.
+**Inventory:** 9777/9780 documents; 9614 explicit source declarations indexed. 3 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
 ## Coverage issues
 
+- unmapped retained document: dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md
 - unmapped retained document: dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md
-- unmapped retained document: plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md
-- unmapped retained document: plurality-stability/check_three_cell_cyclic_slope_barrier.cpp
-- unmapped retained document: plurality-stability/check_three_cell_cyclic_slope_barrier.py
+- unmapped retained document: dixmier/dixmier-formal-lifting/check_kiselev_fibres.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -7634,6 +7633,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/THREE_CELL_CYCLIC_RADIAL_HEAD.md](plurality-stability/THREE_CELL_CYCLIC_RADIAL_HEAD.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | CH1–CH8, joint radial Gram, exact categorical support, projected feature and shifted head charges |
 | [plurality-stability/THREE_CELL_CYCLIC_RADIAL_TRACE.md](plurality-stability/THREE_CELL_CYCLIC_RADIAL_TRACE.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-RADIAL-TRACE, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Local radial endpoint mass, angular lower envelope and spectral support RT1–RT4. |
 | [plurality-stability/THREE_CELL_CYCLIC_RESIDUAL_LATTICE.md](plurality-stability/THREE_CELL_CYCLIC_RESIDUAL_LATTICE.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-RESIDUAL-LATTICE, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Lattice and exact orbit support bounds RL1–RL5. |
+| [plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md](plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER, PIS-THREE-CELL-FINITE-SECTOR-RIGIDITY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY, GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED | CSB1–CSB5 give rigidity for actual maximizers under a common normal cone bound or a finite position test without affine separation on [.93,1). |
 | [plurality-stability/THREE_CELL_CYCLIC_SOURCE_RIGIDITY.md](plurality-stability/THREE_CELL_CYCLIC_SOURCE_RIGIDITY.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-SOURCE-RIGIDITY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | Conditions and proof for three cyclic cancellation tests on actual winners. |
 | [plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md](plurality-stability/THREE_CELL_CYCLIC_TWO_STEP.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-TWO-STEP, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | CY1–CY9, cyclic comparison, failure of orientation per ellipse, displacement sorting and the rectangle formula |
 | [plurality-stability/THREE_CELL_CYCLIC_TYPE_SEAM_CONTINUATION.md](plurality-stability/THREE_CELL_CYCLIC_TYPE_SEAM_CONTINUATION.md) | proof | 0 | PIS-THREE-CELL-CYCLIC-TYPE-SEAM-CONTINUATION, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Thin-cusp exclusion and continuation with fixed labels, followed by the rotation argument for closed branches. |
@@ -8502,6 +8502,8 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/check_three_cell_cyclic_purification_gain.py](plurality-stability/check_three_cell_cyclic_purification_gain.py) | evidence | 0 | PIS-THREE-CELL-CYCLIC-PURIFICATION-GAIN, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | CG1–CG7, cyclic purification on one shared radial trace and directed exclusion of a core-confined defect |
 | [plurality-stability/check_three_cell_cyclic_radial_head.py](plurality-stability/check_three_cell_cyclic_radial_head.py) | evidence | 0 | PIS-THREE-CELL-CYCLIC-RADIAL-HEAD-COUPLING, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Directed check for Joint D875–D900 heads and the cyclic trace |
 | [plurality-stability/check_three_cell_cyclic_residual_lattice.py](plurality-stability/check_three_cell_cyclic_residual_lattice.py) | evidence | 0 | PIS-THREE-CELL-CYCLIC-RESIDUAL-LATTICE, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Lattice and exact orbit support bounds RL1–RL5. |
+| [plurality-stability/check_three_cell_cyclic_slope_barrier.cpp](plurality-stability/check_three_cell_cyclic_slope_barrier.cpp) | evidence | 0 | PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER | Directed integral check of the signed three-arm comparison (4) in CSB2. |
+| [plurality-stability/check_three_cell_cyclic_slope_barrier.py](plurality-stability/check_three_cell_cyclic_slope_barrier.py) | evidence | 0 | PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER, PIS-THREE-CELL-FINITE-SECTOR-RIGIDITY | Checks rotation, tail, area and signed flux bounds in CSB1–CSB5. |
 | [plurality-stability/check_three_cell_cyclic_source_rigidity.py](plurality-stability/check_three_cell_cyclic_source_rigidity.py) | evidence | 0 | PIS-THREE-CELL-CYCLIC-SOURCE-RIGIDITY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | Directed scalar replay of CY1–CY7. |
 | [plurality-stability/check_three_cell_d875_d900_adverse_overlap.py](plurality-stability/check_three_cell_d875_d900_adverse_overlap.py) | evidence | 0 | PIS-THREE-CELL-D875-D900-ADVERSE-OVERLAP, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Full adverse Gram cone, directed D900 radial row and ellipse transfer on [.884,.890] |
 | [plurality-stability/check_three_cell_d875_endpoint_join.py](plurality-stability/check_three_cell_d875_endpoint_join.py) | evidence | 0 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-8801-10000, PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-4401-5000, PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-8803-10000, PIS-THREE-CELL-D875-RELATIVE-INNER-JOIN-0881, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Exact signed-price transport, local comparison, and chord through .8803. |
