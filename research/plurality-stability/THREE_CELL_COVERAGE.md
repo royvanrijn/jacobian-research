@@ -11,10 +11,10 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le11283/12500=.90264\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) |
-| \(1-\tfrac12\,10^{-106}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) |
+| \(1-\tfrac12\,10^{-98}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) |
 
 The open unrestricted interval is
-\((.90264,1-\tfrac12\,10^{-106})\).
+\((.90264,1-\tfrac12\,10^{-98})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -567,7 +567,8 @@ cover their stated families throughout those intervals.
 | [Auxiliary Gaussian shell replacement](THREE_CELL_AUXILIARY_SHELL_BACKTRACKING.md) | \([.892,.920]\) for the adjacent near-pure core, \([.892,.944]\) for four separated core intervals, and the stated scaled families reaching 1 | The alternating tag conditions are on measured radial widths. Balanced ordinary replacements use an auxiliary Gaussian coordinate and cancel signed radial pressure through one or several exact radial moments. The conditions include all angular arrangements. |
 | [Relative nodal interpolation](THREE_CELL_RELATIVE_NODAL_COMPARISON.md) | \([.88,.95]\) | Arbitrary balanced radial widths admit a finite upper comparison with a within-panel variance loss and an error relative to the width deviation. The finite energy sign remains to be verified. |
 | [Joint second Hermite weight](THREE_CELL_JOINT_SECOND_HERMITE.md) | Positive rates for the width cap, \([.892,.920]\) for the tangent join | The linked radial and angular moments give \(W_2<.259\) for any aligned widths. A finite spectral example explains the remaining limitation of the rate and perimeter anchors. |
-| [Binary product pinning](THREE_CELL_BINARY_PRODUCT_PINNING.md) | \(0<r<1\) subject to the stated geometric and scale guards | Ordinary binary transfers and separated ray-pair transfers admit a fixed-physical-radius comparison. The mixed-tag core is still open, and soft quadratic tapering fails even for binary transfers. |
+| [Binary product pinning](THREE_CELL_BINARY_PRODUCT_PINNING.md) | \(0<r<1\) subject to the stated geometric and scale guards | Ordinary binary transfers and separated ray-pair transfers admit a fixed-physical-radius comparison. Soft quadratic tapering fails even for binary transfers. |
+| [Matched tangential weights](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) | \([.892,1)\) | Every ordinary planar change supported in the centered disk of physical radius \(4\cdot10^{-5}\) strictly decreases stability unless null. With balance the disk and the exterior tripod may also be translated together. The relative FP4 bound holds under the stated scale guard. |
 | [Mixed-tag product pinning](THREE_CELL_MIXED_TAG_PRODUCT_PINNING.md) | \([.892,1)\) with compact radius \(10^{-8}\), \([1/(1+10^{-9}),1)\) with radius \(1/40000\) | An actual maximizer with one exact simplex exterior is the simplex. At the higher rates, exact spectator-cell agreement plus one bounded binary end also suffices. No topological hypothesis is imposed. |
 | [Single-cell exterior](THREE_CELL_SINGLE_CELL_EXTERIOR.md) | \([.892,1)\) with spectator radius \(1/(2\cdot10^8)\), and \([1/(1+10^{-9}),1)\) with spectator radius \(1/80000\) | One actual maximizing cell agreeing with a centered obtuse wedge outside the disk determines the full simplex. Under tagged cone confinement, thinness of the two arms incident to one label suffices with the stated radius and noise bounds. |
 | [Reflected slope propagation](THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md) | \(r\ge.9\) with the stated stationary pressure and positional guards | On an exactly reflected graph, one intrinsic collar bounds the slope on the full exterior. RP8 has explicit noise-scale constants and only requires coarse positional confinement on the unobserved tail. |
@@ -691,10 +692,13 @@ partition. The integrated correction remains open.
    [BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md)
    test individual boundary shifts on the disputed disks and use
    the squared difference of interface normals in binary regions.
-   For \(e=\sqrt{2(1-r)}\le10^{-53}\) these points in \(B_5\) lie
+   [Matched tangential weights (5)–(7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md)
+   allow the local apex to vary while the three score directions
+   stay fixed, and charge paired mixing points on their midpoint disk.
+   For \(e=\sqrt{2(1-r)}\le10^{-49}\) these points in \(B_5\) lie
    within \(10e\) of the unique regular adjusted triple tie there.
    Repeating the rounding estimate gives linear regret at most
-   \(10^6 e\) before the derivative comparison. The
+   \(5\cdot10^5 e\) before the derivative comparison. The
    [translation and surface estimates UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md)
    then give exact uniqueness on this whole interval.
    At a rightmost failure in the gap the fixed-partition

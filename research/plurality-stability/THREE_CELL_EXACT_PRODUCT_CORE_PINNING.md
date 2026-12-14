@@ -1,7 +1,11 @@
 # Exact product factorization for the centered compact pinning step
 
-This is a reduction of the radius loss in Gaussian pinning.
-It does not establish a new optimality interval.
+The reduction below is completed by
+[matched tangential weights](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md).
+There FP4 holds with \(c=1.6\cdot10^{-8}\) for \(Q\ge1\) and
+\((1-r)\max(1,Q/b)^2/r\le10^{-9}\). A separate small-disk estimate
+extends strict compact comparison to the whole band \([.892,1)\)
+at physical radius \(4\cdot10^{-5}\).
 
 Use the centered reference tripod \(T\) in the planar noise
 coordinates, \(e=\sqrt{2(1-r)}\), \(\eta=e^2/(1+r)\),
@@ -84,8 +88,8 @@ The difference is
 \]
 In the quadratic form this is multiplied by \(d(x)\cdot d(y)\),
 with neither a fixed sign nor a second-order pointwise bound
-in the weight difference. This is the unpaid term for this
-factorization. In particular (FP4) does not follow from the
+in the weight difference. The matched comparison estimates this error after
+separating the three tangential contributions. In particular (FP4) does not follow from the
 unweighted pinning estimates and a layer argument alone.
 
 [Unweighted pinned Euclidean comparison](EUCLIDEAN_THREE_CELL_JUNCTION.md)
