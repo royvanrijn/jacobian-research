@@ -2342,6 +2342,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | From strict descent records to a deadline range | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
 | Unit inverse sieve for first deadline failures | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
 | Progressions protected against bounded extra odd counts | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| Nested periodic sets of possible integer requirements | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Density of budgets buying an extra step | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| All finite budget patterns have frequencies | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Finite-state and analytic criteria for one starting integer | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Integer cost discrepancy on every distinct prefix | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Weighted orbit sums from the integer costs | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Rounding up measures orbit occupation | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

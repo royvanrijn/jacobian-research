@@ -94102,6 +94102,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
 
+### ARITH-COLLATZ-BUDGET-PERIODS
+
+[Nested periodic sets of possible integer requirements](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** For any fixed start, the budgets buying one more step are the successive first positive elements of nested periodic images of the integers. Each depth forces periodic gaps of a known maximal length in that image.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-BUDGET-GROWTH
+
+[Density of budgets buying an extra step](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** For the rule without record changes the mark set is finite at arrival, has positive density equal to the surviving real fraction on escape, and grows logarithmically in the budget on a nontrivial cycle. The latter case has a rational growth ratio per lap.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-BUDGET-PATTERNS
+
+[All finite budget patterns have frequencies](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** For each start the binary mark sequence admits periodic approximations in density. On escape its frequency law is given by translation on the profinite integers and an explicit closed set of positive measure and empty interior.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-BUDGET-AUTOMATA
+
+[Finite-state and analytic criteria for one starting integer](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** For any fixed start, arrival at 1 is equivalent to recognizability of its budget marks in some integer base, algebraicity of the mark series modulo some prime, or analytic continuation through some arc. On either kind of nonarrival there is a strong natural boundary and every base and prime fail.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-MEAN-DISCREPANCY
+
+[Integer cost discrepancy on every distinct prefix](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** For N distinct preterminal states the mean gap between the cost and the line of slope P_(N-1) is comparable to the sum of min(N,max(i+1,x_i))/x_i over i<N-1. The error against the running sum of reciprocal survival factors is uniformly sublinear.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-WEIGHTED-OCCUPATION
+
+[Weighted orbit sums from the integer costs](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** On escape the mean discrepancy from the limiting line is sublinear and at least logarithmic. Its weighted series at exponent 1+s is comparable to the orbit sum of max(i+1,x_i)^(1-s)/x_i for every 0<s<1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
+### ARITH-COLLATZ-REFLECTED-BUDGET
+
+[Rounding up measures orbit occupation](arithmetic/COLLATZ_BUDGET_WORD.md)
+
+**Exact scope:** The forward rounded-up increments sample the reflected periodic sets. On every distinct prefix avoiding the zero update and on any escape, the mean surplus across budgets through N is comparable to the sum of min(1,N/x_i). Its weighted series recovers the orbit reciprocal-power sum for 0<s<1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

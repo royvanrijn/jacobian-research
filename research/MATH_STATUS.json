@@ -132239,6 +132239,195 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-PERIODS",
+          "title": "Nested periodic sets of possible integer requirements",
+          "scope": "For any fixed start, the budgets buying one more step are the successive first positive elements of nested periodic images of the integers. Each depth forces periodic gaps of a known maximal length in that image.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (periodic sets of requirements)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-GROWTH",
+          "title": "Density of budgets buying an extra step",
+          "scope": "For the rule without record changes the mark set is finite at arrival, has positive density equal to the surviving real fraction on escape, and grows logarithmically in the budget on a nontrivial cycle. The latter case has a rational growth ratio per lap.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (density and growth)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-PATTERNS",
+          "title": "All finite budget patterns have frequencies",
+          "scope": "For each start the binary mark sequence admits periodic approximations in density. On escape its frequency law is given by translation on the profinite integers and an explicit closed set of positive measure and empty interior.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (pattern frequencies)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-AUTOMATA",
+          "title": "Finite-state and analytic criteria for one starting integer",
+          "scope": "For any fixed start, arrival at 1 is equivalent to recognizability of its budget marks in some integer base, algebraicity of the mark series modulo some prime, or analytic continuation through some arc. On either kind of nonarrival there is a strong natural boundary and every base and prime fail.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (recognizability and the unit circle)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-MEAN-DISCREPANCY",
+          "title": "Integer cost discrepancy on every distinct prefix",
+          "scope": "For N distinct preterminal states the mean gap between the cost and the line of slope P_(N-1) is comparable to the sum of min(N,max(i+1,x_i))/x_i over i<N-1. The error against the running sum of reciprocal survival factors is uniformly sublinear.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (mean cost discrepancy)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-WEIGHTED-OCCUPATION",
+          "title": "Weighted orbit sums from the integer costs",
+          "scope": "On escape the mean discrepancy from the limiting line is sublinear and at least logarithmic. Its weighted series at exponent 1+s is comparable to the orbit sum of max(i+1,x_i)^(1-s)/x_i for every 0<s<1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Corollary (escape and a weighted orbit sum)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-REFLECTED-BUDGET",
+          "title": "Rounding up measures orbit occupation",
+          "scope": "The forward rounded-up increments sample the reflected periodic sets. On every distinct prefix avoiding the zero update and on any escape, the mean surplus across budgets through N is comparable to the sum of min(1,N/x_i). Its weighted series recovers the orbit reciprocal-power sum for 0<s<1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+              "locator": "Theorem (reflection and occupation)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_WORD.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
         }
       ],
       "open_questions": [
@@ -418871,6 +419060,42 @@
             "locator": "Directed reference integration"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-BREUER-SIMON-GAPS",
+        "title": "One-sided gaps force a strong natural boundary",
+        "scope": "Breuer and Simon, Theorem 1.6. For bounded coefficients along a subsequence bounded away from zero with each fixed negative translate tending to zero, the unit circle is a strong natural boundary.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+            "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+            "locator": "Theorem (recognizability and the unit circle)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-CHRISTOL-AUTOMATIC",
+        "title": "Algebraic series over finite fields are automatic",
+        "scope": "Christol’s theorem in Bridy, Theorem 1.1 and section 3.2. The coefficients of a formal power series over a finite field of q elements algebraic over the rational function field are q-automatic.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+            "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+            "locator": "Theorem (recognizability and the unit circle)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -656754,6 +656979,115 @@
           "locator": "RHT5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-PERIODS",
+        "conclusion": "ARITH-COLLATZ-BUDGET-PERIODS",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-EXCESS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (periodic sets of requirements)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-GROWTH",
+        "conclusion": "ARITH-COLLATZ-BUDGET-GROWTH",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-BUDGET-PERIODS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (density and growth)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-PATTERNS",
+        "conclusion": "ARITH-COLLATZ-BUDGET-PATTERNS",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-PERIODS",
+          "ARITH-COLLATZ-BUDGET-GROWTH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (pattern frequencies)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-AUTOMATA",
+        "conclusion": "ARITH-COLLATZ-BUDGET-AUTOMATA",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-PERIODS",
+          "ARITH-COLLATZ-BUDGET-GROWTH",
+          "EXT-ARITH-BREUER-SIMON-GAPS",
+          "EXT-ARITH-CHRISTOL-AUTOMATIC"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (recognizability and the unit circle)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MEAN-DISCREPANCY",
+        "conclusion": "ARITH-COLLATZ-MEAN-DISCREPANCY",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-PERIODS",
+          "ARITH-COLLATZ-BUDGET-GROWTH"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (mean cost discrepancy)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-WEIGHTED-OCCUPATION",
+        "conclusion": "ARITH-COLLATZ-WEIGHTED-OCCUPATION",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-GROWTH",
+          "ARITH-COLLATZ-MEAN-DISCREPANCY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Corollary (escape and a weighted orbit sum)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-REFLECTED-BUDGET",
+        "conclusion": "ARITH-COLLATZ-REFLECTED-BUDGET",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-PERIODS",
+          "ARITH-COLLATZ-BUDGET-GROWTH",
+          "ARITH-COLLATZ-BUDGET-PATTERNS",
+          "ARITH-COLLATZ-WEIGHTED-OCCUPATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "locator": "Theorem (reflection and occupation)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -755550,6 +755884,14 @@
               ],
               "locator": "Section 1, definition of survival weights on odd steps",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-GROWTH"
+              ],
+              "locator": "Section 1, definition of the real survival product",
+              "role": "context"
             }
           ]
         },
@@ -755678,6 +756020,88 @@
               ],
               "locator": "Definition of first strict descent, Computational results and the final record in t1.txt.gz, used to instantiate the conditional size bound",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BREUER-SIMON",
+          "title": "Natural Boundaries and Spectral Theory",
+          "citation": "Jonathan Breuer and Barry Simon, arXiv:1002.0823.",
+          "urls": [
+            "https://arxiv.org/abs/1002.0823"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "nodes": [
+                "EXT-ARITH-BREUER-SIMON-GAPS",
+                "ARITH-COLLATZ-BUDGET-AUTOMATA"
+              ],
+              "locator": "Theorem 1.6 and conditions (1.10) and (1.11), strong natural boundary",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BRIDY-CHRISTOL",
+          "title": "Automatic Sequences and Curves over Finite Fields",
+          "citation": "Andrew Bridy, arXiv:1604.08241.",
+          "urls": [
+            "https://arxiv.org/abs/1604.08241"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "nodes": [
+                "EXT-ARITH-CHRISTOL-AUTOMATIC",
+                "ARITH-COLLATZ-BUDGET-AUTOMATA"
+              ],
+              "locator": "Theorem 1.1 and section 3.2, algebraic implies automatic",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-BELL-LAGARIAS",
+          "title": "3x+1 inverse orbit generating functions almost always have natural boundaries",
+          "citation": "Jason P. Bell and Jeffrey C. Lagarias, arXiv:1408.6884.",
+          "urls": [
+            "https://arxiv.org/abs/1408.6884"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-AUTOMATA"
+              ],
+              "locator": "Theorem 1.2, comparison with backward orbit generating functions",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-RATIONAL-ALMOST-PERIODS",
+          "title": "Rationally almost periodic sequences, polynomial multiple recurrence and symbolic dynamics",
+          "citation": "Vitaly Bergelson, Joanna Kułaga-Przymus, Mariusz Lemańczyk and Florian K. Richter, arXiv:1611.08392.",
+          "urls": [
+            "https://arxiv.org/abs/1611.08392"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-PATTERNS"
+              ],
+              "locator": "Theorem 3.12 on rational discrete spectrum, here given by a concrete rotation model",
+              "role": "context"
             }
           ]
         }
@@ -1057162,6 +1057586,101 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks the restricted optimum and prices in RHT2 and supplies directed integration for RHT4."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_WORD.md",
+          "sha256": "df5f6266459ff6c27a3558a5e43605f16f83ff88cb4cb4f27139606ec9d8d045",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-BUDGET-PERIODS",
+            "ARITH-COLLATZ-BUDGET-GROWTH",
+            "ARITH-COLLATZ-BUDGET-PATTERNS",
+            "ARITH-COLLATZ-BUDGET-AUTOMATA",
+            "ARITH-COLLATZ-MEAN-DISCREPANCY",
+            "ARITH-COLLATZ-WEIGHTED-OCCUPATION",
+            "ARITH-COLLATZ-REFLECTED-BUDGET"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-INTEGER-EXCESS",
+            "EXT-ARITH-BREUER-SIMON-GAPS",
+            "EXT-ARITH-CHRISTOL-AUTOMATIC"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (periodic sets of requirements).** For \\(0\\le r<\\tau\\)",
+              "kind": "theorem",
+              "line": 71,
+              "title": "Theorem (periodic sets of requirements).** For \\(0\\le r<\\tau\\)",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-PERIODS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (density and growth).** Exactly the following alternatives",
+              "kind": "theorem",
+              "line": 109,
+              "title": "Theorem (density and growth).** Exactly the following alternatives",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-GROWTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (pattern frequencies).** Every finite word in the budget",
+              "kind": "theorem",
+              "line": 168,
+              "title": "Theorem (pattern frequencies).** Every finite word in the budget",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-PATTERNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (recognizability and the unit circle).** For every positive",
+              "kind": "theorem",
+              "line": 212,
+              "title": "Theorem (recognizability and the unit circle).** For every positive",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-AUTOMATA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (mean cost discrepancy).** Take any \\(N\\ge1\\) paid steps",
+              "kind": "theorem",
+              "line": 291,
+              "title": "Theorem (mean cost discrepancy).** Take any \\(N\\ge1\\) paid steps",
+              "nodes": [
+                "ARITH-COLLATZ-MEAN-DISCREPANCY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (escape and a weighted orbit sum).** On an escape,",
+              "kind": "corollary",
+              "line": 366,
+              "title": "Corollary (escape and a weighted orbit sum).** On an escape,",
+              "nodes": [
+                "ARITH-COLLATZ-WEIGHTED-OCCUPATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (reflection and occupation).** For \\(r<\\tau\\) and \\(K\\ge0\\),",
+              "kind": "theorem",
+              "line": 407,
+              "title": "Theorem (reflection and occupation).** For \\(r<\\tau\\) and \\(K\\ge0\\),",
+              "nodes": [
+                "ARITH-COLLATZ-REFLECTED-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The binary response of individual orbits to one extra unit, its pattern frequencies, finite-state and analytic obstructions and recovery of weighted orbit sums."
         }
       ]
     },
