@@ -84,6 +84,52 @@ Here \(U\) has nine positive and five negative letters, and \(\delta_b\) has exp
 
 By [Dynnikov and Prasolov, arXiv:1206.0898v2, Theorem 9](https://arxiv.org/pdf/1206.0898v2#page=47), two minimal braids closing to the same oriented link have equal exponent sum. See also [LaFountain and Menasco, arXiv:1302.1247v2, Theorem 1.2](https://arxiv.org/pdf/1302.1247v2#page=1). Rotating a braid diagram through a half turn in the page and orienting it downward realizes the reversed knot with unchanged crossing signs. Mirroring negates the sum. Thus the absolute sum separates all the parameters. This proof uses neither interval geometry nor eventual volume convergence.
 
+## 5. A test for a gap of two on the same parent
+
+**Proposition E5.** Fix \(b,k\) in E1 and put \(n=b-1\). There is an explicit system of polynomial equations of degree at most two over \(\mathbb Q\) with
+\(O(n^2(1+\log(2+q)+\log(2+t)))\) scalar variables and equations whose ideal is the unit ideal exactly when
+\(\operatorname{ar}_{\mathbb C}(K_{b,k})\le b-2\).
+A single such unit certificate would realize a hyperbolic prime gap of at least two by E1. No such certificate is claimed.
+
+**The seven generators.** Read the 32 letters of \(RD\) from [the fixed diagram](PROTECTED_UNIVERSAL_PARENT_CANDIDATE.md) on seven invertible \(n\)-by-\(n\) matrices \(X_i\), using
+\[
+ (a,b)\longmapsto (b,b^{-1}ab)
+ \quad\text{or}\quad (aba^{-1},a)
+\]
+for a positive or negative letter. Let \(Y\) denote the tuple just after \(R\). Impose equality of the final tuple with the initial tuple. These are precisely the Wirtinger equations after eliminating the intermediate meridians. The top entries \(X_1,X_5,X_7\) are meridians of the knot, \(C\), and \(D_0\) respectively. Define
+\[
+ L_D=Y_4Y_5,\qquad L_C=X_5^{-1}X_2X_3X_4X_5X_7,\qquad
+ A=X_5^{-q}L_C.
+\]
+Impose the two equations
+\[
+ X_7=L_D^q,\qquad X_5=A^t .
+\]
+
+Here is the peripheral check. With this Wirtinger convention a positive underpass appends the overpassing label to the conjugating word, and a negative one appends its inverse. Following a component once gives its parallel, with the self-writhe correction for the preferred longitude, as in [Audoux and Meilhan, Definition 1.11 and the classical interpretation on pp. 4–5](https://arxiv.org/pdf/1904.04763v4). Neither circle has self-crossings. Number crossings starting at one. The old circle passes under at 4, 5, 6 and 28, all positive. Its successive factors are \(X_5^{-1}X_jX_5\) for \(j=2,3,4\), then \(X_7\). The new circle passes under at 30 and 31, with product \(X_7^{-1}Y_4Y_5X_7\), equal to \(L_D\) by its closure relation. Thus \(L_C,L_D\) are based preferred longitudes and commute with their respective meridians. In particular \(A\) is the longitude after the first surgery. The two equations are exactly E2, also when \(q=0\). There are no diagonalizability or finite-order requirements on the circle images.
+
+**Irreducibility without enumerating words.** Choose a basis with
+\(X_1=I+e_1\phi\), where \(e_1\) is the first column of the identity and \(\phi\) is a variable row. Require \(\phi e_1\ne0\) by adjoining a scalar inverse. Invertibility of \(X_1\) already excludes \(1+\phi e_1=0\). Thus the knot meridian has one exceptional eigenvalue \(\mu=1+\phi e_1\notin\{0,1\}\) and is semisimple. All knot meridians in the filled group are conjugate with consistent orientation.
+
+Introduce an invertible matrix \(F\) with rows \(f_j\), where \(f_1=\phi\). For each \(2\le j\le n\) impose
+\[
+ e_j=\sum_{i=1}^{7}\sum_{h<j} a_{jih} X_i e_h,\qquad
+ f_j=\sum_{i=1}^{7}\sum_{h<j} c_{jih} f_h X_i
+\]
+with independent scalar coefficients. An irreducible representation admits such bases. Starting from the displacement line, at every proper prefix some generator takes some basis vector outside its span, or that span would be invariant. Choose this new vector as the next basis vector. This gives the first equations in the resulting coordinates. Repeat with the rows starting at \(\phi\), using irreducibility on the dual, since a stable proper nonzero row space has a stable proper nonzero annihilator. A subspace stable under all the invertible generators is also stable under their inverses by finite dimensionality.
+
+Conversely, if a nonzero invariant subspace were annihilated by \(\phi\), the row equations would make every row of \(F\) annihilate it. Hence \(X_1-I\) maps some vector of that subspace to a nonzero multiple of \(e_1\). The column equations now put all basis vectors in it. This proves irreducibility in both directions.
+
+**Size and exact scope.** Use inverse matrices with product equal to the identity, introduce entries for intermediate matrix products including \(FX_i\), and use binary powering for the two varying exponents, with the zeroth power equal to the identity. The fixed braid costs only a constant number of matrix operations. The two triangular lists use \(7n(n-1)\) scalar coefficients in total. With the intermediate products every equation has degree at most two, giving the stated counts. The counts concern equations and variables, without bounding expanded monomial counts or solving time.
+
+By [Cornwell, Theorem 1.2, Definition 1.8 and Proposition 2.12](sources/cornwell-kch-1310.7526v3.pdf), solutions over \(\mathbb C\) correspond in existence to rank \(n\) cord augmentations in the usual \(U=1,\ \mu\ne1\) convention. The uniform upper bound is \(n\). By the Nullstellensatz, no complex solution is equivalent to an identity \(\sum h_i P_i=1\) for the equation polynomials \(P_i\). The coefficients of the multipliers can be taken rational, since at any successful degree the coefficient equations are linear over \(\mathbb Q\). This proves E5. Failure to find a representation over some finite fields or within a search limit cannot certify this identity.
+
+**Corollary E6.** If a complex solution at \(b,k\) has \(A\) of finite order \(s\), then \(\operatorname{ar}_{\mathbb C}(K_{b,k'})=b-1\) for every nonnegative \(k'\) with
+\[
+ k'\equiv k\pmod{s/\gcd(s,d(d+1))}.
+\]
+Indeed only the exponent \(t\) changes, by \(d(d+1)(k'-k)\), so the same representation and both span witnesses still work. This gives a way to eliminate entire progressions from the gap-two search. It requires finite order only for \(A\) and gives no conclusion about other progressions.
+
 ## Replay
 
 From the repository root with the pinned Sage Python and SnapPy installation, run

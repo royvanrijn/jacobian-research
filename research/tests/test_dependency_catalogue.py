@@ -396,6 +396,30 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(no_distance[sharp]["state"], "proved")
         self.assertEqual(no_distance[periods]["state"], "proved")
 
+    def test_protected_unit_certificate_needs_the_marking_and_prime_conclusion(self):
+        target = "GAP-MRC-PRIME-GAP-TWO-REALIZATION"
+        unit = "GAP-MRC-PROTECTED-UNIT-IDEAL"
+        criterion = "MRC-PROTECTED-QUADRATIC-KCH-TEST"
+        progression = "MRC-PROTECTED-KCH-PROGRESSION"
+        prime = "MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME"
+        route = "MRC-PROTECTED-UNIT-IDEAL-TO-PRIME-GAP-TWO"
+        baseline = self.graph.evaluate()
+        self.assertEqual(baseline[unit]["state"], "open")
+        self.assertEqual(baseline[target]["state"], "open")
+        for key in (criterion, progression):
+            self.assertEqual(baseline[key]["state"], "proved", key)
+        self.assertEqual(set(self.graph.rules[route]["premises"]), {unit, criterion, prime})
+        hypothetical = self.graph.evaluate({unit: "proved"})
+        self.assertEqual(hypothetical[target]["state"], "conditional")
+        self.assertEqual(hypothetical[target]["assumptions"], [unit])
+        self.assertTrue(hypothetical[target]["hypothetical"])
+        no_marking = self.graph.evaluate({unit: "proved", "MRC-PROTECTED-SIMULTANEOUS-FILLINGS": "open"})
+        for key in (target, criterion, progression):
+            self.assertEqual(no_marking[key]["state"], "open", key)
+        no_interval = self.graph.evaluate({unit: "proved", "SRC-MRC-PROTECTED-INTERVAL-REPLAY": "open"})
+        self.assertEqual(no_interval[criterion]["state"], "proved")
+        self.assertEqual(no_interval[target]["state"], "open")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
