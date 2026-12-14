@@ -157,6 +157,35 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[singleton]["state"], "open")
         self.assertEqual(state[process]["state"], "open")
 
+    def test_factorial_specializations_respect_support_and_simple_root_scope(self):
+        simple = "GAP-ALL-EXPONENTS-SQUAREFREE"
+        shifted = "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS"
+        three = "GOAL-FACTORIAL-SFC-THREE-VARIABLES"
+        two = "GOAL-FACTORIAL-SFC-TWO-VARIABLES"
+        triangle = "GAP-SFC-D1-TRIANGLE-NONPRIME-POWER-WINDOWS"
+        axes = "GAP-FACTORIAL-BILINEAR-DOUBLED-PRIME-FOURTH-ROOT-AXIS"
+        binary = ("GAP-SFC-ARBITRARY-UNIVARIATE-TRINOMIALS",
+                  "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS",
+                  "GAP-FACTORIAL-BINARY-THREE-ADIC-WILD-CANCELED-ROW")
+        state = self.graph.evaluate(distinct_blockers=True)
+        self.assertEqual(state[simple]["state"], "proved")
+        for key in (*binary, shifted, triangle, axes):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({three: "proved"}, distinct_blockers=True)
+        for key in (*binary, triangle, axes):
+            self.assertEqual(state[key]["assumptions"], [three], key)
+        state = self.graph.evaluate({
+            two: "proved",
+            "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL": "open",
+            "FACTORIAL-ZERO-CONSTANT-BINARY-QUADRATIC-CHEBYSHEV-SQUAREFREE-TRANSFER": "open",
+        }, distinct_blockers=True)
+        for key in binary:
+            self.assertEqual(state[key]["assumptions"], [two], key)
+        for key in (simple, shifted, triangle, axes,
+                    "GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN",
+                    "GAP-SFC-HOMOGENEOUS-TRINOMIAL-SHIFTED-AXIS-TERMINAL"):
+            self.assertEqual(state[key]["state"], "open", key)
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

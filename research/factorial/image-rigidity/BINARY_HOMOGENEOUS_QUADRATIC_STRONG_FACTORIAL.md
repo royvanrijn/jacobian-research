@@ -177,6 +177,52 @@ is nonzero. This exact equivalence concerns the same coefficient triple and
 the same indices. It supplies no reduction of inhomogeneous quadratics to
 homogeneous ones.
 
+### Further support restrictions
+
+For the following implications use the actual support size after
+collecting terms. A proposed zero window over a characteristic-zero
+field involves only finitely many coefficients. Embed the field they
+generate over \(\mathbb Q\) into \(\mathbb C\) as in Section 4.
+A valuation used to select a case need not be preserved by this
+embedding. The contradiction uses only the polynomial equations for
+zero moments and the nonvanishing of the support coefficients.
+
+* \(SFC(3)\) covers the remaining [triangle windows](SFC_TRIANGLE_OVERLAP_MOMENTS.md).
+  The terms \(axy,byz,czx\) are distinct when \(abc\ne0\), and
+  dividing the \(j\)-th moment by \((j!)^2\) preserves its zeros.
+* \(SFC(2)\) covers the [univariate trinomial](SFC_UNIVARIATE_TRINOMIALS.md)
+  by taking all second exponents zero. Every moment is unchanged.
+  It also covers the [homogeneous initial-axis residual](SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md)
+  by taking the three distinct terms at start one. Neither restriction
+  proves an auxiliary sign or a statement about decoupled resultants.
+* \(SFC(2)\) excludes actual support-size zero blocks in the
+  [wild canceled row](BINARY_TWO_POLE_PRIME_POWER_CONSTANT_WINDOWS.md)
+  by applying it to the whole binary polynomial \(q+k\), including
+  any terms of positive valuation. This gives no claim about lifting
+  a specified residue configuration.
+* The total-degree-at-most-two assertion alone covers the
+  [doubled-prime fourth-root axes](BILINEAR_PRIME_TERMINAL_THREE_WINDOWS.md).
+  Let \(p\) be an odd prime, \(u^2=2\), \(x=u/2\), and \(n=2p-1\).
+  Then \(T_{2p}(x)=0\) and \(U_n(x)\ne0\), by taking angles
+  \(\pi/4\) and \(3\pi/4\). A multiple root \(A\) of
+  \(F_n(u,A)=G_n(x,A/2)\) must therefore be nonzero. Choose
+  \(d+e=u,\ de=1\), so \(e/d=\pm i\). The
+  [Chebyshev equivalence](BILINEAR_CHEBYSHEV_SQUAREFREE_TRANSFER.md)
+  with \(\sqrt{de}=1\) gives three zero moments of \(AXY+dX+eY\)
+  ending at \(2p\), contrary to the proposed degree-two assertion.
+
+In the constant-plus-power case, the [candidate exponents](ALL_EXPONENTS_AND_LARGE_EXPONENT_CUTOFF.tex)
+are already covered by the **simple-root assertion** in
+[the all-index theorem](ALL_UNIVARIATE_TWO_TERM_SFC.tex).
+Both use \(F_{n,m}(t)=\sum_{j=0}^n\binom nj(mj)!\,t^j\).
+The theorem treats every \(n,m\ge1\), including
+\(2^m<4n^2\) with \(m\) divisible by at least two distinct primes.
+This directly resolves the candidate question. For the
+[ordinary shifted polynomials](SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md)
+this identifies \(A_{n;0,m}(z)=z^n F_{n,m}(1/z)\). The question of
+individual squarefreeness at all orders with positive lower exponent
+remains separate from consecutive coprimality.
+
 ## 7. Exact replay and review scope
 
 The [native checker](verify_binary_homogeneous_quadratic_strong_factorial.py)

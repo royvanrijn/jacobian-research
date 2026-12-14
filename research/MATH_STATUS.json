@@ -79040,7 +79040,7 @@
           "node": "GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER"
         },
         {
-          "question": "Decide whether the actual repeated-root triple set is EMPTY: for EVERY integer a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1, or exhibit an actual repeated-root triple. A support-uniform eventual cutoff and finiteness of this set do not prove emptiness.",
+          "question": "Decide whether the ordinary repeated-root set is empty. For all integers a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1 or exhibit an actual repeated-root triple. The all-index constant-plus-power theorem settles a=0. Only a>=1 remains. The support-uniform eventual cutoff does not give emptiness.",
           "source": "factorial/image-rigidity/SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md",
           "kind": "mathematical",
           "node": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS"
@@ -167631,14 +167631,24 @@
       {
         "id": "GAP-ALL-EXPONENTS-SQUAREFREE",
         "kind": "gap",
-        "title": "Remaining squarefree exponents",
-        "scope": "Prove individual squarefreeness of all factorial binomial polynomials in the remaining finite-candidate exponent range; all-indexSFC alone does not prove individual squarefreeness.",
+        "title": "Individual simplicity of the remaining constant-plus-power candidates",
+        "scope": "For positive n,m with 2^m<4n² and at least two distinct prime divisors of m, prove that F_(n,m)(t)=sum_j binom(n,j)(mj)!t^j has simple roots. This is the a=0 case only. The first assertion of thm:all covers it directly.",
         "status": "open",
         "sources": [
           {
             "path": "factorial/image-rigidity/ALL_EXPONENTS_AND_LARGE_EXPONENT_CUTOFF.tex",
             "sha256": "604e1687ea759785fe5d97a2cf214c84732be10ac0df0cae208d7bd01435dcd7",
             "locator": "cor:candidates"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, same F_(n,m) as in thm:all, restrict the explicit simplicity statement to cor:candidates"
+          },
+          {
+            "path": "factorial/image-rigidity/ALL_UNIVARIATE_TWO_TERM_SFC.tex",
+            "sha256": "112d995972906353784af4f9ceb2b03eb7e71ce3e7bd52adc5a44c6869aeadc0",
+            "locator": "Theorem thm:all and Covering every exponent and the complete finite prefix, simple roots of F and P"
           }
         ],
         "topic": "factorial",
@@ -252875,7 +252885,7 @@
       {
         "id": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS",
         "title": "All-order individual squarefreeness or a repeated-root counterexample",
-        "scope": "Decide whether the actual repeated-root triple set is EMPTY: for EVERY integer a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1, or exhibit an actual repeated-root triple. A support-uniform eventual cutoff and finiteness of this set do not prove emptiness.",
+        "scope": "Decide whether the ordinary repeated-root set is empty. For all integers a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1 or exhibit an actual repeated-root triple. The all-index constant-plus-power theorem settles a=0. Only a>=1 remains. The support-uniform eventual cutoff does not give emptiness.",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -252888,6 +252898,11 @@
             "path": "factorial/image-rigidity/SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md",
             "sha256": "eba17e08f06ac6d0c848ef80bfc552f8233c649e79ad754b078729210f8c023d",
             "locator": "Scope limits after Section15"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, the reciprocal polynomial identifies the already covered lower exponent zero"
           }
         ],
         "assessment": "Open obligation: no eventual or finite-exception theorem proves this stronger statement.",
@@ -325092,7 +325107,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Sections 1–4; exact theorem and complete support cases"
           }
         ]
@@ -325110,7 +325125,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 1, Equations (2)–(5); Section 6 reversible reduction"
           }
         ]
@@ -325128,7 +325143,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 2, complete endpoint case split"
           }
         ]
@@ -325146,7 +325161,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 3, adjacent support and variable swap"
           }
         ]
@@ -325164,7 +325179,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 3, Equations (7)–(9) and preserved degrees"
           }
         ]
@@ -325182,7 +325197,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 3, monomial case"
           }
         ]
@@ -325200,7 +325215,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Theorem 1; Sections 1–4, finite coefficient-field embedding"
           }
         ]
@@ -325218,7 +325233,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 4, Equations (10)–(11)"
           }
         ]
@@ -325236,7 +325251,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
           }
         ],
@@ -325260,7 +325275,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
           }
         ],
@@ -325376,7 +325391,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-            "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Sections 5–6, Implications and the remaining targets, full support and one-way specializations"
           }
         ],
@@ -342206,6 +342221,11 @@
             "path": "factorial/image-rigidity/BINARY_TWO_POLE_PRIME_POWER_CONSTANT_WINDOWS.md",
             "sha256": "6f7a9a04344d3f2f458dabf18d1de79672b03aaebd7736ac43ae54aea531e067",
             "locator": "Section 10, Scope and remaining cases"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, whole q+k and coefficient-field embedding, use actual support"
           }
         ]
       },
@@ -344239,6 +344259,11 @@
             "path": "factorial/image-rigidity/SFC_UNIVARIATE_TRINOMIALS.md",
             "sha256": "5b6ad35e8bd1a5be2551a1d4823669d5f428f8ddcd5d858c277ce76cc041f938",
             "locator": "Opening statement and Computing a cutoff"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, three distinct powers, with second exponent zero"
           }
         ],
         "gap_kind": "mathematical",
@@ -344908,6 +344933,11 @@
             "path": "factorial/image-rigidity/SFC_TRIANGLE_EARLIER_DYADIC_WINDOWS.md",
             "sha256": "a3b9abba13cafe0f8799557639fcdeac46128c960733cadd28314f1e3e78786c",
             "locator": "The starts at Q-5, Q-6 and Q-7, and Range and exact checks"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, triangle, three terms and nonzero (j!)²"
           }
         ],
         "next_action": "Use the exact two-power relation and P_n jointly at the same point. The dyadic backwards recurrence forces nu(Delta/(abc))<1 at every normalized place above 2, and at unit triples forces nu(a+b+c)<=1/3 (<=1/4 for even n). All windows containing 2^k-1 are covered by the exact boundary reductions. For other orders determine the leading factorial layers for arbitrary binary digits or use further shifted residue and individual-root Frobenius tests. Quadratic coefficient fields are excluded outright, and cubic fields require 2 inert and n=3 mod 7. Above n=(2^t-1)Q with offset at most Q/2-2, use the leading factorial layer and backwards recurrence to force the residue constraint. The first two prefixes now have roots-of-unity gcd tests with infinite families, and the leading layer transfers to D a power of two. The residual orders and an all-order recurrence for D>1 remain open. All starts 2^k-4 are now excluded by the joint residue equations and the signed modulo-four carry calculation. Seek corresponding normalized residue and lift constraints at earlier dyadic offsets or outside the dyadic windows. The starts 2^k-5, 2^k-6 and 2^k-7 are excluded by joint leading trace equations and the exact Frobenius constraints. Earlier offsets require new factorial layers or a uniform reduction of all residue profiles."
@@ -362498,6 +362528,11 @@
             "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_FINITE_CERTIFICATE.md",
             "sha256": "a73fdccc5d81ef2ef3b72b12c4ade6bb9314a530dda9f4a4f0c3a40c2767e6c3",
             "locator": "Assignable axis profiles and the exact unified replay with cost bounds"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, three actual homogeneous terms at start one"
           }
         ],
         "next_action": "Replace the current residual scheduling by proofs that eliminate entire close-cluster families, or reduce the unconditional interior cutoff enough to run the exhaustive checker. Tight per-profile timings cannot compensate for over 9 times 10^74 scheduled mixed-axis evaluations.",
@@ -371018,6 +371053,11 @@
             "path": "factorial/image-rigidity/BILINEAR_PRIME_TERMINAL_THREE_WINDOWS.md",
             "sha256": "4376f382e2b91603277f45d3f23235bbf6b16d78d293a913c952d9f761b94ff8",
             "locator": "Section11, equation27 and explicit unramified exception"
+          },
+          {
+            "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+            "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+            "locator": "Section 6, Further support restrictions, u²=2, de=1 and A different from zero give the pure-cross three-window at 2p"
           }
         ]
       },
@@ -570984,7 +571024,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 1, Equations (2)–(5); Section 6 reversible reduction"
         },
         "dependency_coverage": "partial"
@@ -570999,7 +571039,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 2, complete endpoint case split"
         },
         "dependency_coverage": "partial"
@@ -571014,7 +571054,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 3, adjacent support and variable swap"
         },
         "dependency_coverage": "partial"
@@ -571028,7 +571068,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 3, Equations (7)–(9) and preserved degrees"
         },
         "dependency_coverage": "partial"
@@ -571042,7 +571082,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 3, monomial case"
         },
         "dependency_coverage": "partial"
@@ -571060,7 +571100,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Theorem 1; Sections 1–4, finite coefficient-field embedding"
         },
         "dependency_coverage": "partial"
@@ -571074,7 +571114,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 4, Equations (10)–(11)"
         },
         "dependency_coverage": "partial"
@@ -571088,7 +571128,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Theorem 1, support-size assertion"
         },
         "dependency_coverage": "partial"
@@ -571102,7 +571142,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 6, proof of each specialization and scalar-extension scope"
         },
         "dependency_coverage": "partial"
@@ -571116,7 +571156,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 6, proof of each specialization and scalar-extension scope"
         },
         "dependency_coverage": "partial"
@@ -571130,7 +571170,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 6, proof of each specialization and scalar-extension scope"
         },
         "dependency_coverage": "partial"
@@ -571144,7 +571184,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 6, proof of each specialization and scalar-extension scope"
         },
         "dependency_coverage": "partial"
@@ -673903,6 +673943,91 @@
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
           "sha256": "05a9777570dcbc161c758406b2b87aa2c4a21487b4871372457d6014df635473",
           "locator": "Testing unions of one prescribed total length, exact sampling without replacement, concentration from either identity, completion to length a and thinning"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-TRIANGLE-REMAINING-STARTS",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-THREE-VARIABLES"
+        ],
+        "conclusion": "GAP-SFC-D1-TRIANGLE-NONPRIME-POWER-WINDOWS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, triangle, three terms and nonzero (j!)²"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-UNIVARIATE-TRINOMIALS",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-TWO-VARIABLES"
+        ],
+        "conclusion": "GAP-SFC-ARBITRARY-UNIVARIATE-TRINOMIALS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, three distinct powers, with second exponent zero"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-HOMOGENEOUS-INITIAL-AXIS",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-TWO-VARIABLES"
+        ],
+        "conclusion": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, three actual homogeneous terms at start one"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-WILD-CANCELED-ROW",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-TWO-VARIABLES"
+        ],
+        "conclusion": "GAP-FACTORIAL-BINARY-THREE-ADIC-WILD-CANCELED-ROW",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, whole q+k and coefficient-field embedding, use actual support"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-FOURTH-ROOT-AXES",
+        "premises": [
+          "GOAL-FACTORIAL-SFC-BINARY-QUADRATICS",
+          "FACTORIAL-ZERO-CONSTANT-BINARY-QUADRATIC-CHEBYSHEV-SQUAREFREE-TRANSFER"
+        ],
+        "conclusion": "GAP-FACTORIAL-BILINEAR-DOUBLED-PRIME-FOURTH-ROOT-AXIS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, u²=2, de=1 and A different from zero give the pure-cross three-window at 2p"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SFC-SPECIALIZE-ALL-CANDIDATE-EXPONENTS",
+        "premises": [
+          "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL"
+        ],
+        "conclusion": "GAP-ALL-EXPONENTS-SQUAREFREE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
+          "locator": "Section 6, Further support restrictions, same F_(n,m) as in thm:all, restrict the explicit simplicity statement to cor:candidates"
         },
         "dependency_coverage": "partial"
       }
@@ -837601,7 +837726,9 @@
             "GAP-FACTORIAL-3"
           ],
           "dependencies": [],
-          "gaps": [],
+          "gaps": [
+            "GAP-ALL-EXPONENTS-SQUAREFREE"
+          ],
           "statements": [
             {
               "locator": "thm:all",
@@ -838638,7 +838765,7 @@
         },
         {
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
-          "sha256": "b101e905c72bad8929bd9ed5be4d9765398ce0331fee5f58276e8eaf4d25342c",
+          "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "role": "proof",
           "claims": [
             "FACTORIAL-HOMOGENEOUS-BINARY-QUADRATIC-SFC",
@@ -838650,11 +838777,24 @@
             "BHQ-SUPPORT-WINDOWS-CHARACTERISTIC-ZERO",
             "BHQ-SHARP-TWO-ZERO-WITNESS"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "GOAL-FACTORIAL-SFC-TWO-VARIABLES",
+            "GOAL-FACTORIAL-SFC-THREE-VARIABLES",
+            "GOAL-FACTORIAL-SFC-BINARY-QUADRATICS",
+            "FACTORIAL-ZERO-CONSTANT-BINARY-QUADRATIC-CHEBYSHEV-SQUAREFREE-TRANSFER",
+            "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL"
+          ],
           "gaps": [
             "GOAL-FACTORIAL-SFC-THREE-VARIABLES",
             "GOAL-FACTORIAL-SFC-TWO-VARIABLES",
-            "GOAL-FACTORIAL-SFC-BINARY-QUADRATICS"
+            "GOAL-FACTORIAL-SFC-BINARY-QUADRATICS",
+            "GAP-SFC-D1-TRIANGLE-NONPRIME-POWER-WINDOWS",
+            "GAP-SFC-ARBITRARY-UNIVARIATE-TRINOMIALS",
+            "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS",
+            "GAP-FACTORIAL-BINARY-THREE-ADIC-WILD-CANCELED-ROW",
+            "GAP-FACTORIAL-BILINEAR-DOUBLED-PRIME-FOURTH-ROOT-AXIS",
+            "GAP-ALL-EXPONENTS-SQUAREFREE",
+            "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS"
           ],
           "statements": [
             {
