@@ -120,6 +120,10 @@ class DependencyGraph:
                 self.nodes[node_id] = {**result, "kind": "result", "topic": topic["id"],
                                        "recorded_state": result.get("state"), "supplemental": False}
                 self._assumptions(result, node_id)
+                sources = result.get("sources", [])
+                _require(isinstance(sources, list), f"invalid node sources: {node_id}")
+                for source in sources:
+                    self._source(source, node_id)
         supplemental = self.graph.get("nodes", [])
         implications = self.graph.get("implications", [])
         _require(isinstance(supplemental, list), "graph.nodes must be a list")
@@ -296,7 +300,8 @@ class DependencyGraph:
         locked, intrinsic_stale = set(), set()
         for node_id in self.order:
             node = self.nodes[node_id]
-            sources = node.get("sources", []) if node["supplemental"] else []
+            # Report stale principal citations even when a separate route proves the claim.
+            sources = node.get("sources", [])
             stale_sources = self._freshness(sources, cache)
             record = {"id": node_id, "kind": node["kind"],
                       "title": node.get("title", node.get("label", node_id)),

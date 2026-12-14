@@ -178,6 +178,23 @@ class DependencyGraphTests(unittest.TestCase):
         stale = graph.stale_evidence(evaluation)
         self.assertEqual((stale[0]["owner"], stale[0]["reason"]), ("OLD", "missing"))
 
+    def test_principal_source_change_is_reported_with_a_fresh_proof_route(self):
+        self.result["sources"] = [self.sources["own"]]
+        self.node("INPUT")
+        self.rule("REDUCTION", ["INPUT"])
+        graph = self.graph()
+        self.assertEqual(graph.stale_evidence(), [])
+        (self.root / "own.md").write_text("Revised manuscript.\n")
+        evaluation = graph.evaluate()
+        self.assertEqual(evaluation["CLAIM"]["state"], "proved")
+        self.assertEqual([(row["owner"], row["path"]) for row in graph.stale_evidence(evaluation)],
+                         [("CLAIM", "own.md")])
+
+    def test_principal_source_requires_a_locator(self):
+        self.result["sources"] = [{**self.sources["own"], "locator": ""}]
+        with self.assertRaisesRegex(GraphValidationError, "missing exact source locator: CLAIM"):
+            self.graph()
+
     def test_false_premise_disables_route_without_negating_its_conclusion(self):
         self.node("FALSE", "falsified")
         self.rule("REDUCTION", ["FALSE"])
