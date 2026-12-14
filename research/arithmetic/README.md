@@ -2310,6 +2310,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integer Collatz countdown with a sharp cost comparison | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
 | Tail of the minimum first-descent budget | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
 | Prepaying an entire sequence of descent tests | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
+| Minimum common allocation for Collatz tests | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
+| Sharp pooled cost to halve the starting value | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
+| Strict separation between first-descent and halving budgets | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
+| Sharp budget for many descents on one orbit | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

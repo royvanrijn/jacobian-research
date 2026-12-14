@@ -93634,6 +93634,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence.
 
+### ARITH-COLLATZ-MINIMUM-ALLOCATION
+
+[Minimum common allocation for Collatz tests](arithmetic/COLLATZ_POOLED_BUDGET.md)
+
+**Exact scope:** For completed tests, the minimum total assigned to crossed levels equals the maximum cost of disjoint crossing intervals. For all starts through N the pooled minimum is at most the immediate one. The exact prefix charges are strictly increasing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions.
+
+### ARITH-COLLATZ-POOLED-TAIL
+
+[Sharp pooled cost to halve the starting value](arithmetic/COLLATZ_POOLED_BUDGET.md)
+
+**Exact scope:** For X=2^d and uniform starts in [X,2X), the tail of the sum of leg costs through halving has order (1+log K)/K up to X^(1/20). Allocating floor(b^(1/20))-1 cumulatively leaves order d X^(19/20) unpaid phase starts, optimal under that growth envelope. No control of subsequent visits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions.
+
+### ARITH-COLLATZ-SETTLEMENT-SEPARATION
+
+[Strict separation between first-descent and halving budgets](arithmetic/COLLATZ_POOLED_BUDGET.md)
+
+**Exact scope:** On infinitely many dyadic intervals [X,2X), every O(X^(1/20)) allocation fails immediate settlement on at least a constant times X^(19/20)(log X)^(3/2) starts paid by the smooth pooled rule. For the constructed two-leg family the ratio of minimum allocations is at least of order log X.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions.
+
+### ARITH-COLLATZ-REPEATED-DESCENT
+
+[Sharp budget for many descents on one orbit](arithmetic/COLLATZ_POOLED_BUDGET.md)
+
+**Exact scope:** For uniform b in [2^d,2^(d+1)) and 1<=r<=d/20 the cost to reach b/2^r or below has tail of order r(1+log K)/K for C r(1+log r)^2<=K<=2^(d/50). As r grows the cost is of order r(log r)^2 with probability 1-O(1/log r). The proof couples successive minima to gain cuts over a finite prefix. No fresh randomness is assumed at the reached integer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93767,6 +93823,7 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
 | ARITH-COLLATZ-BALANCE-UPDATE | claim | proved / partial | For B=30x+1 the next shifted state has twice its value equal to B+1 on an even step or 3B+29 on an odd step. The factor H(B) vanishes exactly at 1. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Definition and exact arithmetic, (1) and (3) |
 | ARITH-COLLATZ-DIRECTED-PARITY | claim | proved / partial | For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit. | [arithmetic/COLLATZ_PAIRED_RETURNS.md](arithmetic/COLLATZ_PAIRED_RETURNS.md): A finite set of exact returns, opening paragraph and equation (2) |
+| ARITH-COLLATZ-DRIFT-BRIDGES | claim | proved / partial | For fixed independent identically distributed two-valued steps of positive drift and both signs, any attainable endpoint within a fixed number of standard deviations of the mean has mass at least a constant times 1/sqrt(n) even with every proper nonempty prefix and suffix above a fixed positive margin smaller than the positive step. | [arithmetic/COLLATZ_POOLED_BUDGET.md](arithmetic/COLLATZ_POOLED_BUDGET.md): Lemma (positive drift bridges) |
 | ARITH-COLLATZ-ENDPOINT-WORDS | claim | proved / partial | For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target. | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md): Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities |
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-LOCAL-LOSS | claim | proved / partial | If each of finitely many rational multipliers tends to one, every admissible product along a distinct-input segment has a uniform positive lower bound. On a hypothetical escape, vanishing requires and is implied by infinitely many uses of a member with limit below one. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Theorem (finite families of rational multipliers) |

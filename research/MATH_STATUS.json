@@ -131279,6 +131279,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence."
+        },
+        {
+          "id": "ARITH-COLLATZ-MINIMUM-ALLOCATION",
+          "title": "Minimum common allocation for Collatz tests",
+          "scope": "For completed tests, the minimum total assigned to crossed levels equals the maximum cost of disjoint crossing intervals. For all starts through N the pooled minimum is at most the immediate one. The exact prefix charges are strictly increasing.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "locator": "Proposition (minimum allocation)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_pooled_budget.py",
+              "sha256": "9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+              "locator": "Prefix costs, disjoint intervals, peak words, two-leg lifts and gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_pooled_budget.py",
+          "artifact_hash": "sha256:9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions."
+        },
+        {
+          "id": "ARITH-COLLATZ-POOLED-TAIL",
+          "title": "Sharp pooled cost to halve the starting value",
+          "scope": "For X=2^d and uniform starts in [X,2X), the tail of the sum of leg costs through halving has order (1+log K)/K up to X^(1/20). Allocating floor(b^(1/20))-1 cumulatively leaves order d X^(19/20) unpaid phase starts, optimal under that growth envelope. No control of subsequent visits.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "locator": "Theorem (pooled tail)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_pooled_budget.py",
+              "sha256": "9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+              "locator": "Prefix costs, disjoint intervals, peak words, two-leg lifts and gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_pooled_budget.py",
+          "artifact_hash": "sha256:9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions."
+        },
+        {
+          "id": "ARITH-COLLATZ-SETTLEMENT-SEPARATION",
+          "title": "Strict separation between first-descent and halving budgets",
+          "scope": "On infinitely many dyadic intervals [X,2X), every O(X^(1/20)) allocation fails immediate settlement on at least a constant times X^(19/20)(log X)^(3/2) starts paid by the smooth pooled rule. For the constructed two-leg family the ratio of minimum allocations is at least of order log X.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "locator": "Theorem (separation of settlement rules)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_pooled_budget.py",
+              "sha256": "9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+              "locator": "Prefix costs, disjoint intervals, peak words, two-leg lifts and gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_pooled_budget.py",
+          "artifact_hash": "sha256:9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions."
+        },
+        {
+          "id": "ARITH-COLLATZ-REPEATED-DESCENT",
+          "title": "Sharp budget for many descents on one orbit",
+          "scope": "For uniform b in [2^d,2^(d+1)) and 1<=r<=d/20 the cost to reach b/2^r or below has tail of order r(1+log K)/K for C r(1+log r)^2<=K<=2^(d/50). As r grows the cost is of order r(log r)^2 with probability 1-O(1/log r). The proof couples successive minima to gain cuts over a finite prefix. No fresh randomness is assumed at the reached integer.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "locator": "Theorem (cost of repeated descent)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_pooled_budget.py",
+              "sha256": "9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+              "locator": "Prefix costs, disjoint intervals, peak words, two-leg lifts and gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_pooled_budget.py",
+          "artifact_hash": "sha256:9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions."
         }
       ],
       "open_questions": [
@@ -416584,6 +416704,23 @@
             "locator": "CR2"
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-DRIFT-BRIDGES",
+        "title": "Positive drift bridges with margins at both ends",
+        "scope": "For fixed independent identically distributed two-valued steps of positive drift and both signs, any attainable endpoint within a fixed number of standard deviations of the mean has mass at least a constant times 1/sqrt(n) even with every proper nonempty prefix and suffix above a fixed positive margin smaller than the positive step.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+            "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+            "locator": "Lemma (positive drift bridges)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -653649,6 +653786,67 @@
           "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
           "locator": "Corollary (prepaid descent tests)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MINIMUM-ALLOCATION",
+        "conclusion": "ARITH-COLLATZ-MINIMUM-ALLOCATION",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-COST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "locator": "Proposition (minimum allocation)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-POOLED-TAIL",
+        "conclusion": "ARITH-COLLATZ-POOLED-TAIL",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-COST",
+          "ARITH-COLLATZ-BUDGET-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "locator": "Theorem (pooled tail)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SETTLEMENT-SEPARATION",
+        "conclusion": "ARITH-COLLATZ-SETTLEMENT-SEPARATION",
+        "premises": [
+          "ARITH-COLLATZ-MINIMUM-ALLOCATION",
+          "ARITH-COLLATZ-POOLED-TAIL",
+          "ARITH-COLLATZ-DRIFT-BRIDGES",
+          "ARITH-COLLATZ-INTEGER-COST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "locator": "Theorem (separation of settlement rules)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-REPEATED-DESCENT",
+        "conclusion": "ARITH-COLLATZ-REPEATED-DESCENT",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-COST",
+          "ARITH-COLLATZ-POOLED-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "locator": "Theorem (cost of repeated descent)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -752413,6 +752611,14 @@
                 "ARITH-COLLATZ-BUDGET-TAIL"
               ],
               "locator": "Section 2, multiplicative gains and a maximal inequality under tilting",
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+              "nodes": [
+                "ARITH-COLLATZ-SETTLEMENT-SEPARATION"
+              ],
+              "locator": "Section 2, tilted gain walk",
               "role": "context"
             }
           ]
@@ -1052967,6 +1053173,95 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Forward countdown, reverse costs, exhaustive small parity tables and the clipped sum identity."
+        },
+        {
+          "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
+          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-MINIMUM-ALLOCATION",
+            "ARITH-COLLATZ-POOLED-TAIL",
+            "ARITH-COLLATZ-DRIFT-BRIDGES",
+            "ARITH-COLLATZ-SETTLEMENT-SEPARATION",
+            "ARITH-COLLATZ-REPEATED-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST",
+            "ARITH-COLLATZ-BUDGET-TAIL"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (minimum allocation).** For any finite collection of",
+              "kind": "proposition",
+              "line": 55,
+              "title": "Proposition (minimum allocation).** For any finite collection of",
+              "nodes": [
+                "ARITH-COLLATZ-MINIMUM-ALLOCATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (pooled tail).** Uniformly for large \\(d\\) and integers",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem (pooled tail).** Uniformly for large \\(d\\) and integers",
+              "nodes": [
+                "ARITH-COLLATZ-POOLED-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (positive drift bridges).** Let independent identically",
+              "kind": "lemma",
+              "line": 142,
+              "title": "Lemma (positive drift bridges).** Let independent identically",
+              "nodes": [
+                "ARITH-COLLATZ-DRIFT-BRIDGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (separation of settlement rules).** For every fixed \\(B>0\\),",
+              "kind": "theorem",
+              "line": 167,
+              "title": "Theorem (separation of settlement rules).** For every fixed \\(B>0\\),",
+              "nodes": [
+                "ARITH-COLLATZ-SETTLEMENT-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (cost of repeated descent).** Let \\(X=2^d\\), take a uniform",
+              "kind": "theorem",
+              "line": 274,
+              "title": "Theorem (cost of repeated descent).** Let \\(X=2^d\\), take a uniform",
+              "nodes": [
+                "ARITH-COLLATZ-REPEATED-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Minimum common allocations, pooled costs and rigorous separation on excursions with a small first drop."
+        },
+        {
+          "path": "arithmetic/verify_collatz_pooled_budget.py",
+          "sha256": "9a0d503f63b8ae067f3ff8fba63a7408ca4991c4b3e6507c46a4b777ee8c859d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-MINIMUM-ALLOCATION",
+            "ARITH-COLLATZ-POOLED-TAIL",
+            "ARITH-COLLATZ-SETTLEMENT-SEPARATION",
+            "ARITH-COLLATZ-REPEATED-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Compares exact prefix costs, checks finite interval packing compares gain cuts with actual cuts and lifts excursion words with an appended even step."
         }
       ]
     },
