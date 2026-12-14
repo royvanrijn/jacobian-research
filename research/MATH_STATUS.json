@@ -378308,7 +378308,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+            "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -379305,11 +379305,16 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
             "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
             "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+            "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+            "locator": "SB1–SB5 give exact rigidity from a finite slope test on one arm of a separated maximizer through .98 and up to one."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -384758,7 +384763,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+            "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -385755,9 +385760,14 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
             "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
             "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+            "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+            "locator": "SB1–SB5 give exact rigidity from a finite slope test on one arm of a separated maximizer through .98 and up to one."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -424106,7 +424116,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+            "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -424148,10 +424158,15 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_CUTOFF.md",
             "sha256": "dfa3c4f72c597d411a08424bde6ff7604b15c342c334db3acd0d37d537274003",
             "locator": "RC1–RC4 bound the cost of stopping the compatible width test at scaled radius five through .98."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+            "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+            "locator": "SB1–SB5 give exact rigidity from a finite slope test on one arm of a separated maximizer through .98 and up to one."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -431524,6 +431539,120 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+        "title": "A one-sided height test forces reflection",
+        "kind": "claim",
+        "scope": "SB2 gives reflection for an actual balanced planar maximizer with an affine separation at .93 <= r < 1 under the conditional base probability test stated there. The one-arm hypothesis (1) suffices. Internal analytic argument with directed checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+            "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+            "locator": "SB1–SB5"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_reflected_slope_barrier.py",
+            "sha256": "c5bd7af19a7cb7d4ac8c23c2e17c7bedee33f5f38795f4184830fc89012e60c2",
+            "locator": "Directed scalar bounds"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_reflected_slope_barrier.cpp",
+            "sha256": "4c6707367ae63812fa00aa49e744168d057232de96c1719071082a7fcd98cce6",
+            "locator": "Central integral comparison (9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md",
+            "sha256": "73de57f16e7b28f7b5c0df69bb54275f901acf39094e3dac8da4408bd226bea8",
+            "locator": "Centered separating axis"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height law"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE3 junction criterion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTION_REDUCTION.md",
+            "sha256": "31e542cf4c49927730029bd03db67b4b7f3fadabf2bf04f73721dc72b10af2da",
+            "locator": "RF1–RF3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md",
+            "sha256": "bb4c3539e794ce96c5005d472df624d814f3e3cce4b2ca59621240951aaa30f1",
+            "locator": "RP3 and RP7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_AFFINE_WEDGE_COMPARISON.md",
+            "sha256": "acdf7a9e7f6cf7081d765db456048f384a48917ee97c5743016dd99307f0f47f",
+            "locator": "Balance derivative (2)"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER",
+        "title": "A finite segment of one arm determines a separated maximizer",
+        "kind": "claim",
+        "scope": "SB1–SB5 force the simplex for an ordinary balanced planar maximizer with an affine separating line, .93 <= r < 1 and (1) on one outward height graph up to max(2,10 sqrt(1-r^2)). Constant slope tolerance .16 about 1/sqrt(3) suffices. No tail or pressure guards. General separation and slope control remain open. Internal analytic proof with directed scalar and integral checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+            "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+            "locator": "SB1–SB5"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_reflected_slope_barrier.py",
+            "sha256": "c5bd7af19a7cb7d4ac8c23c2e17c7bedee33f5f38795f4184830fc89012e60c2",
+            "locator": "Directed scalar bounds"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_reflected_slope_barrier.cpp",
+            "sha256": "4c6707367ae63812fa00aa49e744168d057232de96c1719071082a7fcd98cce6",
+            "locator": "Central integral comparison (9)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_SEPARATION_ALL_CORRELATIONS.md",
+            "sha256": "73de57f16e7b28f7b5c0df69bb54275f901acf39094e3dac8da4408bd226bea8",
+            "locator": "Centered separating axis"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_AFFINE_GRAPH_REFLECTION_TESTS.md",
+            "sha256": "bb4eeb0fd7bc01c560fe45b630a6c46ddaf96dc0ca942c43a57d449354b42d43",
+            "locator": "Common height law"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SEPARATED_ANALYTIC_ENDS.md",
+            "sha256": "3f9a9533a1ebe1181cd4fa04e71bbe2f20966ec1c36576b8a68f16c081c4bf9d",
+            "locator": "AE3 junction criterion"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTION_REDUCTION.md",
+            "sha256": "31e542cf4c49927730029bd03db67b4b7f3fadabf2bf04f73721dc72b10af2da",
+            "locator": "RF1–RF3"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_PROPAGATION.md",
+            "sha256": "bb4c3539e794ce96c5005d472df624d814f3e3cce4b2ca59621240951aaa30f1",
+            "locator": "RP3 and RP7"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_REFLECTED_AFFINE_WEDGE_COMPARISON.md",
+            "sha256": "acdf7a9e7f6cf7081d765db456048f384a48917ee97c5743016dd99307f0f47f",
+            "locator": "Balance derivative (2)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -670351,7 +670480,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+          "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -670366,7 +670495,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+          "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -675803,6 +675932,39 @@
           "path": "dixmier/dixmier-formal-lifting/KISELEV_POLYNOMIAL_WEYL_FAMILY.md",
           "sha256": "4ee0a926eb20b681a08f4d3996f61cf6bf05cfbf697230712d41a2396877b119",
           "locator": "Corollary K2, nonzero specializations, simplicity and factorization of r"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+        "premises": [
+          "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+          "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+          "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+          "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+          "locator": "SB2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER",
+        "premises": [
+          "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+          "PIS-THREE-CELL-REFLECTED-AFFINE-WEDGE-MONOTONICITY",
+          "PIS-THREE-CELL-REFLECTED-SLOPE-NOISE-SCALE-PROPAGATION",
+          "PIS-THREE-CELL-SINGLE-REFLECTION-MONOTONE-GRAPH"
+        ],
+        "conclusion": "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+          "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+          "locator": "SB1–SB5"
         },
         "dependency_coverage": "partial"
       }
@@ -1062724,7 +1062886,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "03d9dde29bcbab3cd19b1bcdbab27b3a56307efdad0a92160586f3cb06d88009",
+          "sha256": "82de1bc80c016be02e1540ab237929ced4d55956e0b4c1550664194da4acd4c4",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1063064,7 +1063226,9 @@
             "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
             "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM",
             "PIS-THREE-CELL-HERMITE-BOUNDARY-CHARGE",
-            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF"
+            "PIS-THREE-CELL-FINITE-RADIAL-CUTOFF",
+            "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1083691,6 +1083855,69 @@
           "role": "evidence",
           "explanation": "Full Laurent and Ore coefficient arithmetic in x,y,V,h, including pole, degree and bracket controls. Python 3.12 standard library.",
           "sha256": "2e7f249498a62be5a0f1380abf4d58142b206b8453b64e9af61413b6226ff955"
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_REFLECTED_SLOPE_BARRIER.md",
+          "sha256": "2e6df8c5aa7a89c3518c7a5d2d95a3f907f8d006165989ce0a5ebe86d7cd3fbe",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-REFLECTED-AFFINE-WEDGE-MONOTONICITY",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-NOISE-SCALE-PROPAGATION",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+            "PIS-THREE-CELL-SINGLE-REFLECTION-MONOTONE-GRAPH"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "SB1–SB5 give exact rigidity from a finite slope test on one arm of a separated maximizer through .98 and up to one."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_reflected_slope_barrier.py",
+          "sha256": "c5bd7af19a7cb7d4ac8c23c2e17c7bedee33f5f38795f4184830fc89012e60c2",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-REFLECTED-AFFINE-WEDGE-MONOTONICITY",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-NOISE-SCALE-PROPAGATION",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+            "PIS-THREE-CELL-SINGLE-REFLECTION-MONOTONE-GRAPH"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Checks the moment, intrinsic propagation, balance and tail inequalities in SB1–SB5."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_reflected_slope_barrier.cpp",
+          "sha256": "4c6707367ae63812fa00aa49e744168d057232de96c1719071082a7fcd98cce6",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-AFFINE-GRAPH-MONOTONE-PROFILE-REFLECTION",
+            "PIS-THREE-CELL-AFFINE-SEPARATION-CONNECTEDNESS-ALL-POSITIVE-CORRELATIONS",
+            "PIS-THREE-CELL-REFLECTED-AFFINE-WEDGE-MONOTONICITY",
+            "PIS-THREE-CELL-REFLECTED-SLOPE-NOISE-SCALE-PROPAGATION",
+            "PIS-THREE-CELL-SEPARATED-JUNCTION-REFLECTION",
+            "PIS-THREE-CELL-SINGLE-REFLECTION-MONOTONE-GRAPH"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Directed integral check of the signed slope comparison (9) in SB4."
         }
       ]
     },

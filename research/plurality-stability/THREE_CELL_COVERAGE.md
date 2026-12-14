@@ -747,6 +747,15 @@ separately. For higher rates RC1 gives a growing cutoff and
 a shrinking amplitude condition. This still leaves the unrestricted
 comparison open.
 
+For an actual maximizer with two affinely separated cells,
+[SB1–SB5](THREE_CELL_REFLECTED_SLOPE_BARRIER.md) give a different
+test on \(.93\le r<1\). On just one outward height graph it
+suffices to have slope within .16 of \(1/\sqrt3\) out to
+horizontal coordinate \(\max(2,10\sqrt{1-r^2})\), equal to
+2 at .98. Neither the other arm nor the tails need be checked.
+The common height law forces reflection and a signed slope
+comparison gives exact rigidity.
+
 ## Routes tested against the whole remaining interval
 
 - **A geometric test at all positive correlations.** If an affine line
@@ -755,8 +764,11 @@ comparison open.
   correlation. Their difference decays at a Gaussian rate. Two
   nonhorizontal arms force exact reflection. Asymmetry requires an
   even-order horizontal departure and a matching interior extremum
-  on the opposite arm at the junction height. A separating line and
-  rigidity within the reflected class remain open.
+  on the opposite arm at the junction height. For \(r\ge.93\),
+  [SB2](THREE_CELL_REFLECTED_SLOPE_BARRIER.md) also excludes
+  asymmetry when the common conditional base probability exceeds
+  .36 except on half-normal mass below \(10^{-20}\).
+  General separation and entry into the slope range remain open.
   [Analytic ends and the junction test](THREE_CELL_SEPARATED_ANALYTIC_ENDS.md)
 - **Coefficientwise certificates for all correlations fail.** No fixed
   power series \(g\ne0\) with nonnegative coefficients makes every
