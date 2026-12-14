@@ -130829,6 +130829,156 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate."
+        },
+        {
+          "id": "ARITH-COLLATZ-MERGER-TEST",
+          "title": "An exact binary prefix test for smaller visitors",
+          "scope": "Comparing finitely many inverse slopes and constants characterizes absence of smaller visitors by the original deadline on arbitrarily high lifts. Passing protects every positive lift. Rejection persists under extension.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+              "locator": "Proposition (binary test)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_merger_tree.py",
+              "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+              "locator": "Binary pruning, independent forward table, lifted deadlines, translated cuts, rational log gaps and integer visitors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "checker": "arithmetic/verify_collatz_merger_tree.py",
+          "artifact_hash": "sha256:6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-ESCAPE-FIBER",
+          "title": "Simultaneous ternary concentration at an escaping component minimum",
+          "scope": "A positive integer survives on both coordinates forever exactly at the lexicographic corrected minimum of an escaping component. There the probabilities of loss at any date with ternary precision r are summable over r. Eventually-zero binary survivors exist exactly if there is an escaping positive orbit. Cycles are outside this criterion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+              "locator": "Theorem (integer paths and simultaneous ternary concentration)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_merger_tree.py",
+              "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+              "locator": "Binary pruning, independent forward table, lifted deadlines, translated cuts, rational log gaps and integer visitors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "checker": "arithmetic/verify_collatz_merger_tree.py",
+          "artifact_hash": "sha256:6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-MERGER-DIMENSION",
+          "title": "Hausdorff dimension of infinite smaller-visitor paths",
+          "scope": "With the winning-gain estimate of Weaver 178, the low-bit tree has order 2^(theta n)/(n+1)^(3/2) nodes at depth n and is nonregular. Even paths admitting a compatible ternary coordinate have dimension theta=H_2(log_3 2) and positive mass under a conditioned parity walk.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+              "locator": "Theorem (surviving paths)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_merger_tree.py",
+              "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+              "locator": "Binary pruning, independent forward table, lifted deadlines, translated cuts, rational log gaps and integer visitors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "checker": "arithmetic/verify_collatz_merger_tree.py",
+          "artifact_hash": "sha256:6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-MERGER-INPUT-BITS",
+          "title": "Zero runs and information across neighboring input blocks",
+          "scope": "Under the conditioned surviving law the longest input zero run has logarithmic order almost surely. With Weaver 28 the next floor(m/8) input bits carry at least gamma*m-o(m) bits about the first m, and only an exponentially small fraction of surviving low words admit that many appended zeros. No exclusion of individual integers.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+              "locator": "Corollary (zero runs and information)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_merger_tree.py",
+              "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+              "locator": "Binary pruning, independent forward table, lifted deadlines, translated cuts, rational log gaps and integer visitors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "checker": "arithmetic/verify_collatz_merger_tree.py",
+          "artifact_hash": "sha256:6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-MERGER-INTEGER-TEST",
+          "title": "Exact integer merger test for two bounded clocks",
+          "scope": "For 0<=h<=D<=H, when the minimum nonzero log gain gap exceeds H/(3b), a smaller visitor to T^h(b) by D exists exactly when a competing word wins by gain or offset. At h=D=H this is exactly binary prefix rejection. Certified H up to 5.5, 32 and 100 billion respectively from b>=2^64, 2^70 and 2^73. Necessary tests for component minima, including cycle basins.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+              "locator": "Theorem (finite integer test)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_merger_tree.py",
+              "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+              "locator": "Binary pruning, independent forward table, lifted deadlines, translated cuts, rational log gaps and integer visitors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "checker": "arithmetic/verify_collatz_merger_tree.py",
+          "artifact_hash": "sha256:6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
         }
       ],
       "open_questions": [
@@ -414889,6 +415039,59 @@
         "formal_verification": false,
         "external_review": false,
         "independent_replay": false
+      },
+      {
+        "id": "ARITH-COLLATZ-MERGER-CODING",
+        "title": "Affine coding of smaller Collatz visitors",
+        "scope": "A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+            "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+            "locator": "Finite tests, first three paragraphs"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-WINNING-GAIN",
+        "title": "Critical winning gain at fixed length",
+        "scope": "The Haar integral of maximum inverse gain restricted to maximizing length h is comparable to rho^h/(h+1)^(3/2), with rho=2^(H_2(log_3 2)-1). The maximum exists almost surely and its length is unique. Imported from Weaver 178, Theorem 1.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+            "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+            "locator": "Size of the surviving tree, equation (3)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-SOURCE-HALVING",
+        "title": "Uniform count of shortcut halving failures",
+        "scope": "In any interval of 2^m consecutive nonnegative integers at most K 2^((theta-gamma)m) positive starts fail to fall strictly below half by m+floor(m/8), with theta=H_2(log_3 2), some gamma>0. Imported from Weaver 28, section 8.2 (P5).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+            "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+            "locator": "What the actual input bits encode, equation (7)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -651504,6 +651707,78 @@
           "sha256": "ac4b77fcc77c61a7d534f68b330a8166b4c767fb4f405d17dacf4752c8c85445",
           "locator": "thm:refine"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MERGER-TEST",
+        "conclusion": "ARITH-COLLATZ-MERGER-TEST",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-CODING"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "locator": "Proposition (binary test)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ESCAPE-FIBER",
+        "conclusion": "ARITH-COLLATZ-ESCAPE-FIBER",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "locator": "Theorem (integer paths and simultaneous ternary concentration)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MERGER-DIMENSION",
+        "conclusion": "ARITH-COLLATZ-MERGER-DIMENSION",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-TEST",
+          "EXT-ARITH-COLLATZ-WINNING-GAIN"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "locator": "Theorem (surviving paths)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MERGER-INPUT-BITS",
+        "conclusion": "ARITH-COLLATZ-MERGER-INPUT-BITS",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-DIMENSION",
+          "EXT-ARITH-COLLATZ-SOURCE-HALVING"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "locator": "Corollary (zero runs and information)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MERGER-INTEGER-TEST",
+        "conclusion": "ARITH-COLLATZ-MERGER-INTEGER-TEST",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "locator": "Theorem (finite integer test)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -749921,6 +750196,15 @@
               ],
               "locator": "Theorem 1, different deadline and source requirements",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-TEST",
+                "ARITH-COLLATZ-ESCAPE-FIBER"
+              ],
+              "locator": "Original deadline, corrected size and minimum on an escaping component",
+              "role": "context"
             }
           ]
         },
@@ -750042,6 +750326,76 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Checked the title and Section 5, in particular the commutative algebra and unit assumptions of Theorem 5.2 and its subset conclusion. The graded weighted argument is proved directly."
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-WINNING-GAIN",
+          "title": "The first meeting with a smaller Collatz orbit",
+          "citation": "Lyapunov Weaver, rStation, paper 178, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/178"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-WINNING-GAIN",
+                "ARITH-COLLATZ-MERGER-DIMENSION"
+              ],
+              "locator": "Size of the surviving tree, equation (3)",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "nodes": [
+                "ARITH-COLLATZ-ESCAPE-FIBER"
+              ],
+              "locator": "Section 2, first crossing estimate for the largest inverse gain",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-SOURCE-HALVING",
+          "title": "A power improvement for uniform Collatz interval compression",
+          "citation": "Lyapunov Weaver, rStation, paper 28, version 3.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/28"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-SOURCE-HALVING",
+                "ARITH-COLLATZ-MERGER-INPUT-BITS"
+              ],
+              "locator": "What the actual input bits encode, equation (7)",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HERCHER-CYCLES",
+          "title": "There are no Collatz m-Cycles with m <= 91",
+          "citation": "Christian Hercher, arXiv:2201.00406v3, 2023.",
+          "urls": [
+            "https://arxiv.org/abs/2201.00406"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-INTEGER-TEST"
+              ],
+              "locator": "Cycle product estimates, context for comparison of two different trajectories",
+              "role": "context"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1049976,6 +1050330,93 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks new inner and later prices, the mixture cover, pair obstruction, rotation secant, curvature constants and normalized spectral obstruction."
+        },
+        {
+          "path": "arithmetic/COLLATZ_MERGER_TREE.md",
+          "sha256": "af586585d893285e926059e302edfafe06edb5502bdcdb71c27c685c95f0d4db",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-MERGER-CODING",
+            "ARITH-COLLATZ-MERGER-TEST",
+            "ARITH-COLLATZ-ESCAPE-FIBER",
+            "ARITH-COLLATZ-MERGER-DIMENSION",
+            "ARITH-COLLATZ-MERGER-INPUT-BITS",
+            "ARITH-COLLATZ-MERGER-INTEGER-TEST"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-WINNING-GAIN",
+            "EXT-ARITH-COLLATZ-SOURCE-HALVING"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (binary test).** Membership in \\(B_h\\) is equivalent to",
+              "kind": "proposition",
+              "line": 59,
+              "title": "Proposition (binary test).** Membership in \\(B_h\\) is equivalent to",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (integer paths and simultaneous ternary concentration).",
+              "kind": "theorem",
+              "line": 112,
+              "title": "Theorem (integer paths and simultaneous ternary concentration).",
+              "nodes": [
+                "ARITH-COLLATZ-ESCAPE-FIBER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (surviving paths).** With (3), \\(|B_n|\\asymp",
+              "kind": "theorem",
+              "line": 192,
+              "title": "Theorem (surviving paths).** With (3), \\(|B_n|\\asymp",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-DIMENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (zero runs and information).** On the binary marginal",
+              "kind": "corollary",
+              "line": 267,
+              "title": "Corollary (zero runs and information).** On the binary marginal",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-INPUT-BITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (finite integer test).** For \\(b,H\\ge1\\) suppose",
+              "kind": "theorem",
+              "line": 334,
+              "title": "Theorem (finite integer test).** For \\(b,H\\ge1\\) suppose",
+              "nodes": [
+                "ARITH-COLLATZ-MERGER-INTEGER-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Binary visitor test, escape concentration, conditioned walk dimension, zero extensions information between adjacent blocks, and exact finite integer tests."
+        },
+        {
+          "path": "arithmetic/verify_collatz_merger_tree.py",
+          "sha256": "6e92fe447b0430446a15d0cf9f6f27418773dc8d90121826e7e0bdfcbc45c5ae",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-MERGER-TEST",
+            "ARITH-COLLATZ-ESCAPE-FIBER",
+            "ARITH-COLLATZ-MERGER-INTEGER-TEST"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Forward and inverse enumeration, lifted deadlines, translated cut maps and rational bounds and bounded smaller visitor searches."
         }
       ]
     },

@@ -93410,6 +93410,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof with external directed separation taken as input for the cluster lower bound. Checker covers finite identities and examples, not the asymptotic probability estimate.
 
+### ARITH-COLLATZ-MERGER-TEST
+
+[An exact binary prefix test for smaller visitors](arithmetic/COLLATZ_MERGER_TREE.md)
+
+**Exact scope:** Comparing finitely many inverse slopes and constants characterizes absence of smaller visitors by the original deadline on arbitrarily high lifts. Passing protects every positive lift. Rejection persists under extension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
+
+### ARITH-COLLATZ-ESCAPE-FIBER
+
+[Simultaneous ternary concentration at an escaping component minimum](arithmetic/COLLATZ_MERGER_TREE.md)
+
+**Exact scope:** A positive integer survives on both coordinates forever exactly at the lexicographic corrected minimum of an escaping component. There the probabilities of loss at any date with ternary precision r are summable over r. Eventually-zero binary survivors exist exactly if there is an escaping positive orbit. Cycles are outside this criterion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
+
+### ARITH-COLLATZ-MERGER-DIMENSION
+
+[Hausdorff dimension of infinite smaller-visitor paths](arithmetic/COLLATZ_MERGER_TREE.md)
+
+**Exact scope:** With the winning-gain estimate of Weaver 178, the low-bit tree has order 2^(theta n)/(n+1)^(3/2) nodes at depth n and is nonregular. Even paths admitting a compatible ternary coordinate have dimension theta=H_2(log_3 2) and positive mass under a conditioned parity walk.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
+
+### ARITH-COLLATZ-MERGER-INPUT-BITS
+
+[Zero runs and information across neighboring input blocks](arithmetic/COLLATZ_MERGER_TREE.md)
+
+**Exact scope:** Under the conditioned surviving law the longest input zero run has logarithmic order almost surely. With Weaver 28 the next floor(m/8) input bits carry at least gamma*m-o(m) bits about the first m, and only an exponentially small fraction of surviving low words admit that many appended zeros. No exclusion of individual integers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
+
+### ARITH-COLLATZ-MERGER-INTEGER-TEST
+
+[Exact integer merger test for two bounded clocks](arithmetic/COLLATZ_MERGER_TREE.md)
+
+**Exact scope:** For 0<=h<=D<=H, when the minimum nonzero log gain gap exceeds H/(3b), a smaller visitor to T^h(b) by D exists exactly when a competing word wins by gain or offset. At h=D=H this is exactly binary prefix rejection. Certified H up to 5.5, 32 and 100 billion respectively from b>=2^64, 2^70 and 2^73. Necessary tests for component minima, including cycle basins.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93544,6 +93614,7 @@ Tracked obligations from the catalogue:
 | ARITH-COLLATZ-DIRECTED-PARITY | claim | proved / partial | For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit. | [arithmetic/COLLATZ_PAIRED_RETURNS.md](arithmetic/COLLATZ_PAIRED_RETURNS.md): A finite set of exact returns, opening paragraph and equation (2) |
 | ARITH-COLLATZ-ENDPOINT-WORDS | claim | proved / partial | For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target. | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md): Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities |
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
+| ARITH-COLLATZ-MERGER-CODING | claim | proved / partial | A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset. | [arithmetic/COLLATZ_MERGER_TREE.md](arithmetic/COLLATZ_MERGER_TREE.md): Finite tests, first three paragraphs |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-CONNORS-KEATING-LOCAL-MODEL | claim | proved / partial | For b the sums-of-two-squares indicator, the projected rough model has principal and chi4 branches. Its fixed-h model product is asymptotic to C(h)x/log x by finite inert square/dyadic prefixes and a dimension-one fundamental-lemma sieve; delta2=W2/4 and delta_p=p/(p+1)(1-p^(-v_p(h)-1)). This arithmetic/model evaluation is independent of the centered graph comparison. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16 |
 | ARITH-COUPLED-GAUSSIAN-PROFILE-ARITHMETIC | claim | proved / partial | P_G=C4 disjointunion2C4 byGaussianUF. At2 its valueclosure is(1+4Z2)union(2+8Z2); atoddinertp onlyunits. Sharedtriplemod8rootcountR8 has exactly45positivepairs: bothcoordinates!=2 andexcluding(6,3),(6,7),(3,6),(7,6). Everymod8rootlifts byunitminor; Γrelativec4^5 is2R8. Exactsymboliclocalproof; finitechecks areauxiliary. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section5 GaussianUF, qtable, 45classes, 2-adic lifts and finite-factor evaluation |

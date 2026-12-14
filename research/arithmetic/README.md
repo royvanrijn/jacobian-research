@@ -2295,6 +2295,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Many simultaneous first returns to the directed pair at central clocks | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
 | Polynomial losses for paired ancestors on many ternary target classes | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
 | Local clusters for a hypothetical failed directed test | Internal result | proved | [Source](COLLATZ_PAIRED_RETURNS.md) |
+| An exact binary prefix test for smaller visitors | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
+| Simultaneous ternary concentration at an escaping component minimum | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
+| Hausdorff dimension of infinite smaller-visitor paths | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
+| Zero runs and information across neighboring input blocks | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
+| Exact integer merger test for two bounded clocks | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
