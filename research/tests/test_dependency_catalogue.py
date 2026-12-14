@@ -349,6 +349,30 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (transfer, longitudinal, involution, first_order):
             self.assertEqual(without_kiselev[key]["state"], "proved", key)
 
+    def test_effective_protected_fillings_and_minimal_braids_have_separate_inputs(self):
+        evidence = "SRC-MRC-PROTECTED-INTERVAL-REPLAY"
+        markings = "MRC-PROTECTED-SIMULTANEOUS-FILLINGS"
+        geometry = "MRC-PROTECTED-ALL-PARAMETER-HYPERBOLICITY"
+        volume = "MRC-PROTECTED-UNIFORM-VOLUME-LIMIT"
+        effective = "MRC-EFFECTIVE-PRIME-GAP-THRESHOLDS"
+        all_prime = "MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME"
+        distinct = "MRC-PROTECTED-PAIRWISE-DISTINCTNESS"
+        old = "MRC-UNBOUNDED-PRIME-AUGMENTATION-GAP-FAMILIES"
+        baseline = self.graph.evaluate(distinct_blockers=True)
+        for key in (markings, geometry, volume, effective, all_prime, distinct, old):
+            self.assertEqual(baseline[key]["state"], "proved", key)
+        self.assertEqual(baseline["GAP-MRC-PRIME-GAP-TWO-REALIZATION"]["state"], "open")
+        for missing in (evidence, "EXT-MRC-FKP-SUBSET-HYPERBOLICITY",
+                        "EXT-MRC-DISJOINT-CUSP-TRANSLATIONS"):
+            reduced = self.graph.evaluate({missing: "open"}, distinct_blockers=True)
+            for key in (geometry, volume, effective, all_prime):
+                self.assertEqual(reduced[key]["state"], "open", (missing, key))
+            for key in (old, distinct, markings):
+                self.assertEqual(reduced[key]["state"], "proved", (missing, key))
+        no_writhe = self.graph.evaluate({"EXT-MRC-MINIMAL-BRAID-WRITHE": "open"})
+        self.assertEqual(no_writhe[distinct]["state"], "open")
+        self.assertEqual(no_writhe[effective]["state"], "proved")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

@@ -839,6 +839,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | MRC-TWO-CABLE-ACTUAL-GAP-AT-MOST-ONE | proved | meridional rank | Preferred winding-two cables C_(2,Q)(K) for every odd Q, where K is the explicit four-bridge K_n (n>=0) or uniform K_(b,k) (b>=5,k>=0) companion | range: 2b-1 or 2b |  |
 | MRC-T51921-MERIDIONAL-RANK-FIVE | proved | meridional rank | T(5,19;2,1) | exact: 5 |  |
 | MRC-T51921-MERIDIONAL-RANK-FIVE | proved | bridge number | T(5,19;2,1) | exact: 5 |  |
+| MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME | proved | Sufficient bridge threshold B for hyperbolicity of the protected family | K_(b,k) with b>=5, k>=0 | upper: 5 |  |
+| MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME | proved | Sufficient filling threshold k0(b) for hyperbolicity of the protected family | Every b>=5, k>=0 | upper: 0 |  |
+| MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME | proved | Complex augmentation rank of the hyperbolic protected family | Every b>=5, k>=0 | upper: b−1 |  |
 | ARITH-D23-PRIMITIVE-NORM-SUMSET-BOUNDED | proved | uniform-admissible-existence-onset | The least integer N0 such that every integer N>=N0 with529 not dividingN lies in P23+P23, P23 positive primitive x^2+xy+6y^2 values | lower: 3819 |  |
 | ARITH-ERDOS675-RETURN-EXP-TWO-THIRDS | proved | positive-preserving sums-of-two-squares shift | Positive t with a+t in E for every a in E up to sufficiently large N. | lower: exp(c*N^(2/3)) for an absolute c>0 |  |
 | ARITH-D20-EFFECTIVE-ALL-TARGETS | proved | sufficient-numerical-existence-onset | Locally admissible N for the sum of two primitive x^2+5y^2 numerical values, all target valuations | upper: 73786976294838206464 |  |
