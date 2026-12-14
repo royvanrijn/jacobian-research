@@ -767,12 +767,13 @@ def main() -> None:
                     parser.error("changed graph evidence in " + str(len(paths)) + " files / "
                                  + str(len(stale)) + " declarations: " + ", ".join(paths)
                                  + ". Use impact --source PATH and inspect the proof before accepting new pins.")
+                graph.check_grounding(evaluation)
                 check_navigation(data, graph=graph, evaluation=evaluation)
                 pinned_inputs = check_current_inputs()
                 released, drafts = check_portfolio()
                 links, documents = check_links()
                 print(f"PASS current research: {topics} topics, {results} principal results; sources, evidence and checker hashes")
-                print(f"PASS dependency DAG: {len(graph.nodes)} nodes, {len(graph.rules)} implications; quotient acyclic, pinned and current")
+                print(f"PASS dependency DAG: {len(graph.nodes)} nodes, {len(graph.rules)} implications; quotient acyclic, grounded, pinned and current")
                 if covered:
                     print(f"PASS research inventory: {len(covered['documents'])} sources, {covered['declarations']} indexed declarations; no omissions")
                 if linked:
@@ -917,7 +918,8 @@ def main() -> None:
                           {"id": row["id"], "state": row["state"], "assumptions": row["assumptions"],
                            "blockers": [item["id"] for item in row["blockers"]]}
                           for row in evaluated.values() if row["kind"] == "result"
-                          and row["recorded_state"] == "proved" and row["state"] != "proved"], "coverage_issues": covered["errors"],
+                          and row["recorded_state"] == "proved" and row["state"] != "proved"],
+                      "coverage_issues": covered["errors"],
                       "reference_issues": cited["errors"],
                       "proof_link_issues": linked["issues"]
                       + tex_proof_registration_issues(data, graph, linked["links"]),

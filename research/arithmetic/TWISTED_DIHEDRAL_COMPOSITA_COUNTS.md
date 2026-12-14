@@ -151,6 +151,13 @@ powers in the table. The
 [higher odd prime-path moments](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md)
 give \(\Theta=3/2\) up to epsilon when \(\ell=5\).
 
+With the additional [imaginary first moment (P5)](GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md#higher-moments-and-mixed-moments),
+the imaginary quadratic second moment of \(h_5\) has exponent \(35/26\).
+The same involution preserves sign. Cauchy–Schwarz gives (1) with
+\(\Theta=35/26\), so TD1 improves the imaginary row at \(\ell=5\)
+to **\(35/312,7/260\)** up to epsilon. The positive row and the
+lower bounds are unchanged.
+
 For the lower bounds use the
 [simultaneous small-norm class construction](QUADRATIC_TWIST_SHARED_SMALL_TORSION_NORMS.md).
 It gives \(\gg_{t,\ell}X^{1/\ell}\) negative squarefree

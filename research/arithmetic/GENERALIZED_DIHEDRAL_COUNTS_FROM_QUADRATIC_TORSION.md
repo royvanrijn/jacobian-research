@@ -124,6 +124,11 @@ in the relative conductor.
 
 ## Consequences at orders 75, 125, 625 and 3125
 
+The [stronger estimates below](#stronger-moments-from-paganos-inputs)
+use the linear second moment of 3-torsion for either sign and a
+separate first moment on the imaginary side. The earlier estimates
+here retain their original hypotheses.
+
 If \(A\) has \(p\)-part of order \(p^r\), its contribution to \(W_A(K)\)
 is at most \(h_p(K)^r\). Indeed the cyclic factors \(C_{p^e}\)
 give \(|\mathrm{Cl}(K)[p^e]|\le h_p(K)^e\), by iterating the
@@ -239,3 +244,136 @@ on \(h_{15}\). All three exponents are at most \((91+44k)/106\) in
 the stated range. The abstract window from (5) attains (6) as well.
 Hölder is unnecessary here: the argument keeps the product threshold
 of the two torsion factors on every field.
+
+## Stronger moments from Pagano's inputs
+
+In this section \(X\) bounds the absolute quadratic field discriminant.
+One may equivalently bound the absolute squarefree radicand in upper
+bounds with an unspecified constant, since the ratio is 1 or 4.
+Use [Pagano's second moment](ABC_FIXED_DIVISOR_CUBIC_DISCRIMINANT_COUNTS.md#reflection-and-the-unrestricted-degree-36-count)
+\(\sum h_3^2\ll X\) for either sign. Denote by (P5) the additional
+imaginary-field input from [Pagano, Theorem 1.1 and §6.7](sources/pagano-imaginary-5-torsion-2026-12-03.pdf#page=4),
+dated 3 December 2026. The average of \(h_5\) over negative fundamental
+discriminants of absolute value at most \(X\) tends to 2. We use this
+preprint as an explicit assumption in the rows marked (P5). The
+statement, its normalization and the final deduction on pp. 57–58
+were checked for this application. The analytic proof has not been
+independently verified here.
+
+### The dihedral quintic count
+
+Under (P5), with negative quadratic resolvent and **arbitrary** relative
+ramification,
+\[
+ N_{C_5}^{-}(Y)\asymp Y^{1/2},\qquad
+ \widetilde N_{C_5}^{-}(Y)\asymp Y^{1/5}.
+\]
+Indeed \(W_{C_5}=h_5\), and (P5) gives \(\sum W_{C_5}\ll X\) without
+an epsilon loss, uniformly for \(X\ge1\). In (3)–(4) the field windows
+are \(X=Y^{1/2}/b^2\) and \(X=Y^{1/5}/b^{8/5}\), respectively.
+Windows below 1 are empty. Both series with numerator
+\(25^{\omega(b)}\) converge, keeping the displayed powers exactly.
+For the lower bounds restrict to unramified \(L/K\). The number for
+each \(K\) is \((h_5-1)/4\) by class field theory, since conjugation
+acts by inversion, the four nonzero scalar multiples give one kernel,
+and all reflection subgroups are conjugate. By (2) the discriminants
+have sizes \(|D_K|^2,|D_K|^5\). There are \((3/\pi^2+o(1))X\)
+negative fundamental discriminants up to \(X\) in absolute value.
+Thus the unramified asymptotics have leading coefficient \(3/(4\pi^2)\)
+in both representations, as in Corollary 1.2 for the quintic one.
+A leading constant for the unrestricted relative conductor would
+require more information. A first test is to fix a single tame
+conductor prime and average the number of characters of exact conductor
+with the inversion action. The summable support bound above would allow
+a passage from fixed supports to all supports by dominated convergence.
+
+### Higher moments and mixed moments
+
+All exponents below allow \(+\varepsilon\) for every \(\varepsilon>0\).
+Use the [signed odd tail, (1) and its summation proof](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md#summation-and-comparison).
+On a dyadic window write \(h_5\asymp X^b\), \(h_3\asymp X^a\),
+\(s=a+b\), so \(h_{15}=h_3h_5\asymp X^s\). The exponents denote
+dyadic lower endpoints. Factors bounded by constants and logarithmic
+numbers of boxes cost at most an arbitrarily small allowance.
+Write \(B\) for a box cardinality. The pair arms yield
+\[
+ B\ll X^{5/2-6b}\ (b\le3/10),\quad B\ll X^{1-b}\ (b\ge3/10),
+ \qquad B\ll X^{15/2-16s}\ (s\le13/30).
+\]
+Throughout these estimates the epsilon allowances are implicit. At
+\(s\ge13/30\) use \(B\ll X^{1-s}\). Outside \(O_\varepsilon(X^\varepsilon)\)
+split-prime exceptions the caps are \(b\le2/5+O(\varepsilon)\) and
+\(s\le7/15+O(\varepsilon)\). The class number always gives
+\(s\le1/2+O(\varepsilon)\).
+
+* For either sign, \(\sum h_3 h_5^2\) has exponent **\(3/2\)**.
+  At \(b\le3/10\), the fourth moment of \(h_5\) on this range
+  costs \(X^2\). Use \(B\le O(X)\) up to \(b=1/4\) and the pair arm
+  thereafter. Apply Cauchy–Schwarz with the linear second moment of
+  \(h_3\). For \(b\ge3/10\) use \(h_3 h_5^2=h_{15}h_5\), the class
+  number and \(B\ll X^{1-b}\). In particular the order-75 exponents
+  improve to \(3/74,1/50\) for both signs.
+* Under (P5), for \(1\le k\le6\) the imaginary \(h_5^k\) moment
+  has exponent
+  \[
+    \max\{1+(k-1)9/26,\ 1+(k-2)2/5,\ k/2\}.
+  \]
+  Indeed \(B\ll X^{1-b}\) now holds even below \(3/10\). Use it
+  through \(9/26\). Above that point the two triangle terms of the
+  signed odd tail have exponents \(11/2-14b,\ 4-39b/4\), each at
+  most \(1-b\) at \(9/26\), decreasing after multiplication by
+  \(X^{kb}\). The \(X^{1-2b}\) term uses the cap for \(k\ge2\)
+  and costs at most \(X\) otherwise. Exceptions cost \(X^{k/2}\).
+  This gives **\(35/26,22/13\)** at orders 2 and 3. For example
+  order-125 kernels now have imaginary exponents \(11/403,22/1625\).
+* Under (P5), \(\sum h_3 h_5^2\) on the imaginary side has exponent
+  **\(297/208\)**. On \(s\le13/30\) we have
+  \(\sum h_{15}^{16}\ll X^{15/2+\varepsilon}\) by the pair arm.
+  Apply Hölder to \(h_{15}h_5\) with exponents \(16,16/15\).
+  The exponent is \((15/2+15+9/26)/16\).
+  Above this range the pair arm costs \(X^{1-s}\), and the cap
+  on \(b\) gives exponent \(7/5\). Exceptional fields contribute at
+  most \(X^{1+\varepsilon}\) by the class-number bound.
+
+### Powers of the combined group
+
+For \(1\le k\le6\) the moment of \(h_{15}^k\) has exponent
+\[
+ \Theta(k)=\max\{A(k),\ 1+(k-1)9/20,\ 1+(k-2)7/15,\ k/2\},
+\]
+where for either sign
+\[
+ A(k)=
+ \begin{cases}
+  1+k/4 & (k\le3/2),\\
+  (86+49k)/116 & (k\ge3/2).
+ \end{cases}
+\]
+Under (P5) on the imaginary side use \(A(k)=1+(k-2/3)39/92\)
+instead.
+
+For \(s\le13/30\), first work with either sign. If \(b\le3/10\),
+we have box exponents \(1-2a,5/2-6b,15/2-16s\) by the second
+moment and pair arms. For \(k\le3/2\) weight the first two by
+\(k/2,k/6\) and put the remaining weight on the trivial exponent 1.
+For \(k\ge3/2\) weight all three by
+\(3(1-z)/4,(1-z)/4,z\), where \(z=(2k-3)/29\). In each case
+adding \(ks\) cancels both variables and gives \(A(k)\).
+When \(b\ge3/10\), use \(B\ll X^{7/10}\) and the pair arm for
+\(s\), crossing at \(s=17/40\). The resulting \(7/10+17k/40\)
+is at most \(A(k)\) on the stated range.
+Under (P5), Hölder instead gives
+\(\sum h_{15}^{2/3}\le(\sum h_3^2)^{1/3}(\sum h_5)^{2/3}\ll X\).
+Its box bound crosses the pair arm for \(s\) at \(39/92\).
+Taking the smaller bound proves the imaginary formula.
+
+For \(s\ge13/30\) use \(B\ll X^{1-s}\) through \(s=9/20\).
+Above that point the triangle arm for exponent 15 contributes
+\(X^{29/2-31s}\), equal to \(X^{1-s}\) at \(9/20\) and decreasing
+after the moment weight. The \(X^{1-2s}\) term and the exceptions
+are handled by the cap and the class number as above. This proves
+the stated maximum after summing windows. For each integer \(j=1,\ldots,6\),
+apply (1) to any abelian kernel of order \(15^j\) with
+\(\Theta=\Theta(j)\), since \(W_A\le h_{15}^j\).
+The old abstract window after (5) violates the linear second moment
+of \(h_3\), so its obstruction applies only to the earlier inputs.

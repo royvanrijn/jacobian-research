@@ -1,6 +1,6 @@
 # Breakthrough target assessment
 
-Updated 26 November 2026.
+Updated 14 December 2026.
 
 - **Primary target.** Prove the unrestricted Strong Factorial Conjecture.
   The internal univariate binomial theorem covers every terminal order.
@@ -16,11 +16,187 @@ Updated 26 November 2026.
 - **Other frontiers.** The current candidates are plane Keller boundary
   geometry, regular witnesses on the remaining compact Mathieu spaces,
   every-target prime-semigroup counts in power-short windows, and a
-  strict saving at the balanced small-budget \(abc\) endpoint.
+  quantitative improvement at the unit radical budget.
 - **Deferred.** Both fixed knot inputs have exact meridional-rank
   certificates. The three-meridian implication remains the target if this
   programme resumes.
   [Meridional-rank assessment](#meridional-rank-deferred-after-the-current-checkpoint)
+
+## What transfers across the eight topics
+
+The [graph](DEPENDENCIES.md) records implications and the
+[bounds table](BOUNDS.md) records domains. This review covers specific
+theorem statements available by 14 December 2026. A question here
+describes a gap in our argument. Priority and the status of other
+approaches require separate review.
+
+### Gaussian moments and partitions
+
+[Wilson, Theorem 1](https://arxiv.org/pdf/2607.23887) forces strictly
+one-sided rotation weights for a complex polynomial of two independent
+standard real Gaussians when **all** its positive moments vanish.
+For the ternary cubic prefix problem use the third variable \(Z\)
+as a marker. The conditional moment \(E_{X,Y}P(X,Y,Z)^m\) has degree
+at most \(3m\). By orthogonality its vanishing is equivalent to that
+of the mixed tests with Hermite indices \(0,\ldots,3m\) in \(Z\).
+If these hold for every \(m\), Wilson applies at every specialization.
+Opposite weights with nonzero polynomial coefficients would coexist
+away from finitely many values of \(Z\), so the side is uniform.
+For **GAP-TERNARY-PURE-PREFIX** reduce the first mixed tests modulo
+the radical of the prefix ideal on a chosen rotation chart. A change
+of axis may be necessary. Conditioning alone cannot supply these
+identities from unmixed moments.
+
+For balanced three-cell stability the gap is
+\(18073/20000<\rho<1-2\cdot10^{-96}\). The repaired \(39/50\) theorem
+proves earlier interval statements by restriction. The old weighted
+\(1/400\) reserve needs its own arithmetic. For the next extension,
+constrain measurements at adjacent radii to come from one partition.
+Test whether an extremizer for the angular bound can simultaneously
+saturate its radial price. A stronger cutoff for restricted arcs alone
+leaves the unrestricted interval open.
+
+### Plane Jacobian maps
+
+[Enrich Lucas and Planas-Vilanova, Theorem 2.4](https://arxiv.org/pdf/2611.29705)
+bounds the number of rational base points by the number of maximal
+components, then by the quotient dimension and finally the function-field
+degree. Apply it in characteristic zero to \(F-b\) for each target \(b\).
+Over \(\mathbb C\), étaleness makes every nonempty fibre reduced of
+dimension zero, so the first three counts agree. For
+**GAP-JAC-PLANE-SIX-SHEET-ADMISSION**, compare the resulting deficit
+\(6-\dim\mathbb C[X,Y]/(F-b)\) with the length left at infinity by
+the finite normalization at a cusp. The normalization is finite flat
+over the plane by normality in dimension two and miracle flatness.
+Thus this is a length identity. An exclusion requires an additional
+restriction on the simultaneous boundary branches.
+[Gao, Theorem 1.1](https://arxiv.org/pdf/2608.00222) gives useful
+higher-dimensional controls. In particular \(F_6\) splits off an
+identity coordinate and leaves a **four**-dimensional degree-six
+example. The theorem excludes a further stable splitting there.
+
+### Four-variable Hessians
+
+[Adamus and Hajto, Theorems 1.1, 1.2 and Corollary 12.1(a)](https://arxiv.org/pdf/2611.37416)
+give another route to the structural alternative. Over \(\mathbb C\)
+there is a common isotropic direction for every Hessian in the family.
+A direction of potential degree at most two suffices for the dichotomy.
+In the nonautomorphism case the potential has linear coordinates giving
+\(E(x,y)+zC(x,y)+wA(x,y)\) with a noninjective planar Keller map
+of component degrees at most the potential degree minus one.
+Consequently any planar inversion bound \(d\) excludes that alternative
+through potential degree \(d+1\). This also works without a degree cap
+given JC2. The preprint route is recorded separately pending review.
+The current unconditional internal cutoffs in this chain are 104 and
+105. The 107/108 and 124/125 pairs still carry assumptions about the
+plane degree census. Corollary 12.1(c) retains the pair \((72,108)\).
+Compare the common zero set of the coefficient quadrics
+\(v^t\mathrm{Hess}(f)v\) with the line furnished by the two doubling
+coordinates, first on the quintic potential strata where Theorem 1.3
+avoids the general affine-direction argument.
+
+### Factorial windows and exceptional scales
+
+[Edo and van den Essen, §2.1](https://arxiv.org/pdf/1304.3956)
+give the relevant quantifiers. Taking \(n=1\) in Strong Factorial
+gives a nonzero moment among the first \(s\) for every nonzero
+polynomial of support size \(s\). Hence **FACTORIAL-GENERAL-SFC**
+implies **FACTORIAL-GENERAL-FC**. Restricting to two monomials in
+arbitrary dimension or to the polynomial monomial-linear frames gives
+the respective window statements over any characteristic-zero field.
+Indeed the field generated over \(\mathbb Q\) by the finitely many
+coefficients embeds into \(\mathbb C\) by choosing a transcendence
+basis and extending over its finite algebraic extension. The embedding
+preserves the support and commutes with the integral factorial functional.
+A failure of either restricted statement would survive over \(\mathbb C\).
+At terminal fifteen the private total five has already been excluded.
+Test the positive-contact equations for the two orders using the
+same retained rows and integer drift.
+
+The [complex Schanuel application](factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md#the-complex-schanuel-input-and-a-restriction-on-exceptional-scales)
+bounds exceptional scales in rank \(\rho\) by \(\rho+2\).
+A possible way to reach scale one is to propagate a hypothetical
+dependence at one to three distinct positive powers of a single real
+algebraic \(a>1\). The four exceptions would belong to a rank-one
+group. Even different polynomial relations at the four arguments
+would suffice. Such propagation is the missing step.
+
+### Dixmier
+
+[Kanel-Belov and Fedorov, Theorem 1.6](https://arxiv.org/pdf/2610.33919)
+prove JC2 implies generalized \(\mathrm{DC}'_1\). Their converse assumes
+Conjecture 1.5. For **DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT**,
+try gluing local graph lifts across one boundary divisor of a Keller
+map. Track the scheme structure of the arithmetic \(p\)-support and
+normalized multiplicity one after shrinking a single integral base.
+Matching reduced supports or proving uniqueness of an existing lift
+leaves existence at every closed point of that open set to prove.
+[Zheglov, Theorem 1.1](https://arxiv.org/pdf/2410.06959) concerns
+ordinary DC1. The repository's reconstruction and averaging checks
+remain outstanding even for that statement.
+
+### Meridional rank
+
+[Gao, Gu, Li and Wang, Theorems 1.1 and 1.3](https://arxiv.org/pdf/2611.15673)
+give \(ar=mr=b=2^{N+1}\) for iterated untwisted Whitehead doubles of
+a nontrivial two-bridge knot. Their square-knot calculation limits the
+use of maximal augmentation rank as a general induction hypothesis.
+For the torus application start at \(T(3,4)\), outside the two-bridge
+case. Test whether a maximal-rank peripheral family has a component
+that survives **two** successive Whitehead gluings with the required
+dominance and nondegeneracy. A rank computation at a single point
+cannot verify the iterable-branch hypothesis.
+
+### Arithmetic
+
+* The [joint radical estimate](arithmetic/ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles)
+  acts on actual summands. It controls all seventeen registered cycle
+  residuals for one coefficient pair at a time. How many coefficient
+  pairs can be active at the same target after identifying equal
+  summands? A count of compatible kernels without realized edges
+  would need a different argument.
+* [Pagano's imaginary first moment and the signed second moment](arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md#stronger-moments-from-paganos-inputs)
+  lead to different field counts. The first test for a ramified
+  asymptotic is the exact-conductor character average at one tame prime.
+* [Roulleau, Theorem 1 and Proposition 7](https://arxiv.org/pdf/2612.15853)
+  reduce rational \(abc\) to \(x^3+y^2=z^2\) with \(x\) even,
+  positive entries and \((x,y)=1\). The construction has height
+  comparable to \(c^{18}\) and radical at most a constant times
+  \(c^{17}\operatorname{rad}(abc)\). A fixed budget \(\lambda\)
+  becomes \((17+\lambda)/18\) up to constants. Thus a test at the
+  unit budget needs explicit constants and control of the image
+  multiplicity. There is no automatic saving at \(\lambda=1\).
+* [Alpöge's 7 December statement archive](https://alpo.ge/statements_only.tar.gz)
+  contains Lean specifications for effective Mordell, sharp uniform
+  point counts and Szpiro. The inspected target declarations use
+  `sorry`. For Hall, compare the height of the chosen plane model and
+  the discriminant of the field before importing any effective result.
+  The weaker first-height bound already follows from the retained
+  effective \(abc\) input.
+* In the normalization \(a_3T(\log T)^9/9!\),
+  [O'Neill, Kirkby, Astra and Fable, Theorem 2 and Proposition 3](https://charlesponeill.com/maths-releases/zeta-sixth-moment/zeta-sixth-moment.pdf)
+  give a liminf lower bound \(41.6406029094\ldots\) and a ceiling
+  \(41.9462895683\ldots\) for their specified enlarged projection
+  family. The predicted coefficient is 42. For
+  **GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER**, isolate a test in
+  the complement of that span and check whether signed shift
+  cancellation survives its weight. The ceiling concerns that method.
+  [Anthropic's Theorem A](https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf)
+  bounds proportions of simple critical-line and distinct zeros.
+  Neither estimate supplies the signed small-oh remainder.
+
+### Foundations
+
+The [prescribed quintic test](foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md#a-test-at-the-prescribed-point)
+identifies a single coefficient controlling the interior Newton
+vertex, including the specialization \(t=3\). A further problem is to
+count its distinct roots for \(t\in\mathbb F_p\setminus\{0,1,2\}\)
+as \(p\equiv3\bmod5\) varies. Start with the gcd of the coefficient
+polynomial and \(t^p-t\) after removing the excluded points.
+The balanced characters are nonconsecutive here, so one cannot
+apply a lower bound requiring consecutive balanced characters.
+This problem across rational branch parameters differs from the
+density question for one fixed characteristic-zero cover.
 
 ## Plane Jacobian conjecture
 
@@ -412,24 +588,24 @@ proportion of targets.
 
 ## Arithmetic exception bounds
 
-The \(abc\) exceptional-set count \(N_\lambda(X)\) for primitive positive
-triples \(a+b=c\) with \(c\le X\) and \(\operatorname{rad}(abc)\le c^\lambda\)
-has upper exponent \((1/3+\eta)\lambda+\varepsilon\) for each fixed
-\(\eta>0\) and sufficiently small fixed \(\lambda>0\). The priority is a
-uniform strict saving below
-the coefficient \(1/3\) at small budgets. A broad symmetric degree profile
-survives the current determinant and specialization estimates. Test
-estimates for the actual factor graph against this profile, using the
-constraints on common factors of the degree-three atoms. A strict saving
-would improve the exceptional-set count. Finiteness is a separate goal.
+For primitive positive \(a+b=c\) with \(\operatorname{rad}(abc)\le c^\lambda\)
+and a fixed \(\lambda<1\), the retained [effective abc input](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+already gives finiteness. Choose \(\max(0,\lambda)<\lambda'<1\)
+to absorb equality, then use an exponent \(1+\delta\) with
+\((1+\delta)\lambda'<1\). This gives a height bound and hence
+a constant counting bound. The earlier small-budget estimates remain
+useful for approaches independent of that input. At \(\lambda=1\)
+or when the budget approaches one with the height, the preceding
+choice gives no fixed saving. Test the actual degree-three atom
+constraints against the broad symmetric profile in that regime.
 [Small-budget bound](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md#a-limiting-small-budget-coefficient-of-13) ·
 [Surviving symmetric profile](arithmetic/ABC_QUANTITATIVE_DEGREE_WINDOWS.md#the-broad-symmetric-profile-under-the-improved-chart-budget) ·
 [Atomic common factors](arithmetic/ABC_DIFFUSE_FACTOR_GRAPH.md#atomic-common-factors-at-the-broad-symmetric-endpoint)
 
-For Hall's conjecture, seek a uniform power bound for the height of the first
-point in an occupied cubic descent branch. The generator-index bound for
-primitive irreducible squarefree inputs and the Padé bound for further points
-in a suitable occupied branch isolate that first-height problem.
+For \(k=y^2-x^3\ne0\) the effective weak Hall bound controls even
+the first height, including nonprimitive points. The next questions
+are the lossless endpoint and useful explicit constants in individual
+descent branches.
 [Hall cubic fields and Padé approximation](arithmetic/HALL_CUBIC_FIELDS_AND_PADE.md)
 
 ## Mathieu property over ground fields
@@ -781,8 +957,8 @@ ordinary two-monomial profiles. The general pair is covered through
 terminal fourteen and at or above a computable, unevaluated absolute
 cutoff. At a possible collision with fully shared rows, the shared
 curvature is below \(12\). With exactly one private side, only private
-totals \(P\le5\) remain, with shared curvature strictly below
-\(73/9,37/6,38/9,41/18\) for \(P=2,3,4,5\), respectively. Retain the
+totals \(P\le4\) remain, with shared curvature strictly below
+\(73/9,37/6,38/9\) for \(P=2,3,4\), respectively. Retain the
 constraints linking both moment polynomials to the same exponent rows.
 [Multivariate reduction](factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md) ·
 [Sharper one-private reserve](factorial/image-rigidity/MULTIVARIATE_ONE_PRIVATE_ENTROPY_SHARPER_RESERVE.md)

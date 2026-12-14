@@ -4,7 +4,7 @@
 
 Restricted Hessian classes, polynomial graphs and formal termination.
 
-**Authored assessment:** The selected quintic, Ricci-flat and trace classes are closed; global coverage and polynomial termination remain open.
+**Authored assessment:** Over C the four-variable Hessian conjecture and the plane Jacobian conjecture imply each other. The internal planar degree bound 104 transfers to potential degree 105. The 108 and 125 potential bounds retain the planar census assumption. Unrestricted inversion and independent checks of the structural arguments remain open.
 
 | Current result | Evidence / publication | Graph status | Main source |
 |---|---|---|---|

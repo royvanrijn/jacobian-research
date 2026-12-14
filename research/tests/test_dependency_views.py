@@ -55,6 +55,13 @@ class DependencyViewsTests(unittest.TestCase):
     def graph(self):
         return DependencyGraph(self.data, self.root, self.repository)
 
+    def test_endpoint_audit_distinguishes_unlisted_and_isolated(self):
+        text = render_dependency_report(self.data, self.graph())
+        self.assertIn("| A research topic | 2 | 0 | 0 | 2 | 1 | 0 |", text)
+        self.data["graph"]["implications"].pop()
+        text = render_dependency_report(self.data, self.graph())
+        self.assertIn("| **Distinct endpoints** | 2 | 0 | 0 | 2 | 1 | 2 |", text)
+
     def test_scope_report_keeps_exact_scope_coverage_and_assurance_separate(self):
         graph = self.graph()
         text = render_scope_report(self.data, graph)

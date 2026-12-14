@@ -14,6 +14,15 @@ imported theorem proofs and some supporting formal developments are retained as
 scoped inputs, with verification gaps where their application is unresolved. A green node means its declared route is supported by current, internally
 accepted evidence. It does not certify that the argument is correct or complete.
 
+After checking evidence freshness, the navigation checker also derives
+two sets directly from the raw implications and equivalence directions.
+It starts with established supplemental leaves, then adds a conclusion
+when every premise of a proved rule has been reached. One pass allows
+assumptions and the other excludes them at leaves, rules and conclusions.
+Both sets must agree with the evaluator. This catches a circular source of
+support or an assumption lost in propagation. A missing mathematical
+implication still needs a source review.
+
 ## Read the graph
 
 A node states one exact proposition. State its category, base field, characteristic,

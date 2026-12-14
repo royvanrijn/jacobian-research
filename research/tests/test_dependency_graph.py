@@ -59,6 +59,19 @@ class DependencyGraphTests(unittest.TestCase):
     def graph(self):
         return DependencyGraph(self.data, self.root, self.repository)
 
+    def test_raw_closure_checks_both_assumed_and_unconditional_routes(self):
+        self.node("A")
+        self.node("B", assumptions=["H"])
+        self.rule("both", ["A", "B"])
+        self.rule("pending", ["A"], status="unverified")
+        graph = self.graph()
+        evaluation = graph.evaluate()
+        graph.check_grounding(evaluation)
+        for erroneous in ("proved", "open"):
+            evaluation["CLAIM"]["state"] = erroneous
+            with self.assertRaisesRegex(GraphValidationError, "forward closure"):
+                graph.check_grounding(evaluation)
+
     def test_recorded_proved_is_not_automatically_a_graph_proof(self):
         record = self.graph().evaluate()["CLAIM"]
         self.assertEqual(record["recorded_state"], "proved")

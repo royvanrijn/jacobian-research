@@ -306,6 +306,29 @@ def render_dependency_report(data: dict, graph, evaluation=None) -> str:
              "Replace `ID` with a node identifier below. Simulation is read only and explicitly "
              "hypothetical: assuming a node proved leaves its identifier among the conditional "
              "assumptions of dependent conclusions. It does not edit the catalogue or upgrade assurances.", ""]
+    lines += ["## Endpoint audit by topic", "",
+              "Each row includes all goals and gaps attached to that topic. Shared endpoints appear "
+              "in each applicable row. The total counts each identifier once. The last two columns "
+              "refer to unresolved endpoints only. A standalone question can legitimately have "
+              "no incident rule.", "",
+              "| Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+
+    def audit_row(title, rows):
+        pending = [row for row in rows if row["disposition"] == "unresolved"]
+        isolated = sum(not graph.incoming.get(row["id"]) and not graph.outgoing.get(row["id"])
+                       for row in pending)
+        values = [len(rows), sum(row["disposition"] == "resolved" for row in rows),
+                  sum(row["disposition"] == "falsified" for row in rows), len(pending),
+                  sum(not row["listed_in_topics"] for row in pending), isolated]
+        return "| " + _cell(title) + " | " + " | ".join(map(str, values)) + " |"
+
+    for topic in data["topics"]:
+        lines.append(audit_row(topic["title"], [row for row in endpoints if topic["id"] in row["topics"]]))
+    lines += [audit_row("**Distinct endpoints**", endpoints), "",
+              "Use `opportunities --json` for the identifiers and "
+              "`gaps --unresolved --topic TOPIC` for their scopes. "
+              "The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.", ""]
     if graph.equivalences:
         lines += ["## Equivalence components", "",
                   "| Component | Statements | Directional context premises |", "|---|---|---|"]

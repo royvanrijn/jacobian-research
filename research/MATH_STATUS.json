@@ -56869,7 +56869,7 @@
       "id": "hessian",
       "title": "Hessian and Schur reductions",
       "summary": "Restricted Hessian classes, polynomial graphs and formal termination.",
-      "status": "The selected quintic, Ricci-flat and trace classes are closed; global coverage and polynomial termination remain open.",
+      "status": "Over C the four-variable Hessian conjecture and the plane Jacobian conjecture imply each other. The internal planar degree bound 104 transfers to potential degree 105. The 108 and 125 potential bounds retain the planar census assumption. Unrestricted inversion and independent checks of the structural arguments remain open.",
       "readme": "hessian/README.md",
       "results": [
         {
@@ -85037,7 +85037,7 @@
       "id": "arithmetic",
       "title": "Arithmetic fibres, discriminants and restricted-prime sums",
       "summary": "Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.",
-      "status": "The pinned joint radical estimate gives subpower bounds for positive square-full sums and bounded differences. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. The unit radical budget and practical finite cutoffs need separate arguments. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets.",
+      "status": "The pinned joint radical estimate gives subpower bounds for positive square-full sums and bounded differences. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. The unit radical budget and practical finite cutoffs need separate arguments. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets. The signed linear 3-torsion second moment lowers the h3 h5^2 exponent to 3/2. With Pagano’s additional imaginary 5-torsion input, the negative-resolvent dihedral counts in degrees 5 and 10 have orders Y^(1/2) and Y^(1/5), including relative ramification.",
       "readme": "arithmetic/README.md",
       "results": [
         {
@@ -135975,7 +135975,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-              "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+              "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
               "locator": "Proposition, fixed cover and radial transfer"
             },
             {
@@ -141203,12 +141203,6 @@
           "node": "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
         },
         {
-          "question": "Read Blache’s tame-cover Hasse test and check its restriction to a prescribed cover or subfamily. Identify the separate varying-prime estimate needed for density.",
-          "source": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "kind": "verification",
-          "node": "GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION"
-        },
-        {
           "question": "Determine whether any allowed upper-half full-width specialization outside the fixed-top conductor-18 degree-(5,1) family with three correction columns has a coherent blind direction. A computable finite cutoff is available, and the fixed-top conductor-18 degree-(5,1) family has an optimal fourteen-row theorem.",
           "source": "foundations/extended-geometry/CM_NEWTON_FULL_WIDTH_STRIP_MOMENTS.md",
           "kind": "mathematical",
@@ -143516,7 +143510,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, exact reductions and counterexamples to stronger closure proposals"
           }
         ],
@@ -143541,7 +143535,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization and limitations of Wick-power tests"
           }
         ],
@@ -144567,7 +144561,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -144585,7 +144579,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -144614,7 +144608,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -144642,7 +144636,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -144670,7 +144664,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Giraudin’s total-degree-five theorem"
           }
         ],
@@ -144690,7 +144684,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 1"
           }
         ],
@@ -144709,7 +144703,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 1"
           }
         ],
@@ -144728,7 +144722,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 2"
           }
         ],
@@ -144747,7 +144741,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
           }
         ],
@@ -144774,7 +144768,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -144800,7 +144794,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
           }
         ],
@@ -158773,7 +158767,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, linear-vacuum cubic growth obstruction"
           }
         ],
@@ -216492,7 +216486,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Moh’s inclusive degree-100 result and author summary"
           }
         ],
@@ -216512,7 +216506,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
           }
         ],
@@ -216535,7 +216529,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
           }
         ]
@@ -220062,7 +220056,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, paragraphs from the Wick-pair padding formula through the cubic-image obstruction"
           }
         ],
@@ -220098,7 +220092,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, independent Wick-pair contraction and its nonzero factorials"
           }
         ],
@@ -220116,7 +220110,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization using the last nonzero moment"
           }
         ],
@@ -220134,7 +220128,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, Wick-pair padding, linear-vacuum normalization, and rescaling by 1/a!"
           }
         ],
@@ -220152,7 +220146,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, unrestricted complex quantifier"
           }
         ],
@@ -220170,7 +220164,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, linear-vacuum normalization and radial padding"
           }
         ],
@@ -220188,7 +220182,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, heat order and recovery of all Taylor coefficients by Hermite markers"
           }
         ],
@@ -220206,7 +220200,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, the unrestricted safety condition"
           }
         ],
@@ -220224,7 +220218,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, the Hermite-coordinate order condition"
           }
         ],
@@ -220242,7 +220236,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, transported product and the Wick-pair example"
           }
         ],
@@ -220260,7 +220254,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, imaginary-Gaussian formula, Hu–Yan Theorem 5.3"
           }
         ],
@@ -220280,7 +220274,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, canonical Wick correlation after Hu–Yan Theorem 5.3"
           }
         ],
@@ -220298,7 +220292,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, displayed S_a(R), Wick-power factorization and positive falling-factorial multiplier"
           }
         ],
@@ -220316,7 +220310,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, unresolved canonical-marker variant and exact radial padding test"
           }
         ],
@@ -220336,7 +220330,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, full original-marker identity for the independent null multiplier"
           }
         ],
@@ -220354,7 +220348,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, A=1+V and the ensuing full original-marker identity"
           }
         ],
@@ -220372,7 +220366,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, Gaussian-preserving shear and heat transform with squared gradient −10"
           }
         ],
@@ -220390,7 +220384,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, explicit coupled phase, squared gradient 35 and the fixed-k polynomiality obstruction"
           }
         ],
@@ -220408,7 +220402,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, complete-functional tilt obstruction by the evaluation span of preserving derivations"
           }
         ],
@@ -220426,7 +220420,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, independent seed and pure power, followed by the cubic raw-moment bound"
           }
         ],
@@ -220469,7 +220463,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Gaussian safety-to-purity, the exact positive radial multiplier and rescaling"
           }
         ],
@@ -301894,7 +301888,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           }
         ],
@@ -301916,7 +301910,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           }
         ],
@@ -301937,7 +301931,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, Proposition 4.3 paragraph"
           },
           {
@@ -301961,7 +301955,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
           }
         ],
@@ -301987,7 +301981,7 @@
         "sources": [
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
           }
         ],
@@ -327022,7 +327016,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-            "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
             "locator": "Lemma, divided exterior crystalline Frobenius"
           }
         ],
@@ -330294,7 +330288,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Santibáñez-Leal's coefficient-system exclusions"
           }
         ],
@@ -330319,7 +330313,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Niedbala Giraudin's normalized Newton exclusions"
           }
         ],
@@ -330344,7 +330338,7 @@
           },
           {
             "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-            "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
             "locator": "Theorem 1.2 of the degree-147 preprint"
           }
         ],
@@ -337181,11 +337175,10 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-            "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
             "locator": "Blache's generic ordinarity and prescribed covers"
           }
-        ],
-        "next_action": "Start with the fixed quintic cover w^5=z^2(z−1)^2(z−3)^2, branch data (2,2,2,4) including infinity, and p≡3 mod 5. Choose the branch chart, restrict the orbit Hasse test, and state which additional arithmetic input would control the varying primes."
+        ]
       },
       {
         "id": "EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES",
@@ -343547,7 +343540,7 @@
         "sources": [
           {
             "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
             "locator": "The transfer for an odd abelian kernel; Jones–Roberts §3C, equation (3-5)"
           }
         ]
@@ -343565,7 +343558,7 @@
         "sources": [
           {
             "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
             "locator": "The transfer for an odd abelian kernel; Stevenhagen §2, equations (2.1)–(2.3)"
           }
         ]
@@ -420452,6 +420445,409 @@
             "locator": "SH2"
           }
         ]
+      },
+      {
+        "id": "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN",
+        "title": "Imaginary quadratic 5-torsion average",
+        "scope": "Over negative fundamental discriminants of absolute value <= X, the mean cardinality of Cl(K)[5] tends to 2. Analytic preprint input, used conditionally.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/pagano-imaginary-5-torsion-2026-12-03.pdf",
+            "sha256": "766b23298f7ff32fe18f603384f8cd30033207bc286e1d7cbdb53d11e0f312b3",
+            "locator": "Theorem 1.1 and Corollary 1.2, p. 4, §6.7, pp. 57–58"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "Pagano, The average 5-torsion in class groups of imaginary quadratic fields (3 Dec 2026), Theorem 1.1"
+        ]
+      },
+      {
+        "id": "ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT",
+        "title": "Sharp orders for negative-resolvent dihedral counts",
+        "scope": "With imaginary quadratic subfield and arbitrary relative ramification, the counts in degree 5 and regular degree 10 are respectively of order Y^(1/2), Y^(1/5), without epsilon. The unramified subfamilies have leading constants 3/(4 pi^2).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "The dihedral quintic count"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Discriminant exponent without epsilon",
+            "domain": "Imaginary resolvent, D5, arbitrary relative ramification, degree 5",
+            "sense": "upper",
+            "expression": "1/2"
+          },
+          {
+            "quantity": "Discriminant exponent without epsilon",
+            "domain": "Imaginary resolvent, D5, arbitrary relative ramification, degree 10",
+            "sense": "upper",
+            "expression": "1/5"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+        "title": "Mixed and balanced moments from the signed second moment",
+        "scope": "For each sign the h3 h5^2 moment has exponent 3/2 and the h15^k moment has exponent Theta(k) with A(k)=1+k/4 through 3/2 and (86+49k)/116 thereafter, 1<=k<=6. Allow epsilon throughout.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Exponent up to epsilon for sum h3 h5^2",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "3/2"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^1",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "5/4"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^2",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "46/29"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^3",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "233/116"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^4",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "141/58"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^5",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "331/116"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^6",
+            "domain": "Quadratic fields with absolute discriminant at most X, either sign separately",
+            "sense": "upper",
+            "expression": "95/29"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+        "title": "Higher imaginary quadratic 5-torsion moments",
+        "scope": "Under (P5) the h5^k moment for 1<=k<=6 has exponent max(1+(k-1)9/26,1+(k-2)2/5,k/2) up to epsilon, over negative fundamental discriminants up to X in absolute value.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Exponent up to epsilon for sum h5^2",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "35/26"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h5^3",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "22/13"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h5^4",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "53/26"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h5^5",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "5/2"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h5^6",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "3"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST",
+        "title": "Mixed and balanced moments with an imaginary first moment",
+        "scope": "Under (P5) the negative h3 h5^2 moment has exponent 297/208, and the negative h15^k moment has exponent Theta(k) with A(k)=1+(k-2/3)39/92, 1<=k<=6. Allow epsilon throughout.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Exponent up to epsilon for sum h3 h5^2",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "297/208"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^1",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "105/92"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^2",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "36/23"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^3",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "183/92"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^4",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "111/46"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^5",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "261/92"
+          },
+          {
+            "quantity": "Exponent up to epsilon for sum h15^6",
+            "domain": "Quadratic fields with absolute discriminant at most X, imaginary only",
+            "sense": "upper",
+            "expression": "75/23"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-SIGNED-DIHEDRAL-COMPOSITE-COUNTS",
+        "title": "Generalized dihedral counts with mixed 3 and 5 moments, signed",
+        "scope": "For each sign, use Theta=3/2 at order 75 and Theta(j) from the signed second moment at order 15^j. For any abelian kernel of these orders n with 1<=j<=6, degree n and regular exponents are 2Theta/(n-1), Theta/n up to epsilon with arbitrary relative ramification.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Field exponent up to epsilon for order-75 kernel in degree 75",
+            "domain": "Fields with absolute discriminant at most X, signed",
+            "sense": "upper",
+            "expression": "3/74"
+          },
+          {
+            "quantity": "Field exponent up to epsilon for order-75 kernel in degree 150",
+            "domain": "Fields with absolute discriminant at most X, signed",
+            "sense": "upper",
+            "expression": "1/50"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-IMAGINARY-DIHEDRAL-COMPOSITE-COUNTS",
+        "title": "Generalized dihedral counts with mixed 3 and 5 moments, imaginary",
+        "scope": "For the imaginary sign with (P5), use Theta=297/208 at order 75 and the improved Theta(j) at order 15^j. For any abelian kernel of these orders n with 1<=j<=6, degree n and regular exponents are 2Theta/(n-1), Theta/n up to epsilon with arbitrary relative ramification.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Field exponent up to epsilon for order-75 kernel in degree 75",
+            "domain": "Fields with absolute discriminant at most X, imaginary",
+            "sense": "upper",
+            "expression": "297/7696"
+          },
+          {
+            "quantity": "Field exponent up to epsilon for order-75 kernel in degree 150",
+            "domain": "Fields with absolute discriminant at most X, imaginary",
+            "sense": "upper",
+            "expression": "99/5200"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS",
+        "title": "Imaginary generalized dihedral counts for 5-power kernels",
+        "scope": "Under (P5), arbitrary abelian kernels of order n=5^j, 1<=j<=6, have exponents 2Theta/(n-1), Theta/n up to epsilon with Theta the improved imaginary jth moment. In degree 125 and regular degree 250 these are 11/403 and 22/1625.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+            "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+            "locator": "Higher moments and mixed moments, Powers of the combined group"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Field exponent up to epsilon, degree 125",
+            "domain": "Imaginary resolvent, order-125 abelian kernel, arbitrary relative ramification",
+            "sense": "upper",
+            "expression": "11/403"
+          },
+          {
+            "quantity": "Field exponent up to epsilon, degree 250",
+            "domain": "Imaginary resolvent, order-125 abelian kernel, arbitrary relative ramification",
+            "sense": "upper",
+            "expression": "22/1625"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST",
+        "title": "Twisted dihedral composita with imaginary resolvents at 5",
+        "scope": "With (P5) and fixed squarefree t>1 as in TD1, the imaginary degree-25 and regular degree-100 compositum exponents are 35/312 and 7/260 up to epsilon.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
+            "sha256": "5317cc30b930eafad254f3444166b7f0320ffbe832cfadeba0490d635ce3d6a9",
+            "locator": "Upper and lower counts, imaginary row after TD2"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Field exponent up to epsilon, degree 25",
+            "domain": "TD1, ell=5, imaginary resolvents, fixed squarefree twist t>1",
+            "sense": "upper",
+            "expression": "35/312"
+          },
+          {
+            "quantity": "Field exponent up to epsilon, degree 100",
+            "domain": "TD1, ell=5, imaginary resolvents, fixed squarefree twist t>1",
+            "sense": "upper",
+            "expression": "7/260"
+          }
+        ]
+      },
+      {
+        "id": "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST",
+        "title": "Blache’s cyclic character-orbit Hasse criterion",
+        "scope": "For tame connected cyclic covers with distinct finite branch roots, exponent sum divisible by the cover degree and primitive character, the generic character polygon of Definition 2.7 is attained exactly off the zero set in Definition 4.4.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/blache-2607.21033v1.pdf",
+            "sha256": "d512fa173f9d80ca5f551c661379d1c1057968e4174c54b2016d5cb0612b2714",
+            "locator": "Definitions 2.5, 2.7 and 4.4, Corollary 2.10, Theorems 1.1 and 4.5"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+        "title": "A directed coherent coefficient tests the quintic Hasse vertex",
+        "scope": "For p>3 congruent to 3 mod 5 and t in F_p outside 0,1,2, the monic branch chart (-1/2,-1,1/(t-2),0) with data (2,2,2,4) attains slopes 1/4,3/4 per character precisely when [z^(3k)]((z-1)(z-t))^(2k) is nonzero modulo p, k=(4p^2-1)/5.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
+            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+            "locator": "A test at the prescribed point"
+          }
+        ]
+      },
+      {
+        "id": "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE",
+        "title": "Adamus–Hajto doubling alternative",
+        "scope": "Over C, a Keller potential in four variables has an automorphic gradient or is linearly equivalent to E(x,y)+zC(x,y)+wA(x,y) with a noninjective planar Keller map (C,A) of maximum degree at most the potential degree minus one.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "hessian",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+            "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+            "locator": "Four-variable Hessians"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "assumptions": [
+          "Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof"
+        ]
       }
     ],
     "implications": [
@@ -422616,7 +423012,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Nguyen, Theorem 3.6 and its appeal to Theorem 3.4; recorded in Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
         },
         "dependency_coverage": "partial"
@@ -466126,7 +466522,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Moh’s inclusive degree-100 result and author summary"
         },
         "dependency_coverage": "partial"
@@ -466140,7 +466536,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
         },
         "dependency_coverage": "partial"
@@ -466156,7 +466552,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, Degree restriction and the residual Laurent systems, first two paragraphs"
         },
         "dependency_coverage": "partial"
@@ -466170,7 +466566,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds; restriction of planar maximum component degree from at most 107 to at most 104"
         },
         "dependency_coverage": "partial"
@@ -466184,7 +466580,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds; restriction of four-variable total potential degree from at most 108 to at most 105"
         },
         "dependency_coverage": "partial"
@@ -468045,7 +468441,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, displayed Wick-pair factorization and its power version"
         }
       },
@@ -468060,7 +468456,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, the −P^L/μ_L construction; safe recomposition at root zero"
         }
       },
@@ -468078,7 +468474,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, high-order padding after the linear-vacuum normalization"
         }
       },
@@ -468093,7 +468489,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, Hermite coefficient recovery; iterated Gaussian integration by parts"
         }
       },
@@ -468107,7 +468503,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, both Wick-pair powers tend to zero and their product has constant term m!"
         }
       },
@@ -468122,7 +468518,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, apply the polynomial imaginary-copy formula to (HP)^k"
         }
       },
@@ -468137,7 +468533,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, canonical Wick factorization and exact radial moment multiplier"
         }
       },
@@ -468153,7 +468549,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, normalize a safe nonpure phase to unit 1−t and use that all original Wick-power markers are polynomial under safety"
         }
       },
@@ -468168,7 +468564,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, displayed Wick contraction for all original markers and time-Weyl stability"
         }
       },
@@ -468185,7 +468581,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, unweighted seed 1−t, null multiplier, and coefficient identity Φ[A^k]=1+(k−1)t"
         }
       },
@@ -468201,7 +468597,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, displayed HP for the safe shear and selected action −5t²+O(t³)"
         }
       },
@@ -468218,7 +468614,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, safe shear, imaginary-copy period formula and the coupled critical action"
         }
       },
@@ -468233,7 +468629,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, Gaussian integration by parts, divisorial tangency and full evaluation span"
         }
       },
@@ -468249,7 +468645,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Gaussian safety-to-purity, product of independent unit periods and Stirling comparison for raw moments"
         }
       },
@@ -525821,7 +526217,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -525835,7 +526231,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -525849,7 +526245,7 @@
         "status": "proved",
         "proof": {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
         },
         "dependency_coverage": "partial"
@@ -569561,7 +569957,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
           "locator": "Lemma, divided exterior crystalline Frobenius"
         }
       },
@@ -569578,7 +569974,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
           "locator": "Proposition, fixed cover and radial transfer"
         }
       },
@@ -588720,7 +589116,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
           "locator": "The transfer for an odd abelian kernel, equations (1)–(4)"
         },
         "dependency_coverage": "partial"
@@ -588736,7 +589132,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
           "locator": "Consequences at orders 75, 125, 625 and 3125"
         },
         "dependency_coverage": "partial"
@@ -588751,7 +589147,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
           "locator": "Mixed moments with the composite torsion exponent; equation (5) and exact box weights"
         },
         "dependency_coverage": "partial"
@@ -589331,7 +589727,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
           "locator": "Moments on the combined 15-torsion group, equation (6)"
         },
         "dependency_coverage": "partial"
@@ -591097,7 +591493,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
+          "sha256": "5317cc30b930eafad254f3444166b7f0320ffbe832cfadeba0490d635ce3d6a9",
           "locator": "Theorem TD1, equations (1)–(3), uniform conductor summation"
         },
         "dependency_coverage": "partial"
@@ -591115,7 +591511,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
+          "sha256": "5317cc30b930eafad254f3444166b7f0320ffbe832cfadeba0490d635ce3d6a9",
           "locator": "Upper and lower counts, Corollary TD2"
         },
         "dependency_coverage": "partial"
@@ -659458,6 +659854,202 @@
           "locator": "JWP2"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT",
+        "premises": [
+          "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN",
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "The dihedral quintic count, summable support majorant and unramified lower bound"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-TAIL",
+          "EXT-ABC-HBP-SPLIT-PRIME-DENSITY-AND-ODD-RADICAL-COUNT"
+        ],
+        "conclusion": "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, Powers of the combined group, Cauchy–Schwarz and weighted dyadic bounds"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+        "premises": [
+          "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN",
+          "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-TAIL",
+          "EXT-ABC-HBP-SPLIT-PRIME-DENSITY-AND-ODD-RADICAL-COUNT"
+        ],
+        "conclusion": "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, triangle arm above 9/26"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST",
+        "premises": [
+          "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+          "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+          "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-TAIL",
+          "EXT-ABC-HBP-SPLIT-PRIME-DENSITY-AND-ODD-RADICAL-COUNT"
+        ],
+        "conclusion": "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, Powers of the combined group, Hölder at 16/15 and the balanced 2/3 moment"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SIGNED-DIHEDRAL-COMPOSITE-COUNTS",
+        "premises": [
+          "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-SIGNED-DIHEDRAL-COMPOSITE-COUNTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, Powers of the combined group, W_A upper bound followed by (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-IMAGINARY-DIHEDRAL-COMPOSITE-COUNTS",
+        "premises": [
+          "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST",
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-IMAGINARY-DIHEDRAL-COMPOSITE-COUNTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, Powers of the combined group, W_A upper bound followed by (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS",
+        "premises": [
+          "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+          "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
+          "locator": "Higher moments and mixed moments, substitute W_A<=h5^j into (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST",
+        "premises": [
+          "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+          "ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
+          "sha256": "5317cc30b930eafad254f3444166b7f0320ffbe832cfadeba0490d635ce3d6a9",
+          "locator": "Upper and lower counts, Cauchy–Schwarz on the radicand involution"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+        "premises": [
+          "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST",
+          "EXT-CM-NEWTON-BOUW-HASSE-WITT"
+        ],
+        "conclusion": "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
+          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "locator": "A test at the prescribed point, polarized two-step matrices and quadratic Newton polygon"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RESTRICT-TO-GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION",
+        "premises": [
+          "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+          "CM-SPHERE-FIXED-CYCLIC-MU-ORDINARY-NONSPLIT-MOMENTS"
+        ],
+        "conclusion": "GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
+          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "locator": "A test at the prescribed point, specialization t=3 and additional one-balanced-pair input"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GENERAL-SFC-TO-FACTORIAL-GENERAL-FC",
+        "premises": [
+          "FACTORIAL-GENERAL-SFC"
+        ],
+        "conclusion": "FACTORIAL-GENERAL-FC",
+        "status": "proved",
+        "proof": {
+          "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+          "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GENERAL-SFC-TO-GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC",
+        "premises": [
+          "FACTORIAL-GENERAL-SFC"
+        ],
+        "conclusion": "GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC",
+        "status": "proved",
+        "proof": {
+          "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+          "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GENERAL-SFC-TO-GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
+        "premises": [
+          "FACTORIAL-GENERAL-SFC"
+        ],
+        "conclusion": "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
+        "status": "proved",
+        "proof": {
+          "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+          "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -659837,6 +660429,22 @@
               "sha256": "70ebc37533bb5313b2d6aba1fe2190c86c1e1cb3b3725a62468e953cde8f3192",
               "locator": "DenseOpenPlaneGraphsGeneralizedDixmierTransfer"
             }
+          },
+          {
+            "id": "JC2-AND-ADAMUS-HAJTO-TO-HC4",
+            "premises": [
+              "GOAL-JC2",
+              "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE"
+            ],
+            "conclusion": "GOAL-HC4",
+            "status": "proved",
+            "proof": {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+              "locator": "Four-variable Hessians, unbounded version of the same exclusion"
+            },
+            "dependency_coverage": "partial",
+            "equivalence_note": "HC4 and JC2 are equivalent in this source; graph orients JC2=>HC4 to remain acyclic."
           }
         ]
       },
@@ -659929,7 +660537,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, purity of every safe phase excludes unit 1−t"
             }
           },
@@ -659944,7 +660552,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, normalize and pad a hypothetical counterexample to the specified order"
             }
           },
@@ -660342,7 +660950,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, Conditional corollary and cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -660357,7 +660965,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -660391,6 +660999,21 @@
               "locator": "Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-101",
+            "premises": [
+              "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE",
+              "EXT-JC2-DEGREE-100"
+            ],
+            "conclusion": "HESS-HC4-DEGREE-101",
+            "status": "proved",
+            "proof": {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+              "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 100"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -660414,7 +661037,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
             },
             "dependency_coverage": "partial"
@@ -660429,7 +661052,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -660463,6 +661086,21 @@
               "locator": "Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-105",
+            "premises": [
+              "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE",
+              "EXT-JC2-DEGREE-104"
+            ],
+            "conclusion": "HESS-HC4-DEGREE-105",
+            "status": "proved",
+            "proof": {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+              "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 104"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -660486,7 +661124,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, paragraph beginning The transfer takes any planar component-degree bound"
             },
             "dependency_coverage": "partial"
@@ -660501,7 +661139,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, unconditional cotangent-doubling converse"
             },
             "dependency_coverage": "partial"
@@ -660533,6 +661171,21 @@
               "path": "dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md",
               "sha256": "0a17128603665e2339d3fd8e21b42bb16723e317f0b81f788cfebeb45d11fdb0",
               "locator": "Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-108",
+            "premises": [
+              "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE",
+              "EXT-JC2-DEGREE-107"
+            ],
+            "conclusion": "HESS-HC4-DEGREE-108",
+            "status": "proved",
+            "proof": {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+              "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 107"
             },
             "dependency_coverage": "partial"
           }
@@ -661648,7 +662301,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, take the maximum cutoff over the finite Hermite degree packet"
             }
           },
@@ -661663,7 +662316,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, each fixed marker belongs to a finite Hermite degree packet"
             }
           }
@@ -661687,7 +662340,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, restrict the unresolved canonical-marker assertion to phases of sufficiently high order"
             }
           },
@@ -661702,7 +662355,7 @@
             "dependency_coverage": "partial",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Gaussian safety-to-purity, take Q=P(ZW)^a/a! and reflect every fixed canonical period through the nonzero multiplier"
             }
           }
@@ -666739,7 +667392,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
             },
             "dependency_coverage": "partial"
@@ -666754,7 +667407,7 @@
             "status": "proved",
             "proof": {
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-              "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessian conjecture and planar degree bounds, degree 124 and degree 125 transfers in the Proposition 4.3 paragraph"
             },
             "dependency_coverage": "partial"
@@ -666786,6 +667439,21 @@
               "path": "dixmier/dixmier-formal-lifting/IDENTITY_LIFTS_AND_UNBOUNDED_INVERSES.md",
               "sha256": "0a17128603665e2339d3fd8e21b42bb16723e317f0b81f788cfebeb45d11fdb0",
               "locator": "Converse for assignments preserving the multiplication algebra, rank-two degree-preserving equivalence"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-125",
+            "premises": [
+              "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE",
+              "JC2-DEGREE-124"
+            ],
+            "conclusion": "HESS-HC4-DEGREE-125",
+            "status": "proved",
+            "proof": {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
+              "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 124"
             },
             "dependency_coverage": "partial"
           }
@@ -672990,7 +673658,8 @@
           },
           "urls": [
             "https://arxiv.org/abs/2607.23887v1",
-            "https://arxiv.org/html/2607.23887v1"
+            "https://arxiv.org/html/2607.23887v1",
+            "https://arxiv.org/pdf/2607.23887"
           ],
           "local_sources": [],
           "uses": [
@@ -673104,6 +673773,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-WILSON-GMC2"
+              ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Gaussian moments and partitions, Theorem 1",
+              "role": "context",
+              "nodes": [
+                "GAP-TERNARY-PURE-PREFIX"
               ]
             }
           ],
@@ -673310,7 +673987,8 @@
           "urls": [
             "https://arxiv.org/html/2610.33919v2",
             "https://arxiv.org/pdf/2610.33919v2",
-            "https://arxiv.org/html/2610.33919v1"
+            "https://arxiv.org/html/2610.33919v1",
+            "https://arxiv.org/pdf/2610.33919"
           ],
           "local_sources": [
             {
@@ -673403,6 +674081,15 @@
                 "DIX-EXT-KF-LONG-PRESCRIBED-CENTER-NONLIFTING",
                 "DIX-EXT-KF-KONTSEVICH-PLANE-NONLIFTING"
               ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Dixmier, Theorem 1.6",
+              "role": "context",
+              "nodes": [
+                "DIX-KF-JC2-TO-GENERALIZED-DC1",
+                "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -673421,7 +674108,8 @@
           "urls": [
             "https://arxiv.org/abs/2611.15673v1",
             "https://arxiv.org/html/2611.15673v1",
-            "https://arxiv.org/pdf/2611.15673v1"
+            "https://arxiv.org/pdf/2611.15673v1",
+            "https://arxiv.org/pdf/2611.15673"
           ],
           "local_sources": [
             {
@@ -673537,6 +674225,14 @@
                 "MRC-COHOMOLOGY-IRREDUCIBLE-FACTOR-REDUCTION",
                 "MRC-TRIVIAL-EXTENSION-COHOMOLOGY-BARRIER",
                 "MRC-UNIFORM-COHOMOLOGY-CAP-EQUIVALENCE"
+              ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Meridional rank, Theorems 1.1 and 1.3",
+              "role": "context",
+              "nodes": [
+                "MRC-WHITEHEAD-TORUS-APPLICATION"
               ]
             }
           ],
@@ -689238,7 +689934,8 @@
           "urls": [
             "https://arxiv.org/html/2410.06959v5",
             "https://arxiv.org/abs/2410.06959",
-            "https://arxiv.org/pdf/2410.06959v5"
+            "https://arxiv.org/pdf/2410.06959v5",
+            "https://arxiv.org/pdf/2410.06959"
           ],
           "local_sources": [
             {
@@ -689314,6 +690011,14 @@
                 "DIX-FORMAL-UNIT-SUBPRINCIPAL-CORNER-FREEDOM",
                 "DIX-RATIONAL-POSITION-SCALAR-GAUGE-ADMISSION",
                 "DIX-RATIONAL-POSITION-MATRIX-GAUGE-ADMISSION",
+                "DIX-EXT-ZHEGLOV-DC1-CLAIM"
+              ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Dixmier, Theorem 1.1",
+              "role": "context",
+              "nodes": [
                 "DIX-EXT-ZHEGLOV-DC1-CLAIM"
               ]
             }
@@ -725588,7 +726293,8 @@
           "title": "Non-μ-ordinary smooth cyclic covers of the projective line",
           "citation": "Y. Lin, E. Mantovan and D. Singhal, Section 2.4.",
           "urls": [
-            "https://arxiv.org/html/2406.09632v1#S2.SS4"
+            "https://arxiv.org/html/2406.09632v1#S2.SS4",
+            "https://arxiv.org/pdf/2406.09632v1"
           ],
           "verification": "source_read",
           "resource_type": "paper",
@@ -730921,6 +731627,15 @@
               "nodes": [
                 "FACTORIAL-D1-TRIANGLE-PRIME-POWER-WINDOWS"
               ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Factorial windows and exceptional scales, §2.1",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-GENERAL-SFC",
+                "FACTORIAL-GENERAL-FC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -736202,24 +736917,32 @@
             "arxiv": "2607.21033v1"
           },
           "urls": [
-            "https://arxiv.org/html/2607.21033v1"
+            "https://arxiv.org/html/2607.21033v1",
+            "https://arxiv.org/pdf/2607.21033v1"
           ],
-          "local_sources": [],
+          "local_sources": [
+            {
+              "path": "foundations/extended-geometry/sources/blache-2607.21033v1.pdf",
+              "sha256": "d512fa173f9d80ca5f551c661379d1c1057968e4174c54b2016d5cb0612b2714",
+              "locator": "Definitions 2.5, 2.7 and 4.4, Corollary 2.10, Theorems 1.1 and 4.5"
+            }
+          ],
           "uses": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
               "locator": "Blache's generic ordinarity and prescribed covers; Theorems 1.1 and 4.5",
-              "role": "application_unverified",
+              "role": "mathematical_input",
               "nodes": [
-                "GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION",
-                "CM-SPHERE-FIXED-CYCLIC-MU-ORDINARY-NONSPLIT-MOMENTS"
+                "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST",
+                "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+                "GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION"
               ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the stated monodromy hypotheses, generic Newton polygon and cyclic Hasse test. Restriction and varying-prime applications remain open."
+          "verification_basis": "Theorems 1.1 and 4.5, reference slopes and monic finite-root chart checked for the quintic family. Fixed-point density uses a separate arithmetic theorem."
         },
         {
           "id": "EXT-LONG-LUCE-MESOSCOPIC-SWITCHING-INTENSITY",
@@ -742762,7 +743485,8 @@
           },
           "urls": [
             "https://arxiv.org/abs/2608.00222v2",
-            "https://arxiv.org/pdf/2608.00222v2"
+            "https://arxiv.org/pdf/2608.00222v2",
+            "https://arxiv.org/pdf/2608.00222"
           ],
           "local_sources": [
             {
@@ -742810,6 +743534,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "JAC-SEXTIC-KELLER-DIAGONAL-TORUS-INVERSION"
+              ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Plane Jacobian maps, Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
               ]
             }
           ],
@@ -755045,6 +755777,16 @@
                 "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
                 "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
               ]
+            },
+            {
+              "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+                "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+                "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST"
+              ],
+              "locator": "Stronger moments from Pagano’s inputs"
             }
           ],
           "title_status": "source_title",
@@ -755173,6 +755915,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS"
+              ]
+            },
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Arithmetic, EffectiveMordell, UniformMordellCountSharp and SzpiroConjecture target statements only",
+              "role": "context",
+              "nodes": [
+                "ARITH-HALL-EFFECTIVE-WEAK-BOUND"
               ]
             }
           ],
@@ -758571,6 +759321,128 @@
               ],
               "locator": "Lemma 5.2, conditional centering of stochastic rounding errors",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-PAGANO-IMAGINARY-5-TORSION-2026-12-03",
+          "title": "The average 5-torsion in class groups of imaginary quadratic fields",
+          "citation": "Carlo Pagano, Google DeepMind preprint, 3 December 2026, §6.7.",
+          "urls": [
+            "https://github.com/google-deepmind/superhuman/blob/40c1a885f5c9a8fee7fd857fce1d661ceb8210d9/cohen_lenstra/average_5_torsion.pdf"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Stronger moments from Pagano’s inputs",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN"
+              ]
+            }
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/pagano-imaginary-5-torsion-2026-12-03.pdf",
+              "sha256": "766b23298f7ff32fe18f603384f8cd30033207bc286e1d7cbdb53d11e0f312b3",
+              "locator": "Theorem 1.1 and Corollary 1.2, p. 4, §6.7, pp. 57–58"
+            }
+          ]
+        },
+        {
+          "id": "REF-DAG-2611-29705",
+          "title": "Around the base ideal and the base locus of a Keller map",
+          "citation": "B. Enrich Lucas and F. Planas-Vilanova, arXiv:2611.29705v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.29705"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Plane Jacobian maps, Theorem 2.4",
+              "role": "context",
+              "nodes": [
+                "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DAG-2611-37416",
+          "title": "Polynomial solutions of the Monge–Ampère equation in four variables: affine directions and the Legendre transform",
+          "citation": "E. Adamus and Z. Hajto, arXiv:2611.37416v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2611.37416"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Four-variable Hessians, Theorems 1.1 to 1.3 and Corollary 12.1(a)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DAG-2612-15853",
+          "title": "The abc conjecture over Q and orders in Q(cuberoot 2)",
+          "citation": "X. Roulleau, arXiv:2612.15853v1.",
+          "urls": [
+            "https://arxiv.org/pdf/2612.15853"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Arithmetic, Theorem 1 and Proposition 7",
+              "role": "context",
+              "nodes": [
+                "GOAL-ARITH-ABC-FINITENESS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DAG-ZETA-PROJECTION",
+          "title": "An improved lower bound for the sixth moment of the Riemann zeta function",
+          "citation": "C. O’Neill, M. Kirkby, Astra and Fable, 24 November 2026.",
+          "urls": [
+            "https://charlesponeill.com/maths-releases/zeta-sixth-moment/zeta-sixth-moment.pdf"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Arithmetic, Theorem 2 and Proposition 3",
+              "role": "context",
+              "nodes": [
+                "GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC",
+                "GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-DAG-ANTHROPIC-ZEROS",
+          "title": "Proportions of simple critical-line and distinct zeros",
+          "citation": "Anthropic, 2026, critical-line zero estimates.",
+          "urls": [
+            "https://assets.claude.com/95c246936988e43127bc6b2ceb7077c1dad2d68e.pdf"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
+              "locator": "Arithmetic, Theorem A",
+              "role": "context",
+              "nodes": [
+                "GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC"
+              ]
             }
           ]
         }
@@ -777391,7 +778263,7 @@
         },
         {
           "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
-          "sha256": "840c620b29fb966e3cfecfecf99222039b6f2d0bbb2546e3794aa6725ef64194",
+          "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
           "role": "documentation",
           "claims": [
             "HESS-HC4-JC2-DEGREE-TRANSFER",
@@ -777437,7 +778309,8 @@
             "MRC-T51921-MERIDIONAL-RANK-FIVE",
             "EXT-JC2-SANTIBANEZ-72-108-CERTIFICATES",
             "EXT-JC2-GIRAUDIN-F2-EXCLUSION",
-            "EXT-JC2-GIRAUDIN-DZ147-EXCLUSION"
+            "EXT-JC2-GIRAUDIN-DZ147-EXCLUSION",
+            "EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE"
           ],
           "dependencies": [
             "OWN-TANG-STRUCTURAL-AUDIT",
@@ -777461,7 +778334,16 @@
             "GAUSSIAN-SAFETY-PURITY-FINITE-COEFFICIENT-FIELD-DESCENT",
             "GAUSSIAN-CANONICAL-WICK-RESPONSE-RADIAL-PADDING",
             "SRC-MRC-T4522-DIRECT-BRAID-TRACE-CERTIFICATE",
-            "MRC-T4522-MERIDIONAL-RANK-FOUR"
+            "MRC-T4522-MERIDIONAL-RANK-FOUR",
+            "FACTORIAL-GENERAL-SFC",
+            "FACT-EIT-EULER-SCALE-EXCEPTION-BOUND",
+            "ARITH-HALL-EFFECTIVE-WEAK-BOUND",
+            "ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT",
+            "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+            "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
+            "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS",
+            "JC2-DEGREE-124",
+            "GOAL-JC2"
           ],
           "gaps": [
             "GAP-HC4-TANG-V2-INDEPENDENT-AUDIT",
@@ -777474,7 +778356,16 @@
             "GAP-MRC-T4522-THREE-MERIDIAN-GENERATION",
             "GAP-GAUSSIAN-CANONICAL-WICK-LINEAR-VACUUM-DETECTION",
             "GAP-GAUSSIAN-HIGH-ORDER-CANONICAL-WICK-LINEAR-VACUUM-DETECTION",
-            "GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION"
+            "GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION",
+            "FACTORIAL-GENERAL-FC",
+            "GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC",
+            "GOAL-SFC-POLYNOMIAL-MONOMIAL-LINEAR-WINDOWS",
+            "GAP-TERNARY-PURE-PREFIX",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+            "GAP-JAC-PLANE-SIX-SHEET-ADMISSION",
+            "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
+            "DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT",
+            "GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER"
           ],
           "statements": [
             {
@@ -870243,18 +871134,21 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "df9db0d07c2d672f0d684fe93b4b2331eb0f04452e7dc6f14bfdd7afff7a7666",
+          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
           "role": "proof",
           "claims": [
             "CM-MU-ORDINARY-DIRECTED-COHERENT-PATH",
-            "CM-SPHERE-FIXED-CYCLIC-MU-ORDINARY-NONSPLIT-MOMENTS"
+            "CM-SPHERE-FIXED-CYCLIC-MU-ORDINARY-NONSPLIT-MOMENTS",
+            "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST",
+            "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST"
           ],
           "dependencies": [
             "CM-SEMILINEAR-PROJECTIVE-MU-ORDINARY-COST-BOUND",
             "CM-SEMILINEAR-SINGLE-BALANCED-MU-ORDINARY",
             "CM-SPHERE-DIVISIBLE-MOMENT-MIXED-HEIGHT",
             "EXT-CM-NEWTON-BOUW-HASSE-WITT",
-            "EXT-CM-NEWTON-HONDA-TATE-CLASSIFICATION"
+            "EXT-CM-NEWTON-HONDA-TATE-CLASSIFICATION",
+            "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST"
           ],
           "gaps": [
             "GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION"
@@ -966359,13 +967253,21 @@
         },
         {
           "path": "arithmetic/GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "4de619440c5740f0884202778e8d97f040293a6682f9d4766cea3b87f0010edf",
+          "sha256": "431011910d2ab64766f8508c8021f62ae57b82a59dbf6a89a426d844b9683a34",
           "role": "proof",
           "claims": [
             "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER",
             "ARITH-GENERALIZED-DIHEDRAL-THREE-FIVE-TORSION-COUNTS",
             "ARITH-ABC-QUADRATIC-THREE-HIGHER-ODD-MIXED-CLASS-PRODUCT",
-            "ARITH-ABC-BALANCED-THREE-FIVE-COMPOSITE-MOMENTS"
+            "ARITH-ABC-BALANCED-THREE-FIVE-COMPOSITE-MOMENTS",
+            "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN",
+            "ARITH-D5-IMAGINARY-ARBITRARY-CONDUCTOR-COUNT",
+            "ARITH-SIGNED-THREE-FIVE-MOMENTS-LINEAR-SECOND",
+            "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+            "ARITH-IMAGINARY-THREE-FIVE-MOMENTS-LINEAR-FIRST",
+            "ARITH-SIGNED-DIHEDRAL-COMPOSITE-COUNTS",
+            "ARITH-IMAGINARY-DIHEDRAL-COMPOSITE-COUNTS",
+            "ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS"
           ],
           "dependencies": [
             "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
@@ -966373,7 +967275,10 @@
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS",
             "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-TAIL",
-            "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN"
+            "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN",
+            "EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+            "EXT-ABC-HBP-SPLIT-PRIME-DENSITY-AND-ODD-RADICAL-COUNT",
+            "ARITH-GENERALIZED-DIHEDRAL-QUADRATIC-MOMENT-TRANSFER"
           ],
           "gaps": [],
           "statements": [
@@ -968042,11 +968947,12 @@
         },
         {
           "path": "arithmetic/TWISTED_DIHEDRAL_COMPOSITA_COUNTS.md",
-          "sha256": "8afdad00855f3a6acf96bb7c87128910f1063655646e4d8faf1dffaf82681077",
+          "sha256": "5317cc30b930eafad254f3444166b7f0320ffbe832cfadeba0490d635ce3d6a9",
           "role": "proof",
           "claims": [
             "ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER",
-            "ARITH-TWISTED-DIHEDRAL-COMPOSITA-THREE-FIVE-COUNTS"
+            "ARITH-TWISTED-DIHEDRAL-COMPOSITA-THREE-FIVE-COUNTS",
+            "ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST"
           ],
           "dependencies": [
             "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
@@ -968054,7 +968960,9 @@
             "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS",
             "ARITH-QUADRATIC-TWIST-SIMULTANEOUS-SMALL-TORSION-NORMS",
-            "ARITH-ABC-FIFTH-COEFFICIENT-ONE-SHARED-NORM-RIGIDITY"
+            "ARITH-ABC-FIFTH-COEFFICIENT-ONE-SHARED-NORM-RIGIDITY",
+            "ARITH-IMAGINARY-FIFTH-MOMENTS-LINEAR-FIRST",
+            "ARITH-TWISTED-DIHEDRAL-COMPOSITA-MOMENT-TRANSFER"
           ],
           "gaps": [],
           "statements": [
@@ -1060362,6 +1061270,30 @@
           "gaps": [],
           "statements": [],
           "explanation": "Floating conic benchmark for joint IP5 and common width triples on row 16. No directed optimality claim."
+        },
+        {
+          "path": "arithmetic/sources/pagano-imaginary-5-torsion-2026-12-03.pdf",
+          "sha256": "766b23298f7ff32fe18f603384f8cd30033207bc286e1d7cbdb53d11e0f312b3",
+          "claims": [
+            "EXT-PAGANO-IMAGINARY-FIVE-TORSION-MEAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
+        },
+        {
+          "path": "foundations/extended-geometry/sources/blache-2607.21033v1.pdf",
+          "sha256": "d512fa173f9d80ca5f551c661379d1c1057968e4174c54b2016d5cb0612b2714",
+          "claims": [
+            "EXT-BLACHE-CYCLIC-ORBIT-HASSE-TEST"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
         }
       ]
     },

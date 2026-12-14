@@ -184,14 +184,81 @@ fixed-monodromy Hurwitz space of tame abelian covers in characteristic
 and its Hasse-polynomial test for distinct branch points.
 [arXiv:2607.21033v1](https://arxiv.org/html/2607.21033v1)
 
-Check the monodromy tuple, character orbit and polygon conventions
-against the actual prescribed cover or subfamily. For the fixed
-quintic cover above, start with branch exponents \((2,2,2,4)\),
-including infinity, and the residue class \(p\equiv3\bmod5\).
-Choose an admissible branch chart before restricting the Hasse
-polynomial. Generic nonvanishing on the ambient Hurwitz space leaves
-nonvanishing on the prescribed subfamily or at its specified point
-to be proved. A prime-density application for a fixed
-characteristic-zero cover also needs a separate estimate on the
-reductions at varying primes. The fixed-cover proof above uses its
-own arithmetic input.
+For this application let \(p\equiv3\bmod 5\), \(p>3\), and first
+allow the third finite point to be \(t\in\mathbb F_p\setminus\{0,1,2\}\).
+The prescribed point is \(t=3\). Put \(x=1/(z-2)\) and \(y=x^2w\).
+Then
+\[
+ y^5=4(2-t)^2(x+1/2)^2(x+1)^2(x-1/(t-2))^2x^4 .
+\]
+The scalar is a fifth power in \(\mathbb F_p^\times\), since
+\(5\nmid p-1\). This gives Blache's monic chart with four distinct
+finite roots and an unramified infinity. The original infinity is
+now at zero. The nonzero inertia entries \(\mathbf a=(2,2,2,4)\)
+generate \(\mathbb Z/5\) and sum to zero modulo 5.
+For \(\gamma=(5,4,\mathbf a)\) the four nontrivial characters are
+one orbit \(1,3,4,2\). The fractional-part sums minus one in
+[Blache, Definitions 2.5 and 2.7](https://arxiv.org/html/2607.21033v1)
+are \(1,0,1,2\) in this order. The two slopes are \(1/4,3/4\)
+by counting entries less than 1 and less than 2. They each occur
+four times on the Jacobian. Cyclic shifts change neither the slopes
+nor their attainment, since the four character factors are conjugate
+by Frobenius over the rational branch configuration.
+
+### A test at the prescribed point
+
+By Theorem 4.5, the single interior vertex test is
+\[
+ H_{\gamma,p}(-1/2,-1,1/(t-2),0)\ne0.
+\]
+It is equivalent here to
+\[
+ C_p(t)=[z^{3k}](z-1)^{2k}(z-t)^{2k}\ne0,\qquad
+ k=(4p^2-1)/5 .
+\]
+This is an equivalence of nonvanishing tests. It does not identify
+two polynomial normalizations. To see the reverse implication as
+well as the forward one, use the perfect alternating crystalline cup
+pairing. Work over the Witt vectors of \(\mathbb F_{p^4}\), so all
+characters split. Write \(\sigma\) for Witt Frobenius. The pairing
+identifies the rank-two summands \(M_4,M_1\) as duals, since deck
+transformations preserve the pairing and opposite characters pair.
+Choose dual bases with the second vector of \(M_4\) lifting its
+Hodge line. The first dual vector of \(M_1\) then lifts its Hodge
+line, since the Hodge subspace is isotropic and both lines have
+dimension one.
+
+Let \(A\) be the matrix of \(F^2:M_4\to M_1\) and \(B\) that of
+\(F^2:M_1\to M_4\), both semilinear for \(\sigma^2\).
+The coherent dimensions along \(4,2,1,3\) are \(1,2,1,0\).
+The elementary divisors in the segment lemma give
+\(\det A=p u\) for a unit \(u\). Frobenius scales the cup pairing by
+\(p\) per step (cup product into \(H^2=W(-1)\)), so with the reversed
+order of the two dual spaces \(A^{\mathsf T}B=-p^2 I\).
+Hence \(B/p=-u^{-1}\operatorname{adj}(A)^{\mathsf T}\).
+Modulo \(p\), write \(A=\left(\begin{smallmatrix}a&0\\ b&0\end{smallmatrix}\right)\)
+because the first step kills the Hodge line. Projection to the
+coherent quotient at the end gives \(b\), equal up to nonzero basis
+factors to \(C_p(t)\) by the coefficient calculation above with
+\(3\) replaced by \(t\). Removing the two indicated Hodge lines is
+essential for this identification.
+
+Now \(F^4/p=(B/p)\sigma^2(A)\) on \(M_4\) is linear, of determinant
+valuation two, with trace modulo \(p\) equal to
+\(u^{-1}b\,\sigma^2(b)\). Its slopes are \(0,2\) precisely when
+this trace is a unit, by the quadratic Newton polygon. Restoring
+\(p\) and dividing valuations by four gives exactly \(1/4,3/4\).
+The other summands have the same normalized slopes by rational
+Frobenius transport. This proves the equivalence. In particular at
+\(p=13,\ t=3\) the entry is \(11\), as one can also check by
+summing \((-1)^k\binom{2k}{j}\binom{2k}{k-j}3^j\) for
+\(0\le j\le k=135\) modulo 13.
+
+For \(t=3\), the [fixed-cover argument above](#a-fixed-cyclic-cover-and-a-positive-density-moment-test)
+supplies the additional varying-prime input. The one-balanced-pair
+theorem and the exclusion of potential CM give nonvanishing outside
+a density-zero exceptional set within the class \(3\bmod5\).
+Generic ordinarity at a fixed prime alone supplies no such density.
+The [four-point counting theorem of Lin–Mantovan–Singhal, Theorem 2](https://arxiv.org/pdf/2406.09632v1)
+also needs two consecutive balanced characters for its lower bound.
+The balanced characters here are separated in the orbit.

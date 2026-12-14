@@ -439,6 +439,46 @@ class DependencyGraph:
                 node_id, evaluated, distinct=distinct_blockers)
         return evaluated
 
+    def check_grounding(self, evaluation: dict[str, dict]) -> None:
+        """Cross-check a fresh, unsimulated evaluation by raw forward chaining.
+
+        Run after evidence freshness checks. Read the original rule lists,
+        without using the quotient order, route selection or certificates.
+        One closure includes assumed statements, the other excludes them.
+        """
+        rules = list(self.graph.get("implications", []))
+        for group in self.graph.get("equivalences", []):
+            rules.extend(group["directions"])
+        conclusions = {rule["conclusion"] for rule in rules}
+        for unconditional in (True, False):
+            def allowed(item):
+                return not unconditional or not item.get("assumptions")
+
+            reached = {node["id"] for node in self.graph.get("nodes", [])
+                       if node["id"] not in conclusions and node["status"] == "proved"
+                       and allowed(node)}
+            pending = list(reached)
+            users = defaultdict(list)
+            remaining = {}
+            for rule in rules:
+                if (rule["status"] != "proved" or not allowed(rule)
+                        or not allowed(self.nodes[rule["conclusion"]])):
+                    continue
+                remaining[rule["id"]] = len(rule["premises"])
+                for premise in rule["premises"]:
+                    users[premise].append(rule)
+            while pending:
+                for rule in users.get(pending.pop(), ()):
+                    remaining[rule["id"]] -= 1
+                    target = rule["conclusion"]
+                    if remaining[rule["id"]] == 0 and target not in reached:
+                        reached.add(target)
+                        pending.append(target)
+            states = {"proved"} if unconditional else AVAILABLE
+            expected = {key for key, row in evaluation.items() if row["state"] in states}
+            difference = sorted(reached ^ expected)
+            _require(not difference, f"forward closure disagrees for {sorted(states)}: {difference[:20]}")
+
     def endpoint_inventory(self, evaluation: dict[str, dict] | None = None) -> list[dict]:
         """List the exact union of explicit goals/gaps and curated topic entries once per ID."""
         if evaluation is None:
