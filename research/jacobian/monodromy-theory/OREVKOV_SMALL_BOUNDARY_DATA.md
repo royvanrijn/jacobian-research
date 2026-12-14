@@ -2,6 +2,8 @@
 
 For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
 the boundary theorem and numerical relations of I imply \(N\ge15\).
+With the extra coordinate and inversion hypotheses
+[below](#the-next-two-profiles) one gets \(N\ge18\).
 The key steps are a strict determinant bound on the contracted affine
 chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
 We separate the integer calculation, the exclusions of marked
@@ -186,7 +188,9 @@ With no pencil or local test, remove the nine series rows from
 pencil test the row at 14 is already absent, so the additional
 removal at 12 leaves 357, or 355 with the local patterns.
 The checker compares the full tuples at 12 and 14 and verifies
-that 13 and 17 have no rows at all.
+that 13, 17 and 19 have no rows at all. Applying the degree cutoff
+to the 355 before removing F would remove only E, leaving 354.
+These are literal filters on the displayed integers.
 
 ## Implications for maps
 
@@ -245,21 +249,47 @@ After the chain and gcd tests the only rows at fifteen have
 | E | 2,1 | 5,4 | 3,5 | 45,9,95 | 112,80 |
 | F | 3,2 | 3,3 | 5,7 | 28,4,35 | 147,63 |
 
-The degree formula in the indicated two-point coordinates and
-[plane inversion through 124](../../BREAKTHROUGH_TARGET_ASSESSMENT.md)
-would exclude E, with the hypotheses of that route. Of the 355,
-only E has maximum component degree below 125 by this formula, so
-these further inputs give 354. There is just one row at sixteen
-after the chain and gcd tests. It is the pattern at sixteen of III,
-Corollary 3.3, also of degrees \(99,66\) under I, §8. Thus the
-degree route alone suffices to remove it too, without III. There is
-no row at seventeen.
+The [quartic square obstruction](OREVKOV_INDEX_THREE_SQUARE.md)
+excludes F with its actual marked data. Thus under the boundary
+input of I, only E remains at fifteen. The count 394 drops to 393,
+or 356 with the additional minimum test, or 354 with the minimum
+test and local patterns. These counts still include E.
 
-**Open question (profile F).** Can one exclude the full profile F?
-The contracted chain has to be a single \((-2)\)-curve, with
-\(\lambda_1=2\). The index-three endpoint proposition above gives
-an even local degree at the singular point. The degree-one dicritical
-and the restriction partitions also make it possible to test a
-genus-one model for \(Q\), allowing for this extra exceptional curve.
-With E and the surviving sixteen-sheet profile removed by the degree
-route, excluding F would raise the conditional floor to eighteen.
+**Corollary (conditional eighteen sheets).** Assume in addition
+the degree formula with the two-point coordinates of I, Theorem
+8.1(c) and Proposition 8.2, and
+[plane inversion through 124](../../BREAKTHROUGH_TARGET_ASSESSMENT.md)
+with the hypotheses of that route. Then \(N\ge18\).
+Indeed the degrees exclude E, leaving 353 profiles under all the
+listed tests. There is just one row at sixteen after the chain and
+gcd tests. It is the pattern at sixteen of III, Corollary 3.3, also
+of degrees \(99,66\) under I, §8. The degree route therefore removes
+it without III. There is no row at seventeen. This argument for
+eighteen uses neither III nor the minimum test of IV.
+
+## The eighteen-sheet question
+
+At eighteen, after the chain and gcd tests and the series exclusion,
+two labeled rows remain. Both have
+\[
+ n=2,\quad d_H=m=n_1=n_2=i_2=k_2=t_1=t_D=L=1,\quad
+ m_1=18,\quad m_2=i_Q=14,\quad i_\Lambda=2,\quad k_Q=4,
+\]
+\[
+ d_2=t_2=13,\quad d_Q=56,\quad t_Q=4,\quad p_2=22 .
+\]
+The remaining entries \((d_R,d_D,i_D,k_R,k_D)\) are
+\((2,3,3,9,5)\) and \((3,2,2,6,8)\). In both, the actual two
+partitions over the first twigs are nine twos and six threes in
+some order, including the marked index \(i_D=d_D\).
+The index fourteen must fit the second restriction of degree
+fourteen with partitions \((14),(13,1),(2,1^{12})\).
+The degrees in I, §8 are \(156,104\) up to order.
+
+**Open question (eighteen sheets).** Can one exclude both labeled
+profiles using their common ramification data? In particular, try
+to construct the same compactification after choosing the smaller
+first determinant as the \(Q\)-pole order. The labeling of the
+marked twig must be accounted for. A permutation triple alone does
+not settle geometric realization. No row occurs at nineteen, so
+these exclusions would raise the conditional floor to twenty.

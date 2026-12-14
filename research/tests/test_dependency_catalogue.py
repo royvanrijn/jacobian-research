@@ -147,7 +147,9 @@ class RetainedDependencyTests(unittest.TestCase):
         fourteen = "JAC-OREVKOV-FOURTEEN-SHEETS"
         fifteen = "JAC-OREVKOV-FIFTEEN-SHEETS"
         eighteen = "JAC-OREVKOV-EIGHTEEN-SHEETS"
-        left = "GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F"
+        profile_f = "GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F"
+        pair = "GAP-JAC-OREVKOV-EIGHTEEN-PROFILES"
+        twenty = "JAC-OREVKOV-TWENTY-SHEETS"
         count = "JAC-OREVKOV-PROFILE-COUNT-120-"
         state = self.graph.evaluate(distinct_blockers=True)
         for node in (arithmetic, gap, tail, "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS"):
@@ -155,12 +157,19 @@ class RetainedDependencyTests(unittest.TestCase):
         for node in (row, twelve, fourteen, fifteen, count + "394"):
             self.assertEqual(state[node]["state"], "conditional", node)
             self.assertEqual(state[node]["assumptions"], state[relations]["assumptions"], node)
-        self.assertEqual(state[eighteen]["state"], "open")
-        self.assertEqual(state[left]["state"], "open")
+        self.assertEqual(state[profile_f]["state"], "proved")
+        self.assertEqual(state[eighteen]["state"], "conditional")
+        self.assertEqual(set(state[eighteen]["assumptions"]), set(
+            state[relations]["assumptions"] + state[formula]["assumptions"]
+            + state["JC2-DEGREE-124"]["assumptions"]))
+        self.assertEqual(state[twenty]["state"], "open")
+        self.assertEqual(state[pair]["state"], "open")
         scenario = self.graph.evaluate({coprime: "open", pencil: "open", formula: "open"},
                                        distinct_blockers=True)
         self.assertEqual(scenario[fifteen]["assumptions"], state[relations]["assumptions"])
         self.assertEqual(scenario[fifteen]["state"], "conditional")
+        self.assertEqual(scenario[eighteen]["state"], "open")
+        self.assertEqual(scenario["JAC-OREVKOV-AFTER-SQUARE-COUNT-120-393"]["state"], "conditional")
         self.assertEqual(scenario[count + "357"]["state"], "open")
         self.assertEqual(scenario["JAC-OREVKOV-TEN-SHEET-DEGREES"]["state"], "open")
         weaker = self.graph.evaluate({"SRC-OREVKOV-TWELVE-PROFILE-EXCLUSION": "open",
@@ -174,9 +183,13 @@ class RetainedDependencyTests(unittest.TestCase):
         independent = self.graph.evaluate({relations: "open"})
         self.assertEqual(independent[fifteen]["state"], "open")
         self.assertEqual(independent["JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS"]["state"], "proved")
-        extended = self.graph.evaluate({left: "proved"}, distinct_blockers=True)
-        self.assertEqual(extended[eighteen]["state"], "conditional")
-        self.assertIn(left, extended[eighteen]["assumptions"])
+        withdrawn = self.graph.evaluate({"SRC-OREVKOV-QUARTIC-SQUARE-OBSTRUCTION": "open"})
+        self.assertEqual(withdrawn[fifteen]["state"], "conditional")
+        self.assertEqual(withdrawn[profile_f]["state"], "open")
+        self.assertEqual(withdrawn[eighteen]["state"], "open")
+        extended = self.graph.evaluate({pair: "proved"}, distinct_blockers=True)
+        self.assertEqual(extended[twenty]["state"], "conditional")
+        self.assertIn(pair, extended[twenty]["assumptions"])
         self.assertEqual(extended["GOAL-JC2"]["state"], "open")
 
     def test_elliptic_hasse_bounds_compare_only_after_normalization(self):

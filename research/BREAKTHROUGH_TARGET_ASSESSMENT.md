@@ -61,9 +61,11 @@ leaves the unrestricted interval open.
 The [small Orevkov profiles](jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md)
 give a conditional lower bound of fifteen sheets under the boundary
 theorem and relations of Adachi I. The [pencil arguments](jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md)
-exclude the marked rows at twelve and fourteen. With the additional
-degree formula and conditional plane inversion through 124, profile F
-at fifteen is the only remaining case below eighteen in that class.
+exclude the marked rows at twelve and fourteen. The [quartic square](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_SQUARE.md)
+excludes profile F at fifteen. The remaining fifteen-sheet profile
+and the surviving sixteen-sheet row are excluded under the additional
+degree formula and conditional plane inversion through 124. With those
+inputs the floor is eighteen and two labelings remain at that degree.
 
 [Enrich Lucas and Planas-Vilanova, Theorem 2.4](https://arxiv.org/pdf/2611.29705)
 bounds the number of rational base points by the number of maximal

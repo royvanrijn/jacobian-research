@@ -141,6 +141,15 @@ def check_fans():
         chain(2*n1, [(-1, -1), w], [])
         chain(n2*d2, [W, b], [])
         chain(n1, [(n1, 0), b], [])
+    # F has two full lifts on the index-seven first arm and index-three second arm.
+    w, W = (7, 4), (3, 28)
+    chain(3, [(-1, -1), w], [])
+    chain(1, [w, (5, 3), (3, 2), (1, 1), b], [2, 2, 3])
+    chain(7, [w, (7, 5), (7, 6), (7, 7), b], [2, 2, 1])
+    chain(7, [(1, 0), (1, 7), W], [4])
+    chain(3, [W, b], [])
+    chain(1, [W, (2, 19), (1, 10), b], [2, 2])
+    chain(3, [(1, 0), (0, 3)], [])
     w, W = (10, 6), (7, 44)
     chain(2, [w, (8, 5), (6, 4), (4, 3), (2, 2), b], [2]*4)
     chain(10, [w, (10, 7), (10, 8), (10, 9), (10, 10), b], [2, 2, 2, 1])
@@ -170,7 +179,7 @@ def check_overlap(rows, good, retained, removed, remaining, hits):
     d = Data(14, 4, 1, 3, 1, 14, 2, 4, 2, 13, 3, 44, 1, 7, 1, 8, 6, 1, 1, 2,
              1, 13, 3, 11, 2, 34)
     require({v for v in rows if 12 <= v.N <= 14} == {c, d}, "pencil profiles")
-    require(not any(v.N == 17 for v in rows), "seventeen")
+    require(not any(v.N in (17, 19) for v in rows), "seventeen or nineteen")
     e = Data(15, 2, 1, 1, 1, 15, 1, 5, 5, 7, 4, 45, 1, 3, 2, 5, 10, 1, 1, 2,
              1, 7, 4, 9, 1, 95)
     f = Data(15, 3, 1, 2, 1, 15, 1, 7, 3, 7, 3, 28, 1, 5, 2, 7, 8, 1, 2, 3,
@@ -185,6 +194,14 @@ def check_overlap(rows, good, retained, removed, remaining, hits):
     require(sixteen in hits and degrees(sixteen) == (99, 66), "sixteen")
     require({v for v in final if max(degrees(v)) < 125} == {e}, "degree overlap")
     require({v for v in basic if v.N <= 17 and max(degrees(v)) >= 125} == {f}, "frontier")
+    require([len(data - {f}) for data in (basic, pencil, final)] == [393, 356, 354],
+            "square obstruction overlap")
+    last = {v for v in final if v != f and max(degrees(v)) >= 125}
+    require(len(last) == 353 and min(v.N for v in last) == 18, "last cutoff")
+    pair = {Data(18, 2, 1, 1, 1, 18, 1, 14, dr, dd, 13, 56, dd, kr, kd, 14, 4,
+                 1, 1, 2, 1, 1, 13, 4, 1, 22) for dr, dd, kr, kd in [(2, 3, 9, 5), (3, 2, 6, 8)]}
+    require({v for v in basic if v.N == 18} == pair and pair <= last, "eighteen labels")
+    require({degrees(v) for v in pair} == {(156, 104), (104, 156)}, "eighteen degrees")
 
 
 def check():
@@ -231,9 +248,9 @@ def check():
     require(len(remaining - hits) == 490, "combined count")
     check_fans()
     check_overlap(rows, good, retained, removed, remaining, hits)
-    print("PASS 857 rows through 120 and both fans. After the gcd, affine tail, series "
-          "and two profile tests, 394 remain. With the pencil minimum, 357. "
-          "With the local patterns too, 355. With the degree cutoff, 354.")
+    print("PASS 857 rows through 120 and fans C, D, F. After the gcd, affine tail, series "
+          "and C, D, F tests, 393 remain. With the pencil minimum, 356. "
+          "With the local patterns too, 354. With the degree cutoff, 353.")
 
 
 if __name__ == "__main__":
