@@ -143562,6 +143562,102 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+        },
+        {
+          "id": "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+          "title": "The nearby cusps force denominator growth in every complete Taylor block",
+          "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, the minimum valuation is −n+O(log n) with the explicit two-sided bounds (2) at all places over 5, also over 3 for 17, and at the place with v(4−1/L)=1 over 5119 for 13 or 15241 for 17.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+              "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+              "locator": "Lemma (every block at a close cusp)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+              "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+              "locator": "local_data, sample_blocks, 5110 finite block intervals"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "family, equations and specialization input"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "locator": "taylor, exact fixed-center coefficients"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+          "artifact_hash": "sha256:49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+          "evidence": [],
+          "proof_type": "Lemma (every block at a close cusp)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+        },
+        {
+          "id": "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT",
+          "title": "Every complete quarter-degree Taylor block at u=4 has positive linear height",
+          "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, the projective height divided by n has lower limit at least F_D−23/6, above 0.398 for 13 and 3.467 for 17. This allows all eligible failures, counts signed norms, and holds on every subsequence and in every fixed invertible linear frame. The zero lower bound alone cannot force positive density by this full-block test. Other projections and centers remain outside the conclusion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+              "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+              "locator": "Theorem (uniform block height) and Proof of the height theorem"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+              "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+              "locator": "local_data, recurrence_data, real_data, sample_blocks and constants"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "family, equations and specialization input"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "locator": "taylor, exact fixed-center coefficients"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "liminf h(B_n)/n",
+              "domain": "D=13, fixed u=4, either label, complete Taylor blocks, n tending to infinity",
+              "sense": "lower",
+              "expression": "(log(25·5119/27))/2 − 23/6",
+              "units": "logarithmic height per order"
+            },
+            {
+              "quantity": "liminf h(B_n)/n",
+              "domain": "D=17, fixed u=4, either label, complete Taylor blocks, n tending to infinity",
+              "sense": "lower",
+              "expression": "(log(16·9·15241))/2 − 23/6",
+              "units": "logarithmic height per order"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+          "artifact_hash": "sha256:49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+          "evidence": [],
+          "proof_type": "Theorem (uniform block height) and Proof of the height theorem",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
         }
       ],
       "open_questions": [
@@ -143650,7 +143746,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. At u=4 on both surfaces simultaneous ordinarity has density one among split and inert rational primes separately by Frobenius. The absolute coefficient estimates lose too much for the quarter-degree test. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. At u=4 on both surfaces simultaneous ordinarity has density one among split and inert rational primes separately by Frobenius. At those fibers every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -428326,6 +428422,119 @@
             }
           }
         ]
+      },
+      {
+        "id": "CM-RM-QUARTER-RESIDUAL-TEST",
+        "title": "A small polynomial residual forces a small later cusp coefficient",
+        "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, if U,V and the normalized cusp solution Y are integral and m≥n, the valuation of the residual of the truncation before n is at most 2 floor(log_p m)+v([u^m]Y). The residual uses the Gauss valuation at zero.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+            "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+            "locator": "Lemma (two integrations)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+        "title": "Uniform control of common block divisors at the other odd primes",
+        "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, outside the close-cusp places at p≥7 the minimum valuation is at most 2 ceil(log_p n)+O(1). For sufficiently large n and 3√n<p≤n+j+2 the bound is 2. This includes the fixed exceptional primes by an integral cusp change of coordinates.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+            "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+            "locator": "Lemma (odd primes away from the table)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+            "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+            "locator": "local_data at the ramified prime and at 7 for 13"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "family, equations and specialization input"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "locator": "taylor, exact fixed-center coefficients"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+        "title": "Signed local lower bounds at two, three and infinity",
+        "scope": "For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, the weighted lower log norm rates are at least 2 log 2 above 2, −3/2 log 3 or log 3 above 3, and −log 4 or −log 5 at infinity, respectively for D=13 or D=17.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+            "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+            "locator": "Lemma (dyadic, ternary and real estimates)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+            "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+            "locator": "recurrence_data and real_data"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "family, equations and specialization input"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "locator": "taylor, exact fixed-center coefficients"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-W13-W17-INERT-CARTIER-EXAMPLES",
+        "title": "Ten inert failure centers through 31 and the degree-two middle coefficient",
+        "scope": "For both specified quotient families at allowed inert primes through 31, the ten finite failure centers over the quadratic residue fields (up to the choice of conjugate model) have middle coefficient divisible by p². Finite illustration only.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+            "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+            "locator": "Example (inert Frobenius checks)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+            "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+            "locator": "inert_checks"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "family, equations and specialization input"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "locator": "taylor, exact fixed-center coefficients"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
       }
     ],
     "implications": [
@@ -670897,6 +671106,104 @@
           "sha256": "421ca6a293aaaa8a5d5892b70839089c994334b16baa2b39955fe08a7ac45e98",
           "locator": "Corollary (uniform component), equation (8) and the full-support law"
         }
+      },
+      {
+        "id": "DERIVE-CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+        "conclusion": "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "CM-RM-W13-W17-PADE",
+          "CM-RM-QUARTER-FIVE-LOSS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Lemma (every block at a close cusp)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-QUARTER-RESIDUAL-TEST",
+        "conclusion": "CM-RM-QUARTER-RESIDUAL-TEST",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Lemma (two integrations)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+        "conclusion": "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+        "premises": [
+          "CM-RM-QUARTER-RESIDUAL-TEST",
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "CM-RM-W13-W17-CARTIER-SUPPORT",
+          "CM-RM-W13-W17-HASSE-DEGREES",
+          "CM-RM-W13-W17-PADE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Lemma (odd primes away from the table)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+        "conclusion": "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "CM-RM-QUARTER-RESIDUAL-TEST",
+          "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+          "CM-RM-W13-W17-TERMINATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Lemma (dyadic, ternary and real estimates)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT",
+        "conclusion": "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT",
+        "premises": [
+          "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+          "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+          "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+          "CM-RM-W13-W17-HASSE-DEGREES",
+          "CM-RM-W13-W17-TERMINATION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Theorem (uniform block height) and Proof of the height theorem"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-INERT-CARTIER-EXAMPLES",
+        "conclusion": "CM-RM-W13-W17-INERT-CARTIER-EXAMPLES",
+        "premises": [
+          "CM-RM-W13-W17-CARTIER-SUPPORT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "locator": "Example (inert Frobenius checks)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -772276,6 +772583,16 @@
                 "CM-RM-QUARTER-DENOMINATOR-BOUND",
                 "CM-RM-QUARTER-FIRST-POLE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+              "locator": "Theorem 1, normalized solutions at a cusp with exponents (0,0)",
+              "role": "context",
+              "nodes": [
+                "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+                "CM-RM-QUARTER-RESIDUAL-TEST",
+                "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -772339,6 +772656,34 @@
               "role": "mathematical_input"
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1606-00706",
+          "title": "On the denominators of the Taylor coefficients of G-functions",
+          "citation": "S. Fischler and T. Rivoal, On the denominators of the Taylor coefficients of G-functions, arXiv:1606.00706v1",
+          "identifiers": {
+            "arxiv": "1606.00706"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1606.00706v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+              "locator": "v1 Theorem 1 and Conjecture 1, common upper denominators for G-functions",
+              "role": "context",
+              "nodes": [
+                "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+                "CM-RM-QUARTER-RESIDUAL-TEST",
+                "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
         }
       ],
       "internal_citations": [
@@ -781513,6 +781858,40 @@
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
               "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
               "locator": "A density argument for rational primes and Proof of the density statement"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-RM-QUARTER-BLOCK-HEIGHT",
+          "title": "Upper denominators and lower norms of short Taylor blocks",
+          "relation": "comparison_only",
+          "nodes": [
+            "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+            "CM-RM-QUARTER-RESIDUAL-TEST",
+            "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+            "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT"
+          ],
+          "application": "Use explicit integral cusp residues and integrate the Wronskian of a truncated solution to bound its full residual. Apply the result to all complete blocks in two fixed quotient equations.",
+          "novelty_limit": "The cited integrality and upper denominator results do not give the signed height bound for every starting index. No priority claim.",
+          "remaining_obligation": "A height-based density test would require additional information beyond the nonnegativity of the full block height, or different data.",
+          "inspection_scope": "Checked the generic-radius hypothesis and least common multiple bound in Fischler–Rivoal and the integral model and cusp exponents in Bogo.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1606-00706",
+              "locator": "v1 Theorem 1 and Conjecture 1",
+              "statement": "An order-μ G-operator satisfying the stated generic radius condition gives a common upper denominator involving a power μ−1 of the least common multiple and a fixed exponential."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-2512-09188",
+              "locator": "v1 Theorem 1",
+              "statement": "For the specified affine Kobayashi geodesic and integral model the normalized holomorphic cusp series is integral outside the declared set."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+              "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+              "locator": "The residual and the close cusps through Proof of the height theorem"
             }
           ]
         }
@@ -1076976,6 +1077355,104 @@
             }
           ],
           "explanation": "The adjacent return estimate is proved directly. Absorption on each path gives the closed terminal bound. Splitting at a minimum and considering returns or escape then give the phase criteria."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md",
+          "sha256": "a20b6bfd008bcd5dc1d07765dc81ec450c316015952a6dfc98e982349bdf99b2",
+          "role": "proof",
+          "claims": [
+            "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+            "CM-RM-QUARTER-RESIDUAL-TEST",
+            "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+            "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+            "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT",
+            "CM-RM-W13-W17-INERT-CARTIER-EXAMPLES"
+          ],
+          "dependencies": [
+            "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+            "CM-RM-W13-W17-CARTIER-SUPPORT",
+            "CM-RM-W13-W17-HASSE-DEGREES",
+            "CM-RM-W13-W17-PADE",
+            "CM-RM-W13-W17-TERMINATION",
+            "CM-RM-QUARTER-FIVE-LOSS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "CM-RM-W13-W17-QUARTER-DENSITY"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (uniform block height).** Put",
+              "kind": "theorem",
+              "line": 24,
+              "title": "Theorem (uniform block height).** Put",
+              "nodes": [
+                "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (every block at a close cusp).** Use the places in the table.",
+              "kind": "lemma",
+              "line": 84,
+              "title": "Lemma (every block at a close cusp).** Use the places in the table.",
+              "nodes": [
+                "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (two integrations).** Suppose \\(U,V\\) and a homogeneous",
+              "kind": "lemma",
+              "line": 138,
+              "title": "Lemma (two integrations).** Suppose \\(U,V\\) and a homogeneous",
+              "nodes": [
+                "CM-RM-QUARTER-RESIDUAL-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (odd primes away from the table).** At places over \\(p\\ge7\\)",
+              "kind": "lemma",
+              "line": 162,
+              "title": "Lemma (odd primes away from the table).** At places over \\(p\\ge7\\)",
+              "nodes": [
+                "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (dyadic, ternary and real estimates).** For both labels the",
+              "kind": "lemma",
+              "line": 232,
+              "title": "Lemma (dyadic, ternary and real estimates).** For both labels the",
+              "nodes": [
+                "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Signed projective height obstruction for every complete Taylor block at four. The inert Frobenius samples illustrate the separate density proof."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_quarter_block_height.py",
+          "sha256": "49bf75b05dd0e8d3f841d336c32bcfe0f7362dc4476f7265d5a73e9510d39daa",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
+            "CM-RM-QUARTER-ODD-BLOCK-VALUATIONS",
+            "CM-RM-QUARTER-FIXED-PLACE-ESTIMATES",
+            "CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT",
+            "CM-RM-W13-W17-INERT-CARTIER-EXAMPLES"
+          ],
+          "dependencies": [
+            "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+            "CM-RM-QUARTER-FIVE-LOSS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact local coefficients, real inequalities and logarithm bounds. Finite block interval and inert Frobenius tests."
         }
       ]
     },

@@ -1126,6 +1126,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among inert rational primes for D=13 | exact: 1 |  |
 | CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among split rational primes for D=17 | exact: 1 |  |
 | CM-RM-W13-W17-QUARTER-DENSITY | proved | relative natural density of simultaneous ordinary reduction at all places over p | Specified u=4 fiber, among inert rational primes for D=17 | exact: 1 |  |
+| CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT | proved | liminf h(B_n)/n | D=13, fixed u=4, either label, complete Taylor blocks, n tending to infinity | lower: (log(25·5119/27))/2 − 23/6 |  |
+| CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT | proved | liminf h(B_n)/n | D=17, fixed u=4, either label, complete Taylor blocks, n tending to infinity | lower: (log(16·9·15241))/2 − 23/6 |  |
 | EXT-JC2-DEGREE-100 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 101 |  |
 | EXT-JC2-DEGREE-104 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 105 |  |
 | EXT-JC2-DEGREE-107 | conditional | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 108 | Exhaustiveness of the GGHV arXiv:2204.14178v1 Theorem 2.1 and Section 2 reduction below degree 125 |
