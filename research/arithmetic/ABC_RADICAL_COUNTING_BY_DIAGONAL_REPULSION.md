@@ -33,7 +33,9 @@ uniformly in \(F\le X^A\),
 \]
 For \(F=1\) this gives a subpower count at the unit budget including
 equality, and the expected upper exponent above it. Already the
-surface case of (1) suffices for the unit budget. The set of primes
+surface case of (1) suffices for the unit budget. The
+[rational proof](#the-surface-estimate-using-only-rational-fractions)
+recovers this case under either of two weaker inputs. The set of primes
 we omit can depend on \(X\) but must be fixed across the rows.
 
 For a local version put \(x=\min(z,1-z)\). In either half of the line
@@ -152,6 +154,127 @@ For (2) we may assume \(B\le X^2\) by the trivial count. Choose
 \(m\) with \((A+2)/(m-1)<\epsilon/2\), then use (1) with
 \(\epsilon/2\). This order of choices requires no uniformity in dimension.
 
+## The surface estimate using only rational fractions
+
+There is a second proof of (1) at \(m=2\), using just
+\(\mathrm V_2\) on two ordinary three-marked lines. In particular
+this input alone gives \(N_1(X)\ll_\epsilon X^\epsilon\).
+Sharp four-term \(abc\) also suffices for the count. The following
+argument needs no geometric height comparison on a blowup.
+
+The difficulty with two ratios is that a high common power in
+the denominator role survives the cancellation of the determinant.
+We move the denominator to a new letter. A finite list of maps
+gives different possible double roots. Their common factors on
+a pair of rows all divide the same original determinant.
+
+Take \(u\le z,z'\le 2u,\ z,z'\le1/2\) and \(z\ne z'\).
+Write \(\delta=|z-z'|/u\). For an integer \(n\ge2\) put
+\[
+  t=\phi_n(z)=\frac{(n+1)^{n+1}}{n^n} z^n(1-z).
+\]
+Its unique interior maximum is 1 at \(n/(n+1)>1/2\). On our
+interval \(t\asymp_n u^n,\ 1-t\gg_n1\) and
+\(|t-t'|\ll_n u^n\delta\) by differentiation. Use the primitive
+positive triple \(A+B_0=C\) associated to \(t=A/C\), obtained from
+\[
+ \widetilde A=(n+1)^{n+1}a^n b,\qquad
+ \widetilde C=n^n c^{n+1},\qquad
+ \widetilde B=\widetilde C-\widetilde A=(a-nb)^2 P_n(a,b).
+\]
+The content divides \(n^n(n+1)^{n+1}\) since \((ab,c)=1\).
+The factorization follows from the value and first derivative at
+\(a=nb\), by monic division in \(a\). Thus \(P_n\) is integral
+homogeneous of degree \(n-1\). With
+\(\ell=|a-nb|>0,\ T=\ell |P_n(a,b)|\) we have
+\(B_0\mid \ell T,\ \ell\mid T,\ T\ll_n c^n,\ C\asymp_n c^{n+1}\).
+
+Compare
+\[
+ s=\frac{A B'_0}{A' B_0},\qquad r=\frac{C B'_0}{C' B_0}.
+\]
+As in the [determinant calculation](SQUAREFULL_TWO_FACTOR_TAIL.md#one-determinant-in-two-coordinates),
+let \(g=(B_0,B'_0)\) and \(G=(A,A')g(C,C')\), with parentheses
+denoting gcd. Then the product of reduced heights is
+\(\gg_n (CC')^2 u^n/(Gg)\). The joint marked radical is at most
+\[
+ \ll_n \operatorname{lcm}(L,L')\,\operatorname{rad}(TT')
+             \frac{CC'|t-t'|}{G}.
+\]
+Indeed every marked prime before taking ratios is in the constant,
+the original supports or \(TT'\). The determinant divided by \(G\)
+covers every other prime. The map from \(t,t'\) to \(s,r\)
+is birational since \(s/r=t/t'\) and \(1/r=(1-t)/(1-t')\).
+Composition with the two nonconstant polynomials is dominant.
+The product inequality, inverting coordinates as necessary, therefore
+gives off a fixed polynomial
+\[
+  1\ll_{n,\eta} X^\eta\delta
+   \frac{\operatorname{lcm}(L,L')}{cc'}
+   \frac{g\operatorname{rad}(TT')}{(cc')^n}                     \tag{9}
+\]
+for any fixed \(\eta>0\). Both heights are \(O_n(X^{2n+2})\),
+so we choose the tolerance after \(n,\eta\).
+
+The critical cancellation is
+\[
+             g\operatorname{rad}(TT')\le TT'(\ell,\ell').
+\]
+At a prime dividing both \(T,T'\) write their orders as \(v,v'\)
+and those of \(\ell,\ell'\) as \(h,h'\). The order of \(g\)
+is at most \(\min(v+h,v'+h')\le\max(v,v')+\min(h,h')\).
+Since \(\min(v,v')\ge1\) this pays also for the radical.
+At a prime dividing only one \(T\), the gcd is a unit.
+Thus the last fraction in (9) is \(O_n((\ell,\ell'))\).
+
+Now take \(n=2,\ldots,M+1\) with \(M\) fixed. Write
+\(d_n=(|a-nb|,|a'-nb'|)\). Each \(d_n\) divides
+\(|ab'-a'b|\le X^2\), and \((d_n,d_j)\mid |n-j|\)
+for \(n\ne j\) by \((a,b)=1\). Hence
+\[
+ \prod_n d_n\le \operatorname{lcm}_n d_n\prod_{n<j}(d_n,d_j)
+               \ll_M X^2 .
+\]
+Use the product of all exceptional polynomials, including the
+diagonal. Outside it we may choose \(n\) separately for each pair,
+with \(d_n\ll_M X^{2/M}\). Choosing \(2/M+\eta<\epsilon\) gives
+\[
+  1\ll_\epsilon X^\epsilon\delta\,
+                   \frac{\operatorname{lcm}(L,L')}{cc'}.        \tag{10}
+\]
+In particular \(\delta\gg_\epsilon X^{-\epsilon}/(F B^2)\)
+under the hypotheses of (1). Interpolation and subdivision as
+above prove (3) and (1) at \(m=2\). The choice of \(M\) raises
+the degrees of fixed maps, never the number of coordinates.
+
+For **sharp four-term \(abc\)** use the same pairs. In a finite
+pool color primes independently with three colors separately for
+each \(n\). Keep a row when for every \(n\) its primes in
+\(A,B_0,C\) have the assigned three distinct role colors. The
+[divisor bound and coloring](ERDOS_943_RADICAL_AMPLIFICATION.md#what-the-telescope-preserves)
+retain a proportion \(\gg_{M,\nu}X^{-\nu}\) for any \(\nu>0\),
+as all products have polynomial size and the list is fixed.
+For a pair of kept rows the reduced numerator of \(s\) and
+denominator of \(r\) are coprime. Indeed the only possible common
+role is \(B_0\), and its powers have already cancelled to
+\(B'_0/g\) and \(B_0/g\). Both ratios exceed 1 or both are below 1
+by monotonicity. Thus [Loveday’s telescope](ERDOS_943_RADICAL_AMPLIFICATION.md#what-the-telescope-preserves)
+has full height, unit content and a dominant chart. It gives (9)
+on the retained set off a fixed polynomial. Absorb the thinning
+loss in epsilon for (1) (and in the local count allow a factor
+\(X^\nu\) also on its constant term). This argument does not assert
+(10) for every off-exception pair under the four-term input.
+
+For comparison, [Ellenberg, Theorem 3 and Lemma 4](sources/ellenberg-congruence-abc.pdf#page=2)
+uses polynomial changes of a single triple to impose congruences
+with controlled radical cost. Here the choice among distinct
+double roots controls a gcd between two triples. In the square-full
+application (10) directly gives the right side of the
+[pair bound](SQUAREFULL_TWO_FACTOR_TAIL.md#one-determinant-in-two-coordinates)
+with \(u/K^2\) replacing \(u^{2/3}/K^{4/3}\), by the identity (8)
+there. The factor \(B^2\) still gives \(X/W\) at full height with
+interior ratios and no valuation loss.
+
 ## Radical exponents and powerful numbers
 
 * For \(F=1\), \(1<\lambda\le3\), take \(B=X^{\lambda-1}\).
@@ -245,7 +368,7 @@ formulate the separate radical version of Mazur's question.
 His upper bound includes an \(X^{1+\epsilon}\) term.
 [Bernert, Browning, Lichtman and Teräväinen, §1](sources/bernert-browning-lichtman-teravainen-2410.12234v2.pdf#page=2)
 discuss the total radical version and give different analytic
-bounds. Our deduction requires the geometric input in (5).
+bounds. Our proof of the full exponent uses the geometric input in (5).
 No priority claim or independent verification of that input is made.
 
 ## Local checks
@@ -284,3 +407,11 @@ inverse map and valuation compensation in the
 [two-coordinate proof](SQUAREFULL_TWO_FACTOR_TAIL.md#one-determinant-in-two-coordinates).
 In 902 pairs \(G>\operatorname{rad}(G)^3\). These checks concern
 the identities, not the height inequality or the asymptotic estimates.
+
+The same run compared every unordered pair with \(z\le1/2\) and
+denominators at most 20 for \(2\le n\le7\). Among 12,096 map
+comparisons there were 251 with \(g\operatorname{rad}(TT')>TT'\).
+The bound with \((\ell,\ell')\) always held, as did the lcm test
+across the six choices. The 1,926 role-compatible comparisons all
+had unit telescope content and full product height. For example
+at \(n=2\), the map satisfies \(4c^3-27a^2b=(a-2b)^2(4a+b)\).

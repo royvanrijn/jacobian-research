@@ -100,6 +100,48 @@ def check_cluster(rows):
     return corners > 1, gcd(E, L) > 1, L % rad(E) != 0
 
 
+def mapped(row, n):
+    a, b, c = row
+    A, C = (n+1)**(n+1)*a**n*b, n**n*c**(n+1)
+    ell = abs(a-n*b)
+    assert ell and 0 < A < C and (C-A) % ell**2 == 0
+    T = (C-A)//ell
+    g = gcd(A, C)
+    assert (n*(n+1))**(n+1) % g == 0
+    return (A//g, (C-A)//g, C//g), ell, T, rad(T)
+
+
+def check_maps(cap=20):
+    maps = range(2, 8)
+    points = {x: [mapped(x, n) for n in maps] for x in triples(cap) if x[0] <= x[1]}
+    count = colored = repeated = 0
+    for x, y in combinations(points, 2):
+        divisors = []
+        delta = abs(x[0]*y[1]-y[0]*x[1])
+        for n, (p, e, T, R), (q, f, U, S) in zip(maps, points[x], points[y]):
+            count += 1
+            g, d = gcd(p[1], q[1]), gcd(e, f)
+            assert T*U*d % (g*lcm(R, S)) == 0 and delta % d == 0
+            repeated += g*lcm(R, S) > T*U
+            for j, dj in zip(maps, divisors):
+                assert (n-j) % gcd(d, dj) == 0
+            divisors.append(d)
+            assert (x[0]*y[2]-y[0]*x[2])*(p[0]*q[2]-q[0]*p[2]) > 0
+            s, t = p[0]*q[1], q[0]*p[1]
+            r, w = p[2]*q[1], q[2]*p[1]
+            assert abs(s-t) == abs(r-w)
+            s, t = s//gcd(s, t), t//gcd(s, t)
+            r, w = r//gcd(r, w), w//gcd(r, w)
+            if all(gcd(pi, qj) == 1 for i, pi in enumerate(p) for j, qj in enumerate(q) if i != j):
+                colored += 1
+                chain = (-t*w, (t-s)*w, s*(w-r), s*r)
+                assert gcd(*chain) == gcd(s, w) == 1
+                assert max(map(abs, chain)) == max(s, t)*max(r, w)
+        assert delta*prod(gcd(a, b) for a, b in combinations(divisors, 2)) % prod(divisors) == 0
+    assert repeated and colored
+    print("map comparisons, double-root cost needed, role-compatible:", count, repeated, colored)
+
+
 if __name__ == "__main__":
     assert __debug__
     pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
@@ -110,3 +152,4 @@ if __name__ == "__main__":
         totals = tuple(sum(col) for col in zip(*cases))
         assert all(totals)
         print("dimension, subsets, corners, overlap, new primes:", k, len(cases), totals)
+    check_maps()

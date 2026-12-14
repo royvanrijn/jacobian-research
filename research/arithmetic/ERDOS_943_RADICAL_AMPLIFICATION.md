@@ -603,16 +603,17 @@ with the extra two-factor input. There is no new effective
 constant here.
 
 This support argument alone does not give the endpoint
-\(X^{o(1)}\) for **all** unit-budget triples. The
-[diagonal argument](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md)
-gives that bound using the geometric truncated inequality on a
-blowup of the square. For example, three disjoint primes of size near
+\(X^{o(1)}\) for **all** unit-budget triples. For example, three disjoint primes of size near
 \(Z^{1/3}\) in different letters leave no smaller positive mass
 to charge. This is a support model, with no assertion that the
 corresponding powers solve the equation. Even a single such
 divisor per triple can cost \(Z^{1/3}\) choices. To go further
 by this route one needs a restriction on which large supports
 can occur, or an arithmetic count with at least three free primes.
+The [two-ratio argument](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#the-surface-estimate-using-only-rational-fractions)
+gives the subpower bound under either of the same two inputs by
+exploiting the relative positions of the fractions. The geometric
+argument there also treats larger budgets.
 
 ## Several summands and systems of equations
 

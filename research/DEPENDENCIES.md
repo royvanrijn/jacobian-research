@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19058 claim/source nodes, 15724 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18211.
+The graph contains 19059 claim/source nodes, 15727 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18212.
 
 The complete endpoint inventory contains 844 records. Curated topic obligation lists omit 108 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8821,7 +8821,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.
 
-**Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
+**Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
 **Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.
 
@@ -11250,6 +11250,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ABC-MAZUR-COUNTING-EXPONENT](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
 | [ARITH-SQUAREFULL-DIAGONAL-TAIL](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
 | [ARITH-SQUAREFULL-TWO-FACTOR-SECANT](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12089,7 +12090,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5780 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5781 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

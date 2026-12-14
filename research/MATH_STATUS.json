@@ -86182,7 +86182,7 @@
       "id": "arithmetic",
       "title": "Arithmetic fibres, discriminants and restricted-prime sums",
       "summary": "Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.",
-      "status": "Nonzero weighted square-full lines have uniform subpower counts in bounded boxes. Quadratic norm spacing closes the three-factor tail for square-full triples. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. Truncated Vojta on blowups gives a subpower count at unit radical budget and the Mazur counting exponent for 1<lambda<=3. With only two marked lines the square-full asymptotic still needs a saving near W=sqrt(X). Practical finite cutoffs remain open. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets. The signed linear 3-torsion second moment lowers the h3 h5^2 exponent to 3/2. With Pagano’s additional imaginary 5-torsion input, the negative-resolvent dihedral counts in degrees 5 and 10 have orders Y^(1/2) and Y^(1/5), including relative ramification.",
+      "status": "Nonzero weighted square-full lines have uniform subpower counts in bounded boxes. Quadratic norm spacing closes the three-factor tail for square-full triples. Actual balanced and critical rectangular six-cycle counts are bounded per target and coefficient pair. The effective integer abc input yields finiteness at each fixed strict radical threshold and an effective weak Hall bound. Either two marked lines or sharp four-term abc gives a subpower count at unit radical budget. Truncated Vojta on blowups gives the Mazur counting exponent for 1<lambda<=3. With only two marked lines the square-full asymptotic still needs a saving near W=sqrt(X). Practical finite cutoffs remain open. The dependent shared-C12 system now has unconditional natural-scale lower counts on a positive proportion of targets, a uniform upper bound and target moments. The all-target joint comparison remains open; the candidate leading term is not proved. The unfiltered prime class 3 mod 10 now has a pointwise binary leading term with error exponent 1/32768 under the same explicit ZF/G inputs. Four complex Hankel branches, normalized logarithms and fourth-root prime-coset phases are proved in the application. The fixed prime-coset self-sum theorem separately handles every fixed coset; dependent three-factor correlations remain outside its scope. The specific unfiltered prime-3-mod-4 semigroup now has a pointwise binary leading term with error exponent 1/16384 under the same explicit ZF/G inputs; the two-branch density and prime-coset frame are proved. Arbitrary mixed or disjoint prime-coset pairs remain outside the common-prime-class comparison theorem. The full 1993 Iwaniec-Pomykala comparison is complete: the exact C12 semigroup already has a conditional coprime sum theorem and an unconditional difference theorem; leading constants, later deconditioning and broader priority are distinguished. Actual prime decompositions now have full-star leading constants and sharp-order power-window counts for fixed APs, all targets anddistinctprimes. The D23principal form has actualprime triples for everylargeoddN andcoupled5primeversions, viaexistingKane/FTChebotarevtheorems. Basis order13 follows from the subgroup binary theorem; the older prime-bank binary route remains a separate method question. A multiplicative Hardy-Littlewood theory now gives explicit finite-character Euler factors, nonuniform prime-power coset masses, a repaired Gamma/phase/progression interface, and an elementary dense-defect law without pairwise independence. Pure prime-residue semigroups need not be subgroups. An explicit positive-density five-form counterexample separates all-moduli solubility from positive local density. Coupled systems now have a finite joint-congruence criterion and classical positive-bulk correlation counts under the kernel independence condition, with Smith-normalized finite norm profiles. SharedprimitiveGaussiantriples have exactly45admissiblemod8targetpairs andfixed-rayleadingconstants; anexplicit17^t family refutes separate-marginal testing. Dependentone-parametertriple correlations remain outside the stated machinery. A Goldbach hierarchy is now explicit: strong binary subgroup counts, classical fixed-k>=3 leading asymptotics, exact eventual residue sumsets and finite-group formulae for minimal basis orders. The zero-augmented C12 core has exact asymptotic basis order13; all C_q have orderlcm(2,q)+1. Higher-fold o(1) is classical and independent of the binary G/ZF inputs. Macroscopic balanced FBS-G for every fixedq and its q12consequences S12/S12U nowfollow from the uniformintervalestimate. Power-shortFBS-U remainsopen. The quantitative abelian subgroup correlation theorem now has explicit logarithmic remainder delta=1/(8192phi(L0)), with the full C12+C12 leading constant and delta12=1/32768. Mobius inversion gives the coprime C12 count with the additional product_(p|N,p=1 mod 12)(1-1/p) and relative saving 1/65536. Its local-global criterion is joint solvability in all finite quotients; an exact p-adic-projection counterexample prevents a stronger primewise claim. Finite badprofiles and moving-interval discrepancy are proved, while unrestricted bad generators/nonabelian prescriptions stay outside scope. The odd primitive Gaussian core C4 now has an explicitly stated uniform leading asymptotic using the recorded recent analytic inputs. A separate classical circle-method deduction gives the same leading term outside O_A,epsilon(X/log^A X) targets; a precise weighted-cofactor condition and concentration example identify the additional work needed to avoid the zero-free import. Every imaginary quadratic order now has sharp unweighted primitive norm self-sum counts with arbitrary ringclassgroup and conductor, and a pointwise logarithmically smaller class error. The pointwise binary theorem supplies explicit leading constants for primitiveGaussian norms, all fixed orders and arbitrary abelian splitting subgroups, including C12+C12 at scaleN/log^(3/2)N, using the precisely inspected recent graph and PartI11/12 zero-free theorems. These are internal written proofs, with external review, numerical cutoffs and priority separate. The flagship opens with CK/Smilansky ordinary fixed-shift correlations, presents classical genus invariance and common-field primitive-form leading terms, and uses one shared arithmetic-model comparison for the splitting-semigroup applications. The exact companion independently gives the -3,-7,-8,-11 classifications and finite certificates. Baker/Waibel theory is supporting material. Every fixed order also has eventual primitive additive local-global existence, and every maximal order has a complete local congruence table. The exact elliptic six-prime coefficient is 2081912199403/9893175318390; the certified-field coefficient is 13361/114520. The proved two-primary Sha vanishing and all-prime Selmer parity make dim Sha[p] even without assuming Sha finite. Outside finite exceptions, the actual class-group multiplicity c_p recovers dim Sha[p]=2 floor((c_p-1)/2); a third copy occurs exactly when Sha[p] is nonzero. Serre and uniform Kummer theory give open adelic affine image. Every fixed good-order Fourier mode now has arithmetic factoring-density bounds, and projected averaged pole measures converge weakly to an equivalent-Haar measure with positive L2 density. Growing-order tails, recurrence and Hasse infinitude remain open. Eventual Eisenstein equal-thirds balance also has an independent finite-polynomial proof. The coordinate-tail counterexample shows why Ro, rather than n, is the required sieve normalization. EisPower now proves ordinary and mixed power-window existence with exponent99/100 above2^(2^411). For simultaneous C12 support, the quantitative subgroup theorem now proves S12U, balanced S12 and macroscopic FBS-G. The original coordinate-weight natural lower count and fixed-prime marginals remain open method questions. Full semigroup-scale FBS-U and sharp thin energy remain open. The renewed uniform-Hecke audit and self-contained triangle/annulus proof upgrade EisPower to every fixed2/3<theta<1 with explicit onsets; Jackson-Parseval independently gives the intermediate theta>6/7 range. The original99/100 full witness count is preserved. The central exponent endpoint, exact finite exceptions and both coordinate-weight C12 pointwise inputs remain open. EisValueCounts now gives every-target logarithmic unweighted Eisenstein counts at 2/3<theta<1. VqPower proves quantitative full-count variance and sharp energy for fixedtheta>5/6; the residual equivalent frontier is0<theta<=5/6. Divisor-truncation diagnostics are proved, while coordinate-weight C12 pointwise inputs, power-short every-target goals, numerical effectivity and priority remain open. D12Power now gives a power-saving lower-count exceptional set at q12,theta=.99. Unrestricted and macroscopic C12 counts are now proved. Coordinate-weight norm inputs, power-short windows, full-count power-saving variance, numerical onsets, exact small exceptions and priority remain open. EisSemigroupScale now proves expected q3 pointwise count comparability for wide powers and central macro windows. SimNormPower supplies full weighted raw/good correlations and actual marginals outside power exceptional sets, including complete moving fixed intervals. Smaller q3 powers, remaining every-target C12 power windows, unweighted residual/full power-saving variance and priority remain open; unrestricted and macroscopic C12 counts are separately proved. EisLocationWindows now gives uniform moving-position counts and every fixed macroscopic interval at the expected q3 scale; a designated small summand has the strict power range theta>1/2, while central powers still require theta > 2/3. Coprime subgroup-coset compression and an explicit nonmultiplicative Fourier-gap family are separately scoped. EisJointCosetDistribution now gives all-valuation joint finite/archimedean distribution with one tau factor and stronger summed cofactor levels. FixedPeriodicBoxes proves a bounded period-12 divisor-box transfer beyond square-root level. SimNormOddDilation and SimNormDeepDilation are equivalences assuming only the stated positivity. AsymPointwise proves a weighted every-target C12+A3 convolution and a one-sided N^(1-epsilon) value-count corollary. The full unweighted C12+C12 count is now proved by the quantitative subgroup theorem. Its original coordinate-weight lower/marginal inputs remain open method questions. AsymUniform now supplies the small-power coefficient/shift interface, and AsymSemigroupScale proves every-target C12+A3 comparability at N J_E(N)/(log N)^(5/4). The half-dimensional route has exact local mass, parity and kernel compression, but its beyond-half signed remainder remains open. Critical switching now gives an unconditional all-target upper bound for the two-large-prime bad survivors. Its critical-level conditional criterion lowers a sufficient distribution target to N^(1/2) times a negative logarithmic power; that absolute or signed remainder remains open. The earlier beyond-half remainder is retained as an alternative open weighted-method question, together with coordinate-weight H1/H2. Unrestricted C12+C12 itself is proved by the separate subgroup theorem. The fixed-modulus asymmetric theory now gives weighted and tiny-coefficient results and the unrestricted unweighted logarithmic count for each fixed q and quadratic chi. Its bounded-excluded-prime bridge reaches the full two-sided logarithmic scale without removing every excluded factor when phi(q) > 2. The auxiliary average now gives a full positive L1 divisor level below a fixed xi chosen before its smaller error saving. Critical square-root sieve distribution, coordinate-weight H1/H2 and priority remain open; the separate quantitative subgroup theorem now proves the full C12/Cq two-sided asymptotics and macroscopic balanced FBS-G. The subgroup theorem now treats nonnested abelian splitting sets, with exact finite residue admissibility and a target product only outside both allowed sets. Its C4+C3 specialization gives the mixed quadratic count, while two extra half-dimensional exclusions would be needed for C12+C12. Exact sign transfer retains the target main and a fixed-period replacement has full-order squared error; these obstructions do not settle the critical remainder. A quaternary deduction now gives eventual local-global existence for two separately primitive binary forms; both exact -8 and -11 self-sum classifications are proved. The class-number-two x^2+5y^2 case now has the complete exact sumset: the five admissible mod8 classes with only exceptions3,4, as well as pointwise logarithmic value counts. Class-number-three discriminant-23 also has pointwise logarithmic value counts via fixed exact-prime profiles, despite infinite individual class obstructions. Fixed odd-class prime pools also give pointwise logarithmic primitive norm sums for the stated prime-discriminant family, without new additive nonabelian distribution. The concrete C4 formx^2+14y^2 now has every-large-target logarithmiccounts for49-admissibleN; discriminant-23 has40exactexceptions through2^24, with unrestrictedcompleteness stillopen. The -56binarysumset also has118exactexceptions through2^24,max8876; completeness beyondthatbound remainsopen. A quantitative C4 class-error bound now gives a pointwise relative comparison with all local norm candidates; the prime-discriminant theorem needs no separate class-number hypothesis. The Connors-Keating fixed-shift indicator asymptotic now has a written application proof using the same explicitly recorded ZF and graph imports, with both principal character branches, exact dyadic factor and local finite checks; growing shifts, higher correlations and external review remain separate. The sixth zeta moment remains open. A complete unshifted exact-kernel averaged-remainder criterion and main-coefficient diagnostics are recorded, together with rigorous invariant-precision and fixed-probe power-bank obstructions; these do not prove the needed signed remainder. Classical nonmaximal-level Hecke transfer and a positive five-adic tree operator now prove an effective primitive x^2+5y^2 sum theorem for EVERY admissible N>=2^66, with ordered value count>=N^(2/3)/6000. Class-zero multiplier descent and atomic seed estimates reduce exact completion to reduced cores below2^29; the authenticated full2^29 scan closes that finite input. The exact global exception list is now proved to be3,4, with both reduction directions recorded. The abc exceptional-set programme now has a two-way graph and Fourier transfer. For fixed powerfulness offsets the height-averaged count saves at least (1/sqrt(2)-o(1))*sqrt(log r)*r^(-3/2) from the trivial exponent. The graph improves individual abc boxes with valuation-one factors. The repaired FullOC program has exact optimum 7/12 and yields an upper count O(X^(7/12+epsilon)) for all 0<lambda<=1. Grouped-root energy and grouped residue constraints give a 106,845-leaf upper certificate at 1747/3000, improving the uniform abc exceptional-set exponent by 1/1000. Two tall terms and residue energies give a budget-one bound of 29/50 and improve intermediate-budget counts. Adaptive degree release gives a strict analytic saving at every fixed radical budget and the small-budget order lambda^(3/2)*sqrt(log(1/lambda)). Higher multiplicative moments and partial-modulus rational reconstruction give an analytic uniform abc count at exponent 287/500 and exact intermediate bounds 2/5 at 7/10 and 9/20 at 4/5. For sufficiently small radical budgets, dominant-power boxes give an exponent lambda/2 plus an absolute O(lambda^(3/2)) correction. The exact combined overlay gives unit-budget exponent 1070000267/2000000686 and a strict improvement of the preceding unit tree throughout [991/1000,1]. A quartic determinant and graph codegrees cut the former joint half profile and give stronger small-budget estimates in the stated dominant-coordinate boxes. Complete written all-degree diagonal Pade family restriction; the full compatible-kernel problem remains separate. Restricted-family bounds and conditional auxiliary-cover implications proved; no new full K_N(T) saving. The genus-three degree-2^9 maps give exact three-primary Selmer and Sha transfer for every quadratic twist. HG2 has common conductor 10D². For the marked-octic rank-four refinement, the remaining routes are unit-line separation or an arithmetic fifth class beyond the exhausted generic directions; changing any nonzero rational cubic scale supplies no new generic direction, and unit-line separation is the priority for the existing family. The quadratic-form Poisson programme now has unconditional class–genus correlation transfer, all fixed moment bounds, anchored singular-series averages and growing-window concentration. Mean-spacing pair asymptotics and variance for arbitrary fixed genera use ZF and G. The signed third factorial remainder at the Gaussian mean spacing remains open. Finite differences identify the Gaussian third factorial limit with one anchored second limit at all lengths. Cross-field collision bounds, common-field overlap constants, fixed Gaussian triples with prescribed zeros, and gap-moment consequences now propagate separately from the open joint Poisson targets. The signed linear 3-torsion second moment lowers the h3 h5^2 exponent to 3/2. With Pagano’s additional imaginary 5-torsion input, the negative-resolvent dihedral counts in degrees 5 and 10 have orders Y^(1/2) and Y^(1/5), including relative ramification.",
       "readme": "arithmetic/README.md",
       "results": [
         {
@@ -136362,7 +136362,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "Uniform weighted sums and differences, (5)–(7)"
             }
           ],
@@ -136397,7 +136397,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "Mixed orders and moving coefficients, (8)"
             }
           ],
@@ -136430,7 +136430,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "The unit radical budget, (9) and the two-prime remainder"
             }
           ],
@@ -136502,7 +136502,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
             }
           ],
@@ -136535,7 +136535,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "Only one input bounded, (7a), normalization and reduction to a bounded box"
             }
           ],
@@ -136627,7 +136627,7 @@
           "sources": [
             {
               "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-              "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+              "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
               "locator": "The counting estimate, (1)–(3), Packing the real interval and the mixed orders corollary"
             }
           ],
@@ -136649,7 +136649,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:be6731c9cd8a2a9861357b6497989eb66694db03b8b873eab59217daa1c78b02",
+          "artifact_hash": "sha256:19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
           "review_status": "internal_only",
           "graph_scope_note": "For primitive positive a+b=c<=X, F squarefree <=X^A, B>=1, the count with L/gcd(L,F)<=Bc for L=rad(abc) is O_(A,epsilon)(B X^epsilon). At fixed dimension m>=2 the bound is X^epsilon (F B^m)^(1/(m-1)) up to a constant. Includes the local estimate (3) and primitive mixed powerful terms with arbitrary fixed integer coefficients. Uses geometric truncated Vojta on blowups.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -136662,7 +136662,7 @@
           "sources": [
             {
               "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-              "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+              "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
               "locator": "Radical exponents and powerful numbers, first three deductions, and Comparison and scope"
             }
           ],
@@ -136684,7 +136684,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:be6731c9cd8a2a9861357b6497989eb66694db03b8b873eab59217daa1c78b02",
+          "artifact_hash": "sha256:19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
           "review_status": "internal_only",
           "graph_scope_note": "For every fixed 1<lambda<=3 the count of primitive positive ordered triples with c<=X and rad(abc)<c^lambda is X^(lambda-1+o(1)), also with weak inequality. The lower exponent holds on the top half of the height interval. The corresponding separate radical upper exponent for signed triples with 0<alpha_i<=1 is max(0,sum alpha_i-1). Kane supplies the signed lower exponent when the sum exceeds one. No constant or priority claim.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -136697,7 +136697,7 @@
           "sources": [
             {
               "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-              "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+              "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
               "locator": "Radical exponents and powerful numbers, (8) and the multiplier and dimension-three transfers"
             }
           ],
@@ -136719,7 +136719,7 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:be6731c9cd8a2a9861357b6497989eb66694db03b8b873eab59217daa1c78b02",
+          "artifact_hash": "sha256:19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
           "review_status": "internal_only",
           "graph_scope_note": "For 1<=Z<=X the least representatives with H<=X and W>Z number O_epsilon(X^epsilon sqrt(X/Z)). At W comparable to X^(3/5) this gives O_epsilon(X^(1/5+epsilon)). Even the dimension-three blowup of the marked product together with the conic bound gives T(1/7,1/14). This is a geometric input beyond the unmodified V_m.",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
@@ -136754,10 +136754,45 @@
             "arithmetic/verify_abc_diagonal.py"
           ],
           "checker": "arithmetic/verify_abc_diagonal.py",
-          "artifact_hash": "sha256:be6731c9cd8a2a9861357b6497989eb66694db03b8b873eab59217daa1c78b02",
+          "artifact_hash": "sha256:19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
           "review_status": "internal_only",
           "graph_scope_note": "Under V_2, for 1<=U<=X, K>=1, Z>0 and 0<u<=1/2 the least representatives of H<=U, W>=Z, J>=K, min(z,1-z) in [u,2u] number O_epsilon(1+X^epsilon U u^(2/3)/(Z K^(4/3))). In particular W comparable to X^(3/5) costs X^(2/5+epsilon).",
           "verification_note": "Internal written deduction using the specified imported height theorem. The integer checker tests local identities only. No independent review, formal proof or priority claim."
+        },
+        {
+          "id": "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT",
+          "title": "Subpower counting at unit radical budget from two marked lines or sharp four-term abc",
+          "scope": "For X>=2, B>=1 and one fixed squarefree F, the number of ordered positive primitive a+b=c<=X with L/gcd(L,F)<=Bc is O_epsilon(F B^2 X^epsilon), L=rad(abc). Either V_2 or sharp four-term abc suffices, without the geometric blowup inequality. In particular F=B=1 gives a subpower count.",
+          "graph_scope_note": "For X>=2, B>=1 and one fixed squarefree F, the number of ordered positive primitive a+b=c<=X with L/gcd(L,F)<=Bc is O_epsilon(F B^2 X^epsilon), L=rad(abc). Either V_2 or sharp four-term abc suffices, without the geometric blowup inequality. In particular F=B=1 gives a subpower count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+              "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
+              "locator": "The surface estimate using only rational fractions, (9)–(10) and the colored telescope"
+            }
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "state": "proved",
+          "canonical_source": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_abc_diagonal.py"
+          ],
+          "checker": "arithmetic/verify_abc_diagonal.py",
+          "artifact_hash": "sha256:19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
+          "review_status": "internal_only",
+          "verification_note": "The finite checks examine the moving double roots and paired heights, including common high powers. The rational argument and the separate colored transfer are written only.",
+          "bounds": [
+            {
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
+              "domain": "0<lambda<=1",
+              "sense": "upper",
+              "expression": "O_epsilon(X^epsilon)"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -137866,7 +137901,7 @@
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
         "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.",
-        "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.",
+        "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.",
         "Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.",
         "On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate."
       ],
@@ -289279,7 +289314,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "The unit radical budget, (9) at lambda=1"
           }
         ],
@@ -433956,7 +433991,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "A grid with a shared prime support, (1)–(3)"
           }
         ],
@@ -433976,7 +434011,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "What the telescope preserves, rational specialization and pinned theorem link"
           }
         ],
@@ -434017,7 +434052,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "What the telescope preserves, (4) and coloring"
           }
         ],
@@ -434037,7 +434072,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Several summands and systems of equations, block chart"
           }
         ],
@@ -434057,7 +434092,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Several summands and systems of equations, affine fibre"
           }
         ],
@@ -434077,7 +434112,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Which inequality is needed, coloring in the three-factor argument"
           },
           {
@@ -434102,20 +434137,20 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "The unit radical budget, limitation of the original shared support test"
           },
           {
             "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-            "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
-            "locator": "The counting estimate and (1) with m=2, B=F=1"
+            "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
+            "locator": "The counting estimate and (1) with m=2, B=F=1 and the separate two rational proofs (9)–(10)"
           }
         ],
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false,
         "gap_kind": "mathematical",
-        "next_action": "Resolved by the surface case of (1) with F=B=1 using Theorem A on a blowup. This does not give a dimension-two marked product proof on its own."
+        "next_action": "Resolved separately by the geometric surface estimate, by V_2 on two rational coordinates, and by the colored telescope using sharp four-term abc. No independent review of these deductions."
       },
       {
         "id": "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL",
@@ -434134,7 +434169,7 @@
           },
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Which inequality is needed, two-factor obstruction"
           }
         ],
@@ -434185,7 +434220,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Only one input bounded, two endpoints as fixed factors and (7b)"
           }
         ],
@@ -434205,7 +434240,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Only one input bounded, Theorem B at the five positions"
           }
         ],
@@ -434226,7 +434261,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Only one input bounded, four-position example"
           }
         ],
@@ -434247,7 +434282,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
             "locator": "Only one input bounded, moving divisor argument and four-position example"
           }
         ],
@@ -434894,7 +434929,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-            "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+            "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
             "locator": "A blowup of the marked product and Packing the real interval, (4)–(7)"
           }
         ],
@@ -679952,7 +679987,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "What the telescope preserves, inverse chart, content formula and coloring"
         }
       },
@@ -679967,7 +680002,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -679982,7 +680017,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -679996,7 +680031,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -680010,7 +680045,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -680025,7 +680060,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -680040,7 +680075,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -680055,7 +680090,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Several summands and systems of equations, block chart"
         }
       },
@@ -680069,7 +680104,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Several summands and systems of equations, affine fibre"
         }
       },
@@ -680112,7 +680147,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "The unit radical budget, (9) at lambda=1"
         }
       },
@@ -680130,7 +680165,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Which inequality is needed, replacing the shared-divisor invocation by the colored estimate"
         }
       },
@@ -680160,7 +680195,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
         }
       },
@@ -680174,7 +680209,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Only one input bounded, interpolation and (7b)"
         }
       },
@@ -680188,7 +680223,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Only one input bounded, interpolation and nine cross gcds"
         }
       },
@@ -680203,7 +680238,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Only one input bounded, five positions and primitive progressions"
         }
       },
@@ -680218,7 +680253,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Only one input bounded, (7a), scaling of q by the squared radical"
         }
       },
@@ -680233,7 +680268,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "locator": "Only one input bounded, (7a) and the separate five-position input"
         }
       },
@@ -680666,7 +680701,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "A blowup of the marked product and Packing the real interval, (4)–(7)"
         }
       },
@@ -680680,7 +680715,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "The counting estimate, (1)–(3), Packing the real interval and the mixed orders corollary"
         }
       },
@@ -680695,7 +680730,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "Radical exponents and powerful numbers, first three deductions, and Comparison and scope"
         }
       },
@@ -680711,7 +680746,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "Radical exponents and powerful numbers, (8) and the multiplier and dimension-three transfers"
         }
       },
@@ -680726,7 +680761,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "Radical exponents and powerful numbers, transfer after (8)"
         }
       },
@@ -680772,8 +680807,50 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "locator": "The counting estimate with B=F=1, including equality"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT",
+        "premises": [
+          "EXT-ARITH-LEAN-JOINT-RADICAL"
+        ],
+        "conclusion": "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
+          "locator": "The surface estimate using only rational fractions, (9)–(10) and the colored telescope"
+        }
+      },
+      {
+        "id": "ARITH-SHARP-FOUR-TERM-TO-TWO-COORDINATE-COUNT",
+        "premises": [
+          "EXT-ARITH-RATIONAL-SHARP-HIGHER-ABC"
+        ],
+        "conclusion": "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
+          "locator": "The surface estimate using only rational fractions, (9)–(10) and the colored telescope, using the explicit unit content and inverse chart in What the telescope preserves"
+        }
+      },
+      {
+        "id": "ARITH-TWO-COORDINATES-TO-UNIT-COUNT",
+        "premises": [
+          "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
+          "locator": "The surface estimate using only rational fractions, (9)–(10) and the colored telescope, F=B=1"
         }
       }
     ],
@@ -758521,6 +758598,14 @@
               "nodes": [
                 "ARITH-ABC-FREY-ORIENTED-FIXED-SIGNATURE-TRANSFER"
               ]
+            },
+            {
+              "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+              "locator": "Theorem 3 and Lemma 4, comparison with a polynomial change of one triple",
+              "role": "context",
+              "nodes": [
+                "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -779921,6 +780006,15 @@
                 "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
                 "ARITH-SQUAREFULL-TWO-FACTOR-SECANT"
               ]
+            },
+            {
+              "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+              "locator": "The surface estimate using only rational fractions, (9)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEAN-JOINT-RADICAL",
+                "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
+              ]
             }
           ]
         },
@@ -783435,6 +783529,15 @@
                 "ARITH-ERDOS943-BLOCK-TELESCOPE"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
+              "locator": "The surface estimate using only rational fractions, sharp four-term abc transfer after (10)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-RATIONAL-SHARP-HIGHER-ABC",
+                "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
+              ]
             }
           ]
         },
@@ -793025,7 +793128,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
               "locator": "What the telescope preserves and Uniform weighted sums and differences"
             }
           ]
@@ -1090583,7 +1090686,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "4d79337a4827e79399e05df890f30e687ada751ecf5870d72b0a516b1e5f9c65",
+          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
           "claims": [
             "ARITH-ERDOS943-SHARED-SUPPORT-GRID",
             "ARITH-ERDOS943-TELESCOPE-TRANSFER",
@@ -1090606,7 +1090709,8 @@
             "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING",
             "EXT-ARITH-OPENAI-MOVING-FIVE-MARKS",
             "EXT-ARITH-BBC-PRIMITIVE-FOUR-TERM",
-            "ARITH-ABC-RELATIVE-RADICAL-COUNT"
+            "ARITH-ABC-RELATIVE-RADICAL-COUNT",
+            "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
           ],
           "gaps": [
             "GAP-ARITH-ABC-GROUPED-FULLOC-FURTHER-SAVING",
@@ -1090997,39 +1091101,44 @@
         },
         {
           "path": "arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md",
-          "sha256": "f470c250edb99cacb25935b8cbf0d6de2fffcb5e913cff0d707f09feb6434b3c",
+          "sha256": "b581755c306909e775cf14c136511cdac5e2346ab78e62de7ec2958d53458d23",
           "claims": [
             "ARITH-ABC-DIAGONAL-REPULSION",
             "ARITH-ABC-RELATIVE-RADICAL-COUNT",
             "ARITH-ABC-MAZUR-COUNTING-EXPONENT",
-            "ARITH-SQUAREFULL-DIAGONAL-TAIL"
+            "ARITH-SQUAREFULL-DIAGONAL-TAIL",
+            "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
           ],
           "dependencies": [
             "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
             "EXT-ABC-KANE-LARGE-RADICAL-COUNT",
             "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
             "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
-            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER"
+            "ARITH-SQUAREFULL-TRIPLES-TAIL-TRANSFER",
+            "EXT-ARITH-LEAN-JOINT-RADICAL",
+            "EXT-ARITH-RATIONAL-SHARP-HIGHER-ABC",
+            "ARITH-ERDOS943-TELESCOPE-TRANSFER"
           ],
           "gaps": [
             "GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER"
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Geometric truncated height on the two successive blowups, uniform local packing, matching counting exponent, mixed powerful orders and square-full tail."
+          "explanation": "Geometric truncated height on the two successive blowups, uniform local packing, matching counting exponent, mixed powerful orders and square-full tail. The two-coordinate and sharp four-term routes handle the unit budget with a choice of double root."
         },
         {
           "path": "arithmetic/verify_abc_diagonal.py",
-          "sha256": "be6731c9cd8a2a9861357b6497989eb66694db03b8b873eab59217daa1c78b02",
+          "sha256": "19c30f31853d73008031e246ca3ce163d336ebcaa96c2f1e2d856d1123c728fa",
           "claims": [
             "ARITH-ABC-DIAGONAL-REPULSION",
-            "ARITH-SQUAREFULL-TWO-FACTOR-SECANT"
+            "ARITH-SQUAREFULL-TWO-FACTOR-SECANT",
+            "ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "evidence",
-          "explanation": "Integer controls for the local contacts and the three ratio orientations, including high common powers. No test of the imported height theorem."
+          "explanation": "Integer controls for the local contacts and the three ratio orientations, including high common powers. No test of the imported height theorem. Checks movable double roots, cancellation and telescope content for compatible pairs."
         }
       ]
     },

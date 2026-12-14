@@ -1159,6 +1159,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ABC-MAZUR-COUNTING-EXPONENT | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | fixed 1<lambda<=3 | upper: O_(lambda,epsilon)(X^(lambda-1+epsilon)) |  |
 | ARITH-SQUAREFULL-DIAGONAL-TAIL | proved | least representatives with H<=X and W>Z | geometric truncated Vojta, X>=2, 1<=Z<=X | upper: O_epsilon(X^epsilon sqrt(X/Z)) |  |
 | ARITH-SQUAREFULL-TWO-FACTOR-SECANT | proved | least representatives with H<=X and W comparable to X^(3/5) | V_2, X>=2 | upper: O_epsilon(X^(2/5+epsilon)) |  |
+| ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | 0<lambda<=1 | upper: O_epsilon(X^epsilon) |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
