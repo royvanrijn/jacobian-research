@@ -117,3 +117,25 @@ in the Weyl positional class in rank two, and under Tang for complex
 four-variable gradients. The correspondence concerns generic
 permutation actions. Special-fibre groups and polynomial component
 degrees have their own invariants.
+
+## Conditional extensions beyond four sheets
+
+The [Puiseux analysis](SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#independent-puiseux-inputs-and-their-scope)
+supplies separate routes beyond the established lower bound of five.
+The numerical obstruction at degree five combined with the result
+through four gives a lower bound of six. Adding the six-sheet
+primitivity argument raises this to seven. Accepting Jaswal's
+Corollary 1.2 instead gives a lower bound of nine directly. Each
+of these improvements retains its respective Puiseux hypotheses.
+
+For each cutoff \(d=5,6,8\), a complex plane exclusion through
+generic degree \(d\) extends to characteristic-zero fields by the
+[coefficient-field argument](PLANE_A4_MONODROMY_EXCLUSION.md#the-unconditional-four-sheet-theorem).
+The field degree and inversion equivalences proved above transport
+the same cutoff to rank-two positional Weyl assignments and, using
+the four-variable structural alternative, to complex Hessian gradients.
+For the reverse implications embed the plane case via the exact
+cotangent assignment or \(v^{\mathsf T}G(x)\), respectively. These
+constructions retain the generic degree. The Hessian reverse direction
+needs no structural alternative. Component, potential and filtration
+degrees are separate from these cutoffs.

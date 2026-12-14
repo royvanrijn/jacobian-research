@@ -239,3 +239,215 @@ so the reported all-group degree-five exclusion still has a
 primary-source verification task. The natural \(A_5\) mathematical
 exclusion follows from the proof here using the separate sources
 identified above.
+
+## Independent Puiseux inputs and their scope
+
+The geometric degree \(d\) used below is \(N\) above. All statements
+concern complex polynomial plane maps with nonzero constant Jacobian.
+They concern the degree of the field extension, not the total degrees
+of the two polynomials. Two additional routes need to be distinguished.
+
+* [Sigray, *Jacobian trees and their applications*](sources/sigray-jacobian-trees-2008.pdf),
+  Definition 5.1 and Theorem 9.1, claims \(d\ge6\) for any
+  counterexample. There is a numbering discrepancy. Statement 9.12
+  calls its case type (3) with degree four, while the displayed table
+  in Proposition 9.1 labels the degree-four \((2,3)\) row 4 and
+  gives 6 in row 3. We use only the separately checked numerical
+  obstruction at five below, conditional on the pole data. No inference
+  here depends on resolving the numbering or verifying Żołądek's proof.
+* [Jaswal, version 1, 13 December 2026](sources/jaswal-hexagon-2612.01596v1.pdf),
+  Theorem 1.1 excludes \(6,7,8\) and Corollary 1.2 states \(d\ge9\)
+  for a counterexample. Proposition 1.3 and §6 treat the earlier
+  range in the same approach. The [release record](https://hexagonmath.org/2612.01596v1)
+  describes an AI-assisted argument. We treat the preprint as
+  **conditional** pending a proof audit. Below we separate uses of
+  local claims from uses of the complete theorem. In particular its
+  Table 1 and Lemma 6.1 have no nine-sheet case.
+
+### Checking the pole count
+
+Use Jaswal's normalization and notation. The common coprime degree
+ratio is \(2\le\alpha<\beta\). Each pole vertex contributes
+\(ts\alpha\beta/\nu\) with \(t,s,\nu\) positive integers. If \(\nu>1\)
+it divides one of \(\alpha,\beta\) and the other multiplied by \(s\)
+is 1 modulo \(\nu\). A lone vertex requires \(s\ge2\).
+These are the inputs from Proposition 4.1 and Lemma 5.3. Each contribution
+is at least \(\beta\). Indeed for \(\nu\mid\beta,\ \nu>1\) we have
+\(s\alpha\ge\nu+1\), and for \(\nu\mid\alpha\) this is immediate.
+
+At five sheets one vertex is necessary. If \(\nu\mid\alpha\), the
+contribution is at least \(2\beta\). Otherwise
+\(5=t(s\alpha)(\beta/\nu)\) forces \(s\alpha=5\), impossible.
+This argument uses no table numbering.
+
+For nine sheets the following list is exhaustive for these arithmetic
+tests alone. The entry after the degree ratio lists \((t,s,\nu)\)
+for each vertex. The last column gives the pole orders of \(g\) on
+the smooth projective model of a general \(f\)-fiber by Proposition 4.1.
+
+| \((\alpha,\beta)\) | Vertex data | Pole orders |
+|---|---|---|
+| \((2,3)\) | \((1,3,2)\) | \(3,3,3\) |
+| \((2,3)\) | \((1,1,1),(1,1,2)\) | \(3,3,3\) |
+| \((2,3)\) | \((2,1,2),(1,1,2)\) | \(6,3\) |
+| \((2,3)\) | three copies of \((1,1,2)\) | \(3,3,3\) |
+| \((3,4)\) | \((1,3,4)\) | \(4,4,1\) |
+| \((3,8)\) | \((1,3,8)\) | \(8,1\) |
+
+Indeed for a lone vertex with \(\nu\mid\alpha\), \(\beta\mid9\)
+and \(2\beta\le9\), forcing \((\alpha,\beta)=(2,3)\) and
+\((t,s,\nu)=(1,3,2)\). Otherwise \(s\alpha\ge4\) divides 9,
+so \(s=\alpha=3,\ t=1,\ \nu=\beta\mid8\).
+For multiple vertices \(\beta\le4\). With ratio \((3,4)\) the
+only possible partition is \(4+5\), and a contribution 5 is impossible
+since \(12ts/\nu\) is a multiple of 3 or 4. For \((2,3)\) the terms
+are \(6ts\), \(3ts\) for odd \(s\), or \(2ts\) for \(s\equiv2\bmod3\).
+Thus the only partitions are \(3+6\) and \(3+3+3\), giving the displayed
+list. No entry asserts realization.
+
+### A genus bound from the pole divisor
+
+Here is a separate argument that also works for a map of degree three
+without assuming an involution. Let \(C\) be a smooth projective
+connected complex curve of genus \(p\). Write \(D=(H)_\infty\)
+for a nonconstant rational function of degree \(m=2\) or \(3\).
+Suppose \(g\notin\mathbb C(H)\) and
+\((g)_\infty\le bD+E\) with \(E\) effective and \(b\) a positive
+integer. Since \(m\) is prime, \(1,g,\ldots,g^{m-1}\) are linearly
+independent over \(\mathbb C(H)\). The functions
+\[
+  H^i g^j,\qquad 0\le j<m,\qquad 0\le i\le n-bj
+\]
+are linearly independent over \(\mathbb C\) and lie in
+\(L(nD+(m-1)E)\). For sufficiently large \(n\),
+[Riemann–Roch](https://stacks.math.columbia.edu/tag/0B5B)
+and the negative degree of the dual term give
+\[
+ m(n+1)-bm(m-1)/2\le nm+(m-1)\deg E+1-p,
+ \qquad p\le(m-1)(bm/2+\deg E-1).
+\]
+In particular for \(m=3,\ b=3,\ E=0\) the upper bound is **seven**.
+
+### A shorter six-sheet reduction using primitivity
+
+It suffices to check the following portion of the preprint for degree
+six. In the two single-vertex cases of Table 1 the lower bound on
+\(k-l\) is 14, while \(H\) has degree one. Here \(k,l\) are the
+normalized partial degrees of \(f\) and \(H\) is the polynomial part
+of \(f^{1/\alpha}\) in the coordinates of §6. The genus inequality
+\(2p-2\ge-12+4+7=-1\) contradicts rationality. For the double vertex
+the lower bound is 36 and \(g\) has two poles of order three.
+Thus \(2p-2\ge-12+4+18=10\). The nonconstant \(H\) has at most a
+simple pole at each of those two points and no others. It must have
+degree two since \(p\ge6\). These inputs occur in Proposition 5.4,
+Lemmas 5.9, 5.13 and 5.16, and §6 through Corollary 6.3.
+
+The genus inequality just proved with \(m=2,b=3,E=0\) forces
+\(g\in\mathbb C(H)\) on each general fiber. Since every pole of \(g\)
+lies over infinity, \(g\) is a cubic polynomial in \(H\) there. This
+gives a proper intermediate field globally. Indeed reduce
+\(1,H,H^2,H^3,g\) modulo \(f-T\) with \(f\) monic in one source
+variable after a linear change. The coefficient matrix over
+\(\mathbb C[T]\) has rank at most four at infinitely many \(T\),
+hence over \(\mathbb C(T)\). The first four columns remain independent
+since \(H\) is nonconstant on a general irreducible fiber. Hence
+\(g=A(f,H)\) with \(A\in\mathbb C(T)[Y]\) of degree exactly three
+in \(Y\), by specializing away from finitely many values. As \(f,H\)
+are algebraically independent, the intermediate field
+\(\mathbb C(f,H)\) has degree three over \(\mathbb C(f,g)\) and
+index two in \(\mathbb C(x,y)\). This contradicts the
+[no-intermediate-field result](#monodromy-and-the-six-sheet-cases-with-an-unramified-prime).
+This route avoids the preprint's all-fibers step and Proposition 7.3
+at six sheets. The earlier Puiseux and approximate-root inputs still
+need verification.
+
+### A nine-sheet test and the ratio three to eight
+
+Assume the general tree, ramification and approximate-root statements
+of Jaswal §§2–6, in their stated ranges. In particular, when using
+Proposition 6.2 require the actual separation
+\[
+ \kappa_G(u_G-u_F)\ge t_G
+\]
+at every pole vertex \(G\) with closest preceding split \(F\).
+Do not extrapolate Lemma 6.1. Under this separation \(H\) is nonconstant
+and its pole orders are at most the corresponding orders of \(g\)
+divided by \(\beta\), rounded down. Lemma 5.16 gives
+\[
+ 2p-2\ge -18+r_\infty+\max((k-l)/2,k-2l),
+\]
+where \(r_\infty=9-\#\{\text{distinct poles of }g\}\).
+
+For \(\beta=3\) the pole divisor of \(g\) is \(3D_0\) with
+\(\deg D_0=3\). If \(m=\deg H=2\), the odd degree of \(g\) prevents
+factorization through \(H\), so use \(b=3,\ E=3(D_0-D)\) to obtain
+\(p\le5\). For \(m=3\), \(D=D_0\). A genus above seven would force
+a cubic polynomial in \(H\) on every general fiber by the same pole
+argument as at six. At a pole above a vertex we then attain the order
+\(t_G\), since the indicated \(g\)-pole orders are
+\(3t_G\) (the root at zero, if present, has \(\nu_G=1\)). Under Lemma 6.4 and Proposition 7.3 this polynomial
+factorization is impossible. Thus \(p\le7\), including the rational
+case \(m=1\). In particular \(k-l\le48\), sharpened to 46 for poles
+\(6,3\). For \(\beta=4\), \(m\le2\). At \(m=2\) use \(b=4\) and
+the single residual simple pole as \(E\), giving \(p\le4\) and
+\(k-l\le36\). For \(\beta=8\) only \(m=1\) is possible, giving
+\(p=0\) and \(k-l\le18\).
+
+The separation can be checked for five of the six rows by the general
+split relations. In §5 notation we have
+\[
+ \kappa_G(u_G-u_F)=\nu_G K_F/\varepsilon-K_G>0,\quad
+ K_G=t_G(\alpha+\beta),\quad z_G=t_G(\alpha+\beta-1/s)/\nu_G.
+\]
+Here \(\varepsilon=1\) except for the root zero, where it is
+\(\nu_F\). The first equality follows from Lemma 5.5(a) and the
+last two from Proposition 4.1. At the terminal split \(z=1-l/k<1\).
+
+* In all three single-vertex rows, \(s=3,\ t_G=1,\ z_G>1\).
+  The vertex has a predecessor with one descending direction,
+  whose multiplicity \(q\ge2\) divides \(M_G=3\) by Lemma 5.1 and
+  Corollary 5.2(c). Thus \(q=3\). For \(\varepsilon=1\) separation
+  is a positive integer. Otherwise the predecessor has a side, since
+  a split has a nonzero root. Lemma 5.7(b) gives
+  \(K_F>3\varepsilon z_G/2\), so the separation exceeds
+  \((\alpha+\beta-1)/2\ge2\).
+* In either two-vertex row the pole vertices have \(M_G=s=1\)
+  and \(z_G=2,4\), respectively. Follow either arm back up to but
+  excluding the merge. At every step the incoming multiplicity
+  divides one. By Corollary 5.2(a) the preceding one-direction
+  split again has \(M=1\), no side and a nonzero orbit. By
+  Lemma 5.7(a), its \(z\) equals that of the next split times
+  \(e/(1+(e-1)\nu)\le1\), where \(\nu\ge2\). Thus the first
+  splits after the merge still have \(M=1\) and their \(z\)'s
+  are at most 2 and 4 respectively.
+  If a pole vertex is reached directly from the merge through zero
+  with \(\nu_F>1\), both outgoing multiplicities are one, and
+  Lemma 5.5(a) gives the other child's \(z\) as \(\nu_F z_G\).
+  This is possible only for \(z_G=2,\nu_F=2\). Here \(\nu_G=2\)
+  so separation is integral and \(t_G=1\). In all other cases
+  \(\varepsilon=1\) and the positive integer separation suffices,
+  including \(t_G=2\) since then \(2K_F-10\) is even.
+
+For the last row \(K_G=11,\ j_G=9,\ M_G=3,\ b_G=33,\ \nu_G=8\).
+Thus \(z_G=4/3,\ \Delta_G=j_Gz_G=12\) and
+\(i_F=j_G/q=3\).
+
+* With a side, \(K_F>2\varepsilon\), so
+  \(\Delta_F\ge12+3K_F\ge21\) by Lemma 5.7(b).
+* Without a side, in Lemma 5.7(a)
+  put \(\nu=\nu_F\ge2\). We have
+  \(3K_F(1+(e-1)\nu)=4(1+e\nu)\), \(e\ge1\).
+  The coprime factors \(1+(e-1)\nu,1+e\nu\) force the former to
+  divide 4. The only possibility besides \(e=1\) is \(e=2,\nu=3\),
+  giving the impossible \(K_F=7/3\). Thus
+  \(\Delta_F=\nu\Delta_G\ge24\).
+
+Lemma 5.5(d) now gives \(k-l\ge21\), contradicting 18.
+This conditionally eliminates the normalized ratio \(3/8\) at nine
+sheets. In the three-vertex row, failure of separation would require a
+direct edge from a merge through zero to a pole vertex with
+\(5\nu_F/2<K_F<3\nu_F\), since the separation is \(2K_F/\nu_F-5\).
+An arm with one direction has no such edge, by the same \(M=1\)
+argument. The other five arithmetic possibilities after removing
+\(3/8\) still require exclusion or realization. None of these
+restrictions proves plane inversion.

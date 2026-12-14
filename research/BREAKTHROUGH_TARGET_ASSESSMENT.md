@@ -63,13 +63,20 @@ bounds the number of rational base points by the number of maximal
 components, then by the quotient dimension and finally the function-field
 degree. Apply it in characteristic zero to \(F-b\) for each target \(b\).
 Over \(\mathbb C\), étaleness makes every nonempty fibre reduced of
-dimension zero, so the first three counts agree. For
-**GAP-JAC-PLANE-SIX-SHEET-ADMISSION**, compare the resulting deficit
-\(6-\dim\mathbb C[X,Y]/(F-b)\) with the length left at infinity by
-the finite normalization at a cusp. The normalization is finite flat
-over the plane by normality in dimension two and miracle flatness.
-Thus this is a length identity. An exclusion requires an additional
-restriction on the simultaneous boundary branches.
+dimension zero, so the first three counts agree. The deficit at a cusp is a length identity by finite flatness of the
+normalization. A more restrictive test for
+**GAP-JAC-PLANE-SIX-SHEET-ADMISSION** is now available.
+[Jaswal, Theorem 1.1 and Corollary 1.2](https://hexagonmath.org/pdf/2612.01596v1)
+claims exclusion through eight sheets. The [shorter six-sheet route](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-shorter-six-sheet-reduction-using-primitivity)
+combines his earlier pole and genus data with the repository's
+primitivity theorem. Check the edge propagation and approximate-root
+estimates before relying on this input. At nine sheets the
+[pole-divisor test](jacobian/monodromy-theory/SIX_SHEET_BOUNDARY_BUDGET_AND_MONODROMY.md#a-nine-sheet-test-and-the-ratio-three-to-eight)
+bounds the genus by seven under the indicated separation and
+factorization hypotheses and conditionally excludes the normalized
+ratio \(3/8\). The three-vertex configuration is the first place
+to test a zero-root edge for failure of separation.
+
 [Gao, Theorem 1.1](https://arxiv.org/pdf/2608.00222) gives useful
 higher-dimensional controls. In particular \(F_6\) splits off an
 identity coordinate and leaves a **four**-dimensional degree-six
@@ -224,19 +231,44 @@ specified normalized Newton shapes.
 **Repository evidence.** The explicit characteristic-zero Keller collision
 in dimension three has an internal proof. In the plane, birational inversion
 and the exclusions through generic degree four force at least five generic
-sheets for any counterexample. Cotangent doubling preserves the whole scheme
+sheets for any counterexample. The conditional Puiseux routes above
+raise this to six, seven or nine with separate hypotheses. Cotangent doubling preserves the whole scheme
 fibres, finite locus, normalization and geometric permutation action. The
 same lower bound transfers to positional rank-two Weyl assignments and,
 under Tang's structural alternative, complex four-variable Hessian gradients.
 [Dimension-three construction](jacobian/cubic-reduction/PROOF12.md) ·
 [Cotangent transfer](jacobian/monodromy-theory/COTANGENT_MONODROMY_TRANSFER.md)
 
+**Using both deck cases for plane inversion.** If any complex plane Keller counterexample exists, choose one of
+smallest generic degree and scale one target coordinate to make the
+Jacobian one. The [common-pencil theorem](hessian/hc4-triangular-graphs/COMMON_UNRAMIFIED_PENCIL_AND_AUTOMATIC_ADDITIVE_COMPLETION.md)
+gives a cyclic generic rational deck group. In the nontrivial case
+the actual target is covered by the [rational pole atlas](jacobian/affine-complements/CANONICAL_DECK_JET_FIELDS_AND_RATIONAL_POLE_ATLAS_COVERAGE.md), so an exclusion of
+all actual cyclic targets would rule out that case. The other input
+needed for inversion is exclusion of a minimal counterexample with
+trivial deck group. A complete normal form in that case would satisfy
+the weaker coverage question. It could still contain counterexamples
+and therefore cannot serve as this exclusion. Together the two
+exclusions imply plane inversion. Generic degree minimization does
+not minimize either component degree.
+
+**Canonical finite étale receivers.** The two atomic construction questions share the same presentation-free
+input and prescribed complete fibre. A canonical atomic receiver with
+bounds on both generic degree and dimension supplies the degree-controlled
+coupling by forgetting the dimension estimate. A degree estimate by
+itself does not supply dimension control. The stable factorization in
+[Section 5 of the filter proof](jacobian/universal-keller-canonical-filter/PROOF.md) rules out this particular filter as a solution to either.
+
 The repository also establishes a
 [uniform radial lifting mechanism](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md):
 the selected odd-prime BGV maps have a compatible determinant-one polynomial
 lift modulo every p^n, but the constructed exact p-adic lift is provably
 nonpolynomial. Its truncation degrees are necessarily unbounded. The proof
-is uniform; finite exact replays only control its formulas.
+is uniform and the finite replays check its formulas. For arbitrary
+nonautomorphic reductions the [depth criterion](jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md#a-uniform-depth-bound-for-a-fixed-degree-cap)
+is equivalent to plane inversion at the same cap. In particular every
+determinant-one lift has degree at least 105 once \(n\log p>H(104)\).
+This cutoff is too large to decide the degree-81 question modulo 81.
 
 **Single obstruction on this route.** Construct a bounded-degree polynomial
 lift through a different deformation, or prove a universal obstruction to

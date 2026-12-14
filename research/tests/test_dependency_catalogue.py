@@ -27,6 +27,45 @@ class RetainedDependencyTests(unittest.TestCase):
                 self.assertIn(result["dependency_coverage"], {"partial", "complete"})
         self.assertEqual(missing_source_closure(self.graph), [])
 
+    def test_puiseux_routes_keep_separate_hypotheses_and_the_published_floor(self):
+        full = "EXT-JASWAL-V1-GENERIC-DEGREE-NINE"
+        factor = "EXT-JASWAL-V1-ALL-FIBERS-FACTOR-OBSTRUCTION"
+        six = "GAP-JAC-PLANE-SIX-SHEET-ADMISSION"
+        eight = "JC2-GENERIC-DEGREE-THROUGH-EIGHT"
+        remaining = self.graph.evaluate({full: "open", factor: "open"}, distinct_blockers=True)
+        self.assertEqual(remaining[six]["state"], "conditional")
+        self.assertEqual(remaining[eight]["state"], "open")
+        self.assertEqual(remaining["JAC-NINE-SHEET-THREE-EIGHTHS-EXCLUSION"]["state"], "conditional")
+        rows = [row for row in bounds_records(self.graph, remaining)
+                if row.get("domain_excluded_by") == six]
+        self.assertTrue(rows)
+        self.assertFalse(any(row["domain_excluded"] for row in rows))
+        withdrawn = self.graph.evaluate(
+            {node: "open" for node in self.graph.nodes if node.startswith("EXT-JASWAL-V1-")},
+            distinct_blockers=True)
+        self.assertEqual(withdrawn["JC2-GENERIC-DEGREE-THROUGH-FOUR"]["state"], "proved")
+        for claim in (six, eight, "HESS-HC4-GENERIC-DEGREE-THROUGH-EIGHT",
+                      "DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-EIGHT"):
+            self.assertEqual(withdrawn[claim]["state"], "open", claim)
+
+    def test_fermat_large_prime_example_survives_without_all_prime_formula(self):
+        changed = self.graph.evaluate({"EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP": "open"},
+                                      distinct_blockers=True)
+        self.assertEqual(changed["GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION"]["state"],
+                         "proved")
+        self.assertEqual(changed["CM-HASSE-FERMAT-ALL-GOOD-PRIMES"]["state"], "open")
+
+    def test_all_seed_witt_criterion_and_fixed_seed_have_different_scopes(self):
+        all_seeds = "JAC-WITT-ALL-SEED-UNIFORM-DEPTH"
+        fixed_seed = "GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH"
+        broad = self.graph.evaluate({all_seeds: "proved"}, distinct_blockers=True)
+        self.assertEqual(broad["GOAL-JC2"]["state"], "conditional")
+        self.assertEqual(broad[fixed_seed]["state"], "conditional")
+        narrow = self.graph.evaluate({fixed_seed: "proved"}, distinct_blockers=True)
+        self.assertEqual(narrow["GOAL-JC2"]["state"], "open")
+        self.assertEqual(narrow["JAC-WITT-EVENTUAL-DEGREE-105"]["state"], "proved")
+        self.assertEqual(narrow["JAC-WITT-EVENTUAL-DEGREE-125"]["state"], "conditional")
+
     def test_included_arithmetic_proof_changes_reach_the_stated_consequence(self):
         path = "../unpublished/common-arithmetic-fibers/sections/01-keller-fibers.tex"
         affected = self.graph.source_impact(path)
