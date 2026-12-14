@@ -121341,7 +121341,7 @@
           "scope": "An exact prime sweep through 10^8 for radicands 7, 4099215 and 39028039587479 forces respectively 58, 8 and 498 distinct prime divisors of any admissible index, with products of 353, 45 and 3423 decimal digits. The prime-cube lower counts are 23, 2 and 255. In the last field an admissible index would require at least 2^497 primes above 99680461 satisfying epsilon^(p-(D/p))=1 mod p^2.",
           "canonical_source": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
           "checker": "arithmetic/verify_erdos_364_pell_trace_orders.cpp",
-          "artifact_hash": "sha256:f59b6598e532ed509ebfd36f85a4211c2601a59c88241fd37fa1e996f864b2e3",
+          "artifact_hash": "sha256:42403d25dc0d56f16e6007edbbc33918f0900f921abadfc9861988f9882b335d",
           "evidence": [
             "arithmetic/verify_erdos_364_pell_trace_orders.cpp"
           ],
@@ -286628,18 +286628,6 @@
         "dependency_coverage": "partial",
         "bounds": [
           {
-            "quantity": "nondeterministic complete read-once width",
-            "domain": "Length-L membership prefix of the random prime semigroup, almost surely eventually",
-            "sense": "lower",
-            "expression": "constant times b^(alpha*L/2)/sqrt(L)"
-          },
-          {
-            "quantity": "deterministic complete read-once width",
-            "domain": "Same random model, deterministic adaptive complete read-once programs",
-            "sense": "lower",
-            "expression": "constant times b^(alpha*L)/L^2"
-          },
-          {
             "quantity": "deterministic exponential width rate",
             "domain": "Same random model, minimal width",
             "sense": "exact",
@@ -286666,10 +286654,11 @@
         "dependency_coverage": "partial",
         "bounds": [
           {
-            "quantity": "fixed-fanout grammar size",
-            "domain": "Exact length-L membership in random prime semigroup; fixed fanout and production rank",
-            "sense": "lower",
-            "expression": "constant times b^(alpha*L)/L"
+            "quantity": "Exponential rate of minimum fixed-fanout grammar size",
+            "domain": "Exact length-L random prime semigroup membership, fixed fanout and production rank, terminal-only productions allowed, almost surely",
+            "sense": "exact",
+            "expression": "alpha",
+            "units": "log base b per digit"
           }
         ],
         "sources": [
@@ -286819,7 +286808,7 @@
         "topic": "arithmetic",
         "origin": "internal",
         "evidence_type": "written_proof",
-        "dependency_coverage": "complete",
+        "dependency_coverage": "partial",
         "bounds": [
           {
             "quantity": "asymptotic Kolmogorov bits divided by b^(alpha L)",
@@ -357021,7 +357010,7 @@
           },
           {
             "path": "factorial/verify_erdos404_dyadic_excess.py",
-            "sha256": "f9f333f2824ac7c72ade79e3b6ec128cc743ee96fe349dfa377685da3dda9b52",
+            "sha256": "372bd712190fd47ac2beb103a5992e1164f7412bafa355ddf1e9879136cde0a9",
             "locator": "Carry-set recursion and computed first empty boundaries"
           }
         ],
@@ -363813,7 +363802,7 @@
           },
           {
             "path": "arithmetic/verify_erdos_364_pell_trace_orders.cpp",
-            "sha256": "f59b6598e532ed509ebfd36f85a4211c2601a59c88241fd37fa1e996f864b2e3",
+            "sha256": "42403d25dc0d56f16e6007edbbc33918f0900f921abadfc9861988f9882b335d",
             "locator": "continued_fraction, RemainderTree and run"
           }
         ]
@@ -429059,6 +429048,82 @@
             "units": "profiles"
           }
         ]
+      },
+      {
+        "id": "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+        "title": "Prime-input lower bounds on complete read-once widths",
+        "scope": "For 0<gamma<1, lambda>0, base b>=2 and alpha=1-gamma, almost surely all sufficiently large length-L prefixes of the admitted-prime semigroup require width at least a positive constant times b^(alpha L/2)/sqrt(L) for syntactically complete read-once nondeterministic programs and b^(alpha L)/L^2 for deterministic ones. The lower bounds only require agreement on prime inputs in [b^L/2,b^L).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+            "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+            "locator": "Probability of a prescribed prime restriction and Counting descriptions of width W"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "nondeterministic complete read-once width",
+            "domain": "Length-L membership prefix of the random prime semigroup, almost surely eventually",
+            "sense": "lower",
+            "expression": "constant times b^(alpha*L/2)/sqrt(L)"
+          },
+          {
+            "quantity": "deterministic complete read-once width",
+            "domain": "Same random model, deterministic adaptive complete read-once programs",
+            "sense": "lower",
+            "expression": "constant times b^(alpha*L)/L^2"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
+        "title": "Lower bound on fixed-fanout grammar size",
+        "scope": "For fixed fanout and production rank, in the random semigroup model with alpha=1-gamma, almost surely the number of nonterminals plus productions recognizing its length-L membership language is at least a positive constant times b^(alpha L)/L eventually.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+            "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+            "locator": "Grammars of fixed fanout and production rank"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "fixed-fanout grammar size",
+            "domain": "Exact length-L membership in random prime semigroup; fixed fanout and production rank",
+            "sense": "lower",
+            "expression": "constant times b^(alpha*L)/L"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-RANDOM-PRIME-NONCOMPUTABLE-MEMBERSHIP",
+        "title": "Almost sure noncomputability of random prime semigroup membership",
+        "scope": "For lambda>0 and 0<gamma<1 in the independent-prime model, almost surely no algorithm decides membership in the realized semigroup.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+            "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+            "locator": "Exact Kolmogorov information rate, last paragraph"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -521379,6 +521444,7 @@
       {
         "id": "DERIVE-ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
         "premises": [
+          "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
           "ARITH-RANDOM-PRIME-MULTIPLIER-COUNT"
         ],
         "conclusion": "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
@@ -521386,13 +521452,14 @@
         "proof": {
           "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
           "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
-          "locator": "Equations (1)–(3), prime restriction and trie upper bound"
+          "locator": "Probability of a prescribed prime restriction and Counting descriptions of width W. The digit trie and the multiplier counting law give the upper bound. Combine with (1) for the deterministic rate."
         },
         "dependency_coverage": "partial"
       },
       {
         "id": "DERIVE-ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
         "premises": [
+          "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
           "ARITH-RANDOM-PRIME-MULTIPLIER-COUNT"
         ],
         "conclusion": "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
@@ -521400,7 +521467,7 @@
         "proof": {
           "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
           "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
-          "locator": "Equation (4), projection normalization, pruned encoding and terminal-rule upper bound"
+          "locator": "Grammars of fixed fanout and production rank. One terminal-only production per accepted word gives the upper rate from the multiplier counting law. Combine with (4)."
         },
         "dependency_coverage": "partial"
       },
@@ -555269,7 +555336,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_AFFORDABLE_FIBRE_SECANT_VALUATION_WEIGHTS.md",
-          "sha256": "eed235e796fd8fe1fce01501c6567208a3aedb0cc971b41ba2bba70722ce5012",
+          "sha256": "6d338cb7e64d2f6f518cc1ca200872136adbde07594b854fed5bef4ecb654eb7",
           "locator": "Setup and the projective packing gap"
         },
         "dependency_coverage": "partial"
@@ -555286,7 +555353,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_AFFORDABLE_FIBRE_SECANT_VALUATION_WEIGHTS.md",
-          "sha256": "eed235e796fd8fe1fce01501c6567208a3aedb0cc971b41ba2bba70722ce5012",
+          "sha256": "6d338cb7e64d2f6f518cc1ca200872136adbde07594b854fed5bef4ecb654eb7",
           "locator": "Several secants with disjoint prime supports"
         },
         "dependency_coverage": "partial"
@@ -558204,7 +558271,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_TRANSLATED_RESULTANT_DEGREE.md",
-          "sha256": "3cceff41ef510e26300c4f8d705cb16be874a6fa19738f7f5349b5828ce4e61b",
+          "sha256": "120b742b5deaf3593851fe5718e6026cd07b8a7352cca64f28c0b2e73aa714d8",
           "locator": "Rescaled polynomial resultant and exact balanced Hermite leading jet"
         },
         "dependency_coverage": "partial"
@@ -558233,7 +558300,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_QUANTITATIVE_PRIME_SCREEN_OBSTRUCTION.md",
-          "sha256": "dd71e10d271729be56afbc9bee961eb814d614b5fcb4f7752aab4acc54c1ed9c",
+          "sha256": "a241eb6649b2088d21b691f020ae8d1779b8e1614e5f6530378c6a04976bee56",
           "locator": "Fixed valuation cancellation, simultaneous congruences and size bound"
         },
         "dependency_coverage": "partial"
@@ -558279,7 +558346,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_RESULTANT_SECOND_HOMOGENEOUS_LAYER.md",
-          "sha256": "966f9afb21c59bb0721fa6fc01ecae831b7e7670457d44fdac719711e8efce46",
+          "sha256": "9b6c5a01a2f88a6b0fcb1c71470e083707986e74782249c4fd9f72da9018efc6",
           "locator": "Resultant variation at two distinct binomial powers and binomial first and second moments"
         },
         "dependency_coverage": "partial"
@@ -558295,7 +558362,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_EXCEPTIONAL_CODIMENSION_TWO.md",
-          "sha256": "02d2619929f1183587809b41972c94f4449ac0a15b9e523a823efd17818f43f9",
+          "sha256": "c793dc88f066bca25a02a04dc1301fa7149b5097421d14d79ef38a9ff98a4e7b",
           "locator": "Private poles, dominant unit orientation, common-root codimension and integer projection"
         },
         "dependency_coverage": "partial"
@@ -558696,7 +558763,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_FIXED_DEGREE_REMAINDER.md",
-          "sha256": "f3bc3451b3021c58228a9b4084df332c425aac1ea263113b4cc6a321dc5ff240",
+          "sha256": "a9ac967a2cddd4be364632ffb398f9499c5d369c3facdd60533f14e80d64c9aa",
           "locator": "Beta integration by parts, exact Sylvester factorization and unequal pair exclusion"
         },
         "dependency_coverage": "partial"
@@ -558711,7 +558778,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_ONE_PRIVATE_BOUNDARY_ALL_ORDERS.md",
-          "sha256": "2d339eb9d5f5dd06530e6552741c328f2d39e8cdb717bda5e7d91cdc35894686",
+          "sha256": "f48da9c3a0b3a884b7977f32452544cf17590e4a4560767fb4069defa5ba1689",
           "locator": "Exact beta contiguous identity and coefficient-radius exponential cone"
         },
         "dependency_coverage": "partial"
@@ -559026,7 +559093,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_SINGLE_ROW_ALL_ORDER_ARITHMETIC_PROGRESSION.md",
-          "sha256": "64f3da18f2e4df273cb42eda47948a71afe1affee285972ca3c23785fb7bfa78",
+          "sha256": "b9135f055e03fe9d106186965705dd1119308c178562b781e3e4a75efb95db0b",
           "locator": "Single-prime endpoint specialization, CRT construction and degree-bound parity"
         },
         "dependency_coverage": "partial"
@@ -559091,7 +559158,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/LINKED_BETA_REMAINDER_LIMITING_SECTOR.md",
-          "sha256": "1f929da965292bf23928a962cff806f9162ebbccc52cf82563467944cbab901d",
+          "sha256": "7f7ff0f3bcbbb5ef0428851a3cca5be199c626e0dbd7c178d429b17c6041d9a6",
           "locator": "Saddle critical-value topology and exact asymptotic fold displacement"
         },
         "dependency_coverage": "partial"
@@ -567186,7 +567253,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "Counting the one-side records"
         },
         "dependency_coverage": "partial"
@@ -567201,7 +567268,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "Actual codegrees and a strict multiplicity tail"
         },
         "dependency_coverage": "partial"
@@ -567217,7 +567284,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "A uniform fixed-shift bound without dictionary hypotheses"
         },
         "dependency_coverage": "partial"
@@ -567234,7 +567301,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "Thinning and the repaired normalization"
         },
         "dependency_coverage": "partial"
@@ -567406,7 +567473,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "Endpoint support and original-target discounts"
         },
         "dependency_coverage": "partial"
@@ -567424,7 +567491,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "locator": "Endpoint support and original-target discounts"
         },
         "dependency_coverage": "partial"
@@ -585921,7 +585988,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/ZERO_CONSTANT_ONE_AXIS_MISSING_LINEAR.md",
-          "sha256": "85d54e238f64df7ecafbbf483855fb54d1636ec598e6739f95d9f200556704be",
+          "sha256": "68fae1c24e7d1121954de29b42a434fe8092e6dbdc1adad8575f678561493dd9",
           "locator": "Two exact force equations and both cases of a missing linear term"
         },
         "dependency_coverage": "partial"
@@ -592856,7 +592923,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_SIX_ROW_PADIC_EXTERIOR_OBSTRUCTION.md",
-          "sha256": "b1fa836072a1e9daf0b53dce62204c1585b10d1c4068a0cbe8a7d6f38a324b13",
+          "sha256": "5a7aa8c7b11981b1f57707454466a83d5f092c89f3230bc9e3e1d035a835d092",
           "locator": "Opening theorem and construction; fixed six-row profile; weak-curvature coprimality"
         },
         "dependency_coverage": "partial"
@@ -592870,7 +592937,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_FOUR_ROW_PADIC_EXTERIOR_OBSTRUCTION.md",
-          "sha256": "e8535119474d39d01b51e07eb585e7fdf0586a8374235970c3628d484325d827",
+          "sha256": "5017beb1ac6e2a2b8df7b53c4f3ba02d482d1727c34a9d649fc19ebd22e2791a",
           "locator": "Opening statement; Two mirrored unit gaps; Why a single unit mirror does not give this match"
         },
         "dependency_coverage": "partial"
@@ -592885,7 +592952,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_MIXED_FIXED_DIMENSION_PRIME_OBSTRUCTION.md",
-          "sha256": "f7bd38f36f58b074b6963ab9883c6b7f0dd1f2ebc5f0178a830f4237f6c54d82",
+          "sha256": "ce1adeb722fbcfd9875b8692c291e869ad9e5df17a7bce951450e3d2cac2da25",
           "locator": "Opening theorem; An integer monoid for low-prime valuations; Keeping the high-prime adjustment independent"
         },
         "dependency_coverage": "partial"
@@ -672059,6 +672126,62 @@
           "locator": "The partial-degree filter, one row at twenty and two at thirty-six fail the common partial-degree test"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE",
+        "premises": [
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+          "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+          "locator": "Exact Kolmogorov information rate, partial summation for S_L and m_L and the prime subset code in (5)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+        "premises": [
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+          "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+          "locator": "Equations (2)–(3) with the prime number theorem at modulus one, then the description count gives (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
+        "premises": [
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        ],
+        "conclusion": "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+          "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+          "locator": "Equations (2)–(3) with the prime number theorem at modulus one and the pruned description bound give (4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-RANDOM-PRIME-NONCOMPUTABLE-MEMBERSHIP",
+        "premises": [
+          "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE"
+        ],
+        "conclusion": "ARITH-RANDOM-PRIME-NONCOMPUTABLE-MEMBERSHIP",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/RANDOM_PRIME_SEMIGROUP_PREFIX_COMPLEXITY.md",
+          "sha256": "949f40ba151f18aba38f8ed9c854b8c49e087f46187e1fb4bc707b506de7f99f",
+          "locator": "Exact Kolmogorov information rate, a fixed decider gives a bounded description conditional on L, contradicting (5)."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -715176,7 +715299,9 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
-                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE"
+                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
+                "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER"
               ]
             },
             {
@@ -724713,7 +724838,9 @@
               "role": "context",
               "nodes": [
                 "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
-                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE"
+                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
+                "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER"
               ]
             }
           ],
@@ -793238,7 +793365,7 @@
         },
         {
           "path": "arithmetic/ABC_AFFORDABLE_FIBRE_SECANT_VALUATION_WEIGHTS.md",
-          "sha256": "eed235e796fd8fe1fce01501c6567208a3aedb0cc971b41ba2bba70722ce5012",
+          "sha256": "6d338cb7e64d2f6f518cc1ca200872136adbde07594b854fed5bef4ecb654eb7",
           "claims": [
             "ARITH-ABC-AFFORDABLE-PROJECTIVE-RESIDUE-PACKING-GAP",
             "ARITH-ABC-AFFORDABLE-SECANT-DISJOINT-BOUNDED-ORDER-PACKETS"
@@ -794042,7 +794169,7 @@
         },
         {
           "path": "arithmetic/ABC_COMPRESSED_SHIFT_TARGET_TAILS.md",
-          "sha256": "31ae47f116c1dee82da5c8d21a8f0afb626e2c80b45edb3c8f520841adabe56e",
+          "sha256": "22d5156c09abe34a67f521a530317654c0da9d66b7203994a0bcdd2a8d2016df",
           "claims": [
             "ARITH-ABC-COMPRESSED-SHIFT-NORMALIZATION-LOST-SUPPORT-CANCELLATION",
             "ARITH-ABC-COMPRESSED-SHIFT-SPARSE-SOURCE-CODEGREE-STRICT-TARGET-TAIL",
@@ -816846,10 +816973,17 @@
           "claims": [
             "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
             "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
-            "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE"
+            "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE",
+            "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+            "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
+            "ARITH-RANDOM-PRIME-NONCOMPUTABLE-MEMBERSHIP"
           ],
           "dependencies": [
-            "ARITH-RANDOM-PRIME-MULTIPLIER-COUNT"
+            "ARITH-RANDOM-PRIME-MULTIPLIER-COUNT",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+            "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER",
+            "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE"
           ],
           "gaps": [
             "GAP-ARITH-RANDOM-PRIME-CRITICAL-NATURAL-DENSITY"
@@ -816863,7 +816997,9 @@
               "nodes": [
                 "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
                 "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE",
-                "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE"
+                "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE",
+                "ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH-LOWER",
+                "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER"
               ],
               "mapping_kind": "claim"
             }
@@ -841673,7 +841809,7 @@
         },
         {
           "path": "factorial/image-rigidity/LINKED_BETA_FIXED_DEGREE_REMAINDER.md",
-          "sha256": "f3bc3451b3021c58228a9b4084df332c425aac1ea263113b4cc6a321dc5ff240",
+          "sha256": "a9ac967a2cddd4be364632ffb398f9499c5d369c3facdd60533f14e80d64c9aa",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-LINKED-BETA-FIXED-DEGREE-REMAINDER"
@@ -841725,7 +841861,7 @@
         },
         {
           "path": "factorial/image-rigidity/LINKED_BETA_ONE_PRIVATE_BOUNDARY_ALL_ORDERS.md",
-          "sha256": "2d339eb9d5f5dd06530e6552741c328f2d39e8cdb717bda5e7d91cdc35894686",
+          "sha256": "f48da9c3a0b3a884b7977f32452544cf17590e4a4560767fb4069defa5ba1689",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-LINKED-BETA-GAMMA-BOUNDARY"
@@ -841740,7 +841876,7 @@
         },
         {
           "path": "factorial/image-rigidity/LINKED_BETA_REMAINDER_LIMITING_SECTOR.md",
-          "sha256": "1f929da965292bf23928a962cff806f9162ebbccc52cf82563467944cbab901d",
+          "sha256": "7f7ff0f3bcbbb5ef0428851a3cca5be199c626e0dbd7c178d429b17c6041d9a6",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-LINKED-BETA-REMAINDER-LIMITING-SECTOR"
@@ -846293,7 +846429,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_EXCEPTIONAL_CODIMENSION_TWO.md",
-          "sha256": "02d2619929f1183587809b41972c94f4449ac0a15b9e523a823efd17818f43f9",
+          "sha256": "c793dc88f066bca25a02a04dc1301fa7149b5097421d14d79ef38a9ff98a4e7b",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-EXCEPTIONAL-CODIMENSION-TWO"
@@ -846753,7 +846889,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_FOUR_ROW_PADIC_EXTERIOR_OBSTRUCTION.md",
-          "sha256": "e8535119474d39d01b51e07eb585e7fdf0586a8374235970c3628d484325d827",
+          "sha256": "5017beb1ac6e2a2b8df7b53c4f3ba02d482d1727c34a9d649fc19ebd22e2791a",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-FOUR-ROW-PADIC-EXTERIOR-OBSTRUCTION"
@@ -848938,7 +849074,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_MIXED_FIXED_DIMENSION_PRIME_OBSTRUCTION.md",
-          "sha256": "f7bd38f36f58b074b6963ab9883c6b7f0dd1f2ebc5f0178a830f4237f6c54d82",
+          "sha256": "ce1adeb722fbcfd9875b8692c291e869ad9e5df17a7bce951450e3d2cac2da25",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-MIXED-FIXED-DIMENSION-PRIME-OBSTRUCTION"
@@ -851890,7 +852026,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_QUANTITATIVE_PRIME_SCREEN_OBSTRUCTION.md",
-          "sha256": "dd71e10d271729be56afbc9bee961eb814d614b5fcb4f7752aab4acc54c1ed9c",
+          "sha256": "a241eb6649b2088d21b691f020ae8d1779b8e1614e5f6530378c6a04976bee56",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-QUANTITATIVE-PRIME-SCREEN-OBSTRUCTION"
@@ -852040,7 +852176,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_RESULTANT_SECOND_HOMOGENEOUS_LAYER.md",
-          "sha256": "966f9afb21c59bb0721fa6fc01ecae831b7e7670457d44fdac719711e8efce46",
+          "sha256": "9b6c5a01a2f88a6b0fcb1c71470e083707986e74782249c4fd9f72da9018efc6",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-RESULTANT-SECOND-HOMOGENEOUS-LAYER"
@@ -852833,7 +852969,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_SINGLE_ROW_ALL_ORDER_ARITHMETIC_PROGRESSION.md",
-          "sha256": "64f3da18f2e4df273cb42eda47948a71afe1affee285972ca3c23785fb7bfa78",
+          "sha256": "b9135f055e03fe9d106186965705dd1119308c178562b781e3e4a75efb95db0b",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-SINGLE-ROW-ALL-ORDER-ARITHMETIC-PROGRESSION"
@@ -852881,7 +853017,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_SIX_ROW_PADIC_EXTERIOR_OBSTRUCTION.md",
-          "sha256": "b1fa836072a1e9daf0b53dce62204c1585b10d1c4068a0cbe8a7d6f38a324b13",
+          "sha256": "5a7aa8c7b11981b1f57707454466a83d5f092c89f3230bc9e3e1d035a835d092",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-SIX-ROW-PADIC-EXTERIOR-OBSTRUCTION"
@@ -855913,7 +856049,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_TRANSLATED_RESULTANT_DEGREE.md",
-          "sha256": "3cceff41ef510e26300c4f8d705cb16be874a6fa19738f7f5349b5828ce4e61b",
+          "sha256": "120b742b5deaf3593851fe5718e6026cd07b8a7352cca64f28c0b2e73aa714d8",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-TRANSLATED-RESULTANT-DEGREE"
@@ -864365,7 +864501,7 @@
         },
         {
           "path": "factorial/image-rigidity/ZERO_CONSTANT_ONE_AXIS_MISSING_LINEAR.md",
-          "sha256": "85d54e238f64df7ecafbbf483855fb54d1636ec598e6739f95d9f200556704be",
+          "sha256": "68fae1c24e7d1121954de29b42a434fe8092e6dbdc1adad8575f678561493dd9",
           "role": "proof",
           "claims": [
             "FACTORIAL-ZERO-CONSTANT-BINARY-QUADRATIC-ONE-AXIS-MISSING-LINEAR-FOUR-WINDOW"
@@ -984435,7 +984571,7 @@
         },
         {
           "path": "factorial/verify_erdos404_dyadic_excess.py",
-          "sha256": "f9f333f2824ac7c72ade79e3b6ec128cc743ee96fe349dfa377685da3dda9b52",
+          "sha256": "372bd712190fd47ac2beb103a5992e1164f7412bafa355ddf1e9879136cde0a9",
           "role": "evidence",
           "claims": [
             "FACT-ERDOS404-DYADIC-EXACT-EXCESS-THROUGH-EIGHTY"
@@ -990818,7 +990954,7 @@
         },
         {
           "path": "arithmetic/verify_erdos_364_pell_trace_orders.cpp",
-          "sha256": "f59b6598e532ed509ebfd36f85a4211c2601a59c88241fd37fa1e996f864b2e3",
+          "sha256": "42403d25dc0d56f16e6007edbbc33918f0900f921abadfc9861988f9882b335d",
           "role": "evidence",
           "claims": [
             "SRC-ERDOS364-PELL-TRACE-ORDER-COMPUTATION"

@@ -134,6 +134,31 @@ class RetainedDependencyTests(unittest.TestCase):
         for node in (uniform, gap, goal):
             self.assertEqual(original[node]["state"], "open", node)
 
+    def test_prime_prefix_lower_bounds_and_information_have_their_own_inputs(self):
+        pnt = "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP"
+        count = "ARITH-RANDOM-PRIME-MULTIPLIER-COUNT"
+        rate = "ARITH-RANDOM-PRIME-PREFIX-EXACT-INFORMATION-RATE"
+        decider = "ARITH-RANDOM-PRIME-NONCOMPUTABLE-MEMBERSHIP"
+        widths = ("ARITH-RANDOM-PRIME-COMPLETE-READ-ONCE-WIDTH",
+                  "ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE")
+        lower = tuple(node + "-LOWER" for node in widths)
+        exact = self.graph.evaluate(distinct_blockers=True)
+        for node in (*widths, *lower, rate, decider):
+            self.assertEqual(exact[node]["state"], "proved", node)
+        no_primes = self.graph.evaluate({pnt: "open"}, distinct_blockers=True)
+        for node in (*widths, *lower, rate, decider):
+            self.assertEqual(no_primes[node]["state"], "open", node)
+        # The prime labels suffice for the lower bounds and the subset code.
+        # Only the matching upper bounds use the count of all semigroup words.
+        no_count = self.graph.evaluate({count: "open"}, distinct_blockers=True)
+        for node in (*lower, rate, decider):
+            self.assertEqual(no_count[node]["state"], "proved", node)
+        for node in widths:
+            self.assertEqual(no_count[node]["state"], "open", node)
+        for node in lower:
+            self.assertTrue(self.graph.nodes[node]["bounds"])
+            self.assertTrue(all(b["sense"] == "lower" for b in self.graph.nodes[node]["bounds"]))
+
     def test_orevkov_profiles_keep_geometric_inputs_separate(self):
         arithmetic = "JAC-OREVKOV-INTEGER-ROWS-120"
         relations = "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS"
