@@ -525,6 +525,12 @@ width energy through .92 and .010 through .95. The bound also
 prices the gain. A signed fifth-degree test excludes one formal
 rank-one spectrum, but another passes the row-16 relaxation.
 A two-cut angular price excludes the DO5 example at .92.
+[IP1–IP5](THREE_CELL_INTERLACED_PROBES.md) require a positive
+dot product between odd and even Laguerre probes through .925.
+Up to .92 at least three of the first 54 radial coefficients
+must be nonzero, excluding both DP examples. Three indices can
+pass all separate signed tests (3) on harmonics one and two in
+the formal model. A shared-width bound excludes this example.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region

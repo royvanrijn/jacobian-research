@@ -77,6 +77,13 @@ def run():
     C = C[1:, 1:] - np.outer(C[1:, 0], C[1:, 0]) / C[0, 0]
     W = np.linalg.inv(C)
 
+    # Extra constraints can see off-diagonal entries in the same Gram.
+    prices = {}
+
+    def matrix_row(left, right, matrix):
+        prices[len(rows)] = matrix
+        add(left, right)
+
     def solve(label):
         # The last inequality is tr(W G) <= E, with a unit charge per column.
         A = np.array(rows + [-E])
@@ -87,9 +94,14 @@ def run():
         obj0 = np.r_[-obj, 0.0]
         # One column per rank-one Gram matrix with unit energy.
         V = [v / np.sqrt(v @ W @ v) for v in np.eye(160)]
-        for iteration in range(160):
+        if prices:
+            vector = odd + even
+            V.append(vector / np.sqrt(vector @ W @ vector))
+        for iteration in range(400):
             v = np.array(V)
             cols = Cost @ (v * v).T + np.outer(B, (v @ w) ** 2)
+            for index, matrix in prices.items():
+                cols[index] += np.sum((v @ matrix) * v, axis=1)
             cols[-1, :] = 1.0
             result = linprog(
                 np.r_[obj0, np.zeros(len(v))],
@@ -105,6 +117,8 @@ def run():
             val = w @ gram @ w
             dual = -result.ineqlin.marginals
             priced = np.diag(Cost.T @ dual) + (dual @ B) * np.outer(w, w)
+            for index, matrix in prices.items():
+                priced += dual[index] * matrix
             lam, X = eigh(priced, W, subset_by_index=[0, 0])
             violation = -lam[0] - dual[-1]
             if violation < 1.0e-7:
@@ -139,6 +153,80 @@ def run():
         slope = 3 * (rho - 0.9) / rho
         add(slope * U[0] - U[4], T[0] * (slope * rho * rho - 3 * (rho - 0.9) ** 2))
     solve("coupled plus fifth")
+
+    from check_three_cell_interlaced_probes import EVEN, ODD, N
+
+    odd, even = np.zeros((2, 160))
+    odd[:N:2] = np.array(ODD) / 1000
+    even[1:N:2] = np.array(EVEN) / 1000
+    head = G[:N].sum(0)
+    cost = (
+        0.2 * (np.outer(odd, odd) + np.outer(even, even))
+        - np.outer(odd, even)
+        - np.outer(even, odd)
+    )
+    charge = 0.0003 * E + 0.004 * head
+    matrix_row(charge, 0, cost)
+    matrix_row(d**n @ U + charge, value(d), cost)
+    for g in G[:N]:
+        add(1.07 * g - head + 0.0003 * E, 0)
+    for i in range(N):
+        for j in range(i):
+            add(16.002 * (G[i] + G[j]) - 16 * head + 0.0003 * E, 0)
+    solve("interlaced")
+
+    # CR2 on the full radial head. The normalized Gamma(1/2) Gram
+    # follows by expanding ordinary Laguerres in parameter -1/2.
+    from scipy.linalg import toeplitz
+
+    b = np.array([comb(2 * j, j) / 4**j for j in range(161)])
+    change = toeplitz(np.r_[1.0, np.zeros(159)], b[:160]).T
+    cov = (change * b[1:]) @ change.T
+    matrix_row(U[0], T[0], 3 / (2 * pi**2) * np.linalg.inv(cov))
+    solve("interlaced plus CR2")
+
+    import json
+    from fractions import Fraction
+    from pathlib import Path
+
+    path = Path(__file__).with_name("three_cell_sharp_angular_diagonal.json")
+    (direction,) = [
+        item["direction"]
+        for item in json.loads(path.read_text())["point_rank_one"]
+        if Fraction(item["rate"]) == Fraction(9, 10)
+    ]
+    phi = np.zeros(160)
+    phi[:48] = np.array(direction) * 0.9 ** np.arange(1, 49) / 2**24
+    matrix_row(a**n @ U, value(a), 0.0015 * np.outer(phi, phi))
+    solve("interlaced plus CR2 and MS1")
+    # Separate signed polynomial tests on each of the two fundamental harmonics.
+    from scipy.special import eval_genlaguerre, roots_genlaguerre
+
+    for m in [1, 2]:
+        A0 = U[m - 1] - (G[0] if m == 2 else 0)
+        t, gw = roots_genlaguerre(240, m / 2)
+        gw /= gw.sum()
+        for j in range(1, 51):
+            L = eval_genlaguerre(j, m, t)
+            # absolute costs for a grid of signed tests
+            c = np.geomspace(0.0001, 1, 201)
+            cost = gw @ np.abs(1 - L[:, None] * c)
+            norm = comb(j + m, m)
+            A = U[2 * j + m - 1] - (G[j] if m == 2 else 0)
+            for rho in [0.92, 0.95, 0.975, 0.99, 0.995, 0.998, 0.999, 0.9998]:
+                C = (rho - cost) / c
+                k = C.argmax()
+                if C[k] > 0:
+                    slope = C[k] / (norm * rho * c[k])
+                    add(slope * A0 - A, T[m - 1] * (slope * rho * rho - C[k] ** 2 / norm))
+        solve("angular " + str(m))
+    # Charged second-harmonic loss, with a square-root split at t=c^2.
+    for c in np.arange(2, 5.1, 0.1):
+        alpha = np.sqrt(3) / 2
+        slope = alpha * c / 0.269
+        remainder = 2 * alpha / 3 * (c * c + 1) * np.exp(-c * c)
+        add(slope * U[0] + G[0] - U[1], slope * T[0] - T[1] + remainder)
+    solve("shared second loss")
 
 
 if __name__ == "__main__":
