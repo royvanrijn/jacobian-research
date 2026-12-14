@@ -726,6 +726,18 @@ sampling comparison (JP6) gives an alternative upper based on
 shared label agreements and no additive angular truncation.
 The [uncovered roots](THREE_CELL_D900_RESIDUAL_FRONTIER_0920.md) still require a complete upper comparison.
 
+## A conditional comparison across the upper gap
+
+[WT1–WT4](THREE_CELL_WIDTH_TRACE.md) give a quantitative comparison
+for \(.93\le r<1\). Through .98 it suffices to have Euclidean
+width deviation at most .00005 on the retained radii. For every
+rate a Lipschitz bound .0001 in \(x/(1+x)\), \(x=|X|/\sqrt2\),
+also suffices, with a noise-scale allowance for jumps as in (3).
+The far tail and the exceptional set in (1) can be arbitrary.
+The comparison retains angular compatibility across cap sizes,
+including on small-amplitude examples where independent centering
+loses the sign. Entry into either class remains open.
+
 ## Routes tested against the whole remaining interval
 
 - **A geometric test at all positive correlations.** If an affine line
@@ -772,7 +784,11 @@ partition. The integrated correction remains open.
    \(\sqrt E>.00028\) remains. Refine the width grid near the six
    knots in AR2 (5) and check the new common pair prices.
 2. **Control angular compatibility beyond the aligned comparison.**
-   The aligned-arc upper has a positive witness at .9613. The common
+   The aligned-arc upper has a positive witness at .9613.
+   [WT2–WT3](THREE_CELL_WIDTH_TRACE.md) recover the sign under
+   an integrated cubic and fourth-order error test near equal
+   widths. Extend the cap transfer to pairs with a disappearing
+   label or exclude those pairs using the winner equation. The common
    polar body retains one ordinary partition across all probes.
    The signed width-row tests QX6–QX8 retain the ordinary balance
    terms and the width-dependent reserves for nearly pure and

@@ -377755,7 +377755,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -378742,11 +378742,16 @@
             "path": "plurality-stability/THREE_CELL_ADAPTIVE_ROUNDING.md",
             "sha256": "2e3b0fa4d57e638f6f01db02c3750df71d820504b6d940b2da3005d4e3b06db4",
             "locator": "AR1–AR4 give unrestricted optimality through .9325."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Retain a common angular correction before the aligned obstruction at .9613."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -384195,7 +384200,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -385182,9 +385187,14 @@
             "path": "plurality-stability/THREE_CELL_ADAPTIVE_ROUNDING.md",
             "sha256": "2e3b0fa4d57e638f6f01db02c3750df71d820504b6d940b2da3005d4e3b06db4",
             "locator": "AR1–AR4 give unrestricted optimality through .9325."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Retain a common angular correction before the aligned obstruction at .9613."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -423528,7 +423538,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+            "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -423560,10 +423570,15 @@
             "path": "plurality-stability/THREE_CELL_ADAPTIVE_ROUNDING.md",
             "sha256": "2e3b0fa4d57e638f6f01db02c3750df71d820504b6d940b2da3005d4e3b06db4",
             "locator": "AR1–AR4 give unrestricted optimality through .9325."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Retain a common angular correction before the aligned obstruction at .9613."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. WT1 gives conditional entry only."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -430363,6 +430378,152 @@
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+        "title": "Sharp angular cost from one intermediate cap",
+        "kind": "claim",
+        "scope": "WT2 gives the full-kernel deficit (5) for any two ordinary three-label circle partitions with all widths at least .332 and Euclidean width difference D at most .0001. The sharp coefficient D^2/12 is integrated between cap radii 2D and m-12D. Internal analytic proof with directed scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_width_trace.py",
+            "sha256": "06c61c2c729461a5a5b02383fa9cbba6aca2959aa513043d26213524e7547508",
+            "locator": "Directed scalar bounds for WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CAP_ACTION.md",
+            "sha256": "8ae9a17942c7c0f855f13bcd5bc6718603512afbf505f7f816f2a20c723d6002",
+            "locator": "CA1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
+            "locator": "UC1–UC5"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+        "title": "Cubic and fourth-order width errors against the even OU energy",
+        "kind": "claim",
+        "scope": "WT3 proves the quantitative stability loss (4) for balanced planar partitions at .93 <= r < 1 under the exceptional-set budget (1), width floor .332 and pair oscillation at most .0001 on the retained radii, and the relative error test (6). The exterior is arbitrary. Internal analytic proof with directed scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_width_trace.py",
+            "sha256": "06c61c2c729461a5a5b02383fa9cbba6aca2959aa513043d26213524e7547508",
+            "locator": "Directed scalar bounds for WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CAP_ACTION.md",
+            "sha256": "8ae9a17942c7c0f855f13bcd5bc6718603512afbf505f7f816f2a20c723d6002",
+            "locator": "CA1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
+            "locator": "UC1–UC5"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md",
+            "sha256": "e89474bfd58d9d07382339220145d4f93e862984e137e10be0b639b44c5570db",
+            "locator": "LO3–LO4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md",
+            "sha256": "960c5eb9f4ebbdf10c44a3914e1a76a79ad4545a06918a481b8a632f58ddfc81",
+            "locator": "SD2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BERNSTEIN_WIDTH_PRICES.md",
+            "sha256": "2056e5781b4a77255c84430ec50a49a785b22e579500039d4f2edc3c2cc1b539",
+            "locator": "BWP1 (2) and tilted square"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
+            "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
+            "locator": "LW1–LW3 for comparison"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM",
+        "title": "Two width conditions through .98 and up to correlation one",
+        "kind": "claim",
+        "scope": "WT1 and WT4 prove (4) and equality rigidity for ordinary balanced planar partitions at .93 <= r < 1 satisfying either (2) or (3) on the good radii in (1). Through .98 a uniform Euclidean width deviation of .00005 there suffices. A Lipschitz bound .0001 in x/(1+x) suffices at every rate in this band, independent of energy. No unrestricted extension. Internal analytic proof with directed scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+            "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+            "locator": "WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_width_trace.py",
+            "sha256": "06c61c2c729461a5a5b02383fa9cbba6aca2959aa513043d26213524e7547508",
+            "locator": "Directed scalar bounds for WT1–WT4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CAP_ACTION.md",
+            "sha256": "8ae9a17942c7c0f855f13bcd5bc6718603512afbf505f7f816f2a20c723d6002",
+            "locator": "CA1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SCALE_UNIFORM_CAP_COMPATIBILITY.md",
+            "sha256": "a467f47548475fbf8829bb5998238b6e0acacf0dca8a269a4ab4a9c15a78fb03",
+            "locator": "UC1–UC5"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCAL_ALIGNED_OBSTRUCTION.md",
+            "sha256": "e89474bfd58d9d07382339220145d4f93e862984e137e10be0b639b44c5570db",
+            "locator": "LO3–LO4"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SHARP_ANGULAR_DIAGONAL.md",
+            "sha256": "960c5eb9f4ebbdf10c44a3914e1a76a79ad4545a06918a481b8a632f58ddfc81",
+            "locator": "SD2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_BERNSTEIN_WIDTH_PRICES.md",
+            "sha256": "2056e5781b4a77255c84430ec50a49a785b22e579500039d4f2edc3c2cc1b539",
+            "locator": "BWP1 (2) and tilted square"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
+            "sha256": "5e0d8a6a863f3479a247ea1304c9dcd456349b4bb7e77664c52920551693ab5e",
+            "locator": "GPW2 equality"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_LOCALIZED_PRESSURE_WIDTH_BASIN.md",
+            "sha256": "eb210b270b0391859b5dfa7f37f87d2ec09afe6f77c24336615fb70d7e994f13",
+            "locator": "LW1–LW3 for comparison"
+          }
+        ]
       }
     ],
     "implications": [
@@ -669190,7 +669351,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -669205,7 +669366,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -674028,6 +674189,54 @@
           "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
           "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
           "locator": "Section 6, Further support restrictions, same F_(n,m) as in thm:all, restrict the explicit simplicity statement to cor:candidates"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ONE-CAP-TRANSFER",
+        "premises": [
+          "EXT-PIS-CIRCULAR-REARRANGEMENT",
+          "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+          "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+          "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+          "locator": "WT2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+        "premises": [
+          "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+          "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+          "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+          "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+          "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+        ],
+        "conclusion": "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+          "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+          "locator": "WT3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-WIDTH-TRACE-UNIFORM",
+        "premises": [
+          "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR"
+        ],
+        "conclusion": "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+          "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+          "locator": "WT1 and WT4"
         },
         "dependency_coverage": "partial"
       }
@@ -1060737,7 +1060946,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "1ec267fbb9acc851b164e069b7c6a38065d52d53acfadbe7963b7f48c697375e",
+          "sha256": "62e576039451f822e5a93d9035a09534947cdf1cadb6ddd46013603f3ef5d5f0",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1061072,7 +1061281,10 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-93-100",
             "PIS-THREE-CELL-ADAPTIVE-ROUNDING-0932",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-233-250",
-            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-373-400"
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-373-400",
+            "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+            "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1081269,6 +1081481,54 @@
           "gaps": [],
           "statements": [],
           "explanation": "Dyadic rounding multipliers for AR4 at .9325."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_WIDTH_TRACE.md",
+          "sha256": "777afe370a9a6ac61fdce2c304c138781743b27f34f609ba9ee727f768ef751c",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+            "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+          ],
+          "dependencies": [
+            "EXT-PIS-CIRCULAR-REARRANGEMENT",
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY",
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "WT1–WT4 give conditional width comparisons through .98 and a rate-independent increment condition up to one."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_width_trace.py",
+          "sha256": "06c61c2c729461a5a5b02383fa9cbba6aca2959aa513043d26213524e7547508",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-ONE-CAP-TRANSFER",
+            "PIS-THREE-CELL-WIDTH-TRACE-RELATIVE-ERROR",
+            "PIS-THREE-CELL-WIDTH-TRACE-UNIFORM"
+          ],
+          "dependencies": [
+            "EXT-PIS-CIRCULAR-REARRANGEMENT",
+            "PIS-THREE-CELL-BERNSTEIN-WIDTH-PRICES",
+            "PIS-THREE-CELL-CAP-ACTION-COMPATIBILITY",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-INFINITESIMAL-ALIGNED-ARC-OBSTRUCTION",
+            "PIS-THREE-CELL-SCALE-UNIFORM-CAP-COMPATIBILITY",
+            "PIS-THREE-CELL-SHARP-ANGULAR-DIAGONAL"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Checks the numerical inequalities for cap transfer, radial errors and trace bounds in WT1–WT4."
         }
       ]
     },
