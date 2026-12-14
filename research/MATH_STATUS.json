@@ -137789,6 +137789,86 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+          "title": "Uniform span before the first denominator",
+          "scope": "For an irreducible regular singular system of rank greater than one on a curve, with simple parameter poles and unipotent monodromy there, every sufficiently long fixed block within the first p coefficients spans on every nonzero initial vector at large good primes. Ramification restricts possible last nonzero indices before a gap.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+              "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+              "locator": "A first block theorem"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "A first block theorem",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-ORDER-SIMPLE-POLE-BOUND",
+          "title": "Dyadic contraction bound in every fixed rational frame",
+          "scope": "For a neat Hilbert modular curve family in any genus with nonzero partial Kodaira–Spencer coordinates and a parameter with simple poles, the separate and convolved boxes have minimum valuation −f at interior good split places in any fixed rational frames. The planar price gap is bounded at bounded placements on fixed interior fractions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+              "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+              "locator": "Application to partial Hodge vectors"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Application to partial Hodge vectors",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-LEGENDRE-ORDER-POLE-MOVE",
+          "title": "Moving infinity removes the Legendre interval divisibility",
+          "scope": "At the same linked Legendre fiber and tangent, the parameter substitution t=s/(1+s) preserves first denominators but replaces the failed interior minimum +1 by zero, with bounded local loss at fixed placements.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+              "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+              "locator": "Moving the pole in the linked example"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_indicial_windows.py",
+              "sha256": "5996a2815576e0bd725eca3701d29d6ea59c129c7de8640639605156de90d426",
+              "locator": "Binomial substitution and residue block ranks at 93 primes"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_indicial_windows.py",
+          "artifact_hash": "sha256:5996a2815576e0bd725eca3701d29d6ea59c129c7de8640639605156de90d426",
+          "evidence": [],
+          "proof_type": "Moving the pole in the linked example",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
         }
       ],
       "open_questions": [
@@ -137889,7 +137969,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in suitable rational frames. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -322918,7 +322998,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -323089,10 +323169,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
             "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
             "locator": "Marginal heights and finite contraction loss"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+            "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+            "locator": "First block theorem and simple-pole obstruction"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For a long initial gap with unipotent monodromy investigate ramified poles and the allowed fractional indicial degrees."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -408339,6 +408424,23 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
             "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
             "locator": "Limits of window edits"
+          }
+        ]
+      },
+      {
+        "id": "CM-RM-ORDER-INDICIAL-ROOTS",
+        "title": "Indicial roots of the scalar output equation",
+        "scope": "For a regular singular system with unipotent monodromy at the parameter poles, the top Euler polynomial of the common scalar output equation has roots of denominators dividing pole indices. Uses all coordinate solutions on all sheets.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+            "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+            "locator": "First block theorem, output space and leading logarithmic polynomials"
           }
         ]
       }
@@ -643323,6 +643425,53 @@
           "locator": "EM4, construction and connected crossings"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-RM-ORDER-FIRST-BLOCK-SPAN",
+        "conclusion": "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+        "premises": [
+          "CM-RM-ORDER-INDICIAL-ROOTS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+          "locator": "A first block theorem"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-ORDER-SIMPLE-POLE-BOUND",
+        "conclusion": "CM-RM-ORDER-SIMPLE-POLE-BOUND",
+        "premises": [
+          "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+          "CM-RM-ORDER-CONTRACTION-LOSS",
+          "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+          "CM-RM-HORIZONTAL-MINOR-RANK"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+          "locator": "Application to partial Hodge vectors"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-LEGENDRE-ORDER-POLE-MOVE",
+        "conclusion": "CM-RM-LEGENDRE-ORDER-POLE-MOVE",
+        "premises": [
+          "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+          "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN",
+          "CM-RM-ORDER-CONTRACTION-LOSS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+          "locator": "Moving the pole in the linked example"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -711718,6 +711867,14 @@
               ],
               "locator": "Katz (5.2.0), (11.2.1), Proposition 11.3 and Theorem 14.1",
               "role": "mathematical_input"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+              "nodes": [
+                "CM-RM-ORDER-SIMPLE-POLE-BOUND"
+              ],
+              "locator": "Theorem 14.1 on the regular singularity of Gauss–Manin",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -740933,6 +741090,27 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Inspected the product graph and commuting cycles in Corollary 3.5 and the subsequent square-free target argument. The periodic array has additive period changes and no such target hypothesis. The rectangle proof uses signed areas directly."
+        },
+        {
+          "id": "REF-CM-BEUKERS-INDICIAL",
+          "title": "E-functions and G-functions",
+          "citation": "F. Beukers, February 26, 2008, §§2.2–2.3, Theorem 2.2.2.",
+          "urls": [
+            "https://swc-math.github.io/aws/2008/08BeukersNotesDraft.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+              "nodes": [
+                "CM-RM-ORDER-INDICIAL-ROOTS",
+                "CM-RM-LEGENDRE-ORDER-POLE-MOVE"
+              ],
+              "locator": "Regular singular solutions, exponents and indicial equations",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1038265,6 +1038443,63 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed checks for all contact separations, closures and simultaneous projections."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_INDICIAL_WINDOWS.md",
+          "sha256": "71cc9a53168518c3d3fa03e9a4250783f529593ec517c3fe265ba538c73bd3d5",
+          "role": "proof",
+          "claims": [
+            "CM-RM-ORDER-INDICIAL-ROOTS",
+            "CM-RM-ORDER-FIRST-BLOCK-SPAN",
+            "CM-RM-ORDER-SIMPLE-POLE-BOUND",
+            "CM-RM-LEGENDRE-ORDER-POLE-MOVE"
+          ],
+          "dependencies": [
+            "CM-RM-ORDER-CONTRACTION-LOSS",
+            "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+            "CM-RM-HORIZONTAL-MINOR-RANK",
+            "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem.** There is a fixed \\(B\\) such that at every sufficiently",
+              "kind": "theorem",
+              "line": 22,
+              "title": "Theorem.** There is a fixed \\(B\\) such that at every sufficiently",
+              "nodes": [
+                "CM-RM-ORDER-FIRST-BLOCK-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (all fixed frames).** Use such a simple-pole parameter",
+              "kind": "corollary",
+              "line": 155,
+              "title": "Corollary (all fixed frames).** Use such a simple-pole parameter",
+              "nodes": [
+                "CM-RM-ORDER-SIMPLE-POLE-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Indicial roots and propagation of the first block, including the Legendre coordinate change."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_indicial_windows.py",
+          "sha256": "5996a2815576e0bd725eca3701d29d6ea59c129c7de8640639605156de90d426",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-LEGENDRE-ORDER-POLE-MOVE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact Legendre substitution and finite block ranks."
         }
       ]
     },
