@@ -1794,6 +1794,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN | open | Asymptotic additive basis order | Zero together with primes congruent to 1 modulo 6 | exact: 7 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-233-250 | proved | Global balanced three-cell Gaussian simplex positive-correlation cutoff | Every ordinary balanced measurable Gaussian three-cell partition in d>=2; {"k": 3} | lower: 233/250 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-233-250 | proved | Unrestricted three-cell balanced simplex optimality endpoint | All d>=2 and ordinary balanced Gaussian three-cell partitions, including uniqueness and fixed-rate voting transfer; {"k": 3} | lower: 233/250 |  |
+| ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION | proved | Twin count on (X^(1/3),X] by smaller prime | Restricted cofactor polynomial U of (2), t>0, 0<delta<=1/6 | lower: D_U(t)/(4t^2) |  |
 
 ## Comparable improvements
 

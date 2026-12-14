@@ -29,6 +29,7 @@ class RetainedDependencyTests(unittest.TestCase):
                 self.assertEqual(state[key]["state"], "open", key)
         for key in ("GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
                     "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+                    "GAP-ARITH-TWIN-PRIMES-INFINITE",
                     "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
                     "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"):
             self.assertEqual(state[key]["state"], "open", key)
@@ -49,6 +50,8 @@ class RetainedDependencyTests(unittest.TestCase):
                      "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING"],
             parity: ["GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
                      "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+                     "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY",
+                     "GAP-ARITH-TWIN-PRIMES-INFINITE",
                      "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN"],
             least: ["GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT",
                     "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN"],
@@ -64,6 +67,20 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in ("GAP-PRIME-AP-BINARY-EVERY-TARGET", "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
                     "GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER",
                     "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"):
+            self.assertEqual(state[key]["state"], "open", key)
+
+    def test_strict_cofactor_sign_needs_no_truncation_or_higher_order_bound(self):
+        sign = "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY"
+        state = self.graph.evaluate({
+            sign: "proved",
+            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION": "open",
+            "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION": "open",
+        }, distinct_blockers=True)
+        self.assertEqual(state["GAP-ARITH-TWIN-PRIMES-INFINITE"]["assumptions"], [sign])
+        self.assertEqual(state["ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION"]["state"], "proved")
+        for key in ("ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING",
+                    "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+                    "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN"):
             self.assertEqual(state[key]["state"], "open", key)
 
     def test_weaker_or_unrelated_conclusions_do_not_prove_stronger_inputs(self):

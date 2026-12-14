@@ -135644,7 +135644,7 @@
         {
           "node": "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
           "kind": "mathematical",
-          "question": "Prove for some fixed c>0, t=c/log log X, a positive signed margin at scale t^3*X/(log X)^2 in the restricted equation bq-ap=2 with a,b<=X^delta and p,q>X^(1/3), sufficient to exceed the truncation error. The current lifted weighted-dilation theorem requires marks absent from the terms carrying the quadratic coefficient.",
+          "question": "For some fixed c>0 and 0<delta<=1/6, prove 8U(t)-U(2t) >> t^3 B_X for the two-prime sum (2), t=c/log log X. Even the estimate along an unbounded sequence gives the higher-order sign test there. For fixed delta one may decrease c to exceed the error in (4).",
           "source": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md"
         },
         {
@@ -258726,7 +258726,7 @@
           },
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
             "locator": "Which lower bounds imply the other sign tests?"
           }
         ]
@@ -258783,7 +258783,7 @@
         "sources": [
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
             "locator": "Higher-order one-sided extraction, open question after (A3)"
           },
           {
@@ -258796,7 +258796,7 @@
       {
         "id": "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
         "title": "Signed two-prime correlation for the twin doubling test",
-        "scope": "Prove for some fixed c>0, t=c/log log X, a positive signed margin at scale t^3*X/(log X)^2 in the restricted equation bq-ap=2 with a,b<=X^delta and p,q>X^(1/3), sufficient to exceed the truncation error. The current lifted weighted-dilation theorem requires marks absent from the terms carrying the quadratic coefficient.",
+        "scope": "For some fixed c>0 and 0<delta<=1/6, prove 8U(t)-U(2t) >> t^3 B_X for the two-prime sum (2), t=c/log log X. Even the estimate along an unbounded sequence gives the higher-order sign test there. For fixed delta one may decrease c to exceed the error in (4).",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -258807,11 +258807,11 @@
         "sources": [
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
             "locator": "Final open question after equations (2)–(4)"
           }
         ],
-        "next_action": "At fixed 0<c<=1/2 and fixed 0<delta<=1/6, seek a margin exceeding the absolute truncation error by a fixed positive multiple of t³ B_X. Bare positivity before truncation would not suffice."
+        "next_action": "Estimate the signed restricted sum directly. Its omitted higher-degree terms are unnecessary for (7). For infinitude alone, seek strict positivity along an unbounded sequence."
       },
       {
         "id": "SRC-HOPF-KNOWN-SEED-ORBIT-DEGREE-WRITTEN-PROOF",
@@ -263112,7 +263112,7 @@
           },
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
             "locator": "Which lower bounds imply the other sign tests?"
           }
         ]
@@ -429868,6 +429868,90 @@
             }
           }
         ]
+      },
+      {
+        "id": "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION",
+        "title": "Direct lower bound on twin counts from restricted signed cofactors",
+        "scope": "For the polynomial U in (2), D_U(t)=8U(t)-U(2t) divided by t² is nonincreasing on t>0 and bounded above by four times the number of twin primes with smaller member in (X^(1/3),X]. A margin b(c/L)^3 B_X at c/L gives a lower bound bc B_X/(4L) for that count. No comparison to the full polynomial or truncation estimate is needed.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+            "locator": "Direct extraction from the restricted polynomial, (6)–(7)"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "Twin count on (X^(1/3),X] by smaller prime",
+            "domain": "Restricted cofactor polynomial U of (2), t>0, 0<delta<=1/6",
+            "sense": "lower",
+            "expression": "D_U(t)/(4t^2)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY",
+        "title": "Strict positivity of the restricted signed polynomial",
+        "scope": "For some fixed c>0 and 0<delta<=1/6, show that 8U(c/L)-U(2c/L)>0 along an unbounded sequence of X, with U restricted as in (2). No uniform margin is required.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+            "locator": "Direct extraction from the restricted polynomial, after (6)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-TWIN-PRIMES-INFINITE",
+        "title": "Infinitely many twin primes",
+        "scope": "There are infinitely many primes p for which p+2 is prime.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+            "locator": "Direct extraction from the restricted polynomial, after (6)"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING",
+        "title": "Recover the signed truncation margin at a smaller fixed scale",
+        "scope": "At fixed 0<delta<=1/6, if the restricted margin is at least b t³ B_X at t=c/L with b,c>0 fixed along a sequence tending to infinity, then for a sufficiently small fixed positive c′ the margin at t′=c′/L exceeds the absolute error in (4) by a positive constant times (t′)³ B_X along the same sequence.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+            "locator": "Direct extraction from the restricted polynomial, last paragraph"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -501454,7 +501538,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Equation (1), signed coefficient identity and Chen-scale lower bound"
         },
         "dependency_coverage": "partial"
@@ -501468,7 +501552,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Higher-order one-sided extraction, (A1)-(A3) and strict-positivity argument"
         },
         "dependency_coverage": "partial"
@@ -501484,7 +501568,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "The large-divisor sum in the twin-prime estimate, equation (B1)"
         },
         "dependency_coverage": "partial"
@@ -501500,7 +501584,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Reweighting test for transfer from other shifts, equations (B2)-(B3)"
         },
         "dependency_coverage": "partial"
@@ -501514,7 +501598,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Reduction to a two-prime equation, including (3)–(5)"
         },
         "dependency_coverage": "partial"
@@ -673192,7 +673276,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Which lower bounds imply the other sign tests?, use X=Y/2 and t_Y=(log log Y)^(-2) in (4) of the small-parameter estimate"
         },
         "dependency_coverage": "partial"
@@ -673203,14 +673287,14 @@
           "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
           "ARITH-SQUAREFREE-TWIN-SMALL-PARAMETER-EXTRACTION",
           "ARITH-SQUAREFREE-TWIN-UNIFORM-WEIGHTS",
-          "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
+          "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION"
         ],
         "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
-          "locator": "Which lower bounds imply the other sign tests?, fixed sufficiently small c gives a t² B_X margin by (1), larger than the error in (4)"
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Which lower bounds imply the other sign tests? The restricted negative tail is smaller and the missing quadratic term is at most 4t² X^(1/3)."
         },
         "dependency_coverage": "partial"
       },
@@ -673218,15 +673302,15 @@
         "id": "SIGNED-COFACTORS-TO-HIGHER-ORDER",
         "premises": [
           "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
-          "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION",
+          "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION",
           "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION"
         ],
         "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
-          "locator": "Which lower bounds imply the other sign tests?, a residual t³ B_X margin in (4) gives the cumulative B_X/L lower bound along the sequence by (1), then (A1)–(A2)"
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Direct extraction from the restricted polynomial, (7) implies the sequence lower bound, then (A1)–(A2) for the full polynomial"
         },
         "dependency_coverage": "partial"
       },
@@ -673241,7 +673325,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "locator": "Which lower bounds imply the other sign tests?, the full cumulative lower bound implies the weaker sequence bound directly, then (A1)–(A2)"
         },
         "dependency_coverage": "partial"
@@ -673308,6 +673392,65 @@
           "path": "plurality-stability/THREE_CELL_ADAPTIVE_ROUNDING.md",
           "sha256": "89029cee1033af8e6232f57154577cbce80c99e9633bfdeb1e4e98d9086bd3fe",
           "locator": "AR3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SIGNED-COFACTORS-TO-STRICT-POSITIVITY",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE"
+        ],
+        "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Direct extraction from the restricted polynomial, a positive t³ B_X margin implies strict positivity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RESTRICTED-POSITIVITY-TO-TWIN-INFINITUDE",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY",
+          "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION"
+        ],
+        "conclusion": "GAP-ARITH-TWIN-PRIMES-INFINITE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Direct extraction from the restricted polynomial, (6) gives a twin beyond X^(1/3) on each successful interval"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "HIGHER-ORDER-TO-TWIN-INFINITUDE",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+          "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION"
+        ],
+        "conclusion": "GAP-ARITH-TWIN-PRIMES-INFINITE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Higher-order one-sided extraction, the cumulative lower bound B_X/L tends to infinity"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING",
+        "premises": [
+          "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION",
+          "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
+        ],
+        "conclusion": "ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
+          "locator": "Direct extraction from the restricted polynomial, normalized monotonicity and the O(c′/delta) error of (4) at the smaller scale"
         },
         "dependency_coverage": "partial"
       }
@@ -820492,13 +820635,15 @@
         },
         {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "sha256": "ddc7b5dc8cf025db5fca61e373977d48856f7e89575565ec29e2de0a08ad9337",
           "claims": [
             "ARITH-SQUAREFREE-TWIN-DOUBLING-CRITERION",
             "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION",
             "ARITH-SQUAREFREE-TWIN-LARGE-DIVISOR-REDUCTION",
             "ARITH-SQUAREFREE-TWIN-SHIFT-TRANSFER-OBSTRUCTION",
-            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
+            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION",
+            "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION",
+            "ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING"
           ],
           "dependencies": [
             "ARITH-SQUAREFREE-TWIN-UNIFORM-WEIGHTS",
@@ -820508,13 +820653,16 @@
             "EXT-HL-SIEGEL-WALFISZ",
             "EXT-ROSSER-SCHOENFELD-MERTENS-PRODUCT",
             "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION",
-            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
+            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION",
+            "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION"
           ],
           "gaps": [
             "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
             "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
             "GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY",
-            "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER"
+            "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+            "GAP-ARITH-SQUAREFREE-TWIN-RESTRICTED-POSITIVITY",
+            "GAP-ARITH-TWIN-PRIMES-INFINITE"
           ],
           "role": "proof",
           "explanation": "Doubling and higher-order coefficient signs, a large-divisor reduction and a reweighting obstruction to shift transfer, quantitative cofactor truncation, and the scope of the marked graph.",
@@ -820586,6 +820734,17 @@
               "title": "Open question.** Prove a positive signed margin at the scale",
               "nodes": [
                 "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (one-sided extraction without truncation).** Put",
+              "kind": "proposition",
+              "line": 543,
+              "title": "Proposition (one-sided extraction without truncation).** Put",
+              "nodes": [
+                "ARITH-SQUAREFREE-TWIN-DIRECT-COFACTOR-EXTRACTION",
+                "ARITH-SQUAREFREE-TWIN-COFACTOR-RESCALING"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -504,9 +504,9 @@ prime-or-semiprime total leaves the signed combination undetermined.
 
 **Open question.** Prove a positive signed margin at the scale
 \(t^3B_X\), with \(t=c/L\) for some fixed \(c>0\), for the
-two-prime sum (2). In view of (4), a margin exceeding the
-\(O(c/\delta)\) error in units of \(t^3B_X\) suffices.
-The current lifted dilation theorem does not provide that estimate.
+two-prime sum (2). The direct extraction below needs no comparison
+with (4) for a lower bound on the twin count. The current lifted
+dilation theorem does not provide the signed margin.
 
 ## Which lower bounds imply the other sign tests?
 
@@ -526,17 +526,52 @@ There are three different strengths of lower bound here. Keep
   value at zero also implies this lower bound by normality.
   By (1) of the present note and the tail bound following it, this
   strength gives \(D_X(c/L)\gg t^2B_X\) for all sufficiently small
-  fixed \(c>0\). For any fixed \(0<\delta\le1/6\), (4) here costs
-  \(O_{c,\delta}(t^3 B_X)=o(t^2 B_X)\). The restricted signed
-  polynomial therefore exceeds this error by more than a fixed
-  positive multiple of \(t^3 B_X\) for all large \(X\).
-* Conversely, if the restricted signed polynomial exceeds the
-  truncation error by \(\gg t^3 B_X\) along an unbounded sequence
-  at \(t=c/L\) for fixed \(0<c\le1/2\), then
-  \(4t^2\pi_2(X)\ge D_X(t)\gg t^3 B_X\) there. This yields
-  \(\pi_2(X)\gg B_X/L\) along that sequence. By (A1)–(A2) it gives
-  the higher-order sign test there for any fixed positive scale
-  constant and the specified growing odd order. Neither the factor
-  \(L\) nor the quantifier over all large \(X\) is recovered.
+  fixed \(c>0\). The same holds for the restricted signed polynomial
+  \(D_U(t)\) below. Its negative tail is smaller in absolute value
+  term by term, while it loses at most \(4t^2 X^{1/3}=o(t^2 B_X)\)
+  from the quadratic term.
+* A restricted signed margin of order \(t^3 B_X\) at \(t=c/L\)
+  along an unbounded sequence gives \(\pi_2(X)\gg B_X/L\) there
+  by (7) below. By (A1)–(A2) it gives the higher-order sign test
+  there for any fixed positive scale constant and the specified
+  growing odd order. Neither the factor \(L\) nor the quantifier
+  over all large \(X\) is recovered.
 
 These implications supply no initial positive margin.
+
+## Direct extraction from the restricted polynomial
+
+**Proposition (one-sided extraction without truncation).** Put
+\(U(t)=U_{X,\delta}(t)=\sum_j u_j t^j\) as in (2), and
+\(D_U(t)=8U(t)-U(2t)\). For every \(t>0\) and \(0<\delta\le1/6\),
+\[
+ \frac{D_U(t)}{t^2}
+   =4\big(\pi_2(X)-\pi_2(X^{1/3})\big)
+       -\sum_{j\ge4}(2^j-8)u_j t^{j-2}.                       \tag{6}
+\]
+In particular the left side is nonincreasing in \(t\). At degree
+two both cofactors must be one, and (2) retains precisely the twin
+primes with smaller member \(X^{1/3}<p\le X\). The cubic term
+cancels, and every higher coefficient contributes a nonpositive
+term. This proves (6).
+
+Consequently **strict positivity** of \(D_U(t)\) along any unbounded
+sequence of \(X\) already implies infinitely many twin primes.
+Even a single retained twin on each such interval suffices because
+the lower endpoint tends to infinity. More quantitatively, a margin
+\(D_U(c/L)\ge b(c/L)^3 B_X\), for fixed \(b,c>0\), gives
+\[
+ \pi_2(X)-\pi_2(X^{1/3})\ge \frac{bc}{4L} B_X.                 \tag{7}
+\]
+These implications even allow \(\delta\) to vary in the stated
+range. No lower bound on \(D_U\) is asserted.
+
+For **fixed** \(\delta\), one can also recover the older sufficient
+margin over the error in (4) by decreasing \(c\). If the hypothesis
+of (7) holds, choose \(0<c'\le\min(c,1/2)\). By (6), the margin at
+\(t'=c'/L\) is at least \(bc/c'\) in units of \((t')^3 B_X\).
+The error in (4) in those units is \(O(c'/\delta)+o(1)\) for fixed
+\(c'\). A sufficiently small fixed \(c'\) therefore leaves a strictly
+positive constant margin over the error along the same sequence.
+The argument supplies no comparison with the error at the original
+\(c\).
