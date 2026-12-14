@@ -512,6 +512,13 @@ for a balanced two-shell example. SH5 uses a shared radial and
 angular penalty to exclude the formal SH4 example for ordinary
 and aligned spectra at its moments. Controlling the 16 rows for
 a common width law remains open.
+[DO1–DO5](THREE_CELL_DISK_ORIENTATION.md) charge the larger
+width deviation at each pair of radii. Every competitive nontripod
+has pairwise acute disk excess vectors at all cuts in [.12,.46]
+through .92, and [.16,.23] through .95, starting at .9025.
+All two-shell width laws and the stated relative neighborhoods
+are excluded through .95. The asymmetric bound alone still admits
+a losing 48-shell profile.
 
 Apply the following cases in order, taking any subsequent region
 only after removing earlier ones. A direct proof may remove a
