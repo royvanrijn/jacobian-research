@@ -2404,6 +2404,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Weighted parity bound for the minimum of an integer cycle | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
 | A cycle minimum below 83.52 percent of the balanced minimum | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
 | Fixed prime parts of forms in reduced cycle counts | Internal result | proved | [Source](COLLATZ_CYCLE_PRESSURE.md) |
+| Closed terminal corrections have zero length | Internal result | open | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
+| Corrections on all paths with distinct inputs | Internal result | open | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
+| Uniform phase separation before and after the first hit of one | Internal result | open | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
+| Uniform mass of averaged Collatz phases | Internal result | open | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
+| Adjacent synchronization by returns to count equality | Internal result | unmapped | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

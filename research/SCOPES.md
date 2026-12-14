@@ -95215,6 +95215,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof. The external logarithm bound and the Family 382 inputs are identified by row. Finite pressure certificates apply to the cycle ratios only. No local Lean replay, formal verification of this application or cycle exclusion.
 
+### ARITH-COLLATZ-TERMINAL-SUPPORT
+
+[Closed terminal corrections have zero length](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
+
+**Exact scope:** At first hits of any fixed odd target, and separately for the union at the first global orbit minimum, the closed set of logarithmic corrections has epsilon-neighborhood length O(log J / sqrt(J)) for J=log(1/epsilon). No restriction on first-hit depth. Zero gauge measure for t(log(1/t))^s with 0 <= s < 1/2.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+
+**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
+
+### ARITH-COLLATZ-SIMPLE-SUPPORT
+
+[Corrections on all paths with distinct inputs](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
+
+**Exact scope:** The closed set of logarithmic corrections over all finite positive integer shortcut paths with distinct inputs has zero gauge measure for t(log(1/t))^s with 0 <= s < 1/2. Includes one-lap corrections and entire corrections on escapes.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+
+**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
+
+### ARITH-COLLATZ-PHASE-SEPARATION
+
+[Uniform phase separation before and after the first hit of one](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
+
+**Exact scope:** Modulo log(4/3), all finite corrections have null closure exactly in the absence of extra cycles. The endpoint log base three plus normalized correction modulo one has pre-hit Fourier sums O_k(H/log H) uniformly over all starts and post-hit phases in a common compact null set.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+
+**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
+
+### ARITH-COLLATZ-PHASE-MASS
+
+[Uniform mass of averaged Collatz phases](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
+
+**Exact scope:** For arbitrary moving initial laws and a uniform clock below H, each weak limit has a uniform component with mass the limiting expected fraction of pre-hit dates. The rest is supported on a fixed closed null set. For fixed full-support weights, zero mass of the uniform component is equivalent to convergence. No common gap established for the whole limit.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+
+**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
+
+### ARITH-COLLATZ-ADJACENT-RETURNS
+
+[Adjacent synchronization by returns to count equality](arithmetic/COLLATZ_TERMINAL_SUPPORT.md)
+
+**Exact scope:** For Haar-adjacent starts, failure of counted fusion by time m has probability O(1/sqrt(1+m)). Direct proof by a holding-time estimate and contraction at returns.
+
+**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-ADJACENT-RETURNS (unmapped).
+
+**Verification limits:** Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

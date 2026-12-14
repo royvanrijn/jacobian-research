@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18831 claim/source nodes, 15492 implication rules and 142 documented equivalence components. conditional: 95; falsified: 42; open: 681; proved: 18013.
+The graph contains 18836 claim/source nodes, 15496 implication rules and 142 documented equivalence components. conditional: 95; falsified: 42; open: 685; proved: 18013; unmapped: 1.
 
 The complete endpoint inventory contains 815 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11156,6 +11156,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-COLLATZ-PRESSURE-MINIMUM](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-PERIOD-MINIMUM](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
 | [ARITH-COLLATZ-PERIOD-FIXED-FORMS](arithmetic/COLLATZ_CYCLE_PRESSURE.md) | proved | partial | none in declared routes |
+| [ARITH-COLLATZ-TERMINAL-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
+| [ARITH-COLLATZ-SIMPLE-SUPPORT](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
+| [ARITH-COLLATZ-PHASE-SEPARATION](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
+| [ARITH-COLLATZ-PHASE-MASS](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | open | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
+| [ARITH-COLLATZ-ADJACENT-RETURNS](arithmetic/COLLATZ_TERMINAL_SUPPORT.md) | unmapped | partial | ARITH-COLLATZ-ADJACENT-RETURNS (unmapped) |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11975,7 +11980,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5704 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5709 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
