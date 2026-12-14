@@ -1,25 +1,46 @@
-# Quarter-degree Taylor coefficients and ordinary primes on two fixed surfaces
+# Quarter-degree Taylor coefficients and ordinary primes on two genus-two families
 
 Take the [two quotient quintics and differential equations](CM_NEWTON_PADE_TERMINATION.md)
-over \(K=\mathbf Q(\sigma)\), \(\sigma^2=D\in\{13,17\}\). The parameter
-is \(u=t/(1+t)^2\) in terms of the covering coordinate. At split primes
-the short label is \(j=2\), with degree \(\lfloor(p-1)/4\rfloor\).
-At inert primes it is \(j=1\), with degree \(\lfloor(p-3)/4\rfloor\).
+over \(K=K_D=\mathbf Q(\sigma)\), \(\sigma^2=D\in\{13,17\}\). The parameter
+is \(u=t/(1+t)^2\) in terms of the covering coordinate. Write
+\(\mathcal U_D\subset\mathbf A^1_K\) for the open set where
+\(\operatorname{disc}_x f_D(x,u)\ne0\), and \(A_b\) for the Jacobian of
+the smooth projective curve at \(u=b\).
 
-**Theorem (density at four).** Fix \(u=b=4\) on either quotient.
-Among split rational primes, at **both** places over \(p\), the two
-labels are simultaneously nonzero with relative natural density one.
-Among inert rational primes they are simultaneously nonzero over
-\(\mathbf F_{p^2}\) with relative natural density one. Equivalently
-the Jacobians have ordinary reduction at every place over a density-one
-set of rational primes. One may require both families at once, also
-within any positive-density splitting class.
+For a fixed \(b\in\mathcal U_D(K)\), consider the rational primes
+\(p\) at which \(A_b\) has **good ordinary reduction at every place
+above \(p\)**. Outside a finite set of primes this means that both
+Cartier labels survive at both places if \(p\) splits, or at the
+unique place with residue field \(\mathbf F_{p^2}\) if \(p\) is inert.
 
-In particular the quarter-degree test succeeds with density one on
-each side. Here success means the label survives Cartier. For all
-sufficiently large such primes none of the admissible Taylor blocks
-of the short label vanish modulo the place. Its coefficient of order
-\(p\) has valuation exactly \(-1\).
+**Theorem (explicit progressions).** This set has natural density one
+for every integer \(b\equiv4\bmod m_D\), where
+\[
+             m_{13}=17\cdot29=493,\qquad m_{17}=19\cdot43=817 .
+\]
+All these fibers are smooth. In particular the simultaneous conclusion
+holds for \(b=4+402781k\), \(k\in\mathbf Z\), including \(b=4\).
+The proof uses two Frobenius tests per family and requires no
+open-image theorem.
+
+**Corollary (all but finitely many parameters).** For each \(D\) there is
+a finite \(E_D\subset\mathcal U_D(K)\) such that the same density is one
+for each fixed \(b\in\mathcal U_D(K)\setminus E_D\). For all but finitely
+many \(b\in\mathbf Q\) one can require both families simultaneously.
+The set of primes may depend on \(b\). In both statements the relative
+natural density is also one within the split primes and within the
+inert primes, or within any fixed positive-density prime set.
+
+For the Taylor conclusions take \(U(b)V(b)\ne0\) in the notation below.
+The short label is \(j=2\) at split primes, of degree
+\(k_j=\lfloor(p-1)/4\rfloor\), and \(j=1\) at inert primes, of degree
+\(k_j=\lfloor(p-3)/4\rfloor\). For all sufficiently large primes in the
+ordinary set, at each place above \(p\) and for **every**
+\(k_j<n\le p-(j+2)\), the block \(z_n,\ldots,z_{n+j+1}\) of the
+slope-one solution is nonzero modulo the place. Its coefficient
+\(z_p\) has valuation \(-1\) with \(v(p)=1\). The extra exclusion
+\(V(b)=0\) concerns the differential equation. Its sole root is
+irrational for both families.
 
 There are two distinct issues in this result.
 
@@ -34,9 +55,10 @@ There are two distinct issues in this result.
   for an abelian surface. Over \(K\) that already gives a positive
   proportion of ordinary **places** above split primes for every fixed
   smooth \(K\)-fiber. Inert rational primes are invisible to this
-  count by norm. We use two small Frobenius polynomials per example
-  and test squares on the components that exchange the two conjugate
-  Tate modules.
+  count by norm. We test squares on components that exchange the two
+  conjugate Tate modules. The monodromy needed for this test passes
+  from \(4\) to the generic point by inclusion and then to all but
+  finitely many \(K\)-points by open image.
 
 ## Smaller primes
 
@@ -313,12 +335,14 @@ and \(b\) is a unit. \(\square\)
 
 ## A density argument for rational primes
 
-We prove the theorem by determining enough of the connected monodromy
-of the two fixed surfaces. We give details because density one over
-\(K\) alone would leave the inert statement unproved.
+We first obtain two maximal tori for each explicit fiber. Their relative
+position forces enough roots for a trace test. This condition makes
+sense for an arbitrary smooth fiber, even when we have no Frobenius
+polynomials for it.
 
 **Lemma (two Frobenius tests).** For each \(D\) the following table
-gives good degree-one primes of the fiber \(b=4\), with polynomial
+gives good degree-one primes of every integer fiber
+\(b\equiv4\bmod m_D\), with polynomial
 \(X^4-aX^3+cX^2-paX+p^2\). The last column gives the irreducible
 factor degrees modulo 5, with all factors distinct. Put
 \(N=(c+2p)^2-4pa^2\).
@@ -334,7 +358,16 @@ In each case **every** positive power of Frobenius has distinct
 eigenvalues and generates a Zariski dense subgroup of a maximal
 torus of \(\mathrm{GSp}_4\) on the 5-adic Tate module.
 
-**Proof.** The checker `traces` specializes the quintic, checks
+**Proof.** Each selected prime is odd and the coefficients of \(f_D\)
+are integral there by the [quotient identities](CM_NEWTON_PADE_TERMINATION.md#the-two-quintics-and-their-equations).
+At the indicated place, for an indeterminate \(Z\),
+\[
+                f_D(x,4+m_DZ)\equiv f_D(x,4)\pmod{\mathfrak p}
+\]
+coefficientwise since \(p\mid m_D\). One squarefree reduction already
+forces the discriminant at that integer parameter to be nonzero in
+characteristic zero. The checker `traces` verifies this polynomial
+identity, specializes the quintic at 4, checks
 squarefreeness and counts points over both \(\mathbf F_p\) and
 \(\mathbf F_{p^2}\) by quadratic characters including the single point
 at infinity. The two traces are \(a,a^2-2c\). We use the good-reduction
@@ -351,15 +384,21 @@ of the pair sums minus \(4p\). They are totally negative and have
 product \(N\). Neither \(N\) nor \(N/D\) is a rational square.
 Thus the two square classes are independent over \(K\). Galois
 can invert either pair alone, exchanging a unit and a nonunit.
-A relation \(\alpha^r\beta^s p^t\) equal to a root of unity forces
-\(t=0\) by valuation and then \(r=s=0\) by the two exchanges.
-The three independent characters give the full diagonal similitude
-torus, also after taking powers. \(\square\)
+If \(\alpha^r\beta^s p^t\) is a root of unity, valuation gives
+\(t=0\). Applying each exchange to this relation and taking the same
+valuation gives \(r=s=0\). For every positive power the four
+eigenvalues are therefore distinct. In an eigenbasis paired by
+the polarization, the first two entries \(\alpha,\beta\) and the
+multiplier \(p\) are independent coordinates on the diagonal similitude torus.
+No nontrivial character is trivial on a positive power, proving
+Zariski density. \(\square\)
 
-**Lemma (long roots in each projection).** In the connected
-5-adic algebraic monodromy on either surface over \(K\), the Lie
-algebra over \(\overline{\mathbf Q}_5\) contains the four long root
-spaces relative to the torus of the first row for that \(D\).
+**Lemma (long roots in each projection).** For any fiber in the
+explicit progressions the connected 5-adic algebraic monodromy over
+\(K\) contains a maximal torus of \(\mathrm{GSp}_4\) and its Lie
+algebra contains all four long root spaces relative to that torus.
+These assertions persist in any connected algebraic overgroup inside
+\(\mathrm{GSp}_4\). We work over \(\overline{\mathbf Q}_5\).
 
 **Proof.** The identity component contains the tori from both rows
 since some power of each Frobenius lies in it. The tori differ.
@@ -373,22 +412,36 @@ torus.
 For that torus, write the weights on the symplectic space in additive
 notation as \(\chi/2\pm e_1,\chi/2\pm e_2\), with \(\chi\) the
 similitude. The Lie algebra is torus stable and contains some root
-space in addition to the diagonal. The local four-cycle respects
+space in addition to the diagonal. The group and this torus
+are defined over \(\mathbf Q_5\), so the occurring root spaces are
+stable as a set under local Galois. The local four-cycle respects
 pairing, acting up to choice of signs as \(e_1\mapsto e_2\mapsto-e_1\).
 Thus the Lie algebra contains either all \(\pm2e_i\) spaces or all
 \(\pm e_1\pm e_2\) spaces. In the latter case the bracket for
 \(e_1-e_2,e_1+e_2\) gives the \(2e_1\) space. In a symplectic basis
 this is the bracket of \(E_{12}-E_{43}\) and \(E_{14}+E_{23}\),
-equal to \(2E_{13}\). Galois gives the rest. In particular the
-connected projection is reductive, having the full torus and
-either the two long-root \(\mathfrak{sl}_2\)'s or all of
-\(\mathfrak{sp}_4\) in its derived Lie algebra. \(\square\)
+equal to \(2E_{13}\). Galois gives the rest.
 
-**Lemma (squares on exchanging components).** On the two conjugate
-Tate spaces \(V_0,V_1\) use the induced representation from
-\(G_K\) to \(G_{\mathbf Q}\). Let \(G\) be its algebraic image,
-\(H=G^\circ\). Include the permutation of the two spaces and the
-cyclotomic similitude \(\chi\). On any component set \(f=1\) if it
+Any connected overgroup still contains this maximal torus and all
+four long root spaces. If it has a short root space, bracketing with
+the long roots flips either sign in \(\pm e_1\pm e_2\). For example,
+\([E_{24},E_{12}-E_{43}]=-(E_{14}+E_{23})\), and changing symplectic
+basis by signed permutations gives the other brackets. Hence the Lie
+algebra is either the torus plus the four long roots or all of
+\(\mathfrak{gsp}_4\). In the first case it is the direct sum of the
+scalar line and two copies of \(\mathfrak{sl}_2\), one on each paired
+plane. In either case the Lie algebra of the unipotent radical is
+a solvable ideal, hence scalar. A nilpotent scalar vanishes, proving
+reductivity. \(\square\)
+
+**Lemma (squares on exchanging components).** Fix a smooth \(K\)-fiber
+whose connected 5-adic algebraic monodromy contains a maximal torus
+of \(\mathrm{GSp}_4\) and whose Lie algebra contains its four long
+root spaces. Induce its Tate representation from \(G_K\) to
+\(G_{\mathbf Q}\) on \(V_0\oplus V_1\), the two conjugate spaces.
+Let \(G\) be the Zariski closure of the image, including the
+permutation of the spaces and the cyclotomic character \(\chi\).
+Put \(H=G^\circ\). On any component set \(f=1\) if it
 preserves the spaces, \(f=2\) if it exchanges them. For either space
 the regular function
 \[
@@ -398,11 +451,15 @@ the regular function
 \]
 is nonconstant on that component.
 
-**Proof.** Both projections of \(H\) are the connected groups just
-tested, since restriction to a subgroup of finite index preserves
-the identity component, and the conjugate representation has the
-same image up to identification. The unipotent radical of \(H\)
-maps trivially into each reductive projection, so \(H\) is reductive.
+**Proof.** The subgroup preserving the two spaces is the closure of
+the image of \(G_K\). Its two projections are the original algebraic
+image and the image after precomposition with conjugation by a coset
+representative, hence agree up to identification. A surjective
+algebraic group map takes identity components onto identity components
+by finite index. Thus both projections of \(H\) have the stated torus
+and roots, and are reductive by the preceding Lie algebra argument.
+The unipotent radical of \(H\) maps trivially into both projections
+and into \(\mathbf G_m\) under \(\chi\), so \(H\) is reductive.
 No independence between the projections is required.
 
 Work over the algebraic closure. Choose a maximal torus \(T\) of
@@ -410,41 +467,66 @@ Work over the algebraic closure. Choose a maximal torus \(T\) of
 surjection of connected reductive groups, the Lie algebra of the
 source is the sum of its center and simple ideals, and taking a
 quotient removes simple ideals and part of the center. A Cartan
-subalgebra therefore maps onto a Cartan subalgebra. In particular
-the differences of the two weights in each symplectic pair on each
-space are roots of \(H\) on \(T\). The long root spaces in the
-projection lift weight by weight under the surjection of Lie algebras.
+subalgebra therefore maps onto a Cartan subalgebra. By conjugacy,
+each projected torus still has the four long roots. Under the
+surjection of Lie algebras their root spaces lift weight by weight
+for \(T\), since a torus acts semisimply. Thus on each space the
+difference of the two weights in each symplectic pair is a root
+of \(H\) on \(T\).
 
 Choose a representative \(g\) in the given component normalizing
 \(T\), by conjugacy of maximal tori in \(H\). Multiplying it on the
 left by a Weyl representative in \(H\), arrange that it preserves
 a positive root system. Here we use
 [Milne, Reductive Groups, 15.20, 18.8, 19.11 and 19.22](https://www.jmilne.org/math/CourseNotes/RG.pdf).
-The action of \(g\) on \(T\) has finite order since a power is in
-\(N_H(T)\). Sum the orbit of an integral cocharacter strictly inside
-the chosen chamber to obtain an invariant regular cocharacter
-\(\lambda\). Write \(c=\langle\chi,\lambda\rangle\).
+The action of \(g\) on \(T\) has finite order since a power lies in
+\(N_H(T)\) and \(N_H(T)/T\) is finite. Sum the orbit of an integral
+cocharacter strictly inside the chosen chamber. Every positive root
+pairs positively with each summand, so the sum is an invariant regular
+cocharacter \(\lambda\). Write \(c=\langle\chi,\lambda\rangle\).
 
 On \(V_i\) each paired set of weights has exponents summing to
 \(c\) on \(\lambda\), and they differ by regularity on the long
 roots. Thus exactly two exponents exceed \(c/2\). Their two-dimensional
 space is stable under \(g^f\), since \(g\) centralizes \(\lambda\).
-Its determinant line is the unique highest weight space for
+The determinant line of this space is the unique highest weight space for
 \(\lambda\) on \(\wedge^2 V_i\). Substituting \(g\lambda(s)\) into
-(5) gives a Laurent polynomial whose highest exponent is strictly
-positive and whose leading coefficient is a nonzero determinant
-divided by \(\chi(g)^f\). This proves nonconstancy. \(\square\)
+(5) gives a Laurent polynomial. If \(a_1,a_2>c/2\) are the two
+exponents, then \((g\lambda(s))^f=g^f\lambda(s)^f\) gives highest
+exponent \(f(a_1+a_2-c)>0\) with coefficient the determinant of
+\(g^f\) on this plane divided by \(\chi(g)^f\). It is nonzero even
+if the two top weights coincide on \(\lambda\). This proves nonconstancy. \(\square\)
 
 ## Proof of the density statement
 
-For rational Frobenius at a good unramified \(p\ne5\) the residue
-size is \(q=p^f\) and the restriction of its \(f\)-th power is the
-corresponding local Frobenius. The numerator in (5) is the middle
-coefficient of the quartic and the denominator is \(q\). If the
-surface is nonordinary, that coefficient is divisible by \(p\).
-For \(f=1\) this suffices. For \(f=2\) we need divisibility by
-\(p^2\). Here the inert Cartier matrix is antidiagonal. If a label
-fails, its twisted square is zero. The \(p\)-rank is zero, so all
+**Proposition (density criterion).** At any smooth \(K\)-fiber satisfying
+the torus and long-root hypothesis of the squares lemma, the set of
+rational primes of good ordinary reduction at every place has natural
+density one. The Taylor conclusions hold when \(U(b)V(b)\ne0\).
+
+**Proof.** Discard the finitely many primes ramified in \(K\), those
+excluded in the quotient calculation, \(5\), and primes where \(b\)
+is nonintegral or \(\operatorname{disc}_x f_D(x,b)\) is a nonunit
+at some place.
+For arithmetic Frobenius \(g\) at a remaining rational prime \(p\),
+the local residue size is \(q=p^f\). On restriction to \(G_K\) the
+two summands are the original and conjugated representations. For
+\(f=1\) they therefore read off Frobenius at the two split places.
+For \(f=2\), \(g^2\) gives Frobenius over the unique inert place and
+its actions on the two spaces are conjugate via \(g\). Thus (5) at
+each space equals \(c_{\mathfrak p}/q\), with \(c_{\mathfrak p}\)
+the corresponding middle coefficient.
+
+A nonordinary reduction gives \(p\mid c_{\mathfrak p}\), enough
+when \(f=1\). For \(f=2\) the [Cartier support lemma](CM_NEWTON_PADE_TERMINATION.md#cartier-support-and-exact-degrees)
+holds as a polynomial identity, including at \(\bar b\) outside
+\(\mathbf F_p\). Write the Cartier matrix as
+\(C=\left(\begin{smallmatrix}0&r\\s&0\end{smallmatrix}\right)\).
+Nonordinarity gives \(rs=0\). The linear iterate
+\(C C^{(p)}=\operatorname{diag}(rs^p,sr^p)\) vanishes since inverse
+Frobenius is Frobenius over \(\mathbf F_{p^2}\). By
+[Achter–Howe, corrected v5 §2.5](https://arxiv.org/pdf/1710.10726v5)
+the Frobenius polynomial is \(X^4\bmod p\). There are no unit roots and all
 four slopes are \(1/2\). Indeed the Newton slopes are paired about
 \(1/2\), and a slope with reduced denominator \(d\) has multiplicity
 divisible by \(d\). A slope strictly between 0 and \(1/2\) would
@@ -456,17 +538,14 @@ multiplicity of its minimal polynomial is the index of the division
 algebra. The local invariant is the slope times \([E_v:\mathbf Q_p]\)
 modulo one. Multiplying by the index makes this integral, and the
 index times the local degree is the contribution to multiplicity.
-The unit-root test used here follows also from
-[Achter–Howe, §2.5](https://arxiv.org/pdf/1710.10726v5), since the
-twisted zero product gives characteristic polynomial \(X^4\bmod p\).
-Thus each Frobenius root has valuation one in this case, proving
-the required divisibility. The same conclusion holds on the
-conjugate space. This extra step is essential for degree two.
+Thus each Frobenius root has \(p\)-adic valuation one for \(q=p^2\).
+Every pair product has valuation two, proving \(p^2\mid c_{\mathfrak p}\).
 
 The Weil bound now confines (5) to the integers in \([-6,6]\) on
 the nonordinary locus. By the preceding lemma the union of these
 closed conditions over both spaces is proper on every component.
-It is conjugacy invariant. As in
+Indeed each component is irreducible, and conjugation permutes the
+two tests since it permutes the spaces. As in
 [Sawin, proof of Theorem 2.1](https://www.numdam.org/item/10.1016/j.crma.2016.01.025.pdf)
 it has density zero by Chebotarev. Explicitly, in the compact image
 a closed algebraic subset of positive Haar measure would contain
@@ -479,32 +558,101 @@ index. This forces a whole component. Hence the measure is zero.
 Approximate from above by inverse images in finite congruence
 quotients and use finite Chebotarev
 ([Milne, IV Theorem 3.3](https://www.jmilne.org/math/CourseNotes/AV.pdf)).
-This gives natural density zero. The fixed-center criterion and
-(1) finish the proof. \(\square\)
+This gives natural density zero. At a regular center remove also
+the finitely many primes where \(U(b)V(b)\) is a nonunit at some
+place. The [fixed-center tests](CM_NEWTON_PADE_TERMINATION.md#divisibility-away-from-the-singularities)
+and (1) give the asserted blocks and pole, in fact for either label
+with its own \(k_j\). \(\square\)
 
-**Corollary (prefix denominators).** At \(b=4\) discard the fixed
-exceptional places in the denominator bound. Sum the positive
+The long-root lemma verifies this criterion on both progressions.
+Their moduli are coprime with product \(402781\). For any fixed
+integer in the common progression, intersect the two density-one
+sets of rational primes.
+
+### Passing from four to all but finitely many parameters
+
+**Proof of the corollary.** Over \(\mathcal U_D\) the affine curves
+complete to a smooth proper family. At infinity use \(w=1/x\) and
+\(Y=w^3 y\), giving \(Y^2=w^6 f_D(1/w,u)=w+O(w^2)\).
+This supplies a smooth section. The two charts give a finite flat
+double cover of the relative projective line, branched at six distinct
+geometric points on each fiber. The family is projective and smooth
+with geometrically integral fibers of genus two. Its relative Jacobian
+is an abelian scheme of relative dimension two, compatible with base
+change by [Milne, III Theorem 8.1 and the discussion following it](https://www.jmilne.org/math/CourseNotes/AV.pdf).
+
+Let \(\Gamma\subset\mathrm{GSp}_4(\mathbf Z_5)\) be the arithmetic
+image of \(\pi_1(\mathcal U_D)\) on the generic Tate module, with
+similitude given by the Weil pairing. Write \(M_{\rm gen}\) for the
+identity component of its Zariski closure. The finite étale
+\(5^n\)-torsion systems identify the pullback along any \(K\)-point
+with the fiber representation up to conjugacy. In particular the
+connected group at \(4\) lies in \(M_{\rm gen}\). By the overgroup
+assertion of the long-root lemma, \(M_{\rm gen}\) has the required
+torus and roots. Equality with the group at \(4\) is unnecessary.
+
+Here \(\mathcal U_D\) is a smooth, separated, geometrically connected
+curve over a number field. The integral rank-four representation
+is geometrically Lie perfect by
+[Cadoret–Tamagawa I, Theorem 5.1](https://webusers.imj-prg.fr/~anna.cadoret/UOI1.pdf).
+Thus [Cadoret–Tamagawa II, Theorem 1.1 and the following paragraph](https://webusers.imj-prg.fr/~anna.cadoret/UOI2.pdf)
+with \(k=K,\ \ell=5,\ d=1\) give a finite set \(E_D\) of \(K\)-points
+outside which the fiber image is open in \(\Gamma\). It has finite
+index by compactness. Its Zariski closure therefore has the same
+identity component \(M_{\rm gen}\), since finitely many translates
+cover the full closure. The density criterion applies separately
+to every such fiber. The progression argument works regardless of
+whether the specialized image is open.
+
+For rational \(b\), remove the rational points of the two finite
+exceptional sets and the zeros of the two nonzero discriminants.
+Intersect the two density-one prime sets for each remaining \(b\).
+The exceptional primes still have density zero, hence relative
+density zero in every positive-density splitting class. \(\square\)
+
+**Corollary (prefix denominators).** At any fixed regular center covered
+by the theorem or its corollary, omit the exceptional places in the
+denominator bound and those where \(b\) is a nonunit. Sum the positive
 denominator exponents of the prefix \(c_0,\ldots,c_N\) (the maximum
 at each place), weighted by \(\nu_v\log p\). For either label the
 sum is \(N/2+o(N)\) on each splitting type, hence \(N+o(N)\)
 in all. Indeed the small primes cost \(o(N)\), those above
 \(2\sqrt{N+4}\) through \(N\) cost at most one power and by (1)
-attain it on the density-one set. Larger primes than \(N\) cost
-nothing. This concerns the common denominator of a prefix. A fixed
+attain it on the density-one set since \(c_p=b^{p-1}z_p\).
+The missed primes contribute \(o(N/\log N)\log N=o(N)\). The
+weights above each remaining prime sum to one, and the prime number
+theorem in progressions gives \(N/2+o(N)\) per type. Primes above
+\(N\) cost nothing. This concerns the common denominator of a prefix. A fixed
 short block has the different restriction (2). \(\square\)
 
 ## Evidence and limits
 
 Run `sage -python verify_cm_newton_quarter_density.py` here under
 SageMath 10.9. It imports the [quotient data](verify_cm_newton_pade_termination.py).
-Besides the exact cusp identities and four finite-field computations,
-it checks (1) at 68 good choices of label and embedding through 41,
-the support through order \(\min(125,\lfloor p^2/2\rfloor)\) in
-these samples and the first three powers of five. These last tests
+It checks the exact cusp identities and the four Frobenius rows,
+including the coefficientwise reductions for \(4+m_D Z\).
+At \(b=4\) it checks (1) at 68 good choices of label and embedding
+through 41, the support through order \(\min(125,\lfloor p^2/2\rfloor)\)
+in these samples and the first three powers of five. These last tests
 are finite checks of the local formulas.
 
-The density result uses the two **fixed** fibers, with no assertion
-of uniformity in \(b\). The exact good-prime estimates do not settle
+For a second arithmetic check, the traces over \(\mathbf F_{p^2}\)
+in table order are \(-57,-97,-24,-151\). They can be computed with
+the prime-field quadratic character of \(v^2-dw^2\) for each value
+\(v+w\sqrt d\) of the quintic, taking any nonsquare \(d\bmod p\).
+The [exact derivative identities used for Cartier support](CM_NEWTON_PADE_TERMINATION.md#the-two-quintics-and-their-equations)
+also admit a triangular check. In (2) of that calculation, subtract
+\(4R_x f-6R f_x\) one monomial of \(R\) at a time, descending from
+\(x^7\) to \(1\). Monicity makes the pivot in degree \(i+4\) equal
+to \(4i-30\) for \(x^i\). Over \(K[u]\) all four residuals vanish
+and the recovered coefficients have denominators supported on
+\(2,3\). Reduce the resulting identities, so no pivot need be
+inverted in the residue field.
+
+The proof gives no list of exceptional parameters, common density-one
+set over infinitely many fibers or uniform error term. The valuation
+formula at powers of five and the [complete block height estimates](CM_NEWTON_QUARTER_BLOCK_HEIGHT.md)
+remain specific to \(4\). The exact good-prime estimates do not settle
 whether a different selection of coefficients can prove a density
 bound by heights alone. In particular the surface argument uses the
 bounded normalized middle coefficient and the four-dimensional slope

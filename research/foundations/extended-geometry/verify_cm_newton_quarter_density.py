@@ -47,28 +47,36 @@ def m_from(ops):
 
 
 def traces(d, f):
-    """Independent point counts over F_p and F_(p^2), then factor modulo 5."""
+    """Check the whole reduced progression, then count over F_p and F_(p^2)."""
     rows = {13: [(17, 9, 3, 33), (29, 10, -5, 61)], 17: [(19, 6, -6, 30), (43, 19, -5, 88)]}
-    for l, (p, s, a, b) in enumerate(rows[d]):
+    step = {13: 493, 17: 817}[d]
+    assert step == rows[d][0][0] * rows[d][1][0] and 402781 % step == 0
+    u = f.base_ring().gen()
+    shifted = [z(4 + step * u) for z in f]
+    for index, (p, s, a, c) in enumerate(rows[d]):
         assert GF(p)(s) ** 2 == d
         g = PolynomialRing(GF(p), "x")([z(4) for z in specialize(f, GF(p)(s))])
-        assert g.degree() == 5 and g.is_squarefree()
+        assert g.degree() == 5 and g.is_monic() and g.is_squarefree()
+        # Equality in F_p[u][x] includes every specialization of the new parameter.
+        reduced = specialize(shifted, GF(p)(s))
+        assert all(z == g[i] for i, z in enumerate(reduced))
 
         def trace(field, g=g):
             G = g.change_ring(field)
             return -sum(0 if not y else 1 if y.is_square() else -1 for y in (G(t) for t in field))
 
-        assert trace(GF(p)) == a and trace(GF(p**2, "w")) == a * a - 2 * b
+        assert trace(GF(p)) == a and trace(GF(p**2, "w")) == a * a - 2 * c
         X = PolynomialRing(QQ, "X").gen()
-        F = X**4 - a * X**3 + b * X**2 - a * p * X + p**2
-        assert F.is_irreducible() and b % p
-        N = (b + 2 * p) ** 2 - 4 * p * a * a
-        assert QQ((a * a - 4 * (b - 2 * p)) / QQ(d)).is_square()
+        F = X**4 - a * X**3 + c * X**2 - a * p * X + p**2
+        assert F.is_irreducible() and c % p
+        N = (c + 2 * p) ** 2 - 4 * p * a * a
+        square_factor = (a * a - 4 * (c - 2 * p)) / QQ(d)
+        assert square_factor > 0 and square_factor.is_square()
         assert not ZZ(N).is_square() and not (QQ(N) / d).is_square()
         mod = F.change_ring(GF(5))
         degrees = sorted(h.degree() for h, m in mod.factor())
-        assert mod.is_squarefree() and degrees == ([4] if l == 0 else [2, 2])
-        print(f"D={d} p={p} sigma={s}: a={a} b={b} N={N} degrees={degrees}")
+        assert mod.is_squarefree() and degrees == ([4] if index == 0 else [2, 2])
+        print(f"D={d} p={p} sigma={s}: a={a} c={c} N={N} degrees={degrees}")
 
 
 def taylor(op, b, n):

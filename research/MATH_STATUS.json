@@ -143526,12 +143526,12 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
               "locator": "Lemma (first pole and later support)"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
               "locator": "cusp_constants and check_poles"
             },
             {
@@ -143544,7 +143544,7 @@
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-          "artifact_hash": "sha256:2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+          "artifact_hash": "sha256:de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "evidence": [],
           "proof_type": "Lemma (first pole and later support)",
           "independent_replay": false,
@@ -143561,12 +143561,12 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
               "locator": "Proposition (cost of the absolute bounds)"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
               "locator": "equations input and check_poles tests of the support used in the estimate"
             },
             {
@@ -143595,7 +143595,7 @@
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-          "artifact_hash": "sha256:2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+          "artifact_hash": "sha256:de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "evidence": [],
           "proof_type": "Proposition (cost of the absolute bounds)",
           "independent_replay": false,
@@ -143606,19 +143606,19 @@
         },
         {
           "id": "CM-RM-W13-W17-QUARTER-DENSITY",
-          "title": "Density one for the quarter-degree labels and simultaneous ordinarity at u=4",
-          "scope": "For each of the two fixed quotient Jacobians at u=4 over K=Q(√D), D=13,17, both labels survive at both places for relative natural density one among split rational primes and at the degree-two place for relative natural density one among inert primes. The short label is 2 at split and 1 at inert primes. Every eligible block is nonvanishing modulo the place and the order-p coefficient has valuation −1 on this set. This uses Frobenius and finite Chebotarev, independently of the unsuccessful absolute height estimate.",
+          "title": "Simultaneous ordinarity and Taylor blocks on two explicit progressions",
+          "scope": "For each D=13,17, every integer b≡4 modulo 493,817 respectively gives a smooth quotient Jacobian over K=Q(√D). Good ordinary reduction at all places over p has relative natural density one among split and among inert rational primes. Both families work at every fixed b=4+402781k with k integral. For all sufficiently large primes in this set both labels survive, every eligible block is nonzero modulo the place and v_p(z_p)=−1. No open-image theorem is used.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
-              "locator": "Theorem (density at four) and Proof of the density statement"
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+              "locator": "Theorem (explicit progressions) and application of the density criterion"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
-              "locator": "traces, cusp_constants and check_poles"
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
+              "locator": "traces (progression identities and Frobenius tests), cusp_constants and check_poles at 4"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
@@ -143629,28 +143629,28 @@
           "bounds": [
             {
               "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
-              "domain": "Specified u=4 fiber, among split rational primes for D=13",
+              "domain": "Each integer b≡4 modulo 493, among split rational primes for D=13",
               "sense": "exact",
               "value": 1,
               "units": "proportion"
             },
             {
               "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
-              "domain": "Specified u=4 fiber, among inert rational primes for D=13",
+              "domain": "Each integer b≡4 modulo 493, among inert rational primes for D=13",
               "sense": "exact",
               "value": 1,
               "units": "proportion"
             },
             {
               "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
-              "domain": "Specified u=4 fiber, among split rational primes for D=17",
+              "domain": "Each integer b≡4 modulo 817, among split rational primes for D=17",
               "sense": "exact",
               "value": 1,
               "units": "proportion"
             },
             {
               "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
-              "domain": "Specified u=4 fiber, among inert rational primes for D=17",
+              "domain": "Each integer b≡4 modulo 817, among inert rational primes for D=17",
               "sense": "exact",
               "value": 1,
               "units": "proportion"
@@ -143660,29 +143660,94 @@
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-          "artifact_hash": "sha256:2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+          "artifact_hash": "sha256:de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "evidence": [],
-          "proof_type": "Theorem (density at four) and Proof of the density statement",
+          "proof_type": "Theorem (explicit progressions) and application of the density criterion",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+          "verification_note": "Internal proof and SageMath 10.9 checks of all four reduced polynomial identities in the progression variable, point counts and torus tests. The sampled pole checks are at 4."
         },
         {
-          "id": "CM-RM-W13-W17-PREFIX-DENOMINATORS",
-          "title": "Exact leading growth of both fixed Taylor prefix denominators",
-          "scope": "For each of the two fixed quotient Jacobians at u=4 over K=Q(√D), D=13,17, after omitting the fixed exceptional places, for either label and either splitting type the weighted log denominator of the prefix through N is N/2+o(N). Together the two types give N+o(N).",
+          "id": "CM-RM-W13-W17-COFINITE-DENSITY",
+          "title": "Ordinary reduction above rational primes for all but finitely many parameters",
+          "scope": "For D=13,17 there is a finite set of smooth K=Q(√D) parameters outside which each fixed smooth b in K gives good ordinary reduction at every place above a natural density-one set of rational primes, also of relative density one within each splitting type. Both families work simultaneously for all but finitely many rational b. For U(b)V(b)≠0 both labels survive and every block of length j+2 with k_j<n≤p−(j+2) is nonzero modulo each place, with v_p(z_p)=−1 for the slope-one solution, for sufficiently large primes in that set. No exceptional list or uniform prime set is given.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+              "locator": "Corollary (all but finitely many parameters) and Passing from four to all but finitely many parameters"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
+              "locator": "traces (progression identities and Frobenius tests), cusp_constants and check_poles at 4"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "family, equations and specialization input"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
+              "domain": "Each fixed smooth b in Q(√13) outside a finite exceptional set, among split rational primes for D=13",
+              "sense": "exact",
+              "value": 1,
+              "units": "proportion"
+            },
+            {
+              "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
+              "domain": "Each fixed smooth b in Q(√13) outside a finite exceptional set, among inert rational primes for D=13",
+              "sense": "exact",
+              "value": 1,
+              "units": "proportion"
+            },
+            {
+              "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
+              "domain": "Each fixed smooth b in Q(√17) outside a finite exceptional set, among split rational primes for D=17",
+              "sense": "exact",
+              "value": 1,
+              "units": "proportion"
+            },
+            {
+              "quantity": "relative natural density of simultaneous ordinary reduction at all places over p",
+              "domain": "Each fixed smooth b in Q(√17) outside a finite exceptional set, among inert rational primes for D=17",
+              "sense": "exact",
+              "value": 1,
+              "units": "proportion"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
+          "artifact_hash": "sha256:de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
+          "evidence": [],
+          "proof_type": "Corollary (all but finitely many parameters) and Passing from four to all but finitely many parameters",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal application of Cadoret–Tamagawa to the integral Tate module, with the torus and roots supplied at 4. SageMath 10.9 checks the specializations used in the proof. Finiteness and density use the written argument."
+        },
+        {
+          "id": "CM-RM-W13-W17-PREFIX-DENOMINATORS",
+          "title": "Taylor prefix denominators at regular centers with density-one ordinarity",
+          "scope": "For either specified quotient at each fixed b in K=Q(√D) on the explicit progressions or outside the finite exceptional set on the smooth locus, with U(b)V(b)≠0, omit the fixed exceptional places including those where b is not a unit. The weighted log denominator of the scaled prefix through N is N/2+o(N) for either label on each splitting type, hence N+o(N) in total.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
               "locator": "Corollary (prefix denominators)"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
               "locator": "taylor and check_poles"
             },
             {
@@ -143695,14 +143760,14 @@
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-          "artifact_hash": "sha256:2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+          "artifact_hash": "sha256:de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "evidence": [],
           "proof_type": "Corollary (prefix denominators)",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+          "verification_note": "Internal deduction from pointwise density, the first pole and denominator bounds. SageMath 10.9 sample pole tests are at 4."
         },
         {
           "id": "CM-RM-QUARTER-CLOSE-CUSP-BLOCKS",
@@ -143727,7 +143792,7 @@
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
               "locator": "taylor, exact fixed-center coefficients"
             }
           ],
@@ -143767,7 +143832,7 @@
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-              "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+              "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
               "locator": "taylor, exact fixed-center coefficients"
             }
           ],
@@ -143887,7 +143952,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. At u=4 on both surfaces simultaneous ordinarity has density one among split and inert rational primes separately by Frobenius. At those fibers every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. For each family and all but finitely many fixed b in Q(√D), ordinarity at every place above p has density one among split and inert rational primes separately. Both families work simultaneously for all but finitely many rational b. The progression b=4+402781k works for every integer k by explicit Frobenius tests alone. At u=4 every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -329552,7 +329617,7 @@
           },
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Evidence and limits, surface argument versus the real cubic problem"
           }
         ],
@@ -428438,7 +428503,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Two Frobenius tests and Proof of the density statement, Milne I §10, II Theorems 1.1 and 2.8–2.9, III Theorem 11.1"
           }
         ],
@@ -428455,8 +428520,25 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Squares on exchanging components, Milne 15.20, 18.8, 19.11 and 19.22"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "EXT-CM-RM-RELATIVE-JACOBIAN",
+        "title": "Relative Jacobian of a smooth projective family of curves",
+        "scope": "For a smooth projective family of geometrically integral curves with a section the Jacobian scheme is an abelian scheme, compatible with base change. Here the fibers have genus two and the section is at infinity.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+            "locator": "Passing from four to all but finitely many parameters, Milne III Theorem 8.1 and following discussion"
           }
         ],
         "kind": "claim",
@@ -428472,12 +428554,12 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Lemma (denominator bound)"
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
             "locator": "taylor and check_poles at u=4"
           },
           {
@@ -428499,12 +428581,12 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Proposition (actual loss at five)"
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
             "locator": "cusp_constants and check_poles through 125"
           },
           {
@@ -428520,19 +428602,19 @@
       },
       {
         "id": "CM-RM-W13-W17-FOUR-FROBENIUS",
-        "title": "Two Frobenius tori per fixed surface",
-        "scope": "For each of the two fixed quotient Jacobians at u=4 over K=Q(√D), D=13,17, the listed good degree-one primes (17 and 29 for 13, 19 and 43 for 17) give maximal tori for every positive Frobenius power with factor degrees 4 and 2+2 respectively modulo 5.",
+        "title": "Two Frobenius tori on each explicit progression",
+        "scope": "For D=13,17 and integers b≡4 modulo 493,817 respectively, the entire reduced quintic at each selected degree-one place agrees with that at 4. Both reductions are smooth. At 17 and 29 for 13, or 19 and 43 for 17, every positive Frobenius power generates a maximal torus of GSp₄. The original quartics have distinct factors of degrees 4 and 2+2 respectively modulo 5.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Lemma (two Frobenius tests)"
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
-            "locator": "traces, point counts, discriminants and mod-5 factorizations"
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
+            "locator": "traces, symbolic progression reductions, point counts, discriminants and mod-5 factorizations"
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
@@ -428547,13 +428629,13 @@
       },
       {
         "id": "CM-RM-W13-W17-FOUR-LONG-ROOTS",
-        "title": "All long root spaces occur in each connected projection",
-        "scope": "For each of the two fixed quotient Jacobians at u=4 over K=Q(√D), D=13,17, the first Frobenius torus has a local four-cycle, and the second torus is distinct. The Lie algebra contains both long-root pairs.",
+        "title": "Long roots on the explicit progressions and in connected overgroups",
+        "scope": "For the W₁₃ and W₁₇ quotient Jacobians at integers b≡4 modulo 493 and 817 respectively, the connected 5-adic algebraic monodromy over K=Q(√D) contains the first Frobenius torus and its Lie algebra contains both long-root pairs. Every connected overgroup in GSp₄ retains this property and is reductive.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Lemma (long roots in each projection)"
           }
         ],
@@ -428565,13 +428647,30 @@
       {
         "id": "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
         "title": "Normalized exterior-square traces on the exchanging components",
-        "scope": "For each of the two fixed quotient Jacobians at u=4 over K=Q(√D), D=13,17, induce the 5-adic Tate representation to Q. On every component, the normalized exterior-square trace on each space is nonconstant for the first power preserving the two spaces, including the square on exchanging components. No independence of conjugate representations is needed.",
+        "scope": "Fix a smooth K=Q(√D) fiber whose connected 5-adic algebraic monodromy contains a maximal torus of GSp₄ and whose Lie algebra contains all four long root spaces. Induce to Q. On every component, the normalized exterior-square trace on each space is nonconstant for the first power preserving the spaces, including squares on exchanging components. No independence of conjugate representations is needed.",
         "dependency_coverage": "partial",
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-            "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
             "locator": "Lemma (squares on exchanging components)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-W13-W17-DENSITY-CRITERION",
+        "title": "An ordinary density criterion on the quadratic quotient families",
+        "scope": "For either family and fixed smooth b in K=Q(√D), a maximal torus of GSp₄ and all four long roots in connected 5-adic monodromy suffice for good ordinary reduction at every place above a natural density-one set of rational primes. At U(b)V(b)≠0 every eligible Taylor block for each label is nonzero modulo each such place and v_p(z_p)=−1 for all sufficiently large primes in the set.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+            "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+            "locator": "Proposition (density criterion)"
           }
         ],
         "kind": "claim",
@@ -428815,7 +428914,7 @@
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
             "locator": "taylor, exact fixed-center coefficients"
           }
         ],
@@ -428847,7 +428946,7 @@
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
             "locator": "taylor, exact fixed-center coefficients"
           }
         ],
@@ -428879,7 +428978,7 @@
           },
           {
             "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-            "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+            "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
             "locator": "taylor, exact fixed-center coefficients"
           }
         ],
@@ -672811,7 +672910,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Lemma (denominator bound)"
         }
       },
@@ -672828,7 +672927,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Lemma (first pole and later support)"
         }
       },
@@ -672845,7 +672944,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Proposition (cost of the absolute bounds)"
         }
       },
@@ -672860,7 +672959,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Proposition (actual loss at five)"
         }
       },
@@ -672875,7 +672974,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Lemma (two Frobenius tests)"
         }
       },
@@ -672890,7 +672989,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Lemma (long roots in each projection)"
         }
       },
@@ -672898,20 +672997,19 @@
         "id": "DERIVE-CM-RM-W13-W17-EXCHANGING-COMPONENTS",
         "conclusion": "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
         "premises": [
-          "CM-RM-W13-W17-FOUR-LONG-ROOTS",
           "EXT-CM-RM-REDUCTIVE-CHAMBERS"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
-          "locator": "Lemma (squares on exchanging components)"
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+          "locator": "Reductivity argument at the end of Lemma (long roots in each projection) and Lemma (squares on exchanging components)"
         }
       },
       {
-        "id": "DERIVE-CM-RM-W13-W17-QUARTER-DENSITY",
-        "conclusion": "CM-RM-W13-W17-QUARTER-DENSITY",
+        "id": "DERIVE-CM-RM-W13-W17-DENSITY-CRITERION",
+        "conclusion": "CM-RM-W13-W17-DENSITY-CRITERION",
         "premises": [
           "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
           "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES",
@@ -672925,8 +673023,41 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
-          "locator": "Theorem (density at four) and Proof of the density statement"
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+          "locator": "Proposition (density criterion)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-QUARTER-DENSITY",
+        "conclusion": "CM-RM-W13-W17-QUARTER-DENSITY",
+        "premises": [
+          "CM-RM-W13-W17-FOUR-LONG-ROOTS",
+          "CM-RM-W13-W17-DENSITY-CRITERION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+          "locator": "Theorem (explicit progressions) and application of the density criterion"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-COFINITE-DENSITY",
+        "conclusion": "CM-RM-W13-W17-COFINITE-DENSITY",
+        "premises": [
+          "CM-RM-W13-W17-FOUR-LONG-ROOTS",
+          "CM-RM-W13-W17-DENSITY-CRITERION",
+          "EXT-CM-RM-RELATIVE-JACOBIAN",
+          "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+          "locator": "Passing from four to all but finitely many parameters"
         }
       },
       {
@@ -672934,6 +673065,7 @@
         "conclusion": "CM-RM-W13-W17-PREFIX-DENOMINATORS",
         "premises": [
           "CM-RM-W13-W17-QUARTER-DENSITY",
+          "CM-RM-W13-W17-COFINITE-DENSITY",
           "CM-RM-QUARTER-DENOMINATOR-BOUND",
           "CM-RM-QUARTER-FIRST-POLE",
           "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
@@ -672942,7 +673074,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "locator": "Corollary (prefix denominators)"
         }
       },
@@ -687257,7 +687389,9 @@
               "role": "mathematical_input",
               "nodes": [
                 "CM-RM-W13-W17-QUARTER-DENSITY",
-                "EXT-CM-RM-CARTIER-PERFECT-FIELD"
+                "EXT-CM-RM-CARTIER-PERFECT-FIELD",
+                "CM-RM-W13-W17-DENSITY-CRITERION",
+                "CM-RM-W13-W17-COFINITE-DENSITY"
               ]
             }
           ],
@@ -730140,7 +730274,9 @@
               "role": "context",
               "nodes": [
                 "CM-RM-W13-W17-QUARTER-DENSITY",
-                "CM-RM-W13-W17-EXCHANGING-COMPONENTS"
+                "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
+                "CM-RM-W13-W17-DENSITY-CRITERION",
+                "CM-RM-W13-W17-COFINITE-DENSITY"
               ]
             }
           ]
@@ -732422,13 +732558,16 @@
             },
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "locator": "I §10, II Theorems 1.1 and 2.8–2.9, III Theorem 11.1 and IV Theorem 3.3",
+              "locator": "I §10, II Theorems 1.1 and 2.8–2.9, III Theorems 8.1 and 11.1 and IV Theorem 3.3",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES",
                 "CM-RM-W13-W17-FOUR-FROBENIUS",
                 "CM-RM-W13-W17-QUARTER-DENSITY",
-                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+                "EXT-CM-RM-RELATIVE-JACOBIAN",
+                "CM-RM-W13-W17-DENSITY-CRITERION",
+                "CM-RM-W13-W17-COFINITE-DENSITY"
               ]
             }
           ],
@@ -743473,6 +743612,15 @@
                 "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
                 "CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+              "locator": "Theorem 5.1, geometric Lie perfectness of the relative Jacobian Tate module",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
+                "CM-RM-W13-W17-COFINITE-DENSITY"
+              ]
             }
           ]
         },
@@ -743493,6 +743641,15 @@
               "nodes": [
                 "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
                 "CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
+              "locator": "Theorem 1.1 and following paragraph, degree one over Q(√D) with ℓ=5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE",
+                "CM-RM-W13-W17-COFINITE-DENSITY"
               ]
             }
           ]
@@ -785289,12 +785446,15 @@
             "CM-RM-W13-W17-FOUR-FROBENIUS",
             "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
             "CM-RM-W13-W17-QUARTER-DENSITY",
-            "CM-RM-W13-W17-PREFIX-DENOMINATORS"
+            "CM-RM-W13-W17-PREFIX-DENOMINATORS",
+            "CM-RM-W13-W17-FOUR-LONG-ROOTS",
+            "CM-RM-W13-W17-DENSITY-CRITERION",
+            "CM-RM-W13-W17-COFINITE-DENSITY"
           ],
-          "application": "Test the two fixed quotient Jacobians at u=4 on the induced Tate modules. Use powers on components exchanging the conjugate spaces and the inert one-row Cartier permutation to obtain the extra p-divisibility.",
-          "novelty_limit": "The normalized trace and density calculation over the ground field are Sawin’s. Density over K alone misses inert rational primes. The local torus and component checks are supplied here. No priority claim.",
-          "remaining_obligation": "The surface slope restriction does not address one failed pair on the independent cubic system. The absolute coefficient bound remains insufficient.",
-          "inspection_scope": "Read the published normalized-trace and component argument, the degree-one restriction, the finite-field formula for the local index and the finite Chebotarev statement.",
+          "application": "The two Frobenius tests persist on each explicit progression. At 4 the torus and long roots pass to the generic arithmetic group by inclusion. Specialization by open image gives them outside a finite set for each quadratic field. On the induced representation, the square on exchanging components and the inert Cartier permutation supply the degree-two test.",
+          "novelty_limit": "The normalized trace method is Sawin’s and the finiteness of non-open specializations is Cadoret–Tamagawa’s. Counting prime ideals by norm misses inert rational primes. The local torus and component checks are supplied here. No priority claim.",
+          "remaining_obligation": "Independent review of the family identities, group arguments and specialization remains pending. The exceptional set is not computed. The surface slope restriction does not settle a single failure in the independent cubic system.",
+          "inspection_scope": "Inspected the ordinary density and degree-one restriction, the finite-field slope rule, the corrected twisted Cartier iterate, the relative Jacobian statement and the hypotheses of geometric Lie perfectness and uniform open image. The general theorems are imported.",
           "references": [
             {
               "paper_id": "SAWIN-ABELIAN-SURFACE-ORDINARY-PRIMES",
@@ -785303,20 +785463,30 @@
             },
             {
               "paper_id": "EXT-ED0-MILNE-ABELIAN-VARIETIES-V2-2008",
-              "locator": "II Theorems 2.8 and 2.9 and IV Theorem 3.3",
-              "statement": "The local invariant and index compute slope multiplicities. Finite Chebotarev counts Frobenius conjugacy classes."
+              "locator": "II Theorems 2.8 and 2.9, III Theorem 8.1 and following discussion, IV Theorem 3.3",
+              "statement": "The local invariant and index compute slope multiplicities. The Jacobian of the smooth projective family is an abelian scheme with the stated fibers. Finite Chebotarev counts Frobenius classes."
             },
             {
               "paper_id": "EXT-PAPER-ARXIV-1710-10726",
               "locator": "Corrected v5 §2.5",
               "statement": "The linear iterate uses a twisted product and gives the Frobenius characteristic polynomial modulo p."
+            },
+            {
+              "paper_id": "EXT-CM-CADORET-TAMAGAWA-OPEN-IMAGE-I",
+              "locator": "Theorem 5.1",
+              "statement": "The Tate module of an abelian scheme over a smooth separated geometrically connected curve is geometrically Lie perfect for ℓ different from the characteristic."
+            },
+            {
+              "paper_id": "EXT-CM-CADORET-TAMAGAWA-OPEN-IMAGE-II",
+              "locator": "Theorem 1.1, paragraph following it and §3.3",
+              "statement": "For a geometrically Lie perfect integral representation on such a curve over a field finitely generated over Q, only finitely many closed points of any bounded degree have non-open image."
             }
           ],
           "proof_sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-              "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
-              "locator": "A density argument for rational primes and Proof of the density statement"
+              "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
+              "locator": "A density argument for rational primes through Passing from four to all but finitely many parameters"
             }
           ]
         },
@@ -1080662,7 +1080832,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md",
-          "sha256": "fd91b184ed160d97d92b03290f4e652a151801d2efd81636eefda626f3ac0447",
+          "sha256": "5d82255a64a833739ade669fd1a3100c459bf9ae024a1a30162da3de6785f123",
           "role": "proof",
           "claims": [
             "CM-RM-QUARTER-DENOMINATOR-BOUND",
@@ -1080673,7 +1080843,9 @@
             "CM-RM-W13-W17-FOUR-LONG-ROOTS",
             "CM-RM-W13-W17-EXCHANGING-COMPONENTS",
             "CM-RM-W13-W17-QUARTER-DENSITY",
-            "CM-RM-W13-W17-PREFIX-DENOMINATORS"
+            "CM-RM-W13-W17-PREFIX-DENOMINATORS",
+            "CM-RM-W13-W17-DENSITY-CRITERION",
+            "CM-RM-W13-W17-COFINITE-DENSITY"
           ],
           "dependencies": [
             "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
@@ -1080684,7 +1080856,9 @@
             "CM-RM-W13-W17-TERMINATION",
             "EXT-CM-RM-SURFACE-WEIL-AND-SLOPES",
             "EXT-CM-RM-REDUCTIVE-CHAMBERS",
-            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-CM-RM-RELATIVE-JACOBIAN",
+            "EXT-CM-CYCLIC-UNIFORM-OPEN-IMAGE"
           ],
           "gaps": [
             "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
@@ -1080692,19 +1080866,29 @@
           "unmapped_statements": [],
           "statements": [
             {
-              "locator": "Theorem (density at four).** Fix \\(u=b=4\\) on either quotient.",
+              "locator": "Theorem (explicit progressions).** This set has natural density one",
               "kind": "theorem",
-              "line": 8,
-              "title": "Theorem (density at four).** Fix \\(u=b=4\\) on either quotient.",
+              "line": 15,
+              "title": "Theorem (explicit progressions).** This set has natural density one",
               "nodes": [
                 "CM-RM-W13-W17-QUARTER-DENSITY"
               ],
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Corollary (all but finitely many parameters).** For each \\(D\\) there is",
+              "kind": "corollary",
+              "line": 25,
+              "title": "Corollary (all but finitely many parameters).** For each \\(D\\) there is",
+              "nodes": [
+                "CM-RM-W13-W17-COFINITE-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Lemma (denominator bound).** Outside a fixed finite set of places,",
               "kind": "lemma",
-              "line": 61,
+              "line": 83,
               "title": "Lemma (denominator bound).** Outside a fixed finite set of places,",
               "nodes": [
                 "CM-RM-QUARTER-DENOMINATOR-BOUND"
@@ -1080714,7 +1080898,7 @@
             {
               "locator": "Lemma (first pole and later support).** At good places",
               "kind": "lemma",
-              "line": 120,
+              "line": 142,
               "title": "Lemma (first pole and later support).** At good places",
               "nodes": [
                 "CM-RM-QUARTER-FIRST-POLE"
@@ -1080724,7 +1080908,7 @@
             {
               "locator": "Proposition (cost of the absolute bounds).** For either choice of",
               "kind": "proposition",
-              "line": 207,
+              "line": 229,
               "title": "Proposition (cost of the absolute bounds).** For either choice of",
               "nodes": [
                 "CM-RM-QUARTER-HEIGHT-BARRIER"
@@ -1080734,7 +1080918,7 @@
             {
               "locator": "Proposition (actual loss at five).** For \\(b=4\\), either label",
               "kind": "proposition",
-              "line": 285,
+              "line": 307,
               "title": "Proposition (actual loss at five).** For \\(b=4\\), either label",
               "nodes": [
                 "CM-RM-QUARTER-FIVE-LOSS"
@@ -1080744,7 +1080928,7 @@
             {
               "locator": "Lemma (two Frobenius tests).** For each \\(D\\) the following table",
               "kind": "lemma",
-              "line": 319,
+              "line": 342,
               "title": "Lemma (two Frobenius tests).** For each \\(D\\) the following table",
               "nodes": [
                 "CM-RM-W13-W17-FOUR-FROBENIUS"
@@ -1080752,41 +1080936,51 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Lemma (long roots in each projection).** In the connected",
+              "locator": "Lemma (long roots in each projection).** For any fiber in the",
               "kind": "lemma",
-              "line": 358,
-              "title": "Lemma (long roots in each projection).** In the connected",
+              "line": 395,
+              "title": "Lemma (long roots in each projection).** For any fiber in the",
               "nodes": [
                 "CM-RM-W13-W17-FOUR-LONG-ROOTS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Lemma (squares on exchanging components).** On the two conjugate",
+              "locator": "Lemma (squares on exchanging components).** Fix a smooth \\(K\\)-fiber",
               "kind": "lemma",
-              "line": 386,
-              "title": "Lemma (squares on exchanging components).** On the two conjugate",
+              "line": 436,
+              "title": "Lemma (squares on exchanging components).** Fix a smooth \\(K\\)-fiber",
               "nodes": [
                 "CM-RM-W13-W17-EXCHANGING-COMPONENTS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary (prefix denominators).** At \\(b=4\\) discard the fixed",
+              "locator": "Proposition (density criterion).** At any smooth \\(K\\)-fiber satisfying",
+              "kind": "proposition",
+              "line": 501,
+              "title": "Proposition (density criterion).** At any smooth \\(K\\)-fiber satisfying",
+              "nodes": [
+                "CM-RM-W13-W17-DENSITY-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (prefix denominators).** At any fixed regular center covered",
               "kind": "corollary",
-              "line": 484,
-              "title": "Corollary (prefix denominators).** At \\(b=4\\) discard the fixed",
+              "line": 612,
+              "title": "Corollary (prefix denominators).** At any fixed regular center covered",
               "nodes": [
                 "CM-RM-W13-W17-PREFIX-DENOMINATORS"
               ],
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Taylor denominators and obstruction to the absolute height argument. Separate Frobenius proof of ordinary density one on two fixed surfaces, including inert rational primes."
+          "explanation": "Taylor denominators and obstruction to the absolute height argument. A torus and long-root condition yields density one above rational primes. Frobenius tests give explicit progressions and open image supplies the cofinite statement."
         },
         {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
-          "sha256": "2e2e0b17202b2571b3c849c6c2ee5b2de2343a954193a6d7ac7d8f8346df0d3a",
+          "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
           "claims": [
             "CM-RM-QUARTER-DENOMINATOR-BOUND",
@@ -1080795,7 +1080989,8 @@
             "CM-RM-QUARTER-FIVE-LOSS",
             "CM-RM-W13-W17-FOUR-FROBENIUS",
             "CM-RM-W13-W17-QUARTER-DENSITY",
-            "CM-RM-W13-W17-PREFIX-DENOMINATORS"
+            "CM-RM-W13-W17-PREFIX-DENOMINATORS",
+            "CM-RM-W13-W17-COFINITE-DENSITY"
           ],
           "dependencies": [
             "CM-RM-W13-W17-QUOTIENT-EQUATIONS"
@@ -1080803,7 +1080998,7 @@
           "gaps": [],
           "unmapped_statements": [],
           "statements": [],
-          "explanation": "Cusp residue identities, exact point counts and Frobenius tests, with finite Taylor pole and valuation checks."
+          "explanation": "Cusp residue identities, exact reductions of both progressions, point counts and Frobenius tests, with finite Taylor pole and valuation checks at 4."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
