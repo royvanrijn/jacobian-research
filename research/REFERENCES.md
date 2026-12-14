@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2220 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2221 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1962,6 +1962,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [S-unit counts are subexponential; minimal elliptic integral points are uniformly bounded](https://hexagonmath.org/pdf/2612.01636v1) | preprint | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ERDOS937-INTEGRAL-VALUES, EXT-ARITH-GOEL-GOOD-PLACE-ELLIPTIC |
 | [S-unit points on analytic hypersurfaces](https://numdam.org/item/10.1016/j.ansens.2004.09.003.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT |
 | [Sabbah, Proximite evanescente II](https://www.numdam.org/item/CM_1987__64_2_213_0/) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Sampling Signals With Finite Rate of Innovation](https://www.ee.cuhk.edu.hk/~tblu/monsite/pdfs/vetterli0201.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-SIGNED-MATCHED-TAIL |
 | [Schanuel's conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND |
 | [Schémas en groupes de type (p,…,p)](https://www.numdam.org/item/10.24033/bsmf.1779.pdf) | paper | source_read | [arithmetic/sources/raynaud-group-schemes-1974.pdf](arithmetic/sources/raynaud-group-schemes-1974.pdf) :: Corollary 3.3.6, full faithfulness at e<ell-1 | 1 uses; ARITH-ABC-FREY-CARTAN-KUMMER-GOOD-COEFFICIENT-VALUATIONS |
 | [Secondary terms in counting functions for cubic fields](https://arxiv.org/pdf/1102.2914) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-MIXED-EUCLIDEAN-FIXED-SIXTH-ROOT, ARITH-ABC-SQUARE-CUBE-RESIDUAL-RADICAL, ARITH-ABC-SQUARE-CUBE-SIXTH-RATIONAL-ISOGENY-AVERAGE, EXT-ABC-QUADRATIC-THREE-TORSION-FIRST-MOMENT |
