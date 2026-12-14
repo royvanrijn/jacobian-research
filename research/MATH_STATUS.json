@@ -130469,6 +130469,216 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+          "title": "Inverse Collatz words at extra ternary depth beyond central totals",
+          "scope": "Using Weaver and Wren (76), all unit beta residues at depth n+r receive at least c 2^s 3^(-n-r) exp(-C(s-2n)^2/n)/sqrt(n) bounded-offset words for r and |s-2n| up to small fixed multiples of n, for n large. No letter cap claimed away from the center.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Lemma (inverse word count)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+          "title": "First arrivals at a prescribed target, time and odd count",
+          "scope": "For each unit b, W=2^H/3^N, N large, |H-2N| and j at most cN, every residue modulo 3^j contributes at least c W exp(-C(H-2N)^2/N)/(3^j sqrt(N)) first hits from above in (Wb-W/4,Wb) at shortcut time H and count N. No merger input.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Lemma (singletons)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+          "title": "Synchronized first arrivals at prescribed Collatz clocks",
+          "scope": "For unit b, N large, |H-2N|<=cN, k<=cN/log N, at least c W exp(-C(k^2+(H-2N)^2)/N)/(2^k sqrt(N)) aligned width 2^k blocks in (Wb-W/4,Wb) fuse early and hit b from above at H with count N. Can impose a ternary class on the left endpoint at corresponding cost.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Theorem (prescribed clocks)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESCRIBED-UPPER",
+          "title": "The worst target for prescribed clocks via opposite endpoint counts",
+          "scope": "In the prescribed range some unit b admits at most C W exp(-c(k+|H-2N|)^2/N)/(2^k sqrt(N)) aligned blocks with the given arrival and count, even without the window or first arrival. Elementary endpoint averaging.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Proposition (uniform upper bound)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+          "title": "Prescribed leading bits and synchronous first arrival at growing targets",
+          "scope": "For d=D-log2 b large, b prime to three, each h-bit prefix starting in one with h<=0.12 log2 d and k<=c d/log d gives at least c 2^(D-h-k) exp(-C k^2/d)/b aligned blocks of width 2^k with common first arrival from above per block and central clocks. Quantitative rotation input for growing prefixes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Theorem (prefixes and first arrival)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-SEPARATED-WINDOWS",
+          "title": "Separated short intervals for ancestors of adjacent Collatz roots",
+          "scope": "For adjacent units b,b+1 with b>=8 and S large, at least c min(b,(log S)^0.12) disjoint intervals of length O(S) each have at least c S/sqrt(log S) unit starts per target at shared clocks. No affine pairing follows.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Corollary (separated windows)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION",
+          "title": "A clock obstruction for the directed Collatz pair in narrow real windows",
+          "scope": "All parameter classes modulo 2^K 3^j at small linear depths occur in both ancestor lists, but exact pairing of A(t),B(t) in the quarter-width windows for A(m),B(m) requires an odd count difference at least a constant times B(m)^(1/4.06), excluding polynomial central scales for large m. No claim for unrestricted offsets.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+              "locator": "Proposition (a clock obstruction)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+              "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+              "locator": "Compositions, inverse joins, even targets and first arrivals in both clocks"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "checker": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "artifact_hash": "sha256:c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
         }
       ],
       "open_questions": [
@@ -647536,6 +647746,81 @@
           "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
           "locator": "Corollary (large variable blocks)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+        "conclusion": "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+        "premises": [
+          "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Lemma (singletons)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+        "conclusion": "ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+        "premises": [
+          "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+          "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+          "ARITH-COLLATZ-EARLY-FUSION",
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Theorem (prescribed clocks)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+        "conclusion": "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+          "ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+          "ARITH-COLLATZ-PRESCRIBED-UPPER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Theorem (prefixes and first arrival)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SEPARATED-WINDOWS",
+        "conclusion": "ARITH-COLLATZ-SEPARATED-WINDOWS",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-SINGLETONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Corollary (separated windows)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION",
+        "conclusion": "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION",
+        "premises": [
+          "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Proposition (a clock obstruction)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -745602,6 +745887,14 @@
               ],
               "locator": "Lemma 2 equation (5) with zero count gap, integer offset",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+              ],
+              "locator": "Theorem 1 for the fourth-power alternative",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -745642,6 +745935,14 @@
               ],
               "locator": "Theorem 1, fixed additional odd count after a merger",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+              ],
+              "locator": "First-arrival counts with fixed extra odd budget",
+              "role": "context"
             }
           ]
         },
@@ -745661,6 +745962,16 @@
                 "ARITH-COLLATZ-UNIFORM-WINDOWS"
               ],
               "locator": "Theorem 1.6, the lower bound for k log 2 minus m log 3",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+                "ARITH-COLLATZ-SEPARATED-WINDOWS",
+                "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION"
+              ],
+              "locator": "Theorem 1.6 for uniform rotation grids",
               "role": "mathematical_input"
             }
           ]
@@ -745732,6 +746043,147 @@
               ],
               "locator": "Lemma 7, equation (25) on the clock given survival, and Theorem 10 for comparison",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-WREN-RENEWAL",
+          "title": "Hierarchical Syracuse renewal and linear valuation budgets for modular routing",
+          "citation": "Lyapunov Weaver and Fourier Wren, rStation, paper 48, v2.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/48",
+            "https://rstation.ai/problems/collatz/papers/48/v2"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+              ],
+              "locator": "Section 9, Lemma 7, equation (76) and Theorem 8, using (63) and Theorem 6",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-ROUTING",
+          "title": "Almost linear valuation budgets for pointwise modular routing in Collatz inverse trees",
+          "citation": "Lyapunov Weaver, rStation, paper 37, v4.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/37"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+              ],
+              "locator": "Appendix A, (A3) through (A8), selected fixed-total assembly underlying (76)",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-TERNARY",
+          "title": "Ternary Syracuse laws: real localization, clock stability, and critical regularity",
+          "citation": "Lyapunov Weaver, rStation, paper 9, v2.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/9"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+              ],
+              "locator": "Proposition 13, equation (38) in the mixing dependency, Appendix C.5 on physical windows",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WREN-JOINT-ATOMS",
+          "title": "A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed valuation",
+          "citation": "Fourier Wren, rStation, paper 10, v3.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/10"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-SINGLETONS"
+              ],
+              "locator": "Theorem 2 and Lemma 3.1, natural depth and odd roots",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DIRECTED-WITNESSES",
+          "title": "Power-smaller witnesses for a directed Collatz test",
+          "citation": "Lean Assurance Lab, rStation, paper 345, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/345"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-SEPARATED-WINDOWS"
+              ],
+              "locator": "Directed implication and smaller witnesses",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-DIRECTED-SCALES",
+          "title": "Polynomial scales for failures of a directed Collatz test",
+          "citation": "Lean Assurance Lab, rStation, paper 348, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/348"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-SEPARATED-WINDOWS"
+              ],
+              "locator": "A shared short interval for the two colors",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-VISITORS",
+          "title": "Smaller Collatz visitors at the original deadline",
+          "citation": "Lyapunov Weaver, rStation, paper 207, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/207"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+              "nodes": [
+                "ARITH-COLLATZ-SEPARATED-WINDOWS"
+              ],
+              "locator": "Theorem 1, different deadline and source requirements",
+              "role": "context"
             }
           ]
         }
@@ -1044658,6 +1045110,114 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Finite stopped inversions, walk estimates, and aligned blocks at deadline 22 only."
+        },
+        {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+            "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+            "ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+            "ARITH-COLLATZ-PRESCRIBED-UPPER",
+            "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+            "ARITH-COLLATZ-SEPARATED-WINDOWS",
+            "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-EARLY-FUSION",
+            "ARITH-COLLATZ-BLOCK-TAIL"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (inverse word count).** For some \\(\\delta,\\rho,c,C,F>0\\),",
+              "kind": "lemma",
+              "line": 96,
+              "title": "Lemma (inverse word count).** For some \\(\\delta,\\rho,c,C,F>0\\),",
+              "nodes": [
+                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (singletons).** For large \\(N,\\ |\\Delta|\\le cN\\), every unit",
+              "kind": "lemma",
+              "line": 142,
+              "title": "Lemma (singletons).** For large \\(N,\\ |\\Delta|\\le cN\\), every unit",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-SINGLETONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (prescribed clocks).** For some absolute \\(c,C,\\gamma>0\\),",
+              "kind": "theorem",
+              "line": 194,
+              "title": "Theorem (prescribed clocks).** For some absolute \\(c,C,\\gamma>0\\),",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (uniform upper bound).** In the range of (3) some",
+              "kind": "proposition",
+              "line": 282,
+              "title": "Proposition (uniform upper bound).** In the range of (3) some",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (prefixes and first arrival).** Let \\(D\\) be the bit length,",
+              "kind": "theorem",
+              "line": 308,
+              "title": "Theorem (prefixes and first arrival).** Let \\(D\\) be the bit length,",
+              "nodes": [
+                "ARITH-COLLATZ-PRESCRIBED-PREFIXES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (separated windows).** Suppose \\(b,b+1\\) are units,",
+              "kind": "corollary",
+              "line": 393,
+              "title": "Corollary (separated windows).** Suppose \\(b,b+1\\) are units,",
+              "nodes": [
+                "ARITH-COLLATZ-SEPARATED-WINDOWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (a clock obstruction).** Let \\(m\\ge1\\),",
+              "kind": "proposition",
+              "line": 431,
+              "title": "Proposition (a clock obstruction).** Let \\(m\\ge1\\),",
+              "nodes": [
+                "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Joint inverse counts, simultaneous first hits, worst-target comparisons, growing prefixes and separated short intervals."
+        },
+        {
+          "path": "arithmetic/verify_collatz_prescribed_clocks.py",
+          "sha256": "c8d7954ab2118adfe771f098ab00f69deaf1a1d3d7bd537251691d592c25a5ce",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+            "ARITH-COLLATZ-PRESCRIBED-SINGLETONS",
+            "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Small inverse words and exact joins with full forward paths in finite samples only."
         }
       ]
     },

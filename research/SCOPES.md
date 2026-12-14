@@ -93208,6 +93208,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
+### ARITH-COLLATZ-WORD-COUNT-DEVIATIONS
+
+[Inverse Collatz words at extra ternary depth beyond central totals](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** Using Weaver and Wren (76), all unit beta residues at depth n+r receive at least c 2^s 3^(-n-r) exp(-C(s-2n)^2/n)/sqrt(n) bounded-offset words for r and |s-2n| up to small fixed multiples of n, for n large. No letter cap claimed away from the center.
+
+**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-PRESCRIBED-SINGLETONS
+
+[First arrivals at a prescribed target, time and odd count](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** For each unit b, W=2^H/3^N, N large, |H-2N| and j at most cN, every residue modulo 3^j contributes at least c W exp(-C(H-2N)^2/N)/(3^j sqrt(N)) first hits from above in (Wb-W/4,Wb) at shortcut time H and count N. No merger input.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-PRESCRIBED-CLOCKS
+
+[Synchronized first arrivals at prescribed Collatz clocks](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** For unit b, N large, |H-2N|<=cN, k<=cN/log N, at least c W exp(-C(k^2+(H-2N)^2)/N)/(2^k sqrt(N)) aligned width 2^k blocks in (Wb-W/4,Wb) fuse early and hit b from above at H with count N. Can impose a ternary class on the left endpoint at corresponding cost.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-PRESCRIBED-UPPER
+
+[The worst target for prescribed clocks via opposite endpoint counts](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** In the prescribed range some unit b admits at most C W exp(-c(k+|H-2N|)^2/N)/(2^k sqrt(N)) aligned blocks with the given arrival and count, even without the window or first arrival. Elementary endpoint averaging.
+
+**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-PRESCRIBED-UPPER (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-PRESCRIBED-PREFIXES
+
+[Prescribed leading bits and synchronous first arrival at growing targets](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** For d=D-log2 b large, b prime to three, each h-bit prefix starting in one with h<=0.12 log2 d and k<=c d/log d gives at least c 2^(D-h-k) exp(-C k^2/d)/b aligned blocks of width 2^k with common first arrival from above per block and central clocks. Quantitative rotation input for growing prefixes.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped); ARITH-COLLATZ-PRESCRIBED-UPPER (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-SEPARATED-WINDOWS
+
+[Separated short intervals for ancestors of adjacent Collatz roots](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** For adjacent units b,b+1 with b>=8 and S large, at least c min(b,(log S)^0.12) disjoint intervals of length O(S) each have at least c S/sqrt(log S) unit starts per target at shared clocks. No affine pairing follows.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION
+
+[A clock obstruction for the directed Collatz pair in narrow real windows](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md)
+
+**Exact scope:** All parameter classes modulo 2^K 3^j at small linear depths occur in both ancestor lists, but exact pairing of A(t),B(t) in the quarter-width windows for A(m),B(m) requires an odd count difference at least a constant times B(m)^(1/4.06), excluding polynomial central scales for large m. No claim for unrestricted offsets.
+
+**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
