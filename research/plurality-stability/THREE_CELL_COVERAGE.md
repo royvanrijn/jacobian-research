@@ -410,6 +410,17 @@ open \(.28b\) disk. These exclusions require only maximality.
 The numerical step bounds do not supply the ordered-chain
 conclusion of SJ2.
 
+[EM1–EM4](THREE_CELL_EARLY_MERGERS.md) allow these paths to
+merge arbitrarily. Every connected group at step \(.12b\)
+in the same disk admits a cover by radius-\(.28b\) disks.
+In any spanning tree of the center contacts, at most one
+site three or more steps from both ends of a longest path
+supports a branch off that path. At \(h\le .004\) there is
+none six or more steps from both ends. Away from the ends,
+overlapping covering disks on the path have index gap at
+most six. Thin multiple traces inside the cover and larger
+gaps between groups remain possible.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
