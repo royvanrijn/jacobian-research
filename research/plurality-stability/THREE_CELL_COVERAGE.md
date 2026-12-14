@@ -10,11 +10,11 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le18073/20000=.90365\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) · [Angular mixtures AVM1–AVM2](THREE_CELL_ANGULAR_VARIANCE_MIXTURES.md) · [Joint angular mixtures JAM1–JAM4](THREE_CELL_JOINT_ANGULAR_MIXTURES.md) · [Radial mixtures CRM1–CRM3](THREE_CELL_RADIAL_MIXTURES.md) |
+| \(0<r\le23/25=.92\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) |
 | \(1-2\cdot10^{-96}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.90365,1-2\cdot10^{-96})\).
+\((.92,1-2\cdot10^{-96})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -40,9 +40,12 @@ of several prices on one profile. Together with JAM4 this gives
 unrestricted uniqueness through .90365. For first-moment norm
 above .04 in the MS1 region, any competitive spectrum must also
 pass a finite test on its Hermite weights through .92 or .95.
-For real powers
+[GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) use three shared Gram
+coordinates per scalar state to prove the aligned inequality on
+[.9025,.92] without width restrictions. The six certificates pay
+for rounding and the rate interpolation together. For real powers
 sufficiently close to two, uniqueness extends a positive distance
-past .90365.
+past .92. The extra distance is qualitative.
 
 [One fixed moment through .95](THREE_CELL_FIXED_MOMENT_095.md)
 gives a necessary condition on the whole band from .9035 to .95.
@@ -62,8 +65,8 @@ Hermite weight cutoff \(9/(8\pi)-.0000473\), WC2 and CR6 imply that
 a finite level succeeds on \([.9005,.9025]\). Its size is unknown.
 On \([.9025,.920]\) the [inner comparison](THREE_CELL_D900_INNER_0920.md)
 gives the necessary cutoff \(9/(8\pi)-1.68\cdot10^{-7}\).
-With this cutoff a finite level succeeds on \([.9025,.90365]\) by CRM2
-and CR6. Existence for the whole band through .920 remains open.
+With this cutoff a finite level succeeds on \([.9025,.92]\) by
+GPW2 and CR6. The size of the level is unknown.
 The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
 the original circle example at high rank and constructs different
 false gains at every prescribed finite rank without the cutoff.
@@ -78,13 +81,10 @@ head supply the right reserves: four boxes at .898 and six at .899.
 At .9005 the [inner comparison](THREE_CELL_D900_BAND_09005.md)
 joins the global exterior prices without conditional moment boxes.
 The simultaneous comparison closes the slab through .9025.
-The first checkpoint is unrestricted coverage through **.920**.
-A direct comparison over this first band, including equality, closes
-the checkpoint. Alternatively, prove uniqueness independently at
-.920 and exclude all rightmost failures in the intervening band.
-The rightmost-failure argument treats uniqueness failures as well
-as strict value failures. A right-contact exclusion on a subband
-cannot join an upper endpoint with unresolved optimality. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
+The [shared Gram bound](THREE_CELL_GRAM_PRICES.md) closes the
+next band through .92 by direct comparison. Beyond .92, a
+right-contact exclusion still requires optimality at the upper
+endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
 
 ## A test over the whole open interval
 
@@ -147,7 +147,7 @@ between the principal faces, controlling the endpoints by Gaussian
 flux. After locating the junction they give cubic perimeter excess
 and rigidity under both comparisons through \(h=\sin\theta=.0001\).
 Every nonsimplex minimum-ratio witness satisfies
-\(\arcsin(.0001)<\theta<\arccos(.90365)\).
+\(\arcsin(.0001)<\theta<\arccos(.92)\).
 The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
@@ -492,6 +492,10 @@ It tests the geometric bounds alone.
 
 ## The .920 checkpoint
 
+[GPW1–GPW2](THREE_CELL_GRAM_PRICES.md) cover the entire checkpoint.
+The following component tests give alternative exclusions, some
+of which also apply above .92.
+
 Dimension reduction applies to the actual maximizers. Use the same
 label order and physical frame for all probes of the resulting planar
 partition. Let \(p(t)\) be its width law. Write the two exact physical
@@ -569,14 +573,12 @@ SH2 lower bound. Six systems on a finer width grid would remove
 the cost hypothesis at reserve .043. Their feasibility remains
 open. At .92, a pair law obstruction rules out carrying the
 coarse .049 reserve to this mesh.
-Exclusion of all profiles in any SH2 row remains open.
+[GPW3](THREE_CELL_GRAM_PRICES.md) excludes SH2 row 16 for every
+actual balanced width law under the SH2 lower bound on D. The
+band proof bypasses the signs of the other rows.
 
-Apply the following cases in order, taking any subsequent region
-only after removing earlier ones. A direct proof may remove a
-candidate by a direct comparison or a necessary winner test.
-A contact proof may also apply the derivative tests. The split
-is exhaustive by membership, with an explicit unclassified
-complement.
+The first-head comparisons below have overlapping domains. The
+last row also covers the complement of the earlier comparisons.
 
 | Case on \([.892,.920]\) | Status and remaining condition |
 | --- | --- |
@@ -586,7 +588,7 @@ complement.
 | \(y_1\ge.115\), or \(x_1\le.115,\ y_1\ge.105\) | **Proved** for every second head and ordinary angular arrangement. [Simultaneous upper strip SP92](THREE_CELL_D900_SIGNED_BAND_0920.md) · [Earlier \(.125\) strip](THREE_CELL_D900_FAR_WEST_125_0920.md) |
 | \(.124\le x_1<.138\) and \(y_1\ge.0862\) | **Proved**, from the upper part of original root 249 and all of original root 250. [Root 249 upper comparison](THREE_CELL_D900_RESIDUAL_ROOT249_UPPER_0920.md) · [Root 250 floor](THREE_CELL_D900_RESIDUAL_ROOT250_FLOOR_0920.md) |
 | \(b_1\le.001\) or mean circular mass discrepancy at most .0005 | **Proved** with arbitrary width excursions. [IB92 and quantitative planar stability IS92](THREE_CELL_D900_INNER_0920.md) |
-| Any first pair outside these cases | **Unresolved after applicable direct and maximizing tests.** Some such families are covered, including the guarded binary annulus and the signed width-floor family below. A complete cover of the rest, or a theorem reducing actual maximizers to the proved cases, is missing. [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) |
+| Any first pair outside these cases | **Proved** by [GPW1–GPW2 and the lower interval](THREE_CELL_GRAM_PRICES.md). [Guarded binary region](THREE_CELL_D900_BINARY_ANNULUS.md) gives another special case. |
 
 Outside the direct first-head covers, a candidate lies in the ordered
 support polygon with \(b_1>.001\). In particular \(x_1>.001/\sqrt6\)
@@ -747,18 +749,10 @@ partition. The integrated correction remains open.
 
 ## Three missing implications
 
-1. **Cover the unclassified first heads at .920.** The direct comparisons
-   now cover every feasible first head with \(x_1\ge.138\) or
-   \(y_1\ge.115\), as well as \(x_1\le.115,\ y_1\ge.105\).
-   The [simultaneous comparison](THREE_CELL_D900_SIGNED_BAND_0920.md)
-   clears all 18 products in the [western benchmark](THREE_CELL_D900_FAR_WEST_120_JOINT_BENCHMARK_0920.md).
-   On \([.9025,.920]\) SB92 requires \(b_2^2<(32/3)b_1^2\)
-   for any nonconstant competitive profile. [IB92](THREE_CELL_D900_INNER_0920.md)
-   excludes the entire ball \(b_1\le.001\). In the remaining windows
-   SC92 would suffice with endpoint deficits of \(.020b_1^2\) on the
-   five slabs, or use the smaller debit from the
-   [two-probe comparison](THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md)
-   where it helps.
+1. **Extend the comparison above .92.** Test the shared Gram
+   prices at .95 and bound the intermediate rates with the same
+   radius cost. The radial interpolation, the tails and the
+   small-energy comparison need estimates valid above .92.
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613. The common
    polar body retains one ordinary partition across all probes.
@@ -812,5 +806,4 @@ partition. The integrated correction remains open.
    · [Relative slope current](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md)
 
 No conditional interval in this ledger fills the unrestricted gap
-without its missing implication. Once the first band closes, the
-same proof obligations apply to the surviving profiles above .920.
+above .92 without its missing implication.
