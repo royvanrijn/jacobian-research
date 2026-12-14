@@ -130756,7 +130756,7 @@
           "id": "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-COMPONENT-CRITERION",
           "title": "All-degree component criterion for one arbitrary factor and a single-cycle tail",
           "state": "proved",
-          "scope": "For s>=2 single-cycle tail factors q_i and one nonidentity partition lambda with k=1+sum(q_i-1), exactly two full components iff all q_i are odd and lambda has distinct parts; otherwise one. Uses the actual published CGPT isoresidual theorem via a complete written df/f and label quotient bridge. Every block divisor is div(gcd(lambda)) union{N}; actual group Alt_n^D<P_N> for all-odd tails and S_n wr C_D otherwise, with trivial deck. Exact total/connected orbit counts are supplied; separate split sizes and reduced finite-group lift identification remain open.",
+          "scope": "For s>=2 single-cycle tail factors q_i and one nonidentity partition lambda with k=1+sum(q_i-1), exactly two full components iff all q_i are odd and lambda has distinct parts; otherwise one. Uses the actual published CGPT isoresidual theorem via a complete written df/f and label quotient bridge. Every block divisor is div(gcd(lambda)) union{N}; actual group Alt_n^D<P_N> for all-odd tails and S_n wr C_D otherwise, with trivial deck. The separate F4–F7 results supply the split degrees and finite group labels.",
           "canonical_source": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
           "checker": "arithmetic/verify_polynomial_single_cycle_tail.py",
           "artifact_hash": "sha256:3bda1f5a29e9288d84381fb7ae53f52def755e176f50a92c59ef8c4436b517b1",
@@ -130774,8 +130774,7 @@
           "scope_limits": [
             "At least two tail factors, each exactly one nontrivial cycle; arbitrary multiple-disconnected-factor passports remain outside the theorem.",
             "Primary differential theorem is imported with its actual labeled/nonresonant hypotheses and residue convention; local bridge is written, not independently reviewed.",
-            "A sufficient geometric parity is supplied; it is not automatically a reduced Schur invariant of the finite actual group.",
-            "The exact summed split count does not give the two separate sizes; that obligation remains open beyond previously classified cases.",
+            "F1–F3 alone give the summed split count. F4–F7 give the separate sizes and actual group distinction.",
             "Independent replay, formal verification and external review are not asserted."
           ]
         },
@@ -130862,7 +130861,7 @@
           "id": "ARITH-POLYNOMIAL-FIRST-DEFICIT-MONODROMY-AND-COMPONENT-REDUCTION",
           "title": "First-deficit polynomial monodromy and a determinant component criterion",
           "state": "proved",
-          "scope": "At the positive first deficit s=p-k-1, every actual group is S_N except one imprimitive passport family(a^2 1^(2b-2)),(b^2 1^(2a-2)),T. That entire imprimitive part is one counted S2-wr-A_m/S_m component, with all blocks/deck. Every remaining component is indexed exactly by finite label orbits of admissible geometric factors of one explicit moment determinant; lower rank cannot contribute extra components. The degree6 determinant factors are proved geometrically. Twelve bounded passports are completely classified. Uniform determinant factor-orbit and separate primitive-degree evaluation remain open.",
+          "scope": "At the positive first deficit s=p-k-1, every actual group is S_N except one imprimitive passport family(a^2 1^(2b-2)),(b^2 1^(2a-2)),T. That entire imprimitive part is one counted S2-wr-A_m/S_m component, with all blocks/deck. Every remaining component is indexed exactly by finite label orbits of admissible geometric factors of one explicit moment determinant; lower rank cannot contribute extra components. The degree6 determinant factors are proved geometrically. Twelve bounded passports are completely classified. The separate Z5 and C5 theorems evaluate the factor orbits and degrees.",
           "canonical_source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
           "checker": "arithmetic/verify_polynomial_first_deficit.py",
           "artifact_hash": "sha256:e6332460b3022183191e73635215ebab17ee5e1f170dc3399943eb23f28a1888",
@@ -130878,8 +130877,7 @@
           "dependency_coverage": "partial",
           "verification_note": "Internal PASS:ten2<=a<=b<=5 two-component passports plus complete degree8/9 mixed first-deficit passports, representing1894278 literal tuples via exact absolute quotients. Degree6 determinant bidegree grid, rational parametrization, nonsquare discriminant and admissible involution chart checked. Uniform claims use written budget/determinant proofs, not bounded extrapolation.",
           "scope_limits": [
-            "Uniform primitive connectedness is not asserted; geometric determinant factors and their finite label action remain to be classified.",
-            "Uniform separate primitive component sizes/degrees remain open.",
+            "U3 gives the reduction. C5 and Z5 evaluate the finite label quotient, leaving pre-quotient factorization separate.",
             "No rational factorization is substituted for geometric factorization.",
             "Only positive first deficit; deeper and zero-simple passports remain outside this result.",
             "Independent replay, external review and formal verification remain pending; no novelty claim."
@@ -130931,7 +130929,7 @@
           "dependency_coverage": "partial",
           "verification_note": "Internal PASS:48 exact general models,192 independent local-residue comparisons,20 quadratic discriminants throughb64 plus exact Q[b] jet,10 complete two-component passports throughdegree28 representing505875 literals. Uniform closure uses the written odd-valuation proof and independent existence count, not finite extrapolation.",
           "scope_limits": [
-            "Complete component count only for the a3 family (and the separate min2 predecessor); X1-X4 now close every duplicated length; other first-deficit/deeper profiles remain open.",
+            "Complete component count only for the a3 family (and the separate min2 predecessor); X1-X4 now close every duplicated length; other deeper profiles remain open.",
             "The geometric irreducibility statement concerns the pair-unordered plane model; no unjustified ordered-root irreducibility is assumed.",
             "No genus or rationality assertion for that quadratic curve or its final finite quotient.",
             "Independent mathematical review, replay and formal verification remain pending; no novelty claim."
@@ -130958,7 +130956,7 @@
           "verification_note": "Internal PASS:40 ordered normalization domains,339 matching escapes,455 distance pairs,1939 changes of each distance,1134 star controls,10 complete passports with726819 literals. Uniform closure uses the written four-core argument, not finite extrapolation.",
           "scope_limits": [
             "Complete all-length classification for this three-factor duplicated-cycle family.",
-            "Other first-deficit profiles, deeper deficits and zero-simple passports remain in scope and open outside resolved families.",
+            "C5 and Z5 settle the positive first deficit. Other profiles are subject to C6 and the remaining deeper and zero-simple questions.",
             "No geometric irreducibility or genus/rationality claim for every auxiliary residue model before finite label quotients.",
             "Independent mathematical review, replay and formal verification remain pending; no novelty claim."
           ]
@@ -130983,7 +130981,7 @@
           "dependency_coverage": "partial",
           "verification_note": "Internal PASS:85 domains,452 matching escapes,336 distance pairs,780 changes of each distance,672 role exchanges,1272 star controls and31 complete pure-braid passports with774027 literals. Uniform statements use the written proof;3+1 additionally imports F2's primary theorem.",
           "scope_limits": [
-            "Y1-Y5 classify k2,s1,p4; Z1-Z5 now close all k2 first deficits. k>=3 remains open outside resolved families.",
+            "The two-heavy case is complete by Z5. The separate C5 theorem handles k>=3.",
             "Pure means individually marked branch strands on a fixed ordered passport, not additional labels on cycles within a factor.",
             "No auxiliary residue-curve irreducibility, rationality or genus assertion.",
             "Deeper deficits, zero-simple passports and the full lifting-obstruction goal remain open.",
@@ -131010,7 +131008,7 @@
           "dependency_coverage": "partial",
           "verification_note": "Internal PASS:56 states/782 constructive controls,48 complete graph domains/20272 forests and5 complete pure-braid passports representing4435268 literals. Uniform proof uses the primary labeled isoresidual theorem plus explicit refinement-phase correction.",
           "scope_limits": [
-            "Complete positive first deficit for k2; k>=3, deeper and zero-simple profiles remain open outside resolved families.",
+            "The two-heavy case is complete by Z5. The separate C5 theorem handles k>=3.",
             "Cabling connectivity uses labeled R-cycles; unmarked bundled connectivity alone is insufficient.",
             "Pure marks branch strands, not additional cycle labels within the two original heavy factors.",
             "No auxiliary determinant geometric irreducibility, genus or rationality assertion.",
@@ -137335,6 +137333,153 @@
           "artifact_hash": "sha256:62ab687a385a230c2472771a1ca3f722b193dcdf93f1e75f47751b1cc27cc8df",
           "review_status": "internal_only",
           "verification_note": "Internal written deduction using V_2. Finite tests of two rational maps and six-letter inequalities only. No independent review, formal proof or priority claim."
+        },
+        {
+          "id": "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION",
+          "title": "Balanced orientation for a strict partition and grouped odd cycles",
+          "scope": "For minimal polynomial tuples with a strict distinguished partition including fixed points and at least one other factor, all other cycles odd, the reduced incidence determinant on distinguished cycles is a full braid invariant. Each sign takes half the literal and absolute tuples at each ordered placement. Grouped cycles are allowed. Connectivity within each sign is not asserted here.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated geometric and combinatorial inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For minimal polynomial tuples with a strict distinguished partition including fixed points and at least one other factor, all other cycles odd, the reduced incidence determinant on distinguished cycles is a full braid invariant. Each sign takes half the literal and absolute tuples at each ordered placement. Grouped cycles are allowed. Connectivity within each sign is not asserted here.",
+          "sources": [
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+              "locator": "F4, path determinants and the list involution"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+          "title": "Exact separate degrees for the split single-cycle tails",
+          "scope": "For strict lambda with k parts and s>=2 individual odd cycles, each of the two full components has L0 N^s (k-1)!/2 literal tuples and L0 N^(s-1) (k-1)!/2 absolute classes, L0 the number of placements. At fixed placement divide each by L0. The sign partition is the geometric parity partition.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated geometric and combinatorial inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For strict lambda with k parts and s>=2 individual odd cycles, each of the two full components has L0 N^s (k-1)!/2 literal tuples and L0 N^(s-1) (k-1)!/2 absolute classes, L0 the number of placements. At fixed placement divide each by L0. The sign partition is the geometric parity partition.",
+          "sources": [
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+              "locator": "F5, two components and the ordered count"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER",
+          "title": "A reduced quadratic invariant for split odd tails with matching classes",
+          "scope": "For F5 with some part divided by D even, an equivariant choice of Schur lift via oriented returns gives opposite central signs on the two components, for every D. This is a stem double cover of the actual group and descends through reduction at the specified classes. No claim computing its entire reduced multiplier.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated geometric and combinatorial inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For F5 with some part divided by D even, an equivariant choice of Schur lift via oriented returns gives opposite central signs on the two components, for every D. This is a stem double cover of the actual group and descends through reduction at the specified classes. No claim computing its entire reduced multiplier.",
+          "sources": [
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+              "locator": "F7, top exterior parts and the central product over blocks"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+          "title": "One pure component for each first deficit with at least three nonsimple factors",
+          "scope": "For k>=3 finite non-transpositions with p nontrivial cycles and s=p-k-1>=1 transpositions, there is one pure braid orbit per fixed ordered passport and one full orbit, both literal and absolute. The group is S_N with deck one. Ordered literal size is N^(k+s-1) times the product of (h_i−1)! divided by the part multiplicity factorials, h_i counting all parts. Full size multiplies by type placements and absolute size divides by N.",
+          "proof_type": "written proof with exact finite word enumeration and imported labeled component theorem",
+          "evidence": [
+            "arithmetic/verify_polynomial_colored_paths.py"
+          ],
+          "verification_note": "Internal CPython 3.12.3 enumeration in C4 for t from three to five. Larger t use the written argument. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For k>=3 finite non-transpositions with p nontrivial cycles and s=p-k-1>=1 transpositions, there is one pure braid orbit per fixed ordered passport and one full orbit, both literal and absolute. The group is S_N with deck one. Ordered literal size is N^(k+s-1) times the product of (h_i−1)! divided by the part multiplicity factorials, h_i counting all parts. Full size multiplies by type placements and absolute size divides by N.",
+          "sources": [
+            {
+              "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+              "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+              "locator": "C5, canonical path with an outside sheet and class count"
+            },
+            {
+              "path": "arithmetic/verify_polynomial_colored_paths.py",
+              "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5",
+              "locator": "C4 exact small word graphs"
+            }
+          ],
+          "checker": "arithmetic/verify_polynomial_colored_paths.py",
+          "artifact_hash": "sha256:df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5"
+        },
+        {
+          "id": "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD",
+          "title": "An index bound for connectivity with individual cycles",
+          "scope": "Let t>=2 finite factors with multiple nontrivial cycles have b such cycles in total. Assume at least two further individual cycles, including s>=1 transpositions, with other individual cycles contributing index r. If s+r>=b−t−1, there is one pure orbit per order and one full orbit with S_N, deck one and C5 sizes. This includes every positive second deficit with t>=2 and at least one additional individual cycle of length >=3.",
+          "proof_type": "written proof with exact finite word enumeration and imported labeled component theorem",
+          "evidence": [
+            "arithmetic/verify_polynomial_colored_paths.py"
+          ],
+          "verification_note": "Internal CPython 3.12.3 enumeration in C4 for t from three to five. Larger t use the written argument. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Let t>=2 finite factors with multiple nontrivial cycles have b such cycles in total. Assume at least two further individual cycles, including s>=1 transpositions, with other individual cycles contributing index r. If s+r>=b−t−1, there is one pure orbit per order and one full orbit with S_N, deck one and C5 sizes. This includes every positive second deficit with t>=2 and at least one additional individual cycle of length >=3.",
+          "sources": [
+            {
+              "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+              "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+              "locator": "C6, equation (2), two-color cases and bundled group"
+            },
+            {
+              "path": "arithmetic/verify_polynomial_colored_paths.py",
+              "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5",
+              "locator": "C4 exact small word graphs"
+            }
+          ],
+          "checker": "arithmetic/verify_polynomial_colored_paths.py",
+          "artifact_hash": "sha256:df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5",
+          "bounds": [
+            {
+              "quantity": "Combined index s+r",
+              "sense": "upper",
+              "domain": "Failure of pure transitivity among minimal polynomial passports with t>=2 multiply ramified factors containing b nontrivial cycles, at least two individual tail cycles including s>=1 transpositions and other single cycles of total index r",
+              "expression": "b−t−2"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -138007,20 +138152,20 @@
         {
           "node": "GAP-ARITH-POLYNOMIAL-PRIMITIVE-SN-AN-COMPONENTS",
           "kind": "mathematical",
-          "question": "Classify primitive Sn/An passports beyond the single-cycle-tail and earlier involution/simple families; complete separate split degrees and actual finite lifting labels.",
-          "source": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md"
+          "question": "Classify the remaining primitive symmetric and alternating polynomial passports beyond the positive first deficit and C6.",
+          "source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md"
         },
         {
           "node": "GAP-ARITH-POLYNOMIAL-IMPRIMITIVE-LIFT-GLUING",
           "kind": "mathematical",
-          "question": "Complete imprimitive classification using the restricted inner-braid action, beyond the proved fibre2/3/4 and free-cyclic subdomains.",
+          "question": "Classify the remaining imprimitive polynomial components under restricted return braids, with blocks, deck, sizes and genuine lifts.",
           "source": "arithmetic/POLYNOMIAL_PASSPORT_QUARTIC_RETURN_CLASSIFICATION.md"
         },
         {
           "node": "GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION",
           "kind": "mathematical",
-          "question": "Complete the actual-group and intrinsic-class-specific reduced lifting classification beyond D1-D7's quadratic/cubic cases.",
-          "source": "arithmetic/POLYNOMIAL_INTRINSIC_CLASSES_AND_LIFTING.md"
+          "question": "Determine complete reduced lifting data for the remaining actual groups and classes beyond the single-cycle tail dichotomy.",
+          "source": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md"
         },
         {
           "node": "VERIFY-ARITH-POLYNOMIAL-PASSPORT-COMPONENT-PROOF",
@@ -138031,8 +138176,8 @@
         {
           "node": "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS",
           "kind": "mathematical",
-          "question": "Classify all components of arbitrary genus-zero polynomial passports with disconnected higher-index factors; unrestricted connectivity is not the target.",
-          "source": "arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md"
+          "question": "Classify all remaining minimal polynomial passports, including deeper deficits, zero-simple cases and the outstanding return and lifting problems.",
+          "source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md"
         },
         {
           "node": "GAP-ARITH-POLYNOMIAL-LARGER-FIBRE-RETURN-ORBITS",
@@ -138073,13 +138218,7 @@
         {
           "node": "VERIFY-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-COMPONENTS",
           "kind": "verification",
-          "question": "Independently review/replay the CGPT polynomial bridge and exact group statement.",
-          "source": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md"
-        },
-        {
-          "node": "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES",
-          "kind": "mathematical",
-          "question": "Determine the separate degrees of the two geometric-parity components for every strict all-odd single-cycle-tail passport.",
+          "question": "Independently review/replay the CGPT polynomial bridge and exact group statement. Include F4–F7, review orientation, class comparison and lifts.",
           "source": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md"
         },
         {
@@ -138107,15 +138246,9 @@
           "source": "arithmetic/POLYNOMIAL_STABLE_HERMITE_CONNECTIVITY.md"
         },
         {
-          "node": "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS",
-          "kind": "mathematical",
-          "question": "Classify admissible geometric first-deficit determinant factor orbits and separate component degrees.",
-          "source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md"
-        },
-        {
           "node": "VERIFY-ARITH-POLYNOMIAL-FIRST-DEFICIT-REDUCTION",
           "kind": "verification",
-          "question": "Independently audit/replay the first-deficit monodromy, determinant and bounded component proofs.",
+          "question": "Independently audit/replay the first-deficit monodromy, determinant and bounded component proofs. Include C1–C6, review phase transport, colored paths, twelve finite word graphs and the extended threshold.",
           "source": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md"
         },
         {
@@ -138418,17 +138551,17 @@
         "R1–R6 of POLYNOMIAL_PASSPORT_QUARTIC_RETURN_CLASSIFICATION.md identify every return transport as an inner Artin braid, classify all fibre4 gluing by a four-state A4 action, realize every possible split pattern and lift every inner component obstruction through cyclic outer covers. For every d>=2, at least six components have the same embedded A11 wr C_d. Together with L4/L5, fibres2/3/4 and the free-cyclic family are established; primitive Sn/An, remaining fibres>=5 and reduced lifting data keep the full goal open.",
         "B1–B6 of POLYNOMIAL_INVOLUTION_COMPONENT_CLASSIFICATION.md classify every full component for two bundled involutions A,B>=2 and any positive number of transposition factors. The labels come from published Bogatyrev-Gendron Corollary2, and new internal derivations give the literal S_n-wr-dihedral monodromy, all block divisors, deck groups and exact Mobius/factorial sizes. There is one primitive Sn component when both bundled involutions have fixed points. For every odd prime p>=5 there are exactly two same-group S_p-wr-C2 components on2p sheets. Other primitive passports, remaining return actions and reduced lifting classification stay open.",
         "D1–D7 of POLYNOMIAL_INTRINSIC_CLASSES_AND_LIFTING.md separate intrinsic branch-class refinement from genuine reduced lifting. Sn transposition classes kill the reduced multiplier; A7 DT triples and H576 coupling have genuine cubic separation, inherited by every cyclic fibre size in the stated C_b-wr-A7 sector. A strict spin-class criterion gives a primitive A15 passport with three finite values and exactly two8100-tuple components with identical intrinsic data. The full objective remains complete component classification; general primitive connectivity is false, and all other groups/classes/return actions still require their exact classification.",
-        "E1–E3 of POLYNOMIAL_TWO_TRIPOD_COMPONENTS.md classify every five-cycle/two3cycle polynomial passport: two components precisely for distinct cycle lengths, one otherwise; exact counts, actual group (Alt_n)^D<P_N>, all gcd block systems and trivial deck. Pair twists normalize attachment offsets and A5 zero-offset moves prove sufficiency. Uniform lifting values and other passports remain open.",
-        "F1–F3 of POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md import the actual CGPT2026 fixed-residue theorem through a written df/f bridge: one arbitrary nonidentity lambda plus s>=2 single-cycle tails has two components exactly for strict lambda and all-odd tails, otherwise one. All actual groups/gcd block systems/decks are explicit. Separate split degrees and finite lifting identification remain open; arbitrary multiple-disconnected-factor passports remain outside the result.",
+        "E1–E3 of POLYNOMIAL_TWO_TRIPOD_COMPONENTS.md classify every five-cycle/two3cycle polynomial passport: two components precisely for distinct cycle lengths, one otherwise; exact counts, actual group (Alt_n)^D<P_N>, all gcd block systems and trivial deck. Pair twists normalize attachment offsets and A5 zero-offset moves prove sufficiency. F6–F7 now give the actual group distinction for every strict profile.",
+        "F1–F3 of POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md import the actual CGPT2026 fixed-residue theorem through a written df/f bridge: one arbitrary nonidentity lambda plus s>=2 single-cycle tails has two components exactly for strict lambda and all-odd tails, otherwise one. All actual groups/gcd block systems/decks are explicit. F4–F7 give equal sizes and the precise intrinsic versus lifting distinction. The two components have different intrinsic classes exactly when all parts divided by their gcd are odd.",
         "G1–G4 of POLYNOMIAL_PERIOD_DIAGONALS_AND_POWER_PHASES.md give every passport as a colored integer-period diagonal and a finite rational-cell reduction via the explicitly imported November2026 CMST period model. Root gcd produces canonical power phases, which are insufficient: the exact quartic-square parameters(9+/-3sqrt3)/16 give the same-phase/same-class H576 cubic pair. General graph construction/classification and full-branch quotient actions remain open; connected ambient fibers can contain genuinely cubic-split positive-dimensional diagonals.",
         "J1–J4 of POLYNOMIAL_HERMITE_POWER_PHASE_CHARTS.md give exact rational coefficient models for the positive-dimensional stable family(2^n),(2^a1^(2n-2a)),T^(n-a-1),n>2a>=4. Every phase component is rational overQ of dimension n-a-1, with S_n-wr-C2, all blocks/deck and exact sizes. A working Hermite/norm generator and degree10 surfaces test grouped critical-value diagonals. This is a separate proof/model for previously classified counts; it does not implement general period graphs or add a genuine lifting split.",
         "K1–K6 of POLYNOMIAL_STABLE_HERMITE_CONNECTIVITY.md classify all arbitrary polynomial passports with s>=max(1,p-k), p the total nontrivial cycles and k the number of non-transposition factors: one component, full CRT/moment coefficient spaces, rational root-marked locus, unirational affine quotient and exact actual groups/blocks/decks/counts. A moving-point Vandermonde Jacobian and polynomial-product conormal bound exclude every deficient-rank component. At least two such factors force S_N; a single factor has the gcd cyclic wreath group. The degree6 DT,DT,T split lies one level below. General lower-simple and zero-simple classification stays open.",
-        "U1–U5 of POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md resolve all actual monodromy/blocks/decks at s=p-k-1>=1 and the unique imprimitive component family: two duplicated single-cycle quotient factors plus oneT, groupS2-wr-A_m/S_m and exact sizes. All remaining components correspond exactly to finite label orbits of admissible geometric factors of one explicit moment determinant. Degree6 factors are proved geometrically;12 bounded passports representing1894278 literals are fully classified. Uniform factor-orbit evaluation and separate primitive component degrees remain open.",
-        "V1–V4 of POLYNOMIAL_DT_DUPLICATED_CYCLE_COMPONENTS.md close the complete min(a,b)=2 first-deficit duplicated-cycle family for everyb>=2: exactly two full components, actual S_(2b+2) and S2-wr-S_(b+1), all blocks/decks and separate exact sizes. The unordered critical-pair quotient makes the primitive residue equation linear, yielding rational moduli fields and uniform rational CRT witnesses in both sectors. Forty exact charts and11 complete bounded passports support the proof. The separate quadratic theorem closesmin3; X1-X4 close all duplicated lengths; other unresolved first-deficit and deeper profiles remain open.",
+        "U1–U5 of POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md resolve all actual monodromy/blocks/decks at s=p-k-1>=1 and the unique imprimitive component family: two duplicated single-cycle quotient factors plus oneT, groupS2-wr-A_m/S_m and exact sizes. All remaining components correspond exactly to finite label orbits of admissible geometric factors of one explicit moment determinant. Degree6 factors are proved geometrically;12 bounded passports representing1894278 literals are fully classified. Z5 and C5 give one admissible geometric factor orbit except for the repeated-pair case, where there are two.",
+        "V1–V4 of POLYNOMIAL_DT_DUPLICATED_CYCLE_COMPONENTS.md close the complete min(a,b)=2 first-deficit duplicated-cycle family for everyb>=2: exactly two full components, actual S_(2b+2) and S2-wr-S_(b+1), all blocks/decks and separate exact sizes. The unordered critical-pair quotient makes the primitive residue equation linear, yielding rational moduli fields and uniform rational CRT witnesses in both sectors. Forty exact charts and11 complete bounded passports support the proof. The separate quadratic theorem closesmin3; X1-X4 close all duplicated lengths; other unresolved deeper profiles remain open.",
         "W1–W3 of POLYNOMIAL_DUPLICATED_THREE_CYCLE_COMPONENTS.md close every min(a,b)=3 duplicated-cycle passport: exactly two full components, actualS_(2b+4) andS2-wr-A_(b+2)/S_(b+2) according to parity, all blocks/decks and separate sizes. The primitive quadratic residue model has discriminant first jet2b^2(b+1), proving geometric irreducibility overC(t) for allb. W1 also gives an explicit degree-min(a,b)-1 residue polynomial with no hidden vertical factors for all lengths. X1-X4 independently close every duplicated length; all other unresolved profiles remain open.",
-        "X1–X4 of POLYNOMIAL_DUPLICATED_CYCLE_PATH_NORMALIZATION.md classify all duplicated-cycle passports(a^2 1^(2b-2)),(b^2 1^(2a-2)),T for alla,b>=2. Exactly four complementary core shapes reduce to one primitive path orbit by opposite-color captures and independent cyclic-distance moves; the aligned matching gives the sole quadratic imprimitive orbit. Actual groups, every block/deck and exact separate sizes are determined. No auxiliary residue-curve irreducibility is required. Other first-deficit, deeper and zero-simple profiles remain open outside resolved families.",
-        "Y1–Y5 of POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md close every admissible k2,s1,p4 first deficit under full and fixed-order pure braids. Arbitrary two-cycle pairs normalize by three support-mismatch escapes and star reattachments exchanging internal/leaf roles; exactly one primitiveS_N component occurs, plus one quadratic component only when both pairs repeat. The3+1 split follows from the even-tail component criterion. All groups/blocks/decks and separate exact counts are explicit. Z1-Z5 now close all k2 first deficits; k>=3, deeper and zero-simple cases remain in the goal.",
-        "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. First-deficit k>=3, deeper and zero-simple cases remain open outside resolved families.",
+        "X1–X4 of POLYNOMIAL_DUPLICATED_CYCLE_PATH_NORMALIZATION.md classify all duplicated-cycle passports(a^2 1^(2b-2)),(b^2 1^(2a-2)),T for alla,b>=2. Exactly four complementary core shapes reduce to one primitive path orbit by opposite-color captures and independent cyclic-distance moves; the aligned matching gives the sole quadratic imprimitive orbit. Actual groups, every block/deck and exact separate sizes are determined. No auxiliary residue-curve irreducibility is required. Deeper and zero-simple profiles remain open outside resolved families.",
+        "Y1–Y5 of POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md close every admissible k2,s1,p4 first deficit under full and fixed-order pure braids. Arbitrary two-cycle pairs normalize by three support-mismatch escapes and star reattachments exchanging internal/leaf roles; exactly one primitiveS_N component occurs, plus one quadratic component only when both pairs repeat. The3+1 split follows from the even-tail component criterion. All groups/blocks/decks and separate exact counts are explicit. Z1-Z5 now close all k2 first deficits; C5 settles k>=3.",
+        "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. C5 covers all k>=3 positive first deficits. C6 counts the entire index of the individual cycles when at least two are present, including a transposition.",
         "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
         "The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.",
         "Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.",
@@ -138690,12 +138823,10 @@
         "VERIFY-ARITH-POLYNOMIAL-INTRINSIC-CLASSES-AND-LIFTING",
         "VERIFY-ARITH-POLYNOMIAL-TWO-TRIPOD-CLASSIFICATION",
         "VERIFY-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-COMPONENTS",
-        "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES",
         "VERIFY-ARITH-POLYNOMIAL-PERIOD-DIAGONALS-AND-QUARTIC-CUBIC-SPLIT",
         "GAP-ARITH-POLYNOMIAL-PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION",
         "VERIFY-ARITH-POLYNOMIAL-HERMITE-PHASE-RATIONALITY",
         "VERIFY-ARITH-POLYNOMIAL-STABLE-HERMITE-CLASSIFICATION",
-        "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS",
         "VERIFY-ARITH-POLYNOMIAL-FIRST-DEFICIT-REDUCTION",
         "VERIFY-ARITH-POLYNOMIAL-DT-DUPLICATED-CYCLE-CLASSIFICATION",
         "VERIFY-ARITH-POLYNOMIAL-DUPLICATED-THREE-CYCLE-CLASSIFICATION",
@@ -373918,7 +374049,7 @@
       {
         "id": "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS",
         "title": "Complete classification of genus-zero polynomial passport components",
-        "scope": "For everyN and every nonidentity finite passport with index sumN-1 and fixed full-cycle product, classify all components with precise literal/absolute/marked conventions, actual monodromy, blocks, deck and genuine lifting invariants. Unrestricted connectivity is false. Existing index-two, pure-DT, r<=2, proper-primitive exceptions, involution/simple, single-cycle-tail and stable Hermite results retain their exact scopes. Return transport gives complete fibre2/3/4 and cyclic-inner criteria with inherited obstructions. The first-deficit determinant reduction remains exact, and Z1-Z5 now close all k2 positive first deficits: oneS_N component forp>=5, plus Y's sole p4 repeated-pair quadratic exception, with all markings/groups/counts. First deficits withk>=3, deeper deficits, zero-simple passports, remaining primitiveS_N/A_N components, larger noncyclic return fibres and a complete reduced lifting classification remain open outside resolved families. The overall objective remains a complete component classification.",
+        "scope": "For everyN and every nonidentity finite passport with index sumN-1 and fixed full-cycle product, classify all components with precise literal/absolute/marked conventions, actual monodromy, blocks, deck and genuine lifting invariants. Unrestricted connectivity is false. Existing index-two, pure-DT, r<=2, proper-primitive exceptions, involution/simple, single-cycle-tail and stable Hermite results retain their exact scopes. Return transport gives complete fibre2/3/4 and cyclic-inner criteria with inherited obstructions. F4–F7 resolve split single-cycle degrees and distinguish intrinsic classes from reduced lift signs. U3, Z5 and C5 classify the positive first deficit. C6 covers t>=2 multiply ramified factors with b cycles and at least two individual tail cycles including a transposition if their index s+r>=b−t−1. Remaining lower-simple, zero-simple and general lifting cases stay open.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -373927,8 +374058,8 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
-            "locator": "Z1-Z5 all k2 first deficits closed; k>=3/deeper/zero-simple remain"
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
+            "locator": "Z1–Z5, complete two-heavy classification"
           },
           {
             "path": "arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md",
@@ -373952,7 +374083,7 @@
           },
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "U1-U5 first-deficit monodromy and exact determinant residual obligation"
           },
           {
@@ -373964,11 +374095,21 @@
             "path": "arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md",
             "sha256": "8ec0c97165a986da569b1a9962d05f372eab173469e9d05e0b8c7be655cca194",
             "locator": "Complete classification of genus-zero polynomial passport components"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, orientation and classification of split single-cycle tails"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C5–C6, positive first deficits and individual cycle index threshold"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Investigate first deficits withk>=3, starting with two disconnected factors plus additional connected single-cycle factors and simple transpositions. Use the universal transposition hub where applicable. Preserve all deeper/zero-simple passports, larger-fibre transport and genuine reduced lifting obligations. Do not reopen the fully classified k2 first deficit."
+        "next_action": "Study the second deficit with only individual transpositions beyond the multiply ramified factors. Preserve the zero-simple problem and the single-transposition exceptions outside C6. Compare primitive orbit splits with the intrinsic class and reduced lift tests."
       },
       {
         "id": "EXT-MUEHLE-NADEAU-ODD-CYCLE-REDUCED-T-TRANSITIVITY",
@@ -377969,7 +378110,7 @@
       {
         "id": "GAP-ARITH-POLYNOMIAL-PRIMITIVE-SN-AN-COMPONENTS",
         "title": "Components of primitive Sn/An polynomial passports with at least three finite values",
-        "scope": "Classify all primitiveS_N/A_N polynomial passports with at least three finite values, outside resolved index-two, involution/simple, single-cycle-tail, stable Hermite and other established families. Z1-Z5 now give exactly one primitiveS_N component for every k2 positive first deficit, with arbitrary heavy cycle counts and exact pure/full sizes. Remaining first-deficit k>=3, deeper and zero-simple profiles, separate odd-tail split degrees and complete finite-group lifting identification stay open.",
+        "scope": "Classify all primitiveS_N/A_N polynomial passports with at least three finite values, outside resolved index-two, involution/simple, single-cycle-tail, stable Hermite and other established families. F4–F7 resolve split single-cycle degrees and distinguish intrinsic classes from reduced lift signs. U3, Z5 and C5 classify the positive first deficit. C6 covers t>=2 multiply ramified factors with b cycles and at least two individual tail cycles including a transposition if their index s+r>=b−t−1. Remaining lower-simple, zero-simple and general lifting cases stay open.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -377978,8 +378119,8 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
-            "locator": "Z1-Z5 all k2 first deficits closed; k>=3/deeper/zero-simple remain"
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
+            "locator": "Z1–Z5, complete two-heavy classification"
           },
           {
             "path": "arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md",
@@ -378003,7 +378144,7 @@
           },
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "U1-U5 first-deficit monodromy and exact determinant residual obligation"
           },
           {
@@ -378013,8 +378154,8 @@
           },
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
-            "locator": "F1-F3 full single-cycle-tail family and explicit residual degree/lift scope"
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
+            "locator": "F1–F3, component count and group"
           },
           {
             "path": "arithmetic/POLYNOMIAL_TWO_TRIPOD_COMPONENTS.md",
@@ -378035,16 +378176,26 @@
             "path": "arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md",
             "sha256": "8ec0c97165a986da569b1a9962d05f372eab173469e9d05e0b8c7be655cca194",
             "locator": "H4,H6,H9 and rigid boundary"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, orientation and classification of split single-cycle tails"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C5–C6, positive first deficits and individual cycle index threshold"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Investigate first deficits withk>=3, starting with two disconnected factors plus additional connected single-cycle factors and simple transpositions. Use the universal transposition hub where applicable. Preserve all deeper/zero-simple passports, larger-fibre transport and genuine reduced lifting obligations. Do not reopen the fully classified k2 first deficit."
+        "next_action": "Study the second deficit with only individual transpositions beyond the multiply ramified factors. Preserve the zero-simple problem and the single-transposition exceptions outside C6. Compare primitive orbit splits with the intrinsic class and reduced lift tests."
       },
       {
         "id": "GAP-ARITH-POLYNOMIAL-IMPRIMITIVE-LIFT-GLUING",
         "title": "Complete imprimitive component classification via the return action",
-        "scope": "Classify every imprimitive component using the literal return bijection and exact restricted inner-braid action. L4 resolves fibres2/3; R3-R4 resolve fibre4 by a four-state A4 criterion; L5-L7 resolve the free-cyclic family and L9 chooses one divisor without duplication. The remaining fibres>=5 are open. Preserve actual groups, full block lattices, deck symmetry and genuine lifting data. At the positive first deficit s=p-k-1, U1-U2 now resolve all actual groups/blocks/decks and the unique possible imprimitive component; U3 reduces every remaining component to admissible geometric moment-determinant factor orbits. Their uniform evaluation and separate primitive degrees remain open.",
+        "scope": "Classify every imprimitive component using the literal return bijection and exact restricted inner-braid action. L4 resolves fibres2/3; R3-R4 resolve fibre4 by a four-state A4 criterion; L5-L7 resolve the free-cyclic family and L9 chooses one divisor without duplication. The remaining fibres>=5 are open. Preserve actual groups, full block lattices, deck symmetry and genuine lifting data. At the positive first deficit s=p-k-1, U1-U2 now resolve all actual groups/blocks/decks and the unique possible imprimitive component; C5 and Z5 also give all primitive sizes there. F6–F7 handle the single-cycle tail split in the actual group for every D.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -378053,7 +378204,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "U1-U5 first-deficit monodromy and exact determinant residual obligation"
           },
           {
@@ -378065,6 +378216,16 @@
             "path": "arithmetic/POLYNOMIAL_PASSPORT_QUARTIC_RETURN_CLASSIFICATION.md",
             "sha256": "cd3bab4647cebe8d211920256fad55d03d9ad188eb1900d7095f2eedf9fd5ccc",
             "locator": "R1-R6"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, orientation and classification of split single-cycle tails"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C5–C6, positive first deficits and individual cycle index threshold"
           }
         ],
         "gap_kind": "mathematical",
@@ -378074,7 +378235,7 @@
       {
         "id": "GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION",
         "title": "Reduced lifting invariants in arbitrary polynomial component classification",
-        "scope": "Determine defined and sufficient reduced central-extension data for every actual group and branch-class list in the minimal polynomial domain. D3 gives zero reduced multiplier for Sn with a transposition; D4 resolves A7 DT classes with C3; D5 supplies genuine H576 cubic separation; D6 propagates it to all-b C_b-wr-A7 sectors; D7 gives a strict-class quadratic criterion and genuine primitive A15 separation. Other groups/classes and their completeness remain open. Intrinsic class refinement is applied before lifting.",
+        "scope": "Determine defined and sufficient reduced central-extension data for every actual group and branch-class list in the minimal polynomial domain. D3 gives zero reduced multiplier for Sn with a transposition; D4 resolves A7 DT classes with C3; D5 supplies genuine H576 cubic separation; D6 propagates it to all-b C_b-wr-A7 sectors; D7 gives a strict-class quadratic criterion and genuine primitive A15 separation. F6–F7 distinguish the split single-cycle family in every block degree by intrinsic classes or, for matching classes, a reduced quadratic invariant. Other groups and completeness remain open.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -378088,13 +378249,18 @@
           },
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "F2 sufficient geometric parity and unresolved finite reduced-lift comparison"
           },
           {
             "path": "arithmetic/POLYNOMIAL_INTRINSIC_CLASSES_AND_LIFTING.md",
             "sha256": "7f7edcd00cce8221f6f705684ef394aa7f56bebc3fb5b53dacd443c53add17c9",
             "locator": "D1-D7, complete stated cases and residual scope"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, orientation and classification of split single-cycle tails"
           }
         ],
         "gap_kind": "mathematical",
@@ -390095,7 +390261,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "Written logarithmic-derivative bridge and single-cycle-tail group proof"
           }
         ]
@@ -390117,13 +390283,23 @@
           },
           {
             "path": "arithmetic/polynomial_single_cycle_tail_verification.json",
-            "sha256": "8cef43f478e205260e692f36874947fc7bed41169030bb98b71967f9b3c049bd",
+            "sha256": "dc3d60b85fe8d1c09ecfed082cf0e3df4ca20b70d4f99ac96713cb65085a93d2",
             "locator": "Current bounded PASS"
           },
           {
             "path": "arithmetic/polynomial_single_cycle_tail_source_ledger.json",
-            "sha256": "199aa050bcfc32dcf8bc7aab854a8b37cb8bcd5d614bf68439bc21e1e6eb2f03",
+            "sha256": "0a60815eae7b38c8c4a4b48344f56da44facc885485752f42cee6031b517aa6e",
             "locator": "Primary inputs, written scope and assurance"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -390139,7 +390315,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "Lemma F1. Logarithmic derivative correspondence"
           }
         ]
@@ -390156,7 +390332,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "Theorem F2. Complete component criterion for the single-cycle tail"
           }
         ]
@@ -390173,7 +390349,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "Theorem F3. Exact monodromy, every block system, and trivial deck"
           }
         ]
@@ -390181,7 +390357,7 @@
       {
         "id": "VERIFY-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-COMPONENTS",
         "title": "Independently audit the primary isoresidual polynomial bridge",
-        "scope": "Review actual CGPT published theorem and proofs, df/f nonresonance and connected open-locus bridge, finite label quotient, actual group and block normal-closure proof, and source-pinned exact controls. Current review is internal.",
+        "scope": "Review actual CGPT published theorem and proofs, df/f nonresonance and connected open-locus bridge, finite label quotient, actual group and block normal-closure proof, and source-pinned exact controls. Current review is internal. F4–F7, review orientation, class comparison and lifts.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -390190,8 +390366,13 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
             "locator": "Independently audit the primary isoresidual polynomial bridge"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, review orientation, class comparison and lifts"
           }
         ],
         "gap_kind": "verification",
@@ -390200,8 +390381,8 @@
       },
       {
         "id": "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES",
-        "title": "Determine separate degrees of split single-cycle-tail components",
-        "scope": "When all tail lengths are odd and lambda has distinct parts, F2 proves exactly two parity-labeled components and gives their exact summed literal/absolute counts. Determine the two separate degrees in all s and q_i; equality is established only in the earlier two-tripod subfamily and is not inferred universally.",
+        "title": "Separate degrees of the split odd tails",
+        "scope": "For every strict all-odd single-cycle tail with s>=2 the two components each take exactly half the literal and absolute totals, including at a fixed placement. F5 gives both degrees.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -390209,14 +390390,18 @@
         "dependency_coverage": "partial",
         "sources": [
           {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F5, separate component degrees"
+          },
+          {
             "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-            "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
-            "locator": "Exact counts and remaining lifting question"
+            "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
+            "locator": "Exact counts and the lifting distinction"
           }
         ],
         "gap_kind": "mathematical",
-        "endpoint_role": "stronger_theorem",
-        "next_action": "Derive the degree of each geometric parity component over the critical-value configuration, or find a passport with unequal degrees. Match exact projective-character or geometric boundary counts to F2's surgical parity."
+        "endpoint_role": "stronger_theorem"
       },
       {
         "id": "SRC-PIS-THREE-CELL-REFLECTION-ORIENTATION-FINITE-CERTIFICATE",
@@ -390372,13 +390557,33 @@
           },
           {
             "path": "arithmetic/polynomial_period_diagonals_verification.json",
-            "sha256": "5f5156c8ad7b9af6c20f0adca0d0e718595fd21bf037a22849637bba3c12eb5c",
+            "sha256": "d77f217b1bc86199ed99298bb43e09c7803e8f2f028791a2d3c1ceda158af8e3",
             "locator": "Current PASS with exact scope"
           },
           {
             "path": "arithmetic/polynomial_period_diagonals_source_ledger.json",
-            "sha256": "05ae0f301a49d5864c13b93a833f2a918a065e710049e39b17b44c34975407b4",
+            "sha256": "d2d4a88b840e8a9b8c9d4bb765ecd93da76ce94512fa6b3d35de917fe65ee07e",
             "locator": "Primary and assurance pins"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_index_two_hurwitz_mixtures.py",
+            "sha256": "1f66c391650dc11f5226c25470dcae22a3800643c1b1d737b1fb687831fc2d3f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_mixed_hurwitz_isolation.py",
+            "sha256": "6763c1ebf292c314c3cf9b7f7f9de345beb0191143e4b832d0516b8bebc0336b",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -390473,7 +390678,7 @@
       {
         "id": "GAP-ARITH-POLYNOMIAL-PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION",
         "title": "Classify colored integral-period cell graphs for arbitrary passports",
-        "scope": "Use G1-G2 to construct and classify all distinguished-branch colored integral-period cell graphs, carry out the finite full-branch quotient including repeated distinguished types, and attach exact literal/absolute counts, actual monodromy, every block system, deck and genuine lifting data. G3 phase bins are necessary but not sufficient; G4 and D6 supply explicit residual cubic splits. This is the unresolved general diagonal classification, not an achieved endpoint.",
+        "scope": "Use G1-G2 to construct and classify all distinguished-branch colored integral-period cell graphs, carry out the finite full-branch quotient including repeated distinguished types, and attach exact literal/absolute counts, actual monodromy, every block system, deck and genuine lifting data. G3 phase bins are necessary but not sufficient; G4 and D6 supply explicit residual cubic splits. This is the unresolved general diagonal classification, not an achieved endpoint. F4 gives balanced invariant signs on the strict distinguished type with grouped odd tails. Connectivity within each sign for grouped cycles requires a separate argument.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -390489,11 +390694,21 @@
             "path": "arithmetic/POLYNOMIAL_PERIOD_DIAGONALS_AND_POWER_PHASES.md",
             "sha256": "e734ecb30e9ffa4115d9861a07697721118804ed530cb726a4373815c5963f52",
             "locator": "Classify colored integral-period cell graphs for arbitrary passports"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F4–F7, orientation and classification of split single-cycle tails"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C5–C6, positive first deficits and individual cycle index threshold"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the implemented Hermite/norm charts as positive-dimensional test cases for the general period-cell construction. Construct finite graph/gluing data and full-branch actions outside these rational phase families; retain equal-phase cubic splits and all actual groups/counts/decks/lifts."
+        "next_action": "Compute the marked cell components and quotient actions, including switching repeated distinguished branches. Keep sizes and the actual group and lifting labels per full component. Test grouped odd cycles against F4 before inferring connectivity."
       },
       {
         "id": "SRC-PIS-CONVEX-DOMAIN-ORDINARY-MASS-MEHLER-COUNTEREXAMPLE",
@@ -391261,7 +391476,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Written first-deficit budget and determinant proofs"
           }
         ]
@@ -391283,13 +391498,23 @@
           },
           {
             "path": "arithmetic/polynomial_first_deficit_verification.json",
-            "sha256": "c4c54ec85f3bc419fb55bf17fb9f330c4ad551711713f89ea52645cb898a5d86",
+            "sha256": "0bf8c9f90d02c098e9cdc7cb38633040c301bcf3fd16a41800ac92e68bd075d2",
             "locator": "Current bounded PASS"
           },
           {
             "path": "arithmetic/polynomial_first_deficit_source_ledger.json",
-            "sha256": "a7faf65bf56c53a299cc8a8e1a79d4ab8ff6bb07a22adf042fa2161766e7c9e7",
+            "sha256": "6a4fd8ba42231c5973c05e1e481a2cf888f117708ff164699a6a5f82b21f9650",
             "locator": "Source and assurance boundaries"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -391305,7 +391530,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Theorem U1. The only imprimitive possibility at the first deficit"
           }
         ]
@@ -391322,7 +391547,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Theorem U2. The complete imprimitive component"
           }
         ]
@@ -391339,7 +391564,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Theorem U3. One determinant indexes all first-deficit components"
           }
         ]
@@ -391356,7 +391581,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Proposition U4. The degree-six determinant separates the two groups"
           }
         ]
@@ -391373,15 +391598,15 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Proposition U5. Complete bounded first-deficit controls"
           }
         ]
       },
       {
         "id": "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS",
-        "title": "Geometric factors and component degrees at the first deficit",
-        "scope": "For every admissible first-deficit passport s=p-k-1>=1 withk>=3, classify admissible geometric moment-determinant factor orbits and each component's exact degree/literal size, outside resolved subfamilies. U1-U2 already give every actual group/block/deck and the sole possible imprimitive family. Z1-Z5 completely resolve every k2 positive first deficit, including arbitrary cycle counts, under full and fixed-order pure braids:allp>=5 have oneS_N component; p4 has Y's sole quadratic exception. All separate k2 sizes are explicit. One component after finite labels does not claim every auxiliary determinant factor is irreducible before quotienting.",
+        "title": "Admissible determinant factor orbits at the positive first deficit",
+        "scope": "For all positive first deficits there is one admissible geometric determinant factor orbit, except for U2 with two. The ordered and full sizes follow from C5 and Z5. This leaves factorization before label quotient separate.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -391389,9 +391614,14 @@
         "dependency_coverage": "partial",
         "sources": [
           {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C5, label quotient by U3 and the two-heavy case Z5"
+          },
+          {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
-            "locator": "Z1-Z5 all k2 first deficits closed; k>=3/deeper/zero-simple remain"
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
+            "locator": "Z1–Z5, complete two-heavy classification"
           },
           {
             "path": "arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md",
@@ -391415,18 +391645,17 @@
           },
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Geometric factors and component degrees at the first deficit"
           }
         ],
         "gap_kind": "mathematical",
-        "endpoint_role": "active_goal",
-        "next_action": "Investigate first deficits withk>=3, starting with two disconnected factors plus additional connected single-cycle factors and simple transpositions. Use the universal transposition hub where applicable. Preserve all deeper/zero-simple passports, larger-fibre transport and genuine reduced lifting obligations. Do not reopen the fully classified k2 first deficit."
+        "endpoint_role": "active_goal"
       },
       {
         "id": "VERIFY-ARITH-POLYNOMIAL-FIRST-DEFICIT-REDUCTION",
         "title": "Independently audit the first-deficit determinant reduction",
-        "scope": "Audit return-budget equality classification, complete free quadratic lift and quotient A_m/S_m proof, rank-stratum conormal extension outside stable range, determinant/label correspondence, degree6 geometric factors and all count conventions; independently replay bounded exact closures and algebraic certificates.",
+        "scope": "Audit return-budget equality classification, complete free quadratic lift and quotient A_m/S_m proof, rank-stratum conormal extension outside stable range, determinant/label correspondence, degree6 geometric factors and all count conventions; independently replay bounded exact closures and algebraic certificates. C1–C6, review phase transport, colored paths, twelve finite word graphs and the extended threshold.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -391435,8 +391664,13 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-            "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+            "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
             "locator": "Independently audit the first-deficit determinant reduction"
+          },
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C1–C6, review phase transport, colored paths, twelve finite word graphs and the extended threshold"
           }
         ],
         "gap_kind": "verification",
@@ -391776,13 +392010,23 @@
           },
           {
             "path": "arithmetic/polynomial_dt_duplicated_cycle_verification.json",
-            "sha256": "c4a032cd6248210af24b0232e3ad933b0ebfedf4f403da16df86b50be9aaee00",
+            "sha256": "58160f27d545c3b7235a2847c68a00c0ef316ca0e12aaf8a1d538be8b1576d49",
             "locator": "Current bounded PASS"
           },
           {
             "path": "arithmetic/polynomial_dt_duplicated_cycle_source_ledger.json",
-            "sha256": "c168ff138ef68747b30dc47032dbc746ab974282df9f8c494f41d9fb80ab09e3",
+            "sha256": "1d87d1d486eeb6fe1d4d296728bcfdd687ec1f361d6c34ef6658570e142ec1f6",
             "locator": "Precise source and assurance boundaries"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -392093,13 +392337,23 @@
           },
           {
             "path": "arithmetic/polynomial_duplicated_three_cycle_verification.json",
-            "sha256": "7de018d7c508b5704e166d9696f04b3422a022ba398a35998b1241c0dceb8265",
+            "sha256": "5ad163c2af72852f6443ffcf29414587c34ebac86f0678bc257f4898ee8d7c97",
             "locator": "Current bounded PASS"
           },
           {
             "path": "arithmetic/polynomial_duplicated_three_cycle_source_ledger.json",
-            "sha256": "808f4d2aca89f9722eb9be9b96b7ada060fe3a46f0d440806547e600bd85dd4f",
+            "sha256": "aa1938e6320c9d6e5c27e143f117bda8f5b4c5302617b631f998bc922f03d851",
             "locator": "Precise proof/source/assurance boundaries"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -392710,13 +392964,23 @@
           },
           {
             "path": "arithmetic/polynomial_duplicated_cycle_paths_verification.json",
-            "sha256": "40718853d40f621e45394860db604d80c331f80d24ab5b70561eb6e7fdb66d27",
+            "sha256": "efb48550cec424049a1d7b6c45de7946fd4c76f2c2508b79ec2db1069ae349f7",
             "locator": "Current PASS with finite domains"
           },
           {
             "path": "arithmetic/polynomial_duplicated_cycle_paths_source_ledger.json",
-            "sha256": "7342ce17a8338b62c3c4e7dee563e90c669784440bca8832adef6ef77cf01d3d",
+            "sha256": "076569a15e5831630b05fe9a4a01593a58bc7fa141bdc3d01aba047166983cd2",
             "locator": "Proof/source/assurance boundaries"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -393212,13 +393476,23 @@
           },
           {
             "path": "arithmetic/polynomial_two_cycle_pair_verification.json",
-            "sha256": "a3b264490130eca87513e1f3fdadb2ee952e60549ec1b593044148a5574195fc",
+            "sha256": "5d23e70fa04a1790bb9b7ebf3fa0f3db2fd0713e77b8c916cc1eb7c6e86f9fee",
             "locator": "Current finite-domain PASS"
           },
           {
             "path": "arithmetic/polynomial_two_cycle_pair_source_ledger.json",
-            "sha256": "86f07629654abd7a0ceea5f770579a2a229e564642e874f6fc3a4a1f7efd9d7a",
+            "sha256": "138e8fd798548a3a49a9243e3079a939414563d9734fb6f041ac5182fe456e9d",
             "locator": "Precise source/scope/assurance ledger"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -394291,7 +394565,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Written complete two-heavy first-deficit proof"
           }
         ]
@@ -394313,13 +394587,23 @@
           },
           {
             "path": "arithmetic/polynomial_two_heavy_first_deficit_verification.json",
-            "sha256": "236fe8ffe4441e7e3ae986efeb76ff09f11a4dc84d82aa8d60866d9a70b8d2ad",
+            "sha256": "453c1d5b4bc20c11b47e952f741bc4be19932ad5b387c1194a166481078893f3",
             "locator": "Current finite-domain PASS"
           },
           {
             "path": "arithmetic/polynomial_two_heavy_first_deficit_source_ledger.json",
-            "sha256": "34e74315a91abb3b259532f7246f03d401b6ecf4f670aaf25701afd25979d4e1",
+            "sha256": "73489c0126bb351bfa4fa6a5b0cdf0777c458d1a9f5ccb2799f3e2fe64c1a6a4",
             "locator": "Precise written/primary/exact assurance boundaries"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_hurwitz_descent.py",
+            "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
+            "locator": "Transitive Python import required to replay the linked finite controls"
+          },
+          {
+            "path": "arithmetic/verify_terminal_mass_projection_escape.py",
+            "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
+            "locator": "Transitive Python import required to replay the linked finite controls"
           }
         ]
       },
@@ -394335,7 +394619,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Lemma Z1. A transposition hub with the heavy factors fixed"
           }
         ]
@@ -394352,7 +394636,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Lemma Z2. An outside sheet and edge deletion"
           }
         ]
@@ -394369,7 +394653,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Lemma Z3. Buffered leaf transfers normalize the heavy forest"
           }
         ]
@@ -394386,7 +394670,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Lemma Z4. Independent phases and labeled attachment normalization"
           }
         ]
@@ -394403,7 +394687,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Theorem Z5. Complete two-heavy first-deficit classification"
           }
         ]
@@ -394420,7 +394704,7 @@
         "sources": [
           {
             "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-            "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+            "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
             "locator": "Independently audit the complete two-heavy first deficit"
           }
         ],
@@ -436477,6 +436761,118 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES",
+        "title": "Intrinsic classes detected by the return through all blocks",
+        "scope": "For F5 with D=gcd(lambda), the two components have different conjugacy classes in the common actual group exactly when all parts divided by D are odd. Otherwise the intrinsic data agree. The relevant comparison is alternating conjugacy of the return on N/D letters.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+            "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+            "locator": "F6, return equation (1) and the two leaf runs"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-POLYNOMIAL-SMALL-COLORED-PATHS",
+        "title": "The small colored word graphs are connected",
+        "scope": "All twelve word graphs with 3<=t<=5 and 1<=d<=t on two distinguished letters per color are connected under reversal and appending an unused admissible letter before dropping the opposite end. Internal exact enumeration in CPython 3.12.3.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_polynomial_colored_paths.py",
+            "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5",
+            "locator": "connected and main"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+        "title": "Prescribed single-cycle tails and independent component rotations",
+        "scope": "In a minimal polynomial factorization bundle the factors with multiple nontrivial cycles as R. With at least two individual tail cycles including a transposition, pure braids prescribe the tail on marked R-cycles up to rotations. With a fixed point of R the rotations can be corrected independently.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C1, labeled logarithmic differentials and transport of the rotation loop"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+        "title": "Separating a shared sheet or joining an isolated cycle",
+        "scope": "In C1 with a sheet outside the colors, separate the last color at any shared sheet. An isolated cycle may also be joined to a prescribed free sheet of any other color. Both operations preserve strand labels.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C2, complementary rotation and inverse crossings"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION",
+        "title": "A single path of colored cycles suffices",
+        "scope": "With t>=3 colors of at least two cycles each and d=b−1−s−r<=t in C1, reduce to disjoint cycles for d<=0 or a single path of d edges and isolated cycles otherwise. The first deficit with k>=3 always meets this bound and d>0 forces t>=3 there.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C3, multiple incidences, perfect matching and path growth"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+        "title": "Reordering all colored paths with controlled attachment distances",
+        "scope": "For 3<=t and 1<=d<=t with at least two available cycles of each color, all paths with d edges are related by legal shifts and reversal. Every internal attachment distance may be specified.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+            "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+            "locator": "C4, twelve finite word graphs and the cyclic list argument"
+          },
+          {
+            "path": "arithmetic/verify_polynomial_colored_paths.py",
+            "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5",
+            "locator": "connected, exact domain and reachability"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -627178,7 +627574,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-          "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+          "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
           "locator": "Lemma F1. Logarithmic derivative correspondence"
         },
         "dependency_coverage": "partial"
@@ -627195,7 +627591,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-          "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+          "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
           "locator": "Theorem F2. Complete component criterion for the single-cycle tail"
         },
         "dependency_coverage": "partial"
@@ -627214,7 +627610,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-          "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+          "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
           "locator": "Theorem F3. Exact monodromy, every block system, and trivial deck"
         },
         "dependency_coverage": "partial"
@@ -627230,7 +627626,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-          "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+          "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
           "locator": "F1-F3: exact component criterion and actual group for every single-cycle tail"
         },
         "dependency_coverage": "partial"
@@ -628820,7 +629216,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "Theorem U1. The only imprimitive possibility at the first deficit"
         },
         "dependency_coverage": "partial"
@@ -628839,7 +629235,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "Theorem U2. The complete imprimitive component"
         },
         "dependency_coverage": "partial"
@@ -628855,7 +629251,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "Theorem U3. One determinant indexes all first-deficit components"
         },
         "dependency_coverage": "partial"
@@ -628872,7 +629268,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "Proposition U4. The degree-six determinant separates the two groups"
         },
         "dependency_coverage": "partial"
@@ -628889,7 +629285,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "Proposition U5. Complete bounded first-deficit controls"
         },
         "dependency_coverage": "partial"
@@ -628907,7 +629303,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "locator": "U1-U5 exact monodromy, determinant criterion and bounded classifications"
         },
         "dependency_coverage": "partial"
@@ -632084,7 +632480,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Lemma Z1. A transposition hub with the heavy factors fixed"
         },
         "dependency_coverage": "partial"
@@ -632101,7 +632497,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Lemma Z2. An outside sheet and edge deletion"
         },
         "dependency_coverage": "partial"
@@ -632118,7 +632514,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Lemma Z3. Buffered leaf transfers normalize the heavy forest"
         },
         "dependency_coverage": "partial"
@@ -632136,7 +632532,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Lemma Z4. Independent phases and labeled attachment normalization"
         },
         "dependency_coverage": "partial"
@@ -632157,7 +632553,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Theorem Z5. Complete two-heavy first-deficit classification"
         },
         "dependency_coverage": "partial"
@@ -632175,7 +632571,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "locator": "Z1-Z5 complete positive two-heavy first deficit"
         },
         "dependency_coverage": "partial"
@@ -683179,6 +683575,219 @@
           "sha256": "02b4d39e3b8beff0f3d77b9e27821e52a93f9baae1df3bbd361e0dc2d72922db",
           "locator": "Induced matchings in every direction and Other forms in the crossed entries, (21)–(22)"
         }
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "F4, path determinants and the list involution"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION",
+          "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ONE-OR-TWO-COMPONENTS",
+          "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "F5, two components and the ordered count"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ACTUAL-GROUP-AND-BLOCKS",
+          "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+          "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "F6, return equation (1) and the two leaf runs"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES",
+          "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION",
+          "ARITH-POLYNOMIAL-CLASS-EQUIVARIANT-CENTRAL-LIFT-INVARIANTS",
+          "EXT-SYMMETRIC-SCHUR-COVER-MULTIPLIER-AND-COMMUTATORS",
+          "EXT-ROBERTS-VENKATESH-REDUCED-SCHUR-CENTRALIZER-QUOTIENT"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "F7, top exterior parts and the central product over blocks"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE",
+          "EXT-JONES-ZVONKIN-POLYNOMIAL-BRAID-COMPONENTS",
+          "EXT-CGPT-ISORESIDUAL-GENUS-ZERO-COMPONENT-THEOREM",
+          "ARITH-POLYNOMIAL-LOGARITHMIC-DERIVATIVE-ISORESIDUAL-BRIDGE"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C1, labeled logarithmic differentials and transport of the rotation loop"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+          "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C2, complementary rotation and inverse crossings"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+          "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C3, multiple incidences, perfect matching and path growth"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+          "SRC-POLYNOMIAL-SMALL-COLORED-PATHS"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C4, twelve finite word graphs and the cyclic list argument"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+          "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+          "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION",
+          "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+          "ARITH-POLYNOMIAL-FIRST-DEFICIT-IMPRIMITIVE-PASSPORT-EXCLUSION",
+          "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C5, canonical path with an outside sheet and class count"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+          "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+          "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION",
+          "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+          "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ACTUAL-GROUP-AND-BLOCKS",
+          "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT"
+        ],
+        "conclusion": "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C6, equation (2), two-color cases and bundled group"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES"
+        ],
+        "conclusion": "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "F5, separate component degrees"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS-PROOF",
+        "premises": [
+          "ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-COMPONENT-CRITERION",
+          "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+          "ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-COMPLETE-COMPONENTS",
+          "ARITH-POLYNOMIAL-FIRST-DEFICIT-IMPRIMITIVE-COMPONENT-CLASSIFICATION"
+        ],
+        "conclusion": "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd",
+          "locator": "C5, label quotient by U3 and the two-heavy case Z5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-ARITH-POLYNOMIAL-PERIOD-CLASSIFICATION-WITH-MARKINGS",
+        "premises": [
+          "GAP-ARITH-POLYNOMIAL-PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION",
+          "ARITH-POLYNOMIAL-COLORED-INTEGER-PERIOD-DIAGONAL",
+          "ARITH-POLYNOMIAL-FINITE-RATIONAL-PERIOD-CELL-REDUCTION",
+          "ARITH-POLYNOMIAL-TWO-FACTOR-COMPONENT-CLASSIFICATION",
+          "EXT-JONES-ZVONKIN-POLYNOMIAL-BRAID-COMPONENTS"
+        ],
+        "conclusion": "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d",
+          "locator": "From the period classification to all polynomial passports, pure orbits and partial markings"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -718025,6 +718634,24 @@
                 "ARITH-POLYNOMIAL-TRANSPOSITION-HUB-NORMALIZATION",
                 "ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-COMPLETE-COMPONENTS"
               ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "locator": "F5, Section 1.3, ordered count",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+                "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+              "locator": "C5, Section 1.3, ordered class count",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+                "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT"
+              ]
             }
           ],
           "resource_type": "paper",
@@ -723393,6 +724020,15 @@
               "nodes": [
                 "EXT-ROBERTS-VENKATESH-REDUCED-SCHUR-CENTRALIZER-QUOTIENT",
                 "ARITH-POLYNOMIAL-CLASS-EQUIVARIANT-CENTRAL-LIFT-INVARIANTS"
+              ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "locator": "F7, Section 4B, centralizer commutators",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER",
+                "EXT-ROBERTS-VENKATESH-REDUCED-SCHUR-CENTRALIZER-QUOTIENT"
               ]
             }
           ],
@@ -774626,6 +775262,15 @@
                 "ARITH-POLYNOMIAL-DEGREE7-CUBIC-REDUCED-LIFT-CLASSIFICATION",
                 "ARITH-POLYNOMIAL-STRICT-CLASS-LIFTS-AND-PRIMITIVE-A15-SPLIT"
               ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "locator": "F7, Theorem 2.2, root lifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER",
+                "EXT-SYMMETRIC-SCHUR-COVER-MULTIPLIER-AND-COMMUTATORS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -774829,6 +775474,24 @@
               "nodes": [
                 "ARITH-POLYNOMIAL-TWO-HEAVY-COMPONENT-PHASE-CABLING",
                 "ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-COMPLETE-COMPONENTS"
+              ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+              "locator": "C1, Theorem 1.7 via F1 with an order-one zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+                "EXT-CGPT-ISORESIDUAL-GENUS-ZERO-COMPONENT-THEOREM"
+              ]
+            },
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "locator": "F5, Theorem 1.7 and Section 8.4 via F2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+                "EXT-CGPT-ISORESIDUAL-GENUS-ZERO-COMPONENT-THEOREM"
               ]
             }
           ],
@@ -786467,6 +787130,26 @@
               "role": "context",
               "nodes": [
                 "CM-ODE-MULTIPLE-POLYLOGARITHMS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-CMSS-HYPERTREE-ORIENTATION-2008",
+          "title": "A randomized polynomial-time algorithm for the Spanning Hypertree Problem on 3-uniform hypergraphs",
+          "citation": "S. Caracciolo, G. Masbaum, A. D. Sokal and A. Sportiello, arXiv:0812.3593v1 (2008).",
+          "urls": [
+            "https://arxiv.org/pdf/0812.3593v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+              "locator": "Inputs and comparison, p. 3 equation (10), odd hypertree sign",
+              "role": "context",
+              "nodes": [
+                "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION"
               ]
             }
           ]
@@ -1007345,7 +1008028,15 @@
           "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f",
           "role": "evidence",
           "claims": [
-            "SRC-HURWITZ-TERMINAL-MASS-DESCENT"
+            "SRC-HURWITZ-TERMINAL-MASS-DESCENT",
+            "SRC-POLYNOMIAL-SINGLE-CYCLE-TAIL-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-TWO-CYCLE-PAIR-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-FIRST-DEFICIT-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DUPLICATED-CYCLE-PATH-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DUPLICATED-THREE-CYCLE-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DT-DUPLICATED-CYCLE-EXACT-CONTROLS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1013720,7 +1014411,15 @@
           "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706",
           "role": "evidence",
           "claims": [
-            "ARITH-HURWITZ-FIXED-PROJECTION-ESCAPE"
+            "ARITH-HURWITZ-FIXED-PROJECTION-ESCAPE",
+            "SRC-POLYNOMIAL-SINGLE-CYCLE-TAIL-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-TWO-CYCLE-PAIR-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-FIRST-DEFICIT-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DUPLICATED-CYCLE-PATH-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DUPLICATED-THREE-CYCLE-EXACT-CONTROLS",
+            "SRC-POLYNOMIAL-DT-DUPLICATED-CYCLE-EXACT-CONTROLS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1014434,7 +1015133,8 @@
           "role": "evidence",
           "claims": [
             "SRC-MIXED-HURWITZ-ISOLATION-EXACT-CONTROLS",
-            "ARITH-MIXED-HURWITZ-ALL-DEGREE-CONNECTIVITY"
+            "ARITH-MIXED-HURWITZ-ALL-DEGREE-CONNECTIVITY",
+            "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1015013,7 +1015713,8 @@
           "claims": [
             "SRC-INDEX-TWO-MIXTURE-EXACT-CONTROLS",
             "ARITH-INDEX-TWO-COMPLETE-SMALL-DOMAINS",
-            "ARITH-NONMINIMAL-THREE-CYCLE-SPIN-SPLIT"
+            "ARITH-NONMINIMAL-THREE-CYCLE-SPIN-SPLIT",
+            "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS"
           ],
           "dependencies": [],
           "gaps": [
@@ -1017624,7 +1018325,7 @@
         },
         {
           "path": "arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-          "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+          "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
           "role": "proof",
           "claims": [
             "ARITH-POLYNOMIAL-LOGARITHMIC-DERIVATIVE-ISORESIDUAL-BRIDGE",
@@ -1017695,7 +1018396,7 @@
         },
         {
           "path": "arithmetic/polynomial_single_cycle_tail_verification.json",
-          "sha256": "8cef43f478e205260e692f36874947fc7bed41169030bb98b71967f9b3c049bd",
+          "sha256": "dc3d60b85fe8d1c09ecfed082cf0e3df4ca20b70d4f99ac96713cb65085a93d2",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-SINGLE-CYCLE-TAIL-EXACT-CONTROLS"
@@ -1017709,7 +1018410,7 @@
         },
         {
           "path": "arithmetic/polynomial_single_cycle_tail_source_ledger.json",
-          "sha256": "199aa050bcfc32dcf8bc7aab854a8b37cb8bcd5d614bf68439bc21e1e6eb2f03",
+          "sha256": "0a60815eae7b38c8c4a4b48344f56da44facc885485752f42cee6031b517aa6e",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-SINGLE-CYCLE-TAIL-EXACT-CONTROLS"
@@ -1018013,7 +1018714,7 @@
         },
         {
           "path": "arithmetic/polynomial_period_diagonals_verification.json",
-          "sha256": "5f5156c8ad7b9af6c20f0adca0d0e718595fd21bf037a22849637bba3c12eb5c",
+          "sha256": "d77f217b1bc86199ed99298bb43e09c7803e8f2f028791a2d3c1ceda158af8e3",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS"
@@ -1018027,7 +1018728,7 @@
         },
         {
           "path": "arithmetic/polynomial_period_diagonals_source_ledger.json",
-          "sha256": "05ae0f301a49d5864c13b93a833f2a918a065e710049e39b17b44c34975407b4",
+          "sha256": "d2d4a88b840e8a9b8c9d4bb765ecd93da76ce94512fa6b3d35de917fe65ee07e",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-PERIOD-DIAGONALS-EXACT-CONTROLS"
@@ -1019189,7 +1019890,7 @@
         },
         {
           "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-          "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+          "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
           "role": "proof",
           "claims": [
             "ARITH-POLYNOMIAL-FIRST-DEFICIT-IMPRIMITIVE-PASSPORT-EXCLUSION",
@@ -1019283,7 +1019984,7 @@
         },
         {
           "path": "arithmetic/polynomial_first_deficit_verification.json",
-          "sha256": "c4c54ec85f3bc419fb55bf17fb9f330c4ad551711713f89ea52645cb898a5d86",
+          "sha256": "0bf8c9f90d02c098e9cdc7cb38633040c301bcf3fd16a41800ac92e68bd075d2",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-FIRST-DEFICIT-EXACT-CONTROLS"
@@ -1019298,7 +1019999,7 @@
         },
         {
           "path": "arithmetic/polynomial_first_deficit_source_ledger.json",
-          "sha256": "a7faf65bf56c53a299cc8a8e1a79d4ab8ff6bb07a22adf042fa2161766e7c9e7",
+          "sha256": "6a4fd8ba42231c5973c05e1e481a2cf888f117708ff164699a6a5f82b21f9650",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-FIRST-DEFICIT-EXACT-CONTROLS"
@@ -1019908,7 +1020609,7 @@
         },
         {
           "path": "arithmetic/polynomial_dt_duplicated_cycle_verification.json",
-          "sha256": "c4a032cd6248210af24b0232e3ad933b0ebfedf4f403da16df86b50be9aaee00",
+          "sha256": "58160f27d545c3b7235a2847c68a00c0ef316ca0e12aaf8a1d538be8b1576d49",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DT-DUPLICATED-CYCLE-EXACT-CONTROLS"
@@ -1019922,7 +1020623,7 @@
         },
         {
           "path": "arithmetic/polynomial_dt_duplicated_cycle_source_ledger.json",
-          "sha256": "c168ff138ef68747b30dc47032dbc746ab974282df9f8c494f41d9fb80ab09e3",
+          "sha256": "1d87d1d486eeb6fe1d4d296728bcfdd687ec1f361d6c34ef6658570e142ec1f6",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DT-DUPLICATED-CYCLE-EXACT-CONTROLS"
@@ -1020284,7 +1020985,7 @@
         },
         {
           "path": "arithmetic/polynomial_duplicated_three_cycle_verification.json",
-          "sha256": "7de018d7c508b5704e166d9696f04b3422a022ba398a35998b1241c0dceb8265",
+          "sha256": "5ad163c2af72852f6443ffcf29414587c34ebac86f0678bc257f4898ee8d7c97",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DUPLICATED-THREE-CYCLE-EXACT-CONTROLS"
@@ -1020298,7 +1020999,7 @@
         },
         {
           "path": "arithmetic/polynomial_duplicated_three_cycle_source_ledger.json",
-          "sha256": "808f4d2aca89f9722eb9be9b96b7ada060fe3a46f0d440806547e600bd85dd4f",
+          "sha256": "aa1938e6320c9d6e5c27e143f117bda8f5b4c5302617b631f998bc922f03d851",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DUPLICATED-THREE-CYCLE-EXACT-CONTROLS"
@@ -1021054,7 +1021755,7 @@
         },
         {
           "path": "arithmetic/polynomial_duplicated_cycle_paths_verification.json",
-          "sha256": "40718853d40f621e45394860db604d80c331f80d24ab5b70561eb6e7fdb66d27",
+          "sha256": "efb48550cec424049a1d7b6c45de7946fd4c76f2c2508b79ec2db1069ae349f7",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DUPLICATED-CYCLE-PATH-EXACT-CONTROLS"
@@ -1021068,7 +1021769,7 @@
         },
         {
           "path": "arithmetic/polynomial_duplicated_cycle_paths_source_ledger.json",
-          "sha256": "7342ce17a8338b62c3c4e7dee563e90c669784440bca8832adef6ef77cf01d3d",
+          "sha256": "076569a15e5831630b05fe9a4a01593a58bc7fa141bdc3d01aba047166983cd2",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-DUPLICATED-CYCLE-PATH-EXACT-CONTROLS"
@@ -1021451,7 +1022152,7 @@
         },
         {
           "path": "arithmetic/polynomial_two_cycle_pair_verification.json",
-          "sha256": "a3b264490130eca87513e1f3fdadb2ee952e60549ec1b593044148a5574195fc",
+          "sha256": "5d23e70fa04a1790bb9b7ebf3fa0f3db2fd0713e77b8c916cc1eb7c6e86f9fee",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-TWO-CYCLE-PAIR-EXACT-CONTROLS"
@@ -1021465,7 +1022166,7 @@
         },
         {
           "path": "arithmetic/polynomial_two_cycle_pair_source_ledger.json",
-          "sha256": "86f07629654abd7a0ceea5f770579a2a229e564642e874f6fc3a4a1f7efd9d7a",
+          "sha256": "138e8fd798548a3a49a9243e3079a939414563d9734fb6f041ac5182fe456e9d",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-TWO-CYCLE-PAIR-EXACT-CONTROLS"
@@ -1022902,7 +1023603,7 @@
         },
         {
           "path": "arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-          "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+          "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
           "role": "proof",
           "claims": [
             "ARITH-POLYNOMIAL-TRANSPOSITION-HUB-NORMALIZATION",
@@ -1022996,7 +1023697,7 @@
         },
         {
           "path": "arithmetic/polynomial_two_heavy_first_deficit_verification.json",
-          "sha256": "236fe8ffe4441e7e3ae986efeb76ff09f11a4dc84d82aa8d60866d9a70b8d2ad",
+          "sha256": "453c1d5b4bc20c11b47e952f741bc4be19932ad5b387c1194a166481078893f3",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-EXACT-CONTROLS"
@@ -1023010,7 +1023711,7 @@
         },
         {
           "path": "arithmetic/polynomial_two_heavy_first_deficit_source_ledger.json",
-          "sha256": "34e74315a91abb3b259532f7246f03d401b6ecf4f670aaf25701afd25979d4e1",
+          "sha256": "73489c0126bb351bfa4fa6a5b0cdf0777c458d1a9f5ccb2799f3e2fe64c1a6a4",
           "role": "evidence",
           "claims": [
             "SRC-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-EXACT-CONTROLS"
@@ -1094471,6 +1095172,194 @@
           "role": "evidence",
           "explanation": "Exact modular gcd checks with trial division for the whole order-four through order-eight residual box.",
           "sha256": "4f24db42b484b005165f843e4776b23e1c053954cf236016d056125a7df6fe39"
+        },
+        {
+          "path": "arithmetic/POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md",
+          "claims": [
+            "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION",
+            "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES",
+            "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES",
+            "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER"
+          ],
+          "dependencies": [
+            "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE",
+            "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ONE-OR-TWO-COMPONENTS",
+            "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT",
+            "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ACTUAL-GROUP-AND-BLOCKS",
+            "ARITH-POLYNOMIAL-CLASS-EQUIVARIANT-CENTRAL-LIFT-INVARIANTS",
+            "EXT-SYMMETRIC-SCHUR-COVER-MULTIPLIER-AND-COMMUTATORS",
+            "EXT-ROBERTS-VENKATESH-REDUCED-SCHUR-CENTRALIZER-QUOTIENT",
+            "ARITH-POLYNOMIAL-COLORED-INTEGER-PERIOD-DIAGONAL",
+            "ARITH-POLYNOMIAL-FINITE-RATIONAL-PERIOD-CELL-REDUCTION",
+            "ARITH-POLYNOMIAL-TWO-FACTOR-COMPONENT-CLASSIFICATION",
+            "EXT-JONES-ZVONKIN-POLYNOMIAL-BRAID-COMPONENTS"
+          ],
+          "gaps": [
+            "GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES",
+            "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS",
+            "GAP-ARITH-POLYNOMIAL-PRIMITIVE-SN-AN-COMPONENTS",
+            "GAP-ARITH-POLYNOMIAL-IMPRIMITIVE-LIFT-GLUING",
+            "GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION",
+            "GAP-ARITH-POLYNOMIAL-PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION",
+            "VERIFY-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-COMPONENTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem F4. The two orientations have equal size",
+              "kind": "theorem",
+              "line": 48,
+              "title": "Theorem F4. The two orientations have equal size",
+              "nodes": [
+                "ARITH-POLYNOMIAL-GROUPED-ODD-ORIENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary F5. Separate component degrees",
+              "kind": "corollary",
+              "line": 102,
+              "title": "Corollary F5. Separate component degrees",
+              "nodes": [
+                "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-EQUAL-DEGREES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem F6. Intrinsic classes via one return permutation",
+              "kind": "theorem",
+              "line": 125,
+              "title": "Theorem F6. Intrinsic classes via one return permutation",
+              "nodes": [
+                "ARITH-POLYNOMIAL-ODD-TAIL-INTRINSIC-RETURN-CLASSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem F7. A reduced double cover when the classes agree",
+              "kind": "theorem",
+              "line": 190,
+              "title": "Theorem F7. A reduced double cover when the classes agree",
+              "nodes": [
+                "ARITH-POLYNOMIAL-ODD-TAIL-REDUCED-DOUBLE-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Odd-cycle tree orientation, separate component sizes, intrinsic classes and the block double cover.",
+          "sha256": "2a9942c268c95078cc230aab8c8d52860a8b2e11e3d6c527df083a4586ea139d"
+        },
+        {
+          "path": "arithmetic/POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md",
+          "claims": [
+            "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES",
+            "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE",
+            "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION",
+            "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+            "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+            "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD"
+          ],
+          "dependencies": [
+            "ARITH-POLYNOMIAL-CYCLE-INCIDENCE-TREE",
+            "EXT-JONES-ZVONKIN-POLYNOMIAL-BRAID-COMPONENTS",
+            "EXT-CGPT-ISORESIDUAL-GENUS-ZERO-COMPONENT-THEOREM",
+            "ARITH-POLYNOMIAL-LOGARITHMIC-DERIVATIVE-ISORESIDUAL-BRIDGE",
+            "SRC-POLYNOMIAL-SMALL-COLORED-PATHS",
+            "ARITH-POLYNOMIAL-FIRST-DEFICIT-IMPRIMITIVE-PASSPORT-EXCLUSION",
+            "EXT-GOULDEN-JACKSON-MINIMAL-CACTUS-COUNT",
+            "ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-ACTUAL-GROUP-AND-BLOCKS",
+            "ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-COMPONENT-CRITERION",
+            "ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-COMPLETE-COMPONENTS",
+            "ARITH-POLYNOMIAL-FIRST-DEFICIT-IMPRIMITIVE-COMPONENT-CLASSIFICATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-POLYNOMIAL-FIRST-DEFICIT-DETERMINANT-FACTORS",
+            "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS",
+            "GAP-ARITH-POLYNOMIAL-PRIMITIVE-SN-AN-COMPONENTS",
+            "GAP-ARITH-POLYNOMIAL-IMPRIMITIVE-LIFT-GLUING",
+            "GAP-ARITH-POLYNOMIAL-PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION",
+            "VERIFY-ARITH-POLYNOMIAL-FIRST-DEFICIT-REDUCTION"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma C1. Lifting tail arrangements and independent rotations",
+              "kind": "lemma",
+              "line": 61,
+              "title": "Lemma C1. Lifting tail arrangements and independent rotations",
+              "nodes": [
+                "ARITH-POLYNOMIAL-BUNDLED-COLOR-PHASES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma C2. Separating and creating identifications",
+              "kind": "lemma",
+              "line": 114,
+              "title": "Lemma C2. Separating and creating identifications",
+              "nodes": [
+                "ARITH-POLYNOMIAL-OUTSIDE-SHEET-COLOR-CAPTURE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma C3. Reaching a path",
+              "kind": "lemma",
+              "line": 161,
+              "title": "Lemma C3. Reaching a path",
+              "nodes": [
+                "ARITH-POLYNOMIAL-COLOR-FOREST-PATH-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma C4. Reordering the path and its attachment slots",
+              "kind": "lemma",
+              "line": 211,
+              "title": "Lemma C4. Reordering the path and its attachment slots",
+              "nodes": [
+                "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem C5. Complete positive first-deficit classification",
+              "kind": "theorem",
+              "line": 304,
+              "title": "Theorem C5. Complete positive first-deficit classification",
+              "nodes": [
+                "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary C6. Counting the index of the individual cycles",
+              "kind": "corollary",
+              "line": 360,
+              "title": "Corollary C6. Counting the index of the individual cycles",
+              "nodes": [
+                "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Colored path normalization and exact orbit counts for positive first deficits and the individual-cycle index bound.",
+          "sha256": "15bdc4c9ea9e90b6e29fe0370f1333752f713cdda7e7cfc50f54a1ddb29aebcd"
+        },
+        {
+          "path": "arithmetic/verify_polynomial_colored_paths.py",
+          "claims": [
+            "SRC-POLYNOMIAL-SMALL-COLORED-PATHS",
+            "ARITH-POLYNOMIAL-COLORED-PATH-REORDERING",
+            "ARITH-POLYNOMIAL-FIRST-DEFICIT-THREE-OR-MORE",
+            "ARITH-POLYNOMIAL-INDIVIDUAL-CYCLE-INDEX-THRESHOLD"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Complete word enumeration for the twelve finite cases of C4.",
+          "sha256": "df723779eed4770079aed27cf8f8b8a61b4c29965845fe942530c629b5e84fa5"
         }
       ]
     },

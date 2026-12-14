@@ -507,6 +507,37 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (cutoff, order, decision):
             self.assertEqual(exclusion[key]["assumptions"], [positive], key)
 
+    def test_colored_paths_and_split_degrees_have_different_inputs(self):
+        prefix = "ARITH-POLYNOMIAL-"
+        counts = "GAP-" + prefix + "SINGLE-CYCLE-TAIL-SPLIT-DEGREES"
+        factors = "GAP-" + prefix + "FIRST-DEFICIT-DETERMINANT-FACTORS"
+        lifts = prefix + "ODD-TAIL-REDUCED-DOUBLE-COVER"
+        paths = prefix + "INDIVIDUAL-CYCLE-INDEX-THRESHOLD"
+        sign = prefix + "GROUPED-ODD-ORIENTATION"
+        baseline = self.graph.evaluate()
+        for key in (counts, factors, lifts, paths, sign):
+            self.assertEqual(baseline[key]["state"], "proved")
+        for key in ("PRIMITIVE-SN-AN-COMPONENTS", "REDUCED-LIFTING-CLASSIFICATION",
+                    "PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION"):
+            self.assertEqual(baseline["GAP-" + prefix + key]["state"], "open")
+        small = self.graph.evaluate({"SRC-POLYNOMIAL-SMALL-COLORED-PATHS": "open"})
+        for key in (factors, paths):
+            self.assertEqual(small[key]["state"], "open")
+        self.assertEqual(small[counts]["state"], "proved")
+        geo = self.graph.evaluate({"EXT-CGPT-ISORESIDUAL-GENUS-ZERO-COMPONENT-THEOREM": "open"})
+        for key in (counts, factors, lifts, paths):
+            self.assertEqual(geo[key]["state"], "open")
+        self.assertEqual(geo[sign]["state"], "proved")
+        cover = self.graph.evaluate({"EXT-SYMMETRIC-SCHUR-COVER-MULTIPLIER-AND-COMMUTATORS": "open"})
+        self.assertEqual(cover[lifts]["state"], "open")
+        self.assertEqual(cover[counts]["state"], "proved")
+        diagonal = "GAP-" + prefix + "PERIOD-DIAGONAL-COMPONENT-CLASSIFICATION"
+        goal = "GAP-ARITH-HIGHER-INDEX-DISCONNECTED-TREE-FACTORS"
+        self.assertEqual(baseline[goal]["state"], "open")
+        classified = self.graph.evaluate({diagonal: "proved"})
+        self.assertEqual(classified[goal]["assumptions"], [diagonal])
+        self.assertEqual(classified["GAP-" + prefix + "IMPRIMITIVE-LIFT-GLUING"]["state"], "open")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

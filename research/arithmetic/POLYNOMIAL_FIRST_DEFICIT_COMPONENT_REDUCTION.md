@@ -17,7 +17,7 @@ of the fixed product.
 The actual group is \(S_N\), with exactly one possible
 imprimitive passport family. That family's entire imprimitive
 part is one explicitly counted component. In all remaining
-cases, the unresolved component count reduces to the
+cases, the component count reduces to the
 geometric factorization of one explicit moment determinant,
 followed by a finite label action. This is a reduction, not
 a claim that every remaining determinant is irreducible.
@@ -116,7 +116,7 @@ one. Their combined literal size is
 \[
                Wm^2\bigl((2a-1)(2b-1)-1\bigr).              \tag{5}
 \]
-Their separate number and sizes are not asserted uniformly.
+The [two-heavy classification](POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md) gives one such component.
 
 **Proof.** The quotient consists of an \(a\)-cycle and a
 \(b\)-cycle on \(m=a+b-1\) sheets. Its two cycle vertices
@@ -205,10 +205,9 @@ the \(H\)-orbits of these retained geometric factors.
 In particular \(\Delta\) is not identically zero, and no
 additional component is supported on a lower-rank locus.
 
-This is an exact algebraic component criterion. A uniform
-factorization or closed formula for the number of retained
-factor orbits is still required to turn it into a numerical
-classification of all passports (1).
+This is an exact algebraic component criterion. The [colored path theorem](POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md)
+and the two-heavy classification below evaluate the number of
+retained factor orbits directly by braids.
 
 **Proof.** Here \(h=p-s-2=k-1\). Every row of \(F\) kills
 the constant value vector, so its rank is at most \(k-1\).
@@ -374,7 +373,7 @@ Run from the canonical checkout:
 
     python3 research/arithmetic/verify_polynomial_first_deficit.py
 
-## Remaining obligation
+## Evaluation of the criterion
 
 The subcases \(\min(a,b)=2\) and \(\min(a,b)=3\) of (2)
 are now classified, with exact separate sizes, in the
@@ -394,20 +393,12 @@ single-cycle-tail theorem, the complete \(k=2,s=1,p=4\)
 sector. Its conclusions hold under pure braids on each
 fixed ordered passport as well as under full braids.
 
-For arbitrary passports (1), factor the determinant (7)
-geometrically, remove factors with empty good locus, compute
-the finite label action, and determine each component's
-critical-value-map degree. U1--U2 already determine every
-actual monodromy group, block system and deck group at this
-level. Uniform primitive connectedness for the other
-profiles has not been proved.
 The [two-heavy first-deficit theorem](POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md)
-now classifies every \(k=2\) profile, including all higher
-cycle counts, with the sole quadratic exception already
-identified in U1--U2. The remaining first-deficit profiles
-have \(k\ge3\), outside already resolved families.
-In particular rational factorization alone does not certify
-geometric factorization. The general component goal, all
-deeper deficits and zero-simple passports outside already
-resolved families remain open. Independent review and
-replay of the present arguments remain pending.
+classifies every \(k=2\) profile. For \(k\ge3\) the
+[colored path theorem](POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md)
+gives one full component with its exact size. Thus U3 has one
+admissible geometric factor orbit except for (2), where there
+are two. This evaluates the label quotient without asserting
+irreducibility before the quotient. Deeper deficits and zero-simple
+passports remain open outside resolved families. Independent
+review and replay remain pending.

@@ -26,8 +26,9 @@ has a geometric parity label. The actual embedded monodromy,
 all block systems and deck group are also determined below.
 This classifies (2); arbitrary passports with two or more
 factors having disconnected nontrivial support remain outside
-the result. A uniform formula for the sizes of the two separate
-orbits is not claimed.
+the result. The [orientation and lifting theorem](POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md)
+gives the separate degrees and distinguishes the two components
+in the actual group.
 
 ## Primary theorem and the exact bridge to it
 
@@ -301,7 +302,7 @@ Independence of the factors prevents a centralizer
 from interchanging blocks. Thus the full centralizer,
 and hence the deck group, is trivial. \(\square\)
 
-## Exact counts and the remaining lifting question
+## Exact counts and the lifting distinction
 
 Let \(m_a\) be the multiplicity of part \(a\) in
 \(\lambda\), set \(M=\prod_a m_a!\), and let \(L_0\)
@@ -316,18 +317,13 @@ by the Goulden--Jackson formula in
 All deck groups are trivial, so the total number of
 absolute classes is (10) divided by \(N\).
 In every connected case these are the exact orbit sizes.
-When (6) gives two components, (10) gives their sum.
-No uniform equality-of-sizes formula is inferred from
-the two-tripod specialization.
-
-The surgical parity supplies a sufficient component
-label in the split case. It is not automatically
-the standard odd-order spin product, which can be
-forced by the genus-zero passport, or a class-defined
-lift in the actual group (8). The degree-fifteen
-case retains its separately proved genuine reduced
-quadratic invariant. Uniform identification of finite
-lifting data for every member of (2) remains open.
+When (6) gives two components, each takes exactly half of (10)
+and half of its absolute counterpart by the
+[odd-cycle orientation argument](POLYNOMIAL_ODD_TAIL_ORIENTATION_AND_LIFTS.md).
+Writing \(D=\gcd_j\ell_j\), the two components have different
+intrinsic classes if all \(\ell_j/D\) are odd. Otherwise the classes
+agree and a reduced double cover distinguishes them, including for
+\(D>1\). These deductions use the actual group (8).
 
 ## Evidence and assurance
 

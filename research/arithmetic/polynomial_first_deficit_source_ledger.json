@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_utc_date": "2026-11-27",
   "result_document": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-  "assurance": "Internal written uniform monodromy/imprimitive component classification and determinant reduction, with exact bounded component and algebraic certificates. The determinant criterion leaves uniform geometric factor-orbit classification and separate primitive degrees open. No novelty, independent replay, external review, formal verification or complete arbitrary-passport classification is asserted.",
+  "assurance": "Internal written uniform monodromy/imprimitive component classification and determinant reduction, with exact bounded component and algebraic certificates. Z5 and C5 separately evaluate the good factor orbits and degrees. No novelty, independent replay, external review, formal verification or complete arbitrary-passport classification is asserted.",
   "declarations": [
     {
       "name": "Theorem U1. The only imprimitive possibility at the first deficit",
@@ -70,7 +70,7 @@
   "proof_inputs": [
     {
       "path": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-      "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+      "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
       "locator": "U1-U5 full statements, written proofs and remaining obligations"
     },
     {
@@ -93,7 +93,7 @@
     "checker": "research/arithmetic/verify_polynomial_first_deficit.py",
     "checker_sha256": "e6332460b3022183191e73635215ebab17ee5e1f170dc3399943eb23f28a1888",
     "receipt": "research/arithmetic/polynomial_first_deficit_verification.json",
-    "receipt_sha256": "c4c54ec85f3bc419fb55bf17fb9f330c4ad551711713f89ea52645cb898a5d86",
+    "receipt_sha256": "0bf8c9f90d02c098e9cdc7cb38633040c301bcf3fd16a41800ac92e68bd075d2",
     "command": "python3 research/arithmetic/verify_polynomial_first_deficit.py",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
     "software": "Python3.12.3 standard library, assertions active",
@@ -102,7 +102,17 @@
     "complete_scope": "12 distinct complete passports represent1894278 literal tuples. These are exact quotient-orbit counts, not a claim that every literal tuple was separately stored.",
     "determinant_scope": "Degree6 identity after clearing denominators has bidegree at most(4,4); exact5x5 grid certifies equality. Rational parametrization and squarefree ordered-root discriminant identities checked independently overQ[z]. A valid exact imprimitive CRT chart checks all critical-value exclusions and the source involution.",
     "negative_scope": "Four invalid first-deficit domains and one corrupted determinant-factor identity rejected.",
-    "limits": "Finite controls do not prove uniform primitive connectedness. U3 is an exact geometric-factor/label reduction; no generic absolute-factorization or component-degree implementation is claimed. Exploratory Sage rational factors are not a proof input."
+    "limits": "Finite controls do not prove uniform primitive connectedness. U3 is an exact geometric-factor/label reduction; no generic absolute-factorization or component-degree implementation is claimed. Exploratory Sage rational factors are not a proof input.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",

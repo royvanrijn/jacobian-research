@@ -68,7 +68,7 @@
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-      "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+      "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
       "locator": "U2 unique quadratic lift, actual group, blocks, deck and exact aggregate count"
     },
     {
@@ -86,14 +86,24 @@
     "checker": "research/arithmetic/verify_polynomial_duplicated_cycle_paths.py",
     "checker_sha256": "61a0a953f060f3ba23c22ba89b42fdeba754fb8538b53c70735b36145c4adc51",
     "receipt": "research/arithmetic/polynomial_duplicated_cycle_paths_verification.json",
-    "receipt_sha256": "40718853d40f621e45394860db604d80c331f80d24ab5b70561eb6e7fdb66d27",
+    "receipt_sha256": "efb48550cec424049a1d7b6c45de7946fd4c76f2c2508b79ec2db1069ae349f7",
     "command": "python3 research/arithmetic/verify_polynomial_duplicated_cycle_paths.py",
     "software": "Python3.12.3 standard library, assertions active",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
     "normalization_scope": "40 ordered domains:all2<=a,b<=7 plus(2,17),(4,13),(7,19),(16,17), throughdegree64. 339 nonaligned matching escapes;455 path-distance pairs;1939 beta changes and1939 alpha changes; 1134 star-anchor controls. Each normalized path's absolute label matches a separately constructed canonical seed. Literal identities, twists/relabelings, core classifications and unchanged complementary cycles checked.",
     "component_scope": "10 complete two-component colored-braid closures, including eight passports with both lengths>=4; 726819 literal tuples represented. Every core count agrees with its independent combinatorial formula; separate exact groups, all blocks, deck and independent hook totals exhausted.",
     "negative_scope": "Four invalid domains or impossible aligned-matching escapes rejected.",
-    "limits": "Written X1-X4 prove the uniform claim; the finite bounds are controls. No auxiliary residue-curve geometric irreducibility, rationality or genus claim, and no general first-deficit/deeper/zero-simple classification."
+    "limits": "Written X1-X4 prove the uniform claim; the finite bounds are controls. No auxiliary residue-curve geometric irreducibility, rationality or genus claim, and no general first-deficit/deeper/zero-simple classification.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",

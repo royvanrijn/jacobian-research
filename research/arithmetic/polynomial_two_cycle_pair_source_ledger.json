@@ -89,12 +89,12 @@
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-      "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+      "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
       "locator": "U1-U2 actual groups and unique quadratic lift/count conventions"
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-      "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+      "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
       "locator": "F1-F3 exact isoresidual bridge/component/group result for3+1"
     }
   ],
@@ -102,14 +102,24 @@
     "checker": "research/arithmetic/verify_polynomial_two_cycle_pair.py",
     "checker_sha256": "933a6e6979598c161bb671d11a03e5457e0e0a2a5806706e446c942a33387c8c",
     "receipt": "research/arithmetic/polynomial_two_cycle_pair_verification.json",
-    "receipt_sha256": "a3b264490130eca87513e1f3fdadb2ee952e60549ec1b593044148a5574195fc",
+    "receipt_sha256": "5d23e70fa04a1790bb9b7ebf3fa0f3db2fd0713e77b8c916cc1eb7c6e86f9fee",
     "command": "python3 research/arithmetic/verify_polynomial_two_cycle_pair.py",
     "software": "Python3.12.3 standard library, assertions active",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
     "normalization_scope": "85 ordered four-length domains:all81 choices2..4 plus four asymmetric larger choices throughdegree31, maximum length17. 336 path-distance pairs,780 changes of each distance, 672 role exchanges,1272 star controls and452 matching escapes across all three mismatch types. Nine aligned repeated-pair matchings correctly remain outside the primitive route. Every normalized path agrees with an independently constructed canonical absolute label.",
     "component_scope": "25 complete two-cycle-pair passports, including equal heavy profiles with unequal within-color lengths, and six complete3+1 passports. Closures use only six signed pure generators. 31 distinct complete passports represent774027 literal tuples. All exact groups, block divisors, decks and independent character totals checked.",
     "negative_scope": "Three invalid domains rejected. Exact unequal matching witness with no opposite-exclusive capture still escapes by an O/A orO/B contact; unequal phase-zero matching is not labeled imprimitive.",
-    "limits": "Uniform Y1-Y5 conclusions use their written proof and primary input to3+1. Z1-Z5 now independently close every k2 positive first deficit. First-deficit k>=3, deeper/zero-simple cases and general lifting classification remain open. No finite extrapolation or auxiliary residue-curve irreducibility/genus/rationality claim."
+    "limits": "Uniform Y1-Y5 conclusions use their written proof and primary input to3+1. Z1-Z5 now independently close every k2 positive first deficit. C5 covers the remaining positive first deficits. Deeper/zero-simple cases and general lifting classification remain open. No finite extrapolation or auxiliary residue-curve irreducibility/genus/rationality claim.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",

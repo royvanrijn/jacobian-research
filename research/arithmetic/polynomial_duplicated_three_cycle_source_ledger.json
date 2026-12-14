@@ -65,7 +65,7 @@
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-      "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+      "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
       "locator": "U1-U3 actual groups, unique imprimitive component, independent aggregate count and factor criterion"
     },
     {
@@ -83,7 +83,7 @@
     "checker": "research/arithmetic/verify_polynomial_duplicated_three_cycle.py",
     "checker_sha256": "724bc9dd35362f47f82cb4908507189fa766fdae1ce2c291a8eed76411fe4996",
     "receipt": "research/arithmetic/polynomial_duplicated_three_cycle_verification.json",
-    "receipt_sha256": "7de018d7c508b5704e166d9696f04b3422a022ba398a35998b1241c0dceb8265",
+    "receipt_sha256": "5ad163c2af72852f6443ffcf29414587c34ebac86f0678bc257f4898ee8d7c97",
     "command": "python3 research/arithmetic/verify_polynomial_duplicated_three_cycle.py",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
     "software": "Python3.12.3 standard library, assertions active",
@@ -92,7 +92,17 @@
     "component_scope": "All tenb3..12 complete two-component passports throughdegree28, representing505875 literal tuples via disjoint fixed-pattern absolute colored-braid closures and exact cyclic/type-placement multiplicities. Independent ordinary hook counts exhausted in every case.",
     "group_scope": "Normal transposition graphs certify the primitive full symmetric group and imprimitive symmetric base. Conjugates of a literal three-cycle cover every quotient three-subset, proving containment ofA_m; generator parity gives exactlyA_m orS_m. All block divisors and deck checked.",
     "negative_scope": "Four invalid domains/corrupted discriminant jets rejected; the t0 branch point is explicitly checked to be a forbidden collision, not an admissible witness.",
-    "limits": "Uniform quadratic irreducibility and nonemptiness use the written expansion/odd valuation and independent class count. No genus/rationality assertion for the quadratic model. X1-X4 independently classify full components for every duplicated length; geometric factors of auxiliary models before finite quotients are not determined here. Other first-deficit and deeper passports remain open."
+    "limits": "Uniform quadratic irreducibility and nonemptiness use the written expansion/odd valuation and independent class count. No genus/rationality assertion for the quadratic model. X1-X4 independently classify full components for every duplicated length; geometric factors of auxiliary models before finite quotients are not determined here. C5 and Z5 evaluate the full positive first deficit.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",

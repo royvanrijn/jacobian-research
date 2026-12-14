@@ -2,7 +2,7 @@
   "schema_version": 1,
   "checked_utc_date": "2026-11-27",
   "result_document": "research/arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-  "assurance": "Explicit imported primary component theorem with a written polynomial/differential and label-quotient bridge; written all-degree group/block/deck proof. Internal exact bounded controls do not independently replay the geometric theorem. Other disconnected passports, finite-group lifting identification and separate split degrees remain open.",
+  "assurance": "Explicit imported primary component theorem with a written polynomial/differential and label-quotient bridge; written all-degree group/block/deck proof. Internal exact bounded controls do not independently replay the geometric theorem. Separate degrees and group labels are proved independently of these finite controls in F4–F7.",
   "declarations": [
     {
       "name": "Lemma F1. Logarithmic derivative correspondence",
@@ -37,8 +37,8 @@
   "proof_inputs": [
     {
       "path": "research/arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-      "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
-      "locator": "F1-F3 and exact split-degree/lifting limits"
+      "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
+      "locator": "F1–F3 and summed counts"
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_PASSPORT_COMPONENTS.md",
@@ -65,14 +65,24 @@
     "checker": "research/arithmetic/verify_polynomial_single_cycle_tail.py",
     "checker_sha256": "3bda1f5a29e9288d84381fb7ae53f52def755e176f50a92c59ef8c4436b517b1",
     "receipt": "research/arithmetic/polynomial_single_cycle_tail_verification.json",
-    "receipt_sha256": "8cef43f478e205260e692f36874947fc7bed41169030bb98b71967f9b3c049bd",
+    "receipt_sha256": "dc3d60b85fe8d1c09ecfed082cf0e3df4ca20b70d4f99ac96713cb65085a93d2",
     "command": "python3 research/arithmetic/verify_polynomial_single_cycle_tail.py",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
     "software": "Python3.12.3 standard library, assertions active",
     "finite_scope": "14 complete connected passports, 85765 literal tuples; each full closure equals independent hook-character and factorial total, with all type placements. Includes3/4 tail factors, lengths2/3/4/5, pure equal-type cases, strict mixed parity roots and cyclic gcd blocks.",
     "group_certificate": "Every seed has full divisor test, trivial deck test, exact commutator3cycle and normal-conjugate support blocks matching D. Large actual groups are proved in F3, not fully enumerated.",
     "bridge_certificate": "Four exact rational polynomial derivative examples, all critical values nonzero/distinct, residual roots squarefree. Exhaust all proper residue subsets for finite controls; cyclic list parity and invalid inputs checked.",
-    "limits": "No independent computation of CGPT global geometry. Strict all-odd finite splits retained from earlier two-tripod receipt. Summed split count is exact, but no universal separate-size formula or finite-group reduced lift identification."
+    "limits": "No independent computation of CGPT global geometry. Strict all-odd finite splits retained from earlier two-tripod receipt. See F4–F7 for the separate sizes and group labels.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",
@@ -92,7 +102,7 @@
       "Aligned single-cycle commutator and alternating normal closure",
       "Symmetric-block upgrade for even tail",
       "Deck and actual group scope",
-      "Exact total counts versus unproved separate split degrees"
+      "Total counts in F1–F3 and the distinct F4–F7 proof of the split degrees"
     ]
   }
 }

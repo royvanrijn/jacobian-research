@@ -79,7 +79,7 @@
   "proof_inputs": [
     {
       "path": "research/arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md",
-      "sha256": "49eab17f53b268809de5e0f83e5678d213588a48301eaa0fa1393139f8de7e13",
+      "sha256": "ab2d345182a96097d72822cb24dc842e982394a3e9fa3b5e79153e034854e69b",
       "locator": "Z1-Z5 full all-profile k2 first-deficit proof"
     },
     {
@@ -89,12 +89,12 @@
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_FIRST_DEFICIT_COMPONENT_REDUCTION.md",
-      "sha256": "16aade0668b09fceae403f6428b4f651e1de553ca19199c9c9b9e76ad00ce730",
+      "sha256": "f335f759c9f75e22a57d8f6ebffa8de578df5d2d8c4bb1544b18d13ed210e0fd",
       "locator": "General first-deficit setup and corrected cactus counting input"
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-      "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+      "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
       "locator": "F1 labeled log-derivative bridge/collision deletion and F2 single-cycle-heavy case"
     }
   ],
@@ -102,7 +102,7 @@
     "checker": "research/arithmetic/verify_polynomial_two_heavy_first_deficit.py",
     "checker_sha256": "07bf12640d5956fb15a296b49455bcb171dfb70c5fd31c5aac5b17553ea7c3a1",
     "receipt": "research/arithmetic/polynomial_two_heavy_first_deficit_verification.json",
-    "receipt_sha256": "236fe8ffe4441e7e3ae986efeb76ff09f11a4dc84d82aa8d60866d9a70b8d2ad",
+    "receipt_sha256": "453c1d5b4bc20c11b47e952f741bc4be19932ad5b387c1194a166481078893f3",
     "command": "python3 research/arithmetic/verify_polynomial_two_heavy_first_deficit.py",
     "software": "Python3.12.3 standard library, assertions active",
     "working_directory": "Canonical Ubuntu-24.04 WSL checkout root",
@@ -110,7 +110,17 @@
     "graph_scope": "48 complete finite graph domains:2..5 cycles per color, all capacities2, all3 or alternating2/3. All20272 admissible three-edge forests lie in the canonical path's leaf-transfer component. The uniform proof separately classifies the four shapes and gives role/replacement moves.",
     "component_scope": "Five complete fixed-order pure braid closures, p5 or6,s2 or3, throughdegree10, representing4435268 full literal tuples. ExactS_N normal-transposition graph, blocks/deck, independent hook and cactus totals and every type-placement multiplier checked.",
     "negative_scope": "Three inadmissible forest/move domains rejected; replacing Lj+1 byLj in the phase word is explicitly detected.",
-    "limits": "Uniform scope uses the written graph/phase/cabling proof and the precise primary labeled-fiber input. No finite extrapolation, no k>=3 first-deficit classification, no deeper/zero-simple classification, and no auxiliary determinant irreducibility asserted."
+    "limits": "Uniform scope uses the written graph/phase/cabling proof and the precise primary labeled-fiber input. No finite extrapolation, no k>=3 first-deficit classification, no deeper/zero-simple classification, and no auxiliary determinant irreducibility asserted.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",

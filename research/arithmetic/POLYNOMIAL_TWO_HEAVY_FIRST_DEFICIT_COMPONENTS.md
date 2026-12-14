@@ -376,8 +376,9 @@ Run from the canonical checkout:
     python3 research/arithmetic/verify_polynomial_two_heavy_first_deficit.py
 
 Every positive first-deficit passport with \(k=2\) is now
-classified. The first-deficit problem for \(k\ge3\), deeper
-deficits, zero-simple passports, larger noncyclic return
+classified. The [colored path theorem](POLYNOMIAL_FIRST_DEFICIT_COLORED_PATHS.md)
+classifies the remaining positive first deficits with \(k\ge3\).
+Deeper deficits, zero-simple passports, larger noncyclic return
 fibers and the full classification of genuine lifting
 obstructions remain open outside already resolved families.
 No geometric irreducibility of every auxiliary determinant

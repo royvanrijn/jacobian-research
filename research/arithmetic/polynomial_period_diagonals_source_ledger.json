@@ -53,7 +53,7 @@
     },
     {
       "path": "research/arithmetic/POLYNOMIAL_SINGLE_CYCLE_TAIL_COMPONENTS.md",
-      "sha256": "41ef39268c78d0f7d1b0f77d8777d167a59bf062d43d122573ee915a846399fb",
+      "sha256": "abbf753abe4d94bbdc8853e7bdaf0534f9f747bd4223bb62da1aee26f9b01fa6",
       "locator": "F1 differential correspondence and CGPT component criterion"
     },
     {
@@ -86,7 +86,7 @@
     "checker": "research/arithmetic/verify_polynomial_period_diagonals.py",
     "checker_sha256": "bd1108665d92c0f0d5ab85c95488e695bea82914ad960fd6457b71095c9b5b26",
     "receipt": "research/arithmetic/polynomial_period_diagonals_verification.json",
-    "receipt_sha256": "5f5156c8ad7b9af6c20f0adca0d0e718595fd21bf037a22849637bba3c12eb5c",
+    "receipt_sha256": "d77f217b1bc86199ed99298bb43e09c7803e8f2f028791a2d3c1ceda158af8e3",
     "command": "python3 research/arithmetic/verify_polynomial_period_diagonals.py",
     "working_directory": "Canonical Ubuntu-24.04 WSL root",
     "software": "Python3.12.3 standard library with assertions",
@@ -94,7 +94,25 @@
     "permutation_scope": "All40 degree8 literal tuples,3 orbit closures, actual576/64 groups/decks, common phase return types, distinct cubic1/2 values; independent6-tuple degree6 dihedral square example.",
     "slice_scope": "Abstract rational one-period strip models of widths2,3,5, checking retained integer diagonal points and connected complements without false edges through deleted points. These are incidence-logic controls, not actual global CMS graph generation.",
     "infinite_family_scope": "Pinned D6 theorem retained; b2/b3 bookkeeping and four seed quotient cubic values replayed. No new full21952-lift execution is claimed.",
-    "unimplemented": "Global primary critical-graph enumeration, gluing, branch-exchange action and graph classification for every arbitrary passport."
+    "unimplemented": "Global primary critical-graph enumeration, gluing, branch-exchange action and graph classification for every arbitrary passport.",
+    "additional_imports": [
+      {
+        "path": "research/arithmetic/verify_terminal_mass_hurwitz_descent.py",
+        "sha256": "0718f36bc5814aec06d6746934619353fe4545f9d37ae956ce7782d24cba5a1f"
+      },
+      {
+        "path": "research/arithmetic/verify_terminal_mass_projection_escape.py",
+        "sha256": "499cfbbbad29fb9cba94511c2e45b6b92c4c7d977c47f1c8a0e2d52afdd4e706"
+      },
+      {
+        "path": "research/arithmetic/verify_index_two_hurwitz_mixtures.py",
+        "sha256": "1f66c391650dc11f5226c25470dcae22a3800643c1b1d737b1fb687831fc2d3f"
+      },
+      {
+        "path": "research/arithmetic/verify_mixed_hurwitz_isolation.py",
+        "sha256": "6763c1ebf292c314c3cf9b7f7f9de345beb0191143e4b832d0516b8bebc0336b"
+      }
+    ]
   },
   "mathematical_review": {
     "status": "pending",
