@@ -1,6 +1,7 @@
 """Check real retained proof routes against the catalogue's promised dependencies."""
 
 from copy import deepcopy
+from fractions import Fraction
 import json
 from pathlib import Path
 import sys
@@ -10,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from dependency_graph import DependencyGraph
 from dependency_sources import missing_source_closure
-from dependency_bounds import bounds_records
+from dependency_bounds import bound_comparisons, bounds_records
 
 
 class RetainedDependencyTests(unittest.TestCase):
@@ -132,6 +133,67 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(original[series]["assumptions"], original[first]["assumptions"])
         for node in (uniform, gap, goal):
             self.assertEqual(original[node]["state"], "open", node)
+
+    def test_elliptic_hasse_bounds_compare_only_after_normalization(self):
+        aggregate = "ARITH-ELLIPTIC-LOCAL-GLOBAL-COUNT-BOUNDS"
+        six = "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
+        five = "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+        older = ("ARITH-ELLIPTIC-THREE-ADIC-QUOTIENT-UPPER-COUNT",
+                 "ARITH-ELLIPTIC-THREE-ADIC-LIMSUP-UPPER",
+                 "ARITH-ELLIPTIC-JOINT-17-FINITE-UPPER",
+                 "ARITH-ELLIPTIC-SHARP-JOINT-HASSE-UPPER")
+        state = self.graph.evaluate({n: "open" for n in older})
+        self.assertEqual(state[aggregate]["state"], "proved")
+        self.assertEqual(state[six]["state"], "proved")
+        rows = bounds_records(self.graph, state)
+        for node, total, certified in ((five, "116302241/531619620", "1/8"),
+                                       (six, "2081912199403/9893175318390", "13361/114520")):
+            local, = [r for r in rows if r["id"] == node and r["sense"] == "exact"]
+            self.assertNotIn("superseded_by", local)
+            # Every Hasse failure passes the finite prefix. Normalize all
+            # four field counts by the same C_E log B, before summing.
+            limits = [r for r in rows if r["id"] == node and r["sense"] == "upper"]
+            whole, = [r for r in limits if not r.get("parameters")]
+            parts = {r["parameters"]["K"]: Fraction(r["expression"])
+                     for r in limits if r.get("parameters")}
+            self.assertEqual(len(parts), 4)
+            self.assertEqual(parts["Q(sqrt(-81275190))"], Fraction(certified))
+            self.assertEqual(sum(parts.values()), Fraction(total))
+            self.assertEqual(whole["expression"], total)
+            if node == five:
+                self.assertEqual(whole["superseded_by"], six)
+        withdrawn = self.graph.evaluate({six: "open"})
+        self.assertEqual(withdrawn[five]["state"], "proved")
+        self.assertEqual(withdrawn[aggregate]["state"], "open")
+
+    def test_real_power_lower_band_does_not_require_the_near_one_estimate(self):
+        persistence = "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS"
+        lower = "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092"
+        upper = "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-96"
+        quadratic = "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25"
+        previous = "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO"
+        state = self.graph.evaluate({
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000": "open",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330": "open",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-96": "open"},
+            distinct_blockers=True)
+        for node in (persistence, quadratic, lower):
+            self.assertEqual(state[node]["state"], "proved", node)
+        self.assertEqual(state[upper]["state"], "open")
+        without_extension = self.graph.evaluate({quadratic: "open"}, distinct_blockers=True)
+        self.assertEqual(without_extension[lower]["state"], "open")
+        self.assertEqual(without_extension[previous]["state"], "proved")
+        self.assertEqual(without_extension[upper]["state"], "proved")
+        # Both endpoints have a long chain of historical bounds. Keep
+        # each chain intact when the newest quadratic proof is withdrawn.
+        for evaluated, expected in ((self.graph.evaluate(), "23/25"),
+                                    (without_extension, "18073/20000")):
+            groups = [g for g in bound_comparisons(self.graph, evaluated)
+                      if "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000" in g["claims"]]
+            self.assertEqual(len(groups), 2)
+            for group in groups:
+                self.assertGreaterEqual(Fraction(group["best_lower"]), Fraction(expected))
+                self.assertFalse(group["opportunities"])
 
     def test_fermat_large_prime_example_survives_without_all_prime_formula(self):
         changed = self.graph.evaluate({"EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP": "open"},

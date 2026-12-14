@@ -39448,7 +39448,7 @@
             {
               "quantity": "Dilation probe of the balanced scalar-pair obstruction",
               "sense": "lower",
-              "expression": "6.9e-8",
+              "expression": "6.9*10^-8",
               "domain": "Every r in [.90,.91]; relaxed pair kernel"
             }
           ],
@@ -39498,7 +39498,7 @@
             {
               "quantity": "Dilation energy of the stacked finite-test witness",
               "sense": "lower",
-              "expression": "1.1072e-7",
+              "expression": "1.1072*10^-7",
               "domain": "r=181/200, retained finite relaxation"
             }
           ],
@@ -39634,10 +39634,10 @@
           "verification_note": "Written finite-competitor, angular and signed dilation inequalities. Constants follow from the rational comparisons in PA7 and PA10.",
           "bounds": [
             {
-              "quantity": "Sufficient invariant score energy plus mixed orbit mass for dilation entry",
+              "quantity": "Certified radius in invariant score energy plus mixed orbit mass for dilation entry",
               "sense": "lower",
-              "expression": "2.4e-14",
-              "domain": "Actual balanced maximizer on [.90,.91]; no prior pure-orientation energy bound"
+              "expression": "2.4*10^-14",
+              "domain": "Actual balanced maximizer on [.90,.91], with (2/3)Q(u0)+gamma(D) no larger than the radius and no prior pure-orientation bound"
             }
           ],
           "state": "proved",
@@ -45495,7 +45495,7 @@
             {
               "quantity": "Simplex deficit",
               "sense": "lower",
-              "expression": "5e-7",
+              "expression": "5*10^-7",
               "domain": "The full TA13 width family and correlation band."
             }
           ]
@@ -45571,10 +45571,16 @@
           ],
           "bounds": [
             {
-              "quantity": "Permitted core panel length",
-              "sense": "upper",
-              "expression": "1e-5",
-              "domain": "FW4 right contacts under the stated mean and tail bounds."
+              "quantity": "Certified maximum panel length in the FW4 sufficient condition",
+              "sense": "lower",
+              "expression": "1*10^-5",
+              "domain": "Right contacts on [.994988,.9950016] under ST30 core mean discrepancy <=10^-9 and the TA9 tail law"
+            },
+            {
+              "quantity": "Simplex deficit",
+              "sense": "lower",
+              "expression": "24*10^-9",
+              "domain": "FW4 right contacts on [.994988,.9950016] with physical core panels of length <=10^-5, ST30 core mean discrepancy <=10^-9 and the TA9 tail law"
             }
           ]
         },
@@ -45650,7 +45656,7 @@
             {
               "quantity": "Simplex deficit",
               "sense": "lower",
-              "expression": "5.1e-7",
+              "expression": "5.1*10^-7",
               "domain": "The larger ST33 active-core width box throughout [.994988,.9950016]."
             }
           ]
@@ -45774,13 +45780,13 @@
             {
               "quantity": "Inner reverse tilt magnitude",
               "sense": "lower",
-              "expression": "2.22e-9",
+              "expression": "2.22*10^-9",
               "domain": "RO7 thin annular mixed geometry, rho in [.90,.96]."
             },
             {
               "quantity": "Arbitrary exterior tilt magnitude",
               "sense": "upper",
-              "expression": "7.26e-10",
+              "expression": "7.26*10^-10",
               "domain": "Outside radius 2.9 for rho in [.90,.96]."
             }
           ]
@@ -45985,13 +45991,13 @@
             {
               "quantity": "First unsigned box stability deficit",
               "sense": "lower",
-              "expression": "2.1e-7",
+              "expression": "2.1*10^-7",
               "domain": "All ordinary realizations of the first unsigned core and tail family, rho in [.994988,.9950016]."
             },
             {
               "quantity": "Second unsigned box stability deficit",
               "sense": "lower",
-              "expression": "3.4e-7",
+              "expression": "3.4*10^-7",
               "domain": "All ordinary realizations of the second unsigned core and tail family, rho in [.994988,.9950016]."
             }
           ]
@@ -46178,13 +46184,13 @@
             {
               "quantity": "First full-core ordinary stability deficit",
               "sense": "lower",
-              "expression": "1.5e-7",
+              "expression": "1.5*10^-7",
               "domain": "First bounded full-core and specified tail family, rho in [.994988,.9950016]."
             },
             {
               "quantity": "Second full-core ordinary stability deficit",
               "sense": "lower",
-              "expression": "1.9e-7",
+              "expression": "1.9*10^-7",
               "domain": "Second bounded full-core and specified tail family, rho in [.994988,.9950016]."
             }
           ]
@@ -46331,13 +46337,13 @@
             {
               "quantity": "Ordinary stability deficit",
               "sense": "lower",
-              "expression": "1.4e-6",
+              "expression": "1.4*10^-6",
               "domain": "All ordinary realizations of TA15 on [.99488,.995016]."
             },
             {
               "quantity": "Independently aligned excess",
               "sense": "lower",
-              "expression": "1.2e-5",
+              "expression": "1.2*10^-5",
               "domain": "Subfamily of TA15 with |g|<=.0001 on the same interval."
             }
           ]
@@ -46458,7 +46464,7 @@
             {
               "quantity": "Score-winner stability deficit",
               "sense": "lower",
-              "expression": "6.2e-8",
+              "expression": "6.2*10^-8",
               "domain": "Balanced score winners in the joint family at rho in [.99488,.995016]."
             }
           ]
@@ -46611,7 +46617,7 @@
             {
               "quantity": "Simplex deficit",
               "sense": "lower",
-              "expression": "1.95e-6",
+              "expression": "1.95*10^-6",
               "domain": "Balanced score winner on [.99488,.995016], with the three leading coefficients in [158,200], core amplitude <=.00135, tail amplitude <=.00025 and the stated label-presence condition."
             }
           ]
@@ -47407,7 +47413,7 @@
             {
               "quantity": "Odd score tail",
               "sense": "upper",
-              "expression": "7.04e-6",
+              "expression": "7.04*10^-6",
               "domain": "Squared score norm in modes with absolute odd frequency at least 9."
             }
           ]
@@ -47814,7 +47820,7 @@
             {
               "quantity": "Krawczyk derivative norm",
               "sense": "upper",
-              "expression": "2e-5",
+              "expression": "2*10^-5",
               "domain": "The given finite face box at .920."
             }
           ]
@@ -179112,6 +179118,46 @@
             "expression": "(C_E/4)logB+O(sqrt(logB))",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/4",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-FIXED-FIELD-LOCAL-COEFFICIENTS"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/4",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-FIXED-FIELD-LOCAL-COEFFICIENTS"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/4",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-FIXED-FIELD-LOCAL-COEFFICIENTS"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/4",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-FIXED-FIELD-LOCAL-COEFFICIENTS"
           }
         ]
       },
@@ -182531,6 +182577,13 @@
             "expression": "A_E(B)<=(29/52+9/(13*27^J))*C_E logB+O_E,J(sqrt(logB)); J1 gives7/12",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "7/12",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-LOCAL-COUNT"
           }
         ]
       },
@@ -182560,6 +182613,13 @@
             "expression": "limsup A_E(B)/(C_E logB)<=29/52",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "29/52",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q3-LOCAL-COUNT"
           }
         ]
       },
@@ -185505,6 +185565,13 @@
             "expression": "(55/156) C_E logB+o(logB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "55/156",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-LOCAL-COUNT"
           }
         ]
       },
@@ -185553,6 +185620,13 @@
             "expression": "(4/7) C_E logB+o(logB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "4/7",
+            "superseded_by": "ARITH-ELLIPTIC-THREE-ADIC-LIMSUP-UPPER"
           }
         ]
       },
@@ -185620,6 +185694,13 @@
             "expression": "(289/1092) C_E logB+o(logB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "289/1092",
+            "superseded_by": "ARITH-ELLIPTIC-JOINT-17-FINITE-UPPER"
           }
         ]
       },
@@ -185668,6 +185749,13 @@
             "expression": "A_E(B)<=(1687/6936) C_E logB+O_E(sqrtlogB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1687/6936",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q17-LOCAL-COUNT"
           }
         ]
       },
@@ -185697,6 +185785,13 @@
             "expression": "(5321/23946) C_E logB+o(logB); limsup A_E/(C_E logB)<=5321/23946",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "5321/23946",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT"
           }
         ]
       },
@@ -186984,6 +187079,45 @@
             "expression": "(-3,-40637595,-6,-81275190): (205/111748,1/84,205/2456,1/8) C_E logB+o(logB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/111748",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/2456",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/84",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/8",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
           }
         ]
       },
@@ -189954,6 +190088,52 @@
             "expression": "A_E<=(5321/23946) C_E logB+O_E(sqrtlogB); A_K0<=(1/8) C_E logB+O_E(sqrtlogB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "5321/23946",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/111748",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/2456",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/84",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/8",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
           }
         ]
       },
@@ -191921,6 +192101,52 @@
             "expression": "M_(2,3,5,17)=(2300089/10392564) C_ElogB+O_E(sqrtlogB); A_E no larger; class1coefficient820/866047",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "2300089/10392564",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "820/866047",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/2456",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/84",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/8",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
           }
         ]
       },
@@ -201254,6 +201480,51 @@
             "sense": "exact",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "116302241/531619620",
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "6724/8860327",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/2456",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "533/55860",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1/8",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            },
+            "superseded_by": "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
           }
         ]
       },
@@ -203963,6 +204234,48 @@
             "expression": "M_S=(2081912199403/9893175318390) C_E logB+O_E(sqrtlogB); A_E<=same; A_K0<=(13361/114520) C_E logB+O_E(sqrtlogB)",
             "parameters": {},
             "units": "count"
+          },
+          {
+            "quantity": "limsup of A_E(B)/(C_E log B) for all-places Hasse failures",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "2081912199403/9893175318390"
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "1251298964/1648862553065",
+            "parameters": {
+              "K": "Q(sqrt(-3))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "205/2456",
+            "parameters": {
+              "K": "Q(sqrt(-6))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "533/55860",
+            "parameters": {
+              "K": "Q(sqrt(-40637595))"
+            }
+          },
+          {
+            "quantity": "limsup of A_K(B)/(C_E log B) for all-places Hasse failures with quadratic field K",
+            "domain": "Fixed Phi over Q, (pi,ell)=(128/25,9/10), actual projective target height B, whole-slice C_E",
+            "sense": "upper",
+            "expression": "13361/114520",
+            "parameters": {
+              "K": "Q(sqrt(-81275190))"
+            }
           }
         ]
       },
@@ -402989,7 +403302,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 2, singular weights and regularization of the bulk pairing"
           }
         ]
@@ -403006,7 +403319,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 3, weighted reflected kernels and the two balanced sectors"
           }
         ]
@@ -403023,7 +403336,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 4, measurable comparison and weighted incoming tail split"
           }
         ]
@@ -403040,7 +403353,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 5, divided powers and comparison with the exact reference"
           }
         ]
@@ -403049,7 +403362,7 @@
         "id": "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
         "title": "A global neighborhood of the classical three-label optimality interval in two parameters",
         "kind": "claim",
-        "scope": "For some delta,epsilon>0, the tripod uniquely maximizes the balanced Gaussian real-power triple objective for |q-2|<delta and 0<rho<=.90365+epsilon in all d>=2. Also each compact subset of the quadratic near-one optimality interval below one admits an open neighborhood of unique tripod optimality. No explicit global exponent width.",
+        "scope": "For some delta,epsilon>0, the tripod uniquely maximizes the balanced Gaussian real-power triple objective for |q-2|<delta and 0<rho<=.90365+epsilon in all d>=2. Also each compact subset of [1-10^(-330)/2,1) admits an open neighborhood of unique tripod optimality. No explicit global exponent width.",
         "topic": "moments",
         "status": "proved",
         "origin": "internal",
@@ -403057,7 +403370,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Sections 4 and 5, persistence by compactness, small-correlation end and quadratic inputs"
           },
           {
@@ -403095,6 +403408,16 @@
             "sha256": "c037dd1db64edb74498e99f2d9e12bdc0d09f8337a315b68d476b0299c062a25",
             "locator": "CRM2 global quadratic interval"
           }
+        ],
+        "bounds": [
+          {
+            "quantity": "Base correlation for a real-power tripod neighborhood",
+            "domain": "Balanced Gaussian triples in d>=2, unique optimality for some delta, epsilon > 0 on |q-2|<delta and 0<rho<=base+epsilon",
+            "sense": "lower",
+            "expression": "18073/20000",
+            "units": "correlation",
+            "superseded_by": "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092"
+          }
         ]
       },
       {
@@ -403109,7 +403432,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 6, no return at very large powers"
           }
         ]
@@ -403126,7 +403449,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 4, consequences at a global contact and Section 6, slab comparison"
           }
         ]
@@ -403143,7 +403466,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 6, real branch through coexistence"
           }
         ]
@@ -403160,7 +403483,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Sections 1 and 6, equations (2) and (11), crossing in the exponent and global exclusion"
           }
         ]
@@ -403177,7 +403500,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 7, radial translation gain and repair near the vertex"
           }
         ]
@@ -403194,7 +403517,7 @@
         "sources": [
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Section 4, consequences at a global contact and scope"
           },
           {
@@ -403865,7 +404188,7 @@
           },
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Sections 2, 4 and 5"
           }
         ]
@@ -404225,7 +404548,7 @@
           },
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Sections 2, 4 and 5"
           }
         ]
@@ -419748,7 +420071,8 @@
             "units": "correlation",
             "parameters": {
               "k": 3
-            }
+            },
+            "superseded_by": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25"
           },
           {
             "quantity": "Unrestricted three-cell balanced simplex optimality endpoint",
@@ -419758,7 +420082,8 @@
             "units": "correlation",
             "parameters": {
               "k": 3
-            }
+            },
+            "superseded_by": "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25"
           }
         ]
       },
@@ -424746,8 +425071,56 @@
           },
           {
             "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-            "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
             "locator": "Sections 4–5"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Base correlation for a real-power tripod neighborhood",
+            "domain": "Balanced Gaussian triples in d>=2, unique optimality for some delta, epsilon > 0 on |q-2|<delta and 0<rho<=base+epsilon",
+            "sense": "lower",
+            "expression": "23/25",
+            "units": "correlation"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+        "title": "Openness of unique tripod optimality on compact correlation sets",
+        "scope": "For balanced Gaussian triples in d>=2, if the tripod is the unique maximizer modulo symmetries at q=2 on a compact subset of (0,1), it remains so in an open neighborhood of that set at q=2 in the parameter plane.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
+            "locator": "Section 4, Consequences at a global contact"
+          }
+        ]
+      },
+      {
+        "id": "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-96",
+        "title": "Real-power persistence on compact subsets of the near-one interval",
+        "scope": "For every compact subset of [1-2*10^(-96),1) there is an open neighborhood in (q,rho) of that set at q=2 with unique tripod optimality for balanced Gaussian triples in d>=2. No width uniform to rho=1.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+            "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
+            "locator": "Section 4, Consequences at a global contact"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md",
+            "sha256": "a6bf8d9d2a4e931ba192bd285b419f8b5d4ebb744c14afbcfd18de4389453a80",
+            "locator": "(1)–(7), compact comparison and unrestricted application"
           }
         ]
       }
@@ -444376,13 +444749,6 @@
           "ARITH-ELLIPTIC-FINITE-REDUCIBLE-CUBICS",
           "ARITH-ELLIPTIC-FOUR-QUADRATIC-FIELDS",
           "ARITH-ELLIPTIC-NONCYCLOTOMIC-HASSE-EXAMPLE",
-          "ARITH-ELLIPTIC-THREE-ADIC-QUOTIENT-UPPER-COUNT",
-          "ARITH-ELLIPTIC-THREE-ADIC-LIMSUP-UPPER",
-          "ARITH-ELLIPTIC-JOINT-17-FINITE-UPPER",
-          "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q17-LOCAL-COUNT",
-          "ARITH-ELLIPTIC-SHARP-JOINT-HASSE-UPPER",
-          "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q17-LOCAL-COUNT",
-          "ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT",
           "ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT"
         ],
         "conclusion": "ARITH-ELLIPTIC-LOCAL-GLOBAL-COUNT-BOUNDS",
@@ -444390,7 +444756,7 @@
         "proof": {
           "path": "arithmetic/ELLIPTIC_EXCEPTION_COUNT.md",
           "sha256": "6957449d6ce0596ddc6cb47a25d3c8852c65dfd5fa7e3b02fdcbe39691196274",
-          "locator": "EEC3 and six-prime J533 bounds"
+          "locator": "Corollary EEC3, proof and (9)–(10). The certified target gives the lower bound. J533 supplies both upper bounds with its own local inputs."
         },
         "dependency_coverage": "partial",
         "assessment": "Exact hypotheses and written proofs inspected, with scoped internal arithmetic replays; no formal verification, external review or independent whole-proof replay."
@@ -653831,7 +654197,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 2, singular weights and regularization of the bulk pairing"
         },
         "dependency_coverage": "partial"
@@ -653845,7 +654211,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 3, weighted reflected kernels and the two balanced sectors"
         },
         "dependency_coverage": "partial"
@@ -653863,7 +654229,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 4, measurable comparison and weighted incoming tail split"
         },
         "dependency_coverage": "partial"
@@ -653880,7 +654246,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 5, divided powers and comparison with the exact reference"
         },
         "dependency_coverage": "partial"
@@ -653888,9 +654254,8 @@
       {
         "id": "DERIVE-PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
         "premises": [
+          "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
           "PIS-REAL-POWER-BOUNDED-EXPONENTS",
-          "PIS-REAL-POWER-DIMENSION",
-          "PIS-REAL-POWER-TRIPOD-LOCAL",
           "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000",
           "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330"
         ],
@@ -653898,7 +654263,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Sections 4 and 5, persistence by compactness, small-correlation end and quadratic inputs"
         },
         "dependency_coverage": "partial"
@@ -653914,7 +654279,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 4, consequences at a global contact and Section 6, slab comparison"
         },
         "dependency_coverage": "partial"
@@ -653930,7 +654295,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Section 6, real branch through coexistence"
         },
         "dependency_coverage": "partial"
@@ -653946,7 +654311,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "locator": "Sections 1 and 6, equations (2) and (11), crossing in the exponent and global exclusion"
         },
         "dependency_coverage": "partial"
@@ -665858,7 +666223,8 @@
       {
         "id": "DERIVE-PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092",
         "premises": [
-          "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+          "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+          "PIS-REAL-POWER-BOUNDED-EXPONENTS",
           "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25"
         ],
         "conclusion": "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092",
@@ -665866,7 +666232,53 @@
         "proof": {
           "path": "plurality-stability/THREE_CELL_GRAM_PRICES.md",
           "sha256": "5c4bf19f39a5aebe7b5b97c265e0c67ad8f6dcf7eec7196fd66c6ea02bc60e16",
-          "locator": "GPW3"
+          "locator": "GPW3, compact-band openness at q=2 and the uniform small-correlation interval"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+        "premises": [
+          "PIS-REAL-POWER-DIMENSION",
+          "PIS-REAL-POWER-TRIPOD-LOCAL"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
+          "locator": "Section 4, weak compactness, strong convergence after smoothing and the uniform local deficit (7)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-96",
+        "premises": [
+          "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-96"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-96",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
+          "locator": "Section 4, apply compact openness to the quadratic near-one interval including its left endpoint"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "EXTENDED-TO-PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+        "premises": [
+          "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092",
+          "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-330",
+          "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS"
+        ],
+        "conclusion": "PIS-REAL-POWER-TRIPOD-GLOBAL-NEAR-TWO",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
+          "locator": "Sections 4–5, restrict the lower interval and apply compact openness on the original near-one band"
         },
         "dependency_coverage": "partial"
       }
@@ -1057737,7 +1058149,7 @@
         },
         {
           "path": "plurality-stability/REAL_POWER_TRIPOD_PHASES.md",
-          "sha256": "687fccf99108e1f0c02b3d01973031fe9e54cab233363c5cb40a16bc46cad424",
+          "sha256": "c7feac910de8a0d784cc421b106eb0d573d3858d062aff012289c7f88bdf7854",
           "role": "proof",
           "claims": [
             "PIS-REAL-POWER-DIMENSION",
@@ -1057749,7 +1058161,10 @@
             "PIS-REAL-POWER-FIRST-CONTACT",
             "PIS-REAL-POWER-BOUNDED-SCALING-SWITCH",
             "PIS-REAL-POWER-SINGLE-EXPONENT-CROSSING",
-            "PIS-REAL-POWER-NEAR-ONE-INSTABILITY"
+            "PIS-REAL-POWER-NEAR-ONE-INSTABILITY",
+            "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+            "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-96",
+            "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092"
           ],
           "dependencies": [
             "PIS-MANY-SAMPLE-EXACT-DIMENSION",
@@ -1057769,7 +1058184,11 @@
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-11283-12500",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-9031-10000",
             "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-1807-2000",
-            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000"
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-18073-20000",
+            "PIS-REAL-POWER-TRIPOD-COMPACT-OPENNESS",
+            "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-96",
+            "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25",
+            "PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092"
           ],
           "gaps": [
             "GAP-PIS-REAL-POWER-DISTANT-CONTACT"
