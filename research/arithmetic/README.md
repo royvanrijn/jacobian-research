@@ -2349,6 +2349,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integer cost discrepancy on every distinct prefix | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
 | Weighted orbit sums from the integer costs | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
 | Rounding up measures orbit occupation | Internal result | proved | [Source](COLLATZ_BUDGET_WORD.md) |
+| Lost marks after one vanishing change | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
+| The response profile determines an escaping orbit | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
+| Complementary rounding and exact interval laws | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
+| The variance of stochastic rounding measures orbital heights | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
+| Arithmetic dependence after two updates | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
 
 **Computed obligations:** 211 unresolved; 83 resolved within their exact scope.
 

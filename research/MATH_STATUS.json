@@ -133206,6 +133206,141 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-SINGLE-CHANGE",
+          "title": "Lost marks after one vanishing change",
+          "scope": "For each fixed date a positive change tending to zero preserves every fixed initial word eventually. If N epsilon tends to infinity and log(1/epsilon)/log N tends to beta, the fraction of old marks lost through N tends to zero on arrival, one minus the survival product from that date on escape, and 1-beta on entry into another cycle.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+              "locator": "Theorem (one-step response)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RESPONSE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-RESPONSE-PROFILE",
+          "title": "The response profile determines an escaping orbit",
+          "scope": "On escape the differences of successive logarithmic perturbation responses are the losses weighted by remaining survival. The profile uniquely determines the start and its differences recover the same summability threshold as the unperturbed upper budget.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+              "locator": "Corollary (response profile)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RESPONSE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+          "title": "Complementary rounding and exact interval laws",
+          "scope": "For positive rational multipliers on a finite path, complementary initial budgets with sum the product of denominators conserve the real total at each step. The spatial displacement has the independent stochastic rounding law under the stated successive coprimality condition.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+              "locator": "Theorem (integer displacement)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RESPONSE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-VARIANCE-HEIGHTS",
+          "title": "The variance of stochastic rounding measures orbital heights",
+          "scope": "The stochastic variance is bounded by twice either mean distance to the deterministic endpoints. Its average through N is comparable to the sum of min(1,N/x_i) on distinct positive-multiplier segments and escapes, including the specified approximants. Spatial interpretation needs the independent-phase condition.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+              "locator": "Theorem (variance and heights)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RESPONSE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-ROUNDING-DEPENDENCE",
+          "title": "Arithmetic dependence after two updates",
+          "scope": "At every sufficiently large positive start, the original two-step spatial distribution at window length two differs from independent stochastic rounding, even though upper dyadic approximations preserve every fixed finite list of lower updates eventually.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+              "locator": "Proposition (two-step obstruction)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_RESPONSE.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
         }
       ],
       "open_questions": [
@@ -659087,6 +659222,84 @@
           "locator": "The complex Schanuel input and a restriction on exceptional scales, apply the group estimate to the union of the supports of any three relations."
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SINGLE-CHANGE",
+        "conclusion": "ARITH-COLLATZ-SINGLE-CHANGE",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-GROWTH",
+          "ARITH-COLLATZ-BUDGET-PATTERNS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "locator": "Theorem (one-step response)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RESPONSE-PROFILE",
+        "conclusion": "ARITH-COLLATZ-RESPONSE-PROFILE",
+        "premises": [
+          "ARITH-COLLATZ-SINGLE-CHANGE",
+          "ARITH-COLLATZ-REFLECTED-BUDGET",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "locator": "Corollary (response profile)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+        "conclusion": "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+        "premises": [
+          "ARITH-COLLATZ-REFLECTED-BUDGET",
+          "ARITH-COLLATZ-BUDGET-PERIODS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "locator": "Theorem (integer displacement)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-VARIANCE-HEIGHTS",
+        "conclusion": "ARITH-COLLATZ-VARIANCE-HEIGHTS",
+        "premises": [
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+          "ARITH-COLLATZ-BUDGET-GROWTH",
+          "ARITH-COLLATZ-BUDGET-PATTERNS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "locator": "Theorem (variance and heights)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ROUNDING-DEPENDENCE",
+        "conclusion": "ARITH-COLLATZ-ROUNDING-DEPENDENCE",
+        "premises": [
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "locator": "Proposition (two-step obstruction)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -758160,6 +758373,46 @@
               "path": "factorial/image-rigidity/sources/sutherland-schanuel-2026-12-12.html",
               "sha256": "15f1ae17c96c107572a45d2914211185ef6a702ef06ec21a9d95ab76cbace835",
               "locator": "Schanuel, target type, con-leche and comparison checks at 0a7d702b"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-SIMPSON-BEATTY",
+          "title": "Intersecting Rational Beatty Sequences",
+          "citation": "Jamie Simpson, Integers 13 (2013), A50.",
+          "urls": [
+            "https://www2.math.ethz.ch/EMIS/journals/INTEGERS/papers/n50/n50.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "nodes": [
+                "ARITH-COLLATZ-SINGLE-CHANGE"
+              ],
+              "locator": "Sections 1 and 2, intersections for fixed rational moduli",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-CONNOLLY-ROUNDING",
+          "title": "Stochastic Rounding and Its Probabilistic Backward Error Analysis",
+          "citation": "Michael P. Connolly, Nicholas J. Higham and Theo Mary, SIAM Journal on Scientific Computing (2021).",
+          "urls": [
+            "https://tmary.perso.lip6.fr/doc/StochRound.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+              "nodes": [
+                "ARITH-COLLATZ-VARIANCE-HEIGHTS"
+              ],
+              "locator": "Lemma 5.2, conditional centering of stochastic rounding errors",
+              "role": "context"
             }
           ]
         }
@@ -1059797,6 +1060050,80 @@
           "gaps": [],
           "statements": [],
           "explanation": "Sutherland’s report, exact complex Schanuel target, export digests and comparison checks."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_RESPONSE.md",
+          "sha256": "faec431b61aad0520fa5f4e66ea02dfae9c5ee4ccc27fd0283b517be51101a7b",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-SINGLE-CHANGE",
+            "ARITH-COLLATZ-RESPONSE-PROFILE",
+            "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS",
+            "ARITH-COLLATZ-VARIANCE-HEIGHTS",
+            "ARITH-COLLATZ-ROUNDING-DEPENDENCE"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-BUDGET-GROWTH",
+            "ARITH-COLLATZ-BUDGET-PATTERNS",
+            "ARITH-COLLATZ-REFLECTED-BUDGET",
+            "ARITH-COLLATZ-BUDGET-PERIODS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (one-step response).** For every positive integer \\(x\\)",
+              "kind": "theorem",
+              "line": 78,
+              "title": "Theorem (one-step response).** For every positive integer \\(x\\)",
+              "nodes": [
+                "ARITH-COLLATZ-SINGLE-CHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (response profile).** Let \\(s_j\\) be the response in",
+              "kind": "corollary",
+              "line": 187,
+              "title": "Corollary (response profile).** Let \\(s_j\\) be the response in",
+              "nodes": [
+                "ARITH-COLLATZ-RESPONSE-PROFILE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (integer displacement).** Over integer translations \\(k\\)",
+              "kind": "theorem",
+              "line": 252,
+              "title": "Theorem (integer displacement).** Over integer translations \\(k\\)",
+              "nodes": [
+                "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (variance and heights).** For \\(1/2\\le q_i<1\\),",
+              "kind": "theorem",
+              "line": 312,
+              "title": "Theorem (variance and heights).** For \\(1/2\\le q_i<1\\),",
+              "nodes": [
+                "ARITH-COLLATZ-VARIANCE-HEIGHTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (two-step obstruction).** On every sufficiently",
+              "kind": "proposition",
+              "line": 385,
+              "title": "Proposition (two-step obstruction).** On every sufficiently",
+              "nodes": [
+                "ARITH-COLLATZ-ROUNDING-DEPENDENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The effect of a single perturbation, exact conservation for complementary inputs, and the difference between independent rounding and original spatial frequencies."
         }
       ]
     },

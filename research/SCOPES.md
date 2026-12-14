@@ -94238,6 +94238,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The analytic and finite-field conclusions use the stated general theorems. No convergence assumption or numerical search.
 
+### ARITH-COLLATZ-SINGLE-CHANGE
+
+[Lost marks after one vanishing change](arithmetic/COLLATZ_BUDGET_RESPONSE.md)
+
+**Exact scope:** For each fixed date a positive change tending to zero preserves every fixed initial word eventually. If N epsilon tends to infinity and log(1/epsilon)/log N tends to beta, the fraction of old marks lost through N tends to zero on arrival, one minus the survival product from that date on escape, and 1-beta on entry into another cycle.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
+
+### ARITH-COLLATZ-RESPONSE-PROFILE
+
+[The response profile determines an escaping orbit](arithmetic/COLLATZ_BUDGET_RESPONSE.md)
+
+**Exact scope:** On escape the differences of successive logarithmic perturbation responses are the losses weighted by remaining survival. The profile uniquely determines the start and its differences recover the same summability threshold as the unperturbed upper budget.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
+
+### ARITH-COLLATZ-COMPLEMENTARY-BUDGETS
+
+[Complementary rounding and exact interval laws](arithmetic/COLLATZ_BUDGET_RESPONSE.md)
+
+**Exact scope:** For positive rational multipliers on a finite path, complementary initial budgets with sum the product of denominators conserve the real total at each step. The spatial displacement has the independent stochastic rounding law under the stated successive coprimality condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
+
+### ARITH-COLLATZ-VARIANCE-HEIGHTS
+
+[The variance of stochastic rounding measures orbital heights](arithmetic/COLLATZ_BUDGET_RESPONSE.md)
+
+**Exact scope:** The stochastic variance is bounded by twice either mean distance to the deterministic endpoints. Its average through N is comparable to the sum of min(1,N/x_i) on distinct positive-multiplier segments and escapes, including the specified approximants. Spatial interpretation needs the independent-phase condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
+
+### ARITH-COLLATZ-ROUNDING-DEPENDENCE
+
+[Arithmetic dependence after two updates](arithmetic/COLLATZ_BUDGET_RESPONSE.md)
+
+**Exact scope:** At every sufficiently large positive start, the original two-step spatial distribution at window length two differs from independent stochastic rounding, even though upper dyadic approximations preserve every fixed finite list of lower updates eventually.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
