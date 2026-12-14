@@ -308735,14 +308735,16 @@
         "kind": "source",
         "status": "proved",
         "origin": "internal",
-        "scope": "Entire new bridge using precise existing prefix/PFP/ideal inputs. No actualB5/list/G computation.",
+        "scope": "Written steps for eliminating parameters in pure spherical coefficient families and obtaining necessary polynomials for each fixed tail. The individual uses supply the sphere prefix, prime-face, ideal and radical inputs separately. No explicit degree-five list or cutoff is computed.",
         "sources": [
           {
             "path": "foundations/extended-geometry/EFFECTIVE_PRIME_FACE_PURE_PARAMETER_ELIMINATION.md",
             "sha256": "887e4de98f8900c96a675ebf3da27ad08694fabb4352ca8d894461024eb11e62",
-            "locator": "EntireSections1--9"
+            "locator": "Sections 1–9, especially the inputs in Section 1 and scope and comparison in Sections 8–9"
           }
-        ]
+        ],
+        "topic": "moments",
+        "dependency_coverage": "partial"
       },
       {
         "id": "EPF-FINITE-COEFFICIENT-PRESENTATIONS-AND-MOMENTS",
@@ -435896,12 +435898,13 @@
         "proof": {
           "path": "../unpublished/fixed-map-hasse-failures/sections/02-fixed-map.tex",
           "sha256": "30bbf982bdef3fcdf609c230327a16968efd320cbf87d54309cc1e7f7206bfc1",
-          "locator": "prop:gauge and complete simple-root fibre reconstruction"
+          "locator": "Proposition prop:gauge, eq:normalized-invariants, eq:target-factorization through eq:disc-resultant and the closing rank-five argument"
         },
         "premises": [
           "ARITH-FIXED-MAP-HASSE-FAILURES-PROP-GAUGE"
         ],
-        "assessment": "Exact statement dependencies replace a bundled proof-source route."
+        "assessment": "The linear normalization changes determinant -2 to 1 without changing field degree. At Pi=1 substitution and translation give the stated cubic times the cyclotomic quadratic. Their discriminants and resultant are nonzero for rational a outside {0,1}, so the proposition applies to the whole fiber.",
+        "dependency_coverage": "partial"
       },
       {
         "id": "DERIVE-FACT-LOWER-EXPONENT-INITIAL-AND-BOUNDARY-LEM-CUMULANTS",
