@@ -1108,6 +1108,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | CM-RM-DELANNOY-EVEN-RUNS | proved | v_p(D_n) | Odd p, n≥0, 2m marked base-p digits in runs of even length | exact: m |  |
 | CM-RM-DICKSON-DELANNOY-VALUATIONS | proved | v_p(D_{⌊rp^(2m)/14⌋}) | Prime p≡±1 mod 14, failed Dickson label r, m≥0 | exact: m |  |
 | CM-RM-DICKSON-DELANNOY-VALUATIONS | proved | v_p(D_{⌊rp^(2m+1)/14⌋}) | Prime p≡±1 mod 14, failed Dickson label r, m≥0 | lower: m+1 |  |
+| CM-RM-W13-W17-HASSE-DEGREES | proved | (deg H₁, deg H₂) | For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at split primes | exact: (⌊3(p−1)/4⌋, ⌊(p−1)/4⌋) |  |
+| CM-RM-W13-W17-HASSE-DEGREES | proved | (deg H₁, deg H₂) | For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at inert primes | exact: (⌊(p−3)/4⌋, ⌊(3p−1)/4⌋) |  |
 | EXT-JC2-DEGREE-100 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 101 |  |
 | EXT-JC2-DEGREE-104 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 105 |  |
 | EXT-JC2-DEGREE-107 | conditional | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 108 | Exhaustiveness of the GGHV arXiv:2204.14178v1 Theorem 2.1 and Section 2 reduction below degree 125 |

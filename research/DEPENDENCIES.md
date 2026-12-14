@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18763 claim/source nodes, 15435 implication rules and 142 documented equivalence components. conditional: 82; falsified: 42; open: 681; proved: 17958.
+The graph contains 18773 claim/source nodes, 15441 implication rules and 142 documented equivalence components. conditional: 82; falsified: 42; open: 681; proved: 17968.
 
 The complete endpoint inventory contains 813 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12033,7 +12033,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 
 **Authored scope assessment:** For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.
 
-**Authored scope assessment:** Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
+**Authored scope assessment:** Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. Density would also require height and denominator estimates. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -12279,6 +12279,10 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-RM-DICKSON-DELANNOY-CARTIER](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) | proved | partial | none in declared routes |
 | [CM-RM-DELANNOY-EVEN-RUNS](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) | proved | partial | none in declared routes |
 | [CM-RM-DICKSON-DELANNOY-VALUATIONS](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) | proved | partial | none in declared routes |
+| [CM-RM-PADE-TO-TERMINATION](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-HASSE-DEGREES](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-PADE](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-TERMINATION](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12793,6 +12797,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (875 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (885 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

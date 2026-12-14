@@ -142754,6 +142754,142 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof. Finite internal checks with CPython 3.12.3, standard library."
+        },
+        {
+          "id": "CM-RM-PADE-TO-TERMINATION",
+          "title": "From a Padé denominator to a fixed block of Taylor coefficients",
+          "scope": "For a normalized integral cusp solution satisfying both the logarithmic residue and operator hypotheses, the sum k of least positive residues below p gives the threshold. For k<n≤p−ℓ and A(b) a unit, vanishing of the normalized Padé denominator at the actual pole count after reduction at b is equivalent to divisibility of the length-ℓ Taylor block at b starting at n.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+              "locator": "Corollary (from rational approximation to a block)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "pade, local_solution and samples on both quotient families"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+          "artifact_hash": "sha256:dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+          "evidence": [],
+          "proof_type": "Corollary (from rational approximation to a block)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+        },
+        {
+          "id": "CM-RM-W13-W17-HASSE-DEGREES",
+          "title": "Exact fractional degrees and the possible double zero on W₁₃ and W₁₇",
+          "scope": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at either splitting type, the exact degrees with multiplicities are the half-degrees rounded down of the two cover entries. H₁ is squarefree. The only possible multiple zero of H₂ is the apparent singularity 1/M, then double. Neither has a zero at a root of U.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+              "locator": "Theorem (exact termination degrees)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "identities at t=−1, samples and exceptional"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "(deg H₁, deg H₂)",
+              "domain": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at split primes",
+              "sense": "exact",
+              "expression": "(⌊3(p−1)/4⌋, ⌊(p−1)/4⌋)",
+              "units": "degrees"
+            },
+            {
+              "quantity": "(deg H₁, deg H₂)",
+              "domain": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at inert primes",
+              "sense": "exact",
+              "expression": "(⌊(p−3)/4⌋, ⌊(3p−1)/4⌋)",
+              "units": "degrees"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+          "artifact_hash": "sha256:dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+          "evidence": [],
+          "proof_type": "Theorem (exact termination degrees)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+        },
+        {
+          "id": "CM-RM-W13-W17-PADE",
+          "title": "Cusp series and Padé reconstruction for both quotient families",
+          "scope": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at either splitting type, the normalized integral cusp solutions, individually and in product, reduce to the corresponding Hasse polynomials times units in u^p. Their first p coefficients give the full polynomials. Padé denominators of the logarithmic derivatives at actual radical degree give the reduced loci. The second index drops by one precisely at a zero at 1/M.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+              "locator": "Theorem (cusp and Padé tests)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "cusp, pade, samples and exceptional"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+          "artifact_hash": "sha256:dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+          "evidence": [],
+          "proof_type": "Theorem (cusp and Padé tests)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
+        },
+        {
+          "id": "CM-RM-W13-W17-TERMINATION",
+          "title": "Three or four fixed Taylor coefficients detect the two Cartier failures",
+          "scope": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at either splitting type, take a fixed integral center b with A_j(b) a unit. For k_j<n≤p−(j+2), the reduced Padé denominator at e_j vanishes at b iff label j fails iff coefficients n through n+j+1 of the solution with data (0,1) at b vanish modulo the place. The block is nonzero in characteristic zero and has minimum valuation one on failure at unramified places if no intervening integer k_j<i<n is an indicial root modulo p.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+              "locator": "Corollary (two fixed-center tests)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+              "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+              "locator": "samples, local_solution and small_example at 13 modulo 169"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+          "artifact_hash": "sha256:dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+          "evidence": [],
+          "proof_type": "Corollary (two fixed-center tests)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written argument and internal SageMath 10.9 checks of exact identities and finite examples."
         }
       ],
       "open_questions": [
@@ -142842,7 +142978,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. Density would also require height and denominator estimates. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -328373,6 +328509,11 @@
             "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
             "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
             "locator": "Corollaries on split nondivisibility and the remaining simultaneous question"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "Scope and reproducibility, real quadratic examples and limits of transfer"
           }
         ],
         "gap_kind": "mathematical",
@@ -426165,6 +426306,133 @@
             "locator": "Section 4, compact openness"
           }
         ]
+      },
+      {
+        "id": "CM-RM-PADE-RESIDUES",
+        "title": "Logarithmic residues recover multiplicities from the reduced Padé data",
+        "scope": "For an integral series with constant term one and strictly proper rational logarithmic derivative modulo the place, with simple poles and residues in F_p^×, their least positive representatives sum to the minimal degree k of a polynomial with that logarithmic derivative. The first p terms recover it if k<p. At the pole count e the normalized [e−1,e] denominator is integral and reduces to the radical, by the Hankel determinant.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "Proposition (multiplicities from Padé data)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "pade and samples"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-FIXED-CENTER-TERMINATION",
+        "title": "A fixed Taylor block detects failure of a short polynomial solution",
+        "scope": "For the stated integral second-order equation with deg A=ℓ≥2, deg B≤ℓ−1, deg C≤ℓ−2 and A(0)=0, A′(0)=B(0)=1, suppose H(0)=1 solves it modulo a place and deg H=k<p. At integral b with A(b) a unit, H(b)=0 iff the solution starting at (0,1) at b has zero coefficients in orders n through n+ℓ−1 modulo the place, for k<n≤p−ℓ.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "Theorem (fixed-center termination)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "local_solution and samples"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "EXT-CM-RM-CARTIER-PERFECT-FIELD",
+        "title": "Hyperelliptic Cartier columns and the ordinary test over finite extensions",
+        "scope": "For a smooth genus-two quintic in odd characteristic over a perfect field, the (i,j) Cartier entry is the inverse Frobenius of [x^(ip−j)]f^((p−1)/2). Over finite fields the linear iterate uses the twisted product and the Jacobian is ordinary exactly when the matrix is invertible.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "External input (Cartier convention), Achter–Howe v5 §§2.2, 2.5 and 3.1"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+        "title": "Two reciprocal quintics give quotient equations with a common cusp",
+        "scope": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at either splitting type, u=t/(1+t)² and X=(1+t)x give the stated weight bounds, discriminants, cusp units and exact derivative identities for operators with leading degrees 3 and 4.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "The two quintics and their equations, Lemma (quotient identities)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "family, equations and identities"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-W13-W17-CARTIER-SUPPORT",
+        "title": "Split and inert Cartier support on the two quotients",
+        "scope": "For the stated quotient quintics of discriminant D=13,17 over Q(√D), p≥5, p≠D, (D,p)≠(13,7), at either splitting type, only row j at split primes or 3−j at inert primes survives in column j. The normalized entry H_j solves the quotient equation, has degree below p and detects the killed differential on smooth fibers. Simultaneous nonvanishing is ordinarity.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "Lemma (one supported row)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "samples compares both rows with the cusp recurrence"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-W17-PADE-DEGREE-DROP",
+        "title": "The second quotient Padé index at both places over 31327",
+        "scope": "For D=17, p=31327 and α=(1+√17)/2 reducing to 30425 or 903, respectively, the second Hasse polynomial has degree 7831 at both places and radical degrees 7830 and 7831. In the first reduction the double zero identifies t=5839 and 1631.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+            "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+            "locator": "Reconstructing the failure loci, example at 31327"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+            "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+            "locator": "exceptional checks both gcds and the double zero"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
       }
     ],
     "implications": [
@@ -667717,6 +667985,101 @@
           "locator": "STT3 and compact openness"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-RM-PADE-TO-TERMINATION",
+        "conclusion": "CM-RM-PADE-TO-TERMINATION",
+        "premises": [
+          "CM-RM-PADE-RESIDUES",
+          "CM-RM-FIXED-CENTER-TERMINATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Corollary (from rational approximation to a block)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-CARTIER-SUPPORT",
+        "conclusion": "CM-RM-W13-W17-CARTIER-SUPPORT",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "EXT-CM-RM-CARTIER-PERFECT-FIELD",
+          "CM-RM-FIXED-CENTER-TERMINATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Lemma (one supported row)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-HASSE-DEGREES",
+        "conclusion": "CM-RM-W13-W17-HASSE-DEGREES",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "CM-RM-W13-W17-CARTIER-SUPPORT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Theorem (exact termination degrees)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-PADE",
+        "conclusion": "CM-RM-W13-W17-PADE",
+        "premises": [
+          "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+          "CM-RM-W13-W17-CARTIER-SUPPORT",
+          "CM-RM-W13-W17-HASSE-DEGREES",
+          "CM-RM-PADE-RESIDUES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Theorem (cusp and Padé tests)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W17-PADE-DEGREE-DROP",
+        "conclusion": "CM-RM-W17-PADE-DEGREE-DROP",
+        "premises": [
+          "CM-RM-W13-W17-PADE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Reconstructing the failure loci, example at 31327"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-W13-W17-TERMINATION",
+        "conclusion": "CM-RM-W13-W17-TERMINATION",
+        "premises": [
+          "CM-RM-FIXED-CENTER-TERMINATION",
+          "CM-RM-W13-W17-CARTIER-SUPPORT",
+          "CM-RM-W13-W17-HASSE-DEGREES",
+          "CM-RM-PADE-TO-TERMINATION",
+          "CM-RM-W13-W17-PADE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "locator": "Corollary (two fixed-center tests)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -680356,6 +680719,15 @@
               "nodes": [
                 "EXT-CM-RM-HYPERELLIPTIC-CARTIER",
                 "CM-RM-DICKSON-DELANNOY-CARTIER"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "locator": "Cartier convention. Corrected v5 §§2.2, 2.5 and 3.1 over perfect and finite fields",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-RM-CARTIER-PERFECT-FIELD",
+                "CM-RM-W13-W17-CARTIER-SUPPORT"
               ]
             }
           ],
@@ -768830,6 +769202,89 @@
               "role": "mathematical_input"
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-0710-5277",
+          "title": "Differential equations associated with nonarithmetic Fuchsian groups",
+          "citation": "I. I. Bouw and M. Möller, Differential equations associated with nonarithmetic Fuchsian groups, arXiv:0710.5277v1",
+          "identifiers": {
+            "arxiv": "0710.5277"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0710.5277v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "locator": "§7 (10)–(11), §8 Propositions 8.3 and 8.5 with discussion and §9 Lemmas 9.5, 9.7, 9.9 and Remark 9.10",
+              "role": "context",
+              "nodes": [
+                "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+                "CM-RM-W13-W17-CARTIER-SUPPORT",
+                "CM-RM-W13-W17-HASSE-DEGREES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-2601-16944",
+          "title": "Atkin polynomials for families of abelian varieties with real multiplication",
+          "citation": "G. Bogo and Y. Li, Atkin polynomials for families of abelian varieties with real multiplication, arXiv:2601.16944v1",
+          "identifiers": {
+            "arxiv": "2601.16944"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2601.16944v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "locator": "§4 Theorem 4, Lemma 4, Corollary 2, (26) and (28)–(30), §5.3 (34)",
+              "role": "context",
+              "nodes": [
+                "CM-RM-PADE-RESIDUES",
+                "CM-RM-PADE-TO-TERMINATION",
+                "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+                "CM-RM-W13-W17-PADE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
+        },
+        {
+          "id": "EXT-CM-RM-PI17-RECIPROCITY-NOTE",
+          "title": "Proof of the Bogo–Li Self-Reciprocity Conjecture for Partial Hasse Polynomials of Π₁₇",
+          "citation": "Solved conjectures, Proof of the Bogo–Li Self-Reciprocity Conjecture for Partial Hasse Polynomials of Π₁₇",
+          "identifiers": {},
+          "urls": [
+            "https://itsdavis.com/solved-conjectures/results/bogo-li-pi17-partial-hasse/proof/"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "locator": "Theorems 1 and 2, reciprocity and the two places at 31327",
+              "role": "context",
+              "nodes": [
+                "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+                "CM-RM-W13-W17-HASSE-DEGREES",
+                "CM-RM-W17-PADE-DEGREE-DROP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "web_note",
+          "verification_basis": "Inspected the online argument and checked both reductions directly on the quotient.",
+          "title_status": "source_title"
         }
       ],
       "internal_citations": [
@@ -777917,6 +778372,54 @@
               "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
               "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
               "locator": "What two adjacent marked digits contribute and Prime powers at a split label"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-RM-PADE-TERMINATION",
+          "title": "Padé denominators, multiplicities and the two moving Taylor thresholds",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-RM-PADE-RESIDUES",
+            "CM-RM-PADE-TO-TERMINATION",
+            "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+            "CM-RM-W13-W17-CARTIER-SUPPORT",
+            "CM-RM-W13-W17-HASSE-DEGREES",
+            "CM-RM-W13-W17-PADE",
+            "CM-RM-W13-W17-TERMINATION",
+            "CM-RM-W17-PADE-DEGREE-DROP"
+          ],
+          "application": "Use the two explicit quintics, change to u=t/(1+t)² and scale each differential. Check rational logarithmic derivatives by residues and retain the unreduced multiplicities when passing to the fixed Taylor coefficients.",
+          "novelty_limit": "The cover equations, reciprocal coordinate, Cartier method and Padé description of reduced loci have precedents. The quotient equations, degree proof and local divisibility tests are supplied here. No priority claim.",
+          "remaining_obligation": "A new family requires a multiplicity and degree check. A density argument still needs height and denominator estimates for a fixed center.",
+          "inspection_scope": "Read the equations and cover identification, cusp and Cartier recurrences, the proof by logarithmic derivative and rational approximation, and the reported exceptional place.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-ARXIV-2601-16944",
+              "locator": "v1 §4 Theorem 4, (26), (28)–(30), Lemma 4 and §5.3 (34)",
+              "statement": "For the noncompact genus-zero Hilbert modular setting in the theorem the normalized approximant at the actual degree recovers the reduced partial Hasse locus. Equation (34) gives the genus-two double cover at 17."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-0710-5277",
+              "locator": "v1 §7 (10)–(11), §8 Propositions 8.3 and 8.5 with following discussion, §9 Lemmas 9.5, 9.7 and 9.9 and Remark 9.10",
+              "statement": "The explicit genus-two covers carry two differential equations. Cartier coefficients give polynomial solutions, with permutation and degrees depending on splitting."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1710-10726",
+              "locator": "v5 §§2.2, 2.5 and 3.1",
+              "statement": "The Cartier matrix uses inverse Frobenius on the extracted coefficients and its linear iterate uses the twisted product."
+            },
+            {
+              "paper_id": "EXT-CM-RM-PI17-RECIPROCITY-NOTE",
+              "locator": "Theorems 1–2 and §4",
+              "statement": "Reciprocity on the 17 cover and a double root at both points of a reciprocal pair over one place above 31327."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+              "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+              "locator": "What the approximation supplies through Divisibility away from the singularities"
             }
           ]
         }
@@ -1072556,6 +1073059,133 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed arithmetic for STT1 and STT2, including the change of local density and the feedback bound."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md",
+          "sha256": "f8c18af8106c9f1fec1f48945726361d2c41ea0058bdd2752217703a4d5d891b",
+          "role": "proof",
+          "claims": [
+            "CM-RM-PADE-RESIDUES",
+            "CM-RM-FIXED-CENTER-TERMINATION",
+            "CM-RM-PADE-TO-TERMINATION",
+            "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+            "CM-RM-W13-W17-CARTIER-SUPPORT",
+            "CM-RM-W13-W17-HASSE-DEGREES",
+            "CM-RM-W13-W17-PADE",
+            "CM-RM-W13-W17-TERMINATION",
+            "CM-RM-W17-PADE-DEGREE-DROP"
+          ],
+          "dependencies": [
+            "EXT-CM-RM-CARTIER-PERFECT-FIELD"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (multiplicities from Padé data).** Let \\(Y(0)=1\\) be",
+              "kind": "proposition",
+              "line": 49,
+              "title": "Proposition (multiplicities from Padé data).** Let \\(Y(0)=1\\) be",
+              "nodes": [
+                "CM-RM-PADE-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (fixed-center termination).** Over a number field let",
+              "kind": "theorem",
+              "line": 97,
+              "title": "Theorem (fixed-center termination).** Over a number field let",
+              "nodes": [
+                "CM-RM-FIXED-CENTER-TERMINATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (from rational approximation to a block).** Under the",
+              "kind": "corollary",
+              "line": 132,
+              "title": "Corollary (from rational approximation to a block).** Under the",
+              "nodes": [
+                "CM-RM-PADE-TO-TERMINATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (quotient identities).** At the stated places \\(UV\\) has four",
+              "kind": "lemma",
+              "line": 194,
+              "title": "Lemma (quotient identities).** At the stated places \\(UV\\) has four",
+              "nodes": [
+                "CM-RM-W13-W17-QUOTIENT-EQUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (one supported row).** For each \\(j\\) just one entry of the",
+              "kind": "lemma",
+              "line": 245,
+              "title": "Lemma (one supported row).** For each \\(j\\) just one entry of the",
+              "nodes": [
+                "CM-RM-W13-W17-CARTIER-SUPPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (exact termination degrees).** Both degrees in the opening",
+              "kind": "theorem",
+              "line": 282,
+              "title": "Theorem (exact termination degrees).** Both degrees in the opening",
+              "nodes": [
+                "CM-RM-W13-W17-HASSE-DEGREES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (cusp and Padé tests).** Let \\(Y_j(0)=1\\) be the unique",
+              "kind": "theorem",
+              "line": 337,
+              "title": "Theorem (cusp and Padé tests).** Let \\(Y_j(0)=1\\) be the unique",
+              "nodes": [
+                "CM-RM-W13-W17-PADE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (two fixed-center tests).** Fix \\(b\\) over a number field",
+              "kind": "corollary",
+              "line": 388,
+              "title": "Corollary (two fixed-center tests).** Fix \\(b\\) over a number field",
+              "nodes": [
+                "CM-RM-W13-W17-TERMINATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Residues and fixed-center termination, with two real quadratic applications, exact degree and reduced Padé locus."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_pade_termination.py",
+          "sha256": "dba368c01681db5a8800387bb7e904cf09fe74327a56c0ae6cbab2af265fff2a",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-PADE-RESIDUES",
+            "CM-RM-FIXED-CENTER-TERMINATION",
+            "CM-RM-PADE-TO-TERMINATION",
+            "CM-RM-W13-W17-QUOTIENT-EQUATIONS",
+            "CM-RM-W13-W17-CARTIER-SUPPORT",
+            "CM-RM-W13-W17-HASSE-DEGREES",
+            "CM-RM-W13-W17-PADE",
+            "CM-RM-W13-W17-TERMINATION",
+            "CM-RM-W17-PADE-DEGREE-DROP"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact identities over the two quadratic fields and finite checks of Cartier, cusp, Padé and Taylor criteria."
         }
       ]
     },
