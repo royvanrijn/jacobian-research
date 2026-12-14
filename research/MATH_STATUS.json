@@ -142451,6 +142451,185 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-DELANNOY-CRITERION",
+          "title": "Central Delannoy divisibility detects each split Dickson failure",
+          "scope": "For the Jacobian of Y²=d₇(X)−6 at every prime p≡±1 mod 14 and r=1,3,5, set k=⌊rp/14⌋. Then H_{r,p}(2)≡(−1)^k D_k mod p, so label r fails exactly when p divides the central Delannoy number D_k. Simultaneous ordinarity means none of the three entries vanishes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "Theorem (split failures) and proof of the split test"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+              "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+              "locator": "check_cartier and check_examples, including 13 and 127189"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+          "artifact_hash": "sha256:674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+          "evidence": [],
+          "proof_type": "Theorem (split failures) and proof of the split test",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Finite internal checks with CPython 3.12.3, standard library."
+        },
+        {
+          "id": "CM-RM-DICKSON-DELANNOY-DENSITY",
+          "title": "Positive lower density for a Delannoy nondivisibility condition",
+          "scope": "Among primes p≡±1 mod 14, the relative lower natural density of p∤D_{⌊p^s/14⌋} is at least (13−3C)/14 > 0.01525 for every s≥1. All exponents give the same set. The bound concerns r=1 alone.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "Corollary (nondivisibility density) and long division of r/14"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Relative lower natural density of p∤D_{⌊p^s/14⌋}",
+              "domain": "Primes p≡±1 mod 14, s≥1, central Delannoy numbers",
+              "sense": "lower",
+              "expression": "(13−3C)/14 > 0.01525",
+              "units": "proportion"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (nondivisibility density) and long division of r/14",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deduction from the one-label density estimate and the digit formula."
+        },
+        {
+          "id": "CM-RM-DICKSON-DELANNOY-CARTIER",
+          "title": "Cartier iterates as signed Delannoy numbers on the Dickson Jacobian",
+          "scope": "For Y²=d₇(X)−6 over F_p, p∤14, and s≥1, write rp^s≡εj mod 14 with r,j in {1,3,5} and ε=±1. Row r of Cartier to power s has only possible entry εD_{⌊rp^s/14⌋} in column j. Ordinarity is equivalent to p∤∏_r D_{⌊rp/14⌋}. At nonsplit primes this is p∤D_{⌊p³/14⌋}, and failure forces Cartier cubed to vanish.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "Proposition (Cartier iterates), equation (1) and the three-cycle product"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+              "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+              "locator": "quotient_cartier and check_cartier, direct genus-three matrices through 109 and powers through 31"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+          "artifact_hash": "sha256:674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+          "evidence": [],
+          "proof_type": "Proposition (Cartier iterates), equation (1) and the three-cycle product",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Finite internal checks with CPython 3.12.3, standard library."
+        },
+        {
+          "id": "CM-RM-DELANNOY-EVEN-RUNS",
+          "title": "Exact valuations for even runs of Delannoy zeros",
+          "scope": "For every odd p and n≥0, mark each base-p digit a with p dividing D_a. If each maximal marked run has even length and there are 2m marked positions, then v_p(D_n)=m. Formula (3) gives the leading unit by pairing consecutive marked digits.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "Theorem (even runs of marked digits), equation (3)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+              "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+              "locator": "check_digits, pairs and mixed runs at 3, 13 and 31"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "v_p(D_n)",
+              "domain": "Odd p, n≥0, 2m marked base-p digits in runs of even length",
+              "sense": "exact",
+              "expression": "m",
+              "units": "valuation"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+          "artifact_hash": "sha256:674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+          "evidence": [],
+          "proof_type": "Theorem (even runs of marked digits), equation (3)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Finite internal checks with CPython 3.12.3, standard library."
+        },
+        {
+          "id": "CM-RM-DICKSON-DELANNOY-VALUATIONS",
+          "title": "Exact even valuations and the first odd residue at failed Dickson labels",
+          "scope": "At a split Dickson label r let U_s=D_{⌊rp^s/14⌋}. An ordinary label gives units for all s. For a failed label and m≥0, U_{2m}≡(−p)^m mod p^(m+1) and v_p(U_{2m+1})≥m+1. Formula (5) determines when the latter bound is strict. Repeating the three indices 2, 4 and 8 times as digits encodes all split failures in one valuation.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "Theorem (split prime powers), equations (4)–(5) and the single-count encoding"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+              "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+              "locator": "check_examples, p=13 and r=3 through s=5"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "v_p(D_{⌊rp^(2m)/14⌋})",
+              "domain": "Prime p≡±1 mod 14, failed Dickson label r, m≥0",
+              "sense": "exact",
+              "expression": "m",
+              "units": "valuation"
+            },
+            {
+              "quantity": "v_p(D_{⌊rp^(2m+1)/14⌋})",
+              "domain": "Prime p≡±1 mod 14, failed Dickson label r, m≥0",
+              "sense": "lower",
+              "expression": "m+1",
+              "units": "valuation"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+          "artifact_hash": "sha256:674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+          "evidence": [],
+          "proof_type": "Theorem (split prime powers), equations (4)–(5) and the single-count encoding",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof. Finite internal checks with CPython 3.12.3, standard library."
         }
       ],
       "open_questions": [
@@ -142539,7 +142718,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -328065,10 +328244,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md",
             "sha256": "abd0373bd95d5a5db38e1dd2c72a7d5ccd5fdc5a5c48cdec78cb1675d367c7ec",
             "locator": "Fractional termination and one-label lower density"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Corollaries on split nondivisibility and the remaining simultaneous question"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber control the other two labels jointly. Their shorter ranges do not pay for the current bad-place estimates."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds. For the Dickson fiber bound the split primes where exactly one of D_{⌊rp/14⌋}, r=1,3,5, vanishes modulo p. The digit laws at a fixed p do not control that frequency."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -425123,6 +425307,115 @@
             "locator": "(1)–(7), compact comparison and unrestricted application"
           }
         ]
+      },
+      {
+        "id": "CM-RM-DELANNOY-DIGITS",
+        "title": "Central Delannoy numbers, Lucas congruence and reflection",
+        "scope": "D_n counts paths to (n,n) and equals F_n(2)=P_n(3), with F_n(u)=Σ binom(n,j)²u^j. For any odd prime p the residue factors over base-p digits. Complementary digits a and p−1−a have equal residues and, at zeros, equal F′(2) modulo p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Lemma (digits and reflection)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+            "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+            "locator": "check_digits, lattice recursion and derivatives"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-DICKSON-DELANNOY-INTERVAL",
+        "title": "One split Delannoy divisibility in a fixed prime interval",
+        "scope": "For 45442≤p≤127223 among 2409 primes p≡±1 mod 14 and r=1,3,5, the only pair with p dividing D_{⌊rp/14⌋} is (127189,1).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Corollary (finite interval)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+            "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+            "locator": "check_examples, exact Delannoy recurrence across the split interval"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Number of pairs (p,r) with p dividing D_{⌊rp/14⌋}",
+            "domain": "Primes 45442≤p≤127223 with p≡±1 mod 14 and r in {1,3,5}",
+            "sense": "exact",
+            "value": 1,
+            "units": "pairs"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "EXT-CM-RM-HYPERELLIPTIC-CARTIER",
+        "title": "Hyperelliptic Cartier formula and reduction of the Frobenius polynomial",
+        "scope": "Achter–Howe, arXiv:1710.10726v5 §§2.2, 2.5, 3.1. For a smooth genus g hyperelliptic curve y²=f(x) over F_p, p odd, f squarefree of degree 2g+1, the Cartier matrix B on x^{j−1}dx/y has entries [x^{ip−j}] f^{(p−1)/2}. The Frobenius polynomial of the Jacobian reduces to T^g det(TI−B) modulo p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Cartier iterates, Achter–Howe v5 applied to the cover for the matrix and to the quotient for the polynomial"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "CM-RM-DELANNOY-TWO-DIGITS",
+        "title": "Leading residue for two adjacent Delannoy zeros",
+        "scope": "For an odd prime p, if p divides D_a and D_b with 0≤a,b<p then both F′_a(2), F′_b(2) are units and D_{a+pb}/p ≡ −F′_b(2)/F′_a(2) mod p. Equal or complementary digits give −1.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Lemma (two digits), factorial expansion and Wronskian in (2)"
+          },
+          {
+            "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+            "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+            "locator": "check_digits, 115 ordered pairs at odd primes through 109"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-RM-DELANNOY-BLOCKS",
+        "title": "Delannoy constant terms split into consecutive digit blocks",
+        "scope": "For any odd prime p, D_n is the sum over partitions of the base-p digits into consecutive blocks of products of weights c(w) divisible by p^(length(w)−1). In low-to-high order c(a)=D_a and c(a,b)=D_{a+pb}−D_aD_b.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+            "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+            "locator": "Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
       }
     ],
     "implications": [
@@ -666281,6 +666574,129 @@
           "locator": "Sections 4–5, restrict the lower interval and apply compact openness on the original near-one band"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-DELANNOY-CRITERION",
+        "conclusion": "CM-RM-DICKSON-DELANNOY-CRITERION",
+        "premises": [
+          "CM-RM-DICKSON-HASSE-EQUATION",
+          "CM-RM-DELANNOY-DIGITS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Theorem (split failures) and proof of the split test"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-DELANNOY-DENSITY",
+        "conclusion": "CM-RM-DICKSON-DELANNOY-DENSITY",
+        "premises": [
+          "CM-RM-DICKSON-DELANNOY-CRITERION",
+          "CM-RM-DELANNOY-DIGITS",
+          "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Corollary (nondivisibility density) and long division of r/14"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-DELANNOY-INTERVAL",
+        "conclusion": "CM-RM-DICKSON-DELANNOY-INTERVAL",
+        "premises": [
+          "CM-RM-DICKSON-DELANNOY-CRITERION",
+          "CM-RM-DICKSON-FAILURE-ENCODING"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Corollary (finite interval)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-DELANNOY-CARTIER",
+        "conclusion": "CM-RM-DICKSON-DELANNOY-CARTIER",
+        "premises": [
+          "CM-RM-DICKSON-HASSE-EQUATION",
+          "CM-RM-DELANNOY-DIGITS",
+          "EXT-CM-RM-HYPERELLIPTIC-CARTIER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Proposition (Cartier iterates), equation (1) and the three-cycle product"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DELANNOY-TWO-DIGITS",
+        "conclusion": "CM-RM-DELANNOY-TWO-DIGITS",
+        "premises": [
+          "CM-RM-DELANNOY-DIGITS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Lemma (two digits), factorial expansion and Wronskian in (2)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DELANNOY-BLOCKS",
+        "conclusion": "CM-RM-DELANNOY-BLOCKS",
+        "premises": [
+          "CM-RM-DELANNOY-DIGITS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DELANNOY-EVEN-RUNS",
+        "conclusion": "CM-RM-DELANNOY-EVEN-RUNS",
+        "premises": [
+          "CM-RM-DELANNOY-TWO-DIGITS",
+          "CM-RM-DELANNOY-BLOCKS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Theorem (even runs of marked digits), equation (3)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-DELANNOY-VALUATIONS",
+        "conclusion": "CM-RM-DICKSON-DELANNOY-VALUATIONS",
+        "premises": [
+          "CM-RM-DICKSON-DELANNOY-CRITERION",
+          "CM-RM-DELANNOY-DIGITS",
+          "CM-RM-DELANNOY-BLOCKS",
+          "CM-RM-DELANNOY-TWO-DIGITS",
+          "CM-RM-DELANNOY-EVEN-RUNS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "locator": "Theorem (split prime powers), equations (4)–(5) and the single-count encoding"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -678912,6 +679328,15 @@
               ],
               "locator": "§3.1, hyperelliptic Cartier formula",
               "role": "mathematical_input"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "locator": "Cartier iterates. Corrected v5 §§2.2, 2.5 and 3.1 over the prime field",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-RM-HYPERELLIPTIC-CARTIER",
+                "CM-RM-DICKSON-DELANNOY-CARTIER"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -767200,6 +767625,113 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1508-02046",
+          "title": "A Lucas-type congruence for q-Delannoy numbers",
+          "citation": "Hao Pan, A Lucas-type congruence for q-Delannoy numbers, arXiv:1508.02046v1",
+          "identifiers": {
+            "arxiv": "1508.02046"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1508.02046v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "locator": "Equations (1.3), (1.4) and (1.6), specialized to central paths",
+              "role": "context",
+              "nodes": [
+                "CM-RM-DELANNOY-DIGITS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1902-05992",
+          "title": "Counting points on hyperelliptic curves of type y²=x^{2g+1} + ax^{g+1} + bx",
+          "citation": "S. A. Novoselov, Counting points on hyperelliptic curves of type y²=x^{2g+1} + ax^{g+1} + bx, arXiv:1902.05992v1",
+          "identifiers": {
+            "arxiv": "1902.05992"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1902.05992v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "locator": "Theorem 4 and (6), g=7, a=−6, b=1 on the cover",
+              "role": "context",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-CARTIER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-2505-08935",
+          "title": "On the p-adic valuations of values of Legendre polynomials",
+          "citation": "M. A. Alekseyev, T. Amdeberhan, J. Shallit and I. Vukusic, On the p-adic valuations of values of Legendre polynomials, arXiv:2505.08935v1",
+          "identifiers": {
+            "arxiv": "2505.08935"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2505.08935v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "locator": "§2, (3) and p. 4, and Theorem 3, valuation hypothesis on the argument",
+              "role": "context",
+              "nodes": [
+                "CM-RM-DELANNOY-DIGITS",
+                "CM-RM-DELANNOY-TWO-DIGITS",
+                "CM-RM-DELANNOY-EVEN-RUNS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1306-5811",
+          "title": "Dwork’s congruences for the constant terms of powers of a Laurent polynomial",
+          "citation": "A. Mellit and M. Vlasenko, Dwork’s congruences for the constant terms of powers of a Laurent polynomial, arXiv:1306.5811v1",
+          "identifiers": {
+            "arxiv": "1306.5811"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1306.5811v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "locator": "Lemma 1, (4)–(5) and §§2–4, specialized to (1+x)(1+2/x)",
+              "role": "context",
+              "nodes": [
+                "CM-RM-DELANNOY-BLOCKS",
+                "CM-RM-DELANNOY-EVEN-RUNS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
+          "title_status": "source_title"
         }
       ],
       "internal_citations": [
@@ -776210,6 +776742,83 @@
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Uniformity in the long block",
               "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-DELANNOY-CARTIER",
+          "title": "Delannoy digits and the Cartier matrix on the Dickson quotient",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-RM-DELANNOY-DIGITS",
+            "CM-RM-DICKSON-DELANNOY-CRITERION",
+            "CM-RM-DICKSON-DELANNOY-CARTIER"
+          ],
+          "application": "Set g=7, a=−6, b=1, p odd and p≠7. Restrict the cover matrix to the three antisymmetric differences, keep the signs and use base-p long division of r/14.",
+          "novelty_limit": "The path identity, Lucas congruence and Legendre entries on the cover are known. The local calculation tracks the quotient and the iterates. No priority claim.",
+          "remaining_obligation": "The three moving divisibility events still need joint control as p varies.",
+          "inspection_scope": "Inspected the path formulas, the cover coefficient calculation and cycle formula, and the corrected Cartier convention and characteristic polynomial.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1508-02046",
+              "locator": "v1 (1.3), (1.4), (1.6)",
+              "statement": "Delannoy paths admit a weighted binomial sum and a two-coordinate Lucas congruence."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-2505-08935",
+              "locator": "v1 §2, equation (3) and p. 4",
+              "statement": "The central path count is P_n(3)."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1902-05992",
+              "locator": "v1 Theorem 4 and (6)",
+              "statement": "For odd p prime to g, the cover entries are supported on one permutation and are given by Legendre values with the specified scaling."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1710-10726",
+              "locator": "v5 §§2.2, 2.5 and 3.1",
+              "statement": "Over F_p the hyperelliptic Cartier matrix acts on columns and its characteristic polynomial times T^g gives the Frobenius polynomial modulo p."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "From paths to Hasse values and Cartier iterates at primes away from 2 and 7"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-DELANNOY-VALUATIONS",
+          "title": "Block divisibility and leading units for central Delannoy numbers",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-RM-DELANNOY-TWO-DIGITS",
+            "CM-RM-DELANNOY-BLOCKS",
+            "CM-RM-DELANNOY-EVEN-RUNS",
+            "CM-RM-DICKSON-DELANNOY-VALUATIONS"
+          ],
+          "application": "The exponent interval [−1,1] has one interior lattice point. Specialize the constant-term block decomposition and compute the two-digit leading unit by a Wronskian.",
+          "novelty_limit": "The block expansion and divisibility by p^(length−1) are Mellit–Vlasenko. The two-digit unit, even runs and alternating split indices are proved locally. No novelty claim.",
+          "remaining_obligation": "The first possible odd residue decides strictness of the lower bound. If it vanishes, the formula does not determine the full odd valuation.",
+          "inspection_scope": "Inspected the ghost expansion, indecomposable tuple bound and factorization of constant terms, and compared the hypothesis on the Legendre argument.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1306-5811",
+              "locator": "v1 Lemma 1, equations (4)–(5), proof in §§2–4",
+              "statement": "Constant terms for a Laurent polynomial with 0 the only interior integral point admit a digit partition sum with block divisibility."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-2505-08935",
+              "locator": "v1 Theorem 3",
+              "statement": "The valuation formula assumes v_p of the Legendre argument is at least one, so at argument 3 it applies only at p=3."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+              "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+              "locator": "What two adjacent marked digits contribute and Prime powers at a split label"
             }
           ]
         }
@@ -1070481,6 +1071090,135 @@
           "gaps": [],
           "statements": [],
           "explanation": "Balance, Gram and pair prices for GPW1."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md",
+          "sha256": "1550f80926baf8b2abe468b224bb110a32b95f9b84dd1120ddf26adfd2d6aba9",
+          "role": "proof",
+          "claims": [
+            "CM-RM-DELANNOY-DIGITS",
+            "CM-RM-DICKSON-DELANNOY-CRITERION",
+            "CM-RM-DICKSON-DELANNOY-DENSITY",
+            "CM-RM-DICKSON-DELANNOY-INTERVAL",
+            "CM-RM-DICKSON-DELANNOY-CARTIER",
+            "CM-RM-DELANNOY-TWO-DIGITS",
+            "CM-RM-DELANNOY-BLOCKS",
+            "CM-RM-DELANNOY-EVEN-RUNS",
+            "CM-RM-DICKSON-DELANNOY-VALUATIONS"
+          ],
+          "dependencies": [
+            "CM-RM-DICKSON-HASSE-EQUATION",
+            "CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY",
+            "CM-RM-DICKSON-FAILURE-ENCODING",
+            "EXT-CM-RM-HYPERELLIPTIC-CARTIER"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (split failures).",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (split failures).",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (digits and reflection).",
+              "kind": "lemma",
+              "line": 27,
+              "title": "Lemma (digits and reflection).",
+              "nodes": [
+                "CM-RM-DELANNOY-DIGITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (nondivisibility density).",
+              "kind": "corollary",
+              "line": 77,
+              "title": "Corollary (nondivisibility density).",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-DENSITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (finite interval).",
+              "kind": "corollary",
+              "line": 85,
+              "title": "Corollary (finite interval).",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-INTERVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cartier iterates).",
+              "kind": "proposition",
+              "line": 101,
+              "title": "Proposition (Cartier iterates).",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-CARTIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (two digits).",
+              "kind": "lemma",
+              "line": 169,
+              "title": "Lemma (two digits).",
+              "nodes": [
+                "CM-RM-DELANNOY-TWO-DIGITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (even runs of marked digits).",
+              "kind": "theorem",
+              "line": 217,
+              "title": "Theorem (even runs of marked digits).",
+              "nodes": [
+                "CM-RM-DELANNOY-BLOCKS",
+                "CM-RM-DELANNOY-EVEN-RUNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (split prime powers).",
+              "kind": "theorem",
+              "line": 266,
+              "title": "Theorem (split prime powers).",
+              "nodes": [
+                "CM-RM-DICKSON-DELANNOY-VALUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Delannoy interpretation of split failures, signed Cartier iterates, digit block valuations and the scope of the density transfer."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py",
+          "sha256": "674273ac313e3417177524c8e01f64701b638740863f2e0ca31a4e4d7490ab9f",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-DELANNOY-DIGITS",
+            "CM-RM-DICKSON-DELANNOY-CRITERION",
+            "CM-RM-DICKSON-DELANNOY-INTERVAL",
+            "CM-RM-DICKSON-DELANNOY-CARTIER",
+            "CM-RM-DELANNOY-TWO-DIGITS",
+            "CM-RM-DELANNOY-EVEN-RUNS",
+            "CM-RM-DICKSON-DELANNOY-VALUATIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite lattice, genus-three Cartier and Delannoy recurrence checks, including the split interval and powers at 13."
         }
       ]
     },

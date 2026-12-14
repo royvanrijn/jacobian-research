@@ -245,6 +245,11 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Short support of denominator blocks including nonsplit places | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) |
 | Positive lower density for one specified ordinary factor | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) |
 | Squarefree encoding of Dickson failures | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FAILURE_ENCODING.md) |
+| Central Delannoy divisibility detects each split Dickson failure | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) |
+| Positive lower density for a Delannoy nondivisibility condition | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) |
+| Cartier iterates as signed Delannoy numbers on the Dickson Jacobian | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) |
+| Exact valuations for even runs of Delannoy zeros | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) |
+| Exact even valuations and the first odd residue at failed Dickson labels | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md) |
 
 **Computed obligations:** 14 unresolved; 7 resolved within their exact scope.
 
@@ -280,7 +285,7 @@ Scope limits:
 - A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.
 - In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.
 - For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.
-- Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
+- Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
 
 Tracked obligations (computed states):
 

@@ -1099,6 +1099,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS | proved | Power of X in the degree-108 field count | All fields over Q with group/action coordinatewise even-sign C3^3 by C2^2 regular, by absolute field discriminant | lower: 1/54 with factor (log X)^2 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
+| CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
+| CM-RM-DELANNOY-EVEN-RUNS | proved | v_p(D_n) | Odd p, n≥0, 2m marked base-p digits in runs of even length | exact: m |  |
+| CM-RM-DICKSON-DELANNOY-VALUATIONS | proved | v_p(D_{⌊rp^(2m)/14⌋}) | Prime p≡±1 mod 14, failed Dickson label r, m≥0 | exact: m |  |
+| CM-RM-DICKSON-DELANNOY-VALUATIONS | proved | v_p(D_{⌊rp^(2m+1)/14⌋}) | Prime p≡±1 mod 14, failed Dickson label r, m≥0 | lower: m+1 |  |
 | EXT-JC2-DEGREE-100 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 101 |  |
 | EXT-JC2-DEGREE-104 | proved | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 105 |  |
 | EXT-JC2-DEGREE-107 | conditional | total-degree | Noninvertible complex polynomial Keller maps from affine two-space to itself, degree measured by the maximum component total degree | lower: 108 | Exhaustiveness of the GGHV arXiv:2204.14178v1 Theorem 2.1 and Section 2 reduction below degree 125 |
@@ -1716,6 +1720,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25 | proved | Global balanced three-cell Gaussian simplex positive-correlation cutoff | Every ordinary balanced measurable Gaussian three-cell partition in d>=2; {"k": 3} | lower: 23/25 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-23-25 | proved | Unrestricted three-cell balanced simplex optimality endpoint | All d>=2 and ordinary balanced Gaussian three-cell partitions, including uniqueness and fixed-rate voting transfer; {"k": 3} | lower: 23/25 |  |
 | PIS-THREE-CELL-REAL-POWER-NEIGHBORHOOD-092 | proved | Base correlation for a real-power tripod neighborhood | Balanced Gaussian triples in d>=2, unique optimality for some delta, epsilon > 0 on \|q-2\|<delta and 0<rho<=base+epsilon | lower: 23/25 |  |
+| CM-RM-DICKSON-DELANNOY-INTERVAL | proved | Number of pairs (p,r) with p dividing D_{⌊rp/14⌋} | Primes 45442≤p≤127223 with p≡±1 mod 14 and r in {1,3,5} | exact: 1 |  |
 
 ## Comparable improvements
 
