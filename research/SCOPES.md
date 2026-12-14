@@ -94866,6 +94866,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.
 
+### ARITH-COLLATZ-WEIGHTED-OCTAVES
+
+[Weighted reciprocal loss on distinct odd Collatz inputs](arithmetic/COLLATZ_BUDGET_MINIMUM.md)
+
+**Exact scope:** For n consecutive distinct positive odd inputs at least b with b at most n to the power 5.06, the limsup of b times the mean logarithmic odd-step correction is at most 1/(6 log 2) minus 1/120. No endpoint or drift condition.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed.
+
+### ARITH-COLLATZ-BALANCED-MINIMUM-GAP
+
+[A bound for the minimum relative to the balanced rational cycle](arithmetic/COLLATZ_BUDGET_MINIMUM.md)
+
+**Exact scope:** Along any nontrivial positive integer cycles of growing least shortcut period, the limsup of the ratio of the minimum to the balanced rational minimum is at most 1 minus (log 2)/20. The log gap times the minimum per odd input has limsup at most 1/(6 log 2) minus 1/120, also for the stated finite paths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed.
+
+### ARITH-COLLATZ-INTRINSIC-BIAS
+
+[Deterministic bias for the budget chosen at a lower bound](arithmetic/COLLATZ_BUDGET_MINIMUM.md)
+
+**Exact scope:** On s distinct shortcut inputs with all states including the endpoint at least b tending to infinity and b at most s to the power 5.055, all budgets from s to 17b/5 have accumulated error exceeding the usual centering by more than 0.002s eventually. A budget of b at the minimum of a hypothetical long cycle has the exact arithmetic progression (10) across fully paid laps.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -95006,6 +95048,7 @@ Tracked obligations from the catalogue:
 | ARITH-COLLATZ-MERGER-CODING | claim | proved / partial | A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset. | [arithmetic/COLLATZ_MERGER_TREE.md](arithmetic/COLLATZ_MERGER_TREE.md): Finite tests, first three paragraphs |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-COLLATZ-SHIFTED-OFFSET | claim | proved / partial | The shifted offset of a length r parity word with p odd letters is between zero and 3^r, and divided by 3^p is at most 2^(r-p)-1. Integral endpoints force the prescribed parities. | [arithmetic/COLLATZ_LONG_DELAYS.md](arithmetic/COLLATZ_LONG_DELAYS.md): Reduction to a long odd run, shifted coordinate and offset bounds |
+| ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY | claim | proved / partial | For w equal to the ceiling of log base three of b, the sum of exp(-6.5 times the reciprocal loss) over distinct integer starts of admissible w-blocks beginning low is at most exp((0.0541+o(1))w) as b tends to infinity. | [arithmetic/COLLATZ_BUDGET_MINIMUM.md](arithmetic/COLLATZ_BUDGET_MINIMUM.md): Integer capacity and the passage to long paths, equation (8) |
 | ARITH-CONNORS-KEATING-LOCAL-MODEL | claim | proved / partial | For b the sums-of-two-squares indicator, the projected rough model has principal and chi4 branches. Its fixed-h model product is asymptotic to C(h)x/log x by finite inert square/dyadic prefixes and a dimension-one fundamental-lemma sieve; delta2=W2/4 and delta_p=p/(p+1)(1-p^(-v_p(h)-1)). This arithmetic/model evaluation is independent of the centered graph comparison. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16 |
 | ARITH-COUPLED-GAUSSIAN-PROFILE-ARITHMETIC | claim | proved / partial | P_G=C4 disjointunion2C4 byGaussianUF. At2 its valueclosure is(1+4Z2)union(2+8Z2); atoddinertp onlyunits. Sharedtriplemod8rootcountR8 has exactly45positivepairs: bothcoordinates!=2 andexcluding(6,3),(6,7),(3,6),(7,6). Everymod8rootlifts byunitminor; Γrelativec4^5 is2R8. Exactsymboliclocalproof; finitechecks areauxiliary. | [arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md](arithmetic/COUPLED_SPLITTING_LOCAL_GLOBAL.md): Section5 GaussianUF, qtable, 45classes, 2-adic lifts and finite-factor evaluation |
 | ARITH-COUPLED-MIXED-FINITE-CONTROLS | claim | proved / partial | The retained standard-library checker passes 11,534 exact diagnostic controls at limit 2400, covering coefficient identities, residues, separate prime-multiplicity parity, target-prime vanishing, content extraction, local factors and averaging domains, with deliberately false alternatives rejected. These finite ranges do not certify an analytic asymptotic, a distribution remainder, eventual coverage or a cutoff. | [arithmetic/eisenstein-restricted-prime-sums/verify_coupled_gaussian_eisenstein_sieve.py](arithmetic/eisenstein-restricted-prime-sums/verify_coupled_gaussian_eisenstein_sieve.py): Exact deterministic diagnostics with assertion and output guards; [arithmetic/eisenstein-restricted-prime-sums/coupled_gaussian_eisenstein_sieve_checks.json](arithmetic/eisenstein-restricted-prime-sums/coupled_gaussian_eisenstein_sieve_checks.json): PASS, limit 2400 and total_checks 11534 |

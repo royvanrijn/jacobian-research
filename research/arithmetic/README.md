@@ -2387,6 +2387,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Asymptotically independent rounding on successive hypothetical cycle laps | Internal result | proved | [Source](COLLATZ_BUDGET_RETURNS.md) |
 | Recovering exact Gaussian returns from sparse positive misses | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
 | Successful prime-square dilations with no divisor of the shift | Internal result | proved | [Source](ERDOS_675_SCALED_POSITIVE_RETURNS.md) |
+| Weighted reciprocal loss on distinct odd Collatz inputs | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
+| A bound for the minimum relative to the balanced rational cycle | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
+| Deterministic bias for the budget chosen at a lower bound | Internal result | proved | [Source](COLLATZ_BUDGET_MINIMUM.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

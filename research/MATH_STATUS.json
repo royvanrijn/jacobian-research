@@ -134373,6 +134373,87 @@
           "verification_note": "Internal written proof using the valuation-one classes at earlier successful primes, a fixed-dimensional upper sieve and dyadic summation. The bound is uniform in the common translation. The required excess is open.",
           "dependency_coverage": "partial",
           "graph_scope_note": "For fixed M>=2 and any t>=1 the primes p=3 mod 8 up to Y not dividing t with t+p^2 A_M contained in E have reciprocal sum at most log log log Y divided by twice floor(sqrt(M/2)), plus O_M(1). The excess test (1) for every M is equivalent to exact recurrence."
+        },
+        {
+          "id": "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+          "title": "Weighted reciprocal loss on distinct odd Collatz inputs",
+          "scope": "For n consecutive distinct positive odd inputs at least b with b at most n to the power 5.06, the limsup of b times the mean logarithmic odd-step correction is at most 1/(6 log 2) minus 1/120. No endpoint or drift condition.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+              "locator": "Theorem (loss on odd inputs)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_MINIMUM.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+          "title": "A bound for the minimum relative to the balanced rational cycle",
+          "scope": "Along any nontrivial positive integer cycles of growing least shortcut period, the limsup of the ratio of the minimum to the balanced rational minimum is at most 1 minus (log 2)/20. The log gap times the minimum per odd input has limsup at most 1/(6 log 2) minus 1/120, also for the stated finite paths.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+              "locator": "Corollary (minimum of a cycle)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_MINIMUM.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed."
+        },
+        {
+          "id": "ARITH-COLLATZ-INTRINSIC-BIAS",
+          "title": "Deterministic bias for the budget chosen at a lower bound",
+          "scope": "On s distinct shortcut inputs with all states including the endpoint at least b tending to infinity and b at most s to the power 5.055, all budgets from s to 17b/5 have accumulated error exceeding the usual centering by more than 0.002s eventually. A budget of b at the minimum of a hypothetical long cycle has the exact arithmetic progression (10) across fully paid laps.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+              "locator": "Theorem (deterministic rounding bias)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_MINIMUM.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with elementary bounds for all numerical inequalities. The cycle consequence uses the imported all-height logarithm bound. No numerical onset, independent replay or cycle exclusion is claimed."
         }
       ],
       "open_questions": [
@@ -424176,6 +424257,23 @@
             "locator": "Amplitudes and pair sign correlations"
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY",
+        "title": "Weighted capacity of a block starting in the lowest octave",
+        "scope": "For w equal to the ceiling of log base three of b, the sum of exp(-6.5 times the reciprocal loss) over distinct integer starts of admissible w-blocks beginning low is at most exp((0.0541+o(1))w) as b tends to infinity.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+            "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+            "locator": "Integer capacity and the passage to long paths, equation (8)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -664960,6 +665058,51 @@
           "locator": "BWP3"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-WEIGHTED-OCTAVES",
+        "conclusion": "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+        "premises": [
+          "ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+          "locator": "Theorem (loss on odd inputs)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+        "conclusion": "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+        "premises": [
+          "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+          "EXT-ARITH-COLLATZ-LOG-GAP"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+          "locator": "Corollary (minimum of a cycle)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-INTRINSIC-BIAS",
+        "conclusion": "ARITH-COLLATZ-INTRINSIC-BIAS",
+        "premises": [
+          "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+          "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+          "locator": "Theorem (deterministic rounding bias)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -764113,6 +764256,15 @@
               ],
               "locator": "Theorem 1.6, integer coefficients and positive m",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "nodes": [
+                "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+                "ARITH-COLLATZ-INTRINSIC-BIAS"
+              ],
+              "locator": "Theorem 1.6 for k log 2 minus m log 3, giving a polynomial upper bound on the minimum",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -765738,6 +765890,47 @@
               ],
               "locator": "Section 1.2, p. 10, Fel'dman (1968) estimate for multiplicatively independent positive integers",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-ODD-HEIGHTS",
+          "title": "Odd heights of positive Collatz cycles",
+          "citation": "Lyapunov Weaver, rStation Collatz paper 210 v1, 23 November 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/210/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "nodes": [
+                "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+                "ARITH-COLLATZ-BALANCED-MINIMUM-GAP"
+              ],
+              "locator": "Theorems 1 and 2, sections 2 and 4–6 on folded levels, integer capacity, tree coding, reciprocal losses and the balanced comparison, rederived here",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-MECHANICAL-GAP",
+          "title": "A uniform gap below the mechanical bound for integer Collatz cycles",
+          "citation": "Lyapunov Weaver, rStation Collatz paper 113 v1, 6 November 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/113/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+              "nodes": [
+                "ARITH-COLLATZ-BALANCED-MINIMUM-GAP"
+              ],
+              "locator": "Theorems 1 and 2 on a gap below the mechanical cap and a positive density of defects",
+              "role": "context"
             }
           ]
         }
@@ -1068656,6 +1068849,56 @@
           "gaps": [],
           "statements": [],
           "explanation": "BWP3 exponents and signed pair couplings."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_MINIMUM.md",
+          "sha256": "7ff60a831294659497418c385b2f041abb84ba498462e92e0677e4347d175efe",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-WEIGHTED-OCTAVES",
+            "ARITH-COLLATZ-BALANCED-MINIMUM-GAP",
+            "ARITH-COLLATZ-INTRINSIC-BIAS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "EXT-ARITH-COLLATZ-LOG-GAP",
+            "ARITH-COLLATZ-WEIGHTED-RUN-CAPACITY"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (loss on odd inputs).** For \\(n\\to\\infty\\) distinct",
+              "kind": "theorem",
+              "line": 28,
+              "title": "Theorem (loss on odd inputs).** For \\(n\\to\\infty\\) distinct",
+              "nodes": [
+                "ARITH-COLLATZ-WEIGHTED-OCTAVES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (minimum of a cycle).** For any sequence of",
+              "kind": "corollary",
+              "line": 37,
+              "title": "Corollary (minimum of a cycle).** For any sequence of",
+              "nodes": [
+                "ARITH-COLLATZ-BALANCED-MINIMUM-GAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (deterministic rounding bias).** Suppose all states",
+              "kind": "theorem",
+              "line": 292,
+              "title": "Theorem (deterministic rounding bias).** Suppose all states",
+              "nodes": [
+                "ARITH-COLLATZ-INTRINSIC-BIAS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "A weighted count of runs in the folded odd orbit bounds reciprocal loss on arbitrary distinct paths. An imported lower bound on linear forms in logarithms gives the cycle consequence. The original balance supplies the exact single-unit rule."
         }
       ]
     },
