@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2219 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2220 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -663,6 +663,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [ClassGroupsAndFields.lean](https://alpo.ge/statements_only.tar.gz) | archive | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-UNRESTRICTED-MALLE-QUADRATIC-THREE-TORSION-COUNTS |
 | [Classical multivariate Hensel comparison](https://kconrad.math.uconn.edu/blurbs/gradnumthy/multivarhensel.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Classification of smooth factorial affine surfaces of Kodaira dimension zero with trivial units](https://arxiv.org/abs/2002.10995v2) | paper | source_read | [jacobian/monodromy-theory/sources/pelka-razny-2002.10995v2.pdf](jacobian/monodromy-theory/sources/pelka-razny-2002.10995v2.pdf) :: Theorem 1.1 and Construction 1.3, author PDF v2 pages 1–2 | 1 uses; EXT-PELKA-RAZNY-FACTORIAL-AFFINE-SURFACE-FAMILY, JAC-KELLER-SQUAREFREE-QUARTIC-FIBRE-MODEL |
+| [Classification theorems for sumsets modulo a prime](https://people.math.osu.edu/nguyen.1261/cikk/classification.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-POSITIVE-PHASE-WIDTH |
 | [Closed 4-braids and the Jones unknot conjecture](https://ems.press/content/serial-article-files/53933?nt=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT |
 | [Closed and Irreducible Polynomials in Several Variables](https://arxiv.org/abs/math/0608157v2) | paper | source_read | [jacobian/monodromy-theory/sources/arzhantsev-petravchuk-math-0608157v2.pdf](jacobian/monodromy-theory/sources/arzhantsev-petravchuk-math-0608157v2.pdf) :: Theorem 1(i) and (iii) | 1 uses; EXT-ARZHANTSEV-PETRAVCHUK-NONCOMPOSITE-CLOSED-POLYNOMIAL, JAC-QUINTIC-VERONESE-BINARY-Z-REDUCTION |
 | [Closed points in fibres, proper fibre dimension and finite algebras](https://stacks.math.columbia.edu/tag/053U) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SPHERE-FULL-WIDTH-CONDUCTOR-18-FINITE-SEVENTEEN-ROW-EXCEPTIONAL-ALGEBRA |
