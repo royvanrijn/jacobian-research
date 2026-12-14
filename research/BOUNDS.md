@@ -1790,6 +1790,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-RANDOM-PRIME-BOUNDED-GRAMMAR-PREFIX-SIZE-LOWER | proved | fixed-fanout grammar size | Exact length-L membership in random prime semigroup; fixed fanout and production rank | lower: constant times b^(alpha*L)/L |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-93-100 | proved | Global balanced three-cell Gaussian simplex positive-correlation cutoff | Every ordinary balanced measurable Gaussian three-cell partition in d>=2; {"k": 3} | lower: 93/100 |  |
 | PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-93-100 | proved | Unrestricted three-cell balanced simplex optimality endpoint | All d>=2 and ordinary balanced Gaussian three-cell partitions, including uniqueness and fixed-rate voting transfer; {"k": 3} | lower: 93/100 |  |
+| JAC-DIX-MOMENTUM-FRAME-MINIMUM-42 | proved | Minimum maximum momentum degree under polynomial target automorphisms | Shared-resultant planar (12,42) profile, source automorphisms preserving k[x] | exact: 42 |  |
+| GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN | open | Asymptotic additive basis order | Zero together with primes congruent to 1 modulo 6 | exact: 7 |  |
 
 ## Comparable improvements
 

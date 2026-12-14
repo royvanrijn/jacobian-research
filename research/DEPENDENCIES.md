@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18871 claim/source nodes, 15528 implication rules and 142 documented equivalence components. conditional: 108; falsified: 42; open: 681; proved: 18040.
+The graph contains 18883 claim/source nodes, 15558 implication rules and 146 documented equivalence components. conditional: 108; falsified: 42; open: 691; proved: 18042.
 
-The complete endpoint inventory contains 816 records. Curated topic obligation lists omit 93 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 826 records. Curated topic obligation lists omit 101 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,14 +32,14 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 129 | 27 | 17 | 85 | 24 | 70 |
-| Jacobian and Keller maps | 52 | 15 | 0 | 37 | 8 | 21 |
+| Jacobian and Keller maps | 53 | 15 | 0 | 38 | 8 | 20 |
 | Hessian and Schur reductions | 24 | 4 | 0 | 20 | 9 | 13 |
-| Factorial moments and rigidity | 174 | 77 | 2 | 95 | 6 | 44 |
+| Factorial moments and rigidity | 176 | 77 | 2 | 97 | 8 | 42 |
 | Dixmier and Weyl algebras | 33 | 5 | 0 | 28 | 1 | 11 |
-| Meridional rank | 16 | 2 | 2 | 12 | 1 | 9 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 376 | 115 | 0 | 261 | 43 | 136 |
+| Meridional rank | 17 | 2 | 2 | 13 | 2 | 7 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 382 | 115 | 0 | 267 | 48 | 123 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 816 | 247 | 21 | 548 | 93 | 313 |
+| **Distinct endpoints** | 826 | 247 | 21 | 558 | 101 | 295 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -189,6 +189,10 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | JC2-HC4-POSITIONAL-DIX-GENERIC-DEGREE-SIX-EQUIVALENCE | JC2-GENERIC-DEGREE-THROUGH-SIX; HESS-HC4-GENERIC-DEGREE-THROUGH-SIX; DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-SIX | JC2-GENERIC-SIX-TO-HC4-GENERIC-SIX: HESS-HC4-COTANGENT-MONODROMY-TRANSFER, OWN-TANG-STRUCTURAL-AUDIT; HC4-GENERIC-SIX-TO-JC2-GENERIC-SIX: HESS-HC4-COTANGENT-MONODROMY-TRANSFER; JC2-GENERIC-SIX-TO-DIX-POSITIONAL-GENERIC-SIX: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER; DIX-POSITIONAL-GENERIC-SIX-TO-JC2-GENERIC-SIX: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER |
 | JC2-HC4-POSITIONAL-DIX-GENERIC-DEGREE-EIGHT-EQUIVALENCE | JC2-GENERIC-DEGREE-THROUGH-EIGHT; HESS-HC4-GENERIC-DEGREE-THROUGH-EIGHT; DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-EIGHT | JC2-GENERIC-EIGHT-TO-HC4-GENERIC-EIGHT: HESS-HC4-COTANGENT-MONODROMY-TRANSFER, OWN-TANG-STRUCTURAL-AUDIT; HC4-GENERIC-EIGHT-TO-JC2-GENERIC-EIGHT: HESS-HC4-COTANGENT-MONODROMY-TRANSFER; JC2-GENERIC-EIGHT-TO-DIX-POSITIONAL-GENERIC-EIGHT: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER; DIX-POSITIONAL-GENERIC-EIGHT-TO-JC2-GENERIC-EIGHT: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER |
 | ERDOS675-FULL-APPROXIMATE-AND-DILATED-RETURNS | ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION; GAP-ERDOS675-SPARSE-POSITIVE-MISSES; GAP-ERDOS675-PRIME-SQUARE-EXCESS | DERIVE-ERDOS675-FULL-FROM-APPROXIMATE: ARITH-ERDOS675-APPROXIMATE-POSITIVE-RETURNS; DERIVE-ERDOS675-APPROXIMATE-FROM-FULL: none; DERIVE-ERDOS675-FULL-FROM-DILATIONS: ARITH-ERDOS675-PRIME-SQUARE-DILATIONS; DERIVE-ERDOS675-DILATIONS-FROM-FULL: EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES |
+| ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING | GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING; GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING; GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY; GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY | PAIR-SAVING-TO-LONG: none; LONG-SAVING-TO-PAIR: ARITH-ERDOS943-SHORT-WITNESS-KERNEL-PAIR-BOUND; PAIR-SAVING-TO-CAPACITY: ACRC-FULL-PAIR-SAVING-IMPLIES-EXACT-LONG-CAPACITY-PROPOSITION; CAPACITY-SAVING-TO-PAIR: ACRC-EXACT-LONG-CAPACITY-IMPLIES-FULL-PAIR-SAVING-PROPOSITION; PAIR-SAVING-TO-PENCIL: PC4-FULL-SAVING-IMPLIES-PENCIL-SAVING-PROPOSITION; PENCIL-SAVING-TO-PAIR: PC4-PENCIL-SAVING-IMPLIES-FULL-SAVING-PROPOSITION |
+| SPLIT-PRIME-BASIS-AT-SIX | GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN; GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET | MOD-SIX-REPRESENTATION-TO-BASIS-ORDER-SEVEN: ARITH-PRIME-BASIS-DICHOTOMY; BASIS-ORDER-SEVEN-TO-MOD-SIX-REPRESENTATION: none |
+| JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND | GAP-JONES-UNKNOTTING-NUMBER-ONE; GAP-JONES-NONSPLIT-UNKNOT-BAND | BAND-TO-UNKNOTTING-ONE: JONES-UNKNOT-BAND-SKEIN-TRANSFER; UNKNOTTING-ONE-TO-BAND: JONES-UNKNOT-BAND-SKEIN-TRANSFER |
+| EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE | GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE; GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | EULER-SHEAR-TO-GAMMA: FACT-EIT-EULER-SCALE-MONODROMY; GAMMA-TO-EULER-SHEAR: FACT-EIT-EULER-SCALE-MONODROMY |
 
 ## Moments and vanishing
 
@@ -3119,7 +3123,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
-**Computed obligation progress:** 1 conditional; 28 open; 14 proved / discharged.
+**Computed obligation progress:** 1 conditional; 29 open; 14 proved / discharged.
 
 **Authored scope assessment:** Retained ordinary characteristic-zero polynomial Keller constructions have determinant one and explicit collisions; their internal consequence is failure of the unrestricted Jacobian conjecture. The earlier full-JC-open summary was inconsistent with these source claims. This is internal assurance, not external acceptance.
 
@@ -3579,6 +3583,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION | goal | open | partial | No complex polynomial plane Keller counterexample of minimum generic degree among all such counterexamples has trivial generic rational deck group. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
 | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE | verification | open | partial | Obtain and inspect the original Theorem 6.12 and its precise reduction hypotheses before importing the reported complex plane exclusion through generic sheet degree five. The natural A5 action is already excluded by a separate written proof, which leaves S5 as the five-sheet candidate. | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE (open) |
 | JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION | mathematical | open | partial | Construct a polynomial plane Keller map with generic geometric alternating group, or prove a universal exclusion in dimension two. Every faithful transitive A4 action and the natural five-sheet A5 action are excluded. The six-sheet census leaves the sole-3-cycle-curve A6 case. Even alternating realization in dimension three is already known. | JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION (open) |
+| GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23 | mathematical | open | partial | For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open. | GAP-JC2-MAX11-COMMON-SOURCE-FRAME (open) |
 | GAP-CANONICAL-ATOMIC-COUPLING | mathematical | open | partial | Construct a canonical degree-controlled atomic coupling for the presentation-free vector-bundle receiver; current trace-filter receiver is explicitly non-atomic. An automorphism-invariant fixed frame is obstructed rather than simply awaiting construction. | JAC-GAP-CANONICAL-ATOMIC (open) |
 | JAC-GAP-TRIVIAL-DECK-COVERAGE | mathematical | open | partial | Exclude every hypothetical minimal-generic-degree complex plane Keller counterexample with trivial generic deck, or give a complete alternative normal form; finite source-jet field generation is insufficient. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
 | GAP-JAC-NINE-SHEET-THREE-VERTEX-SEPARATION | mathematical | conditional | partial | For three copies of the vertex (2,3,1,1,2) in the nine-sheet pole count, each closest preceding edge has epsilon=1 and satisfies (6.1). | Validity in general degree of the split and descent relations through Jaswal v1 Lemma 5.7 (open); Validity of the normalization and pole-count inputs through Jaswal v1 Lemma 5.3 (open) |
@@ -4077,7 +4082,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1124 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 86 routes (1127 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -6268,11 +6273,10 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-BPT-BAD-LIFT-PRIMITIVE-DISCRIMINANT-LOW-ORDER | mathematical | falsified | partial | False proof bound: for all m>=1 and odd primes p>m, the primitive integer discriminant of F_(mp-1) reduced modulo p has order less than p-1 at every noncentral factor of D_m modulo p. At m5,p7 the noncentral factor q=u4+2u2-2 has order49, exceeding6. This does not refute the squarefreeness conclusion of a possible stronger lift theorem. | none in declared routes |
 | GAP-BPT-BAD-PRIME-LIFT-NONLIFTING | mathematical | open | partial | For every m>=1 and odd prime p>m with p dividing R_m, exclude or realize an actual degree2p Hensel factor C_eta=Q^2 in F_(mp-1)(u,A), D_(mp)(u)=0!=D_m(u), over the tame coefficient field K=L(D_m(u)) after an unramified extension containing all residual labels. The square-cluster reduction proves that these perfect squares, with Q irreducible degreep, are exactly the remaining repeated-root obstruction. Integral repeats and simple residual clusters are already excluded. Residual repetition and primitive discriminant order alone do not decide it. | GAP-BPT-BAD-PRIME-LIFT-NONLIFTING (open) |
 | GAP-CUBIC-UNIT-WEIGHTED-SQUAREFREENESS | mathematical | open | partial | Construct a local weighted-coordinate invariant for the exact cubic unit deformation as an alternative proof mechanism. The squarefreeness conclusion at every nonnegative integer offset, indeed every positive rational3-integral shape, is already proved by the prime-gap cyclic/Fitting theorem; no missing integer-offset squarefreeness theorem is claimed here. The explicit operator and offset-precision identities remain valid, while their direct local-invariant proof remains optional and open. | GAP-CUBIC-UNIT-WEIGHTED-SQUAREFREENESS (open) |
-| GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST | mathematical | open | partial | Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture. | GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST (open) |
-| GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | mathematical | open | partial | In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)). | GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER (open) |
 | GAP-EIT-IV-APPLICATION-NUMERICAL-SPECIALIZATION | mathematical | open | partial | For a specified FC/SFC packet, coefficient field, algebraic fiber and formal presentation, establish an applicable arithmetic lifting/comparison theorem with all regularity and nonsingularity hypotheses. Generic functional comparison over actual constants supplies no such theorem by itself. No universal specialization claim is presumed. | GAP-EIT-IV-APPLICATION-NUMERICAL-SPECIALIZATION (open) |
 | GAP-EIT-IV-ELEMENTARY-PRESENTATION-COMPARISON | mathematical | open | partial | For a proposed application of IV using only linearity, elementary algebraic changes of variables, Fubini and twisted Stokes, identify its elementary formal algebra and prove the necessary comparison with the categorical motivic tensor-relation algebra. IV's categorical completeness is not itself this presentation theorem. This is an application/verification obligation, not an assertion that no such theorem exists elsewhere. | GAP-EIT-IV-ELEMENTARY-PRESENTATION-COMPARISON (open) |
 | GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS | mathematical | open | partial | Determine the joint polynomial relations over the line algebra at the remaining possible exceptional coefficients for one d>=10, real algebraic A>1 and nonzero algebraic xi outside the dyadic criteria. A=2 is covered in all degrees. For distinct same-degree triples the joint theorem leaves possible interference at matching endpoint rates. | GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS (open) |
+| GAP-EIT-TATE-OVER-EULER-SQUARE | mathematical | open | partial | Prove that 2 pi i is transcendental over Qbar(e,Ein(1)). Independence of the square period from e alone does not imply this statement. | GAP-EIT-TATE-OVER-EULER-SQUARE (open) |
 | GAP-FACT-ERDOS404-BUFFERED-TERMINAL-HOLES | mathematical | open | partial | At p=257 and every sufficiently large actual exact carry depth r, bound the terminal holes against the compatible projected carry supply at a selected cut, with a finite bridge and compatible earlier widths. For the shared Taylor buffer one sufficient estimate is at most W² bad rows modulo p^(r-J(B)) at W<=p^(r/1000). For the larger mixed Taylor family it suffices to find one good W<=p^floor(9r/10) with fewer than p^(2r/5) projected bad rows. Excluding a translate of the corresponding carry set also suffices. Safe cut selection now supplies disjoint low and middle anchors with exact projected smoothing. The remaining estimate on this allocation is the fine collision or support budget at every prescribed boundary, plus the finite bridge. A polynomial-size projection now tolerates a bad-row fraction r^(−1/64−o(1)) at compatible safe cuts. Under the tighter half-depth width envelope, disjoint scalar packets improve the tolerated fraction to r^(−1/80000000000−o(1)); this remains a pointwise terminal estimate. The all-divisible two-digit route allows a polynomial bad-label count per low row, or the corresponding global budget. Kneser cardinality or doubled signed differences can certify the budget with one middle cover. No growing-precision estimate on the actual disjoint factorial supports is proved. Pairwise available anchor witnesses allow auxiliary masks to share ordinary-layer sites, with a 209-site union allowance at 257. Growing-precision diversity remains open. Shorter scalar buffers now allow an exponential bad-label count Pp^(βr) for β<597/1330 in the nine-tenths width envelope. The spectral graph bound requires either a pointwise factorial amplitude estimate or control of weighted exceptions. The one-digit unrounded width schedule and increasing scalar digits permit up to Pp^(βr) defects for β<0.513 in the 0.9 envelope or β<0.57 in the wider envelope. A single uniform fine product Fourier bound suffices with disjoint sites and no independent palette. The actual factorial estimate and finite all-divisible bridge remain open. At exact depth sixteen a primitive first-layer coefficient exceeds the one-defect threshold, and a disjoint second layer suppresses that frequency. Exact multiple integer roots and direct centered power rows have quantitative ceilings. Separated auxiliary blocks cannot supply edges between actual carry labels under the stated height inequalities. Actual compatible carries give exact alias damping with a complementary spread or no-match property. A two-frequency model shows that a bound on the number of exceptional lifts alone cannot guarantee a hit. Positive recurrence corrections give a near-logarithmic multiplicity bound and a thin complement to a large binary support. Replacing those corrections by distinct factorials remains open. The uniform resultant bridge gives exp(Ω(sqrt(U_r/r))) actual distinct binary coarse carries under the same smaller-cover hypothesis, with exp(Ω(U_r/r)) when the boundary has a small representative. The terminal Fourier estimate remains open at this larger defect allowance. Bounded-coefficient resultants control higher Fourier moments of binary carries within each frequency-prefix class. The missing-target test isolates the negative terminal weights on these classes. Harmonic virtual pairs bound low-energy exceptions on any auxiliary allocation with seven available sites per valuation layer. Thin-fibre estimates provide a second route using one full and near-complete independent coarse projections, together with a partial fine palette. At depth four, a disjoint factorial replay supplies all nonzero doubled directions and repairs the at-most-one defective row with an unused site. The growing-depth obligation remains open. A bounded depth-indexed deletion schedule allows pairwise witnesses to reuse one earlier terminal cover. The overlapping two-site template validates the mechanism at depth four. A moving compatible layer gives a uniform weak primitive loss at exact and moderately overdivisible jumps. The required aggregate weighted estimate at growing conductors remains open. Block-aged budgets permit several unresolved digits per same-endpoint step and give a weak loss on all fine shells. Multiple-mask common witnesses allow a palette-free weighted test. The square-root bridge remains available. Short independent-switch palettes fail the inherited site budget even with block ageing, and correlated palettes satisfy a packing bound. An exact robust singleton difference certificate covers ordinary layers; its transfer through genuine large jumps and the aggregate weighted bound remain open. The finite p-adic uncertainty trial supplies actual porous carries and a reflected weighted-block bound. Two exceptional primitive modes saturate the relative scale at special actual boundaries. An exact compatible sparse suffix law gives all-boundary normalized weighted escape, with unnormalized mass still too large. The robust singleton transfer now composes across actual two-digit jumps as well. Geometric width blocks make the earlier same-endpoint terminal width smaller than the square-root carry buffer and admit safe cuts from the end of the verified base. A moving compatible factorial chain gives a pointwise loss uniformly on every fine shell even at arbitrarily overdivisible boundaries. Positive local alphabets and the spare-bit cocycle give exact unnormalized alias mass and attenuation on individual blocks. A legal coarse-uniform prefix law with the needed relative weighted escape would suffice under the plateau. Its construction through growing interior jump sizes remains open. A mass-one complex auxiliary measure on legal masks can remove any fixed number of fine aliases using compatible actual factorial spares. Its subexponential cost is uniform, including all overdivisible boundaries, and the two aligned obstruction modes are removable. The absolute overlap on the remaining aliases is unresolved. Compatible signed interpolation now removes growing sets of prescribed aliases. A promoted catalogue supplies wider harmonic aliases with boundary-independent relative values. The unweighted fine-mass minimum and the exact weighted calibration of the promoted catalogue alone show why a substantial earlier coarse allocation and a bound on the actual residual weighted spectrum are still needed. An exact depth-three two-layer replay verifies the absolute weighted test in every boundary class with a compatible 18-site suffix and no complete auxiliary fine fibre. The actual early suffix law localizes the weighted overlap in exponentially rare lifts even though the exact conditional second moment stays at the collision scale. Even correlated early and late choices across a sufficiently large gap leave the collision test to the conditional late fibres, so the intermediate actual sites remain necessary for this route. Plünnecke iteration raises the allowable total deficit of a nearly saturated compatible auxiliary to exp(Omega(rm)). The auxiliary construction and uniform overlap on the remaining actual spectrum are open. Real intervals in genuine subsequent-cut frequency coordinates now have quantitative carry moments on the small-representative boundary classes. A guard-compressed replay confirms the actual weighted overlap through depth four. The iterated-carry criterion can be applied on one earlier coarse coset with exponentially fewer labels. The actual terminal weight in the rare lifts and the nearly saturated compatible auxiliary on the reduced coset remain open. Compatible aligned intermediate strips now supply joint moments with exp(−Omega(m log r)) conditional suppression at all divisible boundaries under an explicit density bound. Relative variation controls a short actual late law inside the small-representative frequency bins but does not restore coarse normalization. In the one-omission setting a single nearly complete auxiliary coset can control all singleton defects via pairwise witnesses. Neither a coarse-normalized actual factor meeting the density budget nor the required coset and palette at growing depth is proved. Pairwise-compatible witnesses suffice for larger omission sets when their difference-clique cap is small, with an exact cap of 1,731 in the actual 204-hole truncated calibration at the second depth-sixteen boundary. The localized singleton cycle bound also permits gaps in witness availability. Separate parity pools give exact local three-digit normalization after 38 deletions per pool. Short independent blocks cannot exactly normalize the growing terminal quotient at sufficiently overdivisible boundaries, by root counting on the actual specialized weights. Comparing auxiliaries after cancelling their shared sites permits a weighted incompatibility error on actual coarse collisions. A spare with balanced unit cycle differences contracts branching frequency digits, and a quadratic representation choice gives a uniform primitive-alias contraction in two actual layers with a shallow certified guard. A probability bound on paths with too few branching pairs is still needed at growing precision. Overdivisible boundaries give primitive aliases on which incomplete short tiles retain excess mass and complete short tiles can closely concentrate. A reserved near-tail factorial now raises the defect allowance of a compatible near-saturated auxiliary to the scale of its coarse group times p^(−O(r)). An exact colored reserve supplies a primitive fine translation at the original cutoff for every divisible boundary, reducing the near-saturation requirement to a coarse coset of order p^O(r). Truncated mixed-radix words also support adaptive cutoffs. With one spare per selected layer a primitive closed walk can be chosen with at most 66,048 steps at a sufficiently early adaptive cutoff. With 16 spares per selected layer it is a genuine two-mask switch, reducing the support requirement to one compatible capped fibre. The necessary fibre and independent palette at growing depths are not established. Staircase caps allow the immediately preceding depth at every divisible boundary, leaving one fine digit. An actual auxiliary bank supplies a fibre of size p^floor(X_0/(8p)) at an early adaptive cutoff, and two banks add a compatible switch at the same cutoff. The matching residuals from the earlier cover itself can avoid a second auxiliary cover. At depth sixteen an exact 86-site reserve gives a three-step uniform walk without touching the old terminal cover. Its necessary 256-point fibres, the uniform asymptotic one-digit residual estimate, and a suitable adaptive palette remain open. A reserve combined with the coarse-uniform predecessor needs constant weighted Fourier smoothing to give at least one full fine fibre. Backward phase rounding rules out the pointwise sufficient bound on a single short band at every divisible boundary, including exact valuation, and the fresh staircase strip alone has insufficient integer height for a fixed-cutoff switch at small representatives. A two-layer exact promotion in the 1799-site normalization gives every p^14 z modulo p^16 for all divisible boundaries. Its precision does not close the p^22 step. The retained two-layer banks have at most 13 distinct physical pairs in any class modulo p^16. Exact matched-residual experiments at 101, 257 and 521 show finite benefits from pooling disjoint predecessor laws. The depth-three 521 gain largely accompanies sixteen versus twelve available banks; at twelve the scaled excess is close to 257. A depth-uniform guarded carry product admits separate moment orders on its actual strips. The matched overlap with the actual earlier-cover phases remains unproved. Weighted Hall measures the deficit of legal target-specific witness choices. At depth sixteen two actual targets have exactly uniform matched fine digits on an exact-depth and an overdivisible class. Deformation of the first class to 256 neighbours preserves the stored pairs’ coarse matches but loses fine support. Under the exponential width schedule the old terminal window alone cannot connect distinct carry requests, and its spectral factor separates on exact carry alias classes. A uniform estimate needs the intervening predecessor choices. The larger compatible menus give exact adaptive transport at two targets across 1028 depth-sixteen boundary-target cases, including all final-digit shifts of an overdivisible boundary. A fixed weighting on each tested menu necessarily fails the strict simultaneous threshold. A safe early trim preserves the exponential carry supply and removes Theta_p(m) boundary digits for the corresponding suffix problem. The first Theta_p(W/r) actual sites can still admit almost unattenuated lifts at every primitive old alias at the first or sufficiently overdivisible boundaries. Exact depth-sixteen Hall slack and a verified two-witness moment certificate now quantify the stored graph expansion. A primitive degree-indexed reserve word of length below 257^(0.03r) forces additional actual predecessor lifts averaged in every reserve coset. Polynomial widths with a protected depth-sixteen seed put the carries in the same old-start coset, and their matched restrictions on both sides of a later cut are injective at the zero specialization. Actual requested-label fine digit expansion is still unproved. At every r>=17 the conditional polynomial placement now has sparse prefix carries using at most 35 sites per unprotected layer. Uniform within-fibre growth follows if a sparse reserve can cover a nonzero coarse subgroup and earlier predecessors survive three reserve erasures. Isolated short changes cannot achieve this growth by themselves. The eight-layer cover proves the all-divisible depth-sixteen seed with the last eight layers frozen. The polynomial schedule now supplies at least 2^8253 distinct legal carry requests per target at depth seventeen under the stated exclusions. A different geometric allocation starts directly at depth sixteen without inherited deletions. Failure in the 23-group allocation requires a Hall deficiency and at least ten parts with at most one direction in every indicated 138-part subdivision. The terminal two-layer test gives a 24-digit fibre at every depth-sixteen parameter but uses the old cover. Three independently scaled enlarged terminal menus always admit a full row sumset as digit sets. There is only one physical instance. Direct placements and the tested 44-site searches on the four fresh batches give singleton rows at the required precision. At depth seventeen, among 257^128 boundary variants at fixed coarse target at most one has at most 16 digits. Small supports satisfy an exponential packing estimate on translated targets under the earlier polynomial covers. A polynomial list of translates detects variation with an extra erasure assumption. Exact spare weights alone allow abstract sections that cancel a prescribed target. With the earlier covers, the proportion missing even one digit along a translated target is at most 1.243(256/257)^L for L free active parameter digits. At depth seventeen any 56 of the top 256 parameter positions include a complete choice for each fixed target. The line hypothesis alone permits any one exceptional path. With the earlier covers, the successful subtrees admit collision 1/257 together with exponential carry multiplicities and prefix moments after setting aside a share of the active layers. At depth seventeen over 54.1 percent of the 256-position variants have at least ceil(2^2560/257) distinct requests per digit for each fixed target. At a prescribed boundary a missing digit forces exact compensations of the same signed free change and common forbidden translates for two large families of actual masks. The selected depth-seventeen split forces over 2^400 distinct compensations for one change and over 2^11038 differences across the families. Kovač energy bounds survive selection. The rounded counting relaxation cannot certify the collision threshold by itself. Eight disjoint pairs can pool the correction error and exchange actual masks at the prescribed boundary. At depth seventeen one error occurs on at least 257^1832 tuples. Failure requires a common-frequency product obstruction on each seven of the eight pairs. The high-digit estimate remains open. At seventeen all lifts of loss below 73 over a given 24-digit prefix agree through digit 270. A missing target forces the retained trace to have mean square below 0.0007 over the reflected terminal support. A growing-depth fourth-root estimate bounds the number of retained terms under earlier covers. At seventeen the sixteen-layer factorial lattice calculation gives more than half of all 17-digit carries for each fixed lower 15 digits. A separate twelve-layer allocation proves uniform lifting through seventeen including higher valuations. The fixed three-digit match has too few pairs to pay a fifth upper digit, and independent Gaussian phase lattices of dimension o(r) cannot give the growing-depth estimate. Short-window earlier shifts give injective sums and a small fraction of near-maximal coefficients, yet on highly divisible boundaries a primitive coefficient tends to one. At every prescribed divisible boundary, movable earlier blocks give all projected carries through linearly many digits. Under the earlier induction each projected class has many distinct matched predecessor requests. Every first row of the literal depth-seventeen terminal lists has a hole from eighteen onward, even at guards covering the predecessor precision. A short terminal cube gives a polynomial gap on every nonprincipal frequency via one legal draw. A failed lift forces many omitted earlier values in every low guard class. Abstract earlier sets can still miss a prescribed target with the actual 39-site cube at eighteen even at high density. Four matched families force many requests outside any two next digits. Separate middle classes must omit translates of the whole final support. A maximal abstract middle can realize all these omissions. At eighteen the terminal payment is now complete for every divisible boundary and every request, even with 496 freely assigned earlier bits. At nineteen the retained terminal points have 4 to 65 slopes per column. For one witness per point at least 9 earlier translates are necessary for the five high digits. Distinct slopes may cancel at the actual boundary. At nineteen every earlier digit in position 25 can be matched through 29. Separately, within every 15-digit class two walks give at least three final digits at a proportion at least 1/42 of predecessor labels. Neither statement controls every final digit at the prescribed label. With twenty layers at nineteen the singleton fraction is below 1/72 within every eight-digit class. The first nineteen digits of auxiliary weights and even full repeated fibres permit a singleton at a prescribed label for an arbitrary predecessor transversal. At nineteen any three primitive frequencies can be removed by one positive law. Even full repeated fibres, this cancellation and a fixed binary coarse predecessor permit a singleton at zero in a surrogate at all depths r>=19. Using the true recurrence on three successive spare sites now gives subexponential signed cost for deleting Theta(sqrt(r)/log r) matched frequency pairs at r+O(r/log r) digits. The compatible sections beyond the base require the specified earlier covers. A missing target forces residual absolute mass at least 1/V at its own low match. With the scheduled list, the matched absolute tail is always above 1/V for a single coarse section plus at most three band lengths of fair bits. Even the squared residual for a single section has a sharp polynomial floor. Weighting distinct legal lifts equally admits the sufficient constant 0.47, conditional on the earlier covers. At any fixed boundary the fraction of incomplete fibres is O_p((1+log L)^(p-2)/L) for L the product of K_i^(1/d_i) over compatible repeated fibres. At depth nineteen, more than 1/1720 of the labels in each low eight-digit class in the twenty-layer window have at least fifteen lifts. Uniformly over divisible boundaries, log_p L=o(W) in a suffix of length W>=r. Thus the guaranteed wide request counts alone cannot pass the enclosure bound. | GAP-FACT-ERDOS404-BUFFERED-TERMINAL-HOLES (open) |
 | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS | mathematical | open | partial | Find a cutoff r0 such that the aligned constant–derivative construction (or its wide variant) has R_1^(-1)+R_2^(-1)>41^(r-6) for every r>=r0, and cover the finitely many remaining smaller jumps with local widths at most 41j. The proved uniform 2^(-c r/log r) decay leaves a logarithmic loss in the exponent. | GAP-FACT-ERDOS404-CONSTANT-DERIVATIVE-EXPONENTIAL-COLLISIONS (open) |
 | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE | mathematical | open | partial | Prove f(1,5)=infinity, where f is the supremum of v_5 of finite sums of distinct factorials whose smallest index is 1. A uniform carry invariant is one proposed route, not a known equivalence. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open) |
@@ -6325,12 +6329,15 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | HAG-OPEN-UNIVERSAL-MONIC-ORDINARY-ANTI-COEFFICIENT-BOUND | goal | open | partial | Optional stronger property, still OPEN and no longer needed for universal forcing: OPEN HypothesisH, with FULL quantifiers: for EVERY M>=2,M1or2mod4, every cubic half root z,v2z1/2, K=Q2z and coefficient Anti=(a-sigma(a))/2, choose odd p=M ifModd elseM-1. For EVERY higher binary degree e>=4 occurring in p, S=pmod e,ell=s2S, and EVERY j<e in the ACTUAL native MONIC whole packetg_e(V)=V^e Q_e(1/V)/Q_e0, require v2Anti(a_j)>=ell+2. Not only one selected root, highest packet, bounded sample, formal quotient or arbitrarily scaled factor. This strong sufficient statement is NOT proved and has no converse from U. The universal three-forcing theorem is now proved independently by native backward valuations; no converse from that theorem to this coefficient property is known here. | HAG-OPEN-UNIVERSAL-MONIC-ORDINARY-ANTI-COEFFICIENT-BOUND (open) |
 | SRC-FACTORIAL-HIGH-GAP-ROUCHE | mathematical | proved / discharged | partial | Full strong-convexity and Rouche proof for all N>=2,d>=1,gamma>0 satisfying N*exp(-d²N/[4(gamma+dN)])<=1/32. Eight finite profiles and51 exact normalized coefficient bounds are supporting controls, not the unrestricted argument. | none in declared routes |
 | VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS | verification | open | partial | Review the translated Airy coefficient estimate, the cyclic lattice and padded determinant, and independently audit vertical Stokes signs, the rational coefficient and Riccati obstructions, Beukers lifting at nonzero scales and the ordinary, Gamma and block transfers. Review the scaled dyadic enlargement and the rational nonsplitting and adjacent-block commutator constructions at A=3. Audit vertical isotypic separation for mixed packets and the extension to the entire compact affine-line algebra. Independently check the higher-power slope exclusions, vertical residue separation, scaled monomial reduction and Gamma transfer. | VERIFY-EIT-VI-ELLIPTIC-ALL-SCALE-PROOFS (open) |
+| GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | mathematical | open | partial | In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)). | EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE (open) |
+| GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE | mathematical | open | partial | Prove that Euler’s constant is transcendental over Qbar(e,Ein(1),2 pi i). This is a fixed-value assertion at scale one. | EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE (open) |
 | GAP-FACTORIAL-EIT-V-ELLIPTIC-CONTINUED-DENSITY-COMPARISON | verification | proved / discharged | partial | Verify the (S*) case of EIT V thm:linear on T=conv{(−1/2,−1),(1/2,0),(−1/2,1)} with q=Y^2−X^3+3X. At every nonzero algebraic scale, a nonzero algebraic linear combination of the 1 and X basis periods lies outside the fixed boundary span. The needed density continuation is EIT V lem:elliptic-continuation. This obligation belongs to the elliptic period consequence. | none in declared routes |
 | FACTORIAL-GENERAL-FC | goal | open | partial | Unrestricted higher-dimensional Factorial conjecture beyond the stated proven families. | FACTORIAL-GENERAL-SFC (open) |
 | GOAL-FACTORIAL-SFC-THREE-VARIABLES | goal | open | partial | For every nonzero f in C[x,y,z] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-three conjecture. | FACTORIAL-GENERAL-SFC (open) |
 | FACTORIAL-GAP3-HURWITZ-TN | mathematical | open | partial | Prove that the whole infinite H3(W_(n,n+beta-1)) is totally nonnegative for every integer n>=2 and every beta>0; the n<=16 theorem and first nine pivots do not prove this. | FACTORIAL-GAP3-STAIRCASE-POSITIVITY (open) |
 | GAP-FACT-ERDOS404-INFINITE-SEQUENCE | mathematical | open | partial | Construct increasing indices starting at 1 such that the 5-adic valuations of their partial factorial sums tend to infinity. The compactness implication from f(1,5)=infinity is proved in the canonical note, but that premise is open. | GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE (open) |
 | GAP-SFC-HOMOGENEOUS-TRINOMIAL-REMAINDER-SIGN | mathematical | open | partial | Prove R(L,H;a,d)<0 in the chart eliminating column 2 for every real L,H>=0 and integer d>=2, 0<a<d. The all-height test covers d<=80 and the leading height part gives a fixed-support interior sign threshold. Coefficientwise nonpositivity is a sufficient route. | GAP-SFC-HOMOGENEOUS-TRINOMIAL-NORMALIZED-GAP-STEPS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-FACTORED-GAP-INCREMENTS (open); GAP-SFC-HOMOGENEOUS-TRINOMIAL-REAL-SPACING-ONE (open) |
+| GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST | mathematical | open | partial | Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture. | EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE (open); GAP-EIT-TATE-OVER-EULER-SQUARE (open) |
 | GAP-FACTORIAL-EIT-V-STRICT-EXTREMUM-COMPARISON | verification | proved / discharged | partial | Verify the Paper V linear comparison for the strict interior minimum of q=X^d-dX+Y^2 on Paper VI's stated triangle, d odd and d>=max(3,n−1). In particular the marker X^(n−3) gives a transcendental period at every nonzero algebraic scale. | none in declared routes |
 | GAP-POSITIVE-GAMMA-TERMINAL-FIVE | mathematical | proved / discharged | partial | For every positive real Gamma shape beta and integers a>=0,d>=1, each nonzero complex binomial X^a(A+B X^d) has a nonzero power moment at order four or five under the Gamma(beta) functional. This follows from the independent-Gamma two-monomial angular theorem by taking one row (a,a+d) of shape beta. The finite-Gamma-convolution counterexample concerns a different class. | none in declared routes |
 | GOAL-FACTORIAL-SFC-TWO-VARIABLES | goal | open | partial | For every nonzero f in C[x,y] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-two conjecture, not the two-monomial family. | FACTORIAL-GENERAL-SFC (open) |
@@ -6882,7 +6889,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3874 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3876 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -7771,7 +7778,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (717 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (718 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -7936,8 +7943,6 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
-| GAP-JONES-NONSPLIT-UNKNOT-BAND | mathematical | open | partial | Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. | GAP-JONES-NONSPLIT-UNKNOT-BAND (open) |
-| GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | mathematical | open | partial | Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here. | GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT (open) |
 | GAP-MERIDIONAL-RANK-3 | verification | open | partial | Worldwide priority and remaining method/family comparisons are open for 121 named thirteen-crossing certificates plus the explicit prime hyperbolic 17-crossing sharp-four knot. The latter lies outside the bounded audited graph-cover, Coxeter-producing and positive/symmetric-braid criteria; no exhaustion of all earlier equality theorems is claimed. | GAP-MERIDIONAL-RANK-3 (open) |
 | GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE | mathematical | open | partial | Find and certify a generating triple with one unknot meridian and two trefoil meridians. An index-one coset completion or explicit recovery of all four caps would certify the required upper bound on this geometrically four-bridge link. | GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE (open) |
 | GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION | mathematical | open | partial | Find a link with an unrestricted meridional generating tuple whose length is smaller than a proved lower bound for bridge number, equivalently for the minimum plain sphere number. | GAP-MRC-LINK-BRIDGE-MERIDIONAL-SEPARATION (open) |
@@ -7950,82 +7955,91 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | GAP-MRC-THREE-MERIDIAN-FRONTIER | mathematical | open | partial | For every classical knot K, prove that mr(K)<=3 implies b(K)<=3. The graph-manifold double-cover case has a published theorem. The universal implication remains open. | GOAL-MRC (open); MRC-THREE-MERIDIAN-DECK-SPLITTING-EQUIVALENCE (open) |
 | GAP-MRC-T4522-FINITE-MONODROMY-ORBIT-CERTIFICATE | mathematical | falsified | partial | There exist two fibre words c1,c2 and a finite J whose stated phi-orbits generate F16. This existence assertion is false: the exact monodromy-orbit equivalence would produce an original meridian triple, excluded by the direct braid trace certificate. | none in declared routes |
 | GAP-MRC-T4522-THREE-MERIDIAN-GENERATION | mathematical | falsified | partial | There exists a triple of meridians generating the group of the literal knot closure sigma1^4*(sigma1 sigma2 sigma3)^5. This existence assertion is false: the direct F13 braid representation changes a parity-kernel trace under actual meridian conjugation, whereas every inversion of a two-generator group preserves all SL2 word traces. Consequently mr=b=4 from the four-braid upper bound. | none in declared routes |
+| GAP-JONES-NONSPLIT-UNKNOT-BAND | mathematical | open | partial | Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded. | JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open) |
+| GAP-JONES-UNKNOTTING-NUMBER-ONE | mathematical | open | partial | There exists a knot with unknotting number exactly one and Jones polynomial 1. | JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open) |
+| GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT | mathematical | open | partial | Find a nontrivial knot with unit Jones polynomial or prove unknot detection. More general four-braid scalar trace cancellation remains open here. | JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND (open) |
 | GAP-MRC-RATIONAL-REPLACEMENTS | mathematical | proved / discharged | partial | 13a373 admits no rank-four-preserving BBK rational-tangle construction whose retained meridional lower certificate is a rank-four Coxeter reflection quotient. The comparison is all-diagram at this exact proof-family scope; arbitrary unlabeled substitutions are not inferred. | none in declared routes |
 
 ```mermaid
 flowchart LR
   subgraph e13["MRC-THREE-MERIDIAN-DECK-<br/>SPLITTING-EQUIVALENCE<br/>independent grounding required"]
-  n15["GAP-MRC-THREE-MERIDIAN-DECK-<br/>SPLITTING<br/>open"]
-  class n15 open
-  n16["GAP-MRC-THREE-MERIDIAN-<br/>FRONTIER<br/>open<br/>OR routes"]
-  class n16 open
-  r3{"AND<br/>MRC-FRONTIER-TO-THREE-TANGLE-<br/>SPLITTING<br/>+1 omitted proof premise<br/>blocked"}
-  class r3 open
-  r4{"AND<br/>MRC-THREE-TANGLE-SPLITTING-TO-<br/>FRONTIER<br/>+1 omitted proof premise<br/>blocked"}
-  class r4 open
+  n12["GAP-MRC-THREE-MERIDIAN-DECK-<br/>SPLITTING<br/>open"]
+  class n12 open
+  n13["GAP-MRC-THREE-MERIDIAN-<br/>FRONTIER<br/>open<br/>OR routes"]
+  class n13 open
+  r5{"AND<br/>MRC-FRONTIER-TO-THREE-TANGLE-<br/>SPLITTING<br/>+1 omitted proof premise<br/>blocked"}
+  class r5 open
+  r6{"AND<br/>MRC-THREE-TANGLE-SPLITTING-TO-<br/>FRONTIER<br/>+1 omitted proof premise<br/>blocked"}
+  class r6 open
   end
   subgraph e14["MRC-T4522-MERIDIAN-ORBIT-<br/>CERTIFICATE-EQUIVALENCE<br/>independent grounding required"]
-  n17["GAP-MRC-T4522-FINITE-<br/>MONODROMY-ORBIT-CERTIFICATE<br/>falsified"]
-  class n17 falsified
-  n18["GAP-MRC-T4522-THREE-MERIDIAN-<br/>GENERATION<br/>falsified"]
-  class n18 falsified
-  r1{"AND<br/>MRC-T4522-TRIPLE-TO-FINITE-<br/>ORBIT-SPAN<br/>+2 omitted proof premises<br/>blocked"}
-  class r1 open
-  r2{"AND<br/>MRC-T4522-FINITE-ORBIT-SPAN-<br/>TO-TRIPLE<br/>+2 omitted proof premises<br/>blocked"}
-  class r2 open
+  n14["GAP-MRC-T4522-FINITE-<br/>MONODROMY-ORBIT-CERTIFICATE<br/>falsified"]
+  class n14 falsified
+  n15["GAP-MRC-T4522-THREE-MERIDIAN-<br/>GENERATION<br/>falsified"]
+  class n15 falsified
+  r3{"AND<br/>MRC-T4522-TRIPLE-TO-FINITE-<br/>ORBIT-SPAN<br/>+2 omitted proof premises<br/>blocked"}
+  class r3 open
+  r4{"AND<br/>MRC-T4522-FINITE-ORBIT-SPAN-<br/>TO-TRIPLE<br/>+2 omitted proof premises<br/>blocked"}
+  class r4 open
   end
   subgraph e38["EQUIV-MRC-EXACT-STABILIZER-<br/>DECOMPOSITION<br/>independent grounding required"]
-  n21["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
+  n20["MRC-EXACT-FREE-MERIDIAN-<br/>STABILIZER<br/>proved"]
+  class n20 proved
+  n21["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
   class n21 proved
-  n22["MRC-EXACT-STABILIZER-MOBILE-<br/>DECOMPOSITION<br/>proved<br/>OR routes"]
-  class n22 proved
   r0{"AND<br/>MRC-DECOMPOSITION-TO-EXACT-<br/>STABILIZER<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r0 proved
-  r5{"AND<br/>MRC-EXACT-STABILIZER-TO-<br/>DECOMPOSITION<br/>+1 pinned source<br/>proved"}
-  class r5 proved
+  r7{"AND<br/>MRC-EXACT-STABILIZER-TO-<br/>DECOMPOSITION<br/>+1 pinned source<br/>proved"}
+  class r7 proved
+  end
+  subgraph e144["JONES-UNKNOTTING-ONE-AND-<br/>ORIENTED-BAND<br/>independent grounding required"]
+  n18["GAP-JONES-NONSPLIT-UNKNOT-BAND<br/>open"]
+  class n18 open
+  n19["GAP-JONES-UNKNOTTING-NUMBER-<br/>ONE<br/>open"]
+  class n19 open
+  r1{"AND<br/>UNKNOTTING-ONE-TO-BAND<br/>blocked"}
+  class r1 open
+  r2{"AND<br/>BAND-TO-UNKNOTTING-ONE<br/>blocked"}
+  class r2 open
   end
   n0["EXT-WIRTINGER-BRIDGE<br/>proved"]
   class n0 proved
-  n1["GAP-JONES-NONSPLIT-UNKNOT-BAND<br/>open"]
+  n1["GAP-MERIDIONAL-RANK-3<br/>open"]
   class n1 open
-  n2["GAP-JONES-UNIT-POLYNOMIAL-<br/>NONTRIVIAL-KNOT<br/>open"]
+  n2["GAP-MRC-INTERLEAVED-PLAT-<br/>THREE-MERIDIAN-TUPLE<br/>open"]
   class n2 open
-  n3["GAP-MERIDIONAL-RANK-3<br/>open"]
+  n3["GAP-MRC-LINK-BRIDGE-<br/>MERIDIONAL-SEPARATION<br/>open"]
   class n3 open
-  n4["GAP-MRC-INTERLEAVED-PLAT-<br/>THREE-MERIDIAN-TUPLE<br/>open"]
+  n4["GAP-MRC-PRIME-GAP-TWO-<br/>REALIZATION<br/>open"]
   class n4 open
-  n5["GAP-MRC-LINK-BRIDGE-<br/>MERIDIONAL-SEPARATION<br/>open"]
+  n5["GAP-MRC-STRONGER-LOWER-BOUNDS<br/>open"]
   class n5 open
-  n6["GAP-MRC-PRIME-GAP-TWO-<br/>REALIZATION<br/>open"]
-  class n6 open
-  n7["GAP-MRC-STRONGER-LOWER-BOUNDS<br/>open"]
-  class n7 open
-  n8(["GOAL-MRC<br/>open"])
-  class n8 open
-  n9["JONES-BIGELOW-SPECIALIZED-<br/>WITNESS-POWERS<br/>proved"]
+  n6["JONES-BIGELOW-SPECIALIZED-<br/>WITNESS-POWERS<br/>proved"]
+  class n6 proved
+  n7["JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>proved"]
+  class n7 proved
+  n8["JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>proved"]
+  class n8 proved
+  n9["JONES-UNKNOT-BAND-SKEIN-<br/>TRANSFER<br/>proved"]
   class n9 proved
-  n10["JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>proved"]
+  n10["MRC-INTERLEAVED-PLAT-BRIDGE-<br/>BENCHMARK<br/>proved"]
   class n10 proved
-  n11["JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>proved"]
+  n11["MRC-LINK-PARTIAL-BRANCH-COVER-<br/>BOUNDS<br/>proved"]
   class n11 proved
-  n12["JONES-UNKNOT-BAND-SKEIN-<br/>TRANSFER<br/>proved"]
-  class n12 proved
-  n13["MRC-INTERLEAVED-PLAT-BRIDGE-<br/>BENCHMARK<br/>proved"]
-  class n13 proved
-  n14["MRC-LINK-PARTIAL-BRANCH-COVER-<br/>BOUNDS<br/>proved"]
-  class n14 proved
-  n19["MRC-T51921-MERIDIONAL-RANK-<br/>FIVE<br/>proved"]
-  class n19 proved
-  n20["JONES-EKT-BAND-EXCLUSION<br/>proved"]
-  class n20 proved
-  n23["MRC-GENERAL-COVER-BOUNDS<br/>proved"]
+  n16["MRC-T51921-MERIDIONAL-RANK-<br/>FIVE<br/>proved"]
+  class n16 proved
+  n17["JONES-EKT-BAND-EXCLUSION<br/>proved"]
+  class n17 proved
+  n22["MRC-GENERAL-COVER-BOUNDS<br/>proved"]
+  class n22 proved
+  n23["MRC-SEED-COVER-TOPOLOGY<br/>proved"]
   class n23 proved
-  n24["MRC-SEED-COVER-TOPOLOGY<br/>proved"]
+  n24["MRC-PERIODIC-FAMILIES<br/>proved"]
   class n24 proved
-  n25["MRC-PERIODIC-FAMILIES<br/>proved"]
+  n25["MRC-NAMED-EXAMPLES<br/>proved"]
   class n25 proved
-  n26["MRC-NAMED-EXAMPLES<br/>proved"]
-  class n26 proved
+  n26["GAP-JONES-UNIT-POLYNOMIAL-<br/>NONTRIVIAL-KNOT<br/>open"]
+  class n26 open
   n27["MRC-UNIVERSAL-PROTECTED-<br/>COLORING-BARRIER<br/>proved"]
   class n27 proved
   n28["MRC-HERMITIAN-REFLECTION-<br/>OBSTRUCTION<br/>proved"]
@@ -8134,235 +8148,244 @@ flowchart LR
   class n79 proved
   n80["MRC-FINITE-COMPLEX-<br/>AUGMENTATION-DOMINATION<br/>proved"]
   class n80 proved
-  n22 --> r0
-  r0 --> n21
-  n18 --> r1
-  r1 --> n17
-  n17 --> r2
-  r2 --> n18
-  n16 --> r3
-  r3 --> n15
-  n15 --> r4
-  r4 --> n16
-  n21 --> r5
-  r5 --> n22
-  r6{"AND<br/>DERIVE-JONES-BIGELOW-<br/>SPECIALIZED-WITNESS-POWERS<br/>+1 pinned source<br/>proved"}
-  class r6 proved
-  r6 --> n9
-  r7{"AND<br/>DERIVE-JONES-EKT-BAND-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
-  class r7 proved
-  n12 --> r7
-  r7 --> n20
-  r8{"AND<br/>DERIVE-JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>+2 pinned sources<br/>proved"}
+  n21 --> r0
+  r0 --> n20
+  n19 --> r1
+  n9 --> r1
+  r1 --> n18
+  n18 --> r2
+  n9 --> r2
+  r2 --> n19
+  n15 --> r3
+  r3 --> n14
+  n14 --> r4
+  r4 --> n15
+  n13 --> r5
+  r5 --> n12
+  n12 --> r6
+  r6 --> n13
+  n20 --> r7
+  r7 --> n21
+  r8{"AND<br/>DERIVE-JONES-BIGELOW-<br/>SPECIALIZED-WITNESS-POWERS<br/>+1 pinned source<br/>proved"}
   class r8 proved
-  r8 --> n11
-  r9{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r8 --> n6
+  r9{"AND<br/>DERIVE-JONES-EKT-BAND-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r9 proved
-  r9 --> n10
-  r10{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
+  n9 --> r9
+  r9 --> n17
+  r10{"AND<br/>DERIVE-JONES-EKT-TWO-UNKNOT-<br/>NUMERATOR-REDUCTION<br/>+2 pinned sources<br/>proved"}
   class r10 proved
-  r10 --> n12
-  r11{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  r10 --> n8
+  r11{"AND<br/>DERIVE-JONES-FOUR-BRAID-TWIST-<br/>EXCLUSION<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r11 proved
-  r11 --> n33
-  r12{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
+  r11 --> n7
+  r12{"AND<br/>DERIVE-JONES-UNKNOT-BAND-<br/>SKEIN-TRANSFER<br/>+2 pinned sources<br/>proved"}
   class r12 proved
-  r12 --> n39
-  r13{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
+  r12 --> n9
+  r13{"AND<br/>SOURCE-ROUTE-MRC-A6-AFFINE-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r13 proved
-  r13 --> n55
-  r14{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
+  r13 --> n33
+  r14{"AND<br/>SOURCE-ROUTE-MRC-A6-COVER-<br/>TOPOLOGY<br/>+3 omitted proof premises<br/>proved"}
   class r14 proved
-  r14 --> n34
-  r15{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r14 --> n39
+  r15{"AND<br/>SOURCE-ROUTE-MRC-A6-RANK-<br/>THREE-AUGMENTATIONS<br/>+3 omitted proof premises<br/>proved"}
   class r15 proved
-  r15 --> n35
-  r16{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
+  r15 --> n55
+  r16{"AND<br/>SOURCE-ROUTE-MRC-A7-BINARY-<br/>EXAMPLES<br/>+2 omitted proof premises<br/>proved"}
   class r16 proved
-  r16 --> n70
-  r17{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
+  r16 --> n34
+  r17{"AND<br/>SOURCE-ROUTE-MRC-A8-SIMPLE-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r17 proved
-  r17 --> n53
-  r18{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
+  r17 --> n35
+  r18{"AND<br/>SOURCE-ROUTE-MRC-ALL-<br/>PARAMETER-HYPERBOLIC-DOUBLE-<br/>COVERS<br/>+12 omitted proof premises<br/>proved"}
   class r18 proved
-  r18 --> n74
-  r19{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
+  r18 --> n70
+  r19{"AND<br/>SOURCE-ROUTE-MRC-ALT-PRIME-<br/>FAMILIES<br/>+9 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n74
-  r20{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r19 --> n53
+  r20{"AND<br/>ALL-COVERS-ALTERNATIVE-<br/>COFINITE-PRINCIPAL<br/>+3 omitted proof premises<br/>proved"}
   class r20 proved
-  r20 --> n42
-  r21{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r20 --> n74
+  r21{"AND<br/>SOURCE-ROUTE-MRC-COFINITE-<br/>PRIME-FAMILY-NONGRAPH<br/>+10 omitted proof premises<br/>proved"}
   class r21 proved
-  n21 --> r21
-  r21 --> n44
-  r22{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
+  r21 --> n74
+  r22{"AND<br/>DERIVE-MRC-COHOMOLOGY-<br/>IRREDUCIBLE-FACTOR-REDUCTION<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r22 proved
-  r22 --> n32
-  r23{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>AFFINE-COVER-REALIZATION<br/>+1 omitted proof premise<br/>proved"}
+  r22 --> n42
+  r23{"AND<br/>DERIVE-MRC-COMPLETE-PROTECTED-<br/>DT-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r23 proved
-  r23 --> n31
-  r24{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-AUGMENTATION-<br/>DOMINATION<br/>+8 omitted proof premises<br/>proved"}
+  n20 --> r23
+  r23 --> n44
+  r24{"AND<br/>SOURCE-ROUTE-MRC-COVER-BOUNDS<br/>+1 pinned source<br/>+6 omitted proof premises<br/>proved"}
   class r24 proved
-  r24 --> n80
-  r25{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-REFLECTION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
+  r24 --> n32
+  r25{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>AFFINE-COVER-REALIZATION<br/>+1 omitted proof premise<br/>proved"}
   class r25 proved
-  r25 --> n57
-  r26{"AND<br/>SOURCE-ROUTE-MRC-FINITE-THREE-<br/>DIMENSIONAL-LIFTS<br/>+5 omitted proof premises<br/>proved"}
+  r25 --> n31
+  r26{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-AUGMENTATION-<br/>DOMINATION<br/>+8 omitted proof premises<br/>proved"}
   class r26 proved
-  r26 --> n56
-  r27{"AND<br/>SOURCE-ROUTE-MRC-FISHNET-AND-<br/>PLAT-SCOPE<br/>+3 omitted proof premises<br/>proved"}
+  r26 --> n80
+  r27{"AND<br/>SOURCE-ROUTE-MRC-FINITE-<br/>COMPLEX-REFLECTION-BOUNDARY<br/>+3 omitted proof premises<br/>proved"}
   class r27 proved
-  r27 --> n62
-  r28{"AND<br/>SOURCE-ROUTE-MRC-GENERAL-<br/>COVER-BOUNDS<br/>+1 omitted proof premise<br/>proved"}
+  r27 --> n57
+  r28{"AND<br/>SOURCE-ROUTE-MRC-FINITE-THREE-<br/>DIMENSIONAL-LIFTS<br/>+5 omitted proof premises<br/>proved"}
   class r28 proved
-  r28 --> n23
-  r29{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
+  r28 --> n56
+  r29{"AND<br/>SOURCE-ROUTE-MRC-FISHNET-AND-<br/>PLAT-SCOPE<br/>+3 omitted proof premises<br/>proved"}
   class r29 proved
-  r29 --> n78
-  r30{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>SIXTEEN<br/>+8 omitted proof premises<br/>proved"}
+  r29 --> n62
+  r30{"AND<br/>SOURCE-ROUTE-MRC-GENERAL-<br/>COVER-BOUNDS<br/>+1 omitted proof premise<br/>proved"}
   class r30 proved
-  r30 --> n79
-  r31{"AND<br/>SOURCE-ROUTE-MRC-HERMITIAN-<br/>REFLECTION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
+  r30 --> n22
+  r31{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
   class r31 proved
-  r31 --> n28
-  r32{"AND<br/>SOURCE-ROUTE-MRC-HIGHER-FACE-<br/>RATIONAL-ORIGINS<br/>+2 omitted proof premises<br/>proved"}
+  r31 --> n78
+  r32{"AND<br/>SOURCE-ROUTE-MRC-GENERIC-KCH-<br/>SIXTEEN<br/>+8 omitted proof premises<br/>proved"}
   class r32 proved
-  r32 --> n48
-  r33{"AND<br/>SOURCE-ROUTE-MRC-<br/>INTEGRAL-A8-FOX-IDEAL<br/>+4 omitted proof premises<br/>proved"}
+  r32 --> n79
+  r33{"AND<br/>SOURCE-ROUTE-MRC-HERMITIAN-<br/>REFLECTION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
   class r33 proved
-  r33 --> n50
-  r34{"AND<br/>DERIVE-MRC-INTERLEAVED-PLAT-<br/>BRIDGE-BENCHMARK<br/>+2 pinned sources<br/>proved"}
+  r33 --> n28
+  r34{"AND<br/>SOURCE-ROUTE-MRC-HIGHER-FACE-<br/>RATIONAL-ORIGINS<br/>+2 omitted proof premises<br/>proved"}
   class r34 proved
-  r34 --> n13
-  r35{"AND<br/>SOURCE-ROUTE-MRC-INVOLUTORY-<br/>KCH-OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
+  r34 --> n48
+  r35{"AND<br/>SOURCE-ROUTE-MRC-<br/>INTEGRAL-A8-FOX-IDEAL<br/>+4 omitted proof premises<br/>proved"}
   class r35 proved
-  r35 --> n46
-  r36{"AND<br/>DERIVE-MRC-LINK-PARTIAL-<br/>BRANCH-COVER-BOUNDS<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  r35 --> n50
+  r36{"AND<br/>DERIVE-MRC-INTERLEAVED-PLAT-<br/>BRIDGE-BENCHMARK<br/>+2 pinned sources<br/>proved"}
   class r36 proved
-  r36 --> n14
-  r37{"AND<br/>DERIVE-MRC-MULTIPLE-PROTECTED-<br/>KNOTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r36 --> n10
+  r37{"AND<br/>SOURCE-ROUTE-MRC-INVOLUTORY-<br/>KCH-OBSTRUCTION<br/>+4 omitted proof premises<br/>proved"}
   class r37 proved
-  r37 --> n49
-  r38{"AND<br/>SOURCE-ROUTE-MRC-NAMED-<br/>EXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
+  r37 --> n46
+  r38{"AND<br/>DERIVE-MRC-LINK-PARTIAL-<br/>BRANCH-COVER-BOUNDS<br/>+3 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r38 proved
-  r38 --> n26
-  r39{"AND<br/>SOURCE-ROUTE-MRC-NEW17-FAMILY-<br/>COMPARISON<br/>+8 omitted proof premises<br/>proved"}
+  r38 --> n11
+  r39{"AND<br/>DERIVE-MRC-MULTIPLE-PROTECTED-<br/>KNOTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r39 proved
-  r39 --> n72
-  r40{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-GENERIC-KCH<br/>+12 omitted proof premises<br/>proved"}
+  r39 --> n49
+  r40{"AND<br/>SOURCE-ROUTE-MRC-NAMED-<br/>EXAMPLES<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r40 proved
-  r40 --> n77
-  r41{"AND<br/>SOURCE-ROUTE-MRC-NEW17-SHARP-<br/>FOUR<br/>+6 omitted proof premises<br/>proved"}
+  r40 --> n25
+  r41{"AND<br/>SOURCE-ROUTE-MRC-NEW17-FAMILY-<br/>COMPARISON<br/>+8 omitted proof premises<br/>proved"}
   class r41 proved
-  r41 --> n69
-  r42{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-UNIVERSAL-REFLECTION<br/>+5 omitted proof premises<br/>proved"}
+  r41 --> n72
+  r42{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-GENERIC-KCH<br/>+12 omitted proof premises<br/>proved"}
   class r42 proved
-  r42 --> n43
-  r43{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>COXETER<br/>+2 omitted proof premises<br/>proved"}
+  r42 --> n77
+  r43{"AND<br/>SOURCE-ROUTE-MRC-NEW17-SHARP-<br/>FOUR<br/>+6 omitted proof premises<br/>proved"}
   class r43 proved
-  r43 --> n68
-  r44{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>FINITE-COXETER<br/>+2 omitted proof premises<br/>proved"}
+  r43 --> n69
+  r44{"AND<br/>SOURCE-ROUTE-MRC-<br/>NEW17-UNIVERSAL-REFLECTION<br/>+5 omitted proof premises<br/>proved"}
   class r44 proved
-  r44 --> n59
-  r45{"AND<br/>SOURCE-ROUTE-MRC-NORMALIZED-<br/>COVER-ADDITIVITY<br/>+2 omitted proof premises<br/>proved"}
+  r44 --> n43
+  r45{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>COXETER<br/>+2 omitted proof premises<br/>proved"}
   class r45 proved
-  r45 --> n60
-  r46{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-FROM-HYPERBOLIC-SYMMETRY<br/>+9 omitted proof premises<br/>proved"}
+  r45 --> n68
+  r46{"AND<br/>SOURCE-ROUTE-MRC-NO-SHARP-<br/>FINITE-COXETER<br/>+2 omitted proof premises<br/>proved"}
   class r46 proved
-  r46 --> n73
-  r47{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-THREE-UPPERS<br/>+2 omitted proof premises<br/>proved"}
+  r46 --> n59
+  r47{"AND<br/>SOURCE-ROUTE-MRC-NORMALIZED-<br/>COVER-ADDITIVITY<br/>+2 omitted proof premises<br/>proved"}
   class r47 proved
-  r47 --> n61
-  r48{"AND<br/>SOURCE-ROUTE-MRC-PERIODIC-<br/>FAMILIES<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r47 --> n60
+  r48{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-FROM-HYPERBOLIC-SYMMETRY<br/>+9 omitted proof premises<br/>proved"}
   class r48 proved
-  n0 --> r48
-  r48 --> n25
-  r49{"AND<br/>SOURCE-ROUTE-MRC-PRIME-FAMILY-<br/>GEOMETRY-SCOPE<br/>+16 omitted proof premises<br/>proved"}
+  r48 --> n73
+  r49{"AND<br/>SOURCE-ROUTE-MRC-ORDINARY-<br/>RANK-THREE-UPPERS<br/>+2 omitted proof premises<br/>proved"}
   class r49 proved
-  r49 --> n75
-  r50{"AND<br/>DERIVE-MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
+  r49 --> n61
+  r50{"AND<br/>SOURCE-ROUTE-MRC-PERIODIC-<br/>FAMILIES<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r50 proved
-  r50 --> n38
-  r51{"AND<br/>SOURCE-ROUTE-MRC-PRIME-GAP-<br/>FAMILY<br/>+11 omitted proof premises<br/>proved"}
+  n0 --> r50
+  r50 --> n24
+  r51{"AND<br/>SOURCE-ROUTE-MRC-PRIME-FAMILY-<br/>GEOMETRY-SCOPE<br/>+16 omitted proof premises<br/>proved"}
   class r51 proved
-  r51 --> n54
-  r52{"AND<br/>DERIVE-MRC-PROTECTED-<br/>ALEXANDER-CEILING<br/>+2 omitted proof premises<br/>proved"}
+  r51 --> n75
+  r52{"AND<br/>DERIVE-MRC-PRIME-FIVE-BRIDGE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
   class r52 proved
-  n49 --> r52
-  n51 --> r52
-  r52 --> n65
-  r53{"AND<br/>SOURCE-ROUTE-MRC-RANKONE-<br/>BINARY-BOUNDARY<br/>+2 omitted proof premises<br/>proved"}
+  r52 --> n38
+  r53{"AND<br/>SOURCE-ROUTE-MRC-PRIME-GAP-<br/>FAMILY<br/>+11 omitted proof premises<br/>proved"}
   class r53 proved
-  r53 --> n45
-  r54{"AND<br/>DERIVE-MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
+  r53 --> n54
+  r54{"AND<br/>DERIVE-MRC-PROTECTED-<br/>ALEXANDER-CEILING<br/>+2 omitted proof premises<br/>proved"}
   class r54 proved
-  r54 --> n64
-  r55{"AND<br/>SOURCE-ROUTE-MRC-RATIONAL-<br/>REPLACEMENT-TOPOLOGY<br/>+2 omitted proof premises<br/>proved"}
+  n49 --> r54
+  n51 --> r54
+  r54 --> n65
+  r55{"AND<br/>SOURCE-ROUTE-MRC-RANKONE-<br/>BINARY-BOUNDARY<br/>+2 omitted proof premises<br/>proved"}
   class r55 proved
-  r55 --> n40
-  r56{"AND<br/>SOURCE-ROUTE-MRC-REFLECTIVE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
+  r55 --> n45
+  r56{"AND<br/>DERIVE-MRC-RANKONE-COHOMOLOGY-<br/>COVECTOR-BARRIER<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r56 proved
-  r56 --> n71
-  r57{"AND<br/>SOURCE-ROUTE-MRC-RESTRICTED-<br/>QUOTIENT-CAPACITY<br/>+1 omitted proof premise<br/>proved"}
+  r56 --> n64
+  r57{"AND<br/>SOURCE-ROUTE-MRC-RATIONAL-<br/>REPLACEMENT-TOPOLOGY<br/>+2 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n29
-  r58{"AND<br/>SOURCE-ROUTE-MRC-SEED-COVER-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
+  r57 --> n40
+  r58{"AND<br/>SOURCE-ROUTE-MRC-REFLECTIVE-<br/>AUGMENTATION-GAP<br/>+3 omitted proof premises<br/>proved"}
   class r58 proved
-  r58 --> n24
-  r59{"AND<br/>SOURCE-ROUTE-MRC-SEVEN-SHEET-<br/>EXAMPLES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r58 --> n71
+  r59{"AND<br/>SOURCE-ROUTE-MRC-RESTRICTED-<br/>QUOTIENT-CAPACITY<br/>+1 omitted proof premise<br/>proved"}
   class r59 proved
-  r59 --> n47
-  r60{"AND<br/>SOURCE-ROUTE-MRC-<br/>SL3-PROJECTIVE-KNOWN-FAMILY<br/>+2 omitted proof premises<br/>proved"}
+  r59 --> n29
+  r60{"AND<br/>SOURCE-ROUTE-MRC-SEED-COVER-<br/>TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
   class r60 proved
-  r60 --> n30
-  r61{"AND<br/>SOURCE-ROUTE-MRC-SYMMETRIC-<br/>AUGMENTATION-SCOPE<br/>+2 omitted proof premises<br/>proved"}
+  r60 --> n23
+  r61{"AND<br/>SOURCE-ROUTE-MRC-SEVEN-SHEET-<br/>EXAMPLES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r61 proved
-  r61 --> n66
-  r62{"AND<br/>DERIVE-MRC-T51921-EXACT-FIVE-<br/>FROM-FIXED-SPACE<br/>+1 pinned source<br/>proved"}
+  r61 --> n47
+  r62{"AND<br/>SOURCE-ROUTE-MRC-<br/>SL3-PROJECTIVE-KNOWN-FAMILY<br/>+2 omitted proof premises<br/>proved"}
   class r62 proved
-  r62 --> n19
-  r63{"AND<br/>SOURCE-ROUTE-MRC-TERNARY-<br/>AFFINE-QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r62 --> n30
+  r63{"AND<br/>SOURCE-ROUTE-MRC-SYMMETRIC-<br/>AUGMENTATION-SCOPE<br/>+2 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n41
-  r64{"AND<br/>SOURCE-ROUTE-MRC-TWIST-<br/>METABELIAN-TWO-GENERATOR-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
+  r63 --> n66
+  r64{"AND<br/>DERIVE-MRC-T51921-EXACT-FIVE-<br/>FROM-FIXED-SPACE<br/>+1 pinned source<br/>proved"}
   class r64 proved
-  r64 --> n37
-  r65{"AND<br/>SOURCE-ROUTE-MRC-TWISTED-<br/>FAMILY-SCOPE<br/>+1 omitted proof premise<br/>proved"}
+  r64 --> n16
+  r65{"AND<br/>SOURCE-ROUTE-MRC-TERNARY-<br/>AFFINE-QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r65 proved
-  r65 --> n63
-  r66{"AND<br/>DERIVE-MRC-TWO-CABLE-ACTUAL-<br/>GAP-AT-MOST-ONE<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r65 --> n41
+  r66{"AND<br/>SOURCE-ROUTE-MRC-TWIST-<br/>METABELIAN-TWO-GENERATOR-<br/>QUOTIENTS<br/>+3 omitted proof premises<br/>proved"}
   class r66 proved
-  r66 --> n76
-  r67{"AND<br/>DERIVE-MRC-TWO-SIDED-<br/>PROTECTED-DEFECTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r66 --> n37
+  r67{"AND<br/>SOURCE-ROUTE-MRC-TWISTED-<br/>FAMILY-SCOPE<br/>+1 omitted proof premise<br/>proved"}
   class r67 proved
-  n49 --> r67
-  r67 --> n51
-  r68{"AND<br/>DERIVE-MRC-UNBOUNDED-PRIME-<br/>AUGMENTATION-GAP-FAMILIES<br/>+4 omitted proof premises<br/>proved"}
+  r67 --> n63
+  r68{"AND<br/>DERIVE-MRC-TWO-CABLE-ACTUAL-<br/>GAP-AT-MOST-ONE<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r68 proved
-  r68 --> n52
-  r69{"AND<br/>SOURCE-ROUTE-MRC-UNIFORM-FOX-<br/>IDEAL-MODEL-BARRIERS<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r68 --> n76
+  r69{"AND<br/>DERIVE-MRC-TWO-SIDED-<br/>PROTECTED-DEFECTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r69 proved
-  r69 --> n36
-  r70{"AND<br/>DERIVE-MRC-UNIFORM-GAPS-AND-<br/>PRIME-FAMILIES-5-6<br/>+3 omitted proof premises<br/>proved"}
+  n49 --> r69
+  r69 --> n51
+  r70{"AND<br/>DERIVE-MRC-UNBOUNDED-PRIME-<br/>AUGMENTATION-GAP-FAMILIES<br/>+4 omitted proof premises<br/>proved"}
   class r70 proved
-  r70 --> n58
-  r71{"AND<br/>DERIVE-MRC-UNIVERSAL-<br/>PROTECTED-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r70 --> n52
+  r71{"AND<br/>SOURCE-ROUTE-MRC-UNIFORM-FOX-<br/>IDEAL-MODEL-BARRIERS<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r71 proved
-  r71 --> n27
-  r72{"AND<br/>CLOSE-MRC-RATIONAL-<br/>REPLACEMENTS<br/>+1 omitted proof premise<br/>proved"}
+  r71 --> n36
+  r72{"AND<br/>DERIVE-MRC-UNIFORM-GAPS-AND-<br/>PRIME-FAMILIES-5-6<br/>+3 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n67
-  r73{"AND<br/>CLOSE-MRC-RATIONAL-<br/>REPLACEMENTS-TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
+  r72 --> n58
+  r73{"AND<br/>DERIVE-MRC-UNIVERSAL-<br/>PROTECTED-COLORING-BARRIER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  r73 --> n67
-  r74{"AND<br/>MRC-FULL-CONJECTURE-TO-THREE-<br/>MERIDIAN-FRONTIER<br/>blocked"}
+  r73 --> n27
+  r74{"AND<br/>UNKNOTTING-ONE-TO-JONES-<br/>COUNTEREXAMPLE<br/>blocked"}
   class r74 open
-  n8 --> r74
-  r74 --> n16
-  r75{"AND<br/>DERIVE-MRC-EXACT-STABILIZER-<br/>MOBILE-DECOMPOSITION<br/>+1 pinned source<br/>proved"}
+  n19 --> r74
+  r74 --> n26
+  r75{"AND<br/>CLOSE-MRC-RATIONAL-<br/>REPLACEMENTS<br/>+1 omitted proof premise<br/>proved"}
   class r75 proved
-  r75 --> n22
+  r75 --> n67
+  r76{"AND<br/>CLOSE-MRC-RATIONAL-<br/>REPLACEMENTS-TOPOLOGY<br/>+1 omitted proof premise<br/>proved"}
+  class r76 proved
+  r76 --> n67
+  r77{"AND<br/>MRC-FULL-CONJECTURE-TO-THREE-<br/>MERIDIAN-FRONTIER<br/>+1 omitted proof premise<br/>blocked"}
+  class r77 open
+  r77 --> n13
+  r78{"AND<br/>DERIVE-MRC-EXACT-STABILIZER-<br/>MOBILE-DECOMPOSITION<br/>+1 pinned source<br/>proved"}
+  class r78 proved
+  r78 --> n21
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -8371,7 +8394,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 81 statements and 76 routes (724 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 81 statements and 79 routes (725 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -8379,7 +8402,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 218 open; 83 proved / discharged.
+**Computed obligation progress:** 219 open; 83 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -11232,11 +11255,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ERDOS940-HIGHER-DEGREE-COMPLEMENT | mathematical | open | partial | For each fixed r>=5, determine whether infinitely many positive integers fail to be sums of at most r positive r-full integers. The positive progression first moment for all r>=5 exceeds the progression size at r=5 and all sufficiently large r, leaving the support and a nonlocal complement argument open. | GAP-ARITH-ERDOS940-HIGHER-DEGREE-COMPLEMENT (open) |
 | GAP-ARITH-ERDOS942-LOGARITHMIC-RATE | mathematical | open | partial | Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The proved uniform power upper exponent is 48/211. | GAP-ARITH-ERDOS942-LOGARITHMIC-RATE (open) |
 | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER | mathematical | open | partial | For one fixed delta in(0,1/4], construct uniformly for ALL integers N comparable to T^5 an actual Q-auxiliary-curve cover of the exact NO-short/SOME-full witness complement, by J<=T^kappa NONZERO curves of fixed bidegrees (a,b), D=2a+3b>=1, whose post-cusp remainders satisfy N_G>=T^nu with nu>0 and 0<=kappa<min(1,nu/D). The conditional counting implication is proved; this actual cover and its effective-modulus gate are NOT established. A prime-only cover is not this uniform-N target. | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open) |
-| GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING | mathematical | open | partial | Fix delta=1/8. For N comparable to T5, bound by O_epsilon(T^(2-eta+epsilon)) for some absolute eta>0 the distinct ordered squarefree unit kernel pairs having SOME reduced unit witness <=4T² but NO such witness <=T^(9/8). This is an open frequency bound for the precise complement, not all long witness tuples. Theorem7 identifies its conditional relation to the existing full-pair target. | GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING (open) |
 | GAP-ARITH-ERDOS943-OFF-DIAGONAL-TWO | mathematical | open | partial | Bound the ordered distinct unit collisions c_1^2 d_1^3 = c_2^2 d_2^3 modulo b^3 summed over squarefree b between B and 2B, with squarefree d_i comparable to B and c_i comparable to B^(3/4), by O_epsilon(B^(2+epsilon)). The current bound is O_epsilon(B^(71/28+epsilon)). A sufficient asymmetric estimate for the full one-third pointwise goal is equation (9). | GAP-ARITH-ERDOS943-OFF-DIAGONAL-TWO (open) |
 | GAP-ARITH-ERDOS943-ONE-THIRD-CARRY-AVERAGE | mathematical | open | partial | Obtain the independent short-box carry or exact-square average sum of A_b over squarefree b comparable to B bounded by O_epsilon(M^(2/3+epsilon)/B) in the stated active boxes. At the balanced one-third scale this asks for O_epsilon(B^(1+epsilon)) amplified product pairs per modulus on average. The kernel-graph one-third theorem bypasses this estimate. | GAP-ARITH-ERDOS943-ONE-THIRD-CARRY-AVERAGE (open) |
-| GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING | mathematical | open | partial | At T comparable to N^(1/5), prove O_epsilon(T^(2-eta+epsilon)) compatible distinct squarefree kernel pairs with unit fraction witnesses of height O(T^2), for some absolute 0<eta<=1. The current mean is O_epsilon(T^(1+epsilon)) and the pointwise construction attains order T. This estimate would improve the square-full balanced box via the kernel graph. | GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING (open) |
-| GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY | mathematical | open | partial | Fix delta1/8. Prove existence of eta>0 and a fixed bounded-bidegree permitted class containing all verticals with own norm-degree2 such that, for EVERY epsilon>0 and ALL balanced integers N,T, the exact NO-short/SOME-full complement admits a finite ACTUAL Q-zero cover with total OWN-degree/post-content capacity <=C_epsilon*T^(2-eta+epsilon). Coefficients/covers may depend on N,T,epsilon. Empty covers allowed for empty sets. Equivalent to existence of original full saving through proved implication propositions; NO actual estimate or economical cover is established. | GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY (open) |
 | GAP-ARITH-ERDOS943-UNIFORM-LIFTED-CURVE-AUXILIARY-COVER | mathematical | open | partial | OPEN method gate: construct and sum a suitable coefficient/shift-uniform auxiliary-curve cover for the prescribed-sum balanced compatibility slices beyond the fixed/small-h ranges in the inspected source. This route also needs a valid saving calculation; it is not necessary for every possible improvement. All existing pointwise/full-pair/C6states remain unchanged. | GAP-ARITH-ERDOS943-UNIFORM-LIFTED-CURVE-AUXILIARY-COVER (open) |
 | GAP-ARITH-FROBENIAN-BINARY-EXCEPTION-REMOVAL | mathematical | open | partial | Establish the global FBS-U lower bound for all compatible sufficiently large targets in its remaining instances. The q3 lower-count scale is now proved at2/3<theta<1, including matching singular-factor comparability, while smaller q3 windows and the remaining every-target C12 power windows remain open. Unrestricted and macroscopic C12 counts are separately proved. No pointwise leading-constant asymptotic is required for this lower-bound goal. Current pointwise and variance campaigns are alternative approaches, not necessary logical stages; power exceptional sets do not remove every exceptional target. | GAP-ARITH-FROBENIAN-BINARY-EXCEPTION-REMOVAL (open) |
 | GAP-ARITH-FROBENIAN-BINARY-PRIORITY | verification | open | partial | Historical priority remains unaudited for these internally derived results. Dq gives lower counts at theta>1/3 with arbitrary logarithmic exceptional savings; Vq gives fixed-width variance; VqPower gives full-count power variance and energy at5/6<theta<1 with the stated logarithmic errors. Semigroup-scale density one at theta<=1/3, residual variance/energy at0<theta<=5/6, general power-saving full-count asymptotic rates and every-target FBS-U remain open in this programme, without a complete literature-frontier claim. EisValueCounts improves the one-ring value count but does not reach H/log. The original 1993 Iwaniec-Pomykala audit is complete: conditional quartic sums and unconditional differences are direct antecedents. Later removal of the growing-shift hypothesis, balanced adaptations and broader priority remain to be checked; no novelty is asserted. D12Power is a separately accepted lower-count theorem at q12,theta=.99; its novelty and stronger extensions are not asserted. EisSemigroupScale now achieves the q3 pointwise order in its stated power/central ranges, with no leading-constant or priority claim. SimNormPower provides full weighted C12 means/marginals outside power exceptions only; source comparisons with2019 q4 existence and fixed-body LM asymptotics are contextual. | GAP-ARITH-FROBENIAN-BINARY-PRIORITY (open) |
@@ -11269,6 +11289,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION | mathematical | open | partial | Determine defined and sufficient reduced central-extension data for every actual group and branch-class list in the minimal polynomial domain. D3 gives zero reduced multiplier for Sn with a transposition; D4 resolves A7 DT classes with C3; D5 supplies genuine H576 cubic separation; D6 propagates it to all-b C_b-wr-A7 sectors; D7 gives a strict-class quadratic criterion and genuine primitive A15 separation. Other groups/classes and their completeness remain open. Intrinsic class refinement is applied before lifting. | GAP-ARITH-POLYNOMIAL-REDUCED-LIFTING-CLASSIFICATION (open) |
 | GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES | mathematical | open | partial | When all tail lengths are odd and lambda has distinct parts, F2 proves exactly two parity-labeled components and gives their exact summed literal/absolute counts. Determine the two separate degrees in all s and q_i; equality is established only in the earlier two-tripod subfamily and is not inferred universally. | GAP-ARITH-POLYNOMIAL-SINGLE-CYCLE-TAIL-SPLIT-DEGREES (open) |
 | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR | mathematical | open | partial | For unequal fixed offsets u>v, improve the error in the aligned common-neighbor graph argument itself from O_(u,v)(r^(-11/5)) to O_(u,v)(r^(-5/2)) after the leading saving 2/r^2. The numerical count at that threshold follows from the stronger abc endpoint bound. | GAP-ARITH-POWERFUL-FIXED-OFFSET-SHARP-ERROR (open) |
+| GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT | mathematical | open | partial | The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12. | GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT (open) |
 | GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL | mathematical | open | partial | For the CP4 integral octic f in the refined progression, prove that the upper density of parameters j with p² dividing f(j) at some p>z tends to zero as z tends to infinity. This suffices for the unconditional squarefree value asymptotic and the exact conductor-discriminant relation on its positive-density subfamily. | GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY | mathematical | open | partial | For the critical model, cutoff and countable geometric grids of equation (6), prove almost-sure empirical convergence for clipped conditional intensities μ_n at fixed integer cutoffs and on a countable convergence-determining bounded Lipschitz class. Prove vanishing empirical and Haar clipping errors as the cutoffs tend to infinity, along the same grids. The finite k=2 one- and two-root moment comparison and arithmetic tail estimate are the initial test. | GAP-ARITH-RANDOM-PRIME-CRITICAL-BOUNDED-TEST-INTENSITY (open) |
 | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP | mathematical | open | partial | For every fixed k>=2 at gamma=1-1/k, lambda=1, 2 admitted, fix 0<b<1 and expose primes through exp((log X)^b). Almost surely on a countable geometric-grid family with ratios decreasing to 1, prove X^-1 sum_{n<=X} Delta_n=o(1), where Delta_n sums conditional joint probabilities over distinct unordered representations of n with intersecting unexposed prime supports, as in (6). | GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP (open) |
@@ -11277,9 +11298,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES | mathematical | open | partial | Analyze rational points and infinite Hasse families on the exceptional base divisor A*B*R=0 (A has finitely many rational base pairs, including an explicit elliptic exceptional slice), and control the union of smooth genus2 slices as(pi,ell) varies. Fixed-slice finiteness provides no effective or uniform ambient count. | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES (open) |
 | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER | mathematical | open | partial | For all sufficiently large N=2 mod 6, prove the one-sided signed minor-arc bound (7) for the prime-pair exponential square minus four times the semiprime-pair exponential square, or another pointwise bound giving a strictly positive weighted one-mark margin at N^(1/3) roughness. The circle proof gives the margin off O_A(X/log^A X) exceptions for each fixed A. The exact integer computation covers all targets in this branch from 20 through 20000000. | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER (open) |
 | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY | mathematical | open | partial | Prove a positive one-sided parity margin of order 1/(log X)^2 for the degree-at-most-three squarefree power-rough twin correlation. For the permissive column route, show d=o(b) and lower-bound the mean over prime shifts 2p at the same sparse scale, or obtain the margin directly. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
-| GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN | mathematical | open | partial | For fixed c>0 and odd r of the proved extraction order, prove a lower bound of order t^3 B_X for D_r T_X(t) at t=c/L along an unbounded sequence, or a lower bound of order 1/L for the normalized positive-window interpolant there. This is equivalent to a lower bound of order B_X/L for the twin-prime count. Strict positivity of the Euler statistic already suffices for infinitude at this order. On dyadic intervals the equivalent large-divisor target is the one-sided lower bound for R_X(D) in (B1). On the same dyadic intervals (P2) and (P3) give the rough parity comparison and the rough bilinear remainder as alternative formulations. | GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN (open) |
-| GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER | mathematical | open | partial | For some positive t_X=o(1/log log X), prove a positive limiting lower bound for T_X(t_X,t_X)/(t_X^2 X/(log X)^2), or prove convergence on a fixed rescaled real interval to a function whose analytic continuation has positive value at zero. Either would give a quantitative twin-prime lower bound. The former is equivalent to that lower bound by coefficient isolation. | GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER (open) |
-| GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE | mathematical | open | partial | Prove for some fixed c>0, t=c/log log X, a positive signed margin at scale t^3*X/(log X)^2 in the restricted equation bq-ap=2 with a,b<=X^delta and p,q>X^(1/3), sufficient to exceed the truncation error. The current lifted weighted-dilation theorem requires marks absent from the terms carrying the quadratic coefficient. | GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE (open) |
 | GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT | mathematical | open | partial | For 0<eta<1/200 let E_eta(X) count least representatives of height H<=X with X^(1/2-eta)<W<X^(1/2+eta), y_-<=X^(7eta), X^(1/4-3eta)<=y_0<=y_+<=X^(1/4+4eta), no divisor of L in [X^(3/8+eta),X^(1/2-eta)] and W equal to a factor below X^(2eta) times at most four primes above X^(1/8-3eta). Prove E_eta(X) << X^(1/2-lambda) for some fixed 0<eta<1/200 and lambda>0, using at most V_3. The unrestricted pointwise route gives exponent 3/8+3eta/2+epsilon using all dimensions. | GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT (open) |
 | GAP-ARITHMETIC-1 | verification | open | partial | Review the manuscript against its formal theorem and external inputs. | GAP-ARITHMETIC-1 (open) |
 | GAP-ARITHMETIC-2 | workflow | open | partial | Complete editorial and priority review before submission. | GAP-ARITHMETIC-2 (open) |
@@ -11302,7 +11320,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER | mathematical | open | partial | For the pair b(n)b(n+1) with n divisible by 8 on X<n<=2X, prove (2) for some sufficiently small fixed delta in the range of the lower-bound corollary. Here D=X^(1/2-delta), z=X^(1/2-2delta), and progressions are n=-2 mod d with squarefree inert d. Only the signed lower-sieve weighted error is required. | GAP-HL-GAUSSIAN-PAIR-INERT-SIEVE-REMAINDER (open) |
 | GAP-HL2-PRIME-COUNTING-SUBADDITIVITY | mathematical | open | partial | Decide whether pi(x+y) exceeds pi(x)+pi(y) for any integers x,y>=2. In particular, is the width-3159 factorial count of order 447 positive for some X? | GAP-HL2-PRIME-COUNTING-SUBADDITIVITY (open) |
 | GAP-PAIR-PRIMITIVE-HISTORICAL-PRIORITY | workflow | open | partial | The central arbitrary-pair separately primitive power-saving asymptotic is a checked short classical Baker deduction. Determine priority only for the remaining sharper 4/5 bound, explicit conductor/ramification/local tables and exact exception classifications. Named primary-source and database-access limits remain. This historical workflow obligation is not a missing premise of any mathematical theorem. | GAP-PAIR-PRIMITIVE-HISTORICAL-PRIORITY (open) |
-| GAP-PRIME-AP-BINARY-EVERY-TARGET | mathematical | open | partial | Campaigngoal: forfixedL even>=4, prove every sufficientlylargeN2modL is sumoftwoactualprimes1modL; orprove/refutethepredictedleadingconstant(e.gP.10forL12). Almost-allHq, semigroupbinary andprime-star resultsdo noteliminateeveryexception. Equivalentminimalprimebasisorderquestion isrecordedbutnotresolved; nohistoricalunsolvedclaiminferredfromsearch. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open) |
+| GAP-PRIME-AP-BINARY-EVERY-TARGET | mathematical | open | partial | For every fixed even L>=4, is every sufficiently large N congruent to 2 modulo L a sum of two actual primes congruent to 1 modulo L? Equivalently, is the asymptotic basis order of these primes with zero padding L+1? | GAP-PRIME-AP-BINARY-EVERY-TARGET (open) |
 | GAP-PRIMITIVE-NORM-EXACT-56 | mathematical | open | partial | Proveorrefute globalcompleteness ofthe118admissibleexceptionsinCN4Finite. Everytarget2..2^24 isclassified, largestexception8876, andeventualN J_-56(N)/logN countsareproved; nonumericalcutoff provesabsenceoffurtherexceptionsabove2^24. Individualmillion-indexaudits donotclose thisbinarygap. | GAP-PRIMITIVE-NORM-EXACT-56 (open) |
 | GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY | mathematical | open | partial | Prove C.2 for the original unrestricted actual centered-model coefficients on Z<\|t\|<=T0=x*polylog(x), uniformly over residue pieces and retained Mellin translations after the fixed logarithmic partition costs. A second-prime-pool aggregate route now suffices for fixed quadratic genera at logarithmic shifts under G and classical estimates. The unrestricted coefficient estimate, general fixed-shift replacement, and target-sized reflected conductors remain separate. | GAP-SPARSE-FIXED-SHIFT-CLASSICAL-HIGH-ENERGY (open) |
 | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER | mathematical | open | partial | For every fixed smooth positive-time test phi, prove SM.15: 2 sum_(M,N in B_T) T/sqrt(MN) sum_(r!=0)[A_r[F_MN]-M_r[F_MN]]=o(Tlog^9T), with exact gamma/time kernel SM.6, full unshifted double-residue main SM.13 and signed summation over all shifts/scales. No absolute values inside. This estimate is OPEN. | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER (open) |
@@ -11374,6 +11392,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-PRIMITIVE-NORM-BINARY-CORRELATION | mathematical | proved / discharged | partial | LC.9 for fixed quadratic splitting cores, fixed periodic unit-square filters and fixed coprime bad coefficients, uniformly over all admissible target valuations. Supplied by B.4 and the source-input discharge in Section6 of the binary theorem. | none in declared routes |
 | GAP-ARITH-ERDOS365-BOUNDED-KERNEL-CORNER | mathematical | proved / discharged | partial | For every fixed D>=1, either sign and epsilon>0, the count of positive solutions of d^3*u^2 +/- 1=v^2*e^3 with squarefree d<=D and v<=X^(1/8) is O_(D,epsilon)(X^(1/8+epsilon)). | none in declared routes |
 | GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS | mathematical | open | partial | For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)). | GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION (open) |
+| GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN | mathematical | open | partial | The asymptotic basis order of zero together with all primes congruent to 1 modulo 12 is exactly thirteen. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open); GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT (open) |
+| GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER | mathematical | open | partial | For some positive t_X=o(1/log log X), prove a positive limiting lower bound for T_X(t_X,t_X)/(t_X^2 X/(log X)^2), or prove convergence on a fixed rescaled real interval to a function whose analytic continuation has positive value at zero. Either would give a quantitative twin-prime lower bound. The former is equivalent to that lower bound by coefficient isolation. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
 | GOAL-ARITH-FIXED-MODULUS-BALANCED | goal | proved | partial | For everyfixedq>=3, all sufficientlylargeN=2modL, L=lcm(2,q), have a+b witha,b inCq andN/3<=a,b<=2N/3. Proved byH={1}modL andtheuniformintervalestimate: main (L/3)cq^2*C_E*J_E(N)*N/log^(2-2/phiq) withrelativeerrorlog^-1/(8192phiq). Foroddq, p1modq isodd and1mod2q, so thesemigroup isexactlythesubgroupcore. Thresholddependsq; no growingq orpower-shortFBS-U conclusion. | none in declared routes |
 | GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT | mathematical | open | partial | Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. A subquarter power bound would be a partial result and does not imply this target. | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE (open); ERDOS365-PELL-PERIOD-POLYLOG-EQUIVALENCE (open) |
 | GAP-ARITH-ERDOS365-POLYNOMIAL-PELL-PERIOD-COUNT | mathematical | open | partial | Prove A(Y)=#{squarefree D>1: L_D log epsilon_D<=Y}=O(Y^C) for some fixed C>1, or refute every such bound. This is equivalent to the polylogarithmic count in Erdős #365. For any fixed delta>0 the part with R_D>=D^delta or log epsilon_D>=D^delta already has polynomial growth. | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE (open); ERDOS365-PELL-PERIOD-POLYLOG-EQUIVALENCE (open) |
@@ -11383,6 +11403,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-PRIMITIVE-NORM-EXACT-11 | mathematical | proved / discharged | partial | Resolved: P_-11+P_-11={N>=2:N even and121 not dividingN}. The exact stronger split-core identity is proved by the complete finite certificate, all35intermediate analytic bins and the larger-core estimate. No residual finite family remains unchecked. | none in declared routes |
 | GAP-PRIMITIVE-NORM-EXACT-8 | mathematical | proved / discharged | partial | Resolved: P_-8+P_-8={N>=2:16 does not divideN}, with no exceptions. Both stronger cores C+C andC+2C are exact. Complete finite coverage,107analytic intervals, the independent old prime/core bounds and descent leave no unexhausted family. | none in declared routes |
 | GAP-ARITH-M12-FIXED-PRIME-MARGINALS | mathematical | open | partial | OPEN: for each fixed forbidden p, prove B_p(N)/R(N)-beta_p(N) tends to0 uniformly along all sufficiently large N=2mod12, including varying target valuation v_p(N), for the unrestricted positive candidate count. Upper bounds, a common-deep-valuation truncation and local densities do not prove these marginal limits. Original growing-range additive-o(N) H2 remains open; balance/window marginals are separate versions. The deep-component bound and conditional finite-stratum reduction now control the unbounded valuation tail under the natural lower bound. What remains is the open finite-stratum correlation limitF5, including the whole r>=2L stratum. Exact first-prime identities require unresolved dilation/correlation asymptotics already at11 and5,7. | GAP-ARITH-M12-NATURAL-LOWER (open); GAP-ARITH-M12-FINITE-STRATUM-CORRELATIONS (open) |
+| GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE | mathematical | open | partial | Prove for some fixed c>0, t=c/log log X, a positive signed margin at scale t^3*X/(log X)^2 in the restricted equation bq-ap=2 with a,b<=X^delta and p,q>X^(1/3), sufficient to exceed the truncation error. The current lifted weighted-dilation theorem requires marks absent from the terms carrying the quadratic coefficient. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
 | GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE | mathematical | proved / discharged | partial | The original moving-residue Type I and determinant-lattice minor-arc obligations are discharged by the pointwise continuation. The uniform all-target asymptotic with C(T) is established under the retained ZF hypothesis, which enters through the major arcs. | none in declared routes |
 | GOAL-ARITH-M12-BALANCED | goal | proved | partial | Every sufficiently largeN=2mod12 has a+b witha,b inC12 andN/3<=a,b<=2N/3. This follows from the uniform interval theorem atI=[1/3,2/3]; the orderedcount has leadingconstantA12/3, factorJ12(N), andrelativeerrorO(log^-1/32768N). No effective numericalcutoff, exactallpositiveexceptionlist, FBS-U power-shortcount or coordinate-weightH1/H2 assertion is inferred. | none in declared routes |
 | TFC-OPEN-ACTUAL-MIDDLE-CARRIER-SUPPORT-CAPACITY-SAVING | mathematical | proved / discharged | partial | Equation (15) holds uniformly for every N for at least one fixed 0<eta<=1/28 with the scales rho_eta,H,V and actual weighted carrier support of (13). | none in declared routes |
@@ -11398,6 +11419,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-FBS-SHARP-FOUR-FORM-ENERGY | mathematical | open | partial | For every fixedq>=3 and fixed0<theta<=5/6, H=X^theta, prove sum_(X<N<=2X)sum_(abs(2a-N)<=H,abs(2c-N)<=H)f(a)f(N-a)f(c)f(N-c)<=(K_q+o(1))XH^2 m_X^4, with positive summands or f extended by0 and K_q=L product_bad(1+(p-1)^(-3)). Its matching lower bound is proved. Eq makes this residual sharp upper bound equivalent to the residual centered variance. The unspecified F8 constant is insufficient. VqPower separately proves energyK_q+O((log X)^(-1/8)) in5/6<theta<1; neither the residual bound nor Dq is inferred from that complementary-range theorem. The exact completed-row theorem acts on different sextic coefficients and uses a common column vector. The available transfer needs a centered additive-energy identity or a controlled common-vector decomposition. | FBS-POWER-VARIANCE-ENERGY-EQUIVALENCE (open) |
 | GAP-ARITH-FROBENIAN-BINARY-MAIN-TERM | mathematical | open | partial | Complete the residual full-count power-window problem for each fixed q>=3 and every fixed 0<theta<=5/6, with H=X^theta. Prove centered unweighted variance o(X H^2 m_X^4) with the exact singular-series normalization, or the sharp four-form upper energy (E). Equation (7) makes the two assertions equivalent. VqPower gives the complementary fixed range 5/6<theta<1 with a logarithmic saving; Aq and Pq give the first moment and fixed-prime projections at every fixed positive power. Dq gives independent lower counts for theta>1/3, and D12Power gives a power-saving lower-count exception bound only for q=12 and theta=99/100. A power-saving variance and an every-compatible-target theorem are separate open assertions. | FBS-POWER-VARIANCE-ENERGY-EQUIVALENCE (open) |
 | GOAL-ARITH-FBS-POWER-CENTERED-VARIANCE | goal | open | partial | For every fixedq>=3 and fixed0<theta<=5/6, H=X^theta, prove sum_(X<N<=2X)abs(r_(q,H)(N)-H m_X^2 S(N))^2=o(XH^2 m_X^4), with the established explicit model and mean normalization. This residual full-count power-window statement remains open. VqPower separately proves the complementary range5/6<theta<1 with a logarithmic variance saving. Dq remains a lower-bound theorem with its own wider range and exceptional savings. | FBS-POWER-VARIANCE-ENERGY-EQUIVALENCE (open) |
+| GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN | mathematical | open | partial | For fixed c>0 and odd r of the proved extraction order, prove a lower bound of order t^3 B_X for D_r T_X(t) at t=c/L along an unbounded sequence, or a lower bound of order 1/L for the normalized positive-window interpolant there. This is equivalent to a lower bound of order B_X/L for the twin-prime count. Strict positivity of the Euler statistic already suffices for infinitude at this order. On dyadic intervals the equivalent large-divisor target is the one-sided lower bound for R_X(D) in (B1). On the same dyadic intervals (P2) and (P3) give the rough parity comparison and the rough bilinear remainder as alternative formulations. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
 | GAP-ARITH-ABC-GRAPH-GLOBAL-EXPONENT | mathematical | proved / discharged | partial | Improve the exceptional-set exponent below 7/12 near radical budget one. The FullOC program attains 7/12, and the full-side common-degree graph has minimum permitted exponent 83/132 at the symmetric obstruction. A stronger inequality or a different decomposition must exclude that point. | none in declared routes |
 | GAP-PRIMITIVE-NORM-EXACT-20 | mathematical | proved / discharged | partial | The former exact primitive x^2+5y^2 exception problem is resolved affirmatively through the grounded ARITH-D20-EXACT-SUMSET-AFFIRMATIVE route: the five local mod8 classes have exactly exceptions3,4. The complete finite scan and all-range core/seed proof are retained; external review and historical priority are separate. | none in declared routes |
 | GAP-ARITH-ABC-FREY-DUAL-ADJOINT-RAY-CLASS-BOUND | mathematical | open | partial | For each primitive positive abc triple with at least two odd radical primes set R=rad(abc). Bound for every epsilon>0 (delta_1)_{2,3} product_{ell>=5:e_ell>0} (\|D^0_{ell,e_ell+beta_ell}\| / product_{q\|N, q odd}(q-1)_ell) <<_epsilon R^(2+epsilon). The dual class groups are determinant-twisted adjoint characters of ray class groups of Q(E[ell^m])^{±I}, with modulus supported at ell and two descended local tests. This uniform estimate implies the strict adjoint bound and hence full abc along the signed degree comparison. | GAP-ARITH-ABC-FREY-DUAL-ADJOINT-SUBFIELD-CHARACTER-BOUND (open) |
@@ -11442,13 +11464,20 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | TFC-OPEN-UNIFORM-THREE-FULL-POSITIVE-SAVING | mathematical | proved / discharged | partial | There exists ONE fixed eta in(0,1/28] such that for EVERY positive target N and every epsilon>0, r3(N)<<_epsilon N^(1/4-eta+epsilon). The coherent-cycle theorem proves this statement with eta=1/268. The actual carrier support-capacity estimate is a separate sufficient condition proved using the subpower estimate, and no converse from this representation saving to that capacity estimate is asserted. | none in declared routes |
 | GAP-ARITH-ERDOS943-CYCLES-INTERMEDIATE-COHERENT-GCD | mathematical | proved / discharged | partial | Bound by O_epsilon(T^(2+epsilon)) uniformly all selected-edge actual six-cycles with both original high kernel-side lcms and D_*>T^(1/2), in either the nonsingular sector or the singular sector T^(1/2)<g_*<(2T)^(43/12). All original residual restrictions continue to apply. | none in declared routes |
 | GAP-ARITH-DISTINCT-ALGEBRA-CONSTANT | mathematical | proved / discharged | partial | Refine D(B)=Theta(B^2/log B) to an exact asymptotic for all distinct Hasse-failing fibre-algebra classes represented on the original line in target height. The squarefree split-supported family is an explicit subset, not the full set. | none in declared routes |
+| GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT | mathematical | open | partial | For every sufficiently large N congruent to 2 modulo 6, the number of ordered distinct prime pairs p+q=N with both primes congruent to 1 modulo 6 is at least a fixed positive multiple of N S(N)/(log N)^2, with S(N) the product of (p-1)/(p-2) over odd prime divisors of N. | GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE (open) |
 | GOAL-ARITH-ASYM-UNWEIGHTED-SEMIGROUP-SCALE | goal | proved | partial | The unrestricted ordered C12+A3 count is now proved comparable to N J_E(N)/(log N)^(5/4) for every sufficiently large N congruent to 2 modulo 6, uniformly in all target valuations. Here J_E is the product of (p-1)/(p-2) over target primes 5 or 11 modulo 12. This resolves the expected logarithmic order, without identifying a leading constant, balance restriction, effective cutoff or full C12+C12 theorem. | none in declared routes |
 | ARITH-ERDOS675-SUMS-TWO-SQUARES-TRANSLATION | goal | open | partial | For every N, there exists t>=1 preserving membership and nonmembership in E for 1<=a<=N. Existential prime partitions, positive local densities and Pell examples leave this fixed-set target open. Every return satisfies the stretched-exponential lower bound. A two-squareclass Pell curve with a square at one of offsets 1,4,9 cannot uniformly certify the initial block through 9 when it has an integer seed preserving those positives. | GAP-HEIMRATH-U-ALL-ORDERS (open); ERDOS675-FULL-APPROXIMATE-AND-DILATED-RETURNS (open) |
 | GAP-ERDOS675-PRIME-SQUARE-EXCESS | mathematical | open | partial | For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t. | GAP-HEIMRATH-U-ALL-ORDERS (open); ERDOS675-FULL-APPROXIMATE-AND-DILATED-RETURNS (open) |
 | GAP-ERDOS675-SPARSE-POSITIVE-MISSES | mathematical | open | partial | Find N tending to infinity and t_N>=1 for which the number of positive a<=N in E with t_N+a outside E is o(sqrt(N/log N)). | GAP-HEIMRATH-U-ALL-ORDERS (open); ERDOS675-FULL-APPROXIMATE-AND-DILATED-RETURNS (open) |
 | GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS | mathematical | open | partial | For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route. | GAP-HEIMRATH-U-ALL-ORDERS (open); HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES (open); HEIMRATH-ONE-WINDOW-POISSON-EQUIVALENCES (open); HEIMRATH-GAUSSIAN-ONE-WINDOW-LAW-AND-SIGNED-MOMENTS (open) |
 | GOAL-HEIMRATH-GAUSSIAN-POISSON | goal | open | partial | For every fixed tau>0 the number of positive sums of two squares in a uniformly based mean-spacing window tends in law to Poisson(tau). | GAP-HEIMRATH-U-ALL-ORDERS (open); HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES (open); HEIMRATH-ONE-WINDOW-POISSON-EQUIVALENCES (open); HEIMRATH-GAUSSIAN-ONE-WINDOW-LAW-AND-SIGNED-MOMENTS (open) |
+| GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY | mathematical | open | partial | For every epsilon>0, prove P_N(T) <<_epsilon T^(2-eta+epsilon) uniformly for N comparable to T^5 for some fixed 0<eta<=1. Count distinct ordered kernel pairs admitting at least one actual nonexceptional witness in the pencil of §42, with the original height, sign, reconstruction and unit conditions. A pair may also admit an exceptional witness. | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open); ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING (open) |
+| GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING | mathematical | open | partial | For integer N comparable to real T^5, prove a uniform positive power saving below T² for pairs counted by K_N(T;4T²) with no reduced unit witness of height at most T^(9/8). Count distinct ordered kernel pairs, using the minimum admissible height. | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open); ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING (open) |
+| GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING | mathematical | open | partial | For integer N comparable to real T^5, T>=2, prove K_N(T;4T²) <<_epsilon T^(2-eta+epsilon) for some absolute 0<eta<=1 and every epsilon>0. Count distinct ordered squarefree unit kernel pairs in [T,2T) with a positive reduced unit witness of height at most 4T². The prescribed-sum estimate does not bound modular compatibility. | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open); ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING (open) |
+| GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY | mathematical | open | partial | For all balanced integers N,T and every epsilon>0, cover the exact long complement at delta=1/8 by nonzero rational auxiliary curves with total capacity O_epsilon(T^(2-eta+epsilon)) for some fixed eta>0. Use the individual norm degrees and post-content moduli in a fixed bounded-bidegree class containing the degree-two-norm verticals, as in (41). | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open); ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING (open) |
 | GAP-ARITH-ERDOS943-CYCLES-LARGE-REDUCED-ROOT-DIFFERENCES | mathematical | proved / discharged | partial | Bound by O_epsilon(T^(2+epsilon)) the original high-lcm residual actual selected-edge cycles with the further restriction D_*>T^(1/2), uniformly at every balanced target N. Retain the original determinant alternatives and kernel lcm conditions. | none in declared routes |
+| GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET | mathematical | open | partial | For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open); GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE (open); GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE (open); GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE (open); GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER (open); SPLIT-PRIME-BASIS-AT-SIX (open) |
+| GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN | mathematical | open | partial | The asymptotic basis order of zero together with the primes congruent to 1 modulo 6 is exactly seven. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open); GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE (open); GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE (open); GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE (open); GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER (open); SPLIT-PRIME-BASIS-AT-SIX (open) |
 | GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND | mathematical | open | partial | For each fixed lambda>0, take a uniformly chosen positive sum of two squares a<=X and count further sums of two squares in (a,a+floor(lambda*sqrt(log X)/K)]. Prove the second falling factorial expectation tends to lambda^2. By finite differences this is equivalent to the third integer-start factorial limit at all fixed lengths. | GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES (open); GAP-HEIMRATH-U-ALL-ORDERS (open); HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES (open); HEIMRATH-ONE-WINDOW-POISSON-EQUIVALENCES (open); HEIMRATH-GAUSSIAN-ONE-WINDOW-LAW-AND-SIGNED-MOMENTS (open); HEIMRATH-GAUSSIAN-THIRD-AND-ANCHORED-SECOND (open) |
 | GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE | mathematical | open | partial | For each fixed lambda>0, sample a uniformly chosen positive sum of two squares a<=X. The variance of the count of further sums of two squares in the next floor(lambda*sqrt(log X)/K) integers tends to lambda. | GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES (open); GAP-HEIMRATH-U-ALL-ORDERS (open); HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES (open); HEIMRATH-ONE-WINDOW-POISSON-EQUIVALENCES (open); HEIMRATH-GAUSSIAN-ONE-WINDOW-LAW-AND-SIGNED-MOMENTS (open); HEIMRATH-GAUSSIAN-THIRD-AND-ANCHORED-SECOND (open) |
 | GAP-HEIMRATH-GAUSSIAN-FIXED-PRIME-CANCELLATION | mathematical | open | partial | For each tau>0 prove (7) with U=(0,tau], g(z)=(z)_2+tau z and the Gaussian list W=8, r=3, taking the X limit superior before the prime cutoff tends to infinity. | GAP-ARITH-CK-AVERAGED-CENTERED-TRIPLES (open); GAP-HEIMRATH-U-ALL-ORDERS (open); HEIMRATH-POISSON-PROCESS-GAP-VOID-EQUIVALENCES (open); HEIMRATH-ONE-WINDOW-POISSON-EQUIVALENCES (open); HEIMRATH-GAUSSIAN-ONE-WINDOW-LAW-AND-SIGNED-MOMENTS (open); HEIMRATH-GAUSSIAN-THIRD-AND-ANCHORED-SECOND (open) |
@@ -11982,7 +12011,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5715 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5721 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

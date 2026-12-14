@@ -198,3 +198,47 @@ The signed-layer proof explains its present limit. At H of order T^2 there can b
 The only reused mathematical ingredients are the elementary unit square-root/CRT reconstruction in [the kernel-graph note](ERDOS_943_KERNEL_GRAPH.md) and the angular packing lemma in [the dual-graph note](ERDOS_943_DUAL_KERNEL_GRAPHS.md). Sections 2--4 give the signed equation, reconstruction, height preservation and divisor summation in full. Arbitrary finite transformed kernel sets are allowed; their members are not silently assumed to remain in [T,2T).
 
 No ternary conic, Pell, Thue, determinant-method or graph supersaturation theorem is needed for Theorem 1 or the complement equivalence. In particular the [retained Trifonov completion estimate](TRIFONOV_2026_TERNARY_CONIC_SOURCE_SCOPE.md) is not a mathematical premise here. Counting completions for one fixed kernel pair does not by itself prove a saving in the frequency of compatible pairs. No finite enumeration is used to prove the unrestricted counting result.
+
+## 8. Matching the uniformity of the open estimates
+
+The [pointwise pair question](POWERFUL_SUM_GRAPHS.md#square-full-kernel-pairs-at-the-balanced-scale)
+uses the literal cutoff \(4T^2\) in \(K_N(T)\). The question for
+arbitrary fixed height constants would imply this case by specialization.
+In the other direction, the cutoff \(4T^2\) alone does not cover a
+larger constant with the kernels still in \([T,2T)\).
+
+For this literal cutoff there is no distinction between a full-count
+saving for all integer \(T\) and for all real \(T\ge2\), with an
+arbitrary fixed comparability range. Put \(U=\lceil T\rceil\).
+Every integer kernel in \([T,2T)\) belongs to \([U,2U)\) and
+the permitted height increases. Thus
+\[
+ K_N(T;4T^2)\le K_N(U;4U^2),\qquad (2/3)^5cU^5\le N\le CU^5 .
+\]
+This passes through the **full** count. A change of cutoff could
+move a long pair into the short class.
+
+Combining [the cover estimates and fixed pencil](ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md)
+with Theorem 7 gives the following conversions. Here a saving
+\(\eta\) means a bound \(O_\varepsilon(T^{2-\eta+\varepsilon})\)
+for every \(\varepsilon>0\). The short cutoff is \(T^{9/8}\).
+
+| Estimate supplied | Saving for the full count | Saving in the reverse direction from full saving \(\eta\) |
+|---|---|---|
+| Minimum-height long pair count with saving \(\eta\) | \(\min(\eta,1/4)\) | \(\eta\) by inclusion |
+| Actual long-cover total capacity with saving \(\eta\) at integer scales, §16 | \(\min(\eta/2,1/4)\) | \(\eta\) by vertical covers |
+| Actual pair frequency in the nonexceptional contact-four pencil with saving \(0<\eta\le1\), §42 | \(\eta\) | \(\eta\) by inclusion |
+
+For capacity, first use the own-degree post-content estimate at
+integer scales, add the short count there, and only then pass to
+real scales. For the pencil, the two exceptional families together
+cost \(O_\varepsilon(T^{1+\varepsilon})\). For all three statements
+the existence of *some* positive saving is equivalent. The economical
+cover in §9 suffices in one direction, with its own fixed \(\delta\)
+and a full saving \(\min(2\delta,1-\kappa,\nu/D-\kappa)\).
+
+These are counts of modular compatibility. The [bounds for actual
+representations](ERDOS_943_TRUNCATED_VOJTA.md) control solutions of
+a prescribed sum equation. A compatible pair need not come with
+such a representation, so those bounds do not supply a starting
+estimate for the table.

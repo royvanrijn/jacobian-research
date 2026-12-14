@@ -507,3 +507,36 @@ prime-or-semiprime total leaves the signed combination undetermined.
 two-prime sum (2). In view of (4), a margin exceeding the
 \(O(c/\delta)\) error in units of \(t^3B_X\) suffices.
 The current lifted dilation theorem does not provide that estimate.
+
+## Which lower bounds imply the other sign tests?
+
+There are three different strengths of lower bound here. Keep
+\(B_X=X/(\log X)^2\) and \(L=\log\log X\).
+
+* A uniform [power-rough parity margin](ROUGH_TWIN_PARITY_ENTROPY.md)
+  \(C(G_3)+U(G_3)\gg1/(\log X)^2\) on every sufficiently large
+  dyadic interval gives \(\pi_2(2X)-\pi_2(X)\gg B_X\) by (1)
+  there, since each weight \(1/p\le1/X\). Taking \(X=Y/2\) gives
+  \(\pi_2(Y)\gg B_Y\) for all large \(Y\). The cumulative lower
+  bound alone gives no such lower bound on each individual interval.
+* By [coefficient extraction (4)](SQUAREFREE_TWIN_CORRELATION_NEAR_ZERO.md),
+  the positive small-parameter liminf is equivalent to
+  \(\pi_2(X)\gg B_X\). In the reverse direction take \(t_X=L^{-2}\).
+  Convergence on the specified real interval with positive continued
+  value at zero also implies this lower bound by normality.
+  By (1) of the present note and the tail bound following it, this
+  strength gives \(D_X(c/L)\gg t^2B_X\) for all sufficiently small
+  fixed \(c>0\). For any fixed \(0<\delta\le1/6\), (4) here costs
+  \(O_{c,\delta}(t^3 B_X)=o(t^2 B_X)\). The restricted signed
+  polynomial therefore exceeds this error by more than a fixed
+  positive multiple of \(t^3 B_X\) for all large \(X\).
+* Conversely, if the restricted signed polynomial exceeds the
+  truncation error by \(\gg t^3 B_X\) along an unbounded sequence
+  at \(t=c/L\) for fixed \(0<c\le1/2\), then
+  \(4t^2\pi_2(X)\ge D_X(t)\gg t^3 B_X\) there. This yields
+  \(\pi_2(X)\gg B_X/L\) along that sequence. By (A1)–(A2) it gives
+  the higher-order sign test there for any fixed positive scale
+  constant and the specified growing odd order. Neither the factor
+  \(L\) nor the quantifier over all large \(X\) is recovered.
+
+These implications supply no initial positive margin.

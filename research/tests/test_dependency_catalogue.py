@@ -20,6 +20,74 @@ class RetainedDependencyTests(unittest.TestCase):
         cls.data = json.loads((ROOT / "MATH_STATUS.json").read_text())
         cls.graph = DependencyGraph(cls.data, ROOT)
 
+    def test_unconditional_inputs_do_not_decide_the_open_transfer_targets(self):
+        state = self.graph.evaluate(distinct_blockers=True)
+        for component in ("ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING",
+                          "SPLIT-PRIME-BASIS-AT-SIX", "JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND",
+                          "EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE"):
+            for key in self.graph.components[component]:
+                self.assertEqual(state[key]["state"], "open", key)
+        for key in ("GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
+                    "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+                    "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
+                    "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"):
+            self.assertEqual(state[key]["state"], "open", key)
+        minimum = "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42"
+        self.assertEqual(state[minimum]["state"], "proved")
+        self.assertEqual(self.graph.nodes[minimum]["bounds"][0]["value"], 42)
+
+    def test_open_bridges_keep_their_own_hypotheses(self):
+        saving = "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY"
+        parity = "GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY"
+        least = "GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE"
+        band = "GAP-JONES-NONSPLIT-UNKNOT-BAND"
+        shear = "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+        narrow = "GAP-JC2-MAX11-COMMON-SOURCE-FRAME"
+        expected = {
+            saving: ["GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+                     "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+                     "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING"],
+            parity: ["GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+                     "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+                     "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN"],
+            least: ["GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT",
+                    "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN"],
+            band: ["GAP-JONES-UNKNOTTING-NUMBER-ONE", "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT"],
+            shear: ["GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE"],
+            narrow: ["GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"],
+        }
+        state = self.graph.evaluate(dict.fromkeys(expected, "proved"), distinct_blockers=True)
+        for hypothesis, consequences in expected.items():
+            for key in consequences:
+                self.assertEqual(state[key]["state"], "conditional", key)
+                self.assertEqual(state[key]["assumptions"], [hypothesis], key)
+        for key in ("GAP-PRIME-AP-BINARY-EVERY-TARGET", "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
+                    "GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER",
+                    "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"):
+            self.assertEqual(state[key]["state"], "open", key)
+
+    def test_weaker_or_unrelated_conclusions_do_not_prove_stronger_inputs(self):
+        shear = "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+        tate = "GAP-EIT-TATE-OVER-EULER-SQUARE"
+        inputs = [shear, tate, "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
+                  "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+                  "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+                  "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN"]
+        overrides = dict.fromkeys(inputs, "proved")
+        overrides["DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-DIFFERENTIAL-ORDER-ALGEBRA"] = "open"
+        state = self.graph.evaluate(overrides, distinct_blockers=True)
+        self.assertCountEqual(state["GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST"]["assumptions"],
+                              [shear, tate])
+        self.assertEqual(state["GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING"]["assumptions"],
+                         [inputs[4]])
+        self.assertEqual(state["GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"]["assumptions"],
+                         [inputs[5]])
+        for key in ("GAP-JONES-NONSPLIT-UNKNOT-BAND", "GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY",
+                    "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+                    "GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE",
+                    "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42"):
+            self.assertEqual(state[key]["state"], "open", key)
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

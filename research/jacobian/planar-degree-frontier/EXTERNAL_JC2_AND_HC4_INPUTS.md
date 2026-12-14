@@ -71,6 +71,46 @@ to cX+r(x), with a,c nonzero. It preserves X-degree on each polynomial by
 its leading-coefficient action, so the obstruction also holds throughout
 that source class. Other source directions remain to be checked.
 
+### Sharp momentum obstruction and other source frames
+
+**Proposition (minimum over target coordinates).** For any planar
+pair in the shared-resultant \((12,42)\) setting above, the least
+possible maximum of the two \(X\)-degrees under polynomial target
+automorphisms is exactly \(42\). This holds throughout the same
+class of source automorphisms preserving \(k[x]\).
+
+Use the normalized target pair of the
+[graded algebra calculation](../../dixmier/dixmier-formal-lifting/POLYNOMIAL_WEYL_ORDER_TWELVE_FORTY_TWO_PLANAR_FIBRES.md).
+Its element \(W=Q^2-PA(P)^2+2cA(P)\) has degree \(34\).
+Below degree \(42\), the generator degrees \(12,34,42,99\)
+allow only \(0,12,24,34,36\), each with one leading monomial.
+The corresponding elements \(1,P,P^2,W,P^3\) therefore span the
+entire filtered space through degree \(41\). Indeed, subtract a scalar
+multiple of the indicated element to cancel the leading term and
+descend in degree. They all belong to \(k[P,Q^2]\), a proper
+subalgebra of \(k[P,Q]\) since \(P,Q\) are algebraically independent
+and changing the sign of \(Q\) fixes this subalgebra pointwise.
+Two target coordinates of degree below \(42\) would generate
+\(k[P,Q]\) inside it. The normalized pair attains \(42\), and the
+source changes described above preserve the filtration.
+
+The [common partial-degree theorem](PLANAR_PARTIAL_DEGREE_TWENTY_THREE.md)
+allows a wider search than the original cap of eleven. In a single
+polynomial source frame it suffices to bound both full partial
+degrees in the same variable by \(23\), or by \(24\) when the leading
+coefficient of each degree-\(24\) component has degree strictly below
+\(84\) in the other variable. The minimum just proved excludes
+both tests in this position pencil. In the immersed fold the
+longitudinal lower bound of \(60\) likewise exceeds both caps in
+the stated normalized frame. Neither argument controls an arbitrary
+source automorphism.
+
+**Open question (common source frame).** Can one put an identified
+surviving plane Keller family within either of these two ranges by a
+polynomial source and target change? A frame meeting the old cap of
+eleven would suffice. A degree bound on a restriction to a curve
+does not give the required bound on the full components.
+
 ## Cusp-filtration and minimal-resolution comparisons
 
 The companion cusp theorem uses B=C[x,y], w=x^p-y^q for coprime p,q ≥ 2,

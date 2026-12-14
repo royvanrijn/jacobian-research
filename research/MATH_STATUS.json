@@ -57125,6 +57125,12 @@
           "question": "Can the two twenty-one-sheet profiles G and H be excluded using the common partial-degree axis?",
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md"
+        },
+        {
+          "question": "For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.",
+          "kind": "mathematical",
+          "source": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+          "node": "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"
         }
       ],
       "scope_notes": [
@@ -57208,7 +57214,8 @@
         "GAP-JAC-OREVKOV-TEN-SHEET-REALIZATION",
         "GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F",
         "GAP-JAC-OREVKOV-EIGHTEEN-PROFILES",
-        "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES"
+        "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES",
+        "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"
       ]
     },
     {
@@ -135673,7 +135680,7 @@
         {
           "node": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
           "kind": "mathematical",
-          "question": "At T comparable to N^(1/5), prove O_epsilon(T^(2-eta+epsilon)) compatible distinct squarefree kernel pairs with unit fraction witnesses of height O(T^2), for some absolute 0<eta<=1. The current mean is O_epsilon(T^(1+epsilon)) and the pointwise construction attains order T. This estimate would improve the square-full balanced box via the kernel graph.",
+          "question": "For integer N comparable to real T^5, T>=2, prove K_N(T;4T²) <<_epsilon T^(2-eta+epsilon) for some absolute 0<eta<=1 and every epsilon>0. Count distinct ordered squarefree unit kernel pairs in [T,2T) with a positive reduced unit witness of height at most 4T². The prescribed-sum estimate does not bound modular compatibility.",
           "source": "arithmetic/POWERFUL_SUM_GRAPHS.md"
         },
         {
@@ -135703,7 +135710,7 @@
         {
           "node": "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
           "kind": "mathematical",
-          "question": "Fix delta=1/8. For N comparable to T5, bound by O_epsilon(T^(2-eta+epsilon)) for some absolute eta>0 the distinct ordered squarefree unit kernel pairs having SOME reduced unit witness <=4T² but NO such witness <=T^(9/8). This is an open frequency bound for the precise complement, not all long witness tuples. Theorem7 identifies its conditional relation to the existing full-pair target.",
+          "question": "For integer N comparable to real T^5, prove a uniform positive power saving below T² for pairs counted by K_N(T;4T²) with no reduced unit witness of height at most T^(9/8). Count distinct ordered kernel pairs, using the minimum admissible height.",
           "source": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md"
         },
         {
@@ -135727,7 +135734,7 @@
         {
           "node": "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
           "kind": "mathematical",
-          "question": "Prove a positive-saving content-aware total capacity for ACTUAL covers of the exact NO-short/SOME-full complement at delta1/8.",
+          "question": "For all balanced integers N,T and every epsilon>0, cover the exact long complement at delta=1/8 by nonzero rational auxiliary curves with total capacity O_epsilon(T^(2-eta+epsilon)) for some fixed eta>0. Use the individual norm degrees and post-content moduli in a fixed bounded-bidegree class containing the degree-two-norm verticals, as in (41).",
           "source": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md"
         },
         {
@@ -136191,6 +136198,12 @@
           "kind": "mathematical",
           "question": "For every fixed M>=2 prove the unbounded excess in (1) for the reciprocal sum of primes p=3 mod 8 up to Y with t+p^2 A_M contained in E for a common positive t.",
           "source": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md"
+        },
+        {
+          "question": "For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed.",
+          "kind": "mathematical",
+          "source": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "node": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
         }
       ],
       "scope_notes": [
@@ -136685,7 +136698,8 @@
         "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
         "GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS",
         "GAP-ARITH-POWERFUL-TWO-FOURS-QUOTIENT-SAVING",
-        "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT"
+        "GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT",
+        "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -228242,7 +228256,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Section 1, (P.1)-(P.5): root counts, volume and prime-progression normalization"
           }
         ]
@@ -228260,7 +228274,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Theorem PrimeStarAsymptotic, (P.1)-(P.5), and the complexity-one partitions"
           }
         ]
@@ -228278,7 +228292,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Theorem PrimeStarWindows, (P.6)-(P.7): both bounds and distinctness"
           }
         ]
@@ -228314,7 +228328,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Section 3: class-field identification, Artin criterion and finite conditional density"
           }
         ]
@@ -228332,7 +228346,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Theorem PrincipalNormPrimeTriples, (P.8), and coupled positivity modulo 23"
           }
         ]
@@ -228350,7 +228364,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Theorem PrimeBasisDichotomy and its full proof"
           }
         ]
@@ -228368,7 +228382,7 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Section 5: prime-extraction boundary"
           },
           {
@@ -228381,7 +228395,7 @@
       {
         "id": "GAP-PRIME-AP-BINARY-EVERY-TARGET",
         "title": "Every-target binary Goldbach in a prescribed splitting progression",
-        "scope": "Campaigngoal: forfixedL even>=4, prove every sufficientlylargeN2modL is sumoftwoactualprimes1modL; orprove/refutethepredictedleadingconstant(e.gP.10forL12). Almost-allHq, semigroupbinary andprime-star resultsdo noteliminateeveryexception. Equivalentminimalprimebasisorderquestion isrecordedbutnotresolved; nohistoricalunsolvedclaiminferredfromsearch.",
+        "scope": "For every fixed even L>=4, is every sufficiently large N congruent to 2 modulo L a sum of two actual primes congruent to 1 modulo L? Equivalently, is the asymptotic basis order of these primes with zero padding L+1?",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -228391,11 +228405,12 @@
         "sources": [
           {
             "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-            "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
             "locator": "Section4 P.9-P.10 andbasisdichotomy"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "next_action": "Treat each fixed modulus separately. A failure of the predicted leading constant for modulus twelve need not refute eventual existence."
       },
       {
         "id": "GAP-REFLECTED-PRIME-GAUSSIAN-NORM-POINTWISE",
@@ -258019,6 +258034,11 @@
             "path": "arithmetic/EISENSTEIN_DIVISOR_EXCHANGE.md",
             "sha256": "0c802abb6681f5e73628c8ff54ee957e5cdf4afc476c3aabf9c466e1d39289d9",
             "locator": "Consequence for the signed pointwise inequality"
+          },
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six"
           }
         ]
       },
@@ -258038,6 +258058,11 @@
             "path": "arithmetic/EISENSTEIN_DIVISOR_MODULUS.md",
             "sha256": "380852adcf13055be80b1cb657e78a73a35d6900dee48c722c41aa84ad71a224",
             "locator": "Implication for the pointwise estimates"
+          },
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six"
           }
         ]
       },
@@ -258057,6 +258082,11 @@
             "path": "arithmetic/EISENSTEIN_ROUGH_FACTOR_DISTRIBUTION.md",
             "sha256": "de94f5708ea083014e4e5b159dde53c37d21921acbf99e6e2f182a49346388da",
             "locator": "What the normalization changes, equations (5)–(6)"
+          },
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six"
           }
         ]
       },
@@ -258076,6 +258106,11 @@
             "path": "arithmetic/EISENSTEIN_ROUGH_ONE_MARK.md",
             "sha256": "cb9a4a87d7cdc359b5e881a1c6fe5b08c88db04ff4306842b3353250c4fa88ae",
             "locator": "What remains for the pointwise test, equation (7)"
+          },
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six"
           }
         ]
       },
@@ -258688,6 +258723,11 @@
             "path": "arithmetic/SQUAREFREE_TWIN_CORRELATION_NEAR_ZERO.md",
             "sha256": "e213845aa23be5d6ed179bf6be3c5fda1e250a1d3288d84a92f4f35232cff90e",
             "locator": "Final open question following equation (4)"
+          },
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "locator": "Which lower bounds imply the other sign tests?"
           }
         ]
       },
@@ -258743,7 +258783,7 @@
         "sources": [
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
             "locator": "Higher-order one-sided extraction, open question after (A3)"
           },
           {
@@ -258767,10 +258807,11 @@
         "sources": [
           {
             "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-            "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
             "locator": "Final open question after equations (2)–(4)"
           }
-        ]
+        ],
+        "next_action": "At fixed 0<c<=1/2 and fixed 0<delta<=1/6, seek a margin exceeding the absolute truncation error by a fixed positive multiple of t³ B_X. Bare positivity before truncation would not suffice."
       },
       {
         "id": "SRC-HOPF-KNOWN-SEED-ORBIT-DEGREE-WRITTEN-PROOF",
@@ -263068,6 +263109,11 @@
             "path": "arithmetic/ROUGH_TWIN_PARITY_ENTROPY.md",
             "sha256": "4d2e06a218cad6b478be58a73c61f61e2b1af208fcef2aacf5c794588d98c182",
             "locator": "Open question, with equations (1), (2) and (5)"
+          },
+          {
+            "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+            "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+            "locator": "Which lower bounds imply the other sign tests?"
           }
         ]
       },
@@ -275820,7 +275866,7 @@
       {
         "id": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
         "title": "Power saving for compatible square-full kernel pairs",
-        "scope": "At T comparable to N^(1/5), prove O_epsilon(T^(2-eta+epsilon)) compatible distinct squarefree kernel pairs with unit fraction witnesses of height O(T^2), for some absolute 0<eta<=1. The current mean is O_epsilon(T^(1+epsilon)) and the pointwise construction attains order T. This estimate would improve the square-full balanced box via the kernel graph.",
+        "scope": "For integer N comparable to real T^5, T>=2, prove K_N(T;4T²) <<_epsilon T^(2-eta+epsilon) for some absolute 0<eta<=1 and every epsilon>0. Count distinct ordered squarefree unit kernel pairs in [T,2T) with a positive reduced unit witness of height at most 4T². The prescribed-sum estimate does not bound modular compatibility.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -275833,8 +275879,14 @@
             "path": "arithmetic/POWERFUL_SUM_GRAPHS.md",
             "sha256": "e6f95db39c4d918f4899af00a0e72d26111ca7c91c0ac78ad352edd660b692de",
             "locator": "Final open question"
+          },
+          {
+            "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+            "locator": "Section 8, Matching the uniformity of the open estimates"
           }
-        ]
+        ],
+        "next_action": "Work with the literal height 4T² of the source definition. A version for arbitrary fixed height constants would be stronger."
       },
       {
         "id": "SRC-PIECEWISE-COADJOINT-ALL-ORDER-WRITTEN-PROOF",
@@ -285075,7 +285127,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Sections 1-7"
           }
         ]
@@ -285093,7 +285145,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 2, Lemma 2 fixed-edge argument"
           }
         ]
@@ -285111,7 +285163,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 2, equations(2.2)-(2.5)"
           }
         ]
@@ -285129,7 +285181,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 2, Lemma 2 and equation(2.6)"
           }
         ]
@@ -285147,7 +285199,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 3, equations(3.1)-(3.2)"
           }
         ]
@@ -285165,7 +285217,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 3, Lemma 3 and equations(3.3)-(3.4)"
           }
         ]
@@ -285183,7 +285235,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 3, Lemma 3 and equation(3.5)"
           }
         ]
@@ -285201,7 +285253,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 4, Lemma 4 and equation(4.2)"
           }
         ]
@@ -285219,7 +285271,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 4, equation(4.1)"
           }
         ]
@@ -285237,7 +285289,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Theorem 1; Section 4, equations(4.1)-(4.3)"
           }
         ]
@@ -285255,7 +285307,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 5, Corollary 5"
           }
         ]
@@ -285273,7 +285325,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 5, Proposition 6"
           }
         ]
@@ -285291,7 +285343,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 5, Theorem 7(1)"
           }
         ]
@@ -285309,7 +285361,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 5, Theorem 7(2)"
           }
         ]
@@ -285327,7 +285379,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 5, Corollary 8"
           }
         ]
@@ -285335,7 +285387,7 @@
       {
         "id": "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
         "title": "Power saving for the minimum-height long complement",
-        "scope": "Fix delta=1/8. For N comparable to T5, bound by O_epsilon(T^(2-eta+epsilon)) for some absolute eta>0 the distinct ordered squarefree unit kernel pairs having SOME reduced unit witness <=4T² but NO such witness <=T^(9/8). This is an open frequency bound for the precise complement, not all long witness tuples. Theorem7 identifies its conditional relation to the existing full-pair target.",
+        "scope": "For integer N comparable to real T^5, prove a uniform positive power saving below T² for pairs counted by K_N(T;4T²) with no reduced unit witness of height at most T^(9/8). Count distinct ordered kernel pairs, using the minimum admissible height.",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -285345,7 +285397,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-            "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
             "locator": "Section 6, Open question"
           }
         ],
@@ -299490,6 +299542,11 @@
             "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
             "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
             "locator": "Sections 6,8--9;remaining cover obligation"
+          },
+          {
+            "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+            "locator": "Section 8, Matching the uniformity of the open estimates"
           }
         ],
         "gap_kind": "mathematical",
@@ -300116,12 +300173,17 @@
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Fix delta1/8. Prove existence of eta>0 and a fixed bounded-bidegree permitted class containing all verticals with own norm-degree2 such that, for EVERY epsilon>0 and ALL balanced integers N,T, the exact NO-short/SOME-full complement admits a finite ACTUAL Q-zero cover with total OWN-degree/post-content capacity <=C_epsilon*T^(2-eta+epsilon). Coefficients/covers may depend on N,T,epsilon. Empty covers allowed for empty sets. Equivalent to existence of original full saving through proved implication propositions; NO actual estimate or economical cover is established.",
+        "scope": "For all balanced integers N,T and every epsilon>0, cover the exact long complement at delta=1/8 by nonzero rational auxiliary curves with total capacity O_epsilon(T^(2-eta+epsilon)) for some fixed eta>0. Use the individual norm degrees and post-content moduli in a fixed bounded-bidegree class containing the degree-two-norm verticals, as in (41).",
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
             "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
             "locator": "Section16;Open problem12;equation41"
+          },
+          {
+            "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+            "locator": "Section 8, Matching the uniformity of the open estimates"
           }
         ]
       },
@@ -328562,9 +328624,15 @@
             "path": "jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md",
             "sha256": "341a58314844281e5ab723a9efc945a05b1f7dd474b1cc0c01c2fc18b8d54ecd",
             "locator": "Replay and scope"
+          },
+          {
+            "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
+            "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
+            "locator": "From an oriented band to a Jones counterexample"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "next_action": "The oriented band equivalence applies only at unknotting number one. A proof of detection or a counterexample of higher unknotting number gives no positive band witness."
       },
       {
         "id": "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
@@ -388946,7 +389014,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Nagata prime total-degree gcd interface",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -388968,7 +389036,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Guccione–Guccione–Valqui standard-endpoint interface",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           },
           {
             "path": "jacobian/planar-degree-frontier/PARTIAL_DEGREE_SLICES_AND_HESSIAN_TRANSFER.md",
@@ -388994,7 +389062,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Common partial degree at most eleven",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389016,7 +389084,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Common partial degree at most eleven",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389035,7 +389103,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Transfer to the repository’s plane families, shared-resultant planar (12,42)",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389055,7 +389123,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Transfer to the repository’s plane families, exceptional immersed six-sheet fold",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389074,7 +389142,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Transfer to the repository’s plane families",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389083,7 +389151,8 @@
         ],
         "origin": "internal",
         "gap_kind": "mathematical",
-        "endpoint_role": "alternative_method"
+        "endpoint_role": "alternative_method",
+        "next_action": "The max-11 route remains sufficient. Also test the broader cap 23 and strict cap-24 criterion outside the two excluded frame classes."
       },
       {
         "id": "GAP-JC2-EXTERNAL-CUSP-FILTRATION-TRANSFER",
@@ -389095,7 +389164,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Cusp-filtration and minimal-resolution comparisons, uniform cusp filtration",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389115,7 +389184,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Cusp-filtration and minimal-resolution comparisons, ramification positivity",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389135,7 +389204,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Six-sheet genus-one watchlist",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -389155,7 +389224,7 @@
           {
             "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
             "locator": "Formal HC(4) and JC(2) equivalence",
-            "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
           }
         ],
         "dependency_coverage": "partial",
@@ -404048,7 +404117,7 @@
         "endpoint_role": "stronger_theorem",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Prove the fixed-fiber shear transfer and establish Tate-period transcendence over Qbar(e, B_2(-1)), or show that every numerical relation at scale 1 persists along infinitely many powers of one algebraic dilation. The geometric and coefficient Frobenius actions are computed, and no fixed nonzero polynomial relation can hold at infinitely many such scales."
+        "next_action": "Separate the Tate-period question over Qbar(e,Ein(1)) from fixed-fiber invariance. The analytic scale loop establishes neither numerical assertion."
       },
       {
         "id": "FACT-EIT-EULER-SCALE-MONODROMY",
@@ -429380,6 +429449,267 @@
             "locator": "Proposition (stabilization), equations (3) through (8)"
           }
         ]
+      },
+      {
+        "id": "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+        "title": "Sharp minimum of the maximum momentum degree in the planar (12,42) transfer",
+        "scope": "In the shared-resultant planar (12,42) setting, every element of X-degree below 42 is in k[P,Q²] for the normalized pair. The minimum over all polynomial target automorphisms of the maximum of the two X-degrees is exactly 42, also after any polynomial source automorphism preserving k[x]. No claim for other pencils.",
+        "kind": "claim",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+            "locator": "Sharp momentum obstruction and other source frames"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Minimum maximum momentum degree under polynomial target automorphisms",
+            "domain": "Shared-resultant planar (12,42) profile, source automorphisms preserving k[x]",
+            "sense": "exact",
+            "value": 42
+          }
+        ],
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23",
+        "title": "Apply the common partial-degree criterion in an actual source frame",
+        "scope": "For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+            "locator": "Sharp momentum obstruction and other source frames"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS",
+        "title": "The common degree criteria fail in the two specified source directions",
+        "scope": "In the normalized immersed fold longitude and the shared-resultant planar (12,42) position pencil, the lower bounds 60 and 42 exceed both common degree caps 23 and 24. This excludes applications in those directions only.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+            "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+            "locator": "Sharp momentum obstruction and other source frames"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+        "title": "Power saving for the nonexceptional contact-four pencil",
+        "scope": "For every epsilon>0, prove P_N(T) <<_epsilon T^(2-eta+epsilon) uniformly for N comparable to T^5 for some fixed 0<eta<=1. Count distinct ordered kernel pairs admitting at least one actual nonexceptional witness in the pencil of §42, with the original height, sign, reconstruction and unit conditions. A pair may also admit an exceptional witness.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
+            "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
+            "locator": "Section 42, Theorem 25 and (98)–(100)"
+          },
+          {
+            "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+            "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+            "locator": "Section 8, Matching the uniformity of the open estimates"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "title": "Every sufficiently large admissible target as a sum of two split primes",
+        "scope": "For every sufficiently large N congruent to 2 modulo 6 there exist primes p,q congruent to 1 modulo 6 with N=p+q. Equality of the primes is allowed.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN",
+        "title": "Basis order seven for primes congruent to one modulo six",
+        "scope": "The asymptotic basis order of zero together with the primes congruent to 1 modulo 6 is exactly seven.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "PrimeBasisDichotomy at L=6"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Asymptotic additive basis order",
+            "domain": "Zero together with primes congruent to 1 modulo 6",
+            "sense": "exact",
+            "value": 7
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT",
+        "title": "Pointwise lower count of split prime pairs at modulus six",
+        "scope": "For every sufficiently large N congruent to 2 modulo 6, the number of ordered distinct prime pairs p+q=N with both primes congruent to 1 modulo 6 is at least a fixed positive multiple of N S(N)/(log N)^2, with S(N) the product of (p-1)/(p-2) over odd prime divisors of N.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Four sufficient tests at modulus six, least-prime test"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT",
+        "title": "The predicted modulus-twelve prime-pair asymptotic",
+        "scope": "The count of ordered decompositions of N into primes 1 modulo 12 is asymptotic to (P.10) as N tends to infinity through 2 modulo 12.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "Section 4, (P.9)–(P.10)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method",
+        "next_action": "Prove or refute the proposed leading constant. Only a proof supplies the positive asymptotic used by this route."
+      },
+      {
+        "id": "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
+        "title": "Basis order thirteen for primes congruent to one modulo twelve",
+        "scope": "The asymptotic basis order of zero together with all primes congruent to 1 modulo 12 is exactly thirteen.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+            "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+            "locator": "PrimeBasisDichotomy at L=12"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-JONES-UNKNOTTING-NUMBER-ONE",
+        "title": "Unit Jones polynomial with unknotting number one",
+        "scope": "There exists a knot with unknotting number exactly one and Jones polynomial 1.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
+            "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
+            "locator": "From an oriented band to a Jones counterexample"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-EIT-TATE-OVER-EULER-SQUARE",
+        "title": "Transcendence of the Tate period over the square period field",
+        "scope": "Prove that 2 pi i is transcendental over Qbar(e,Ein(1)). Independence of the square period from e alone does not imply this statement.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
+            "locator": "Monodromy of the square and rapid-decay tail, last condition for the four-number test"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE",
+        "title": "Euler’s constant over the field of the square and Tate periods",
+        "scope": "Prove that Euler’s constant is transcendental over Qbar(e,Ein(1),2 pi i). This is a fixed-value assertion at scale one.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+            "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
+            "locator": "Monodromy of the square and rapid-decay tail, polynomial orbit and converse"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
       }
     ],
     "implications": [
@@ -479849,7 +480179,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Section 1: complexity-one partitions, local factors and the full unweighted count"
         },
         "dependency_coverage": "partial"
@@ -479866,7 +480196,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Section 2: candidate upgrade, joint remainders, explicit Selberg sieve and distinctness"
         },
         "dependency_coverage": "partial"
@@ -479881,7 +480211,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Section 3: the S3 Hilbert class field and principal-prime identification"
         },
         "dependency_coverage": "partial"
@@ -479897,7 +480227,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Section 3: the Chebotarev prime-tuple theorem, finite quadratic-residue counts modulo 23, and positivity for odd and coupled targets"
         },
         "dependency_coverage": "partial"
@@ -479912,7 +480242,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Section 4: anchored prime orders, the composite-target lower obstruction and the binary equivalence"
         },
         "dependency_coverage": "partial"
@@ -479930,7 +480260,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "Sections 1-5: proved actual-prime consequences, with the binary gap excluded"
         },
         "dependency_coverage": "partial"
@@ -479944,7 +480274,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "locator": "The r=1 case of (P.6) implies the earlier Tq existence result, with the sharp count order"
         },
         "dependency_coverage": "partial"
@@ -500966,7 +501296,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "locator": "Equation (1), signed coefficient identity and Chen-scale lower bound"
         },
         "dependency_coverage": "partial"
@@ -500980,7 +501310,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "locator": "Higher-order one-sided extraction, (A1)-(A3) and strict-positivity argument"
         },
         "dependency_coverage": "partial"
@@ -500996,7 +501326,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "locator": "The large-divisor sum in the twin-prime estimate, equation (B1)"
         },
         "dependency_coverage": "partial"
@@ -501012,7 +501342,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "locator": "Reweighting test for transfer from other shifts, equations (B2)-(B3)"
         },
         "dependency_coverage": "partial"
@@ -501026,7 +501356,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "locator": "Reduction to a two-prime equation, including (3)–(5)"
         },
         "dependency_coverage": "partial"
@@ -520508,7 +520838,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 2, Lemma 2 fixed-edge argument"
         },
         "dependency_coverage": "partial"
@@ -520524,7 +520854,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 2, equations(2.2)-(2.5)"
         },
         "dependency_coverage": "partial"
@@ -520540,7 +520870,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 2, Lemma 2 and equation(2.6)"
         },
         "dependency_coverage": "partial"
@@ -520554,7 +520884,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 3, equations(3.1)-(3.2)"
         },
         "dependency_coverage": "partial"
@@ -520569,7 +520899,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 3, Lemma 3 and equations(3.3)-(3.4)"
         },
         "dependency_coverage": "partial"
@@ -520584,7 +520914,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 3, Lemma 3 and equation(3.5)"
         },
         "dependency_coverage": "partial"
@@ -520598,7 +520928,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 4, Lemma 4 and equation(4.2)"
         },
         "dependency_coverage": "partial"
@@ -520616,7 +520946,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 4, equation(4.1)"
         },
         "dependency_coverage": "partial"
@@ -520633,7 +520963,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Theorem 1; Section 4, equations(4.1)-(4.3)"
         },
         "dependency_coverage": "partial"
@@ -520648,7 +520978,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 5, Corollary 5"
         },
         "dependency_coverage": "partial"
@@ -520662,7 +520992,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 5, Proposition 6"
         },
         "dependency_coverage": "partial"
@@ -520678,7 +521008,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 5, Theorem 7(1)"
         },
         "dependency_coverage": "partial"
@@ -520693,7 +521023,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 5, Theorem 7(2)"
         },
         "dependency_coverage": "partial"
@@ -520709,7 +521039,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Section 5, Corollary 8"
         },
         "dependency_coverage": "partial"
@@ -520724,7 +521054,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "locator": "Theorem 1; Corollary 8"
         },
         "dependency_coverage": "partial"
@@ -622952,7 +623282,7 @@
         "proof": {
           "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
           "locator": "Common partial degree at most eleven and the two interface sections",
-          "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
         },
         "dependency_coverage": "partial"
       },
@@ -622966,7 +623296,7 @@
         "proof": {
           "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
           "locator": "Transfer to the repository’s plane families, graded generators and position-pencil automorphisms",
-          "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
         },
         "dependency_coverage": "partial"
       },
@@ -622980,7 +623310,7 @@
         "proof": {
           "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
           "locator": "Transfer to the repository’s plane families, immersed fold",
-          "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
         },
         "dependency_coverage": "partial"
       },
@@ -672519,6 +672849,273 @@
           "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
           "locator": "Corollary (all cutoffs), equations (9) through (11)"
         }
+      },
+      {
+        "id": "DERIVE-JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+        "premises": [
+          "DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-DIFFERENTIAL-ORDER-ALGEBRA"
+        ],
+        "conclusion": "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+          "locator": "Proposition (minimum over target coordinates), filtered span through 41 and the involution fixing k[P,Q²]"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INCLUDE-MAX11-IN-COMMON-FRAME-SEARCH",
+        "premises": [
+          "GAP-JC2-MAX11-COMMON-SOURCE-FRAME"
+        ],
+        "conclusion": "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+          "locator": "Sharp momentum obstruction and other source frames, a common degree cap of eleven meets the first alternative"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS",
+        "premises": [
+          "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+          "JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION"
+        ],
+        "conclusion": "JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235",
+          "locator": "Sharp momentum obstruction and other source frames, compare both lower bounds with the two degree caps"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ECONOMICAL-COVER-TO-PAIR-SAVING",
+        "premises": [
+          "GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER",
+          "ACRC-LONG-COVER-TO-FULL-PAIR-SAVING-IMPLICATION"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
+          "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
+          "locator": "Section 9, (24) and the short contribution for the given delta"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BINARY-PRIME-SPECIALIZATION-SIX",
+        "premises": [
+          "GAP-PRIME-AP-BINARY-EVERY-TARGET"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+          "locator": "Section 4, specialize the assertion to L=6"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BINARY-PRIME-SPECIALIZATION-TWELVE",
+        "premises": [
+          "GAP-PRIME-AP-BINARY-EVERY-TARGET",
+          "ARITH-PRIME-BASIS-DICHOTOMY"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+          "locator": "PrimeBasisDichotomy, specialize to L=12"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PREDICTED-COUNT-TO-MOD-TWELVE-ORDER",
+        "premises": [
+          "GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT",
+          "ARITH-PRIME-BASIS-DICHOTOMY"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+          "locator": "Four sufficient tests at modulus six, positive lower product in (P.10), then PrimeBasisDichotomy"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LEAST-PRIME-MARGIN-TO-SPLIT-LOWER",
+        "premises": [
+          "GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE",
+          "ARITH-EISENSTEIN-POINTWISE-ROUGH-SHELL",
+          "ARITH-EISENSTEIN-POINTWISE-LEASTNESS-REDUCTION"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+          "locator": "Four sufficient tests at modulus six, eta=0.116, G_N>=0.0006R_N and the pointwise shell size"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SPLIT-LOWER-TO-MOD-SIX",
+        "premises": [
+          "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+          "locator": "Four sufficient tests at modulus six, strict positivity with distinct primes suffices"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PAIR-MODULUS-TO-MOD-SIX",
+        "premises": [
+          "GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EISENSTEIN_DIVISOR_MODULUS.md",
+          "sha256": "380852adcf13055be80b1cb657e78a73a35d6900dee48c722c41aa84ad71a224",
+          "locator": "Divisibility marks on one summand, (1) and the signed refinement. The majorant gives G_N>=R_N-2L_N+2V_N."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "PROPER-DIVISOR-TO-MOD-SIX",
+        "premises": [
+          "GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EISENSTEIN_ROUGH_FACTOR_DISTRIBUTION.md",
+          "sha256": "de94f5708ea083014e4e5b159dde53c37d21921acbf99e6e2f182a49346388da",
+          "locator": "What the normalization changes, (5) with unit weights. Positivity gives G_W>0."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LATTICE-ONE-MARK-TO-MOD-SIX",
+        "premises": [
+          "GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER"
+        ],
+        "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EISENSTEIN_ROUGH_ONE_MARK.md",
+          "sha256": "cb9a4a87d7cdc359b5e881a1c6fe5b08c88db04ff4306842b3353250c4fa88ae",
+          "locator": "Equation (1) and the margin in (7) imply A11>4A22>=0, so a pair of split primes exists."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUGH-PARITY-TO-TWIN-SMALL-PARAMETER",
+        "premises": [
+          "GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY",
+          "ARITH-SQUAREFREE-TWIN-SMALL-PARAMETER-EXTRACTION"
+        ],
+        "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "locator": "Which lower bounds imply the other sign tests?, use X=Y/2 and t_Y=(log log Y)^(-2) in (4) of the small-parameter estimate"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SMALL-PARAMETER-TO-SIGNED-COFACTORS",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+          "ARITH-SQUAREFREE-TWIN-SMALL-PARAMETER-EXTRACTION",
+          "ARITH-SQUAREFREE-TWIN-UNIFORM-WEIGHTS",
+          "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
+        ],
+        "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "locator": "Which lower bounds imply the other sign tests?, fixed sufficiently small c gives a t² B_X margin by (1), larger than the error in (4)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SIGNED-COFACTORS-TO-HIGHER-ORDER",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+          "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION",
+          "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION"
+        ],
+        "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "locator": "Which lower bounds imply the other sign tests?, a residual t³ B_X margin in (4) gives the cumulative B_X/L lower bound along the sequence by (1), then (A1)–(A2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "SMALL-PARAMETER-TO-HIGHER-ORDER",
+        "premises": [
+          "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER",
+          "ARITH-SQUAREFREE-TWIN-SMALL-PARAMETER-EXTRACTION",
+          "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION"
+        ],
+        "conclusion": "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
+          "locator": "Which lower bounds imply the other sign tests?, the full cumulative lower bound implies the weaker sequence bound directly, then (A1)–(A2)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "UNKNOTTING-ONE-TO-JONES-COUNTEREXAMPLE",
+        "premises": [
+          "GAP-JONES-UNKNOTTING-NUMBER-ONE"
+        ],
+        "conclusion": "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
+        "status": "proved",
+        "proof": {
+          "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
+          "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
+          "locator": "From an oriented band to a Jones counterexample, unknotting number exactly one implies nontriviality and supplies the counterexample alternative"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "EULER-SQUARE-AND-TATE-TO-FOUR-NUMBER-TEST",
+        "premises": [
+          "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE",
+          "GAP-EIT-TATE-OVER-EULER-SQUARE"
+        ],
+        "conclusion": "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+          "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
+          "locator": "Monodromy of the square and rapid-decay tail, transcendence in the two successive field extensions gives independence of gamma and pi over Qbar(e,Ein(1))"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -672866,7 +673463,7 @@
             "proof": {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Formal HC(4) and JC(2) equivalence, Lean forward direction at K=C",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             },
             "dependency_coverage": "partial"
           },
@@ -672880,7 +673477,7 @@
             "proof": {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Formal HC(4) and JC(2) equivalence, Lean reverse direction at K=C",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             },
             "dependency_coverage": "partial"
           },
@@ -682560,6 +683157,222 @@
               "path": "arithmetic/ERDOS_675_SCALED_POSITIVE_RETURNS.md",
               "sha256": "de25fed5f99825116f9dafd20f5fc0074c609d9f177e97b3651fe056773228a0",
               "locator": "After (2), a return through MY squared gives all the primes in (1)"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING",
+        "members": [
+          "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
+          "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+          "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
+          "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY"
+        ],
+        "directions": [
+          {
+            "id": "PAIR-SAVING-TO-LONG",
+            "premises": [
+              "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+              "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+              "locator": "Theorem 7(2), minimum-height complement is a subset"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "LONG-SAVING-TO-PAIR",
+            "premises": [
+              "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
+              "ARITH-ERDOS943-SHORT-WITNESS-KERNEL-PAIR-BOUND"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+              "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+              "locator": "Theorem 7(1) with delta=1/8, saving min(eta,1/4)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "PAIR-SAVING-TO-CAPACITY",
+            "premises": [
+              "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+              "ACRC-FULL-PAIR-SAVING-IMPLIES-EXACT-LONG-CAPACITY-PROPOSITION"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
+              "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
+              "locator": "Sections 15–16, restrict to integer scales and use the vertical cover with the same exponent"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "CAPACITY-SAVING-TO-PAIR",
+            "premises": [
+              "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
+              "ACRC-EXACT-LONG-CAPACITY-IMPLIES-FULL-PAIR-SAVING-PROPOSITION"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
+              "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
+              "locator": "Section 8, Matching the uniformity of the open estimates, first min(eta/2,1/4) at integer scales, then round up for the full count"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "PAIR-SAVING-TO-PENCIL",
+            "premises": [
+              "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+              "PC4-FULL-SAVING-IMPLIES-PENCIL-SAVING-PROPOSITION"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
+              "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
+              "locator": "Theorem 25, inclusion (98) with the same eta"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "PENCIL-SAVING-TO-PAIR",
+            "premises": [
+              "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+              "PC4-PENCIL-SAVING-IMPLIES-FULL-SAVING-PROPOSITION"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md",
+              "sha256": "2f279b3f12ee3f90a5c8c419f1c1080581fcb0fdbc790869bf2ab16fd23e8646",
+              "locator": "Theorem 25, add (99) using eta<=1"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "SPLIT-PRIME-BASIS-AT-SIX",
+        "members": [
+          "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN",
+          "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
+        ],
+        "directions": [
+          {
+            "id": "MOD-SIX-REPRESENTATION-TO-BASIS-ORDER-SEVEN",
+            "premises": [
+              "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+              "ARITH-PRIME-BASIS-DICHOTOMY"
+            ],
+            "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+              "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+              "locator": "PrimeBasisDichotomy, take L=6 and use ternary anchors for the other residues"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "BASIS-ORDER-SEVEN-TO-MOD-SIX-REPRESENTATION",
+            "premises": [
+              "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN"
+            ],
+            "conclusion": "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
+              "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
+              "locator": "Proof of PrimeBasisDichotomy, among zero through seven summands only two positive summands give residue two modulo six"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND",
+        "members": [
+          "GAP-JONES-UNKNOTTING-NUMBER-ONE",
+          "GAP-JONES-NONSPLIT-UNKNOT-BAND"
+        ],
+        "directions": [
+          {
+            "id": "BAND-TO-UNKNOTTING-ONE",
+            "premises": [
+              "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+              "JONES-UNKNOT-BAND-SKEIN-TRANSFER"
+            ],
+            "conclusion": "GAP-JONES-UNKNOTTING-NUMBER-ONE",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
+              "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
+              "locator": "From an oriented band to a Jones counterexample, adjacent twists and the cosmetic crossing theorem give a nontrivial knot"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "UNKNOTTING-ONE-TO-BAND",
+            "premises": [
+              "GAP-JONES-UNKNOTTING-NUMBER-ONE",
+              "JONES-UNKNOT-BAND-SKEIN-TRANSFER"
+            ],
+            "conclusion": "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+            "status": "proved",
+            "proof": {
+              "path": "jones-unknot/EKT_BAND_HOMOLOGY.md",
+              "sha256": "4117eca3116d26316aff91e4bd6de2ac7ea5e4b8b78c1826d0d02fc96b886f4e",
+              "locator": "From an oriented band to a Jones counterexample, oriented smoothing and the split-band theorem"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE",
+        "members": [
+          "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE",
+          "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+        ],
+        "directions": [
+          {
+            "id": "EULER-SHEAR-TO-GAMMA",
+            "premises": [
+              "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER",
+              "FACT-EIT-EULER-SCALE-MONODROMY"
+            ],
+            "conclusion": "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
+              "locator": "Monodromy of the square and rapid-decay tail, iteration gives infinitely many distinct roots gamma+j(2 pi i) over the fixed field"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "GAMMA-TO-EULER-SHEAR",
+            "premises": [
+              "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE",
+              "FACT-EIT-EULER-SCALE-MONODROMY"
+            ],
+            "conclusion": "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/ELLIPTIC_TRIANGLE_POLYNOMIAL_PERIOD_RELATIONS.md",
+              "sha256": "7741c34a0ac89acca00a2fa627db6cce6180904985b205fe6cc4dc113502f2cb",
+              "locator": "Monodromy of the square and rapid-decay tail, specialize fixed entries and substitute U and Ein(1)-U"
             },
             "dependency_coverage": "partial"
           }
@@ -763917,7 +764730,7 @@
             {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Common partial degree at most eleven",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             }
           ],
           "uses": [
@@ -763957,7 +764770,7 @@
             {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Nagata prime total-degree gcd interface",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             }
           ],
           "uses": [
@@ -763988,7 +764801,7 @@
             {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Cusp-filtration and minimal-resolution comparisons, uniform cusp filtration",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             }
           ],
           "uses": [
@@ -764029,7 +764842,7 @@
             {
               "path": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
               "locator": "Formal HC(4) and JC(2) equivalence",
-              "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+              "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
             }
           ],
           "uses": [
@@ -776468,7 +777281,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-              "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+              "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
               "locator": "Section 1: explicit complexity-one partitions, prime-progression normalizations, good-prime unit factors and removal of logarithmic weights"
             }
           ],
@@ -776501,7 +777314,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-              "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+              "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
               "locator": "Section 2: H/log T candidate count, union of shared exceptional sets, explicit quadratic Selberg upper bound and distinctness"
             },
             {
@@ -776544,7 +777357,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-              "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+              "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
               "locator": "Section 3: discriminant -23 class-field identification, B_23 normalization and coupled positivity"
             }
           ],
@@ -805336,7 +806149,8 @@
             "SRC-EISENSTEIN-SIGNED-MODULUS-TRADEOFF-ENCLOSURES"
           ],
           "gaps": [
-            "GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE"
+            "GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
           ],
           "statements": [
             {
@@ -805889,7 +806703,8 @@
             "SRC-EISENSTEIN-ROUGH-FACTOR-SIMPLEX-ENCLOSURES"
           ],
           "gaps": [
-            "GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE"
+            "GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
           ],
           "statements": [
             {
@@ -805921,7 +806736,8 @@
             "SRC-EISENSTEIN-ROUGH-ONE-MARK-EXACT-TRANSFORM"
           ],
           "gaps": [
-            "GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER"
+            "GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET"
           ],
           "statements": [
             {
@@ -810661,7 +811477,9 @@
           ],
           "gaps": [
             "GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER",
-            "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY"
+            "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
+            "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+            "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING"
           ],
           "statements": [
             {
@@ -810959,7 +811777,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_SHORT_WITNESS_KERNEL_PAIRS.md",
-          "sha256": "7851c72de509481e915c529e2d66029a10cfa4d9d0baa088c974f7d83602e2b2",
+          "sha256": "018b2b8e6a7e4afc20f290b168386c76280dceaa88dba1ee48faa3198c66b9b3",
           "claims": [
             "SRC-ARITH-ERDOS943-SHORT-WITNESS-WRITTEN-PROOF",
             "SWKP-SIGNED-PRIMITIVE-FIXED-EDGE-MULTIPLICITY",
@@ -810980,12 +811798,21 @@
           ],
           "dependencies": [
             "ARITH-ERDOS943-UNIT-RATIONAL-RECONSTRUCTION",
-            "ARITH-ERDOS943-RATIONAL-RECONSTRUCTION-WITH-MULTIPLICITY"
+            "ARITH-ERDOS943-RATIONAL-RECONSTRUCTION-WITH-MULTIPLICITY",
+            "ARITH-ERDOS943-SHORT-WITNESS-KERNEL-PAIR-BOUND",
+            "ACRC-EXACT-LONG-CAPACITY-IMPLIES-FULL-PAIR-SAVING-PROPOSITION",
+            "ACRC-FULL-PAIR-SAVING-IMPLIES-EXACT-LONG-CAPACITY-PROPOSITION",
+            "PC4-PENCIL-SAVING-IMPLIES-FULL-SAVING-PROPOSITION",
+            "PC4-FULL-SAVING-IMPLIES-PENCIL-SAVING-PROPOSITION",
+            "ACRC-LONG-COVER-TO-FULL-PAIR-SAVING-IMPLICATION"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS943-LONG-COMPLEMENT-KERNEL-PAIR-SAVING",
             "GAP-ARITH-ERDOS943-POINTWISE-KERNEL-PAIR-SAVING",
-            "GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-POINTWISE"
+            "GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-POINTWISE",
+            "GAP-ARITH-ERDOS943-POSITIVE-SAVING-ACTUAL-CURVE-CAPACITY",
+            "GAP-ARITH-ERDOS943-CONTACT-FOUR-PENCIL-FREQUENCY",
+            "GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER"
           ],
           "statements": [
             {
@@ -814918,7 +815745,7 @@
         },
         {
           "path": "arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md",
-          "sha256": "4685c3795d5be77d7d82357a3719df4780ad6a0a59c56067cc5cebed7ef1b2c1",
+          "sha256": "698f26c0e69fbea7e27405a838e6885d6bf08ad787df2497a418b903118a8f98",
           "claims": [
             "ARITH-ACTUAL-PRIME-SPLITTING-DECOMPOSITIONS",
             "ARITH-PRIME-STAR-LOCAL-FACTORS",
@@ -814936,10 +815763,22 @@
             "EXT-FBS-HALUPCZOK-SHORT-PRIME-PAIRS",
             "EXT-PRIME-HILBERT-CLASSFIELD",
             "ARITH-PRIME-MINUS23-CLASS-GROUP",
-            "EXT-HL-SIEGEL-WALFISZ"
+            "EXT-HL-SIEGEL-WALFISZ",
+            "ARITH-PRIME-BASIS-DICHOTOMY",
+            "ARITH-EISENSTEIN-POINTWISE-ROUGH-SHELL",
+            "ARITH-EISENSTEIN-POINTWISE-LEASTNESS-REDUCTION"
           ],
           "gaps": [
-            "GAP-PRIME-AP-BINARY-EVERY-TARGET"
+            "GAP-PRIME-AP-BINARY-EVERY-TARGET",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-EVERY-TARGET",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-SIX-LOWER-COUNT",
+            "GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT",
+            "GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN",
+            "GAP-ARITH-EISENSTEIN-LEAST-PRIME-PAIR-POINTWISE",
+            "GAP-ARITH-EISENSTEIN-ROUGH-PAIR-MODULUS-POINTWISE",
+            "GAP-ARITH-EISENSTEIN-ROUGH-PROPER-DIVISOR-POINTWISE",
+            "GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER"
           ],
           "statements": [
             {
@@ -819459,7 +820298,7 @@
         },
         {
           "path": "arithmetic/TWIN_CORRELATION_DOUBLING_AND_DILATION.md",
-          "sha256": "a6f1e8e7869b57cc419bf55da28affc7c9a8560dbd6bfc07183721cf99ca8dd2",
+          "sha256": "3eb095f6b24106c383b713374c246ee35da93612e551cbee2de159eba092b916",
           "claims": [
             "ARITH-SQUAREFREE-TWIN-DOUBLING-CRITERION",
             "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION",
@@ -819473,11 +820312,15 @@
             "EXT-CHEN-QUANTITATIVE-TWIN-ALMOST-PRIMES",
             "EXT-CLASSICAL-BOMBIERI-VINOGRADOV-PRIME-COUNTS",
             "EXT-HL-SIEGEL-WALFISZ",
-            "EXT-ROSSER-SCHOENFELD-MERTENS-PRODUCT"
+            "EXT-ROSSER-SCHOENFELD-MERTENS-PRODUCT",
+            "ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-EXTRACTION",
+            "ARITH-SQUAREFREE-TWIN-SMALL-COFACTOR-REDUCTION"
           ],
           "gaps": [
             "GAP-ARITH-SQUAREFREE-TWIN-HIGHER-ORDER-SIGN",
-            "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE"
+            "GAP-ARITH-SQUAREFREE-TWIN-SIGNED-COFACTOR-ESTIMATE",
+            "GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY",
+            "GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER"
           ],
           "role": "proof",
           "explanation": "Doubling and higher-order coefficient signs, a large-divisor reduction and a reweighting obstruction to shift transfer, quantitative cofactor truncation, and the scope of the marked graph.",
@@ -958199,7 +959042,8 @@
           ],
           "gaps": [
             "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
-            "GAP-JONES-NONSPLIT-UNKNOT-BAND"
+            "GAP-JONES-NONSPLIT-UNKNOT-BAND",
+            "GAP-JONES-UNKNOTTING-NUMBER-ONE"
           ]
         },
         {
@@ -1007680,25 +1008524,52 @@
             "JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION",
             "JAC-MAX11-MOMENTUM-FRAME-ORDER-OBSTRUCTION",
             "EXT-JC2-MAX11-LEAN-CLASSICAL-INTERFACES",
-            "EXT-HC4-JC2-LEAN-POLYNOMIAL-INVERSE-EQUIVALENCE"
+            "EXT-HC4-JC2-LEAN-POLYNOMIAL-INVERSE-EQUIVALENCE",
+            "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+            "JAC-DIX-COMMON-FRAME-TESTS-EXCLUDED-IN-TWO-DIRECTIONS"
           ],
           "dependencies": [
             "EXT-JC2-NAGATA-PRIME-TOTAL-DEGREE-GCD",
             "DIX-ORDER-TWELVE-FORTY-TWO-PLANAR-DIFFERENTIAL-ORDER-ALGEBRA",
             "JAC-PLANE-SIX-SHEET-IMMERSED-TRANSPOSITION-FOLD-DEGREE60",
             "GOAL-JC2",
-            "GOAL-HC4"
+            "GOAL-HC4",
+            "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE",
+            "JAC-MAX11-SIX-SHEET-FOLD-LONGITUDINAL-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-JC2-MAX11-GGV-ENDPOINT-INTERFACE",
             "GAP-JC2-MAX11-COMMON-SOURCE-FRAME",
             "GAP-JC2-EXTERNAL-CUSP-FILTRATION-TRANSFER",
             "GAP-JC2-EXTERNAL-MINIMAL-RAMIFICATION-POSITIVITY",
-            "GAP-JC2-EXTERNAL-SIX-SHEET-GENUS-ONE-SOURCE"
+            "GAP-JC2-EXTERNAL-SIX-SHEET-GENUS-ONE-SOURCE",
+            "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"
           ],
-          "statements": [],
+          "statements": [
+            {
+              "locator": "Proposition (minimum over target coordinates).** For any planar",
+              "kind": "proposition",
+              "line": 75,
+              "title": "Proposition (minimum over target coordinates).** For any planar",
+              "nodes": [
+                "JAC-DIX-MOMENTUM-FRAME-MINIMUM-42"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Open question (common source frame).** Can one put an identified",
+              "kind": "open question",
+              "line": 107,
+              "title": "Open question (common source frame).** Can one put an identified",
+              "nodes": [
+                "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
           "explanation": "Pinned external theorem interfaces and verification receipts, two fixed-frame transfer limits, and open requirements for importing the geometric claims.",
-          "sha256": "02c1793a5086c23f50eecf2970291049279ad244949af6f0707b52903e9e2a57"
+          "sha256": "eadc56941240f436a5a536db204a42811b49092e39f29d1e72ef83155c74c235"
         },
         {
           "path": "plurality-stability/check_tetrahedral_weighted_gap.py",
@@ -1064773,7 +1065644,9 @@
             "GAP-EIT-ELLIPTIC-MIXED-SLOPE-COLLISION-COMPARISON",
             "GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS",
             "GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST",
-            "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER"
+            "GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER",
+            "GAP-EIT-TATE-OVER-EULER-SQUARE",
+            "GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE"
           ],
           "statements": [
             {

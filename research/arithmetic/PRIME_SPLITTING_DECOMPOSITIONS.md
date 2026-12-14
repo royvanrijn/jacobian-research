@@ -401,6 +401,46 @@ Zero is padding, so this basis order means at most the stated number
 of positive prime summands. Without that convention no fixed number
 of primes \(1\bmod L\) covers every integer residue.
 
+### Four sufficient tests at modulus six
+
+For \(N\equiv2\bmod 6\), consider the assertion that **every**
+sufficiently large such \(N\) has a representation by two primes
+in \({\cal P}_6\). By PrimeBasisDichotomy it is equivalent to
+asymptotic basis order seven for \(\{0\}\cup{\cal P}_6\).
+The following tests all suffice. In each case the shell counts
+ordered pairs with squarefree product and all prime factors
+\(1\bmod6\), so positivity of its prime-pair count gives the required
+representation, even with distinct primes. The converse would need
+control of the other cells or of the roughness cutoff.
+
+* At \(\eta=0.116\), the [least-prime inequality (5)](EISENSTEIN_POINTWISE_LEASTNESS.md#signed-reduction-and-the-leastness-budget)
+  gives \(G_N\ge0.0006R_N\) after the two marginal losses.
+  The pointwise lower estimate there applies since \(0.116<1/(2\cdot4.267)\).
+  This test even gives \(G_N\gg N\mathfrak S(N)/(\log N)^2\).
+* At \(\eta=1/5\), a strictly positive right side in the
+  [proper-divisor inequality (5)](EISENSTEIN_ROUGH_FACTOR_DISTRIBUTION.md#what-the-normalization-changes)
+  with unit weights suffices since the half-weighted divisor count
+  majorizes the composite indicator.
+* For the [pair-product marks](EISENSTEIN_DIVISOR_MODULUS.md),
+  the analogous majorant in (1) gives \(G_N\ge R_N-2L_N+2V_N\).
+  Use the single and pair terms of the same admissible mark on the
+  same value-normalized shell. Positivity on that shell suffices.
+* At \(\eta=1/3\), the [lattice one-mark identity (1)](EISENSTEIN_ROUGH_ONE_MARK.md)
+  gives \(144(A_{11}-4A_{22})\). A positive margin forces \(A_{11}>0\).
+
+Each test requires its pointwise sign on the whole tail. A positive
+limiting margin outside a small exceptional set does not establish
+the order. The modulus-six conclusion leaves (P.9) and the general
+fixed-modulus question open. For instance, two primes congruent to
+\(7\bmod12\) also sum to \(2\bmod12\).
+
+For modulus twelve the predicted asymptotic (P.10), if proved for all
+sufficiently large admissible targets, would give order thirteen.
+Indeed, each factor for \(p\ge5\) is at least \(1-1/(p-1)^2\),
+whose product is strictly positive by convergence of the sum of
+the deficits. A correction to the leading constant alone need not
+decide existence.
+
 ## 5. Why the semigroup theorem does not isolate primes
 
 The \(C_{12}+C_{12}\) count has logarithmic scale \(N/(\log N)^{3/2}\);
