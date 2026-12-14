@@ -2267,6 +2267,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Retuned exponent for a positive powerful fraction | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Erdős 943 upper bound and uniform bounded differences in Lean | Internal result | proved | [Source](formal/square-full/README.md) |
 | Two terms for arithmetic progressions of powerful numbers | Internal result | proved | [Source](ERDOS_937_POWERFUL_PROGRESSIONS.md) |
+| Prime valuations and descent between Collatz peaks | Internal result | proved | [Source](COLLATZ_PEAK_HEIGHTS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

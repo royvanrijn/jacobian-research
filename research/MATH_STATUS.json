@@ -129989,6 +129989,36 @@
               "locator": "thm:count"
             }
           ]
+        },
+        {
+          "id": "ARITH-COLLATZ-PEAK-DESCENT",
+          "title": "Prime valuations and descent between Collatz peaks",
+          "scope": "Fixed separate prime-power contributions cannot give strict descent. For each fixed L the integer height from the next L peaks drops by one on every rise and has an exponentially small but positive density of non-descents among odd starting values. This is a one-step count, with no orbitwise conclusion.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+              "sha256": "657693c09135d0d774cb1d1a3b8b1c0d451a22f733029a16096e233e292133dd",
+              "locator": "Five-step obstruction and density theorem"
+            },
+            {
+              "path": "arithmetic/verify_collatz_peak_heights.py",
+              "sha256": "24a09400a53d8cd68e03aefcd71ebc8492592f29b41e20b7a141b6e34ac07bf8",
+              "locator": "Two path certificates, finite trajectory checks and rational density intervals"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+          "checker": "arithmetic/verify_collatz_peak_heights.py",
+          "artifact_hash": "sha256:24a09400a53d8cd68e03aefcd71ebc8492592f29b41e20b7a141b6e34ac07bf8",
+          "evidence": [],
+          "proof_type": "Five-step obstruction and density theorem",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
         }
       ],
       "open_questions": [
@@ -409598,6 +409628,23 @@
         "formal_verification": false,
         "external_review": false,
         "independent_replay": false
+      },
+      {
+        "id": "ARITH-COLLATZ-PEAK-AFFINE",
+        "title": "Exact affine map between odd Collatz peaks",
+        "scope": "For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+            "sha256": "657693c09135d0d774cb1d1a3b8b1c0d451a22f733029a16096e233e292133dd",
+            "locator": "Encoding a rising run, affine formula and residue classes"
+          }
+        ]
       }
     ],
     "implications": [
@@ -644904,6 +644951,20 @@
           "sha256": "8f9c2d40133c782138a54359b99f1e2529d78e79838744bc9d07d8866ac08ff9",
           "locator": "Sections 5.1 to 5.4, matches and three critical values"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PEAK-DESCENT",
+        "conclusion": "ARITH-COLLATZ-PEAK-DESCENT",
+        "premises": [
+          "ARITH-COLLATZ-PEAK-AFFINE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+          "sha256": "657693c09135d0d774cb1d1a3b8b1c0d451a22f733029a16096e233e292133dd",
+          "locator": "Five-step obstruction and density theorem"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -742741,6 +742802,27 @@
               ],
               "locator": "Minus family, descent of real multiplication and monodromy at infinity",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-TAO-SYRACUSE",
+          "title": "Almost all orbits of the Collatz map attain almost bounded values",
+          "citation": "T. Tao, arXiv:1909.03562, (1.1) and Proposition 1.9.",
+          "urls": [
+            "https://arxiv.org/pdf/1909.03562"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+              "nodes": [
+                "ARITH-COLLATZ-PEAK-AFFINE",
+                "ARITH-COLLATZ-PEAK-DESCENT"
+              ],
+              "locator": "Syracuse map and valuation distribution for approximately uniform starting residues",
+              "role": "context"
             }
           ]
         }
@@ -1040902,6 +1040984,44 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed bounds for path costs, face sizes, radial area, angular deviations, prices and propagation."
+        },
+        {
+          "path": "arithmetic/COLLATZ_PEAK_HEIGHTS.md",
+          "sha256": "657693c09135d0d774cb1d1a3b8b1c0d451a22f733029a16096e233e292133dd",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-PEAK-AFFINE",
+            "ARITH-COLLATZ-PEAK-DESCENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Every rise decreases \\(V_L\\) by one. The density",
+              "kind": "theorem",
+              "line": 41,
+              "title": "Theorem.** Every rise decreases \\(V_L\\) by one. The density",
+              "nodes": [
+                "ARITH-COLLATZ-PEAK-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Prime-power obstruction and fixed-length density estimate only."
+        },
+        {
+          "path": "arithmetic/verify_collatz_peak_heights.py",
+          "sha256": "24a09400a53d8cd68e03aefcd71ebc8492592f29b41e20b7a141b6e34ac07bf8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-PEAK-DESCENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact trajectory examples and tails of the density sums."
         }
       ]
     },
