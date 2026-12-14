@@ -352,4 +352,3 @@ subtracting .049, normalized by the sum of squared deviations.
 All six minima exceed .04946. It also checks the analytic
 allowances and the proposed finer mesh's rounding cost. It does
 not verify prices for that mesh.
-

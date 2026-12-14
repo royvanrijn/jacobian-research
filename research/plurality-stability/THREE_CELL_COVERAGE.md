@@ -561,6 +561,12 @@ are fixed across the band. Conditional averaging controls all
 angular harmonics at once. The comparison excludes the DO5
 48-shell example and a neighborhood in the measured averages.
 The sign of (3) on the full realizable set remains open.
+[BWP1–BWP2](THREE_CELL_BERNSTEIN_WIDTH_PRICES.md) allow
+arbitrary radial dependence on [.9025,.92]. One integrated
+width rounding cost at most .004 E suffices for exclusion.
+At .92 the threshold .0069 E suffices for row 16 under the
+SH2 lower bound. Six systems on a finer width grid would remove
+the cost hypothesis. Their feasibility remains open.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region
