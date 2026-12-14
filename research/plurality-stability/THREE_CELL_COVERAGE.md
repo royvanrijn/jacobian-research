@@ -436,6 +436,16 @@ same comparison forces a connected core of diameter at most
 disjointly for \(25b\) through passages of diameter at most
 \(.00025b\). Cycles with shorter continuations remain open.
 
+[PF1–PF3](THREE_CELL_PRINCIPAL_FACES.md) remove the no-cycle
+hypothesis of TVP1 for \(0<h\le .0001\). Under both minimum-ratio
+comparisons an adjusted tie within .00002 of zero suffices for
+rigidity. For \(.0000174\le h\le .0001\), even without a central
+tie, clipping at a generic radius in \((10.99,11)\) and absorbing
+minor faces deletes less than .000262 Gaussian length and leaves
+three paths between two vertices. With the central tie, the other
+vertex is beyond radius 3.18 and all three original incident
+faces reach infinity. Locating the tie remains open above GP3.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
