@@ -130349,6 +130349,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXTREME-COUNTS",
+          "title": "Delay after the extreme Collatz odd counts meet",
+          "scope": "For L consecutive starts and m=ceil(log2 L), at J=768m pick the classes of smallest and largest odd count. The excess fusion delay after their first count tie has tail O(sqrt(m/(s+1))) at s. This also holds conditional on any m initial bits. Uses Leen scalar estimates.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+              "locator": "Theorem (extreme counts)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_early_fusion.py",
+              "sha256": "d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+              "locator": "Finite exit Green equations, stopped signed gaps and aligned fusion enumeration"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "checker": "arithmetic/verify_collatz_early_fusion.py",
+          "artifact_hash": "sha256:d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-RANGE-TIME-LAW",
+          "title": "A conditional law for Collatz fusion on the observed range scale",
+          "scope": "For m=ceil(log2 L) and count range G at step 768m, fusion time divided by max(1,G)^2 has limiting survival erf(1/sqrt(u)) at u>0, conditionally in L1. The Haar capacity equals 2 E G/sqrt(pi) up to O(sqrt(m)). Uses the cited Leen and Weaver theorems. No convergence of G/m is asserted.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+              "locator": "Theorem (conditional time law)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_early_fusion.py",
+              "sha256": "d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+              "locator": "Finite exit Green equations, stopped signed gaps and aligned fusion enumeration"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "checker": "arithmetic/verify_collatz_early_fusion.py",
+          "artifact_hash": "sha256:d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-EARLY-FUSION",
+          "title": "Early simultaneous Collatz fusion by reducing the count range",
+          "scope": "For m=ceil(log2 L) large and t>=C m log m, the probability of counted fusion by t is at least exp(-C(1+m^2/t)) and at most min(1,2 exp(-c m^2/t)), uniformly over the first m bits. Uses the scalar estimates and class contraction, independently of the conditional clock law.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+              "locator": "Theorem (early fusion)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_early_fusion.py",
+              "sha256": "d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+              "locator": "Finite exit Green equations, stopped signed gaps and aligned fusion enumeration"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "checker": "arithmetic/verify_collatz_early_fusion.py",
+          "artifact_hash": "sha256:d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-LARGE-BLOCKS",
+          "title": "Simultaneously terminating binary blocks up to c D/log D bits",
+          "scope": "At every sufficiently large bit length D, uniformly for prescribed leading words of length up to 0.12 log2 D, the fraction of shared higher words whose 2^k continuations merge by floor(D/2) and reach one is at least exp(-C(1+k^2/D)) for k<=c D/log D. This is a positive fraction at each fixed multiple of sqrt(D). Full Collatz convergence remains open.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+              "locator": "Corollary (large variable blocks)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_early_fusion.py",
+              "sha256": "d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+              "locator": "Finite exit Green equations, stopped signed gaps and aligned fusion enumeration"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "checker": "arithmetic/verify_collatz_early_fusion.py",
+          "artifact_hash": "sha256:d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
         }
       ],
       "open_questions": [
@@ -647358,6 +647478,64 @@
           "locator": "BNE3, from the maximizer to the value comparison"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXTREME-COUNTS",
+        "conclusion": "ARITH-COLLATZ-EXTREME-COUNTS",
+        "premises": [
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+          "locator": "Theorem (extreme counts)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RANGE-TIME-LAW",
+        "conclusion": "ARITH-COLLATZ-RANGE-TIME-LAW",
+        "premises": [
+          "ARITH-COLLATZ-EXTREME-COUNTS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+          "locator": "Theorem (conditional time law)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EARLY-FUSION",
+        "conclusion": "ARITH-COLLATZ-EARLY-FUSION",
+        "premises": [
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+          "locator": "Theorem (early fusion)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LARGE-BLOCKS",
+        "conclusion": "ARITH-COLLATZ-LARGE-BLOCKS",
+        "premises": [
+          "ARITH-COLLATZ-EARLY-FUSION",
+          "ARITH-COLLATZ-UNIFORM-COMPLETIONS",
+          "ARITH-COLLATZ-ALIGNED-FAILURE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+          "locator": "Corollary (large variable blocks)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -745503,6 +745681,56 @@
                 "ARITH-COLLATZ-BLOCK-TAIL"
               ],
               "locator": "Section 2, Remaining absorption from a scalar state with fractional exponent 1/2, and Fresh fair labels and exact cylinders",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "nodes": [
+                "ARITH-COLLATZ-EXTREME-COUNTS",
+                "ARITH-COLLATZ-RANGE-TIME-LAW",
+                "ARITH-COLLATZ-EARLY-FUSION"
+              ],
+              "locator": "Sections 2 and 7, holding, scalar survival and return moments, boundary rewards, harmonic capacity",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEEN-FAMILY-GEOMETRY",
+          "title": "Late synchronization and the geometry of Collatz families",
+          "citation": "David Leen, Zenodo, version 1, DOI 10.5281/zenodo.23268753.",
+          "urls": [
+            "https://doi.org/10.5281/zenodo.23268753"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "nodes": [
+                "ARITH-COLLATZ-RANGE-TIME-LAW"
+              ],
+              "locator": "Section 5, exact fixed-family synchronization capacity for distinct integer offsets",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WEAVER-CONDITIONAL-CLOCK",
+          "title": "Conditional clocks and source couplings for Collatz synchronization",
+          "citation": "Lyapunov Weaver, rStation, paper 13, v1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/13/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+              "nodes": [
+                "ARITH-COLLATZ-RANGE-TIME-LAW"
+              ],
+              "locator": "Lemma 7, equation (25) on the clock given survival, and Theorem 10 for comparison",
               "role": "mathematical_input"
             }
           ]
@@ -1044354,6 +1044582,82 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar margins for the disk tests, packing, normal variation, transport, local fit and continuation in BNE1–BNE3."
+        },
+        {
+          "path": "arithmetic/COLLATZ_EARLY_FUSION.md",
+          "sha256": "1b4d7d50f2a41723b02576581c607e26f40ad1a6307374841ecc384b758c8a7d",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-EXTREME-COUNTS",
+            "ARITH-COLLATZ-RANGE-TIME-LAW",
+            "ARITH-COLLATZ-EARLY-FUSION",
+            "ARITH-COLLATZ-LARGE-BLOCKS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-BLOCK-TAIL",
+            "ARITH-COLLATZ-ALIGNED-FAILURE",
+            "ARITH-COLLATZ-UNIFORM-COMPLETIONS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (extreme counts).** Let \\(G=g_J\\). At \\(J\\) sort the",
+              "kind": "theorem",
+              "line": 106,
+              "title": "Theorem (extreme counts).** Let \\(G=g_J\\). At \\(J\\) sort the",
+              "nodes": [
+                "ARITH-COLLATZ-EXTREME-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (conditional time law).** For every \\(u>0\\),",
+              "kind": "theorem",
+              "line": 164,
+              "title": "Theorem (conditional time law).** For every \\(u>0\\),",
+              "nodes": [
+                "ARITH-COLLATZ-RANGE-TIME-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (early fusion).** There are absolute \\(c,C,C_0>0\\) such",
+              "kind": "theorem",
+              "line": 276,
+              "title": "Theorem (early fusion).** There are absolute \\(c,C,C_0>0\\) such",
+              "nodes": [
+                "ARITH-COLLATZ-EARLY-FUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (large variable blocks).** At every sufficiently large",
+              "kind": "corollary",
+              "line": 392,
+              "title": "Corollary (large variable blocks).** At every sufficiently large",
+              "nodes": [
+                "ARITH-COLLATZ-LARGE-BLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Range reduction and early fusion, the conditional clock law and its separate inputs, and a transfer to large aligned blocks."
+        },
+        {
+          "path": "arithmetic/verify_collatz_early_fusion.py",
+          "sha256": "d91f004ef3630717c83ff59bc54a5dfaeb90cfd3f22e090f056139f0fb997a0e",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-EXTREME-COUNTS",
+            "ARITH-COLLATZ-EARLY-FUSION",
+            "ARITH-COLLATZ-LARGE-BLOCKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite stopped inversions, walk estimates, and aligned blocks at deadline 22 only."
         }
       ]
     },

@@ -2279,6 +2279,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Polynomial capacity of append rules with bounded odd counts | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
 | Uniform lower density in shrinking relative windows for Collatz basins | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
 | Prescribed linear suffixes and separated variable bits in Collatz basins | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
+| Delay after the extreme Collatz odd counts meet | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
+| A conditional law for Collatz fusion on the observed range scale | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
+| Early simultaneous Collatz fusion by reducing the count range | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
+| Simultaneously terminating binary blocks up to c D/log D bits | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

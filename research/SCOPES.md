@@ -93152,6 +93152,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
+### ARITH-COLLATZ-EXTREME-COUNTS
+
+[Delay after the extreme Collatz odd counts meet](arithmetic/COLLATZ_EARLY_FUSION.md)
+
+**Exact scope:** For L consecutive starts and m=ceil(log2 L), at J=768m pick the classes of smallest and largest odd count. The excess fusion delay after their first count tie has tail O(sqrt(m/(s+1))) at s. This also holds conditional on any m initial bits. Uses Leen scalar estimates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-RANGE-TIME-LAW
+
+[A conditional law for Collatz fusion on the observed range scale](arithmetic/COLLATZ_EARLY_FUSION.md)
+
+**Exact scope:** For m=ceil(log2 L) and count range G at step 768m, fusion time divided by max(1,G)^2 has limiting survival erf(1/sqrt(u)) at u>0, conditionally in L1. The Haar capacity equals 2 E G/sqrt(pi) up to O(sqrt(m)). Uses the cited Leen and Weaver theorems. No convergence of G/m is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-EARLY-FUSION
+
+[Early simultaneous Collatz fusion by reducing the count range](arithmetic/COLLATZ_EARLY_FUSION.md)
+
+**Exact scope:** For m=ceil(log2 L) large and t>=C m log m, the probability of counted fusion by t is at least exp(-C(1+m^2/t)) and at most min(1,2 exp(-c m^2/t)), uniformly over the first m bits. Uses the scalar estimates and class contraction, independently of the conditional clock law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-LARGE-BLOCKS
+
+[Simultaneously terminating binary blocks up to c D/log D bits](arithmetic/COLLATZ_EARLY_FUSION.md)
+
+**Exact scope:** At every sufficiently large bit length D, uniformly for prescribed leading words of length up to 0.12 log2 D, the fraction of shared higher words whose 2^k continuations merge by floor(D/2) and reach one is at least exp(-C(1+k^2/D)) for k<=c D/log D. This is a positive fraction at each fixed multiple of sqrt(D). Full Collatz convergence remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
