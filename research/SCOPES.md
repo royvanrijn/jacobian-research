@@ -103255,6 +103255,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof.
 
+### CM-SQRT-HYPERGEOMETRIC-LEVELS
+
+[Square-root bounds for Gauss and Kummer levels with growing parameter degree](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md)
+
+**Exact scope:** For fixed positive m, count prime-field inputs of every level of the p-m truncations of 2F1(m,alpha;beta;x) with alpha and alpha-beta outside F_p and beta equal to 1 or outside F_p, and 1F1(m;beta;x) with beta outside F_p. For actual joint parameter degree D and any integer b>=1 the bound is O_m(C^b sqrt(p)+p/D^b). This gives O_{m,delta}(sqrt(p)) for D>=p^delta and p^(1/2+o(1)) whenever D tends to infinity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded.
+
+### CM-SQRT-EXPONENTIAL-PROGRESSIONS
+
+[Square-root bounds on progressions for the finite exponential](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md)
+
+**Exact scope:** On a geometric progression of distinct nonzero prime-field inputs, agreement of the finite exponential with one rational function of bounded height has length O_h(sqrt(p)) if it holds throughout. The bound also applies to simultaneous bounded-height targets for at least ceil(p^(1/4)) distinct nonzero scales.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -103430,7 +103458,9 @@ Tracked obligations from the catalogue:
 | CM-RM-DELANNOY-BLOCKS | claim | proved / partial | For any odd prime p, D_n is the sum over partitions of the base-p digits into consecutive blocks of products of weights c(w) divisible by p^(length(w)−1). In low-to-high order c(a)=D_a and c(a,b)=D_{a+pb}−D_aD_b. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts |
 | CM-RM-DELANNOY-TWO-DIGITS | claim | proved / partial | For an odd prime p, if p divides D_a and D_b with 0≤a,b<p then both F′_a(2), F′_b(2) are units and D_{a+pb}/p ≡ −F′_b(2)/F′_a(2) mod p. Equal or complementary digits give −1. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Lemma (two digits), factorial expansion and Wronskian in (2); [foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py](foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py): check_digits, 115 ordered pairs at odd primes through 109 |
 | CM-RM-QUARTER-RESIDUAL-TEST | claim | proved / partial | For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, if U,V and the normalized cusp solution Y are integral and m≥n, the valuation of the residual of the truncation before n is at most 2 floor(log_p m)+v([u^m]Y). The residual uses the Gauss valuation at zero. | [foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md): Lemma (two integrations) |
+| CM-SQRT-SIMULTANEOUS-VALUES | claim | proved / partial | For the systems and height test (2), any number of rational targets of height at most h has O(L+p/M) common prime-field inputs under (5), using M distinct sums in degree at most c. The constant is absolute. | [foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md): Proposition (simultaneous values) and (6) |
 | CM-TRUNCATED-TWO-VARIABLES | claim | proved / partial | For (4) with κ≠0 every bounded-degree nonzero polynomial condition on H,H′ has O_s(p^(4/5)) solutions on a fractional linear Frobenius graph. The homogeneous case holds under the nonzero residue and height hypotheses of the proposition with the coefficient degree also fixed. | [foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md): Proposition (two variables) |
+| CM-SQRT-ORBIT-SUMS | claim | proved / partial | Over F_p with p at least 17, for every positive integer b there is a positive integer c at most C_0^b such that the c-fold sumset of any length-D orbit under a linear automorphism has size at least min(D^b,sqrt(p)). | [foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md): Lemma (orbit sums) |
 | EXT-CM-NOOT-MUMFORD-COCHARACTER-COMPARISON | claim | proved / partial | The Hodge–Tate cocharacter for the absolute Hodge realization is conjugate to a splitting of the de Rham Hodge filtration after scalar extension. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors, Noot Proposition 2.2 |
 | CM-NEWTON-ADJOINT-PROJECTIVE-T-VALUATIONS | claim | proved / partial | With all tensors defined and R_i unramified, T_i=1+Tr(Ad) at Frobenius is R_i-rational, with archimedean conjugates in [0,4] and integral away from p. Its valuations are −1 at nonflat active factors, ≥1 at flat active factors of odd residue degree, and ≥0 at the other factors. | [foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md](foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md): Simultaneous local and global Frobenius classes and The local trace at a flat active factor; [../unpublished/cm-newton-polygon-constraints/adjoint.tex](../unpublished/cm-newton-polygon-constraints/adjoint.tex): Determinant parity and the local valuation |
 | CM-RANK-FOUR-TYPE-C2-REAL-DESCENT | claim | proved / partial | The explicit anti-symplectic involution provides canonical real descent and a real point for a Hodge-type component, with the descended polarized family carrying coefficient complex conjugation. | [foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md](foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md): Real descent with the labeled coefficient action |

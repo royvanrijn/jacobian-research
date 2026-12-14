@@ -146498,6 +146498,66 @@
           "verification_note": "Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof."
         },
         {
+          "id": "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+          "title": "Square-root bounds for Gauss and Kummer levels with growing parameter degree",
+          "scope": "For fixed positive m, count prime-field inputs of every level of the p-m truncations of 2F1(m,alpha;beta;x) with alpha and alpha-beta outside F_p and beta equal to 1 or outside F_p, and 1F1(m;beta;x) with beta outside F_p. For actual joint parameter degree D and any integer b>=1 the bound is O_m(C^b sqrt(p)+p/D^b). This gives O_{m,delta}(sqrt(p)) for D>=p^delta and p^(1/2+o(1)) whenever D tends to infinity.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+              "locator": "Theorem (levels), Checking the hypergeometric equations and When the orbit shortens"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_square_root_levels.py",
+              "sha256": "dc556499809bcdb25bb6543219b741035bc3e5f20c63e4389db89016faa49916",
+              "locator": "test_conjugates, test_shortened, test_sums and test_progression"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_square_root_levels.py",
+          "artifact_hash": "sha256:dc556499809bcdb25bb6543219b741035bc3e5f20c63e4389db89016faa49916",
+          "evidence": [],
+          "proof_type": "Theorem (levels), Checking the hypergeometric equations and When the orbit shortens",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded."
+        },
+        {
+          "id": "CM-SQRT-EXPONENTIAL-PROGRESSIONS",
+          "title": "Square-root bounds on progressions for the finite exponential",
+          "scope": "On a geometric progression of distinct nonzero prime-field inputs, agreement of the finite exponential with one rational function of bounded height has length O_h(sqrt(p)) if it holds throughout. The bound also applies to simultaneous bounded-height targets for at least ceil(p^(1/4)) distinct nonzero scales.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+              "locator": "Corollary (geometric progressions)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_square_root_levels.py",
+              "sha256": "dc556499809bcdb25bb6543219b741035bc3e5f20c63e4389db89016faa49916",
+              "locator": "test_conjugates, test_shortened, test_sums and test_progression"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_square_root_levels.py",
+          "artifact_hash": "sha256:dc556499809bcdb25bb6543219b741035bc3e5f20c63e4389db89016faa49916",
+          "evidence": [],
+          "proof_type": "Corollary (geometric progressions)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 checks of differential identities, rank 30 at 211, shortened orbits at 7 and dimension inequalities. The estimates use the written proof. No independent review recorded."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -432231,6 +432291,58 @@
         "evidence_type": "written_proof"
       },
       {
+        "id": "CM-SQRT-SEPARATED-PRODUCTS",
+        "title": "A rational particular solution of height at least p separates selected products",
+        "scope": "For the diagonal affine equations (2) with the stated degree bounds, downward closed first representatives of distinct additive exponent sums (3) give independent products with input powers through a over k(x^p) under (4) and c<p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+            "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+            "locator": "Lemma (separated products)"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-SQRT-SIMULTANEOUS-VALUES",
+        "title": "Count simultaneous rational targets in terms of exponent sums",
+        "scope": "For the systems and height test (2), any number of rational targets of height at most h has O(L+p/M) common prime-field inputs under (5), using M distinct sums in degree at most c. The constant is absolute.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+            "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+            "locator": "Proposition (simultaneous values) and (6)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-SQRT-ORBIT-SUMS",
+        "title": "Repeated sums of any finite cyclic linear orbit grow to square-root size",
+        "scope": "Over F_p with p at least 17, for every positive integer b there is a positive integer c at most C_0^b such that the c-fold sumset of any length-D orbit under a linear automorphism has size at least min(D^b,sqrt(p)).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+            "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+            "locator": "Lemma (orbit sums)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -679528,6 +679640,64 @@
         }
       },
       {
+        "id": "DERIVE-CM-SQRT-SIMULTANEOUS-VALUES",
+        "conclusion": "CM-SQRT-SIMULTANEOUS-VALUES",
+        "premises": [
+          "CM-SQRT-SEPARATED-PRODUCTS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+          "locator": "Proposition (simultaneous values) and (6)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SQRT-ORBIT-SUMS",
+        "conclusion": "CM-SQRT-ORBIT-SUMS",
+        "premises": [
+          "EXT-ABC-PETRIDIS-SUMSET-ITERATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+          "locator": "Lemma (orbit sums)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SQRT-HYPERGEOMETRIC-LEVELS",
+        "conclusion": "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+        "premises": [
+          "CM-SQRT-SIMULTANEOUS-VALUES",
+          "CM-SQRT-ORBIT-SUMS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+          "locator": "Theorem (levels), Checking the hypergeometric equations and When the orbit shortens"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SQRT-EXPONENTIAL-PROGRESSIONS",
+        "conclusion": "CM-SQRT-EXPONENTIAL-PROGRESSIONS",
+        "premises": [
+          "CM-ODE-CONSTANT-SUBSPACES",
+          "CM-SQRT-SIMULTANEOUS-VALUES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+          "locator": "Corollary (geometric progressions)"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -741096,6 +741266,14 @@
               "nodes": [
                 "FACT-ERDOS404-GRADED-GROWTH"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "locator": "Theorem 3.1 in the proof of Lemma (orbit sums)",
+              "role": "mathematical_input",
+              "nodes": [
+                "CM-SQRT-ORBIT-SUMS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -786110,6 +786288,14 @@
                 "CM-ODE-VALUE-COUNT",
                 "CM-ODE-MIXED-CHAINS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "locator": "Page 2",
+              "role": "context",
+              "nodes": [
+                "CM-SQRT-EXPONENTIAL-PROGRESSIONS"
+              ]
             }
           ]
         },
@@ -786152,6 +786338,14 @@
                 "CM-GW-CHARACTERISTIC-ZERO",
                 "CM-GW-SQUARE-IDENTITY",
                 "CM-GW-LOWER-COUNTEREXAMPLE"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "locator": "Theorems 1.1 and 1.4 in v3, withdrawal in v4",
+              "role": "context",
+              "nodes": [
+                "CM-SQRT-HYPERGEOMETRIC-LEVELS"
               ]
             }
           ]
@@ -795782,6 +795976,44 @@
               "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
               "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
               "locator": "Why the matrix test works through Limits and antecedents"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-SQUARE-ROOT",
+          "title": "Simultaneous values, cyclic orbits and growing hypergeometric parameter degree",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+            "CM-SQRT-ORBIT-SUMS",
+            "CM-SQRT-EXPONENTIAL-PROGRESSIONS"
+          ],
+          "application": "Select conjugate products by additive sums of their exponents. A high rational particular solution rules out short pivot relations. Repeated orbit sums and simultaneous targets give square-root estimates.",
+          "novelty_limit": "The comparisons are restricted to the specified parameter ranges and methods. No priority claim.",
+          "remaining_obligation": "Independent review of the pivot, orbit and shortened-orbit arguments remains open. The growing-degree estimate leaves the fixed-degree square-root question open here.",
+          "inspection_scope": "Compared specific statements in the withdrawn hypergeometric preprint and the earlier truncated-function paper. Checked Petridis on arbitrary finite subsets of the additive group of a finite field.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1210-1893",
+              "locator": "Page 2",
+              "statement": "The discussion reports a classical two-thirds estimate for one exponential level."
+            },
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+              "locator": "v3, Theorems 1.1 and 1.4",
+              "statement": "The Gauss question includes lower parameter 1 and the Kummer statement requires a non-prime-field upper parameter. The preprint was withdrawn."
+            },
+            {
+              "paper_id": "REF-ABC-PETRIDIS-PLUNNECKE",
+              "locator": "Theorem 3.1",
+              "statement": "Small sumset growth gives a nonempty subset controlling iterated sums with the same summand."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+              "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+              "locator": "Selecting products by their exponents through A prime-field consequence"
             }
           ]
         }
@@ -1091913,6 +1092145,77 @@
           "explanation": "Separation and value bounds for polynomial differential systems, an exact spectral test and explicit applications."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md",
+          "sha256": "a57993e3796e5ea8edc5ebccf433bf7da9743a83a2d1ec2a697ef65b8b4e946c",
+          "role": "proof",
+          "claims": [
+            "CM-SQRT-SEPARATED-PRODUCTS",
+            "CM-SQRT-SIMULTANEOUS-VALUES",
+            "CM-SQRT-ORBIT-SUMS",
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+            "CM-SQRT-EXPONENTIAL-PROGRESSIONS"
+          ],
+          "dependencies": [
+            "EXT-ABC-PETRIDIS-SUMSET-ITERATION",
+            "CM-ODE-CONSTANT-SUBSPACES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (levels).** For \\(H=G\\) or \\(K\\) in these ranges and any",
+              "kind": "theorem",
+              "line": 28,
+              "title": "Theorem (levels).** For \\(H=G\\) or \\(K\\) in these ranges and any",
+              "nodes": [
+                "CM-SQRT-HYPERGEOMETRIC-LEVELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (separated products).** Let \\(1\\le c<p\\) and",
+              "kind": "lemma",
+              "line": 115,
+              "title": "Lemma (separated products).** Let \\(1\\le c<p\\) and",
+              "nodes": [
+                "CM-SQRT-SEPARATED-PRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (simultaneous values).** Impose \\(H_i(u)=P_i(u)/Q_i(u)\\)",
+              "kind": "proposition",
+              "line": 172,
+              "title": "Proposition (simultaneous values).** Impose \\(H_i(u)=P_i(u)/Q_i(u)\\)",
+              "nodes": [
+                "CM-SQRT-SIMULTANEOUS-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (orbit sums).** Let \\(V\\) be an \\(\\mathbf F_p\\)-space and",
+              "kind": "lemma",
+              "line": 219,
+              "title": "Lemma (orbit sums).** Let \\(V\\) be an \\(\\mathbf F_p\\)-space and",
+              "nodes": [
+                "CM-SQRT-ORBIT-SUMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (geometric progressions).** For fixed \\(h\\), a geometric",
+              "kind": "corollary",
+              "line": 413,
+              "title": "Corollary (geometric progressions).** For fixed \\(h\\), a geometric",
+              "nodes": [
+                "CM-SQRT-EXPONENTIAL-PROGRESSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Separation of selected conjugate products, orbit sumsets, uniform simultaneous targets and applications to truncations and progressions."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1092046,6 +1092349,25 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "An exact coefficient-field matrix test and checks of differential identities, excluded cases and the quotient dimension with opposite scales."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_square_root_levels.py",
+          "sha256": "dc556499809bcdb25bb6543219b741035bc3e5f20c63e4389db89016faa49916",
+          "role": "evidence",
+          "claims": [
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+            "CM-SQRT-EXPONENTIAL-PROGRESSIONS",
+            "CM-SQRT-ORBIT-SUMS",
+            "CM-SQRT-SEPARATED-PRODUCTS",
+            "CM-SQRT-SIMULTANEOUS-VALUES"
+          ],
+          "dependencies": [
+            "CM-ODE-CONSTANT-SUBSPACES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact small cases of the rank, affine shifts, differential equations, exponent sums and dimension inequalities."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19113 claim/source nodes, 15780 implication rules and 149 documented equivalence components. conditional: 109; falsified: 45; open: 702; proved: 18257.
+The graph contains 19118 claim/source nodes, 15784 implication rules and 149 documented equivalence components. conditional: 109; falsified: 45; open: 702; proved: 18262.
 
 The complete endpoint inventory contains 852 records. Curated topic obligation lists omit 116 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12466,6 +12466,8 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-ODE-MIXED-CHAINS](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) | proved | partial | none in declared routes |
 | [CM-ODE-HYPERGEOMETRIC-LEVELS](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) | proved | partial | none in declared routes |
 | [CM-ODE-SPECTRAL-TEST](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) | proved | partial | none in declared routes |
+| [CM-SQRT-HYPERGEOMETRIC-LEVELS](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md) | proved | partial | none in declared routes |
+| [CM-SQRT-EXPONENTIAL-PROGRESSIONS](foundations/extended-geometry/CM_NEWTON_SQUARE_ROOT_LEVELS.md) | proved | partial | none in declared routes |
 | [CM-RM-GEOMETRIC-QUADRATIC-ORDINARY](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-CLOSE-CUSP-BLOCKS](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
@@ -12982,6 +12984,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (972 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (977 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
