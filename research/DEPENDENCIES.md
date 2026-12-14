@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19044 claim/source nodes, 15712 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 695; proved: 18196.
+The graph contains 19050 claim/source nodes, 15720 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18203.
 
 The complete endpoint inventory contains 844 records. Curated topic obligation lists omit 108 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -37,9 +37,9 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 177 | 80 | 2 | 95 | 9 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 396 | 119 | 0 | 277 | 54 | 121 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 396 | 120 | 0 | 276 | 54 | 120 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 844 | 258 | 24 | 562 | 108 | 281 |
+| **Distinct endpoints** | 844 | 259 | 24 | 561 | 108 | 280 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8437,7 +8437,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 223 open; 84 proved / discharged.
+**Computed obligation progress:** 222 open; 84 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -8823,7 +8823,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** In two factors, all three choices of quadratic norm isolate the remaining directions. The missing estimate counts occupied fibres. An integer packing passes the size and overlap tests and admits higher additive lifts, but its labels do not solve the equation at the required height.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.
+
+**Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -11244,6 +11246,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS943-SINGLE-INPUT-CAP](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md) | proved | partial | none in declared routes |
 | [ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 | [ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-ABC-RELATIVE-RADICAL-COUNT](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
+| [ARITH-ABC-MAZUR-COUNTING-EXPONENT](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-DIAGONAL-TAIL](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-TWO-FACTOR-SECANT](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11286,7 +11292,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ABC-SOULE-POINTWISE-AUDIT | verification | open | partial | The torsion recomputation gives degree −13k/2 in Soulé v1 where Proposition 9(vi) asserts at least −3k. Obtain a different proof of the polynomial pointwise bound or repair the argument beyond the rank-two pencil coefficient. | GAP-ARITH-ABC-SOULE-POINTWISE-AUDIT (open) |
 | GAP-ARITH-ABC-TWO-ROLE-EXACT-ODDS-SHIFT-COMPRESSION | mathematical | open | partial | On every balanced near-full sequence of genuine original rows, extract a retained row subfamily whose two distinct denominator roles both have an actual fixed weighted-sum image exponent below its full retained tuple exponent by a fixed margin. For a prescribed good pair or triple sector the analogous two-role assertion suffices under the majority-orientation condition. Keep the three original caps and the true overlap and extraction costs. APC11 and OS4 explain additional exact shift growth when true divisor multiplicity is used. | GAP-ARITH-ABC-TWO-ROLE-EXACT-ODDS-SHIFT-COMPRESSION (open) |
 | GAP-ARITH-ABC-TWO-ROLE-SHIFTED-NUMERATOR-RADICAL-UPPER-EXTRACTION | mathematical | open | partial | On every genuine near-saturating sequence retain at least n^(2/3-eps0) original pairs with all three caps, fixed noncritical shift product for two denominator roles, and joint fresh numerator support <=n^(2/3-Delta). Require Delta>eps0 and enough margin to pay actual shared and old input support outside prescribed pools and the height allowances. Use actual retained pair counts since genericity of arbitrary thin selected sets is not supplied by the anchor discard. | GAP-ARITH-ABC-TWO-ROLE-SHIFTED-NUMERATOR-RADICAL-UPPER-EXTRACTION (open) |
-| GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER | mathematical | open | partial | Can one prove N_1(X) <<_epsilon X^epsilon for primitive positive a+b=c<=X with rad(abc)<c? | GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER (open) |
 | GAP-ARITH-ABC-ZENG-ARITHMETIC-APPLICATION | verification | open | partial | Obtain review outside the project of the arithmetic hypotheses and proof of the FullOC collision inequalities and their application to the 7/12 counting bound. The scoped internal arithmetic review and finite exact replays are recorded. | GAP-ARITH-ABC-ZENG-ARITHMETIC-APPLICATION (open) |
 | GAP-ARITH-AMBIENT-LOCAL-GLOBAL-CONSTANTS | mathematical | open | partial | Refine the sharp-order results G(B),L(B)=Theta(B^3) in actual rational target height to leading asymptotics; the boundary-plane contribution alone need not equal either full count. | GAP-ARITH-AMBIENT-LOCAL-GLOBAL-CONSTANTS (open) |
 | GAP-ARITH-AMBIENT-TARGET-COUNT | mathematical | open | partial | Determine the sharp order or leading asymptotic of the ambient rational Hasse-target count A(B). Current proven bounds are Cphi B^2/logB from below and O(B^3) from above; all-target local solubility has sharp order B^3. | GAP-ARITH-AMBIENT-TARGET-COUNT (open) |
@@ -11454,6 +11459,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ERDOS365-BOUNDED-KERNEL-CORNER | mathematical | proved / discharged | partial | For every fixed D>=1, either sign and epsilon>0, the count of positive solutions of d^3*u^2 +/- 1=v^2*e^3 with squarefree d<=D and v<=X^(1/8) is O_(D,epsilon)(X^(1/8+epsilon)). | none in declared routes |
 | GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT | mathematical | open | partial | Find a smooth genus-three hyperelliptic curve over Q with a rational Weierstrass point and three independent rational Jacobian classes of order three. No requirement of geometric simplicity, exact full torsion or infinitely many curve classes. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open); GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS | mathematical | open | partial | For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)). | GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION (open) |
+| GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER | mathematical | proved / discharged | partial | Can one prove N_1(X) <<_epsilon X^epsilon for primitive positive a+b=c<=X with rad(abc)<c? | none in declared routes |
 | GAP-ARITH-SPLIT-PRIMES-MOD-TWELVE-ORDER-THIRTEEN | mathematical | open | partial | The asymptotic basis order of zero together with all primes congruent to 1 modulo 12 is exactly thirteen. | GAP-PRIME-AP-BINARY-EVERY-TARGET (open); GAP-ARITH-PRIME-AP-MOD-TWELVE-PREDICTED-COUNT (open) |
 | GAP-ARITH-SQUAREFREE-TWIN-POSITIVE-SMALL-PARAMETER | mathematical | open | partial | For some positive t_X=o(1/log log X), prove a positive limiting lower bound for T_X(t_X,t_X)/(t_X^2 X/(log X)^2), or prove convergence on a fixed rescaled real interval to a function whose analytic continuation has positive value at zero. Either would give a quantitative twin-prime lower bound. The former is equivalent to that lower bound by coefficient isolation. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
 | GOAL-ARITH-FIXED-MODULUS-BALANCED | goal | proved | partial | For everyfixedq>=3, all sufficientlylargeN=2modL, L=lcm(2,q), have a+b witha,b inCq andN/3<=a,b<=2N/3. Proved byH={1}modL andtheuniformintervalestimate: main (L/3)cq^2*C_E*J_E(N)*N/log^(2-2/phiq) withrelativeerrorlog^-1/(8192phiq). Foroddq, p1modq isodd and1mod2q, so thesemigroup isexactlythesubgroupcore. Thresholddependsq; no growingq orpower-shortFBS-U conclusion. | none in declared routes |
@@ -12083,7 +12089,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5774 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5780 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

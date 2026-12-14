@@ -1,0 +1,112 @@
+"""Finite integer checks of the local counting identities. Python 3, no imports outside stdlib."""
+from functools import cache
+from itertools import combinations
+from math import gcd, lcm, prod
+
+
+@cache
+def factors(n):
+    assert n > 0
+    p, fs = 2, []
+    while p*p <= n:
+        e = 0
+        while n % p == 0:
+            e += 1
+            n //= p
+        if e:
+            fs.append((p, e))
+        p += 1
+    if n > 1:
+        fs.append((n, 1))
+    return tuple(fs)
+
+
+def rad(n):
+    return prod(p for p, _ in factors(n))
+
+
+def triples(cap):
+    return [(a, w-a, w) for w in range(2, cap+1)
+            for a in range(1, w) if gcd(a, w) == 1]
+
+
+@cache
+def data(row):
+    # Recover the least common square and the cube parts directly.
+    d = prod(p for p, e in factors(prod(row)) if e == 1)
+    W = J = 1
+    for q in row:
+        y = prod(p for p, e in factors(d*d*q) if e % 2)
+        W *= y
+        assert d*d*q % y**3 == 0
+        r = prod(p**((e-3)//2 if e % 2 and e >= 3 else e//2)
+                 for p, e in factors(q))
+        J *= y*r
+    L = rad(prod(row))
+    assert J % L == 0 and J**2 * W == d*d*prod(row)
+    return L, J//L
+
+
+def check_pair(x, y):
+    L, J = data(x)
+    R, K = data(y)
+    g = [gcd(a, b) for a, b in zip(x, y)]
+    G = prod(g)
+    delta = abs(x[0]*y[2] - x[2]*y[0])
+    assert delta > 0 and delta % G == 0
+    assert G <= rad(G)**3 * J*K
+    for k in range(3):
+        H, U, ratios = 1, 1, []
+        for i in range(3):
+            if k == i:
+                continue
+            a, b = x[i]*y[k], y[i]*x[k]
+            assert abs(a-b) == delta and gcd(a, b) == g[i]*g[k]
+            a, b = a//gcd(a, b), b//gcd(a, b)
+            H *= max(a, b)
+            U = lcm(U, rad(a), rad(b), rad(abs(a-b)))
+            ratios.append((a, b))
+        assert H*G*g[k] == prod(max(x[i]*y[k], y[i]*x[k]) for i in range(3) if i != k)
+        assert (L*R//rad(G)*(delta//G)) % U == 0
+        (a, b), (c, d) = ratios
+        assert a*d != b*c
+        if k == 2:
+            # z' = (1-t)/(s-t), z = s z'
+            assert (d-c)*b*y[2] == (a*d-b*c)*y[0]
+            assert (d-c)*a*x[2] == (a*d-b*c)*x[0]
+    return G > rad(G)**3
+
+
+def check_cluster(rows):
+    # gcd of minors, with the three corner contributions divided out.
+    m = gcd(*(abs(x[0]*y[2]-y[0]*x[2]) for x, y in combinations(rows, 2)))
+    corners = prod(gcd(*column) for column in zip(*rows))
+    assert m and m % corners == 0
+    E = m//corners
+    L = lcm(*(data(x)[0] for x in rows))
+    assert (L*E) % lcm(L, rad(m)) == 0
+    # Compute the local contact again in an affine chart. Choose a
+    # coordinate unit in every row, then a parameter vanishing at the mark.
+    for p, v in factors(m):
+        den = next(i for i in range(3) if all(x[i] % p for x in rows))
+        num = next((i for i in range(3) if all(x[i] % p == 0 for x in rows)),
+                   (den+1) % 3)
+        assert num != den
+        t = [x[num]*pow(x[den], -1, p**(v+1)) % p**(v+1) for x in rows]
+        scale = gcd(p**v, *t)
+        assert all(ti % scale == 0 for ti in t)
+        contact = gcd(p**(v+1), *((ti-t[0])//scale for ti in t[1:]))
+        assert contact == gcd(E, p**(v+1))
+    return corners > 1, gcd(E, L) > 1, L % rad(E) != 0
+
+
+if __name__ == "__main__":
+    assert __debug__
+    pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
+    assert check_pair((32, 1, 33), (32, 3, 35))
+    print("pairs, G > rad(G)^3:", len(pairs), sum(pairs))
+    for k in (2, 3, 4):
+        cases = [check_cluster(rows) for rows in combinations(triples(10), k)]
+        totals = tuple(sum(col) for col in zip(*cases))
+        assert all(totals)
+        print("dimension, subsets, corners, overlap, new primes:", k, len(cases), totals)

@@ -3,7 +3,10 @@
 [Quadratic norm spacing](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#spacing-for-two-square-terms-and-a-varying-cube)
 and [averaged amplification](ERDOS_943_RADICAL_AMPLIFICATION.md#charging-only-the-primes-that-occur)
 reduce the two-factor problem to counting isolated solutions in
-a restricted range. **The power saving on this remaining family
+a restricted range. Comparing two transformed fractions further
+[restricts the problem](#the-critical-window-for-two-factors) to
+products of cube factors near the square root of the height.
+**The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
 locates the missing information in the additive equation at the
@@ -177,6 +180,137 @@ tail. The rest have \(W\le X^{3v}\), so the conic estimate on
 \(X^{1/2-\eta}\le W\le X^{3v}\) costs
 \(O_\varepsilon(X^\varepsilon(X^{3v}+X^{1/4+\eta/2}))\).
 Both exponents are below \(1/2\), giving the converse.
+
+## One determinant in two coordinates
+
+There is a way to count isolated points using only \(\mathrm V_2\).
+Use the notation of (2) and put
+\[
+  z=q_1/w,\qquad J=\frac{\prod_i y_i r_i}{L}\in\mathbb N,\qquad
+  \frac{LJ}{w}=\sqrt{\frac{H z(1-z)}{W}}.                        \tag{8}
+\]
+Indeed \(y_i r_i=d_i\sqrt{q_i/y_i}\). The integer \(J\) measures
+the loss in bounding radicals by the available square and cube roots.
+
+**Pair bound.** For \(1\le U\le X,\ Z>0,\ K\ge1,\ 0<u\le1/2\),
+the number of least representatives with
+\[
+ H\le U,\qquad W\ge Z,\qquad J\ge K,\qquad
+                   u\le\min(z,1-z)\le 2u
+\]
+is
+\[
+ \ll_\epsilon 1+ X^\epsilon\frac{U u^{2/3}}{Z K^{4/3}}.         \tag{9}
+\]
+In particular the full balanced range \(W\asymp X^{3/5}\) costs
+\(O_\epsilon(X^{2/5+\epsilon})\), below the square-root threshold.
+This uses neither a class-group mean nor a conjecture on random
+occupancy. The sharper [geometric bound](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#radical-exponents-and-powerful-numbers)
+uses additional input.
+
+**Proof.** Compare two distinct rows, using primes on symbols
+to denote the second row. Set
+\[
+  \Delta=|q_1w'-q'_1w|=ww'|z-z'|,\quad
+  g_i=(q_i,q_i'),\quad G=g_1g_2g_3,\quad
+  M_{ik}=\max(q_iq'_k,q'_iq_k).
+\]
+For each denominator role \(k\) compare both remaining roles
+\(i,j\) via
+\[
+       f_{ik}=\frac{q_i q'_k}{q'_i q_k},\qquad f_{jk}=\frac{q_j q'_k}{q'_j q_k}.
+\]
+All three absolute two-by-two minors equal \(\Delta\) by addition.
+The gcd in \(f_{ik}\) is exactly \(g_i g_k\) by coprimality within
+each row. The three \(g_i\) are pairwise coprime and each divides
+\(\Delta\). The two reduced heights thus have product
+\(M_{ik} M_{jk}/(G g_k)\). Every marked prime outside \(LL'\)
+divides \(\Delta/G\). In particular the joint radical is at most
+\[
+             \frac{LL'}{\operatorname{rad}(G)}\,\frac{\Delta}{G}.
+\]
+The shared determinant is counted once. It is here that the
+additive equation restores information lost in the original average.
+
+The two new coordinates depend dominantly on \(z,z'\).
+For \(k=3\) they are \(s=z/z'\) and \(t=(1-z)/(1-z')\),
+with inverse \(z'=(1-t)/(s-t),\ z=sz'\). Changing the denominator
+permutes the normalized ratios of the three letters and divides
+by a new one, an invertible monomial change. Invert individual
+coordinates as necessary to put them in \((0,1)\). This preserves
+the heights and supports. All these finitely many pullbacks of
+the exceptional polynomial are nonzero after clearing denominators.
+Multiply them and the diagonal equation. Outside its zero set,
+\(\mathrm V_2\) gives simultaneously
+\[
+  \frac{M_{ik} M_{jk}}{G g_k}
+    \ll_\epsilon X^\epsilon \frac{LL'}{\operatorname{rad}(G)}
+                           \frac{\Delta}{G},
+\]
+since each height is at most \(X^2\). Multiply over the three
+choices of \(k\) and take a cube root. The product of the three
+\(M_{ik}\) over unordered pairs is at least
+\(\prod_i q_i q_i'=(ww')^3 z(1-z)z'(1-z')\). It follows that
+\[
+ |z-z'|\gg_\epsilon X^{-\epsilon}\frac{ww'}{LL'}
+     [z(1-z)z'(1-z')]^{2/3}\frac{\operatorname{rad}(G)}{G^{1/3}} .
+\]
+
+It would be wrong simply to drop the last factor. In fact
+\(G/\operatorname{rad}(G)^3\le JJ'\). At a prime of exponent
+\(e\) in \(G\) both matching letters have valuation at least
+\(e\). A valuation \(n\ge1\) contributes
+\(\max(0,\lfloor n/2\rfloor-1)\) to the valuation of \(J\)
+in its row. Twice this contribution at \(e\) is at least \(e-3\).
+For instance two valuations five give equality at this prime.
+Substituting (8) now yields
+\[
+ |z-z'|\gg_\epsilon X^{-\epsilon}
+ \sqrt{\frac{WW'}{HH'}}(JJ')^{2/3}[z(1-z)z'(1-z')]^{1/6}.     \tag{10}
+\]
+On each half of the stated range this gives spacing
+\(\gg_\epsilon X^{-\epsilon}(Z/U)K^{4/3}u^{1/3}\)
+off the fixed polynomial. Any interval shorter than this contains
+boundedly many fractions by interpolation on its Cartesian square.
+The two intervals have length at most \(u\) each. This proves (9).
+
+### The critical window for two factors
+
+Together with the conic estimate below \(W=\sqrt X\), (9) gives
+\(\mathcal L_{>0}(X)\ll_\epsilon X^{1/2+\epsilon}\) and hence
+\(Q(X),A(X)\ll_\epsilon X^{1/2+\epsilon}\). Indeed dyadic intervals
+of \(\min(z,1-z)\ge 1/X\) cost only logarithms. For \(Q\) sum over
+the multipliers \(fb^3\) as in (2), and for \(A\) sum over common
+squares. The first series converges and the second costs at most
+a logarithm.
+
+For fixed \(0<\eta<1/200\) restrict \(F_\eta\) further to
+\[
+ W<X^{1/2+2\eta},\qquad H>X^{1-2\eta},\qquad
+ \min(z,1-z)>X^{-3\eta},\qquad J<X^{2\eta}.                    \tag{11}
+\]
+Write \(F_\eta^*\) for the corresponding maximum. The lower bound
+\(W\ge X^{1/2-\eta}\) still holds. By (9), failures of the four
+tests in (11) cost exponents at most \(1/2-2\eta,\ 1/2-\eta,\
+1/2-\eta,\ 1/2-5\eta/3\), respectively, up to epsilon.
+Thus (2) holds with \(F_\eta^*\) in place of \(F_\eta\) and so
+does the equivalence with a power-saving tail. In particular
+the nonadditive model (7) lies outside this remaining window.
+
+This identifies the loss of this method. In dyadic ranges at
+\(H\asymp X,\ W\asymp\sqrt X,\ z(1-z)\asymp1,\ J=1\),
+the additive term in the conic sum costs \(W\) and the spacing
+estimate costs \(X/W\). Both allow \(\sqrt X\) points. For
+\(d=1,\ y_i\) of exponent \(1/6\) and squarefree roots \(r_i\)
+of exponent \(1/4\) on disjoint supports, the projected counts
+\(I_k\) have exponent \(7/12\), and the ratio \(L/w\) has exponent
+\(1/4\). Even charging a divisor just below the affordable limit
+cannot give a strict saving at these sizes. This is a calculation
+of the bounds, without asserting a family of solutions. A saving
+in (11) from \(\mathrm V_2\) alone remains open. The
+[diagonal blowup](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#the-counting-estimate)
+in dimension three has exponent \(3/2\) on the relative radical
+budget, enough to cross this threshold.
 
 ## Why reweighting cannot supply the missing saving
 

@@ -602,8 +602,11 @@ one may now use \(N_1(Y)\ll_\varepsilon Y^{1/3+\varepsilon}\)
 with the extra two-factor input. There is no new effective
 constant here.
 
-The endpoint \(X^{o(1)}\) for **all** unit-budget triples does
-not follow. For example, three disjoint primes of size near
+This support argument alone does not give the endpoint
+\(X^{o(1)}\) for **all** unit-budget triples. The
+[diagonal argument](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md)
+gives that bound using the geometric truncated inequality on a
+blowup of the square. For example, three disjoint primes of size near
 \(Z^{1/3}\) in different letters leave no smaller positive mass
 to charge. This is a support model, with no assertion that the
 corresponding powers solve the equation. Even a single such
@@ -692,7 +695,10 @@ without the condition on \(J\).
   comparable cube factors the first term of the norm estimate
   also falls short. The [two-factor reduction](SQUAREFULL_TWO_FACTOR_TAIL.md)
   uses all three choices of norm and the full pairwise comparison.
-  A power saving for the number of occupied fibres remains open.
+  The [common determinant](SQUAREFULL_TWO_FACTOR_TAIL.md#one-determinant-in-two-coordinates)
+  saves a power for \(W\ge X^{1/2+\delta}\) at any fixed
+  \(\delta>0\). Counting occupied fibres around \(W=\sqrt X\)
+  with a power saving using just two factors remains open.
 * The [unit count](#the-unit-radical-budget) takes only four-term
   sharp \(abc\) or two marked lines. No dimension choice in (3)
   saves on a pool with disjoint prime support and \(L\) comparable

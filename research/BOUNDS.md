@@ -1155,6 +1155,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ERDOS943-SINGLE-INPUT-CAP | proved | positive weighted square-full pairs with only P capped | P<=X, X>=1, Q unrestricted, u,v,N nonzero integers with gcd(u,v)=1 | upper: O_epsilon((2X rad(gcd(u,N)))^epsilon) |  |
 | ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION | proved | least representatives with H<=X and W>Z | V_2, X>=2, Z>0, 0<eta<1/200, 0<rho<1/2 | upper: O_(eta,rho)(X^(1/2-eta+rho)+sqrt(X) max(1,Z)^(-1/2+rho)+F_eta(X)) |  |
 | ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION | proved | nonadditive labels passing the two-factor support tests | large X, one prescribed M<=X^(1/80), each fixed 0<eta<1/200 | lower: Omega(X^(21/40)/log^3 X) |  |
+| ARITH-ABC-RELATIVE-RADICAL-COUNT | proved | primitive ordered triples with L/gcd(L,F)<=Bc | X>=2, B>=1, fixed A>=0, squarefree F<=X^A, c<=X | upper: O_(A,epsilon)(B X^epsilon) |  |
+| ARITH-ABC-MAZUR-COUNTING-EXPONENT | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | fixed 1<lambda<=3 | upper: O_(lambda,epsilon)(X^(lambda-1+epsilon)) |  |
+| ARITH-SQUAREFULL-DIAGONAL-TAIL | proved | least representatives with H<=X and W>Z | geometric truncated Vojta, X>=2, 1<=Z<=X | upper: O_epsilon(X^epsilon sqrt(X/Z)) |  |
+| ARITH-SQUAREFULL-TWO-FACTOR-SECANT | proved | least representatives with H<=X and W comparable to X^(3/5) | V_2, X>=2 | upper: O_epsilon(X^(2/5+epsilon)) |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
@@ -1845,6 +1849,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | FACT-GAP-TWO-UNIFORM-ZERO-BAND | proved | m \|Im zeta\| | Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), \|Re z\|<=10^(-5), 1.8999<=Im z<=2.1001, all \|xi\| in (E4) at a zero of P_m | upper: 1.062 |  |
 | ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND | proved | Number of parameters | Reduced fractions t of height <=H on LY2 with quadratic field and virtual y-y_5 | upper: O(H^(4/3)) |  |
 | ARITH-ABC-MOVING-BUDGET-ONE-THIRD | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | 0<lambda<1, Y=min(X,exp H_q) with q=max(128001,ceil(64000/(1-lambda))) | upper: O_epsilon(Y^(1/3+epsilon)) |  |
+| ARITH-SQUAREFULL-TWO-FACTOR-CRITICAL-WINDOW | proved | ordered positive square-full triples a+b=c<=X | V_2, X>=2 | upper: O_epsilon(X^(1/2+epsilon)) |  |
 
 ## Comparable improvements
 
