@@ -392,6 +392,55 @@ by \(p^3\) changes the norm exponent from \(f\) to \(f-3\).
 In particular the extra divisibility at a failure cannot be charged
 again on top of the gap.
 
+## The usual Legendre frame can reverse the local sign
+
+The choice of rational frame in the span lemma matters even for
+the sign of the excess over the geometric price. Here is a linked
+control with the same exact sum register. Center the Legendre
+family at \(z=1/2+t\), write \(L=z(1-z)\), and use the
+[horizontal equations](CM_NEWTON_HORIZONTAL_DENOMINATOR_GROWTH.md)
+\(Lu'=-w/4,\ Lw'=-Lu+L'w\) with initial vector \((1,0)\).
+Take three copies. For \(p\ge7\), \(X\le p\le2X-5\), the minimum
+coefficient valuation in **each** order interval \(I\) is
+\[
+  \min_{i\in I} v_p((u_i,w_i))=
+  \begin{cases}
+     -1 & p\equiv1\bmod4,\\
+      1 & p\equiv3\bmod4 .
+  \end{cases}
+\]
+In each case \(i=p\) attains it.
+
+Indeed \(4Lu''=u\), so odd \(u\) and even \(w\) coefficients vanish
+and for even \(n\ge0\)
+\[
+ u_n={\prod_{0\le j<n,\ j\ {\rm even}}(2j-1)^2\over n!},
+ \qquad w_{n+1}={8n-1\over n+1}u_n .
+\]
+For \(n<2p\) there is at most one factor of \(p\) in the factorial.
+At \(n=p-1\) the last formula loses one valuation since \(p\nmid9\).
+If \(p\equiv1\bmod4\) the first even \(j\) with \(p\mid2j-1\)
+is \((3p+1)/2\). Thus \(w_p\) has valuation \(-1\), minimal
+since the denominator of \(w_{n+1}\) divides \((n+1)!\).
+If \(p\equiv3\bmod4\) that first \(j\) is \((p+1)/2\).
+Every relevant even index \(n\) (including \(i-1\) for odd \(i\))
+is at least \(X-1>(p+1)/2\). The squared factor contributes two
+valuations and \(w_p\) has valuation exactly one. This also identifies
+the ordinary and failed classes at good primes by first occurrence.
+
+Both \(T\) and \(S\) have minimum valuation three times the displayed
+minimum, by the nonzero leading term after scaling. In particular
+at the failed places \(P_v(T)-H(T)\le-3\lambda\log p\) **at every
+planar placement**, without any clearing. This is an actual negative
+local term of linear total size along dyadic windows by the prime
+number theorem in progressions. At a single site it is canceled
+to leading order already by the ordinary primes in the same interval.
+Thus a blanket assertion that keeping separate orders can never
+give a negative local term would be false. The example uses linked
+elliptic factors and says nothing about the frequency of one failure
+in the real-cubic problem. It also shows why changing to the frames
+of the lemma can discard arithmetic information.
+
 ## Scope and checks
 
 For rational frames the raw box at an archimedean embedding has
@@ -418,5 +467,6 @@ constant or in ordinary density.
 
 Run `python3 verify_cm_newton_order_registers.py` here for finite
 checks of the pairing spans, integral extraction and row calculation.
-The input systems are synthetic local arrays testing the stated
-block hypotheses, not samples of a Hilbert modular family.
+The arrays for those checks are synthetic. A separate exact rational
+recursion checks the Legendre interval minima at 87 primes in the
+six windows starting at powers of two from 8 through 256.

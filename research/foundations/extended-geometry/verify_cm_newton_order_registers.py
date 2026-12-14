@@ -89,7 +89,45 @@ def check_rows(x, p, b):
         assert soft**2 == sum(p**(a+c) for a, c in product(rows, repeat=2))
 
 
+def check_legendre():
+    # 4 L u'' = u, w = -4 L u' at lambda = 1/2 + t.
+    from fractions import Fraction
+    n = 512
+    u = [Fraction(1), Fraction(0)]
+    for j in range(n):
+        u.append((2*j-1)**2*u[j]/((j+2)*(j+1)))
+    w = [-(j+1)*u[j+1]+(4*(j-1)*u[j-1] if j else 0) for j in range(n)]
+
+    def valuation(z, p):
+        if not z:
+            return float("inf")
+        a, b = abs(z.numerator), z.denominator
+        e = 0
+        while a % p == 0:
+            e += 1
+            a //= p
+        while b % p == 0:
+            e -= 1
+            b //= p
+        return e
+
+    cases = 0
+    for x in (8, 16, 32, 64, 128, 256):
+        for p in range(x, 2*x-4):
+            if any(p % k == 0 for k in range(2, int(p**0.5)+1)):
+                continue
+            expected = 1 if p % 4 == 3 else -1
+            assert valuation(w[p], p) == expected
+            assert min(valuation(z, p) for i in range(x, 2*x)
+                       for z in (u[i], w[i])) == expected
+            cases += 1
+    print(f"Legendre interval minima at {cases} primes OK.")
+
+
 if __name__ == "__main__":
+    if not __debug__:
+        raise SystemExit("Run with assertions enabled.")
+    check_legendre()
     check_pairings()
     for prime in (29, 31, 37, 41, 43):
         check_extraction(24, prime, 2)

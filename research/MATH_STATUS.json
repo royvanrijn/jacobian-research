@@ -137683,20 +137683,20 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
               "locator": "An arithmetic lower bound from marginal types"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
-              "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
-              "locator": "Local order register extraction and pairing spans"
+              "sha256": "2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
+              "locator": "Local order register extraction, pairing spans and Legendre intervals"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
-          "artifact_hash": "sha256:abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "artifact_hash": "sha256:2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
           "evidence": [],
           "proof_type": "An arithmetic lower bound from marginal types",
           "independent_replay": false,
@@ -137713,7 +137713,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
               "locator": "Short windows on a rational base"
             }
           ],
@@ -137738,22 +137738,52 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
               "locator": "The exact mask, two-sided cost of removing the orders and growing distance"
             },
             {
               "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
-              "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
-              "locator": "Local order register extraction and pairing spans"
+              "sha256": "2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
+              "locator": "Local order register extraction, pairing spans and Legendre intervals"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
           "checker": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
-          "artifact_hash": "sha256:abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "artifact_hash": "sha256:2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
           "evidence": [],
           "proof_type": "The exact mask, two-sided cost of removing the orders and growing distance",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN",
+          "title": "Sign reversal for a Legendre order interval",
+          "scope": "In the usual Legendre frame centered at 1/2, each large interior prime in a dyadic window gives minimum valuation −1 or +1 according to its residue modulo four. Three linked copies have a negative local excess of at least 3λ log p in magnitude at failed primes. This is a control outside the real-cubic independence hypotheses.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
+              "locator": "The usual Legendre frame can reverse the local sign"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+              "sha256": "2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
+              "locator": "Local order register extraction, pairing spans and Legendre intervals"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+          "artifact_hash": "sha256:2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
+          "evidence": [],
+          "proof_type": "The usual Legendre frame can reverse the local sign",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -322888,7 +322918,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -323057,7 +323087,7 @@
           },
           {
             "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-            "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+            "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
             "locator": "Marginal heights and finite contraction loss"
           }
         ],
@@ -407959,7 +407989,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-            "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+            "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
             "locator": "The exact mask and its contraction, Theorem A.1"
           }
         ]
@@ -642770,7 +642800,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
           "locator": "An arithmetic lower bound from marginal types"
         }
       },
@@ -642784,7 +642814,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
           "locator": "Short windows on a rational base"
         }
       },
@@ -642800,8 +642830,23 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
           "locator": "The exact mask, two-sided cost of removing the orders and growing distance"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-LEGENDRE-ORDER-SECTOR-SIGN",
+        "conclusion": "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN",
+        "premises": [
+          "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+          "EXT-CM-OAI-ADELIC-COMPARISON"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
+          "locator": "The usual Legendre frame can reverse the local sign"
         }
       }
     ],
@@ -740016,7 +740061,8 @@
               "nodes": [
                 "EXT-CM-OAI-ADELIC-COMPARISON",
                 "CM-RM-ORDER-REGISTER-HEIGHT",
-                "CM-RM-ORDER-CONTRACTION-LOSS"
+                "CM-RM-ORDER-CONTRACTION-LOSS",
+                "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN"
               ],
               "locator": "Theorem A.1, geometric and local price axioms",
               "role": "mathematical_input"
@@ -1037443,12 +1037489,13 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
-          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "sha256": "799c2ac96e9549ae2010c8f1c289d77533dce050520a6d43d5fe5fa5b12402a2",
           "role": "proof",
           "claims": [
             "CM-RM-ORDER-REGISTER-HEIGHT",
             "CM-RM-ORDER-WINDOW-SPAN",
-            "CM-RM-ORDER-CONTRACTION-LOSS"
+            "CM-RM-ORDER-CONTRACTION-LOSS",
+            "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN"
           ],
           "dependencies": [
             "EXT-CM-OAI-ADELIC-COMPARISON",
@@ -1037496,17 +1037543,18 @@
         },
         {
           "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
-          "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "sha256": "2d0dd8cf31acb215bc0164a8cb22f91322b9b08fef0bd634b2a366156822d178",
           "role": "evidence",
           "claims": [
             "CM-RM-ORDER-REGISTER-HEIGHT",
-            "CM-RM-ORDER-CONTRACTION-LOSS"
+            "CM-RM-ORDER-CONTRACTION-LOSS",
+            "CM-RM-LEGENDRE-ORDER-SECTOR-SIGN"
           ],
           "dependencies": [],
           "gaps": [],
           "unmapped_statements": [],
           "statements": [],
-          "explanation": "Finite pairing and synthetic local array regression only."
+          "explanation": "Finite pairing, synthetic array and Legendre interval checks only."
         }
       ]
     },

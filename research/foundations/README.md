@@ -236,6 +236,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Height lower bound for separate order registers | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
 | Uniform span of short horizontal coefficient windows | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
 | Contraction loss for dyadic horizontal tensors | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
+| Sign reversal for a Legendre order interval | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
 
 **Computed obligations:** 16 unresolved; 5 resolved within their exact scope.
 

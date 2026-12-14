@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18332 claim/source nodes, 14974 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17531.
+The graph contains 18333 claim/source nodes, 14975 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17532.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12067,6 +12067,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-RM-ORDER-REGISTER-HEIGHT](foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) | proved | partial | none in declared routes |
 | [CM-RM-ORDER-WINDOW-SPAN](foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) | proved | partial | none in declared routes |
 | [CM-RM-ORDER-CONTRACTION-LOSS](foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) | proved | partial | none in declared routes |
+| [CM-RM-LEGENDRE-ORDER-SECTOR-SIGN](foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12080,7 +12081,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION | verification | open | partial | Read Blache arXiv:2607.21033v1 Theorems 1.1 and 4.5 and check the tame monodromy data, character orbit, Hasse-polynomial restriction and reference polygon for a specified cover or subfamily in the CM Newton moment programme. Ambient generic μ-ordinarity leaves restriction or pointwise nonvanishing and prime density for a fixed characteristic-zero cover as separate obligations. | GAP-CM-BLACHE-PRESCRIBED-COVER-ORDINARITY-APPLICATION (open) |
 | GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION | mathematical | open | partial | Identify a smooth Calabi–Yau hypersurface of dimension at least two whose top coherent cohomology line is controlled by an explicit CM/Newton result, and transfer it to cone F-pure thresholds at the stipulated good primes. | GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION (open) |
 | GAP-CM-SCHUR-INDEX-TWO-ORIGINAL-FIELD-MU-ORDINARY-TRANSFER | verification | open | partial | For polarized abelian varieties whose full geometric endomorphism algebra is a central division algebra of Schur index two over a CM field, isolate an original-field μ-ordinary statement with one mixed Morita block of signature (1,h−1). First specify the reference polygon and the Frobenius action on the split Morita multiplicity spaces. | GAP-CM-SCHUR-INDEX-TWO-ORIGINAL-FIELD-MU-ORDINARY-TRANSFER (open) |
-| GAP-CM-THREE-BALANCED-PAIR-DENSITY | mathematical | open | partial | Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. | GAP-CM-THREE-BALANCED-PAIR-DENSITY (open) |
+| GAP-CM-THREE-BALANCED-PAIR-DENSITY | mathematical | open | partial | Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. | GAP-CM-THREE-BALANCED-PAIR-DENSITY (open) |
 | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY | mathematical | open | partial | For EVERY actual number-field smooth-cubic evenBD face (1) whose anti-Prym is absolutely simple with FULL geometric End0=Q(zeta5), prove after one fixed finite extension that H_p=[z^k]R(z)^(2k) is nonzero at infinitely many good absolute-degree-one primes p=10k+1. Positive ordinary density would suffice but is NOT proved here. No incoming/outgoing implication seeds this actual frequency predicate. | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY (open) |
 | GAP-FOUNDATIONS-2 | verification | open | partial | Respect the named imported theorem inputs and the analytic statements outside the focused finite-etale certificate. | GAP-FOUNDATIONS-2 (open) |
 | GAP-HOPF-ODD-CUBIC-MULTIROOT-CENTERS | mathematical | open | partial | Classify the remaining unit-center odd-cubic phases with at least THREE geometric C-roots and repeated factors. One-pole, two-root and squarefree cases are already settled; prime-degree11 is now impossible at a unit center. In the entire winding-one odd-cubic class the sharp least odd unsafe degree is9 and sharp least PRIME unsafe degree13. Pure phases of exact least degree 17 or 19 are safe in this class, and their pure unit-center cases are excluded. The open classification concerns this coordinate class and its admissible covers. The next individual odd-cubic prime questions include 29 and 31, with a witness already retained at 23. General higher-degree mixed centers and arbitrary wider height profiles remain unclassified. Canonical polynomial descent now reduces EVERY such pure phase over K itself to a pure rational-return quotient with full stable field and an admissible normalized polynomial cover; both purity directions and all composed x-marker moments are exact. The quotient and admissibility classifications remain open. Exact individual purity recognition and degree-bounded finite moment tests are now supplied by the marked-gcd and uniform-prefix theorems; the remaining obligation is geometric classification of quotients and admissible covers, not an unrestricted membership decision. | GAP-HOPF-ODD-CUBIC-MULTIROOT-CENTERS (open) |
@@ -12156,7 +12157,7 @@ flowchart LR
   class n27 proved
   n28["CM-CYCLIC-COHERENT-BLOCK-RANK<br/>proved"]
   class n28 proved
-  n29["CM-RM-ORDER-WINDOW-SPAN<br/>proved"]
+  n29["CM-RM-LEGENDRE-ORDER-SECTOR-<br/>SIGN<br/>proved"]
   class n29 proved
   n30["CM-NEWTON-HIGHER-TORSION-<br/>UNIFORM-DIFFERENT<br/>proved"]
   class n30 proved
@@ -12547,32 +12548,31 @@ flowchart LR
   class r74 proved
   n70 --> r74
   r74 --> n75
-  r75{"AND<br/>DERIVE-CM-RM-LEVEL-97-SPLIT-<br/>FAILURE-WITH-FULL-JOINT-IMAGE<br/>+1 omitted proof premise<br/>proved"}
+  r75{"AND<br/>DERIVE-CM-RM-LEGENDRE-ORDER-<br/>SECTOR-SIGN<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
-  n34 --> r75
-  r75 --> n40
-  r76{"AND<br/>DERIVE-CM-RM-LOGARITHMIC-<br/>DISCRIMINANT-COFACTOR<br/>+6 omitted proof premises<br/>proved"}
+  r75 --> n29
+  r76{"AND<br/>DERIVE-CM-RM-LEVEL-97-SPLIT-<br/>FAILURE-WITH-FULL-JOINT-IMAGE<br/>+1 omitted proof premise<br/>proved"}
   class r76 proved
   n34 --> r76
-  r76 --> n49
-  r77{"AND<br/>DERIVE-CM-RM-MOVING-<br/>DISCRIMINANT-LISTS<br/>+3 omitted proof premises<br/>proved"}
+  r76 --> n40
+  r77{"AND<br/>DERIVE-CM-RM-LOGARITHMIC-<br/>DISCRIMINANT-COFACTOR<br/>+6 omitted proof premises<br/>proved"}
   class r77 proved
   n34 --> r77
-  r77 --> n41
-  r78{"AND<br/>DERIVE-CM-RM-MOVING-<br/>SQUARECLASS-SUBSPACES<br/>+4 omitted proof premises<br/>proved"}
+  r77 --> n49
+  r78{"AND<br/>DERIVE-CM-RM-MOVING-<br/>DISCRIMINANT-LISTS<br/>+3 omitted proof premises<br/>proved"}
   class r78 proved
-  n64 --> r78
-  r78 --> n72
-  r79{"AND<br/>DERIVE-CM-RM-ORDER-<br/>CONTRACTION-LOSS<br/>+2 omitted proof premises<br/>proved"}
+  n34 --> r78
+  r78 --> n41
+  r79{"AND<br/>DERIVE-CM-RM-MOVING-<br/>SQUARECLASS-SUBSPACES<br/>+4 omitted proof premises<br/>proved"}
   class r79 proved
-  n29 --> r79
-  r79 --> n36
-  r80{"AND<br/>DERIVE-CM-RM-ORDER-REGISTER-<br/>HEIGHT<br/>+1 omitted proof premise<br/>proved"}
+  n64 --> r79
+  r79 --> n72
+  r80{"AND<br/>DERIVE-CM-RM-ORDER-<br/>CONTRACTION-LOSS<br/>+3 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n7
-  r81{"AND<br/>DERIVE-CM-RM-ORDER-WINDOW-SPAN<br/>+1 omitted proof premise<br/>proved"}
+  r80 --> n36
+  r81{"AND<br/>DERIVE-CM-RM-ORDER-REGISTER-<br/>HEIGHT<br/>+1 omitted proof premise<br/>proved"}
   class r81 proved
-  r81 --> n29
+  r81 --> n7
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -12581,6 +12581,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (846 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (847 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
