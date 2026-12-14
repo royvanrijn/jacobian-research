@@ -2396,6 +2396,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Near-maximal numerator collisions force fair parity blocks | Internal result | proved | [Source](COLLATZ_BUDGET_ENTROPY.md) |
 | Rarity of smaller Collatz starts with different outcomes | Internal result | proved | [Source](COLLATZ_BUDGET_BOUNDARY.md) |
 | One selection pays for a full common parity segment | Internal result | proved | [Source](COLLATZ_BUDGET_BOUNDARY.md) |
+| Exact delay for smaller visitors to ternary lifts | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
+| Few ternary depths permit short visitor delays | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
+| An obstruction to escape with deadlines beyond the lift bit length | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
+| The fixed multiplier comes within three steps | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
+| Many successful visitor dates at a linear excess deadline | Internal result | proved | [Source](COLLATZ_TERNARY_DELAY.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

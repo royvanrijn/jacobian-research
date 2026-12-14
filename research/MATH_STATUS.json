@@ -134709,6 +134709,156 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result."
+        },
+        {
+          "id": "ARITH-COLLATZ-TERNARY-DELAY",
+          "title": "Exact delay for smaller visitors to ternary lifts",
+          "scope": "At a protected unit date m, the least visitor lag over lifts b+2^m 3^r w, w positive, equals the minimum clock excess F for r extra odd steps plus ceil(log base 1.5 of 2^F/3^r), uniformly for m+r sufficiently large depending on b.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+              "locator": "Theorem (first possible lag)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_ternary_delay.py",
+              "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+              "locator": "cut and first_lag, finite checks of the delay formula only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "checker": "arithmetic/verify_collatz_ternary_delay.py",
+          "artifact_hash": "sha256:dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
+        },
+        {
+          "id": "ARITH-COLLATZ-SHORT-DELAYS",
+          "title": "Few ternary depths permit short visitor delays",
+          "scope": "Over all protected unit dates and positive multipliers the number of depths allowing lag at most r log2(3)+H is O_b((1+H) 2^((theta-gamma)H/kappa)) with kappa=log base 1.5 of 3. On escape omit the linear factor.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+              "locator": "Theorem (few short delays)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_ternary_delay.py",
+              "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+              "locator": "cut and first_lag, finite checks of the delay formula only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "checker": "arithmetic/verify_collatz_ternary_delay.py",
+          "artifact_hash": "sha256:dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
+        },
+        {
+          "id": "ARITH-COLLATZ-ESCAPE-DEADLINES",
+          "title": "An obstruction to escape with deadlines beyond the lift bit length",
+          "scope": "An escaping component has a start b for which on density one of ternary depths r, no smaller source visits any copied endpoint after the first unit date, through m+r log2(3)+2.85 log2(r) visitor steps. A sufficient visitor supply for boundedness remains open and boundedness allows extra cycles.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+              "locator": "Corollary (a necessary obstruction to escape)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_ternary_delay.py",
+              "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+              "locator": "cut and first_lag, finite checks of the delay formula only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "checker": "arithmetic/verify_collatz_ternary_delay.py",
+          "artifact_hash": "sha256:dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
+        },
+        {
+          "id": "ARITH-COLLATZ-FIXED-MULTIPLIER",
+          "title": "The fixed multiplier comes within three steps",
+          "scope": "If every date from the first unit is protected, then for each fixed depth the limiting best lag over positive multipliers is attained within three steps on an infinite progression of dates using multiplier one.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+              "locator": "Proposition (fixed multiplier)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_ternary_delay.py",
+              "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+              "locator": "cut and first_lag, finite checks of the delay formula only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "checker": "arithmetic/verify_collatz_ternary_delay.py",
+          "artifact_hash": "sha256:dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
+        },
+        {
+          "id": "ARITH-COLLATZ-TERNARY-SUPPLY",
+          "title": "Many successful visitor dates at a linear excess deadline",
+          "scope": "For every positive b and every sufficiently large r at least 2^(0.4r) date classes modulo a period at most 2^(1.125r) work at lag at most (log base 1.5 of 3 minus epsilon) times r for the multiplier one. Also holds for multiplier classes at any fixed date from the first unit onward. Uses the inverse word count.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+              "locator": "Theorem (many successful dates)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_ternary_delay.py",
+              "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+              "locator": "cut and first_lag, finite checks of the delay formula only"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "checker": "arithmetic/verify_collatz_ternary_delay.py",
+          "artifact_hash": "sha256:dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open."
         }
       ],
       "open_questions": [
@@ -426612,6 +426762,24 @@
             "locator": "Section 4, compact openness"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-LABELLED-IMAGE",
+        "title": "Power improvement in the labelled Collatz image bound",
+        "scope": "Weaver 28 v3 Theorem A (P1). The number of endpoint and odd count pairs from an interval of N nonnegative integers at clock ceil(log2 N)^2 is at most K N^(theta-gamma) for an ineffective gamma positive.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+            "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+            "locator": "A bound across all depths and dates, labelled compression in (4)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -668323,6 +668491,79 @@
           "locator": "TRF2 and compact openness"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TERNARY-DELAY",
+        "conclusion": "ARITH-COLLATZ-TERNARY-DELAY",
+        "premises": [
+          "EXT-ARITH-COLLATZ-LOG-GAP"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "locator": "Theorem (first possible lag)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SHORT-DELAYS",
+        "conclusion": "ARITH-COLLATZ-SHORT-DELAYS",
+        "premises": [
+          "ARITH-COLLATZ-TERNARY-DELAY",
+          "EXT-ARITH-COLLATZ-LABELLED-IMAGE",
+          "ARITH-COLLATZ-ESCAPE-FIBER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "locator": "Theorem (few short delays)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ESCAPE-DEADLINES",
+        "conclusion": "ARITH-COLLATZ-ESCAPE-DEADLINES",
+        "premises": [
+          "ARITH-COLLATZ-SHORT-DELAYS",
+          "ARITH-COLLATZ-ESCAPE-FIBER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "locator": "Corollary (a necessary obstruction to escape)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FIXED-MULTIPLIER",
+        "conclusion": "ARITH-COLLATZ-FIXED-MULTIPLIER",
+        "premises": [
+          "ARITH-COLLATZ-TERNARY-DELAY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "locator": "Proposition (fixed multiplier)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TERNARY-SUPPLY",
+        "conclusion": "ARITH-COLLATZ-TERNARY-SUPPLY",
+        "premises": [
+          "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "locator": "Theorem (many successful dates)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -767520,6 +767761,14 @@
               ],
               "locator": "Theorem 1.6 for k log 2 minus m log 3, in the cycle minimum bound",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "nodes": [
+                "ARITH-COLLATZ-TERNARY-DELAY"
+              ],
+              "locator": "Theorem 1.6 for rounding in (1), displayed bound (3)",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -767619,6 +767868,14 @@
                 "EXT-ARITH-COLLATZ-JOINT-FLOOR"
               ],
               "locator": "Section 9, Lemma 7, equation (76) and Theorem 8, using (63) and Theorem 6",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "nodes": [
+                "ARITH-COLLATZ-TERNARY-SUPPLY"
+              ],
+              "locator": "Section 9, Lemma 7, (76) via the inverse word count for displaced totals in the prescribed clocks note",
               "role": "mathematical_input"
             }
           ]
@@ -767782,6 +768039,15 @@
                 "ARITH-COLLATZ-MEETING-FLOOR"
               ],
               "locator": "Theorem 1, clock bound on lifted sources",
+              "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "nodes": [
+                "ARITH-COLLATZ-TERNARY-DELAY",
+                "ARITH-COLLATZ-ESCAPE-DEADLINES"
+              ],
+              "locator": "Theorems 1 and 2, original deadline and fixed allowances for lifts by a single power of two",
               "role": "context"
             }
           ]
@@ -767993,6 +768259,15 @@
               ],
               "locator": "Theorem A and section 7 on the interval compression bound and arithmetic separation",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+              "nodes": [
+                "ARITH-COLLATZ-SHORT-DELAYS",
+                "EXT-ARITH-COLLATZ-LABELLED-IMAGE"
+              ],
+              "locator": "Theorem A (P1) for the labelled endpoint and count pairs at a common clock, used in (4)",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -1073503,6 +1073778,96 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed arithmetic for TRF1, including the first disk selection, sorting errors, contraction and final gradient margins."
+        },
+        {
+          "path": "arithmetic/COLLATZ_TERNARY_DELAY.md",
+          "sha256": "4e39fdabb622cc65314b51c91dc4a6baec22b4668f30cdc4d2aec66a292dd2f3",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-TERNARY-DELAY",
+            "ARITH-COLLATZ-SHORT-DELAYS",
+            "ARITH-COLLATZ-ESCAPE-DEADLINES",
+            "ARITH-COLLATZ-FIXED-MULTIPLIER",
+            "ARITH-COLLATZ-TERNARY-SUPPLY"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-LOG-GAP",
+            "EXT-ARITH-COLLATZ-LABELLED-IMAGE",
+            "ARITH-COLLATZ-ESCAPE-FIBER",
+            "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (first possible lag).** For fixed \\(b\\), all sufficiently",
+              "kind": "theorem",
+              "line": 58,
+              "title": "Theorem (first possible lag).** For fixed \\(b\\), all sufficiently",
+              "nodes": [
+                "ARITH-COLLATZ-TERNARY-DELAY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (few short delays).** Write \\(\\theta=H_2(\\log_3 2)\\),",
+              "kind": "theorem",
+              "line": 131,
+              "title": "Theorem (few short delays).** Write \\(\\theta=H_2(\\log_3 2)\\),",
+              "nodes": [
+                "ARITH-COLLATZ-SHORT-DELAYS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (a necessary obstruction to escape).** If any component",
+              "kind": "corollary",
+              "line": 196,
+              "title": "Corollary (a necessary obstruction to escape).** If any component",
+              "nodes": [
+                "ARITH-COLLATZ-ESCAPE-DEADLINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (fixed multiplier).** Suppose every \\(m\\ge m_0\\) is",
+              "kind": "proposition",
+              "line": 251,
+              "title": "Proposition (fixed multiplier).** Suppose every \\(m\\ge m_0\\) is",
+              "nodes": [
+                "ARITH-COLLATZ-FIXED-MULTIPLIER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (many successful dates).** There is an absolute",
+              "kind": "theorem",
+              "line": 278,
+              "title": "Theorem (many successful dates).** There is an absolute",
+              "nodes": [
+                "ARITH-COLLATZ-TERNARY-SUPPLY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The odd-count cut and a saturating inverse give the exact delay. Counted compression bounds depth multiplicity, including the cost of cycle laps. The inverse word count gives many dates at a longer deadline."
+        },
+        {
+          "path": "arithmetic/verify_collatz_ternary_delay.py",
+          "sha256": "dffdb7cb0153d16f002b5b5d03b108cb0e20b049a5eedd72912c1d9c773eb705",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-TERNARY-DELAY",
+            "ARITH-COLLATZ-SHORT-DELAYS",
+            "ARITH-COLLATZ-ESCAPE-DEADLINES",
+            "ARITH-COLLATZ-FIXED-MULTIPLIER",
+            "ARITH-COLLATZ-TERNARY-SUPPLY"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite checks of the delay formula, comparing a cut search with an independent affine search over all multipliers at 21 small inputs."
         }
       ]
     },

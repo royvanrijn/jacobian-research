@@ -95051,6 +95051,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written proof using the imported scalar merger estimate. The supply of opposite permanent labels also uses C1357 of rStation paper 355. No independent certification of these inputs, algorithm for permanent outcomes or Collatz convergence result.
 
+### ARITH-COLLATZ-TERNARY-DELAY
+
+[Exact delay for smaller visitors to ternary lifts](arithmetic/COLLATZ_TERNARY_DELAY.md)
+
+**Exact scope:** At a protected unit date m, the least visitor lag over lifts b+2^m 3^r w, w positive, equals the minimum clock excess F for r extra odd steps plus ceil(log base 1.5 of 2^F/3^r), uniformly for m+r sufficiently large depending on b.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
+
+### ARITH-COLLATZ-SHORT-DELAYS
+
+[Few ternary depths permit short visitor delays](arithmetic/COLLATZ_TERNARY_DELAY.md)
+
+**Exact scope:** Over all protected unit dates and positive multipliers the number of depths allowing lag at most r log2(3)+H is O_b((1+H) 2^((theta-gamma)H/kappa)) with kappa=log base 1.5 of 3. On escape omit the linear factor.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
+
+### ARITH-COLLATZ-ESCAPE-DEADLINES
+
+[An obstruction to escape with deadlines beyond the lift bit length](arithmetic/COLLATZ_TERNARY_DELAY.md)
+
+**Exact scope:** An escaping component has a start b for which on density one of ternary depths r, no smaller source visits any copied endpoint after the first unit date, through m+r log2(3)+2.85 log2(r) visitor steps. A sufficient visitor supply for boundedness remains open and boundedness allows extra cycles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
+
+### ARITH-COLLATZ-FIXED-MULTIPLIER
+
+[The fixed multiplier comes within three steps](arithmetic/COLLATZ_TERNARY_DELAY.md)
+
+**Exact scope:** If every date from the first unit is protected, then for each fixed depth the limiting best lag over positive multipliers is attained within three steps on an infinite progression of dates using multiplier one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
+
+### ARITH-COLLATZ-TERNARY-SUPPLY
+
+[Many successful visitor dates at a linear excess deadline](arithmetic/COLLATZ_TERNARY_DELAY.md)
+
+**Exact scope:** For every positive b and every sufficiently large r at least 2^(0.4r) date classes modulo a period at most 2^(1.125r) work at lag at most (log base 1.5 of 3 minus epsilon) times r for the multiplier one. Also holds for multiplier classes at any fixed date from the first unit onward. Uses the inverse word count.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof with the external logarithm bound for rounding and the labelled interval image bound for the improved exponent. The longer deadline supply uses the imported renewal floor via the inverse word count. Finite exact inverse checks only. The visitor supply needed to exclude escape remains open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
