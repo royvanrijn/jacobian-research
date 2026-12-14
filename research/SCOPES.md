@@ -94581,6 +94581,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The external sources give context. Only the ordinary integer budget varies. The sharp fluctuation threshold for runs of halvings is specific to that family. No numerical search.
 
+### ARITH-COLLATZ-SQUARE-HEIGHT
+
+[Square-height criterion for mixed shortcut paths](arithmetic/COLLATZ_BUDGET_MIXED.md)
+
+**Exact scope:** If x_i is at least exp(c(T-i)) and N is at least the maximum input times exp(cT) for fixed c positive, a budget uniform below N gives the standard Brownian limit exactly when all but a vanishing fraction of inputs are small compared with sqrt(N). Even endpoint convergence to a standard normal is equivalent. This includes every start above 2^T for widths at least the maximum input to any fixed power above one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
+
+### ARITH-COLLATZ-MIXED-CLOCK
+
+[A Brownian clock depending on the initial budget](arithmetic/COLLATZ_BUDGET_MIXED.md)
+
+**Exact scope:** In regime (1), subsequential word measures at scales N/x_i^2 determine the joint limit with the relative budget. Its conditional variance clock is given by the convergent series (4). A positive fraction of dates on a fixed interior band in the limit forces a non-Gaussian endpoint mixture.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
+
+### ARITH-COLLATZ-AUXILIARY-PHASE
+
+[An auxiliary independent phase for a strip of heights](arithmetic/COLLATZ_BUDGET_MIXED.md)
+
+**Exact scope:** Under (8) and the stated exponential lower bounds, inserting an independent uniform phase on the leading integer frequencies preserves fixed polynomial moments up to exponentially small error, including the specified lower frequency tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
+
+### ARITH-COLLATZ-BALANCED-MIXTURE
+
+[An explicit balanced parity family with a non-Gaussian endpoint](arithmetic/COLLATZ_BUDGET_MIXED.md)
+
+**Exact scope:** Prescribe increments of floor(i log_3 2) for T steps and the unique start in (2^T,2^(T+1)] realizing that word. At width equal to the square of the start the limiting endpoint is a nonconstant centered normal variance mixture. The starts vary with T.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
+
+### ARITH-COLLATZ-LOW-HEIGHT-WINDOWS
+
+[Exponential budget intervals for subexponential heights](arithmetic/COLLATZ_BUDGET_MIXED.md)
+
+**Exact scope:** For T distinct inputs above two, if liminf log(N)/T is positive and the log of the maximum input is little-oh of log N, the full-period Brownian limit holds uniformly on arbitrary translated intervals of N consecutive nonnegative budgets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The only randomness is over budgets. Evertse (1984), Theorem 2 is an imported theorem. Mixed word limits are restricted to the specified height and width regimes. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

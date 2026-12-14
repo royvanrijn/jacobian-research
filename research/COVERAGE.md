@@ -6,13 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9688/9689 documents; 9488 explicit source declarations indexed. 1 coverage issues.
+**Inventory:** 9689/9689 documents; 9493 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- unmapped retained document: arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -942,6 +938,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/COLLATZ_BUDGET_BROWNIAN.md](arithmetic/COLLATZ_BUDGET_BROWNIAN.md) | proof | 6 | ARITH-COLLATZ-BROWNIAN-BUDGET, ARITH-COLLATZ-SPARSE-VALUATIONS, ARITH-COLLATZ-TWO-FREQUENCIES, ARITH-COLLATZ-BUDGET-CORRIDORS, ARITH-COLLATZ-ORDINARY-BUDGET-SIZE, ARITH-COLLATZ-PROFINITE-ERROR | 2-adic separation, multiplicities of pairs of frequencies and the control of rounding feedback give a functional limit theorem. Finite simultaneous choices and compatible profinite choices have different scopes. |
 | [arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md) | proof | 4 | ARITH-COLLATZ-CONDITIONAL-GRIDS, ARITH-COLLATZ-ORIGINAL-ROUNDING, ARITH-COLLATZ-FRANEL-SEGMENT, ARITH-COLLATZ-FEW-LOW-VARIANCES | The original rational multipliers on every sufficiently large start admit a quantitative finite coupling. A separate correlation inequality limits cancellation on distinct segments without a restriction on length. |
 | [arithmetic/COLLATZ_BUDGET_HALVING.md](arithmetic/COLLATZ_BUDGET_HALVING.md) | proof | 1 | ARITH-COLLATZ-HALVING-THRESHOLDS | A second-order term in the real frequencies separates two scales on paths consisting only of even inputs. |
+| [arithmetic/COLLATZ_BUDGET_MIXED.md](arithmetic/COLLATZ_BUDGET_MIXED.md) | proof | 5 | ARITH-COLLATZ-SQUARE-HEIGHT, ARITH-COLLATZ-MIXED-CLOCK, ARITH-COLLATZ-AUXILIARY-PHASE, ARITH-COLLATZ-BALANCED-MIXTURE, ARITH-COLLATZ-LOW-HEIGHT-WINDOWS | An external inequality for sums of integers with small factors outside S separates leading frequencies from second-order terms. Word measures and the relative budget describe the resulting Gaussian mixtures. A separate exact-frequency argument covers subexponential heights. |
 | [arithmetic/COLLATZ_BUDGET_RESPONSE.md](arithmetic/COLLATZ_BUDGET_RESPONSE.md) | proof | 5 | ARITH-COLLATZ-SINGLE-CHANGE, ARITH-COLLATZ-RESPONSE-PROFILE, ARITH-COLLATZ-COMPLEMENTARY-BUDGETS, ARITH-COLLATZ-VARIANCE-HEIGHTS, ARITH-COLLATZ-ROUNDING-DEPENDENCE | The effect of a single perturbation, exact conservation for complementary inputs, and the difference between independent rounding and original spatial frequencies. |
 | [arithmetic/COLLATZ_BUDGET_WINDOWS.md](arithmetic/COLLATZ_BUDGET_WINDOWS.md) | proof | 3 | ARITH-COLLATZ-FINITE-INTERVAL-LAW, ARITH-COLLATZ-PARITY-MEASURES, ARITH-COLLATZ-TRANSLATED-BUDGETS | Initial interval limits, recovery of parity measures on bounded log-height bands and moment transfer to arbitrary translated intervals. |
 | [arithmetic/COLLATZ_BUDGET_WORD.md](arithmetic/COLLATZ_BUDGET_WORD.md) | proof | 7 | ARITH-COLLATZ-BUDGET-PERIODS, ARITH-COLLATZ-BUDGET-GROWTH, ARITH-COLLATZ-BUDGET-PATTERNS, ARITH-COLLATZ-BUDGET-AUTOMATA, ARITH-COLLATZ-MEAN-DISCREPANCY, ARITH-COLLATZ-WEIGHTED-OCCUPATION, ARITH-COLLATZ-REFLECTED-BUDGET | The binary response of individual orbits to one extra unit, its pattern frequencies, finite-state and analytic obstructions and recovery of weighted orbit sums. |

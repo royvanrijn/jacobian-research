@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2267 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2269 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6529 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6534 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1558,6 +1558,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On Non-Oscillating Integrals for Computing Inhomogeneous Airy Functions](https://arxiv.org/pdf/math/0109187v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAUSSIAN-CUBIC-RADIAL-RELATIVE-AIRY-SOURCE |
 | [On p-adic unit-root formulas](https://www.matrix-inst.org.au/wp_Matrix2016/wp-content/uploads/2017/09/Vlasenko.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-HASSE-WITT-NATIVE-ORDER-PAIRING |
 | [On partition functions of Gaussian random variables](https://arxiv.org/pdf/2609.38904v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SMOOTHED-GAUSSIAN-MAXIMUM-COMPARISON, PIS-NEGATIVE-VOTING-CENTROID-SPREAD |
+| [On permutations of Hardy-Littlewood-Pólya sequences](https://arxiv.org/pdf/1312.0665) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-AUXILIARY-PHASE, ARITH-COLLATZ-MIXED-CLOCK |
 | [On Polyhedral and Second-Order Cone Decompositions of Semidefinite Optimization Problems](https://arxiv.org/abs/1910.03143) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-SIGNED-CONTACT-PRINCIPAL-SHARED-HEAD-SUBTREE |
 | On polynomial rings in two variables | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [On power residues and exponential congruences](https://doi.org/10.4064/aa-27-1-397-420) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-BALANCED-RESIDUE-SUPPORT-DENSITY-ONE |
@@ -1586,6 +1587,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On strong multiplicity one for l-adic representations](https://repository.ias.ac.in/38317/1/2-PUB.pdf) | paper | source_read | not retained; citation/application boundary recorded | 7 uses; CM-LINKED-RANK-FOUR-PFAFFIAN-MU-ORDINARITY, CM-NEWTON-A1-FLAT-PROJECTIVE-DENSITY-ZERO, CM-NEWTON-A1-MULTI-ACTIVE-INCIDENCE-DENSITY, CM-NEWTON-ADJOINT-WEIGHTED-FLAT-FACTOR-BOUND, CM-NONSPLIT-DISCONNECTED-ARBITRARY-RANK-NORM-INEQUALITIES, CM-RANK-FOUR-PFAFFIAN-ORIGINAL-BASE-MU-ORDINARITY, CM-SPLIT-PROJECTIVE-SPECTRUM-FIELD-COMPRESSION, EXT-CM-RAJAN-ALGEBRAIC-CHEBOTAREV |
 | [On strong pseudoprimes to several bases](https://cr.yp.to/bib/1993/jaeschke.pdf) | paper | source_read | [arithmetic/sources/jaeschke-strong-pseudoprimes-1993.pdf](arithmetic/sources/jaeschke-strong-pseudoprimes-1993.pdf) :: Section 3, case SC2, printed pp. 924–925. First-seven-prime-base strong pseudoprime threshold 341550071728321. | 1 uses; EXT-JAESCHKE-SEVEN-BASE-PRIMALITY |
 | [On Sums of Four Coprime Squares](https://www.impan.pl/shop/en/publication/transaction/download/product/85614) | paper | source_read | [arithmetic/sources/schinzel-coprime-squares-2013.pdf](arithmetic/sources/schinzel-coprime-squares-2013.pdf) :: Final paragraph printedp111 explicitly gives eventual n not0,1,5mod8 with odd prime coordinates x1,x2 and gcd(x1,x3)=gcd(x2,x4)=1. This is direct designated-block Gaussian existence, beyond its all-six-gcd Theorem2. | 2 uses; SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |
+| [On sums of S-units and linear recurrences](https://www.numdam.org/item/CM_1984__53_2_225_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-AUXILIARY-PHASE, ARITH-COLLATZ-LOW-HEIGHT-WINDOWS, EXT-ARITH-COLLATZ-EVERTSE-SUMS |
 | [On Sums of Squares of Square-Free Numbers](https://doi.org/10.1112/plms/s2-53.2.125) | paper | source_read | [arithmetic/sources/estermann1951-firstpage.png](arithmetic/sources/estermann1951-firstpage.png) :: Printedp125 only: Theorems1-2, individually squarefree positive coordinates; s>=5 under modulo32 condition A, all large targets when s>=8. | 2 uses; SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |
 | [On supersingular cyclic quotients of Fermat curves](https://rikkyo.repo.nii.ac.jp/records/16621) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; CM-SPHERE-BINOMIAL-SUPERSINGULAR-STRIP, CM-SPHERE-CYCLIC-FINER-DECK-STABLE-RANK, CM-SPHERE-THREE-POWER-SUPERSINGULAR-STRIP-DENSITY, IMAGE2-SPHERE-CRITICAL-ROOT-UNIFORM-THREE-POWER-DENSITY |
 | [On the 4-rank of class groups of quadratic number fields](https://math.uni-paderborn.de/fileadmin-eim/mathematik/AG-Computeralgebra/Publications-klueners/ranks.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-COHERENT-NORM-QUOTIENT-ORIENTATION-SELECTION |

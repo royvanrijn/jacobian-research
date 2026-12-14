@@ -2370,6 +2370,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Recovering both parity distributions from budget means | Internal result | proved | [Source](COLLATZ_BUDGET_WINDOWS.md) |
 | Brownian convergence without a full period | Internal result | proved | [Source](COLLATZ_BUDGET_WINDOWS.md) |
 | The two budget thresholds for pure halvings | Internal result | proved | [Source](COLLATZ_BUDGET_HALVING.md) |
+| Square-height criterion for mixed shortcut paths | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
+| A Brownian clock depending on the initial budget | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
+| An auxiliary independent phase for a strip of heights | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
+| An explicit balanced parity family with a non-Gaussian endpoint | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
+| Exponential budget intervals for subexponential heights | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
 
 **Computed obligations:** 213 unresolved; 83 resolved within their exact scope.
 
