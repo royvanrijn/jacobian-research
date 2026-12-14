@@ -276,6 +276,9 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Power savings for every fixed order of truncated polylogarithms and polyexponentials | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
 | Prime-field zeros for all Gauss upper parameters and uniform Legendre value bounds | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
 | All level sets of the nonconstant quotient Hasse polynomials | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
+| Kummer roots for all parameters and values for a fixed rational lower parameter | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
+| All values for fixed nonintegral Gauss upper parameters | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
+| Exact rational parameter boundary for Gauss independence over C(x) | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |

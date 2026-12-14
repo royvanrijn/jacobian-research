@@ -145780,6 +145780,91 @@
           "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
         },
         {
+          "id": "CM-GW-KUMMER",
+          "title": "Kummer roots for all parameters and values for a fixed rational lower parameter",
+          "scope": "For odd p, arbitrary upper and nonzero lower parameters over the algebraic closure, and stopping at the first parameter cutoff or p−1, Kummer zeros in F_p number O(p^(4/5)). The homogeneous case gives O(p^(2/3)) zeros. For a fixed nonzero rational lower parameter every level of a nonconstant truncation has O_β(p^(4/5)) points, also uniformly for the unshifted cases.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+              "locator": "Theorem (Kummer truncations), Moving the last term and Counting modulo the relation"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_kummer_and_gauss.py",
+              "sha256": "76f6a35b995011cc8a89d117d3aca4cf0af5feb59132bb8235edc2d3b9791630",
+              "locator": "test_kummer, test_quotient and test_gauss"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_kummer_and_gauss.py",
+          "artifact_hash": "sha256:76f6a35b995011cc8a89d117d3aca4cf0af5feb59132bb8235edc2d3b9791630",
+          "evidence": [],
+          "proof_type": "Theorem (Kummer truncations), Moving the last term and Counting modulo the relation",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 truncation checks through 43 and regression tests of the relation dimensions at 1009. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-GW-NONINTEGRAL-GAUSS",
+          "title": "All values for fixed nonintegral Gauss upper parameters",
+          "scope": "For fixed rational nonintegral upper parameters and lower parameter 1, any nonzero polynomial condition of fixed bounded degree on the truncation and its derivative holds at O(p^(4/5)) prime-field arguments for all large p.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+              "locator": "Proposition (fixed nonintegral parameters)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_kummer_and_gauss.py",
+              "sha256": "76f6a35b995011cc8a89d117d3aca4cf0af5feb59132bb8235edc2d3b9791630",
+              "locator": "test_kummer, test_quotient and test_gauss"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_kummer_and_gauss.py",
+          "artifact_hash": "sha256:76f6a35b995011cc8a89d117d3aca4cf0af5feb59132bb8235edc2d3b9791630",
+          "evidence": [],
+          "proof_type": "Proposition (fixed nonintegral parameters)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 truncation checks through 43 and regression tests of the relation dimensions at 1009. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-GW-CHARACTERISTIC-ZERO",
+          "title": "Exact rational parameter boundary for Gauss independence over C(x)",
+          "scope": "For α,β rational, the characteristic-zero series ₂F₁(α,β;1;x) and its first derivative are algebraically independent over C(x) exactly when neither upper parameter is integral. This corrects the unrestricted claim in Corollary 5.1 of v3.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+              "locator": "Theorem (corrected independence criterion)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (corrected independence criterion)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -431302,6 +431387,93 @@
         "origin": "internal"
       },
       {
+        "id": "CM-GW-VALUE-RELATION",
+        "title": "No low-degree relation for the rescaled value alone",
+        "scope": "For the rescaled Kummer series S with N>2L and (6M+1)L+2M<p, M<p, no nonzero W of x,U degrees bounded by L,M vanishes on (x,x^p,S).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+            "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+            "locator": "Lemma (no relation in the value alone)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-GW-ONE-RELATION",
+        "title": "The surviving Kummer relation has separable leading coefficient in x and y",
+        "scope": "In the stated box all relations are multiples of one irreducible relation when any exist. Its top V coefficient is a product of nonzero polynomials in x and y separately.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+            "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+            "locator": "Lemma (one possible relation)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-GW-SQUARE-IDENTITY",
+        "title": "A finite Clausen identity with the correct arguments",
+        "scope": "Over F_p with p odd and a in F_p the natural ₃F₂(a,1−a,1/2;1,1) truncation at 4x(1−x) equals the square of the ₂F₁(a,1−a;1) truncation at x.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+            "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+            "locator": "Equation (5) and symmetric square calculation"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-GW-LOWER-COUNTEREXAMPLE",
+        "title": "A fixed rational lower-parameter counterexample",
+        "scope": "For every prime p≥5 the natural truncation of ₂F₁(3/2,1;2;x) has (p−3)/2 distinct prime-field roots.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+            "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+            "locator": "Why the lower Gauss parameter matters"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-GW-PREPRINT-COMPARISON",
+        "title": "Parameter ranges in the withdrawn Ghosh–Ward preprint",
+        "scope": "The stated Gauss and Kummer zero questions admit the indicated power savings where defined. In Theorem 1.6 and Corollary 1.7 the weaker O(p^(4/5)) bound covers all levels of all displayed examples for large primes. No claim is made for the sharp geometric estimates.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+            "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+            "locator": "Conventions and the first theorem, Fixed Gauss parameters and the geometric examples"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -677964,6 +678136,99 @@
         }
       },
       {
+        "id": "DERIVE-CM-GW-VALUE-RELATION",
+        "conclusion": "CM-GW-VALUE-RELATION",
+        "premises": [
+          "CM-TRUNCATED-TWO-VARIABLES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Lemma (no relation in the value alone)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-GW-ONE-RELATION",
+        "conclusion": "CM-GW-ONE-RELATION",
+        "premises": [
+          "CM-GW-VALUE-RELATION",
+          "CM-TRUNCATED-RESULTANT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Lemma (one possible relation)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-GW-KUMMER",
+        "conclusion": "CM-GW-KUMMER",
+        "premises": [
+          "CM-GW-ONE-RELATION",
+          "CM-TRUNCATED-MULTIPLICITY",
+          "CM-RICCATI-PRIME-FIELD",
+          "CM-TRUNCATED-GAUSS-VALUES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Theorem (Kummer truncations), Moving the last term and Counting modulo the relation"
+        }
+      },
+      {
+        "id": "DERIVE-CM-GW-NONINTEGRAL-GAUSS",
+        "conclusion": "CM-GW-NONINTEGRAL-GAUSS",
+        "premises": [
+          "CM-TRUNCATED-TWO-VARIABLES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Proposition (fixed nonintegral parameters)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-GW-PREPRINT-COMPARISON",
+        "conclusion": "CM-GW-PREPRINT-COMPARISON",
+        "premises": [
+          "CM-GW-KUMMER",
+          "CM-TRUNCATED-GAUSS-VALUES",
+          "CM-GW-NONINTEGRAL-GAUSS",
+          "CM-GW-SQUARE-IDENTITY",
+          "CM-GW-LOWER-COUNTEREXAMPLE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Conventions and the first theorem, Fixed Gauss parameters and the geometric examples"
+        }
+      },
+      {
+        "id": "DERIVE-CM-GW-CHARACTERISTIC-ZERO",
+        "conclusion": "CM-GW-CHARACTERISTIC-ZERO",
+        "premises": [
+          "CM-GW-NONINTEGRAL-GAUSS",
+          "CM-TRUNCATED-TWO-VARIABLES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "locator": "Theorem (corrected independence criterion)"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -783902,6 +784167,19 @@
                 "CM-TRUNCATED-GAUSS-VALUES",
                 "CM-TRUNCATED-LOW-HEIGHT"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "locator": "v3 Theorems 1.1, 1.4, 1.6, Corollaries 1.2, 1.7, 5.1, Remarks 1.5 and 5.2, §§4–6 and 8, v4 withdrawal",
+              "role": "context",
+              "nodes": [
+                "CM-GW-PREPRINT-COMPARISON",
+                "CM-GW-KUMMER",
+                "CM-GW-NONINTEGRAL-GAUSS",
+                "CM-GW-CHARACTERISTIC-ZERO",
+                "CM-GW-SQUARE-IDENTITY",
+                "CM-GW-LOWER-COUNTEREXAMPLE"
+              ]
             }
           ]
         },
@@ -783921,6 +784199,26 @@
               "role": "context",
               "nodes": [
                 "ARITH-ABC-DIAGONAL-REPULSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-NOTES-BEUKERS-HYPERGEOMETRIC-2009",
+          "title": "Notes on differential equations and hypergeometric functions",
+          "citation": "F. Beukers, preliminary notes, 21 August 2009.",
+          "urls": [
+            "https://pages.uoregon.edu/njp/beukers.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "lecture_notes",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "locator": "Corollary 2.2.2, page 26",
+              "role": "context",
+              "nodes": [
+                "CM-GW-CHARACTERISTIC-ZERO"
               ]
             }
           ]
@@ -793352,6 +793650,40 @@
               "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
               "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
               "locator": "Comparison through Finishing the Gauss bounds"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-KUMMER-GAUSS",
+          "title": "Kummer and Gauss questions in Ghosh–Ward",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-GW-KUMMER",
+            "CM-GW-NONINTEGRAL-GAUSS",
+            "CM-GW-CHARACTERISTIC-ZERO",
+            "CM-GW-PREPRINT-COMPARISON"
+          ],
+          "application": "Rescale the Kummer cutoff and count auxiliary polynomials modulo a surviving relation. Use Gauss digit factorization for the characteristic-zero criterion.",
+          "novelty_limit": "The withdrawn preprint specifies questions only. The characteristic-zero boundary agrees with the classical irreducibility locus. No priority claim or verification of the full geometric results.",
+          "remaining_obligation": "Independent review of the dimension count modulo the Kummer relation, the transfer to characteristic zero and literature coverage remains open.",
+          "inspection_scope": "Compared §4 truncation and §§5–6 proof strategies with the stated parameter ranges, checked the square argument in §8 and compared the classical reducibility criterion.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+              "locator": "v3 Theorem 1.4, Remark 1.5, Corollary 5.1 and §§4–6, 8",
+              "statement": "The withdrawn text treats Kummer parameters outside the prime field and asks about rational parameters. It asserts independence for a range containing integral counterexamples."
+            },
+            {
+              "paper_id": "EXT-NOTES-BEUKERS-HYPERGEOMETRIC-2009",
+              "locator": "Corollary 2.2.2",
+              "statement": "The Gauss monodromy is reducible exactly when one of a,b,c−a,c−b is integral."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+              "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+              "locator": "A uniform Kummer estimate through Why the lower Gauss parameter matters"
             }
           ]
         }
@@ -1089299,6 +1089631,83 @@
           "explanation": "Polynomial savings for truncated polylogarithm, polyexponential, Gauss, Legendre and quotient Hasse value counts."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
+          "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
+          "role": "proof",
+          "claims": [
+            "CM-GW-VALUE-RELATION",
+            "CM-GW-ONE-RELATION",
+            "CM-GW-KUMMER",
+            "CM-GW-NONINTEGRAL-GAUSS",
+            "CM-GW-SQUARE-IDENTITY",
+            "CM-GW-LOWER-COUNTEREXAMPLE",
+            "CM-GW-PREPRINT-COMPARISON",
+            "CM-GW-CHARACTERISTIC-ZERO"
+          ],
+          "dependencies": [
+            "CM-TRUNCATED-TWO-VARIABLES",
+            "CM-TRUNCATED-RESULTANT",
+            "CM-TRUNCATED-MULTIPLICITY",
+            "CM-RICCATI-PRIME-FIELD",
+            "CM-TRUNCATED-GAUSS-VALUES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (Kummer truncations).** For \\(\\alpha\\in k\\),",
+              "kind": "theorem",
+              "line": 62,
+              "title": "Theorem (Kummer truncations).** For \\(\\alpha\\in k\\),",
+              "nodes": [
+                "CM-GW-KUMMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (no relation in the value alone).** There is no nonzero",
+              "kind": "lemma",
+              "line": 145,
+              "title": "Lemma (no relation in the value alone).** There is no nonzero",
+              "nodes": [
+                "CM-GW-VALUE-RELATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (one possible relation).** In the box of degrees",
+              "kind": "lemma",
+              "line": 182,
+              "title": "Lemma (one possible relation).** In the box of degrees",
+              "nodes": [
+                "CM-GW-ONE-RELATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (fixed nonintegral parameters).** For fixed",
+              "kind": "proposition",
+              "line": 297,
+              "title": "Proposition (fixed nonintegral parameters).** For fixed",
+              "nodes": [
+                "CM-GW-NONINTEGRAL-GAUSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (corrected independence criterion).** For",
+              "kind": "theorem",
+              "line": 355,
+              "title": "Theorem (corrected independence criterion).** For",
+              "nodes": [
+                "CM-GW-CHARACTERISTIC-ZERO"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Kummer powers, the Gauss level estimates and characteristic-zero classification with preprint scope corrections."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1089391,6 +1089800,26 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Checks differential identities and full rank in degree-two boxes on explicit prime and quadratic field examples."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_kummer_and_gauss.py",
+          "sha256": "76f6a35b995011cc8a89d117d3aca4cf0af5feb59132bb8235edc2d3b9791630",
+          "role": "evidence",
+          "claims": [
+            "CM-GW-KUMMER",
+            "CM-GW-NONINTEGRAL-GAUSS",
+            "CM-GW-SQUARE-IDENTITY",
+            "CM-GW-LOWER-COUNTEREXAMPLE"
+          ],
+          "dependencies": [
+            "CM-GW-VALUE-RELATION",
+            "CM-GW-ONE-RELATION",
+            "CM-TRUNCATED-TWO-VARIABLES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Tests the shifted Kummer equation and two ranks after substitution, Gauss multiplicities, the square identity, an exceptional lower parameter and the binomial digit formula."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
