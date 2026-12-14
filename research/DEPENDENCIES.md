@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19069 claim/source nodes, 15735 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18222.
+The graph contains 19088 claim/source nodes, 15755 implication rules and 148 documented equivalence components. conditional: 109; falsified: 45; open: 699; proved: 18235.
 
-The complete endpoint inventory contains 844 records. Curated topic obligation lists omit 108 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 849 records. Curated topic obligation lists omit 113 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,14 +32,14 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 129 | 27 | 17 | 85 | 24 | 70 |
-| Jacobian and Keller maps | 53 | 15 | 0 | 38 | 8 | 20 |
-| Hessian and Schur reductions | 24 | 4 | 0 | 20 | 9 | 13 |
+| Jacobian and Keller maps | 57 | 15 | 0 | 42 | 12 | 19 |
+| Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
 | Factorial moments and rigidity | 177 | 80 | 2 | 95 | 9 | 34 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 396 | 120 | 0 | 276 | 54 | 120 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 844 | 259 | 24 | 561 | 108 | 280 |
+| **Distinct endpoints** | 849 | 259 | 24 | 566 | 113 | 278 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -194,6 +194,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | JONES-UNKNOTTING-ONE-AND-ORIENTED-BAND | GAP-JONES-UNKNOTTING-NUMBER-ONE; GAP-JONES-NONSPLIT-UNKNOT-BAND | BAND-TO-UNKNOTTING-ONE: JONES-UNKNOT-BAND-SKEIN-TRANSFER; UNKNOTTING-ONE-TO-BAND: JONES-UNKNOT-BAND-SKEIN-TRANSFER |
 | EULER-SHEAR-AND-FIXED-VALUE-TRANSCENDENCE | GAP-EIT-GAMMA-OVER-SQUARE-AND-TATE; GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER | EULER-SHEAR-TO-GAMMA: FACT-EIT-EULER-SCALE-MONODROMY; GAMMA-TO-EULER-SHEAR: FACT-EIT-EULER-SCALE-MONODROMY |
 | FACTORIAL-LINKED-BETA-ALL-AND-INTERMEDIATE | GAP-FACTORIAL-LINKED-BETA-SHARED-RESIDUAL; GAP-FACTORIAL-BINARY-LINKED-BETA-COPRIMALITY | ALL-LINKED-BETA-TO-SHARED-RESIDUAL: none; SHARED-RESIDUAL-TO-ALL-LINKED-BETA: FACTORIAL-LINKED-BETA-SHIFTED-COPRIMALITY-THROUGH-13, FACTORIAL-BINARY-LINKED-BETA-AXIS-COPRIMALITY, FACTORIAL-LINKED-BETA-DIAGONAL-REGULAR-EUCLIDEAN-CHAIN, FACTORIAL-MULTIVARIATE-SHARED-EFFECTIVE-EVENTUAL-ANGLES |
+| ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT | GAP-JAC-ODD-INERTIA-ALTERNATING-BLOCK-EXCLUSION; HESS-GAP-CUBIC-TRACE-REGULARITY | CUBIC-REGULARITY-TO-ODD-BLOCK-EXCLUSION: HESS-LY; ODD-BLOCK-EXCLUSION-TO-CUBIC-REGULARITY: JAC-PLANE-ODD-INERTIA-ALTERNATING-QUOTIENT, HESS-LY |
 
 ## Moments and vanishing
 
@@ -3154,7 +3155,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 
 **Authored scope assessment:** One fixed rational determinant-one A3 map carries infinitely many whole A10 field fibres of the original paired pencil. Arala known concentrated-inertia pencils extend this root-field transfer overQ to every admissible n=m²+1, oddm>=3, with genericS_n and coordinate degree<=20n-54. Arbitrary rational finite-etale families have a fixed A4 compiler; each minimum-rank concentrated Arala Hasse product family of rank 2^(n-2) occurs in one fixed A3 map with generic S_(2^(n-2)).
 
-**Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive planeA4 actions are excluded. The reported naturalA5 theorem remains a primary-source verification obligation here; architecture-specific obstructions do not give a universal plane exclusion.
+**Authored scope assessment:** Known graded cyclic-cone constructions give polynomial A3 maps with geometricA_n for every evenn>=6; admissible degrees have regular arithmeticA_n overQ(sqrt(-3)). No novelty or plane realization is claimed. All faithful transitive plane A4 and A5 actions are excluded. The all-group degree-five primary source check concerns the remaining symmetric case. Almost simple plane monodromy must be natural symmetric or alternating. Primitive affine actions of degree 2^a>=8 require a sole branch of composite width at least max(6,a+1).
 
 **Authored scope assessment:** Published complex planar inversion holds through degree 104. The GGHV reduction gives the bound through 107 under its explicit premise. The reported Laurent exclusions give a route through degree 124 under reduction, transcription and certificate assumptions.
 
@@ -3556,6 +3557,13 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | [JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS](jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md) | proved | partial | none in declared routes |
 | [JAC-OREVKOV-QUARTIC-SQUARE-OBSTRUCTION](jacobian/monodromy-theory/OREVKOV_INDEX_THREE_SQUARE.md) | proved | partial | none in declared routes |
 | [JAC-OREVKOV-QUARTIC-GRAPH](jacobian/monodromy-theory/OREVKOV_EIGHTEEN_RULED_SURFACE.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-DISJOINT-BLOCK-MERIDIANS](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-PRIMITIVE-BLOCK-MONODROMY](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-ALMOST-SIMPLE-NATURAL-ACTION](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-A5-ALL-ACTIONS-EXCLUDED](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-HALF-SUPPORT-COMPOSITE-WIDTH](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
+| [JAC-PLANE-PRIMITIVE-AFFINE-WIDTH](jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -3564,6 +3572,7 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES | mathematical | open | partial | Decide existence of any determinant-one Witt lift at p=3, modulus 81 and maximum ordinary total degree at most 81, allowing every first correction. All Frobenius shifts of the radial first lift are excluded, with sharp scoped degree 109. The unrestricted degree lies in [81,109] and the all-branch kernel-to-cokernel test at cap 81 remains unresolved. | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES (open) |
 | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT | verification | open | partial | Check the Puiseux normalization, propagation of multiplicities, general-fiber root estimate, and the individual cases in Sections 8–10 of hexagon:2612.01596v1. No full proof replay is claimed. | GAP-JAC-JASWAL-PUISEUX-INPUT-AUDIT (open) |
 | GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES | mathematical | open | partial | Exclude complex plane Orevkov maps with either actual profile G or H in the table for N=21. | GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES (open) |
+| GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION | mathematical | open | partial | Exclude actual complex polynomial plane Keller maps with primitive affine geometric monodromy of degree at least eight in the two M6 profiles satisfying M7. This would remove the affine alternative on the original sheets. | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION (open) |
 | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM | mathematical | open | partial | Cubic eventual shuffle membership holds forp<=3 and fails for everyp>=17. Determine the least failing length in[4,17], particularly whether fixedp4 has a finite dimension-uniform inverse bound or an unbounded inverse family. The58-variable index4 example gives only a lower bound207; the7/9 fibre obstructions and scalar restart barriers do not decide this alternative. | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM (open) |
 | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION | mathematical | open | partial | Prove inversion for three-variable characteristic-zero polynomial Keller maps of ordinary degree six all of whose nonzero linear combinations of target components have degree at least four. Degrees through five and sextic maps admitting a component of degree at most three are settled. A scalar of the form r=g(x)+A(x)v with A nonconstant in an affine source frame is also excluded. A quartic target combination of degree exactly one in an affine source direction also forces inversion. This closes the triple-line, parabolic, tangent-conic and squarefree forms in the quartic affine-source reduction. The ordinary minimum is seven for maps with a nontrivial one-parameter torus action diagonal in affine source and target coordinates. Independent sextic leading parts satisfy the closed-pencil restrictions from the rational leading-pair slice. Line pencils with birational outer map of degree at least four are settled. Cubic outer maps of a line pencil reduce to degree at most five or leading rank at most one. Coprime binary sextic parts reduce to leading rank at most one. For a line pencil with quadratic outer map, a binary quartic common factor reduces sextic leading rank to at most one. Closed pencils of ordinary degree three are excluded. A common divisor regularity argument excludes both ordinary cubic cube pencils and the weighted cube pencil in weights (2,2,3). Coprime leading pairs of mixed degrees satisfy the higher-member singular basepoint restriction and the disjoint tangent obstruction. For cubic outer maps of a tangent-conic pencil, the reduced singular member, immersive square branch and both cusps away from the square are excluded. The last cubic case in the classification has its cusp at the square, where the degree-five corrections are divisible by x^2 and x^3 in the second and third components, respectively. The highest tuple (P^3,P*x^4,x^6) persists in weights (4,5,6), and the next binary reduction in weights (10,15,18) is (y^6,x^4*y^2,x^6+k*x^3*y^2+e*y^4). In weights (10,15,20) the tuple returns to (P^3,P*x^4,x^6+k*x^3*P+e*P^2). The cubic-outer square-cusp sector with k nonzero is invertible. For e nonzero the exceptional constant affine-scalar plane is excluded by its planar degree pair. For e=0 the third component is affine in z. Two affine outputs give a bounded fibre completion; a quadratic middle output is excluded in the noninvertible branch by a residue and a signed weight on the generic fixed-third fibre. The k=0 sector is also invertible when e is nonzero, by axial descent to an affine middle output and the simple-component residue obstruction to its transverse parameter. For k=e=0 the (2,3,5) tuple is uncorrected and at (2,3,6) it is (x^3*z^3,x^5*z+sigma*x^2*z^2,x^6+delta*x^3*z). In particular the first and third z-degrees are 3 and at most 1. The k=e=0 sector with delta nonzero is invertible by the prime-support lift and the affine-coefficient residue analysis. The final k=e=delta=0 cases are settled by excluding the binary and repeated affine third outputs. Thus every tangent-conic cubic outer map in the stated class is invertible. For quadratic outer maps on a tangent-conic pencil, every squarefree common factor outside the pencil is excluded. The reduced in-pencil case g=q=xy is also excluded by a conic reference through degree five, weighted analysis and a collapsed affine line. The doubled common factor g=x^2 with a transverse binary member q(0,y) nonzero has no Keller completion by the transverse Veronese exclusion. The doubled common factor g=x^2 with the reduced binary member q=xy is also excluded, by comparing the quadratic transverse coefficient with the original sextic. The remaining normalized quadratic outer tangent-conic cases have p=xz+y^2, q=x^2, and g=p or g=q. The two binomial axial ties are excluded. The first possible axial ties are at z-weight two for g=p and at z-weight 3/2 for g=q. At these weights the highest tuples are binary of the recorded forms or yield the same complete highest z-tuple (y*z^4,x*y*z^3,x^2*y*z^2) after affine changes. In the shared nonbinary case the first lower z coefficients a,b,c satisfy x^2*a-2*x*b+c proportional to x^3*y, and the highest tuple in (0,-1,1) is (W*z^3,x*W*z^2,x^2*W*z) with W=y*z+a(x,0). For g=p a nontrivial binary tie at weight two is excluded by an elliptic relative differential and the divisorial regularity of a rational slice. When the weight-two tuple is binary, the original ordinary tuple returns in weights (2,3,4). The same binary branch has no tie at z-weight 5/2. The only candidate axial tie at weight three is i*x^2*z^2 in the third output, and i is forced to vanish by the transverse reduction, cusp exclusion and exact quadratic-level bracket. Hence the binary smooth-common-factor branch has no tie through axial weight three, and the tuple at (1,2,3) is (P^3,P^2*x^2,P*x^4). The binary smooth-common-factor branch is invertible. Its affine-in-z reduction has complete z-degrees (3,2,1); distinct quadratic parameters force inversion by restriction to a common-root plane. Coincident parameters have no Keller completion by the generic-level bracket and a critical-plane obstruction. A nontrivial binary tie for g=q would require the mixed tuple (x^2*P^2,x^4*P,x^6+j*x*P^2), with j nonzero, in weights (4,5,6). That tuple is excluded by a transverse-weight calculation and the generic-level bracket of the resulting affine-in-z output. The nonbinary doubled tie at weight 3/2 is also excluded by a divisor-regular slice. The doubled square-member frame with ordinary tuple (x^2*P^2,x^4*P,x^6) is invertible. The remaining axial weight-five corrections are excluded by the transverse lift, and the final transverse degree argument forces a bounded coordinate completion or a squarefree-factor contradiction. The third axial residue excludes the nonbinary smooth-common-factor branch. Together with the binary inversion theorem and the other exclusions, this proves inversion for all quadratic outer maps on a tangent-conic pencil. A nonbinary quartic common factor on a line pencil has transverse degree one, since the transverse-degree-three case collapses an affine line. Profile (6,5,4) is invertible with coprime squarefree lower leading forms, and profile (6,5,5) has no completion with coprime quintic leading forms. Profile (6,4,4) with coprime lower forms is invertible in the binary case or when the projective quartic ratio is closed. The closed-ratio case passes through (x^6,x^4,C) and the first weighted square. The coprime nonbinary case with nonclosed ratio reduces to quadratic outer forms on a closed conic pencil. In the reduced tangent-conic frame, the p^2*q term of the sextic vanishes. Profile (6,5,4) with an irreducible quintic leading form coprime to the quartic is invertible. The squarefree cusp argument excludes its shared quadratic-power alternative and the weighted boundary (W^2,W^3,y^3 z^2) with W=x^2+y. The weighted-square component has a coordinate completion of inverse degree at most four and forces inversion up to ordinary map degree 25 under the same weighted-square hypothesis. In binary profiles (6,5,4) and (6,5,5), ordinary cusps cannot account for all common derivative lines. A separate exclusion applies when both lower components give the fixed-level quadratic chart at every common line and the sextic first has odd contact of order three or five. Any simultaneous reduction of the retained degree-seven example to ordinary degree at most six requires a source automorphism outside the specified flag-triangular class and algebraically dependent highest forms of x_1, y_1, and 2-3*x_1*y_1-x_1^2*z_1. The unrestricted minimum is six or seven. In the shared nonbinary axial frame the leading-field differentials and the first ordinary axial correction are exact. The second correction requires the two recorded scalar residue equations. A full-rank polynomial generic-fibre parametrization of degree at most three in one chart variable suffices with unrestricted coefficient degrees in the other variable. Constructing such a chart for a surviving family is a separate obligation. A quartic polynomial rank-two generic-fibre chart also suffices if the sextic leading forms evaluated at its top coefficient vector have degrees below 84 in the other chart variable. | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION (open) |
 | GAP-JACOBIAN-1 | mathematical | open | partial | A complete classification of Keller-map monodromy remains open. | GAP-JACOBIAN-1 (open) |
@@ -3583,7 +3592,6 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | JAC-GAP-NORMAL-TAIL-POWER-GROWTH | mathematical | open | partial | Prove the actual normal-tail increasing-power containment or finite termination on a genuinely surviving polynomial graph candidate quotient; J^4096=0 on the first-jet quotient alone is insufficient and reduced-body polynomiality there is false. | JAC-GAP-NORMAL-TAIL-POWER-GROWTH (open) |
 | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION | goal | open | partial | No complex polynomial plane Keller counterexample of minimum generic degree among all such counterexamples has trivial generic rational deck group. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
 | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE | verification | open | partial | Obtain and inspect the original Theorem 6.12 and its precise reduction hypotheses before importing the reported complex plane exclusion through generic sheet degree five. The natural A5 action is already excluded by a separate written proof, which leaves S5 as the five-sheet candidate. | JAC-NATURAL-A5-PLANE-PRIMARY-SOURCE (open) |
-| JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION | mathematical | open | partial | Construct a polynomial plane Keller map with generic geometric alternating group, or prove a universal exclusion in dimension two. Every faithful transitive A4 action and the natural five-sheet A5 action are excluded. The six-sheet census leaves the sole-3-cycle-curve A6 case. Even alternating realization in dimension three is already known. | JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION (open) |
 | GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23 | mathematical | open | partial | For an identified surviving plane Keller family, find polynomial source and target coordinates with both full partial degrees in one variable at most 23, or at most 24 with every degree-24 member having leading-coefficient degree strictly below 84 in the other variable. The normalized fold longitude and the shared-resultant (12,42) position pencil fail these tests. Other source directions remain open. | GAP-JC2-MAX11-COMMON-SOURCE-FRAME (open) |
 | GAP-CANONICAL-ATOMIC-COUPLING | mathematical | open | partial | Construct a canonical degree-controlled atomic coupling for the presentation-free vector-bundle receiver; current trace-filter receiver is explicitly non-atomic. An automorphism-invariant fixed frame is obstructed rather than simply awaiting construction. | JAC-GAP-CANONICAL-ATOMIC (open) |
 | JAC-GAP-TRIVIAL-DECK-COVERAGE | mathematical | open | partial | Exclude every hypothetical minimal-generic-degree complex plane Keller counterexample with trivial generic deck, or give a complete alternative normal form; finite source-jet field generation is insufficient. | JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open) |
@@ -3596,16 +3604,20 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-JAC-OREVKOV-FIFTEEN-PROFILE-F | mathematical | proved / discharged | partial | Rule out a complex plane Orevkov map with the full marked data F, including n=3,dH=2,dR=3,dD=7 and d2=3. | none in declared routes |
 | GAP-JAC-OREVKOV-EIGHTEEN-PROFILES | mathematical | proved / discharged | partial | Exclude complex plane Orevkov maps with either full eighteen-sheet profile in the table, with transverse index two, d2=13, dQ=56 and first determinants 2 and 3 up to order. | none in declared routes |
 | GAP-JAC-INDEX-FOUR-WEIGHTED-GRADE104 | mathematical | open | partial | Decide rational membership of U_104 in the complete recursively reduced length-four ternary shuffle relation space. Nonmembership gives an exact-index-four triangular inverse of degree 209. Membership leaves the other 102 grades. The literal 58-variable example has a sharp single-parallel-layer barrier at 207 even with all its coordinates allowed. The complete grade-104 recursive scan would enumerate at least 2829774 columns and over 5.21e24 root substitutions. | EQUIV-JAC-INDEX-FOUR-BOUND207-AND-FINITE-WEIGHTED-INTERVAL (open) |
+| GAP-JAC-ODD-INERTIA-ALTERNATING-BLOCK-EXCLUSION | mathematical | open | partial | Exclude an actual complex plane Keller map with all finite indices odd and a primitive block action A_q, q>=6. Include proper block systems and actions with kernel. | ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open) |
 | GAP-JAC-CUBIC-CUBE-ZERO | mathematical | proved / discharged | partial | Close the exact fixedp=3 cubic subtree-shuffle case: eventual membership from grade15 and uniform inverse degree bound29. Higher path lengths and the all-index family are separate. | none in declared routes |
 | JAC-OREVKOV-SERIES-EXCLUSION | goal | proved | partial | No complex plane Keller map is an Orevkov map with the full data S(e), for any positive e prime to three. | none in declared routes |
 | GAP-JC2-MAX11-GGV-ENDPOINT-INTERFACE | verification | proved / discharged | partial | Supply PlaneKellerStandardEndpointGCDObstruction from Guccione–Guccione–Valqui Corollary 7.9, or justify its actual large-shear uses. Match Definition 4.3 at both ends of the right face, or give a normalization preserving the numerical gcd needed in the Lean route. The separate restriction on globally minimal B is not an arbitrary-pair substitute. | none in declared routes |
 | GAP-JAC-PLANE-SIX-SHEET-ADMISSION | mathematical | conditional | complete | Exclude actual polynomial plane Keller maps of generic sheet degree six. Retain the refined S6 and A6 affine cusp profiles and the full normalization. The two saturated S6 profiles and the A6 case with two unramified primes require nonabelian Orevkov invariant. With one unramified prime A6 requires a unique A1 source singularity over an ordinary cusp, and with zero its sole intrinsic cusp is (2,5). All cases have no proper intermediate field. In the smooth six-sheet cases, the S₆ directional bounds are 7, 7 and 8, with weighted total-degree bounds 8, 8 and 9. A sole-transposition exceptional fold has original longitudinal degree at least 48. The immersed sole-transposition slice strengthens the fold bound to 60, with restriction degrees (8,10) at equality. The immersed A₆ sole 3-cycle branch has composite width at least six and genus at least two. At width six the remaining genus and pole-count pairs are (2,4) and (3,2). In both cuspidal alternating profiles, every width is composite and at least six, the ordinary degree of the ramified curve is at least eight, and no polynomial target frame has coprime widths. The singular width-five genus-two profile is excluded. Marked admission of the mixed symmetric elliptic slices remains open. The new Puiseux routes are conditional. The separate boundary-profile method remains open. | Validity of Jaswal hexagon:2612.01596v1 Corollary 1.2, including the Puiseux and approximate-root arguments (open) |
 | GAP-JAC-QUINTIC-VERONESE-LOWER-Z-CLASS | mathematical | proved / discharged | complete | In characteristic zero no three-variable degree-five polynomial Keller map has leading part g(x,y,z)(x²,xy,y²) with nonzero homogeneous cubic g. | none in declared routes |
-| GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT | mathematical | open | partial | For EVERY actual complex plane Keller map, establish that in a source-finite polynomial frame and a generic target linear coordinate P*, the ONE source velocity P*_x belongs to the ORDINARY full trace-dual Lambda={a:Tr(aS) subset B}. The new theorem shows this suffices for inversion, and is equivalent there to transverse coordinate y in S. Neither regularity on U nor source polynomiality supplies its ramified-prime pole bounds. No automatic membership is proved. Universally this is equivalent to the two-velocity full-normalization landing and JC2. An exceptional fold gives an exact marked double pole for a transverse target derivative of any affine source coordinate with nonzero a coefficient. Automatic membership remains open. Each polar omitted prime has a normalized marked trace of pole order floor(q/e)+1 and target residue −q d times the transverse derivative of its image equation modulo that equation. In every source-finite frame one global marked trace can attain the precise common-denominator pole order along every omitted image simultaneously. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GOAL-JC2 | goal | open | partial | Every complex polynomial Keller self-map of affine two-space is a polynomial automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| JAC-GAP-DERIVATIVE-INTEGRALITY | mathematical | open | partial | Prove the two first source velocities lie in the FULL target normalization S for a generic monic source direction of every actual plane Keller map. R=S[P_v,Q_v] is now proved; this landing forces R=S and the polynomial inverse. Finite normalization over a jet algebra does not prove integrality over target B. Universally this is equivalent to JC2 and to the one-velocity ordinary-codifferent landing in a source-finite frame. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open | partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH | mathematical | open | partial | For each fixed odd prime and degree cap, determine whether the prescribed BGV seed eventually has no determinant-one lift within the cap, across all correction choices. Radial and affine-line restrictions give scoped exclusions. The unrestricted minimum and existence of an integral polynomial lift beyond them remain open. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GAP-JAC-PRIMITIVE-SYMMETRIC-OR-ALTERNATING | mathematical | open | partial | For every complex plane Keller map of degree N>1 with primitive geometric monodromy prove its image is S_N or A_N. | GAP-JAC-PRIMITIVE-AFFINE-EXCLUSION (open) |
+| GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT | mathematical | open | partial | For EVERY actual complex plane Keller map, establish that in a source-finite polynomial frame and a generic target linear coordinate P*, the ONE source velocity P*_x belongs to the ORDINARY full trace-dual Lambda={a:Tr(aS) subset B}. The new theorem shows this suffices for inversion, and is equivalent there to transverse coordinate y in S. Neither regularity on U nor source polynomiality supplies its ramified-prime pole bounds. No automatic membership is proved. Universally this is equivalent to the two-velocity full-normalization landing and JC2. An exceptional fold gives an exact marked double pole for a transverse target derivative of any affine source coordinate with nonzero a coefficient. Automatic membership remains open. Each polar omitted prime has a normalized marked trace of pole order floor(q/e)+1 and target residue −q d times the transverse derivative of its image equation modulo that equation. In every source-finite frame one global marked trace can attain the precise common-denominator pole order along every omitted image simultaneously. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GOAL-JC2 | goal | open | partial | Every complex polynomial Keller self-map of affine two-space is a polynomial automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| JAC-GAP-DERIVATIVE-INTEGRALITY | mathematical | open | partial | Prove the two first source velocities lie in the FULL target normalization S for a generic monic source direction of every actual plane Keller map. R=S[P_v,Q_v] is now proved; this landing forces R=S and the polynomial inverse. Finite normalization over a jet algebra does not prove integrality over target B. Universally this is equivalent to JC2 and to the one-velocity ordinary-codifferent landing in a source-finite frame. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open | partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH | mathematical | open | partial | For each fixed odd prime and degree cap, determine whether the prescribed BGV seed eventually has no determinant-one lift within the cap, across all correction choices. Radial and affine-line restrictions give scoped exclusions. The unrestricted minimum and existence of an integral polynomial lift beyond them remain open. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GAP-JAC-NATURAL-ALTERNATING-EXCLUSION | mathematical | open | partial | Exclude complex plane Keller maps with natural generic geometric group A_N on N>=6 sheets. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION | mathematical | open | partial | Construct a complex polynomial plane Keller map with nontrivial generic geometric alternating group, or exclude every such map. Every faithful transitive A4 and A5 action is excluded. Only natural A_N on N>=6 original sheets remains. At six sheets one 3-cycle curve is necessary. A threshold of nine uses the separate conditional degree-eight route. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 | GAP-JAC-QUINTIC-INDEPENDENT-LEADING-COMPLETION | mathematical | proved / discharged | complete | In characteristic zero no polynomial Keller map has degree-five leading vector (z⁵,z³q,zq²), q=x²+yz. | none in declared routes |
 | GAP-JAC-QUINTIC-DEPENDENT-QUARTIC-COMPLETION | mathematical | proved / discharged | complete | Every degree-five three-variable Keller map over a characteristic-zero field is invertible. | none in declared routes |
 
@@ -3723,49 +3735,49 @@ flowchart LR
   class n49 proved
   n50["JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"]
   class n50 proved
-  n51["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
+  n51["JAC-PLANE-ALMOST-SIMPLE-<br/>NATURAL-ACTION<br/>proved"]
   class n51 proved
-  n52["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
+  n52["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
   class n52 proved
-  n53["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
+  n53["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
   class n53 proved
-  n54["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
+  n54["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
   class n54 proved
-  n55["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
+  n55["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
   class n55 proved
-  n56["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
+  n56["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
   class n56 proved
-  n57["JAC-DEGREE-SIX-KELLER-LOW-<br/>DEGREE-TARGET-COMPONENT<br/>proved"]
+  n57["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
   class n57 proved
-  n58["JAC-LAURENT-REALIZATION-<br/>BOUNDARY<br/>proved"]
+  n58["JAC-PLANE-A5-ALL-ACTIONS-<br/>EXCLUDED<br/>proved<br/>OR routes"]
   class n58 proved
-  n59["JAC-KELLER-REDUCED-QUARTIC-<br/>REQUIRED-JET<br/>proved"]
+  n59["JAC-DEGREE-SIX-KELLER-LOW-<br/>DEGREE-TARGET-COMPONENT<br/>proved"]
   class n59 proved
-  n60["JAC-CUBIC-COMPILER-PENCIL-<br/>AFFINE-OBSTRUCTION<br/>proved"]
+  n60["JAC-LAURENT-REALIZATION-<br/>BOUNDARY<br/>proved"]
   class n60 proved
-  n61["JAC-CUBIC-INDEX-FOUR-<br/>REPEATABLE-RESET<br/>proved"]
+  n61["JAC-KELLER-REDUCED-QUARTIC-<br/>REQUIRED-JET<br/>proved"]
   class n61 proved
-  n62["JAC-CUBIC-INDEX-FOUR-JOINT-<br/>SCALAR-CRITERION<br/>proved"]
+  n62["JAC-CUBIC-COMPILER-PENCIL-<br/>AFFINE-OBSTRUCTION<br/>proved"]
   class n62 proved
-  n63["JAC-KELLER-QUARTIC-CONTACT-<br/>FOUR-CONIC-EXCLUSION<br/>proved"]
+  n63["JAC-CUBIC-INDEX-FOUR-<br/>REPEATABLE-RESET<br/>proved"]
   class n63 proved
-  n64["JAC-CUBIC-CUBE-ZERO-SHARP29<br/>proved<br/>OR routes"]
+  n64["JAC-CUBIC-INDEX-FOUR-JOINT-<br/>SCALAR-CRITERION<br/>proved"]
   class n64 proved
-  n65["JAC-CUBIC-INDEX-SEVENTEEN-<br/>SHUFFLE-FAILURE<br/>proved"]
+  n65["JAC-KELLER-QUARTIC-CONTACT-<br/>FOUR-CONIC-EXCLUSION<br/>proved"]
   class n65 proved
-  n66["JAC-FIXED-KELLER-ALTERNATING-<br/>FAMILY<br/>proved"]
+  n66["JAC-CUBIC-CUBE-ZERO-SHARP29<br/>proved<br/>OR routes"]
   class n66 proved
-  n67["JAC-CUBIC-CUBE-ZERO-ONE-<br/>GENERATOR-ALGEBRA<br/>proved"]
+  n67["JAC-CUBIC-INDEX-SEVENTEEN-<br/>SHUFFLE-FAILURE<br/>proved"]
   class n67 proved
-  n68["JAC-CUBIC-INDEX-FOUR-THIRD-<br/>COVECTOR-RESTART-OBSTRUCTIONS<br/>proved"]
+  n68["JAC-FIXED-KELLER-ALTERNATING-<br/>FAMILY<br/>proved"]
   class n68 proved
-  n69["JAC-CUBIC-INDEX-SEVENTEEN-<br/>INVERSE-SERIES<br/>proved"]
+  n69["JAC-CUBIC-CUBE-ZERO-ONE-<br/>GENERATOR-ALGEBRA<br/>proved"]
   class n69 proved
-  n70["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-FOURTEEN-RESIDUAL<br/>proved"]
+  n70["JAC-CUBIC-INDEX-FOUR-THIRD-<br/>COVECTOR-RESTART-OBSTRUCTIONS<br/>proved"]
   class n70 proved
-  n71["JAC-KELLER-MONOMIAL-<br/>COEFFICIENT-QUADRATIC-SHEET-<br/>DEGREE<br/>proved"]
+  n71["JAC-CUBIC-INDEX-SEVENTEEN-<br/>INVERSE-SERIES<br/>proved"]
   class n71 proved
-  n72["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-SEVENTEEN<br/>proved"]
+  n72["JAC-KELLER-MONOMIAL-<br/>COEFFICIENT-QUADRATIC-SHEET-<br/>DEGREE<br/>proved"]
   class n72 proved
   n73["JAC-KELLER-PARABOLIC-SHEAR-<br/>QUADRATIC-MATE-EXCLUSION<br/>proved"]
   class n73 proved
@@ -3807,7 +3819,7 @@ flowchart LR
   r6 --> n42
   r7{"AND<br/>DERIVE-JAC-ALTERNATING-<br/>GENERIC-ARCHITECTURE-AUDIT<br/>+3 omitted proof premises<br/>proved"}
   class r7 proved
-  r7 --> n51
+  r7 --> n52
   r8{"AND<br/>DERIVE-JAC-BGV-CRITICAL-GENUS-<br/>RATIONAL-CORRECTION-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r8 proved
   r8 --> n12
@@ -3822,61 +3834,61 @@ flowchart LR
   r11 --> n0
   r12{"AND<br/>DERIVE-JAC-COMPILER-PENCIL-<br/>PRINCIPAL<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r12 proved
-  r12 --> n60
+  r12 --> n62
   r13{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>EXPLICIT48<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r13 proved
-  r13 --> n52
+  r13 --> n53
   r14{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>GRADE29<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r14 proved
   r14 --> n44
   r15{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>ONE-GENERATOR-ALGEBRA<br/>+5 omitted proof premises<br/>proved"}
   class r15 proved
-  r15 --> n67
+  r15 --> n69
   r16{"AND<br/>CUBE-ZERO-48-PREFIXES-TO-<br/>EXISTING-SHARP29<br/>+4 omitted proof premises<br/>proved"}
   class r16 proved
-  r16 --> n64
+  r16 --> n66
   r17{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>SHARP29<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r17 proved
-  r17 --> n64
+  r17 --> n66
   r18{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>COMPLETE-PARALLEL-RESTART<br/>+5 omitted proof premises<br/>proved"}
   class r18 proved
   r18 --> n79
   r19{"AND<br/>DERIVE-JAC-SYZYGY58-PRINCIPAL<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n53
+  r19 --> n54
   r20{"AND<br/>DERIVE-JAC-ENGEL-FOUR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r20 proved
   r20 --> n45
   r21{"AND<br/>DERIVE-JAC-JOINT-SCALAR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+11 omitted proof premises<br/>proved"}
   class r21 proved
-  r21 --> n62
+  r21 --> n64
   r22{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r22 proved
-  r22 --> n54
+  r22 --> n55
   r23{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>ONE-GENERATOR-OBSTRUCTION<br/>+3 omitted proof premises<br/>proved"}
   class r23 proved
-  r23 --> n56
+  r23 --> n57
   r24{"AND<br/>DERIVE-JAC-RESET-PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r24 proved
-  r24 --> n61
+  r24 --> n63
   r25{"AND<br/>DERIVE-JAC-GAMMA-PRINCIPAL<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r25 proved
-  r25 --> n68
+  r25 --> n70
   r26{"AND<br/>DERIVE-JAC-CUBIC-INDEX-<br/>SEVENTEEN-INVERSE-SERIES<br/>+4 omitted proof premises<br/>proved"}
   class r26 proved
-  r26 --> n69
+  r26 --> n71
   r27{"AND<br/>DERIVE-JAC-INDEX17-PRINCIPAL<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r27 proved
-  r27 --> n65
+  r27 --> n67
   r28{"AND<br/>DERIVE-JAC-CUBIC-TENSOR-PRICE-<br/>ENGEL-CANCELLATION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
   class r28 proved
-  r28 --> n55
+  r28 --> n56
   r29{"AND<br/>DERIVE-JAC-DEGREE-SIX-KELLER-<br/>LOW-DEGREE-TARGET-COMPONENT<br/>+1 omitted proof premise<br/>proved"}
   class r29 proved
-  r29 --> n57
+  r29 --> n59
   r30{"AND<br/>DERIVE-JAC-FIXED-KELLER-<br/>ALTERNATING-FAMILY<br/>+4 omitted proof premises<br/>proved"}
   class r30 proved
-  r30 --> n66
+  r30 --> n68
   r31{"AND<br/>DERIVE-JAC-FIXED-KELLER-<br/>FINITE-ETALE-FAMILIES<br/>+3 omitted proof premises<br/>proved"}
   class r31 proved
   r31 --> n74
@@ -3919,13 +3931,13 @@ flowchart LR
   r43{"AND<br/>DERIVE-JAC-KELLER-MONOMIAL-<br/>COEFFICIENT-QUADRATIC-SHEET-<br/>DEGREE<br/>+1 omitted proof premise<br/>proved"}
   class r43 proved
   n35 --> r43
-  r43 --> n71
+  r43 --> n72
   r44{"AND<br/>DERIVE-JAC-KELLER-OREVKOV-<br/>INVARIANT-OBSTRUCTION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r44 proved
   r44 --> n29
   r45{"AND<br/>DERIVE-JAC-KELLER-PARABOLIC-<br/>SHEAR-QUADRATIC-MATE-EXCLUSION<br/>proved"}
   class r45 proved
-  n71 --> r45
+  n72 --> r45
   n35 --> r45
   n22 --> r45
   n48 --> r45
@@ -3955,9 +3967,9 @@ flowchart LR
   r52 --> n81
   r53{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>CONTACT-FOUR-CONIC-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r53 proved
-  n59 --> r53
+  n61 --> r53
   n46 --> r53
-  r53 --> n63
+  r53 --> n65
   r54{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>DOUBLE-LINE-IRREDUCIBLE-CONIC<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r54 proved
   n46 --> r54
@@ -3995,7 +4007,7 @@ flowchart LR
   n46 --> r61
   n47 --> r61
   n17 --> r61
-  r61 --> n59
+  r61 --> n61
   r62{"AND<br/>DERIVE-JAC-KELLER-REPEATED-<br/>PARALLEL-COEFFICIENT-RESIDUE<br/>+1 pinned source<br/>proved"}
   class r62 proved
   r62 --> n21
@@ -4032,7 +4044,7 @@ flowchart LR
   r71 --> n9
   r72{"AND<br/>DERIVE-JAC-LAURENT-<br/>REALIZATION-BOUNDARY<br/>+5 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n58
+  r72 --> n60
   r73{"AND<br/>DERIVE-JAC-MARKED-DAVENPORT-<br/>ZANNIER-STRICT-BOUND<br/>+1 pinned source<br/>proved"}
   class r73 proved
   r73 --> n10
@@ -4068,13 +4080,16 @@ flowchart LR
   r83{"AND<br/>DERIVE-JAC-PLANE-A4-ALL-<br/>ACTIONS-EXCLUDED<br/>+2 omitted proof premises<br/>proved"}
   class r83 proved
   r83 --> n41
-  r84{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-FOURTEEN-<br/>RESIDUAL<br/>+3 pinned sources<br/>+4 omitted proof premises<br/>proved"}
+  r84{"AND<br/>JAC-ALMOST-SIMPLE-AND-NATURAL-<br/>TO-ALL-A5<br/>+1 omitted proof premise<br/>proved"}
   class r84 proved
-  r84 --> n70
-  r85{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-SEVENTEEN<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n51 --> r84
+  r84 --> n58
+  r85{"AND<br/>JAC-PLANE-A5-ALL-ACTIONS-<br/>EXCLUDED-PROOF<br/>+2 omitted proof premises<br/>proved"}
   class r85 proved
-  n70 --> r85
-  r85 --> n72
+  r85 --> n58
+  r86{"AND<br/>JAC-PLANE-ALMOST-SIMPLE-<br/>NATURAL-ACTION-PROOF<br/>+2 omitted proof premises<br/>proved"}
+  class r86 proved
+  r86 --> n51
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -4083,7 +4098,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 86 routes (1127 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 87 routes (1142 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -4220,6 +4235,7 @@ Restricted Hessian classes, polynomial graphs and formal termination.
 | GAP-HC4-DEGREE-TRANSFER-FORMALIZATION | formalization | open | partial | Formalize the two degree-bounded directions over C, with HCTANG2 an explicit hypothesis of the planar-to-Hessian direction. Verify degree preservation, the one-degree shift and the polynomial inverse in the cotangent form. | GAP-HC4-DEGREE-TRANSFER-FORMALIZATION (open) |
 | GAP-HC4-GIRAUDIN-QUINTIC-REPRODUCTION | verification | open | partial | Replay the five verifiers and the separate ternary-top verifier, then audit coverage of all complex unary, binary and ternary coefficient strata, including exceptional normal-form branches. | GAP-HC4-GIRAUDIN-QUINTIC-REPRODUCTION (open) |
 | GAP-HC4-TANG-V2-INDEPENDENT-AUDIT | verification | open | partial | Independently verify the weighted-wall termination and coverage of exceptional top-rank branches in Sections 3–4 of Hexagon 2611.00156v2. Extracted manuscript text matches v1 after version-stamp normalization. This verification obligation is separate from the retained HCTANG2 reproduction. | GAP-HC4-TANG-V2-INDEPENDENT-AUDIT (open) |
+| GAP-HESS-AUTOMATIC-T2-PERFECTION | mathematical | open | partial | For every actual complex plane Keller map prove the T2 trace Gram form perfect, equivalently exclude every even finite ramification index. Even sign alone is insufficient. | GAP-HESS-AUTOMATIC-T2-PERFECTION (open) |
 | GAP-HESSIAN-CONDUCTOR-EIGHT-DESCENT | mathematical | open | partial | Prove coefficient regularity and exact conductor control at poles, root collisions and source-degree drops for every admitted class. | GAP-HESSIAN-CONDUCTOR-EIGHT-DESCENT (open) |
 | GAP-HESSIAN-CONDUCTOR-EIGHT-N1-PERIOD | mathematical | open | partial | Compute the four matched actions on the full ten-parameter N1 family and all singular strata. | GAP-HESSIAN-CONDUCTOR-EIGHT-N1-PERIOD (open) |
 | GAP-HESSIAN-CONDUCTOR-EIGHT-N2-PERIOD | mathematical | open | partial | Identify the exact hyperelliptic-order locus in N2 and compute actions on any remaining embeddings. | GAP-HESSIAN-CONDUCTOR-EIGHT-N2-PERIOD (open) |
@@ -4229,13 +4245,13 @@ Restricted Hessian classes, polynomial graphs and formal termination.
 | GAP-HESSIAN-HIGHER-COORDINATE-CONDUCTORS | mathematical | open | partial | For actual noninvertible complex plane Keller maps in a monic longitudinal source frame, the global directional coordinate-conductor degree is even and at least twenty-two. The normalization defect is at least eleven on the generic line and on each line where the global leading conductor coefficient is nonzero. On arbitrary specialized lines the lower bounds are two for conductor degree and one for normalization defect. At every conductor the generic order has no degree-two element even over the algebraic closure of C(y). Every reduced characteristic sequence containing 2 is excluded. For an actual monic longitudinal plane Keller order of global degree twenty-two, the reduced sequence must be one of (8,6,11),(10,4,15). Higher conductors, automatic codifferent landing, HC4 and JC2 remain open. | GAP-HESSIAN-HIGHER-COORDINATE-CONDUCTORS (open) |
 | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION | mathematical | open | partial | For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10). | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION (open) |
 | GAP-HESSIAN-TERMINATION | mathematical | open | partial | Extend fixed-parent bounded graph exclusion to actual higher graph degrees/other embeddings and establish required all-order normal-ideal power growth or termination; finite residual nilpotence alone does not provide it. | GAP-HESSIAN-TERMINATION (open) |
-| HESS-GAP-CUBIC-TRACE-REGULARITY | mathematical | open | partial | In the actual all-odd half-ramification self-dual source lattice, prove all cubic traces regular; quadratic trace perfection alone does not do so. | HESS-GAP-CUBIC-TRACE-REGULARITY (open) |
-| GAP-AUTOMATIC-T3-PERFECTION | mathematical | open | partial | For every actual complex polynomial plane Keller map under the full LW0/LY0/KN0 setup, its polynomial L6 lattice T3 has perfect regular trace Gram form. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT | mathematical | open | partial | For EVERY actual complex plane Keller map, establish that in a source-finite polynomial frame and a generic target linear coordinate P*, the ONE source velocity P*_x belongs to the ORDINARY full trace-dual Lambda={a:Tr(aS) subset B}. The new theorem shows this suffices for inversion, and is equivalent there to transverse coordinate y in S. Neither regularity on U nor source polynomiality supplies its ramified-prime pole bounds. No automatic membership is proved. Universally this is equivalent to the two-velocity full-normalization landing and JC2. An exceptional fold gives an exact marked double pole for a transverse target derivative of any affine source coordinate with nonzero a coefficient. Automatic membership remains open. Each polar omitted prime has a normalized marked trace of pole order floor(q/e)+1 and target residue −q d times the transverse derivative of its image equation modulo that equation. In every source-finite frame one global marked trace can attain the precise common-denominator pole order along every omitted image simultaneously. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GOAL-HC4 | goal | open | partial | Every complex polynomial potential in four variables with nonzero constant Hessian determinant has a polynomially invertible gradient. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open) |
-| GOAL-JC2 | goal | open | partial | Every complex polynomial Keller self-map of affine two-space is a polynomial automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| HESS-GAP-ACTUAL-L4 | mathematical | open | partial | Prove the global L4 estimate for every polynomial member of the actual full codifferent on a bounded target ball meeting every omitted prime; ordinary source L2 and bounded trace retraction do not provide it. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| HESS-GAP-FULL-CODIFFERENT-MULTIPLICATION | mathematical | open | partial | For every actual complex polynomial plane Keller map with full finite order S and codifferent Lambda, prove Tr(Lambda*Lambda) subset B automatically. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| HESS-GAP-CUBIC-TRACE-REGULARITY | mathematical | open | partial | In the actual all-odd half-ramification self-dual source lattice, prove all cubic traces regular; quadratic trace perfection alone does not do so. | ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open) |
+| GAP-AUTOMATIC-T3-PERFECTION | mathematical | open | partial | For every actual complex polynomial plane Keller map under the full LW0/LY0/KN0 setup, its polynomial L6 lattice T3 has perfect regular trace Gram form. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT | mathematical | open | partial | For EVERY actual complex plane Keller map, establish that in a source-finite polynomial frame and a generic target linear coordinate P*, the ONE source velocity P*_x belongs to the ORDINARY full trace-dual Lambda={a:Tr(aS) subset B}. The new theorem shows this suffices for inversion, and is equivalent there to transverse coordinate y in S. Neither regularity on U nor source polynomiality supplies its ramified-prime pole bounds. No automatic membership is proved. Universally this is equivalent to the two-velocity full-normalization landing and JC2. An exceptional fold gives an exact marked double pole for a transverse target derivative of any affine source coordinate with nonzero a coefficient. Automatic membership remains open. Each polar omitted prime has a normalized marked trace of pole order floor(q/e)+1 and target residue −q d times the transverse derivative of its image equation modulo that equation. In every source-finite frame one global marked trace can attain the precise common-denominator pole order along every omitted image simultaneously. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GOAL-HC4 | goal | open | partial | Every complex polynomial potential in four variables with nonzero constant Hessian determinant has a polynomially invertible gradient. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open) |
+| GOAL-JC2 | goal | open | partial | Every complex polynomial Keller self-map of affine two-space is a polynomial automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| HESS-GAP-ACTUAL-L4 | mathematical | open | partial | Prove the global L4 estimate for every polynomial member of the actual full codifferent on a bounded target ball meeting every omitted prime; ordinary source L2 and bounded trace retraction do not provide it. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| HESS-GAP-FULL-CODIFFERENT-MULTIPLICATION | mathematical | open | partial | For every actual complex polynomial plane Keller map with full finite order S and codifferent Lambda, prove Tr(Lambda*Lambda) subset B automatically. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 
 ```mermaid
 flowchart LR
@@ -4854,9 +4870,9 @@ flowchart LR
   r108{"AND<br/>DC2-TO-JC2-BY-EXACT-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
   class r108 open
   r108 --> n80
-  r109{"AND<br/>RANK2-ALL-FINITE-PBW-IDENTITY-<br/>INVERSES-TO-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
+  r109{"AND<br/>T2-PERFECTION-AND-CUBIC-<br/>REGULARITY-TO-JC2<br/>+4 omitted proof premises<br/>blocked"}
   class r109 open
-  r109 --> n74
+  r109 --> n80
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -4865,7 +4881,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 90 statements and 110 routes (350 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 90 statements and 110 routes (353 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -7254,11 +7270,11 @@ Kiselev’s proper rank-two embedding, polynomial Weyl lifts, scalar mate obstru
 | GAP-BOUNDED-FULL-LIFT | mathematical | proved / discharged | partial | A full polynomial rank-two Weyl lift of a noninvertible symplectic four-space frame exists with spatial degree at most 68, by K1 over Q[h]. This resolves the existential formulation allowing ramified parameters, already with exponent one. The bounded lift with all canonical Long classical images remains separate. | none in declared routes |
 | GOAL-DC2-FAILURE | goal | proved | partial | A nonsurjective endomorphism of the second Weyl algebra over C exists. K2 gives it directly at h=1, and K1 also supplies the bounded-lift route. | none in declared routes |
 | DIX-GAP-MONIC-POLYNOMIAL-FOUR-SIX-NONCONSTANT-SKEW | mathematical | proved / discharged | partial | For characteristic-zero polynomial coefficients and an actual monic depressed order-four operator with nonconstant polynomial skew coefficient v, the scalar-mate equations have no polynomial order-six solution. | none in declared routes |
-| DIX-GAP-RANK2-BOUNDED-GAUGE | mathematical | open | partial | For every normalized complex Keller map f in two variables, its cotangent rescaling f_t(x)=t^(-1)f(tx) at t=h^N, N>=2, admits a finite-PBW inverse or equivalently bounded comparison with the identity within this subclass. This restricted assertion is equivalent to JC2 by differential-order detection in (8) and rescaling the polynomial inverse. It does not assert bounded inversion of arbitrary finite-PBW identity lifts. | DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GOAL-DIX-GENERALIZED-DC1 | mathematical | open | partial | Every unital complex algebra homomorphism from A1(C) to a complex domain Morita equivalent to A1(C) is an isomorphism. This is DC'1 of Kanel-Belov and Fedorov v2. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
-| GOAL-DIX-RANK2-POSITIONAL | goal | open | partial | Every endomorphism of the second Weyl algebra over C sending both positions into the polynomial multiplication algebra is surjective. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| DIX-GAP-RANK2-BOUNDED-GAUGE | mathematical | open | partial | For every normalized complex Keller map f in two variables, its cotangent rescaling f_t(x)=t^(-1)f(tx) at t=h^N, N>=2, admits a finite-PBW inverse or equivalently bounded comparison with the identity within this subclass. This restricted assertion is equivalent to JC2 by differential-order detection in (8) and rescaling the polynomial inverse. It does not assert bounded inversion of arbitrary finite-PBW identity lifts. | DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GOAL-DIX-GENERALIZED-DC1 | mathematical | open | partial | Every unital complex algebra homomorphism from A1(C) to a complex domain Morita equivalent to A1(C) is an isomorphism. This is DC'1 of Kanel-Belov and Fedorov v2. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GOAL-DIX-RANK2-POSITIONAL | goal | open | partial | Every endomorphism of the second Weyl algebra over C sending both positions into the polynomial multiplication algebra is surjective. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 | DIX-GAP-POLYNOMIAL-FOUR-SIX-NONCONSTANT-LEADING | mathematical | proved / discharged | complete | A scalar-commutator pair of polynomial differential orders four and six with nonconstant common leading factor does not exist, including the formerly unresolved higher-degree residual. | none in declared routes |
-| GOAL-DC1 | goal | open | partial | Every endomorphism of the first Weyl algebra over C is an automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open); DIX-GAP-WEYL-TRANSITIVE-POLYNOMIAL-SPECTRAL-SPLITTING (open); DIX-GAP-WEYL-FIXED-SPECTRAL-FORMAL-COMPARISON (open) |
+| GOAL-DC1 | goal | open | partial | Every endomorphism of the first Weyl algebra over C is an automorphism. | GOAL-DC2 (falsified); JAC-MINIMAL-TRIVIAL-DECK-EXCLUSION (open); JAC-GAP-CYCLIC-TARGET-EXCLUSION (open); GAP-HESS-AUTOMATIC-T2-PERFECTION (open); ALL-ODD-CUBIC-AND-ALTERNATING-QUOTIENT (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-RANK2-ALL-FINITE-PBW-IDENTITY-INVERSES (falsified); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open); DIX-GAP-WEYL-TRANSITIVE-POLYNOMIAL-SPECTRAL-SPLITTING (open); DIX-GAP-WEYL-FIXED-SPECTRAL-FORMAL-COMPARISON (open) |
 | DIX-GAP-POLYNOMIAL-WEYL-ORDER-TEN | mathematical | proved / discharged | partial | Over a characteristic-zero field, any polynomial Weyl pair with nonzero scalar commutator and a differential-order-ten member generates. The primitive leading-factor obstruction excludes the former (10,15) residual. | none in declared routes |
 
 ```mermaid
@@ -7793,7 +7809,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (734 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (735 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

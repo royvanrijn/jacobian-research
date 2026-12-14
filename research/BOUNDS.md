@@ -766,6 +766,17 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | JAC-OREVKOV-INTEGER-ROWS-120 | proved | Labeled positive integer boundary rows | Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test and local patterns, both markings at eighteen, common-axis partial degrees | exact: 349 |  |
 | JAC-OREVKOV-INTEGER-ROWS-120 | proved | Labeled positive integer boundary rows | Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test, local patterns and degree cutoff, both markings at eighteen | exact: 351 |  |
 | JAC-OREVKOV-INTEGER-ROWS-120 | proved | Labeled positive integer boundary rows | Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test, local patterns and degree cutoff, both markings at eighteen, common-axis partial degrees | exact: 348 |  |
+| JAC-PLANE-DISJOINT-BLOCK-MERIDIANS | proved | Sum of meridian support sizes | Complex plane Keller map, q>1 blocks, one meridian per retained branch curve | upper: q−1 |  |
+| JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES | proved | Number of singular analytic branches of B | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | upper: 1 |  |
+| JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES | proved | Number of unramified omitted primes | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | lower: t−1 |  |
+| JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES | proved | Number of unramified omitted primes | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | upper: 2t−1 |  |
+| JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES | proved | Generic T2 trace defect length on B | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | exact: t |  |
+| JAC-PLANE-HALF-SUPPORT-COMPOSITE-WIDTH | proved | Directional width of B | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | lower: 6 |  |
+| JAC-PLANE-HALF-SUPPORT-COMPOSITE-WIDTH | proved | Ordinary degree of B | Complex plane Keller map of degree N=4t>=8, one ramified curve B with meridian of t transpositions | lower: 8 |  |
+| JAC-PLANE-PRIMITIVE-AFFINE-WIDTH | proved | Directional width of B | Complex plane Keller map with primitive affine monodromy on N>=8 original sheets | lower: max(6,a+1) |  |
+| JAC-PLANE-PRIMITIVE-AFFINE-WIDTH | proved | Ordinary degree of B | Complex plane Keller map with primitive affine monodromy on N>=8 original sheets | lower: 8 |  |
+| JAC-PLANE-PRIMITIVE-AFFINE-WIDTH | proved | Number of unramified omitted primes | Complex plane Keller map with primitive affine monodromy on N>=8 original sheets | lower: 1 |  |
+| JAC-PLANE-PRIMITIVE-AFFINE-WIDTH | proved | Directional width of sole retained curve | Affine primitive quotient on 2^a blocks, a>=3, complex plane Keller map | lower: a+1 |  |
 | HESSIAN-FIRST-SOURCE-FIELD | proved | first-source-velocity-generator-count-over-full-target-normalization | actual complex plane Keller map in a generic monic source direction | upper: 2 |  |
 | HESSIAN-FIRST-SOURCE-FIELD | proved | first-source-derivative-generator-count-over-full-target-normalization | complex polynomial Keller map in n variables; {"n": "positive source dimension"} | upper: n^2 |  |
 | HESSIAN-FIRST-SOURCE-FIELD | proved | Hessian-entry-generator-count-over-gradient-normalization | complex four-variable polynomial potential with nonzero constant Hessian determinant | upper: 10 |  |
@@ -1851,6 +1862,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-LYW-DEGREE-TEN-FIFTH-CLASS-DENOMINATOR-BOUND | proved | Number of parameters | Reduced fractions t of height <=H on LY2 with quadratic field and virtual y-y_5 | upper: O(H^(4/3)) |  |
 | ARITH-ABC-MOVING-BUDGET-ONE-THIRD | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | 0<lambda<1, Y=min(X,exp H_q) with q=max(128001,ceil(64000/(1-lambda))) | upper: O_epsilon(Y^(1/3+epsilon)) |  |
 | ARITH-SQUAREFULL-TWO-FACTOR-CRITICAL-WINDOW | proved | ordered positive square-full triples a+b=c<=X | V_2, X>=2 | upper: O_epsilon(X^(1/2+epsilon)) |  |
+| JAC-PLANE-ALTERNATING-NATURAL-REDUCTION | proved | Generic degree N | Complex plane Keller map with nontrivial abstract alternating monodromy | lower: 6 |  |
+| JAC-PLANE-ALTERNATING-AND-AFFINE-CONDITIONAL-DEGREES | conditional | Generic degree N | Complex plane Keller map with nontrivial abstract alternating monodromy | lower: 9 | Validity of Jaswal hexagon:2612.01596v1 Corollary 1.2, including the Puiseux and approximate-root arguments |
+| JAC-PLANE-ALTERNATING-AND-AFFINE-CONDITIONAL-DEGREES | conditional | Generic degree N | Complex plane Keller map with primitive affine monodromy on N>=8 original sheets | lower: 16 | Validity of Jaswal hexagon:2612.01596v1 Corollary 1.2, including the Puiseux and approximate-root arguments |
+| JAC-PLANE-ODD-INERTIA-ALTERNATING-QUOTIENT | proved | Number of blocks | Primitive block quotient of a noninvertible complex plane Keller map with all finite indices odd | lower: 6 |  |
 
 ## Comparable improvements
 

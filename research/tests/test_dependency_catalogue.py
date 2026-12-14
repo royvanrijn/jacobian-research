@@ -447,6 +447,40 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(assumed[four]["state"], "conditional")
         self.assertEqual(assumed[four]["assumptions"], [witness])
 
+    def test_plane_block_actions_trace_and_affine_profiles_have_separate_inputs(self):
+        partners = "JAC-PLANE-DISJOINT-BLOCK-MERIDIANS"
+        primitive = "JAC-PLANE-PRIMITIVE-BLOCK-MONODROMY"
+        simple = "JAC-PLANE-ALMOST-SIMPLE-NATURAL-ACTION"
+        five = "JAC-PLANE-A5-ALL-ACTIONS-EXCLUDED"
+        affine = "JAC-PLANE-PRIMITIVE-AFFINE-WIDTH"
+        cutoff = "JAC-PLANE-ALTERNATING-AND-AFFINE-CONDITIONAL-DEGREES"
+        odd = "HESS-GAP-CUBIC-TRACE-REGULARITY"
+        blocks = "GAP-JAC-ODD-INERTIA-ALTERNATING-BLOCK-EXCLUSION"
+        even = "GAP-HESS-AUTOMATIC-T2-PERFECTION"
+        general = "JAC-PLANE-ALTERNATING-POLYNOMIAL-REALIZATION"
+        baseline = self.graph.evaluate()
+        for key in (partners, primitive, simple, five, affine,
+                    "HESS-HC4-ALMOST-SIMPLE-MONODROMY", "DIX-POSITIONAL-ALMOST-SIMPLE-MONODROMY"):
+            self.assertEqual(baseline[key]["state"], "proved", key)
+        self.assertEqual(baseline[cutoff]["state"], "conditional")
+        self.assertEqual(baseline[cutoff]["assumptions"],
+                         baseline["JC2-GENERIC-DEGREE-THROUGH-EIGHT"]["assumptions"])
+        for key in (odd, blocks, even, general, "GOAL-JC2"):
+            self.assertEqual(baseline[key]["state"], "open", key)
+        withdrawn = self.graph.evaluate({"EXT-GURALNICK-PERKINSON-PRIMITIVE-DECOMPOSABLE": "open"})
+        for key in (primitive, simple):
+            self.assertEqual(withdrawn[key]["state"], "open", key)
+        for key in (five, partners, affine):
+            self.assertEqual(withdrawn[key]["state"], "proved", key)
+        odd_only = self.graph.evaluate({blocks: "proved"})
+        self.assertEqual(odd_only[odd]["assumptions"], [blocks])
+        self.assertEqual(odd_only["GOAL-JC2"]["state"], "open")
+        self.assertEqual(odd_only[general]["state"], "open")
+        both = self.graph.evaluate({blocks: "proved", even: "proved"})
+        self.assertEqual(both["GOAL-JC2"]["state"], "conditional")
+        self.assertEqual(set(both["GOAL-JC2"]["assumptions"]), {blocks, even})
+        self.assertEqual(both[general]["state"], "conditional")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
