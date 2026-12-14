@@ -546,6 +546,14 @@ remains positive. Conditional balance for pairs of widths excludes
 this row for all nonconstant balanced profiles on eight or twelve
 equal-mass annuli, with arbitrary real triples. Equation (4) prices
 the remaining variation inside annuli for general widths.
+[PMT1–PMT3](THREE_CELL_PANEL_MOMENT_TRANSFER.md) give strict
+aligned bounds on eight equal-mass panels through .93 and four
+through .95, starting at .9025. Finite signed Hermite moment tests
+extend these bounds to measurable profiles and exclude SH2 row 16
+under the stated tests and first-degree hypothesis. Uniform
+transfer for all measurable widths reduces a quantitative aligned
+bound to (5) on one finer partition satisfying (7). That finite
+price remains open.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region

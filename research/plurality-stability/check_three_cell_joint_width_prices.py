@@ -66,8 +66,8 @@ def tail_check():
     ) / 4 * 12 / q(".0002") ** 2 - q("1e-10")
 
 
-def verify(data, L):
-    assert L in (8, 12)
+def verify(data, L, rate=".92", gap=".0279", slope="1.51", third=250):
+    assert L in (4, 8, 12)
     z, lift = grid(data)
     pairs = list(combinations(range(L), 2))
     size = len(z)
@@ -78,11 +78,11 @@ def verify(data, L):
     lam = [[a * x for a, x in zip(row, z)] for row in rows[2 * count :]]
     for row in lam:
         for i in range(size - 1):
-            assert row[i + 1] - row[i] < q("1.51") * (z[i + 1] - z[i])
+            assert row[i + 1] - row[i] < q(slope) * (z[i + 1] - z[i])
     save = panels.PANELS, panels.DEGREE, panels.HARMONIC
     try:
         panels.PANELS, panels.DEGREE, panels.HARMONIC = L, N, M
-        head, _ = panels.radial_tables(q(".92"))
+        head, _ = panels.radial_tables(q(rate))
     finally:
         panels.PANELS, panels.DEGREE, panels.HARMONIC = save
     # m=0 uses centered widths, all other modes use unnormalized sines.
@@ -102,7 +102,7 @@ def verify(data, L):
     )
     for i in range(L):
         A[i, i] -= sum(R[m][i] * (S[m] * m * arb.pi()) ** 2 for m in range(1, M + 1))
-        assert L * sum(R[m][i] * (m * arb.pi()) ** 3 for m in range(1, M + 1)) < 250
+        assert L * sum(R[m][i] * (m * arb.pi()) ** 3 for m in range(1, M + 1)) < third
     P = arb_mat(
         [[int(i == j) - int(i == L - 1) for j in range(L - 1)] for i in range(L)]
     )
@@ -128,7 +128,7 @@ def verify(data, L):
                 for m in range(M + 1)
             )
             assert (
-                val + sum(row[t] for row in unary) - lam[i][t] * x < -q(".0279") * x * x
+                val + sum(row[t] for row in unary) - lam[i][t] * x < -q(gap) * x * x
             ), (i, t)
     # Check every signed pair cost, including zero on just one side.
     fee = [q(".00002") * x * x for x in z]
