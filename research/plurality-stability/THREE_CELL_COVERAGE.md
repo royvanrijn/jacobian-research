@@ -445,6 +445,9 @@ minor faces deletes less than .000262 Gaussian length and leaves
 three paths between two vertices. With the central tie, the other
 vertex is beyond radius 3.18 and all three original incident
 faces reach infinity. Locating the tie remains open above GP3.
+PF4 gives a balanced deformation with three proper arms whose
+junction misses that disk despite perimeter excess below .00016.
+It tests the geometric bounds alone.
 
 ## The .920 checkpoint
 

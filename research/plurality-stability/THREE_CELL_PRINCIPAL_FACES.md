@@ -418,10 +418,43 @@ at least one such germ, which is impossible. Apply TVP1 on its
 generic cut in \((21.1,22)\). For \(h<.0000174\) use
 [GP3](THREE_CELL_GAUSSIAN_PATH_POTENTIAL.md) directly. This proves PF3.
 
+## Why the perimeter bound alone cannot locate a junction
+
+**PF4.** There is a balanced planar partition with three connected
+faces, three proper arms, perimeter below \(P_*+.00016\) and a
+single junction at radius greater than \(.00002\). It agrees
+with the simplex outside radius \(.000043\).
+
+Map the Gaussian plane radially to the open disk of radius
+\(\sqrt2\) by replacing \(s\) with \(t=\sqrt{2M(s)}\). Since
+\(t\,dt=s e^{-s^2/2}\,ds\), the image density is \(1/(2\pi)\).
+In those coordinates rotate around \((.000012,0)\) by an angle
+depending only on distance \(u\) to this point. Use \(\pi\)
+through \(u=.000015\), decrease linearly to zero at \(u=.000030\)
+and use zero thereafter. This preserves area by polar integration.
+Conjugate back and apply this homeomorphism to the tripod.
+The image of zero has \(t=.000024\), so its physical radius is
+at least \(.000024\). The three faces remain connected.
+
+The twist is supported in \(t\le .000042\), hence in
+\(s<.000043\). On this disk both singular values of the radial
+map are in \([.9999,1.0001]\), by
+\(s e^{-s^2/4}\le t\le s\) and \(dt/ds=(s/t)e^{-s^2/2}\).
+The twist has derivative norm at most \(1+2\pi\) off the two
+joining circles, since the shear in orthonormal polar frames
+is at most \(u\pi/.000015\) in the transition annulus. Thus
+the conjugated map increases lengths by a factor below 7.3
+there. Even charging the entire new length in the disk costs
+at most \(3(.000043)(7.3)/(2\pi)<.00016\).
+
+This tests the geometric inference from balance, perimeter and
+connectivity alone. We make no claim of stationarity, maximality
+or (C) for the example. In particular it is no obstruction to
+using the winner equations to localize an adjusted tie.
+
 ## Scope and replay
 
-PF1 alone gives no location bound for the nearer vertex. Its
-repainting can also change the incident labels at a vertex.
+Repainting in PF1 can change the incident labels at a vertex.
 PF3 leaves open the existence of a tie in the specified disk
 above the GP3 range, and gives no unrestricted interval extension.
 

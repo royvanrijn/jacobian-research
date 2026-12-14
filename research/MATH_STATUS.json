@@ -371391,7 +371391,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "2a0e38ae11f853c45f48d07093409c4123becc09d4f0d6327f8b32e8ba3d91dc",
+            "sha256": "1a3b95ecf8fb8703dbfc0fe549cfa9f4fe292c878221e19fef0c07b7263234c0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -372251,13 +372251,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
-            "locator": "PF1–PF3"
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
+            "locator": "PF1–PF4"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. On (.90264,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Combine the MS3 terminal energy estimate with joint endpoint prices on common moment boxes. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on 1.75 times 10^-5 < theta < acos(.90264). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. Use the winner equations since the geometric data alone allow the displacement in PF4. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. On (.90264,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Combine the MS3 terminal energy estimate with joint endpoint prices on common moment boxes. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on 1.75 times 10^-5 < theta < acos(.90264). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -377706,7 +377706,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "2a0e38ae11f853c45f48d07093409c4123becc09d4f0d6327f8b32e8ba3d91dc",
+            "sha256": "1a3b95ecf8fb8703dbfc0fe549cfa9f4fe292c878221e19fef0c07b7263234c0",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -378566,11 +378566,11 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
-            "locator": "PF1–PF3"
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
+            "locator": "PF1–PF4"
           }
         ],
-        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Seek a separating line at a worst witness. In the separated class use AE1–AE3 to exclude the paired even extrema at the junction height, then prove rigidity of the reflected graph. On (.90264,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Combine the MS3 terminal energy estimate with joint endpoint prices on common moment boxes. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on 1.75 times 10^-5 < theta < acos(.90264). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. Use the winner equations since the geometric data alone allow the displacement in PF4. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Seek a separating line at a worst witness. In the separated class use AE1–AE3 to exclude the paired even extrema at the junction height, then prove rigidity of the reflected graph. On (.90264,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Combine the MS3 terminal energy estimate with joint endpoint prices on common moment boxes. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on 1.75 times 10^-5 < theta < acos(.90264). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -391094,11 +391094,11 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
-            "locator": "PF1–PF3"
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
+            "locator": "PF1–PF4"
           }
         ],
-        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Exclude finite ordinary repeated orders in the remaining gap using SX9–SX12 on [-5,5]. Localize the preimage forced by degree in the region of UC1. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
+        "next_action": "At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (1.75 times 10^-5,3.5 times 10^-5]. For theta>1.75 times 10^-5 and h<=.0001 locate an adjusted tie within .00002 of zero to use PF3. Use the winner equations since the geometric data alone allow the displacement in PF4. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Exclude finite ordinary repeated orders in the remaining gap using SX9–SX12 on [-5,5]. Localize the preimage forced by degree in the region of UC1. For the sign, use the actual geometry and nonlocal interactions along extended interfaces to constrain reversals of the tilted centroid triangle. Then exclude extra binary walls and locate the surviving junction."
       },
       {
         "id": "GAP-FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-PHYSICAL-CONTACT",
@@ -409198,7 +409198,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
@@ -409305,7 +409305,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
@@ -409412,7 +409412,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
@@ -409504,6 +409504,23 @@
             "path": "plurality-stability/check_three_cell_network_interactions.py",
             "sha256": "a3ae0a9977e8eee7785594d73f63819c9348d5e7dcc2216ba5f7d1ee0cc7ddc9",
             "locator": "Imported scalar functions"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-PERIMETER-LOCATION-OBSTRUCTION",
+        "title": "A small perimeter excess allows a displaced tripod junction",
+        "kind": "claim",
+        "scope": "A balanced planar partition with three connected faces and three proper arms can agree with the simplex outside radius .000043 and have Gaussian perimeter excess below .00016 while its unique junction has radius greater than .00002. This tests geometric localization alone. No winner or maximality assertion is made.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
+            "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
+            "locator": "PF4, twist in coordinates of constant Gaussian density"
           }
         ]
       }
@@ -644739,7 +644756,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+          "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
           "locator": "PF1, full perimeter and grouping faces"
         },
         "dependency_coverage": "partial"
@@ -644759,7 +644776,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+          "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
           "locator": "PF2, radial area, rectangles, translation prices and propagation"
         },
         "dependency_coverage": "partial"
@@ -644775,7 +644792,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+          "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
           "locator": "PF3, escape and rigidity"
         },
         "dependency_coverage": "partial"
@@ -1026871,7 +1026888,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "2a0e38ae11f853c45f48d07093409c4123becc09d4f0d6327f8b32e8ba3d91dc",
+          "sha256": "1a3b95ecf8fb8703dbfc0fe549cfa9f4fe292c878221e19fef0c07b7263234c0",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1027114,7 +1027131,8 @@
             "PIS-THREE-CELL-CONTINUED-CLUSTER-RANK",
             "PIS-THREE-CELL-PRINCIPAL-FACES",
             "PIS-THREE-CELL-PRINCIPAL-ESCAPE",
-            "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY"
+            "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY",
+            "PIS-THREE-CELL-PERIMETER-LOCATION-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1040652,12 +1040670,13 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
+          "sha256": "7620d1340e79b6b6e112f93af6f6ed1b9ddcf66e9ab69edabed54d9b08939b30",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-PRINCIPAL-FACES",
             "PIS-THREE-CELL-PRINCIPAL-ESCAPE",
-            "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY"
+            "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY",
+            "PIS-THREE-CELL-PERIMETER-LOCATION-OBSTRUCTION"
           ],
           "dependencies": [
             "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
@@ -1040684,7 +1040703,7 @@
             "GAP-PIS-THREE-CELL-SCORE-DEGREE-AND-JUNCTION-ORIENTATION"
           ],
           "statements": [],
-          "explanation": "PF1–PF3. Full perimeter, grouping faces, radial estimate at the second vertex and escape of the original incident sectors."
+          "explanation": "PF1–PF3. Full perimeter, grouping faces, radial estimate at the second vertex and escape of the original incident sectors. PF4. A measure preserving deformation tests localization from the geometric bounds alone."
         },
         {
           "path": "plurality-stability/check_three_cell_principal_faces.py",
