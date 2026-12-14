@@ -111,18 +111,73 @@ def mapped(row, n):
     return (A//g, (C-A)//g, C//g), ell, T, rad(T)
 
 
+def residual(x, y):
+    delta = abs(x[0]*y[2] - y[0]*x[2])
+    G = prod(gcd(a, b) for a, b in zip(x, y))
+    assert delta and delta % G == 0
+    return delta//G
+
+
+def check_vertices(cap=48):
+    # Use the valuation-one factors of each reduced row to group least entries.
+    bins = {}
+    count = forced = extra = 0
+    for row in triples(cap):
+        d = tuple(prod(p for p, e in factors(q) if e == 1) for q in row)
+        for k in range(3):
+            bins.setdefault((k, row[k]*prod(d)**2, d), []).append(row)
+    for (k, target, d), rows in bins.items():
+        i, j = (k+1)%3, (k+2)%3
+        F = d[i]*d[j]
+        for x, y in combinations(rows, 2):
+            count += 1
+            L, J = data(x)
+            R, K = data(y)
+            gap = abs(x[i]-y[i])
+            assert gap == abs(x[j]-y[j]) and gap % F == 0
+            m = gap//F
+            E = residual(x, y)
+            assert m % E == 0
+            h = m//E
+            assert F*h == gcd(x[i], y[i])*gcd(x[j], y[j])
+            assert rad(target) == F*rad(x[k])
+            assert gcd(L, R) % (rad(target)*rad(h)) == 0
+            assert h <= rad(h)**3 * J*K
+            forced += F > 1
+            extra += h > 1
+    assert min(count, forced, extra) > 0
+    print("vertex pairs, nontrivial forced divisor, extra gcd:", count, forced, extra)
+
+
 def check_maps(cap=20):
     maps = range(2, 8)
     points = {x: [mapped(x, n) for n in maps] for x in triples(cap) if x[0] <= x[1]}
     count = colored = repeated = 0
+    absorbed = essential = fresh_power = 0
     for x, y in combinations(points, 2):
-        divisors = []
+        divisors, common = [], []
+        E = residual(x, y)
+        old = data(x)[0]*data(y)[0]
+        fresh = prod(p for p, _ in factors(E) if old % p)
+        fresh_power += any(old % p and v > 1 for p, v in factors(E))
         delta = abs(x[0]*y[1]-y[0]*x[1])
         for n, (p, e, T, R), (q, f, U, S) in zip(maps, points[x], points[y]):
             count += 1
             g, d = gcd(p[1], q[1]), gcd(e, f)
             assert T*U*d % (g*lcm(R, S)) == 0 and delta % d == 0
             repeated += g*lcm(R, S) > T*U
+            # E can disappear at new middle-letter roots. Isolate that loss.
+            En = residual(p, q)
+            h = gcd(delta, g)
+            common.append(h)
+            loss = E//gcd(E, En)
+            C = (n**n*(n+1)**(n+1))**2
+            assert (C*h) % loss == 0
+            assert (C*h) % d == 0
+            common_part = gcd(E, En)
+            assert E//fresh <= loss * (common_part//gcd(fresh, common_part))
+            absorbed += loss > 1
+            essential += C % loss != 0
             for j, dj in zip(maps, divisors):
                 assert (n-j) % gcd(d, dj) == 0
             divisors.append(d)
@@ -138,7 +193,10 @@ def check_maps(cap=20):
                 assert gcd(*chain) == gcd(s, w) == 1
                 assert max(map(abs, chain)) == max(s, t)*max(r, w)
         assert delta*prod(gcd(a, b) for a, b in combinations(divisors, 2)) % prod(divisors) == 0
-    assert repeated and colored
+        assert (delta**2*prod(gcd(*a) for a in combinations(common, 3))) % prod(common) == 0
+    assert repeated and colored and absorbed and essential and fresh_power
+    print("fresh powers in original pairs, losses, losses beyond constants:",
+          fresh_power, absorbed, essential)
     print("map comparisons, double-root cost needed, role-compatible:", count, repeated, colored)
 
 
@@ -153,3 +211,4 @@ if __name__ == "__main__":
         assert all(totals)
         print("dimension, subsets, corners, overlap, new primes:", k, len(cases), totals)
     check_maps()
+    check_vertices()

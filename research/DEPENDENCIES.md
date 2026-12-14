@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19059 claim/source nodes, 15727 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18212.
+The graph contains 19061 claim/source nodes, 15729 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18214.
 
 The complete endpoint inventory contains 844 records. Curated topic obligation lists omit 108 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8823,7 +8823,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The nonadditive packing passes the original size and overlap tests but lies outside the new window.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -11251,6 +11251,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SQUAREFULL-DIAGONAL-TAIL](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
 | [ARITH-SQUAREFULL-TWO-FACTOR-SECANT](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT](arithmetic/ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) | proved | partial | none in declared routes |
+| [ARITH-ABC-RESIDUAL-DETERMINANT-REPULSION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12090,7 +12092,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5781 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5783 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

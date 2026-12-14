@@ -2430,6 +2430,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Square-full product tail from diagonal repulsion | Internal result | proved | [Source](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) |
 | Repulsion from a shared determinant in two coordinates | Internal result | proved | [Source](SQUAREFULL_TWO_FACTOR_TAIL.md) |
 | Subpower counting at unit radical budget from two marked lines or sharp four-term abc | Internal result | proved | [Source](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md) |
+| The residual determinant in two-coordinate repulsion | Internal result | proved | [Source](SQUAREFULL_TWO_FACTOR_TAIL.md) |
+| Simultaneous replacements with almost squarefree gaps at the critical height | Internal result | proved | [Source](SQUAREFULL_TWO_FACTOR_TAIL.md) |
 
 **Computed obligations:** 222 unresolved; 84 resolved within their exact scope.
 
@@ -2628,7 +2630,7 @@ Scope limits:
 - The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.
 - Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.
 - Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
-- Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.
+- Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The nonadditive packing passes the original size and overlap tests but lies outside the new window.
 - On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
 Tracked obligations (computed states):

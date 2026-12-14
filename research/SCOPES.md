@@ -62090,7 +62090,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. A power saving remains needed for isolated solutions at W near sqrt(X). The nonadditive packing passes the original size and overlap tests but lies outside the new window.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The nonadditive packing passes the original size and overlap tests but lies outside the new window.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -95983,6 +95983,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The finite checks examine the moving double roots and paired heights, including common high powers. The rational argument and the separate colored transfer are written only.
+
+### ARITH-ABC-RESIDUAL-DETERMINANT-REPULSION
+
+[The residual determinant in two-coordinate repulsion](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, off a fixed exceptional polynomial for each epsilon, two primitive fractions in the same half and dyadic interval of distance u to the nearer endpoint have normalized separation at least a constant times X^(-epsilon) ww prime / lcm(L,L prime) times E/R(E), where E is their determinant divided by the product of matching gcds and R keeps distinct primes outside both marked supports. Denominators are at most X.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written implication under V_2. Finite checks of transformed determinants and fixed-entry gap identities only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-SIMULTANEOUS-REPLACEMENTS
+
+[Simultaneous replacements with almost squarefree gaps at the critical height](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, failure of every power-saving square-full tail would force X^(1/2+o(1)) least representatives along a sequence with each occupied full-entry vertex of type k supporting X^(beta_k/2+o(1)) rows. Every row has unbounded groups in all three orientations with the normalized fresh radicals in (14) and a global group with (15). For either varying letter, only O(1) members of a group in (14) fit in an arithmetic progression of X^(1/100) positions. This is a necessary condition only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written implication under V_2. Finite checks of transformed determinants and fixed-entry gap identities only. No independent review, formal proof or priority claim.
 
 ### Supporting statements and targets
 

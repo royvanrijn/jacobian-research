@@ -6,6 +6,9 @@ reduce the two-factor problem to counting isolated solutions in
 a restricted range. Comparing two transformed fractions further
 [restricts the problem](#the-critical-window-for-two-factors) to
 products of cube factors near the square root of the height.
+[Keeping prime powers in the determinant](#charging-the-radical-of-the-remaining-determinant)
+forces dense sets of replacements in all three orientations with
+almost all of each normalized short gap supported on new primes.
 **The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
@@ -312,6 +315,283 @@ in (11) from \(\mathrm V_2\) alone remains open. The
 in dimension three has exponent \(3/2\) on the relative radical
 budget, enough to cross this threshold.
 
+### Charging the radical of the remaining determinant
+
+There is a stronger pair test under \(\mathrm V_2\). It applies to
+**arbitrary positive primitive triples** with denominators at most
+\(X\). Keep the notation \(g_i,G,\Delta\)
+of the proof of (9) in this file, computed on the original rows. Put
+\[
+   E=\Delta/G,\qquad
+   R(D)=\prod_{\substack{p\mid D\\p\nmid LL'}}p,\qquad
+   K(D)=D/R(D)\quad(D\ge1).
+\]
+Here \(R,K\) depend on the pair. For \(z,z'\) in the same half and
+\(u\le\min(z,1-z),\min(z',1-z')\le 2u\), off a fixed exceptional
+polynomial depending only on \(\epsilon>0\),
+\[
+ \boxed{\quad \frac{|z-z'|}{u}
+     \gg_\epsilon X^{-\epsilon}
+             \frac{ww'}{\operatorname{lcm}(L,L')}\,K(E) .\quad}     \tag{12}
+\]
+In particular the full cost of every residual power of an old prime
+survives. At a new prime only the first copy is free.
+
+We give the extra argument needed after the
+[moving double root proof](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#the-surface-estimate-using-only-rational-fractions).
+Reflect both rows if necessary and write \(z=a/c,\ b=c-a,\ c=w\).
+Use its maps \(\phi_n\), \(2\le n\le M+1\), and its primitive letters
+\(A+B_0=C\) and \(T\). Write
+\[
+ D_n=|AC'-A'C|,\quad
+ g_n=(B_0,B'_0),\quad G_n=(A,A')g_n(C,C'),\quad
+ E_n=D_n/G_n,\quad h_n=(\Delta,g_n).
+\]
+The radical of the two ratios there is bounded by
+\(\ll_n\operatorname{lcm}(L,L')\operatorname{rad}(TT')R(E_n)\).
+Indeed any prime outside the indicated old and auxiliary supports
+and the fixed constants must come from the determinant after division
+by \(G_n\). Thus (9) of that proof holds with the right side divided
+by \(K(E_n)\). Its last fraction is
+\(O_n((|a-nb|,|a'-nb'|))=O_n(h_n)\), since this gcd divides
+\(\Delta\) and divides both unreduced middle letters, whose contents
+are bounded.
+
+We claim that \(E\mid C_n g_n E_n\) for a fixed positive integer
+\(C_n\). For clarity, before removing contents use letters
+\((a^n b,c^{n+1})\) in the determinant. With
+\(a_0=(a,a'), b_0=(b,b'), c_0=(c,c')\), we have
+\[
+ E\,a_0^n b_0 c_0^{n+1}\mid
+               a^n b(c')^{n+1}-(a')^n b'c^{n+1}.
+\]
+In fact divide \(a,a'\) by \(a_0\), \(b,b'\) by \(b_0\), and
+\(c,c'\) by \(c_0\). The two cross differences of the divided
+letters against the divided denominators equal up to sign
+\(\Delta/(a_0 c_0)\) and \(\Delta/(b_0 c_0)\), both multiples
+of \(E\). Take the first congruence to the \(n\)-th power and
+multiply by the second. Restoring the fixed coefficients and
+removing contents costs bounded factors, and
+\((A,A')(C,C')\mid (n+1)^{n+1}n^n a_0^n b_0 c_0^{n+1}\)
+by coprimality within rows. This proves the claim. Hence
+\(E/(E,E_n)\le C_n h_n\), and
+\[
+             K(E)\le C_n h_n K(E_n)
+\]
+by monotonicity under divisibility, with the original supports
+used in both functions.
+
+It remains to make \(h_n\) small. Controlling only the common
+double root would miss the other roots. Any **three** of the
+homogeneous forms
+\[
+        n^n c^{n+1}-(n+1)^{n+1} a^n(c-a)
+\]
+have no common projective zero over \(\mathbb C\). There is none
+at infinity or at 0 or 1. At any other common zero \(t=a/c\)
+the affine function \(x\log|t|+\log|1-t|\) would equal
+\(x\log x-(x+1)\log(x+1)\) at three positive integers, impossible
+since the latter has second derivative \(1/(x(x+1))>0\).
+On both affine charts the univariate gcd is therefore 1. Clearing
+denominators in Bézout identities and homogenizing bounds the gcd
+of the three values at coprime \(a,c\) by a constant. In particular
+the gcd of any three \(h_n\)'s is bounded. All \(h_n\mid\Delta\),
+so
+\[
+ \prod_n h_n\le \Delta^2\prod_{i<j<k}(h_i,h_j,h_k)\ll_M X^4 .
+\]
+At each prime the two largest orders cost at most twice its order
+in \(\Delta\), and every further order is paid by a triple with
+those two. Choose \(n\) with \(h_n\ll_M X^{4/M}\). Combining the
+two losses \(h_n\) with the height tolerance, choosing \(8/M\)
+and then the tolerance sufficiently small, proves (12).
+All the exceptional pullbacks are the same dominant maps as
+in the linked proof, with a finite product taken before selection.
+No moving exceptional degree is needed at a fixed tolerance.
+
+### Simultaneous replacements at the critical scale
+
+Here is a necessary configuration for failure of every power saving
+in (11). It involves actual differences at the original height.
+The \(o(1)\)'s below are uniform along one sequence \(X\to\infty\).
+A size \(X^{o(1)}\) in a two-sided estimate allows a subpower
+loss in either direction.
+
+If no \(\mathrm T(v,\sigma)\) holds, there are families of
+\(X^{1/2+o(1)}\) distinct least representatives, with
+\[
+   y_k=X^{\beta_k+o(1)},\quad d_k=X^{\lambda_k+o(1)},\quad
+   \sum_k\beta_k=1/2,\quad \beta_k\ge 1/10+4\lambda_k/5,\quad
+   H=X^{1+o(1)},\quad z(1-z)=X^{o(1)},\quad J=X^{o(1)}.          \tag{13}
+\]
+In each orientation \(k\) put \(F_k=d_i d_j\) and fix as vertex
+the full entry \(a_k\) and the ordered \(d_1,d_2,d_3\). All of
+the following properties hold **in the same family**.
+
+* There are \(X^{1/2-\beta_k/2+o(1)}\) occupied vertices of type
+  \(k\), each with \(X^{\beta_k/2+o(1)}\) rows. Thus the relevant
+  multiplicities grow by a fixed power in every orientation.
+* Each row belongs to a group of unboundedly many rows at its
+  vertex. For any two different members put
+  \[
+       m=\frac{|q_i-q'_i|}{F_k}=\frac{|q_j-q'_j|}{F_k},
+               \qquad S_k=\frac{w}{F_k\sqrt{y_k}} .
+  \]
+  Then \(m\) is a positive integer and
+  \[
+       m=S_k X^{o(1)},\qquad R(m)=S_k X^{o(1)},\qquad
+       \frac{(L,L')}{\operatorname{rad}(a_k)}=X^{o(1)}.          \tag{14}
+  \]
+  Equivalently the full gap is \(d^2 F_k m\), with the forced
+  common factors stripped before testing its radical.
+* Each row also belongs to an unbounded group, without fixing
+  a vertex, in which every distinct pair satisfies
+  \[
+      |z-z'|=X^{-1/2+o(1)},\qquad
+      (L,L')=X^{o(1)},\qquad R(\Delta)=ww' X^{-1/2+o(1)}.       \tag{15}
+  \]
+
+**Proof.** By (2) and (11) choose tolerances tending to zero and
+arbitrarily large heights with cardinality at least \(X^{1/2-o(1)}\).
+For each fixed tolerance first restrict to one half, a dyadic
+interval for the distance to the nearest mark and dyadic boxes
+for the variables. Avoid the exceptional polynomial of (12) on
+every distinct pair by the bounded-degree coloring used for (1).
+The losses are subpower by taking the height sufficiently large
+at each step, including for the constants in (12). Take a convergent
+subsequence of exponents. Equations (3), (9), (11) give (13) and
+the upper count. In particular \(q_k,w=X^{1+o(1)}/d^2\). In this
+family (8) and (12) give on every distinct pair
+\[
+  |z-z'|\ge X^{-1/2-o(1)}(L,L')K(E).                            \tag{16}
+\]
+
+At a vertex, \(t=q_k\) is fixed. Every prime of
+\(\operatorname{rad}(a_k)\) is common to both supports, and
+\[
+   \operatorname{rad}(a_k)= F_k\operatorname{rad}(q_k)
+           = X^{1/2-\beta_k/2+o(1)}.
+\]
+Indeed \(F_k\) is coprime to \(q_k\), and
+\(F_k y_k r_k=\sqrt{a_k/y_k}\) with the radical loss at most \(J\).
+Consequently (16) gives at most \(X^{\beta_k/2+o(1)}\) rows per
+vertex. The number of possible vertices is at most
+\(X^{1/2-\beta_k/2+o(1)}\) by summing
+\(\sqrt X/y_k^{3/2}\) over the dyadic range of \(y_k\), since
+\(d^2\mid a_k\) leaves only divisor choices.
+
+For simultaneous lower bounds, subdivide the \(z\)-interval
+\((0,1)\) at each vertex into bins of length at most
+\(X^{-\beta_k/2+\theta}\), using equal subdivisions rounded up
+in number. Make one further partition globally with length at
+most \(X^{-1/2+\theta}\). Here \(\theta>0\) tends to zero slowly
+enough to dominate all the preceding exponent errors, with
+\(X^\theta\to\infty\). Each of the four partitions has at most
+\(X^{1/2-\theta+o(\theta)}\) cells. Repeatedly delete all rows
+of any nonempty cell with fewer than \(X^{\theta/3}\) remaining
+rows, and do the same for any vertex with fewer than
+\(X^{\beta_k/2-\theta}\) rows. Each cell or vertex is charged at
+most once, so the total deleted is \(o(\#\mathrm{family})\).
+This gives the first assertion and the groups for the other two.
+
+In a surviving vertex bin, (16) now gives
+\[
+     |z-z'|=X^{-\beta_k/2+o(1)},\quad
+     (L,L')/\operatorname{rad}(a_k)=X^{o(1)},\quad K(E)=X^{o(1)}.
+\]
+Both \(d_i,d_j\) divide the common absolute difference and are
+coprime. Also \(\Delta=t|q_i-q'_i|\) in every orientation.
+It follows that \(m=ww'|z-z'|/(t F_k)=S_k X^{o(1)}\).
+Write \(g_l=(q_l,q'_l)\). Then
+\(E=m/(g_i g_j/F_k)\). The radical of \(g_i g_j/F_k\)
+is at most \((L,L')/\operatorname{rad}(a_k)\), because the
+valuation-one primes were removed exactly and the other letters
+are coprime to \(t\). Moreover
+\(g_i g_j/F_k\le\operatorname{rad}(g_i g_j/F_k)^3 JJ'\)
+by the valuation check following (9). Thus \(m/E=X^{o(1)}\),
+proving (14). In a global bin (16) gives the spacing, the common
+support bound and \(K(E)=X^{o(1)}\) directly. Now
+\(G\le(L,L')^3 JJ'\), proving (15).
+
+The restriction is stable under taking smaller groups. For example,
+if in one orientation every vertex bin of width
+\(X^{-\beta_k/2+\theta}\) requires some pair with
+\(m/R(m)>X^{c}\) in every sufficiently large subset for a fixed
+\(c>0\), it cannot support the groups above as \(\theta\to0\).
+The missing step is to force such a violation, or otherwise rule
+out simultaneous occupancy. Simply summing the vertex estimates
+multiplies \(X^{1/2-\beta_k/2}\) by \(X^{\beta_k/2}\) in each
+orientation and recovers the same square root. No density of
+prime factors of differences has been assumed.
+
+The gap test alone permits long arithmetic progressions. In the
+balanced model with \(d=1,\ \beta_k=1/6\), take a prime \(P\),
+\(X=P^{12/11}\), and \(\lfloor P^{1/11}\rfloor\) consecutive
+multiples of \(P\). For any pair the difference \(m=jP\) has
+\(R(m)\ge P=X^{11/12}\) against any prescribed old supports
+avoiding \(P\), so \(m/R(m)\le j\) at every distance. The set
+has size \(X^{1/12+o(1)}\) within an interval of length \(X\).
+This example concerns a list of positions only. It supplies neither
+square-full entries nor the other two orientations. Ruling out
+(14) requires information about which positions can occur.
+
+### Arithmetic progressions of possible replacements
+
+For the **actual groups** of (14), a progression of at most
+\(X^{1/100}\) positions contains only \(O(1)\) of the values
+of \(q_i\), for either varying letter \(i\). The step is arbitrary.
+The same is true of the full entries, since the scale is fixed.
+Thus even a progression much longer than the guaranteed group
+cannot explain that group. We use only \(\mathrm V_2\) here.
+
+Set \(\lambda=\sum_l\lambda_l\). From (13),
+\(\lambda\le1/4\) and \(\beta_i-\lambda_i\ge1/20\).
+The positive integers \(v=q_i/d_i\) have sizes and radicals
+\[
+  v=X^{h+o(1)},\qquad h=1-2\lambda-\lambda_i\ge1/4,\qquad
+  \operatorname{rad}(v)\le X^{(h-\beta_i+\lambda_i)/2+o(1)}.
+\]
+Use \(v=b_i^3 r_i^2\) for the last bound. Two distinct such
+integers in the group have gcd \(X^{o(1)}\) by the bound on
+\(g_i g_j/F_k\) in the proof of (14).
+
+Use the [two endpoint construction](ERDOS_943_RADICAL_AMPLIFICATION.md#only-one-input-bounded)
+on the values \(v\) in the progression. Take the extreme occupied
+indices as \(0,D\) after translation, \(D\le X^\theta\),
+\(\theta=1/100\). For each interior occupied index \(j\) use
+\[
+       z_j=\frac{(D-j)v_0}{D v_j},\qquad
+       1-z_j=\frac{j v_D}{D v_j}.
+\]
+These fractions are distinct by their odds. Their reduced heights
+are at least \(X^{h-\theta-o(1)}\), since the gcd of numerator
+and denominator is at most \(D(D-j)(v_0,v_j)\).
+For two interior indices, possibly equal, their joint radical
+is bounded by the product of the radicals of at most four values
+and the five index factors. It is at most
+\[
+       X^{2h-2(\beta_i-\lambda_i)+5\theta+o(1)} .
+\]
+This is strictly below the height product even with a small fixed
+tolerance, since \(7\theta<2(\beta_i-\lambda_i)\). The full
+Cartesian square therefore lies on one fixed nonzero polynomial
+and interpolation bounds its side. With only the general square-full
+radical exponent \(1/2\) the margin disappears. Here the residual
+cube factors give the strict inequality. An unbounded group still
+need not contain many points of any one such progression.
+
+
+There is an important dependency check on one tempting shortcut.
+The four variables \(t,u_1,u_2,u_3\) for representations with a
+common target and forms \(t,u_j,t-u_j\) give the homogeneous
+chart of **three** marked ratios \(u_j/t\). Indeed in OpenAI's
+[derivation of the joint bound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadicalBound.lean#L205-L225)
+the frame has index set \(\mathrm{Option}(\iota)\) and the forms
+have index set \(\mathrm{Option}(\iota\times\mathrm{Bool})\).
+For three indices these are exactly four and seven. Importing
+that linear forms inequality would restore the three-coordinate
+input at this step.
+
 ## Why reweighting cannot supply the missing saving
 
 For any probabilities \(\pi_z\) on a family passing test 3 put
@@ -435,6 +715,20 @@ solubility at unrestricted height nor separation within each
 fibre provides that estimate.
 
 ## Exact controls
+
+For (12) and (14) run the
+[determinant checker](verify_abc_diagonal.py) with
+`python3 -B research/arithmetic/verify_abc_diagonal.py`.
+The internal Python 3.12.3 run used the same 12,096 map
+comparisons as the [local checks](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#local-checks).
+For \(E/(E,E_n)\), 1,361 losses exceeded one and 1,162 did
+not divide \((n^n(n+1)^{n+1})^2\) alone. All divided that
+constant times \(h_n\). The check also tests the three-way gcd
+bound before bounding the triple gcds by constants. For primitive
+triples through denominator 48, all 61 unordered pairs at matching
+vertices satisfied the exact gap identities. There were 18 with
+\(F_k>1\) and 16 with \(m/E>1\). These checks concern integer
+identities only.
 
 Run the [checker](verify_squarefull_norm_spacing.py) from the root with
 `python3 -B research/arithmetic/verify_squarefull_norm_spacing.py`
