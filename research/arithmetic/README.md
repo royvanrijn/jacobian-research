@@ -2408,6 +2408,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Corrections on all paths with distinct inputs | Internal result | proved | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
 | Uniform phase separation before and after the first hit of one | Internal result | proved | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
 | Uniform mass of averaged Collatz phases | Internal result | proved | [Source](COLLATZ_TERMINAL_SUPPORT.md) |
+| Square-root exponent for finite certificate losses forced by nonconvergence | Internal result | proved | [Source](COLLATZ_SCALE_TRANSFER.md) |
+| Every large cutoff requires at least square root of log cumulative losses | Internal result | proved | [Source](COLLATZ_SCALE_TRANSFER.md) |
 
 **Computed obligations:** 218 unresolved; 83 resolved within their exact scope.
 

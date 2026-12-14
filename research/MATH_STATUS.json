@@ -135247,6 +135247,60 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof including the adjacent pair estimate. No trajectory-time assumption. The phase criterion does not establish common arc avoidance or convergence."
+        },
+        {
+          "id": "ARITH-COLLATZ-LATE-LOSSES",
+          "title": "Square-root exponent for finite certificate losses forced by nonconvergence",
+          "scope": "With the fixed-target predecessor input, any counterexample forces divergence of the sum of odd-child losses at deadline 5j weighted by sqrt(log log(j+16)/j). Their cumulative sum through K then has limsup logarithmic exponent 1/2. A saving by (log K)^(1+epsilon) over sqrt K would eliminate the uniform phase component for weights 2^(-x).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+              "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+              "locator": "Theorem (late losses), equations (1) and (2) and the arithmetic input"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_SCALE_TRANSFER.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the prescribed-clock predecessor estimates with its external inputs. The transfer itself uses only parity coding. The required upper saving on losses and convergence are open."
+        },
+        {
+          "id": "ARITH-COLLATZ-ALL-CUTOFF-LOSSES",
+          "title": "Every large cutoff requires at least square root of log cumulative losses",
+          "scope": "With growing-prefix first arrivals, a nonconvergent unit b forces the sum of five-step-per-bit certificate losses over floor(0.01 log2 H) <= j < H to be at least c_b sqrt(log H) for every sufficiently large H. The same holds for the eventual label.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+              "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+              "locator": "Corollary (all cutoffs), equations (9) through (11)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_SCALE_TRANSFER.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deduction using the prescribed-clock predecessor estimates with its external inputs. The transfer itself uses only parity coding. The required upper saving on losses and convergence are open."
         }
       ],
       "open_questions": [
@@ -429309,6 +429363,23 @@
             }
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-SCALE-STABILIZATION",
+        "title": "Stabilization across scales separated by powers of four thirds",
+        "scope": "For five-step-per-bit certification or any binary invariant label, summable one-sided losses weighted by sqrt(log log(j+16)/j) force the mean of the first K octave fractions to tend to zero or one.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+            "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+            "locator": "Proposition (stabilization), equations (3) through (8)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -672416,6 +672487,38 @@
           "locator": "LR3"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LATE-LOSSES",
+        "conclusion": "ARITH-COLLATZ-LATE-LOSSES",
+        "premises": [
+          "ARITH-COLLATZ-SCALE-STABILIZATION",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+          "ARITH-COLLATZ-ADJACENT-RETURNS",
+          "ARITH-COLLATZ-PHASE-MASS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+          "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+          "locator": "Theorem (late losses), equations (1) and (2) and the arithmetic input"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ALL-CUTOFF-LOSSES",
+        "conclusion": "ARITH-COLLATZ-ALL-CUTOFF-LOSSES",
+        "premises": [
+          "ARITH-COLLATZ-SCALE-STABILIZATION",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+          "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+          "locator": "Corollary (all cutoffs), equations (9) through (11)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -773917,6 +774020,47 @@
           "resource_type": "paper",
           "verification_basis": "Inspected the cited passages in the linked version. The local argument is included.",
           "title_status": "source_title"
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-DEADLINE-LOSSES",
+          "title": "How the deadline changes a finite test for Collatz convergence",
+          "citation": "Lean Assurance Lab, rStation, paper 275, version 1, 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/275"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+              "nodes": [
+                "ARITH-COLLATZ-LATE-LOSSES",
+                "ARITH-COLLATZ-ALL-CUTOFF-LOSSES"
+              ],
+              "locator": "C148 and C152, right-closed octave losses and their dependence on the deadline",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-DYADIC-SIBLINGS",
+          "title": "Distinct affine branches of the signed Collatz maps have distinguishable continuations",
+          "citation": "Lean Assurance Lab, rStation, paper 212, version 1, 2026.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/212"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+              "nodes": [
+                "ARITH-COLLATZ-SCALE-STABILIZATION"
+              ],
+              "locator": "Density from dyadic siblings, unweighted summability for invariant labels",
+              "role": "context"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1078897,6 +1079041,56 @@
           "gaps": [],
           "statements": [],
           "explanation": "Balance, Gram and pair prices for LR1 at .93."
+        },
+        {
+          "path": "arithmetic/COLLATZ_SCALE_TRANSFER.md",
+          "sha256": "7e224d1a8135a82a5d913e8fec953292aa2ab6666e2e746e4c15e12f3f298e35",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-LATE-LOSSES",
+            "ARITH-COLLATZ-SCALE-STABILIZATION",
+            "ARITH-COLLATZ-ALL-CUTOFF-LOSSES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+            "ARITH-COLLATZ-ADJACENT-RETURNS",
+            "ARITH-COLLATZ-PHASE-MASS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (late losses).** Use the fixed-target predecessor input",
+              "kind": "theorem",
+              "line": 23,
+              "title": "Theorem (late losses).** Use the fixed-target predecessor input",
+              "nodes": [
+                "ARITH-COLLATZ-LATE-LOSSES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (stabilization).** If \\(\\sum_j w_j U_j<\\infty\\),",
+              "kind": "proposition",
+              "line": 67,
+              "title": "Proposition (stabilization).** If \\(\\sum_j w_j U_j<\\infty\\),",
+              "nodes": [
+                "ARITH-COLLATZ-SCALE-STABILIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (all cutoffs).** Use also the growing-prefix case of",
+              "kind": "corollary",
+              "line": 279,
+              "title": "Corollary (all cutoffs).** Use also the growing-prefix case of",
+              "nodes": [
+                "ARITH-COLLATZ-ALL-CUTOFF-LOSSES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Stabilization is proved directly. Fixed-target first arrivals supply both populations under nonconvergence. The adjacent lemma supplies the upper exponent and the phase law interprets the criterion."
         }
       ]
     },

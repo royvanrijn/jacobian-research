@@ -6,9 +6,13 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9750/9750 documents; 9578 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9751/9751 documents; 9581 explicit source declarations indexed. 1 coverage issues.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
+
+## Coverage issues
+
+- changed coverage source: plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
@@ -960,6 +964,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [arithmetic/COLLATZ_POWER_CHARGES.md](arithmetic/COLLATZ_POWER_CHARGES.md) | proof | 3 | ARITH-COLLATZ-POWER-CHARGES, ARITH-COLLATZ-DETERMINISTIC-PHASE, ARITH-COLLATZ-MATCHING-CHARGES | Sharp deterministic integer cost test, a guaranteed prefix and limits of finite charge histories. |
 | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md) | proof | 7 | ARITH-COLLATZ-WORD-COUNT-DEVIATIONS, ARITH-COLLATZ-PRESCRIBED-SINGLETONS, ARITH-COLLATZ-PRESCRIBED-CLOCKS, ARITH-COLLATZ-PRESCRIBED-UPPER, ARITH-COLLATZ-PRESCRIBED-PREFIXES, ARITH-COLLATZ-SEPARATED-WINDOWS, ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION, EXT-ARITH-COLLATZ-JOINT-FLOOR, ARITH-COLLATZ-ENDPOINT-WORDS | Joint inverse counts, simultaneous first hits, worst-target comparisons, growing prefixes and separated short intervals. |
 | [arithmetic/COLLATZ_RECORD_COMPARISON.md](arithmetic/COLLATZ_RECORD_COMPARISON.md) | proof | 6 | ARITH-COLLATZ-CONTINUOUS-RECORD, ARITH-COLLATZ-SAME-PATH, ARITH-COLLATZ-SUFFIX-CONTROL, ARITH-COLLATZ-TERMINAL-CONTINUOUS, ARITH-COLLATZ-RECORD-LAWS, ARITH-COLLATZ-EXACTNESS-DEADLINE | Continuous-record costs on identical paths, control to the minimum, phase laws and a deadline equivalence. |
+| [arithmetic/COLLATZ_SCALE_TRANSFER.md](arithmetic/COLLATZ_SCALE_TRANSFER.md) | proof | 3 | ARITH-COLLATZ-LATE-LOSSES, ARITH-COLLATZ-SCALE-STABILIZATION, ARITH-COLLATZ-ALL-CUTOFF-LOSSES | Stabilization is proved directly. Fixed-target first arrivals supply both populations under nonconvergence. The adjacent lemma supplies the upper exponent and the phase law interprets the criterion. |
 | [arithmetic/COLLATZ_SIX_STEPS.md](arithmetic/COLLATZ_SIX_STEPS.md) | proof | 2 | ARITH-COLLATZ-SIX-STEPS, ARITH-COLLATZ-ZERO-EXTENSIONS | Signed suffix comparison, exact visitor delay and simultaneous arithmetic construction. |
 | [arithmetic/COLLATZ_TERMINAL_BUDGET.md](arithmetic/COLLATZ_TERMINAL_BUDGET.md) | proof | 4 | ARITH-COLLATZ-BUDGET-FLOOR, ARITH-COLLATZ-BUDGET-MINIMUM, ARITH-COLLATZ-EXPENSIVE-ARRIVALS, ARITH-COLLATZ-TERMINAL-BUDGET | Passage comparison for the budget to a floor and the minimum, expensive first arrivals and conditional costs. |
 | [arithmetic/COLLATZ_TERMINAL_EXCESS.md](arithmetic/COLLATZ_TERMINAL_EXCESS.md) | proof | 8 | ARITH-COLLATZ-INTEGER-EXCESS, ARITH-COLLATZ-LINEAR-DEADLINE, ARITH-COLLATZ-EXCESS-FACTORIZATION, ARITH-COLLATZ-EXCESS-LAW, ARITH-COLLATZ-EXCESS-ATOMS, ARITH-COLLATZ-INTEGER-RESPONSE, ARITH-COLLATZ-LARGE-REQUIREMENT, ARITH-COLLATZ-MANY-CHARGES | Integer excess, linear deadlines, limiting masses and exact shifts when changing the last requirement. |

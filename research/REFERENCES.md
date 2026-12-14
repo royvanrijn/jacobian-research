@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2290 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2292 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-262 scoped comparisons name 648 DAG nodes, including 219 of 6589 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+262 scoped comparisons name 648 DAG nodes, including 219 of 6591 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -857,6 +857,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Dirichlet's original proof in translation](https://arxiv.org/abs/0808.1408) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Dirichlet's theorem on primes in arithmetic progressions](https://sites.math.rutgers.edu/~alexk/2022S572/Dirichlet1837.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-GEOMETRIC-MODULAR-RATIONAL-TWIST-STABILITY |
 | [Dirichlet’s Theorem, Vojta’s Inequality, and Vojta’s Conjecture](https://doi.org/10.1023/A:1000948001301) | paper | source_read | [arithmetic/sources/song-tucker-field-arithmetic-discriminants-1999.pdf](arithmetic/sources/song-tucker-field-arithmetic-discriminants-1999.pdf) :: Equations (0.0.1)–(0.0.4), arithmetic-discriminant theorem and field-discriminant conjecture | 1 uses; ARITH-ABC-SPLIT-QUARTIC-CYCLIC-ORDER-DISCRIMINANT-LOSS, GAP-ARITH-ABC-CYCLIC-FIBRE-FIELD-DISCRIMINANT |
+| [Distinct affine branches of the signed Collatz maps have distinguishable continuations](https://rstation.ai/problems/collatz/papers/212) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-SCALE-STABILIZATION |
 | [Divisibility sequences for elliptic curves with complex multiplication](https://msp.org/ant/2008/2-2/ant-v2-n2-p04-p.pdf) | paper | source_read | [arithmetic/sources/streng-2008-cm-elliptic-divisibility.pdf](arithmetic/sources/streng-2008-cm-elliptic-divisibility.pdf) :: Main Theorem and Lemma 3.3 | 2 uses; ARITH-ABC-WEIGHTED-TANGENT-PRIME-MARK-PRIME-CM-INDEX-NORM, ARITH-ABC-WEIGHTED-TANGENT-RANK-ONE-FULL-CYCLOTOMIC-COSET-COUNT, EXT-ARITH-STRENG-CM-ELLIPTIC-PRIMITIVE-DIVISORS |
 | [Divisor-bounded multiplicative functions in short intervals](https://link.springer.com/article/10.1007/s40687-023-00376-0) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-FBS-FIXED-PRIME-PROJECTIONS, ARITH-FBS-POWER-FIRST-MOMENT, EXT-FBS-MANGEREL-L2-SHORT-INTERVALS |
 | [Divisor-bounded multiplicative functions in short intervals](https://arxiv.org/abs/2108.11401v2) | paper | source_read | [arithmetic/sources/mangerel-divisor-bounded-2108.11401v2.pdf](arithmetic/sources/mangerel-divisor-bounded-2108.11401v2.pdf) :: Lemma5.6 printedpp34-35 and its prime-number-theorem/partial-summation proof; Section1.3.1 for the distinction from pair correlations | 2 uses; ARITH-HECKE-DELTA-QUADRATIC-BANK-MASS, EXT-HECKE-CLASSICAL-IDENTITIES-AND-BOUNDS, EXT-HECKE-MANGEREL-PRIME-MASS |
@@ -1178,6 +1179,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Hoshi and Miyake, cubic generic polynomials and the field intersection problem](https://arxiv.org/abs/0710.0287) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Hou–Jiang–Newman, Theorem 2](https://doi.org/10.1007/s10955-023-03066-x) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [How fast do polynomials grow on semialgebraic sets?](https://arxiv.org/pdf/1305.1215) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-SEMIALGEBRAIC-GRAPH-AND-PUISEUX-ENDS, PIS-THREE-CELL-CONNECTED-ALGEBRAIC-END-RIGIDITY |
+| [How the deadline changes a finite test for Collatz convergence](https://rstation.ai/problems/collatz/papers/275) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-ALL-CUTOFF-LOSSES, ARITH-COLLATZ-LATE-LOSSES |
 | [Hu, Hasse Principle for Simply Connected Groups over Function Fields of Surfaces, §§2.3–2.4](https://arxiv.org/pdf/1203.1075) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Hurwitz inequalities for number fields](https://www.mathnet.ru/eng/aa316) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-ABC-SPLIT-QUARTIC-FINITENESS |
 | [Hurwitz Monodromy and Full Number Fields](https://math.stanford.edu/~akshay/research/full.pdf) | paper | source_read | [arithmetic/sources/roberts-venkatesh-hurwitz-monodromy-2015.pdf](arithmetic/sources/roberts-venkatesh-hurwitz-monodromy-2015.pdf) :: Published Section4B,p518,equations(4-1)-(4-2); Sections3D and4C-4D | 4 uses; ARITH-DT-CANONICAL-COMPONENT-TWO-LEAF-CLOSURE, ARITH-POLYNOMIAL-CLASS-EQUIVARIANT-CENTRAL-LIFT-INVARIANTS, ARITH-TWO-LEAF-DT-ABSORPTION-DEGREE7-BOUNDARY, EXT-ROBERTS-VENKATESH-REDUCED-SCHUR-CENTRALIZER-QUOTIENT, GAP-ARITH-HURWITZ-UNIFORM-WREATH-REPRESENTATIVE |
