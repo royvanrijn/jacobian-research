@@ -510,19 +510,31 @@ distinct arms to the normalized simplex interaction. By D1–D3,
 \[
  N_T'(\theta)/(2f)=P_*-3f^3\theta+C_*,\qquad 0<C_*<.116h .
 \]
-Keep the six ordered cross terms with arclengths \(hs,ht\)
-and \(s+t\le10\). Centering the actual curves at \(p\),
+Keep all six ordered cross terms with arclengths \(hs,ht\)
+on the entire quadrant. Centering the actual curves at \(p\),
 [OA4–OA5](THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md#a-pointwise-arclength-comparison)
 bound the sum of these kernels from below by the corresponding
 reference sum, pointwise in \(s,t\). This only uses unit speed
 and common starting point. Restoring \(p\) multiplies each
 kernel by at least
 \[
- \exp\left(-\frac{|p|^2+10h|p|}{1+r}\right)\ge a(1-121h).
+ \exp\left(-\frac{|p|^2+h(s+t)|p|}{1+r}\right).
 \]
-The omitted reference cross terms cost below \(10^{-21}h\),
-by integrating \(1.5hf^3\exp(-(s^2+t^2)/2)\) outside the
-quadrant disk of radius ten. Hence
+In the reference integral put \(u=s+t,\ v=s/u\).
+At fixed \(v\) the density in \(u\) is proportional to
+\(u\exp(-cu^2/2)\) with
+\(c=v^2+(1-v)^2+rv(1-v)\ge1/2\). Thus the mean of \(u\)
+is at most \(\sqrt\pi\). By Jensen the integrated factor
+is at least
+\[
+ a\exp\left(-\frac{h^2|p|^2}{2(1+r)^2}
+             -\frac{\sqrt\pi h|p|}{1+r}\right)\ge a(1-121h).
+\]
+This also gives the weaker bound with 10 in place of
+\(\sqrt\pi\) used in subsequent comparisons. The full
+quadrant avoids any tail at \(s+t=10\), which would differ
+from a radial cutoff of ten. Allowing the spare \(10^{-21}h\)
+below, we have
 \[
  (1-\lambda)P_0+J_s
  \le P_* -3f^3\theta + C_* + 3f^3(1+121h)ha
