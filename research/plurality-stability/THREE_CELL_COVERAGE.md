@@ -531,6 +531,15 @@ Up to .92 at least three of the first 54 radial coefficients
 must be nonzero, excluding both DP examples. Three indices can
 pass all separate signed tests (3) on harmonics one and two in
 the formal model. A shared-width bound excludes this example.
+[RHT1–RHT5](THREE_CELL_RADIAL_HEAD_TRANSFER.md) characterize
+the full family of joint IP5 tests. Redistributing energy in the
+third harmonic alone permits a positive formal row 16 while
+preserving every radial coefficient and all blocks through degree
+ten. A comparison with smooth reference profiles excludes all
+actual widths satisfying the two radial tests (3) around these
+same moments throughout [.9025,.92], in every label direction.
+RHT5 removes the residual energy condition using 64 different
+radial measurements and monotonicity of both smoothed indicators.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region
