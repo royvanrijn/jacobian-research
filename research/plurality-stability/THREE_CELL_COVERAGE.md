@@ -37,6 +37,14 @@ admit a spurious spectrum. JAM4 excludes it by coupling odd Hermite
 weights to radial widths. For real powers
 sufficiently close to two, uniqueness extends a positive distance
 past .9035.
+
+[One fixed moment through .95](THREE_CELL_FIXED_MOMENT_095.md)
+gives a necessary condition on the whole band from .9035 to .95.
+FMP1–FMP3 combine a collective angular reserve with the physical
+moment \(V=\beta_1-.195\beta_2\). FMP4–FMP5 use antipodal agreement
+to exclude a spectrum that passes all JAM4 odd-weight tests and
+beats the tripod from .92 to .95. The large-moment region remains open.
+
 [Consistency on a single circle](THREE_CELL_SINGLE_CIRCLE_LIMIT.md)
 and positive Hermite weights alone still allow a spurious gain in
 any untested open interval. The exterior comparison uses extra
