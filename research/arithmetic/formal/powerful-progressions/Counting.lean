@@ -55,62 +55,62 @@ theorem elliptic (u v M r : ℚ) (hu : u ≠ 0)
   field_simp
   linear_combination -6*M^3*h
 
-/-- If all three direct counts exceed 2.999 in base X^(1/11), either
-a sum costs at most 2.999 with margin 0.001, or the box is balanced. -/
+set_option maxHeartbeats 800000 in
+/-- Limiting exponents in base X^(1/4). If no tested sum gives a
+strict saving in the omitted product, only two configurations remain. -/
 theorem narrow {a b c d h u : ℝ}
-    (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (_hd : d ≤ h)
-    (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 11)
-    (fixedS : 2.999 < 2*u) (pair : 2.999 < h+(a+b)/2)
-    (triple : 2.999 < h/2+a+b+c/2) :
+    (ha : 0 ≤ a) (hab : a ≤ b) (hbc : b ≤ c) (hcd : c ≤ d) (hd : d ≤ h)
+    (hs : a+b+c+d = 2*u) (hx : h+4*u ≤ 4)
+    (fixedS : 1 < 2*u) (pair : 1 < h+(a+b)/2)
+    (triple : 1 < h/2+a+b+c/2) :
     let t := fun j : ℝ => (h-j)/2
-    let T₁ := d+t d
-    let T₂ := T₁+t c
-    let T₃ := T₂+t b
-    let T₄ := T₃+t a
-    (∃ T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ),
-      u+0.001 < T ∧ T ≤ 2.999) ∨
-    (0.997 ≤ a ∧ d ≤ 1.002 ∧ 2.998 ≤ h ∧ h ≤ 3.002) := by
-  intro t T₁ T₂ T₃ T₄
+    let tests := ({d, t a, a+d, b+t a, b+c+t a, c+d, a+b+c, a+b+t a,
+      b+d, a+c+t c, a+t a, a+t a+t b, t a+t b+t c} : Finset ℝ)
+    (∃ T ∈ tests, u < T ∧ T ≤ 1) ∨
+    (a = b ∧ b = c ∧ d = 3*a ∧ d = h) ∨
+    (a = d ∧ 1/3 < t a ∧ t a ≤ a) := by
+  intro t tests
   apply or_iff_not_imp_left.mpr
   push Not
   intro miss
-  have gap (T : ℝ) (mem : T ∈ ({a+b+c, d, d+b, t a, T₁, T₂, T₃, T₄} : Finset ℝ)) :
-      T ≤ u+0.001 ∨ 2.999 < T := by
-    exact le_or_gt T (u+0.001) |>.imp_right (miss T mem)
-  have hc : u/2 ≤ d := by linarith
-  have maxD : d < 2.501 := by linarith
-  have maxU : u < 2.287 := by linarith
-  have hd := (gap d (by simp)).resolve_right (by linarith)
-  have abc := gap (a+b+c) (by simp)
-  have db := gap (d+b) (by simp)
-  have one := gap T₁ (by simp)
-  have two := gap T₂ (by simp)
-  have three := gap T₃ (by simp)
-  have four := gap T₄ (by simp)
-  unfold T₄ T₃ T₂ T₁ t at four
-  unfold T₃ T₂ T₁ t at three
-  unfold T₂ T₁ t at two
-  unfold T₁ t at one
-  have minU : 1.997 ≤ u := by
-    by_contra! hsmall
-    have low := abc.resolve_right (by linarith)
-    have sb := db.resolve_right (by linarith)
-    have sa := gap (t a) (by simp)
-    unfold t at sa
-    have hh := sa.resolve_right (by linarith)
-    rcases one with h1 | h1 <;> linarith
-  have h1 := one.resolve_right (by linarith)
-  have h4 := four.resolve_left (by linarith)
-  have h3 := three.resolve_left (by
-    intro bad
-    have last : 9*h+a ≤ 8*u+0.006 := by linarith
-    have lower : 8.997-3*h-u < a := by linarith
-    linarith)
-  have h2 := two.resolve_left (by linarith)
-  have near : u ≤ 2.007 := by linarith
-  have big := abc.resolve_left (by linarith)
-  have tiny := db.resolve_right (by linarith)
-  refine ⟨?_, ?_, ?_, ?_⟩ <;> linarith
+  have gap (T : ℝ) (mem : T ∈ tests) : T ≤ u ∨ 1 < T :=
+    (le_or_gt T u).imp_right (miss T mem)
+  have ds := (gap d (by simp [tests])).resolve_right (by linarith)
+  have ta := gap (t a) (by simp [tests])
+  have abA := gap (a+b+t a) (by simp [tests])
+  unfold t at ta abA
+  have cap := ta.resolve_right (by linarith)
+  by_cases same : a = d
+  · right
+    have aA := gap (a+t a) (by simp [tests])
+    have aAB := gap (a+t a+t b) (by simp [tests])
+    have ABC := gap (t a+t b+t c) (by simp [tests])
+    unfold t at aA aAB ABC
+    have small := aA.resolve_right (by linarith)
+    have first := abA.resolve_left (by linarith)
+    have second := aAB.resolve_left (by linarith)
+    have third := ABC.resolve_left (by linarith)
+    unfold t
+    exact ⟨same, by linarith, by linarith⟩
+  have sep : a < d := lt_of_le_of_ne (by linarith) same
+  rcases ds.eq_or_lt with heavy | light
+  · left
+    have bA := gap (b+t a) (by simp [tests])
+    have bcA := gap (b+c+t a) (by simp [tests])
+    unfold t at bA bcA
+    have low := bA.resolve_right (by linarith)
+    have pos : 0 < a := by linarith
+    have high := (gap (a+d) (by simp [tests])).resolve_left (by linarith)
+    have last := bcA.resolve_right (by linarith)
+    exact ⟨by linarith, by linarith, by linarith, by linarith⟩
+  · have cd := (gap (c+d) (by simp [tests])).resolve_left (by linarith)
+    have abc := (gap (a+b+c) (by simp [tests])).resolve_left (by linarith)
+    have low := abA.resolve_right (by linarith)
+    have twice : 2*b < h := by linarith
+    have bd := (gap (b+d) (by simp [tests])).resolve_right (by linarith)
+    have acC := gap (a+c+t c) (by simp [tests])
+    unfold t at acC
+    rcases acC with small | large <;> exfalso <;> linarith
 
 /-- Encode a weighted sum or difference by multiplying through by (bc)².
 The scaled height is explicit so the estimate also applies to moving coefficients. -/

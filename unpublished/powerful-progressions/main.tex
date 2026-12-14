@@ -24,14 +24,15 @@
 \begin{abstract}
 For each fixed \(k\ge4\) the number of increasing \(k\)-term arithmetic
 progressions of positive powerful integers at most \(X\) is
-\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{2999/11000+\eps})\), with
+\(C_k X^{1/2}-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps})\), with
 \(C_k,B_k>0\). Both constants are absolutely convergent sums over
 reduced progressions. Only \(O_\eps(X^\eps)\) progressions have
 coprime first term and common difference. We bound the number of
 least powerful multiples using a joint radical estimate and a uniform
-elliptic curve bound. In the balanced range, matching square divisors
-puts pairs of entries on plane curves. A determinant estimate and
-the critical values of cubics give a saving in this range.
+elliptic curve bound. Matching squarefree parts puts pairs of
+entries on curves with a distinguished square ratio. We count the
+integral points using the Vojta and strong Bombieri--Lang results
+of OpenAI and uniform bounds of Caporaso, Harris and Mazur and of Goel.
 \end{abstract}
 \maketitle
 
@@ -52,7 +53,7 @@ Let \(P_k(X)\) count those with \(\gcd(a,d)=1\).
 \begin{theorem}\label{thm:count}
 For fixed \(k\ge4\), every \(\eps>0\) and real \(X\ge2\),
 \[
- A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{2999/11000+\eps}).
+ A_k(X)=C_k\sqrt X-B_k X^{1/3}+O_{k,\eps}(X^{1/4+\eps}).
 \]
 The two constants in \eqref{eq:constants} are strictly positive. In
 particular \((C_k\sqrt X-A_k(X))/X^{1/3}\to B_k\).
@@ -73,7 +74,7 @@ The powers \(1/2\) and \(1/3\) are those in the classical count of
 powerful numbers.
 
 The difficulty is to sum the second term over infinitely many
-reduced progressions. We prove that only \(O_\eps(X^{2999/11000+\eps})\)
+reduced progressions. We prove that only \(O_\eps(X^{1/4+\eps})\)
 of them have even one powerful multiple up to \(X\).
 Bennett and Walsh \cite[\S\S2 and 5]{BW} call these least multiples
 primitive and use genus-one curves to search for examples with
@@ -81,8 +82,18 @@ specified cube factors. We use one elliptic curve per product
 squareclass. A quartic identity lets us group progressions by a shared
 radical divisor and apply OpenAI's joint radical estimate \cite{OAILean}.
 When the factors have comparable sizes, a single divisor costs too much.
-We compare progressions in pairs and apply the estimate to eight pairs
-at once. This gives the saving of \(1/11000\) below \(3/11\).
+Instead we match squarefree parts in two progressions. A second use
+of the joint estimate confines the matched entries to a curve.
+Their square ratio lets us lift the curve to one on which we can
+recover the small factors of an entry. The key inequality in the
+resulting second moment is \(7m/4+t\le1\), where \(m,t\) measure
+the squarefree part and the square root of the remaining factor
+on the scale \(X^{1/4}\).
+
+The quarter-power bound uses the recent preprints \cite{Vojta,Goel}
+through the uniform estimates in Section~\ref{sec:match}.
+The coprime count needs only the joint radical estimate and the
+elliptic bound in Section~4.
 
 \section{Least multiples}
 
@@ -110,7 +121,7 @@ The first four terms determine \(q\), and \(D_4\mid D_k\). Hence
 \(F_k(X)\le F_4(X)\). The central estimate is the following.
 
 \begin{theorem}\label{thm:least}
-For every \(\eps>0\), \(F_4(X)\ll_\eps X^{2999/11000+\eps}\).
+For every \(\eps>0\), \(F_4(X)\ll_\eps X^{1/4+\eps}\).
 \end{theorem}
 
 We first give the two consequences of the joint radical estimate,
@@ -321,327 +332,381 @@ the three factors and \(O(\sqrt{H/C})\) for the specified entry, giving
  O_\eps(X^\eps\sqrt H AB\sqrt C).
 \end{equation}
 
-\subsection{Choosing part of the radical}
-Put \(Z=X^{1/11}\). Write \(a,b,c,d,h\) for the logarithms to base
-\(Z\) of \(A,B,C,W,H\), respectively. Thus
+\subsection{Limiting exponents}
+Put \(Z=X^{1/4}\). Suppose Theorem~\ref{thm:least} fails. Along a
+sequence tending to infinity we can choose boxes containing at least
+\(Z^{1+\delta}\) progressions for some fixed \(\delta>0\), even after
+dyadically subdividing by the four \(r_i\) in
+\[
+ q_i=f_i r_i^2,\qquad f_i=e_i s_i y_i,\qquad r_i=x_i y_i.
+\]
+Indeed the total number of boxes is \(O(\log^9(2X))\). Each \(f_i\)
+is squarefree. Pass to a subsequence so that the ordering of positions
+is fixed and the logarithms of all nine scales to base \(Z\) converge.
+Write \(a,b,c,d,h\) for the limits for \(A,B,C,W,H\). Then
 \begin{equation}\label{eq:domain}
  0\le a\le b\le c\le d\le h,\quad
- 2\sigma=a+b+c+d,\quad h+4\sigma\le11.
+ 2\sigma=a+b+c+d,\quad h+4\sigma\le4.
 \end{equation}
-The three direct counts have exponents in base \(Z\), apart from
-arbitrarily small losses, given by
+All \(o(1)\) in exponents are uniform within the chosen boxes.
+The three counts force
 \begin{equation}\label{eq:direct}
- 2\sigma,\qquad h+(a+b)/2,\qquad h/2+a+b+c/2.
+ 2\sigma>1,\quad h+(a+b)/2>1,\quad h/2+a+b+c/2>1.
 \end{equation}
 
-For each position with \(s_i=Z^j\) assign the weights \(j\) and
-\(t_j=(h-j)/2\) to \(s_i\) and \(\rad(h_i)\), respectively.
-The second is an upper bound on the logarithm since
-\(\rad(h_i)\le\sqrt{h_i}\le\sqrt{H/s_i}\). The eight weights total
-\(2h+\sigma\). Select any subset of the eight positions in this list,
-counting ties separately. Let \(T\) be its total weight and \(E\)
-the radical of the product of the selected factors. Then
+For each position assign weights \(j,t_j=(h-j)/2\) to \(s_i,r_i\)
+respectively, where \(j\) is the corresponding one of \(a,b,c,d\).
+They bound the limiting exponents since \(r_i^2 y_i\le H/s_i\).
+Their sum is \(2h+\sigma\). For any selection of weight \(T\),
+take \(E\) to be the radical of the product of the selected factors.
+Then
 \begin{equation}\label{eq:omit}
- E\mid P,\qquad E\le Z^T,\qquad
- P/E\le 6 Z^{2h+\sigma-T}=6H^2 Z^{\sigma-T}.
+ E\mid P,\qquad E\le Z^{T+o(1)},\qquad
+ P/E\le 6H^2 Z^{\sigma-T+o(1)}.
 \end{equation}
-The last bound uses the omitted factors. Every prime of \(P/E\)
-above 3 divides one of them, even if different factors share primes.
-Thus an upper bound on a selected factor need never be reversed.
+The last bound uses only the omitted factors, which account for every
+prime of \(P/E\) above 3. If \(\sigma<T\le1\), Lemma~\ref{lem:four}
+gives \(O(1)\) progressions per \(E\), since \(H\le Z^4\) and
+\(T-\sigma\) is fixed. This contradicts the size of our boxes.
 
 \begin{lemma}\label{lem:select}
-Assume \eqref{eq:domain} and suppose the three exponents in
-\eqref{eq:direct} exceed \(2.999\). Either there is a selection with
-\(\sigma+0.001<T\le2.999\), or
+Assume \eqref{eq:domain} and \eqref{eq:direct}. If no subset of the
+eight weights has sum in \((\sigma,1]\), then either
 \[
- 0.997\le a\le d\le1.002,\qquad 2.998\le h\le3.002.
+ \mathrm{(I)}\quad a=b=c=m,\quad d=h=3m,
+ \qquad\text{or}\qquad
+ \mathrm{(II)}\quad a=b=c=d=m,\quad 1/3<t_m\le m .
 \]
 \end{lemma}
 \begin{proof}
-Suppose every sum tested is either low, meaning at most
-\(\sigma+0.001\), or high, meaning greater than \(2.999\).
-Put \(T_1=d+t_d\), \(T_2=T_1+t_c\), \(T_3=T_2+t_b\) and
-\(T_4=T_3+t_a\). The other tests are \(d,a+b+c,d+b,t_a\).
-The third direct exponent is at most \(11/2-d\), so \(d<2.501\)
-and \(d\) is low. Since \(a+b\le\sigma\), the second exponent gives
-\(2.999-\sigma/2<h\le11-4\sigma\), hence \(\sigma<2.287\).
+Call a sum low if it is at most \(\sigma\), high if it exceeds 1.
+Tied positions remain distinct. The third exponent is at most \(2-d\),
+so \(d<1\). Also \(h<2\) since \(2\sigma>1\). Thus \(d,t_a\) are low.
 
-If \(\sigma<1.997\), then \(a+b+c\le3\sigma/2\) and
-\(d+b\le\sigma+d/2\) are low. Thus \(d\ge\sigma-0.001\) and
-\(b\le0.002\). The second exponent gives \(h>2.997\).
-As \(2\sigma>2.999\), we have \(h<5.002\), so \(t_a\) is low and
-\(h\le2\sigma+0.004\). This gives
-\[
- \sigma+0.001<(2.996+\sigma)/2<T_1
- \le(3\sigma+0.005)/2<2.999,
-\]
-a contradiction. Hence \(\sigma\ge1.997\), \(h\le3.012\), and
-\(T_1=(h+d)/2\) is low. In contrast
-\(T_4-\sigma=d+2h-2\sigma>5.998-5\sigma/2>0.001\),
-so \(T_4\) is high.
+Suppose first \(d=\sigma\), so \(a+b+c=\sigma\). Then
+\(b+t_a\le\sigma/2+\min(\sigma,2-2\sigma)\le1\), hence it is low.
+If \(a=0\), the third exponent is at most \(\sigma+c/2\), and also
+at most \(2-\sigma-c/2\), impossible. Thus \(a+d\) is high, giving
+\(a>1-\sigma\). Now \(b+c+t_a=\sigma+(h-3a)/2<1\)
+by \(h\le4-4\sigma\). Being low, it forces \(h\le3a\).
+Since \(3a\le d\le h\), we have (I).
 
-If \(T_3=(3h+2d+a-2\sigma)/2\) were low, then \(3d\ge2\sigma-a\)
-would give \(9h+a\le8\sigma+0.006\). Hence \(4h+3\sigma<14.753\),
-using this bound up to \(\sigma=9/4\) and \(h\le11-4\sigma\) above it.
-By \(3b\le2\sigma-a\) and the second exponent, \(a>8.997-3h-\sigma\).
-Thus \(T_4\le\sigma+0.001+(h-a)/2<2.88\), impossible.
-So \(T_3\) is high. If \(T_2=h+(d-c)/2\) were low, then
-\(h\le\sigma+0.001\), giving \(5(\sigma+h)\le22.003\).
-Since \(b>2.999-h\), this gives \(T_3<\sigma+h-1.498<2.903\).
-Therefore \(T_2\) is high too.
+Suppose \(d<\sigma\) and \(a<d\). Both \(c+d\) and \(a+b+c\)
+exceed \(\sigma\), hence are high. Thus
+\(a+b+t_a\le 2\sigma-(c+d)+h/2<1\), so it is low. This gives
+\(3h+2a+4b\le4\), whereas \(4h+2a+2b>4\). Hence
+\(b<h/2\le2-2\sigma\). Since \(d<2\sigma-1\), we see \(b+d\)
+is low. Consequently \(a=b,\ c=d\). Now \(a+c+t_c\) cannot be low,
+as this would give \(h=c\) and \(h+a=\sigma<1\).
+Being high it gives \(2a+c+h>2\), hence \(2a+3c<2\) by
+\eqref{eq:domain}. But \(2a+c>1\) and \(2c>1\), a contradiction.
 
-Now \(d\le2\sigma+0.002-h\) and \(3c\ge2\sigma-d\) imply
-\(2.999<T_2\le(11-\sigma+0.004)/3\), so \(\sigma<2.007\).
-The high value of \(T_2\) also gives
-\(h>3(2.999-\sigma)-0.004>2.972\). Thus \(d<1.044\).
-Consequently \(a+b+c\) is high and \(d+b\) is low.
-The latter gives \((d-c)+(b-a)\le0.002\), so \(h>2.998\).
-Now \(\sigma<2.0005\), whence \(d=2\sigma-(a+b+c)<1.002\)
-and \(2.999<a+b+c\le2a+0.002+d\) gives \(a>0.997\).
-Finally \(T_1\) low and \(d\ge\sigma/2\) give
-\(h\le\min(1.5\sigma+0.002,11-4\sigma)\le3.002\).
+Finally let all four exponents equal \(m\), and write \(t=t_m\).
+We have \(9m+2t\le4\) and \(t\le2m\), whence
+\(m+t\le\min(3m,2-7m/2)<1\). Thus \(t\le m\). Since
+\(2m+2t>1\) and \(m\le4/9\), we have \(t>0\).
+So \(2m+t\) is high. This forces \(2t>m\), since otherwise
+\(9m+2t\ge4(2m+t)>4\). Hence \(m+2t\) is high.
+If \(3t\le2m\), then \(m>3/7\) and
+\(9m+2t>8m+1>4\). Thus \(3t\) is high, giving (II).
 \end{proof}
 
-\subsection{The remaining range}
-If an exponent in \eqref{eq:direct} is at most \(2.999\) anywhere
-in a box, use that count throughout the box. In the other boxes,
-whenever the selection in Lemma~\ref{lem:select} exists,
-\eqref{eq:omit} gives \(E\le Z^{2.999}\) and
-\(P/E\le6H^2 Z^{-0.001}\). Lemma~\ref{lem:four} bounds the number
-per \(E\) by a constant, since \(H\le Z^{11}\) and \(Z\) is large.
-
-At \(a=b=c=d=1,\ h=3\), all three direct exponents are 4 and
-\(\sigma=2\). Every weight is 1. We now use the square divisors
-of the entries to deal with the entire remaining neighborhood.
-Write
+\subsection{The plane in case (I)}
+In either case select weight exactly \(\sigma\) using \(W\) in (I)
+or two of the \(s_i\) in (II). All \(r_i\) are omitted. If even one
+has limiting exponent strictly below \(t_j\), the last bound in
+\eqref{eq:omit} gains a fixed power of \(Z\), again impossible.
+Therefore at each position
 \[
- q_i=f_i r_i^2,\qquad f_i=e_i s_i y_i,\qquad r_i=x_i y_i,
- \qquad B=Z^{1.005}.
+ r_i=Z^{t_j+o(1)},\qquad y_i=Z^{o(1)},\qquad f_i=Z^{j+o(1)} .
 \]
-Thus \(f_i\) is squarefree. If \(Y>Z^{0.002}\), take \(E=CW\)
-in \eqref{eq:rad}. Since \(CW\ge\sqrt S\), we have
-\(P/E\ll H^2 Z^{-0.001}\). The same holds if any \(r_i<Z^{0.99}\).
-Indeed \(P\le6S\prod r_i\) and \(r_j\le\sqrt{H/s_j}\), with
-\(\sqrt{H/s_i}\ge Z^{0.998}\) at the small factor.
-In either case \(E\le Z^{2.004}\). This leaves only
+
+In (I) fix the three \(r_i\) at the small positions. This costs
+\(Z^{3m+o(1)}\), where \(15m\le4\). The three corresponding \(f_i\)
+lie in a plane through zero whose normal has entries \(c_i r_i^2\),
+with \(1\le |c_i|\le3\) from the progression relation.
+Since \(\gcd(q_i,q_j)\mid i-j\) for distinct indices, the primitive
+integer normal has length \(Z^{2m+o(1)}\). The cross product of any
+two independent solution vectors is a nonzero integral multiple of
+this normal. Both vectors have length \(O(Z^{m+o(1)})\), so the sine
+of their angle is at least \(Z^{-o(1)}\). Packing directions on the
+unit circle gives only \(Z^{o(1)}\) rays. Each ray has boundedly many
+solutions by the same gcd bound on the \(f_i\). The three entries
+determine the progression. This contradicts the box size.
+
+\section{Matching squarefree parts}\label{sec:match}
+In case (II) put \(t=t_m\). We have
 \begin{equation}\label{eq:balanced}
- Z^{2.998}\le H\le Z^{3.002},\qquad
- f_i\le B,\qquad Z^{0.99}\le r_i\le B\quad(0\le i\le3),
+ 1/3<t\le m,\quad 9m+2t\le4,\quad h=m+2t,\quad
+ f_i=Z^{m+o(1)},\quad r_i=Z^{t+o(1)} .
 \end{equation}
-since \(f_i\le6Z^{1.004}\) for the remaining progressions.
+In particular \(m\le10/27,\ t\le4/11,\ h\le12/11\).
+A pair of squarefree parts costs less than \(Z\), but its weight
+is exactly \(\sigma=2m\). We will instead compare two progressions
+whose entries at a given position have the same squarefree part.
+The ratio of these entries is a rational square. This will let us
+count points in the small coordinates \(r_i,f_i\).
 
-\section{Matching square divisors}\label{sec:match}
-
-Call the progressions in \eqref{eq:balanced} with \(q_0=n\) a row.
-For each \(i=1,2,3\) we compare two rows at a common value \(r_i=r\).
-Such a match saves a factor in the joint radical. Taking several
-matches at once puts the pairs of entries on a curve. We will show
-that many matches would force each of the three entries to be a cubic
-polynomial in its square root factor. Their progression relations
-then require three distinct critical values of a polynomial of degree
-at most three.
-
-All implied constants are uniform in the rows.
-Fixing any entry and either factor \(r_j\) or \(f_j\) of another
-entry leaves \(O(1)\) progressions. Indeed take \(E\) to be the
-radical of the product of the fixed entry and factor. Then
-\(P/E\le B^5\le H^{1.8}\), so Lemma~\ref{lem:four} applies.
-Thus there are at most \(B^2\) rows and \(O(B)\) progressions per
-row, with bounded multiplicity at either coordinate of \((r_i,f_i)\).
-The same \(O(B)\) bound holds with any one entry fixed.
-
-\subsection{A curve for each pair of rows}
-Fix \(i,n,n'\). Write \(U=q_i,\ V=q'_i\) for two entries with
-\(r_i=r'_i\). All such pairs lie on the zero set of one nonzero
-polynomial in \(U,V\) of bounded degree with integral coefficients
-of size \(Z^{O(1)}\).
-
-To see this, take eight matches with repetitions allowed. Apply
-\eqref{eq:grid} with \(m=16,\ \rho=1/100\) to the reduced triples
-from \eqref{eq:quartic}. The product of their largest entries is
-\(\gg Z^{16\cdot4\cdot2.998}\). The joint radical is
+\subsection{Rows and matches}
+Choose \(0<\kappa<\min(\delta/4,1/8)\).
+Discard progressions for which some \(r_i\) has a divisor
+\(Z^\kappa<D\le Z^{1/4}\). Take \(E=\rad(s_j s_l D)\)
+at distinct positions \(j,l\) different from \(i\). Use \(D,r_i/D\)
+in place of \(r_i\) in the omitted product. Then
 \[
- \ll B^4\bigl(B^{11} Z^{4\cdot3.002}\bigr)^8 .
+ E\le Z^{2m+1/4+o(1)},\qquad P/E\le6H^2 Z^{-\kappa+o(1)} .
 \]
-Indeed \(n,n'\) cost at most \(B^4\) together, once. Of the twelve
-factors in the other six entries per match, one is repeated. The
-two extra quadratic forms each cost \(O(Z^{2\cdot3.002})\).
-The exponent on the right is \(188.524\), below
-\(0.99\cdot16\cdot4\cdot2.998\). Thus the exceptional polynomial
-vanishes on every such tuple for large \(Z\).
+As \(2m+1/4<1\), Lemma~\ref{lem:four} discards at most \(O(Z)\)
+progressions. The remaining set still has size at least \(Z^{1+\delta}/2\).
 
-Each fraction from \eqref{eq:quartic} is a nonconstant rational
-function of its own entry \(U\) or \(V\), since the second term is
-\(n+(U-n)/i\) or its primed analogue. Substitution in separate
-variables and clearing denominators preserves nonvanishing.
-A polynomial zero on the eighth Cartesian power of the pair set
-gives a relation on the set itself. Indeed specialize one pair at
-a time to actual points until no specialization keeps the polynomial
-nonzero. A nonzero coefficient in the remaining variables then gives
-the desired relation. All degrees are bounded and all substitutions
+Group it into rows by \(n=q_0\). There are at most \(Z^{m+t+o(1)}\)
+rows. Fixing any entry and either factor \(f_j\) or \(r_j\) at a
+different position leaves \(O(1)\) possibilities. Indeed take the
+radical of the product of the fixed quantities. The omitted product
+has exponent at most \(3m+2t+o(1)\), strictly below \(2h\) since
+\(2t>m\). Apply Lemma~\ref{lem:four}. In particular any one entry
+has at most \(Z^{t+o(1)}\) completions, by enumerating another root.
+
+Fix \(i\in\{1,2,3\}\) and rows \(n,n'\). In a match write
+\[
+ U=q_i=f r^2,\qquad V=q'_i=f {r'}^2,\qquad z=r/r'.
+\]
+Here \(f=f_i=f'_i\). The pair \(U,V\) determines the two progressions
+for these rows. There is a nonzero polynomial \(F(U,V)\) of bounded
+degree and integer coefficients \(Z^{O(1)}\) vanishing on all matches.
+
+Indeed, take sixteen matches with repetitions allowed and apply
+\eqref{eq:grid} in dimension 32 with \(\rho=1/100\) to the triples
+from \eqref{eq:quartic}. The product of their largest entries has
+exponent \(16\cdot8h+o(1)\). The joint radical has exponent at most
+\[
+ 2(m+t)+16(5m+6t+4h)+o(1).
+\]
+The two fixed entries are paid for once. Per match the six other
+entries use five squarefree factors and six roots. The two extra
+quadratics cost \(4h\). The saving per match before the fixed cost is
+\(2t-m\ge8/27\), greater than \(8h/100+2(m+t)/16\).
+Thus the exceptional polynomial vanishes for every such tuple.
+
+Each fraction in \eqref{eq:quartic} is nonconstant in its own entry
+\(U\) or \(V\), since the second term is \(n+(U-n)/i\) or its primed
+analogue. Substitution in separate variables and clearing denominators
+preserves nonvanishing. The resulting polynomial vanishes on the
+sixteenth Cartesian power of the match set. Specialize one pair at
+a time to actual points as long as some choice keeps the polynomial
+nonzero. At the first failure a nonzero coefficient in the variables
+after that pair gives \(F\). Degrees are bounded and all substitutions
 have polynomial height. An empty set needs no argument.
 
-\subsection{Cubics smooth at the origin}
-We use the coefficient-uniform estimate of Bombieri and Pila
-\cite[Theorem~5]{BP}. An absolutely irreducible plane curve of
-fixed degree \(D\ge2\) contains \(O_{D,\eps}(M^{1/D+\eps})\)
-integral points in \([0,M]^2\). A rationally irreducible curve
-that splits geometrically has only boundedly many rational points,
-by intersecting two distinct conjugate components. We need a
-refinement for cubics when the coordinates share a large
-square divisor.
+\subsection{Integral values on varying curves}
+We give the uniformity details needed twice below. We use two
+consequences of the preprint \cite{Vojta}. For genus at least two
+use the uniform bound of Caporaso, Harris and Mazur
+\cite[Theorem~1.1]{CHM} over \(\Q\). Its weak Lang hypothesis follows
+from \cite[Theorem~C(i)]{Vojta}. For genus one use Goel's
+\cite[Theorem~1.1, (1.2)]{Goel}, with its premise supplied by
+\cite[Theorem~A]{Vojta}. Over any field of degree at most \(D\)
+over \(\Q\), the number of points on an elliptic curve avoiding the
+origin on reduction at every good finite place outside a finite set
+\(\mathcal S\) is \(O_{D,\eta}(\exp(\eta|\mathcal S|))\) for each
+\(\eta>0\). Uniformity in the field and the curve matters here.
 
-\begin{lemma}\label{lem:cubic}
-Let \(F\in\Z[U,V]\) be an absolutely irreducible cubic with
-coefficients of size \(Z^{O(1)}\), smooth at \((0,0)\) and vanishing
-there. There are \(O(Z^{0.85})\) positive integral points on \(F=0\)
-with \(U,V\le Z^{3.002}\) and \(r^2\mid U,V\) for some integer
-\(Z^{0.99}\le r\le B\).
+\begin{lemma}\label{lem:integral}
+Consider an absolutely irreducible plane curve over \(\Q\) and two
+polynomial functions \(U,V\) on it over \(\Q\), at least one nonconstant.
+All degrees are bounded and rational coefficients have multiplicative
+height \(Z^{O(1)}\). Count rational points of height \(Z^{O(1)}\)
+at which \(U,V\) are integers. There are at most \(Z^{o(1)}\) such
+points unless the smooth projective model has genus zero and the union
+of the geometric poles of \(U,V\) is a singleton. In this last case
+there is a parameter \(s\) with the pole at infinity, for which
+\(U,V\) are polynomials of bounded degree. The parameter and polynomial
+coefficients can be taken over a field of bounded degree with logarithmic
+heights \(O(\log Z)\) for the coefficients and for the parameter values
+at the points, apart from \(O(1)\) exceptional points.
 \end{lemma}
+
 \begin{proof}
-For \(10\le l\le20\) restrict the monomials of total degrees
-10 through \(l\) to the curve. Their span has dimension \(11\)
-at \(l=10\) and \(3l-10\) thereafter. Indeed the relations are
-multiples of \(F\) by polynomials of degree at most \(l-3\) and
-order at least 9 at the origin, since \(F\) has order one.
-Extending a monomial basis at each step gives 50 monomials whose
-degrees sum to \(20\cdot50-11-\sum_{l=11}^{19}(3l-10)=674\).
+Singularities cost \(O(1)\) by B\'ezout. The remaining points lift
+rationally to the smooth projective model. The genus is bounded in
+terms of the degree, so the quoted uniform bound handles genus at
+least two.
 
-Choose one \(r\) for each point. For a prime \(p\asymp Z^{0.85}\)
-group points with \(p\nmid r\) by nonsingular residue on the curve
-modulo \(p\). For any 50 in one group, evaluate the monomials and
-divide each row by its \(r^{20}\). The resulting determinant is
-integral, of absolute value
-\[
- \ll Z^{3.002\cdot674-0.99\cdot1000}
-       < p^{1225},\qquad 1225=0+1+\cdots+49,
-\]
-for large \(Z\), since \(1033.348<0.85\cdot1225\).
-Before division it is divisible by \(p^{1225}\). Indeed, a unit
-partial derivative expresses one coordinate as a power series in
-the displacement of the other from the first point, with coefficients
-in \(\Z_p\). Solve recursively using the unit derivative. The series
-converges on \(p\Z_p\), and the root in the given residue class is
-unique by subtraction. Expanding the determinant, only distinct
-powers can contribute, and each displacement is divisible by \(p\).
-Division by the row factors preserves this divisibility.
+In genus one choose a pole as origin over a finite extension and
+take a short Weierstrass equation. In genus zero send a pole to infinity
+and, if available, another to zero. Write \(s\) for this coordinate.
+These choices can first be made over the algebraic closure.
+Any function with poles only among the indicated poles is integral
+over the algebra generated by \(U,V\). Indeed the map to the projective
+image in \(\mathbb P^1\times\mathbb P^1\) is finite, being nonconstant
+on a projective curve. Restrict over the affine plane. Thus in genus
+one the Weierstrass coordinates satisfy monic equations over this
+algebra. In genus zero the same holds for \(s\), and also \(1/s\)
+when a second pole is available.
 
-The evaluation matrix on the group has rank below 50. Its kernel
-provides a polynomial of degree at most 20 that vanishes on the
-group and is not divisible by \(F\), by the basis choice. Hence
-B\'ezout bounds the group size. A fixed sufficiently
-large number of distinct primes in this range covers all nonsingular
-points, since the product of \(r\) with a nonzero partial derivative
-has size \(Z^{O(1)}\). Such primes exist by Bertrand's postulate on
-successive dyadic intervals. There are \(O(p)\) residues per prime
-by the polynomial root bound. The singular points in characteristic
-zero contribute \(O(1)\) by B\'ezout.
+Here is why these data have uniform bounds. Parameterize the plane
+equation and the two functions by their coefficients in the finitely
+many degrees allowed, restricting to geometrically integral curves.
+On each irreducible parameter space make the preceding choices on the
+generic curve over a finite extension of its function field. Record
+rational expressions for the birational maps in both directions,
+the monic relations and, in the one-pole case, the polynomials in \(s\).
+After shrinking to an affine open, the extension is represented by
+a finite surjective cover, obtained by adjoining a root of a monic
+polynomial. Localize further so that all recorded coefficients are
+regular on this cover. The identities, including the inverse identities,
+hold on specialization by clearing denominators. A denominator required
+to be nonzero in the function field stays so by keeping a nonzero
+remainder coefficient in polynomial division. Keep the Weierstrass
+discriminant nonzero as well. Bad closed sets on the cover can be
+removed downstairs since the map is finite. The same argument for
+genus at least two uses the smooth projective generic model with its
+birational maps, shrinking so the projective family is smooth with
+geometrically integral fibres of the same genus. Noetherian induction
+on the remaining parameter spaces gives finitely many such descriptions.
+
+A rational parameter tuple of logarithmic height \(O(\log Z)\) lifts
+to a point of bounded degree and logarithmic height \(O(\log Z)\)
+by the root bound for the fixed monic equation at all places.
+Evaluation of the fixed rational expressions preserves these bounds
+over the resulting field \(K\). The exceptional sets for the inverse
+maps and their denominators cost \(O(1)\) points by B\'ezout.
+This proves the asserted control, including for the monic equations.
+
+Exclude the finite places \(\mathcal S\) of \(K\) dividing denominators
+of these coefficients and, in genus one, the discriminant and 6.
+The product of the norms is \(Z^{O(1)}\), so
+\(|\mathcal S|=O(\log Z/\log\log Z)\), since only boundedly many
+places lie over each rational prime. At the points counted, the monic
+relations give integrality outside \(\mathcal S\). In genus one the
+Weierstrass equation there has good reduction and integral affine
+coordinates avoid the origin. Goel's estimate gives \(Z^{o(1)}\).
+
+In genus zero with two chosen poles, \(s\) is an \(\mathcal S\)-unit.
+There are only \(Z^{o(1)}\) such units of logarithmic height
+\(O(\log Z)\) uniformly here. Indeed the numerator and denominator
+ideals have norms \(Z^{O(1)}\). At primes of norm at most
+\(\sqrt{\log Z}\) there are \(O(\log Z)\) choices per exponent.
+At larger primes the total of the absolute exponents is
+\(O(\log Z/\log\log Z)\), giving \(\exp(O(\log Z/\log\log Z))\)
+lists by stars and bars. For a fixed ideal the ratios are units.
+Their archimedean logarithms lie in a box of side \(O(\log Z)\)
+and are uniformly separated modulo roots of unity by Northcott's
+theorem in bounded degree applied to quotients. The torsion is uniformly
+bounded for the same reason. This leaves only a power of \(\log Z\)
+choices per ideal, as required.
 \end{proof}
 
-\subsection{Pairs away from lines}
-In a row call a point \((r_i,f_i)\) rich if it lies on a line
-containing at least \(Z^{0.9}\) such points in that row. The points
-are distinct since \(q_0,q_i\) determine the progression. Fix \(i\).
-We bound the number of ordered matches in which the first point
-is not rich. Put
-\[
- U=r^2 f,\qquad V=r^2 f',\qquad w=\gcd(f,f'),\qquad
- f=wz,\quad f'=wz'.
-\]
-Across all rows, matches with \(w>Z^{0.05}\) cost
-\[
- \ll B^3\sum_{w>Z^{0.05}}(B/w)^2\ll B^5 Z^{-0.05}.
-\]
-Here \(r\) costs \(B\) and each fixed entry has \(O(B)\) completions.
-
-For smaller \(w\), fix the two rows. Factor the polynomial from
-Section~5.1 over \(\Q\).
-Primitive integral factors still have coefficients \(Z^{O(1)}\).
-For instance substitute \(U=t,V=t^N\) with \(N\) larger than
-the total degree and use the univariate root bound and Gauss's lemma.
-Each point \((U,V)\) fixes the match. Components of degree at least
-four cost \(O_\eps(Z^{3.002/4+\eps})\) by Bombieri and Pila.
-For a component with nonzero constant term, \(r^2\) divides that term.
-There are \(Z^{o(1)}\) choices for \(r\) by the divisor bound and
-boundedly many matches per \(r\) in these rows. Lemma~\ref{lem:cubic}
-handles cubics of order one at the origin.
-
-A line through the origin fixes \((z,z')\). If
-\(\max(z,z')>Z^{0.05}\), there are at most \(B Z^{-0.05}\)
-choices of \(w\), and fixing \(f\) leaves boundedly many points in
-the first row, each with boundedly many partners. For smaller
-\(\max(z,z')\) count across all rows instead. Choose \(z,z'\),
-then \(r,w\), then both completions, for a total \(O(Z^{0.1}B^4)\).
-
-The remaining absolutely irreducible components have degree
-\(D=2\) or 3 and equation \(G_D+G_{D-1}=0\) with nonzero homogeneous
-parts of the indicated degrees. On such a component
-\begin{equation}\label{eq:binary}
- w r^2 G_D(z,z')=-G_{D-1}(z,z').
+\subsection{Matches away from lines}
+In each row consider the points \((r_i,f_i)\) at index \(i\). Call a
+point rich if it lies on a line containing at least
+\(L=Z^{m/2+\kappa}\) points of that row at that index.
+For fixed \(i,n,n'\) we claim there are at most
+\begin{equation}\label{eq:small}
+ Z^{m/2+2\kappa+o(1)}
 \end{equation}
-The forms have no common projective zero, by irreducibility.
-Their evaluated gcd divides a fixed nonzero integer of polynomial
-size, by the resultant identities in the two affine charts and
-\(\gcd(z,z')=1\). Hence \(G_D(z,z')=k\ne0\) has \(Z^{o(1)}\)
-possible values. Fix \(k\) and \(w\). On nonlinear components of
-\(G_D=k\), Bombieri and Pila gives \(O_\eps(B^{1/2+\eps})\) pairs,
-each determining \(r\). On a line, use a nonconstant coordinate
-\(v\) among \(z,z'\) as parameter. Equation~\eqref{eq:binary}
-becomes \(r^2=Q(v)\) with \(\deg Q\le2\). A nonlinear irreducible
-component again costs \(O_\eps(B^{1/2+\eps})\). A line here maps
-to a line or point in \((r,f)\), since \(f=wz\) is affine in \(v\).
-It contributes at most \(O(Z^{0.9})\) matches with first point
-not rich, using bounded multiplicity at fixed \(r\). Lines containing
-two rational points are rational, and all other lines cost at most
-one point each in the respective plane. Thus the cost per pair of
-rows from \eqref{eq:binary} is \(O_\eps(Z^{0.95+\eps})\).
+matches with first point not rich and \(w=\gcd(r,r')\le Z^\kappa\).
 
-For each \(r\) let \(m_r\) count progressions whose point is not
-rich. The preceding bounds, with at most \(B^4\) ordered row pairs,
-give
+Use the plane equation \(F(z^2V,V)=0\), which is nonzero by substitution
+of algebraically independent functions. Factor over \(\Q\). The factors
+have polynomial height, for example by encoding the two variables by
+sufficiently separated powers of one variable and using the univariate
+factor bound. A rational point on a component not defined over \(\Q\)
+also lies on a distinct conjugate, costing \(O(1)\) by B\'ezout.
+Ignore \(V=0\) and \(z=0\). Apply Lemma~\ref{lem:integral} with
+\(U=z^2V,V=V\), which cannot both be constant. The pair determines
+the match and \(z=r/r'\) has polynomial height.
+
+Only the one-pole case needs attention. In its parameter \(s\) write
 \[
- \sum_r m_r^2\ll_\eps
- B^5 Z^{-0.05}+Z^{0.1} B^4+B^4 Z^{0.95+\eps}
- \ll_\eps Z^{4.975+\eps}.
+ z=P(s)/Q(s),\qquad U=A(s)P(s)^2,\qquad V=A(s)Q(s)^2
 \]
-Cauchy--Schwarz gives \(\sum_r m_r\ll_\eps Z^{2.99+\eps}\).
+with \(P,Q\) coprime polynomials. This follows by cancellation from
+\(U/V=z^2\). The rational expression for \(z\) comes from the inverse
+map. Euclidean division in bounded degree keeps all coefficient heights
+polynomial. At a match put
+\[
+ \lambda=r/P(s)=r'/Q(s),\qquad
+ (r,f)=\bigl(\lambda P(s),A(s)/\lambda^2\bigr).
+\]
+Outside the places already excluded in the lemma, exclude also
+denominators of these polynomial coefficients and primes of the
+nonzero resultant of \(P,Q\) (or use a polynomial B\'ezout identity).
+The norm product is still \(Z^{O(1)}\). At all other places \(s\) is
+integral and \(P(s),Q(s)\) are integral with at least one a unit.
+Thus \(\lambda\) has valuation equal to that of \(w\), even at ramified
+places. The ratio \(\lambda/w\) is an \(\mathcal S\)-unit of logarithmic
+height \(O(\log Z)\). By the unit count there are at most
+\(Z^{\kappa+o(1)}\) choices for \(\lambda\).
+
+For each choice the displayed polynomial image in \((r,f)\) is a
+point or lies on an absolutely irreducible curve of bounded degree,
+as is seen by intersecting with a general line. A point fixes \(U\)
+and admits \(O(1)\) partners since \(f\) is fixed in the second row.
+A line gives fewer than \(L\) first points if any is not rich.
+For degree at least two use Bombieri and Pila \cite[Theorem~5]{BP}
+in a square of side \(Z^{m+o(1)}\), giving \(Z^{m/2+o(1)}\) points
+uniformly in the coefficients. Again nonrational components can be
+intersected with a conjugate. Each first point has bounded multiplicity
+by the row bound. This proves \eqref{eq:small}.
+
+Let \(M_f\) count progressions whose point at \(i\) is not rich
+and has squarefree part \(f\). The sum of \(M_f^2\) counts ordered
+matches. For \(w>Z^\kappa\) the divisor exclusion forces \(w>Z^{1/4}\).
+Summing over \(f,r,r'\) and the two completions bounds this part by
+\[
+ Z^{m+2t+o(1)}\sum_{w>Z^{1/4}}\left(\frac{Z^{t+o(1)}}{w}\right)^2
+ \ll Z^{m+4t-1/4+o(1)} .
+\]
+For the rest apply \eqref{eq:small} to the at most \(Z^{2(m+t)+o(1)}\)
+ordered pairs of rows. Cauchy--Schwarz over \(f\) gives
+\[
+ \sum_f M_f\ll Z^{m+2t-1/8+o(1)}
+       +Z^{7m/4+t+\kappa+o(1)}
+ \ll Z^{1+\kappa+o(1)} .
+\]
+Indeed \(m+2t\le12/11\) and
+\(7m/4+t\le(9m+2t)/4\le1\) since \(t\le m\).
 
 \subsection{Three critical values}
-It remains to count progressions rich at all three indices.
-In each row, for each index, the number of rich lines is
-\(O(B/Z^{0.9})\). Indeed any \(k\) of them cover at least
-\(k Z^{0.9}-\binom{k}{2}\) points, whereas the row has \(O(B)\)
-points. Taking \(k\) just above a sufficiently large multiple of
-\(B/Z^{0.9}=o(Z^{0.9})\) proves the bound. A vertical or horizontal
-line cannot be rich by the bounded multiplicities.
+We must still bound progressions rich at all three indices.
+In a row of size \(M\le Z^{t+o(1)}=o(L^2)\) there are \(O(M/L)\)
+rich lines at each index. Indeed any \(\lfloor L/2\rfloor\) such
+lines would cover \(\gg L^2\) points by pairwise intersections.
+With fewer lines the same argument gives the stated bound.
+Vertical and horizontal lines have bounded occupancy. Each rich line
+therefore gives
+\[
+ q_i=P_i(r_i),\qquad P_i(x)=x^2(\alpha_i x+\beta_i),\qquad
+ \alpha_i\ne0 ,
+\]
+with rational coefficients of polynomial height by two of its points.
 
-Fix a row and one rich line at each index, so
-\(q_i=P_i(r_i)\) with \(P_i(t)=t^2(\alpha_i t+\beta_i)\)
-and \(\alpha_i\ne0\). For \(j=2,3\) the relation
+For any three such lines consider
 \[
- P_j(r_j)=jP_1(r_1)+(1-j)n
+ P_j(y)=jP_1(x)+(1-j)n,\qquad j=2,3 .
 \]
-gives \(O_\eps(B^{1/2+\eps})\) pairs off its linear components,
-each pair determining the progression. If both relations have
-linear components, they give identities with
-\(r_j=L_j(r_1)\) for nonconstant affine \(L_j\), since neither
-variable can be constant. At a zero of \(L_j\), differentiation
-gives \(P_1'=0\) and the value of \(P_1\) is \((1-1/j)n\).
-Together with \(P_1(0)=P_1'(0)=0\), this requires three distinct
-critical values \(0,n/2,2n/3\), impossible for a cubic.
-The total rich count is therefore
-\[
- \ll_\eps B^2(B/Z^{0.9})^3 B^{1/2+\eps}\ll_\eps Z^{2.828+\eps}.
-\]
+A linear component over the algebraic closure must have the form
+\(y=ax+b\) with \(a\ne0\). Substituting \(x=-b/a\) and differentiating
+the identity shows that \((j-1)n/j\) is a critical value of \(P_1\).
+Both equations cannot have such components, since \(0,n/2,2n/3\)
+would be three distinct critical values of a cubic.
+
+Count by the pair of lines at indices \(1,j\) for which the equation
+has no linear component. This plane cubic is absolutely irreducible
+and has three distinct smooth points at infinity by its leading form
+\(\alpha_j y^3-j\alpha_1 x^3\). All three are poles of \(x\).
+Thus Lemma~\ref{lem:integral} with the two coordinate functions gives
+only \(Z^{o(1)}\) integral pairs per choice. Each pair fixes the
+progression. We never need to enumerate the third line. The row
+contributes at most \(O((M/L)^2 Z^{o(1)})=o(M)\), uniformly.
 
 \begin{proof}[Proof of Theorem~\ref{thm:least}]
-Section 4, using Lemmas~\ref{lem:select} and~\ref{lem:four},
-costs \(O_\eps(Z^{2.999+\eps})\) outside \eqref{eq:balanced},
-including the logarithmic number of boxes. In \eqref{eq:balanced}
-the union over the three indices with a point that is not rich
-costs \(O_\eps(Z^{2.99+\eps})\) by the matching argument and
-Lemma~\ref{lem:cubic}. The all-rich count is smaller.
-Since \(Z=X^{1/11}\), the result follows.
+Lemmas~\ref{lem:four} and~\ref{lem:select} and the plane count leave
+only case (II). There Lemma~\ref{lem:integral} gives a vanishing fraction
+rich everywhere and, via Cauchy--Schwarz at each index, at most
+\(Z^{1+\kappa+o(1)}\) others. This contradicts the remaining size
+\(Z^{1+\delta}/2\).
 \end{proof}
 
 \section{Summing the multipliers}\label{sec:sum}
@@ -678,11 +743,11 @@ With \(D=D_k(q)\) and \(L=L_k(q)\) in each summand, put
  C_k=\sum_q K_D L^{-1/2},\qquad B_k=-\sum_q J_D L^{-1/3}.
 \end{equation}
 On \(T\le L<2T\) the sum of \(D^\eta\) is
-\(O_\eta(T^{2999/11000+3\eta/2})\) by Theorem~\ref{thm:least}
-and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,2003/33000)\).
+\(O_\eta(T^{1/4+3\eta/2})\) by Theorem~\ref{thm:least}
+and \(D\le\sqrt L\). Choose \(3\eta/2<\min(\eps,1/12)\).
 Both series converge absolutely, and \(u=v=1\) alone gives
 strict positivity. Above \(X\), summing the dyadic bound times
-\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{2999/11000+\eps})\).
+\((X/T)^s\) for \(s=1/2,1/3\) costs \(O_\eps(X^{1/4+\eps})\).
 Below \(X\) the same holds with \(s=1/6\) for the remainder.
 Substitution in \eqref{eq:sum} proves the assertion.
 \end{proof}
@@ -709,14 +774,14 @@ These checks illustrate how few reduced pairs account for the total.
 Lean checks the common factor criterion, the quartic and elliptic
 identities, the selection of weights in Lemma~\ref{lem:select} and the weighted
 pair estimate. The elliptic count, the radical applications,
-matching argument, determinant estimate and asymptotic summations
+lattice and curve arguments and asymptotic summations
 are written arguments.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \bibitem{BBC}
 P.~Bajpai, M.~A.~Bennett and T.~H.~Chan, \emph{Arithmetic progressions in
 squarefull numbers}, \href{https://arxiv.org/pdf/2302.03113}{arXiv:2302.03113},
@@ -732,6 +797,18 @@ T.~Bloom, \href{https://www.erdosproblems.com/937}{Erd\H{o}s problem 937}.
 E.~Bombieri and J.~Pila, \emph{The number of integral points on arcs and ovals},
 \href{https://people.maths.ox.ac.uk/pila/Ovals.pdf}{Duke Math. J.
 \textbf{59} (1989), 337--357}, Theorem~5.
+\bibitem{CHM}
+L.~Caporaso, J.~Harris and B.~Mazur, \emph{Uniformity of rational points},
+\href{https://doi.org/10.1090/S0894-0347-97-00195-1}{J. Amer. Math. Soc.
+\textbf{10} (1997), 1--35}, Theorem~1.1.
+\bibitem{Goel}
+D.~Goel, \emph{\(S\)-unit counts are subexponential, minimal elliptic
+integral points are uniformly bounded},
+\href{https://hexagonmath.org/pdf/2612.01636v1}{Hexagon 2612.01636v1}
+(2026), Theorem~1.1.
+\bibitem{Vojta}
+OpenAI, \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{\emph{Vojta's conjecture and strong Bombieri--Lang}},
+11 December 2026, Theorems~A and C.
 \bibitem{Dujella}
 M.~Dujella, \emph{Uniform bounds for the number of rational points
 of bounded height on certain elliptic curves},
