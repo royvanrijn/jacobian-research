@@ -267,6 +267,12 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Supersingular rational primes of any prescribed residue degree | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | CM detected by supersingularity above rational primes | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | A genus-two Jacobian with supersingular densities 5/8 and 3/8 | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
+| A uniform prime-field bound from a single nonzero residue | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| Prime-field zeros of terminating Gauss series | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| Ordinary Dickson Jacobians in growing genus | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| All places on the two quotient families as the parameter varies | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| Almost all prime prefixes on almost all rational centers | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| Four nonordinary Dickson parameters at 127189 | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |

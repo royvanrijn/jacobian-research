@@ -102716,6 +102716,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and Python 3 checks of the four CM types, the dihedral class calculation and both point counts at 13. The CM identification is imported.
 
+### CM-RICCATI-PRIME-FIELD
+
+[A uniform prime-field bound from a single nonzero residue](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** Over the algebraic closure of F_p, p odd, a nonzero polynomial H of degree below p solving AH″+B₁H′+CH=0 with coefficient degrees ≤d, A≠0, B₁/A=μ′/μ for rational μ and dx/(μH²) of nonzero residue somewhere has O_d(p^(2/3)) roots on x^p=φ(x) for each fractional linear φ.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-RICCATI-TERMINATING-GAUSS
+
+[Prime-field zeros of terminating Gauss series](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** Uniformly in α,β in F_p, the degree below p truncation of ₂F₁(α,β;1;x) has O(p^(2/3)) roots on each fractional linear Frobenius graph. This includes P_n(1−2x) for 0≤n≤(p−1)/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-RICCATI-DICKSON-ORDINARY
+
+[Ordinary Dickson Jacobians in growing genus](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** For m≥3 and p∤2m at most O(m p^(2/3)) residues z give an excluded or nonordinary fiber Y²=D_m(X)+2−4z. The product test (5) covers every label. A proportion tending to one works simultaneously through m≤L=o(p^(1/6)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-RICCATI-QUOTIENT-ORDINARY
+
+[All places on the two quotient families as the parameter varies](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** At each p≥5 outside 7,13,17 only O(p^(2/3)) residues give a singular equation or a nonordinary fiber at some place for either quotient W₁₃ or W₁₇. Includes inert places.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-RICCATI-RATIONAL-PREFIXES
+
+[Almost all prime prefixes on almost all rational centers](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** At rational height B in any fixed primitive congruence class the expected maximum failure fraction over Y≤x≤X is O_N(m(Y^(−1/3)+X^(2/3)/B²)) for the Dickson degree m and both quotient families together. For m=7 one may force three independent factors. No fixed-center density follows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-RICCATI-SPLIT-EXAMPLE
+
+[Four nonordinary Dickson parameters at 127189](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md)
+
+**Exact scope:** For m=7 at p=127189 the smooth nonordinary parameters are exactly 2,127188,12964,114226. The general estimate separately certifies at least 111146 ordinary parameters.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 gcd and integer checks for 127189 plus small-prime Cartier and equation tests. The asymptotic bounds use the proof.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -102825,6 +102909,7 @@ Tracked obligations from the catalogue:
 | EXT-CM-OAI-ADELIC-COMPARISON | claim | proved / partial | OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem A.1. On the Euclidean plane the additive geometric and local functionals satisfy the stated direct sum, local operation, transport, norm and product inequalities over a totally imaginary number field. Imported theorem without local formal replay. | [foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md](foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md): The exact mask and its contraction, Theorem A.1 |
 | EXT-CM-OAI-DEDEKIND-ERH | claim | proved / partial | OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem 1.1. Every zero in the open critical strip of the Dedekind zeta function of any number field has real part 1/2. Imported theorem, no local formal replay. | [foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md](foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md): Arithmetic inputs and their scope, Theorem 1.1 and pin |
 | EXT-CM-RAJAN-ALGEBRAIC-CHEBOTAREV | claim | proved / partial | Rajan Theorem 3, proper conjugation-invariant algebraic loci in connected monodromy have density zero. | [foundations/extended-geometry/CM_NEWTON_PROJECTIVE_SPECTRUM_FIELDS.md](foundations/extended-geometry/CM_NEWTON_PROJECTIVE_SPECTRUM_FIELDS.md): Algebraic Chebotarev density for closed loci |
+| EXT-CM-RICCATI-CARTIER | claim | proved / partial | For a smooth hyperelliptic y²=f of genus g in odd characteristic over F_p, deg f=2g+1 or 2g+2, the Cartier matrix on columns has entries [x^(ip−j)] f^((p−1)/2). Its invertibility is equivalent to ordinary reduction by the Frobenius congruence. | [foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md): Dickson curves in growing genus, Achter–Howe §§2.2, 2.5, 3.1 |
 | EXT-CM-RM-CARTIER-PERFECT-FIELD | claim | proved / partial | For a smooth genus-two quintic in odd characteristic over a perfect field, the (i,j) Cartier entry is the inverse Frobenius of [x^(ip−j)]f^((p−1)/2). Over finite fields the linear iterate uses the twisted product and the Jacobian is ordinary exactly when the matrix is invertible. | [foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md): External input (Cartier convention), Achter–Howe v5 §§2.2, 2.5 and 3.1 |
 | EXT-CM-RM-GYORY-YU-UNIT-HEIGHT | claim | proved / partial | Győry–Yu Theorem 1 (2) bounds the logarithmic heights of both S-units in the linear unit equation over a number field in terms of its degree, S, regulator and coefficient heights. | [foundations/extended-geometry/CM_NEWTON_CM_CENTERS.md](foundations/extended-geometry/CM_NEWTON_CM_CENTERS.md): Exhausting the unit equation, initial bound |
 | EXT-CM-RM-HYPERELLIPTIC-CARTIER | claim | proved / partial | Achter–Howe, arXiv:1710.10726v5 §§2.2, 2.5, 3.1. For a smooth genus g hyperelliptic curve y²=f(x) over F_p, p odd, f squarefree of degree 2g+1, the Cartier matrix B on x^{j−1}dx/y has entries [x^{ip−j}] f^{(p−1)/2}. The Frobenius polynomial of the Jacobian reduces to T^g det(TI−B) modulo p. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Cartier iterates, Achter–Howe v5 applied to the cover for the matrix and to the quotient for the polynomial |
@@ -103115,6 +103200,7 @@ Tracked obligations from the catalogue:
 | IMAGE2-CUBIC-ELEVEN-PARAMETERS | claim | proved / partial | Addingh t³,thefirst10puremomentsforceh=0 andthecompletedisplayedbranches.Stillexcludesyt,yt²; tenparameter sliceretains8momentcertificate. | [foundations/extended-geometry/TWO_PAIR_IMAGE_CUBIC_STRATIFICATION.md](foundations/extended-geometry/TWO_PAIR_IMAGE_CUBIC_STRATIFICATION.md): Additionalheight-cubicterm:completeeleven-dimensional slice |
 | UAF-NUMBER-FIELD-INFINITE-NONVANISHING | claim | proved / partial | For P nonconstant and S nonzero over a number field, all sufficiently good rational primes p=1 modL give m=(j+1)(p-1)/L with nonzero Lambda(f^m). Because L>=j+1,m<=p-1, the upper coefficient is a unit and is the only surviving p-denominator residue. No degree-one or splitting-prime condition is required. | [foundations/extended-geometry/UNIVARIATE_ANGULAR_FACE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/UNIVARIATE_ANGULAR_FACE_PURITY_CLASSIFICATION.md): Section3;equations9--10 and unbounded prime orders |
 | W1-ORDINARY-DISTINCT-TIED-COVERS-HLE5 | claim | proved / partial | After one common finite extension,every distinct-root tied cover H2..5 has density-one ordinary Jacobian reduction. Uses the exact Sawin surface theorem,elliptic squares,and the explicit H4/H5 decompositions. Absolute degree-one primes after adjoining zeta_H are1modH; no Cantoral,Fite or CM-subfield theorem. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Section4;H2--H5 and common ordinary-prime paragraph |
+| CM-RICCATI-TWISTED-COVERS | claim | proved / partial | For m≥3, p∤2m, fixed nonzero b in F_p and e=0 or 1, at most O(m p^(2/3)) parameters a in F_p give a singular or nonordinary y²=x^e(x^(2m)+ax^m+b). | [foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md): Dickson curves in growing genus, final paragraphs |
 | CM-RM-QUARTER-ODD-BLOCK-VALUATIONS | claim | proved / partial | For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, outside the close-cusp places at p≥7 the minimum valuation is at most 2 ceil(log_p n)+O(1). For sufficiently large n and 3√n<p≤n+j+2 the bound is 2. This includes the fixed exceptional primes by an integral cusp change of coordinates. | [foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md): Lemma (odd primes away from the table); [foundations/extended-geometry/verify_cm_newton_quarter_block_height.py](foundations/extended-geometry/verify_cm_newton_quarter_block_height.py): local_data at the ramified prime and at 7 for 13; [foundations/extended-geometry/verify_cm_newton_pade_termination.py](foundations/extended-geometry/verify_cm_newton_pade_termination.py): family, equations and specialization input; [foundations/extended-geometry/verify_cm_newton_quarter_density.py](foundations/extended-geometry/verify_cm_newton_quarter_density.py): taylor, exact fixed-center coefficients |
 | CM-RM-W17-PADE-DEGREE-DROP | claim | proved / partial | For D=17, p=31327 and α=(1+√17)/2 reducing to 30425 or 903, respectively, the second Hasse polynomial has degree 7831 at both places and radical degrees 7830 and 7831. In the first reduction the double zero identifies t=5839 and 1631. | [foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md](foundations/extended-geometry/CM_NEWTON_PADE_TERMINATION.md): Reconstructing the failure loci, example at 31327; [foundations/extended-geometry/verify_cm_newton_pade_termination.py](foundations/extended-geometry/verify_cm_newton_pade_termination.py): exceptional checks both gcds and the double zero |
 | CM-NEWTON-HIGHER-TORSION-LINE-LOCAL-FACTORS | claim | proved / partial | For an ordinary group the line algebra is a product of n+s+1 totally ramified fields and for a supersingular group is one totally ramified field. The quadratic determinant cover splits over even-degree ordinary factors and ramifies over the two odd-degree factors. | [foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md](foundations/extended-geometry/CM_NEWTON_HIGHER_TORSION_LINE_DISCRIMINANTS.md): Proposition, ordinary line factors |

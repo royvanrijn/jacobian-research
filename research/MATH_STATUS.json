@@ -145317,6 +145317,161 @@
           "verification_note": "Internal proof and Python 3 checks of the four CM types, the dihedral class calculation and both point counts at 13. The CM identification is imported."
         },
         {
+          "id": "CM-RICCATI-PRIME-FIELD",
+          "title": "A uniform prime-field bound from a single nonzero residue",
+          "scope": "Over the algebraic closure of F_p, p odd, a nonzero polynomial H of degree below p solving AH″+B₁H′+CH=0 with coefficient degrees ≤d, A≠0, B₁/A=μ′/μ for rational μ and dx/(μH²) of nonzero residue somewhere has O_d(p^(2/3)) roots on x^p=φ(x) for each fractional linear φ.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "Theorem (root count) and proof of (1)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (root count) and proof of (1)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-RICCATI-TERMINATING-GAUSS",
+          "title": "Prime-field zeros of terminating Gauss series",
+          "scope": "Uniformly in α,β in F_p, the degree below p truncation of ₂F₁(α,β;1;x) has O(p^(2/3)) roots on each fractional linear Frobenius graph. This includes P_n(1−2x) for 0≤n≤(p−1)/2.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "Corollary (uniform in both parameters)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (uniform in both parameters)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-RICCATI-DICKSON-ORDINARY",
+          "title": "Ordinary Dickson Jacobians in growing genus",
+          "scope": "For m≥3 and p∤2m at most O(m p^(2/3)) residues z give an excluded or nonordinary fiber Y²=D_m(X)+2−4z. The product test (5) covers every label. A proportion tending to one works simultaneously through m≤L=o(p^(1/6)).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "Theorem (all labels)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (all labels)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-RICCATI-QUOTIENT-ORDINARY",
+          "title": "All places on the two quotient families as the parameter varies",
+          "scope": "At each p≥5 outside 7,13,17 only O(p^(2/3)) residues give a singular equation or a nonordinary fiber at some place for either quotient W₁₃ or W₁₇. Includes inert places.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "Corollary (all places)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (all places)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-RICCATI-RATIONAL-PREFIXES",
+          "title": "Almost all prime prefixes on almost all rational centers",
+          "scope": "At rational height B in any fixed primitive congruence class the expected maximum failure fraction over Y≤x≤X is O_N(m(Y^(−1/3)+X^(2/3)/B²)) for the Dickson degree m and both quotient families together. For m=7 one may force three independent factors. No fixed-center density follows.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "Theorem (uniform prefixes) and the progression following (6)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Theorem (uniform prefixes) and the progression following (6)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-RICCATI-SPLIT-EXAMPLE",
+          "title": "Four nonordinary Dickson parameters at 127189",
+          "scope": "For m=7 at p=127189 the smooth nonordinary parameters are exactly 2,127188,12964,114226. The general estimate separately certifies at least 111146 ordinary parameters.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "A finite certificate and checks"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_riccati_ordinary.py",
+              "sha256": "58ba8a13fb4ff0caf35415cac2d85ee857809721deaa2946a0bca502c7668945",
+              "locator": "check_certificate, check_gauss and check_curves"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_riccati_ordinary.py",
+          "artifact_hash": "sha256:58ba8a13fb4ff0caf35415cac2d85ee857809721deaa2946a0bca502c7668945",
+          "evidence": [],
+          "proof_type": "A finite certificate and checks",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 gcd and integer checks for 127189 plus small-prime Cartier and equation tests. The asymptotic bounds use the proof."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -430698,6 +430853,58 @@
         "origin": "internal"
       },
       {
+        "id": "EXT-CM-RICCATI-CARTIER",
+        "title": "Cartier on odd and even degree models",
+        "scope": "For a smooth hyperelliptic y²=f of genus g in odd characteristic over F_p, deg f=2g+1 or 2g+2, the Cartier matrix on columns has entries [x^(ip−j)] f^((p−1)/2). Its invertibility is equivalent to ordinary reduction by the Frobenius congruence.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+            "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+            "locator": "Dickson curves in growing genus, Achter–Howe §§2.2, 2.5, 3.1"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external"
+      },
+      {
+        "id": "CM-RICCATI-NONVANISHING",
+        "title": "A residue obstruction to Riccati relations",
+        "scope": "For a nonconstant polynomial solution H of degree below p with the stated rational integrating factor and nonzero residue, substitution (x,x^p,H/H′) preserves nonvanishing for x,T degrees a,c under (2) and a below the height of H/H′.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+            "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+            "locator": "Lemma (nonvanishing)"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-RICCATI-TWISTED-COVERS",
+        "title": "Ordinary reduction for twisted trinomial covers",
+        "scope": "For m≥3, p∤2m, fixed nonzero b in F_p and e=0 or 1, at most O(m p^(2/3)) parameters a in F_p give a singular or nonordinary y²=x^e(x^(2m)+ax^m+b).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+            "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+            "locator": "Dickson curves in growing genus, final paragraphs"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -677134,6 +677341,112 @@
         }
       },
       {
+        "id": "DERIVE-CM-RICCATI-PRIME-FIELD",
+        "conclusion": "CM-RICCATI-PRIME-FIELD",
+        "premises": [
+          "CM-RICCATI-NONVANISHING"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Theorem (root count) and proof of (1)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-TERMINATING-GAUSS",
+        "conclusion": "CM-RICCATI-TERMINATING-GAUSS",
+        "premises": [
+          "CM-RICCATI-PRIME-FIELD"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Corollary (uniform in both parameters)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-DICKSON-ORDINARY",
+        "conclusion": "CM-RICCATI-DICKSON-ORDINARY",
+        "premises": [
+          "CM-RICCATI-TERMINATING-GAUSS",
+          "EXT-CM-RICCATI-CARTIER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Theorem (all labels)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-TWISTED-COVERS",
+        "conclusion": "CM-RICCATI-TWISTED-COVERS",
+        "premises": [
+          "CM-RICCATI-DICKSON-ORDINARY",
+          "CM-RICCATI-TERMINATING-GAUSS",
+          "EXT-CM-RICCATI-CARTIER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Dickson curves in growing genus, final paragraphs"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-QUOTIENT-ORDINARY",
+        "conclusion": "CM-RICCATI-QUOTIENT-ORDINARY",
+        "premises": [
+          "CM-RICCATI-PRIME-FIELD",
+          "CM-RM-W13-W17-CARTIER-SUPPORT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Corollary (all places)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-RATIONAL-PREFIXES",
+        "conclusion": "CM-RICCATI-RATIONAL-PREFIXES",
+        "premises": [
+          "CM-RICCATI-DICKSON-ORDINARY",
+          "CM-RICCATI-QUOTIENT-ORDINARY",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+          "CM-RM-DICKSON-INDEPENDENT-FIBER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "Theorem (uniform prefixes) and the progression following (6)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RICCATI-SPLIT-EXAMPLE",
+        "conclusion": "CM-RICCATI-SPLIT-EXAMPLE",
+        "premises": [
+          "CM-RICCATI-PRIME-FIELD",
+          "CM-RICCATI-DICKSON-ORDINARY"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "locator": "A finite certificate and checks"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -692961,6 +693274,16 @@
                 "EXT-CM-RM-CARTIER-PERFECT-FIELD",
                 "CM-RM-W13-W17-DENSITY-CRITERION",
                 "CM-RM-W13-W17-COFINITE-DENSITY"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "locator": "Corrected v5 §§2.2, 2.5 and 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CM-RICCATI-CARTIER",
+                "CM-RICCATI-DICKSON-ORDINARY",
+                "CM-RICCATI-TWISTED-COVERS"
               ]
             }
           ],
@@ -781957,6 +782280,15 @@
               "nodes": [
                 "CM-RM-DICKSON-DELANNOY-CARTIER"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "locator": "Theorem 4 for b=1 on the odd degree cover",
+              "role": "context",
+              "nodes": [
+                "CM-RICCATI-DICKSON-ORDINARY",
+                "CM-RICCATI-TWISTED-COVERS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -782736,6 +783068,47 @@
               "nodes": [
                 "EXT-MRC-EMBEDDED-BAND-SURFACE",
                 "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-GHOSH-WARD-1210-1893",
+          "title": "The number of roots of polynomials of large degree in a prime field",
+          "citation": "A. Ghosh and K. Ward, arXiv:1210.1893.",
+          "urls": [
+            "https://arxiv.org/pdf/1210.1893"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "locator": "pp. 2–3, Stepanov polynomial and multiplicity argument",
+              "role": "context",
+              "nodes": [
+                "CM-RICCATI-PRIME-FIELD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+          "title": "Counting roots of truncated hypergeometric series over finite fields",
+          "citation": "A. Ghosh and K. Ward, arXiv:1601.06765v3, withdrawn in v4 due to uncorrected errors. Context only.",
+          "urls": [
+            "https://arxiv.org/pdf/1601.06765v3",
+            "https://arxiv.org/abs/1601.06765"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "locator": "v3 Theorem 1.1 and §5, v4 withdrawal notice",
+              "role": "context",
+              "nodes": [
+                "CM-RICCATI-TERMINATING-GAUSS"
               ]
             }
           ]
@@ -792090,6 +792463,50 @@
               "path": "foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md",
               "sha256": "8bb3af37c3b4ea1b1d6b543b8ee87c58e0dc924f8d8a3d2c1f66ed1046222cb4",
               "locator": "Isolating one cycle through Back to ordinary reduction"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-RICCATI-ORDINARY",
+          "title": "Stepanov bounds and Cartier matrices in growing genus",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-RICCATI-PRIME-FIELD",
+            "CM-RICCATI-TERMINATING-GAUSS",
+            "CM-RICCATI-DICKSON-ORDINARY",
+            "CM-RICCATI-TWISTED-COVERS"
+          ],
+          "application": "Use the Stepanov multiplicity construction after proving independence via a Riccati equation and a nonzero residue. Count all Legendre labels on the cover and its quotient.",
+          "novelty_limit": "The Ghosh–Ward hypergeometric preprint was withdrawn and supplies no proof input. Novoselov already gives the odd cover formula. No priority claim.",
+          "remaining_obligation": "Independent review of the algebraic nonvanishing argument and the applications remains open. The fixed threefold density problem is separate.",
+          "inspection_scope": "Compared the auxiliary construction, the withdrawn upper parameter range, the two hyperelliptic degrees and the odd cover Legendre formula.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1210-1893",
+              "locator": "pp. 2–3",
+              "statement": "The Stepanov method compares multiplicity at field roots with total degree."
+            },
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+              "locator": "v3 Theorem 1.1 and v4 notice",
+              "statement": "The attempted bound allowed extension-field parameters and was withdrawn."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1710-10726",
+              "locator": "§§2.5 and 3.1",
+              "statement": "The Cartier congruence and coefficient formula cover both degrees."
+            },
+            {
+              "paper_id": "EXT-PAPER-ARXIV-1902-05992",
+              "locator": "Theorem 4",
+              "statement": "For b=1 the supported odd cover entries are Legendre evaluations."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+              "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+              "locator": "A uniform prime-field estimate through Dickson curves in growing genus"
             }
           ]
         }
@@ -1087852,6 +1088269,94 @@
           "explanation": "Rational-prime CM criterion, quantitative counting by residue degree for non-CM varieties and an ordinary-prime extension for geometric real multiplication."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
+          "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
+          "role": "proof",
+          "claims": [
+            "CM-RICCATI-NONVANISHING",
+            "CM-RICCATI-PRIME-FIELD",
+            "CM-RICCATI-TERMINATING-GAUSS",
+            "CM-RICCATI-DICKSON-ORDINARY",
+            "CM-RICCATI-TWISTED-COVERS",
+            "CM-RICCATI-QUOTIENT-ORDINARY",
+            "CM-RICCATI-RATIONAL-PREFIXES",
+            "CM-RICCATI-SPLIT-EXAMPLE"
+          ],
+          "dependencies": [
+            "EXT-CM-RICCATI-CARTIER",
+            "CM-RM-W13-W17-CARTIER-SUPPORT",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "CM-RM-DICKSON-INDEPENDENT-FIBER"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (root count).** For any fractional linear transformation",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem (root count).** For any fractional linear transformation",
+              "nodes": [
+                "CM-RICCATI-PRIME-FIELD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (nonvanishing).** Suppose \\(0\\le a<h,\\ 0\\le c<p\\) and",
+              "kind": "lemma",
+              "line": 67,
+              "title": "Lemma (nonvanishing).** Suppose \\(0\\le a<h,\\ 0\\le c<p\\) and",
+              "nodes": [
+                "CM-RICCATI-NONVANISHING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (uniform in both parameters).** For every",
+              "kind": "corollary",
+              "line": 142,
+              "title": "Corollary (uniform in both parameters).** For every",
+              "nodes": [
+                "CM-RICCATI-TERMINATING-GAUSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (all labels).** For \\(m\\ge3,\\ p\\nmid 2m\\) and",
+              "kind": "theorem",
+              "line": 186,
+              "title": "Theorem (all labels).** For \\(m\\ge3,\\ p\\nmid 2m\\) and",
+              "nodes": [
+                "CM-RICCATI-DICKSON-ORDINARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (all places).** For \\(p\\ge5\\) outside \\(7,13,17\\),",
+              "kind": "corollary",
+              "line": 266,
+              "title": "Corollary (all places).** For \\(p\\ge5\\) outside \\(7,13,17\\),",
+              "nodes": [
+                "CM-RICCATI-QUOTIENT-ORDINARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (uniform prefixes).** For \\(2\\le Y\\le X\\) and sufficiently",
+              "kind": "theorem",
+              "line": 297,
+              "title": "Theorem (uniform prefixes).** For \\(2\\le Y\\le X\\) and sufficiently",
+              "nodes": [
+                "CM-RICCATI-RATIONAL-PREFIXES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Riccati nonvanishing, prime-field root counts, applications to curves and rational height averages."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1087907,6 +1088412,24 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Checks the four CM types and all conjugacy classes in the dihedral example and both reductions over 13 with exact character sums."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_riccati_ordinary.py",
+          "sha256": "58ba8a13fb4ff0caf35415cac2d85ee857809721deaa2946a0bca502c7668945",
+          "role": "evidence",
+          "claims": [
+            "CM-RICCATI-SPLIT-EXAMPLE"
+          ],
+          "dependencies": [
+            "CM-RICCATI-PRIME-FIELD",
+            "CM-RICCATI-DICKSON-ORDINARY",
+            "CM-RICCATI-TERMINATING-GAUSS",
+            "CM-RICCATI-TWISTED-COVERS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact certificate and prime-field gcds at 127189. Tests both Cartier model degrees and terminating Gauss equations through 31."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
