@@ -60016,7 +60016,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Knot-group representations, branched-cover bounds and explicit sharp families.
 
-**Computed obligation progress:** 3 falsified; 11 open; 1 proved / discharged.
+**Computed obligation progress:** 3 falsified; 12 open; 1 proved / discharged.
 
 **Authored scope assessment:** The disjoint named collections of 20, 24, 24, 3 and 50 knots give 121 retained sharp-four values. Of these, 66 belong to the known BJW graph-cover family, 52 have mixed non-graph double covers, and three binary cases have unresolved family comparisons.
 
@@ -60105,6 +60105,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open.
 
 **Authored scope assessment:** On the fixed seven-strand parent the E5 unit-ideal criterion is equivalent to ar_C<=b−2 at a specified pair (b,k). Existence of a unit certificate is open. A complex witness of finite corrected longitude order proves equality ar_C=b−1 on a whole progression.
+
+**Authored scope assessment:** Every K_(b,k) has asymmetric hyperbolic exterior, ordinary rank three or four and meridional rank b. The degree 2b alternating branched cover is S³. Cyclic m-fold branched covers have group rank at most 3m−2. At fixed b the knots are pairwise smoothly nonconcordant.
 
 ### MRC-NAMED-EXAMPLES
 
@@ -61086,6 +61088,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python integer replay modulo seven. The dimension argument and box induction prove the unrestricted conclusions. No independent review or formal verification.
 
+### MRC-PROTECTED-MIXED-GENERATION
+
+[Sharp meridional word length with one unrestricted generator](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
+
+**Exact scope:** For K_(b,k), b>=5 and k>=0, three meridians and one product of b−3 meridians generate. For 4<=r<=b the last entry in a generating r-tuple with r−1 meridians has minimum meridional word length b−r+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.
+
+### MRC-PROTECTED-ORDINARY-RANK
+
+[Asymmetric prime knots of ordinary rank three or four and unbounded meridional rank](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
+
+**Exact scope:** Every protected K_(b,k) with b>=5, k>=0 has asymmetric hyperbolic exterior of volume strictly below vol(N), ordinary rank between three and four, and ar_C<=b−1<mr=br=b. Thus the meridional minus ordinary rank is at least b−4. The exact ordinary rank remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal interval-only canonical retriangulation, gluing, tilt, geodesic cutoff and filling verification. The supplied rank argument uses trusted geometric algorithms and written theorems.
+
+### MRC-PROTECTED-ALTERNATING-SPHERE-COVER
+
+[The alternating branched cover is a sphere with Hopf axis lift](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
+
+**Exact scope:** The natural 2b-sheeted cover for the uniform A_(2b) tuple of K_(b,k) has total space S³ and trivial deck group. The braid axis lifts to a Hopf link of degrees 1 and 2b−1. This does not identify a cyclic or regular cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact first-closure calculation and written covering argument, independent of the analytic data.
+
+### MRC-PROTECTED-CYCLIC-COVER-UPPER
+
+[Uniform rank bounds for cyclic branched covers of the protected knots](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
+
+**Exact scope:** The m-fold cyclic branched cover has fundamental group rank <=3m−2 for all m>=2, hence at most four for the double cover. The bound is uniform in b and k.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.
+
+### MRC-PROTECTED-GENUS-AND-CONCORDANCE
+
+[Smooth concordance separation for fixed bridge number](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
+
+**Exact scope:** For every protected K_(b,k), h=(d²−d+2+d²(d²−1)k)/2 with d=b−2 satisfies h<=g4<=g<=h+5. Different k at fixed b represent distinct smooth concordance classes, even allowing reversal or mirroring.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -61142,9 +61214,12 @@ Tracked obligations from the catalogue:
 | EXT-MORIAH-LM-PLAT-GCD | claim | proved / partial | For a knot2n-plat, a nonunit gcd of entries of L Burau(-1) M forces group rank=exterior genus=bridge=n. Coauthor Moriah's exact Theorem4.20; no unspecified geometric family extension. | [meridional-rank/representations/sources/moriah-heegaard-2007.pdf](meridional-rank/representations/sources/moriah-heegaard-2007.pdf): Theorem4.20 and L,M definitions, printedp206 |
 | EXT-MRC-BASED-WIRTINGER-LONGITUDE | claim | proved / partial | The ordered product of signed overpassing labels, corrected for component self-writhe, gives the preferred longitude based at the chosen meridian. Classical link specialization of Audoux and Meilhan Definition 1.11. | [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Proposition E5, peripheral check |
 | EXT-MRC-DISJOINT-CUSP-TRANSLATIONS | claim | proved / partial | SnapPy 3.3.2 and Sage interval arithmetic give enclosures for meridian and longitude translations of embedded disjoint cusp neighborhoods using verified trigDependent areas. No maximal-area assertion. | [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Section 2, interval table, marking controls and computational imports; [meridional-rank/representations/effective_protected_fillings_verification.json](meridional-rank/representations/effective_protected_fillings_verification.json): additional_module_hashes and versions |
+| EXT-MRC-EMBEDDED-BAND-SURFACE | claim | proved / partial | In the embedded band generators of Hayden Section 3.1, an n-strand word of length l bounds the Bennequin surface with n disks and l bands of either sign. | [meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md): R5, slice-Bennequin bound and signed embedded bands |
 | EXT-MRC-FKP-SUBSET-HYPERBOLICITY | claim | proved / partial | FKP Theorem 1.1 with the geometric hypothesis as in the paragraph immediately following it. On a complete finite-volume hyperbolic 3-manifold, filling a subset of disjoint horocusps along slopes each longer than 2π gives hyperbolicity and a lower volume factor (1−(2π/ℓmin)²)^(3/2) when at least one cusp stays unfilled. | [meridional-rank/representations/sources/futer-kalfagianni-purcell-dehn-volume-2006-author.pdf](meridional-rank/representations/sources/futer-kalfagianni-purcell-dehn-volume-2006-author.pdf): Theorem1.1 printedp2, 18December2006author edition; [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Section 3, hypotheses for the unfilled knot cusp |
+| EXT-MRC-FPS-TUPLE-CORE-LINK | claim | proved / partial | FPS Definition 1.3, Lemma 7.26 and Theorem 7.28. For L0>=10.1, total normalized length >=L0 and parent systole >2π/(L0²−58), the geodesic cores are the only geodesics through their total length, hence preserved as a set. Includes partial filling with the other cusps complete. | [meridional-rank/representations/sources/fps-effective-bilipschitz-author.pdf](meridional-rank/representations/sources/fps-effective-bilipschitz-author.pdf): Author pp.6,28,48–50: exact statements and proofs; [meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md): R2, the filling criterion |
 | EXT-MRC-MINIMAL-BRAID-WRITHE | claim | proved / partial | By Dynnikov and Prasolov Theorem 9, two braid representatives of the same oriented link with the minimal number of strands have equal exponent sum. LaFountain and Menasco Theorem 1.2 gives the same inequality. | [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Proposition E4, minimality, writhe and orientations |
 | EXT-MRC-MOSTOW-PRASAD-MARDEN | claim | proved / partial | Mostow–Prasad–Marden rigidity in finite-volume hyperbolic3manifolds, including cusped class. Application uses identities of outer actions from surjective filling maps and uniqueness of isometric representatives. | [meridional-rank/representations/sources/afw-3manifold-groups-author-v3.pdf](meridional-rank/representations/sources/afw-3manifold-groups-author-v3.pdf): Author v3 Theorem1.10 p11 and §2.2 |
+| EXT-MRC-SLICE-BENNEQUIN | claim | proved / partial | For a closed n-braid knot of writhe w, Rudolph’s inequality gives 1−2g4<=n−w. | [meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md): R5, slice-Bennequin bound and signed embedded bands |
 | EXT-MURASUGI-ALTERNATING-ALEXANDER | claim | proved / partial | Murasugi1958 Theorem1.1p181: all Alexander coefficients between nonzero extremes of an alternating knot are nonzero. | [meridional-rank/representations/sources/murasugi-alternating-alexander-1958.pdf](meridional-rank/representations/sources/murasugi-alternating-alexander-1958.pdf): Theorem1.1 printedp181 (PDFpage2 after repository cover); OsakaMath.J.10(2)(1958),181-189 |
 | EXT-MZ-RATIONAL-TANGLE-FILLINGS | claim | proved / partial | The proof of McCoy-Zentner Lemma12 constructs the common double cover of the fixed outside ball, with one torus boundary; rational tangle R(a/b) supplies the solid-torus meridian a*mu+b*lambda in one fixed basis. Slope distances are determinant distances. Harmless alpha/beta naming reversal in the source is avoided by parameter-based notation. | [meridional-rank/representations/sources/mccoy-zentner-proper-tangle-author-copy.pdf](meridional-rank/representations/sources/mccoy-zentner-proper-tangle-author-copy.pdf): Figure5 p6; Lemma12/proof p7 |
 | EXT-NEW17-COVER-PERIPHERAL | claim | proved / partial | The retained official3.3.2 Csource lifts fillings even fororbifolds, computes primitiveintersectionnumbers andorbifoldmultiplicity, and installs the tracked liftedcurve as meridian. Actual explicitmod2cover reconstruction is a separate replay. | [meridional-rank/representations/sources/new17-snappy332-cover.c](meridional-rank/representations/sources/new17-snappy332-cover.c): Retained official version-specific implementation; [meridional-rank/representations/sources/new17-snappy332-close-cusps.c](meridional-rank/representations/sources/new17-snappy332-close-cusps.c): Retained official version-specific implementation |
@@ -61163,6 +61238,7 @@ Tracked obligations from the catalogue:
 | EXT-ST54-GLOBAL-GENERATION | claim | proved / partial | ST54 TableVII footnote: irreducible rank-r groups are r-reflection generated except mixed G(m,p,r), 1<p<m, rank-two G7/11/12/13/15/19/22 and rank-four G31. Primitive rank-two groups need at most three; those numbered groups are primitive. Mixed imprimitive groups have coordinate and off-coordinate hyperplane types. | [meridional-rank/representations/sources/shephard-todd-finite-unitary-1954.pdf](meridional-rank/representations/sources/shephard-todd-finite-unitary-1954.pdf): Sections2-4 pp276-280; TableVII/footnote p301 |
 | EXT-ST54-RANK2-REFLECTION-ORDERS | claim | proved / partial | ST54 TablesI-III and rq convention: G7/G15 have only reflection orders2,3; G11 only2,3,4; G19 only2,3,5. G12/G13/G22 have only involutory reflections. Thus the first four have no reflection of their determinant-LCM order6/12/6/30. | [meridional-rank/representations/sources/shephard-todd-finite-unitary-1954.pdf](meridional-rank/representations/sources/shephard-todd-finite-unitary-1954.pdf): rq definition p280 and complete relevant rows TablesI-III pp281-282 |
 | EXT-YAMADA-SEIFERT-BRAID | claim | proved / partial | For every oriented link, the minimum Seifert-circle number over all oriented diagrams equals braid index. YamadaTheorem3 printedp347; its b denotes braid index. | [meridional-rank/representations/sources/yamada-seifert-braid-1987.pdf](meridional-rank/representations/sources/yamada-seifert-braid-1987.pdf): Theorem3 printedp347; Theorem2/proof printedp355; Invent.Math.89(1987),347-356 |
+| GAP-MRC-PROTECTED-SUBGROUP-BETTI | gap | open / partial | Find an index j subgroup of some protected K_(b,k) group whose first Betti number over a field exceeds 2j+1. R1 then gives exact ordinary rank four. A failed search does not certify three generators. | [meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md): R2, rank and the remaining question |
 | JONES-EKT-HOPF-CLASP-HOMOLOGY | claim | proved / partial | For the EKT Figure 1 clasp the exact reduced constraints after one free base coordinate are x_T+2y_U and x_U+2y_T on the sum of the reduced tangle Fox modules. | [jones-unknot/EKT_BAND_HOMOLOGY.md](jones-unknot/EKT_BAND_HOMOLOGY.md): Integral coloring at the Hopf clasp |
 | JONES-EVEN-TWIST-TRACE-QUADRATIC | claim | proved / partial | For a braid with single-cycle permutation, the second Taylor coefficient of the normalized Jones trace after one appended even twist is a quadratic with leading coefficient -24 in the integer twist parameter. Any two unit exponents are consecutive. | [jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md): Exact reduction for one even twist |
 | MRC-CONE-MERIDIONAL-GENERATING-NUMBER-MONOTONE-BY-DIVISIBILITY | claim | proved / partial | For any classical knot let m_n be the minimum number of conjugates of the meridian image generating Gamma_n=G/⟪μ^n⟫. For integers d,n≥2 with d dividing n, m_d≤m_n≤mr(K). | [meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md](meridional-rank/representations/THREE_MERIDIAN_FRONTIER_AUDIT.md): A direct certificate on the literal braid, the natural quotient map Gamma_n to Gamma_2 for even n |
@@ -61511,6 +61587,7 @@ Tracked obligations from the catalogue:
 | MRC-REFLECTIVE-AUGMENTATION-THM-DECK | claim | proved / partial | For every $K\in\mathcal K_8$ and every $\rho:\pi_1(\Sigma_2K)\to SL_2\C$, the characters of $\rho$ and $\rho\circ\tau_*$ agree, where $\tau$ is the deck involution. Equivalently, \[ X^\tau(\Sigma_2K)=X(\Sigma_2K). \] | [meridional-rank/representations/REFLECTIVE_AUGMENTATION_RANK_GAP.tex](meridional-rank/representations/REFLECTIVE_AUGMENTATION_RANK_GAP.tex): thm:deck |
 | MRC-SYMMETRIC-AUGMENTATION-THM-EXCLUDE | claim | proved / partial | For $K\in\mathcal S$ and every $n$-braid $B$ whose closure is $K$, there is no map $\epsilon:\mathcal A_n^{\mathrm{ab}}\to\C$ with $\epsilon(\Phi_B^L)=\Delta(B)$ when $n\ge4$. In particular no maximal-rank augmentation of such a braid closure descends to $\mathcal A_n^{\mathrm{ab}}$. | [meridional-rank/representations/SYMMETRIC_AUGMENTATION_OBSTRUCTION.tex](meridional-rank/representations/SYMMETRIC_AUGMENTATION_OBSTRUCTION.tex): thm:exclude |
 | MRC-UNIVERSAL-REFLECTION-COR-COXETER | claim | proved / partial | For each $K\in\mathcal K_{16}$, every epimorphism from the group of $K$ to a Coxeter group which takes meridians to Coxeter reflections has target Coxeter rank at most three. In particular, no finite or infinite Coxeter reflection quotient supplies the sharp bound $\mr(K)=4$. | [meridional-rank/representations/UNIVERSAL_REFLECTION_OBSTRUCTION.tex](meridional-rank/representations/UNIVERSAL_REFLECTION_OBSTRUCTION.tex): cor:coxeter |
+| MRC-PROTECTED-ALL-ASYMMETRIC | claim | proved / partial | For all b>=5 and k>=0 the hyperbolic exteriors of K_(b,k) and Mprime_b have trivial full isometry group. The simultaneous argument preserves the whole geodesic link, allowing permutations of the cores. | [meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md): R2, finite geometry, normalized length split and drilling the entire core link |
 | MRC-PROTECTED-QUADRATIC-KCH-TEST | claim | proved / partial | For each b>=5 and k>=0, the E5 ideal is the unit ideal over Q exactly when ar_C(K_(b,k))<=b−2. With n=b−1 the system uses O(n²(1+log(2+q)+log(2+t))) scalar variables and equations of degree at most two. The two triangular lists enforce irreducibility. No complexity bound for solving is asserted. | [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Proposition E5, seven generators, preferred slopes, triangular spans and exact unit-ideal test |
 | MRC-PARENTS-HYPERBOLIC-ALL-LARGE-BRIDGES | claim | proved / partial | ThereexistsB suchthatfor everyb>=B thetwo-cuspedparentMb ishyperbolic. The fixedNisrigorouslyhyperbolic; q=b-5 yields slopes(1,-q)whose lengthstendtoinfinity, so partialDehnfilling andtheallbhomeomorphismapply. B isnotmadeeffective. | [meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md](meridional-rank/representations/UNBOUNDED_PRIME_AUGMENTATION_GAP_FAMILIES.md): Section5: first Dehn-filling quantifier |
 | MRC-PROTECTED-ALL-PARAMETER-HYPERBOLICITY | claim | proved / partial | For every b>=5 and k>=0 the two-cusped M_b and the exterior of K_(b,k) are hyperbolic. For b>=11 both simultaneous lengths exceed 9(b−4)/10. For 5<=b<=10 the K_(b,0) are verified directly and at k>=1 the single remaining slope has length greater than 23. | [meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md): Theorem E1 and Section 3, both ranges and the prime and rank conclusions |
@@ -61608,6 +61685,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND** (mathematical; open): Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.
 - **GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE** (mathematical; falsified): The proposed generating triple of one unknot and two trefoil meridians cannot exist. Theorem P1 forces four meridians even when conjugation and orientation are unrestricted.
 - **GAP-MRC-PROTECTED-UNIT-IDEAL** (mathematical; open): Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.
+- **GAP-MRC-PROTECTED-ORDINARY-FOUR** (mathematical; open): Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.
 
 Tracked obligations from the catalogue:
 
@@ -61620,6 +61698,7 @@ Tracked obligations from the catalogue:
 - **GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT — mathematical; open.** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md)
 - **GAP-JONES-NONSPLIT-UNKNOT-BAND — mathematical; open.** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md)
 - **GAP-MRC-PROTECTED-UNIT-IDEAL — mathematical; open.** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md)
+- **GAP-MRC-PROTECTED-ORDINARY-FOUR — mathematical; open.** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md)
 
 ## Arithmetic fibres, discriminants and restricted-prime sums
 

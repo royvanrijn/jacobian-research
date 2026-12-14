@@ -85825,6 +85825,227 @@
               "domain": "All integer shifts by the respective ordered pair periods in P2"
             }
           ]
+        },
+        {
+          "id": "MRC-PROTECTED-MIXED-GENERATION",
+          "title": "Sharp meridional word length with one unrestricted generator",
+          "scope": "For K_(b,k), b>=5 and k>=0, three meridians and one product of b−3 meridians generate. For 4<=r<=b the last entry in a generating r-tuple with r−1 meridians has minimum meridional word length b−r+1.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For K_(b,k), b>=5 and k>=0, three meridians and one product of b−3 meridians generate. For 4<=r<=b the last entry in a generating r-tuple with r−1 meridians has minimum meridional word length b−r+1.",
+          "sources": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+              "locator": "R1, framed middle tuple, recovery from p and sharp product length"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Ordinary rank of the protected knot group",
+              "sense": "upper",
+              "expression": "4",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0"
+            },
+            {
+              "quantity": "Minimum last meridional length with r−1 meridians",
+              "sense": "exact",
+              "expression": "b−r+1",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0, 4<=r<=b"
+            }
+          ]
+        },
+        {
+          "id": "MRC-PROTECTED-ORDINARY-RANK",
+          "title": "Asymmetric prime knots of ordinary rank three or four and unbounded meridional rank",
+          "scope": "Every protected K_(b,k) with b>=5, k>=0 has asymmetric hyperbolic exterior of volume strictly below vol(N), ordinary rank between three and four, and ar_C<=b−1<mr=br=b. Thus the meridional minus ordinary rank is at least b−4. The exact ordinary rank remains open.",
+          "proof_type": "written proof with internal replay",
+          "evidence": [
+            "meridional-rank/representations/protected_rank_and_covers_verification.json",
+            "meridional-rank/representations/protected_universal_parent_candidate_inputs.json"
+          ],
+          "verification_note": "Internal interval-only canonical retriangulation, gluing, tilt, geodesic cutoff and filling verification. The supplied rank argument uses trusted geometric algorithms and written theorems.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Every protected K_(b,k) with b>=5, k>=0 has asymmetric hyperbolic exterior of volume strictly below vol(N), ordinary rank between three and four, and ar_C<=b−1<mr=br=b. Thus the meridional minus ordinary rank is at least b−4. The exact ordinary rank remains open.",
+          "sources": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+              "locator": "R2, rank and the remaining question"
+            },
+            {
+              "path": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+              "sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+              "locator": "canonical, systole, universal and check, interval and combinatorial certifications"
+            },
+            {
+              "path": "meridional-rank/representations/protected_rank_and_covers_verification.json",
+              "sha256": "711337795a61b3509e6f287ffa9a4a79f6ab9e0bf5aa9dec490444b4928ea03c",
+              "locator": "exteriors and software pins"
+            }
+          ],
+          "checker": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+          "artifact_hash": "sha256:6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+          "bounds": [
+            {
+              "quantity": "Ordinary rank of the protected knot group",
+              "sense": "lower",
+              "expression": "3",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0"
+            },
+            {
+              "quantity": "Meridional rank minus ordinary rank",
+              "sense": "lower",
+              "expression": "b−4",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0"
+            },
+            {
+              "quantity": "Meridional rank minus ordinary rank",
+              "sense": "upper",
+              "expression": "b−3",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0"
+            }
+          ]
+        },
+        {
+          "id": "MRC-PROTECTED-ALTERNATING-SPHERE-COVER",
+          "title": "The alternating branched cover is a sphere with Hopf axis lift",
+          "scope": "The natural 2b-sheeted cover for the uniform A_(2b) tuple of K_(b,k) has total space S³ and trivial deck group. The braid axis lifts to a Hopf link of degrees 1 and 2b−1. This does not identify a cyclic or regular cover.",
+          "proof_type": "written proof with internal replay",
+          "evidence": [
+            "meridional-rank/representations/protected_rank_and_covers_verification.json",
+            "meridional-rank/representations/protected_universal_parent_candidate_inputs.json"
+          ],
+          "verification_note": "Internal exact first-closure calculation and written covering argument, independent of the analytic data.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The natural 2b-sheeted cover for the uniform A_(2b) tuple of K_(b,k) has total space S³ and trivial deck group. The braid axis lifts to a Hopf link of degrees 1 and 2b−1. This does not identify a cyclic or regular cover.",
+          "sources": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+              "locator": "R3, the one remaining graph edge, annular pages and the lifted axis"
+            },
+            {
+              "path": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+              "sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+              "locator": "voltage, integer weighted permutations for the fourteen crossings"
+            },
+            {
+              "path": "meridional-rank/representations/protected_rank_and_covers_verification.json",
+              "sha256": "711337795a61b3509e6f287ffa9a4a79f6ab9e0bf5aa9dec490444b4928ea03c",
+              "locator": "first_output"
+            }
+          ],
+          "checker": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+          "artifact_hash": "sha256:6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+          "bounds": [
+            {
+              "quantity": "Fundamental group rank of the alternating branched cover",
+              "sense": "exact",
+              "expression": "0",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0, specified degree 2b action"
+            }
+          ]
+        },
+        {
+          "id": "MRC-PROTECTED-CYCLIC-COVER-UPPER",
+          "title": "Uniform rank bounds for cyclic branched covers of the protected knots",
+          "scope": "The m-fold cyclic branched cover has fundamental group rank <=3m−2 for all m>=2, hence at most four for the double cover. The bound is uniform in b and k.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The m-fold cyclic branched cover has fundamental group rank <=3m−2 for all m>=2, hence at most four for the double cover. The bound is uniform in b and k.",
+          "sources": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+              "locator": "R4, cyclic graph after three meridian cycle deletions"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Fundamental group rank of the cyclic branched cover",
+              "sense": "upper",
+              "expression": "3m−2",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0, m>=2"
+            },
+            {
+              "quantity": "Fundamental group rank of the double branched cover",
+              "sense": "upper",
+              "expression": "4",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0"
+            }
+          ]
+        },
+        {
+          "id": "MRC-PROTECTED-GENUS-AND-CONCORDANCE",
+          "title": "Smooth concordance separation for fixed bridge number",
+          "scope": "For every protected K_(b,k), h=(d²−d+2+d²(d²−1)k)/2 with d=b−2 satisfies h<=g4<=g<=h+5. Different k at fixed b represent distinct smooth concordance classes, even allowing reversal or mirroring.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written proof at the stated scope with dependencies as recorded. No independent review or formal verification.",
+          "state": "proved",
+          "canonical_source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For every protected K_(b,k), h=(d²−d+2+d²(d²−1)k)/2 with d=b−2 satisfies h<=g4<=g<=h+5. Different k at fixed b represent distinct smooth concordance classes, even allowing reversal or mirroring.",
+          "sources": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+              "locator": "R5, slice-Bennequin bound and signed embedded bands"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Smooth four-ball genus",
+              "sense": "lower",
+              "expression": "(d²−d+2+d²(d²−1)k)/2",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0, d=b−2"
+            },
+            {
+              "quantity": "Seifert genus",
+              "sense": "upper",
+              "expression": "(d²−d+12+d²(d²−1)k)/2",
+              "domain": "Protected K_(b,k) for every b>=5 and k>=0, d=b−2"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -85881,6 +86102,12 @@
           "kind": "mathematical",
           "source": "meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md",
           "node": "GAP-MRC-PROTECTED-UNIT-IDEAL"
+        },
+        {
+          "question": "Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.",
+          "kind": "mathematical",
+          "source": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "node": "GAP-MRC-PROTECTED-ORDINARY-FOUR"
         }
       ],
       "verification_note": "Current exact replays include both modes of the new generic-fold/Q(phi) package; the independent symmetric unit-16 certificate; the main finite, topology and Sage interval modes; and earlier named/generic packages. Isolated internal PDF reviews retain exact edition hashes. Original theorem/software imports, formal verification and external specialist review remain separate.",
@@ -85929,7 +86156,8 @@
         "The five-dimensional finite-field certificate for T(5,19;2,1) gives mr=b=5 and meridional generating number five in every even-order meridian quotient. A common fixed vector would survive any four meridian images in dimension five, but the displayed rows have determinant 31 modulo 37. The same colors prove the stated delta^(19r) sigma1^(2s) corollary.",
         "Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence.",
         "The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open.",
-        "On the fixed seven-strand parent the E5 unit-ideal criterion is equivalent to ar_C<=b−2 at a specified pair (b,k). Existence of a unit certificate is open. A complex witness of finite corrected longitude order proves equality ar_C=b−1 on a whole progression."
+        "On the fixed seven-strand parent the E5 unit-ideal criterion is equivalent to ar_C<=b−2 at a specified pair (b,k). Existence of a unit certificate is open. A complex witness of finite corrected longitude order proves equality ar_C=b−1 on a whole progression.",
+        "Every K_(b,k) has asymmetric hyperbolic exterior, ordinary rank three or four and meridional rank b. The degree 2b alternating branched cover is S³. Cyclic m-fold branched covers have group rank at most 3m−2. At fixed b the knots are pairwise smoothly nonconcordant."
       ],
       "gap_ids": [
         "GOAL-MRC",
@@ -85946,7 +86174,8 @@
         "GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT",
         "GAP-JONES-NONSPLIT-UNKNOT-BAND",
         "GAP-MRC-INTERLEAVED-PLAT-THREE-MERIDIAN-TUPLE",
-        "GAP-MRC-PROTECTED-UNIT-IDEAL"
+        "GAP-MRC-PROTECTED-UNIT-IDEAL",
+        "GAP-MRC-PROTECTED-ORDINARY-FOUR"
       ]
     },
     {
@@ -433971,6 +434200,172 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EXT-MRC-FPS-TUPLE-CORE-LINK",
+        "title": "Short geodesic link under simultaneous long fillings",
+        "scope": "FPS Definition 1.3, Lemma 7.26 and Theorem 7.28. For L0>=10.1, total normalized length >=L0 and parent systole >2π/(L0²−58), the geodesic cores are the only geodesics through their total length, hence preserved as a set. Includes partial filling with the other cusps complete.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/sources/fps-effective-bilipschitz-author.pdf",
+            "sha256": "61233768563563f3c272d98ef880d0cd235a607d2f5d2dd06e04e1ed645fb3c8",
+            "locator": "Author pp.6,28,48–50: exact statements and proofs"
+          },
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R2, the filling criterion"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-MRC-SLICE-BENNEQUIN",
+        "title": "Smooth slice-Bennequin inequality",
+        "scope": "For a closed n-braid knot of writhe w, Rudolph’s inequality gives 1−2g4<=n−w.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R5, slice-Bennequin bound and signed embedded bands"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-MRC-EMBEDDED-BAND-SURFACE",
+        "title": "Surface of a signed embedded bandword",
+        "scope": "In the embedded band generators of Hayden Section 3.1, an n-strand word of length l bounds the Bennequin surface with n disks and l bands of either sign.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R5, slice-Bennequin bound and signed embedded bands"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-MRC-PROTECTED-SYMMETRY",
+        "title": "Canonical and length data for the protected exteriors",
+        "scope": "Thirty-two negatively tilted canonical triangulations have only the identity automorphism. The fourteen verified systole cutoffs and normalized length estimates hold on the specified cusp systems. Trusted Sage 10.9 and SnapPy 3.3.2 software imports.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+            "sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+            "locator": "canonical, systole, universal and check, interval and combinatorial certifications"
+          },
+          {
+            "path": "meridional-rank/representations/protected_rank_and_covers_verification.json",
+            "sha256": "711337795a61b3509e6f287ffa9a4a79f6ab9e0bf5aa9dec490444b4928ea03c",
+            "locator": "exteriors, versions, modules and imports"
+          },
+          {
+            "path": "meridional-rank/representations/verify_ordinary_rank_from_symmetry.py",
+            "sha256": "df70a139cf3ad779d43ae16eae8ae4540a4ff4b46994af525a8502647e3bd1d8",
+            "locator": "automorphisms, framed tetrahedron propagation"
+          }
+        ]
+      },
+      {
+        "id": "SRC-MRC-PROTECTED-VOLTAGE",
+        "title": "Weighted first closure in the protected prefix",
+        "scope": "After assigning weight one on 2 to 3 in the second top meridian of the seed, the first output has weight one there and the same permutation as the first input. The written graph proof handles all additional sheets.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+            "sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+            "locator": "voltage, integer weighted permutations for the fourteen crossings"
+          },
+          {
+            "path": "meridional-rank/representations/protected_rank_and_covers_verification.json",
+            "sha256": "711337795a61b3509e6f287ffa9a4a79f6ab9e0bf5aa9dec490444b4928ea03c",
+            "locator": "first_output and parent input digest"
+          }
+        ]
+      },
+      {
+        "id": "MRC-PROTECTED-ALL-ASYMMETRIC",
+        "title": "All the protected knot exteriors and two-cusped parents are asymmetric",
+        "scope": "For all b>=5 and k>=0 the hyperbolic exteriors of K_(b,k) and Mprime_b have trivial full isometry group. The simultaneous argument preserves the whole geodesic link, allowing permutations of the cores.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R2, finite geometry, normalized length split and drilling the entire core link"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-MRC-PROTECTED-ORDINARY-FOUR",
+        "title": "Is ordinary rank four attained in the protected family?",
+        "scope": "Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R2, rank and the remaining question"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "GAP-MRC-PROTECTED-SUBGROUP-BETTI",
+        "title": "Finite cover homology witness for a fourth generator",
+        "scope": "Find an index j subgroup of some protected K_(b,k) group whose first Betti number over a field exceeds 2j+1. R1 then gives exact ordinary rank four. A failed search does not certify three generators.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "meridional-rank",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+            "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+            "locator": "R2, rank and the remaining question"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
       }
     ],
     "implications": [
@@ -679398,6 +679793,127 @@
           "locator": "Proposition E5, seven generators, preferred slopes, triangular spans and exact unit-ideal test"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-MIXED-GENERATION-PROOF",
+        "premises": [
+          "MRC-PROTECTED-TAIL-ACTION",
+          "MRC-UNIFORM-PROTECTED-ALTERNATING-GAPS"
+        ],
+        "conclusion": "MRC-PROTECTED-MIXED-GENERATION",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R1, framed middle tuple, recovery from p and sharp product length"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-ALL-ASYMMETRIC-PROOF",
+        "premises": [
+          "SRC-MRC-PROTECTED-SYMMETRY",
+          "MRC-PROTECTED-SIMULTANEOUS-FILLINGS",
+          "MRC-UNIVERSAL-PARENT-CANDIDATE-GEOMETRY",
+          "EXT-PROTECTED-LINK-TOPOLOGY-INTERFACE",
+          "EXT-SNAPPY332-VERIFIED-CANONICAL",
+          "EXT-SNAPPY332-VERIFIED-GEODESIC-CUTOFF",
+          "EXT-MRC-DISJOINT-CUSP-TRANSLATIONS",
+          "EXT-MRC-FPS-TUPLE-CORE-LINK",
+          "EXT-MRC-MOSTOW-PRASAD-MARDEN",
+          "MRC-RANK-SYM-LEM-DRILLING"
+        ],
+        "conclusion": "MRC-PROTECTED-ALL-ASYMMETRIC",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R2, finite geometry, normalized length split and drilling the entire core link"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-ORDINARY-RANK-PROOF",
+        "premises": [
+          "MRC-PROTECTED-ALL-ASYMMETRIC",
+          "MRC-RANK-SYM-LEM-INVERSION",
+          "MRC-PROTECTED-MIXED-GENERATION",
+          "MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME",
+          "MRC-PROTECTED-SIMULTANEOUS-FILLINGS",
+          "EXT-HYPERBOLIC-FILLING-VOLUME-SQUEEZE"
+        ],
+        "conclusion": "MRC-PROTECTED-ORDINARY-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R2, rank and the remaining question"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-ALTERNATING-SPHERE-COVER-PROOF",
+        "premises": [
+          "MRC-UNIFORM-PROTECTED-ALTERNATING-GAPS",
+          "MRC-PROTECTED-TAIL-ACTION",
+          "MRC-GENERAL-COVER-THM-GENERAL",
+          "SRC-MRC-PROTECTED-VOLTAGE"
+        ],
+        "conclusion": "MRC-PROTECTED-ALTERNATING-SPHERE-COVER",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R3, the one remaining graph edge, annular pages and the lifted axis"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-CYCLIC-COVER-UPPER-PROOF",
+        "premises": [
+          "MRC-PROTECTED-MIXED-GENERATION",
+          "MRC-GENERAL-COVER-THM-GENERAL"
+        ],
+        "conclusion": "MRC-PROTECTED-CYCLIC-COVER-UPPER",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R4, cyclic graph after three meridian cycle deletions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-GENUS-AND-CONCORDANCE-PROOF",
+        "premises": [
+          "SRC-UNIFORM-PROTECTED-GAPS-SIX-BRIDGE",
+          "MRC-UNIFORM-PROTECTED-ALTERNATING-GAPS",
+          "EXT-MRC-SLICE-BENNEQUIN",
+          "EXT-MRC-EMBEDDED-BAND-SURFACE"
+        ],
+        "conclusion": "MRC-PROTECTED-GENUS-AND-CONCORDANCE",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R5, slice-Bennequin bound and signed embedded bands"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "MRC-PROTECTED-BETTI-WITNESS-TO-ORDINARY-FOUR",
+        "premises": [
+          "GAP-MRC-PROTECTED-SUBGROUP-BETTI",
+          "MRC-PROTECTED-MIXED-GENERATION"
+        ],
+        "conclusion": "GAP-MRC-PROTECTED-ORDINARY-FOUR",
+        "status": "proved",
+        "proof": {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01",
+          "locator": "R2, rank and the remaining question"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -699521,6 +700037,15 @@
                 "EXT-HYPERBOLIC-CENTRALIZERS-ABELIAN",
                 "MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME"
               ]
+            },
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R2, rigidity after drilling the whole core link, Theorem 1.10",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MRC-MOSTOW-PRASAD-MARDEN",
+                "MRC-PROTECTED-ALL-ASYMMETRIC"
+              ]
             }
           ],
           "verification": "source_read",
@@ -707211,6 +707736,16 @@
                 "EXT-MRC-DISJOINT-CUSP-TRANSLATIONS",
                 "MRC-PROTECTED-CERTIFIED-CUSP-SYSTEMS"
               ]
+            },
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R2, verified canonical triangulations, normalized lengths and systole cutoffs",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SNAPPY332-VERIFIED-CANONICAL",
+                "EXT-SNAPPY332-VERIFIED-GEODESIC-CUTOFF",
+                "SRC-MRC-PROTECTED-SYMMETRY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -713012,6 +713547,15 @@
               "nodes": [
                 "EXT-FPS22-EFFECTIVE-SHORTEST-CORE"
               ]
+            },
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R2, Definition 1.3, finite-volume continuation, Lemma 7.26 and Theorem 7.28",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MRC-FPS-TUPLE-CORE-LINK",
+                "MRC-PROTECTED-ALL-ASYMMETRIC"
+              ]
             }
           ],
           "local_sources": [
@@ -713055,6 +713599,15 @@
               "locator": "Current sources[FGGTV15]",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R2, verified strict negative tilts and canonical decomposition",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-SNAPPY332-VERIFIED-CANONICAL",
+                "MRC-PROTECTED-ALL-ASYMMETRIC"
+              ]
             }
           ],
           "local_sources": [
@@ -713642,6 +714195,15 @@
               "nodes": [
                 "EXT-HYPERBOLIC-FILLING-VOLUME-SQUEEZE",
                 "MRC-PROTECTED-UNIFORM-VOLUME-LIMIT"
+              ]
+            },
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R2, Theorem 6.5.6 strict volume decrease",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HYPERBOLIC-FILLING-VOLUME-SQUEEZE",
+                "MRC-PROTECTED-ORDINARY-RANK"
               ]
             }
           ],
@@ -782134,6 +782696,46 @@
               "nodes": [
                 "EXT-MRC-BASED-WIRTINGER-LONGITUDE",
                 "MRC-PROTECTED-QUADRATIC-KCH-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MRC-RUDOLPH-SLICE-BENNEQUIN",
+          "title": "Quasipositivity as an obstruction to sliceness",
+          "citation": "Lee Rudolph, arXiv:math/9307233v2, 24 March 2000",
+          "urls": [
+            "https://arxiv.org/pdf/math/9307233v2"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R5, Section 3, slice-Bennequin inequality",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MRC-SLICE-BENNEQUIN",
+                "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-MRC-HAYDEN-EMBEDDED-BANDS",
+          "title": "Cross-sections of unknotted ribbon disks and algebraic curves",
+          "citation": "Kyle Hayden, arXiv:1801.05415v2, 28 February 2018",
+          "urls": [
+            "https://arxiv.org/pdf/1801.05415v2"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+              "locator": "R5, Section 3.1, signed embedded bands and Bennequin surfaces",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-MRC-EMBEDDED-BAND-SURFACE",
+                "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
               ]
             }
           ]
@@ -1088982,6 +1089584,129 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Finite balanced-box occupancy counts, small-box direct comparison, arbitrary-cutoff test exclusions and candidate count by bit intersections."
+        },
+        {
+          "path": "meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md",
+          "claims": [
+            "EXT-MRC-FPS-TUPLE-CORE-LINK",
+            "EXT-MRC-SLICE-BENNEQUIN",
+            "EXT-MRC-EMBEDDED-BAND-SURFACE",
+            "MRC-PROTECTED-MIXED-GENERATION",
+            "MRC-PROTECTED-ALL-ASYMMETRIC",
+            "MRC-PROTECTED-ORDINARY-RANK",
+            "MRC-PROTECTED-ALTERNATING-SPHERE-COVER",
+            "MRC-PROTECTED-CYCLIC-COVER-UPPER",
+            "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
+          ],
+          "dependencies": [
+            "MRC-PROTECTED-TAIL-ACTION",
+            "MRC-UNIFORM-PROTECTED-ALTERNATING-GAPS",
+            "SRC-MRC-PROTECTED-SYMMETRY",
+            "MRC-PROTECTED-SIMULTANEOUS-FILLINGS",
+            "MRC-UNIVERSAL-PARENT-CANDIDATE-GEOMETRY",
+            "EXT-PROTECTED-LINK-TOPOLOGY-INTERFACE",
+            "EXT-SNAPPY332-VERIFIED-CANONICAL",
+            "EXT-SNAPPY332-VERIFIED-GEODESIC-CUTOFF",
+            "EXT-MRC-DISJOINT-CUSP-TRANSLATIONS",
+            "EXT-MRC-MOSTOW-PRASAD-MARDEN",
+            "MRC-RANK-SYM-LEM-DRILLING",
+            "MRC-RANK-SYM-LEM-INVERSION",
+            "MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME",
+            "EXT-HYPERBOLIC-FILLING-VOLUME-SQUEEZE",
+            "MRC-GENERAL-COVER-THM-GENERAL",
+            "SRC-MRC-PROTECTED-VOLTAGE",
+            "SRC-UNIFORM-PROTECTED-GAPS-SIX-BRIDGE"
+          ],
+          "gaps": [
+            "GAP-MRC-PROTECTED-ORDINARY-FOUR",
+            "GAP-MRC-PROTECTED-SUBGROUP-BETTI"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition R1.** The group \\(G\\) is generated by three meridians and one product of \\(b-3\\) positive meridians. More generally, for \\(4\\le r\\le b\\), the minimum meridional word length of the last entry in a generating \\(r\\)-tuple whose first \\(r-1\\) entries are meridians is exactly \\(b-r+1\\). Length counts conjugate meridians and their inverses as letters.",
+              "kind": "proposition",
+              "line": 6,
+              "title": "Proposition R1.** The group \\(G\\) is generated by three meridians and one product of \\(b-3\\) positive meridians. More generally, for \\(4\\le r\\le b\\), the minimum meridional word length of the last entry in a generating \\(r\\)-tuple whose first \\(r-1\\) entries are meridians is exactly \\(b-r+1\\). Length counts conjugate meridians and their inverses as letters.",
+              "nodes": [
+                "MRC-PROTECTED-MIXED-GENERATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem R2.** Every \\(M'_b\\) and every exterior of \\(K_{b,k}\\) has trivial full hyperbolic isometry group. For every parameter,",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem R2.** Every \\(M'_b\\) and every exterior of \\(K_{b,k}\\) has trivial full hyperbolic isometry group. For every parameter,",
+              "nodes": [
+                "MRC-PROTECTED-ORDINARY-RANK",
+                "MRC-PROTECTED-ALL-ASYMMETRIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem R3.** For the specific [uniform alternating coloring](UNIFORM_PROTECTED_AUGMENTATION_GAPS.md), the connected \\(2b\\)-sheeted branched cover of \\(S^3\\) over \\(K_{b,k}\\) is \\(S^3\\). The braid axis lifts to a Hopf link, with degrees \\(1\\) and \\(2b-1\\) on its components. The covering has no nonidentity deck transformations. This concerns the indicated permutation action, distinct from the cyclic covers.",
+              "kind": "theorem",
+              "line": 80,
+              "title": "Theorem R3.** For the specific [uniform alternating coloring](UNIFORM_PROTECTED_AUGMENTATION_GAPS.md), the connected \\(2b\\)-sheeted branched cover of \\(S^3\\) over \\(K_{b,k}\\) is \\(S^3\\). The braid axis lifts to a Hopf link, with degrees \\(1\\) and \\(2b-1\\) on its components. The covering has no nonidentity deck transformations. This concerns the indicated permutation action, distinct from the cyclic covers.",
+              "nodes": [
+                "MRC-PROTECTED-ALTERNATING-SPHERE-COVER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary R4.** For every \\(m\\ge2\\) the cyclic \\(m\\)-fold branched cover of \\(K_{b,k}\\) has fundamental group of rank at most \\(3m-2\\). In particular the double cover has rank at most four, uniformly in \\(b,k\\).",
+              "kind": "corollary",
+              "line": 102,
+              "title": "Corollary R4.** For every \\(m\\ge2\\) the cyclic \\(m\\)-fold branched cover of \\(K_{b,k}\\) has fundamental group of rank at most \\(3m-2\\). In particular the double cover has rank at most four, uniformly in \\(b,k\\).",
+              "nodes": [
+                "MRC-PROTECTED-CYCLIC-COVER-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition R5.** Define",
+              "kind": "proposition",
+              "line": 108,
+              "title": "Proposition R5.** Define",
+              "nodes": [
+                "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Four generators, effective asymmetry and ranks, alternating and cyclic branched covers, and concordance separation.",
+          "sha256": "f11aedc5a162a4a26d759bcff7ea19ebb680c5224e5c9d792799cb542830ca01"
+        },
+        {
+          "path": "meridional-rank/representations/verify_protected_rank_and_covers.py",
+          "claims": [
+            "SRC-MRC-PROTECTED-SYMMETRY",
+            "SRC-MRC-PROTECTED-VOLTAGE",
+            "MRC-PROTECTED-ORDINARY-RANK",
+            "MRC-PROTECTED-ALTERNATING-SPHERE-COVER"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Verified canonical cells and systole cutoffs, simultaneous normalized lengths and exact weighted permutation calculation.",
+          "sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23"
+        },
+        {
+          "path": "meridional-rank/representations/protected_rank_and_covers_verification.json",
+          "claims": [
+            "SRC-MRC-PROTECTED-SYMMETRY",
+            "SRC-MRC-PROTECTED-VOLTAGE",
+            "MRC-PROTECTED-ORDINARY-RANK",
+            "MRC-PROTECTED-ALTERNATING-SPHERE-COVER"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Pinned rank and cover replay for 32 exteriors, fourteen short geodesic exclusions and an independent first closure calculation.",
+          "sha256": "711337795a61b3509e6f287ffa9a4a79f6ab9e0bf5aa9dec490444b4928ea03c"
         }
       ]
     },

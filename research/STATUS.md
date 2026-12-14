@@ -4087,7 +4087,7 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 
 [Topic guide](meridional-rank/README.md)
 
-**Computed obligations:** 11 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 12 unresolved; 4 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -4161,6 +4161,11 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | [Pairwise distinct protected knots by minimal-braid writhe](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md) | proved | proved | All pairs b>=5, k>=0 give different knot types even up to reversal and mirroring. The braid index is b and the absolute minimal-braid writhe is 4+(d²−1)(1+d²k) with d=b−2. |
 | [No meridian triple generates the interleaved link group](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | For the interleaved 33-row 8-plat, mr=br=4. Four independent displacement lines over F_7 exclude arbitrary triples, including conjugates and inverses. This proof is independent of bridge distance. |
 | [Independent box period shifts preserve meridional rank four](meridional-rank/INTERLEAVED_PLAT_GENERATION_TARGET.md) | proved | proved | All integer changes by multiples of the respective 115 ordered-pair periods preserve mr=br=4. Varying just the first box by 2n gives infinitely many distinct links of an unknot and a trefoil by absolute linking number. |
+| [Sharp meridional word length with one unrestricted generator](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) | proved | proved | For K_(b,k), b>=5 and k>=0, three meridians and one product of b−3 meridians generate. For 4<=r<=b the last entry in a generating r-tuple with r−1 meridians has minimum meridional word length b−r+1. |
+| [Asymmetric prime knots of ordinary rank three or four and unbounded meridional rank](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) | proved | proved | Every protected K_(b,k) with b>=5, k>=0 has asymmetric hyperbolic exterior of volume strictly below vol(N), ordinary rank between three and four, and ar_C<=b−1<mr=br=b. Thus the meridional minus ordinary rank is at least b−4. The exact ordinary rank remains open. |
+| [The alternating branched cover is a sphere with Hopf axis lift](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) | proved | proved | The natural 2b-sheeted cover for the uniform A_(2b) tuple of K_(b,k) has total space S³ and trivial deck group. The braid axis lifts to a Hopf link of degrees 1 and 2b−1. This does not identify a cyclic or regular cover. |
+| [Uniform rank bounds for cyclic branched covers of the protected knots](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) | proved | proved | The m-fold cyclic branched cover has fundamental group rank <=3m−2 for all m>=2, hence at most four for the double cover. The bound is uniform in b and k. |
+| [Smooth concordance separation for fixed bridge number](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) | proved | proved | For every protected K_(b,k), h=(d²−d+2+d²(d²−1)k)/2 with d=b−2 satisfies h<=g4<=g<=h+5. Different k at fixed b represent distinct smooth concordance classes, even allowing reversal or mirroring. |
 
 Tracked obligations (computed states):
 
@@ -4173,6 +4178,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
 - **mathematical / open:** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](meridional-rank/representations/EFFECTIVE_PROTECTED_FILLINGS.md) — GAP-MRC-PROTECTED-UNIT-IDEAL
+- **mathematical / open:** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](meridional-rank/representations/PROTECTED_RANK_AND_COVERS.md) — GAP-MRC-PROTECTED-ORDINARY-FOUR
 
 ## Arithmetic fibres, discriminants and restricted-prime sums
 

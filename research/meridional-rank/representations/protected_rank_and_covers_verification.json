@@ -1,0 +1,407 @@
+{
+  "bits": 256,
+  "checker_sha256": "6b03f98e7b0b8fc3ac32c8d5fa392d7cac21ee615d4adae555cd787a2b9cfd23",
+  "exteriors": [
+    {
+      "automorphisms": 1,
+      "canonical": "PvLLLwvwAzvMwzMPvzAQAMPQQLQQceffhkqlpooprtywxAAFHJIHCJHDGCLKIKMMMIONNOOvtttvafmlfkggavttataqggovkokbiavlllpwtwggf_bcacBBbBbhIBbbC",
+      "input": "JLLvLLvLwzPvQPPAAvwQPQQQccdiijnkoppstxzxrutyBwCBACBCEFIGFHIHIicgvseagggvftilbhbtabqfgivmvfnbgbggo_bcaCdbBBakbBbcB",
+      "length_floors_times_100_at_13_13": [
+        1099,
+        12650
+      ],
+      "length_floors_times_100_at_18_1": [
+        1593,
+        1511
+      ],
+      "name": "N",
+      "spectrum_bits": 256,
+      "systole_above": "1/5",
+      "tetrahedra": 41,
+      "upper_tilt_times_10_to_12": -7225880007
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "LLvLvwPwvvQwzPzLvzQMQQQQQkcfhjimulpopyuwwCzyFAABzCBKCGEJGHIKIJKJtlggvaaxncnarltemlaagfvnviorovcfcicnxf_BbrsRr",
+      "input": "ELvLLLzAvzwwAAMLQPQQQbfggiknmltsvprwxwuuxABCBzzDACDDmtpbvumtgtwmfgapmegjbvgsbfefgth_BbrrRq",
+      "name": "K(5,0)",
+      "tetrahedra": 37,
+      "upper_tilt_times_10_to_12": -545704970
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "OvLLLvLQPLzzvQAvvQvzAwQQQQQkeffmlknomkpnqystvwBDHGJFLMFNEKHIFNKHMNMLLvttsvvthfvlxbpcwtujoahpgmaghfuddgisfwwwvr_baBbcDBahB",
+      "input": "FLLvvvLvLwAMALPQQQQQLkceiqnnvsxmpAvwvtABuwyzBCAxyzCEEEiigaaemikssawfgctubgxdtmtcpkfvjr_baBbbCBafB",
+      "length_floors_times_100_at_k1": [
+        2314,
+        4923
+      ],
+      "name": "Mprime(5)",
+      "spectrum_bits": 256,
+      "systole_above": "1/10",
+      "tetrahedra": 40,
+      "upper_tilt_times_10_to_12": -2141337416
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "NLLzvPvvPALvMLQwALQAPvMPQQQcdcgkjmrptourqvrwBzxzFCACCFJLLIKMJHILKMMhsnvaovejaoutfpqvacvctarpxpaqqblpxbktqff_baRAB",
+      "input": "ILLLvLzAwMvALMvzPQQQLQAkcdfhkijomnptuwrBEyywBCyxzDBGEEGFGHHicevhnaavbraxeolarrbhujnaxopvvpxuqw_BbrBRA",
+      "name": "K(6,0)",
+      "tetrahedra": 39,
+      "upper_tilt_times_10_to_12": -1240650075
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "NLLvvMzvvwMzMAzwQAvPQMPQPQQacihgmnwuxsusyBztsyBHJzzEBKEFGLFIMMKJLKMnkaavgjaeexxxcprbvgmeaswdqkbnbafgaarfunb_baBagBabBD",
+      "input": "ILLvvPLvzQQvPQwvAwQMzQQkacghnlqlsoooturwuvAxCDDCAzEEGGHHFHGnkkaacafegjkaaoccrxlaarcvvjkqpxdmvb_BagBbBCd",
+      "length_floors_times_100_at_k1": [
+        8475,
+        5931
+      ],
+      "name": "Mprime(6)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 39,
+      "upper_tilt_times_10_to_12": -749051126
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "PLALvvLwLQQvvwPAwwwPAMPwAQQQccbbeijkpppmoqwxvutyBzHGICCHHEJNNMILOMKNOMOqqnnbxwgkgvsvdadgcblbmptaernosxxubqdxfpink_baRHb",
+      "input": "MLLLLzLLLLLAMMPLAzwvAQMQMQccegfjmkmoqsputwrxyyvAxDFFGDEGJFJKIKJLLLqqqaqqaaocqnmaqlmwbftgusncgjwlgpmlgvdet_BbrGRH",
+      "name": "K(7,0)",
+      "tetrahedra": 41,
+      "upper_tilt_times_10_to_12": -656183629
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "QLLzvLLwAvvLLzwPMPLwAQAMQPQQQcdckhlpjnyuuEyszuCAxHIGCICKHLFONGNINKPMMPOPhsnaoawovqqqubfcokfjitmntndecvakockscibjiag_babBHiBafB",
+      "input": "JLLzzvvQwvAPPvMPPMALwQQQccdchkijjsqqpupztvywvBxzCFCHCHGFFGIIIhsnwaxxbmaepqxhgobwoqcupcgaglwvgfmmv_BbiJbaEb",
+      "length_floors_times_100_at_k1": [
+        13263,
+        11996
+      ],
+      "name": "Mprime(7)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 42,
+      "upper_tilt_times_10_to_12": -1242324958
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "SLAwLvvwzLQAvvLQwAzzMMLAAMAQQQccbbdfimmsnprsxyCttvwFzEDCEKLELHNQQPLOKRQRNPPRhhkhjcqkvoorvddahkfvucaxgeusofgrqamshsxttbqjs_BbrXRW",
+      "input": "MLLLwPLvvQLLvzvLMQQLPQPAQQccegfjhlrontuvFADEEyBwyHGICIIJGGKLFFKJLLhhhahfhhofhlihwbgbojogaaqvimadqaaaagogc_bBRXrW",
+      "name": "K(8,0)",
+      "tetrahedra": 44,
+      "upper_tilt_times_10_to_12": -7382758873
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "RLALvvvLAvLMzLPzLzQwPLwQQQPQQkcbbeknqmuwsrswrxDEyDyBLMEHOLIMGPOJNIKPKQMOQQqqnnxuavaalbdxffrjbccniubdlttuojgfjbcnolnguu_baBblKaBBg",
+      "input": "KLLLvvMMLAwPwvMPAvQQAwPQQcdghjjkmmlmqpuvszAxzyDzBECABFIGIGJIJJhshvahphbbgsoxobgqssglfppxhkjxulevvfw_BbhIaBbe",
+      "length_floors_times_100_at_k1": [
+        19467,
+        21105
+      ],
+      "name": "Mprime(8)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 43,
+      "upper_tilt_times_10_to_12": -657224973
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "ULAMLvLvwwLAvzzAPQvzAzzMQzzQQQQkbcbdeglkpqosuxBwuAAAyEzGDLKMLNHPSSQMPRPLTQOSTRTxxjxxjxbxkffqpapjgssgbolcuhlakcwqqebsdsfpqvdmbr_bBR-r+",
+      "input": "OLAMLvLLvwMvLLQvQALzzQQAPQPkbcbdeglmpotxAruyvzAABBGGDKEJGFJILKLMKMNNNxxjxxjxaxaxaxoqpdaknffeeoedammaaajuicimcc_bBR8r7",
+      "name": "K(9,0)",
+      "tetrahedra": 46,
+      "upper_tilt_times_10_to_12": -5772780232
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "TLAwLvLLvzzzvMPvAQMvPAAQALQAAQQcbbdfloknuxyusxEDzvDEBzCICMIIHGKPKLMNNORQSSQRShhkhjaeqgamaqfiakgffngbbmbptllgiwvogkgsmgxmbqg_baBbkLaBbg",
+      "input": "KLLvvzAwzzvAQQzMLPPPzLQQQbelhghnowvqwwpxurtyyzADCzFBIEIJGGHIJJxxxvvvxaxrcxavxsgguhdiarcegavaihcoksg_bBJkaBbg",
+      "length_floors_times_100_at_k1": [
+        27271,
+        33866
+      ],
+      "name": "Mprime(9)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 45,
+      "upper_tilt_times_10_to_12": -236324758
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "WLAMzLvzzvzPwvvPPPMzzzAMLQMAPMQQQbcbdefhmksoqtzvEAFvFxyJCHEIIPGGOIOLQUUTOPSVTRUVTVhhjhhhkhfhvvweqaecnccopfqgadphnnvcgwxxtnnhqxblmkn_BbslbSmb",
+      "input": "OLLLLzLLvPLLvwPQPvvMMQPAQQQkcegfjmkspqwtzzrAyDxAKHGGCKHEFLNMFLMIJKNNMqqqaqqaqocqaqqvxxqobqttlfxpamqqvrwcvwgqar_bBSpbsob",
+      "name": "K(10,0)",
+      "tetrahedra": 48,
+      "upper_tilt_times_10_to_12": -3362957070
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "TLAMLvvLvMvzvMAPzwLPMQPPLPQAQPQbcbdegnmovwztwsCvBFyFzCGBIILEHIMLQQKMNPRORPSSSxxjxxjaquaeabdoaquooworboehicdilgcwfcsnecqvihk_babBLmBahB",
+      "input": "LLLvvzAwzzvAMQzMLPPAAwPQQkbelhghnowvqypxurtzzABEyyDAGCJFJKHHIJKKxxxvvvxaxrcxvxsgguhdiavcrcegavaihcoksg_bBKlaBbh",
+      "length_floors_times_100_at_k1": [
+        36859,
+        50889
+      ],
+      "name": "Mprime(10)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 45,
+      "upper_tilt_times_10_to_12": -41486206
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "XLAMzwLvPvvMLzLAwzMzvPvMQPAMLQQQQkcbbdefginluvtxtwytFGABINDQENPSSSIOUWRWMUWVRPQPTVUVhhkhhhhnhohhwavmmvhhgbliflciqhwrgfahkagppiwbjvhtgc_bBSHbsGb",
+      "input": "SLAMzwLzPvvPzwLLLPAzLvQAQMAAQQccbbdefgjknlustwAAEFDBDHHIIJJLNMFFPLNQMMRRPQQRhhkhhhhhahohrwmtthhrwfaaamtaadxxqiboagstildxg_BbsHbSGb",
+      "name": "K(11,0)",
+      "tetrahedra": 49,
+      "upper_tilt_times_10_to_12": -268746595
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "TLAMzLvvvwPvLvwAMAQAzAzAPAAAQQQbcbdefhrsmpwtxzDGxwGCBCAKBMFNGPNKNJQLOMRSQSQRShhjhhhktaxvafpetaexcfvcbabafpfqmeugbbfgppsqsto_baBbnMaBBj",
+      "input": "NLLLvPzwvLzMwLzPPAPPMQAAwQQbefkillrupwtyyvDxzxEGyGGBIIDFHHJHJLMKLMMxxuxrauaxcxclliamaqaxjxaseanrixpiiabokvf_abBKabBH",
+      "length_floors_times_100_at_k1": [
+        48422,
+        72787
+      ],
+      "name": "Mprime(11)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 45,
+      "upper_tilt_times_10_to_12": -317221383
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "ZLAMzMLvLLvwPAvLPzLLvQLLzMMPLAQQQQQbcbdefghjontwsvrzDCxHAGBLFQONPOUKVVRXTPTYTOWUUXSWVYYxxjxxxxxrxfxxnbblxalxofgpcxtqpaxchhnesfwewblqhtviesc_bBS1bs0b",
+      "input": "VLAMzLvvzMvMvzvLzPPAvMQQAAQzQQMPcbcbdefhknquvyDFDIJyDEKNLNCFHKLOGGHPORSQMNQPQTUUUhhjhhhkfdthhteaehhforpeedoffppxfffauhhrbbkrfhhxq_BbsZbSYb",
+      "name": "K(12,0)",
+      "tetrahedra": 51,
+      "upper_tilt_times_10_to_12": -1987254236
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "ULAMzwLvvLLzLvLLPPAQMPvALQPAPQQkcbbdefgisunrtwBDCHBwFFHzAKCMGHOPOMOKLNTQRSRSRTThhkhhhhniaxcoaeipapxvovcbabaoodqppegbgdobdjqjuc_babBNoabBJ",
+      "input": "OLAMzwLvzwMPMvvzPQMvMPPPPPQkcbbdefgimopstttqzCxDBzxAHIGJEKJILKLMLNMNNhhkhhhhnnaaaronbaobaccvjdaiapojceolmemimg_BbnOBajB",
+      "length_floors_times_100_at_k1": [
+        62152,
+        100171
+      ],
+      "name": "Mprime(12)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 46,
+      "upper_tilt_times_10_to_12": -350544878
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "1LAMzMzLvzLLvMvwMMwPLvvPPLQPzAPQQAQQccbbdefghikpotxuyuEwzBICDJNSGTHQNVKRUMWQUZZYZWRT0XY00XYqqnqqqqqqnqbqqsacqcppqfoiuqgivhuqogsodfkiepeacwqqxsjob_BbshcSic",
+      "input": "WLLLvzwwMwzPLQvvwMAzvQQPMMAMQzMPQcegkinloptvuxqurwFCzAIKDGMLJKNJHOPJNQRMNMSTUVVVUUhhhhfhaaahadhgacahboohioluxtdlaahhwchhorohhhhahgb_Baskcb",
+      "name": "K(13,0)",
+      "tetrahedra": 53,
+      "upper_tilt_times_10_to_12": -2636555028
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "VLAMzMLvvvLzwvLLzAQPQwPLLMAQMPQQccbbdefghjsuotvAyBIFAyHIDHCLDNIGRPRLRMOQSOTUSUSTUqqnqqqqqwpahbveatapthvgbgfafavvtxdteofvfoeenpnxc_babBPoaBBl",
+      "input": "0LAMvLwvvAAMMvzMPLzvvzAPAMzQLQQQzPQkbcbdejjrrlnptsqwuAAxyEGNMGPILKMIJRSQQPNPTQWSVUYXZXYZZhhjhhaiaikkcdvvapbbcfxpikglfcgvvbqxpppweplisffaxdmxvf_bBRrrqBbkJ",
+      "length_floors_times_100_at_k1": [
+        78242,
+        133654
+      ],
+      "name": "Mprime(13)",
+      "spectrum_bits": 256,
+      "systole_above": "1/100",
+      "tetrahedra": 47,
+      "upper_tilt_times_10_to_12": -335229305
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "3LAMzMzwLvzwvMLzLAzzMzvvQLQzAzMQQQQzQkcbbdefghijlqowyxzxABxIJDEKQGTHQSVWLRXU00PZUX0STSYZ12YZ22hhkhhhhhhhjhchhrafiifhhbgtmvtomxhhgvashagmrddbnfhlhhgoxq_bBSJcsIc",
+      "input": "YLALLMzLvLvAAzvzwALPzMMAzQPQQQzMzMccbbeggijmnusvqttDFEGEyIJMHKEGHQFPNNROOPROMNRSTUVWXXqqnnanququqcacobqqcaobiadupbduqnvjcigswigbnaqqqqqqw_BbsFcSGc",
+      "name": "K(14,0)",
+      "tetrahedra": 55,
+      "upper_tilt_times_10_to_12": -2447300491
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "WLAMzMzLvvvLAvLLzLPMwMQAzPMAAAQQQcbbdefghikqtwsCyxyCAHKEDNKFDFOQHQRKNQMTPSPVUTUTVVqqnqqqqqqnxuavalbdxduaffacbvcaiblhbdtoffbollrlwhg_baBbrqPaBBm",
+      "input": "PLAMzMzLvwvvQAwzPzMzPLMQwQQPccbbdefghiknutvvvsxzByDFGFECIFKLKINJIMMNOOOqqnqqqqqqnnaajnbfaaaaavavncashihlhffxeairw_BbrrRqabbL",
+      "length_floors_times_100_at_k1": [
+        96887,
+        173848
+      ],
+      "name": "Mprime(14)",
+      "spectrum_bits": 512,
+      "systole_above": "1/100",
+      "tetrahedra": 48,
+      "upper_tilt_times_10_to_12": -300442019
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "5LAMzMzMLvLvwwPAvLzALwLPvAzMMAwMQQPQMAQbcbdefghijkmrqvzwuyFCGBKDJEMSIRQTRXUNW00YTWZWR21YV013Z1444xxjxxxxxxxxjxbxxkffxpapxgbolxcuhlaxkcwqqebsdsfxpqvdmxbrxnk_bBS9cs8c",
+      "input": "4LAMzLzPMvMLzzvwPzzPvzzMAMvQPPLzQAQQMPcbcbdefhjjlkmpqrtvwBCDzEFJHOPMLKHLRRRTVQVZ0VYTUYW1X11Y2333hhjhhhkakhkhhhaqhaqhhgaiaahhccbccaatlhahhhbggcocagxmfhhqx_Bas6cB",
+      "name": "K(15,0)",
+      "tetrahedra": 57,
+      "upper_tilt_times_10_to_12": -2189673459
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "XLAMzMzwLvLLvzvzAzQzwQAwMAMAzQMMQkcbbdefghijlruqABvEFAyCEIBKIHKMNGNQNLMTRPQRSVUWWUVWhhkhhhhhhhjaeqaacmeqfiikfofcoaxfmplgiagogksmgxmbqg_baBbrqRraBbm",
+      "input": "RLAMzMzwLvPwvQvPMLwwPMMQLwPQMkcbbdefghijlprowwwyvABxCDDGHEJKGHJLLONMPNPQQQhhkhhhhhhhjjacwcjagqaaaccaahtanwnaummacgcmta_BarrBbaMb",
+      "length_floors_times_100_at_k1": [
+        118284,
+        221366
+      ],
+      "name": "Mprime(15)",
+      "spectrum_bits": 512,
+      "systole_above": "1/100",
+      "tetrahedra": 49,
+      "upper_tilt_times_10_to_12": -259281800
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "7LAMzMzMzLvzzvzQwvvzQzMLLPzwMPMAPMQQMPMPcbcbdefghijklnsqyAuwzEKJFLCDOHMJNNUXYTNTQV110TUZ20W1234025666hhjhhhhhhhhhkhfhhvvwehaehcopfqgadphhnvcgwxxtnnhqxblmhhknhhxq_BbsvdSwd",
+      "input": "1LAMzMzMLvLLvwMvPLALLvPLQPQQzQzMPAMPcbcbdefghijkmrsvuzwDFxABKLHIIOQRQMPIJQNSPNTTVWXUVVYZ000xxjxxxxxxxxjxaxaxoaxoqdxacogaixadeooidxfoeapxxgkfxxxkn_bBSvdswd",
+      "name": "K(16,0)",
+      "tetrahedra": 59,
+      "upper_tilt_times_10_to_12": -1873857349
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "YLAMzMzMLvvLvMvzvMQzzwLPQQzAPPQMMQcbcbdefghijkmtsuBCFzCEyBHLJLFNJMHOOKNTORVVQRSWUUXWXXxxjxxxxxxxxjaquaeabddoquofwoafboehcdailcwfcsecviqhk_babBRrrsBanB",
+      "input": "YLLLzzMLvPLPvwLLwzQLvwMzzQPAQQAQAQcbeffjkkmrnouoqBzDGECzAANPOLRLJUIMTVSKOQMTQVUUTWWXXXxxuuxauxxkcxofxcaxapggfdxcjajcxocptmjfevmiivcoooaep_BarqBaBbm",
+      "length_floors_times_100_at_k1": [
+        142629,
+        276820
+      ],
+      "name": "Mprime(16)",
+      "spectrum_bits": 512,
+      "systole_above": "1/100",
+      "tetrahedra": 50,
+      "upper_tilt_times_10_to_12": -217674953
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "9LAMzMzMzwLvPvvMLzLAwzMzvPvMQzAMLQQQQzQzMkcbbdefghijklmotrABzDzCEzLMGHOTJWKTVYZOU13X3S132XVWV02451267888hhkhhhhhhhhhhnhohhwavmmvhhgbliflciqhhgfahkagppiwbjvhthhgchhhrw_bBS3ds2d",
+      "input": "4LAMzMzMLvvzvMAMzLLMzwzPzPQLAQQQzMzMzMcbcbdefghijkmpxvyyxvuEFADIJLMNHHMKKPTQMQSSRPQUUUVWXYZ01233xxjxxxxxxxxjjpajkgrfauxndxahpfommmnxncolibrohtrxxxxxxxxxj_bBSYdsZd",
+      "name": "K(17,0)",
+      "tetrahedra": 61,
+      "upper_tilt_times_10_to_12": -225822923
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "ZLAMzMzMzLvvvwPvLvwAMAQAzAzAPAAAQQQbcbdefghijklnxysvCzDFJMDCMIHIGQHSLTMVTQTPWRUSXYWYWXYhhjhhhhhhhhhktaxvafpetaexcfvcbabafpfqmeugbbfgppsqsto_baBbrtRsaBBp",
+      "input": "VLAMzMzMLvwLvvAMzLLvQPPPzQvAQAQQcbcbdefghijkmoqwzxyuxHBHKJLKIJINJMOPPORPSSTQRTUUUxxjxxxxxxxxjauntuujhijbuaauuhhmlimianbsboukvuaxo_baRtbbaNb",
+      "length_floors_times_100_at_k1": [
+        170119,
+        340822
+      ],
+      "name": "Mprime(17)",
+      "spectrum_bits": 512,
+      "systole_above": "1/100",
+      "tetrahedra": 51,
+      "upper_tilt_times_10_to_12": -178218193
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "-cabLAMLvAAMzMvLvALvwAzAwPALzAMQPzvQPMMQMzMzMzkbacabadaeagaiaiakajalamanaoapatasawayaxaFayaBaHaCaGaIaKaEaMaPaNaQaJaLaMaLaOaRaOaTaVaZaTaWaYaXa0a1a0a2a2aZa0a2a3a4a5a6a7a8a9a+a-a-axxjxxjajxjxxxxxkoxsfxrdaltwxoaxetcpjfonfbxuctgwjxvaqcbmxxxxxxxxxr_bBSseste",
+      "input": "6LAMzMzMzMvLvLvMzMAvwMLPzzAPQPQMQMzMzMzkcbbdefghijklmnswxyxvEDzHFGJKNPKMNULQRTVSQRVQWTTUVXYZ0123455hhkhhhhhhhhhhhhaaahahcbaaaihdhkbbpbaahaullhlhvjbchhhhhhhhhs_bBSxeswe",
+      "name": "K(18,0)",
+      "tetrahedra": 64,
+      "upper_tilt_times_10_to_12": -530386793
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "-ccbLAMzMzMzMzLvzLLvLvwMMwAAzvvQwQMMPLQQQAQzMzMPcababadaeafagahaiajakalamanaoaqavauazaAaFaAaDaCaGaIaEaLaLaJaKaQaUaPaNaZaOaXaUa1aRaYa0aTa2aXa0a5a5a4a5a2aYaZa3a4a6a3a4a7a8a9a+a-aabbbbbqqnqqqqqqqqqqqqnqbqsacxcppnnnfoiuagivhuqogsodfkiepeacwqxqobqqqqqqqw_Bbs1eS2e",
+      "input": "9LAMLvAQzMzvLwwLALzvMwwLLQPMMMQPMQzMzMzMzkbcbdegiikjjlmnotrwywxBEFCGDPRLQOJNNTNUUORTVWVSTXXXYZ0123456788xxjxxjajxjjxxxxaxaaxaaxaxabxamaxoxmebppbkwaxxfwdbcxxxxxxxxxxxr_baS0eb",
+      "name": "K(19,0)",
+      "tetrahedra": 66,
+      "upper_tilt_times_10_to_12": -212058561
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "-cebLAMzMzMzMzwLvvwvQLwwPwMzMvvPwQAzMPQQQQMzMzMzMccababadaeafagahaiajakalamanaoaparauawayaDaEaDaFaEaGaIaEaHaKaLaRaPaWaNaZaOaWaYaQaXa3a1a0a5a5aVa4a0a1a5aYaZaYa2a4a2a4a6a7a8a9a+a-aabbbcbdbdbhhkhhhhhhhhhhhhhjcqkcrcafiifhbghtmvtomxgvhashagmrddbnfhlgohhhhhhhhhhk_BasBfb",
+      "input": "+LAMzMLLLALvvzvLvzMPAAzwQPPMPMQzQPAMzMzMzMccbbdefghjllnmqxuwIyKBGCEGJLPFMNLORMTUUUSSRQWXRWYXXWZ01234567899qqnqqqqqwawqwqqvkqqqcvcbvnadbaaepaaqhckbbbvatoxqrvsqqqqqqqqqqqn_BasAfB",
+      "name": "K(20,0)",
+      "tetrahedra": 68,
+      "upper_tilt_times_10_to_12": -209710738
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "-cgbLAMzMzMzMzMLLvLLLvvwMPMwLPvMzAQzzQQQQPMzMzMzMzkbacabadaeafagahaiajakalamanaoapaqasatavaxaDaEaGaEaLaHaEaOaIaNaJaQaVaMaUaYaVa0aWaRaZa3a3a1aYaZa2aZaVa1aXa3a4a4a5a2a4a6a7a8a9a+a-aabbbcbdbebfbfbxxjxxxxxxxxxxxxxxjqbjaapafnrhgboluchlahkcwqqebsdsfqvdmphbrhhhhhhhhhhhhn_baScgB",
+      "input": "-cfbLALLLPLvPMPvMzAAMzMzMzQzLzwLzwwzAQvLvMQAMwMQQQbacabafagajakaialaqanamarasapauawaxayauazavaAaBaCaDaEaFaGaHaIaJaGaGaKaNaOaNaPaUaUaVaYaXa1aVa0a0aZa5a7a-a3a7a6a-a-abbab+abbcbebdbbbcbabebdbebxxjxaxxraxrwxxjaxxxjxjxxxxxxxxxxvcxxxhfxitaaaxksotaaddgffaaotpqtuaufbv_bBScgsbg",
+      "name": "K(21,0)",
+      "tetrahedra": 70,
+      "upper_tilt_times_10_to_12": -1594993070
+    },
+    {
+      "automorphisms": 1,
+      "canonical": "-cibLAMzMzMzMzMLvMvvvvPPAzzwzAPQMvQMAwQMQAMzMzMzMzMPbacabadaeafagahaiajakalamanaoapaqasauavazaIaKaDaHaJaJaFaFaOaKaRaVaKaUaPaMaNaWaTaUaSaWaWaUaYa1a3a2a0aZa0a4a4a2a4a2a5a6a7a8a9a+a-aabbbcbdbebfbgbhbhbxxjxxxxxxxxxxxxxxjansqqpiawovafehntpfenggvrrjaihocbfxagarhhhhhhhhhhhhhhhk_BasMgB",
+      "input": "-cdbLAMzMzMzLzPwzvAvvzvMALwPMzPLPwwQAQPMPQMzMPMzkbacabadaeafagahaiajakalanapaparaqauawayaFaAaKaBaEaFaGaNaQaOaSaQaJaVaXaYaMaSaRa1a1aSa0a2aYaZa3a4aVaWa5a6a1a2a0a3a3a7a8a9a+a-a+a+aabbbcbcbhhjhhhhhhhhhkakhkhahaklwcvvaplupjahlovotmvmaqqphjjhhwfccohhhhhrwhhhj_BbsSgSRg",
+      "name": "K(22,0)",
+      "tetrahedra": 72,
+      "upper_tilt_times_10_to_12": -794510157
+    }
+  ],
+  "first_output": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      2,
+      -1
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "imports": {
+    "verify_effective_protected_fillings.py": "76ba68d2004374aac373cb5d678e9347d056970f11cdb27cdc60eec69a969b97",
+    "verify_ordinary_rank_from_symmetry.py": "df70a139cf3ad779d43ae16eae8ae4540a4ff4b46994af525a8502647e3bd1d8",
+    "verify_protected_universal_parent_candidate.py": "4a015f225de30ccffc7d77ee544bc3725920a7a39142036174fa78007d858700"
+  },
+  "input_sha256": "482429fc837606df1419be4931783836479885132135f1d3ba3a68dabe36cfe4",
+  "modules": {
+    "snappy.cusps": "b33c7a3424a7eac4876e84d641c7cee96e19968d4b6baaf5167c7b2fbce7f206",
+    "snappy.cusps.cusp_areas_from_matrix": "ba6df1ae51dd3394062fb6c269b3a4946352706f03404f27e9b5b1168752fafc",
+    "snappy.cusps.short_slopes_for_cusp": "bde3892dd2941160e65c0ee085840e370f6f0c121acba195d0ac5c0b38d715a5",
+    "snappy.cusps.trig_cusp_area_matrix": "b4a811832c1f20ab7a4e80b258bfec391db1087fc0107ea1fd619e41a1e75555",
+    "snappy.geometric_structure.cusp_neighborhood.real_cusp_cross_section": "31e4a117fb8d0b78e52296851464bec36d2f6fb3a74e438956be9a23756ba5d9",
+    "snappy.len_spec": "33c686f4f5e059c6ff48205e647004083f630446b8d14568c98589c0c1d3a9ee",
+    "snappy.len_spec.geometric_structure": "05a8f523ea48d296c7eff8183ad33a2560e58a672ac6df083a9b738051092ccc",
+    "snappy.verify.canonical": "74f1985bb5ac61eb2b6b0ba5d58fe33d31f879bcbac8c43b985abd121b30a14f"
+  },
+  "seed": 20261118,
+  "versions": {
+    "python": "3.14.7",
+    "sage": "10.9",
+    "snappy": "3.3.2",
+    "spherogram": "2.4.1"
+  }
+}

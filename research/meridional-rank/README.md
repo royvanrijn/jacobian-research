@@ -78,8 +78,13 @@ Knot-group representations, branched-cover bounds and explicit sharp families.
 | Pairwise distinct protected knots by minimal-braid writhe | Internal result | proved | [Source](representations/EFFECTIVE_PROTECTED_FILLINGS.md) |
 | No meridian triple generates the interleaved link group | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
 | Independent box period shifts preserve meridional rank four | Internal result | proved | [Source](INTERLEAVED_PLAT_GENERATION_TARGET.md) |
+| Sharp meridional word length with one unrestricted generator | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
+| Asymmetric prime knots of ordinary rank three or four and unbounded meridional rank | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
+| The alternating branched cover is a sphere with Hopf axis lift | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
+| Uniform rank bounds for cyclic branched covers of the protected knots | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
+| Smooth concordance separation for fixed bridge number | Internal result | proved | [Source](representations/PROTECTED_RANK_AND_COVERS.md) |
 
-**Computed obligations:** 11 unresolved; 4 resolved within their exact scope.
+**Computed obligations:** 12 unresolved; 4 resolved within their exact scope.
 
 
 Scope limits:
@@ -128,6 +133,7 @@ Scope limits:
 - Protected double-transposition blocks consume disjoint occurrence cycles. The Hurwitz bound k<=2g+s-1 excludes them in the polynomial genus-zero core, and a displayed Laurent block gives immediate local coalescence.
 - The interleaved four-bridge link and all independent shifts by the 115 stated twist periods have meridional rank four by the reflection test. The general link separation problem remains open.
 - On the fixed seven-strand parent the E5 unit-ideal criterion is equivalent to ar_C<=b−2 at a specified pair (b,k). Existence of a unit certificate is open. A complex witness of finite corrected longitude order proves equality ar_C=b−1 on a whole progression.
+- Every K_(b,k) has asymmetric hyperbolic exterior, ordinary rank three or four and meridional rank b. The degree 2b alternating branched cover is S³. Cyclic m-fold branched covers have group rank at most 3m−2. At fixed b the knots are pairwise smoothly nonconcordant.
 
 **Verification:** Current exact replays include both modes of the new generic-fold/Q(phi) package; the independent symmetric unit-16 certificate; the main finite, topology and Sage interval modes; and earlier named/generic packages. Isolated internal PDF reviews retain exact edition hashes. Original theorem/software imports, formal verification and external specialist review remain separate. [Replay record](representations/new17_generic_kch_verification.json).
 
@@ -142,5 +148,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Find a nontrivial knot with unit Jones polynomial or prove unknot detection. The trace identity closes the retained four-braid exponent family. A trace-cancellation construction must leave that family and certify knot nontriviality.](../jones-unknot/FOUR_BRAID_TRACE_CANCELLATION.md) — GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT
 - **mathematical / open:** [Construct a nonsplit oriented two-component link with the unlink Jones polynomial that bands to the unknot. A surviving EKT-type Hopf clasp needs a nonrational tangle of denominator determinant zero, and the named EKT families are excluded.](../jones-unknot/EKT_BAND_HOMOLOGY.md) — GAP-JONES-NONSPLIT-UNKNOT-BAND
 - **mathematical / open:** [Exhibit b>=5, k>=0 and a rational polynomial identity 1=sum h_i P_i for the E5 equations at rank b−1. This would give a prime gap of at least two by E1. Corollary E6 can eliminate progressions using positive complex witnesses. A failed bounded search is insufficient.](representations/EFFECTIVE_PROTECTED_FILLINGS.md) — GAP-MRC-PROTECTED-UNIT-IDEAL
+- **mathematical / open:** [Exhibit b>=5 and k>=0 such that the group of K_(b,k) has ordinary rank four. R2 leaves only three and four. A uniform generating triple would refute this existence target.](representations/PROTECTED_RANK_AND_COVERS.md) — GAP-MRC-PROTECTED-ORDINARY-FOUR
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

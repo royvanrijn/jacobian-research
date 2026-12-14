@@ -844,6 +844,16 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | MRC-EVERY-PROTECTED-FAMILY-MEMBER-PRIME | proved | Complex augmentation rank of the hyperbolic protected family | Every b>=5, k>=0 | upper: b−1 |  |
 | MRC-INTERLEAVED-PLAT-SHARP-FOUR | proved | Meridional rank | The 33-row interleaved eight-strand plat of P1 | exact: 4 |  |
 | MRC-INTERLEAVED-PLAT-PERIODIC-VARIANTS | proved | Meridional rank | All integer shifts by the respective ordered pair periods in P2 | exact: 4 |  |
+| MRC-PROTECTED-MIXED-GENERATION | proved | Ordinary rank of the protected knot group | Protected K_(b,k) for every b>=5 and k>=0 | upper: 4 |  |
+| MRC-PROTECTED-MIXED-GENERATION | proved | Minimum last meridional length with r−1 meridians | Protected K_(b,k) for every b>=5 and k>=0, 4<=r<=b | exact: b−r+1 |  |
+| MRC-PROTECTED-ORDINARY-RANK | proved | Ordinary rank of the protected knot group | Protected K_(b,k) for every b>=5 and k>=0 | lower: 3 |  |
+| MRC-PROTECTED-ORDINARY-RANK | proved | Meridional rank minus ordinary rank | Protected K_(b,k) for every b>=5 and k>=0 | lower: b−4 |  |
+| MRC-PROTECTED-ORDINARY-RANK | proved | Meridional rank minus ordinary rank | Protected K_(b,k) for every b>=5 and k>=0 | upper: b−3 |  |
+| MRC-PROTECTED-ALTERNATING-SPHERE-COVER | proved | Fundamental group rank of the alternating branched cover | Protected K_(b,k) for every b>=5 and k>=0, specified degree 2b action | exact: 0 |  |
+| MRC-PROTECTED-CYCLIC-COVER-UPPER | proved | Fundamental group rank of the cyclic branched cover | Protected K_(b,k) for every b>=5 and k>=0, m>=2 | upper: 3m−2 |  |
+| MRC-PROTECTED-CYCLIC-COVER-UPPER | proved | Fundamental group rank of the double branched cover | Protected K_(b,k) for every b>=5 and k>=0 | upper: 4 |  |
+| MRC-PROTECTED-GENUS-AND-CONCORDANCE | proved | Smooth four-ball genus | Protected K_(b,k) for every b>=5 and k>=0, d=b−2 | lower: (d²−d+2+d²(d²−1)k)/2 |  |
+| MRC-PROTECTED-GENUS-AND-CONCORDANCE | proved | Seifert genus | Protected K_(b,k) for every b>=5 and k>=0, d=b−2 | upper: (d²−d+12+d²(d²−1)k)/2 |  |
 | ARITH-D23-PRIMITIVE-NORM-SUMSET-BOUNDED | proved | uniform-admissible-existence-onset | The least integer N0 such that every integer N>=N0 with529 not dividingN lies in P23+P23, P23 positive primitive x^2+xy+6y^2 values | lower: 3819 |  |
 | ARITH-ERDOS675-RETURN-EXP-TWO-THIRDS | proved | positive-preserving sums-of-two-squares shift | Positive t with a+t in E for every a in E up to sufficiently large N. | lower: exp(c*N^(2/3)) for an absolute c>0 |  |
 | ARITH-D20-EFFECTIVE-ALL-TARGETS | proved | sufficient-numerical-existence-onset | Locally admissible N for the sum of two primitive x^2+5y^2 numerical values, all target valuations | upper: 73786976294838206464 |  |

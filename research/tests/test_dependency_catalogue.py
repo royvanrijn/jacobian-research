@@ -420,6 +420,33 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(no_interval[criterion]["state"], "proved")
         self.assertEqual(no_interval[target]["state"], "open")
 
+    def test_protected_rank_cover_and_genus_consequences_have_distinct_inputs(self):
+        mixed = "MRC-PROTECTED-MIXED-GENERATION"
+        cyclic = "MRC-PROTECTED-CYCLIC-COVER-UPPER"
+        sphere = "MRC-PROTECTED-ALTERNATING-SPHERE-COVER"
+        asymmetry = "MRC-PROTECTED-ALL-ASYMMETRIC"
+        rank = "MRC-PROTECTED-ORDINARY-RANK"
+        genus = "MRC-PROTECTED-GENUS-AND-CONCORDANCE"
+        four = "GAP-MRC-PROTECTED-ORDINARY-FOUR"
+        witness = "GAP-MRC-PROTECTED-SUBGROUP-BETTI"
+        baseline = self.graph.evaluate()
+        for key in (mixed, cyclic, sphere, asymmetry, rank, genus):
+            self.assertEqual(baseline[key]["state"], "proved", key)
+        for key in (four, witness):
+            self.assertEqual(baseline[key]["state"], "open", key)
+        absent = self.graph.evaluate({"SRC-MRC-PROTECTED-SYMMETRY": "open"})
+        for key in (asymmetry, rank):
+            self.assertEqual(absent[key]["state"], "open", key)
+        for key in (mixed, cyclic, sphere, genus):
+            self.assertEqual(absent[key]["state"], "proved", key)
+        no_weight = self.graph.evaluate({"SRC-MRC-PROTECTED-VOLTAGE": "open"})
+        self.assertEqual(no_weight[sphere]["state"], "open")
+        for key in (mixed, cyclic, asymmetry, rank, genus):
+            self.assertEqual(no_weight[key]["state"], "proved", key)
+        assumed = self.graph.evaluate({witness: "proved"})
+        self.assertEqual(assumed[four]["state"], "conditional")
+        self.assertEqual(assumed[four]["assumptions"], [witness])
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
