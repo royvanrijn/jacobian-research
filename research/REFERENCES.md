@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2209 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2210 cited resources; 671 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6437 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6438 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -912,6 +912,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Exact Birch-Swinnerton-Dyer Formula from Low Selmer Corank](https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026) | paper | source_read | [arithmetic/sources/openai-exact-bsd-low-selmer-corank-2026-10-07.pdf](arithmetic/sources/openai-exact-bsd-low-selmer-corank-2026-10-07.pdf) :: Theorem1.1 and normalizations (1.1)-(1.2), p3; exact companion inputs pp7-8; CM assembly and terminal proof pp91-92 | 1 uses; ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD, HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD, VERIFY-ARITH-MORDELL-LOW-CORANK-EXACT-BSD-PROOF-CHAIN |
 | [Exact Computer-Assisted Exclusion of the (72,108) Frontier in the Two-Dimensional Jacobian Problem](https://github.com/bilLkarkariy/jc2-72-108-exact-certificates) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-JC2-RESIDUAL-LAURENT-EXCLUSION, GAP-JC2-RESIDUAL-LAURENT-EXCLUSION-VERIFICATION, JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED |
 | [Exact finite rigidity for Furter's R(3): all windows through n=299](https://github.com/ipitchford/furter-r3-through-299) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses; FACT-FURTER-R3-ALL-INVERSE-COMPLETE-INTERSECTIONS, FACT-FURTER-TWO-FACTOR-RIGIDITY, FACT-RIGIDITY-CRITICAL-VALUES-COR-RIGIDITY |
+| [Exact rates in Collatz synchronization](https://doi.org/10.5281/zenodo.23268751) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BLOCK-TAIL |
 | [Exact Sumsets of Primitive Quadratic Norms](https://doi.org/10.5281/zenodo.24371462) | preprint | citation_only | not retained; citation/application boundary recorded | 3 uses;  |
 | [exact-arithmetic verification repository](https://github.com/malyang/hc5-counterexample) | software | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Examples around the exponential period conjecture](https://doi.org/10.24350/CIRM.V.20308403) | paper | citation_only | not retained; citation/application boundary recorded | 4 uses;  |
@@ -2120,7 +2121,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Symmetric power functoriality for Hilbert modular forms](https://arxiv.org/pdf/2212.03595) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-PAIRWISE-SATO-TATE-FROBENIUS-CLASSES, EXT-CM-NEWTON-THORNE-HILBERT-SYMMETRIC-POWERS |
 | [Symmetric quotients of knot groups and a filtration of the Gordian graph](https://arxiv.org/abs/1711.08144) | paper | application_pending | not retained; citation/application boundary recorded | 4 uses;  |
 | [Symplectic structure on colorings, Lagrangian tangles and Tits buildings](https://www.impan.pl/shop/en/publication/transaction/download/product/114131) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
-| [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS |
+| [Synchronization of growing Collatz blocks and selected references](https://rstation.ai/problems/collatz/papers/124/v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-COLLATZ-ALIGNED-FAILURE, ARITH-COLLATZ-BLOCK-TAIL, ARITH-COLLATZ-UNIFORM-COMPLETIONS, ARITH-COLLATZ-UNIFORM-WINDOWS |
 | [Sárközy–Szemerédi, Theorem II](https://real-j.mtak.hu/9363/1/MTA_MatematikaiLapok_1965.pdf#page=78) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Séminaire de Géométrie Algébrique du Bois Marie 1960–61](https://grothendiecksga.com/read/sga1/en/XII.html) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-CYCLIC-FOUR-POINT-NONCM-BOUNDED-DEGREE |
 | [Takasaki, Sections 2--3](https://arxiv.org/html/nlin/0610073v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

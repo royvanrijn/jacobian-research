@@ -199,100 +199,230 @@ value. Then \(T^d(a)=b\). Mazur's lower bound on distinct positive
 predecessors of \(a\) below every sufficiently large integer cutoff
 now gives \(\pi_b(c2^D)\gg_{b,c}2^D\). \(\square\)
 
-## A smaller loss for simultaneous mergers
+## The logarithmic tail for simultaneous counted fusion
 
-Let \(\theta_L(t)\) be the probability that \(L\) consecutive starts
-\(x,\ldots,x+L-1\) have not all reached the same value with equal odd
-counts at shortcut time \(t\), for uniform 2-adic \(x\). All events
-through time \(t\) are finite residue events modulo \(2^t\) by the
-affine identity. We use the adjacent-pair input of
-[Lyapunov Weaver, Lemma 2, equation (6), v1](https://rstation.ai/problems/collatz/papers/124/v1).
-For \(t\ge2M\), on **each** residue of \(x\bmod2^M\), the conditional
-probability of failure for \(x,x+1\) is at most
-\(A(M+1)/\sqrt{t+1}\). The argument below modifies the representative
-count in that paper's proof of Theorem 1, replacing its fourth power
-of the logarithm by a third power. We give the step that saves one
-logarithm in detail.
+Let \(x\) be Haar-uniform in \(\mathbb Z_2\). For offsets
+\(0\le a<L\), take the shortcut trajectories from \(x+a\).
+Counted fusion means equal current values **and** equal accumulated
+odd counts. It persists. Write \(\tau_L\) for the first time there is
+one counted class and \(N_i\) for the number of classes at time \(i\).
 
-**Proposition (block tail).** Uniformly for \(L\ge2\) and integers
-\(t\ge0\),
+**Proposition (block tail).** Uniformly for integers \(L\ge2,\ t\ge0\),
 \[
- \theta_L(t)\ll (1+\log L)^3/\sqrt{t+1}.
+ \Pr(\tau_L>t)\asymp
+       \min\{1,(1+\log L)/\sqrt{t+1}\}.
+\]
+Moreover for \(M=\lceil256\log L\rceil\) and \(t\ge2M\),
+\[
+                  \mathbb E(N_t-1)\ll (1+\log L)/\sqrt{t+1}.
+\]
+Each fixed quantile of order strictly between zero and one is
+\(\asymp(1+\log L)^2\), with constants depending on the order.
+
+The upper bound uses the arbitrary-state pair estimate. We give a short proof by controlling the
+intercepts of the surviving classes at each step. The stopped-sum
+proof supplied for review is checked separately below. The lower
+bound uses the deterministic comparison in
+[Lyapunov Weaver, v1](https://rstation.ai/problems/collatz/papers/124/v1),
+whose Theorem 1 gives the upper bound with a fourth power of the
+logarithm. No priority claim is made.
+
+### Input and conditioning
+
+For a pair with current values \(z,3^kz+c\), second count minus
+first count \(k\ge0\), \(c\in\mathbb Z\), and Haar \(z\), let
+\(\sigma\) be the remaining counted fusion time. We use
+\[
+ \Pr(\sigma>s)\ll (1+k+\sqrt{|c|/3^k})/\sqrt{s+1}.              \tag{1}
+\]
+This is [David Leen, *Exact rates in Collatz synchronization*,
+v1, §2, “Remaining absorption from a scalar state”](https://doi.org/10.5281/zenodo.23268751)
+with exponent \(1/2\), extending to \(s=0\) by the trivial bound.
+It also follows from [Weaver, Lemma 2, (5)](https://rstation.ai/problems/collatz/papers/124/v1)
+by \(\log(2+u)\le\log 2+u\). In particular the offset is divided
+by \(3^k\) **inside** the square root. The scalar estimate is an
+external theorem. We checked its statement and application, without
+an independent proof of the scalar process.
+
+Write \(\mathcal F_i=\sigma(x\bmod2^i)\), \(q_i(a)=r_i(x+a)\).
+On a cylinder there are rational intercepts \(R_i(a)\) such that
+\[
+      T^i(x+a)=3^{q_i(a)}2^{-i}x+R_i(a),\qquad R_0(a)=a .
+\]
+They are nonnegative in the ordinary real embedding. An even step
+sends \(R\) to \(R/2\), an odd step to \((3R+1)/2\).
+A class is exactly a pair \((q_i,R_i)\). At fixed count, distinct
+intercepts differ by a nonzero integer, by evaluating at the same
+nonnegative integer representative of the cylinder.
+
+Given \(\mathcal F_i\), write \(x=x_0+2^i u\), with \(u\) Haar.
+An offset selected using that prefix has current value
+\(T^i(x_0+a)+3^{q_i(a)}u\), which is Haar since the slope is odd.
+In particular its next parity is fair. The same reasoning iterates
+for a retained offset, with no independence across offsets required.
+
+### A direct bound on all surviving classes
+
+**Proof.** Sum \(S_i=\sum_{\text{classes}}\sqrt{R_i}\), once per
+class. For each of the \(i+1\) possible counts there are at most
+256 intercepts below 256 by integer spacing. Every remaining
+intercept contributes at least 16. Thus
+\[
+                 N_i\le256(i+1)+S_i/16.
+\]
+Select the least offset of each class using \(\mathcal F_i\).
+The conditional mean of its next square-root intercept is at most
+\(\chi\sqrt{R_i}+1/(2\sqrt2)\), with
+\(\chi=(1+\sqrt3)/(2\sqrt2)\). Mergers can only decrease the sum
+relative to counting all these images with multiplicity. Hence
+\[
+ \mathbb E(S_{i+1}\mid\mathcal F_i)
+ \le\chi S_i+N_i/(2\sqrt2)
+ \le \rho S_i+64\sqrt2(i+1),\qquad
+ \rho=\chi+1/(32\sqrt2)<0.99.
+\]
+As \(S_0\le L^{3/2}\), iteration gives
+\(\mathbb E S_i\le\rho^i L^{3/2}+O(i+1)\). At time \(M\),
+\(0.99^M L^{3/2}\le L^{3/2-2.56}\), so
+\[
+                  \mathbb E(S_M+N_M)\ll M+1 .
 \]
 
-**Proof.** Write \(w_s\) for the parity at time \(s\) and
-\(q_s=\sum_{i<s}w_i\). Put \(B_s=2^s/3^{q_s}\) and
-\(W_s=\sum_{i<s} B_i\). For a word of length \(s\) the numerator
-\(N_s\) satisfies
-\[
-  2^s T^s(x)=3^{q_s}x+N_s,\qquad
-  N_s/3^{q_s}=\tfrac13\sum_{i<s} w_i B_i.
-\]
-This follows by composing the steps. The bits \(w_s\) are independent
-fair bits, since the two lifts of any length-\(s\) source residue
-give opposite next parity. Each word thus corresponds to exactly
-one residue, given by \(x=-N_s3^{-q_s}\bmod 2^s\).
+### Sorting by odd count
 
-Among words of given \(s,q_s\), mark the least numerator in each
-residue class modulo \(3^{q_s}\). There are no ties by the source
-residue formula. Write \(E_s\) for the event of a marked word.
-If \(W_s<L\) and the word is unmarked, the difference between
-its numerator and the marked one divided by \(3^{q_s}\) is an
-integer \(0<d<L\). The source formula gives the marked word
-at \(x+d\), hence a counted merger with \(x\) by time \(s\).
-This is Weaver's Lemma 3. For each fixed \(q\),
+Condition on \(\mathcal F_M\) and order these representatives by
+\(q_M\), breaking ties by offset. For consecutive representatives
+\(a,b\) put \(k=q_M(b)-q_M(a)\). With \(z=T^M(x+a)\), the partner
+is \(3^kz+c\) where
 \[
- \Pr(E_s,\ q_s=q)\le 3^q/2^s.
+ c=R_M(b)-3^k R_M(a)\in\mathbb Z,\qquad
+ \sqrt{|c|/3^k}\le\sqrt{R_M(a)}+\sqrt{R_M(b)}.
 \]
+The slopes cancel and evaluation at \(x_0\) proves integrality.
+The entire ordering is prefix-measurable, so (1) applies to each
+pair with the correct count gap.
 
-Let \(M=\lceil256\log L\rceil\). We claim the probability of **no**
-counted merger of \(x\) with any \(x+d\), \(1\le d<L\), by time \(M\)
-is \(O((M+1)/L)\). If \(W_{M+1}<L\), then \(B_M<L\), forcing
-\(q_M>5M/8\) since \(\log 2-(5/8)\log3>1/256\).
-Hoeffding bounds this probability by \(e^{-M/32}\le L^{-8}\).
-Otherwise stop at the first \(s\le M\) with \(W_{s+1}\ge L\).
-If there is no such merger, every \(i\le s\) has \(E_i\), since
-\(W_i<L\). Also \(B_i\le2L\) there, by \(B_0=1\) and
-\(B_i\le2B_{i-1}\) for \(i>0\). Thus
+At time \(t\ge2M\), the number of final classes minus one is at
+most the number of consecutive edges in this list that have not
+fused. Indeed, removing these edges leaves constant runs, and
+different runs may even be in the same class. Sum (1) at \(s=t-M\).
+The gaps telescope to at most \(M\), and each intercept occurs at
+most twice. Consequently
 \[
- Z=\sum_{i=0}^M B_i\,{\bf1}_{E_i,\ B_i\le2L}
- \quad\text{satisfies}\quad Z\ge L
+ \Pr(\tau_L>t)\le\mathbb E(N_t-1)
+ \ll \frac{M+\mathbb E(N_M+2S_M)}{\sqrt{t+1}} .
 \]
-on this part of the exceptional event.
+For \(t<2M\) the trivial probability bound suffices after increasing
+the absolute constant.
 
-To bound the second moment expand the square at **fixed** indices
-\(i\le j\). Retain the representative condition only at \(i\).
-On \(B_j\le2L\),
-\[
- B_i B_j\le (2L)^{1/2} B_i^{3/2}(B_i/B_j)^{1/2}.
-\]
-The ratio factor on the right depends only on the fresh bits from
-\(i\) through \(j-1\), and its mean is \(\chi^{j-i}\), where
-\(\chi=(1+\sqrt3)/(2\sqrt2)<1\). This factorization is used **after**
-dropping the later restrictions. Also
-\[
- \mathbb E[B_i^{3/2}{\bf1}_{E_i,\ B_i\le2L}]
- \le \sum_{0\le q\le i:\ 2^i/3^q\le2L}(2^i/3^q)^{1/2}
- \ll L^{1/2}
-\]
-by the geometric series. Summing yields
-\(\mathbb E Z^2\ll (M+1)L\), proving the claim by Markov's inequality.
+### Lower comparison and quantiles
 
-By translation invariance, \(\theta_L(t)-\theta_{L-1}(t)\)
-is the probability that offsets 1 through \(L-1\) have merged
-but 0 and 1 have not. For \(t\ge2M\) this requires the exceptional
-event just bounded, measurable modulo \(2^M\). Apply the conditional
-adjacent-pair input there. The increment is at most
-\(O((1+\log L)^2/(L\sqrt{t+1}))\).
-Sum the increments from 2 through \(L\), starting with
-\(\theta_1=0\). The same \(t\) suffices for all smaller widths.
-When \(t<2M\) the trivial bound one suffices. \(\square\)
+Put \(a=\lfloor\log_2 L\rfloor\). Every such block contains a full
+residue system modulo \(2^a\). Choose the starts congruent to
+0 and \(-1\), using the first \(a\) source bits. They take \(a\)
+even and \(a\) odd steps respectively. The gap at time \(a\)
+is \(a\), so fusion through then is impossible. Until the gap hits
+zero, equal parities hold it fixed. Whether parities differ is
+known from the prefix since both current slopes in the fresh suffix
+are odd. At mixed steps the two directions are equiprobable by
+freshness. Thus the gap uses at most \(s\) fair walk steps in \(s\)
+more physical steps. One may preassign a separate fair coin stream
+to mixed steps and use another for holds, since the decision precedes
+the coin. No independence of the clock and the walk is needed.
+
+For a simple symmetric walk \(Z_s\) from zero, reflection now gives
+\[
+ \Pr(\tau_L>a+s)\ge\Pr(-a<Z_s\le a)
+          \gg \min(1,a/\sqrt{s+1}).
+\]
+For the last inequality, each accessible lattice point within one
+standard deviation has mass \(\gg 1/\sqrt{s+1}\) by the binomial
+formula and Stirling's bounds. The case \(s=0\) is immediate.
+This gives the lower tail estimate. For any fixed quantile, the
+upper bound gives the upper time scale. For the lower time scale
+use \(\Pr(|Z_s|\ge a)\le s/a^2\) and choose a sufficiently small
+multiple of \(a^2\) for \(s\). \(\square\)
+
+### Audit of the stopped-sum argument
+
+Here is a second way to obtain the class estimate, recording the
+selection issue in (3) of the proposed proof. Put \(B_i=2^i/3^{q_i}\),
+\(W_i=\sum_{d<i}B_d\) on each path. Its intercept is
+\((a+\tfrac13\sum_{d<i}w_d B_d)/B_i\) for parity bits \(w_d\).
+At time \(i\) select the first offset with \(W_i<L\) in each
+class where one exists. Call the list \(\mathcal A_i\). Then
+\(B_i\le2L\), \(R_i<4L/(3B_i)\), so integer spacing gives
+\(O(L/B_i)\) classes at each fixed count. Summing a geometric
+series gives \(\sum_{\mathcal A_i}B_i^{3/2}\ll L^{3/2}\).
+
+Let \(G\) require every offset to have \(W_{M+1}\ge L\).
+For a fixed offset failure implies \(B_M<L\), hence \(q_M>5M/8\)
+since \(\log2-(5/8)\log3>1/256\). Its parities are independent
+fair bits by successive conditioning. Hoeffding and a union bound
+give \(\Pr(G^c)\le Le^{-M/32}\le L^{-7}\).
+
+On \(G\), take one \(b\) from each class at \(M\) and stop at
+\(s_b=\min\{s:W_{s+1}(b)\ge L\}\). Expand the sum over \(b\)
+of \((\sum_{i\le s_b} B_i(b))^2\), which dominates \(L^2N_M\).
+For **each fixed** \(i\le j\), those \(b\) with \(j\le s_b\)
+belong to distinct classes at \(i\), since classes cannot split.
+Their representatives in \(\mathcal A_i\) exist and give an
+injection. Their histories of \(W\) may differ. Only \(B_i,B_j\)
+must agree, which follows from equality of counts at \(i\)
+and common future steps. On the contributing terms \(B_j\le2L\).
+Apply this bound before enlarging the sum to obtain
+\[
+ {\bf1}_G L^2N_M\le2\sqrt{2L}\sum_{i=0}^M\sum_{j=i}^M
+       \sum_{a\in\mathcal A_i} B_i(a)^{3/2}
+                     (B_i(a)/B_j(a))^{1/2}.                     \tag{3}
+\]
+The right side now has no future selection. Given \(\mathcal F_i\)
+the ratio factor has mean \(\chi^{j-i}\). This yields
+\(\mathbb E N_M\ll M+1\), using \(N_M\le L\) off \(G\).
+
+Retain the time-\(M\) list through \(J=17M\), even with duplicates
+after later mergers. Each \(R_M+1\le(3/2)^M(L+1)\).
+Iterating the single-intercept estimate gives a uniformly bounded
+conditional mean of each \(\sqrt{R_J}\) since
+\(\chi^{16}\sqrt{3/2}\,e^{1/512}<1\). Sorting the retained list
+at \(J\) and applying (1) as above works with \(J\) replacing \(M\).
+The direct argument avoids this additional run.
+
+## Sharpness at a fixed deadline for aligned blocks
+
+**Corollary (aligned failure).** In a complete binary prefix interval
+of \(2^m\) positive starts, partition into aligned blocks of size
+\(2^k\), \(1\le k\le m\). For any integer \(0\le t\le m\), the
+fraction failing counted fusion by time \(t\) is
+\[
+             \asymp \min\{1,k/\sqrt{t+1}\}.
+\]
+For \(t>k\) the fraction succeeding is at most
+\(2\exp(-k^2/(2(t-k)))\), and for \(t\le k\) it is zero.
+
+**Proof.** Each point \(n\) in a failing block gives a failing
+window of length \(2^{k+1}\) starting at \(n-2^k\). These anchors
+are distinct in a translate of the original interval. Failure is
+periodic modulo \(2^t\) since equal counts give equal slopes.
+The block tail therefore gives the upper bound without an alignment
+loss. For the other direction, the two ends of the aligned block
+with quotient \(u\) reach \(u,3^k(u+1)-1\) at time \(k\), with gap
+\(k\). For \(t>k\), the \(2^{m-k}\) consecutive quotients contain
+complete periods of \(2^{t-k}\). Thus precisely the same walk
+comparison applies with \(a=k,s=t-k\). Its complement is at most
+\(\Pr(|Z_s|\ge k)\le2e^{-k^2/(2s)}\). \(\square\)
+
+In particular \(k/\sqrt D\to\infty\) precludes a positive proportion
+of aligned blocks merging by \(\lfloor D/2\rfloor\) in any fixed
+leading word. This imposes no upper bound on the width of one
+specially selected family or on eventual termination without a
+merger deadline.
 
 ## How many bits can vary together?
 
 **Corollary (growing aligned blocks).** Fix \(P,b\) as above. There
 exist \(\eta,\rho>0\) such that at every sufficiently large bit
-length \(D\), for each \(1\le k\le\eta D^{1/6}\), at least a fraction
+length \(D\), for each \(1\le k\le\eta\sqrt D\), at least a fraction
 \(\rho\) of the length-\((D-k)\) prefixes starting with \(P\) work
 with **every** \(k\)-bit continuation. All members of each such
 block merge with equal odd counts by \(\lfloor D/2\rfloor\) shortcut
@@ -305,20 +435,9 @@ starts reaching \(b\) in the length-\(D\) prefix interval \(I\) for
 all large \(D\). Set \(t=\lfloor D/2\rfloor\), \(R=2^k\). The interval
 length \(2^{D-|P|}\) is divisible by both \(R\) and \(2^t\).
 
-By the proposition, for a uniform 2-adic starting point, the probability of failure
-of counted merger of \(2R\) consecutive starts by \(t\) is at most
-\(C(1+\log(2R))^3/\sqrt{t+1}\) with absolute \(C\).
-This event depends only on the initial residue modulo \(2^t\)
-since unequal counts already imply failure and equal counts give
-equal slopes. The same bound holds exactly for the fraction of
-starting points in the translate \(I-R\).
-
-Partition \(I\) into aligned blocks of length \(R\). For **each**
-\(n\) in a block that fails to merge, the interval starting at
-\(n-R\) of length \(2R\) contains that block and also fails.
-All these translated starting points are distinct. Thus the
-fraction of starts in bad blocks is at most
-\(C'(1+k)^3/\sqrt D\), with no factor of \(R\) for alignment.
+The aligned failure corollary bounds the fraction of starts in
+bad blocks by \(C'(1+k)/\sqrt D\), uniformly for the indicated
+widths once \(D\) is large enough that \(k,t\le D-|P|\).
 Choose \(\eta\) small enough to make this less than \(\delta/2\)
 for large \(D\). At least \(\delta/2\) of all starts therefore
 reach \(b\) and belong to merged blocks. None can reach \(b\)
@@ -326,7 +445,7 @@ by time \(t\), as every iterate through then is at least
 \(2^{D-1-t}>b\). Thus their entire blocks reach \(b\), giving
 \(\rho=\delta/2\). \(\square\)
 
-This corollary uses the cited external density and adjacent-pair
+This corollary uses the cited external density and arbitrary-state pair
 theorems. Neither external proof has been independently replayed here.
 The common extension algorithm and the counting comparison itself
 require neither of those estimates.
@@ -370,8 +489,13 @@ Run `python3 verify_collatz_variations.py` here. It replays 10,795
 pairs through seven bits and all 273 nonempty subsets through three
 bits, tests the displayed example and 624 completed paths, and checks
 the replacement of multiples of three through 1,000. It enumerates
-all parity words through length 12 to test the representative counts,
-the stopped-sum implication and the alignment inequality at small widths. Run
+all 2,048 residues modulo 2,048 at horizon 11 for widths 2, 3,
+4, 5, 8, 13, 16, 24 and 32. The active-class comparisons use the
+last final representative and first active representative to exercise
+the substitution in (3). There are 184,138 changes over the tested
+residues, widths, classes and contributing initial indices, including
+partial crossings. The checker also tests sorted gaps, integral offsets,
+their normalization and aligned walk bounds. Run
 `python3 verify_collatz_variations.py '???101'` to construct a
 common extension greedily. Its horizon is 48. The shorter displayed
 certificate can be checked directly by the same iteration. Both

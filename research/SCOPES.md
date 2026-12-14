@@ -93053,9 +93053,23 @@ Tracked obligations from the catalogue:
 
 ### ARITH-COLLATZ-BLOCK-TAIL
 
-[A cubic logarithmic bound for simultaneous Collatz merger tails](arithmetic/COLLATZ_VARIATIONS.md)
+[Sharp logarithmic tail order for simultaneous counted Collatz fusion](arithmetic/COLLATZ_VARIATIONS.md)
 
-**Exact scope:** Given Weaver Lemma 2 (6) on adjacent pairs after a fixed prefix, the failure probability for L consecutive Haar starts by time t is O((1+log L)^3/sqrt(t+1)). A second moment controls the stopped sum of inverse slopes.
+**Exact scope:** Using the arbitrary-state scalar estimate of Leen or Weaver, L consecutive Haar starts fail counted fusion by time t with probability comparable to min(1,(1+log L)/sqrt(t+1)). Every fixed interior quantile has order (1+log L)^2. The proof also bounds the expected excess number of surviving classes for t at least twice ceil(256 log L).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
+
+### ARITH-COLLATZ-ALIGNED-FAILURE
+
+[Sharp counted fusion deadline for aligned binary blocks](arithmetic/COLLATZ_VARIATIONS.md)
+
+**Exact scope:** In a binary prefix interval of size 2^m, aligned blocks of size 2^k, 1<=k<=m, have failure fraction comparable to min(1,k/sqrt(t+1)) for t<=m. For t>k the success fraction is at most 2 exp(-k^2/(2(t-k))). The bound concerns a fixed deadline, not eventual termination.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -93069,7 +93083,7 @@ Tracked obligations from the catalogue:
 
 [Simultaneous termination for growing blocks of variable digits](arithmetic/COLLATZ_VARIATIONS.md)
 
-**Exact scope:** Using the cited Mazur and Weaver estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times D^(1/6) at every large length D. Coverage of every higher word remains open for target one.
+**Exact scope:** Using the cited Mazur and scalar pair estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times sqrt(D) at every large length D. Coverage of every higher word remains open for target one.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -93125,7 +93139,7 @@ Tracked obligations from the catalogue:
 
 [Prescribed linear suffixes and separated variable bits in Collatz basins](arithmetic/COLLATZ_DANGLING_BITS.md)
 
-**Exact scope:** At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c D^(1/6) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.
+**Exact scope:** At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c sqrt(D) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

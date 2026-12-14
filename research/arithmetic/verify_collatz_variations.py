@@ -82,55 +82,104 @@ def example():
     return merge(6, xs)
 
 
-def check_blocks(M=12):
-    """Finite cylinder check. No floating point or asymptotic estimates."""
-    from fractions import Fraction
-    grid = 1 << M
-    sums = [Fraction(0)]*grid
-    costs = [Fraction(0)]*grid
-    widths = (2, 4, 8, 16, 32)
-    marked_sums = {L: [Fraction(0)]*grid for L in widths}
-    for i in range(M+1):
-        reps = {}
-        row = []
-        for x in range(1 << i):
-            y, q = run(x, i)
-            power = 3**q
-            num = (y << i)-power*x
-            key = q, num % power
-            reps[key] = min(num, reps.get(key, num))
-            row.append((num, key, power))
-        for x in range(grid):
-            num, key, power = row[x % (1 << i)]
-            dist = (num-reps[key])//power
-            assert costs[x] == Fraction(num, power)
-            if dist:
-                assert run(x+dist, i) == run(x, i)
-                assert 3*dist <= sums[x]
-            B = Fraction(1 << i, power)
-            if not dist:
-                for L in widths:
-                    if B <= 2*L:
-                        marked_sums[L][x] += B
-            sums[x] += B
-            if run(x, i)[0] % 2:
-                costs[x] += B/3
-    for L in widths:
-        states = [run(x, M) for x in range(grid+2*L)]
-        bad = [len(set(states[x:x+2*L])) > 1 for x in range(grid)]
-        for x in range(grid):
-            if states[x] not in states[x+1:x+L] and sums[x] >= L:
-                assert marked_sums[L][x] >= L
-            start = x-x % L
-            if len(set(states[start:start+L])) > 1:
-                assert bad[(x-L) % grid]
-    print(grid, "residues checked for widths", widths)
+def check_class_bound(M=11):
+    """Integer checks of the two class arguments and the aligned comparison."""
+    from math import comb
+
+    widths = (2, 3, 4, 5, 8, 13, 16, 24, 32)
+    scale, period = 3**M, 1 << M
+    # chi < 967/1000 using chi^2 = (2+sqrt(3))/4.
+    assert (4*967**2-2*10**6)**2 > 3*10**12
+    assert 23**2*2048 > 1000**2  # 1/(32 sqrt(2)) < .023
+    switched = good = 0
+    endpoints = [run(n, M) for n in range(period+max(widths))]
+    for x in range(period):
+        # All intercepts stored as 2^i R_i. B and W scaled by 3^M.
+        paths = []
+        for a in range(max(widths)):
+            v, q, W, path = x+a, 0, 0, []
+            for i in range(M+1):
+                B = (scale//3**q) << i
+                R = (v << i)-3**q*x
+                assert R >= 0
+                path.append((q, R, B, W))
+                W += B
+                q += v & 1
+                v = shortcut(v)
+            paths.append(path)
+        for L in widths:
+            cap = scale*L
+            final = {}
+            stops = {}
+            for a in range(L):
+                final[paths[a][M][:2]] = a  # last, versus first active
+                stops[a] = next((i for i, (_, _, B, W) in enumerate(paths[a])
+                                 if W+B >= cap), M+1)
+            G = max(stops.values()) <= M
+            good += G
+            if G:
+                assert sum((paths[a][stops[a]][2]+paths[a][stops[a]][3])**2
+                           for a in final.values()) >= cap**2*len(final)
+            for i in range(M+1):
+                reps, active, groups = {}, {}, {}
+                for a in range(L):
+                    q, R, B, W = paths[a][i]
+                    reps.setdefault((q, R), a)
+                    if W < cap:
+                        active.setdefault((q, R), a)
+                        assert B <= 2*cap and 3*R < 4*L*3**q
+                for q, R in reps:
+                    groups.setdefault(q, []).append(R)
+                for values in groups.values():
+                    assert len({R % (1 << i) for R in values}) == 1
+                    assert sum(R < (256 << i) for R in values) <= 256
+                seen = set()
+                for b in final.values():
+                    key = paths[b][i][:2]
+                    assert key not in seen
+                    seen.add(key)
+                    if i > stops[b]:
+                        continue
+                    a = active[key]
+                    switched += a != b
+                    # Check all contributing j, even on partial crossings.
+                    for j in range(i, min(M, stops[b])+1):
+                        assert paths[a][j][:3] == paths[b][j][:3]
+                        assert paths[a][j][2] <= 2*cap
+            # Retain earlier representatives even when there are duplicates by M.
+            for cut in (M//2, M):
+                kept = {}
+                for a in range(L):
+                    kept.setdefault(paths[a][cut][:2], a)
+                order = sorted((paths[a][M][0], a) for a in kept.values())
+                gaps = 0
+                for (p, a), (q, b) in zip(order, order[1:]):
+                    k = q-p
+                    gaps += k
+                    u, v = paths[a][M][1], paths[b][M][1]
+                    num = v-3**k*u
+                    assert num % period == 0
+                    assert num//period == endpoints[x+b][0]-3**k*endpoints[x+a][0]
+                    assert abs(num) <= 3**k*(u+v)
+                assert gaps == order[-1][0]-order[0][0] <= M
+    assert switched > 0 and good > 0
+    print(period, "residues at time", M, "widths", widths,
+          "complete crossings", good, "representative changes", switched)
+    for k in range(1, M+1):
+        R = 1 << k
+        bad = sum(len(set(endpoints[a:a+R])) > 1 for a in range(0, period, R))
+        # Exact simple-walk lower comparison on the aligned grid.
+        s = M-k
+        lower = sum(comb(s, i) for i in range(s+1) if -k < 2*i-s <= k)
+        assert lower <= bad
+        if 2*R <= max(widths):
+            assert R*bad <= sum(len(set(endpoints[x:x+2*R])) > 1 for x in range(period))
 
 
 def check():
     if not __debug__:
         raise SystemExit("Checks require assertions")
-    check_blocks()
+    check_class_bound()
     count = 0
     for k in range(1, 8):
         for xs in combinations(range(1 << k), 2):

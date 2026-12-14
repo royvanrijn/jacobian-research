@@ -2272,7 +2272,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribed binary ends at every sufficiently large length | Internal result | proved | [Source](COLLATZ_FAMILY_MACHINE.md) |
 | A common counted merger for any list of low binary words | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 | Counting simultaneous Collatz ancestors with prescribed leading bits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
-| A cubic logarithmic bound for simultaneous Collatz merger tails | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| Sharp logarithmic tail order for simultaneous counted Collatz fusion | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
+| Sharp counted fusion deadline for aligned binary blocks | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 | Simultaneous termination for growing blocks of variable digits | Internal result | proved | [Source](COLLATZ_VARIATIONS.md) |
 | Strict Collatz descent with every higher word allowed | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |
 | Polynomial capacity of append rules with bounded odd counts | Internal result | proved | [Source](COLLATZ_DANGLING_BITS.md) |

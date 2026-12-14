@@ -236,7 +236,7 @@ length \(D\) the following hold for every leading word of length
    \(p_1,\ldots,p_d\ge k\) below the leading word to vary, numbering
    from zero. If
    \[
-        2^d\left((1+k)^3+\sum_{j=1}^d\sqrt{1+p_j}\right)
+        2^d\left((1+k)+\sum_{j=1}^d\sqrt{1+p_j}\right)
               \le\epsilon\sqrt D,                                 \tag{2}
    \]
    at least a fraction \(\rho\) of assignments of the remaining
@@ -265,8 +265,8 @@ For the second assertion let \(I\) now be the entire length-\(D\)
 prefix interval, with the same \(t\). Divide it into aligned rows
 of \(2^k\) starts, then group rows according to the assignments
 of all the fixed positions. Each group has \(2^d\) rows.
-The [cubic logarithmic tail and alignment argument](COLLATZ_VARIATIONS.md)
-give a fraction \(O((1+k)^3/\sqrt D)\) of starts in rows failing
+The [logarithmic tail and alignment argument](COLLATZ_VARIATIONS.md)
+give a fraction \(O((1+k)/\sqrt D)\) of starts in rows failing
 counted merger at time \(t\). Explicitly, translate each start of a
 failing row back by \(2^k\). The window of length \(2^{k+1}\) there
 contains that row and fails as well. Periodicity gives the bound
@@ -288,7 +288,7 @@ to the basin and to merged groups. Every such group belongs
 entirely to the basin. Equal group sizes give the assertion. \(\square\)
 
 In particular we can add a freely switchable bit as far up as
-\(cD\) to a free low block of size \(cD^{1/6}\), for sufficiently
+\(cD\) to a free low block of size \(c\sqrt D\), for sufficiently
 small \(c>0\). We can also choose any
 \(d\le(1/4-\gamma)\log_2 D\) positions below \(\sqrt D\) for
 fixed \(0<\gamma<1/4\), taking \(k=0\). These are positions chosen

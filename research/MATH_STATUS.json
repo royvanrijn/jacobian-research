@@ -130088,20 +130088,20 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_VARIATIONS.md",
-              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
               "locator": "Lemma (common extension)"
             },
             {
               "path": "arithmetic/verify_collatz_variations.py",
-              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
-              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+              "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+              "locator": "Common completions, active-class substitutions, sorted pairs and aligned comparisons"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
           "checker": "arithmetic/verify_collatz_variations.py",
-          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "artifact_hash": "sha256:3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -130118,20 +130118,20 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_VARIATIONS.md",
-              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
               "locator": "Theorem (transfer of ancestor counts)"
             },
             {
               "path": "arithmetic/verify_collatz_variations.py",
-              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
-              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+              "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+              "locator": "Common completions, active-class substitutions, sorted pairs and aligned comparisons"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
           "checker": "arithmetic/verify_collatz_variations.py",
-          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "artifact_hash": "sha256:3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -130142,26 +130142,56 @@
         },
         {
           "id": "ARITH-COLLATZ-BLOCK-TAIL",
-          "title": "A cubic logarithmic bound for simultaneous Collatz merger tails",
-          "scope": "Given Weaver Lemma 2 (6) on adjacent pairs after a fixed prefix, the failure probability for L consecutive Haar starts by time t is O((1+log L)^3/sqrt(t+1)). A second moment controls the stopped sum of inverse slopes.",
+          "title": "Sharp logarithmic tail order for simultaneous counted Collatz fusion",
+          "scope": "Using the arbitrary-state scalar estimate of Leen or Weaver, L consecutive Haar starts fail counted fusion by time t with probability comparable to min(1,(1+log L)/sqrt(t+1)). Every fixed interior quantile has order (1+log L)^2. The proof also bounds the expected excess number of surviving classes for t at least twice ceil(256 log L).",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_VARIATIONS.md",
-              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
               "locator": "Proposition (block tail)"
             },
             {
               "path": "arithmetic/verify_collatz_variations.py",
-              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
-              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+              "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+              "locator": "Common completions, active-class substitutions, sorted pairs and aligned comparisons"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
           "checker": "arithmetic/verify_collatz_variations.py",
-          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "artifact_hash": "sha256:3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed."
+        },
+        {
+          "id": "ARITH-COLLATZ-ALIGNED-FAILURE",
+          "title": "Sharp counted fusion deadline for aligned binary blocks",
+          "scope": "In a binary prefix interval of size 2^m, aligned blocks of size 2^k, 1<=k<=m, have failure fraction comparable to min(1,k/sqrt(t+1)) for t<=m. For t>k the success fraction is at most 2 exp(-k^2/(2(t-k))). The bound concerns a fixed deadline, not eventual termination.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
+              "locator": "Corollary (aligned failure)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_variations.py",
+              "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+              "locator": "Common completions, active-class substitutions, sorted pairs and aligned comparisons"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
+          "checker": "arithmetic/verify_collatz_variations.py",
+          "artifact_hash": "sha256:3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -130173,25 +130203,25 @@
         {
           "id": "ARITH-COLLATZ-GROWING-VARIATIONS",
           "title": "Simultaneous termination for growing blocks of variable digits",
-          "scope": "Using the cited Mazur and Weaver estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times D^(1/6) at every large length D. Coverage of every higher word remains open for target one.",
+          "scope": "Using the cited Mazur and scalar pair estimates, for each fixed prefix and target prime to three, a positive fraction of shared higher words work with all k low bits independently variable for k up to a small constant times sqrt(D) at every large length D. Coverage of every higher word remains open for target one.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_VARIATIONS.md",
-              "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+              "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
               "locator": "Corollary (growing aligned blocks)"
             },
             {
               "path": "arithmetic/verify_collatz_variations.py",
-              "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
-              "locator": "Count correction, shared extensions, target recovery, finite representative counts and alignment"
+              "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
+              "locator": "Common completions, active-class substitutions, sorted pairs and aligned comparisons"
             }
           ],
           "assumptions": [],
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_VARIATIONS.md",
           "checker": "arithmetic/verify_collatz_variations.py",
-          "artifact_hash": "sha256:d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "artifact_hash": "sha256:3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -130208,7 +130238,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
               "locator": "Proposition (simultaneous descent)"
             },
             {
@@ -130238,7 +130268,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
               "locator": "Theorem (odd budget for appended blocks)"
             },
             {
@@ -130268,7 +130298,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
               "locator": "Lemma (uniform leading windows)"
             },
             {
@@ -130293,12 +130323,12 @@
         {
           "id": "ARITH-COLLATZ-UNIFORM-COMPLETIONS",
           "title": "Prescribed linear suffixes and separated variable bits in Collatz basins",
-          "scope": "At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c D^(1/6) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.",
+          "scope": "At every large bit length D and any prefix of length up to 0.12 log2 D, each prescribed suffix of up to a sufficiently small constant times D bits has a positive proportion of completions. Separately, a low block of size c sqrt(D) and a remote bit up to position cD can vary together with a positive proportion of shared completions. Constants depend on the basin. Universal termination remains open.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-              "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+              "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
               "locator": "Theorem (uniform binary completions)"
             },
             {
@@ -646571,7 +646601,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_VARIATIONS.md",
-          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
           "locator": "Lemma (common extension)"
         }
       },
@@ -646586,7 +646616,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_VARIATIONS.md",
-          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
           "locator": "Theorem (transfer of ancestor counts)"
         }
       },
@@ -646600,8 +646630,22 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_VARIATIONS.md",
-          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
           "locator": "Proposition (block tail)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ALIGNED-FAILURE",
+        "conclusion": "ARITH-COLLATZ-ALIGNED-FAILURE",
+        "premises": [
+          "ARITH-COLLATZ-BLOCK-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_VARIATIONS.md",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
+          "locator": "Corollary (aligned failure)"
         }
       },
       {
@@ -646609,13 +646653,13 @@
         "conclusion": "ARITH-COLLATZ-GROWING-VARIATIONS",
         "premises": [
           "ARITH-COLLATZ-ANCESTOR-TRANSFER",
-          "ARITH-COLLATZ-BLOCK-TAIL"
+          "ARITH-COLLATZ-ALIGNED-FAILURE"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_VARIATIONS.md",
-          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
           "locator": "Corollary (growing aligned blocks)"
         }
       },
@@ -646629,7 +646673,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
           "locator": "Proposition (simultaneous descent)"
         }
       },
@@ -646643,7 +646687,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
           "locator": "Theorem (odd budget for appended blocks)"
         }
       },
@@ -646657,7 +646701,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
           "locator": "Lemma (uniform leading windows)"
         }
       },
@@ -646666,14 +646710,14 @@
         "conclusion": "ARITH-COLLATZ-UNIFORM-COMPLETIONS",
         "premises": [
           "ARITH-COLLATZ-UNIFORM-WINDOWS",
-          "ARITH-COLLATZ-BLOCK-TAIL",
+          "ARITH-COLLATZ-ALIGNED-FAILURE",
           "ARITH-COLLATZ-PRESCRIBED-ENDS"
         ],
         "status": "proved",
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
           "locator": "Theorem (uniform binary completions)"
         }
       },
@@ -744861,9 +744905,10 @@
             {
               "path": "arithmetic/COLLATZ_VARIATIONS.md",
               "nodes": [
-                "ARITH-COLLATZ-BLOCK-TAIL"
+                "ARITH-COLLATZ-BLOCK-TAIL",
+                "ARITH-COLLATZ-ALIGNED-FAILURE"
               ],
-              "locator": "Lemma 2 equation (6) for the adjacent pair on every prefix, Lemma 3 and the proof of Theorem 1",
+              "locator": "Lemma 2 (5) for arbitrary integer canonical states and the deterministic lower comparison after Theorem 1",
               "role": "mathematical_input"
             },
             {
@@ -744933,6 +744978,26 @@
                 "ARITH-COLLATZ-UNIFORM-WINDOWS"
               ],
               "locator": "Theorem 1.6, the lower bound for k log 2 minus m log 3",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-LEEN-EXACT-RATES",
+          "title": "Exact rates in Collatz synchronization",
+          "citation": "David Leen, Zenodo, version 1, DOI 10.5281/zenodo.23268751.",
+          "urls": [
+            "https://doi.org/10.5281/zenodo.23268751"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_VARIATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-BLOCK-TAIL"
+              ],
+              "locator": "Section 2, Remaining absorption from a scalar state with fractional exponent 1/2, and Fresh fair labels and exact cylinders",
               "role": "mathematical_input"
             }
           ]
@@ -1043422,12 +1043487,13 @@
         },
         {
           "path": "arithmetic/COLLATZ_VARIATIONS.md",
-          "sha256": "53aa82715344b2f9582645adacb73e670182e6cee1895119955dbf2562fd8c82",
+          "sha256": "490ec8299bfbd124a5be28671ce7dd612d4172c5f935778106e9ba68f9e6859a",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-COMMON-EXTENSION",
             "ARITH-COLLATZ-ANCESTOR-TRANSFER",
             "ARITH-COLLATZ-BLOCK-TAIL",
+            "ARITH-COLLATZ-ALIGNED-FAILURE",
             "ARITH-COLLATZ-GROWING-VARIATIONS"
           ],
           "dependencies": [
@@ -1043457,19 +1043523,29 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Proposition (block tail).** Uniformly for \\(L\\ge2\\) and integers",
+              "locator": "Proposition (block tail).** Uniformly for integers \\(L\\ge2,\\ t\\ge0\\),",
               "kind": "proposition",
-              "line": 216,
-              "title": "Proposition (block tail).** Uniformly for \\(L\\ge2\\) and integers",
+              "line": 209,
+              "title": "Proposition (block tail).** Uniformly for integers \\(L\\ge2,\\ t\\ge0\\),",
               "nodes": [
                 "ARITH-COLLATZ-BLOCK-TAIL"
               ],
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Corollary (aligned failure).** In a complete binary prefix interval",
+              "kind": "corollary",
+              "line": 392,
+              "title": "Corollary (aligned failure).** In a complete binary prefix interval",
+              "nodes": [
+                "ARITH-COLLATZ-ALIGNED-FAILURE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Corollary (growing aligned blocks).** Fix \\(P,b\\) as above. There",
               "kind": "corollary",
-              "line": 292,
+              "line": 422,
               "title": "Corollary (growing aligned blocks).** Fix \\(P,b\\) as above. There",
               "nodes": [
                 "ARITH-COLLATZ-GROWING-VARIATIONS"
@@ -1043477,27 +1043553,28 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Simultaneous extension and transfer of counts to binary patterns. External estimates used for the density and growing-width conclusions."
+          "explanation": "Binary extensions, transfer of ancestor counts, sharp merger tail order and aligned deadlines. Direct intercept proof and audit of the stopped-sum proof."
         },
         {
           "path": "arithmetic/verify_collatz_variations.py",
-          "sha256": "d0f92d12c6ae3b64ba4ba02966832bc58e6b726aafbde16b857e2a2a213ecf7f",
+          "sha256": "3b61762e459d351467ecf775d2e6b62b2bd66b1f5af6f9a1634685588b5c9589",
           "role": "evidence",
           "claims": [
             "ARITH-COLLATZ-COMMON-EXTENSION",
             "ARITH-COLLATZ-ANCESTOR-TRANSFER",
             "ARITH-COLLATZ-BLOCK-TAIL",
+            "ARITH-COLLATZ-ALIGNED-FAILURE",
             "ARITH-COLLATZ-GROWING-VARIATIONS"
           ],
           "dependencies": [],
           "gaps": [],
           "unmapped_statements": [],
           "statements": [],
-          "explanation": "Finite examples of forced counts, mergers and target completion."
+          "explanation": "Finite examples, exact active-class substitution, sorted canonical offsets, and aligned walk comparison."
         },
         {
           "path": "arithmetic/COLLATZ_DANGLING_BITS.md",
-          "sha256": "b1fdb09d406d1e22a230ba424456422829a1762aec6b2618d4dfef02e8587e94",
+          "sha256": "94a92a2f5876c7e82ae00f18b5540155706d9f898678a96fa82b1542091755f7",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-SIMULTANEOUS-DESCENT",
@@ -1043507,7 +1043584,7 @@
           ],
           "dependencies": [
             "ARITH-COLLATZ-PRESCRIBED-ENDS",
-            "ARITH-COLLATZ-BLOCK-TAIL"
+            "ARITH-COLLATZ-ALIGNED-FAILURE"
           ],
           "gaps": [],
           "unmapped_statements": [],
