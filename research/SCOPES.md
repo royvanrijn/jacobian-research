@@ -62248,7 +62248,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The nonadditive packing passes the original size and overlap tests but lies outside the new window.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The same family can be required to have induced matchings at every labelled vertex. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -96169,6 +96169,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written implication under V_2. Finite checks of transformed determinants and fixed-entry gap identities only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-CROSSED-SUM-RADICAL
+
+[A radical lower bound for two representations and a crossed sum](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, for positive U+B=T=V+C<=X with gcd(T,U,V)=1 and F=U+V, off one fixed proper algebraic set in (U/T,V/T) per epsilon, gcd(T,U) gcd(T,V) gcd(U,V) rad(TUBVCF) is at least a constant times T^2 F X^(-epsilon). No comparability assumption on the summands.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite tests of rational charts, residual determinants and six-letter inequalities only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-THREE-LINKED-SUMS
+
+[The square-root exponent for three linked square-full sums](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, ordered positive U+B=T=V+C<=X with gcd(T,U,V)=1 and all six letters U,B,T,V,C,U+V square-full number X^(1/2+o(1)) with the diagonal included. Without primitivity the upper bound is O_epsilon(X^(1/2+epsilon) Z^(1/3)) for Z_0<=Z as defined in (24). Matching valuation-one labels under (17) have Z_0=1 after scaling by the least common square. No matching lower bound for distinct representations is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite tests of rational charts, residual determinants and six-letter inequalities only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION
+
+[Induced matchings and radical bounds on forms across different representations](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Under V_2, failure of every power-saving square-full tail would force the families of (13)–(15) with each entire labelled vertex an induced matching for square-full signed sums. For any prescribed fixed finite list of squarefree homogeneous forms as in (22) the family can be chosen with the stated radical bounds outside both supports. This excludes every prescribed finite list of fixed nonzero integer weights on the two signed inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using V_2. Finite tests of two rational maps and six-letter inequalities only. No independent review, formal proof or priority claim.
 
 ### Supporting statements and targets
 

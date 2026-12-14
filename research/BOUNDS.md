@@ -1176,6 +1176,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-SQUAREFULL-DIAGONAL-TAIL | proved | least representatives with H<=X and W>Z | geometric truncated Vojta, X>=2, 1<=Z<=X | upper: O_epsilon(X^epsilon sqrt(X/Z)) |  |
 | ARITH-SQUAREFULL-TWO-FACTOR-SECANT | proved | least representatives with H<=X and W comparable to X^(3/5) | V_2, X>=2 | upper: O_epsilon(X^(2/5+epsilon)) |  |
 | ARITH-ABC-TWO-COORDINATE-RADICAL-COUNT | proved | ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda | 0<lambda<=1 | upper: O_epsilon(X^epsilon) |  |
+| ARITH-SQUAREFULL-THREE-LINKED-SUMS | proved | ordered configurations of three linked square-full sums including the diagonal | V_2, T<=X with X>=2, gcd(T,U,V)=1 | upper: O_epsilon(X^(1/2+epsilon)) |  |
+| ARITH-SQUAREFULL-THREE-LINKED-SUMS | proved | ordered configurations of three linked square-full sums with a common scale | V_2, full target at most X, X>=2 and 1<=Z with Z_0<=Z as in (24) | upper: O_epsilon(X^(1/2+epsilon) Z^(1/3)) |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |

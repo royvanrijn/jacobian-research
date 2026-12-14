@@ -9,6 +9,9 @@ products of cube factors near the square root of the height.
 [Keeping prime powers in the determinant](#charging-the-radical-of-the-remaining-determinant)
 forces dense sets of replacements in all three orientations with
 almost all of each normalized short gap supported on new primes.
+The [crossed sum estimate](#a-crossed-sum-from-two-fractions)
+counts three linked sums and excludes extra triangles from the
+remaining family after thinning.
 **The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
@@ -592,6 +595,490 @@ For three indices these are exactly four and seven. Importing
 that linear forms inequality would restore the three-coordinate
 input at this step.
 
+### A crossed sum from two fractions
+
+Suppose
+\[
+   U+B=T=V+C,\qquad F=U+V,\qquad
+   (U,T)=(V,T)=(U,V)=1,                                         \tag{17}
+\]
+with positive integers \(U,B,V,C,T\) and \(T\le X\).
+This combines the first summand of one representation with the
+second summand of the other, when the two ordered pairs are
+\((U,B),(C,V)\). Write
+\[
+ \mathcal R=\operatorname{rad}(TUBVC),\qquad
+ R_0(N)=\prod_{\substack{p\mid N\\p\nmid\mathcal R}}p .
+\]
+Under \(\mathrm V_2\), for each \(\epsilon>0\), outside one fixed
+proper algebraic set in \((U/T,V/T)\),
+\[
+                \mathcal R R_0(F)
+           \gg_\epsilon X^{-\epsilon} T^2 F.                    \tag{18}
+\]
+There is no lower bound on the sizes of the individual summands.
+In particular, small \(F/T\) makes the test against six square-full
+entries stronger.
+
+The two fractions to compare are
+\[
+                  s=\frac{T^2}{V^2},\qquad r=\frac{TF}{BV}.
+\]
+The two new differences factor through the *same* sum,
+\[
+                 T^2-V^2=C(T+V),\qquad TF-BV=U(T+V).
+\]
+The first fraction is reduced. In the second the content is
+\(g=(B,F)\), since \((T,BV)=(F,V)=1\). Also \(g\mid T+V\).
+The height product is \(T^3 F/g\) and the joint radical divides
+\[
+            \mathcal R R_0(F)\,(T+V)/g .
+\]
+Indeed every prime outside the six letters must divide the
+second reduced difference if it divides the first difference,
+as \(g\) is supported on the six letters. Equivalently, every
+prime of \(T+V\) removed by dividing by \(g\) is already paid.
+This cancellation is needed even for primitive representations.
+
+For \(x=U/T,\ y=V/T\), we have \(s=1/y^2\) and
+\(r=(x+y)/(y(1-x))\), with \(x=y(r-1)/(ry+1)\). Hence the map
+is dominant. Invert both fractions to enter \((0,1)\). Their
+heights are \(O(X^2)\), so the pulled-back product bound with
+sufficiently small tolerance proves (18) by \(T+V\le 2T\).
+In the other orientation one could square \(U/V\), but that
+would spend the height of the smaller summands when both are
+short.
+
+### A square-root count for three linked sums
+
+Under \(\mathrm V_2\), the number of ordered configurations (17)
+with **all six letters square-full** is
+\[
+                         O_\epsilon(X^{1/2+\epsilon}).          \tag{19}
+\]
+This includes the diagonal \((U,B)=(C,V)\) when applicable.
+The full unbounded-dimension pointwise estimate would bound even
+the number of pairs before testing the crossed sum. Here the
+sixth letter is essential to the argument. For a nondiagonal
+example, all three sums
+\[
+  2209+41472=43681=36481+7200,\qquad 2209+7200=9409
+\]
+are primitive. Here \(41472=2\cdot144^2\) and
+\(7200=2\cdot60^2\) are square-full, and the other four
+entries are squares. The diagonal already supplies
+\(\gg\sqrt X\) configurations from primitive Pythagorean
+triples. Indeed take coprime \(m>n>0\) of opposite parity with
+\(m^2+n^2\le\sqrt X\), and square the three Pythagorean entries.
+For a direct lower bound use \(m\) even in \((R,2R]\), \(n\)
+odd in \((0,R]\), \(R=\lfloor X^{1/4}/3\rfloor\).
+Of the \(R^2/4+O(R)\) choices the ones with a common odd divisor
+cost at most \((R^2/4)\sum_{j\ge3} j^{-2}+O(R\log(2R))\)
+by summing over odd divisors at most \(R\). The sum is below
+one and \(m,n\) are recovered from the hypotenuse and odd leg.
+Thus the exponent in (19) is sharp with the diagonal included.
+[Joint primitivity alone](#removing-all-pairwise-primitivity-assumptions)
+gives the same exponent. We give the short proof first because
+its two fractions also work for signed crossed sums.
+
+More generally take any ordered pairwise coprime squarefree
+\(d_1,d_2,d_3\) and \(d=d_1d_2d_3\). Require \(d^2T\le X\)
+and assign labels \(d_1,d_2,d_3\) respectively to
+\[
+                   (U,C),\qquad (B,V),\qquad (T,F).
+\]
+The label of a letter \(n\) must be exactly the product \(e_n\)
+of its valuation-one primes. Then (19) holds **summed over the
+labels**. This counts triangles of least representatives with
+matching labels. For general square-full triples with different
+common multipliers no such identification is being made.
+
+To prove this, write \(n=e_n b_n^3 r_n^2\) as in the least
+representative construction and put \(\mathcal B=\prod_n b_n\)
+over the six occurrences, including repeats. Away from the
+primes of \(d\) the radical of a letter divides \(b_n r_n\).
+Consequently
+\[
+ \mathcal R R_0(F)\le d\prod_n b_n r_n
+       =\sqrt{\frac{T U B V C F}{\mathcal B}} .
+\]
+The cancellation uses \(\prod_n e_n=d^2\).
+Off the polynomial, squaring (18) with a smaller tolerance gives
+\[
+       \mathcal B\frac{T}{U}\ll_\epsilon X^\epsilon,\qquad
+       \mathcal B\frac{T}{V}\ll_\epsilon X^\epsilon,\qquad
+       \mathcal B\frac{T}{B},\
+       \mathcal B\frac{T}{C}\ll_\epsilon X^\epsilon.             \tag{20}
+\]
+Indeed \(\mathcal B T^3 F\ll X^\epsilon U B V C\), and
+\(U,V\le F\), while \(U,B,V,C\le T\). This forces both
+small residual cube factors and comparable sizes up to subpower
+losses for this part of the count.
+
+There are \(O(\sqrt X)\) choices for the square-full target
+\(d^2T\) by summing \(\sqrt X/y^{3/2}\) over its cube factor.
+It leaves divisor choices for \(d\) and its labels. By (20)
+the four \(b\)'s of the two representations cost \(X^{o(1)}\)
+in the sense of an arbitrary exponent allowance, taking the
+tolerance sufficiently small at the start. Fixing them gives at
+most \(X^{o(1)}\) representations. To see this for
+\(A l^2+D m^2=T\), the two terms being coprime, \(l/m\)
+is one of \(O(2^{\omega(T)})\) square roots of \(-D/A\bmod T\).
+In the same residue class \(T\mid lm'-l'm\), while each
+cross product is positive and less than or equal to \(T\).
+The determinant vanishes and the fixed sum fixes the scale.
+
+On the exceptional polynomial each first row allows boundedly
+many second rows, except at finitely many first coordinates.
+Indeed each root in \(V/T\) fixes \(V,C\), and a fixed
+\(U/T\) in lowest terms fixes the entire first row, its labels
+and \(T\). The latter exceptions have bounded size. All first
+rows together cost \(O_\epsilon(X^{1/2+\epsilon})\) by the
+[conic and pair estimate](#the-critical-window-for-two-factors).
+This last argument still allows the exceptional rows to
+contribute at the square-root scale. In particular (20) holds
+only outside the exceptional polynomial.
+
+### Removing all pairwise primitivity assumptions
+
+Under \(\mathrm V_2\), (19) holds for all six positive square-full
+letters subject only to
+\[
+           U+B=T=V+C\le X,\quad F=U+V,\quad (T,U,V)=1.
+\]
+For example \(1944+81=2025=800+1225\) and \(1944+800=2744\)
+have three pairwise gcds \(81,25,8\) among \(T,U,V\).
+The diagonal lower bound still applies. There is also a version
+[allowing a common scale](#what-a-common-scale-costs).
+
+First consider the radical inequality, without square-fullness.
+Set
+\[
+   l=(T,U),\quad k=(T,V),\quad j=(U,V),\qquad G_0=lkj.
+\]
+These gcds are pairwise coprime. Off a fixed proper algebraic set
+in \(U/T,V/T\) per tolerance, we claim
+\[
+        T^2 F\ll_\epsilon X^\epsilon G_0\operatorname{rad}(TUBVCF).
+                                                                    \tag{23}
+\]
+When \(k=1\) even the original two fractions suffice. The second
+content is \(ljg_*\) with \(g_*=(B/l,F/j)\mid T+V\). Cancel
+\(l\) between \(T,B\) and \(j\) between \(F,V\) to see this.
+Since \(lj\mid U\), the extra support costs only \((T+V)/g_*\)
+as in (18). But for \(k>1\) the first height already loses
+\(k^2\). The following comparison treats the three gcds together.
+
+**A global form of (12).** For \(0<z'<z<1\) replace the left
+side of (12) by
+\[
+                  \delta=\frac{z-z'}{z(1-z')}.
+\]
+This holds without a dyadic restriction, with a possibly different
+fixed exceptional polynomial. Indeed use the same maps \(\phi_n\)
+without reflection. Discard at most two indices to ensure
+\(1-\phi_n(z),1-\phi_n(z')\gg_M1\) for the others, using disjoint
+neighborhoods of their distinct maxima. The product estimate for
+the \(h_n\)'s still gives \(h_n\ll_M X^{4/(M-2)}\) for some
+remaining index, using \(M>2\). For \(t=\phi_n(z),t'=\phi_n(z')\),
+\[
+ \frac{|t-t'|}{\max(t,t')}
+ \le n\frac{z-z'}z+\frac{z-z'}{1-z'}\le(n+1)\delta .
+\]
+In fact after dividing both values by the coefficient of \(z^n(1-z)\) in \(\phi_n\)
+times \(z^n(1-z')\), they become \((1-z)/(1-z')\) and
+\((z'/z)^n\), whose relative difference is at most one minus
+the smaller. In the proof of (12) the two heights now have product
+\(\gg_M (CC')^2\max(t,t')/(G_n g_n)\), and
+\(D_n=CC'|t-t'|\). Thus the same cancellation of \(G_n\) and
+the determinant gives
+\(cc' K(E_n)\ll_{M,\eta} X^\eta\delta\operatorname{lcm}(L,L')h_n\).
+Use \(K(E)\ll_M h_n K(E_n)\) and take \(8/(M-2)+\eta<\epsilon\).
+This explains the uniformity near different marks.
+
+**The two triples of differences of squares.** Assume \(U>V\),
+interchanging the two representations if necessary. Include
+\(U=V\) in the exceptional set. Put
+\[
+ P=T^2-U^2,\quad Q=U^2-V^2,\quad S=T^2-V^2,\qquad D=(P,Q).
+\]
+Use the two rows
+\[
+       (P,Q,S)/D,\qquad (V^2P,T^2Q,U^2S)/(D G_0^2).
+\]
+They are primitive. At a prime dividing just two of \(T,U,V\),
+say \(T,U\), the differences \(Q,S\) are units and \(P\)
+contains \(l^2\). The second content there has exactly the order
+of \(l^2\). The other pairs are identical by permutation. At
+primes dividing at most one entry the extra content is trivial,
+since if one entry vanishes modulo the prime, the other two
+are units and two differences are units. In particular \((D,G_0)=1\).
+
+Write \(\Delta_*,G_*\) for the determinant and product of matching
+gcds of these two primitive rows. Then
+\[
+ \Delta_*=\frac{PQS}{D^2 G_0^2},\qquad
+ G_*=\frac{PQS}{D^3 G_0^2},\qquad E_*=\Delta_*/G_*=D.
+\]
+For example the first matching gcd is \(P/(Dl^2)\) because
+\(V^2/(k^2j^2)\) is integral and coprime to \(l\).
+The two fractions are \(z=P/S,\ z'=zV^2/U^2\).
+They determine \(V^2/U^2=z'/z\) and
+\(U^2/T^2=(1-z)/(1-z')\), so the map is dominant.
+Here \(\delta=S/T^2\). The global estimate with heights bounded
+by \(X^4\), reducing its tolerance, yields
+\[
+ \frac{T^2 U^2 S}{G_0^2}
+  \ll_\epsilon X^\epsilon D\,\operatorname{lcm}(L,L') R(D).
+\]
+The residual determinant is essential. Ordinary product heights
+alone would leave \(D^2\) on the right in place of \(D R(D)\).
+
+Set \(N=TUBVCF\) and \(A=(T+U)(T+V)(U-V)\).
+Every prime in \(\operatorname{lcm}(L,L') R(D)\) divides \(NA\).
+Moreover
+\[
+                  D\operatorname{rad}(NA)\le 2A\operatorname{rad}(N).
+\]
+For odd \(p^e\Vert D\), the three entries are units congruent
+up to signs modulo \(p^e\). Unless \(p^e\) divides \(T+U\)
+or \(T+V\), we have \(U\equiv T\equiv V\bmod p^e\). If \(p\nmid N\),
+all three auxiliary factors vanish, paying also for the radical.
+At 2 all three entries are odd if \(2\mid D\). For \(e\ge3\)
+the signs are determined modulo \(2^{e-1}\), since of a sum
+and difference of two odd integers one has order exactly one.
+For \(e\le2\) evenness suffices. This proves the estimate.
+We can also cancel one power of \(G_0\). In \(A\), the three
+factors contain \(l,k,j\) respectively, on old support coprime
+to \(D\). The same proof therefore gives the stronger bound
+\(D\operatorname{rad}(NA)\le 2(A/G_0)\operatorname{rad}(N)\).
+Finally
+\[
+   \frac{T^2 U^2 S}{A}
+    =\frac{T^2 U^2(T-V)}{(T+U)(U-V)}
+    \ge T^2 U/2\ge T^2 F/4
+\]
+since \(U(T-V)\ge T(U-V)\). This proves (23).
+
+### What a common scale costs
+
+For arbitrary positive square-full letters write
+\(m=(T,U,V)\), and divide **all six** by \(m\). In this
+paragraph \(T,U,V,B,C,F\) denote the divided letters, so
+\(mT\le X\). Define \(G_0,N\) as in (23), and let
+\[
+    Z_0=\prod_{p:\ v_p(N)<2+2v_p(G_0),\ p\mid N}p.
+\]
+For every \(Z\ge1\) the number of ordered configurations with
+\(Z_0\le Z\) is
+\[
+                \ll_\epsilon X^{1/2+\epsilon} Z^{1/3}.           \tag{24}
+\]
+In particular \(m=1\) suffices for the square-root exponent,
+as does square-fullness of all six divided letters. Matching
+valuation-one labels in (17) also have \(Z_0=1\).
+
+Indeed if \(p^e\Vert G_0\), three letters contain \(p^e\),
+so \(v_p(N)-2-2e\ge e-2\). At every prime of \(N\) the
+deficit is at most one, and can occur only at a single
+valuation one away from \(G_0\), or three valuations one
+at a prime of \(G_0\) with no further contribution. Thus
+\(Z_0\mid\operatorname{rad}(m)\). For each divided letter \(n\)
+let \(b(n)\) be the product of primes **outside** \(mG_0\)
+at which it has odd valuation. Such valuations are at least
+three. The same local calculation gives
+\[
+ \prod_n b(n)\le\frac{Z_0 N}{(G_0\operatorname{rad}(N))^2}
+                 \ll_\epsilon Z X^\epsilon
+\]
+off the polynomial, by (23) and \(N\le T^4 F^2\).
+This isolates the cost of primes exposed by division. In
+particular, square-fullness before division cannot be used to
+discard \(Z_0\). For example the full data \((T,U,V)=(108,36,36)\)
+and \((144,108,108)\) before division both have \(m=36\).
+At 3 their divided data give respectively a single valuation
+one and three valuations one, both with \(Z_0>1\).
+
+Choose the cheapest completion in the following table, using
+the product of the two indicated \(b\)'s. The three pairs
+partition the six letters, so the cost is
+\(\ll_\epsilon Z^{1/3} X^\epsilon\).
+
+| Known row | Two letters to determine | Equation |
+|---|---|---|
+| \(U+B=T\) | \(V,F\) | \(F-V=U\) |
+| \(V+C=T\) | \(U,B\) | \(U+B=T\) |
+| \(U+V=F\) | \(T,C\) | \(T-C=V\) |
+
+Count the **full** known row by \(A(2X)\ll_\epsilon X^{1/2+\epsilon}\)
+from the [two-factor count](#the-critical-window-for-two-factors).
+There are divisor choices for \(m\). Two of \(T,U,V\) are
+now known, so all three factors of \(G_0\) have only divisor
+choices. Enumerate the two \(b\)'s by their product bound,
+with a logarithmic loss absorbed in epsilon (one can cap their
+product at \(4X^2\)). They determine the squarefree parts of
+the two missing letters up to divisor choices on \(mG_0\).
+Their gcd divides the known right side. Divide by it to make
+the two terms coprime, adjusting squarefree parts by parity.
+
+The modular root argument after (20) handles a sum. For a
+difference \(A_1 x^2-A_2 y^2=M>0\), split \(y\) dyadically
+and fix the root \(x/y\bmod M\), with one class if \(M=1\).
+In a common class \(M\mid xy'-x'y\), but
+\[
+  |xy'-x'y|=\frac{M|y'^2-y^2|}{A_1(xy'+x'y)}
+       \le \frac{M|y'^2-y^2|}{2yy'}< M .
+\]
+Thus the solutions agree. The last letter is fixed by addition.
+All divisor and dyadic losses are absorbed by reducing tolerances.
+
+On the exceptional polynomial, fix the full row \(mU+mB=mT\)
+first. Except at finitely many values of \(U/T\), there are
+boundedly many \(V/T\), each determining the rest. On the
+finitely many vertical lines count the full second row first
+and use the given \(U/T\). Both counts are covered by \(A(X)\).
+This proves (24), including \(U=V\). Removing \(Z^{1/3}\)
+for unrestricted common scales remains open by this argument.
+
+### Induced matchings in every direction
+
+The family in (13)–(15) can be required to have an additional
+property on **each entire vertex**, beyond its small bins.
+Hold the labelled entry \(a_k\) fixed. Write the signed equation
+as \(U+B=T\), where \(T=q_k\) and \(U,B\) are the other two
+reduced entries with fixed signs. For a different row at that
+vertex write \(C+V=T\), with \(V\) in the role of \(B\).
+Then
+\[
+ R_0(U+V)\ge X^{1-2\lambda-\beta_k/2-o(1)},\qquad
+                 d^2|U+V|\ \text{is not square-full}.          \tag{21}
+\]
+Thus, among the left and right entries at this vertex, the
+only pairs producing a square-full absolute signed sum are the
+original matched pairs. The forbidden third value need not
+belong to any of the selected dictionaries. In particular,
+in the three-partite graph with one vertex per labelled entry
+and three edges per row, every triangle is one of the selected
+rows. Any other triangle would cross two rows meeting at one
+vertex and its opposite edge would supply the forbidden sum.
+
+First color primes independently with three colors, retaining a
+row if every prime of \(q_i\) has color \(i\) for all \(i\).
+The expected retained proportion is at least \(X^{-o(1)}\) by
+the divisor bound, as in the
+[role coloring argument](ABC_OCCURRENCE_INDUCED_ADDITIVE_MATCHINGS.md#extracting-an-exact-induced-matching-under-all-three-caps).
+This ensures \((U,V)=1\) even for a crossed pair. Use (17)–(18)
+with signed inputs, retaining the exact lower bound on the
+heights
+\[
+  \max(T,|V|)^2\max(|TF|,|BV|)/g,\qquad F=U+V .
+\]
+The common extra factor is \(|T+V|/g\). Negative rational
+coordinates or those above 1 are brought into \((0,1)\) by a
+fixed permutation of the three marks on each of finitely many
+charts. These preserve the support and change the height by
+at most a factor of two. Degenerate
+coordinates are excluded. In this application \(|U|,|V|,T,|B|,|C|\)
+are \(X^{h+o(1)}\) with \(h=1-2\lambda\ge1/2\),
+so \(U=\pm V\) and \(T=\pm V\) are impossible by coprimality.
+Since \(|BV|=X^{2h+o(1)}\), the product of heights is at least
+\(X^{4h-o(1)}/g\). The extra support is at most \(X^{h+o(1)}/g\).
+Hence \(\mathcal R R_0(F)\ge X^{3h-o(1)}\).
+But
+\[
+ \mathcal R=\operatorname{lcm}(L,L')
+       \le LL'/\operatorname{rad}(a_k)
+       \le X^{2h+\beta_k/2+o(1)}
+\]
+by (8) and the vertex calculation. This proves the radical
+bound off the exceptional set. Since \(\beta_k\le 3/10<h\),
+it exceeds \(\sqrt{|F|}\) by a fixed power. All primes of \(d\)
+already divide \(\mathcal R\), so square-fullness after
+multiplication by \(d^2\) is impossible.
+
+For the simultaneous assertion, make the coloring and the
+exceptional-set deletions **before** the pruning in (13)–(15).
+Each change of orientation from the two original fractions to
+\((U/T,V/T)\) is a product of invertible fractional linear
+maps. Pull back all the exceptional polynomials, include their
+transposes, and use the same bounded-degree graph coloring as
+for (1), with the diagonal of identical rows ignored. The
+number of colors is fixed at each tolerance. Taking the heights
+large enough at successive tolerances preserves the exponent
+and the entire pruning proof. This order matters, since a
+thinning after pruning could destroy a short group.
+
+### Other forms in the crossed entries
+
+For any fixed finite list of squarefree integral homogeneous
+binary forms \(P\) of positive degrees \(m\), nonzero at
+\((0,1),(1,0),(1,1)\), the same family can satisfy
+\[
+      P(U,V)\ne0,\qquad
+      R_0(P(U,V))\ge X^{m h-\beta_k/2-o(1)}                    \tag{22}
+\]
+for every crossed pair as above. Here radicals use absolute
+values. In particular **any fixed finite list of nonzero
+integer weights** on the two signed inputs is allowed in
+the square-full exclusion, including opposite weights. The
+equal and opposite case uses the separate factor \(U-V\)
+below. The conclusion concerns different rows.
+
+Use a polynomial \(f\in\mathbb Q[z]\) of degree \(D\) with
+critical values in \(\{0,1\}\), mapping the roots of \(P(z,1)\)
+and \(0,1\) to \(0,1\). This is the rational-line case of
+[Belyi's theorem with prescribed marks, Vojta, Theorem 31.1](sources/vojta-diophantine-approximation-nevanlinna-cime.pdf#page=107).
+For completeness, start with the finite Galois-stable set of
+finite marks. If it has \(r>0\) irrational elements, compose
+with the monic product of their linear factors and replace the
+set by its image together with all finite critical values of
+that polynomial. The new set has at most \(r-1\) irrational
+elements. Once all are rational, send the extremes to 0 and 1
+by an affine map (a singleton can just be sent to 0). For any interior point \(a/(a+b)\), with
+positive integers \(a,b\), use \(z^a(1-z)^b\) divided by its
+maximum on \([0,1]\). This maps both endpoints to 0 and the
+chosen point to 1, reducing the size and keeping all previous
+critical values among the tracked marks. This gives \(f\).
+The two fibres of \(0,1\) together contain \(D+1\) distinct
+finite roots, since their total multiplicity loss is the
+degree \(D-1\) of the derivative.
+
+Apply \(\mathrm V_2\) to
+\[
+               f(U/V),\qquad \frac{BV}{CU}.
+\]
+The chart is dominant. Before \(f\), \(s=x/y\) and
+\(r=(1-x)/(s(1-y))\) recover
+\(y=(1-rs)/(s(1-r))\) and \(x=sy\).
+Include failures of the charts and the finitely many forbidden
+values of \(U/V\) among the exceptional polynomials. The first
+height is \(X^{Dh+o(1)}\) by coprimality, since the denominator
+of a degree \(D\) polynomial at \(U/V\) is \(|V|^D\) up to
+bounded factors. The second height is \(X^{2h+o(1)}/g_0\),
+where \(g_0=(B,C)\mid U-V\). Its difference has numerator
+\(T(V-U)/g_0\). The two supports together cost at most
+\[
+ \ll_f \mathcal R\,\frac{|U-V|}{g_0}\,
+             R_0(P(U,V))\,X^{(D-1-m)h+o(1)} .
+\]
+Indeed the \(D+1\) roots account for the two letters \(U,U-V\),
+the \(m\) roots of \(P\), and a remaining rational form of
+degree \(D-1-m\) after clearing fixed denominators. The factor
+removed from \(U-V\) has old support. Comparing proves (22).
+For \(U-V\) itself simply use \(f(z)=z\), retaining
+\(R_0(U-V)\) in place of \(|U-V|/g_0\). Here \(g_0=1\)
+by the role coloring. This gives (22) for \(U-V\) as well.
+A constant multiple cannot remove any primes, and
+\(mh-\beta_k/2>mh/2\), proving the exclusion even after the
+fixed weights and the common square.
+
+These are restrictions on occupancy. Triangle exclusion alone
+does not give a contradiction by elementary degree counting.
+In the balanced case the three parts each have size
+\(X^{5/12+o(1)}\), whereas the number of selected rows is
+\(X^{1/2+o(1)}\), far below the product of two part sizes.
+Proving a power saving for the remaining families is open.
+
 ## Why reweighting cannot supply the missing saving
 
 For any probabilities \(\pi_z\) on a family passing test 3 put
@@ -715,6 +1202,38 @@ solubility at unrestricted height nor separation within each
 fibre provides that estimate.
 
 ## Exact controls
+
+For (17)–(22) the same determinant checker tests both rational
+comparisons using integer arithmetic, with \(2\le T\le40\),
+\(1\le |U|,|V|\le40\), the three coprimalities in (17)
+and \(U\ne -V,\ T\ne -V\). It skips the second chart for
+\(U=V\) and uses \(f(z)=z^2\) otherwise. In 67,710 signed cases
+the first chart required \(g>1\) on 23,810, including the need
+to remove old support. There were 33,816 opposite-sign inputs.
+For positive (17), 2,630 cases had \(F>T\) and 489 cases had
+matching labels. The labelled radical inequality was tested also
+on the nondiagonal example following (19). For \(k=1\) the checker
+also forms the square-full integers through 4000 by their
+valuations and joins all positive representations for \(T\le2000\)
+with \((V,T)=1\) and square-full \(F\). Of 86 configurations,
+two had \(l>1\), 27 had \(j>1\), and one had both. It checks
+the content and the local radical bound retaining a factor
+\(p^{1/6}\) per odd valuation. At \(p^e\Vert lj\), three
+orders at least \(e\ge2\) give
+\(3(e/2-\mathbf1_{e\ {\rm odd}}/6)\ge e+1\).
+
+For (23) the checker uses all \(1\le V<U<T\le72\) with
+\((T,U,V)=1\). Among 50,227 cases, 28,135 had \(D>1\) and
+365 had all three pairwise gcds greater than one. The bound
+\(D R(D)\operatorname{lcm}(L,L')G_0\le 2A\operatorname{rad}(N)\)
+passed throughout, whereas replacing \(D R(D)\) by \(D^2\)
+failed 3,653 times. This tests that particular cancellation,
+without ruling out a different proof. For (24) it enumerates
+all 840 ordered square-full configurations with full target
+at most 2500. There were 740 with \(m>1\), 78 with \(Z_0>1\),
+48 single and 30 triple deficit incidences, and two with
+\(m=1\) and all three pairwise gcds nontrivial. These computations
+verify identities and inequalities on finite inputs only.
 
 For (12) and (14) run the
 [determinant checker](verify_abc_diagonal.py) with

@@ -200,6 +200,186 @@ def check_maps(cap=20):
     print("map comparisons, double-root cost needed, role-compatible:", count, repeated, colored)
 
 
+def check_crossed(cap=40):
+    """Compare support and height via the signed, reduced rational maps."""
+    signed = cancellation = large = opposite = label_matches = 0
+    for T in range(2, cap+1):
+        choices = [z for z in range(-cap, cap+1) if z and gcd(z, T) == 1]
+        for U in choices:
+            for V in choices:
+                if gcd(U, V) != 1 or U == -V or T == -V:
+                    continue
+                B, C, F = T-U, T-V, U+V
+                g = gcd(B, F)
+                assert gcd(T*F, B*V) == g and (T+V) % g == 0
+                assert T*T-V*V == C*(T+V)
+                assert T*F-B*V == U*(T+V)
+                # Independent reductions, including negative denominators.
+                height, support = 1, 1
+                for a, b in ((T*T, V*V), (T*F, B*V)):
+                    a, b = a//gcd(a, b), b//gcd(a, b)
+                    assert a*b*(a-b)
+                    height *= max(abs(a), abs(b))
+                    support = lcm(support, rad(abs(a)), rad(abs(b)), rad(abs(a-b)))
+                assert height*g == max(T, abs(V))**2*max(abs(T*F), abs(B*V))
+                old = lcm(*(rad(abs(n)) for n in (T, U, B, V, C)))
+                six = lcm(old, rad(abs(F)))
+                assert (six*(abs(T+V)//g)) % support == 0
+                # Recover x from y and the signed second ratio.
+                p, q = T*F//g, B*V//g
+                assert p*V+q*T and U*(p*V+q*T) == T*V*(p-q)
+                signed += 1
+                cancellation += g > 1
+                opposite += U*V < 0
+                if U != V:
+                    # Second chart and one extra polynomial mark, f(z)=z^2.
+                    g0 = gcd(B, C)
+                    assert (U-V) % g0 == 0 and gcd(B*V, C*U) == g0
+                    a, b = B*V//g0, C*U//g0
+                    assert a-b == T*((V-U)//g0)
+                    assert U*(b-a) and V*U*(b-a) == T*(b*V-a*U)
+                    support2 = lcm(rad(abs(U)), rad(abs(V)), rad(abs(U-V)),
+                                   rad(abs(U+V)), rad(abs(a)), rad(abs(b)), rad(abs(a-b)))
+                    assert (six*(abs(U-V)//g0)) % support2 == 0
+                if min(U, V, B, C) <= 0:
+                    continue
+                assert height*g == T**3*F
+                large += F > T
+                letters = (U, C, B, V, T, F)
+                labels = [prod(p for p, e in factors(n) if e == 1) for n in letters]
+                if labels[::2] != labels[1::2]:
+                    continue
+                label_matches += 1
+                d = prod(labels[::2])
+                cubes = prod(prod(p for p, e in factors(n) if e >= 3 and e % 2)
+                             for n in letters)
+                assert six**2*cubes <= prod(letters)
+                assert all(all(e >= 2 for p, e in factors(d*d*n)) for n in letters)
+    T, U, V = 209**2, 47**2, 2*60**2
+    B, C, F = T-U, T-V, U+V
+    assert (B, C, F) == (2*144**2, 191**2, 97**2) and U != C
+    assert gcd(U, V) == gcd(U, T) == gcd(V, T) == 1
+    letters = (U, C, B, V, T, F)
+    assert all(e >= 2 for n in letters for _, e in factors(n))
+    six = lcm(*(rad(n) for n in letters))
+    cubes = prod(prod(p for p, e in factors(n) if e % 2) for n in letters)
+    assert six**2*cubes <= prod(letters)
+    counts = signed, cancellation, opposite, large, label_matches
+    assert min(counts) > 0
+    print("crossed cases, g>1, opposite signs, positive F>T, matched labels:", *counts)
+
+
+def check_one_primitive(cap=2000):
+    # Build square-full terms from their exact prime valuations.
+    sf = {n: prod(p for p, e in factors(n) if e % 2)
+          for n in range(1, 2*cap+1) if all(e >= 2 for p, e in factors(n))}
+    count = shared = common = both = 0
+    for T in sf:
+        if T > cap:
+            break
+        terms = [v for v in sf if T-v in sf]
+        for V in terms:
+            if gcd(T, V) != 1:
+                continue
+            for U in terms:
+                B, C, F = T-U, T-V, U+V
+                if F not in sf:
+                    continue
+                l, j = gcd(T, U), gcd(V, U)
+                g = gcd(B//l, F//j)
+                assert gcd(T*F, B*V) == l*j*g and (T+V) % g == U % (l*j) == 0
+                letters = T, U, B, V, C, F
+                R = lcm(*(rad(n) for n in letters))
+                assert (l*j*R)**6*prod(sf[n] for n in letters) <= prod(letters)**3
+                count += 1
+                shared += l > 1
+                common += j > 1
+                both += min(l, j) > 1
+    assert min(count, shared, common, both) > 0
+    print("one primitive, first nonprimitive, crossed nonprimitive, both:",
+          count, shared, common, both)
+
+
+def check_squared_rows(cap=72):
+    count = content = missing = nontrivial = 0
+    for t in range(3, cap+1):
+        for v, u in combinations(range(1, t), 2):
+            if gcd(t, u, v) != 1:
+                continue
+            l, k, j = gcd(t, u), gcd(t, v), gcd(u, v)
+            g = l*k*j
+            p, q, s = t*t-u*u, u*u-v*v, t*t-v*v
+            d = gcd(p, q)
+            a, b, c = p//d, q//d, s//d
+            x, y, z = v*v*p, t*t*q, u*u*s
+            assert gcd(x, y, z) == d*g*g
+            x, y, z = x//(d*g*g), y//(d*g*g), z//(d*g*g)
+            assert a+b == c and x+y == z and a*z > c*x
+            delta = a*z-c*x
+            G = gcd(a, x)*gcd(b, y)*gcd(c, z)
+            assert delta == G*d and G*d**3*g*g == p*q*s
+            assert delta*t*t == a*y*s
+            assert x*c*u*u == a*z*v*v and b*z*t*t == y*c*u*u
+            old = lcm(*(rad(n) for n in (t, u, v, t-u, t-v, u+v)))
+            aux = (t+u)*(t+v)*(u-v)
+            support = lcm(*(rad(n) for n in (a, b, c, x, y, z)))
+            extra = rad(d)//gcd(rad(d), support)
+            assert aux % g == 0 and gcd(g, d) == 1
+            assert d*support*extra*g <= 2*aux*old
+            assert 4*u*u*s >= aux*(u+v)
+            count += 1
+            content += d > 1
+            missing += d*d*support*g > 2*aux*old
+            nontrivial += min(l, k, j) > 1
+    assert min(count, content, missing, nontrivial) > 0
+    print("squared rows, D>1, raw height loss, all gcds>1:",
+          count, content, missing, nontrivial)
+
+
+def check_scaled(cap=2500):
+    sf = {n for n in range(1, 2*cap+1) if all(e >= 2 for p, e in factors(n))}
+    count = common = deficit = single = triple = primitive = 0
+    sample = {}
+    for T in sorted(n for n in sf if n <= cap):
+        terms = sorted(v for v in sf if T-v in sf)
+        for U in terms:
+            for V in terms:
+                if U+V not in sf:
+                    continue
+                m = gcd(T, U, V)
+                t, u, v = T//m, U//m, V//m
+                l, k, j = gcd(t, u), gcd(t, v), gcd(u, v)
+                g = l*k*j
+                letters = t, u, v, t-u, t-v, u+v
+                def cube(n):
+                    return prod(p for p, e in factors(n) if e % 2 and (m*g) % p)
+                bt, bu, bv, bb, bc, bf = map(cube, letters)
+                pairs = bv*bf, bu*bb, bt*bc
+                assert min(pairs)**3 <= prod(pairs)
+                R = lcm(*(rad(n) for n in letters))
+                z0 = 1
+                for p, _ in factors(R):
+                    exps = [dict(factors(n)).get(p, 0) for n in letters]
+                    loss = 2+2*dict(factors(g)).get(p, 0)-sum(exps)
+                    assert loss <= 1
+                    if loss > 0:
+                        assert m % p == 0 and max(exps) == 1
+                        assert sum(exps) == (3 if g % p == 0 else 1)
+                        z0 *= p
+                        sample.setdefault(sum(exps), (T, U, V, m, p))
+                        single += sum(exps) == 1
+                        triple += sum(exps) == 3
+                assert m % z0 == 0 and prod(pairs)*(g*R)**2 <= z0*prod(letters)
+                count += 1
+                common += m > 1
+                deficit += z0 > 1
+                primitive += m == 1 and min(l, k, j) > 1
+    assert min(count, common, deficit, single, triple, primitive) > 0
+    print("scaled cases, common scale, Z0>1, single and triple incidences,",
+          "primitive with all gcds>1:", count, common, deficit, single, triple, primitive)
+    print("deficit examples (T,U,V,m,p):", sample)
+
+
 if __name__ == "__main__":
     assert __debug__
     pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
@@ -212,3 +392,7 @@ if __name__ == "__main__":
         print("dimension, subsets, corners, overlap, new primes:", k, len(cases), totals)
     check_maps()
     check_vertices()
+    check_crossed()
+    check_one_primitive()
+    check_squared_rows()
+    check_scaled()
