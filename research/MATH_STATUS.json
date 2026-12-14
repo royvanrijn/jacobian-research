@@ -56734,7 +56734,7 @@
           "review_status": "pending",
           "verification_note": "Internal exact computation with python-flint 0.9.0. The polynomial statement has no external geometric premise.",
           "scope_limits": [
-            "Only the six indicated exponents. The interpretation for Orevkov maps uses Adachi II."
+            "Only the six indicated exponents. The interpretation for maps uses the separate series reduction."
           ]
         },
         {
@@ -56744,7 +56744,7 @@
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
           "checker": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
-          "artifact_hash": "sha256:c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
+          "artifact_hash": "sha256:82591f6bff17dd98b9176c1382867b082356bf1db118a4d171f3e0f81a75dcb6",
           "evidence": [],
           "proof_type": "written+exact_certificate",
           "dependency_coverage": "partial",
@@ -56752,9 +56752,31 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "pending",
-          "verification_note": "Internal run with Python 3.12 and python-flint 0.9.0. All four forward difference sign certificates, the e=2 gcd, direct expansion and negative controls passed. Multiples of three, the first residue class and exceptional parameters are handled in writing.",
+          "verification_note": "Internal run with Python 3.12 and python-flint 0.9.0. All six symbolic differential comparisons, the cubic substitution, four sign certificates, the e=2 gcd, direct expansion and rejection controls passed. Multiples of three, the first residue class and exceptional parameters are handled in writing.",
           "scope_limits": [
-            "Only the displayed polynomial system. Its geometric applications require the respective reductions in Adachi II. The series S(e) itself is defined only for indices prime to three."
+            "Polynomial system only. The separate boundary reduction applies to the actual data S(e), defined for indices prime to three."
+          ]
+        },
+        {
+          "id": "JAC-OREVKOV-SERIES-REDUCTION",
+          "title": "Reduction of the Orevkov series to a polynomial Jacobian",
+          "scope": "Actual Orevkov data S(e) over C for a positive index prime to three force equation (1) with g of degree 4e, a monic psi of degree e and C nonzero.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md"
+          ],
+          "proof_type": "written",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "verification_note": "Internal written proof following Adachi II with the three implications separated. The normalization is recovered by the simple pole argument. No small-degree enumeration or replay of the preprint formalization is used.",
+          "scope_limits": [
+            "Requires the actual data on the finite normalization and resolution. Neither sheet degree alone nor a numerical solution to determinant equations supplies them."
           ]
         }
       ],
@@ -56842,12 +56864,6 @@
           "kind": "mathematical",
           "source": "jacobian/planar-degree-frontier/EXTERNAL_JC2_AND_HC4_INPUTS.md",
           "node": "GAP-JC2-MAX11-COMMON-SOURCE-FRAME"
-        },
-        {
-          "node": "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
-          "question": "Does the full geometric reduction from Adachi II Definition 3.1 to equation (1) hold for every admissible index?",
-          "kind": "verification",
-          "source": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md"
         }
       ],
       "scope_notes": [
@@ -423822,7 +423838,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "The polynomial equations through The zero root"
           },
           {
@@ -423925,7 +423941,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps"
           }
         ],
@@ -423951,7 +423967,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps"
           }
         ]
@@ -423968,7 +423984,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps"
           }
         ],
@@ -423995,7 +424011,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Uniform obstruction, Elimination in the second class"
           }
         ],
@@ -424013,11 +424029,10 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps"
           }
-        ],
-        "next_action": "Check the geometric reduction from the full boundary data to (1), including the prerequisites from Adachi I."
+        ]
       },
       {
         "id": "EXT-ARITH-COLLATZ-FELDMAN",
@@ -424138,13 +424153,13 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Uniform obstruction and the parity argument in The zero root"
           },
           {
             "path": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
-            "sha256": "c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
-            "locator": "condition, rows, projective_pair, split_resultant, certify_pair, controls and check"
+            "sha256": "82591f6bff17dd98b9176c1382867b082356bf1db118a4d171f3e0f81a75dcb6",
+            "locator": "condition, rows, projective_pair, split_resultant, certify_pair, controls, check_coefficients, check_transfer and check"
           }
         ]
       },
@@ -424159,13 +424174,12 @@
         "dependency_coverage": "partial",
         "sources": [
           {
-            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
-            "locator": "Open question (geometric reduction)"
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Theorem (series reduction) and the three lemmas"
           }
         ],
-        "gap_kind": "verification",
-        "next_action": "Check the contractions in Proposition 3.7 and Theorem 4.3, then the degree normalization, affine chart and constants through equation (6.1)."
+        "gap_kind": "verification"
       },
       {
         "id": "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
@@ -424242,7 +424256,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps, Intermediate models"
           }
         ]
@@ -424259,7 +424273,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-            "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
             "locator": "Transfer to Orevkov maps, Intermediate models"
           }
         ]
@@ -424398,6 +424412,125 @@
             "path": "arithmetic/COLLATZ_BUDGET_ENTROPY.md",
             "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
             "locator": "Rigidity of additive collisions, opening paragraph"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+        "title": "From actual series data to the eleven boundary curves proof",
+        "scope": "Minimal affine tail, chain lattices, ramification totals and polar contractions, including the case e=1.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Surface facts and From the actual series data to eleven curves"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+        "title": "From actual series data to the eleven boundary curves",
+        "scope": "A complex plane Orevkov map with full S(e) data in Adachi II Definition 3.1 admits a model satisfying (A1)–(A4) in suitable affine target coordinates.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "From the actual series data to eleven curves"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+        "title": "From the eleven curves to elliptic incidence proof",
+        "scope": "Adjoint linear system on the rational surface, vertical contraction and canonical divisor of the Keller form.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Surface facts and From eleven boundary curves to the elliptic surface"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+        "title": "From the eleven curves to elliptic incidence",
+        "scope": "For e>0 a complex plane Keller pair with (A1)–(A4) yields (Cf1)–(Cf5) and a single intersection with O of curve multiplicity e as in (Cf6).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "From eleven boundary curves to the elliptic surface"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+        "title": "From elliptic incidence to the polynomial Jacobian proof",
+        "scope": "Contraction to the plane, tangent intersection, regularity above the third section, simple pole and degree descent.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Surface facts and From the elliptic surface to the polynomial"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+        "title": "From elliptic incidence to the polynomial Jacobian",
+        "scope": "For e>0 over C, (Cf1)–(Cf5) and the point and curve multiplicity in (Cf6) imply equation (1) with g of degree 4e, psi monic of degree e and nonzero C. Rationality of the projective normalization follows.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "From the elliptic surface to the polynomial"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION",
+        "title": "Exclusion of elliptic incidence without assumed rationality",
+        "scope": "Over C for all e>0, (Cf1)–(Cf5) of Adachi II with the unique point and multiplicity of (Cf6) are impossible even without the normalization condition.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+            "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+            "locator": "Transfer to Orevkov maps"
           }
         ]
       }
@@ -664720,7 +664853,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "The polynomial equations, exact pivots, scaling and parity at zero"
         },
         "dependency_coverage": "partial"
@@ -664736,7 +664869,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, exclude degrees 64 and 48 in the indicated coordinates"
         },
         "dependency_coverage": "partial"
@@ -664751,7 +664884,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, apply the elliptic obstruction to e=1"
         },
         "dependency_coverage": "partial"
@@ -664766,7 +664899,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, substitute x=alpha+y0 rho, z=rho and divide g by twice epsilon"
         },
         "dependency_coverage": "partial"
@@ -664781,7 +664914,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, partition the eligible positive integers below twenty by residue modulo three"
         },
         "dependency_coverage": "partial"
@@ -664797,7 +664930,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, the same division into residue classes for all e"
         },
         "dependency_coverage": "partial"
@@ -664946,7 +665079,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Uniform obstruction, weights zero through six, all three residue classes and exceptional cases"
         },
         "dependency_coverage": "partial"
@@ -664960,7 +665093,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Uniform obstruction, restrict to e congruent to two modulo three"
         },
         "dependency_coverage": "partial"
@@ -664974,7 +665107,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Uniform obstruction, restrict to the six indices in the finite calculation"
         },
         "dependency_coverage": "partial"
@@ -664989,7 +665122,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, apply the uniform theorem to (1) for every eligible index"
         },
         "dependency_coverage": "partial"
@@ -665003,7 +665136,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, full exclusion implies the weaker lower bound"
         },
         "dependency_coverage": "partial"
@@ -665018,7 +665151,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, S(1) belongs to the excluded series"
         },
         "dependency_coverage": "partial"
@@ -665033,7 +665166,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, the uniform proof after a verification of the full geometric implication"
         },
         "dependency_coverage": "partial"
@@ -665049,7 +665182,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, Series. Compose the three geometric inputs using the nonzero constant Jacobian of the Keller map."
         },
         "dependency_coverage": "partial"
@@ -665064,7 +665197,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, Intermediate models. Apply the polynomial obstruction for every positive e."
         },
         "dependency_coverage": "partial"
@@ -665079,7 +665212,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, Intermediate models. The constant Jacobian supplies the extra hypothesis of Theorem 4.3."
         },
         "dependency_coverage": "partial"
@@ -665094,7 +665227,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "locator": "Transfer to Orevkov maps, use the eleven-curve exclusion for the compactification in Proposition 3.7."
         },
         "dependency_coverage": "partial"
@@ -665290,6 +665423,152 @@
           "sha256": "c9059f579a03ace83cebcfc50f306e68130d45700e2870a0eb4a6a4dbc494545",
           "locator": "Lemma (a fair coin component)"
         }
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+        "premises": [
+          "SRC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES"
+        ],
+        "conclusion": "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "locator": "From the actual series data to eleven curves"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+        "premises": [
+          "SRC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA"
+        ],
+        "conclusion": "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "locator": "From eleven boundary curves to the elliptic surface"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+        "premises": [
+          "SRC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+        ],
+        "conclusion": "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "locator": "From the elliptic surface to the polynomial"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-SERIES-REDUCTION",
+        "premises": [
+          "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+          "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+          "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-REDUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "locator": "Theorem (series reduction), compose the three lemmas"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
+        "premises": [
+          "JAC-OREVKOV-SERIES-REDUCTION"
+        ],
+        "conclusion": "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "locator": "Theorem (series reduction), including affine coordinates, nonzero C and degree normalization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INTERNAL-TO-JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
+          "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+        ],
+        "conclusion": "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+          "locator": "Transfer to Orevkov maps, elliptic reduction without the normalization condition"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INTERNAL-TO-JAC-OREVKOV-CF-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-CF-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+          "locator": "Transfer to Orevkov maps, specialize to all six conditions"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INTERNAL-TO-JAC-OREVKOV-A-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION",
+          "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA"
+        ],
+        "conclusion": "JAC-OREVKOV-A-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+          "locator": "Transfer to Orevkov maps, apply the eleven-curve lemma"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INTERNAL-TO-JAC-OREVKOV-SERIES-EXCLUSION",
+        "premises": [
+          "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+          "JAC-OREVKOV-A-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-SERIES-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+          "locator": "Transfer to Orevkov maps, apply the boundary lemma"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "INTERNAL-TO-JAC-OREVKOV-SIX-SERIES-EXCLUSIONS",
+        "premises": [
+          "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
+          "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
+        ],
+        "conclusion": "JAC-OREVKOV-SIX-SERIES-EXCLUSIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
+          "locator": "Transfer to Orevkov maps, apply the series reduction at the six finite indices"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -765965,6 +766244,15 @@
                 "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES",
                 "JAC-OREVKOV-TEN-SHEETS"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+              "locator": "Definitions 2.2, 5.17 and Sections 4–5, compare the boundary lemma",
+              "role": "context",
+              "nodes": [
+                "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+                "JAC-OREVKOV-SERIES-REDUCTION"
+              ]
             }
           ],
           "local_sources": [
@@ -766013,6 +766301,17 @@
                 "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
                 "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
                 "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+              "locator": "Definitions 2.10–2.11, 2.16, 3.1, 3.6 and 4.1, compare Proposition 3.7, Theorem 4.3 and Section 5",
+              "role": "context",
+              "nodes": [
+                "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+                "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+                "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+                "JAC-OREVKOV-SERIES-REDUCTION"
               ]
             }
           ],
@@ -766162,6 +766461,31 @@
               ],
               "locator": "Theorem 2 and sections 4.1–4.3 on separation and four disjoint pieces, adapted and proved here for arbitrary families",
               "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-STACKS-OREVKOV-SURFACES",
+          "title": "The Stacks Project, surface operations and finite covers",
+          "citation": "The Stacks Project Authors, Lemmas 37.43.2, 54.4.3, 54.16.8–9, 54.17.1–2 and 58.21.4.",
+          "urls": [
+            "https://stacks.math.columbia.edu/tag/0C2I",
+            "https://stacks.math.columbia.edu/tag/0C5Q",
+            "https://stacks.math.columbia.edu/tag/0C5H",
+            "https://stacks.math.columbia.edu/tag/02LQ",
+            "https://stacks.math.columbia.edu/tag/0BMB"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+              "locator": "Surface facts, The affine part and Lattices of the covers",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+                "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+                "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+              ]
             }
           ]
         }
@@ -1068688,7 +1069012,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/OREVKOV_SERIES_JACOBIAN_OBSTRUCTIONS.md",
-          "sha256": "f5c36c642673e40875f49a0f282fdcac13cf48c37655a0c0c77385e7ec9d3d71",
+          "sha256": "402f361d4ff28b167a526f6a878368fe0a5350b133a52df993b25bdeae02bc61",
           "role": "proof",
           "claims": [
             "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS",
@@ -1068707,7 +1069031,8 @@
             "EXT-ADACHI-OREVKOV-A-TO-CF",
             "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM",
             "JAC-OREVKOV-CF-EXCLUSION",
-            "JAC-OREVKOV-A-EXCLUSION"
+            "JAC-OREVKOV-A-EXCLUSION",
+            "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION"
           ],
           "dependencies": [
             "EXT-ADACHI-OREVKOV-SMALL-DATA",
@@ -1068719,7 +1069044,12 @@
             "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION",
             "EXT-ADACHI-OREVKOV-BOUNDARY-TO-A",
             "EXT-ADACHI-OREVKOV-A-TO-CF",
-            "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM"
+            "EXT-ADACHI-OREVKOV-CF-TO-NORMAL-FORM",
+            "JAC-OREVKOV-SERIES-REDUCTION",
+            "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+            "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+            "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+            "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION"
           ],
           "gaps": [
             "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE",
@@ -1068729,7 +1069059,7 @@
             {
               "locator": "Theorem (six finite Jacobian obstructions).** Work over \\(\\mathbb C\\).",
               "kind": "theorem",
-              "line": 14,
+              "line": 16,
               "title": "Theorem (six finite Jacobian obstructions).** Work over \\(\\mathbb C\\).",
               "nodes": [
                 "JAC-OREVKOV-SIX-POLYNOMIAL-OBSTRUCTIONS"
@@ -1068738,23 +1069068,14 @@
             {
               "locator": "Theorem (all positive indices).** For every integer \\(e>0\\),",
               "kind": "theorem",
-              "line": 127,
+              "line": 129,
               "title": "Theorem (all positive indices).** For every integer \\(e>0\\),",
               "nodes": [
                 "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
               ]
-            },
-            {
-              "locator": "Open question (geometric reduction).** Can one verify the full",
-              "kind": "open question",
-              "line": 456,
-              "title": "Open question (geometric reduction).** Can one verify the full",
-              "nodes": [
-                "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
-              ]
             }
           ],
-          "explanation": "Uniform polynomial obstruction over C with exact resultant and forward difference checks. The geometric application depends on the reduction in Adachi II."
+          "explanation": "Uniform polynomial obstruction over C, exact symbolic comparison and integer certificates. Apply the separate boundary proof to exclude the series."
         },
         {
           "path": "jacobian/monodromy-theory/verify_orevkov_series.py",
@@ -1068979,7 +1069300,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/verify_orevkov_uniform.py",
-          "sha256": "c673afbd67621798c9e66ba4cb83a0b0118e06dc6afe436eca697a235ab85c03",
+          "sha256": "82591f6bff17dd98b9176c1382867b082356bf1db118a4d171f3e0f81a75dcb6",
           "role": "evidence",
           "claims": [
             "SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
@@ -1068987,7 +1069308,7 @@
           "dependencies": [],
           "gaps": [],
           "statements": [],
-          "explanation": "Exact shifted moments, projective elimination, integer resultants and finite differences for the second residue class. Includes small direct expansion and rejection controls."
+          "explanation": "Shifted moments, symbolic differential reduction, projective elimination, integer resultants and finite differences for the second class. Direct tests include the affine cubic transfer."
         },
         {
           "path": "arithmetic/HEIMRATH_FIXED_PRIME_COMPARISONS.md",
@@ -1069193,6 +1069514,70 @@
             }
           ],
           "explanation": "Arithmetic separation across four interior pieces and rigidity in the entropy equality case give the path result. A comparison process handles escape of mass, and the weighted run estimate bounds the symbolic benchmark."
+        },
+        {
+          "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+          "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+          "role": "proof",
+          "claims": [
+            "JAC-OREVKOV-SERIES-REDUCTION",
+            "SRC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+            "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+            "SRC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+            "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+            "SRC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+            "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+          ],
+          "dependencies": [
+            "SRC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+            "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+            "SRC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+            "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+            "SRC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION",
+            "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+          ],
+          "gaps": [
+            "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (series reduction).** If a complex plane Orevkov map has the",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (series reduction).** If a complex plane Orevkov map has the",
+              "nodes": [
+                "JAC-OREVKOV-SERIES-REDUCTION"
+              ]
+            },
+            {
+              "locator": "Lemma (elliptic reduction).** Under II, (Cf1)–(Cf5) and the",
+              "kind": "lemma",
+              "line": 71,
+              "title": "Lemma (elliptic reduction).** Under II, (Cf1)–(Cf5) and the",
+              "nodes": [
+                "JAC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION"
+              ]
+            },
+            {
+              "locator": "Lemma (eleven curves).** Suppose that a Keller pair \\(P,Q\\) admits",
+              "kind": "lemma",
+              "line": 193,
+              "title": "Lemma (eleven curves).** Suppose that a Keller pair \\(P,Q\\) admits",
+              "nodes": [
+                "JAC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA"
+              ]
+            },
+            {
+              "locator": "Lemma (boundary reduction).** An Orevkov map with the actual data",
+              "kind": "lemma",
+              "line": 248,
+              "title": "Lemma (boundary reduction).** An Orevkov map with the actual data",
+              "nodes": [
+                "JAC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES"
+              ]
+            }
+          ],
+          "explanation": "Written reductions from the actual boundary data through the eleven curves and the elliptic surface to equation (1). The small-degree enumeration is separate."
         }
       ]
     },

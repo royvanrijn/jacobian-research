@@ -318,7 +318,83 @@ def controls():
     print("PASS e=2 direct coefficient comparisons and rejection controls")
 
 
+def check_coefficients():
+    """Compare with polynomial reduction by a single exact differential."""
+    z = X  # dummy for L=y-u, replaced before comparing to moments
+    d = z**2 + 2 * U * z + D
+
+    def power(base, exponent, w):
+        # If B(0)=1 and f=B^a, use B f'=a B' f.
+        f = [ONE]
+        for j in range(1, w + 1):
+            f.append(sum(((exponent + 1) * i - j) * base[i] * f[j-i]
+                         for i in range(1, min(len(base), j+1))) / j)
+        return f
+
+    for w in range(1, 7):
+        a = 1 + (4 * E - w) / 3
+        k = w - w // 3
+        p = [ONE, 2 * z * (C * (z + U) - L), z**2 * d * (V - M * z)]
+        q = [ONE, ZERO, -M * z * d**2, -B * z * d**3]
+        f = power(p, -a, w)
+
+        def product(exponent, weight):
+            g = power(q, exponent, weight)
+            return sum(f[i] * g[weight-i] for i in range(weight+1))
+
+        poly = product(E, w)
+        if w >= 4:
+            poly += H * z * d**4 * product(E-1, w-4)
+        top = max(w + 2*k, poly.degrees()[8])
+
+        # All three reductions use the same nonzero scale.
+        def reduce_exact(t):
+            t = coefficients(t, 8)
+            t.extend([ZERO] * (top + 1 - len(t)))
+            for j in range(top-1):
+                m = N - w + 1 + j
+                pivot = m * D
+                check_denominator(pivot)
+                for i in range(j+1, top+1):
+                    t[i] = t[i] * pivot
+                t[j+1] -= t[j] * 2 * U * (m + 1 - a - w)
+                t[j+2] -= t[j] * (m + 2 - 2 * a - 2 * w)
+            return t[-2:]
+
+        x, y = reduce_exact(z**w * d**k), reduce_exact(z**(w-1) * d**k)
+        f0, f1 = reduce_exact(poly)
+        det = x[0] * y[1] - x[1] * y[0]
+        check_denominator(det)
+        first = f0 * y[1] - f1 * y[0]
+        second = x[0] * f1 - x[1] * f0
+        alt = first * X + second * Y if w % 3 else second
+        old = condition(w)
+        require(bool(alt), "zero alternative coefficient")
+        common = old.gcd(alt)
+        check_denominator(old // common)
+        check_denominator(alt // common)
+    print("PASS all six symbolic rows by differential reduction")
+
+
+def check_transfer():
+    """Adachi II (5.1) to (1), including the removable constant."""
+    x, z, c, lam, q1, q2, u = fmpq_mpoly_ctx.get(("x", "z", "c", "l", "q1", "q2", "u")).gens()
+    left, right = x + c + z + lam, x + c - z - lam
+    t = left * right * ((left - right) / 2 - lam) + (q2 * right - q1 * left) / 2
+    m, s = (q1 - q2) / 2, q1 + q2
+    v = c**2 - lam**2 - s / 2
+    expected = z * (x**2 - z**2) + 2 * z * (c*x - lam*z) + v*z - m*x
+    require(t == expected - m*c - s*lam/2, "cubic transfer")
+    require(t.derivative(1) != expected.derivative(1) - 3*s/2, "incorrect linear coefficient accepted")
+    a = x - u*z
+    require(a.derivative(0)*z.derivative(1) - a.derivative(1)*z.derivative(0) == 1,
+            "affine determinant")
+    print("PASS cubic substitution including s/2 and affine determinant")
+
+
 def check():
+    check_transfer()
+    check_coefficients()
     controls()
     forms = rows()
     ab = projective_pair(forms, 0, 1)

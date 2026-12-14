@@ -6,9 +6,11 @@ polynomial \(g\). It covers the
 second residue class raised in [Adachi II, §7(a)](sources/adachi-2612.01005v1.pdf)
 and gives a separate proof for the first class at the polynomial level.
 The finite calculation below is a second route for six small indices,
-including the five rank experiments mentioned there. The application
-to maps requires the geometric reduction in the preprint. No formal
-verification, independent replay or external review is claimed.
+including the five rank experiments mentioned there. Together with
+[the boundary reduction](OREVKOV_BOUNDARY_REDUCTION.md), this excludes
+the full series \(\mathfrak S(e)\) at its admissible indices. The
+proof is internal, with no formal verification, independent replay
+or external review claimed.
 
 ## The polynomial equations
 
@@ -385,6 +387,38 @@ nonzero scale per functional and weight. It rejects a denominator
 These controls test the implementation separately from the degree
 and sign argument.
 
+### Symbolic cross-check
+
+For a separate check of all six rows used in the second class, keep
+\(e\) indeterminate. In (2) substitute \(LDs\) for \(s\) before
+extracting the coefficient. After restoring the factor \((LD)^{-w}\)
+the result is \(L^{n-w}D^{-\alpha-w}F\), where
+\[
+\begin{aligned}
+ P_*&=1+2L(c(L+u)-\lambda)s+L^2 D(V-mL)s^2,\\
+ Q_*&=1-mLD^2s^2-bLD^3s^3,\\
+ F&=[s^w]P_*^{-\alpha}(Q_*^e+hLD^4s^4Q_*^{e-1}).
+\end{aligned}
+\]
+Compute powers by \(B(B^a)'=aB'B^a\) in \(s\). With the same
+prefactor remove multiples of
+\[
+ L^j\{(n-w+1+j)D+(1-\alpha-w)L D'\},
+\]
+now differentiating in \(L\). The product with the prefactor is
+the derivative of \(L^{n-w+1+j}D^{1-\alpha-w}\). With
+\(k=w-\lfloor w/3\rfloor\), reduce \(F,L^wD^k,L^{w-1}D^k\) by
+increasing \(j\) from zero through the common maximal degree minus
+two. Each pivot \((n-w+1+j)\delta\) is nonzero for the admissible
+parameters. This leaves two coefficients per polynomial at a common
+scale. The last two pairs represent \(X_r,Y_r\) under evaluation.
+The checker verifies their determinant is invertible on this domain,
+expresses the first pair in this basis, and sets \(X_0=0,Y_0=1\)
+in class zero. In each weight it divides the two answers by their
+polynomial gcd and checks that both quotients have only nonvanishing
+factors. This comparison uses neither the shifted recurrence (6)
+nor the binomial expansion (7) to construct the second answer.
+
 ~~~sh
 .venv/bin/python research/jacobian/monodromy-theory/verify_orevkov_uniform.py
 ~~~
@@ -408,38 +442,42 @@ alone does not supply these hypotheses.
   these. Alternatively use [II, Theorem 1.1](sources/adachi-2612.01005v1.pdf)
   at \(e=1\), or the series exclusion below together with the small
   enumeration. Thus the conditional floor is ten for Orevkov maps.
-  The enumeration and the geometric reduction have separate proof
-  obligations. We have not replayed the author's Lean development.
+  The enumeration remains a separate input. We have not replayed
+  the author's Lean development.
 * **Series.** Use the full data \(\mathfrak S(e)\) of II, Definition
   3.1, with \(e>0,\ 3\nmid e,\ N=9e\). The degree alone does not
-  specify the data. Proposition 3.7 and Theorem 4.3 reduce them to
-  \((\mathrm{Cf}_e)\). Lemmas 5.4 and 5.5, Proposition 5.7 and
-  (5.5)–(6.1) give (1) with \(z=\rho,\ x=\alpha+y_0\rho,\ u=y_0\),
-  \(c=c_1,\ m=\mu_3,\ b=\mu_2,\ v=c_1^2-\lambda^2-2s,\ C=c_0\).
-  The coordinate change has determinant one. Drop the constant of
-  \(t\) and divide \(g\) by \(2\varepsilon\), which is nonzero.
-  This derivation precedes the residue restriction \(e\equiv1\bmod3\).
-  The uniform theorem therefore excludes **every** such datum,
-  conditional on the reduction. This argument needs no separate
-  invocation of II, Theorem 1.1. In particular it excludes the six
-  finite indices and implies the weaker lower bound \(N\ge180\).
-  The earlier route to that bound still works without the uniform
-  proof. Combine the six finite obstructions with II, Theorem 1.1,
-  to rule out all eligible indices below 20.
-* **Intermediate models.** The range of [II, Definitions 3.6 and
-  4.1](sources/adachi-2612.01005v1.pdf) is larger. Both allow every
-  positive \(e\), with \(d_2=3e+1,\ d_D=4e\). Given all six
-  conditions \((\mathrm{Cf}_e)\), the affine calculation in §5
-  through (6.1) yields (1) without using Proposition 3.7 or Theorem
-  4.3. Thus §5 and the uniform theorem alone exclude these tuples.
-  Given all four conditions \((\mathrm A_e)\) **and**
-  \(J(P,Q)\) a nonzero constant on the affine plane, Theorem 4.3
-  produces such a tuple, so these compactifications are excluded as
-  well. Both conclusions retain their respective geometric premises.
-  This gives a test for other boundary data as in II, §7(b). One
-  must verify the whole list, including the pole orders and the
-  specified germ, before using it. A fiber of type \(\mathrm{IV}^*\)
-  by itself is insufficient.
+  specify the data. The [series reduction](OREVKOV_BOUNDARY_REDUCTION.md)
+  gives (1) directly. Thus the uniform theorem excludes every such
+  datum. The lower bound \(N\ge180\) on this empty domain has no
+  surviving cases. There is also a fallback argument for this bound.
+  The reduction and the six finite obstructions rule out the six
+  indices congruent to two below twenty. II, Theorem 1.1 would
+  remove the first residue class.
+* **Comparison with the preprint.** In II the chain of results is
+  Proposition 3.7, Theorem 4.3, Lemmas 5.4 and 5.5, Proposition 5.7
+  and (5.5)–(6.1), before the residue restriction. With
+  \(z=\rho,\ x=\alpha+y_0\rho,\ u=y_0,\ c=c_1,\ m=\mu_3,\ b=\mu_2,\)
+  \(C=c_0,\ s=q_1+q_2\), the coefficient is
+  \(v=c_1^2-\lambda^2-s/2\). Indeed substituting
+  \(x+c\pm(z+\lambda)\) for the two affine coordinates in (5.1)
+  gives our \(t\) minus \(mc+s\lambda/2\). The checker expands this
+  identity, including the constant. The change from \((\alpha,\rho)\)
+  to \((x,z)\) has determinant one. Drop the constant and divide
+  \(g\) by \(2\varepsilon\), which is nonzero.
+* **Intermediate models.** For **every** \(e>0\), the
+  [elliptic reduction](OREVKOV_BOUNDARY_REDUCTION.md#from-the-elliptic-surface-to-the-polynomial)
+  and the uniform obstruction exclude (Cf1)–(Cf5) together with
+  the single intersection point and multiplicity in (Cf6) of
+  [II, Definition 4.1](sources/adachi-2612.01005v1.pdf). Rationality
+  of the projective normalization need not be assumed. In particular
+  the full six conditions are impossible. The
+  [eleven-curve lemma](OREVKOV_BOUNDARY_REDUCTION.md#from-eleven-boundary-curves-to-the-elliptic-surface)
+  therefore excludes any Keller pair on the affine plane with
+  (A1)–(A4) of II, Definition 3.6. This also excludes the series
+  by the boundary lemma. To extend this to other data as in II,
+  §7(b), one must still obtain the requisite geometry, including
+  the pole orders and the specified germ. A fiber of type
+  \(\mathrm{IV}^*\) alone is insufficient.
 * **Local tests.** [III, Theorem 1.1](sources/adachi-2612.01330v1.pdf)
   excludes three precise tuples \((N,n,d_H,\Gamma_D)\). They are
   \((16,5,3,\langle6,9,5\rangle)\), \((21,5,2,\langle8,12,7\rangle)\)
@@ -453,12 +491,3 @@ alone does not supply these hypotheses.
   a comparison with the semigroup generated by \(d_\Lambda,\tilde d_2\).
   In the series \(\mathfrak S(e)\), \(d_\Lambda=1\), so that
   positive-genus obstruction does not apply.
-
-**Open question (geometric reduction).** Can one verify the full
-implication from the boundary data of II, Definition 3.1 to (1)?
-Check the contractions and their hypotheses in Proposition 3.7
-and Theorem 4.3, the degree normalization in Lemma 5.4 and the
-affine chart and nonzero constants through (6.1), including the
-inputs from I. The coordinate substitution above checks only the
-last step. Extending the exclusion beyond this series would further
-require a reason the other boundary data reduce to the same system.

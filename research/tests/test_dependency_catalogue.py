@@ -71,38 +71,65 @@ class RetainedDependencyTests(unittest.TestCase):
         uniform = "JAC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION"
         gap = "GAP-JAC-OREVKOV-SERIES-TWO-MOD-THREE"
         goal = "JAC-OREVKOV-SERIES-EXCLUSION"
-        state = self.graph.evaluate(distinct_blockers=True)
-        self.assertEqual(state[finite]["state"], "proved")
-        self.assertEqual(state[uniform]["state"], "proved")
-        self.assertEqual(state[gap]["state"], "proved")
-        self.assertEqual(state[series]["state"], "conditional")
-        self.assertEqual(state[goal]["state"], "conditional")
-        self.assertEqual(state[goal]["assumptions"], state[geometry]["assumptions"])
-        self.assertEqual(state["GOAL-JC2"]["state"], "open")
-        self.assertEqual(len(state[goal]["assumptions"]), 3)
-        inner = self.graph.evaluate({boundary: "open"}, distinct_blockers=True)
-        self.assertEqual(inner[goal]["state"], "open")
-        for node, count in ((surface, 1), (compactification, 2)):
-            self.assertEqual(inner[node]["state"], "conditional")
-            self.assertEqual(len(inner[node]["assumptions"]), count)
-        remaining = self.graph.evaluate({normal: "open"}, distinct_blockers=True)
-        for node in (geometry, surface, compactification):
-            self.assertEqual(remaining[node]["state"], "open", node)
-        self.assertEqual(remaining[uniform]["state"], "proved")
-        self.assertEqual(remaining[finite]["state"], "proved")
-        self.assertEqual(remaining[series]["state"], "open")
-        self.assertEqual(remaining[goal]["state"], "open")
-        self.assertEqual(remaining[ten]["state"], "conditional")
-        other = {first: "open", "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES": "open"}
-        new_route = self.graph.evaluate(other, distinct_blockers=True)
-        for node in (ten, series, goal):
-            self.assertEqual(new_route[node]["state"], "conditional", node)
-        lost = self.graph.evaluate({**other, normal: "open"}, distinct_blockers=True)
-        self.assertEqual(lost[ten]["state"], "open")
-        original = self.graph.evaluate({"SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION": "open"},
+        audit = "GAP-JAC-OREVKOV-ELLIPTIC-REDUCTION-AUDIT"
+        reduced = "JAC-OREVKOV-SERIES-REDUCTION"
+        incidence = "JAC-OREVKOV-ELLIPTIC-INCIDENCE-EXCLUSION"
+        six_maps = "JAC-OREVKOV-SIX-SERIES-EXCLUSIONS"
+        small = "EXT-ADACHI-OREVKOV-SMALL-DATA"
+        preprint = (boundary, "EXT-ADACHI-OREVKOV-A-TO-CF", normal)
+        written = ("SRC-OREVKOV-BOUNDARY-TO-ELEVEN-CURVES",
+                   "SRC-OREVKOV-ELEVEN-TO-ELLIPTIC-DATA",
+                   "SRC-OREVKOV-ELLIPTIC-DATA-TO-EQUATION")
+
+        def scenario(*withdrawn):
+            return self.graph.evaluate({node: "open" for node in withdrawn},
                                        distinct_blockers=True)
-        self.assertEqual(original[finite]["state"], "proved")
+
+        def excluded(state):
+            rows = [r for r in bounds_records(self.graph, state)
+                    if r.get("domain_excluded_by") == goal]
+            self.assertEqual(len(rows), 1)
+            self.assertEqual(rows[0]["value"], 180)
+            return rows[0]["domain_excluded"]
+
+        state = scenario()
+        for node in (finite, uniform, gap, audit, reduced, surface, incidence,
+                     compactification, six_maps, series, goal):
+            self.assertEqual(state[node]["state"], "proved", node)
+        self.assertTrue(excluded(state))
+        self.assertEqual(state["GOAL-JC2"]["state"], "open")
+        self.assertEqual(state[ten]["state"], "conditional")
+        self.assertEqual(state[ten]["assumptions"], state[small]["assumptions"])
+        self.assertEqual(scenario(small)[ten]["state"], "open")
+
+        internal = scenario(*preprint, first, "EXT-ADACHI-OREVKOV-COORDINATE-DEGREES")
+        self.assertEqual(internal[geometry]["state"], "open")
+        for node in (surface, incidence, compactification, audit, goal, six_maps, series):
+            self.assertEqual(internal[node]["state"], "proved", node)
+        self.assertEqual(internal[ten]["state"], "conditional")
+        self.assertEqual(internal[ten]["assumptions"], internal[small]["assumptions"])
+
+        inner = scenario(boundary, written[0])
+        for node in (goal, audit, series):
+            self.assertEqual(inner[node]["state"], "open", node)
+        for node in (incidence, surface, compactification):
+            self.assertEqual(inner[node]["state"], "proved", node)
+
+        fallback = scenario(*written)
+        self.assertEqual(fallback[audit]["state"], "open")
+        self.assertEqual(fallback[incidence]["state"], "open")
+        for node, count in ((surface, 1), (compactification, 2), (goal, 3)):
+            self.assertEqual(fallback[node]["state"], "conditional", node)
+            self.assertEqual(len(fallback[node]["assumptions"]), count)
+        self.assertEqual(fallback[goal]["assumptions"], fallback[geometry]["assumptions"])
+        self.assertEqual(fallback[series]["state"], "conditional")
+        self.assertFalse(excluded(fallback))
+
+        original = scenario("SRC-OREVKOV-UNIFORM-POLYNOMIAL-OBSTRUCTION")
+        for node in (audit, finite, six_maps):
+            self.assertEqual(original[node]["state"], "proved", node)
         self.assertEqual(original[series]["state"], "conditional")
+        self.assertEqual(original[series]["assumptions"], original[first]["assumptions"])
         for node in (uniform, gap, goal):
             self.assertEqual(original[node]["state"], "open", node)
 
