@@ -12,7 +12,7 @@ from check_three_cell_local_rounding import large
 from check_three_cell_reciprocal_widths import interpolation
 
 ROOT = Path(__file__).parent
-END = 9320
+END = 9325
 DEN = 2**18
 
 
@@ -27,10 +27,14 @@ def costs(n):
         assert scale < R("4.521")
         caps = [R(".00899"), R(".01013")]
         fee = R(".00039")
-    else:
-        assert n == END and scale < R("4.577")
+    elif n == 9320:
+        assert scale < R("4.577")
         caps = [R(".00906"), R(".01021")]
         fee = R(".00037")
+    else:
+        assert n == END and scale < R("4.577")
+        caps = [R(".00910"), R(".01025")]
+        fee = R(".00036")
     # Verify the exact two-knot variance condition in every radial row.
     for side, cap in enumerate(caps):
         for j in range(128 * side, 128 * side + 127):
@@ -66,7 +70,7 @@ def margins():
     assert R(".0026") * R(".97") - R(".00013") - R(".00024") - R(".00003") > common
     assert R(".15") - R(".11") - 18 * R(".00018") - R(".005") > common
     assert R(".2") - R(".17") > common
-    end = R(END) / 10000
+    end = R(".932")
     interpolation(end, R(".00015"), R(".00033"))
     chord = R(".00019")
     assert (
@@ -83,6 +87,13 @@ def margins():
     assert R(".0012") * R(".97") - R(".00015") - R(".00024") - R(".00003") > common
     assert R(".15") - R(".11") - 18 * chord - R(".005") > common
     assert R(".2") - R(".17") > common
+    end = R(END) / 10000
+    interpolation(end, R(".00015"), R(".00033"))
+    assert R("8.5") * (end - R(".932")) ** 2 / (
+        8 * R(".92") * (1 - end**2) ** R("2.5")
+    ) < R(".000048")
+    assert R(".0015") - R(".0012") > R(".00008") * R("3.5")
+    assert (R(".00012").sqrt() + R(".00003").sqrt()) ** 2 > 4 * R(".000048")
     print("Continuum allowances passed", flush=True)
 
 
@@ -111,7 +122,7 @@ def ceiling(tag, residual):
         total -= lam
         for j in (k, k + 1):
             incident[j] += lam / (x[k + 1] - x[k])
-    r = R(END) / 10000
+    r = R(".932")
     g = R.pi().sqrt() * r * tag / (1 - r * r).sqrt()
     for k, p in w.items():
         assert p > 0
@@ -144,9 +155,15 @@ if __name__ == "__main__":
     )
     assert pure - loss + R(".000001") < R("-.00347")
     tags, residual = large(
+        9320,
+        costs=costs(9320),
+        path=ROOT / "three_cell_adaptive_rounding_9320.xz",
+        minimum=15,
+    )
+    ceiling(tags[99], residual[99])
+    large(
         END,
         costs=costs(END),
         path=ROOT / f"three_cell_adaptive_rounding_{END}.xz",
         minimum=12,
     )
-    ceiling(tags[99], residual[99])

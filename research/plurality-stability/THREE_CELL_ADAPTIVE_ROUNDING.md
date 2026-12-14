@@ -86,7 +86,7 @@ on violated triples together with the pair and Gram prices, then
 projected adjacent multipliers onto (4). Only the stored numbers
 and directed checks enter the proof.
 
-## AR2. Aligned comparison through .931
+## AR2. Aligned comparison through .932
 
 For every balanced measurable width law with \(E>0\),
 \[
@@ -242,6 +242,28 @@ The balanced low-influence voting bound follows with arbitrary
 additive error at each fixed rate by
 [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362).
 
+## AR4. Extension through .9325
+
+For positive energy on \([.932,.9325]\) the same argument gives \(X_r<-.00005E\).
+LR2 still covers \(\sqrt E\le.00035\). At .9325 take
+\[
+           v_-=.00910,\qquad v_+=.01025,\qquad b=.00036 .
+\]
+The replay verifies (4) and the triple test with \(p_0=.0012\).
+The same interpolation budgets .00015 and .00033 hold through
+.9325 and \(c_r<4.577\). At .932 transfer another
+\((.0015-.0012)/3.5>.00008\) from its verified surplus to the
+radius reserve. This leaves .00012 and .00003 at the two ends.
+The chord coefficient is below .000048 and
+\[
+       (\sqrt{.00012}+\sqrt{.00003})^2>4(.000048).
+\]
+Thus the preceding loss estimate holds unchanged.
+
+Consequently the uniqueness and voting statements of AR3 hold
+for all \(0<r\le373/400=.9325\), using the identical reduction,
+rearrangement and equality argument on this additional slab.
+
 ## Directed replay
 
 Run `python3 check_three_cell_adaptive_rounding.py` here with assertions enabled, NumPy, python-flint
@@ -257,6 +279,7 @@ The left endpoint and small energies use the [LR replay](THREE_CELL_LOCAL_ROUNDI
 | ---: | --- | --- | ---: |
 | .931 | [Prices](three_cell_adaptive_rounding_9310.xz) | [Charges](three_cell_adaptive_rounding_9310_fees.xz) | 6 |
 | .932 | [Prices](three_cell_adaptive_rounding_9320.xz) | [Charges](three_cell_adaptive_rounding_9320_fees.xz) | 3 |
+| .9325 | [Prices](three_cell_adaptive_rounding_9325.xz) | [Charges](three_cell_adaptive_rounding_9325_fees.xz) | 3 |
 
 The last column precedes the two further error units from LR1.
 Each charge file contains the \(172\times256\) integers \(2^{18}u_{ik}\)
