@@ -136341,7 +136341,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+              "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
               "locator": "The remaining family, (1)–(3), the three choices of norm and the two-factor comparison"
             }
           ],
@@ -136376,7 +136376,7 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-              "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+              "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
               "locator": "Why reweighting cannot supply the missing saving and A family that passes the size and overlap tests, (6)–(7)"
             }
           ],
@@ -433381,7 +433381,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
             "locator": "The remaining family, tests 1–3 and the equivalence in (2)"
           },
           {
@@ -433818,7 +433818,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
             "locator": "The three choices of norm, (4) and (5), isolation in the real and imaginary cases"
           }
         ],
@@ -433838,7 +433838,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
             "locator": "Why reweighting cannot supply the missing saving, (6)"
           }
         ],
@@ -433858,7 +433858,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
             "locator": "A family that passes the size and overlap tests, solubility and height"
           }
         ],
@@ -433940,6 +433940,37 @@
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
         "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "ARITH-SQUAREFULL-BALANCED-OCCUPANCY-SCAN",
+        "title": "Finite occupancy counts in balanced square-full boxes",
+        "scope": "For the eleven listed values of T through 1024, X=T^5, T/h<y_i,r_i<=T with h=2,4,8, the exact finite counts in the occupancy table hold. Of 482 distinct least representatives up to summand order none passes both single-row tests for any admissible tolerance at any cutoff. No assertion of an asymptotic saving.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
+            "locator": "Measured occupancy of balanced fibres and Reproducing the scan"
+          },
+          {
+            "path": "arithmetic/squarefull_balanced_scan.cpp",
+            "sha256": "6e5e8f76cd5033d114255422adf7a58c007f32e9a5d5b2cc8abbac0ac2a0f216",
+            "locator": "terms, solve and main, finite sorted-list search"
+          },
+          {
+            "path": "arithmetic/verify_squarefull_occupancy.py",
+            "sha256": "fc1ffa903210dcc03360a8d15e8a4ad4e3d2732172284641c4bdb4f711536f59",
+            "locator": "candidates, brute, filters, measure and main, exact height and projection checks"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       }
     ],
     "implications": [
@@ -679284,7 +679315,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
           "locator": "The three choices of norm"
         }
       },
@@ -679301,7 +679332,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
           "locator": "The two-factor comparison, graph coloring, (2) and the multiplier transfer"
         }
       },
@@ -679317,7 +679348,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
           "locator": "A family that passes the size and overlap tests, (7), the local checks and the height cost"
         }
       },
@@ -1088888,12 +1088919,13 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
-          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "sha256": "59c442b2a08bb458eceee1f3362635ad332632a9a1d6e59fd2f925cff60b056e",
           "claims": [
             "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
             "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
             "ARITH-SQUAREFULL-TWO-FACTOR-REWEIGHTING",
-            "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION"
+            "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION",
+            "ARITH-SQUAREFULL-BALANCED-OCCUPANCY-SCAN"
           ],
           "dependencies": [
             "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
@@ -1088909,7 +1088941,7 @@
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Three norm orientations, a graph of exceptional pairs and a reduction of the two-factor problem. The nonadditive packing separates average support and local solubility from exact occupancy at the specified height."
+          "explanation": "Three norm orientations, a graph of exceptional pairs and a reduction of the two-factor problem. The nonadditive packing separates average support and local solubility from exact occupancy at the specified height. The measured occupancy table gives separate finite evidence for balanced boxes."
         },
         {
           "path": "arithmetic/verify_squarefull_norm_spacing.py",
@@ -1088926,6 +1088958,30 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Exact finite ideal and cube-root controls, four deliberately incorrect variants and a prime packing check. No unrestricted estimate inferred from the samples."
+        },
+        {
+          "path": "arithmetic/squarefull_balanced_scan.cpp",
+          "sha256": "6e5e8f76cd5033d114255422adf7a58c007f32e9a5d5b2cc8abbac0ac2a0f216",
+          "claims": [
+            "ARITH-SQUAREFULL-BALANCED-OCCUPANCY-SCAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact enumeration by reduced terms, including nontrivial common squares and checking exact membership after a bit filter."
+        },
+        {
+          "path": "arithmetic/verify_squarefull_occupancy.py",
+          "sha256": "fc1ffa903210dcc03360a8d15e8a4ad4e3d2732172284641c4bdb4f711536f59",
+          "claims": [
+            "ARITH-SQUAREFULL-BALANCED-OCCUPANCY-SCAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Finite balanced-box occupancy counts, small-box direct comparison, arbitrary-cutoff test exclusions and candidate count by bit intersections."
         }
       ]
     },

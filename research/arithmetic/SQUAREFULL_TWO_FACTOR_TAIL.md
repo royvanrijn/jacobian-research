@@ -341,3 +341,94 @@ additive congruence modulo 24, strict real mismatch, uniqueness
 of the three-prime projections and the pair-frequency identity.
 These are finite controls. They do not prove the uniform estimates,
 the class-group mean, or a bound on actual occupied fibres.
+
+## Measured occupancy of balanced fibres
+
+The [scan](squarefull_balanced_scan.cpp) counts **actual additive**
+least representatives at \(X=T^5\) with all three \(y_i\) and
+all three reduced roots \(r_i\) in \((T/h,T]\). It includes
+\(d>1\), without imposing tests 1–3 beforehand. The main window
+uses \(h=8\). The narrower windows use \(h=4,2\). These are boxes
+at eleven scales, not an enumeration of all heights and shapes.
+
+A candidate in orientation \(k\) specifies
+\((y_i,y_j,d_i,d_j,d_k,r_k)\) with the other two slots in index
+order. For each fixed ordered \(d_1,d_2,d_3\) take the separate
+projections of the three allowed single-term lists below, and
+require \(y_i,y_j,r_k\) pairwise coprime. This denominator counts
+potential data before testing simultaneous completion. It does
+not count separate choices of ideal class, unit, parity or dyadic
+subinterval. **Every occupied candidate occurred once** in each
+orientation and window, even after dropping \(d_i,d_j\) from
+the key. The two summand orders are counted separately.
+
+| \(T\) | Occupied | Candidates | Occupied with \(d=1\) | Test 1 at \(\eta=1/250\) | Possible test 1 at own height |
+|---:|---:|---:|---:|---:|---:|
+| 32 | 14 | 23,844 | 0 | 0 | 0 |
+| 48 | 18 | 89,852 | 4 | 0 | 4 |
+| 64 | 16 | 215,300 | 2 | 0 | 2 |
+| 96 | 32 | 872,166 | 10 | 2 | 10 |
+| 128 | 50 | 2,066,146 | 14 | 0 | 20 |
+| 192 | 62 | 6,989,312 | 22 | 6 | 36 |
+| 256 | 84 | 17,536,688 | 20 | 6 | 34 |
+| 384 | 118 | 59,215,740 | 30 | 20 | 82 |
+| 512 | 154 | 147,524,508 | 32 | 36 | 110 |
+| 768 | 280 | 497,010,528 | 54 | 70 | 202 |
+| 1024 | 428 | 1,188,830,734 | 98 | 166 | 334 |
+
+The overlapping windows contain 482 different triples up to
+interchange of the summands. In the same scale order, \(h=4\)
+gave \(0,2,0,6,8,4,2,12,14,30,38\) ordered solutions. The strict
+dyadic box \(h=2\) was empty throughout. At \(T=1024\) the
+\(h=8\) occupied fraction is about \(3.60\cdot10^{-7}\).
+The appropriate growth check uses the count itself. Between
+\(T=128\) and \(1024\) it grew by a factor \(428/50=8.56\)
+against \(8^{5/2}\simeq181\) for the square-root benchmark.
+The corresponding log slope in \(X\) is about \(0.207\), rising
+to \(0.295\) on the last doubling. Both are below \(1/2\), the
+threshold for a saving of more than \(1/10\) from \(X^{3/5}\).
+The variation and empty narrow boxes preclude a stable exponent
+inference.
+
+**None passed both tests 1 and 2, even allowing any height
+cutoff and admissible tolerance.** Put \(m=\min(W,I_1,I_2,I_3)\).
+The last column counts rows with \(m^{200}\ge H^{99}\), necessary
+for test 1 at any \(X'\ge H\) and \(0<\eta<1/200\).
+For these rows the checker takes the largest \(B\mid L\) with
+\(B^{200}\le H^{99}\). It is affordable at every such cutoff.
+If test 1 holds then \((X')^\eta\le m^{1/99}\). Exact integer
+comparison on every candidate in the last column gave
+\[
+  (X')^\eta G_2(B)\le m^{1/99} L^2/(w^2B)<7/20.
+\]
+Thus test 2 fails before any comparison between rows. These
+data measure the unfiltered saving but give no nonempty sample
+of the remaining family in (2). The numerical check is not a
+proof of a uniform bound or evidence that the family is empty
+at all scales.
+
+### Reproducing the scan
+
+Run `python3 -B research/arithmetic/verify_squarefull_occupancy.py`
+from the repository root with assertions enabled. The
+[driver](verify_squarefull_occupancy.py) uses the standard library,
+GCC and OpenMP. The internal run used Python 3.12.3, GCC 13.3.0
+and ten threads. The C++ scanner uses signed 64-bit integers for
+terms and unsigned wraparound only for its lookup filter. The
+driver uses unbounded integers for the power comparisons.
+
+For each slot put \(e=d_i,\ f=d/e\). Enumerate squarefree
+\(y\) divisible by \(e\), with \((y,f)=1\), and \(r\) coprime
+to \(d\), in the indicated intervals. The height constraint is
+\(f^2y^3r^2\le X\), and the list contains \(q=y^3r^2/e^2\).
+Consequently \(f^2\le X/(T/h+1)^5\). Each \(e\) divides another
+slot's \(f\), and \(d^2\) is the product of the three \(f\)'s.
+These give finite exhaustive loops on the squarefree \(d\) and
+its ordered allocations, up to summand order. The scanner joins
+two lists by addition or subtraction, searches the third by
+exact equality after a bit filter and checks coprimality. These
+conditions recover precisely the least representatives in the
+box. The driver counts the candidate keys separately with bit
+intersections. At \(T=32,48\) it also builds the square-full
+entries \(x^2y^3\) directly, adds them and recovers the reduced
+data from the common square. Both complete solution sets agreed.

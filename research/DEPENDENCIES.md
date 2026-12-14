@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19021 claim/source nodes, 15698 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 693; proved: 18175.
+The graph contains 19022 claim/source nodes, 15698 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 693; proved: 18176.
 
 The complete endpoint inventory contains 842 records. Curated topic obligation lists omit 107 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12072,7 +12072,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5773 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5774 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
