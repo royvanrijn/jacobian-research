@@ -110,8 +110,14 @@ gives \(Z<21.8\) through \(h=.008\), and a separate rounding
 and flux argument gives \(Z\le1\) through \(\theta=10^{-6}\).
 With the derivative sign, the improved path estimate excludes
 arbitrary nonsimplex networks through \(\theta=1.75\cdot10^{-5}\).
-Every nonsimplex minimum-ratio witness therefore satisfies
-\(1.75\cdot10^{-5}<\theta<\arccos(.90264)\).
+[WD1–WD2](THREE_CELL_NESTED_WINNER_DISKS.md) use the first
+filled slice in nested disks around a proposed misplaced winner.
+The cost of assigning that label and the Gaussian density are
+bounded at a common displacement. This gives one regular junction
+and rigidity under the two comparisons through
+\(\theta=2.35\cdot10^{-5}\), with no initial location or
+network assumption. Every nonsimplex minimum-ratio witness satisfies
+\(2.35\cdot10^{-5}<\theta<\arccos(.90264)\).
 The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
@@ -307,13 +313,14 @@ and [MS4](THREE_CELL_D900_STOPPING.md), the combined results
 [NI3](THREE_CELL_NETWORK_INTERACTIONS.md),
 [DF3](THREE_CELL_DIRECTIONAL_FLUX.md),
 [CPV3](THREE_CELL_CENTROID_PENALTY.md),
-[SPK3](THREE_CELL_SLACK_PACKING.md) and
-[GP3](THREE_CELL_GAUSSIAN_PATH_POTENTIAL.md) give a single-band test.
-For \(0<t\le1.75\cdot10^{-5}\), a failure anywhere at angles \(0<u\le t\)
+[SPK3](THREE_CELL_SLACK_PACKING.md),
+[GP3](THREE_CELL_GAUSSIAN_PATH_POTENTIAL.md) and
+[WD2](THREE_CELL_NESTED_WINNER_DISKS.md) give a single-band test.
+For \(0<t\le2.35\cdot10^{-5}\), a failure anywhere at angles \(0<u\le t\)
 would force a **strict** value failure at some \(t<u\le2t\).
 A value comparison on that single band would suffice for
 unrestricted uniqueness through angle \(t\). Such a comparison
-at \(t=1.75\cdot10^{-5}\) remains open.
+at \(t=2.35\cdot10^{-5}\) remains open.
 The quadratic displacement bound in UA1 cannot hold at arbitrary
 vertices, even for balanced fans (UA5).
 
@@ -444,7 +451,7 @@ tie, clipping at a generic radius in \((10.99,11)\) and absorbing
 minor faces deletes less than .000262 Gaussian length and leaves
 three paths between two vertices. With the central tie, the other
 vertex is beyond radius 3.18 and all three original incident
-faces reach infinity. Locating the tie remains open above GP3.
+faces reach infinity. Locating the tie remains open above WD2.
 PF4 gives a balanced deformation with three proper arms whose
 junction misses that disk despite perimeter excess below .00016.
 It tests the geometric bounds alone.
