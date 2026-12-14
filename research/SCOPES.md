@@ -93999,6 +93999,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic.
 
+### ARITH-COLLATZ-MEETING-FLOOR
+
+[Floors on both paths to a first deadline meeting](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** For the least unit failing the linear deadline, any smaller unit visitor through H at least two steps before the deadline loses more than 90/29 times the source difference in clock steps. Both segments stay above b-29H/90, giving signed bounds on the gain difference.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-LAG-RANGES
+
+[A power of the start without meetings and a late clock restriction](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** The logarithmic form bound rules out smaller unit visits through H with H^5.054323765 <= b/4. The distinct-state estimate also confines each fixed clock difference to a bounded number of dates before the deadline or later.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-BLOCK-RECIPROCALS
+
+[Correction bound on high shortcut paths](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** On s steps above L>=10^9, including the endpoint, the logarithmic odd-step correction is at most (0.152s+265)/L, even with repetitions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-RESTRICTED-CLOCKS
+
+[Three possible clock differences at a first deadline failure](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** At a least unit deadline failure b>=20 times 2^58 no smaller unit meets through 2670000000 steps. Through 10370000000 steps there is no descent or repetition and each meeting has clock and odd-count differences t(630138897,397573379) for t=1,2,3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-DESCENT-THRESHOLD
+
+[From strict descent records to a deadline range](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** Exact induction through one million. If every start from 2 below 20 times 2^58 first descends within 1005 shortcut steps, the least unit failure is at least that threshold. The exhaustive first-descent input is reported by Oliveira e Silva and has not been replayed here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-UNIT-SIEVE
+
+[Unit inverse sieve for first deadline failures](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** At b>=20 times 2^58 at most 41292 classes modulo 2985984 remain after comparison with smaller units at date 12 allowing five additional odd steps and relative slope at most one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
+### ARITH-COLLATZ-PROTECTED-PROGRESSIONS
+
+[Progressions protected against bounded extra odd counts](arithmetic/COLLATZ_FIRST_FAILURE.md)
+
+**Exact scope:** At date h>=2 the progression -1 modulo 2^h and 1 modulo 3^a, a>=1, admits no smaller positive visitor using at most h+a odd steps, even without any clock restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

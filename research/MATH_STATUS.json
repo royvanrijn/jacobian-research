@@ -132029,6 +132029,216 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proofs. Density conclusions import the smooth passage and prescribed first arrival results as specified. Finite tests certify only small ranges and arithmetic."
+        },
+        {
+          "id": "ARITH-COLLATZ-MEETING-FLOOR",
+          "title": "Floors on both paths to a first deadline meeting",
+          "scope": "For the least unit failing the linear deadline, any smaller unit visitor through H at least two steps before the deadline loses more than 90/29 times the source difference in clock steps. Both segments stay above b-29H/90, giving signed bounds on the gain difference.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Lemma (meeting bounds)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-LAG-RANGES",
+          "title": "A power of the start without meetings and a late clock restriction",
+          "scope": "The logarithmic form bound rules out smaller unit visits through H with H^5.054323765 <= b/4. The distinct-state estimate also confines each fixed clock difference to a bounded number of dates before the deadline or later.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Corollary (two time ranges)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-BLOCK-RECIPROCALS",
+          "title": "Correction bound on high shortcut paths",
+          "scope": "On s steps above L>=10^9, including the endpoint, the logarithmic odd-step correction is at most (0.152s+265)/L, even with repetitions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Lemma (reciprocal sum)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-RESTRICTED-CLOCKS",
+          "title": "Three possible clock differences at a first deadline failure",
+          "scope": "At a least unit deadline failure b>=20 times 2^58 no smaller unit meets through 2670000000 steps. Through 10370000000 steps there is no descent or repetition and each meeting has clock and odd-count differences t(630138897,397573379) for t=1,2,3.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Theorem (restricted clock differences)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-DESCENT-THRESHOLD",
+          "title": "From strict descent records to a deadline range",
+          "scope": "Exact induction through one million. If every start from 2 below 20 times 2^58 first descends within 1005 shortcut steps, the least unit failure is at least that threshold. The exhaustive first-descent input is reported by Oliveira e Silva and has not been replayed here.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Proposition (first descents suffice)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-UNIT-SIEVE",
+          "title": "Unit inverse sieve for first deadline failures",
+          "scope": "At b>=20 times 2^58 at most 41292 classes modulo 2985984 remain after comparison with smaller units at date 12 allowing five additional odd steps and relative slope at most one.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Proposition (unit residue sieve)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
+        },
+        {
+          "id": "ARITH-COLLATZ-PROTECTED-PROGRESSIONS",
+          "title": "Progressions protected against bounded extra odd counts",
+          "scope": "At date h>=2 the progression -1 modulo 2^h and 1 modulo 3^a, a>=1, admits no smaller positive visitor using at most h+a odd steps, even without any clock restriction.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+              "locator": "Proposition (protected progressions)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_first_failure.py",
+              "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+              "locator": "Deadline induction, log enclosures, clock differences and unit inverse sieve"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "checker": "arithmetic/verify_collatz_first_failure.py",
+          "artifact_hash": "sha256:834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deductions. The asymptotic bounds use the specified external estimates. The computation of the first-descent record range is taken as input only for inferring the size threshold. No independent audit of that range."
         }
       ],
       "open_questions": [
@@ -418365,6 +418575,42 @@
             "locator": "Interlaced coefficients"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-LOG-GAP",
+        "title": "Separation of powers of two and three",
+        "scope": "For m>=1 and integral d the absolute difference of d ln 2 and m ln 3 is at least ln(4/3) times m^(-4.054323765), by Theorem 1.6 of aiXiv 2612.00003.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+            "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+            "locator": "Corollary (two time ranges)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-RECIPROCALS",
+        "title": "Reciprocal sum over distinct orbit states",
+        "scope": "Weaver, paper 28 v3, (24) and (25). For any orbit the reciprocal sum of distinct states at least L is O(L^(theta-1)/(1+log L)^(3/2)) with theta=H_2(log_3 2).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+            "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+            "locator": "Corollary (two time ranges)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -656058,6 +656304,108 @@
           "sha256": "ebb91e0045c795e9f3f934e4c03c11e486bcbc7b0289b1a5ba15c12dc9f0f5fb",
           "locator": "Theorem (many distinct charges)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-MEETING-FLOOR",
+        "conclusion": "ARITH-COLLATZ-MEETING-FLOOR",
+        "premises": [
+          "ARITH-COLLATZ-LINEAR-DEADLINE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Lemma (meeting bounds)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-LAG-RANGES",
+        "conclusion": "ARITH-COLLATZ-LAG-RANGES",
+        "premises": [
+          "ARITH-COLLATZ-MEETING-FLOOR",
+          "EXT-ARITH-COLLATZ-LOG-GAP",
+          "EXT-ARITH-COLLATZ-RECIPROCALS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Corollary (two time ranges)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BLOCK-RECIPROCALS",
+        "conclusion": "ARITH-COLLATZ-BLOCK-RECIPROCALS",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-INTEGER-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Lemma (reciprocal sum)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RESTRICTED-CLOCKS",
+        "conclusion": "ARITH-COLLATZ-RESTRICTED-CLOCKS",
+        "premises": [
+          "ARITH-COLLATZ-MEETING-FLOOR",
+          "ARITH-COLLATZ-BLOCK-RECIPROCALS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Theorem (restricted clock differences)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-DESCENT-THRESHOLD",
+        "conclusion": "ARITH-COLLATZ-DESCENT-THRESHOLD",
+        "premises": [
+          "ARITH-COLLATZ-MEETING-FLOOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Proposition (first descents suffice)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-UNIT-SIEVE",
+        "conclusion": "ARITH-COLLATZ-UNIT-SIEVE",
+        "premises": [
+          "ARITH-COLLATZ-RESTRICTED-CLOCKS",
+          "ARITH-COLLATZ-LINEAR-DEADLINE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Proposition (unit residue sieve)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PROTECTED-PROGRESSIONS",
+        "conclusion": "ARITH-COLLATZ-PROTECTED-PROGRESSIONS",
+        "premises": [
+          "ARITH-COLLATZ-FINITE-DELAYS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "locator": "Proposition (protected progressions)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -754258,6 +754606,15 @@
               ],
               "locator": "Theorem 1.6 for uniform rotation grids",
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-LOG-GAP",
+                "ARITH-COLLATZ-LAG-RANGES"
+              ],
+              "locator": "Theorem 1.6, integer coefficients and positive m",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -754513,6 +754870,14 @@
               ],
               "locator": "Section 1, original deadline and one extra step for lifted inputs",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-MEETING-FLOOR"
+              ],
+              "locator": "Theorem 1, clock bound on lifted sources",
+              "role": "context"
             }
           ]
         },
@@ -754677,6 +755042,14 @@
               ],
               "locator": "Theorems 1–3 on first meeting times with smaller orbits",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-MEETING-FLOOR"
+              ],
+              "locator": "Theorems 1–3, meetings with smaller sources at unrestricted visitor times",
+              "role": "context"
             }
           ]
         },
@@ -754697,6 +755070,15 @@
                 "ARITH-COLLATZ-MERGER-INPUT-BITS"
               ],
               "locator": "What the actual input bits encode, equation (7)",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-RECIPROCALS",
+                "ARITH-COLLATZ-LAG-RANGES"
+              ],
+              "locator": "Equations (24) and (25), distinct states of a single orbit",
               "role": "mathematical_input"
             }
           ]
@@ -754927,6 +755309,27 @@
               ],
               "locator": "Section 1 and Theorem 1, definition and distribution of the real terminal correction",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-FIRST-DESCENTS",
+          "title": "Computational verification of the 3x+1 conjecture",
+          "citation": "Tomás Oliveira e Silva, computational results and stopping time record table, 28 December 2015.",
+          "urls": [
+            "https://sweet.ua.pt/tos/3x_plus_1.html",
+            "https://sweet.ua.pt/tos/3x_plus_1/t1.txt.gz"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+              "nodes": [
+                "ARITH-COLLATZ-DESCENT-THRESHOLD"
+              ],
+              "locator": "Definition of first strict descent, Computational results and the final record in t1.txt.gz, used to instantiate the conditional size bound",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1056214,6 +1056617,122 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact small deadlines, integer costs, exceptions to factorization, doubling seeds, rational slopes and fixed-clock separation."
+        },
+        {
+          "path": "arithmetic/COLLATZ_FIRST_FAILURE.md",
+          "sha256": "ef66ef61ff79ab5264c577f91fc6520cf9e21633db8045e5ab57dd3a14fa3f17",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-MEETING-FLOOR",
+            "ARITH-COLLATZ-LAG-RANGES",
+            "ARITH-COLLATZ-BLOCK-RECIPROCALS",
+            "ARITH-COLLATZ-RESTRICTED-CLOCKS",
+            "ARITH-COLLATZ-DESCENT-THRESHOLD",
+            "ARITH-COLLATZ-UNIT-SIEVE",
+            "ARITH-COLLATZ-PROTECTED-PROGRESSIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-LINEAR-DEADLINE",
+            "ARITH-COLLATZ-FINITE-DELAYS",
+            "ARITH-COLLATZ-MERGER-INTEGER-TEST",
+            "EXT-ARITH-COLLATZ-LOG-GAP",
+            "EXT-ARITH-COLLATZ-RECIPROCALS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (meeting bounds).** Such a meeting requires",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (meeting bounds).** Such a meeting requires",
+              "nodes": [
+                "ARITH-COLLATZ-MEETING-FLOOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (two time ranges).** Put",
+              "kind": "corollary",
+              "line": 72,
+              "title": "Corollary (two time ranges).** Put",
+              "nodes": [
+                "ARITH-COLLATZ-LAG-RANGES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (reciprocal sum).** For any \\(s\\) steps with all states,",
+              "kind": "lemma",
+              "line": 108,
+              "title": "Lemma (reciprocal sum).** For any \\(s\\) steps with all states,",
+              "nodes": [
+                "ARITH-COLLATZ-BLOCK-RECIPROCALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (restricted clock differences).** Assume \\(b\\ge M=20\\cdot",
+              "kind": "theorem",
+              "line": 146,
+              "title": "Theorem (restricted clock differences).** Assume \\(b\\ge M=20\\cdot",
+              "nodes": [
+                "ARITH-COLLATZ-RESTRICTED-CLOCKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (first descents suffice).** Exact iteration excludes",
+              "kind": "proposition",
+              "line": 199,
+              "title": "Proposition (first descents suffice).** Exact iteration excludes",
+              "nodes": [
+                "ARITH-COLLATZ-DESCENT-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (unit residue sieve).** For \\(b\\ge M\\) the four",
+              "kind": "proposition",
+              "line": 230,
+              "title": "Proposition (unit residue sieve).** For \\(b\\ge M\\) the four",
+              "nodes": [
+                "ARITH-COLLATZ-UNIT-SIEVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (protected progressions).** For every \\(h\\ge2,\\ a\\ge1\\)",
+              "kind": "proposition",
+              "line": 265,
+              "title": "Proposition (protected progressions).** For every \\(h\\ge2,\\ a\\ge1\\)",
+              "nodes": [
+                "ARITH-COLLATZ-PROTECTED-PROGRESSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Restrictions on meetings for least unit deadline failures, finite bounds with specified size threshold and limits on fixed inverse searches."
+        },
+        {
+          "path": "arithmetic/verify_collatz_first_failure.py",
+          "sha256": "834b897a228a5a8eb4e444c3483b10cf67823ed2ccd1c852fb9ae270283ba16c",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-BLOCK-RECIPROCALS",
+            "ARITH-COLLATZ-RESTRICTED-CLOCKS",
+            "ARITH-COLLATZ-DESCENT-THRESHOLD",
+            "ARITH-COLLATZ-UNIT-SIEVE",
+            "ARITH-COLLATZ-PROTECTED-PROGRESSIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-LINEAR-DEADLINE",
+            "ARITH-COLLATZ-INTEGER-EXCESS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact small deadlines, first descent of the record holder, rational inequalities, residue counts and comparisons with full inverse trees."
         }
       ]
     },

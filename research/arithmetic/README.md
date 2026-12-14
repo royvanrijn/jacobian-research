@@ -2335,6 +2335,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Recovering the start from the integer response | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
 | Large last requirements and the real terminal correction | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
 | Almost linear growth of the number of observable charges | Internal result | proved | [Source](COLLATZ_TERMINAL_EXCESS.md) |
+| Floors on both paths to a first deadline meeting | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| A power of the start without meetings and a late clock restriction | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| Correction bound on high shortcut paths | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| Three possible clock differences at a first deadline failure | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| From strict descent records to a deadline range | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| Unit inverse sieve for first deadline failures | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
+| Progressions protected against bounded extra odd counts | Internal result | proved | [Source](COLLATZ_FIRST_FAILURE.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 
