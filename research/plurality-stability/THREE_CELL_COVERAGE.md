@@ -765,6 +765,16 @@ the sector test of tolerance \(.07|X|\) from radius 5 to \(10/(1-r)\).
 A signed flux estimate allows arbitrary exterior component counts.
 It remains to force one of these conditions for an arbitrary maximizer.
 
+[GD1–GD6](THREE_CELL_GAUSSIAN_DISTANCE.md) replace both position
+tests by one Gaussian label distance. At \(.93\le r<1\) every
+nonsimplex planar maximizer must have distance greater than
+\(.0004(1-r^2)\) from every regular tripod and first weight strictly
+below \(9/(8\pi)-5.5\cdot10^{-8}(1-r^2)^2\).
+Six expanding disks control the tails and a balanced recoloring
+excludes the third label in each exterior tube. Through .98 the
+result supplies the cutoff \(8.62\cdot10^{-11}\) for CR6.
+The comparison away from this neighborhood remains open.
+
 ## Routes tested against the whole remaining interval
 
 - **A geometric test at all positive correlations.** If an affine line

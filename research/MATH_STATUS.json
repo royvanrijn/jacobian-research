@@ -378945,7 +378945,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+            "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -379952,11 +379952,16 @@
             "path": "plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md",
             "sha256": "af0464f74c8dd11bd80c12b42324bbcaf504b499a40a024672e64a82c9b2490d",
             "locator": "CSB1–CSB5 give rigidity for actual maximizers under a common normal cone bound or a finite position test without affine separation on [.93,1)."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD6 isolate the tripod by Gaussian label distance and give a first-weight cutoff for nonsimplex maximizers on [.93,1)."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -385405,7 +385410,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+            "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -386412,9 +386417,14 @@
             "path": "plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md",
             "sha256": "af0464f74c8dd11bd80c12b42324bbcaf504b499a40a024672e64a82c9b2490d",
             "locator": "CSB1–CSB5 give rigidity for actual maximizers under a common normal cone bound or a finite position test without affine separation on [.93,1)."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD6 isolate the tripod by Gaussian label distance and give a first-weight cutoff for nonsimplex maximizers on [.93,1)."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -424763,7 +424773,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+            "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -424815,10 +424825,15 @@
             "path": "plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md",
             "sha256": "af0464f74c8dd11bd80c12b42324bbcaf504b499a40a024672e64a82c9b2490d",
             "locator": "CSB1–CSB5 give rigidity for actual maximizers under a common normal cone bound or a finite position test without affine separation on [.93,1)."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD6 isolate the tripod by Gaussian label distance and give a first-weight cutoff for nonsimplex maximizers on [.93,1)."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-24), reduce the midpoint and volume cost in TRF (2) and (11) and replace the large separation scale in the STT2 perimeter and tilt comparison. On [.9325,.935] only sqrt(E)>.00028 remains. Use AR2 (5) to target width grid refinements. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. In the separated case force one arm into SB1 or exclude a slope excursion. Without separation, rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -432937,6 +432952,105 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+        "title": "Gaussian label distance alone isolates actual tripod maximizers",
+        "kind": "claim",
+        "scope": "GD1–GD5 force a balanced planar global maximizer to be a regular tripod for .93 <= r < 1 if it differs from a centered regular tripod on Gaussian mass at most .0004(1-r^2). No separate exterior, separation or junction assumptions. Internal proof with directed scalar checks and the cyclic slope comparison.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD6"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_gaussian_distance.py",
+            "sha256": "dad3a476208285fab89e6a205b9868eb3c1f9da0565fc97f600655bc5f027919",
+            "locator": "Directed scalar bounds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G1–G4 and regular interfaces"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md",
+            "sha256": "af0464f74c8dd11bd80c12b42324bbcaf504b499a40a024672e64a82c9b2490d",
+            "locator": "CSB1–CSB3 and the central and exterior flux argument"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_cyclic_slope_barrier.py",
+            "sha256": "c92103c8f47b9e6de2588a1929293345d242cef16e43b47399b2e92355cd37f8",
+            "locator": "Scalar checks for CSB1–CSB3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_cyclic_slope_barrier.cpp",
+            "sha256": "1d9d82687db7f805122ae772d2423dba6281c01c0c5c7763d523cbaac3cfec7f",
+            "locator": "Central integral for CSB2"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT",
+        "title": "An explicit first-weight cutoff for nonsimplex maximizers through the upper gap",
+        "kind": "claim",
+        "scope": "GD6 gives W1 < 9/(8 pi) - 5.5e-8 (1-r^2)^2 for nonsimplex balanced planar global maximizers at .93 <= r < 1. This gives a uniform CR6 cutoff on each compact subinterval, including 8.62e-11 through .98. No successful level is asserted. Internal proof with scalar checks.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD6"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_gaussian_distance.py",
+            "sha256": "dad3a476208285fab89e6a205b9868eb3c1f9da0565fc97f600655bc5f027919",
+            "locator": "Directed scalar bounds"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G1–G4 and regular interfaces"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CYCLIC_SLOPE_BARRIER.md",
+            "sha256": "af0464f74c8dd11bd80c12b42324bbcaf504b499a40a024672e64a82c9b2490d",
+            "locator": "CSB1–CSB3 and the central and exterior flux argument"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_cyclic_slope_barrier.py",
+            "sha256": "c92103c8f47b9e6de2588a1929293345d242cef16e43b47399b2e92355cd37f8",
+            "locator": "Scalar checks for CSB1–CSB3"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_cyclic_slope_barrier.cpp",
+            "sha256": "1d9d82687db7f805122ae772d2423dba6281c01c0c5c7763d523cbaac3cfec7f",
+            "locator": "Central integral for CSB2"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RANK_ROUNDING.md",
+            "sha256": "1978a811d919f2186593598580cb92395f64339614af1b23725e62f1da1de339",
+            "locator": "RR7 polar estimate"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_RATIO_REGRET.md",
+            "sha256": "edc206166f2de3a11ca91ac5b62e3952d3803727a4576a27432e77e0aebc6f8c",
+            "locator": "Balanced polar factor estimate in MR1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CROSS_ROTATION.md",
+            "sha256": "b32bacd3ba45baa147fc00989e5ccccf8d9e4f6751fbae3a97552a117b596d4c",
+            "locator": "CR6 proof using a maximizing witness"
+          }
+        ]
       }
     ],
     "implications": [
@@ -671764,7 +671878,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+          "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -671779,7 +671893,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+          "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -677910,6 +678024,38 @@
           "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
           "locator": "Only one input bounded, (7a) and the separate five-position input"
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+        "premises": [
+          "PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER",
+          "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+          "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+          "locator": "GD1–GD5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT",
+        "premises": [
+          "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION",
+          "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+          "PIS-THREE-CELL-RANK-ROUNDING",
+          "PIS-THREE-CELL-RATIO-REGRET"
+        ],
+        "conclusion": "PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+          "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+          "locator": "GD6"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1065259,7 +1065405,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "95b1f4b0334a3dc6749e15661c4040fc4ed1633a2db61b3f8b74117da243f6e1",
+          "sha256": "559a9b695e808d46842676f3363058f113f408748d8d3efeadd4d7974b320784",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1065603,7 +1065749,9 @@
             "PIS-THREE-CELL-BASE-MOMENT-REFLECTION",
             "PIS-THREE-CELL-REFLECTED-SLOPE-BARRIER",
             "PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER",
-            "PIS-THREE-CELL-FINITE-SECTOR-RIGIDITY"
+            "PIS-THREE-CELL-FINITE-SECTOR-RIGIDITY",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1086765,6 +1086913,48 @@
           "statements": [],
           "role": "evidence",
           "explanation": "Bounded integer checks of chain content, prime support, mixed gcd reduction and the quadratic norm. The written proofs do not depend on sampling."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+          "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-RATIO-REGRET",
+            "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "GD1–GD6 isolate the tripod by Gaussian label distance and give a first-weight cutoff for nonsimplex maximizers on [.93,1)."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_gaussian_distance.py",
+          "sha256": "dad3a476208285fab89e6a205b9868eb3c1f9da0565fc97f600655bc5f027919",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE-FIRST-WEIGHT"
+          ],
+          "dependencies": [
+            "PIS-THREE-CELL-CYCLIC-SLOPE-BARRIER",
+            "PIS-THREE-CELL-MAXIMIZER-TRANSLATION-CUTS",
+            "PIS-THREE-CELL-RANK-ROUNDING",
+            "PIS-THREE-CELL-RATIO-REGRET",
+            "PIS-THREE-CELL-CROSS-ROTATION-FINITE-CRITERION"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Checks price, disk dilation, central and exterior flux, and first-weight constants in GD1–GD6."
         }
       ]
     },
