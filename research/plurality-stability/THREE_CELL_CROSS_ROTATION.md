@@ -176,8 +176,8 @@ where \(u,v\) denote the two rounded directions. Indeed subtract
 
 [WC2](THREE_CELL_D900_WEIGHTED.md) proves uniqueness through .9025.
 Thus a finite level succeeds on the entire slab [.9005,.9025] with
-the CT2 cutoff. On [.9025,.9031] the same conclusion follows
-from [AVM2](THREE_CELL_ANGULAR_VARIANCE_MIXTURES.md) using the IB92 first-weight
+the CT2 cutoff. On [.9025,.9035] the same conclusion follows
+from [JAM2](THREE_CELL_JOINT_ANGULAR_MIXTURES.md) using the IB92 first-weight
 loss cutoff \(1.68\cdot10^{-7}\). Neither implication specifies the level.
 Without a fixed
 separation, [bounded rank alone](THREE_CELL_CROSS_ROTATION_LIMIT.md)

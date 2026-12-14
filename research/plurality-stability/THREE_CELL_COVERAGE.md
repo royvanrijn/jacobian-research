@@ -10,11 +10,11 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le9031/10000=.9031\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) · [Angular mixtures AVM1–AVM2](THREE_CELL_ANGULAR_VARIANCE_MIXTURES.md) |
+| \(0<r\le1807/2000=.9035\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The corresponding discrete transfer holds at each fixed rate. | [Lower interval through .89200002](THREE_CELL_D900_RIGHT_CONTINUATION.md) · [Complete band \([.892,.8955]\)](THREE_CELL_D900_BAND_08955.md) · [Complete band \([.8955,.8965]\)](THREE_CELL_D900_BAND_08965.md) · [Complete band \([.8965,.898]\)](THREE_CELL_D900_BAND_08980.md) · [Complete band \([.898,.899]\)](THREE_CELL_D900_BAND_08990.md) · [Global prices and rotation GP1–GP4](THREE_CELL_D900_GLOBAL_PRICES.md) · [CT1 endpoint bounds](THREE_CELL_D900_CONTACT_9025.md) · [Simultaneous endpoint comparison WC1–WC2](THREE_CELL_D900_WEIGHTED.md) · [Four-slab comparison MS1–MS4](THREE_CELL_D900_STOPPING.md) · [Angular mixtures AVM1–AVM2](THREE_CELL_ANGULAR_VARIANCE_MIXTURES.md) · [Joint angular mixtures JAM1–JAM4](THREE_CELL_JOINT_ANGULAR_MIXTURES.md) |
 | \(1-2\cdot10^{-96}\le r<1\) | Same unrestricted scope and equality statement. | [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9031,1-2\cdot10^{-96})\).
+\((.9035,1-2\cdot10^{-96})\).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -29,9 +29,14 @@ charge the integrated curvature to the negative width term at .9165
 and use rotation for the absolute reserve, reaching .90264.
 [AVM1–AVM2](THREE_CELL_ANGULAR_VARIANCE_MIXTURES.md) retain the
 angular variance between prices with different radial schedules,
-giving stronger starting bounds and reaching .9031. For real powers
+giving stronger starting bounds and reaching .9031.
+[JAM1–JAM4](THREE_CELL_JOINT_ANGULAR_MIXTURES.md) mix single
+and joint prices on a common radial grid and use three later prices
+and a rotation secant to reach .9035. At .9036 the separate tests
+admit a spurious spectrum. JAM4 excludes it by coupling odd Hermite
+weights to radial widths. For real powers
 sufficiently close to two, uniqueness extends a positive distance
-past .9031.
+past .9035.
 [Consistency on a single circle](THREE_CELL_SINGLE_CIRCLE_LIMIT.md)
 and positive Hermite weights alone still allow a spurious gain in
 any untested open interval. The exterior comparison uses extra
@@ -43,7 +48,7 @@ Hermite weight cutoff \(9/(8\pi)-.0000473\), WC2 and CR6 imply that
 a finite level succeeds on \([.9005,.9025]\). Its size is unknown.
 On \([.9025,.920]\) the [inner comparison](THREE_CELL_D900_INNER_0920.md)
 gives the necessary cutoff \(9/(8\pi)-1.68\cdot10^{-7}\).
-With this cutoff a finite level succeeds on \([.9025,.9031]\) by AVM2
+With this cutoff a finite level succeeds on \([.9025,.9035]\) by JAM2
 and CR6. Existence for the whole band through .920 remains open.
 The [rank obstruction](THREE_CELL_CROSS_ROTATION_LIMIT.md) excludes
 the original circle example at high rank and constructs different
@@ -128,7 +133,7 @@ between the principal faces, controlling the endpoints by Gaussian
 flux. After locating the junction they give cubic perimeter excess
 and rigidity under both comparisons through \(h=\sin\theta=.0001\).
 Every nonsimplex minimum-ratio witness satisfies
-\(\arcsin(.0001)<\theta<\arccos(.9031)\).
+\(\arcsin(.0001)<\theta<\arccos(.9035)\).
 The unrestricted intervals are unchanged.
 [RR1–RR7](THREE_CELL_RANK_ROUNDING.md) · [Common cuts](THREE_CELL_REGRET_PHASE_CLEARING_AND_CUTS.md)
 
