@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18932 claim/source nodes, 15626 implication rules and 147 documented equivalence components. conditional: 108; falsified: 44; open: 695; proved: 18085.
+The graph contains 18948 claim/source nodes, 15638 implication rules and 147 documented equivalence components. conditional: 108; falsified: 44; open: 695; proved: 18101.
 
 The complete endpoint inventory contains 839 records. Curated topic obligation lists omit 109 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12111,7 +12111,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 
 **Authored scope assessment:** For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.
 
-**Authored scope assessment:** Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. For each family and all but finitely many fixed b in Q(√D), ordinarity at every place above p has density one among split and inert rational primes separately. Both families work simultaneously for all but finitely many rational b. The progression b=4+402781k works for every integer k by explicit Frobenius tests alone. At u=4 every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
+**Authored scope assessment:** Split cubic ordinarity remains open. On the independent Dickson fiber at z=2 a ramified parameter proves positive lower density for one specified ordinary factor among split primes. Failure at label r is exactly p dividing the central Delannoy number D_{⌊rp/14⌋}. The prime-power valuations refine each local test. Joint nonvanishing remains open. On the real quadratic families over W₁₃ and W₁₇ the reciprocal quotient gives exact quarter and three-quarter termination degrees. Padé denominators recover the reduced loci. Every smooth rational center works for both families where both are smooth. Over the respective quadratic fields the only affine smooth exception is (208−64√13)/1755 for D=13, of ordinary density 1/4. Otherwise the split and inert exceptional prime counts have logarithmic savings 1/4 and 2/7 up to iterated logarithms, with corresponding Taylor prefix estimates at regular centers. The progression b=4+402781k works for every integer k by explicit Frobenius tests alone. At u=4 every complete Taylor block has positive linear projective height even after charging all eligible failures. Choosing a subsequence of these blocks cannot close the elementary product formula. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in all fixed rational frames for parameters with simple poles. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -12366,6 +12366,11 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-RM-W13-W17-QUARTER-DENSITY](foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md) | proved | partial | none in declared routes |
 | [CM-RM-W13-W17-COFINITE-DENSITY](foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md) | proved | partial | none in declared routes |
 | [CM-RM-W13-W17-PREFIX-DENOMINATORS](foundations/extended-geometry/CM_NEWTON_QUARTER_DENSITY.md) | proved | partial | none in declared routes |
+| [CM-RM-QUADRATIC-RATIONAL-PRIME-BOUND](foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md) | proved | partial | none in declared routes |
+| [CM-RM-ORDINARY-PRIME-FACTORS](foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-CM-CENTERS](foundations/extended-geometry/CM_NEWTON_CM_CENTERS.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-ALL-RATIONAL-CENTERS](foundations/extended-geometry/CM_NEWTON_CM_CENTERS.md) | proved | partial | none in declared routes |
+| [CM-RM-W13-W17-QUANTITATIVE-PREFIX](foundations/extended-geometry/CM_NEWTON_QUANTITATIVE_ORDINARY.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-CLOSE-CUSP-BLOCKS](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
 
@@ -12882,6 +12887,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (905 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (921 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

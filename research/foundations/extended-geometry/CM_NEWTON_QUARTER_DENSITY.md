@@ -42,6 +42,12 @@ slope-one solution is nonzero modulo the place. Its coefficient
 \(V(b)=0\) concerns the differential equation. Its sole root is
 irrational for both families.
 
+The [quantitative argument](CM_NEWTON_QUANTITATIVE_ORDINARY.md) and
+[CM classification](CM_NEWTON_CM_CENTERS.md) give the sharper conclusion
+for every smooth rational center, with exactly one irrational exception
+over the two respective quadratic fields. The proofs below give an
+alternative qualitative route.
+
 There are two distinct issues in this result.
 
 * The smaller good primes admit short denominator supports and an
@@ -649,7 +655,7 @@ and the recovered coefficients have denominators supported on
 \(2,3\). Reduce the resulting identities, so no pivot need be
 inverted in the residue field.
 
-The proof gives no list of exceptional parameters, common density-one
+The open-image proof gives no list of exceptional parameters, common density-one
 set over infinitely many fibers or uniform error term. The valuation
 formula at powers of five and the [complete block height estimates](CM_NEWTON_QUARTER_BLOCK_HEIGHT.md)
 remain specific to \(4\). The exact good-prime estimates do not settle
