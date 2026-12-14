@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18594 claim/source nodes, 15263 implication rules and 138 documented equivalence components. conditional: 36; falsified: 42; open: 672; proved: 17844.
+The graph contains 18611 claim/source nodes, 15287 implication rules and 138 documented equivalence components. conditional: 40; falsified: 42; open: 672; proved: 17857.
 
-The complete endpoint inventory contains 798 records. Curated topic obligation lists omit 90 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 799 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -32,14 +32,14 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Topic | All | Resolved | Falsified | Unresolved | Outside all curated lists | No incident rule |
 |---|---:|---:|---:|---:|---:|---:|
 | Moments and vanishing | 129 | 27 | 17 | 85 | 24 | 70 |
-| Jacobian and Keller maps | 41 | 9 | 0 | 32 | 4 | 26 |
+| Jacobian and Keller maps | 42 | 9 | 0 | 33 | 5 | 25 |
 | Hessian and Schur reductions | 24 | 4 | 0 | 20 | 9 | 13 |
 | Factorial moments and rigidity | 174 | 77 | 2 | 95 | 6 | 44 |
 | Dixmier and Weyl algebras | 33 | 5 | 0 | 28 | 1 | 11 |
 | Meridional rank | 16 | 2 | 2 | 12 | 1 | 9 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 369 | 114 | 0 | 255 | 44 | 137 |
-| Formal verification | 25 | 7 | 1 | 17 | 1 | 14 |
-| **Distinct endpoints** | 798 | 239 | 21 | 538 | 90 | 320 |
+| Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
+| **Distinct endpoints** | 799 | 240 | 21 | 538 | 91 | 318 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -47,7 +47,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 
 | Component | Statements | Directional context premises |
 |---|---|---|
-| PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES | GAP-AUTOMATIC-T3-PERFECTION; GOAL-HC4; GOAL-JC2; HESS-GAP-ACTUAL-L4; HESS-GAP-FULL-CODIFFERENT-MULTIPLICATION; DIX-GAP-RANK2-BOUNDED-GAUGE; JAC-GAP-DERIVATIVE-INTEGRALITY; GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT; GOAL-DIX-RANK2-POSITIONAL; GOAL-DIX-GENERALIZED-DC1 | JC2-TO-FULL-CODIFFERENT: none; FULL-CODIFFERENT-TO-JC2-EQUIV: HESS-LY, HESS-KN, EXT-AFFINE-COVERS-CHAR0; JC2-TO-ACTUAL-L4: none; ACTUAL-L4-TO-CODIFFERENT-EQUIV: HESS-LW; JC2-TO-SIXTH-TRACE-PERFECTION: none; SIXTH-TRACE-TO-JC2-EQUIV: HESS-LZ; JC2-AND-TANG-TO-HC4: OWN-TANG-STRUCTURAL-AUDIT; HC4-TO-JC2: none; SIXTH-TRACE-PERFECTION-TO-JC2: HESSIAN-MOMENT-TRACE; RANK2-BOUNDED-GAUGE-TO-JC2: DIX-COTANGENT-TRANSFER; JC2-TO-RANK2-COTANGENT-BOUNDED-GAUGE: DIX-COTANGENT-TRANSFER; GENERIC-FIRST-VELOCITY-LANDING-TO-JC2: HESSIAN-FIRST-SOURCE-FIELD, HESS-KN, EXT-AFFINE-COVERS-CHAR0; ONE-CODIFFERENT-VELOCITY-TO-DERIVATIVE-INTEGRALITY: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-GENERIC-FIRST-VELOCITY-LANDING: none; GENERIC-FIRST-VELOCITY-LANDING-TO-ONE-CODIFFERENT-VELOCITY: HESS-KU-S3; JC2-TO-DIX-RANK2-POSITIONAL: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-RANK2-POSITIONAL-TO-JC2: DIX-COTANGENT-TRANSFER; ONE-CODIFFERENT-VELOCITY-TO-JC2: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-ONE-CODIFFERENT-VELOCITY: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-KF-GENERALIZED-DC1: none; KF-GENERALIZED-DC1-AND-FAITHFUL-GRAPHS-TO-JC2: DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY, DIX-EXT-KF-FAITHFUL-GRAPH-REALIZATION; LEAN-JC2-TO-HC4: none; LEAN-HC4-TO-JC2: none; KF-GENERALIZED-DC1-AND-DENSE-OPEN-GRAPHS-TO-JC2: DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT, DIX-KF-DENSE-OPEN-GRAPH-TRANSFER; JC2-AND-ADAMUS-HAJTO-TO-HC4: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
+| PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES | GAP-AUTOMATIC-T3-PERFECTION; GOAL-HC4; GOAL-JC2; HESS-GAP-ACTUAL-L4; HESS-GAP-FULL-CODIFFERENT-MULTIPLICATION; DIX-GAP-RANK2-BOUNDED-GAUGE; JAC-GAP-DERIVATIVE-INTEGRALITY; GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT; GOAL-DIX-RANK2-POSITIONAL; GOAL-DIX-GENERALIZED-DC1; JAC-WITT-ALL-SEED-UNIFORM-DEPTH | JC2-TO-FULL-CODIFFERENT: none; FULL-CODIFFERENT-TO-JC2-EQUIV: HESS-LY, HESS-KN, EXT-AFFINE-COVERS-CHAR0; JC2-TO-ACTUAL-L4: none; ACTUAL-L4-TO-CODIFFERENT-EQUIV: HESS-LW; JC2-TO-SIXTH-TRACE-PERFECTION: none; SIXTH-TRACE-TO-JC2-EQUIV: HESS-LZ; JC2-AND-TANG-TO-HC4: OWN-TANG-STRUCTURAL-AUDIT; HC4-TO-JC2: none; SIXTH-TRACE-PERFECTION-TO-JC2: HESSIAN-MOMENT-TRACE; RANK2-BOUNDED-GAUGE-TO-JC2: DIX-COTANGENT-TRANSFER; JC2-TO-RANK2-COTANGENT-BOUNDED-GAUGE: DIX-COTANGENT-TRANSFER; GENERIC-FIRST-VELOCITY-LANDING-TO-JC2: HESSIAN-FIRST-SOURCE-FIELD, HESS-KN, EXT-AFFINE-COVERS-CHAR0; ONE-CODIFFERENT-VELOCITY-TO-DERIVATIVE-INTEGRALITY: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-GENERIC-FIRST-VELOCITY-LANDING: none; GENERIC-FIRST-VELOCITY-LANDING-TO-ONE-CODIFFERENT-VELOCITY: HESS-KU-S3; JC2-TO-DIX-RANK2-POSITIONAL: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-RANK2-POSITIONAL-TO-JC2: DIX-COTANGENT-TRANSFER; ONE-CODIFFERENT-VELOCITY-TO-JC2: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-ONE-CODIFFERENT-VELOCITY: HESSIAN-ONE-VELOCITY-CODIFFERENT-INVERSE; JC2-TO-KF-GENERALIZED-DC1: none; KF-GENERALIZED-DC1-AND-FAITHFUL-GRAPHS-TO-JC2: DIX-GAP-PLANE-KELLER-GRAPH-FAITHFUL-BOUNDED-FAMILY, DIX-EXT-KF-FAITHFUL-GRAPH-REALIZATION; LEAN-JC2-TO-HC4: none; LEAN-HC4-TO-JC2: none; KF-GENERALIZED-DC1-AND-DENSE-OPEN-GRAPHS-TO-JC2: DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT, DIX-KF-DENSE-OPEN-GRAPH-TRANSFER; JC2-AND-ADAMUS-HAJTO-TO-HC4: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE; WITT-EQUIV-GOAL-JC2-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE; WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-TO-GOAL-JC2: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE |
 | EQUIV-GAUSSIAN-SAFETY-VACUUM | MOMENTS-SAFETY-PURITY; MOMENTS-VACUUM-PRIMITIVITY; MOMENTS-COORDINATE-SAFETY-PURITY; GAUSSIAN-COMPLEX-SAFETY-PURITY; GAUSSIAN-HIGH-ORDER-LINEAR-VACUUM-EXCLUSION | AUDIT-A-vacuum-primitivity-to-purity: GAUSSIAN-RANKONE-GLOBAL-LATTICE, GAUSSIAN-REALIZED-EXPONENTIAL-CANCELLATION, GAUSSIAN-SAFE-UNIT-MARKER; EQUIV-GAUSSIAN-SAFETY-VACUUM-MOMENTS-SAFETY-PURITY-TO-MOMENTS-VACUUM-PRIMITIVITY: GAUSSIAN-RANKONE-GLOBAL-LATTICE, GAUSSIAN-REALIZED-EXPONENTIAL-CANCELLATION, GAUSSIAN-SAFE-UNIT-MARKER; EQUIV-GAUSSIAN-SAFETY-TO-COORDINATE: GAUSSIAN-POLYNOMIAL-COORDINATE-UNIVERSAL-REDUCTION; EQUIV-GAUSSIAN-COORDINATE-TO-SAFETY: GAUSSIAN-POLYNOMIAL-COORDINATE-UNIVERSAL-REDUCTION; GAUSSIAN-COMPLEX-SAFETY-PURITY-AND-HIGH-ORDER-LINEAR-VACUUM-EQUIVALENCE-FORWARD: GAUSSIAN-NORMALIZED-COUNTEREXAMPLES-ARBITRARY-ORIGIN-ORDER; GAUSSIAN-COMPLEX-SAFETY-PURITY-AND-HIGH-ORDER-LINEAR-VACUUM-EQUIVALENCE-REVERSE: GAUSSIAN-NORMALIZED-COUNTEREXAMPLES-ARBITRARY-ORIGIN-ORDER; MOMENTS-SAFETY-PURITY-TO-COMPLEX-GAUSSIAN-SAFETY-PURITY: none; COMPLEX-GAUSSIAN-SAFETY-PURITY-TO-MOMENTS-SAFETY-PURITY: GAUSSIAN-SAFETY-PURITY-FINITE-COEFFICIENT-FIELD-DESCENT |
 | FBS-POWER-VARIANCE-ENERGY-EQUIVALENCE | GOAL-ARITH-FBS-POWER-CENTERED-VARIANCE; GAP-ARITH-FBS-SHARP-FOUR-FORM-ENERGY; GAP-ARITH-FROBENIAN-BINARY-MAIN-TERM | FBS-VARIANCE-TO-SHARP-ENERGY: ARITH-FBS-POWER-VARIANCE-REDUCTION; FBS-SHARP-ENERGY-TO-VARIANCE: ARITH-FBS-POWER-VARIANCE-REDUCTION; FBS-POWER-VARIANCE-TO-CAMPAIGN-D: none; FBS-CAMPAIGN-D-TO-CENTERED-POWER-VARIANCE: ARITH-FBS-POWER-VARIANCE-REDUCTION |
 | FACTORIAL-ORDINARY-DEGREE-SEVEN-EQUIVALENCE | FACTORIAL-ORDINARY-DEGREE-SEVEN-SFC; GAP-ORDINARY-DEGREE-SEVEN-FOUR-SUPPORT-FAMILIES; GAP-ORDINARY-DEGREE-SEVEN-RESIDUAL-TESTS | ORDINARY-DEGREE-SEVEN-FROM-FOUR-SUPPORT-FAMILIES: FACT-ORDINARY-DEGREE-SIX-BINOMIAL-SFC-COR-DEGREE-SEVEN-FRONTIER; DEGREE-SEVEN-TO-FOUR-SUPPORT-TESTS: FACT-ORDINARY-DEGREE-SIX-BINOMIAL-SFC-COR-DEGREE-SEVEN-FRONTIER; DEGREE-SEVEN-RESIDUAL-TESTS-TO-SFC: FACT-PHYSICAL-PRIME-ANALYTIC-INTERPOLATION-COR-FRONTIER; DEGREE-SEVEN-SFC-TO-RESIDUAL-TESTS: FACT-PHYSICAL-PRIME-ANALYTIC-INTERPOLATION-COR-FRONTIER |
@@ -55,9 +55,9 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | FACTORIAL-GAP3-SFC-TERMINAL-MINOR-EQUIVALENCE | FACTORIAL-GAP3-ALL-PAIRS; FACTORIAL-GAP3-TERMINAL-MINOR-STRICT | FACTORIAL-GAP3-TERMINAL-MINOR-TO-ALL-PAIRS: FACT-GAP-THREE-HURWITZ-STRUCTURE-COR-TOP-NONNEGATIVE, FACTORIAL-GAP-RANK-CRITERION; FACTORIAL-GAP3-ALL-PAIRS-TO-TERMINAL-MINOR: FACT-GAP-THREE-HURWITZ-STRUCTURE-COR-TOP-NONNEGATIVE, FACTORIAL-GAP-RANK-CRITERION |
 | M12-ODD-MARGINAL-DILATION-EQUIVALENCE | GAP-ARITH-M12-ODD-VALUATION-MARGINAL; GAP-ARITH-M12-ODD-VALUATION-DILATION | M12-ODD-MARGINAL-TO-DILATION: GAP-ARITH-M12-DILATION-EVENTUAL-POSITIVITY, ARITH-M12-ODD-DILATION-EQUIVALENCE; M12-ODD-DILATION-TO-MARGINAL: GAP-ARITH-M12-DILATION-EVENTUAL-POSITIVITY, ARITH-M12-ODD-DILATION-EQUIVALENCE |
 | M12-DEEP-MARGINAL-DILATION-EQUIVALENCE | GAP-ARITH-M12-DEEP-VALUATION-MARGINAL; GAP-ARITH-M12-DEEP-VALUATION-DILATION | M12-DEEP-MARGINAL-TO-DILATION: GAP-ARITH-M12-DILATION-EVENTUAL-POSITIVITY, ARITH-M12-DEEP-DILATION-EQUIVALENCE; M12-DEEP-DILATION-TO-MARGINAL: GAP-ARITH-M12-DILATION-EVENTUAL-POSITIVITY, ARITH-M12-DEEP-DILATION-EQUIVALENCE |
-| HC4-JC2-BOUNDED-DEGREE-100-EQUIVALENCE | EXT-JC2-DEGREE-100; HESS-HC4-DEGREE-101; DIX-RANK2-POSITIONAL-DEGREE-100 | TANG-AND-JC2-TO-HC4-DEGREE-101: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-101-TO-JC2-DEGREE-100: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-100-TO-DIX-POSITIONAL-DEGREE-100: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-100-TO-JC2-DEGREE-100: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-101: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
-| HC4-JC2-BOUNDED-DEGREE-104-EQUIVALENCE | EXT-JC2-DEGREE-104; HESS-HC4-DEGREE-105; DIX-RANK2-POSITIONAL-DEGREE-104 | TANG-AND-JC2-TO-HC4-DEGREE-105: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-105-TO-JC2-DEGREE-104: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-104-TO-DIX-POSITIONAL-DEGREE-104: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-104-TO-JC2-DEGREE-104: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-105: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
-| HC4-JC2-BOUNDED-DEGREE-107-EQUIVALENCE | EXT-JC2-DEGREE-107; HESS-HC4-DEGREE-108; DIX-RANK2-POSITIONAL-DEGREE-107 | TANG-AND-JC2-TO-HC4-DEGREE-108: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-108-TO-JC2-DEGREE-107: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-107-TO-DIX-POSITIONAL-DEGREE-107: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-107-TO-JC2-DEGREE-107: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-108: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
+| HC4-JC2-BOUNDED-DEGREE-100-EQUIVALENCE | EXT-JC2-DEGREE-100; HESS-HC4-DEGREE-101; DIX-RANK2-POSITIONAL-DEGREE-100; JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100 | TANG-AND-JC2-TO-HC4-DEGREE-101: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-101-TO-JC2-DEGREE-100: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-100-TO-DIX-POSITIONAL-DEGREE-100: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-100-TO-JC2-DEGREE-100: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-101: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE; WITT-EQUIV-EXT-JC2-DEGREE-100-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE; WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100-TO-EXT-JC2-DEGREE-100: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE |
+| HC4-JC2-BOUNDED-DEGREE-104-EQUIVALENCE | EXT-JC2-DEGREE-104; HESS-HC4-DEGREE-105; DIX-RANK2-POSITIONAL-DEGREE-104; JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104 | TANG-AND-JC2-TO-HC4-DEGREE-105: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-105-TO-JC2-DEGREE-104: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-104-TO-DIX-POSITIONAL-DEGREE-104: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-104-TO-JC2-DEGREE-104: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-105: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE; WITT-EQUIV-EXT-JC2-DEGREE-104-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE; WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104-TO-EXT-JC2-DEGREE-104: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE |
+| HC4-JC2-BOUNDED-DEGREE-107-EQUIVALENCE | EXT-JC2-DEGREE-107; HESS-HC4-DEGREE-108; DIX-RANK2-POSITIONAL-DEGREE-107; JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107 | TANG-AND-JC2-TO-HC4-DEGREE-108: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-108-TO-JC2-DEGREE-107: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-107-TO-DIX-POSITIONAL-DEGREE-107: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-107-TO-JC2-DEGREE-107: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-108: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE; WITT-EQUIV-EXT-JC2-DEGREE-107-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE; WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107-TO-EXT-JC2-DEGREE-107: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE |
 | HURWITZ-RESIDUAL-PURE-DT-CONNECTIVITY-EQUIVALENCE | GAP-ARITH-HURWITZ-UNIFORM-UNMARKED-PURE-DT; GAP-ARITH-HURWITZ-UNIFORM-MARKED-PURE-DT; GAP-ARITH-HURWITZ-UNIFORM-WREATH-REPRESENTATIVE; GAP-ARITH-HURWITZ-UNIFORM-REMOVABLE-DT-REPRESENTATIVE | HURWITZ-UNMARKED-PURE-TO-MARKED: ARITH-POLYNOMIAL-UNMARKED-TO-MARKED-CONNECTIVITY; HURWITZ-MARKED-PURE-TO-UNMARKED: ARITH-POLYNOMIAL-UNMARKED-TO-MARKED-CONNECTIVITY; HURWITZ-PURE-CONNECTED-TO-WREATH-REPRESENTATIVE: ARITH-HURWITZ-IMPRIMITIVE-LEAF-COMPLETE-NORMAL-FORM, ARITH-HURWITZ-COALESCED-ODD-POLYNOMIAL; HURWITZ-WREATH-REPRESENTATIVE-TO-PURE-CONNECTED: ARITH-HURWITZ-IMPRIMITIVE-LEAF-COMPLETE-NORMAL-FORM, ARITH-HURWITZ-COALESCED-ODD-POLYNOMIAL; DT-RESIDUAL-CONNECTIVITY-TO-REMOVABLE-FACTOR: ARITH-HURWITZ-IMPRIMITIVE-UNIFORM-ALTERNATING-RECURSION; DT-RESIDUAL-REMOVABLE-FACTOR-TO-CONNECTIVITY: ARITH-DT-CANONICAL-COMPONENT-TWO-LEAF-CLOSURE, ARITH-DEGREE13-COMPLETE-ABSOLUTE-POLYNOMIAL-ORBITS |
 | HURWITZ-RESIDUAL-MIXED-CONNECTIVITY-EQUIVALENCE | GAP-ARITH-HURWITZ-UNIFORM-UNMARKED-MIXED; GAP-ARITH-HURWITZ-UNIFORM-MARKED-MIXED | HURWITZ-UNMARKED-MIXED-TO-MARKED: ARITH-POLYNOMIAL-UNMARKED-TO-MARKED-CONNECTIVITY; HURWITZ-MARKED-MIXED-TO-UNMARKED: ARITH-POLYNOMIAL-UNMARKED-TO-MARKED-CONNECTIVITY |
 | MRC-THREE-MERIDIAN-DECK-SPLITTING-EQUIVALENCE | GAP-MRC-THREE-MERIDIAN-FRONTIER; GAP-MRC-THREE-MERIDIAN-DECK-SPLITTING | MRC-FRONTIER-TO-THREE-TANGLE-SPLITTING: MRC-THREE-BRIDGE-EQUIVARIANT-SPLITTING-CRITERION; MRC-THREE-TANGLE-SPLITTING-TO-FRONTIER: MRC-THREE-BRIDGE-EQUIVARIANT-SPLITTING-CRITERION |
@@ -163,7 +163,7 @@ Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TO
 | EQUIV-ARITH-FULL-PRIME-DISCRIMINANT-GAP-LAW-AND-INTERMEDIATE-TAIL | GOAL-ARITH-PRIME-DISCRIMINANT-FULL-GAP-LAW; GAP-ARITH-PRIME-DISCRIMINANT-GAP-TIGHTNESS | PRIME-DISCRIMINANT-FULL-LAW-TO-INTERMEDIATE-TAIL: ARITH-RANDOM-PRIME-CORE-GAP-TAIL; PRIME-DISCRIMINANT-INTERMEDIATE-TAIL-TO-FULL-LAW: ARITH-PRIME-DISCRIMINANT-BURGESS-GROWING-WINDOW, ARITH-PRIME-DISCRIMINANT-CORE-POLYNOMIAL-BOUND |
 | EQUIV-JAC-INDEX-FOUR-BOUND207-AND-FINITE-WEIGHTED-INTERVAL | GOAL-JAC-INDEX-FOUR-UNIFORM-207; GAP-JAC-INDEX-FOUR-WEIGHTED-GRADES-104-206 | JAC-INDEX-FOUR-207-TO-FINITE-INTERVAL: JAC-SHUFFLE-UNIFORM-INVERSE-DEGREE; JAC-INDEX-FOUR-FINITE-INTERVAL-TO-207: JAC-SHUFFLE-UNIFORM-INVERSE-DEGREE, JAC-SHUFFLE-QUADRATIC-INVERSE-GAP |
 | EQUIV-ARITH-ERDOS943-FULL-AND-RESIDUAL-SIX-CYCLES | GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-POINTWISE; GAP-ARITH-ERDOS943-BALANCED-SIX-CYCLE-RESIDUAL; GAP-ARITH-ERDOS943-COHERENT-PRODUCT-RATIO-RESIDUAL | C6-FULL-TO-RESIDUAL: SRC-ERDOS943-ACTUAL-CYCLE-RESIDUAL-EQUIVALENCE; C6-RESIDUAL-TO-FULL: SRC-ERDOS943-ACTUAL-CYCLE-RESIDUAL-EQUIVALENCE, C6-KERNEL-LCM-SECTOR, C6-SINGULAR-WEIGHTED-AND-SMALL-GCD-SECTOR; C6-FULL-TO-PRODUCT-RATIO-RESIDUAL: SRC-C6-COHERENT-PRODUCT-RATIO-COUNTS; C6-PRODUCT-RATIO-RESIDUAL-TO-FULL: SRC-C6-COHERENT-PRODUCT-RATIO-COUNTS, C6-KERNEL-LCM-SECTOR, C6-SINGULAR-WEIGHTED-AND-SMALL-GCD-SECTOR, C6-BOUNDED-CUBIC-COHERENT-PRODUCT-RATIO, C6-SMALL-COHERENT-PRODUCT-RATIO-HEIGHT |
-| HC4-JC2-BOUNDED-DEGREE-124-EQUIVALENCE | JC2-DEGREE-124; HESS-HC4-DEGREE-125; DIX-RANK2-POSITIONAL-DEGREE-124 | TANG-AND-JC2-TO-HC4-DEGREE-125: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-125-TO-JC2-DEGREE-124: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-124-TO-DIX-POSITIONAL-DEGREE-124: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-124-TO-JC2-DEGREE-124: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-125: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
+| HC4-JC2-BOUNDED-DEGREE-124-EQUIVALENCE | JC2-DEGREE-124; HESS-HC4-DEGREE-125; DIX-RANK2-POSITIONAL-DEGREE-124; JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124 | TANG-AND-JC2-TO-HC4-DEGREE-125: OWN-TANG-STRUCTURAL-AUDIT, HESS-HC4-JC2-DEGREE-TRANSFER; HC4-DEGREE-125-TO-JC2-DEGREE-124: HESS-HC4-JC2-DEGREE-TRANSFER; JC2-DEGREE-124-TO-DIX-POSITIONAL-DEGREE-124: DIX-POSITIONAL-ENDOMORPHISM-CLASSIFICATION; DIX-POSITIONAL-DEGREE-124-TO-JC2-DEGREE-124: DIX-COTANGENT-TRANSFER; ADAMUS-HAJTO-TO-HESS-HC4-DEGREE-125: EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE; WITT-EQUIV-JC2-DEGREE-124-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE; WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124-TO-JC2-DEGREE-124: JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE |
 | EQUIV-IMAGE2-PRIMITIVE-QUINTIC-TRACE | GAP-IMAGE2-PRIMITIVE-DEGREE-FIVE; GAP-IMAGE2-HOPF-PRIMITIVE-QUINTIC-TRACE | IMAGE2-PRIMITIVE-QUINTIC-TO-HOPF-TRACE: AN-NORMALIZED-ORIGINAL-CONTRACTION, AN-LEAST-BALANCED-LIFT-PRIMITIVITY-IFF, AN-ORIGINAL-MIXED-SAFETY-TRACE-IFF, AN-ORIGINAL-IMAGE-KERNEL; HOPF-TRACE-PRIMITIVE-QUINTIC-TO-IMAGE2: AN-NORMALIZED-ORIGINAL-CONTRACTION, AN-LEAST-BALANCED-LIFT-PRIMITIVITY-IFF, AN-ORIGINAL-MIXED-SAFETY-TRACE-IFF, AN-ORIGINAL-IMAGE-KERNEL |
 | JC2-HC4-POSITIONAL-DIX-GENERIC-DEGREE-FOUR-EQUIVALENCE | JC2-GENERIC-DEGREE-THROUGH-FOUR; HESS-HC4-GENERIC-DEGREE-THROUGH-FOUR; DIX-RANK2-POSITIONAL-GENERIC-DEGREE-THROUGH-FOUR | JC2-GENERIC-FOUR-TO-HC4-GENERIC-FOUR: HESS-HC4-COTANGENT-MONODROMY-TRANSFER, OWN-TANG-STRUCTURAL-AUDIT; HC4-GENERIC-FOUR-TO-JC2-GENERIC-FOUR: HESS-HC4-COTANGENT-MONODROMY-TRANSFER; JC2-GENERIC-FOUR-TO-DIX-POSITIONAL-GENERIC-FOUR: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER; DIX-POSITIONAL-GENERIC-FOUR-TO-JC2-GENERIC-FOUR: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER |
 | JC2-HC4-POSITIONAL-DIX-A4-EXCLUSION-EQUIVALENCE | JAC-PLANE-A4-ALL-ACTIONS-EXCLUDED; HESS-HC4-GEOMETRIC-A4-EXCLUDED; DIX-POSITIONAL-RANK2-GEOMETRIC-A4-EXCLUDED | JC2-A4-TO-HC4-A4: HESS-HC4-COTANGENT-MONODROMY-TRANSFER, OWN-TANG-STRUCTURAL-AUDIT; HC4-A4-TO-JC2-A4: HESS-HC4-COTANGENT-MONODROMY-TRANSFER; JC2-A4-TO-DIX-POSITIONAL-A4: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER; DIX-POSITIONAL-A4-TO-JC2-A4: DIX-POSITIONAL-COMMUTATIVE-MONODROMY-TRANSFER |
@@ -3547,7 +3547,6 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-HESSIAN-HIGHER-COORDINATE-CONDUCTORS | mathematical | open | partial | For actual noninvertible complex plane Keller maps in a monic longitudinal source frame, the global directional coordinate-conductor degree is even and at least twenty-two. The normalization defect is at least eleven on the generic line and on each line where the global leading conductor coefficient is nonzero. On arbitrary specialized lines the lower bounds are two for conductor degree and one for normalization defect. At every conductor the generic order has no degree-two element even over the algebraic closure of C(y). Every reduced characteristic sequence containing 2 is excluded. For an actual monic longitudinal plane Keller order of global degree twenty-two, the reduced sequence must be one of (8,6,11),(10,4,15). Higher conductors, automatic codifferent landing, HC4 and JC2 remain open. | GAP-HESSIAN-HIGHER-COORDINATE-CONDUCTORS (open) |
 | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION | mathematical | open | partial | For actual plane Keller maps with nonempty unramified completion boundary, eliminate or realize the remaining polar index-two types (p,r,n)=(2,1,5) and (p,p+1,p^2+p+1) while preserving the FULL finite target normalization and ordinary trace pairing. The exceptional type now has a WHOLE ramified plane chart a=s^-2+s*t,b=s, target Jacobian J*s, residue degree1 and branch orders (m,m+1); both target polynomials must ALSO admit substitution t=(a*b^2-1)/b^3 as original source polynomials. Neither the corrected genuine affine whole-chart control nor arbitrary-degree finite linear-Jacobian controls supplies this simultaneous admission. Empty-unramified-boundary maps, nonpolar folds and higher ramification remain separate. Exceptional-fold simultaneous admission is explicit in every a-degree. The Laurent companion and weighted boundary equations exclude source a-degrees through twenty-three, so max(deg_a P,deg_a Q) is at least twenty-four in the normalized chart. The other polar fold family and higher ramification remain separate. In the six-sheet sole-transposition slice, the same maximum is at least 48 in the original normalized chart, allowing arbitrary b-degree. In the immersed sole-transposition six-sheet slice the maximum strengthens to 60. At equality the immersed slice requires the explicit restriction pair (8,10). | GAP-HESSIAN-RAMIFIED-POLAR-FOLD-REALIZATION (open) |
 | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES | mathematical | open | partial | Decide existence of any determinant-one Witt lift at p=3, modulus 81 and maximum ordinary total degree at most 81, allowing every first correction. All Frobenius shifts of the radial first lift are excluded, with sharp scoped degree 109. The unrestricted degree lies in [81,109] and the all-branch kernel-to-cokernel test at cap 81 remains unresolved. | GAP-JAC-BGV-CAP81-MOD81-ALL-BRANCHES (open) |
-| GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH | mathematical | open | partial | For each fixed odd prime and degree cap, determine whether the prescribed BGV seed eventually has no determinant-one lift within the cap, across all correction choices. Radial and affine-line restrictions give scoped exclusions. The unrestricted minimum and existence of an integral polynomial lift beyond them remain open. | GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH (open) |
 | GAP-JAC-PLANE-SIX-SHEET-ADMISSION | mathematical | open | complete | Exclude actual polynomial plane Keller maps of generic sheet degree six. Retain the refined S6 and A6 affine cusp profiles and the full normalization. The two saturated S6 profiles and the A6 case with two unramified primes require nonabelian Orevkov invariant. With one unramified prime A6 requires a unique A1 source singularity over an ordinary cusp, and with zero its sole intrinsic cusp is (2,5). All cases have no proper intermediate field. In the smooth six-sheet cases, the S₆ directional bounds are 7, 7 and 8, with weighted total-degree bounds 8, 8 and 9. A sole-transposition exceptional fold has original longitudinal degree at least 48. The immersed sole-transposition slice strengthens the fold bound to 60, with restriction degrees (8,10) at equality. The immersed A₆ sole 3-cycle branch has composite width at least six and genus at least two. At width six the remaining genus and pole-count pairs are (2,4) and (3,2). In both cuspidal alternating profiles, every width is composite and at least six, the ordinary degree of the ramified curve is at least eight, and no polynomial target frame has coprime widths. The singular width-five genus-two profile is excluded. Marked admission of the mixed symmetric elliptic slices remains open. | GAP-JAC-PLANE-SIX-SHEET-ADMISSION (open) |
 | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM | mathematical | open | partial | Cubic eventual shuffle membership holds forp<=3 and fails for everyp>=17. Determine the least failing length in[4,17], particularly whether fixedp4 has a finite dimension-uniform inverse bound or an unbounded inverse family. The58-variable index4 example gives only a lower bound207; the7/9 fibre obstructions and scalar restart barriers do not decide this alternative. | GAP-JAC-SUBTREE-SHUFFLE-UNIFORM (open) |
 | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION | mathematical | open | partial | Prove inversion for three-variable characteristic-zero polynomial Keller maps of ordinary degree six all of whose nonzero linear combinations of target components have degree at least four. Degrees through five and sextic maps admitting a component of degree at most three are settled. A scalar of the form r=g(x)+A(x)v with A nonconstant in an affine source frame is also excluded. A quartic target combination of degree exactly one in an affine source direction also forces inversion. This closes the triple-line, parabolic, tangent-conic and squarefree forms in the quartic affine-source reduction. The ordinary minimum is seven for maps with a nontrivial one-parameter torus action diagonal in affine source and target coordinates. Independent sextic leading parts satisfy the closed-pencil restrictions from the rational leading-pair slice. Line pencils with birational outer map of degree at least four are settled. Cubic outer maps of a line pencil reduce to degree at most five or leading rank at most one. Coprime binary sextic parts reduce to leading rank at most one. For a line pencil with quadratic outer map, a binary quartic common factor reduces sextic leading rank to at most one. Closed pencils of ordinary degree three are excluded. A common divisor regularity argument excludes both ordinary cubic cube pencils and the weighted cube pencil in weights (2,2,3). Coprime leading pairs of mixed degrees satisfy the higher-member singular basepoint restriction and the disjoint tangent obstruction. For cubic outer maps of a tangent-conic pencil, the reduced singular member, immersive square branch and both cusps away from the square are excluded. The last cubic case in the classification has its cusp at the square, where the degree-five corrections are divisible by x^2 and x^3 in the second and third components, respectively. The highest tuple (P^3,P*x^4,x^6) persists in weights (4,5,6), and the next binary reduction in weights (10,15,18) is (y^6,x^4*y^2,x^6+k*x^3*y^2+e*y^4). In weights (10,15,20) the tuple returns to (P^3,P*x^4,x^6+k*x^3*P+e*P^2). The cubic-outer square-cusp sector with k nonzero is invertible. For e nonzero the exceptional constant affine-scalar plane is excluded by its planar degree pair. For e=0 the third component is affine in z. Two affine outputs give a bounded fibre completion; a quadratic middle output is excluded in the noninvertible branch by a residue and a signed weight on the generic fixed-third fibre. The k=0 sector is also invertible when e is nonzero, by axial descent to an affine middle output and the simple-component residue obstruction to its transverse parameter. For k=e=0 the (2,3,5) tuple is uncorrected and at (2,3,6) it is (x^3*z^3,x^5*z+sigma*x^2*z^2,x^6+delta*x^3*z). In particular the first and third z-degrees are 3 and at most 1. The k=e=0 sector with delta nonzero is invertible by the prime-support lift and the affine-coefficient residue analysis. The final k=e=delta=0 cases are settled by excluding the binary and repeated affine third outputs. Thus every tangent-conic cubic outer map in the stated class is invertible. For quadratic outer maps on a tangent-conic pencil, every squarefree common factor outside the pencil is excluded. The reduced in-pencil case g=q=xy is also excluded by a conic reference through degree five, weighted analysis and a collapsed affine line. The doubled common factor g=x^2 with a transverse binary member q(0,y) nonzero has no Keller completion by the transverse Veronese exclusion. The doubled common factor g=x^2 with the reduced binary member q=xy is also excluded, by comparing the quadratic transverse coefficient with the original sextic. The remaining normalized quadratic outer tangent-conic cases have p=xz+y^2, q=x^2, and g=p or g=q. The two binomial axial ties are excluded. The first possible axial ties are at z-weight two for g=p and at z-weight 3/2 for g=q. At these weights the highest tuples are binary of the recorded forms or yield the same complete highest z-tuple (y*z^4,x*y*z^3,x^2*y*z^2) after affine changes. In the shared nonbinary case the first lower z coefficients a,b,c satisfy x^2*a-2*x*b+c proportional to x^3*y, and the highest tuple in (0,-1,1) is (W*z^3,x*W*z^2,x^2*W*z) with W=y*z+a(x,0). For g=p a nontrivial binary tie at weight two is excluded by an elliptic relative differential and the divisorial regularity of a rational slice. When the weight-two tuple is binary, the original ordinary tuple returns in weights (2,3,4). The same binary branch has no tie at z-weight 5/2. The only candidate axial tie at weight three is i*x^2*z^2 in the third output, and i is forced to vanish by the transverse reduction, cusp exclusion and exact quadratic-level bracket. Hence the binary smooth-common-factor branch has no tie through axial weight three, and the tuple at (1,2,3) is (P^3,P^2*x^2,P*x^4). The binary smooth-common-factor branch is invertible. Its affine-in-z reduction has complete z-degrees (3,2,1); distinct quadratic parameters force inversion by restriction to a common-root plane. Coincident parameters have no Keller completion by the generic-level bracket and a critical-plane obstruction. A nontrivial binary tie for g=q would require the mixed tuple (x^2*P^2,x^4*P,x^6+j*x*P^2), with j nonzero, in weights (4,5,6). That tuple is excluded by a transverse-weight calculation and the generic-level bracket of the resulting affine-in-z output. The nonbinary doubled tie at weight 3/2 is also excluded by a divisor-regular slice. The doubled square-member frame with ordinary tuple (x^2*P^2,x^4*P,x^6) is invertible. The remaining axial weight-five corrections are excluded by the transverse lift, and the final transverse degree argument forces a bounded coordinate completion or a squarefree-factor contradiction. The third axial residue excludes the nonbinary smooth-common-factor branch. Together with the binary inversion theorem and the other exclusions, this proves inversion for all quadratic outer maps on a tangent-conic pencil. A nonbinary quartic common factor on a line pencil has transverse degree one, since the transverse-degree-three case collapses an affine line. Profile (6,5,4) is invertible with coprime squarefree lower leading forms, and profile (6,5,5) has no completion with coprime quintic leading forms. Profile (6,4,4) with coprime lower forms is invertible in the binary case or when the projective quartic ratio is closed. The closed-ratio case passes through (x^6,x^4,C) and the first weighted square. The coprime nonbinary case with nonclosed ratio reduces to quadratic outer forms on a closed conic pencil. In the reduced tangent-conic frame, the p^2*q term of the sextic vanishes. Profile (6,5,4) with an irreducible quintic leading form coprime to the quartic is invertible. The squarefree cusp argument excludes its shared quadratic-power alternative and the weighted boundary (W^2,W^3,y^3 z^2) with W=x^2+y. The weighted-square component has a coordinate completion of inverse degree at most four and forces inversion up to ordinary map degree 25 under the same weighted-square hypothesis. In binary profiles (6,5,4) and (6,5,5), ordinary cusps cannot account for all common derivative lines. A separate exclusion applies when both lower components give the fixed-level quadratic chart at every common line and the sextic first has odd contact of order three or five. Any simultaneous reduction of the retained degree-seven example to ordinary degree at most six requires a source automorphism outside the specified flag-triangular class and algebraically dependent highest forms of x_1, y_1, and 2-3*x_1*y_1-x_1^2*z_1. The unrestricted minimum is six or seven. In the shared nonbinary axial frame the leading-field differentials and the first ordinary axial correction are exact. The second correction requires the two recorded scalar residue equations. A full-rank polynomial generic-fibre parametrization of degree at most three in one chart variable suffices with unrestricted coefficient degrees in the other variable. Constructing such a chart for a surviving family is a separate obligation. A quartic polynomial rank-two generic-fibre chart also suffices if the sextic leading forms evaluated at its top coefficient vector have degrees below 84 in the other chart variable. | GAP-JAC-THREE-VARIABLE-SEXTIC-INVERSION (open) |
@@ -3577,6 +3576,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT | mathematical | open | partial | For EVERY actual complex plane Keller map, establish that in a source-finite polynomial frame and a generic target linear coordinate P*, the ONE source velocity P*_x belongs to the ORDINARY full trace-dual Lambda={a:Tr(aS) subset B}. The new theorem shows this suffices for inversion, and is equivalent there to transverse coordinate y in S. Neither regularity on U nor source polynomiality supplies its ramified-prime pole bounds. No automatic membership is proved. Universally this is equivalent to the two-velocity full-normalization landing and JC2. An exceptional fold gives an exact marked double pole for a transverse target derivative of any affine source coordinate with nonzero a coefficient. Automatic membership remains open. Each polar omitted prime has a normalized marked trace of pole order floor(q/e)+1 and target residue −q d times the transverse derivative of its image equation modulo that equation. In every source-finite frame one global marked trace can attain the precise common-denominator pole order along every omitted image simultaneously. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 | GOAL-JC2 | goal | open | partial | Every complex polynomial Keller self-map of affine two-space is a polynomial automorphism. | GOAL-DC2 (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 | JAC-GAP-DERIVATIVE-INTEGRALITY | mathematical | open | partial | Prove the two first source velocities lie in the FULL target normalization S for a generic monic source direction of every actual plane Keller map. R=S[P_v,Q_v] is now proved; this landing forces R=S and the polynomial inverse. Finite normalization over a jet algebra does not prove integrality over target B. Universally this is equivalent to JC2 and to the one-velocity ordinary-codifferent landing in a source-finite frame. | PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); GOAL-DC2 (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| JAC-WITT-ALL-SEED-UNIFORM-DEPTH | goal | open | partial | For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). | GOAL-DC2 (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
+| GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH | mathematical | open | partial | For each fixed odd prime and degree cap, determine whether the prescribed BGV seed eventually has no determinant-one lift within the cap, across all correction choices. Radial and affine-line restrictions give scoped exclusions. The unrestricted minimum and existence of an integral polynomial lift beyond them remain open. | GOAL-DC2 (open); PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES (open); Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof (open); DIX-GAP-PLANE-KELLER-GRAPH-TWO-DEGREE-LM (open); DIX-GAP-PLANE-KELLER-DENSE-OPEN-GRAPH-LIFT (open) |
 | GAP-JAC-QUINTIC-VERONESE-LOWER-Z-CLASS | mathematical | proved / discharged | complete | In characteristic zero no three-variable degree-five polynomial Keller map has leading part g(x,y,z)(x²,xy,y²) with nonzero homogeneous cubic g. | none in declared routes |
 | GAP-JAC-QUINTIC-INDEPENDENT-LEADING-COMPLETION | mathematical | proved / discharged | complete | In characteristic zero no polynomial Keller map has degree-five leading vector (z⁵,z³q,zq²), q=x²+yz. | none in declared routes |
 | GAP-JAC-QUINTIC-DEPENDENT-QUARTIC-COMPLETION | mathematical | proved / discharged | complete | Every degree-five three-variable Keller map over a characteristic-zero field is invertible. | none in declared routes |
@@ -3681,35 +3682,35 @@ flowchart LR
   class n42 proved
   n43["JAC-PLANE-FULL-NEWTON-<br/>BOUNDARY-RATIONAL-SLICE<br/>proved"]
   class n43 proved
-  n44["JAC-DEGREE-SIX-KELLER-LOW-<br/>DEGREE-TARGET-COMPONENT<br/>proved"]
+  n44["JAC-ALPOGE-GALLAGHER-FLAG-<br/>TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"]
   class n44 proved
-  n45["JAC-ALPOGE-GALLAGHER-FLAG-<br/>TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"]
+  n45["JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"]
   class n45 proved
-  n46["JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"]
+  n46["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
   class n46 proved
-  n47["JAC-ALTERNATING-GENERIC-<br/>ARCHITECTURE-AUDIT<br/>proved"]
+  n47["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
   class n47 proved
-  n48["JAC-CUBIC-CUBE-ZERO-EXPLICIT48<br/>proved"]
+  n48["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
   class n48 proved
-  n49["JAC-CUBIC-INDEX-FOUR-<br/>EXPLICIT58<br/>proved"]
+  n49["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
   class n49 proved
-  n50["JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>proved"]
+  n50["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
   class n50 proved
-  n51["JAC-CUBIC-TENSOR-PRICE-ENGEL-<br/>CANCELLATION-OBSTRUCTION<br/>proved"]
+  n51["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
   class n51 proved
-  n52["JAC-CUBIC-INDEX-FOUR-ONE-<br/>GENERATOR-OBSTRUCTION<br/>proved"]
+  n52["JAC-DEGREE-SIX-KELLER-LOW-<br/>DEGREE-TARGET-COMPONENT<br/>proved"]
   class n52 proved
-  n53["JAC-KELLER-REDUCED-QUARTIC-<br/>REQUIRED-JET<br/>proved"]
+  n53["JAC-LAURENT-REALIZATION-<br/>BOUNDARY<br/>proved"]
   class n53 proved
-  n54["JAC-LAURENT-REALIZATION-<br/>BOUNDARY<br/>proved"]
+  n54["JAC-KELLER-REDUCED-QUARTIC-<br/>REQUIRED-JET<br/>proved"]
   class n54 proved
-  n55["JAC-KELLER-QUARTIC-CONTACT-<br/>FOUR-CONIC-EXCLUSION<br/>proved"]
+  n55["JAC-CUBIC-COMPILER-PENCIL-<br/>AFFINE-OBSTRUCTION<br/>proved"]
   class n55 proved
-  n56["JAC-CUBIC-COMPILER-PENCIL-<br/>AFFINE-OBSTRUCTION<br/>proved"]
+  n56["JAC-CUBIC-INDEX-FOUR-<br/>REPEATABLE-RESET<br/>proved"]
   class n56 proved
-  n57["JAC-CUBIC-INDEX-FOUR-<br/>REPEATABLE-RESET<br/>proved"]
+  n57["JAC-CUBIC-INDEX-FOUR-JOINT-<br/>SCALAR-CRITERION<br/>proved"]
   class n57 proved
-  n58["JAC-CUBIC-INDEX-FOUR-JOINT-<br/>SCALAR-CRITERION<br/>proved"]
+  n58["JAC-KELLER-QUARTIC-CONTACT-<br/>FOUR-CONIC-EXCLUSION<br/>proved"]
   class n58 proved
   n59["JAC-CUBIC-CUBE-ZERO-SHARP29<br/>proved<br/>OR routes"]
   class n59 proved
@@ -3729,25 +3730,25 @@ flowchart LR
   class n66 proved
   n67["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-SEVENTEEN<br/>proved"]
   class n67 proved
-  n68["JAC-KELLER-QUARTIC-REDUCED-<br/>LINE-PAIR-CUBIC-VANISHING<br/>proved"]
+  n68["JAC-KELLER-PARABOLIC-SHEAR-<br/>QUADRATIC-MATE-EXCLUSION<br/>proved"]
   class n68 proved
-  n69["JAC-KELLER-PARABOLIC-SHEAR-<br/>QUADRATIC-MATE-EXCLUSION<br/>proved"]
+  n69["JAC-FIXED-KELLER-FINITE-ETALE-<br/>FAMILIES<br/>proved"]
   class n69 proved
-  n70["JAC-FIXED-KELLER-FINITE-ETALE-<br/>FAMILIES<br/>proved"]
+  n70["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-TWENTY<br/>proved"]
   class n70 proved
-  n71["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-TWENTY<br/>proved"]
+  n71["JAC-KELLER-QUARTIC-REDUCED-<br/>LINE-PAIR-CUBIC-VANISHING<br/>proved"]
   class n71 proved
-  n72["JAC-KELLER-QUARTIC-DOUBLE-<br/>LINE-IRREDUCIBLE-CONIC<br/>proved"]
+  n72["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-TWENTY-THREE<br/>proved"]
   class n72 proved
-  n73["JAC-PLANE-COMMON-PARTIAL-<br/>DEGREE-TWENTY-THREE<br/>proved"]
+  n73["JAC-KELLER-QUARTIC-DOUBLE-<br/>LINE-IRREDUCIBLE-CONIC<br/>proved"]
   class n73 proved
   n74["JAC-KELLER-QUARTIC-TANGENT-<br/>LINE-CONIC-SCALAR-RESTRICTION<br/>proved"]
   class n74 proved
   n75["JAC-KELLER-QUARTIC-TRANSVERSE-<br/>LINE-CONIC-EXCLUSION<br/>proved"]
   class n75 proved
-  n76["JAC-KELLER-PURE-QUARTIC-<br/>NONZERO-BINARY-CUBIC<br/>proved"]
+  n76["JAC-CUBIC-INDEX-FOUR-COMPLETE-<br/>PARALLEL-RESTART<br/>proved"]
   class n76 proved
-  n77["JAC-CUBIC-INDEX-FOUR-COMPLETE-<br/>PARALLEL-RESTART<br/>proved"]
+  n77["JAC-KELLER-PURE-QUARTIC-<br/>NONZERO-BINARY-CUBIC<br/>proved"]
   class n77 proved
   n78["JAC-KELLER-QUARTIC-AFFINE-<br/>SOURCE-REDUCTION-THROUGH-SEVEN<br/>proved"]
   class n78 proved
@@ -3768,18 +3769,18 @@ flowchart LR
   r4{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>FLAG-TRIANGULAR-SOURCE-DEGREE-<br/>OBSTRUCTION<br/>proved"}
   class r4 proved
   n35 --> r4
-  r4 --> n45
+  r4 --> n44
   r5{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>INDEPENDENT-SOURCE-LEADING-<br/>FORMS-OBSTRUCTION<br/>proved"}
   class r5 proved
   n35 --> r5
-  r5 --> n46
+  r5 --> n45
   r6{"AND<br/>DERIVE-JAC-ALPOGE-GALLAGHER-<br/>SEPARATE-COORDINATE-DEGREE-<br/>OBSTRUCTIONS<br/>proved"}
   class r6 proved
   n23 --> r6
   r6 --> n35
   r7{"AND<br/>DERIVE-JAC-ALTERNATING-<br/>GENERIC-ARCHITECTURE-AUDIT<br/>+3 omitted proof premises<br/>proved"}
   class r7 proved
-  r7 --> n47
+  r7 --> n46
   r8{"AND<br/>DERIVE-JAC-BGV-CRITICAL-GENUS-<br/>RATIONAL-CORRECTION-<br/>OBSTRUCTION<br/>+1 pinned source<br/>proved"}
   class r8 proved
   r8 --> n12
@@ -3794,10 +3795,10 @@ flowchart LR
   r11 --> n0
   r12{"AND<br/>DERIVE-JAC-COMPILER-PENCIL-<br/>PRINCIPAL<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
   class r12 proved
-  r12 --> n56
+  r12 --> n55
   r13{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>EXPLICIT48<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r13 proved
-  r13 --> n48
+  r13 --> n47
   r14{"AND<br/>DERIVE-JAC-CUBIC-CUBE-ZERO-<br/>GRADE29<br/>+2 pinned sources<br/>+2 omitted proof premises<br/>proved"}
   class r14 proved
   r14 --> n38
@@ -3812,25 +3813,25 @@ flowchart LR
   r17 --> n59
   r18{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>COMPLETE-PARALLEL-RESTART<br/>+5 omitted proof premises<br/>proved"}
   class r18 proved
-  r18 --> n77
+  r18 --> n76
   r19{"AND<br/>DERIVE-JAC-SYZYGY58-PRINCIPAL<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r19 proved
-  r19 --> n49
+  r19 --> n48
   r20{"AND<br/>DERIVE-JAC-ENGEL-FOUR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r20 proved
   r20 --> n39
   r21{"AND<br/>DERIVE-JAC-JOINT-SCALAR-<br/>PRINCIPAL<br/>+1 pinned source<br/>+11 omitted proof premises<br/>proved"}
   class r21 proved
-  r21 --> n58
+  r21 --> n57
   r22{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>LITERAL58-UNRESTRICTED-<br/>PARALLEL-CEILING207<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r22 proved
-  r22 --> n50
+  r22 --> n49
   r23{"AND<br/>DERIVE-JAC-CUBIC-INDEX-FOUR-<br/>ONE-GENERATOR-OBSTRUCTION<br/>+3 omitted proof premises<br/>proved"}
   class r23 proved
-  r23 --> n52
+  r23 --> n51
   r24{"AND<br/>DERIVE-JAC-RESET-PRINCIPAL<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r24 proved
-  r24 --> n57
+  r24 --> n56
   r25{"AND<br/>DERIVE-JAC-GAMMA-PRINCIPAL<br/>+1 pinned source<br/>+9 omitted proof premises<br/>proved"}
   class r25 proved
   r25 --> n63
@@ -3842,16 +3843,16 @@ flowchart LR
   r27 --> n60
   r28{"AND<br/>DERIVE-JAC-CUBIC-TENSOR-PRICE-<br/>ENGEL-CANCELLATION-OBSTRUCTION<br/>+2 omitted proof premises<br/>proved"}
   class r28 proved
-  r28 --> n51
+  r28 --> n50
   r29{"AND<br/>DERIVE-JAC-DEGREE-SIX-KELLER-<br/>LOW-DEGREE-TARGET-COMPONENT<br/>+1 omitted proof premise<br/>proved"}
   class r29 proved
-  r29 --> n44
+  r29 --> n52
   r30{"AND<br/>DERIVE-JAC-FIXED-KELLER-<br/>ALTERNATING-FAMILY<br/>+4 omitted proof premises<br/>proved"}
   class r30 proved
   r30 --> n61
   r31{"AND<br/>DERIVE-JAC-FIXED-KELLER-<br/>FINITE-ETALE-FAMILIES<br/>+3 omitted proof premises<br/>proved"}
   class r31 proved
-  r31 --> n70
+  r31 --> n69
   r32{"AND<br/>DERIVE-JAC-KELLER-BILINEAR-<br/>SUSPENSION-CONSTANT-<br/>COEFFICIENT<br/>+1 pinned source<br/>proved"}
   class r32 proved
   r32 --> n15
@@ -3901,7 +3902,7 @@ flowchart LR
   n31 --> r45
   n22 --> r45
   n42 --> r45
-  r45 --> n69
+  r45 --> n68
   r46{"AND<br/>DERIVE-JAC-KELLER-PARALLEL-<br/>SCALAR-SEXTIC-QUARTIC-LEADING-<br/>POWER-EXCLUSION<br/>+2 pinned sources<br/>proved"}
   class r46 proved
   r46 --> n3
@@ -3913,7 +3914,7 @@ flowchart LR
   r48 --> n8
   r49{"AND<br/>DERIVE-JAC-KELLER-PURE-<br/>QUARTIC-NONZERO-BINARY-CUBIC<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r49 proved
-  r49 --> n76
+  r49 --> n77
   r50{"AND<br/>DERIVE-JAC-KELLER-QUADRATIC-<br/>MATE-FULL-EXCEPTIONAL-FIBRE<br/>proved"}
   class r50 proved
   n31 --> r50
@@ -3927,13 +3928,13 @@ flowchart LR
   r52 --> n78
   r53{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>CONTACT-FOUR-CONIC-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r53 proved
-  n53 --> r53
+  n54 --> r53
   n40 --> r53
-  r53 --> n55
+  r53 --> n58
   r54{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>DOUBLE-LINE-IRREDUCIBLE-CONIC<br/>+1 pinned source<br/>+4 omitted proof premises<br/>proved"}
   class r54 proved
   n40 --> r54
-  r54 --> n72
+  r54 --> n73
   r55{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>MILD-BOUNDARY-EXCLUSION<br/>proved"}
   class r55 proved
   n17 --> r55
@@ -3946,16 +3947,16 @@ flowchart LR
   r57{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>REDUCED-LINE-PAIR-CUBIC-<br/>VANISHING<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r57 proved
   n40 --> r57
-  r57 --> n68
+  r57 --> n71
   r58{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TANGENT-LINE-CONIC-SCALAR-<br/>RESTRICTION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r58 proved
-  n72 --> r58
+  n73 --> r58
   n16 --> r58
   n21 --> r58
   r58 --> n74
   r59{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TRANSVERSE-LINE-CONIC-<br/>EXCLUSION<br/>+1 pinned source<br/>proved"}
   class r59 proved
-  n72 --> r59
+  n73 --> r59
   n16 --> r59
   r59 --> n75
   r60{"AND<br/>DERIVE-JAC-KELLER-QUARTIC-<br/>TRANSVERSE-REPEATED-SUPPORT-<br/>EXCLUSION<br/>proved"}
@@ -3967,7 +3968,7 @@ flowchart LR
   n40 --> r61
   n41 --> r61
   n17 --> r61
-  r61 --> n53
+  r61 --> n54
   r62{"AND<br/>DERIVE-JAC-KELLER-REPEATED-<br/>PARALLEL-COEFFICIENT-RESIDUE<br/>+1 pinned source<br/>proved"}
   class r62 proved
   r62 --> n21
@@ -4004,7 +4005,7 @@ flowchart LR
   r71 --> n9
   r72{"AND<br/>DERIVE-JAC-LAURENT-<br/>REALIZATION-BOUNDARY<br/>+5 omitted proof premises<br/>proved"}
   class r72 proved
-  r72 --> n54
+  r72 --> n53
   r73{"AND<br/>DERIVE-JAC-MARKED-DAVENPORT-<br/>ZANNIER-STRICT-BOUND<br/>+1 pinned source<br/>proved"}
   class r73 proved
   r73 --> n10
@@ -4025,15 +4026,15 @@ flowchart LR
   r78{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r78 proved
   n67 --> r78
-  r78 --> n71
+  r78 --> n70
   r79{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-FOUR-<br/>RESIDUAL<br/>+2 pinned sources<br/>+3 omitted proof premises<br/>proved"}
   class r79 proved
-  n73 --> r79
+  n72 --> r79
   r79 --> n79
   r80{"AND<br/>DERIVE-JAC-PLANE-COMMON-<br/>PARTIAL-DEGREE-TWENTY-THREE<br/>+7 pinned sources<br/>+6 omitted proof premises<br/>proved"}
   class r80 proved
-  n71 --> r80
-  r80 --> n73
+  n70 --> r80
+  r80 --> n72
   r81{"AND<br/>DERIVE-JAC-PLANE-EIGHT-TWENTY-<br/>EIGHT-LAURENT-BANDS-EXCLUDED<br/>+1 pinned source<br/>proved"}
   class r81 proved
   n80 --> r81
@@ -4056,7 +4057,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (1000 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (1011 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -4233,6 +4234,8 @@ flowchart LR
   class n61 open
   n62["JAC-GAP-DERIVATIVE-INTEGRALITY<br/>open<br/>OR routes"]
   class n62 open
+  n63(["JAC-WITT-ALL-SEED-UNIFORM-<br/>DEPTH<br/>open"])
+  class n63 open
   r0{"AND<br/>JC2-TO-SIXTH-TRACE-PERFECTION<br/>blocked"}
   class r0 open
   r1{"AND<br/>GENERIC-FIRST-VELOCITY-<br/>LANDING-TO-ONE-CODIFFERENT-<br/>VELOCITY<br/>+1 omitted proof premise<br/>blocked"}
@@ -4267,22 +4270,26 @@ flowchart LR
   class r15 open
   r16{"AND<br/>SIXTH-TRACE-TO-JC2-EQUIV<br/>+1 omitted proof premise<br/>blocked"}
   class r16 open
-  r17{"AND<br/>JC2-TO-ACTUAL-L4<br/>blocked"}
+  r17{"AND<br/>WITT-EQUIV-JAC-WITT-ALL-SEED-<br/>UNIFORM-DEPTH-TO-GOAL-JC2<br/>+1 omitted proof premise<br/>blocked"}
   class r17 open
-  r18{"AND<br/>ACTUAL-L4-TO-CODIFFERENT-EQUIV<br/>+1 omitted proof premise<br/>blocked"}
+  r18{"AND<br/>JC2-TO-ACTUAL-L4<br/>blocked"}
   class r18 open
-  r19{"AND<br/>JC2-TO-FULL-CODIFFERENT<br/>blocked"}
+  r19{"AND<br/>ACTUAL-L4-TO-CODIFFERENT-EQUIV<br/>+1 omitted proof premise<br/>blocked"}
   class r19 open
-  r20{"AND<br/>JC2-TO-RANK2-COTANGENT-<br/>BOUNDED-GAUGE<br/>+1 omitted proof premise<br/>blocked"}
+  r20{"AND<br/>JC2-TO-FULL-CODIFFERENT<br/>blocked"}
   class r20 open
-  r21{"AND<br/>JC2-TO-KF-GENERALIZED-DC1<br/>blocked"}
+  r21{"AND<br/>JC2-TO-RANK2-COTANGENT-<br/>BOUNDED-GAUGE<br/>+1 omitted proof premise<br/>blocked"}
   class r21 open
-  r22{"AND<br/>JC2-TO-DIX-RANK2-POSITIONAL<br/>+1 omitted proof premise<br/>blocked"}
+  r22{"AND<br/>JC2-TO-KF-GENERALIZED-DC1<br/>blocked"}
   class r22 open
-  r23{"AND<br/>JC2-TO-GENERIC-FIRST-VELOCITY-<br/>LANDING<br/>blocked"}
+  r23{"AND<br/>JC2-TO-DIX-RANK2-POSITIONAL<br/>+1 omitted proof premise<br/>blocked"}
   class r23 open
-  r24{"AND<br/>ONE-CODIFFERENT-VELOCITY-TO-<br/>DERIVATIVE-INTEGRALITY<br/>+1 omitted proof premise<br/>blocked"}
+  r24{"AND<br/>JC2-TO-GENERIC-FIRST-VELOCITY-<br/>LANDING<br/>blocked"}
   class r24 open
+  r25{"AND<br/>ONE-CODIFFERENT-VELOCITY-TO-<br/>DERIVATIVE-INTEGRALITY<br/>+1 omitted proof premise<br/>blocked"}
+  class r25 open
+  r26{"AND<br/>WITT-EQUIV-GOAL-JC2-TO-JAC-<br/>WITT-ALL-SEED-UNIFORM-DEPTH<br/>+1 omitted proof premise<br/>blocked"}
+  class r26 open
   end
   n0["GAP-HC4-DEGREE-TRANSFER-<br/>FORMALIZATION<br/>open"]
   class n0 open
@@ -4390,58 +4397,58 @@ flowchart LR
   class n51 proved
   n52["HESSIAN-QUINTIC-GRAPH<br/>proved"]
   class n52 proved
-  n63["HESSIAN-CONDUCTOR-SIXTEEN-<br/>QUARTIC-DECIC-EXCLUSION<br/>proved"]
-  class n63 proved
-  n64["HESSIAN-CONDUCTOR-FOURTEEN-<br/>CUBIC-OCTIC-EXCLUSION<br/>proved"]
+  n64["HESSIAN-CONDUCTOR-SIXTEEN-<br/>QUARTIC-DECIC-EXCLUSION<br/>proved"]
   class n64 proved
-  n65["HESSIAN-COMMON-SOURCE-PENCIL<br/>proved"]
+  n65["HESSIAN-CONDUCTOR-FOURTEEN-<br/>CUBIC-OCTIC-EXCLUSION<br/>proved"]
   class n65 proved
-  n66["HESSIAN-PLINTH-AND-INVARIANT-<br/>REPLICA-EXTENSION<br/>proved"]
+  n66["HESSIAN-COMMON-SOURCE-PENCIL<br/>proved"]
   class n66 proved
-  n67["HESSIAN-RAMIFIED-FOLD-COMMON-<br/>POLES<br/>proved"]
+  n67["HESSIAN-PLINTH-AND-INVARIANT-<br/>REPLICA-EXTENSION<br/>proved"]
   class n67 proved
-  n68["HESSIAN-ROOT-CHART-CYCLIC-<br/>KELLER-TRANSFER<br/>proved"]
+  n68["HESSIAN-RAMIFIED-FOLD-COMMON-<br/>POLES<br/>proved"]
   class n68 proved
-  n69["HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>proved"]
+  n69["HESSIAN-ROOT-CHART-CYCLIC-<br/>KELLER-TRANSFER<br/>proved"]
   class n69 proved
-  n70["HESSIAN-EXCEPTIONAL-FOLD-<br/>WHOLE-CHART-AND-IMAGE<br/>proved"]
+  n70["HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>proved"]
   class n70 proved
-  n71["HESSIAN-ENTIRE-ETALE-CYCLIC-<br/>TRANSFER<br/>proved"]
+  n71["HESSIAN-EXCEPTIONAL-FOLD-<br/>WHOLE-CHART-AND-IMAGE<br/>proved"]
   class n71 proved
-  n72["HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>proved"]
+  n72["HESSIAN-ENTIRE-ETALE-CYCLIC-<br/>TRANSFER<br/>proved"]
   class n72 proved
-  n73["HESSIAN-GLOBAL-CONDUCTOR-TEN-<br/>EXCLUSION<br/>proved"]
+  n73["HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>proved"]
   class n73 proved
-  n74["HESSIAN-EXCEPTIONAL-FOLD-<br/>DOUBLE-MARKED-TRACE-POLE<br/>proved"]
+  n74["HESSIAN-GLOBAL-CONDUCTOR-TEN-<br/>EXCLUSION<br/>proved"]
   class n74 proved
-  n75["HESSIAN-EXCEPTIONAL-FOLD-<br/>SOURCE-DEGREE-BOUND<br/>proved"]
+  n75["HESSIAN-EXCEPTIONAL-FOLD-<br/>DOUBLE-MARKED-TRACE-POLE<br/>proved"]
   class n75 proved
-  n76["HESSIAN-EXCEPTIONAL-FOLD-<br/>WEIGHTED-DEGREE-BOUND<br/>proved"]
+  n76["HESSIAN-EXCEPTIONAL-FOLD-<br/>SOURCE-DEGREE-BOUND<br/>proved"]
   class n76 proved
-  n77["HESS-HC4-DIRECTIONAL-TWELFTH-<br/>COEFFICIENT-BOUND<br/>proved"]
+  n77["HESSIAN-EXCEPTIONAL-FOLD-<br/>WEIGHTED-DEGREE-BOUND<br/>proved"]
   class n77 proved
-  n78["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWELVE-EXCLUSION<br/>proved"]
+  n78["HESS-HC4-DIRECTIONAL-TWELFTH-<br/>COEFFICIENT-BOUND<br/>proved"]
   class n78 proved
-  n79["HESSIAN-EXCEPTIONAL-FOLD-<br/>MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>proved"]
+  n79["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWELVE-EXCLUSION<br/>proved"]
   class n79 proved
-  n80["HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>proved"]
+  n80["HESSIAN-EXCEPTIONAL-FOLD-<br/>MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>proved"]
   class n80 proved
-  n81["HESSIAN-GLOBAL-CONDUCTOR-<br/>FOURTEEN-EXCLUSION<br/>proved"]
+  n81["HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>proved"]
   class n81 proved
-  n82["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY<br/>proved"]
+  n82["HESSIAN-GLOBAL-CONDUCTOR-<br/>FOURTEEN-EXCLUSION<br/>proved"]
   class n82 proved
-  n83["HESSIAN-GLOBAL-CONDUCTOR-<br/>SIXTEEN-EXCLUSION<br/>proved"]
+  n83["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY<br/>proved"]
   class n83 proved
-  n84["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-THREE<br/>proved"]
+  n84["HESSIAN-GLOBAL-CONDUCTOR-<br/>SIXTEEN-EXCLUSION<br/>proved"]
   class n84 proved
-  n85["HESSIAN-GLOBAL-CONDUCTOR-<br/>EIGHTEEN-EXCLUSION<br/>proved"]
+  n85["HESS-HC4-DIRECTIONAL-DEGREE-<br/>TWENTY-THREE<br/>proved"]
   class n85 proved
-  n86["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWENTY-EXCLUSION<br/>proved"]
+  n86["HESSIAN-GLOBAL-CONDUCTOR-<br/>EIGHTEEN-EXCLUSION<br/>proved"]
   class n86 proved
-  n87["HESSIAN-COORDINATE-CONDUCTOR<br/>proved"]
+  n87["HESSIAN-GLOBAL-CONDUCTOR-<br/>TWENTY-EXCLUSION<br/>proved"]
   class n87 proved
-  n88["HESSIAN-GENERIC-SOURCE-LINE-<br/>TRANSVERSE-COLLISIONS<br/>proved"]
+  n88["HESSIAN-COORDINATE-CONDUCTOR<br/>proved"]
   class n88 proved
+  n89["HESSIAN-GENERIC-SOURCE-LINE-<br/>TRANSVERSE-COLLISIONS<br/>proved"]
+  class n89 proved
   n59 --> r0
   r0 --> n54
   n62 --> r1
@@ -4478,345 +4485,349 @@ flowchart LR
   r15 --> n59
   n54 --> r16
   r16 --> n59
-  n59 --> r17
-  r17 --> n60
-  n60 --> r18
-  r18 --> n61
-  n59 --> r19
+  n63 --> r17
+  r17 --> n59
+  n59 --> r18
+  r18 --> n60
+  n60 --> r19
   r19 --> n61
   n59 --> r20
-  r20 --> n53
+  r20 --> n61
   n59 --> r21
-  r21 --> n56
+  r21 --> n53
   n59 --> r22
-  r22 --> n57
+  r22 --> n56
   n59 --> r23
-  r23 --> n62
-  n55 --> r24
+  r23 --> n57
+  n59 --> r24
   r24 --> n62
-  r25{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
-  class r25 proved
-  r25 --> n82
-  r26{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-THREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
-  class r26 proved
-  n82 --> r26
-  r26 --> n84
-  r27{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n55 --> r25
+  r25 --> n62
+  n59 --> r26
+  r26 --> n63
+  r27{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r27 proved
-  n77 --> r27
-  r27 --> n80
-  r28{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>TWELFTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r27 --> n83
+  r28{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>DEGREE-TWENTY-THREE<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r28 proved
-  r28 --> n77
-  r29{"AND<br/>DERIVE-HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n83 --> r28
+  r28 --> n85
+  r29{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>EIGHTEENTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r29 proved
-  r29 --> n72
-  r30{"AND<br/>DERIVE-HESSIAN-ALL-UNRAMIFIED-<br/>OMITTED-PRIMES-SMOOTH<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
+  n78 --> r29
+  r29 --> n81
+  r30{"AND<br/>DERIVE-HESS-HC4-DIRECTIONAL-<br/>TWELFTH-COEFFICIENT-BOUND<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r30 proved
-  r30 --> n7
-  r31{"AND<br/>DERIVE-HESSIAN-CANONICAL-<br/>COMPLETION-TOPOLOGY<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
+  r30 --> n78
+  r31{"AND<br/>DERIVE-HESS-HC4-THREE-BOUNDED-<br/>DIRECTIONS-MAX11<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r31 proved
-  r31 --> n10
-  r32{"AND<br/>DERIVE-HESSIAN-CODIFFERENT-<br/>DERIVATION-PREIMAGES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r31 --> n73
+  r32{"AND<br/>DERIVE-HESSIAN-ALL-UNRAMIFIED-<br/>OMITTED-PRIMES-SMOOTH<br/>+2 pinned sources<br/>+1 omitted proof premise<br/>proved"}
   class r32 proved
-  n3 --> r32
-  r32 --> n11
-  r33{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-HAMILTONIAN<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r32 --> n7
+  r33{"AND<br/>DERIVE-HESSIAN-CANONICAL-<br/>COMPLETION-TOPOLOGY<br/>+1 pinned source<br/>+5 omitted proof premises<br/>proved"}
   class r33 proved
-  r33 --> n8
-  r34{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-ROOT-CHARTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r33 --> n10
+  r34{"AND<br/>DERIVE-HESSIAN-CODIFFERENT-<br/>DERIVATION-PREIMAGES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r34 proved
-  n10 --> r34
-  n8 --> r34
-  r34 --> n29
-  r35{"AND<br/>DERIVE-HESSIAN-COMMON-SOURCE-<br/>PENCIL<br/>+1 pinned source<br/>proved"}
+  n3 --> r34
+  r34 --> n11
+  r35{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-HAMILTONIAN<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r35 proved
-  n51 --> r35
-  n10 --> r35
-  n29 --> r35
-  n8 --> r35
-  r35 --> n65
-  r36{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r35 --> n8
+  r36{"AND<br/>DERIVE-HESSIAN-COMMON-<br/>COORDINATE-ROOT-CHARTS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r36 proved
-  r36 --> n36
-  r37{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-NORM-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n10 --> r36
+  n8 --> r36
+  r36 --> n29
+  r37{"AND<br/>DERIVE-HESSIAN-COMMON-SOURCE-<br/>PENCIL<br/>+1 pinned source<br/>proved"}
   class r37 proved
-  r37 --> n6
-  r38{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
+  n51 --> r37
+  n10 --> r37
+  n29 --> r37
+  n8 --> r37
+  r37 --> n66
+  r38{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r38 proved
-  r38 --> n14
-  r39{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r38 --> n36
+  r39{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-CUBIC-NORM-EXCLUSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r39 proved
-  r39 --> n37
-  r40{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-SEPTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r39 --> n6
+  r40{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+2 omitted proof premises<br/>proved"}
   class r40 proved
-  r40 --> n38
-  r41{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-SEXTIC-NONIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r40 --> n14
+  r41{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r41 proved
-  r41 --> n39
-  r42{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r41 --> n37
+  r42{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-QUARTIC-SEPTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r42 proved
-  r42 --> n15
-  r43{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CABLE-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r42 --> n38
+  r43{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-SEXTIC-NONIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r43 proved
-  r43 --> n40
-  r44{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-OCTIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r43 --> n39
+  r44{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>EIGHTEEN-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r44 proved
-  n49 --> r44
-  r44 --> n64
-  r45{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-ORDER-<br/>ALTERNATE-EMBEDDINGS<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r44 --> n15
+  r45{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CABLE-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r45 proved
-  n28 --> r45
-  r45 --> n50
-  r46{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-DEGREE-NINE-CABLE-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r45 --> n40
+  r46{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-OCTIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r46 proved
-  r46 --> n41
-  r47{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
+  n49 --> r46
+  r46 --> n65
+  r47{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-CUBIC-ORDER-<br/>ALTERNATE-EMBEDDINGS<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r47 proved
-  n27 --> r47
-  r47 --> n47
-  r48{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-HYPERELLIPTIC-<br/>EMBEDDING-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n28 --> r47
+  r47 --> n50
+  r48{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-DEGREE-NINE-CABLE-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r48 proved
-  r48 --> n47
-  r49{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r48 --> n41
+  r49{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
   class r49 proved
-  r49 --> n42
-  r50{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-THREE-STAGE-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  n27 --> r49
+  r49 --> n47
+  r50{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-HYPERELLIPTIC-<br/>EMBEDDING-EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r50 proved
-  r50 --> n43
-  r51{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>SIXTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r50 --> n47
+  r51{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r51 proved
-  r51 --> n63
-  r52{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-CABLE-EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
+  r51 --> n42
+  r52{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>FOURTEEN-THREE-STAGE-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r52 proved
-  r52 --> n44
-  r53{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-HYPERELLIPTIC-CUBIC-<br/>EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
+  r52 --> n43
+  r53{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>SIXTEEN-QUARTIC-DECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r53 proved
-  r53 --> n45
-  r54{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-QUARTIC-QUINTIC-<br/>EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  r53 --> n64
+  r54{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-CABLE-EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
   class r54 proved
-  r54 --> n46
-  r55{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-CUBIC-UNDECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r54 --> n44
+  r55{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-HYPERELLIPTIC-CUBIC-<br/>EXCLUSIONS<br/>+3 omitted proof premises<br/>proved"}
   class r55 proved
-  r55 --> n16
-  r56{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r55 --> n45
+  r56{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWELVE-QUARTIC-QUINTIC-<br/>EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r56 proved
-  r56 --> n17
-  r57{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUARTIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r56 --> n46
+  r57{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-CUBIC-UNDECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n18
-  r58{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUINTIC-SEXTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r57 --> n16
+  r58{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-FILTERED-PARAMETER-<br/>EXCLUSIONS<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r58 proved
-  r58 --> n19
-  r59{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-SEXTIC-NONIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r58 --> n17
+  r59{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUARTIC-DECIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r59 proved
-  r59 --> n20
-  r60{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r59 --> n18
+  r60{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-QUINTIC-SEXTIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r60 proved
-  r60 --> n21
-  r61{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-FIVE-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r60 --> n19
+  r61{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-SEXTIC-NONIC-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r61 proved
-  r61 --> n22
-  r62{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-TEN-FIVE-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r61 --> n20
+  r62{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-THREE-STAGE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r62 proved
-  r62 --> n23
-  r63{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-QUARTIC-TETRADECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r62 --> n21
+  r63{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-FIVE-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r63 proved
-  r63 --> n24
-  r64{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-TWELVE-EIGHT-SIX-<br/>ELEVEN-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r63 --> n22
+  r64{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWELVE-EIGHT-TEN-FIVE-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r64 proved
-  r64 --> n25
-  r65{"AND<br/>DERIVE-HESSIAN-COORDINATE-<br/>CONDUCTOR<br/>+1 omitted proof premise<br/>proved"}
+  r64 --> n23
+  r65{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-QUARTIC-TETRADECIC-<br/>EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r65 proved
-  n86 --> r65
-  r65 --> n87
-  r66{"AND<br/>DERIVE-HESSIAN-CUBIC-QUINTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r65 --> n24
+  r66{"AND<br/>DERIVE-HESSIAN-CONDUCTOR-<br/>TWENTY-TWO-TWELVE-EIGHT-SIX-<br/>ELEVEN-EXCLUSION<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r66 proved
-  r66 --> n35
-  r67{"AND<br/>DERIVE-HESSIAN-DIRECT-REPLICA-<br/>INDEX<br/>+1 pinned source<br/>proved"}
+  r66 --> n25
+  r67{"AND<br/>DERIVE-HESSIAN-COORDINATE-<br/>CONDUCTOR<br/>+1 omitted proof premise<br/>proved"}
   class r67 proved
-  r67 --> n2
-  r68{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>CONDUCTOR-COLLISION-SCHEME<br/>+1 omitted proof premise<br/>proved"}
+  n87 --> r67
+  r67 --> n88
+  r68{"AND<br/>DERIVE-HESSIAN-CUBIC-QUINTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r68 proved
-  r68 --> n26
-  r69{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>DEGREE-TWO-ELEMENT-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
+  r68 --> n35
+  r69{"AND<br/>DERIVE-HESSIAN-DIRECT-REPLICA-<br/>INDEX<br/>+1 pinned source<br/>proved"}
   class r69 proved
-  r69 --> n27
-  r70{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>THREE-TWO-LAURENT-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r69 --> n2
+  r70{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>CONDUCTOR-COLLISION-SCHEME<br/>+1 omitted proof premise<br/>proved"}
   class r70 proved
-  r70 --> n28
-  r71{"AND<br/>DERIVE-HESSIAN-ENTIRE-ETALE-<br/>CYCLIC-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r70 --> n26
+  r71{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>DEGREE-TWO-ELEMENT-EXCLUSION<br/>+3 omitted proof premises<br/>proved"}
   class r71 proved
-  n68 --> r71
-  n65 --> r71
-  n29 --> r71
-  n10 --> r71
-  n2 --> r71
-  r71 --> n71
-  r72{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-DOUBLE-MARKED-TRACE-POLE<br/>proved"}
+  r71 --> n27
+  r72{"AND<br/>DERIVE-HESSIAN-DIRECTIONAL-<br/>THREE-TWO-LAURENT-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r72 proved
-  n70 --> r72
-  n11 --> r72
-  r72 --> n74
-  r73{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r72 --> n28
+  r73{"AND<br/>DERIVE-HESSIAN-ENTIRE-ETALE-<br/>CYCLIC-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  n76 --> r73
-  n70 --> r73
-  r73 --> n79
-  r74{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-SOURCE-DEGREE-BOUND<br/>+2 omitted proof premises<br/>proved"}
+  n69 --> r73
+  n66 --> r73
+  n29 --> r73
+  n10 --> r73
+  n2 --> r73
+  r73 --> n72
+  r74{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-DOUBLE-MARKED-TRACE-POLE<br/>proved"}
   class r74 proved
-  n70 --> r74
+  n71 --> r74
+  n11 --> r74
   r74 --> n75
-  r75{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WEIGHTED-DEGREE-BOUND<br/>+3 omitted proof premises<br/>proved"}
+  r75{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-MINIMAL-WEIGHT-BOUNDARY-<br/>EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r75 proved
-  n70 --> r75
-  r75 --> n76
-  r76{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WHOLE-CHART-AND-IMAGE<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n77 --> r75
+  n71 --> r75
+  r75 --> n80
+  r76{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-SOURCE-DEGREE-BOUND<br/>+2 omitted proof premises<br/>proved"}
   class r76 proved
-  n67 --> r76
-  n4 --> r76
-  r76 --> n70
-  r77{"AND<br/>DERIVE-HESSIAN-FIRST-SOURCE-<br/>FIELD<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  n71 --> r76
+  r76 --> n76
+  r77{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WEIGHTED-DEGREE-BOUND<br/>+3 omitted proof premises<br/>proved"}
   class r77 proved
-  r77 --> n9
-  r78{"AND<br/>DERIVE-HESSIAN-GENERIC-SOURCE-<br/>LINE-TRANSVERSE-COLLISIONS<br/>+1 omitted proof premise<br/>proved"}
+  n71 --> r77
+  r77 --> n77
+  r78{"AND<br/>DERIVE-HESSIAN-EXCEPTIONAL-<br/>FOLD-WHOLE-CHART-AND-IMAGE<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r78 proved
-  n26 --> r78
-  n86 --> r78
-  r78 --> n88
-  r79{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-EIGHTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n68 --> r78
+  n4 --> r78
+  r78 --> n71
+  r79{"AND<br/>DERIVE-HESSIAN-FIRST-SOURCE-<br/>FIELD<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r79 proved
-  n83 --> r79
-  n36 --> r79
-  n38 --> r79
-  n37 --> r79
-  n39 --> r79
-  r79 --> n85
-  r80{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-FOURTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r79 --> n9
+  r80{"AND<br/>DERIVE-HESSIAN-GENERIC-SOURCE-<br/>LINE-TRANSVERSE-COLLISIONS<br/>+1 omitted proof premise<br/>proved"}
   class r80 proved
-  n78 --> r80
-  n27 --> r80
-  n40 --> r80
-  n64 --> r80
-  n50 --> r80
-  n43 --> r80
-  n41 --> r80
-  n42 --> r80
-  r80 --> n81
-  r81{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-SIXTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n26 --> r80
+  n87 --> r80
+  r80 --> n89
+  r81{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-EIGHTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r81 proved
-  n81 --> r81
-  n63 --> r81
-  r81 --> n83
-  r82{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n84 --> r81
+  n36 --> r81
+  n38 --> r81
+  n37 --> r81
+  n39 --> r81
+  r81 --> n86
+  r82{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-FOURTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r82 proved
-  n69 --> r82
-  n48 --> r82
-  n35 --> r82
-  r82 --> n73
-  r83{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWELVE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n79 --> r82
+  n27 --> r82
+  n40 --> r82
+  n65 --> r82
+  n50 --> r82
+  n43 --> r82
+  n41 --> r82
+  n42 --> r82
+  r82 --> n82
+  r83{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-SIXTEEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r83 proved
-  n73 --> r83
-  n45 --> r83
-  n46 --> r83
-  n44 --> r83
-  n27 --> r83
-  r83 --> n78
-  r84{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWENTY-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  n82 --> r83
+  n64 --> r83
+  r83 --> n84
+  r84{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TEN-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r84 proved
-  n85 --> r84
-  n19 --> r84
-  n16 --> r84
-  n18 --> r84
-  n20 --> r84
-  r84 --> n86
-  r85{"AND<br/>DERIVE-HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>+4 omitted proof premises<br/>proved"}
+  n70 --> r84
+  n48 --> r84
+  n35 --> r84
+  r84 --> n74
+  r85{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWELVE-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r85 proved
-  n35 --> r85
+  n74 --> r85
+  n45 --> r85
+  n46 --> r85
+  n44 --> r85
   n27 --> r85
-  r85 --> n69
-  r86{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
+  r85 --> n79
+  r86{"AND<br/>DERIVE-HESSIAN-GLOBAL-<br/>CONDUCTOR-TWENTY-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r86 proved
-  r86 --> n48
-  r87{"AND<br/>DERIVE-HESSIAN-OCTIC-<br/>HYPERELLIPTIC-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
+  n86 --> r86
+  n19 --> r86
+  n16 --> r86
+  n18 --> r86
+  n20 --> r86
+  r86 --> n87
+  r87{"AND<br/>DERIVE-HESSIAN-GLOBAL-OCTIC-<br/>CONDUCTOR-EXCLUSION<br/>+4 omitted proof premises<br/>proved"}
   class r87 proved
+  n35 --> r87
   n27 --> r87
-  r87 --> n48
-  r88{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>TARGET-COORDINATE-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
+  r87 --> n70
+  r88{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>OCTIC-CONDUCTOR-EXCLUSION<br/>+2 omitted proof premises<br/>proved"}
   class r88 proved
-  r88 --> n49
-  r89{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>COORDINATE-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
+  r88 --> n48
+  r89{"AND<br/>DERIVE-HESSIAN-OCTIC-<br/>HYPERELLIPTIC-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
   class r89 proved
   n27 --> r89
-  r89 --> n49
-  r90{"AND<br/>DERIVE-HESSIAN-INDIVIDUAL-<br/>BOUNDARY-COORDINATES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r89 --> n48
+  r90{"AND<br/>DERIVE-HESSIAN-HYPERELLIPTIC-<br/>TARGET-COORDINATE-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
   class r90 proved
-  n10 --> r90
-  n29 --> r90
-  r90 --> n51
-  r91{"AND<br/>DERIVE-HESSIAN-LOGARITHMIC-<br/>TRACE-DEFECT<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r90 --> n49
+  r91{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>COORDINATE-FROM-DEGREE-TWO-<br/>ELEMENT-EXCLUSION<br/>proved"}
   class r91 proved
-  n11 --> r91
-  n3 --> r91
-  r91 --> n31
-  r92{"AND<br/>SOURCE-ROUTE-HESSIAN-MOMENT-<br/>TRACE<br/>+1 omitted proof premise<br/>proved"}
+  n27 --> r91
+  r91 --> n49
+  r92{"AND<br/>DERIVE-HESSIAN-INDIVIDUAL-<br/>BOUNDARY-COORDINATES<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r92 proved
-  r92 --> n34
-  r93{"AND<br/>DERIVE-HESSIAN-PLINTH-AND-<br/>INVARIANT-REPLICA-EXTENSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  n10 --> r92
+  n29 --> r92
+  r92 --> n51
+  r93{"AND<br/>DERIVE-HESSIAN-LOGARITHMIC-<br/>TRACE-DEFECT<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r93 proved
-  n65 --> r93
-  n29 --> r93
-  n8 --> r93
   n11 --> r93
-  r93 --> n66
-  r94{"AND<br/>SOURCE-ROUTE-HESSIAN-QUINTIC-<br/>GRAPH<br/>+1 omitted proof premise<br/>proved"}
+  n3 --> r93
+  r93 --> n31
+  r94{"AND<br/>SOURCE-ROUTE-HESSIAN-MOMENT-<br/>TRACE<br/>+1 omitted proof premise<br/>proved"}
   class r94 proved
-  r94 --> n52
-  r95{"AND<br/>DERIVE-HESSIAN-RAMIFIED-FOLD-<br/>COMMON-POLES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
+  r94 --> n34
+  r95{"AND<br/>DERIVE-HESSIAN-PLINTH-AND-<br/>INVARIANT-REPLICA-EXTENSION<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r95 proved
-  n65 --> r95
+  n66 --> r95
+  n29 --> r95
+  n8 --> r95
+  n11 --> r95
   r95 --> n67
-  r96{"AND<br/>DERIVE-HESSIAN-REDUCED-BRANCH<br/>+1 pinned source<br/>proved"}
+  r96{"AND<br/>SOURCE-ROUTE-HESSIAN-QUINTIC-<br/>GRAPH<br/>+1 omitted proof premise<br/>proved"}
   class r96 proved
-  r96 --> n3
-  r97{"AND<br/>DERIVE-HESSIAN-REPLICA-SOURCE-<br/>IMAGE<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r96 --> n52
+  r97{"AND<br/>DERIVE-HESSIAN-RAMIFIED-FOLD-<br/>COMMON-POLES<br/>+1 pinned source<br/>+2 omitted proof premises<br/>proved"}
   class r97 proved
-  n12 --> r97
-  r97 --> n33
-  r98{"AND<br/>SOURCE-ROUTE-HESSIAN-RICCI-<br/>FLAT<br/>+1 omitted proof premise<br/>proved"}
+  n66 --> r97
+  r97 --> n68
+  r98{"AND<br/>DERIVE-HESSIAN-REDUCED-BRANCH<br/>+1 pinned source<br/>proved"}
   class r98 proved
-  r98 --> n13
-  r99{"AND<br/>DERIVE-HESSIAN-ROOT-CHART-<br/>CYCLIC-KELLER-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
+  r98 --> n3
+  r99{"AND<br/>DERIVE-HESSIAN-REPLICA-SOURCE-<br/>IMAGE<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r99 proved
-  n65 --> r99
-  n29 --> r99
-  n10 --> r99
-  r99 --> n68
-  r100{"AND<br/>DERIVE-HESSIAN-SOURCE-<br/>COORDINATE-COMPLETIONS<br/>+1 pinned source<br/>proved"}
+  n12 --> r99
+  r99 --> n33
+  r100{"AND<br/>SOURCE-ROUTE-HESSIAN-RICCI-<br/>FLAT<br/>+1 omitted proof premise<br/>proved"}
   class r100 proved
-  r100 --> n4
-  r101{"AND<br/>DERIVE-HESSIAN-SOURCE-REGULAR-<br/>INTERMEDIATE-ALGEBRA<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  r100 --> n13
+  r101{"AND<br/>DERIVE-HESSIAN-ROOT-CHART-<br/>CYCLIC-KELLER-TRANSFER<br/>+1 pinned source<br/>+1 omitted proof premise<br/>proved"}
   class r101 proved
-  r101 --> n12
-  r102{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>INVARIANTS-AND-TRACE-TRANSPORT<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
+  n66 --> r101
+  n29 --> r101
+  n10 --> r101
+  r101 --> n69
+  r102{"AND<br/>DERIVE-HESSIAN-SOURCE-<br/>COORDINATE-COMPLETIONS<br/>+1 pinned source<br/>proved"}
   class r102 proved
-  n2 --> r102
-  n11 --> r102
-  n3 --> r102
-  r102 --> n32
-  r103{"AND<br/>DERIVE-HESSIAN-UNRAMIFIED-<br/>RESIDUE-DEGREE<br/>+1 pinned source<br/>proved"}
+  r102 --> n4
+  r103{"AND<br/>DERIVE-HESSIAN-SOURCE-REGULAR-<br/>INTERMEDIATE-ALGEBRA<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r103 proved
-  n10 --> r103
-  r103 --> n30
-  r104{"AND<br/>DERIVE-HESSIAN-VALUATION-ONLY-<br/>COORDINATE-COUNTERCONTROL<br/>+1 pinned source<br/>proved"}
+  r103 --> n12
+  r104{"AND<br/>DERIVE-HESSIAN-TARGET-<br/>INVARIANTS-AND-TRACE-TRANSPORT<br/>+1 pinned source<br/>+3 omitted proof premises<br/>proved"}
   class r104 proved
-  r104 --> n5
-  r105{"AND<br/>DC2-TO-JC2-BY-EXACT-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
-  class r105 open
-  r105 --> n59
-  r106{"AND<br/>RANK2-ALL-FINITE-PBW-IDENTITY-<br/>INVERSES-TO-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
-  class r106 open
-  r106 --> n53
+  n2 --> r104
+  n11 --> r104
+  n3 --> r104
+  r104 --> n32
+  r105{"AND<br/>DERIVE-HESSIAN-UNRAMIFIED-<br/>RESIDUE-DEGREE<br/>+1 pinned source<br/>proved"}
+  class r105 proved
+  n10 --> r105
+  r105 --> n30
+  r106{"AND<br/>DERIVE-HESSIAN-VALUATION-ONLY-<br/>COORDINATE-COUNTERCONTROL<br/>+1 pinned source<br/>proved"}
+  class r106 proved
+  r106 --> n5
+  r107{"AND<br/>DC2-TO-JC2-BY-EXACT-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
+  class r107 open
+  r107 --> n59
+  r108{"AND<br/>RANK2-ALL-FINITE-PBW-IDENTITY-<br/>INVERSES-TO-COTANGENT<br/>+2 omitted proof premises<br/>blocked"}
+  class r108 open
+  r108 --> n53
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -4825,7 +4836,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 89 statements and 107 routes (347 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 90 statements and 109 routes (347 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -11901,7 +11912,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Formal developments and characteristic-zero Hopf/Image classifications: complete even-start purity via marked Davenport-Zannier pairs, Fuss-Catalan geometric counts and exact field descent; all-height safety and sharp degree/prime thresholds.
 
-**Computed obligation progress:** 1 falsified; 15 open; 5 proved / discharged.
+**Computed obligation progress:** 1 falsified; 14 open; 6 proved / discharged.
 
 **Authored scope assessment:** Formal verification is scoped by exact declarations, transitive assumptions and the paper bridge. A paper theorem does not imply that its full formalization is complete.
 
@@ -12212,7 +12223,6 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | FORMAL-DISCRIMINANT-COMPLETE | goal | open | partial | Formalize the full generic geometric theorem beyond current tangent/contact/collision algebra and explicit geometric hypotheses. | FORMAL-DISCRIMINANT-COMPLETE (open) |
 | FORMAL-IMAGE2-COEFFICIENT-WRAPPER | formalization | open | partial | FinishLeanwrapper identifying generic balanced coefficient-array contraction withMvPolynomial.coeff; both algebraic sides are formalized,but this remaining seam is not end-to-end contraction formalization. | FORMAL-IMAGE2-COEFFICIENT-WRAPPER (open) |
 | FORMAL-SUPPLIED-CHAR-NE2 | formalization | open | partial | Remove the blanket CharZero hypotheses and formalize the separate supplied-presentation proposition end to end in characteristic different from two under its exact nonzero Hasse-coefficient conditions. | FORMAL-SUPPLIED-CHAR-NE2 (open) |
-| GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION | mathematical | open | partial | Identify a smooth Calabi–Yau hypersurface of dimension at least two whose top coherent cohomology line is controlled by an explicit CM/Newton result, and transfer it to cone F-pure thresholds at the stipulated good primes. | GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION (open) |
 | GAP-CM-SCHUR-INDEX-TWO-ORIGINAL-FIELD-MU-ORDINARY-TRANSFER | verification | open | partial | For polarized abelian varieties whose full geometric endomorphism algebra is a central division algebra of Schur index two over a CM field, isolate an original-field μ-ordinary statement with one mixed Morita block of signature (1,h−1). First specify the reference polygon and the Frobenius action on the split Morita multiplicity spaces. | GAP-CM-SCHUR-INDEX-TWO-ORIGINAL-FIELD-MU-ORDINARY-TRANSFER (open) |
 | GAP-CM-THREE-BALANCED-PAIR-DENSITY | mathematical | open | partial | Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights. A linked Legendre control shows that the sign can change with the frame. With simple parameter poles on the neat family, the bounded-placement obstruction holds in every fixed rational frame in any genus. Moving infinity removes the linked Legendre divisibility. For the independent Jacobian Y²=D₇(X)−6 a ramified parameter gives relative lower density above 0.01525 for ordinarity of one specified differential among split rational primes. Simultaneous ordinarity remains open. | GAP-CM-THREE-BALANCED-PAIR-DENSITY (open) |
 | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY | mathematical | open | partial | For EVERY actual number-field smooth-cubic evenBD face (1) whose anti-Prym is absolutely simple with FULL geometric End0=Q(zeta5), prove after one fixed finite extension that H_p=[z^k]R(z)^(2k) is nonzero at infinitely many good absolute-degree-one primes p=10k+1. Positive ordinary density would suffice but is NOT proved here. No incoming/outgoing implication seeds this actual frequency predicate. | GAP-EVEN-BD-SIMPLE-E5-SELECTED-HASSE-FREQUENCY (open) |
@@ -12223,6 +12233,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | VERIFY-CM-RANK-FOUR-PFAFFIAN-ORDINARITY | verification | open | partial | Review the single balanced rank-four pair theorem and the componentwise linked rank-four theorem over the original field. | VERIFY-CM-RANK-FOUR-PFAFFIAN-ORDINARITY (open) |
 | FORMAL-GMC2-AXIOM-FREE | goal | open | partial | Replace the two explicit imported mathematical axiom interfaces by formal proofs with matching statements. | FORMAL-AXIOM-DVDK (open); FORMAL-AXIOM-GOOD-REDUCTION (open) |
 | GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS | verification | proved / discharged | partial | The common-determinant independence and growing torsion level applications of Lagarias–Odlyzko in the cofactor normal laws meet the stated degree, discriminant and exceptional-zero requirements. The squareclass estimates count exceptions relative to the ambient split set. | none in declared routes |
+| GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION | mathematical | proved / discharged | partial | Identify a smooth Calabi–Yau hypersurface of dimension at least two whose top coherent cohomology line is controlled by an explicit CM/Newton result, and transfer it to cone F-pure thresholds at the stipulated good primes. | none in declared routes |
 | GAP-HOPF-HIGHER-RESIDUAL-IDEALS | mathematical | proved / discharged | partial | For every degree rectangle, determine the higher pure-jet residual equations after triangular reconstruction of D, including an exact ordinary coefficient-ideal presentation and all field-valued solutions. Section8 now gives E=(C-xCprime)^2D+C^3 and the sufficient prefix max(2h+k,3h) with c0 invertible; it does not assert radicality or a general nilpotence index. | none in declared routes |
 | GAP-IMAGE2-HOPF-PRIMITIVE-QUINTIC-TRACE | mathematical | falsified | partial | Existence, over a characteristic-zero field, of a pure phase of least degree five on the Hopf quadric with one fixed sphere marker nonzero at infinitely many orders. | none in declared routes |
 | GAP-SNF-DISTINCT-E7-FACE-HASSE-FREQUENCY | mathematical | proved / discharged | partial | For every number-field face quadratic in the specified degree-7 residual family with A, B, C nonzero and distinct roots, there are infinitely many good rational primes p=7k+1 at which [z^k]Rstar(z)^(2k) is nonzero at a prime above p after one fixed finite extension of the coefficient field. | none in declared routes |
@@ -12716,6 +12727,14 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (859 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (865 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
+
+## Changed or missing evidence
+
+These declarations require inspection and revalidation. Updating a digest alone does not repair the supporting argument.
+
+| Owner | Source | Freshness |
+|---|---|---|
+| PIS-THREE-CELL-JOINT-WIDTH-ANNULAR-ROW | [plurality-stability/check_three_cell_joint_width_prices.py](plurality-stability/check_three_cell_joint_width_prices.py) | changed |

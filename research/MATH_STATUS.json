@@ -140719,7 +140719,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-              "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+              "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
               "locator": "Threshold and congruence classes"
             }
           ]
@@ -140744,7 +140744,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-              "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+              "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
               "locator": "Simultaneous comparison of ideals for each rational member"
             }
           ]
@@ -141477,12 +141477,6 @@
           "source": "foundations/extended-geometry/CM_NEWTON_FULL_WIDTH_STRIP_MOMENTS.md",
           "kind": "mathematical",
           "node": "CM-SPHERE-FULL-WIDTH-UNRESTRICTED-RECONSTRUCTION"
-        },
-        {
-          "node": "GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION",
-          "kind": "mathematical",
-          "question": "Identify a smooth Calabi–Yau hypersurface of dimension at least two whose top coherent cohomology line is controlled by an explicit CM/Newton result, and transfer it to cone F-pure thresholds at the stipulated good primes.",
-          "source": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md"
         },
         {
           "node": "VERIFY-CM-ADJOINT-TWO-ACTIVE-ORDINARITY",
@@ -215020,7 +215014,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Sections 6-7: all-length radial normalization and irreducible degree comparison"
           },
           {
@@ -330223,7 +330217,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Integral inversion and a uniform degree cap"
           }
         ]
@@ -330240,7 +330234,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Minimum degree of the first lift at p=3 and its modulo 27 extension"
           },
           {
@@ -330274,7 +330268,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Integral inversion, uniform degree cap and actual unresolved target"
           }
         ]
@@ -330347,7 +330341,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "The radial modulo-9 branch at modulus 81"
           },
           {
@@ -335329,7 +335323,7 @@
       {
         "id": "EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ",
         "title": "Effective arithmetic Nullstellensatz at fixed degrees",
-        "scope": "Theorem 1. An integer polynomial system with no common complex zero admits a polynomial combination equal to a nonzero integer. At fixed degree and ambient dimension this integer has logarithmic height O(log H) when all input coefficients are bounded by H.",
+        "scope": "Theorem 1. An integer polynomial system with no common complex zero admits a polynomial combination equal to a nonzero integer. At fixed degree and ambient dimension this integer has logarithmic height O(log H) when all input coefficients are bounded by H. Explicitly for s equations of maximum degree d>=1 and logarithmic coefficient height h in N variables, log|a|<=4N(N+1)d^N(h+log s+(N+7)d log(N+1)).",
         "kind": "claim",
         "status": "proved",
         "topic": "arithmetic",
@@ -335341,6 +335335,11 @@
             "path": "arithmetic/ABC_PRIVATE_BOUNDARY_VALUATION_GRIDS.md",
             "sha256": "ab3554d68d6dc781a0e8442bf39d372c3a711fe99907b4a75ba1ef125639f5ae",
             "locator": "A fixed integer supports every root on a low-degree component"
+          },
+          {
+            "path": "arithmetic/sources/krick-pardo-sombra-nullstellensatz-math9911094.pdf",
+            "sha256": "ea0b143ba6e0b45a1f6797006f7b9d432554509c4f067779a66f92fe34559a43",
+            "locator": "Theorem 1, explicit height of the integer in the ideal"
           }
         ]
       },
@@ -337802,7 +337801,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "All degree-81 branches modulo 81"
           }
         ]
@@ -337819,7 +337818,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "All degree-81 branches modulo 81"
           }
         ],
@@ -339256,7 +339255,7 @@
         "sources": [
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Sharp degree 109 for the Frobenius shifts of the radial first lift"
           },
           {
@@ -340081,7 +340080,7 @@
           },
           {
             "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-            "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
             "locator": "Sharp degree 109 for the Frobenius shifts of the radial first lift"
           }
         ]
@@ -341484,13 +341483,12 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-            "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
-            "locator": "Simultaneous comparison of ideals for each rational member; final paragraph"
+            "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+            "locator": "Fermat cones in every dimension at least two"
           }
         ],
         "gap_kind": "mathematical",
-        "endpoint_role": "active_goal",
-        "next_action": "Check good reduction and identify the top Hasse line with the arithmetic Frobenius input. In the nonordinary case determine the Hasse vanishing order on the versal embedded deformation space."
+        "endpoint_role": "active_goal"
       },
       {
         "id": "GAP-PIS-BALANCED-FOUR-SYMBOL-GAUSSIAN-QUANTIZATION",
@@ -421168,6 +421166,383 @@
             "expression": "O(1)"
           }
         ]
+      },
+      {
+        "id": "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT",
+        "title": "Artin–Mazur height and first Witt cohomology for Fermat varieties",
+        "scope": "Over an algebraically closed field of characteristic p not dividing d, the degree-d Fermat hypersurface of dimension d-2>=2 has height one for p=1 mod d and infinite height otherwise. Height one is equivalent to nonzero Frobenius on top coherent cohomology.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/van-der-geer-katsura-2003.pdf",
+            "sha256": "68a7d8a2b0683887bf08e2cb721e1995f952ffeaa8d04a4c8314bc307fae84eb",
+            "locator": "Theorems 2.1 and 5.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP",
+        "title": "Diagonal thresholds and test ideals at the first jump",
+        "scope": "For the degree-d Fermat polynomial in d variables over a perfect field of characteristic p not dividing d, fpt=1-((p mod d)-1)/p if p>d and p^(-ell) if p^ell<d<p^(ell+1) with ell>=1. At fpt=1 the test ideal is (f), and at fpt<1 for p>d it is the vertex ideal. At 1/p^ell use the p^ell-th Frobenius root of (f).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/sources/hernandez-1112.2425v1.pdf",
+            "sha256": "650e618fd59699db5b8a07437aec51ee255e1761bfcebf20d5f84a1d9a9e65c3",
+            "locator": "Definition 1.3, Lemma 1.7, Theorem 3.3 and Corollary 3.5"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+        "title": "Height and full embedded Hasse order of Fermat hypersurfaces",
+        "scope": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d. Height one exactly for r=1, otherwise infinite. The embedded Hasse order is r-1.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+            "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+            "locator": "Fermat cones in every dimension at least two"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Order of the Hasse section in the full embedded family",
+            "domain": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d",
+            "sense": "exact",
+            "expression": "r-1"
+          }
+        ]
+      },
+      {
+        "id": "CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER",
+        "title": "Fermat cone threshold by embedded deformation",
+        "scope": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d, p>d and p>=(d-1)^2-(d-1)-1. The vertex F-pure threshold is 1-(r-1)/p.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+            "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+            "locator": "Fermat cones in every dimension at least two"
+          }
+        ]
+      },
+      {
+        "id": "CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+        "title": "Exact Fermat threshold and range of the Hasse-order formula",
+        "scope": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d. The threshold equals one exactly at height one. It equals 1-(r-1)/p exactly for p^2>d. For p<d it equals p^(-floor(log_p d)).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+            "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+            "locator": "Fermat cones in every dimension at least two"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "F-pure threshold at the vertex",
+            "domain": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d, p>d",
+            "sense": "exact",
+            "expression": "1-(r-1)/p"
+          },
+          {
+            "quantity": "F-pure threshold at the vertex",
+            "domain": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d, p<d",
+            "sense": "exact",
+            "expression": "p^(-floor(log_p d))"
+          }
+        ]
+      },
+      {
+        "id": "CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON",
+        "title": "First test ideal and simultaneous comparison for Fermat cones",
+        "scope": "Degree-d Fermat cone in d variables, d>=4 over a finite field, p not dividing d, r=p mod d. At threshold one the ideal is (f), below one it is the vertex ideal for p>d and generated by the floor(d/p^ell)-th powers of the variables for p<d, ell=floor(log_p d). Test and reduced multiplier ideals agree for every exponent exactly for r=1.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "foundations",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+            "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+            "locator": "First jump and comparison for the Fermat family"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+        "title": "One integer controls every bad prime power for a fixed plane degree",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. If complex plane Keller inversion holds through B there is one nonzero A_B with log|A_B|<=H(B) divisible by every p^n admitting such a pair with nonautomorphic reduction.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap, integral certificate"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE",
+        "title": "Plane inversion through B is equivalent to a uniform depth bound for all seeds",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For each B, complex plane Keller inversion through B is equivalent to the following assertion. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B). On failure infinitely many primes admit compatible bad towers at this cap.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+        "title": "Uniform Witt depth bound for every degree and every nonautomorphic residue pair",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. For every B the following holds. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B).",
+        "kind": "goal",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100",
+        "title": "Uniform Witt depth bound at plane degree 100",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=100. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "n log p",
+            "domain": "All primes p, n>=1, determinant-one plane pairs over Z/p^n of maximum degree at most 100 reducing to nonautomorphisms",
+            "sense": "upper",
+            "expression": "H(100)"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-EVENTUAL-DEGREE-101",
+        "title": "Eventual degree at least 101 for arbitrary nonautomorphic residue pairs",
+        "scope": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(100). The maximum total component degree is at least 101. Includes (1) for every odd prime.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap, consequences for (1)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum total component degree of a lift",
+            "domain": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(100)",
+            "sense": "lower",
+            "value": 101
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104",
+        "title": "Uniform Witt depth bound at plane degree 104",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=104. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "n log p",
+            "domain": "All primes p, n>=1, determinant-one plane pairs over Z/p^n of maximum degree at most 104 reducing to nonautomorphisms",
+            "sense": "upper",
+            "expression": "H(104)"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-EVENTUAL-DEGREE-105",
+        "title": "Eventual degree at least 105 for arbitrary nonautomorphic residue pairs",
+        "scope": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(104). The maximum total component degree is at least 105. Includes (1) for every odd prime.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap, consequences for (1)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum total component degree of a lift",
+            "domain": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(104)",
+            "sense": "lower",
+            "value": 105
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107",
+        "title": "Uniform Witt depth bound at plane degree 107",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=107. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "n log p",
+            "domain": "All primes p, n>=1, determinant-one plane pairs over Z/p^n of maximum degree at most 107 reducing to nonautomorphisms",
+            "sense": "upper",
+            "expression": "H(107)"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-EVENTUAL-DEGREE-108",
+        "title": "Eventual degree at least 108 for arbitrary nonautomorphic residue pairs",
+        "scope": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(107). The maximum total component degree is at least 108. Includes (1) for every odd prime.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap, consequences for (1)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum total component degree of a lift",
+            "domain": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(107)",
+            "sense": "lower",
+            "value": 108
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124",
+        "title": "Uniform Witt depth bound at plane degree 124",
+        "scope": "For integer B>=2 put N=(B+1)(B+2)-6, S=B(2B-1)+1 and H(B)=4N(N+1)2^N(log(2B^2)+log S+2(N+7)log(N+1)), with natural logarithms. Take B=124. For all primes p and n>=1, determinant-one plane pairs over Z/p^n of maximum component degree at most B reducing to a nonautomorphism satisfy n log p <= H(B).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "n log p",
+            "domain": "All primes p, n>=1, determinant-one plane pairs over Z/p^n of maximum degree at most 124 reducing to nonautomorphisms",
+            "sense": "upper",
+            "expression": "H(124)"
+          }
+        ]
+      },
+      {
+        "id": "JAC-WITT-EVENTUAL-DEGREE-125",
+        "title": "Eventual degree at least 125 for arbitrary nonautomorphic residue pairs",
+        "scope": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(124). The maximum total component degree is at least 125. Includes (1) for every odd prime.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+            "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+            "locator": "A uniform depth bound for a fixed degree cap, consequences for (1)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Maximum total component degree of a lift",
+            "domain": "All determinant-one plane lifts of nonautomorphic residue pairs modulo p^n, any prime p and n log p > H(124)",
+            "sense": "lower",
+            "value": 125
+          }
+        ]
       }
     ],
     "implications": [
@@ -465591,7 +465966,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "locator": "Sections 6-7"
         },
         "dependency_coverage": "partial"
@@ -573819,7 +574194,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "locator": "Minimum degree of the first lift at p=3 and witness modulo 27"
         },
         "dependency_coverage": "complete"
@@ -573834,7 +574209,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "locator": "Degree growth for lifts affine along a lift of the seed line"
         },
         "dependency_coverage": "partial"
@@ -586173,7 +586548,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "locator": "Sharp degree 109 for the Frobenius shifts of the radial first lift"
         }
       },
@@ -586400,7 +586775,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "locator": "Sharp degree 109 for the Frobenius shifts of the radial first lift"
         }
       },
@@ -587215,7 +587590,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-          "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
           "locator": "Threshold and congruence classes"
         },
         "dependency_coverage": "partial"
@@ -587230,7 +587605,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-          "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
           "locator": "Simultaneous comparison of ideals for each rational member"
         },
         "dependency_coverage": "partial"
@@ -660589,6 +660964,211 @@
           "sha256": "8dc4876474e651516e3770dd05d289eb6b53ec0984c99fe708656ad7958067fa",
           "locator": "Corollary (an infinite compatible choice)"
         }
+      },
+      {
+        "id": "DERIVE-CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+        "premises": [
+          "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT"
+        ],
+        "conclusion": "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "Fermat cones in every dimension at least two, Frobenius on W_1 and counting the pure-power factors in every deformation monomial"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER",
+        "premises": [
+          "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+          "EXT-BHATT-SINGH-CALABI-YAU-HASSE-THRESHOLD"
+        ],
+        "conclusion": "CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "Fermat cones in every dimension at least two, the partials are primary at the vertex and the ambient projective dimension is d-1"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+        "premises": [
+          "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+          "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP"
+        ],
+        "conclusion": "CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "Fermat cones in every dimension at least two, compare the exact diagonal threshold with the Hasse order, including p<d"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON",
+        "premises": [
+          "CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+          "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP",
+          "EXT-PRINCIPAL-TEST-IDEAL-SKODA"
+        ],
+        "conclusion": "CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "First jump and comparison for the Fermat family, distinct Frobenius basis monomials, blowup and principal Skoda"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION",
+        "premises": [
+          "CM-HASSE-FERMAT-ALL-GOOD-PRIMES"
+        ],
+        "conclusion": "GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "Fermat cones in every dimension at least two, applies for every d>=4 and p not dividing d"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LARGE-PRIME-EXAMPLE-TO-GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION",
+        "premises": [
+          "CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER"
+        ],
+        "conclusion": "GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION",
+        "status": "proved",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
+          "locator": "Fermat cones in every dimension at least two, take d=4 and primes p>=5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+        "premises": [
+          "EXT-STACKS-025G-ETALE-UNIVERSALLY-INJECTIVE-OPEN-IMMERSION",
+          "EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ"
+        ],
+        "conclusion": "JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, geometric collisions lift over the unramified extension and normalize to one quadratic system"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE",
+        "premises": [
+          "JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+          "EXT-STACKS-025G-ETALE-UNIVERSALLY-INJECTIVE-OPEN-IMMERSION"
+        ],
+        "conclusion": "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, marked collision over a number field and specialization at infinitely many simple roots"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH",
+        "premises": [
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+          "SRC-BGV-ODD-PRIME-RADIAL-WITT-LIFTS"
+        ],
+        "conclusion": "GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, for each cap the bound fails for every n>H(B)/log p, and (1) is nonautomorphic"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "COMPACTNESS-TO-GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH",
+        "premises": [
+          "GOAL-JC2",
+          "JAC-BGV-BOUNDED-WITT-DEGREE-COMPACTNESS",
+          "SRC-BGV-ODD-PRIME-RADIAL-WITT-LIFTS"
+        ],
+        "conclusion": "GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "Integral inversion and a uniform degree cap, compactness for a fixed prime and the prescribed residue pair"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-EVENTUAL-DEGREE-101",
+        "premises": [
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100"
+        ],
+        "conclusion": "JAC-WITT-EVENTUAL-DEGREE-101",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, contrapositive and integrality of degree"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-EVENTUAL-DEGREE-105",
+        "premises": [
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104"
+        ],
+        "conclusion": "JAC-WITT-EVENTUAL-DEGREE-105",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, contrapositive and integrality of degree"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-EVENTUAL-DEGREE-108",
+        "premises": [
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107"
+        ],
+        "conclusion": "JAC-WITT-EVENTUAL-DEGREE-108",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, contrapositive and integrality of degree"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-WITT-EVENTUAL-DEGREE-125",
+        "premises": [
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124"
+        ],
+        "conclusion": "JAC-WITT-EVENTUAL-DEGREE-125",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+          "locator": "A uniform depth bound for a fixed degree cap, contrapositive and integrality of degree"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -660596,7 +661176,7 @@
     "equivalences": [
       {
         "id": "PLANE-INVERSE-TRACE-ENERGY-EQUIVALENCES",
-        "title": "Whole-plane inverse, source-velocity landing, codifferent, trace and cotangent criteria",
+        "title": "Whole-plane inverse, source-velocity landing, codifferent, trace and cotangent criteria, with the uniform Witt depth criterion",
         "members": [
           "GAP-AUTOMATIC-T3-PERFECTION",
           "GOAL-HC4",
@@ -660607,7 +661187,8 @@
           "JAC-GAP-DERIVATIVE-INTEGRALITY",
           "GAP-HESSIAN-AUTOMATIC-ONE-VELOCITY-CODIFFERENT",
           "GOAL-DIX-RANK2-POSITIONAL",
-          "GOAL-DIX-GENERALIZED-DC1"
+          "GOAL-DIX-GENERALIZED-DC1",
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH"
         ],
         "directions": [
           {
@@ -660984,6 +661565,36 @@
             },
             "dependency_coverage": "partial",
             "equivalence_note": "HC4 and JC2 are equivalent in this source; graph orients JC2=>HC4 to remain acyclic."
+          },
+          {
+            "id": "WITT-EQUIV-GOAL-JC2-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+            "premises": [
+              "GOAL-JC2",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-TO-GOAL-JC2",
+            "premises": [
+              "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "GOAL-JC2",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
@@ -661471,11 +662082,12 @@
       },
       {
         "id": "HC4-JC2-BOUNDED-DEGREE-100-EQUIVALENCE",
-        "title": "Planar Keller inversion through degree 100 and HC4 through degree 101",
+        "title": "Planar Keller inversion through degree 100 and HC4 through degree 101, with the uniform Witt depth criterion",
         "members": [
           "EXT-JC2-DEGREE-100",
           "HESS-HC4-DEGREE-101",
-          "DIX-RANK2-POSITIONAL-DEGREE-100"
+          "DIX-RANK2-POSITIONAL-DEGREE-100",
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100"
         ],
         "directions": [
           {
@@ -661553,16 +662165,47 @@
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 100"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-EXT-JC2-DEGREE-100-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100",
+            "premises": [
+              "EXT-JC2-DEGREE-100",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100-TO-EXT-JC2-DEGREE-100",
+            "premises": [
+              "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "EXT-JC2-DEGREE-100",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
       {
         "id": "HC4-JC2-BOUNDED-DEGREE-104-EQUIVALENCE",
-        "title": "Planar Keller inversion through degree 104 and HC4 through degree 105",
+        "title": "Planar Keller inversion through degree 104 and HC4 through degree 105, with the uniform Witt depth criterion",
         "members": [
           "EXT-JC2-DEGREE-104",
           "HESS-HC4-DEGREE-105",
-          "DIX-RANK2-POSITIONAL-DEGREE-104"
+          "DIX-RANK2-POSITIONAL-DEGREE-104",
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104"
         ],
         "directions": [
           {
@@ -661640,16 +662283,47 @@
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 104"
             },
             "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-EXT-JC2-DEGREE-104-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104",
+            "premises": [
+              "EXT-JC2-DEGREE-104",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104-TO-EXT-JC2-DEGREE-104",
+            "premises": [
+              "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "EXT-JC2-DEGREE-104",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
           }
         ]
       },
       {
         "id": "HC4-JC2-BOUNDED-DEGREE-107-EQUIVALENCE",
-        "title": "Planar Keller inversion through degree 107 and HC4 through degree 108",
+        "title": "Planar Keller inversion through degree 107 and HC4 through degree 108, with the uniform Witt depth criterion",
         "members": [
           "EXT-JC2-DEGREE-107",
           "HESS-HC4-DEGREE-108",
-          "DIX-RANK2-POSITIONAL-DEGREE-107"
+          "DIX-RANK2-POSITIONAL-DEGREE-107",
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107"
         ],
         "directions": [
           {
@@ -661725,6 +662399,36 @@
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
               "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 107"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-EXT-JC2-DEGREE-107-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107",
+            "premises": [
+              "EXT-JC2-DEGREE-107",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107-TO-EXT-JC2-DEGREE-107",
+            "premises": [
+              "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "EXT-JC2-DEGREE-107",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
             },
             "dependency_coverage": "partial"
           }
@@ -667913,11 +668617,12 @@
       },
       {
         "id": "HC4-JC2-BOUNDED-DEGREE-124-EQUIVALENCE",
-        "title": "Planar Keller inversion and Hessian inversion at the degree-125 frontier",
+        "title": "Planar Keller inversion and Hessian inversion at the degree-125 frontier, with the uniform Witt depth criterion",
         "members": [
           "JC2-DEGREE-124",
           "HESS-HC4-DEGREE-125",
-          "DIX-RANK2-POSITIONAL-DEGREE-124"
+          "DIX-RANK2-POSITIONAL-DEGREE-124",
+          "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124"
         ],
         "directions": [
           {
@@ -667993,6 +668698,36 @@
               "path": "BREAKTHROUGH_TARGET_ASSESSMENT.md",
               "sha256": "6967d1b099ddb34ece715a88c9bc79c873567b3f060af0f4b40a6b4b70be0293",
               "locator": "Four-variable Hessians, exclude the noninjective planar alternative through degree 124"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JC2-DEGREE-124-TO-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124",
+            "premises": [
+              "JC2-DEGREE-124",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "WITT-EQUIV-JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124-TO-JC2-DEGREE-124",
+            "premises": [
+              "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124",
+              "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+            ],
+            "conclusion": "JC2-DEGREE-124",
+            "status": "proved",
+            "proof": {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
+              "locator": "A uniform depth bound for a fixed degree cap, specialize the equivalence with the same cap"
             },
             "dependency_coverage": "partial"
           }
@@ -718985,6 +719720,15 @@
                 "EXT-ERDOS-364-KPS-ISOLATED-POINT-HEIGHT",
                 "ERDOS-364-GEOMETRICALLY-RATIONAL-CURVES"
               ]
+            },
+            {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "locator": "A uniform depth bound for a fixed degree cap, Theorem 1 applied to the quadratic collision equations",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ",
+                "JAC-WITT-MARKED-COLLISION-CERTIFICATE"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -738195,6 +738939,16 @@
                 "EXT-BHATT-SINGH-CALABI-YAU-HASSE-THRESHOLD",
                 "CM-HASSE-LEGENDRE-CONE-F-PURE-THRESHOLDS"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+              "locator": "Fermat cones in every dimension at least two, §4 and Theorem 4.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-BHATT-SINGH-CALABI-YAU-HASSE-THRESHOLD",
+                "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+                "CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -738228,6 +738982,15 @@
               "nodes": [
                 "EXT-PRINCIPAL-TEST-IDEAL-SKODA",
                 "CM-HASSE-LEGENDRE-CONE-TEST-MULTIPLIER-EQUALITY"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+              "locator": "First jump and comparison for the Fermat family, principal Skoda",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PRINCIPAL-TEST-IDEAL-SKODA",
+                "CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON"
               ]
             }
           ],
@@ -738592,6 +739355,16 @@
               "nodes": [
                 "EXT-STACKS-025G-ETALE-UNIVERSALLY-INJECTIVE-OPEN-IMMERSION",
                 "JAC-THREE-VARIABLE-KELLER-BOUNDED-COORDINATE-COMPLETION"
+              ]
+            },
+            {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "locator": "A uniform depth bound for a fixed degree cap, collision criterion",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-STACKS-025G-ETALE-UNIVERSALLY-INJECTIVE-OPEN-IMMERSION",
+                "JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+                "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
               ]
             }
           ]
@@ -760126,6 +760899,86 @@
               "role": "context"
             }
           ]
+        },
+        {
+          "id": "REF-FERMAT-VAN-DER-GEER-KATSURA",
+          "title": "On the Height of Calabi-Yau Varieties in Positive Characteristic",
+          "citation": "G. van der Geer and T. Katsura, Documenta Mathematica 8 (2003), 97–113.",
+          "urls": [
+            "https://ems.press/content/serial-article-files/25920"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+              "locator": "Fermat cones in every dimension at least two, Theorems 2.1 and 5.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT",
+                "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER"
+              ]
+            }
+          ],
+          "local_sources": [
+            {
+              "path": "foundations/extended-geometry/sources/van-der-geer-katsura-2003.pdf",
+              "sha256": "68a7d8a2b0683887bf08e2cb721e1995f952ffeaa8d04a4c8314bc307fae84eb",
+              "locator": "Theorems 2.1 and 5.1"
+            }
+          ],
+          "resource_type": "paper"
+        },
+        {
+          "id": "REF-FERMAT-HERNANDEZ-DIAGONAL",
+          "title": "F-invariants of diagonal hypersurfaces",
+          "citation": "D. J. Hernández, arXiv:1112.2425v1.",
+          "urls": [
+            "https://arxiv.org/pdf/1112.2425"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
+              "locator": "Fermat cones in every dimension at least two and First jump and comparison for the Fermat family, Definition 1.3, Lemma 1.7, Theorem 3.3 and Corollary 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP",
+                "CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+                "CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON"
+              ]
+            }
+          ],
+          "local_sources": [
+            {
+              "path": "foundations/extended-geometry/sources/hernandez-1112.2425v1.pdf",
+              "sha256": "650e618fd59699db5b8a07437aec51ee255e1761bfcebf20d5f84a1d9a9e65c3",
+              "locator": "Definition 1.3, Lemma 1.7, Theorem 3.3 and Corollary 3.5"
+            }
+          ],
+          "resource_type": "paper",
+          "identifiers": {
+            "arxiv": "1112.2425v1"
+          }
+        },
+        {
+          "id": "REF-ADJAMAGBO-MOD-P-FORMULATIONS",
+          "title": "On isomorphisms of factorial domains and the Jacobian conjecture in any characteristic",
+          "citation": "K. Adjamagbo, arXiv:math/0608008v1.",
+          "urls": [
+            "https://arxiv.org/pdf/math/0608008"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
+              "locator": "A uniform depth bound for a fixed degree cap, compare Theorems 3.8 and 3.9 for large primes",
+              "role": "context",
+              "nodes": [
+                "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE"
+              ]
+            }
+          ],
+          "resource_type": "paper"
         }
       ],
       "internal_citations": [
@@ -767621,7 +768474,7 @@
           "proof_sources": [
             {
               "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-              "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+              "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
               "locator": "Threshold and congruence classes"
             }
           ],
@@ -812123,7 +812976,8 @@
           "sha256": "ea0b143ba6e0b45a1f6797006f7b9d432554509c4f067779a66f92fe34559a43",
           "claims": [
             "EXT-ABC-KRICK-PARDO-SOMBRA-ARITHMETIC-NULLSTELLENSATZ",
-            "EXT-ERDOS-364-KPS-ISOLATED-POINT-HEIGHT"
+            "EXT-ERDOS-364-KPS-ISOLATED-POINT-HEIGHT",
+            "EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ"
           ],
           "dependencies": [],
           "gaps": [],
@@ -939886,7 +940740,7 @@
         },
         {
           "path": "jacobian/mixed-characteristic-lifting/BGV_ODD_PRIME_LIFTING.md",
-          "sha256": "c9377fdfe9a97f39736a89ce5a19206e07819bacf6e46334fffb99cd34149c30",
+          "sha256": "0d549569c08c6dea5d7e61d60fe04303b58e92acecf5316a7a1d6f6833db2e95",
           "role": "proof",
           "claims": [
             "JAC-BGV-ODD-PRIME-RADIAL-WITT-LIFTS",
@@ -939897,10 +940751,30 @@
             "JAC-BGV-RADIAL-FIRST-BRANCH-CAP81-MOD81",
             "JAC-BGV-CAP81-MOD81-ALL-BRANCH-CRITERION",
             "JAC-BGV-RADIAL-FROBENIUS-SHARP-MOD81-DEGREE109",
-            "JAC-BGV-UNRESTRICTED-MOD81-DEGREE109-UPPER"
+            "JAC-BGV-UNRESTRICTED-MOD81-DEGREE109-UPPER",
+            "JAC-WITT-MARKED-COLLISION-CERTIFICATE",
+            "JAC-WITT-ALL-SEED-DEPTH-EQUIVALENCE",
+            "JAC-WITT-ALL-SEED-UNIFORM-DEPTH",
+            "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-100",
+            "JAC-WITT-EVENTUAL-DEGREE-101",
+            "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-104",
+            "JAC-WITT-EVENTUAL-DEGREE-105",
+            "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-107",
+            "JAC-WITT-EVENTUAL-DEGREE-108",
+            "JAC-WITT-ALL-SEED-UNIFORM-DEPTH-124",
+            "JAC-WITT-EVENTUAL-DEGREE-125"
           ],
           "dependencies": [
-            "EXT-GWOZDZIEWICZ-ONE-LINE"
+            "EXT-GWOZDZIEWICZ-ONE-LINE",
+            "EXT-STACKS-025G-ETALE-UNIVERSALLY-INJECTIVE-OPEN-IMMERSION",
+            "EXT-ABC-KRICK-PARDO-SOMBRA-HEIGHT-BOUNDED-NULLSTELLENSATZ",
+            "SRC-BGV-ODD-PRIME-RADIAL-WITT-LIFTS",
+            "JAC-BGV-BOUNDED-WITT-DEGREE-COMPACTNESS",
+            "GOAL-JC2",
+            "EXT-JC2-DEGREE-100",
+            "EXT-JC2-DEGREE-104",
+            "EXT-JC2-DEGREE-107",
+            "JC2-DEGREE-124"
           ],
           "gaps": [
             "GAP-JAC-BGV-UNRESTRICTED-WITT-DEGREE-GROWTH",
@@ -965290,15 +966164,23 @@
         },
         {
           "path": "foundations/extended-geometry/CM_HASSE_LEGENDRE_F_PURE_THRESHOLDS.md",
-          "sha256": "17a1aa21363fb32914f13f7768cfaeca6cc268cc4df4cb983a8d7dfc35fbff3a",
+          "sha256": "0b548ef2bbe29adc315801661232685930e24aec6c918bc6470019b718571d5c",
           "role": "proof",
           "claims": [
             "CM-HASSE-LEGENDRE-CONE-F-PURE-THRESHOLDS",
-            "CM-HASSE-LEGENDRE-CONE-TEST-MULTIPLIER-EQUALITY"
+            "CM-HASSE-LEGENDRE-CONE-TEST-MULTIPLIER-EQUALITY",
+            "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT",
+            "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP",
+            "CM-HASSE-FERMAT-HEIGHT-AND-EMBEDDED-ORDER",
+            "CM-HASSE-FERMAT-LARGE-PRIME-TRANSFER",
+            "CM-HASSE-FERMAT-ALL-GOOD-PRIMES",
+            "CM-HASSE-FERMAT-JUMP-AND-IDEAL-COMPARISON"
           ],
           "dependencies": [
             "EXT-BHATT-SINGH-CALABI-YAU-HASSE-THRESHOLD",
-            "EXT-PRINCIPAL-TEST-IDEAL-SKODA"
+            "EXT-PRINCIPAL-TEST-IDEAL-SKODA",
+            "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP",
+            "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT"
           ],
           "gaps": [
             "GAP-CM-HASSE-HIGHER-DIMENSIONAL-CONE-APPLICATION"
@@ -1062124,6 +1063006,30 @@
             }
           ],
           "explanation": "2-adic separation, multiplicities of pairs of frequencies and the control of rounding feedback give a functional limit theorem. Finite simultaneous choices and compatible profinite choices have different scopes."
+        },
+        {
+          "path": "foundations/extended-geometry/sources/van-der-geer-katsura-2003.pdf",
+          "sha256": "68a7d8a2b0683887bf08e2cb721e1995f952ffeaa8d04a4c8314bc307fae84eb",
+          "claims": [
+            "EXT-VAN-DER-GEER-KATSURA-FERMAT-HEIGHT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
+        },
+        {
+          "path": "foundations/extended-geometry/sources/hernandez-1112.2425v1.pdf",
+          "sha256": "650e618fd59699db5b8a07437aec51ee255e1761bfcebf20d5f84a1d9a9e65c3",
+          "claims": [
+            "EXT-HERNANDEZ-FERMAT-THRESHOLD-AND-JUMP"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "imported-source",
+          "explanation": null
         }
       ]
     },

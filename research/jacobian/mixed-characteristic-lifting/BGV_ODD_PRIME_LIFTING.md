@@ -104,6 +104,111 @@ of this seed is equivalent to proving that the minimum lift degrees
 over all choices of corrections tend to infinity. The radial
 tower's own degree growth does not decide that minimum.
 
+### A uniform depth bound for a fixed degree cap
+
+Write \(J_B\) for the complex plane Jacobian assertion through maximum
+component degree \(B\ge2\). The following is a quantitative version of
+the degree-bounded reduction to positive characteristic. Compare
+[Adjamagbo, Theorems 3.8 and 3.9](https://arxiv.org/pdf/math/0608008)
+for the large-prime formulations. We also need control of powers of the
+exceptional primes and work directly with collision equations.
+
+Put
+\[
+ N=(B+1)(B+2)-6,\qquad S=B(2B-1)+1,
+\]
+\[
+ H(B)=4N(N+1)2^N\big(\log(2B^2)+\log S+
+                          2(N+7)\log(N+1)\big).
+\]
+Use natural logarithms. Then \(J_B\) is equivalent to the following
+finite-depth assertion. For **every** prime \(p\), a determinant-one
+polynomial pair over \(\mathbb Z/p^n\) of degree at most \(B\) whose
+reduction is not a polynomial automorphism must satisfy
+\[
+                         n\log p\le H(B).                     \tag{2a}
+\]
+In fact under \(J_B\) all these prime powers divide **one** nonzero
+integer \(A_B\) with \(\log|A_B|\le H(B)\). If \(J_B\) fails,
+infinitely many primes each admit one such residue pair with compatible
+lifts of degree at most \(B\) at every depth.
+
+**Collision criterion.** Over an algebraically closed field in any
+characteristic a plane polynomial map with constant nonzero Jacobian
+is étale. If injective on points, it is universally injective. Indeed
+the complement of the diagonal in its self-fiber product would otherwise
+be a nonempty finite type scheme with a closed point giving a collision.
+It is then an [open immersion, Stacks 025G](https://stacks.math.columbia.edu/tag/025G).
+The image cannot omit an irreducible divisor, whose defining polynomial
+would pull back to a nonconstant unit. With only codimension-two
+complement every regular function on the image extends to the plane
+by cancelling denominators in the factorial coordinate ring. Extending
+the two inverse coordinates gives an inverse by density. Over a finite
+field a geometric polynomial inverse descends by uniqueness under
+Frobenius. Thus a nonautomorphic reduction always has a collision over
+some finite extension. Injectivity on the prime field alone would not
+suffice.
+
+**Integral certificate.** Consider the universal pair \(T\) with
+constant zero, derivative the identity at zero and arbitrary coefficients
+in degrees \(2,\ldots,B\). There are \(N\) coefficient variables. Impose
+all nonconstant coefficients of \(\det DT-1=0\) and the two equations
+\(T(1,0)=0\). There are at most \(S\) equations, since the determinant
+has degree at most \(2B-2\) in the plane variables. In coefficient
+variables the degrees are at most two and coefficient moduli at most
+\(2B^2\). Each quadratic monomial pairs one term of each coordinate,
+with multiplier a two-by-two exponent determinant. Linear terms come
+from the fixed identity matrix. Omit zero equations.
+
+Over \(\mathbb C\) a solution gives a collision. Conversely any
+counterexample of degree at most \(B\) has a collision \(a,b\).
+Choose an invertible linear matrix \(L\) with first column \(b-a\).
+Then
+\[
+ T(u)=(DF(a)L)^{-1}(F(a+Lu)-F(a))
+\]
+solves the system. Under \(J_B\) the system has no complex point.
+[Krick–Pardo–Sombra, Theorem 1](../../arithmetic/sources/krick-pardo-sombra-nullstellensatz-math9911094.pdf)
+gives \(A_B\) in its integer polynomial ideal with exactly the indicated
+upper bound after substitution of \(N,S,2,\log(2B^2)\).
+
+For a pair modulo \(p^n\) as in (2a), take a collision of its reduction
+over \(\mathbb F_{p^f}\). Pass to the integers of the unramified
+extension of degree \(f\) modulo \(p^n\). Lift \(a\) arbitrarily and
+solve \(F(b)=F(a)\) one digit at a time starting at the second point.
+At each step the correction is a linear system with invertible matrix
+\(DF(b)\bmod p\). The difference \(b-a\) has a unit coordinate and
+can be completed to \(L\) over this ring. The same normalization gives
+a solution because the determinant is constant one as a polynomial.
+Evaluating the certificate yields \(p^n\mid A_B\), as claimed.
+
+**Converse.** If the system has a complex point, it has a point over
+\(\overline{\mathbb Q}\) by the weak Nullstellensatz. Its coefficients
+belong to \(\mathbb Z[\theta,1/D]\) for some integral primitive element
+\(\theta\) and positive integer \(D\). Infinitely many primes outside
+the divisors of \(D\) and the discriminant of the minimal polynomial
+\(g\) have a simple root of \(g\) modulo \(p\). Indeed if the prime
+divisors of nonzero values of \(g\) lay in a finite set with product
+\(M\), choose \(c\) with \(g(c)\ne0\). Then
+\(g(c+Mg(c)t)/g(c)\) is an integer polynomial congruent to one modulo
+\(M\), of unbounded magnitude, a contradiction. Lift a simple root to
+\(\mathbb Z_p\) by Hensel's lemma and specialize the coefficient ring.
+The marked collision of \(0,(1,0)\) survives at every level. This proves
+the converse, even with compatible lifts at each of these primes.
+
+**Consequences for (1).** The all-residue version of (2a) for all caps
+is equivalent to JC2. For the specific odd-prime BGV seed the implication
+runs from JC2 to divergence of minimum degrees. The converse construction
+does not prescribe this seed. Using the
+[plane degree bounds](../../BREAKTHROUGH_TARGET_ASSESSMENT.md#plane-jacobian-conjecture),
+every lift of (1) has maximum degree at least \(105\) once
+\(n\log p>H(104)\). The degree-107 and degree-124 assertions would
+give \(108\) and \(125\) past their respective cutoffs, subject to their
+recorded assumptions. These estimates do not decide degree \(81\)
+modulo \(81\). For \(p\ge5\) even the degree of the second residue
+coordinate is \(p(p-1)+(p+1)(p(p-1)+1)=p^3+p^2-p+1\ge146\).
+The numerical improvement for (1) is therefore at \(p=3\).
+
 ### Degree growth for lifts affine along a lift of the seed line
 
 For every degree cap \(B\), some Witt level admits no degree-\(\le B\)
