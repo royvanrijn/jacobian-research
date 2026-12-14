@@ -540,6 +540,12 @@ actual widths satisfying the two radial tests (3) around these
 same moments throughout [.9025,.92], in every label direction.
 RHT5 removes the residual energy condition using 64 different
 radial measurements and monotonicity of both smoothed indicators.
+[JWP1–JWP2](THREE_CELL_JOINT_WIDTH_PRICES.md) compare the
+combined IP5 tests with one law of sine moments. Numerical row 16
+remains positive. Conditional balance for pairs of widths excludes
+this row for all nonconstant balanced profiles on eight or twelve
+equal-mass annuli, with arbitrary real triples. Equation (4) prices
+the remaining variation inside annuli for general widths.
 Exclusion of all profiles in any SH2 row remains open.
 
 Apply the following cases in order, taking any subsequent region

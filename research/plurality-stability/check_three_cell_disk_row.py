@@ -20,7 +20,7 @@ def value(x):
     return 3 / (4 * pi * pi) * (np.arccos(-x) ** 2 - np.arccos(x / 2) ** 2)
 
 
-def run():
+def run(*, final_only=False):
     n = np.arange(1, 321)
     d, a = 0.92, 0.9025
     b = np.array(
@@ -85,6 +85,8 @@ def run():
         add(left, right)
 
     def solve(label):
+        if final_only and label != "shared second loss":
+            return
         # The last inequality is tr(W G) <= E, with a unit charge per column.
         A = np.array(rows + [-E])
         C0 = A[:, :320]
@@ -135,6 +137,9 @@ def run():
                     violation,
                     flush=True,
                 )
+                if final_only:
+                    # Reuse active non-coordinate Gram columns to seed the conic master.
+                    return v[160:][z[481:] > 1e-10], A, rhs, W, prices, w, T, obj
                 return
             V.append(X[:, 0])
         else:
@@ -226,7 +231,7 @@ def run():
         slope = alpha * c / 0.269
         remainder = 2 * alpha / 3 * (c * c + 1) * np.exp(-c * c)
         add(slope * U[0] + G[0] - U[1], slope * T[0] - T[1] + remainder)
-    solve("shared second loss")
+    return solve("shared second loss")
 
 
 if __name__ == "__main__":
