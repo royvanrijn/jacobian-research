@@ -30,7 +30,7 @@ UNIT = 1 << 24
 DEN = 3 * 10**12
 
 
-def mesh_width():
+def mesh_width(count=149, ratio=1085):
     with localcontext() as c:
         c.prec = 48
         low = 12_000_000
@@ -38,14 +38,16 @@ def mesh_width():
         def side(end):
             # Only the resulting integers enter the proof.
             return [
-                round(low * (Decimal(end) / low) ** (Decimal(j) / 148))
-                for j in range(149)
+                round(low * (Decimal(end) / low) ** (Decimal(j) / (count - 1)))
+                for j in range(count)
             ]
 
         minus, plus = side(DEN // 3), side(2 * DEN // 3)
     for vals, k in [(minus, 1), (plus, 2)]:
         assert vals[0] == low and 3 * vals[-1] == k * DEN
-        assert all(1000 * a < 1000 * b <= 1085 * a for a, b in itertools.pairwise(vals))
+        assert all(
+            1000 * a < 1000 * b <= ratio * a for a, b in itertools.pairwise(vals)
+        )
     return [-a for a in minus[::-1]] + plus
 
 
@@ -88,6 +90,7 @@ def fixed(x, unit=UNIT):
 
 
 def trig(z):
+    K = len(z)
     F = [[R(1)] * K]
     D = [[R(0)] * K]
     for m in range(1, M + 1):
@@ -101,9 +104,10 @@ def trig(z):
     return f, arb_mat(D)
 
 
-def radial(r, edges, y, tags, m, inv, s, h, D):
-    debit = loss(edges, r)
-    tab = kernels(y, inv, r, None)
+def radial(r, edges, y, tags, m, inv, s, h, D, top_panel=10):
+    L = len(y)
+    debit = loss(edges, r, L=L, top_panel=top_panel)
+    tab = kernels(y, inv, r, None, L=L)
     W = arb_mat(
         [
             [sum(m[j] * tab[i][j][k] for j in range(L)) for k in range(M + 1)]
@@ -125,9 +129,27 @@ def radial(r, edges, y, tags, m, inv, s, h, D):
     return U, np.array(rows, dtype=np.int32)
 
 
-def check_knot(lib, n, z, tr, F, D):
-    ctx.prec = 256
-    edges, y, tags, m, inv = mesh()
+def check_knot(
+    lib,
+    n,
+    z,
+    tr,
+    F,
+    D,
+    *,
+    grid=None,
+    top_panel=10,
+    path=None,
+    checks=((".007", 195), (".00925", 125)),
+    max_charge=32,
+):
+    K = len(z)
+    ctx.prec = 384 if grid is not None else 256
+    edges, y, tags, m, inv = (
+        mesh(grid, L=9 * (len(grid) - 1) + 1) if grid is not None else mesh()
+    )
+    L = len(y)
+    PAIRS = L * (L + 1) // 2
     h = [v.min(1) for v in tags]
     s = [(2 * v * (-v * v).exp() / h[i]).sqrt() for i, v in enumerate(tags)]
     q = np.array(
@@ -136,15 +158,15 @@ def check_knot(lib, n, z, tr, F, D):
     )
     assert min(q) > 0 and sum(map(int, q)) < 4 << 36
     ctx.prec = 112
-    U, ker = radial(R(n) / 10000, edges, y, tags, m, inv, s, h, D)
+    U, ker = radial(R(n) / 10000, edges, y, tags, m, inv, s, h, D, top_panel)
     print(n, "radial table checked", flush=True)
-    with lzma.open(ROOT / f"three_cell_gram_prices_{n}.xz", "rb") as file:
+    with lzma.open(path or ROOT / f"three_cell_gram_prices_{n}.xz", "rb") as file:
         prices = np.frombuffer(file.read(), dtype="<i4").reshape((4 * L + 2 * PAIRS, K))
     params = prices[: 4 * L].reshape(L, 4, K)
     assert np.abs(params[:, 0].astype(np.int64)).max() <= 3 << 20
     assert np.abs(params[:, 1:].astype(np.int64)).max() <= 2 << 20
     H = np.ascontiguousarray(prices[4 * L :], dtype=np.int32)
-    assert H.min() >= 0 and H.max() <= 32 << 14
+    assert H.min() >= 0 and H.max() <= max_charge << 14 and max_charge <= 64
     S = np.array([fixed(a) for a in s], dtype=np.int32)
     assert 0 < min(S) and max(S) <= 2 * UNIT
     P = np.array(
@@ -179,7 +201,7 @@ def check_knot(lib, n, z, tr, F, D):
     assert np.abs(U).max() < 256 * UNIT
     residual = U - ((total + (1 << 27) - 1) >> 27)
     idx, weight = tr
-    for slope, minimum in [(".007", 195), (".00925", 125)]:
+    for slope, minimum in checks:
         least = 1 << 62
         for i, row in enumerate(residual):
             charge = fixed(R(slope) * tags[i] / h[i]) + 1

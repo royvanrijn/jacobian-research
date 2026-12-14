@@ -369,5 +369,6 @@ in integer units. All reserve comparisons use integers.
 
 The replays are internal checks of the computer-assisted argument.
 Independent review and formal verification are separate obligations.
-The interval above .92 up to the [near-one theorem](THREE_CELL_COVERAGE.md#unrestricted-intervals)
-remains open.
+[RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) extend the unrestricted
+interval to .928. See the [current coverage](THREE_CELL_COVERAGE.md#unrestricted-intervals)
+for the remaining gap.

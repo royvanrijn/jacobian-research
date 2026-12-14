@@ -7,7 +7,11 @@
 using I = std::int64_t;
 using Wide = __int128;
 using Small = std::int32_t;
-constexpr int L = 136, M = 145, K = 298;
+#ifndef PRICE_NODES
+#define PRICE_NODES 136
+#define PRICE_WIDTHS 298
+#endif
+constexpr int L = PRICE_NODES, M = 145, K = PRICE_WIDTHS;
 constexpr I unit = I(1) << 24;
 
 // Columns of labels are signed deviations in increasing order. X contains

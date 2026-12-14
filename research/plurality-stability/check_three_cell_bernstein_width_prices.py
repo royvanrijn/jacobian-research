@@ -17,10 +17,11 @@ T = R(7) / 2
 rates = range(9025, 9201, 35)
 
 
-def mesh():
-    edges = [R(i) / 10**6 for i in [1, 100, 4000, 60000, 220000]] + [
-        R(i) / 10 for i in range(5, 36, 3)
-    ]
+def mesh(edges=None, *, N=N, L=L):
+    if edges is None:
+        edges = [R(i) / 10**6 for i in [1, 100, 4000, 60000, 220000]] + [
+            R(i) / 10 for i in range(5, 36, 3)
+        ]
 
     def basis(i, x):
         return comb(N, i) * x**i * (1 - x) ** (N - i)
@@ -54,7 +55,7 @@ def mesh():
     return edges, y, tag, m, inv
 
 
-def loss(edges, r):
+def loss(edges, r, *, N=N, L=L, T=T, top_panel=10):
     g = 1 - r * r
     b = 2 / (1 + r * r)
     sig2 = g / (1 + r * r)
@@ -72,7 +73,7 @@ def loss(edges, r):
             q *= x / (n + 1)
         prob += p / (1 - lam / 301)
         debit = b * (-sig2 * l * l / 2).exp() * prob
-        if i >= 10:  # Panels starting at 2 or above
+        if i >= top_panel:  # Panels starting at 2 or above
             debit -= R(".35") * ((T - l * r) / g.sqrt()).erfc()
         for a in range(i * N, i * N + N + 1):
             ret[a] = ret[a].max(debit)
@@ -93,7 +94,7 @@ def features(z):
     return arb_mat(rows)
 
 
-def kernels(y, inv, r, z):
+def kernels(y, inv, r, z, *, N=N, L=L):
     # Evaluate all mixed and one-sided coefficients at the Lobatto nodes.
     feat = features(z) if z is not None else None
     g = 1 - r * r
