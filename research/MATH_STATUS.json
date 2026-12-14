@@ -372251,7 +372251,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3"
           }
         ],
@@ -378566,7 +378566,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3"
           }
         ],
@@ -391094,7 +391094,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3"
           }
         ],
@@ -409198,12 +409198,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
             "path": "plurality-stability/check_three_cell_principal_faces.py",
-            "sha256": "3fa72b6d84bf74d93ce68f86f4fc1370082149df7f3a3f637519e46a4412d43a",
+            "sha256": "940e2106c08966ef11f2e5d43be697be7444711bdcb75f59972bd93e93b9713b",
             "locator": "Scalar bounds in PF1–PF3"
           },
           {
@@ -409305,12 +409305,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
             "path": "plurality-stability/check_three_cell_principal_faces.py",
-            "sha256": "3fa72b6d84bf74d93ce68f86f4fc1370082149df7f3a3f637519e46a4412d43a",
+            "sha256": "940e2106c08966ef11f2e5d43be697be7444711bdcb75f59972bd93e93b9713b",
             "locator": "Scalar bounds in PF1–PF3"
           },
           {
@@ -409412,12 +409412,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-            "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+            "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
             "locator": "PF1–PF3, principal faces, radial area and escape"
           },
           {
             "path": "plurality-stability/check_three_cell_principal_faces.py",
-            "sha256": "3fa72b6d84bf74d93ce68f86f4fc1370082149df7f3a3f637519e46a4412d43a",
+            "sha256": "940e2106c08966ef11f2e5d43be697be7444711bdcb75f59972bd93e93b9713b",
             "locator": "Scalar bounds in PF1–PF3"
           },
           {
@@ -644725,7 +644725,7 @@
       {
         "id": "DERIVE-PIS-THREE-CELL-PRINCIPAL-FACES",
         "premises": [
-          "EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE",
+          "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
           "PIS-THREE-CELL-CENTROID-PENALTY",
           "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
           "PIS-THREE-CELL-JUNCTION-PACKING",
@@ -644739,7 +644739,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
           "locator": "PF1, full perimeter and grouping faces"
         },
         "dependency_coverage": "partial"
@@ -644759,7 +644759,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
           "locator": "PF2, radial area, rectangles, translation prices and propagation"
         },
         "dependency_coverage": "partial"
@@ -644775,7 +644775,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
           "locator": "PF3, escape and rigidity"
         },
         "dependency_coverage": "partial"
@@ -731761,6 +731761,15 @@
               "nodes": [
                 "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
                 "PIS-MANY-SAMPLE-SMALL-EROSION-PERIMETER-LOCALIZATION"
+              ]
+            },
+            {
+              "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
+              "locator": "PF1, grouping faces and translating the tripod, Theorem 1.1 at two and three cells in the plane",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
+                "PIS-THREE-CELL-PRINCIPAL-FACES"
               ]
             }
           ]
@@ -1040643,7 +1040652,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_PRINCIPAL_FACES.md",
-          "sha256": "3e057e4cb7079537d7575445fca16bbe0d951eef71b544857068253cdbe70365",
+          "sha256": "29ceb92ecd8b8f6d129b7ef282ea41155d8434935c2e49bfd520ac3f6da8a372",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-PRINCIPAL-FACES",
@@ -1040651,7 +1040660,7 @@
             "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY"
           ],
           "dependencies": [
-            "EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE",
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
             "PIS-THREE-CELL-CENTROID-PENALTY",
             "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
             "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",
@@ -1040679,7 +1040688,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_principal_faces.py",
-          "sha256": "3fa72b6d84bf74d93ce68f86f4fc1370082149df7f3a3f637519e46a4412d43a",
+          "sha256": "940e2106c08966ef11f2e5d43be697be7444711bdcb75f59972bd93e93b9713b",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-PRINCIPAL-FACES",
@@ -1040687,7 +1040696,7 @@
             "PIS-THREE-CELL-CENTRAL-TIE-RIGIDITY"
           ],
           "dependencies": [
-            "EXT-PIS-MILMAN-NEEMAN-GAUSSIAN-MULTIBUBBLE",
+            "EXT-PIS-MILMAN-NEEMAN-PERIMETER-MINIMUM-AND-UNIQUENESS",
             "PIS-THREE-CELL-CENTROID-PENALTY",
             "PIS-THREE-CELL-CONNECTED-ENLARGEMENT",
             "PIS-THREE-CELL-CURVATURE-BINARY-LOOP-EXCLUSION",

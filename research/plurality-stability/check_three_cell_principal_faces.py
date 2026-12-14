@@ -2,6 +2,7 @@
 from flint import arb as A, ctx
 import check_three_cell_balanced_centers as bc
 import check_three_cell_network_interactions as ni
+
 ctx.prec = 176
 pi, f, P = ni.pi, ni.f, ni.P
 phi, tail, rho = ni.phi, ni.tail, ni.density
@@ -75,6 +76,7 @@ def faces():
     assert 2*(delta+A("8.7")*(tiny+A("1e-24"))**2) < A(".000523")
     assert 3*tiny+A("1e-24") < A(".00054")
     assert m-A(".00054") > A(".3327")
+    assert (A(".1")-A("5.2")*u/r-A(".00002")) > A(".09")
     assert 2*I(A(".3327")) > P+delta
     assert delta+6*A(".00054")**2 < deleted
     assert A(".09")*rho(A(".1")) > A(".000523")
@@ -94,7 +96,7 @@ def radial():
 
 def pressure():
     U, t, k = A(".0001001"), A(".017"), 1/(2*f)
-    assert u.asin() < U
+    assert u.asin() < U and low.asin() < A(".0000175")
     D = A(".00867")
     assert 100*delta/3+A("1e-20") < D
     x2 = 4*(1+A(2).sqrt())**2*(1-(1-D/P**2).sqrt())
@@ -139,13 +141,16 @@ def angles():
     print("Bad mass, gap, max deviation",bad,gap,max(dev.values()))
     assert gap > A("1.727") and bad < A(".0465")
     assert max(dev.values()) < pi/3
+    assert (5+5*u)/(1-u*u) < A("5.01")
     for x,y,z,margin in [("1.04","1.7",".78",".03"),("1.7","2.21",".78",".09")]:
         x,y,z,m = map(A,[x,y,z,margin])
         x,y,z = x-m,y+m,z+m
         R = (y*y+z*z).sqrt()
         length = deleted/rho(R)
         print("Rectangle",x,y,z,R,length)
-        assert R < A("2.7")
+        assert R < A("2.5")
+        assert y-x > A(".45")+14*u
+        assert (y-x-2*m)*(2*z-2*m)*rho(R) > A(".00017")
         for i in range(15,270):
             b = A(i+1)/100
             if b < x or A(i)/100 > R:
@@ -169,6 +174,7 @@ def front():
     assert A("2.20") < x < A("2.21") and A(".046") < y < A(".047")
     assert A("2.21")**2+A(".78")**2 < A("2.4")**2
     assert A("2.4")*(A(".022")+1-A(".022").cos()**3) < A(".059")
+    assert A(".011")*A(".022").cos() > A(".0025")
     assert 22*u+4*u*u < A(".0025")
     assert A(".337")*f-10000*u*u-2*A("-50").exp()/low > A(".13")
     print("Front tip",x,y)

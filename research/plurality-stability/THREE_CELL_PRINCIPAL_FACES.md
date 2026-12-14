@@ -67,7 +67,7 @@ Consequently \(P_0\) in [NI1](THREE_CELL_NETWORK_INTERACTIONS.md)
 counts the full perimeter in \(B_{11}\). Here are the changes
 to the proof of [SPK1 (1)–(2)](THREE_CELL_SLACK_PACKING.md)
 for this band. We use its proof with new bounds throughout.
-The price span is below \(.30h\) by
+The initial price span is below \(.30h\) by
 [PRJ2](THREE_CELL_PRICED_JUNCTION_RANK.md). Take \(z=.432,c=.045\)
 in the NI1 row estimate, including the center shift
 \(11fh/(1+r)\). In the charge \(K(s)\) of SPK1 replace
@@ -75,7 +75,7 @@ in the NI1 row estimate, including the center shift
 These cover \(1/3-.4h,\ 1/3+.25h\) and the minimum receiver
 density ratio through radius \(.417h\) about an end in \(B_{11.1}\).
 Use \(1.012\) for the upper density tilt through ten noise units.
-The half-path bounds (2) and the following long-path bound hold
+The half-path bounds (2) and the subsequent long-path bound of SPK1 hold
 with multiplier 48. The checker uses right sums at spacing .001
 for the decreasing charge and the left endpoint for the decreasing
 average tail, testing the long-path integral at .700.
@@ -98,7 +98,7 @@ jump graph on the sphere, keeping only actual jumps on the seam.
 Labels on these faces are understood almost everywhere. Two
 sectors meeting only at a vertex need not be connected. Write
 \(I(m)=\phi(\Phi^{-1}(m))\). We use
-[Milman–Neeman, Theorem 1.1](https://arxiv.org/pdf/1805.10961)
+[Milman–Neeman, Theorem 1.1](https://arxiv.org/abs/1805.10961)
 for two and three cells in the plane.
 
 Consider any union of faces of one label of mass \(m\) at most
@@ -200,7 +200,7 @@ oriented from \(p\) to \(q\), we have the shared estimate
 In particular the total inward radial variation with weight
 \(\rho\) is at most \(E/2\).
 
-## Three rectangles clear of the comparison paths
+## Clear rectangles in the three comparison faces
 
 Call a radius good if it is transverse and each path crosses
 exactly once. Within \([.15,2.7]\) each other generic radius
@@ -293,8 +293,10 @@ has changed by at least \(m-7h\).
 Each of these centers projects in that coordinate to the
 projection of a jump at distance at least \(7h\) from the
 boundary. For an interior rival point follow its coordinate
-line to the perpendicular clean line, keeping the projected
-coordinate fixed. The segment stays in the inset rectangle.
+line to a perpendicular clean line through the central square, keeping the projected
+coordinate fixed. For instance, to preserve the first coordinate use a
+vertical segment ending on a clean horizontal line. The segment
+stays in the inset rectangle.
 For a point on the jump graph use the point itself. These
 possibilities exhaust the support, since each open face has
 a constant label almost everywhere.
@@ -331,7 +333,7 @@ with \(X=v\cdot x\) for any unit vector, \(k_0=1/(2f)\), and
  \le .77+2\theta^2+162k_0\epsilon/h<.78 .
 \]
 Use the crossing proof there on \(A^c\), changing both endpoint
-labels only on the clipping tail. By CPV1 (13),
+labels only on the clipping tail. By CPV (13),
 \(D=P_*^2-W_1(A)<.00867\), since the clipped first absolute
 moment error is below \(12\epsilon\). The least centroid
 singular value on centered vectors exceeds .285 by
