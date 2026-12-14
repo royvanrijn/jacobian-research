@@ -146258,6 +146258,151 @@
           "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
         },
         {
+          "id": "CM-ODE-VALUE-COUNT",
+          "title": "Power savings for values of differential systems with algebraic relations",
+          "scope": "For fixed weighted polynomial systems (4) with bounded coefficient complexity satisfying the two matrix tests, rational solutions of height O(p) and any bounded-degree target on a fractional linear Frobenius graph, either P(x^p,H) vanishes identically or the count is O(p^(1−1/max(s+2,2s))) with s the number of coordinates or any exponent satisfying (5). Coefficients and pole locations may vary subject to the bounds.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Theorem (differential systems) and Multiplicity in the quotient"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+              "sha256": "396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+              "locator": "matrix_test, test_log_systems, test_matrix_criteria and test_quotient"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+          "artifact_hash": "sha256:396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+          "evidence": [],
+          "proof_type": "Theorem (differential systems) and Multiplicity in the quotient",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-ODE-MULTIPLE-POLYLOGARITHMS",
+          "title": "Level bounds for strict finite multiple polylogarithms",
+          "scope": "For a fixed index of weight v and length l with p>l, every level of its finite multiple polylogarithm in the first variable has O(p^(1−1/max(v+2,2v))) prime-field inputs. Bounded-degree conditions on the entire successive chain have the same bound unless identities.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Corollary (multiple polylogarithms)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+              "sha256": "396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+              "locator": "matrix_test, test_log_systems, test_matrix_criteria and test_quotient"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+          "artifact_hash": "sha256:396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+          "evidence": [],
+          "proof_type": "Corollary (multiple polylogarithms)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-ODE-MIXED-CHAINS",
+          "title": "Mixed polylogarithm and polyexponential bounds with polynomial dependence in the exponent",
+          "scope": "For initial segments of nonzero dilates with r coordinates, bounded-degree conditions outside identities have O(p^(1−1/max(r+2,2r))) prime-field inputs. For distinct scales in each family and no opposite exponential scales all nonzero conditions qualify for large p. Opposite exponential pairs in (11) have a genuine relation and give 5/6 in four coordinates.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Corollary (mixed values) through equation (11)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+              "sha256": "396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+              "locator": "matrix_test, test_log_systems, test_matrix_criteria and test_quotient"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+          "artifact_hash": "sha256:396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+          "evidence": [],
+          "proof_type": "Corollary (mixed values) through equation (11)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-ODE-HYPERGEOMETRIC-LEVELS",
+          "title": "Three-quarter exponent for Gauss and Kummer levels under a span test",
+          "scope": "Every level of the truncation through p−1 has O(p^(3/4)) solutions for Gauss with lower parameter 1, nonzero αβ and 1 outside the prime-field span of α,β, or Kummer with nonzero α and 1 outside the prime-field span of α,1−β.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Corollary (Gauss and Kummer subfamilies)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (Gauss and Kummer subfamilies)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
+          "id": "CM-ODE-SPECTRAL-TEST",
+          "title": "An exact matrix criterion without a splitting field",
+          "scope": "The minimal polynomial, commutator projection and first linear dependence of the matrix powers decide both spectral tests over the input field of prime characteristic. The computation does not certify the differential identities or heights.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Proposition (spectral algorithm)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+              "sha256": "396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+              "locator": "matrix_test, test_log_systems, test_matrix_criteria and test_quotient"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+          "artifact_hash": "sha256:396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+          "evidence": [],
+          "proof_type": "Proposition (spectral algorithm)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -431887,6 +432032,110 @@
         "origin": "internal"
       },
       {
+        "id": "CM-ODE-CONSTANT-SUBSPACES",
+        "title": "A spectral test forces low-degree invariant subspaces to be constant",
+        "scope": "For the stated rational connection with semisimple constant term and prime-field span exclusion, a preserved subspace of Plücker degree below p descends to K. The tests persist on weighted polynomial spaces and invariant quotients.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "Lemma (constant subspaces) and the tensor argument following it"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-ODE-SEPARATION",
+        "title": "Short input powers separate modulo every relation over the derivative constants",
+        "scope": "Under the two tests and inequality (7), every relation with x-degree at most a and weight through c* is coefficientwise a relation over k(x^p). Each of the corresponding relation spaces is invariant under the constant operator and all residues.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "Lemma (separation)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-ODE-NILPOTENT-RESIDUES",
+        "title": "Counting on systems with nilpotent residues at every pole",
+        "scope": "For simple-pole affine systems (2) with the augmented residues and their sum nilpotent, each bounded-degree polynomial condition in r outputs and the input obeys the identity alternative or O(p^(1−1/max(r+2,2r))) at prime-field inputs.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "Corollary (simple poles)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-ODE-TRANSLATIONS",
+        "title": "Testing for exceptional targets by translations",
+        "scope": "When the Lie algebra generated over K contains all coordinate translations, no nonzero polynomial condition of bounded weight over K can be an identity for large p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "Checking whether a condition is exceptional"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-ODE-QUADRATIC",
+        "title": "A quadratic differential system with two translation directions",
+        "scope": "For the primitive V of L₁²/x specified in the note, bounded-degree nonzero polynomial conditions on L₁ and V have O(p^(3/4)) solutions for large p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "A nonlinear example"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
+        "id": "CM-ODE-MATRIX-POWERS",
+        "title": "Detect the eigenvalue span by Frobenius powers",
+        "scope": "After raising each matrix to a p-power at least its dimension, the first dependence of successive Frobenius powers gives an additive polynomial whose roots are exactly the prime-field span of the powered eigenvalues.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+            "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+            "locator": "Proof of the spectral algorithm, Jordan blocks and additive polynomial"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -679054,6 +679303,136 @@
         }
       },
       {
+        "id": "DERIVE-CM-ODE-SEPARATION",
+        "conclusion": "CM-ODE-SEPARATION",
+        "premises": [
+          "CM-ODE-CONSTANT-SUBSPACES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Lemma (separation)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-VALUE-COUNT",
+        "conclusion": "CM-ODE-VALUE-COUNT",
+        "premises": [
+          "CM-ODE-SEPARATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Theorem (differential systems) and Multiplicity in the quotient"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-NILPOTENT-RESIDUES",
+        "conclusion": "CM-ODE-NILPOTENT-RESIDUES",
+        "premises": [
+          "CM-ODE-VALUE-COUNT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Corollary (simple poles)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-TRANSLATIONS",
+        "conclusion": "CM-ODE-TRANSLATIONS",
+        "premises": [
+          "CM-ODE-SEPARATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Checking whether a condition is exceptional"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-MULTIPLE-POLYLOGARITHMS",
+        "conclusion": "CM-ODE-MULTIPLE-POLYLOGARITHMS",
+        "premises": [
+          "CM-ODE-NILPOTENT-RESIDUES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Corollary (multiple polylogarithms)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-MIXED-CHAINS",
+        "conclusion": "CM-ODE-MIXED-CHAINS",
+        "premises": [
+          "CM-ODE-VALUE-COUNT",
+          "CM-ODE-TRANSLATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Corollary (mixed values) through equation (11)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-QUADRATIC",
+        "conclusion": "CM-ODE-QUADRATIC",
+        "premises": [
+          "CM-ODE-VALUE-COUNT",
+          "CM-ODE-TRANSLATIONS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "A nonlinear example"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-HYPERGEOMETRIC-LEVELS",
+        "conclusion": "CM-ODE-HYPERGEOMETRIC-LEVELS",
+        "premises": [
+          "CM-ODE-VALUE-COUNT",
+          "CM-TRUNCATED-GAUSS-VALUES",
+          "CM-GW-KUMMER"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Corollary (Gauss and Kummer subfamilies)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-ODE-SPECTRAL-TEST",
+        "conclusion": "CM-ODE-SPECTRAL-TEST",
+        "premises": [
+          "CM-ODE-MATRIX-POWERS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "locator": "Proposition (spectral algorithm)"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -785561,6 +785940,15 @@
                 "CM-TRUNCATED-POLYLOG-VALUES",
                 "CM-TRUNCATED-MULTIPLICITY"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "locator": "pp. 2–3, Theorems 1 and 2 and following remark",
+              "role": "context",
+              "nodes": [
+                "CM-ODE-VALUE-COUNT",
+                "CM-ODE-MIXED-CHAINS"
+              ]
             }
           ]
         },
@@ -785664,6 +786052,66 @@
               "nodes": [
                 "EXT-GURALNICK-PERKINSON-PRIMITIVE-DECOMPOSABLE",
                 "JAC-PLANE-PRIMITIVE-BLOCK-MONODROMY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-ODE-FISCHLER-1609-09770",
+          "title": "Shidlovsky’s multiplicity estimate and irrationality of zeta values",
+          "citation": "S. Fischler, arXiv:1609.09770.",
+          "urls": [
+            "https://arxiv.org/pdf/1609.09770"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "locator": "Equation (1.1) and Theorems 1 and 2",
+              "role": "context",
+              "nodes": [
+                "CM-ODE-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-ODE-ZORIN-1103-1174",
+          "title": "Zero Order Estimates for Analytic Functions",
+          "citation": "E. Zorin, arXiv:1103.1174.",
+          "urls": [
+            "https://arxiv.org/pdf/1103.1174"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "locator": "§1.2 and Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "CM-ODE-SEPARATION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-ODE-SAKUGAWA-SEKI-1509-07653",
+          "title": "On functional equations of finite multiple polylogarithms",
+          "citation": "K. Sakugawa and S. Seki, arXiv:1509.07653.",
+          "urls": [
+            "https://arxiv.org/pdf/1509.07653"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "locator": "Definition 1.2, strict first-variable convention",
+              "role": "context",
+              "nodes": [
+                "CM-ODE-MULTIPLE-POLYLOGARITHMS"
               ]
             }
           ]
@@ -795129,6 +795577,50 @@
               "path": "foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md",
               "sha256": "99278879ae0136df550506241a16c294b83ade4e99c533b9205a9a3a2422de8a",
               "locator": "A uniform Kummer estimate through Why the lower Gauss parameter matters"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-ODE",
+          "title": "Matrix rank estimates and counting on differential systems",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-ODE-VALUE-COUNT",
+            "CM-ODE-SEPARATION",
+            "CM-ODE-MIXED-CHAINS",
+            "CM-ODE-MULTIPLE-POLYLOGARITHMS"
+          ],
+          "application": "Use the derivative matrix over k(y)(x) to separate input powers after taking the quotient by constant-field relations. Count multiplicity conditions in the evaluation ring by summing dimension differences.",
+          "novelty_limit": "The auxiliary method and differentiation of coefficient rows have precedents. The comparisons are limited to the specified results. No priority claim.",
+          "remaining_obligation": "Independent review of the exterior powers, the quotient induction and the uniformity of the multiplicity argument remains open.",
+          "inspection_scope": "Compared fixed-order truncated function estimates, Padé rank estimates, local order bounds via stable ideals and the strict multiple polylogarithm convention.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1210-1893",
+              "locator": "Theorems 1 and 2",
+              "statement": "The higher truncated chains have logarithmic savings in these zero estimates."
+            },
+            {
+              "paper_id": "EXT-ODE-FISCHLER-1609-09770",
+              "locator": "(1.1) and Theorems 1 and 2",
+              "statement": "High orders of complex Padé remainders give derivative matrix rank bounds."
+            },
+            {
+              "paper_id": "EXT-ODE-ZORIN-1103-1174",
+              "locator": "Theorem 1.1",
+              "statement": "A stable-ideal condition is used in a formal local multiplicity lemma."
+            },
+            {
+              "paper_id": "EXT-ODE-SAKUGAWA-SEKI-1509-07653",
+              "locator": "Definition 1.2",
+              "statement": "The first strict sum uses the largest index as exponent of the variable."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+              "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+              "locator": "Why the matrix test works through Limits and antecedents"
             }
           ]
         }
@@ -1091153,6 +1091645,113 @@
           "explanation": "Kummer powers, the Gauss level estimates and characteristic-zero classification with preprint scope corrections."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md",
+          "sha256": "20c4f9da6689eccc2718508b4d8da8cd6721dd95aa6547424b9b7cf12afa6fdc",
+          "role": "proof",
+          "claims": [
+            "CM-ODE-CONSTANT-SUBSPACES",
+            "CM-ODE-SEPARATION",
+            "CM-ODE-VALUE-COUNT",
+            "CM-ODE-NILPOTENT-RESIDUES",
+            "CM-ODE-TRANSLATIONS",
+            "CM-ODE-MULTIPLE-POLYLOGARITHMS",
+            "CM-ODE-MIXED-CHAINS",
+            "CM-ODE-QUADRATIC",
+            "CM-ODE-HYPERGEOMETRIC-LEVELS",
+            "CM-ODE-MATRIX-POWERS",
+            "CM-ODE-SPECTRAL-TEST"
+          ],
+          "dependencies": [
+            "CM-TRUNCATED-GAUSS-VALUES",
+            "CM-GW-KUMMER"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Corollary (simple poles).** Under these checks, for any polynomial",
+              "kind": "corollary",
+              "line": 43,
+              "title": "Corollary (simple poles).** Under these checks, for any polynomial",
+              "nodes": [
+                "CM-ODE-NILPOTENT-RESIDUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (differential systems).** Under tests 1 and 2, (3) holds.",
+              "kind": "theorem",
+              "line": 93,
+              "title": "Theorem (differential systems).** Under tests 1 and 2, (3) holds.",
+              "nodes": [
+                "CM-ODE-VALUE-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (constant subspaces).** Suppose \\(W\\) is a finite-dimensional",
+              "kind": "lemma",
+              "line": 124,
+              "title": "Lemma (constant subspaces).** Suppose \\(W\\) is a finite-dimensional",
+              "nodes": [
+                "CM-ODE-CONSTANT-SUBSPACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (separation).** Fix \\(a\\ge d\\) and \\(c_*\\ge0\\), put",
+              "kind": "lemma",
+              "line": 187,
+              "title": "Lemma (separation).** Fix \\(a\\ge d\\) and \\(c_*\\ge0\\), put",
+              "nodes": [
+                "CM-ODE-SEPARATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (multiple polylogarithms).** For \\(p>l\\) every level of",
+              "kind": "corollary",
+              "line": 338,
+              "title": "Corollary (multiple polylogarithms).** For \\(p>l\\) every level of",
+              "nodes": [
+                "CM-ODE-MULTIPLE-POLYLOGARITHMS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (mixed values).** The bound (1) holds for every",
+              "kind": "corollary",
+              "line": 370,
+              "title": "Corollary (mixed values).** The bound (1) holds for every",
+              "nodes": [
+                "CM-ODE-MIXED-CHAINS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Gauss and Kummer subfamilies).** Take either of the",
+              "kind": "corollary",
+              "line": 436,
+              "title": "Corollary (Gauss and Kummer subfamilies).** Take either of the",
+              "nodes": [
+                "CM-ODE-HYPERGEOMETRIC-LEVELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (spectral algorithm).** The following procedure decides",
+              "kind": "proposition",
+              "line": 515,
+              "title": "Proposition (spectral algorithm).** The following procedure decides",
+              "nodes": [
+                "CM-ODE-SPECTRAL-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Separation and value bounds for polynomial differential systems, an exact spectral test and explicit applications."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1091265,6 +1091864,27 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Tests the shifted Kummer equation and two ranks after substitution, Gauss multiplicities, the square identity, an exceptional lower parameter and the binomial digit formula."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_differential_systems.py",
+          "sha256": "396388367acc644d0a1cefdbe619528ca94e6e7c49d7a03f63bea3438fb83a74",
+          "role": "evidence",
+          "claims": [
+            "CM-ODE-SPECTRAL-TEST",
+            "CM-ODE-VALUE-COUNT",
+            "CM-ODE-MIXED-CHAINS",
+            "CM-ODE-MULTIPLE-POLYLOGARITHMS",
+            "CM-ODE-QUADRATIC",
+            "CM-ODE-HYPERGEOMETRIC-LEVELS"
+          ],
+          "dependencies": [
+            "CM-ODE-SEPARATION",
+            "CM-ODE-MATRIX-POWERS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "An exact coefficient-field matrix test and checks of differential identities, excluded cases and the quotient dimension with opposite scales."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",

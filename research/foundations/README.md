@@ -279,6 +279,11 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Kummer roots for all parameters and values for a fixed rational lower parameter | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
 | All values for fixed nonintegral Gauss upper parameters | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
 | Exact rational parameter boundary for Gauss independence over C(x) | Internal result | proved | [Source](extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md) |
+| Power savings for values of differential systems with algebraic relations | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
+| Level bounds for strict finite multiple polylogarithms | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
+| Mixed polylogarithm and polyexponential bounds with polynomial dependence in the exponent | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
+| Three-quarter exponent for Gauss and Kummer levels under a span test | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
+| An exact matrix criterion without a splitting field | Internal result | proved | [Source](extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |

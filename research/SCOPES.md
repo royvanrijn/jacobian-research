@@ -103143,6 +103143,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
 
+### CM-ODE-VALUE-COUNT
+
+[Power savings for values of differential systems with algebraic relations](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md)
+
+**Exact scope:** For fixed weighted polynomial systems (4) with bounded coefficient complexity satisfying the two matrix tests, rational solutions of height O(p) and any bounded-degree target on a fractional linear Frobenius graph, either P(x^p,H) vanishes identically or the count is O(p^(1−1/max(s+2,2s))) with s the number of coordinates or any exponent satisfying (5). Coefficients and pole locations may vary subject to the bounds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof.
+
+### CM-ODE-MULTIPLE-POLYLOGARITHMS
+
+[Level bounds for strict finite multiple polylogarithms](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md)
+
+**Exact scope:** For a fixed index of weight v and length l with p>l, every level of its finite multiple polylogarithm in the first variable has O(p^(1−1/max(v+2,2v))) prime-field inputs. Bounded-degree conditions on the entire successive chain have the same bound unless identities.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof.
+
+### CM-ODE-MIXED-CHAINS
+
+[Mixed polylogarithm and polyexponential bounds with polynomial dependence in the exponent](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md)
+
+**Exact scope:** For initial segments of nonzero dilates with r coordinates, bounded-degree conditions outside identities have O(p^(1−1/max(r+2,2r))) prime-field inputs. For distinct scales in each family and no opposite exponential scales all nonzero conditions qualify for large p. Opposite exponential pairs in (11) have a genuine relation and give 5/6 in four coordinates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof.
+
+### CM-ODE-HYPERGEOMETRIC-LEVELS
+
+[Three-quarter exponent for Gauss and Kummer levels under a span test](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md)
+
+**Exact scope:** Every level of the truncation through p−1 has O(p^(3/4)) solutions for Gauss with lower parameter 1, nonzero αβ and 1 outside the prime-field span of α,β, or Kummer with nonzero α and 1 outside the prime-field span of α,1−β.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
+### CM-ODE-SPECTRAL-TEST
+
+[An exact matrix criterion without a splitting field](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md)
+
+**Exact scope:** The minimal polynomial, commutator projection and first linear dependence of the matrix powers decide both spectral tests over the input field of prime characteristic. The computation does not certify the differential identities or heights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 spectral checks, differential identities and a test of ranks 14, 29 and 145 at 8191. The asymptotic bounds use the proof.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -103314,6 +103384,7 @@ Tracked obligations from the catalogue:
 | HOPF-WINDING-ONE-CUBIC-REPEATED-MINUS-ONE-LEFSCHETZ-EXCLUSION | claim | proved / partial | For a normalized quartic-leading winding-one septic with d(0)^2!=1 and distinct nonzero interior Morse values, assume one of the three smooth pole models, P(0,Y)=(Y-r)^2(Y+2r) with r!=0, and the two nonzero coefficients a and G of (1). Then its sphere moments do not vanish eventually. | [foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_MINUS_ONE_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_MINUS_ONE_LEFSCHETZ_EXCLUSION.md): Theorem RepeatedMinusOneLefschetzExclusion; [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md): The global pencil, its fixed poles and the compact spanning argument; [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_GENERIC_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_GENERIC_EXCLUSION.md): The finite model at the pole of the profile; [foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_CENTER_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_CENTER_LEFSCHETZ_EXCLUSION.md): Allowed smooth pole models and the repeated-center pencil |
 | HOPF-WINDING-ONE-CUBIC-SECOND-ORDER-CENTER-LEFSCHETZ-EXCLUSION | claim | proved / partial | For a normalized quartic-leading winding-one septic with d(0)^2=1, a stated smooth pole model and hypotheses 2 and 3 of the Lefschetz theorem, assume phi prime=0, phi double prime!=0 and a nonzero center value distinct from all interior critical values. Then infinitely many positive moments are nonzero. | [foundations/extended-geometry/WINDING_ONE_CUBIC_SECOND_ORDER_CENTER_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_SECOND_ORDER_CENTER_LEFSCHETZ_EXCLUSION.md): Theorem DegreeFourSepticSecondOrderCenterExclusion; [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md): The global pencil, its fixed poles and the compact spanning argument; [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_GENERIC_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_GENERIC_EXCLUSION.md): The finite model at the pole of the profile; [foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_CENTER_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_REPEATED_CENTER_LEFSCHETZ_EXCLUSION.md): Allowed smooth pole models and the repeated-center pencil |
 | HOPF-WINDING-ONE-CUBIC-TANGENT-COLLISION-EXCLUSION | claim | proved / partial | In the k>=7 chart with the inherited global hypotheses, the contact b tau^2+c tau^3 excludes eventual purity when b!=0 and 9a_1/(4a_0)-7c/(4b)-1!=0, with a_0,a_1 the first two coefficients of K_zeta. Coincident critical values as stated are allowed. | [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_TANGENT_LOW_BRANCH_COLLISION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_TANGENT_LOW_BRANCH_COLLISION.md): Theorem TangentLowBranchCollisionExclusion; [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LOW_BRANCH_COLLISION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LOW_BRANCH_COLLISION.md): Definition of the centered low quadratic and the finite collision chart |
+| CM-ODE-SEPARATION | claim | proved / partial | Under the two tests and inequality (7), every relation with x-degree at most a and weight through c* is coefficientwise a relation over k(x^p). Each of the corresponding relation spaces is invariant under the constant operator and all residues. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): Lemma (separation) |
 | CM-RM-DELANNOY-BLOCKS | claim | proved / partial | For any odd prime p, D_n is the sum over partitions of the base-p digits into consecutive blocks of products of weights c(w) divisible by p^(length(w)−1). In low-to-high order c(a)=D_a and c(a,b)=D_{a+pb}−D_aD_b. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts |
 | CM-RM-DELANNOY-TWO-DIGITS | claim | proved / partial | For an odd prime p, if p divides D_a and D_b with 0≤a,b<p then both F′_a(2), F′_b(2) are units and D_{a+pb}/p ≡ −F′_b(2)/F′_a(2) mod p. Equal or complementary digits give −1. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Lemma (two digits), factorial expansion and Wronskian in (2); [foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py](foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py): check_digits, 115 ordered pairs at odd primes through 109 |
 | CM-RM-QUARTER-RESIDUAL-TEST | claim | proved / partial | For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, if U,V and the normalized cusp solution Y are integral and m≥n, the valuation of the residual of the truncation before n is at most 2 floor(log_p m)+v([u^m]Y). The residual uses the Gauss valuation at zero. | [foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md): Lemma (two integrations) |
@@ -103418,6 +103489,7 @@ Tracked obligations from the catalogue:
 | W1-ONE-SPECIALIZATION-BRANCH-TRANSFER | claim | proved / partial | For an eventually pure phase over any characteristic-zero K,one finite-type Q-algebra and ONE number-field specialization preserve all degrees and designated nonzero leading coefficients/discriminant in its branch,while every eventual moment identity specializes. Repeated-root/isotropic defining equalities remain polynomial identities. A number-field contradiction therefore transfers to K. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Section5;final all-field paragraph |
 | W1-PURITY-IMPLIES-EVENTUAL-PURITY | claim | proved / partial | For the given phase,vanishing at every positive moment order implies eventual vanishing directly. No arithmetic or marker theorem is required. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Definitions and Theorem1 |
 | W1-SAFETY-IMPLIES-EVENTUAL-PURITY | claim | proved / partial | Taking the fixed marker1 proves full sphere-marker safety implies eventual purity,over every char0field. This direction is independent of arithmetic or ordinary reductions. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Definitions and Section5 classification assembly |
+| CM-ODE-TRANSLATIONS | claim | proved / partial | When the Lie algebra generated over K contains all coordinate translations, no nonzero polynomial condition of bounded weight over K can be an identity for large p. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): Checking whether a condition is exceptional |
 | CM-GW-VALUE-RELATION | claim | proved / partial | For the rescaled Kummer series S with N>2L and (6M+1)L+2M<p, M<p, no nonzero W of x,U degrees bounded by L,M vanishes on (x,x^p,S). | [foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md](foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md): Lemma (no relation in the value alone) |
 | CM-NEWTON-TENSOR-SINGLE-ACTIVE-DERIVED-COMPARISON | claim | proved / partial | If an abelian variety has adjoint factors of type A1 and its Hodge cocharacter is nontrivial on exactly one geometric factor, filtered absolute Hodge tensors and the supported Sen projections provide a short derived comparison for every auxiliary prime. Vasiu’s established theorem covers a broader class. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors |
 | CM-RANK-FOUR-TYPE-C2-SPECIALIZATION | claim | proved / partial | At an auxiliary prime, a real Frattini specialization retains the full product of standard Sp4 factors, and the definite Hodge–Tate places distinguish conjugate blocks for Faltings’s endomorphism comparison. | [foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md](foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md): A number-field fiber with connected type C2 |
@@ -103493,6 +103565,8 @@ Tracked obligations from the catalogue:
 | W1-H4-ELLIPTIC-SURFACE-DECOMPOSITION | claim | proved / partial | For H4,the deck-square involution has smooth elliptic quotient v1^2=z(cz^2+bz-a/2). Images of1+involution and1-involution have dimensions1,2 and product isogenous to the genus3 Jacobian after finite extension. Distinct roots and a,c!=0 are retained. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Section4;H4 paragraph and displayed quotient equations |
 | W1-H5-TWO-SURFACE-DECOMPOSITION | claim | proved / partial | Every H5 distinct-root branch configuration4,4,1,1 admits the complementary-pair involution reversing the deck group. It is an involution with exactly two fixed points; it and g-times-it have genus2 quotients whose disjoint H1 pullbacks give a product isogeny onto J4. No generic-End hypothesis. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Section4;H5 complete involution argument |
 | W1-H6-RATIONAL-IDEMPOTENT-DECOMPOSITION | claim | proved / partial | For H6,genera of quotient by<g^3> and<g^2> are2,1. Rational algebraic projectors e2=(1+g^3)/2,e3=(1+g^2+g^4)/3 multiply to full deck average zero. The remaining1-e2-e3 is idempotent and selects characters1,5,Betti dimension4,so has an abelian-surface image after denominator clearing. The2+1+2 product isogenous to J5. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Section4;H6 rational-idempotent paragraph |
+| CM-ODE-NILPOTENT-RESIDUES | claim | proved / partial | For simple-pole affine systems (2) with the augmented residues and their sum nilpotent, each bounded-degree polynomial condition in r outputs and the input obeys the identity alternative or O(p^(1−1/max(r+2,2r))) at prime-field inputs. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): Corollary (simple poles) |
+| CM-ODE-QUADRATIC | claim | proved / partial | For the primitive V of L₁²/x specified in the note, bounded-degree nonzero polynomial conditions on L₁ and V have O(p^(3/4)) solutions for large p. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): A nonlinear example |
 | CM-RM-DICKSON-DELANNOY-INTERVAL | claim | proved / partial | For 45442≤p≤127223 among 2409 primes p≡±1 mod 14 and r=1,3,5, the only pair with p dividing D_{⌊rp/14⌋} is (127189,1). | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Corollary (finite interval); [foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py](foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py): check_examples, exact Delannoy recurrence across the split interval |
 | CM-GW-ONE-RELATION | claim | proved / partial | In the stated box all relations are multiples of one irreducible relation when any exist. Its top V coefficient is a product of nonzero polynomials in x and y separately. | [foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md](foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md): Lemma (one possible relation) |
 | CM-RM-SPLIT-PROJECTIVE-PCURVATURE-ALGEBRAICITY-LIMIT | claim | proved / partial | The pointwise split p-curvature and jet criteria do not imply vanishing on the full foliation. The projective horizontal leaf carries a nonconstant bounded plurisubharmonic function. In cubic relative dimension the three normalized fixed projective series do not all have zero truncated-denominator invariant τ. | [foundations/extended-geometry/CM_NEWTON_SPLIT_PROJECTIVE_P_CURVATURE.md](foundations/extended-geometry/CM_NEWTON_SPLIT_PROJECTIVE_P_CURVATURE.md): Scope of available algebraicity criteria |
