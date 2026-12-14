@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19050 claim/source nodes, 15720 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18203.
+The graph contains 19058 claim/source nodes, 15724 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 694; proved: 18211.
 
 The complete endpoint inventory contains 844 records. Curated topic obligation lists omit 108 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12426,6 +12426,9 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-RICCATI-QUOTIENT-ORDINARY](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) | proved | partial | none in declared routes |
 | [CM-RICCATI-RATIONAL-PREFIXES](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) | proved | partial | none in declared routes |
 | [CM-RICCATI-SPLIT-EXAMPLE](foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) | proved | partial | none in declared routes |
+| [CM-TRUNCATED-POLYLOG-VALUES](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) | proved | partial | none in declared routes |
+| [CM-TRUNCATED-GAUSS-VALUES](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) | proved | partial | none in declared routes |
+| [CM-TRUNCATED-HASSE-VALUES](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) | proved | partial | none in declared routes |
 | [CM-RM-GEOMETRIC-QUADRATIC-ORDINARY](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-CLOSE-CUSP-BLOCKS](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
 | [CM-RM-QUARTER-UNIFORM-BLOCK-HEIGHT](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) | proved | partial | none in declared routes |
@@ -12948,6 +12951,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (945 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (953 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

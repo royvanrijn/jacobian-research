@@ -102859,6 +102859,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 gcd and integer checks for 127189 plus small-prime Cartier and equation tests. The asymptotic bounds use the proof.
 
+### CM-TRUNCATED-POLYLOG-VALUES
+
+[Power savings for every fixed order of truncated polylogarithms and polyexponentials](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md)
+
+**Exact scope:** For r fixed and a nonzero polynomial condition of fixed bounded degree on L₁,…,Lᵣ or E₀,…,Eᵣ₋₁ the number of solutions on any fractional linear Frobenius graph is O_{r,s}(p^(1−1/(2^r+1))). This includes every level set of a nontrivial linear combination over the algebraic closure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 coefficient equations and small independence checks at 65537 and 1009. The asymptotic bounds use the proof.
+
+### CM-TRUNCATED-GAUSS-VALUES
+
+[Prime-field zeros for all Gauss upper parameters and uniform Legendre value bounds](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md)
+
+**Exact scope:** For the truncation through p−1 of ₂F₁(α,β;1;x) over the algebraic closure, zeros on a fractional linear Frobenius graph number O(p^(2/3)) if either upper parameter belongs to F_p. If neither does, each value occurs O(p^(4/5)) times. The latter bound also holds for every P_n with 1≤n≤(p−1)/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 coefficient equations and small independence checks at 65537 and 1009. The asymptotic bounds use the proof.
+
+### CM-TRUNCATED-HASSE-VALUES
+
+[All level sets of the nonconstant quotient Hasse polynomials](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md)
+
+**Exact scope:** For the two W₁₃,W₁₇ quotient families each nonconstant normalized H_j at an allowed place takes every given value at most O(p^(4/5)) times among prime-field parameters. For large primes bounded-degree conditions on H_j,H_j′ also satisfy this bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -103033,6 +103075,7 @@ Tracked obligations from the catalogue:
 | CM-RM-DELANNOY-BLOCKS | claim | proved / partial | For any odd prime p, D_n is the sum over partitions of the base-p digits into consecutive blocks of products of weights c(w) divisible by p^(length(w)−1). In low-to-high order c(a)=D_a and c(a,b)=D_{a+pb}−D_aD_b. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Proof of the even runs theorem, specialized Mellit–Vlasenko expansion and unmarked cuts |
 | CM-RM-DELANNOY-TWO-DIGITS | claim | proved / partial | For an odd prime p, if p divides D_a and D_b with 0≤a,b<p then both F′_a(2), F′_b(2) are units and D_{a+pb}/p ≡ −F′_b(2)/F′_a(2) mod p. Equal or complementary digits give −1. | [foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md](foundations/extended-geometry/CM_NEWTON_DICKSON_DELANNOY.md): Lemma (two digits), factorial expansion and Wronskian in (2); [foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py](foundations/extended-geometry/verify_cm_newton_dickson_delannoy.py): check_digits, 115 ordered pairs at odd primes through 109 |
 | CM-RM-QUARTER-RESIDUAL-TEST | claim | proved / partial | For either specified W₁₃ or W₁₇ quotient over K=Q(√D), either label j at u=4, and the length j+2 Taylor block starting at n≥2, if U,V and the normalized cusp solution Y are integral and m≥n, the valuation of the residual of the truncation before n is at most 2 floor(log_p m)+v([u^m]Y). The residual uses the Gauss valuation at zero. | [foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md](foundations/extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md): Lemma (two integrations) |
+| CM-TRUNCATED-TWO-VARIABLES | claim | proved / partial | For (4) with κ≠0 every bounded-degree nonzero polynomial condition on H,H′ has O_s(p^(4/5)) solutions on a fractional linear Frobenius graph. The homogeneous case holds under the nonzero residue and height hypotheses of the proposition with the coefficient degree also fixed. | [foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md](foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md): Proposition (two variables) |
 | EXT-CM-NOOT-MUMFORD-COCHARACTER-COMPARISON | claim | proved / partial | The Hodge–Tate cocharacter for the absolute Hodge realization is conjugate to a splitting of the de Rham Hodge filtration after scalar extension. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors, Noot Proposition 2.2 |
 | CM-NEWTON-ADJOINT-PROJECTIVE-T-VALUATIONS | claim | proved / partial | With all tensors defined and R_i unramified, T_i=1+Tr(Ad) at Frobenius is R_i-rational, with archimedean conjugates in [0,4] and integral away from p. Its valuations are −1 at nonflat active factors, ≥1 at flat active factors of odd residue degree, and ≥0 at the other factors. | [foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md](foundations/extended-geometry/CM_NEWTON_ADJOINT_PROJECTIVE_TRACE_BOUNDS.md): Simultaneous local and global Frobenius classes and The local trace at a flat active factor; [../unpublished/cm-newton-polygon-constraints/adjoint.tex](../unpublished/cm-newton-polygon-constraints/adjoint.tex): Determinant parity and the local valuation |
 | CM-RANK-FOUR-TYPE-C2-REAL-DESCENT | claim | proved / partial | The explicit anti-symplectic involution provides canonical real descent and a real point for a Hodge-type component, with the descended polarized family carrying coefficient complex conjugation. | [foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md](foundations/extended-geometry/CM_NEWTON_TYPE_C2_REALIZATION.md): Real descent with the labeled coefficient action |

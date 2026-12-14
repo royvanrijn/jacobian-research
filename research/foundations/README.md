@@ -273,6 +273,9 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | All places on the two quotient families as the parameter varies | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
 | Almost all prime prefixes on almost all rational centers | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
 | Four nonordinary Dickson parameters at 127189 | Internal result | proved | [Source](extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md) |
+| Power savings for every fixed order of truncated polylogarithms and polyexponentials | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
+| Prime-field zeros for all Gauss upper parameters and uniform Legendre value bounds | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
+| All level sets of the nonconstant quotient Hasse polynomials | Internal result | proved | [Source](extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |

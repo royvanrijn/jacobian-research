@@ -145606,6 +145606,91 @@
           "verification_note": "Internal SageMath 10.9 gcd and integer checks for 127189 plus small-prime Cartier and equation tests. The asymptotic bounds use the proof."
         },
         {
+          "id": "CM-TRUNCATED-POLYLOG-VALUES",
+          "title": "Power savings for every fixed order of truncated polylogarithms and polyexponentials",
+          "scope": "For r fixed and a nonzero polynomial condition of fixed bounded degree on L₁,…,Lᵣ or E₀,…,Eᵣ₋₁ the number of solutions on any fractional linear Frobenius graph is O_{r,s}(p^(1−1/(2^r+1))). This includes every level set of a nontrivial linear combination over the algebraic closure.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+              "locator": "Theorem (polylogarithms and polyexponentials) and proof of (1)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_truncated_values.py",
+              "sha256": "c95add5b3acc6964c849877a3c39ef81b376e4b788e0a5e33ba7464d8cdb7b2d",
+              "locator": "rank_check, chains and second_order"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_truncated_values.py",
+          "artifact_hash": "sha256:c95add5b3acc6964c849877a3c39ef81b376e4b788e0a5e33ba7464d8cdb7b2d",
+          "evidence": [],
+          "proof_type": "Theorem (polylogarithms and polyexponentials) and proof of (1)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 coefficient equations and small independence checks at 65537 and 1009. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-TRUNCATED-GAUSS-VALUES",
+          "title": "Prime-field zeros for all Gauss upper parameters and uniform Legendre value bounds",
+          "scope": "For the truncation through p−1 of ₂F₁(α,β;1;x) over the algebraic closure, zeros on a fractional linear Frobenius graph number O(p^(2/3)) if either upper parameter belongs to F_p. If neither does, each value occurs O(p^(4/5)) times. The latter bound also holds for every P_n with 1≤n≤(p−1)/2.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+              "locator": "Theorem (Gauss series) and Finishing the Gauss bounds"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_truncated_values.py",
+              "sha256": "c95add5b3acc6964c849877a3c39ef81b376e4b788e0a5e33ba7464d8cdb7b2d",
+              "locator": "rank_check, chains and second_order"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_truncated_values.py",
+          "artifact_hash": "sha256:c95add5b3acc6964c849877a3c39ef81b376e4b788e0a5e33ba7464d8cdb7b2d",
+          "evidence": [],
+          "proof_type": "Theorem (Gauss series) and Finishing the Gauss bounds",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal SageMath 10.9 coefficient equations and small independence checks at 65537 and 1009. The asymptotic bounds use the proof."
+        },
+        {
+          "id": "CM-TRUNCATED-HASSE-VALUES",
+          "title": "All level sets of the nonconstant quotient Hasse polynomials",
+          "scope": "For the two W₁₃,W₁₇ quotient families each nonconstant normalized H_j at an allowed place takes every given value at most O(p^(4/5)) times among prime-field parameters. For large primes bounded-degree conditions on H_j,H_j′ also satisfy this bound.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+              "locator": "Corollary (values of partial Hasse polynomials)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Corollary (values of partial Hasse polynomials)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -431039,6 +431124,95 @@
         "origin": "internal"
       },
       {
+        "id": "CM-TRUNCATED-MULTIPLICITY",
+        "title": "Multiplicity count modulo a polynomial condition",
+        "scope": "Given box independence for r polynomials solving a bounded affine system with constant y=x^p, there are O_{d,r,s}(p/n) points on a fractional linear Frobenius graph satisfying a nonzero polynomial condition of degree at most s when n²<p and n is sufficiently large.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+            "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+            "locator": "Lemma (multiplicity)"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-TRUNCATED-RESULTANT",
+        "title": "Elimination of the last variable by a differential resultant",
+        "scope": "An irreducible relation not dividing its derivative descends to one fewer variable at x and total variable degree costs at most (2a+d)c and 2c² respectively for the stated affine systems.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+            "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+            "locator": "How to discard a variable"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-TRUNCATED-TRIANGULAR",
+        "title": "Excluding invariant relations in two triangular chains",
+        "scope": "For the L and E chains (2) no relation with x and total variable degrees below p and positive variable degree divides its derivative over k(y)(x).",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+            "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+            "locator": "Lemma (no preserved relation)"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-TRUNCATED-LOW-HEIGHT",
+        "title": "Riccati obstruction from the term of order p",
+        "scope": "With κ≠0 in (4), a solution of (5) with primitive equation of w-degree 1≤m<p and x-degree D would require (2m−1)D≥p.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+            "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+            "locator": "Lemma (low-height obstruction)"
+          }
+        ],
+        "kind": "source",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal",
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "CM-TRUNCATED-TWO-VARIABLES",
+        "title": "Two-variable bounds for a retained top term or a high logarithmic derivative",
+        "scope": "For (4) with κ≠0 every bounded-degree nonzero polynomial condition on H,H′ has O_s(p^(4/5)) solutions on a fractional linear Frobenius graph. The homogeneous case holds under the nonzero residue and height hypotheses of the proposition with the coefficient degree also fixed.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+            "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+            "locator": "Proposition (two variables)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "EXT-CM-RM-TEICHMUELLER-EIGENFORMS",
         "title": "Geometric real multiplication on the two covering families",
         "scope": "The covering models on W13 and the specified W17 component have geometric real multiplication by Q(√D) with eigenlines generated by dX/Y and X dX/Y. Use the specified factored model for 17.",
@@ -677635,6 +677809,72 @@
         }
       },
       {
+        "id": "DERIVE-CM-TRUNCATED-POLYLOG-VALUES",
+        "conclusion": "CM-TRUNCATED-POLYLOG-VALUES",
+        "premises": [
+          "CM-TRUNCATED-MULTIPLICITY",
+          "CM-TRUNCATED-RESULTANT",
+          "CM-TRUNCATED-TRIANGULAR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+          "locator": "Theorem (polylogarithms and polyexponentials) and proof of (1)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-TRUNCATED-TWO-VARIABLES",
+        "conclusion": "CM-TRUNCATED-TWO-VARIABLES",
+        "premises": [
+          "CM-TRUNCATED-MULTIPLICITY",
+          "CM-TRUNCATED-RESULTANT",
+          "CM-TRUNCATED-LOW-HEIGHT",
+          "CM-RICCATI-NONVANISHING"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+          "locator": "Proposition (two variables)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-TRUNCATED-GAUSS-VALUES",
+        "conclusion": "CM-TRUNCATED-GAUSS-VALUES",
+        "premises": [
+          "CM-TRUNCATED-TWO-VARIABLES",
+          "CM-RICCATI-NONVANISHING",
+          "CM-RICCATI-TERMINATING-GAUSS",
+          "CM-RICCATI-PRIME-FIELD"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+          "locator": "Theorem (Gauss series) and Finishing the Gauss bounds"
+        }
+      },
+      {
+        "id": "DERIVE-CM-TRUNCATED-HASSE-VALUES",
+        "conclusion": "CM-TRUNCATED-HASSE-VALUES",
+        "premises": [
+          "CM-TRUNCATED-TWO-VARIABLES",
+          "CM-RICCATI-QUOTIENT-ORDINARY",
+          "CM-RM-W13-W17-HASSE-DEGREES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+          "locator": "Corollary (values of partial Hasse polynomials)"
+        }
+      },
+      {
         "id": "DERIVE-CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "conclusion": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
         "premises": [
@@ -783424,6 +783664,15 @@
               "nodes": [
                 "CM-RICCATI-PRIME-FIELD"
               ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "locator": "Theorems 1 and 2 and the following remark",
+              "role": "context",
+              "nodes": [
+                "CM-TRUNCATED-POLYLOG-VALUES",
+                "CM-TRUNCATED-MULTIPLICITY"
+              ]
             }
           ]
         },
@@ -783444,6 +783693,15 @@
               "role": "context",
               "nodes": [
                 "CM-RICCATI-TERMINATING-GAUSS"
+              ]
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "locator": "v3 Theorem 1.1 and §§4–5, v4 withdrawal",
+              "role": "context",
+              "nodes": [
+                "CM-TRUNCATED-GAUSS-VALUES",
+                "CM-TRUNCATED-LOW-HEIGHT"
               ]
             }
           ]
@@ -792862,6 +793120,39 @@
               "path": "foundations/extended-geometry/CM_NEWTON_RICCATI_ORDINARY.md",
               "sha256": "8ea85854dec60452791f77c19161d44f2e33500209c2eeea2b29e74c3fd791f2",
               "locator": "A uniform prime-field estimate through Dickson curves in growing genus"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-TRUNCATED-VALUES",
+          "title": "Triangular elimination and values of truncated hypergeometric series",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-TRUNCATED-POLYLOG-VALUES",
+            "CM-TRUNCATED-GAUSS-VALUES",
+            "CM-TRUNCATED-TWO-VARIABLES"
+          ],
+          "application": "Avoid preserved relations by nilpotent coefficient comparison, retain the final Gauss coefficient, and control degree growth with a fixed number of resultants.",
+          "novelty_limit": "The comparisons are with the specified arXiv texts only. The withdrawn hypergeometric preprint supplies no proof input. No priority claim.",
+          "remaining_obligation": "Independent review of the positive-characteristic independence and elimination proofs remains open.",
+          "inspection_scope": "Compared both polylogarithm and polyexponential estimates, the discussion of degree growth, and the natural truncation convention and parameter range in the withdrawn Gauss paper.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1210-1893",
+              "locator": "Theorems 1 and 2 and following remark",
+              "statement": "The stated bounds for zeros save a logarithm and a square root of a logarithm respectively."
+            },
+            {
+              "paper_id": "EXT-PAPER-GHOSH-WARD-1601-06765",
+              "locator": "v3 Theorem 1.1, §4 and v4 notice",
+              "statement": "The attempted estimate used natural truncations and upper parameters in finite extensions. It was withdrawn for uncorrected errors."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+              "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+              "locator": "Comparison through Finishing the Gauss bounds"
             }
           ]
         }
@@ -1088712,6 +1089003,103 @@
           "explanation": "Riccati nonvanishing, prime-field root counts, applications to curves and rational height averages."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_TRUNCATED_VALUES.md",
+          "sha256": "7beeb2ceede7ef23d0e72b979647602e0229fdbd6a67894a7e3f4f3e05945b04",
+          "role": "proof",
+          "claims": [
+            "CM-TRUNCATED-MULTIPLICITY",
+            "CM-TRUNCATED-RESULTANT",
+            "CM-TRUNCATED-TRIANGULAR",
+            "CM-TRUNCATED-POLYLOG-VALUES",
+            "CM-TRUNCATED-LOW-HEIGHT",
+            "CM-TRUNCATED-TWO-VARIABLES",
+            "CM-TRUNCATED-GAUSS-VALUES",
+            "CM-TRUNCATED-HASSE-VALUES"
+          ],
+          "dependencies": [
+            "CM-RICCATI-NONVANISHING",
+            "CM-RICCATI-TERMINATING-GAUSS",
+            "CM-RICCATI-PRIME-FIELD",
+            "CM-RICCATI-QUOTIENT-ORDINARY",
+            "CM-RM-W13-W17-HASSE-DEGREES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (polylogarithms and polyexponentials).** For fixed \\(r\\ge1\\)",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (polylogarithms and polyexponentials).** For fixed \\(r\\ge1\\)",
+              "nodes": [
+                "CM-TRUNCATED-POLYLOG-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Gauss series).** Let \\(\\alpha,\\beta\\in k\\) and",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (Gauss series).** Let \\(\\alpha,\\beta\\in k\\) and",
+              "nodes": [
+                "CM-TRUNCATED-GAUSS-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (multiplicity).** Suppose every nonzero polynomial of degrees",
+              "kind": "lemma",
+              "line": 86,
+              "title": "Lemma (multiplicity).** Suppose every nonzero polynomial of degrees",
+              "nodes": [
+                "CM-TRUNCATED-MULTIPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (no preserved relation).** In either system, a polynomial",
+              "kind": "lemma",
+              "line": 147,
+              "title": "Lemma (no preserved relation).** In either system, a polynomial",
+              "nodes": [
+                "CM-TRUNCATED-TRIANGULAR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (low-height obstruction).** Suppose \\(\\kappa\\ne0\\).",
+              "kind": "lemma",
+              "line": 245,
+              "title": "Lemma (low-height obstruction).** Suppose \\(\\kappa\\ne0\\).",
+              "nodes": [
+                "CM-TRUNCATED-LOW-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (two variables).** For (4) with \\(\\kappa\\ne0\\), every",
+              "kind": "proposition",
+              "line": 312,
+              "title": "Proposition (two variables).** For (4) with \\(\\kappa\\ne0\\), every",
+              "nodes": [
+                "CM-TRUNCATED-TWO-VARIABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (values of partial Hasse polynomials).** For the two",
+              "kind": "corollary",
+              "line": 430,
+              "title": "Corollary (values of partial Hasse polynomials).** For the two",
+              "nodes": [
+                "CM-TRUNCATED-HASSE-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Polynomial savings for truncated polylogarithm, polyexponential, Gauss, Legendre and quotient Hasse value counts."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1088785,6 +1089173,25 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact certificate and prime-field gcds at 127189. Tests both Cartier model degrees and terminating Gauss equations through 31."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_truncated_values.py",
+          "sha256": "c95add5b3acc6964c849877a3c39ef81b376e4b788e0a5e33ba7464d8cdb7b2d",
+          "role": "evidence",
+          "claims": [
+            "CM-TRUNCATED-POLYLOG-VALUES",
+            "CM-TRUNCATED-GAUSS-VALUES"
+          ],
+          "dependencies": [
+            "CM-TRUNCATED-MULTIPLICITY",
+            "CM-TRUNCATED-TRIANGULAR",
+            "CM-TRUNCATED-TWO-VARIABLES",
+            "CM-TRUNCATED-LOW-HEIGHT"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Checks differential identities and full rank in degree-two boxes on explicit prime and quadratic field examples."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",
