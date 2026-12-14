@@ -131399,6 +131399,126 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-FLOOR",
+          "title": "Paying for all descents to a floor",
+          "scope": "For uniform starts in [2^d,2^(d+1)) and K>=C d(1+log d)^2, the probability of failing to pay to reach Y or below is O_A(d(1+log K)/K+(1+log Y)^(-A)), using smooth passage. For logarithmically weighted odd intervals the estimate holds with a fixed positive exponent using Tao for passage.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+              "locator": "Theorem (cost down to a floor)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_budget.py",
+              "sha256": "08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+              "locator": "Landing splits, finite floor costs and forced climbs"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_terminal_budget.py",
+          "artifact_hash": "sha256:08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-MINIMUM",
+          "title": "Typical cost to the smallest integer ever visited",
+          "scope": "For a uniform start of d+1 bits, with probability tending to one the cost to the actual minimum is of order d(log d)^2. The two passage laws give octave and logarithmic versions respectively. No effective rate or identification of the minimum as 1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+              "locator": "Corollary (cost to the actual minimum)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_budget.py",
+              "sha256": "08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+              "locator": "Landing splits, finite floor costs and forced climbs"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_terminal_budget.py",
+          "artifact_hash": "sha256:08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+          "title": "Large early costs on guaranteed first arrivals",
+          "scope": "At least a constant times 2^d d(1+log K)/(bK) starts in the octave of exponent d arrive from above at a unit b<=2^(d/2), having spent more than K before reaching 2^(d/2) or below. Holds for C d(1+log d)^2<=K<=2^sqrt(d) with central clocks, using the per-row inverse word bound.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+              "locator": "Theorem (expensive successful paths)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_budget.py",
+              "sha256": "08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+              "locator": "Landing splits, finite floor costs and forced climbs"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_terminal_budget.py",
+          "artifact_hash": "sha256:08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-TERMINAL-BUDGET",
+          "title": "Sharp cost to bit length and typical budget among converging starts",
+          "scope": "The tail to level d has order d(1+log K)/K between C d(1+log d)^2 and d(log d)^B for fixed B>2, also conditional on eventual arrival at 1. Among converging d+1 bit starts the full cost is of order d(log d)^2 with probability tending to one. Even 2^sqrt(d) does not cover every converging start.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+              "locator": "Corollary (sharp tail and the reach-one test)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_terminal_budget.py",
+              "sha256": "08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+              "locator": "Landing splits, finite floor costs and forced climbs"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_terminal_budget.py",
+          "artifact_hash": "sha256:08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs."
         }
       ],
       "open_questions": [
@@ -416971,6 +417091,42 @@
             "locator": "Exact balanced 48-shell widths"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+        "title": "Passage comparison for smooth odd octaves",
+        "scope": "Fourier Wren, rStation 7 v3, Proposition 6. With alpha=1.001, first odd landing masses on arbitrary sets below x from the two smooth source scales x^alpha and x^(alpha^2) differ by O_A((log x)^(-A)) for fixed A>0.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+            "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+            "locator": "External input and distributions"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-LOG-PASSAGE",
+        "title": "Passage comparison for logarithmic odd intervals",
+        "scope": "Tao, Proposition 1.11. With alpha=1.001 and odd logarithmic starts on [S,S^alpha] the two source scales x^alpha and x^(alpha^2) have first passage laws within O((log x)^(-c)) in total variation and nonpassage probability O(x^(-c)).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+            "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+            "locator": "External input and distributions"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -654174,6 +654330,69 @@
           "locator": "DO5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-FLOOR",
+        "conclusion": "ARITH-COLLATZ-BUDGET-FLOOR",
+        "premises": [
+          "ARITH-COLLATZ-REPEATED-DESCENT",
+          "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+          "EXT-ARITH-COLLATZ-LOG-PASSAGE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+          "locator": "Theorem (cost down to a floor)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-MINIMUM",
+        "conclusion": "ARITH-COLLATZ-BUDGET-MINIMUM",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-FLOOR",
+          "ARITH-COLLATZ-REPEATED-DESCENT"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+          "locator": "Corollary (cost to the actual minimum)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+        "conclusion": "ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+        "premises": [
+          "ARITH-COLLATZ-INTEGER-COST",
+          "ARITH-COLLATZ-PRESCRIBED-CLOCKS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+          "locator": "Theorem (expensive successful paths)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TERMINAL-BUDGET",
+        "conclusion": "ARITH-COLLATZ-TERMINAL-BUDGET",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-FLOOR",
+          "ARITH-COLLATZ-BUDGET-MINIMUM",
+          "ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+          "locator": "Corollary (sharp tail and the reach-one test)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -752091,6 +752310,15 @@
               ],
               "locator": "Syracuse map and valuation distribution for approximately uniform starting residues",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-LOG-PASSAGE",
+                "ARITH-COLLATZ-BUDGET-FLOOR"
+              ],
+              "locator": "Proposition 1.11, equations (1.18) to (1.20), logarithmic interval version only",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -752947,6 +753175,27 @@
               ],
               "locator": "Section 2, tilted gain walk",
               "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WREN-SMOOTH-PASSAGE",
+          "title": "Collatz orbits from a dyadic block: a per-scale error exp(-c(log log x)^2) in Tao's telescoping, and passage times",
+          "citation": "Fourier Wren, rStation paper 7, version 3.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/7/v3"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+                "ARITH-COLLATZ-BUDGET-FLOOR"
+              ],
+              "locator": "Section 3, smooth starts and Proposition 6 for the two endpoint source scales",
+              "role": "mathematical_input"
             }
           ]
         }
@@ -1053667,6 +1053916,88 @@
           "gaps": [],
           "statements": [],
           "explanation": "Verifies two-shell bounds and the 48-shell limitation by directed gamma sums."
+        },
+        {
+          "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
+          "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-BUDGET-FLOOR",
+            "ARITH-COLLATZ-BUDGET-MINIMUM",
+            "ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+            "ARITH-COLLATZ-TERMINAL-BUDGET"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+            "EXT-ARITH-COLLATZ-LOG-PASSAGE",
+            "ARITH-COLLATZ-INTEGER-COST",
+            "ARITH-COLLATZ-REPEATED-DESCENT",
+            "ARITH-COLLATZ-PRESCRIBED-CLOCKS",
+            "ARITH-COLLATZ-PRESCRIBED-PREFIXES"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (cost down to a floor).** For uniform integers",
+              "kind": "theorem",
+              "line": 96,
+              "title": "Theorem (cost down to a floor).** For uniform integers",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-FLOOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (cost to the actual minimum).** For uniform starts in",
+              "kind": "corollary",
+              "line": 171,
+              "title": "Corollary (cost to the actual minimum).** For uniform starts in",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-MINIMUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (expensive successful paths).** Let \\(X=2^d\\), take",
+              "kind": "theorem",
+              "line": 206,
+              "title": "Theorem (expensive successful paths).** Let \\(X=2^d\\), take",
+              "nodes": [
+                "ARITH-COLLATZ-EXPENSIVE-ARRIVALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (sharp tail and the reach-one test).** With the",
+              "kind": "corollary",
+              "line": 310,
+              "title": "Corollary (sharp tail and the reach-one test).** With the",
+              "nodes": [
+                "ARITH-COLLATZ-TERMINAL-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Passage comparison for the budget to a floor and the minimum, expensive first arrivals and conditional costs."
+        },
+        {
+          "path": "arithmetic/verify_collatz_terminal_budget.py",
+          "sha256": "08632dd22dd6144bcf56663bad35c8f9ef8b2aa19cd0e243c53420e7009201b3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-BUDGET-FLOOR",
+            "ARITH-COLLATZ-BUDGET-MINIMUM",
+            "ARITH-COLLATZ-EXPENSIVE-ARRIVALS",
+            "ARITH-COLLATZ-TERMINAL-BUDGET"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact landing decompositions, finite floor charges and gain crossings on complete parity words."
         }
       ]
     },

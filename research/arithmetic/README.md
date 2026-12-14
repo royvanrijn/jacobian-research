@@ -2314,6 +2314,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Sharp pooled cost to halve the starting value | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
 | Strict separation between first-descent and halving budgets | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
 | Sharp budget for many descents on one orbit | Internal result | proved | [Source](COLLATZ_POOLED_BUDGET.md) |
+| Paying for all descents to a floor | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
+| Typical cost to the smallest integer ever visited | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
+| Large early costs on guaranteed first arrivals | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
+| Sharp cost to bit length and typical budget among converging starts | Internal result | proved | [Source](COLLATZ_TERMINAL_BUDGET.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

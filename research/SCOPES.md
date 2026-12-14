@@ -93695,6 +93695,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proofs. Finite tests cover the cost, allocation and excursion construction. They do not certify the asymptotic estimates or control visits to exceptions.
 
+### ARITH-COLLATZ-BUDGET-FLOOR
+
+[Paying for all descents to a floor](arithmetic/COLLATZ_TERMINAL_BUDGET.md)
+
+**Exact scope:** For uniform starts in [2^d,2^(d+1)) and K>=C d(1+log d)^2, the probability of failing to pay to reach Y or below is O_A(d(1+log K)/K+(1+log Y)^(-A)), using smooth passage. For logarithmically weighted odd intervals the estimate holds with a fixed positive exponent using Tao for passage.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs.
+
+### ARITH-COLLATZ-BUDGET-MINIMUM
+
+[Typical cost to the smallest integer ever visited](arithmetic/COLLATZ_TERMINAL_BUDGET.md)
+
+**Exact scope:** For a uniform start of d+1 bits, with probability tending to one the cost to the actual minimum is of order d(log d)^2. The two passage laws give octave and logarithmic versions respectively. No effective rate or identification of the minimum as 1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs.
+
+### ARITH-COLLATZ-EXPENSIVE-ARRIVALS
+
+[Large early costs on guaranteed first arrivals](arithmetic/COLLATZ_TERMINAL_BUDGET.md)
+
+**Exact scope:** At least a constant times 2^d d(1+log K)/(bK) starts in the octave of exponent d arrive from above at a unit b<=2^(d/2), having spent more than K before reaching 2^(d/2) or below. Holds for C d(1+log d)^2<=K<=2^sqrt(d) with central clocks, using the per-row inverse word bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs.
+
+### ARITH-COLLATZ-TERMINAL-BUDGET
+
+[Sharp cost to bit length and typical budget among converging starts](arithmetic/COLLATZ_TERMINAL_BUDGET.md)
+
+**Exact scope:** The tail to level d has order d(1+log K)/K between C d(1+log d)^2 and d(log d)^B for fixed B>2, also conditional on eventual arrival at 1. Among converging d+1 bit starts the full cost is of order d(log d)^2 with probability tending to one. Even 2^sqrt(d) does not cover every converging start.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions with external theorem inputs as identified in the proof. Finite tests check the accounting and gain comparisons only. No independent certification of passage or clock inputs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
