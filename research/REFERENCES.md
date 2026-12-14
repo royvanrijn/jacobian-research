@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2232 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2233 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6466 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6469 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -993,6 +993,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Fields and Galois Theory](https://www.jmilne.org/math/CourseNotes/FT.pdf) | book | source_read | [arithmetic/sources/milne-fields-galois-510.pdf](arithmetic/sources/milne-fields-galois-510.pdf) :: Theorem5.30 and proof, pp75-76; roots-of-unity convention p74 | 1 uses; ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD, EXT-ABC-MILNE-KUMMER-DEGREE-FROM-CLASS-SUBGROUP |
 | [Fields of definition of p-torsion points of elliptic curves and their ramification](https://arxiv.org/html/2609.06554v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-HIGHER-TORSION-LINE-DISCRIMINANTS |
 | [Finding all elliptic curves with good reduction outside a given set of primes](https://johncremona.github.io/papers/egros.pdf) | paper | source_read | [arithmetic/sources/cremona-lingham-good-reduction-kummer.pdf](arithmetic/sources/cremona-lingham-good-reduction-kummer.pdf) :: Section 2, definition and exact sequence of the multiplicative Kummer group | 3 uses; ARITH-ABC-FREY-CLASSICAL-DUAL-ORDINARY-CARTAN, ARITH-ABC-FREY-DUAL-ADJOINT-CARTAN-KUMMER-DESCENT, ARITH-ABC-FREY-ORDINARY-CARTAN-KUMMER-INDEX |
+| [Finding remote Collatz visitors before first descent](https://rstation.ai/problems/collatz/papers/219/v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-BUDGET-TAIL |
 | [Finite free convolutions of polynomials](https://doi.org/10.1007/s00440-021-01105-w) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACTORIAL-MULTIVARIATE-PHYSICAL-MULTIBLOCK-MERGER-MATCHINGS, GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING |
 | [Finite Morse index implies finite ends](https://arxiv.org/pdf/1705.06831) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-EXTERIOR-DILATION-CHAIN, PIS-THREE-CELL-EXTERIOR-INDEX-BOUND |
 | [Finite Quantum Dilogarithms](https://github.com/long-mathematics/quantum-polylogarithms-finite-dilogarithms/blob/9f5e6d578c0dd3f649a244fcdd241cdab4176427/papers/finite_quantum_dilogarithms.tex) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-EIT-IV-ELEMENTARY-PRESENTATION-COMPARISON |

@@ -2307,6 +2307,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Smaller visitors can fail through a linear window beyond the input bits | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
 | Strictly decreasing rational balance carrying the Collatz state | Internal result | proved | [Source](COLLATZ_BALANCE.md) |
 | How much of a Collatz balance is spent before a repetition | Internal result | proved | [Source](COLLATZ_BALANCE.md) |
+| Integer Collatz countdown with a sharp cost comparison | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
+| Tail of the minimum first-descent budget | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
+| Prepaying an entire sequence of descent tests | Internal result | proved | [Source](COLLATZ_INTEGER_BUDGET.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

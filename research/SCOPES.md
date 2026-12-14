@@ -93592,6 +93592,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input.
 
+### ARITH-COLLATZ-INTEGER-COST
+
+[Integer Collatz countdown with a sharp cost comparison](arithmetic/COLLATZ_INTEGER_BUDGET.md)
+
+**Exact scope:** Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 5/6 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence.
+
+### ARITH-COLLATZ-BUDGET-TAIL
+
+[Tail of the minimum first-descent budget](arithmetic/COLLATZ_INTEGER_BUDGET.md)
+
+**Exact scope:** Among all d+1 bit integers, uniformly for large d and 1<=K<=2^(d/20), the fraction failing first descent with K units has order (1+log K)/K. Nonarrival counts as failure.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence.
+
+### ARITH-COLLATZ-PREPAID-DESCENT
+
+[Prepaying an entire sequence of descent tests](arithmetic/COLLATZ_INTEGER_BUDGET.md)
+
+**Exact scope:** With local caps floor(2^(floor(log2 b)/20)), total clipped minimum cost through N has order N(1+log N)^2. The allocation reaches 1 or a failed local test among O(N^(19/20)(1+log N)) possible exceptional starts. No control of which minima a trajectory visits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

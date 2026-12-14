@@ -131189,6 +131189,96 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input."
+        },
+        {
+          "id": "ARITH-COLLATZ-INTEGER-COST",
+          "title": "Integer Collatz countdown with a sharp cost comparison",
+          "scope": "Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 5/6 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "locator": "Theorem (integer cost)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_integer_budget.py",
+              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_integer_budget.py",
+          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence."
+        },
+        {
+          "id": "ARITH-COLLATZ-BUDGET-TAIL",
+          "title": "Tail of the minimum first-descent budget",
+          "scope": "Among all d+1 bit integers, uniformly for large d and 1<=K<=2^(d/20), the fraction failing first descent with K units has order (1+log K)/K. Nonarrival counts as failure.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "locator": "Theorem (budget tail)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_integer_budget.py",
+              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_integer_budget.py",
+          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence."
+        },
+        {
+          "id": "ARITH-COLLATZ-PREPAID-DESCENT",
+          "title": "Prepaying an entire sequence of descent tests",
+          "scope": "With local caps floor(2^(floor(log2 b)/20)), total clipped minimum cost through N has order N(1+log N)^2. The allocation reaches 1 or a failed local test among O(N^(19/20)(1+log N)) possible exceptional starts. No control of which minima a trajectory visits.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "locator": "Corollary (prepaid descent tests)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_integer_budget.py",
+              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "checker": "arithmetic/verify_collatz_integer_budget.py",
+          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The pathwise upper constant uses the previous reserve estimate. The distribution and clipped cost bounds use an independent short-path argument. Finite tests are not asymptotic evidence."
         }
       ],
       "open_questions": [
@@ -653516,6 +653606,49 @@
           "locator": "SH5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-INTEGER-COST",
+        "conclusion": "ARITH-COLLATZ-INTEGER-COST",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-RESERVE-BOUND"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "locator": "Theorem (integer cost)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-BUDGET-TAIL",
+        "conclusion": "ARITH-COLLATZ-BUDGET-TAIL",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "locator": "Theorem (budget tail)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PREPAID-DESCENT",
+        "conclusion": "ARITH-COLLATZ-PREPAID-DESCENT",
+        "premises": [
+          "ARITH-COLLATZ-BUDGET-TAIL"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "locator": "Corollary (prepaid descent tests)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -752260,6 +752393,26 @@
                 "ARITH-COLLATZ-RESERVE-BOUND"
               ],
               "locator": "Section 1, definition of survival weights on odd steps",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-REMOTE-VISITORS",
+          "title": "Finding remote Collatz visitors before first descent",
+          "citation": "Lyapunov Weaver, rStation, paper 219, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/219/v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-TAIL"
+              ],
+              "locator": "Section 2, multiplicative gains and a maximal inequality under tilting",
               "role": "context"
             }
           ]
@@ -1052750,6 +1052903,70 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks matrix and polynomial bounds, rotation duals, tails, physical moments and spectral examples. SH5 excludes the formal example by a shared angular and radial loss."
+        },
+        {
+          "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
+          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-INTEGER-COST",
+            "ARITH-COLLATZ-BUDGET-TAIL",
+            "ARITH-COLLATZ-PREPAID-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-RESERVE-BOUND"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (integer cost).** For a path with first arrival at the",
+              "kind": "theorem",
+              "line": 40,
+              "title": "Theorem (integer cost).** For a path with first arrival at the",
+              "nodes": [
+                "ARITH-COLLATZ-INTEGER-COST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (budget tail).** For every sufficiently large \\(d\\), uniformly",
+              "kind": "theorem",
+              "line": 92,
+              "title": "Theorem (budget tail).** For every sufficiently large \\(d\\), uniformly",
+              "nodes": [
+                "ARITH-COLLATZ-BUDGET-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (prepaid descent tests).** Put",
+              "kind": "corollary",
+              "line": 165,
+              "title": "Corollary (prepaid descent tests).** Put",
+              "nodes": [
+                "ARITH-COLLATZ-PREPAID-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rounded countdown, minimal cost and sharp distribution on dyadic intervals, and capped allocations."
+        },
+        {
+          "path": "arithmetic/verify_collatz_integer_budget.py",
+          "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-INTEGER-COST",
+            "ARITH-COLLATZ-BUDGET-TAIL",
+            "ARITH-COLLATZ-PREPAID-DESCENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Forward countdown, reverse costs, exhaustive small parity tables and the clipped sum identity."
         }
       ]
     },
