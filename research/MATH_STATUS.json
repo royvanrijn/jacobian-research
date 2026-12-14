@@ -91860,7 +91860,8 @@
               "quantity": "ordered positive (p,q,r)-full triples a+b=c<=X",
               "domain": "fixed p,q,r>=2, primitivity optional",
               "sense": "upper",
-              "expression": "O_(p,q,r,epsilon)(X^(Phi(p)+Phi(q)+Phi(r)+epsilon))"
+              "expression": "O_(p,q,r,epsilon)(X^(Phi(p)+Phi(q)+Phi(r)+epsilon))",
+              "also_bounded_by": "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE"
             }
           ]
         },
@@ -91886,7 +91887,8 @@
               "quantity": "ordered positive (p,q,r)-full triples a+b=c<=X",
               "domain": "fixed offsets u>=v>=0, p=r+u,q=r+v and large r",
               "sense": "upper",
-              "expression": "O(X^(1/p+1/q-(1/sqrt(2)-o(1))*sqrt(log r)/r^(3/2)+epsilon))"
+              "expression": "O(X^(1/p+1/q-(1/sqrt(2)-o(1))*sqrt(log r)/r^(3/2)+epsilon))",
+              "also_bounded_by": "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE"
             }
           ]
         },
@@ -91999,7 +92001,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed 0<lambda<=1",
               "sense": "upper",
-              "expression": "O_epsilon(X^(7/12+epsilon))"
+              "expression": "O_epsilon(X^(7/12+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92069,7 +92072,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed 0<lambda<=1",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1747/3000+epsilon))"
+              "expression": "O_epsilon(X^(1747/3000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92189,13 +92193,15 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed 0<lambda<=1, t>=3",
               "sense": "upper",
-              "expression": "O_(lambda,t,epsilon)(X^(B_lambda(t)+epsilon))"
+              "expression": "O_(lambda,t,epsilon)(X^(B_lambda(t)+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed 0<lambda<=1/2",
               "sense": "upper",
-              "expression": "O_epsilon(X^(32311/100000+epsilon))"
+              "expression": "O_epsilon(X^(32311/100000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92221,7 +92227,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0 and fixed 0<c<1/(18*sqrt(14))",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^(2lambda/3-c*lambda^(3/2)*sqrt(log(1/lambda))+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^(2lambda/3-c*lambda^(3/2)*sqrt(log(1/lambda))+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92257,7 +92264,7 @@
           "id": "ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS",
           "title": "Exceptional-set bounds from two tall terms",
           "state": "proved",
-          "scope": "For every epsilon>0 the count of ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda has exponents at most 1959/5015, 2/5, 1773/4012, 9/20, 1/2 and 7133338393/13333343040 plus epsilon at budgets 3/5, 7/10, 3/4, 4/5, 9/10 and 1 respectively. Each exponent applies at smaller budgets. Additional retargeted budgets are 91/100, 23/25, 37/40, 93/100, 187/200, 47/50, 189/200, 19/20, 191/200, 24/25, 193/200, 97/100, 39/40, 391/400, 49/50, 1961/2000, 981/1000, 393/400, 983/1000, 123/125, 197/200, 493/500, 987/1000, 247/250, 989/1000, 99/100.",
+          "scope": "For every epsilon>0 the count of ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda has exponents at most 1959/5015, 2/5, 1773/4012, 9/20, 1/2 and 1070000267/2000000686 plus epsilon at budgets 3/5, 7/10, 3/4, 4/5, 9/10 and 1 respectively. Each exponent applies at smaller budgets. The bound rows give the intermediate rational budgets. The combined overlay improves the original strict unit tree on [991/1000,1].",
           "canonical_source": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
           "checker": null,
           "artifact_hash": null,
@@ -92275,343 +92282,400 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=3/5",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1959/5015+epsilon))"
+              "expression": "O_epsilon(X^(1959/5015+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=7/10",
               "sense": "upper",
-              "expression": "O_epsilon(X^(2/5+epsilon))"
+              "expression": "O_epsilon(X^(2/5+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=3/4",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1773/4012+epsilon))"
+              "expression": "O_epsilon(X^(1773/4012+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=4/5",
               "sense": "upper",
-              "expression": "O_epsilon(X^(9/20+epsilon))"
+              "expression": "O_epsilon(X^(9/20+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9/10",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1/2+epsilon))"
+              "expression": "O_epsilon(X^(1/2+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=91/100",
               "sense": "upper",
-              "expression": "O_epsilon(X^(51/100+epsilon))"
+              "expression": "O_epsilon(X^(51/100+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=23/25",
               "sense": "upper",
-              "expression": "O_epsilon(X^(257500283/500000550+epsilon))"
+              "expression": "O_epsilon(X^(257500283/500000550+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=37/40",
               "sense": "upper",
-              "expression": "O_epsilon(X^(34666673/66666680+epsilon))"
+              "expression": "O_epsilon(X^(34666673/66666680+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=93/100",
               "sense": "upper",
-              "expression": "O_epsilon(X^(21/40+epsilon))"
+              "expression": "O_epsilon(X^(21/40+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=187/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(211000210979/400000400800+epsilon))"
+              "expression": "O_epsilon(X^(211000210979/400000400800+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=47/50",
               "sense": "upper",
-              "expression": "O_epsilon(X^(53/100+epsilon))"
+              "expression": "O_epsilon(X^(53/100+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=471/500",
               "sense": "upper",
-              "expression": "O_epsilon(X^(263837/495000+epsilon))"
+              "expression": "O_epsilon(X^(263837/495000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9429/10000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1411547/2640000+epsilon))"
+              "expression": "O_epsilon(X^(1411547/2640000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=189/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(213/400+epsilon))"
+              "expression": "O_epsilon(X^(213/400+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=19/20",
               "sense": "upper",
-              "expression": "O_epsilon(X^(854400813351/1600001523200+epsilon))"
+              "expression": "O_epsilon(X^(854400813351/1600001523200+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=191/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1069/2000+epsilon))"
+              "expression": "O_epsilon(X^(1069/2000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=24/25",
               "sense": "upper",
-              "expression": "O_epsilon(X^(106980070711/200000132200+epsilon))"
+              "expression": "O_epsilon(X^(106980070711/200000132200+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=193/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(52194191487/97561060000+epsilon))"
+              "expression": "O_epsilon(X^(52194191487/97561060000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=482503/500000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(133749764986241/250000000750000+epsilon))"
+              "expression": "O_epsilon(X^(133749764986241/250000000750000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=387/400",
               "sense": "upper",
-              "expression": "O_epsilon(X^(38861/72800+epsilon))"
+              "expression": "O_epsilon(X^(38861/72800+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=97/100",
               "sense": "upper",
-              "expression": "O_epsilon(X^(267/500+epsilon))"
+              "expression": "O_epsilon(X^(267/500+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=970691/1000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(2606510113/4872000000+epsilon))"
+              "expression": "O_epsilon(X^(2606510113/4872000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=389/400",
               "sense": "upper",
-              "expression": "O_epsilon(X^(106950853/200000400+epsilon))"
+              "expression": "O_epsilon(X^(106950853/200000400+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=39/40",
               "sense": "upper",
-              "expression": "O_epsilon(X^(7132667863/13333337200+epsilon))"
+              "expression": "O_epsilon(X^(7132667863/13333337200+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=60941/62500",
               "sense": "upper",
-              "expression": "O_epsilon(X^(835936493193/1562500009375+epsilon))"
+              "expression": "O_epsilon(X^(835936493193/1562500009375+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=391/400",
               "sense": "upper",
-              "expression": "O_epsilon(X^(855199842919/1600000001600+epsilon))"
+              "expression": "O_epsilon(X^(855199842919/1600000001600+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=48877/50000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(53499982624411/100000000300000+epsilon))"
+              "expression": "O_epsilon(X^(53499982624411/100000000300000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=979/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(2137999607311/4000000004000+epsilon))"
+              "expression": "O_epsilon(X^(2137999607311/4000000004000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=49/50",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1069/2000+epsilon))"
+              "expression": "O_epsilon(X^(1069/2000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=980011/1000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(534529057150099/1000000005000000+epsilon))"
+              "expression": "O_epsilon(X^(534529057150099/1000000005000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=1961/2000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(3566601579/6666670000+epsilon))"
+              "expression": "O_epsilon(X^(3566601579/6666670000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=981/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1069/2000+epsilon))"
+              "expression": "O_epsilon(X^(1069/2000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=544721207/554858000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1069/2000+epsilon))"
+              "expression": "O_epsilon(X^(1069/2000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=393/400",
               "sense": "upper",
-              "expression": "O_epsilon(X^(213885997/400001200+epsilon))"
+              "expression": "O_epsilon(X^(213885997/400001200+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=196501/200000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(171793213/321280000+epsilon))"
+              "expression": "O_epsilon(X^(171793213/321280000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=983/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(534899976623/1000000003000+epsilon))"
+              "expression": "O_epsilon(X^(534899976623/1000000003000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=983003/1000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(5802594141/10847000000+epsilon))"
+              "expression": "O_epsilon(X^(5802594141/10847000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=123/125",
               "sense": "upper",
-              "expression": "O_epsilon(X^(8916501783/16666670000+epsilon))"
+              "expression": "O_epsilon(X^(8916501783/16666670000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=12300001/12500000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(835921978968881/1562500009375000+epsilon))"
+              "expression": "O_epsilon(X^(835921978968881/1562500009375000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=197/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(4279923132521/8000005856000+epsilon))"
+              "expression": "O_epsilon(X^(4279923132521/8000005856000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=985001/1000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(534991037592609/1000000003000000+epsilon))"
+              "expression": "O_epsilon(X^(534991037592609/1000000003000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=493/500",
               "sense": "upper",
-              "expression": "O_epsilon(X^(106998000419/200000000800+epsilon))"
+              "expression": "O_epsilon(X^(106998000419/200000000800+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=986001/1000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(267495625400507/500000002000000+epsilon))"
+              "expression": "O_epsilon(X^(267495625400507/500000002000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=987/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(534990173281/1000000324000+epsilon))"
+              "expression": "O_epsilon(X^(534990173281/1000000324000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=4935001/5000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(2431773951451/4545455000000+epsilon))"
+              "expression": "O_epsilon(X^(2431773951451/4545455000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=247/250",
               "sense": "upper",
-              "expression": "O_epsilon(X^(5349904295969/10000008030000+epsilon))"
+              "expression": "O_epsilon(X^(5349904295969/10000008030000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9880003/10000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(53499028958498837/100000000500000000+epsilon))"
+              "expression": "O_epsilon(X^(53499028958498837/100000000500000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=989/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(21399616776161/40000031360000+epsilon))"
+              "expression": "O_epsilon(X^(21399616776161/40000031360000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=4945001/5000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(441830515859/825857500000+epsilon))"
+              "expression": "O_epsilon(X^(441830515859/825857500000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=99/100",
               "sense": "upper",
-              "expression": "O_epsilon(X^(26749499961979/50000000001500+epsilon))"
+              "expression": "O_epsilon(X^(26749499961979/50000000001500+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9900001/10000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(213996134798720789/400000197200000000+epsilon))"
+              "expression": "O_epsilon(X^(213996134798720789/400000197200000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=991/1000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(267494705491/500000001000+epsilon))"
+              "expression": "O_epsilon(X^(267494705491/500000001000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9910001/10000000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(891649018497667/1666666670000000+epsilon))"
+              "expression": "O_epsilon(X^(891649018497667/1666666670000000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=57804903499/58300100000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(53499/100000+epsilon))"
+              "expression": "O_epsilon(X^(53499/100000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=199/200",
               "sense": "upper",
-              "expression": "O_epsilon(X^(17833135833/33333333400+epsilon))"
+              "expression": "O_epsilon(X^(17833135833/33333333400+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=9999/10000",
               "sense": "upper",
-              "expression": "O_epsilon(X^(2674998941999/5000000010000+epsilon))"
+              "expression": "O_epsilon(X^(2674998941999/5000000010000+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             },
             {
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=1",
               "sense": "upper",
-              "expression": "O_epsilon(X^(1070000267/2000000686+epsilon))"
+              "expression": "O_epsilon(X^(1070000267/2000000686+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92660,7 +92724,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed 0<lambda<=1",
               "sense": "upper",
-              "expression": "O_epsilon(X^(29/50+epsilon))"
+              "expression": "O_epsilon(X^(29/50+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92776,7 +92841,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^(lambda/2+C*lambda^(3/2)+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^(lambda/2+C*lambda^(3/2)+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -92802,7 +92868,8 @@
               "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "0<lambda<=1",
               "sense": "upper",
-              "expression": "O_epsilon(X^(4/7+epsilon))"
+              "expression": "O_epsilon(X^(4/7+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93041,10 +93108,11 @@
           "graph_scope_note": "For sufficiently small fixed lambda>0, the full primitive positive abc exceptional count is O_(lambda,epsilon)(X^((6/13)lambda+C lambda^(49/48)+epsilon)) for an absolute C.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^((6/13)lambda+C lambda^(49/48)+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^((6/13)lambda+C lambda^(49/48)+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93093,10 +93161,11 @@
           "graph_scope_note": "For sufficiently small fixed lambda>0, the full primitive positive abc exceptional count is O_(lambda,epsilon)(X^((5/11-10^(-7))*lambda+epsilon)). The small-budget threshold is not evaluated.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^((5/11-10^(-7))*lambda+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^((5/11-10^(-7))*lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93163,10 +93232,11 @@
           "graph_scope_note": "For all sufficiently small fixed lambda>0 the primitive positive abc exceptional count is O_(lambda,epsilon)(X^((3/7-10^(-3))lambda+epsilon)). The coefficient is explicit and the cutoff for lambda is existential.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^((3/7-10^(-3))lambda+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^((3/7-10^(-3))lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93352,10 +93422,11 @@
           "graph_scope_note": "For all sufficiently small fixed lambda>0 and every epsilon>0 the exceptional count has exponent (8/19)lambda+epsilon. The proof covers positive and zero limiting short height and excludes equality. The cutoff for lambda is existential.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^((8/19)lambda+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^((8/19)lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93378,10 +93449,11 @@
           "graph_scope_note": "For all sufficiently small fixed lambda>0 and every epsilon>0 the exceptional count has upper exponent (13/31)lambda+epsilon. The proof excludes equality at the limiting coefficient. The cutoff for lambda is existential.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,epsilon)(X^((13/31)lambda+epsilon))"
+              "expression": "O_(lambda,epsilon)(X^((13/31)lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93404,10 +93476,11 @@
           "graph_scope_note": "For each fixed eta>0 and all sufficiently small fixed lambda>0, the exceptional count has upper exponent (5/12+eta)lambda+epsilon. This gives the fixed coefficient 417/1000 directly. The cutoff for lambda is existential.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "each fixed eta>0 and sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,eta,epsilon)(X^((5/12+eta)lambda+epsilon))"
+              "expression": "O_(lambda,eta,epsilon)(X^((5/12+eta)lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93430,10 +93503,11 @@
           "graph_scope_note": "For every fixed eta>0 and all sufficiently small fixed lambda>0 the primitive abc exceptional count has upper exponent (1/3+eta)lambda+epsilon. The cutoff in lambda is existential and the argument uses positive slack over 1/3.",
           "bounds": [
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "each fixed eta>0 and sufficiently small fixed lambda>0",
               "sense": "upper",
-              "expression": "O_(lambda,eta,epsilon)(X^((1/3+eta)lambda+epsilon))"
+              "expression": "O_(lambda,eta,epsilon)(X^((1/3+eta)lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -93529,7 +93603,8 @@
               "quantity": "ordered positive primitive (p,q,r)-full triples a+b=c<=X",
               "domain": "fixed eta>0 and fixed p,q,r>=2 with sufficiently small lambda0=1/p+1/q+1/r",
               "sense": "upper",
-              "expression": "O_(p,q,r,eta,epsilon)(X^((1/3+eta)lambda0+epsilon))"
+              "expression": "O_(p,q,r,eta,epsilon)(X^((1/3+eta)lambda0+epsilon))",
+              "also_bounded_by": "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT"
             }
           ]
         },
@@ -93555,7 +93630,8 @@
               "quantity": "ordered positive primitive (p,q,r)-full triples a+b=c<=X",
               "domain": "fixed p,q,r>=2 with lambda0=1/p+1/q+1/r<=lambda_* for an absolute existential lambda_*>0",
               "sense": "upper",
-              "expression": "O_(p,q,r,epsilon)(X^((1/3-delta)lambda0+epsilon)) for an absolute delta>0"
+              "expression": "O_(p,q,r,epsilon)(X^((1/3-delta)lambda0+epsilon)) for an absolute delta>0",
+              "also_bounded_by": "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT"
             }
           ]
         },
@@ -93607,7 +93683,8 @@
               "quantity": "ordered positive s-full triples a+b=c<=X with arbitrary common divisor",
               "domain": "sufficiently large fixed integer s>=2",
               "sense": "upper",
-              "expression": "O_(s,epsilon)(X^(1/s+epsilon))"
+              "expression": "O_(s,epsilon)(X^(1/s+epsilon))",
+              "also_bounded_by": "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE"
             },
             {
               "quantity": "ordered positive s-full triples a+b=c<=X with arbitrary common divisor",
@@ -94969,10 +95046,11 @@
           "graph_scope_note": "For each fixed tau>0 there exist delta_tau,lambda_tau>0. For every fixed 0<lambda<=lambda_tau and p with p*lambda>=3+tau, the primitive positive abc count through height X with rad(abc)<c^lambda and p-fullness on one prescribed letter has exponent (1/3-delta_tau)lambda+epsilon. The other letters are unrestricted.",
           "bounds": [
             {
-              "quantity": "ordered primitive positive abc triples with rad(abc)<c^lambda and c<=X",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed tau>0, sufficiently small fixed lambda>0, one prescribed p-full letter with p*lambda>=3+tau",
               "sense": "upper",
-              "expression": "O_(lambda,p,tau,epsilon)(X^((1/3-delta_tau)lambda+epsilon))"
+              "expression": "O_(lambda,p,tau,epsilon)(X^((1/3-delta_tau)lambda+epsilon))",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -95529,10 +95607,11 @@
               "expression": "2 C0 eta K (1+(R+2eta)/kappa)"
             },
             {
-              "quantity": "primitive positive abc triples with c<=X and rad(abc)<c^lambda",
+              "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
               "domain": "fixed K,kappa,b and sufficiently small fixed lambda with one near-full letter and a separate letter satisfying the prescribed scaled-width capture",
               "sense": "upper",
-              "expression": "O_(lambda,p,q,epsilon)(X^((1/3-delta)lambda+epsilon)) for some delta>0"
+              "expression": "O_(lambda,p,q,epsilon)(X^((1/3-delta)lambda+epsilon)) for some delta>0",
+              "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
             }
           ]
         },
@@ -261687,12 +261766,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "A uniform cutoff for primitive full triples"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Multiplier targets for the two primitive questions"
           }
         ],
@@ -282154,7 +282233,8 @@
             "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
             "domain": "fixed 0<lambda<=2",
             "sense": "upper",
-            "expression": "O_epsilon(X^((23lambda+3)/40+epsilon))"
+            "expression": "O_epsilon(X^((23lambda+3)/40+epsilon))",
+            "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
           }
         ]
       },
@@ -282180,7 +282260,8 @@
             "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
             "domain": "fixed 0<lambda<1",
             "sense": "upper",
-            "expression": "O_(lambda,epsilon)(X^(3/5+epsilon))"
+            "expression": "O_(lambda,epsilon)(X^(3/5+epsilon))",
+            "also_bounded_by": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
           }
         ]
       },
@@ -282323,7 +282404,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Radical and powerfulness scopes"
           }
         ]
@@ -282341,7 +282422,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "The limit of the six-index projection"
           }
         ]
@@ -282359,7 +282440,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Exact optimization and fixed offsets"
           }
         ]
@@ -282414,7 +282495,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Opening and Radical and powerfulness scopes"
           },
           {
@@ -282464,7 +282545,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Imported height bound"
           }
         ]
@@ -282502,7 +282583,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           },
           {
@@ -282526,7 +282607,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Exceptional-set estimates and dyadic coordinates"
           }
         ]
@@ -282544,7 +282625,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Replay of the 19 November modulus-locking certificate"
           }
         ]
@@ -282887,7 +282968,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Exceptional-set estimates and dyadic coordinates, Carella v3"
           }
         ]
@@ -284601,7 +284682,7 @@
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Exceptional-set improvement from grouped roots"
           },
           {
@@ -284647,7 +284728,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -284665,7 +284746,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Using all higher coordinates of the largest letter"
           }
         ]
@@ -285695,7 +285776,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A matching order for the Fourier and two-group estimates"
           }
         ]
@@ -291386,7 +291467,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "One possible high-degree coordinate per letter"
           }
         ]
@@ -291404,7 +291485,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Two-tall strip bound"
           }
         ]
@@ -291422,7 +291503,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "The leading coefficient for whole-coordinate bounds"
           }
         ]
@@ -292660,7 +292741,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A strict small-budget saving for two tall powers and a short letter"
           }
         ]
@@ -292678,12 +292759,12 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A strict small-budget saving for a common high degree"
           },
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Refining the common-degree exponent to \\(4/9\\)"
           }
         ]
@@ -292701,7 +292782,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A \\(3/7\\) small-budget bound with a short letter"
           }
         ]
@@ -293062,7 +293143,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "An exact curve with many points in one class"
           }
         ]
@@ -293775,7 +293856,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Height concentration and prime roots near the half bound"
           }
         ]
@@ -293793,7 +293874,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A partial-power modulus for clustered high degrees"
           }
         ]
@@ -293811,7 +293892,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "An affine surface after fixing a complete letter"
           }
         ]
@@ -293829,7 +293910,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Releasing four roots on three letters"
           }
         ]
@@ -293847,7 +293928,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Radical shares in near-half boxes"
           }
         ]
@@ -293865,7 +293946,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A uniform small-budget exponent below one half"
           }
         ]
@@ -293883,7 +293964,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Releasing a bounded number of high-degree coordinates"
           }
         ]
@@ -293937,7 +294018,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A three-point cover with a p-group, Belyi §4 and its forward direction"
           }
         ]
@@ -293955,7 +294036,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Rank over bounded-degree Galois \\(p\\)-extensions"
           }
         ]
@@ -293973,7 +294054,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A uniform count of fields and points"
           }
         ]
@@ -293991,7 +294072,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A three-point cover with a p-group"
           }
         ]
@@ -294009,7 +294090,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "For the finite projected program"
           }
         ]
@@ -294975,7 +295056,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Maps to elliptic curves"
           }
         ]
@@ -294993,7 +295074,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Uniform rank and point bounds for the two twist families"
           }
         ]
@@ -295011,7 +295092,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Summation over residual radicals"
           }
         ]
@@ -295083,7 +295164,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A fixed-target surface with a cubic factor and a quartic power"
           }
         ]
@@ -295101,7 +295182,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A small-budget coefficient of \\(3/7\\)"
           }
         ]
@@ -295156,7 +295237,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A diagonal surface with a cubic power and two quartic powers"
           }
         ]
@@ -295493,7 +295574,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Using the short cofactor to count in a lattice"
           }
         ]
@@ -295644,7 +295725,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -295662,7 +295743,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -295680,7 +295761,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -295698,7 +295779,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A uniform fixed-coefficient estimate"
           }
         ]
@@ -295716,7 +295797,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -295734,7 +295815,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Summing the fixed-coefficient estimate"
           }
         ]
@@ -295752,7 +295833,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -295770,7 +295851,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Square and odd prime powers"
           }
         ]
@@ -295788,7 +295869,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Small-coefficient determinant-one families"
           }
         ]
@@ -295806,7 +295887,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A support correction in a consecutive pair"
           }
         ]
@@ -295917,7 +295998,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A graph count with two or three prime roots"
           }
         ]
@@ -295935,7 +296016,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Numerical height zero on the short letter"
           }
         ]
@@ -297060,7 +297141,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -297078,7 +297159,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Averaging and the finite affine form"
           }
         ]
@@ -297096,7 +297177,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
           }
         ]
@@ -297114,7 +297195,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A one-class-group bound from the rational three-isogeny"
           }
         ]
@@ -297132,7 +297213,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "The determinant at high precision"
           }
         ]
@@ -297150,7 +297231,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A real short-strip estimate with a free low cofactor"
           }
         ]
@@ -297168,7 +297249,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "The short-height-zero bound \\(d\\le11/27\\)"
           }
         ]
@@ -297204,7 +297285,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A modulus of half the available mass"
           }
         ]
@@ -297780,7 +297861,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Making the low coefficient short in anatomic boxes"
           }
         ]
@@ -303085,7 +303166,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "Lemma. Keeping the deficient primes after division"
           }
         ]
@@ -304118,7 +304199,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "Counting the coprime part of the common divisor"
           },
           {
@@ -304158,7 +304239,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "Asymptotic expansion for comparable orders"
           }
         ],
@@ -304610,7 +304691,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -304628,7 +304709,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "An arbitrary-order upper bound with common divisors"
           }
         ]
@@ -304646,7 +304727,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "A quotient bound in the weighted height sector"
           }
         ]
@@ -306554,7 +306635,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
           }
         ]
@@ -311024,7 +311105,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Scope of the few-prime sum-product approach"
           }
         ]
@@ -311229,7 +311310,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "Residual obstruction"
           }
         ]
@@ -321324,7 +321405,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-            "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+            "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
             "locator": "The unrestricted small-budget obligation"
           },
           {
@@ -324495,7 +324576,7 @@
       {
         "id": "GAP-ARITH-ABC-SHALLOW-LATIN-THREE-CAP-LIFT-SAVING",
         "title": "A power loss for lifting shallow Latin arrays with three original radical caps",
-        "scope": "Find a fixed positive loss below n^(1/3) for genuine lifts of the three shallow register arrays with no repeated pair, on fine-layer balanced charts with three cheap original locks. Keep the original numerical height and all three original caps. This would close the near-zero multiplicity sector with the stated granularity and lock conditions. Raw CRT lifting works without those complete caps. Mixed real and congruence entropy further constrains every complete-role alphabet. Generic congruent numerical splices have a larger outside radical, and joint compression over sufficiently many weighted prime tests is excluded. An arithmetic extraction of such compression or a different three-cap restriction is still needed. Mixed sub-half cells cannot support a full near-splice family of bounded physical outside radicals. At half-depth the extra splice-gcd record has negligible powerful excess, leaving its squarefree support and the conditional marked-letter overlap. The optimized full-factor mixed list test requires a fixed conditional list deficit at near-zero complete multiplicity. The local SHF transfer has a finite-chart codegree threshold and leaves a sharp broad diffuse raw-price obstruction. Typical physical shifts and actual splices in strict subterminal zero-degree hybrid cells escape every fixed outside radical cap. Fine subroots after a paid large-prime record extend the physical comparison to profiles with macroscopic layers below residual nonatomic depth. The global count still needs an arithmetic restriction on the simultaneous original three-cap lifts.",
+        "scope": "Find a fixed positive loss below n^(1/3) for genuine lifts of the three shallow register arrays without repeated pairs in the small-budget balanced charts, retaining primitive sums of original height X/2<C<=X and all three original radical caps. The numerical count is eventually zero by strict radical finiteness. A proof using only the register constraints remains separate.",
         "kind": "gap",
         "status": "open",
         "gap_kind": "mathematical",
@@ -324506,7 +324587,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-            "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+            "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
             "locator": "Sharpness and the lifting requirement"
           }
         ]
@@ -327880,7 +327961,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "A reverse transfer by repairing only the target, equation (MRG)"
           }
         ],
@@ -334187,12 +334268,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Multiplier targets for the two primitive questions"
           }
         ],
@@ -338593,7 +338674,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Erdős #365 and the Pell periods"
           }
         ],
@@ -402634,22 +402715,22 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Erdős #137 with growing width"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Explicit consequences for all widths"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "The all-width exclusion through ten to the nineteenth"
           },
           {
@@ -402693,7 +402774,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Five entries and one square target"
           }
         ]
@@ -402713,7 +402794,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Explicit consequences for all widths"
           }
         ],
@@ -402734,7 +402815,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Five entries and one square target"
           }
         ],
@@ -403443,7 +403524,7 @@
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
             "locator": "Scope and replay of the external input",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070"
           }
         ],
         "audit_boundary": "The challenge contains placeholders. Both local verified-mode kernel checks accepted the pinned solution export, with three foundational axiom declarations. The narrow interface comparison and Sutherland’s full comparator report support this import. No local source rebuild, Appendix A audit or formal proof of our applications."
@@ -403679,7 +403760,7 @@
         "sources": [
           {
             "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-            "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
             "locator": "Distinct quotients and the mixed case"
           }
         ],
@@ -403926,7 +404007,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
             "locator": "Enumeration and replay"
           },
           {
@@ -421947,6 +422028,174 @@
             "path": "plurality-stability/THREE_CELL_RADIAL_HEAD_TRANSFER.md",
             "sha256": "5428e764e87f8736211644393ab946c2fa6c835ef604852bf00e9789a24a2647",
             "locator": "RHT5 endpoint comparison"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+        "title": "Uniform bounded count on every closed upper budget below one",
+        "scope": "For any fixed 0<u<1, N_lambda(X)=O_u(1) uniformly in X and 0<lambda<=u. Includes all subcounts with additional restrictions. No endpoint claim.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+            "locator": "Uniform counts and a moving radical budget"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
+            "domain": "0<lambda<=u for any fixed u<1",
+            "sense": "upper",
+            "expression": "O_u(1)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-MOVING-BUDGET-CUTOFF",
+        "title": "Exact moving exponent obtained from the logarithmic radical bound",
+        "scope": "For integral q>=128001 take H_q=2^(2^(3*2^(50q))) and lambda_q=1-64000/q. Every positive primitive sum with log c>=H_q has rad(abc)>c^lambda_q. For 0<lambda<1, q=max(128001,ceil(64000/(1-lambda))) cuts off the exceptional count at Y=min(X,exp H_q).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+            "locator": "Uniform counts and a moving radical budget"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Height c of a primitive abc exception with rad(abc)<c^lambda",
+            "domain": "0<lambda<1, q=max(128001,ceil(64000/(1-lambda)))",
+            "sense": "upper",
+            "expression": "exp(H_q)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-MOVING-BUDGET-COUNT",
+        "title": "Uniform count with a moving budget below one",
+        "scope": "For integral q>=128001 take H_q=2^(2^(3*2^(50q))) and lambda_q=1-64000/q. Given 0<lambda<1, set q=max(128001,ceil(64000/(1-lambda))) and Y=min(X,exp H_q). Then N_lambda(X)<=N_1(Y)=O_epsilon(Y^(1070000267/2000000686+epsilon)), even for lambda depending on X.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+            "locator": "Uniform counts and a moving radical budget"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "ordered positive primitive abc triples with c<=X and rad(abc)<c^lambda",
+            "domain": "0<lambda<1, Y=min(X,exp H_q) with q=max(128001,ceil(64000/(1-lambda)))",
+            "sense": "upper",
+            "expression": "O_epsilon(Y^(1070000267/2000000686+epsilon))"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
+        "title": "Eventual exclusion of genuine primitive rows with small original radical caps",
+        "scope": "Fix h0,L>0 and K>=0 with LK<h0. For X sufficiently large there are no positive primitive sums A+B=C with C>=X^h0 and rad(ABC)<=X^(LK+o_X(1)). The height limit comes first.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+            "locator": "Original rows on small-budget charts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Number of original primitive rows A+B=C",
+            "domain": "Fixed h0,L>0, K>=0, LK<h0, C>=X^h0 and rad(ABC)<=X^(LK+o_X(1)), sufficiently large X",
+            "sense": "exact",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "id": "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT",
+        "title": "Bounded primitive full-triple counts for all hyperbolic signatures",
+        "scope": "Uniformly over all integers p,q,r>=2 with 1/p+1/q+1/r<1, the primitive ordered count is O(1). The uniform cutoff B_42 bounds both summands.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+            "locator": "A uniform cutoff for primitive full triples"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "ordered positive primitive (p,q,r)-full triples a+b=c<=X",
+            "domain": "integers p,q,r>=2 with 1/p+1/q+1/r<1",
+            "sense": "upper",
+            "expression": "O(1)"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE",
+        "title": "Sharp order of full-triple counts for all fixed orders at least three",
+        "scope": "For fixed p,q,r>=3, M=max(p,q,r), the number of ordered positive full triples a+b=c<=X with arbitrary common divisor is Theta_(p,q,r)(X^(1/M)).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+            "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
+            "locator": "Shared divisors and the threshold at three"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "ordered positive (p,q,r)-full triples a+b=c<=X",
+            "domain": "fixed p,q,r>=3, M=max(p,q,r), arbitrary common divisor",
+            "sense": "upper",
+            "expression": "O_(p,q,r)(X^(1/M))"
+          },
+          {
+            "quantity": "ordered positive (p,q,r)-full triples a+b=c<=X",
+            "domain": "fixed p,q,r>=3, M=max(p,q,r), arbitrary common divisor",
+            "sense": "lower",
+            "expression": "Omega_(p,q,r)(X^(1/M))"
+          },
+          {
+            "quantity": "ordered positive s-full triples a+b=c<=X with arbitrary common divisor",
+            "domain": "fixed integer s>=3",
+            "sense": "upper",
+            "expression": "O_s(X^(1/s))"
+          },
+          {
+            "quantity": "ordered positive s-full triples a+b=c<=X with arbitrary common divisor",
+            "domain": "fixed integer s>=3",
+            "sense": "lower",
+            "expression": "Omega_s(X^(1/s))"
           }
         ]
       }
@@ -512993,7 +513242,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Fourier counting in a box and Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -513007,7 +513256,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Exact optimization and fixed offsets"
         },
         "dependency_coverage": "partial"
@@ -513022,7 +513271,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Stronger saving from the grouped moments"
         },
         "dependency_coverage": "partial"
@@ -513346,7 +513595,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "From the exact FullOC optimum to the exceptional-set count"
         },
         "dependency_coverage": "partial"
@@ -514401,7 +514650,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -514415,7 +514664,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Exceptional-set improvement from grouped roots"
         },
         "dependency_coverage": "partial"
@@ -514446,7 +514695,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -514461,7 +514710,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Using all higher coordinates of the largest letter"
         },
         "dependency_coverage": "partial"
@@ -515303,7 +515552,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Selecting the released coordinates"
         },
         "dependency_coverage": "partial"
@@ -515320,7 +515569,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Leading constant for the small-budget saving"
         },
         "dependency_coverage": "partial"
@@ -515413,7 +515662,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A matching order for the Fourier and two-group estimates"
         },
         "dependency_coverage": "partial"
@@ -515481,7 +515730,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -515513,7 +515762,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Exceptional-set bounds from the two tall terms"
         },
         "dependency_coverage": "partial"
@@ -517136,7 +517385,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A proportional saving from powerful-modulus compression and bound (16)"
         },
         "dependency_coverage": "partial"
@@ -517213,7 +517462,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "One possible high-degree coordinate per letter"
         },
         "dependency_coverage": "partial"
@@ -517231,7 +517480,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A small-budget bound from higher moments and two tall terms"
         },
         "dependency_coverage": "partial"
@@ -517251,7 +517500,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The leading coefficient for whole-coordinate bounds"
         },
         "dependency_coverage": "partial"
@@ -518084,7 +518333,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residue counts at shrinking residual heights"
         },
         "dependency_coverage": "partial"
@@ -518098,7 +518347,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residue counts at shrinking residual heights and (17)"
         },
         "dependency_coverage": "partial"
@@ -518114,7 +518363,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The stability supplied by the half-bound proof"
         },
         "dependency_coverage": "partial"
@@ -518130,7 +518379,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Separated degrees and a limit of single-base compression"
         },
         "dependency_coverage": "partial"
@@ -518506,7 +518755,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A strict small-budget saving for two tall powers and a short letter"
         },
         "dependency_coverage": "partial"
@@ -518527,7 +518776,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A strict small-budget saving for a common high degree"
         },
         "dependency_coverage": "partial"
@@ -518546,7 +518795,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A \\(3/7\\) small-budget bound with a short letter"
         },
         "dependency_coverage": "partial"
@@ -518853,7 +519102,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residue counts at shrinking residual heights, independent-power extension"
         },
         "dependency_coverage": "partial"
@@ -518869,7 +519118,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Recovering a primitive ratio from a dominant divisor and (18)"
         },
         "dependency_coverage": "partial"
@@ -518883,7 +519132,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Auxiliary surfaces and a transverse curve reduction"
         },
         "dependency_coverage": "partial"
@@ -518897,7 +519146,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "An exact curve with many points in one class"
         },
         "dependency_coverage": "partial"
@@ -519223,7 +519472,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Auxiliary curves in every residue class"
         },
         "dependency_coverage": "partial"
@@ -519238,7 +519487,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Counting the coprime roots without good reduction"
         },
         "dependency_coverage": "partial"
@@ -519254,7 +519503,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Transfer to boxes with two heavy roots on each letter"
         },
         "dependency_coverage": "partial"
@@ -519391,7 +519640,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A fixed-proportion saving below the half-budget exponent"
         },
         "dependency_coverage": "partial"
@@ -519408,7 +519657,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Height concentration and prime roots near the half bound"
         },
         "dependency_coverage": "partial"
@@ -519424,7 +519673,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A partial-power modulus for clustered high degrees"
         },
         "dependency_coverage": "partial"
@@ -519439,7 +519688,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "An affine surface after fixing a complete letter"
         },
         "dependency_coverage": "partial"
@@ -519454,7 +519703,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Releasing four roots on three letters"
         },
         "dependency_coverage": "partial"
@@ -519472,7 +519721,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Radical shares in near-half boxes"
         },
         "dependency_coverage": "partial"
@@ -519492,7 +519741,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A uniform small-budget exponent below one half"
         },
         "dependency_coverage": "partial"
@@ -519508,7 +519757,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Releasing a bounded number of high-degree coordinates"
         },
         "dependency_coverage": "partial"
@@ -519528,7 +519777,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The small-budget coefficient \\(6/13\\)"
         },
         "dependency_coverage": "partial"
@@ -519575,7 +519824,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A three-point cover with a p-group"
         },
         "dependency_coverage": "partial"
@@ -519593,7 +519842,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residual radical bounds for hyperbolic prime-power signatures"
         },
         "dependency_coverage": "partial"
@@ -519608,7 +519857,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "For the finite projected program"
         },
         "dependency_coverage": "partial"
@@ -519629,7 +519878,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "An explicit coefficient below (5/11), equation (32)"
         },
         "dependency_coverage": "partial"
@@ -519644,7 +519893,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Rational compression with controlled exact fibers, equations (R1) and (R2)"
         },
         "dependency_coverage": "partial"
@@ -520393,7 +520642,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Uniform rank and point bounds for the two twist families"
         },
         "dependency_coverage": "partial"
@@ -520408,7 +520657,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residual radical bounds for two Euclidean signatures"
         },
         "dependency_coverage": "partial"
@@ -520423,7 +520672,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Summation over residual radicals"
         },
         "dependency_coverage": "partial"
@@ -520468,7 +520717,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A fixed-target surface with a cubic factor and a quartic power"
         },
         "dependency_coverage": "partial"
@@ -520487,7 +520736,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A small-budget coefficient of \\(3/7\\)"
         },
         "dependency_coverage": "partial"
@@ -520511,7 +520760,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Improving the gap to \\(10^{-3}\\)"
         },
         "dependency_coverage": "partial"
@@ -520556,7 +520805,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A diagonal surface with a cubic power and two quartic powers"
         },
         "dependency_coverage": "partial"
@@ -520844,7 +521093,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Using the short cofactor to count in a lattice"
         },
         "dependency_coverage": "partial"
@@ -520960,7 +521209,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A uniform fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -520975,7 +521224,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -520990,7 +521239,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -521005,7 +521254,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Summing the fixed-coefficient estimate"
         },
         "dependency_coverage": "partial"
@@ -521020,7 +521269,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -521035,7 +521284,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Square and odd prime powers"
         },
         "dependency_coverage": "partial"
@@ -521050,7 +521299,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Small-coefficient determinant-one families"
         },
         "dependency_coverage": "partial"
@@ -521146,7 +521395,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A graph count with two or three prime roots"
         },
         "dependency_coverage": "partial"
@@ -521160,7 +521409,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Numerical height zero on the short letter"
         },
         "dependency_coverage": "partial"
@@ -522190,7 +522439,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Averaged full \\((2,3,6)\\) count with a Mordell height lower bound"
         },
         "dependency_coverage": "partial"
@@ -522204,7 +522453,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A one-class-group bound from the rational three-isogeny"
         },
         "dependency_coverage": "partial"
@@ -522218,7 +522467,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A real short-strip estimate with a free low cofactor"
         },
         "dependency_coverage": "partial"
@@ -522237,7 +522486,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The short-height-zero bound \\(d\\le11/27\\)"
         },
         "dependency_coverage": "partial"
@@ -522257,7 +522506,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The full small-budget coefficient \\(8/19\\)"
         },
         "dependency_coverage": "partial"
@@ -522287,7 +522536,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A modulus of half the available mass"
         },
         "dependency_coverage": "partial"
@@ -522307,7 +522556,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "An explicit small-budget coefficient \\(13/31\\)"
         },
         "dependency_coverage": "partial"
@@ -522326,7 +522575,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A limiting small-budget coefficient of \\(5/12\\)"
         },
         "dependency_coverage": "partial"
@@ -522839,7 +523088,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Making the low coefficient short in anatomic boxes"
         },
         "dependency_coverage": "partial"
@@ -527901,7 +528150,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Excluding the remaining limiting profile; explicit equal-summand family"
         },
         "dependency_coverage": "partial"
@@ -528560,7 +528809,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Uniform bound for primitive quotients"
         },
         "dependency_coverage": "partial"
@@ -528575,7 +528824,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -528684,7 +528933,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Asymptotic expansion for comparable orders"
         },
         "dependency_coverage": "partial"
@@ -529072,7 +529321,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An arbitrary-order upper bound with common divisors, (GU1) and (GU3)"
         },
         "dependency_coverage": "partial"
@@ -529089,7 +529338,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -529104,7 +529353,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An arbitrary-order upper bound with common divisors"
         },
         "dependency_coverage": "partial"
@@ -529122,7 +529371,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A quotient bound in the weighted height sector"
         },
         "dependency_coverage": "partial"
@@ -529138,7 +529387,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An asymptotic with a weighted primitive height constraint"
         },
         "dependency_coverage": "partial"
@@ -529154,7 +529403,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A fixed-target estimate with a repaired target"
         },
         "dependency_coverage": "partial"
@@ -529169,7 +529418,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An explicit pointwise saving for arbitrary full orders"
         },
         "dependency_coverage": "partial"
@@ -530763,7 +531012,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "A radical-count contradiction to the claimed smooth-number lower bound"
         },
         "dependency_coverage": "partial"
@@ -530781,7 +531030,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A joint bound for height and valuation deficiency"
         },
         "dependency_coverage": "partial"
@@ -530796,7 +531045,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A global bound with a tail for the mandatory multiplier"
         },
         "dependency_coverage": "partial"
@@ -530812,7 +531061,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Asymptotic terms in the same sector"
         },
         "dependency_coverage": "partial"
@@ -530828,7 +531077,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Separate tails for the prescribed letters"
         },
         "dependency_coverage": "partial"
@@ -530863,7 +531112,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "One prescribed fullness order and captured scaled degrees"
         },
         "dependency_coverage": "partial"
@@ -532361,7 +532610,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Fixed targets, short summands and large common divisors"
         },
         "dependency_coverage": "partial"
@@ -532378,7 +532627,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An aggregate count under an original-target radical cap"
         },
         "dependency_coverage": "partial"
@@ -532395,7 +532644,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A quarter coefficient at very small target radical"
         },
         "dependency_coverage": "partial"
@@ -532412,7 +532661,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Fixed targets with a short-summand cap and gcd cutoff"
         },
         "dependency_coverage": "partial"
@@ -532428,7 +532677,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Aggregate counterpart at very small original target radical"
         },
         "dependency_coverage": "partial"
@@ -536020,7 +536269,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "The primitive quotient with a fractional repair cost"
         },
         "dependency_coverage": "partial"
@@ -536037,7 +536286,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Fixed-target count with arbitrary common divisor"
         },
         "dependency_coverage": "partial"
@@ -536055,7 +536304,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Aggregate count with both original radical caps"
         },
         "dependency_coverage": "partial"
@@ -536434,7 +536683,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "An exact-power summand at a full fixed target"
         },
         "dependency_coverage": "partial"
@@ -536450,7 +536699,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Full fixed targets with an approximate valuation basis"
         },
         "dependency_coverage": "partial"
@@ -536466,7 +536715,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Scalar asymptotics in the one-full primitive quotient sector"
         },
         "dependency_coverage": "partial"
@@ -537737,7 +537986,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Scope of the few-prime sum-product approach"
         },
         "dependency_coverage": "partial"
@@ -538157,7 +538406,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "Residual obstruction"
         },
         "dependency_coverage": "partial"
@@ -541728,7 +541977,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "The exponent of the minimally repaired primitive count"
         },
         "dependency_coverage": "partial"
@@ -541743,7 +541992,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A reverse transfer by repairing only the target"
         },
         "dependency_coverage": "partial"
@@ -566982,7 +567231,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-          "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
           "locator": "Collision and conditional information bounds"
         },
         "dependency_coverage": "partial"
@@ -566996,7 +567245,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-          "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
           "locator": "Several actual probes at zero multiplicity"
         },
         "dependency_coverage": "partial"
@@ -567012,7 +567261,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-          "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
           "locator": "A three-register partial Latin square"
         },
         "dependency_coverage": "partial"
@@ -567027,7 +567276,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-          "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
           "locator": "Sharpness and the lifting requirement"
         },
         "dependency_coverage": "partial"
@@ -651319,7 +651568,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -651333,7 +651582,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -651347,7 +651596,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -651361,7 +651610,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -651375,7 +651624,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -651390,7 +651639,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -651405,7 +651654,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #365 and the Pell periods"
         }
       },
@@ -651419,7 +651668,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Imported height bound"
         }
       },
@@ -651433,7 +651682,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -651447,7 +651696,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -651461,7 +651710,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Five entries and one square target"
         }
       },
@@ -651475,7 +651724,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -651490,7 +651739,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -651505,7 +651754,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -651521,7 +651770,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -651536,7 +651785,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -651550,7 +651799,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -651566,7 +651815,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -651580,7 +651829,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -652178,7 +652427,7 @@
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
           "locator": "From the checked log inequality to the maximum",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070"
         }
       },
       {
@@ -652606,7 +652855,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -652621,7 +652870,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -652635,7 +652884,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Unrestricted ratios from six onwards"
         },
         "dependency_coverage": "complete"
@@ -652685,7 +652934,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Fourth moments and lower orders"
         },
         "dependency_coverage": "complete"
@@ -652703,7 +652952,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Distinct quotients and the mixed case"
         },
         "dependency_coverage": "complete"
@@ -652747,7 +652996,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "locator": "The unrestricted small-budget obligation"
         },
         "dependency_coverage": "complete"
@@ -652761,7 +653010,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "A reverse transfer by repairing only the target, equation (MRG)"
         },
         "dependency_coverage": "complete"
@@ -652844,7 +653093,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "The all-width exclusion through ten to the nineteenth"
         },
         "dependency_coverage": "complete"
@@ -652907,7 +653156,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "Multiplier targets for the two primitive questions"
         },
         "dependency_coverage": "complete"
@@ -652959,7 +653208,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "locator": "How the density test depends on Erdős 942"
         }
       },
@@ -653575,7 +653824,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -653589,7 +653838,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -653603,7 +653852,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -653618,7 +653867,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Shared divisors and the threshold at three"
         },
         "dependency_coverage": "complete"
@@ -653632,7 +653881,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "locator": "Distinct quotients and the mixed case"
         },
         "dependency_coverage": "complete"
@@ -661742,6 +661991,119 @@
           "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
           "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
           "locator": "(15), independent thinning of partitions below an arbitrary positive cap"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+        "premises": [
+          "GAP-ARITH-ABC-CONJECTURE"
+        ],
+        "conclusion": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "Uniform counts and a moving radical budget, all such triples belong to the same finite set at u"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MOVING-BUDGET-CUTOFF",
+        "premises": [
+          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+        ],
+        "conclusion": "ARITH-ABC-MOVING-BUDGET-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "Uniform counts and a moving radical budget, use eta=64000/q in (L)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LOG-CUTOFF-TO-ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+        "premises": [
+          "ARITH-ABC-MOVING-BUDGET-CUTOFF"
+        ],
+        "conclusion": "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "Uniform counts and a moving radical budget, count all ordered positive pairs under the cutoff for u"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-MOVING-BUDGET-COUNT",
+        "premises": [
+          "ARITH-ABC-MOVING-BUDGET-CUTOFF",
+          "ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS"
+        ],
+        "conclusion": "ARITH-ABC-MOVING-BUDGET-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "Uniform counts and a moving radical budget, use the unit-budget exponent at the truncated height, with a constant independent of lambda"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
+        "premises": [
+          "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "Original rows on small-budget charts, strict intermediate u and a fixed finite set of bounded heights"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAP-ARITH-ABC-SHALLOW-LATIN-THREE-CAP-LIFT-SAVING",
+        "premises": [
+          "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION"
+        ],
+        "conclusion": "GAP-ARITH-ABC-SHALLOW-LATIN-THREE-CAP-LIFT-SAVING",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
+          "locator": "Sharpness and the lifting requirement. The total radical is at most n^2 at sufficiently small budgets and the lower height exponent can be 1/2 for L<1/4."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT",
+        "premises": [
+          "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT"
+        ],
+        "conclusion": "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
+          "locator": "A uniform cutoff for primitive full triples, count pairs with sum bounded by B_42"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE",
+        "premises": [
+          "ARITH-POWERFUL-TRIPLES-FROM-THREE"
+        ],
+        "conclusion": "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
+          "locator": "Shared divisors and the threshold at three, J=0 and epsilon smaller than both exponent gaps"
         },
         "dependency_coverage": "partial"
       }
@@ -770547,12 +770909,12 @@
           "proof_sources": [
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
               "locator": "Erdős #364 and width three in #137"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
               "locator": "Erdős #137 with growing width"
             },
             {
@@ -770592,17 +770954,17 @@
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
               "locator": "Five entries and one square target"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
               "locator": "The complementary range and the exact minimum"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
               "locator": "Explicit consequences for all widths"
             }
           ]
@@ -770720,7 +771082,7 @@
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
               "locator": "From the checked log inequality to the maximum",
-              "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619"
+              "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
@@ -782896,7 +783258,7 @@
         },
         {
           "path": "arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md",
-          "sha256": "366616771d8c7b7c7bb45183b83bf91ce508f9f1349ba63987bb3e8d69756f2b",
+          "sha256": "9008dc8b8627ae565fbd0d9cd9eedd7385dff1f0882b07454bac94f8b82876e4",
           "claims": [
             "ARITH-ABC-CARELLA-V3-EULER-FACTOR-ERROR",
             "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
@@ -784248,7 +784610,8 @@
             "ARITH-ABC-ALL-THREE-ORIENTATIONS-CYCLOTOMIC-FRESH-UNION-RADICAL-COUNT",
             "ARITH-ABC-BALANCED-ADAPTIVE-COMMON-POWER-THIRD-LETTER-LOCK-SAVING",
             "ARITH-ABC-CHEAP-SEPARATING-POOL-CANONICAL-COEFFICIENT-POWER-PAIR-SAVING",
-            "ARITH-ABC-TWO-CAP-MATCHING-ADAPTIVE-POWER-COEFFICIENT-DICTIONARY-OBSTRUCTION"
+            "ARITH-ABC-TWO-CAP-MATCHING-ADAPTIVE-POWER-COEFFICIENT-DICTIONARY-OBSTRUCTION",
+            "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT"
           ],
           "gaps": [
             "GAP-ARITH-ABC-CONJECTURE",
@@ -788633,7 +788996,7 @@
         },
         {
           "path": "arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md",
-          "sha256": "48cd7ef7f6c774110f9a85a9b7932a94affb79525c8f33c3cf69a95cd06be326",
+          "sha256": "a691a44f116a6b074153a4eee2248f178c34b443b48f3ed872f9c62b1cc65a70",
           "claims": [
             "ARITH-ABC-FINE-VALUATION-LAYERS-SHALLOW-RESIDUE-COLLISION-AND-CONDITIONAL-ENTROPY",
             "ARITH-ABC-SHALLOW-PRIME-POWER-PROBES-MULTISCALE-MARGINAL-NONCONCENTRATION",
@@ -788649,7 +789012,8 @@
             "ARITH-ABC-BALANCED-SATURATION-DENSE-ACTUAL-RESIDUE-CELLS",
             "ARITH-ABC-BALANCED-SATURATION-RESIDUE-REGISTER-ENTROPY",
             "ARITH-ABC-SHALLOW-THREE-LOCK-ACTUAL-PARTIAL-LATIN-SQUARE",
-            "ARITH-ABC-DIFFUSE-SMALL-RADICAL-ROOT-PROJECTIONS-DETERMINISTIC-COMPLEMENT"
+            "ARITH-ABC-DIFFUSE-SMALL-RADICAL-ROOT-PROJECTIONS-DETERMINISTIC-COMPLEMENT",
+            "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION"
           ],
           "gaps": [
             "GAP-ARITH-ABC-SHALLOW-LATIN-THREE-CAP-LIFT-SAVING"
@@ -801729,7 +802093,7 @@
         },
         {
           "path": "arithmetic/POWERFUL_TRIPLES_COMMON_DIVISOR_BOUND.md",
-          "sha256": "73d5e4ec587b152ef58a67b32377e4d3af3d466f98c044fda08dbfa270428bf7",
+          "sha256": "652363e0a4924c8cd25a3d369f457736ec6914fd55e88384471afaccc3f6ff27",
           "role": "proof",
           "explanation": "Shared-divisor bound, repair margins through order three, square-order obstruction and separate one-dimensional estimates.",
           "claims": [
@@ -801781,7 +802145,8 @@
             "ARITH-ABC-SHARED-DIVISOR-HALF-BUDGET",
             "ARITH-POWERFUL-TRIPLES-PRODUCT-EXPANSION",
             "ARITH-POWERFUL-TRIPLES-FROM-THREE",
-            "ARITH-POWERFUL-TRIPLES-SQUARE-MASS-ESCAPE"
+            "ARITH-POWERFUL-TRIPLES-SQUARE-MASS-ESCAPE",
+            "ARITH-POWERFUL-TRIPLES-ORDER-FROM-THREE"
           ],
           "dependencies": [
             "EXT-ABC-DE-BRUIJN-TRIVIAL-COUNT",
@@ -801831,7 +802196,10 @@
             "ARITH-POWERFUL-MS-SHARED-DIVISOR",
             "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
             "ARITH-POWERFUL-MS-CUBIC-BOUNDARY",
-            "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
+            "EXT-ERDOS-364-CCDN-CURVE-COUNTS",
+            "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
+            "ARITH-POWERFUL-TRIPLES-FROM-THREE",
+            "ARITH-POWERFUL-TRIPLES-PRODUCT-EXPANSION"
           ],
           "gaps": [
             "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
@@ -1052795,7 +1053163,7 @@
         },
         {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "3199791ccb55eec5143ee13734538a473c5e59299701e76d29fc3189df106619",
+          "sha256": "961bd56ed3dc48dcf8a69779b2cc84b0488c29297e21fc9eda99e8868eb11070",
           "role": "proof",
           "explanation": "Applies the checked integer log radical bound and distinguishes the separate paper audit and remaining existence problems.",
           "claims": [
@@ -1052815,7 +1053183,12 @@
             "ARITH-ABC-LOG-TO-MAXIMUM",
             "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19",
             "ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS",
-            "ARITH-ERDOS137-942-SCALED-OCCUPANCY"
+            "ARITH-ERDOS137-942-SCALED-OCCUPANCY",
+            "ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT",
+            "ARITH-ABC-MOVING-BUDGET-CUTOFF",
+            "ARITH-ABC-MOVING-BUDGET-COUNT",
+            "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
+            "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
@@ -1052828,7 +1053201,8 @@
             "SRC-ARITH-ERDOS137-SCALED-ENUMERATION",
             "ERDOS-364-PELL-MINIMAL-REPAIR",
             "ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-BOUNDS",
-            "ARITH-ERDOS942-UNIFORM-UPPER-48-211"
+            "ARITH-ERDOS942-UNIFORM-UPPER-48-211",
+            "ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS"
           ],
           "gaps": [
             "GAP-ARITH-ABC-CONJECTURE",

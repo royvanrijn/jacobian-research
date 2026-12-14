@@ -34,6 +34,60 @@ Then \(1/\eta\le\max(3,j)\), \(50q+3\le10^7j\) and \((1-\eta)(1+\delta)\ge1\). C
 \]
 This implies (1) with room to spare. The same proof allows replacement of every \(B_j\) in the deductions below by \(T_4(10^7j)\). No estimate of a multiplier in front of the radical is needed.
 
+## Uniform counts and a moving radical budget
+
+Let \(N_\lambda(X)\) count ordered positive primitive sums with
+\(c\le X\) and \(R=\operatorname{rad}(abc)<c^\lambda\).
+For each integer \(q\ge128001\) set
+\[
+ H_q=2^{\,2^{3\cdot 2^{50q}}},\qquad \lambda_q=1-64000/q .
+\]
+In (L) take \(\eta=64000/q\). Then \(0<\eta<1/2\), the ceiling
+in (L) is exactly \(q\), and \(\log c\ge H_q\) implies
+\(R>c^{\lambda_q}\). Thus even for a budget depending on the triple,
+\[
+ R\le c^{\lambda_{q(c)}}\quad\text{is impossible if}\quad
+ q(c)=\max\{q\ge128001:H_q\le\log c\}
+\]
+whenever the set is nonempty. The exponent in this lower bound tends to one as the
+height grows. The choice \(q=128000\) is excluded by the strict hypothesis in (L).
+
+For \(0<\lambda<1\) set \(q=\max(128001,\lceil64000/(1-\lambda)\rceil)\)
+and \(Y=\min(X,\exp H_q)\). We have \(\lambda\le\lambda_q\), so
+\[
+ N_\lambda(X)=N_\lambda(Y)\le N_1(Y)
+ \ll_\varepsilon Y^{1070000267/2000000686+\varepsilon}.
+\]
+The last step uses the [two-tall-term bound at unit budget](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#exceptional-set-bounds-from-the-two-tall-terms).
+Its constant is independent of \(\lambda\). This gives a saving in the
+exponent of \(X\) for moving budgets when \(H_q\le\theta\log X\) with
+fixed \(0<\theta<1\). If \(H_q=o(\log X)\) the count is \(X^{o(1)}\).
+Independently, for any fixed \(0<u<1\), just counting all ordered
+pairs up to the cutoff for \(u\) gives \(O_u(1)\) simultaneously
+for \(0<\lambda\le u\). Qualitative strict-radical finiteness alone
+also suffices by inclusion in \(N_u\). This covers the earlier
+small-budget counts with extra letter restrictions and every fixed
+budget below one. It gives no constant bound at \(\lambda=1\).
+
+## Original rows on small-budget charts
+
+Take \(n=X^L\), positive primitive original rows \(A+B=C\) with
+\(C\ge X^{h_0}\) for fixed \(h_0>0\), and
+\(\operatorname{rad}(ABC)\le n^{K+o_X(1)}\) at each fixed \(L>0\).
+If \(LK<h_0\), choose \(LK/h_0<u<1\). For all sufficiently large
+\(X\) we get \(\operatorname{rad}(ABC)<C^u\). The uniform finite
+set for this \(u\) has bounded heights, so eventually there are
+**no** such rows. This works also for \(X/2<C\le X\) by choosing
+\(LK<h_0<1\). In particular when \(K\) stays bounded and the height
+limit precedes \(L\downarrow0\), the original rows disappear at each
+sufficiently small fixed budget.
+
+This settles the numerical [three-cap lift count](ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md#sharpness-and-the-lifting-requirement).
+The argument uses primitivity, a lower height bound and all three
+original radical caps. It says nothing about a raw congruence model,
+a single alphabet, an auxiliary quotient with different height, or
+an independent extraction argument for the hypothetical rows.
+
 ## Scope and replay of the external input
 
 [Andrew Sutherland's verification report](https://math.mit.edu/~drew/abc/#EffectiveABC) ([retained copy](sources/sutherland-abc-2026-12-13.html)) uses OpenAI commit `0a7d702ba75db81ba09de7600adeefcd637588c1`, Lean 4.34.1 and Mathlib `d13f23b7`. The report records successful comparison for EffectiveABC, including the theorem above, and kernel checks of the solution. A comparison failure reported for MinimalFourTermException concerns a different challenge. The supplied [challenge file](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/ComparatorChallenges/EffectiveABC.lean) is a statement template with placeholders. Its SHA-256 matches the one served by MIT. The proof is in the solution export.

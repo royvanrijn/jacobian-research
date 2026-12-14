@@ -6,8 +6,8 @@ full-size complete-letter dictionary, the resulting collision
 bound forces every sufficiently shallow projection to have
 nearly maximal entropy in units of \(\log n\). At zero complete
 multiplicity, three actual locks can consequently be truncated
-to three residue alphabets of size \(n^{1/6+o(1)}\). Almost
-\(n^{1/3}\) genuine rows persist with each pair of shallow
+to three residue alphabets of size \(n^{1/6+o(1)}\). Under the near-saturation hypothesis, almost
+\(n^{1/3}\) genuine rows would persist with each pair of shallow
 labels determining the row.
 
 ## Counting an arbitrary list of shallow residues
@@ -369,10 +369,14 @@ radical cap on the complete coordinates.
 
 Thus shallow register algebra and even exact full-lock
 integer lifting can coexist with an entire Latin square.
-The new necessary structure keeps the three radical
-caps on a putative exceptional family. An improvement
-still requires a restriction on lifting the dense shallow
-register graph to these three capped complete values.
+For the numerical three-cap question, [strict radical finiteness](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#original-rows-on-small-budget-charts)
+excludes all genuine rows at sufficiently large height for each
+sufficiently small fixed \(L\). The three original caps give product
+radical at most \(n^{1+o(1)}\) in the balanced limit, since each
+\(\rho_T=1/3+o(1)\). Even the relaxed bound \(n^2\) suffices for
+\(L<1/4\) and \(X/2<C\le X\). Consequently the count of distinct
+genuine lifts is eventually zero, giving any fixed loss below
+\(n^{1/3}\). This leaves the independent register argument open.
 For example, Shen's restricted-graph expansion requires
 one common ambient pair of sets and a multiscale
 nonconcentrated unit-coefficient set. Shallow marginal

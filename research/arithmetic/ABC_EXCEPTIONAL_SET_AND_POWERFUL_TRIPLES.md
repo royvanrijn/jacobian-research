@@ -2,8 +2,10 @@
 
 For \(\lambda>0\), let \(N_\lambda(X)\) count ordered positive primitive triples \(a+b=c\le X\) with \(\operatorname{rad}(abc)<c^\lambda\). The \(abc\) conjecture is the assertion that \(N_\lambda(X)\) is bounded in \(X\) for every \(0<\lambda<1\). Let \(T_{p,q,r}(X)\) count ordered positive primitive triples \(a+b=c\le X\) for which the three terms are respectively \(p\)-full, \(q\)-full and \(r\)-full. An integer is \(s\)-full when every positive prime valuation is at least \(s\), so \(1\) is \(s\)-full for every \(s\). [Bernert–Browning–Lichtman–Teräväinen, §1](https://arxiv.org/html/2410.12234v2#S1) · [Browning–Verzobio, §1](https://arxiv.org/html/2608.24512v1#S1)
 
-The repository's unrestricted small-budget estimate has limiting
-coefficient \(1/3\). At unit budget the later two-tall-term
+For each fixed \(0<u<1\), the [uniform strict-budget count](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#uniform-counts-and-a-moving-radical-budget)
+gives \(N_\lambda(X)=O_u(1)\) for every \(0<\lambda\le u\).
+The independent small-budget argument has limiting coefficient \(1/3\).
+At unit budget the later two-tall-term
 certificates give exponent \(1070000267/2000000686\).
 See the [small-budget theorem](ABC_OMITTED_COORDINATE_GRAPH.md#a-limiting-small-budget-coefficient-of-13),
 the [fixed-budget bounds](#exceptional-set-bounds-from-the-two-tall-terms),

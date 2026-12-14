@@ -26,6 +26,17 @@ fourteen at \((4,4,100)\). Keep the better error whenever the
 The exact rate in the [quotient law](POWERFUL_TRIPLE_PRIMITIVE_QUOTIENT_LAW.md#the-first-correction-and-the-four-full-event)
 follows when the minimum is at least four or when the minimum is three and \(M\ge18\).
 
+Taking \(J=0\) already gives \(\Theta_{p,q,r}(X^{1/M})\) for
+**every fixed** \(p,q,r\ge3\), \(M=\max(p,q,r)\), with arbitrary
+common divisor. Indeed both \(1/(M+1)\) and \(17/(18M)\) are
+strictly smaller than \(1/M\), so choose the error allowance smaller
+than both gaps. For the lower bound one can also take
+\((a,b,c)=(k^M,k^M,2k^M)\) for even \(k\le(X/2)^{1/M}\).
+This removes the extra epsilon from the upper bound for equal orders
+at least three. The [primitive count](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#a-uniform-cutoff-for-primitive-full-triples)
+is uniformly bounded for all integer orders at least two with
+reciprocal sum strictly below one.
+
 The essential additional input is [OpenAI, Theorem A, §1.1](sources/openai-vojta-2026-12-11.pdf#page=2),
 with the end of the proof in §11. This is the written truncated
 Vojta inequality on each fixed product of three-marked lines.
