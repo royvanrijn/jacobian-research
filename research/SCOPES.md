@@ -94311,6 +94311,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search.
 
+### ARITH-COLLATZ-CONDITIONAL-GRIDS
+
+[Coupling from the denominators of the partial products](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md)
+
+**Exact scope:** For any finite list of positive rational contractions the conditional rounding grid size equals the growth factor of the least common denominator of the partial products. The probability of disagreement with common independent stochastic roundings for m specified window lengths is at most m times the sum of the reciprocal grid sizes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search.
+
+### ARITH-COLLATZ-ORIGINAL-ROUNDING
+
+[Spatial variance and a normal limit for the original multipliers](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md)
+
+**Exact scope:** For every sufficiently large x and r up to a small constant times the square root of log x, each conditional grid has size at least x cubed. Original spatial displacement variance averaged through any N is comparable to the occupation sum. The accumulated error has variance r/12 + o(1) and a normal limit after standardization if r grows in this range.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search.
+
+### ARITH-COLLATZ-FRANEL-SEGMENT
+
+[A lower variance bound from Franel correlations](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md)
+
+**Exact scope:** For r at least four rational contractions with total loss at most 1/(20 sqrt(r)), the variance over integer translations of the accumulated floor error is at least r/100. No independence hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search.
+
+### ARITH-COLLATZ-FEW-LOW-VARIANCES
+
+[Few dates with small accumulated rounding variance](arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md)
+
+**Exact scope:** For every stretch of T distinct shortcut inputs with positive multipliers, the number of dates through T with spatial variance of accumulated error at most h is O((1+h) T^(49/149)) for h nonnegative, with one continuous budget. Twice this variance equals displacement variance averaged over a full period of lengths. No conclusion for the infinite word at a fixed length.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

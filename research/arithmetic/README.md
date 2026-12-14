@@ -2354,6 +2354,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Complementary rounding and exact interval laws | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
 | The variance of stochastic rounding measures orbital heights | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
 | Arithmetic dependence after two updates | Internal result | proved | [Source](COLLATZ_BUDGET_RESPONSE.md) |
+| Coupling from the denominators of the partial products | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
+| Spatial variance and a normal limit for the original multipliers | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
+| A lower variance bound from Franel correlations | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
+| Few dates with small accumulated rounding variance | Internal result | proved | [Source](COLLATZ_BUDGET_FLUCTUATIONS.md) |
 
 **Computed obligations:** 211 unresolved; 83 resolved within their exact scope.
 

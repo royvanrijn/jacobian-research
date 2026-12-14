@@ -133341,6 +133341,114 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Written deductions for individual orbits. The two external sources give context. The original multipliers and the independent-phase variants have different scopes. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+          "title": "Coupling from the denominators of the partial products",
+          "scope": "For any finite list of positive rational contractions the conditional rounding grid size equals the growth factor of the least common denominator of the partial products. The probability of disagreement with common independent stochastic roundings for m specified window lengths is at most m times the sum of the reciprocal grid sizes.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+              "locator": "Lemma (conditional grids)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-ORIGINAL-ROUNDING",
+          "title": "Spatial variance and a normal limit for the original multipliers",
+          "scope": "For every sufficiently large x and r up to a small constant times the square root of log x, each conditional grid has size at least x cubed. Original spatial displacement variance averaged through any N is comparable to the occupation sum. The accumulated error has variance r/12 + o(1) and a normal limit after standardization if r grows in this range.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+              "locator": "Theorem (original rounding on an initial segment)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-FRANEL-SEGMENT",
+          "title": "A lower variance bound from Franel correlations",
+          "scope": "For r at least four rational contractions with total loss at most 1/(20 sqrt(r)), the variance over integer translations of the accumulated floor error is at least r/100. No independence hypothesis.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+              "locator": "Lemma (variance on a segment with small total loss)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search."
+        },
+        {
+          "id": "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+          "title": "Few dates with small accumulated rounding variance",
+          "scope": "For every stretch of T distinct shortcut inputs with positive multipliers, the number of dates through T with spatial variance of accumulated error at most h is O((1+h) T^(49/149)) for h nonnegative, with one continuous budget. Twice this variance equals displacement variance averaged over a full period of lengths. No conclusion for the infinite word at a fixed length.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+              "locator": "Theorem (few dates with small variance)"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Written deductions for individual orbits. The external sources give context. The Franel formula is rederived. Spatial averages over budgets, with no law on starts. No numerical search."
         }
       ],
       "open_questions": [
@@ -660050,6 +660158,66 @@
           "locator": "Factorial windows and exceptional scales, first window and restriction after embedding the coefficient field"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-CONDITIONAL-GRIDS",
+        "conclusion": "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+        "premises": [
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+          "locator": "Lemma (conditional grids)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ORIGINAL-ROUNDING",
+        "conclusion": "ARITH-COLLATZ-ORIGINAL-ROUNDING",
+        "premises": [
+          "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+          "ARITH-COLLATZ-VARIANCE-HEIGHTS",
+          "ARITH-COLLATZ-RATIONAL-BALANCE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+          "locator": "Theorem (original rounding on an initial segment)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FRANEL-SEGMENT",
+        "conclusion": "ARITH-COLLATZ-FRANEL-SEGMENT",
+        "premises": [
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+          "locator": "Lemma (variance on a segment with small total loss)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-FEW-LOW-VARIANCES",
+        "conclusion": "ARITH-COLLATZ-FEW-LOW-VARIANCES",
+        "premises": [
+          "ARITH-COLLATZ-FRANEL-SEGMENT",
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+          "locator": "Theorem (few dates with small variance)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -759443,6 +759611,68 @@
               "nodes": [
                 "GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC"
               ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-VLADIMIROV-LATTICE",
+          "title": "Quantized linear systems on integer lattices: a frequency-based approach",
+          "citation": "Igor G. Vladimirov, arXiv:1501.04237v1 (2015).",
+          "urls": [
+            "https://arxiv.org/pdf/1501.04237"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+                "ARITH-COLLATZ-ORIGINAL-ROUNDING"
+              ],
+              "locator": "Theorem 9, independent quantization errors for an iteratively nonresonant fixed linear operator",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-GUIHENEUF-MONGE",
+          "title": "Cramér distance and discretizations of circle expanding maps I: theory",
+          "citation": "Pierre-Antoine Guihéneuf and Maurizio Monge, arXiv:2206.07991v3 (2023).",
+          "urls": [
+            "https://arxiv.org/pdf/2206.07991"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+                "ARITH-COLLATZ-ORIGINAL-ROUNDING"
+              ],
+              "locator": "Section 3.1, Proposition 3.2 and equation (3.4), generic product hypothesis and cumulative errors",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-MCINTOSH-FRANEL",
+          "title": "Franel integrals of order four",
+          "citation": "Richard J. McIntosh, Journal of the Australian Mathematical Society, Series A 60 (1996), 192–203.",
+          "urls": [
+            "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/936912084FB88C78A5610F0EB2478E34/S1446788700037599a.pdf/franel-integrals-of-order-four.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+              "nodes": [
+                "ARITH-COLLATZ-FRANEL-SEGMENT"
+              ],
+              "locator": "Equation (1), the order-two Franel formula, proved directly in the note",
+              "role": "context"
             }
           ]
         }
@@ -1061294,6 +1061524,67 @@
           "statements": [],
           "role": "imported-source",
           "explanation": null
+        },
+        {
+          "path": "arithmetic/COLLATZ_BUDGET_FLUCTUATIONS.md",
+          "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-CONDITIONAL-GRIDS",
+            "ARITH-COLLATZ-ORIGINAL-ROUNDING",
+            "ARITH-COLLATZ-FRANEL-SEGMENT",
+            "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-VARIANCE-HEIGHTS",
+            "ARITH-COLLATZ-COMPLEMENTARY-BUDGETS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Lemma (conditional grids).** For any finite sequence of rational",
+              "kind": "lemma",
+              "line": 72,
+              "title": "Lemma (conditional grids).** For any finite sequence of rational",
+              "nodes": [
+                "ARITH-COLLATZ-CONDITIONAL-GRIDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (original rounding on an initial segment).** There is",
+              "kind": "theorem",
+              "line": 97,
+              "title": "Theorem (original rounding on an initial segment).** There is",
+              "nodes": [
+                "ARITH-COLLATZ-ORIGINAL-ROUNDING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (variance on a segment with small total loss).** For",
+              "kind": "lemma",
+              "line": 157,
+              "title": "Lemma (variance on a segment with small total loss).** For",
+              "nodes": [
+                "ARITH-COLLATZ-FRANEL-SEGMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (few dates with small variance).** Consider any stretch",
+              "kind": "theorem",
+              "line": 210,
+              "title": "Theorem (few dates with small variance).** Consider any stretch",
+              "nodes": [
+                "ARITH-COLLATZ-FEW-LOW-VARIANCES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The original rational multipliers on every sufficiently large start admit a quantitative finite coupling. A separate correlation inequality limits cancellation on distinct segments without a restriction on length."
         }
       ]
     },
