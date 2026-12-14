@@ -2239,6 +2239,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Pair, occupancy and growing-window data leave the third moment undetermined | Internal result | proved | [Source](HEIMRATH_TRIPLE_COUNTERMODEL_PROPAGATION.md) |
 | A reduction of the Gaussian third factorial moment to split and inert prime products | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) |
 | A singleton and void criterion on small unions for Poisson processes and joint gaps | Internal result | proved | [Source](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) |
+| Short intervals at inert multiples of sums of two squares | Internal result | proved | [Source](HEIMRATH_INERT_SHORT_INTERVALS.md) |
+| An unconditional third-moment comparison using one varying prime on each side | Internal result | proved | [Source](HEIMRATH_INERT_SHORT_INTERVALS.md) |
 | The maximal-three-rank example has a complete degree18 torsion field and field-growth classification | Internal result | proved | [Source](GENUS_THREE_THREE_TORSION_FIELD.md) |
 | Split semistable components determine local three-torsion but the proposed curve fails globally | Internal result | proved | [Source](GENUS_THREE_LOCAL_COMPONENT_OBSTRUCTIONS.md) |
 | Exact additive matchings can have uniformly small nonprincipal moments | Internal result | proved | [Source](ABC_SHARED_SCALE_BILINEAR_TREE_HISTORIES.md) |
@@ -2376,7 +2378,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An explicit balanced parity family with a non-Gaussian endpoint | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
 | Exponential budget intervals for subexponential heights | Internal result | proved | [Source](COLLATZ_BUDGET_MIXED.md) |
 
-**Computed obligations:** 213 unresolved; 83 resolved within their exact scope.
+**Computed obligations:** 214 unresolved; 83 resolved within their exact scope.
 
 
 Scope limits:
@@ -2569,7 +2571,7 @@ Scope limits:
 - For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4.
 - Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.
 - The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.
-- Heimrath correlations. Under G the Gaussian third factorial limit reduces to a comparison between split and inert prime products. The estimate for typical inert products does not reach represented starts. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets.
+- Heimrath correlations. A corrected neighbour statistic reduces the Gaussian third factorial limit unconditionally to comparing a split prime with three times an inert prime. The comparison remains open. The original uncorrected product test uses G. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets.
 
 Tracked obligations (computed states):
 
@@ -2716,5 +2718,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 - **mathematical / open:** [Under V_3, can the restricted family E_eta(X) in Corollary 5.5 be bounded by O(X^(1/2-lambda)) for some 0<eta<1/200 and lambda>0? This would give power savings for the full triple counts.](SQUAREFULL_TRIPLE_ASYMPTOTICS.md) — GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT
 - **mathematical / open:** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) — GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON
+- **mathematical / open:** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](HEIMRATH_INERT_SHORT_INTERVALS.md) — GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

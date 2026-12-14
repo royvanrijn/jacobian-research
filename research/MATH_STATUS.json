@@ -130188,6 +130188,53 @@
           "graph_scope_note": "For each fixed genus or class and any positive cap, convergence to the unit Poisson process and joint independent exponential limits of all fixed consecutive gap blocks are equivalent to P(Y(U)=1)-|U|P(Y(U)=0) tending to zero on every bounded finite rational interval union of length below the cap."
         },
         {
+          "id": "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+          "title": "Short intervals at inert multiples of sums of two squares",
+          "state": "proved",
+          "scope": "For any subset of the inert products pq in the two specified bands, or of p or 3p in the first band, write A for its reciprocal mass and s for Gaussian mean spacing. Counts of d times a represented cofactor on intervals h<=C s concentrate about h A/s in every fixed normalized moment whenever h A/s tends to infinity. The subset may vary arbitrarily with X.",
+          "canonical_source": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf",
+            "arithmetic/sources/khale-dirichlet-zero-free-2210.06457v1.pdf",
+            "arithmetic/QUADRATIC_PAIR_SECOND_PRIME_POOL.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Unconditional internal written proof of (1). The successive split prime tests use the marked sieve with split divisibility, two classical mean-value bounds and the fixed-modulus zero-free region. No pointwise pair asymptotic is used.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any subset of the inert products pq in the two specified bands, or of p or 3p in the first band, write A for its reciprocal mass and s for Gaussian mean spacing. Counts of d times a represented cofactor on intervals h<=C s concentrate about h A/s in every fixed normalized moment whenever h A/s tends to infinity. The subset may vary arbitrarily with X."
+        },
+        {
+          "id": "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON",
+          "title": "An unconditional third-moment comparison using one varying prime on each side",
+          "state": "proved",
+          "scope": "At Gaussian mean spacing (10) and (11) give bounded reciprocal mass of exceptional inert labels relative to the actual window statistics. With g(z)=(z)_2+tau z, the difference between the split and inert averages is M3-tau^3+o(1) unconditionally. Equation (16) gives the same approximation in mean square on a common cofactor for matched split q and 3p with p inert. Vanishing of that difference remains open.",
+          "canonical_source": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/HEIMRATH_POISSON_MOMENTS.md",
+            "arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md",
+            "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
+            "arithmetic/sources/green-roth-primes-2005.pdf"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. The linear term cancels the second factorial moment. The split calculation and the small-union criterion use only the unconditional parts of the earlier prime note. Matching requires the modulus to be coprime to 3 in the one-prime version.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "At Gaussian mean spacing (10) and (11) give bounded reciprocal mass of exceptional inert labels relative to the actual window statistics. With g(z)=(z)_2+tau z, the difference between the split and inert averages is M3-tau^3+o(1) unconditionally. Equation (16) gives the same approximation in mean square on a common cofactor for matched split q and 3p with p inert. Vanishing of that difference remains open."
+        },
+        {
           "id": "ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD",
           "title": "The maximal-three-rank example has a complete degree18 torsion field and field-growth classification",
           "state": "proved",
@@ -134880,6 +134927,12 @@
           "kind": "mathematical",
           "question": "For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.",
           "source": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md"
+        },
+        {
+          "node": "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+          "kind": "mathematical",
+          "question": "For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.",
+          "source": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md"
         }
       ],
       "scope_notes": [
@@ -135071,7 +135124,7 @@
         "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4.",
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
-        "Heimrath correlations. Under G the Gaussian third factorial limit reduces to a comparison between split and inert prime products. The estimate for typical inert products does not reach represented starts. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets."
+        "Heimrath correlations. A corrected neighbour statistic reduces the Gaussian third factorial limit unconditionally to comparing a split prime with three times an inert prime. The comparison remains open. The original uncorrected product test uses G. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -135331,6 +135384,7 @@
         "GAP-HEIMRATH-U2-ALL-GENERA",
         "GAP-HEIMRATH-AVERAGED-ALL-ORDERS",
         "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+        "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
         "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
         "GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS",
         "GOAL-HEIMRATH-GAUSSIAN-POISSON",
@@ -391494,7 +391548,7 @@
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Prove the comparison (4) in HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md under G, or the centered triangular cancellation (1) in AVERAGED_GAUSSIAN_NORM_TRIPLES.md."
+        "next_action": "Prove common-cofactor cancellation in (16) of HEIMRATH_INERT_SHORT_INTERVALS.md. This corrected test requires no pair asymptotic. The uncorrected two-prime test (4) remains available under G."
       },
       {
         "id": "ARITH-HEIMRATH-WEIGHTED-INERT-PAIRS",
@@ -423166,6 +423220,43 @@
             "value": 36
           }
         ]
+      },
+      {
+        "id": "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+        "title": "Mean values of Dirichlet polynomials on full and separated sets",
+        "scope": "For bounded finite Dirichlet polynomials use (29) for ordinary mean values, Lemma 3.1 with the diagonal and neighbours within n/T, and Lemma 4.1 on one-spaced samples. The coefficients in these applications may be nonmultiplicative.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf",
+            "sha256": "13a261cab744e6431baf99409985f7f188735802c6e7965e7e741bd2ff608676",
+            "locator": "Matomäki and Radziwiłł, (29), Lemma 3.1 and Lemma 4.1, printed pp. 17 and 20"
+          }
+        ]
+      },
+      {
+        "id": "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+        "title": "Cancel the corrected neighbour difference at matched q and 3p",
+        "scope": "For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert. Use the reciprocal laws and any coupling satisfying (15), for fixed bands and D>3. It suffices to take R=1.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+            "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f",
+            "locator": "Comparing just one varying prime on each side, (15)–(16)"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "next_action": "Estimate the signed difference with both actual neighbours on the same represented cofactor. The matching only controls relative size and congruence."
       },
       {
         "id": "EXT-ARITH-COLLATZ-EVERTSE-SUMS",
@@ -663383,6 +663474,42 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-HEIMRATH-INERT-SHORT-INTERVALS",
+        "premises": [
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+          "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+          "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION"
+        ],
+        "conclusion": "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+          "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f",
+          "locator": "The short-interval theorem through Returning to the interval, (1)–(9)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HEIMRATH-CORRECTED-PRIME-COMPARISON",
+        "premises": [
+          "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+          "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+          "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+          "EXT-HL-SIEGEL-WALFISZ",
+          "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+        ],
+        "conclusion": "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+          "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f",
+          "locator": "Unconditional tests for the third moment and Comparing just one varying prime on each side, (10)–(16)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-ARITH-COLLATZ-SQUARE-HEIGHT",
         "conclusion": "ARITH-COLLATZ-SQUARE-HEIGHT",
         "premises": [
@@ -672751,7 +672878,8 @@
           "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-SECOND",
           "GAP-HEIMRATH-GAUSSIAN-ANCHORED-VARIANCE",
-          "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON"
+          "GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON",
+          "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON"
         ],
         "directions": [
           {
@@ -672841,6 +672969,36 @@
               "path": "arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md",
               "sha256": "f7f09d3392610996af9c22992ec0cc2b2a27d3f41576101affd9850c734708b7",
               "locator": "(11) with the second falling factorial and (CK.18), giving (4)"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-THIRD-FROM-SINGLE-PRIME-COMPARISON",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+              "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+              "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f",
+              "locator": "(16), convergence in probability of the matched difference forces the deterministic error to vanish"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "DERIVE-HEIMRATH-SINGLE-PRIME-COMPARISON-FROM-THIRD",
+            "premises": [
+              "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+              "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
+            ],
+            "conclusion": "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+            "status": "proved",
+            "proof": {
+              "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+              "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f",
+              "locator": "(16), the third factorial limit implies mean-square cancellation"
             },
             "dependency_coverage": "partial"
           }
@@ -676143,7 +676301,7 @@
             {
               "path": "arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf",
               "sha256": "13a261cab744e6431baf99409985f7f188735802c6e7965e7e741bd2ff608676",
-              "locator": "Printed pp. 5, 7–8, and applicable proofs in §§11–13"
+              "locator": "Printed pp. 5, 7–8, and applicable proofs in §§11–13 and printed pp. 17, 20, (29) and Lemmas 3.1 and 4.1"
             }
           ],
           "uses": [
@@ -676162,6 +676320,15 @@
                 "ARITH-HEIMRATH-GROWING-WINDOW-AVERAGES",
                 "ARITH-HEIMRATH-CLASS-VOID-GAP-BOUNDS"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+              "locator": "(29), Lemma 3.1 and Lemma 4.1 for (7)–(9). Theorem 1.9 and §§6, 8 and 9 for scope and method.",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+                "ARITH-HEIMRATH-INERT-SHORT-INTERVALS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -676169,7 +676336,7 @@
           "citation_aliases": [],
           "id": "EXT-PAPER-ARXIV-2007-04290",
           "title_status": "verified",
-          "verification_basis": "Theorems 1.5 and 1.9 and Definition 1.8 checked in the versioned PDF including the unconditional and real-valued clauses."
+          "verification_basis": "Theorems 1.5 and 1.9 and Definition 1.8 checked in the versioned PDF including the unconditional and real-valued clauses. Checked (29) and the coefficient and spacing hypotheses of Lemmas 3.1 and 4.1 for the short-interval argument at inert multiples."
         },
         {
           "title": "Exponential periods and o-minimality",
@@ -696938,6 +697105,15 @@
                 "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
                 "ARITH-QUADRATIC-PAIR-SECOND-POOL-ENERGY"
               ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+              "locator": "Theorem 1.1 (1.2) with modulus four in (9)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+                "ARITH-HEIMRATH-INERT-SHORT-INTERVALS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -704465,6 +704641,15 @@
               "nodes": [
                 "EXT-HL-SIEGEL-WALFISZ",
                 "ARITH-HEIMRATH-GAUSSIAN-PRIME-MULTIPLIERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+              "locator": "Proposition 4.2 (4.4) for matching a split prime to three times an inert prime in (15)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HL-SIEGEL-WALFISZ",
+                "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
               ]
             }
           ],
@@ -1010076,13 +1010261,14 @@
         {
           "path": "arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf",
           "claims": [
-            "EXT-HEIMRATH-MR-SHORT-INTERVALS"
+            "EXT-HEIMRATH-MR-SHORT-INTERVALS",
+            "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "role": "imported-source",
-          "explanation": "Versioned primary source for the unconditional application scope in Definition 1.8 and Theorems 1.5 and 1.9.",
+          "explanation": "Versioned primary source for the unconditional application scope in Definition 1.8 and Theorems 1.5 and 1.9. Also supplies (29) and Lemmas 3.1 and 4.1 for nonmultiplicative polynomial coefficients.",
           "sha256": "13a261cab744e6431baf99409985f7f188735802c6e7965e7e741bd2ff608676"
         },
         {
@@ -1066205,6 +1066391,44 @@
           "gaps": [],
           "statements": [],
           "explanation": "Numerical scalar and joint triple conditional price diagnostics for (12) at .92. The grids do not certify a continuum margin."
+        },
+        {
+          "path": "arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md",
+          "claims": [
+            "ARITH-HEIMRATH-INERT-SHORT-INTERVALS",
+            "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
+          ],
+          "dependencies": [
+            "ARITH-HEIMRATH-WINDOW-MOMENT-UPPER-BOUNDS",
+            "EXT-BERNAYS-CLASS-GENUS-COUNTS",
+            "EXT-WILLIAMS-MERTENS-FIXED-REDUCED-CLASSES",
+            "EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES",
+            "EXT-QUADRATIC-PAIR-KHALE-ZERO-FREE-REGION",
+            "EXT-HL-SIEGEL-WALFISZ",
+            "ARITH-HEIMRATH-SMALL-UNION-SINGLETON-CRITERION"
+          ],
+          "gaps": [
+            "GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON",
+            "GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL",
+            "GAP-ERDOS675-FIXED-POSITIVE-TUPLE-LOWER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (concentration at inert multiples).",
+              "nodes": [
+                "ARITH-HEIMRATH-INERT-SHORT-INTERVALS"
+              ]
+            },
+            {
+              "locator": "Corollary (a corrected third-moment test).",
+              "nodes": [
+                "ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON"
+              ]
+            }
+          ],
+          "role": "proof",
+          "explanation": "Concentration for arbitrary inert labels of divergent reciprocal mass and an unconditional comparison of Gaussian neighbour counts.",
+          "sha256": "8ea7596f529e8b3928402914ff13487d26722eefbff4706395a60654cbcd813f"
         },
         {
           "path": "arithmetic/COLLATZ_BUDGET_MIXED.md",

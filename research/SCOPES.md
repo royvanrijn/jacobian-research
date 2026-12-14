@@ -61151,7 +61151,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a gives ≫ X^(1/4)/(log X)^2 imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 213 open; 83 proved / discharged.
+**Computed obligation progress:** 214 open; 83 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -61529,7 +61529,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.
 
-**Authored scope assessment:** Heimrath correlations. Under G the Gaussian third factorial limit reduces to a comparison between split and inert prime products. The estimate for typical inert products does not reach represented starts. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets.
+**Authored scope assessment:** Heimrath correlations. A corrected neighbour statistic reduces the Gaussian third factorial limit unconditionally to comparing a split prime with three times an inert prime. The comparison remains open. The original uncorrected product test uses G. Small disconnected unions test the full process and joint exponential gaps. Erdős #675 still requires control at prescribed offsets.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -92747,6 +92747,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof by thinning finite partitions of a simple subsequential limit. The probabilistic equivalence is independent of G.
 
+### ARITH-HEIMRATH-INERT-SHORT-INTERVALS
+
+[Short intervals at inert multiples of sums of two squares](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md)
+
+**Exact scope:** For any subset of the inert products pq in the two specified bands, or of p or 3p in the first band, write A for its reciprocal mass and s for Gaussian mean spacing. Counts of d times a represented cofactor on intervals h<=C s concentrate about h A/s in every fixed normalized moment whenever h A/s tends to infinity. The subset may vary arbitrarily with X.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Unconditional internal written proof of (1). The successive split prime tests use the marked sieve with split divisibility, two classical mean-value bounds and the fixed-modulus zero-free region. No pointwise pair asymptotic is used.
+
+### ARITH-HEIMRATH-CORRECTED-PRIME-COMPARISON
+
+[An unconditional third-moment comparison using one varying prime on each side](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md)
+
+**Exact scope:** At Gaussian mean spacing (10) and (11) give bounded reciprocal mass of exceptional inert labels relative to the actual window statistics. With g(z)=(z)_2+tau z, the difference between the split and inert averages is M3-tau^3+o(1) unconditionally. Equation (16) gives the same approximation in mean square on a common cofactor for matched split q and 3p with p inert. Vanishing of that difference remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The linear term cancels the second factorial moment. The split calculation and the small-union criterion use only the unconditional parts of the earlier prime note. Matching requires the modulus to be coprime to 3 in the one-prime version.
+
 ### ARITH-GENUS-THREE-COMPLETE-THREE-TORSION-FIELD
 
 [The maximal-three-rank example has a complete degree18 torsion field and field-growth classification](arithmetic/GENUS_THREE_THREE_TORSION_FIELD.md)
@@ -95189,6 +95217,7 @@ Tracked obligations from the catalogue:
 | EXT-HEIMRATH-GRAPH-LOGARITHMIC-DISPLACEMENT | claim | proved / partial | For every fixed C2, Definition 3.3 allows integer displacement k with 0<\|k\|<=(log x)^C2. Under the ideal norm, bank, coefficient and endpoint hypotheses, Theorem 3.5 and Corollary 3.11 are uniform in that k. The root returns to the integer position and the first endpoint in the corollary is mark-independent. | [arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf](arithmetic/sources/weighted-dilation-graphs-sep24-2026.pdf): Definition 3.3, Theorem 3.5, Corollary 3.11 and applicable Section 3 proof |
 | EXT-HEIMRATH-KIMMEL-KUPERBERG-CLUSTERS | claim | proved / partial | The q=1 specialization of the proof of Theorem 1 supplies, for each fixed number of bins M>=2 and sufficiently small fixed eta>0, at least a constant times X/sqrt(log X) distinct starting integers in (X,2X] with M sums of two squares within eta sqrt(log X)+O(1) forward, and with n+4 free of inert primes below X^xi for a fixed xi>0. The residue restriction and uniqueness of the tuple are retained. | [arithmetic/HEIMRATH_CORRELATION_BRIDGES.md](arithmetic/HEIMRATH_CORRELATION_BRIDGES.md): Positive occupancy at each fixed order; Kimmel–Kuperberg §2.4, (23), (24), (27), and (8)–(9) |
 | EXT-HEIMRATH-LOCAL-DENSITIES | claim | proved / partial | For primitive positive definite forms of each fixed negative discriminant d, the local value image for a genus, singleton masses and all translated intersections are determined at every prime by §§5–6, including p=2, all primes dividing d, and conductor primes. Prime-power truncation incurs absolute error at most k/p^alpha for odd p and 4k/2^alpha at 2; positive singleton masses at p\|2d are at least 1/6. | [arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md](arithmetic/HEIMRATH_POISSON_QUADRATIC_FORMS.md): Local densities at odd primes; Local densities at 2; Local regularity; Heimrath §§5–6 |
+| EXT-HEIMRATH-MR-POLYNOMIAL-MEAN-VALUES | claim | proved / partial | For bounded finite Dirichlet polynomials use (29) for ordinary mean values, Lemma 3.1 with the diagonal and neighbours within n/T, and Lemma 4.1 on one-spaced samples. The coefficients in these applications may be nonmultiplicative. | [arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf](arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf): Matomäki and Radziwiłł, (29), Lemma 3.1 and Lemma 4.1, printed pp. 17 and 20 |
 | EXT-HEIMRATH-MR-SHORT-INTERVALS | claim | proved / partial | Applications use the unconditional clauses of Theorem 1.5 for positive number-field norm-form values, and Theorem 1.9 for 1-bounded real multiplicative functions with fixed (alpha,X^theta)-nonvanishing and h=h0 H(f;X), 2<=h0<=X^theta, theta<=1/16. Zero-frequency specialization uses the almost-real-valued clause. | [arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf](arithmetic/sources/matomaki-radziwill-2007.04290v1.pdf): Theorem 1.5(i)–(ii), Definition 1.8 and Theorem 1.9, printed pp. 5, 7–8; proofs in §§11–13 |
 | EXT-HEIMRATH-PLAKSIN-GAUSSIAN-GAP-POWERS | claim | proved / partial | For increasing positive sums of two squares, sum of powers of gaps with starts <=X is O_gamma(X(log X)^((gamma-1)/2)) for each fixed 1<=gamma<2. Theorem 1 is used with the later correction. | [arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md](arithmetic/HEIMRATH_INVERSE_GAP_MOMENTS.md): Positive powers in orders of the Gaussian field, Plaksin Theorem 1 and correction |
 | EXT-HEIMRATH-POISSON-MECKE-SLIVNYAK | claim | proved / partial | The stationary Poisson process of intensity one obeys the Mecke formula, and its Palm version is obtained by adding a point at the origin. This identifies the Palm transition and gap-cell inversion limits. | [arithmetic/HEIMRATH_PALM_TRANSFER.md](arithmetic/HEIMRATH_PALM_TRANSFER.md): Joint Palm convergence and its converse; Last–Penrose Theorems 4.1 and 9.4 |
@@ -97512,6 +97541,7 @@ Tracked obligations from the catalogue:
 - **GAP-HEIMRATH-U2-ALL-GENERA** (mathematical; proved / discharged): For each fixed negative discriminant and genus, U(2) is absolute o(1) for rho_2(h;x)/rho^2-S_R(h), uniformly in distinct shifts in (0,C0 sqrt(log x)] for each fixed C0. The available proof uses G and classical estimates.
 - **GAP-HEIMRATH-AVERAGED-ALL-ORDERS** (mathematical; open): For every fixed d, genus, positive window length and fixed k>=2, the single span-weighted average in (7) tends to zero; only net signed cancellation is required.
 - **GAP-HEIMRATH-GAUSSIAN-THIRD-FACTORIAL** (mathematical; open): For each fixed tau>0 the average third falling factorial at the Gaussian mean spacing tends to tau^3. The existing all-centered triangular sum is sufficient and necessary with the lower moments already proved along the ZF and G route.
+- **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON** (mathematical; open): For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert. Use the reciprocal laws and any coupling satisfying (15), for fixed bands and D>3. It suffices to take R=1.
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON** (mathematical; open): For fixed bands 0<a<b0<c<e<1/8 and each fixed tau>0 prove (4) for g(z)=(z)_2 and U=(0,tau]. The distinguished site is omitted from both counts. The averages use weights proportional to 1/(pq) within each sign.
 - **GAP-HEIMRATH-GAUSSIAN-AVERAGED-ALL-ORDERS** (mathematical; open): For d=-4 and every fixed tau>0 and order k>=3 the signed mean-spacing window average of actual minus local k-point terms in (7) is o(1). Orders one and two are handled by the existing CK route.
 - **GOAL-HEIMRATH-GAUSSIAN-POISSON** (mathematical; open): For every fixed tau>0 the number of positive sums of two squares in a uniformly based mean-spacing window tends in law to Poisson(tau).
@@ -97697,6 +97727,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS — mathematical; open.** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT — mathematical; open.** [Under V_3, can the restricted family E_eta(X) in Corollary 5.5 be bounded by O(X^(1/2-lambda)) for some 0<eta<1/200 and lambda>0? This would give power savings for the full triple counts.](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md)
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON — mathematical; open.** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
+- **GAP-HEIMRATH-GAUSSIAN-SINGLE-PRIME-COMPARISON — mathematical; open.** [For each fixed tau>0 prove that the matched difference J_X(q,p) in (16) tends to zero in probability, with g(z)=(z)_2+tau z, q split and p inert.](arithmetic/HEIMRATH_INERT_SHORT_INTERVALS.md)
 
 ## Formal verification
 
