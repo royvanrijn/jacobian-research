@@ -6,15 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9777/9780 documents; 9614 explicit source declarations indexed. 3 coverage issues.
+**Inventory:** 9777/9777 documents; 9614 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- unmapped retained document: dixmier/dixmier-formal-lifting/KISELEV_INDEX_AND_LONG_FIBRES.md
-- unmapped retained document: dixmier/dixmier-formal-lifting/WEYL_INDEX_AND_CENTER_DEGREE.md
-- unmapped retained document: dixmier/dixmier-formal-lifting/check_kiselev_fibres.py
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
