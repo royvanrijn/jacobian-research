@@ -185,8 +185,8 @@ and LR1 force \(E=0\). The first-harmonic equality argument of
 then forces fixed centers and a tiling by the three sectors.
 [Isaksson–Mossel, Theorem 1.10](https://arxiv.org/abs/0903.3362)
 gives the balanced low-influence voting bound at every fixed rate
-in this interval with arbitrary additive error. LR2 leaves the
-larger-energy cases above .93 open.
+in this interval with arbitrary additive error. The [adaptive rounding proof](THREE_CELL_ADAPTIVE_ROUNDING.md)
+handles the larger energies through .932.
 
 ## Directed replay
 

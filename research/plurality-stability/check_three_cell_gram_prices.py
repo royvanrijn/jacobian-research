@@ -210,7 +210,12 @@ def check_knot(
     for slope, minimum in checks:
         least = 1 << 62
         for i, row in enumerate(residual):
-            if isinstance(slope, list):
+            if callable(slope):
+                charge = np.array(
+                    [fixed(x * tags[i] / h[i]) + 1 for x in slope(i)], dtype=np.int64
+                )
+                assert charge.shape == (K,) and charge.min() > 0
+            elif isinstance(slope, list):
                 assert len(slope) == K
                 charge = np.array(
                     [fixed(R(x) * tags[i] / h[i]) + 1 for x in slope], dtype=np.int64
@@ -226,7 +231,7 @@ def check_knot(
         print(
             n,
             "slope",
-            slope if not isinstance(slope, list) else "local",
+            slope if isinstance(slope, str) else "local",
             "reserve lower bound",
             least / (1 << 52) - 4 * 512 / (1 << 28),
             "index",
@@ -234,6 +239,7 @@ def check_knot(
             flush=True,
         )
         assert (least - 4 * 512 * UNIT) * 10000 > minimum * (1 << 52)
+    return tags, residual
 
 
 def allowances():

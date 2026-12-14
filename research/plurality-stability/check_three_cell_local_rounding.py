@@ -62,10 +62,11 @@ def projected(sq, tags, h, t, c, tab, D, er):
     return pert
 
 
-def large(n):
+def large(n, *, costs=None, path=None, minimum=30):
     ctx.prec = 384
     grid = mesh_width(128, 1100)
-    rounding(grid, n)
+    if costs is None:
+        rounding(grid, n)
     z = [R(t) / DEN for t in grid]
     tr = triples(grid)
     F, D = trig(z)
@@ -92,7 +93,7 @@ def large(n):
         lib = ct.CDLL(str(so))
         lib.corrections.argtypes = [ct.c_void_p] * 7
         lib.corrections.restype = ct.c_int
-        check_knot(
+        return check_knot(
             lib,
             n,
             z,
@@ -101,13 +102,18 @@ def large(n):
             D,
             grid=compact(False)[1],
             top_panel=14,
-            path=src.with_name(
+            path=path
+            or src.with_name(
                 "three_cell_reciprocal_widths_9280.xz"
                 if n == 9280
                 else "three_cell_local_rounding_9300.xz"
             ),
             checks=[
-                (".0113" if n == 9280 else [".00965"] * 128 + [".01075"] * 128, 30)
+                (
+                    costs
+                    or (".0113" if n == 9280 else [".00965"] * 128 + [".01075"] * 128),
+                    minimum,
+                )
             ],
             error_units=5 if n == 9280 else 2,
             max_charge=48,
