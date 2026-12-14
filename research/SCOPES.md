@@ -93485,6 +93485,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs.
 
+### ARITH-COLLATZ-SIX-STEPS
+
+[An exact six-step delay for smaller Collatz visitors](arithmetic/COLLATZ_SIX_STEPS.md)
+
+**Exact scope:** For n=44 mod 486, b=(2^n-13)/9, r>=3 and n>=9r+14, a signed affine maximum at -1 on the r-step continuation determines the deadline. At a maximum the first smaller visitor to T^h b arrives at h+6 for every 4<=h<=n+r and the binary test passes. Otherwise a smaller source arrives before n+r at the final endpoint.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used.
+
+### ARITH-COLLATZ-ZERO-EXTENSIONS
+
+[Arbitrary zero extensions with a strictly smaller ternary visitor](arithmetic/COLLATZ_SIX_STEPS.md)
+
+**Exact scope:** For every L>=0 and a>=4, infinitely many explicit integers pass the binary test through L+6 appended zeros. The six-step delay persists through that date, and another allowed clock a+6 at native date four gives a visitor of relative size below 4(2/3)^a. The congruences are imposed, not proved for general candidates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

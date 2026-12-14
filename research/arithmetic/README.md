@@ -2300,6 +2300,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Hausdorff dimension of infinite smaller-visitor paths | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
 | Zero runs and information across neighboring input blocks | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
 | Exact integer merger test for two bounded clocks | Internal result | proved | [Source](COLLATZ_MERGER_TREE.md) |
+| An exact six-step delay for smaller Collatz visitors | Internal result | proved | [Source](COLLATZ_SIX_STEPS.md) |
+| Arbitrary zero extensions with a strictly smaller ternary visitor | Internal result | proved | [Source](COLLATZ_SIX_STEPS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

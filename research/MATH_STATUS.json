@@ -130979,6 +130979,66 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite checker covers the binary and cut identities. Tree size uses Weaver 178, and the information and zero extension bounds also use Weaver 28 as external inputs."
+        },
+        {
+          "id": "ARITH-COLLATZ-SIX-STEPS",
+          "title": "An exact six-step delay for smaller Collatz visitors",
+          "scope": "For n=44 mod 486, b=(2^n-13)/9, r>=3 and n>=9r+14, a signed affine maximum at -1 on the r-step continuation determines the deadline. At a maximum the first smaller visitor to T^h b arrives at h+6 for every 4<=h<=n+r and the binary test passes. Otherwise a smaller source arrives before n+r at the final endpoint.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+              "sha256": "68febe4d74f3db8a5c400aab744298424bac38ad3dee237be4a0190fd893aff4",
+              "locator": "Theorem (exact delay)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_six_steps.py",
+              "sha256": "5b348e18d60f80ad73dd8615c3dde17f61166d3cabc29d9dcc220a0c8278e406",
+              "locator": "Direct inverse search, two signed outcomes and simultaneous powers of two and three"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_SIX_STEPS.md",
+          "checker": "arithmetic/verify_collatz_six_steps.py",
+          "artifact_hash": "sha256:5b348e18d60f80ad73dd8615c3dde17f61166d3cabc29d9dcc220a0c8278e406",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used."
+        },
+        {
+          "id": "ARITH-COLLATZ-ZERO-EXTENSIONS",
+          "title": "Arbitrary zero extensions with a strictly smaller ternary visitor",
+          "scope": "For every L>=0 and a>=4, infinitely many explicit integers pass the binary test through L+6 appended zeros. The six-step delay persists through that date, and another allowed clock a+6 at native date four gives a visitor of relative size below 4(2/3)^a. The congruences are imposed, not proved for general candidates.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+              "sha256": "68febe4d74f3db8a5c400aab744298424bac38ad3dee237be4a0190fd893aff4",
+              "locator": "Corollary (simultaneous arithmetic conditions)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_six_steps.py",
+              "sha256": "5b348e18d60f80ad73dd8615c3dde17f61166d3cabc29d9dcc220a0c8278e406",
+              "locator": "Direct inverse search, two signed outcomes and simultaneous powers of two and three"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_SIX_STEPS.md",
+          "checker": "arithmetic/verify_collatz_six_steps.py",
+          "artifact_hash": "sha256:5b348e18d60f80ad73dd8615c3dde17f61166d3cabc29d9dcc220a0c8278e406",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Checker tests the small example by inverse enumeration, one earlier signed collision and finite congruence cases. No external asymptotic estimates used."
         }
       ],
       "open_questions": [
@@ -652127,6 +652187,34 @@
           "locator": "FMP5"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SIX-STEPS",
+        "conclusion": "ARITH-COLLATZ-SIX-STEPS",
+        "premises": [
+          "ARITH-COLLATZ-MERGER-TEST"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+          "sha256": "68febe4d74f3db8a5c400aab744298424bac38ad3dee237be4a0190fd893aff4",
+          "locator": "Theorem (exact delay)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-ZERO-EXTENSIONS",
+        "conclusion": "ARITH-COLLATZ-ZERO-EXTENSIONS",
+        "premises": [
+          "ARITH-COLLATZ-SIX-STEPS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+          "sha256": "68febe4d74f3db8a5c400aab744298424bac38ad3dee237be4a0190fd893aff4",
+          "locator": "Corollary (simultaneous arithmetic conditions)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -750553,6 +750641,14 @@
               ],
               "locator": "Original deadline, corrected size and minimum on an escaping component",
               "role": "context"
+            },
+            {
+              "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+              "nodes": [
+                "ARITH-COLLATZ-SIX-STEPS"
+              ],
+              "locator": "Section 1, original deadline and one extra step for lifted inputs",
+              "role": "context"
             }
           ]
         },
@@ -750741,6 +750837,26 @@
                 "ARITH-COLLATZ-MERGER-INTEGER-TEST"
               ],
               "locator": "Cycle product estimates, context for comparison of two different trajectories",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-SIGNED-EXCURSIONS",
+          "title": "Unrestricted smaller-source survival on Collatz excursions with a free continuation",
+          "citation": "Lean Assurance Lab, rStation, paper 339, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/339"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+              "nodes": [
+                "ARITH-COLLATZ-SIX-STEPS"
+              ],
+              "locator": "Sections 1 to 3, signed comparison near the negative cycle of -17",
               "role": "context"
             }
           ]
@@ -1050825,6 +1050941,57 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks all 19 Gram slabs, the endpoint conversion, physical moments and the spectral example."
+        },
+        {
+          "path": "arithmetic/COLLATZ_SIX_STEPS.md",
+          "sha256": "68febe4d74f3db8a5c400aab744298424bac38ad3dee237be4a0190fd893aff4",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-SIX-STEPS",
+            "ARITH-COLLATZ-ZERO-EXTENSIONS"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-MERGER-TEST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (exact delay).** Take",
+              "kind": "theorem",
+              "line": 12,
+              "title": "Theorem (exact delay).** Take",
+              "nodes": [
+                "ARITH-COLLATZ-SIX-STEPS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (simultaneous arithmetic conditions).** For every \\(L\\ge0\\)",
+              "kind": "corollary",
+              "line": 179,
+              "title": "Corollary (simultaneous arithmetic conditions).** For every \\(L\\ge0\\)",
+              "nodes": [
+                "ARITH-COLLATZ-ZERO-EXTENSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Signed suffix comparison, exact visitor delay and simultaneous arithmetic construction."
+        },
+        {
+          "path": "arithmetic/verify_collatz_six_steps.py",
+          "sha256": "5b348e18d60f80ad73dd8615c3dde17f61166d3cabc29d9dcc220a0c8278e406",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-SIX-STEPS",
+            "ARITH-COLLATZ-ZERO-EXTENSIONS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Direct finite search for a smaller source, signed collision and simultaneous congruences."
         }
       ]
     },
