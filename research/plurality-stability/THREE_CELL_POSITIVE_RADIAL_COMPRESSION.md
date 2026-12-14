@@ -428,6 +428,86 @@ at most \(2/(1-.95)^2\) since
 to one. The chord cost is at most .000625, giving \(Y_r<-.007\).
 This proves (10).
 
+## A conditional price for full triples
+
+Consider a fixed knot. The following sufficient test can also
+be used directly with the uncompressed radial kernel, replacing
+sums by integrals when all prices are integrable. In this section
+\(x,y\) denote **centered width triples** rather than radii. Write
+\[
+ \begin{split}
+ C_{ij}(x,y)&=H_{K_{ij,r}}(b+x,b+y)
+       -H_{K_{ij,r}}(b+x,b)-H_{K_{ij,r}}(b,b+y),\\
+ D_i(x)&=-2\sum_j m_j H_{K_{ij,r}}(b+x,b).
+ \end{split}
+\]
+Then \(B_r=\sum_{ij}m_i m_j C_{ij}(x_i,x_j)-\sum_i m_iD_i(x_i)\).
+Choose vector prices \(\lambda_i(x)\) and directed scalar
+charges \(a_{ij}(x)\). It suffices to have
+\[
+ \begin{split}
+ 2C_{ij}(x,y)&\le a_{ij}(x)+a_{ji}(y)
+       +\lambda_i(x)\cdot y+\lambda_j(y)\cdot x,\\
+ \sum_j m_j a_{ij}(x)&\le D_i(x)-\eta h_i|x|^2
+ \end{split}                                                     \tag{12}
+\]
+for all pairs, including the self pairs, with any chosen \(h_i\ge0\).
+Multiply the first line by \(m_i m_j/2\) and sum. All the balance
+terms vanish by \(\sum m_i x_i=0\). Thus
+\(B_r\le-\eta\sum_i m_i h_i|x_i|^2\). Even \(\eta=0\) suffices
+for (3). For a diagonal pair it is enough to check \(y=x\).
+If using separate left and right charges on the diagonal, average
+them in the second line.
+
+A scalar implementation applies the first line separately to
+the three coordinates, with each price depending on just the
+corresponding width. It still sums the second line over a genuine
+triple. A stronger implementation sorts each triple and uses
+one vector price for the whole triple, with the charge depending
+on that same triple. Check all six relative permutations in the
+first line, permuting the vector prices with their triples. In a
+realization assign each triple a fixed ordering, breaking ties
+consistently at that node. This ensures that one and the same
+unsorted vector price is used in every balance term. The ordinary
+two-label product at one frequency cannot be assigned a different
+permutation from the higher-frequency products.
+
+### Numerical diagnostic at .92
+
+The [floating comparison](scan_three_cell_conditional_triple_prices.py)
+uses the same objective \(X+.006Q\) and tests the two price
+families on **small quadrature grids**. It does not evaluate the
+15,656-node problem. Use Gauss–Legendre nodes on \(0\le y\le3\)
+with weights multiplied by \(2y e^{-y^2}\), without renormalizing,
+\(h_i=\min(1,y_i)\), angular frequencies through 80 and all
+triples in multiples of \(1/k\). Use the Mehler angular Fourier
+coefficients from the scaled modified Bessel function. The
+subtracted linear terms cancel on each triple. Price even self
+pairs against all pairs of states, impose nonnegative charges,
+and take the zero state to have zero charge and price. The
+one-zero inequalities then follow from nonnegativity. In the
+scalar model this convention applies also to individual centered
+coordinates. The solver maximizes \(\eta\).
+
+| Radial nodes | \(k\) | Scalar margin | Full triple margin |
+| ---: | ---: | ---: | ---: |
+| 12 | 9 | .09636 | .11632 |
+| 12 | 12 | .08020 | .10678 |
+| 20 | 12 | .07978 | not run |
+| 20 | 18 | .07295 | not run |
+
+Both families give favorable numerical margins on the shared grids.
+The additional margin for full triples must be weighed against
+the larger number of states. Neither the quadrature errors nor
+the interpolation to real widths are controlled by this experiment.
+There is no certified LP optimum or continuum sign inference.
+The replay uses NumPy 1.26.4, SciPy 1.14.1 and Clarabel 0.11.1
+with solver tolerances \(10^{-7}\).
+
+~~~sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 scan_three_cell_conditional_triple_prices.py
+~~~
+
 ## Replay and remaining problem
 
 Run with assertions enabled from this directory using Python 3.12

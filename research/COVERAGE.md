@@ -6,7 +6,7 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9686/9686 documents; 9488 explicit source declarations indexed. Current mappings pass.
+**Inventory:** 9687/9687 documents; 9488 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
 
@@ -9159,6 +9159,7 @@ Generated navigation, tooling guides and immutable deposited archives are exclud
 | [plurality-stability/q_projection_cover_657_658.json](plurality-stability/q_projection_cover_657_658.json) | evidence | 0 | SRC-PIS-THREE-CELL-PROJECTED-MOMENT-DIRECTED-THROUGH-329-500, PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-329-500, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Retained projected-moment directed verification on [657/1000,329/500] with 73 leaves. The largest full norm bound is below 1.996733. |
 | [plurality-stability/replay_three_cell_b12_panel_witness.py](plurality-stability/replay_three_cell_b12_panel_witness.py) | evidence | 0 | PIS-THREE-CELL-PANEL-PROJECTION-RELATIVE-REPLACEMENT, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-DISTANT-COMPACT-CORE-COERCIVITY | Directed scalar checks or retained numerical finite panel model and witness. |
 | [plurality-stability/scan_three_cell_aligned_arc_objective.py](plurality-stability/scan_three_cell_aligned_arc_objective.py) | evidence | 0 | GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | Bounded floating-point multistart diagnostic of the actual aligned-arc objective. Numerical trials only. |
+| [plurality-stability/scan_three_cell_conditional_triple_prices.py](plurality-stability/scan_three_cell_conditional_triple_prices.py) | evidence | 0 |  | Numerical scalar and joint triple conditional price diagnostics for (12) at .92. The grids do not certify a continuum margin. |
 | [plurality-stability/scan_three_cell_diagonal_variance.py](plurality-stability/scan_three_cell_diagonal_variance.py) | evidence | 0 | GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Reproducible floating-point controls for the aligned-arc gain and balanced curvature. Numerical only. |
 | [plurality-stability/scan_three_cell_shared_first_mode.py](plurality-stability/scan_three_cell_shared_first_mode.py) | evidence | 0 | GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL | Four-rate numerical diagnostic with the exact common rank-one first-moment value and nonoverlapping EP2 residual; the analytic result does not depend on the scan. |
 | [plurality-stability/scan_three_cell_shifted_midpoint.py](plurality-stability/scan_three_cell_shifted_midpoint.py) | evidence | 0 | PIS-THREE-CELL-SHIFTED-POLAR-MIDPOINT-RESERVE, PIS-THREE-CELL-DIRECTED-SHIFTED-MIDPOINT-TRIAL-095, GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL, GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY | Angular caps, linked radial powers and finite products (MP1)–(MP3). |

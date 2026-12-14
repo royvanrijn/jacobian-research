@@ -376120,13 +376120,13 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-            "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+            "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
             "locator": "PRC1–PRC3 compress all harmonics through .92 and .95, characterize the shared width domain and exclude a neighborhood of the DO5 obstruction. The universal price remains open."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Bound the positive radial compression price PRC1 (3) using the common domain and energy in PRC2, first at .92 for SH2 row 16 and then at the remaining knots. Condition pair prices on the shared support inequalities (8). At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (asin(.0001),2 asin(.0001)]. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. On (.90365,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Exclude the 16 SH2 alternatives using shared radial and angular projections of one width law as in SH5. SH3–SH4 rule out blanket prefix bounds and separated scalar tests. Optimize over the nonzero moment V of FMP2 with the FMP1 variances, the JAM4 odd weights and the FMP4 antipodal bound on the same widths. Build joint prices at the later endpoint and use the JAM1 common Gram at both rates with a shared box and an adaptive schedule for the inner interval. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on asin(.0001) < theta < acos(.9035). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Bound the positive radial compression price PRC1 (3) using the common domain and energy in PRC2, first at .92 for SH2 row 16 and then at the remaining knots. Certify scalar or vector prices in (12) with continuum error control, using (8) if needed. At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (asin(.0001),2 asin(.0001)]. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. On (.90365,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Exclude the 16 SH2 alternatives using shared radial and angular projections of one width law as in SH5. SH3–SH4 rule out blanket prefix bounds and separated scalar tests. Optimize over the nonzero moment V of FMP2 with the FMP1 variances, the JAM4 odd weights and the FMP4 antipodal bound on the same widths. Build joint prices at the later endpoint and use the JAM1 common Gram at both rates with a shared box and an adaptive schedule for the inner interval. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on asin(.0001) < theta < acos(.9035). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -382525,11 +382525,11 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-            "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+            "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
             "locator": "PRC1–PRC3 compress all harmonics through .92 and .95, characterize the shared width domain and exclude a neighborhood of the DO5 obstruction. The universal price remains open."
           }
         ],
-        "next_action": "Bound the positive radial compression price PRC1 (3) using the common domain and energy in PRC2, first at .92 for SH2 row 16 and then at the remaining knots. Condition pair prices on the shared support inequalities (8). At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (asin(.0001),2 asin(.0001)]. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Seek a separating line at a worst witness. In the separated class use AE1–AE3 to exclude the paired even extrema at the junction height, then prove rigidity of the reflected graph. On (.90365,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Exclude the 16 SH2 alternatives using shared radial and angular projections of one width law as in SH5. SH3–SH4 rule out blanket prefix bounds and separated scalar tests. Optimize over the nonzero moment V of FMP2 with the FMP1 variances, the JAM4 odd weights and the FMP4 antipodal bound on the same widths. Build joint prices at the later endpoint and use the JAM1 common Gram at both rates with a shared box and an adaptive schedule for the inner interval. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on asin(.0001) < theta < acos(.9035). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
+        "next_action": "Bound the positive radial compression price PRC1 (3) using the common domain and energy in PRC2, first at .92 for SH2 row 16 and then at the remaining knots. Certify scalar or vector prices in (12) with continuum error control, using (8) if needed. At a rightmost failure in the middle interval, obtain a genuine junction within .00007 of zero isolated in the radius-21 disk as in FR2, or treat distant and multiple junctions. Control spread on cuts of the EM4 cover and cycles with additional exits beyond ST1–ST6, bridge long gaps using SJ4 or prove a value bound on (asin(.0001),2 asin(.0001)]. For .0001<h<=.008 force a central adjusted tie and exclude trapped sectors with first Hermite deficit >10^-10. By TVP1 it suffices to continue each of its three label traces to the cut after separating contacts. Seek a separating line at a worst witness. In the separated class use AE1–AE3 to exclude the paired even extrema at the junction height, then prove rigidity of the reflected graph. On (.90365,.920] restrict to b1>.001, y<.115 (y<.105 when x<=.115) and the SB92 cone. Exclude the 16 SH2 alternatives using shared radial and angular projections of one width law as in SH5. SH3–SH4 rule out blanket prefix bounds and separated scalar tests. Optimize over the nonzero moment V of FMP2 with the FMP1 variances, the JAM4 odd weights and the FMP4 antipodal bound on the same widths. Build joint prices at the later endpoint and use the JAM1 common Gram at both rates with a shared box and an adaptive schedule for the inner interval. Retain the width energy when bounding the integrated curvature cost and stop at earlier negative knots as in MS2. Alternatively exclude the common minimum-ratio witness on asin(.0001) < theta < acos(.9035). Use SW1 to move the reference with the junction and SW10 to control the exterior. Bound the signed remainder SW9 for core and off-cone changes in at least one swept-mass frame. For |p|<=.1, SW14 reduces the problem to the inner integral and interactions with the exceptional set after paying for all three spectator sets. Use ILC1–ILC8 on these same changes. Connectivity after enlargement still permits components separated by small gaps. Use UC1 and UC4 to control central multiplicity. Establish entry of an actual junction into this region or exclude the branch with no such junction. Use SX13–SX14 on actual walls and SX9–SX12 on finite ordinary scalar words with all switches in (-5,5). SX7–SX9 supply degree entry for 0<sqrt(1-r^2)<=1/2500. Control additional interfaces outside the UC1 disk. Apply JA1 to short connections farther out. The BR5 doubled-angle comparison is an alternative."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -422824,7 +422824,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-            "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+            "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
             "locator": "PRC1"
           },
           {
@@ -422861,7 +422861,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-            "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+            "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
             "locator": "PRC2 support, energy and finite cuts"
           }
         ]
@@ -422913,7 +422913,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-            "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+            "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
             "locator": "PRC3"
           },
           {
@@ -663062,7 +663062,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-          "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+          "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
           "locator": "PRC1"
         },
         "dependency_coverage": "partial"
@@ -663076,7 +663076,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-          "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+          "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
           "locator": "PRC2"
         },
         "dependency_coverage": "partial"
@@ -663093,7 +663093,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-          "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+          "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
           "locator": "PRC3"
         },
         "dependency_coverage": "partial"
@@ -1065723,7 +1065723,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_POSITIVE_RADIAL_COMPRESSION.md",
-          "sha256": "3885d8c7e983d6b9a7545c0342777a35277970462a0df64b9247f74fb62f617c",
+          "sha256": "3851355887733b1e5b977f3442d1eb9a154116d765420898618871e28caead7f",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-POSITIVE-RADIAL-COMPRESSION",
@@ -1065768,6 +1065768,19 @@
           "gaps": [],
           "statements": [],
           "explanation": "Checks positivity hypotheses, truncation choices, transfer and interpolation allowances, and the polar 48-shell benchmark."
+        },
+        {
+          "path": "plurality-stability/scan_three_cell_conditional_triple_prices.py",
+          "sha256": "f1c4af86daf00fbd3cdae3d7a1f72d21d0481e278c965bbb43544a6b35dedd26",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "PIS-THREE-CELL-POSITIVE-RADIAL-COMPRESSION",
+            "PIS-THREE-CELL-SHARED-RADIAL-WIDTH-DOMAIN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Numerical scalar and joint triple conditional price diagnostics for (12) at .92. The grids do not certify a continuum margin."
         }
       ]
     },
