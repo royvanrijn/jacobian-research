@@ -137674,6 +137674,91 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-ORDER-REGISTER-HEIGHT",
+          "title": "Height lower bound for separate order registers",
+          "scope": "For an arbitrary mask with explicit order legs and local vector or full rank two-row decorations, geometric marginal types give a lower bound for adelic excess by averaged vector or half minor heights, up to 3λ log(2)/4 per matrix input. Matrix rows may be distant. Uses the imported adelic comparison theorem.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "locator": "An arithmetic lower bound from marginal types"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+              "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+              "locator": "Local order register extraction and pairing spans"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+          "artifact_hash": "sha256:abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "evidence": [],
+          "proof_type": "An arithmetic lower bound from marginal types",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-ORDER-WINDOW-SPAN",
+          "title": "Uniform span of short horizontal coefficient windows",
+          "scope": "On a rational base one fixed rational frame per factor ensures full span in bounded consecutive blocks, including the integral or scaled ranges at large good split primes in a dyadic window.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "locator": "Short windows on a rational base"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Short windows on a rational base",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument."
+        },
+        {
+          "id": "CM-RM-ORDER-CONTRACTION-LOSS",
+          "title": "Contraction loss for dyadic horizontal tensors",
+          "scope": "With separate orders and exact sum, the geometric price grows with the common-label rate. In the rational frames the finite comparison gap of the unmodified box at interior primes is bounded by a constant times that rate. A growing two-site distance detects a logarithmic difference but the row heights already imply the product inequality.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+              "locator": "The exact mask, two-sided cost of removing the orders and growing distance"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+              "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+              "locator": "Local order register extraction and pairing spans"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+          "artifact_hash": "sha256:abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "evidence": [],
+          "proof_type": "The exact mask, two-sided cost of removing the orders and growing distance",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
         }
       ],
       "open_questions": [
@@ -137774,7 +137859,7 @@
         "A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.",
         "In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.",
         "For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.",
-        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. The full-jet projection obstruction is separate. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
+        "Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in suitable rational frames. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed."
       ],
       "gap_ids": [
         "FORMAL-BINARY-GVC-COMPLETE",
@@ -322803,7 +322888,7 @@
       {
         "id": "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
         "title": "Ordinarity with three balanced pairs and no additional symmetry",
-        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields.",
+        "scope": "Determine whether one failed pair occurs with density zero for a fixed variety with three independent balanced projective factors, in particular on the real-cubic split identity class. Cofactor bounds and short returns restrict low-growth subloci. The varying quadratic norm and genus-character laws constrain Frobenius cofactors. The exact Hodge tensor denominator identity reformulates the density question. The trace-dual criterion reduces split ordinarity to specific moving Fourier sums of frequency p^(1/6); the matching one-failure lattice spacing is sharp, and the requisite cancellation for fixed systems remains open. The thin-set sieve excludes fixed algebraic restrictions on those traces and cofactors, but the set of local candidates is itself nonthin. Passing to abelian tensor realizations after adjoining potentially toric auxiliary systems adds only copies of the original non-CM variety and CM factors. Sub-Weil cofactor ranges have relative density zero over totally real bases by pairwise Sato–Tate. The remaining split diagonal includes the interior where both cofactors have full Weil order. Residue-prime division-field ramification detects the failed type exactly, and split one-failure places of local residue degree at most p^θ for θ<1/6 are density zero. The growing residue-degree range remains open. The higher torsion levels have identical projective line discriminants for a nonordinary factor and an ordinary factor with wild mod-p image. Growingly small cofactor order, and small torsion residue degree jointly with small ordinary residue ratio order, give further density-zero subloci. The split primes with large orders remain open. Finite-field realizability persists uniformly with simultaneously large residue orders, in shrinking trace boxes and with growing auxiliary congruences. A positive-proportion one-failure locus would supply growing disjoint augmented Frobenius-field families. The adjoint projective trace bound proves potential ordinarity with at most two active labels per rational A1 factor. Its split cubic specialization still permits one failure. Narrow moving cofactor profiles have density zero, including fixed-width strips at the full Weil scale. The density of the unrestricted one-failure locus is still unknown. The full-jet comparison has a fixed projection obstruction. Conjugate line ranks lower the sufficient disk threshold to A>2−(3D−1)/(2s). Cusp omission excludes this threshold in genus zero, even with a finite-place gap. Together with the positive-genus primitive bound this rules out the disk criterion in all genera. Moving lists of up to X^δ discriminant classes for δ<1/13 are sparse. A positive failure proportion forces polynomially many independent degree-32 augmented fields. Separate orders escape fixed projection. On a rational base the full dyadic box loses the same leading geometric term for either reduction type at bounded placements. A growing two-site test is paid for by row heights.",
         "kind": "gap",
         "status": "open",
         "topic": "foundations",
@@ -322969,10 +323054,15 @@
             "path": "foundations/extended-geometry/CM_NEWTON_CUSP_OMISSION.md",
             "sha256": "e8e7efd1af690f9c0b49908a9629efbae15aeb71656d1a92225e0f697bd44f55",
             "locator": "Cusp omission and uniform score obstruction"
+          },
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+            "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+            "locator": "Marginal heights and finite contraction loss"
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors."
+        "next_action": "For a fixed exact real-cubic system on the split identity class, prove cancellation for each fixed harmonic of the balanced trace-dual character at actual frequency of order p^(1/6), or an equivalent fixed-variety estimate. Keep the one-failure bulk where both cofactors have full Weil order. Any further analytic transfer needs an estimate outside the obstructed disk score, for example an arithmetic bound directly on projected coefficient minors. For separated orders test constraints on projective directions with distant single coefficients beyond the row and full-rank window bounds."
       },
       {
         "id": "EXT-CM-NEWTON-OORT-INTEGRAL-VERTICES",
@@ -407854,6 +407944,23 @@
             "path": "plurality-stability/THREE_CELL_BALANCED_SHORT_LENS_CLUSTER_OBSTRUCTION.md",
             "sha256": "9975701633dbcd8fa10a2cabab471e53552dbd909129c9be9988c0a5a5c237c6",
             "locator": "Small-window obstruction"
+          }
+        ]
+      },
+      {
+        "id": "EXT-CM-OAI-ADELIC-COMPARISON",
+        "title": "Adelic comparison for placed tensors",
+        "scope": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, Theorem A.1. On the Euclidean plane the additive geometric and local functionals satisfy the stated direct sum, local operation, transport, norm and product inequalities over a totally imaginary number field. Imported theorem without local formal replay.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+            "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+            "locator": "The exact mask and its contraction, Theorem A.1"
           }
         ]
       }
@@ -642652,6 +642759,50 @@
           "locator": "CF4, normalized rows and simultaneous directions"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-CM-RM-ORDER-REGISTER-HEIGHT",
+        "conclusion": "CM-RM-ORDER-REGISTER-HEIGHT",
+        "premises": [
+          "EXT-CM-OAI-ADELIC-COMPARISON"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "locator": "An arithmetic lower bound from marginal types"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-ORDER-WINDOW-SPAN",
+        "conclusion": "CM-RM-ORDER-WINDOW-SPAN",
+        "premises": [
+          "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "locator": "Short windows on a rational base"
+        }
+      },
+      {
+        "id": "DERIVE-CM-RM-ORDER-CONTRACTION-LOSS",
+        "conclusion": "CM-RM-ORDER-CONTRACTION-LOSS",
+        "premises": [
+          "CM-RM-ORDER-WINDOW-SPAN",
+          "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+          "EXT-CM-OAI-ADELIC-COMPARISON"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "locator": "The exact mask, two-sided cost of removing the orders and growing distance"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -739859,6 +740010,16 @@
               ],
               "locator": "Theorems G.12 and H.1",
               "role": "context"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "nodes": [
+                "EXT-CM-OAI-ADELIC-COMPARISON",
+                "CM-RM-ORDER-REGISTER-HEIGHT",
+                "CM-RM-ORDER-CONTRACTION-LOSS"
+              ],
+              "locator": "Theorem A.1, geometric and local price axioms",
+              "role": "mathematical_input"
             }
           ]
         },
@@ -739878,6 +740039,14 @@
                 "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION"
               ],
               "locator": "Two-error comparison",
+              "role": "context"
+            },
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "nodes": [
+                "CM-RM-ORDER-CONTRACTION-LOSS"
+              ],
+              "locator": "Section 1.1, copying a shared index",
               "role": "context"
             }
           ]
@@ -740182,6 +740351,26 @@
           "title_status": "source_title",
           "verification": "source_read",
           "verification_basis": "Inspected the genus-one construction in (1.2) and (1.3) and the divisibility condition before Table 1. These comparisons supply no counting bound."
+        },
+        {
+          "id": "REF-CM-NINE-FOURTHS",
+          "title": "The matrix multiplication exponent is nine fourths",
+          "citation": "OpenAI, revision 0a7d702ba75db81ba09de7600adeefcd637588c1, §§1.3, 3, Lemma 9.1 and Corollary 11.1.",
+          "urls": [
+            "https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+              "nodes": [
+                "CM-RM-ORDER-CONTRACTION-LOSS"
+              ],
+              "locator": "Spectral prices, polynomial multiplication and the maximizing three-site placement",
+              "role": "mathematical_input"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1037251,6 +1037440,73 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar comparisons for the six window rows and two branch tests."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_ORDER_REGISTERS.md",
+          "sha256": "35bdc5f565c5aadcc5787ffe72815ca42165c4b9d1cc964f057ef494810f6944",
+          "role": "proof",
+          "claims": [
+            "CM-RM-ORDER-REGISTER-HEIGHT",
+            "CM-RM-ORDER-WINDOW-SPAN",
+            "CM-RM-ORDER-CONTRACTION-LOSS"
+          ],
+          "dependencies": [
+            "EXT-CM-OAI-ADELIC-COMPARISON",
+            "CM-RM-SPLIT-HODGE-VECTOR-EXACT-DENOMINATOR-STAIRCASE",
+            "CM-RM-FULL-JET-PROJECTION-OBSTRUCTION",
+            "CM-RM-PROJECTIVE-CUSP-OMISSION"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (height of separated orders).** For fixed placement there",
+              "kind": "theorem",
+              "line": 92,
+              "title": "Theorem (height of separated orders).** For fixed placement there",
+              "nodes": [
+                "CM-RM-ORDER-REGISTER-HEIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (uniform span).** After a fixed rational change of frame,",
+              "kind": "lemma",
+              "line": 193,
+              "title": "Lemma (uniform span).** After a fixed rational change of frame,",
+              "nodes": [
+                "CM-RM-ORDER-WINDOW-SPAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (two-sided cost of removing the orders).** For every",
+              "kind": "proposition",
+              "line": 281,
+              "title": "Proposition (two-sided cost of removing the orders).** For every",
+              "nodes": [
+                "CM-RM-ORDER-CONTRACTION-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Marginal heights, rational window span and dyadic contraction losses."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_order_registers.py",
+          "sha256": "abbafcef49399ddddeb091c80eb80f8fef12d9247ec2a205b179235be4a788e6",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-ORDER-REGISTER-HEIGHT",
+            "CM-RM-ORDER-CONTRACTION-LOSS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite pairing and synthetic local array regression only."
         }
       ]
     },

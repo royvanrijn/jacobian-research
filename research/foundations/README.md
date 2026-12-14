@@ -233,6 +233,9 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | A horizontal pure power forces a constant special isogeny class | Internal result | proved | [Source](extended-geometry/CM_NEWTON_CUSP_OMISSION.md) |
 | A continued genus-zero projective Hodge line omits every cusp | Internal result | proved | [Source](extended-geometry/CM_NEWTON_CUSP_OMISSION.md) |
 | The rank-corrected analytic disk score is insufficient in every genus | Internal result | proved | [Source](extended-geometry/CM_NEWTON_CUSP_OMISSION.md) |
+| Height lower bound for separate order registers | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
+| Uniform span of short horizontal coefficient windows | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
+| Contraction loss for dyadic horizontal tensors | Internal result | proved | [Source](extended-geometry/CM_NEWTON_ORDER_REGISTERS.md) |
 
 **Computed obligations:** 16 unresolved; 5 resolved within their exact scope.
 
@@ -268,7 +271,7 @@ Scope limits:
 - A deck normalizer can link the selected Hasse–Witt line to every mixed primitive pair. The degree-nine, movable degree-seven and single-orbit degree-eleven and degree-twenty-one leading faces and their positive powers have infinitely many nonzero moments with arbitrary lower sphere degrees.
 - In the doubled-Keller Schur construction an explicit source isomorphism transfers the entire map and all fibres for each choice of parameters. The version with k pivots requires joint affine dependence on the k source coordinates.
 - For the fixed opposite-root conductor-18 top with degree-(5,1) lower support and three correction columns, fourteen shifts are necessary and sufficient for uniform formal coherent detection. For a known phase in that family, the fourteen-row marker matrix has rank five for nonzero B and rank two for B=0. On the separate fixed-boundary stratum all-order detection allows six correction columns.
-- Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. The full-jet projection obstruction is separate. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
+- Split cubic ordinarity remains open. Conjugate line ranks improve the disk threshold. The threshold is unattainable in every genus by abelian integrals and cusp omission, even in the presence of a strict projective radius gap. Separate orders escape fixed projection, but the dyadic box has bounded local comparison gaps at bounded placements in suitable rational frames. The moving squareclass sieves use the imported Dedekind ERH theorem. No local verification of that external formal development is claimed.
 
 Tracked obligations (computed states):
 
