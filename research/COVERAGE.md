@@ -6,13 +6,9 @@ This index maps the retained current research and paper sources to graph stateme
 
 Generated navigation, tooling guides and immutable deposited archives are excluded from this current-source inventory. Archived publication integrity is checked separately.
 
-**Inventory:** 9751/9751 documents; 9581 explicit source declarations indexed. 1 coverage issues.
+**Inventory:** 9751/9751 documents; 9581 explicit source declarations indexed. Current mappings pass.
 
 [Dependency graph](DEPENDENCIES.md) · [Exact scopes](SCOPES.md) · [Maintenance guide](DEPENDENCY_GUIDE.md)
-
-## Coverage issues
-
-- changed coverage source: plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md
 
 | Source | Role | Statements | Mapped claims / gaps | Assessment |
 |---|---|---|---|---|
