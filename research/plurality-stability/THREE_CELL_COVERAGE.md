@@ -421,6 +421,21 @@ overlapping covering disks on the path have index gap at
 most six. Thin multiple traces inside the cover and larger
 gaps between groups remain possible.
 
+[ST1–ST6](THREE_CELL_SIGNED_TRACE_CHAINS.md) bound the
+integrated inverse spans of returning interfaces. For
+\(0<h\le .008\) in the same disk, count ordinary connectors
+by arclength and passages with two exits by chord length.
+A chain extending \(25b\) each way from an attachment needs
+a passage of diameter greater than \(.01b\), and its sum of
+squared passage diameters exceeds \((.054b)^2\). The interior
+of a passage may branch arbitrarily. Every compact jump
+component encloses more than \(2.23b^2\) and cannot be a closed
+chain of such passages of diameter at most \(.01b\). The
+same comparison forces a connected core of diameter at most
+\(.002b\) to be one trivalent vertex when all exits continue
+disjointly for \(25b\) through passages of diameter at most
+\(.00025b\). Cycles with shorter continuations remain open.
+
 ## The .920 checkpoint
 
 Dimension reduction applies to the actual maximizers. Use the same
