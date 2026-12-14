@@ -1633,6 +1633,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-IMAGINARY-DIHEDRAL-FIFTH-POWER-KERNELS | conditional | Field exponent up to epsilon, degree 250 | Imaginary resolvent, order-125 abelian kernel, arbitrary relative ramification | upper: 22/1625 | Pagano, The average 5-torsion in class groups of imaginary quadratic fields (3 Dec 2026), Theorem 1.1 |
 | ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST | conditional | Field exponent up to epsilon, degree 25 | TD1, ell=5, imaginary resolvents, fixed squarefree twist t>1 | upper: 35/312 | Pagano, The average 5-torsion in class groups of imaginary quadratic fields (3 Dec 2026), Theorem 1.1 |
 | ARITH-TWISTED-DIHEDRAL-IMAGINARY-LINEAR-FIRST | conditional | Field exponent up to epsilon, degree 100 | TD1, ell=5, imaginary resolvents, fixed squarefree twist t>1 | upper: 7/260 | Pagano, The average 5-torsion in class groups of imaginary quadratic fields (3 Dec 2026), Theorem 1.1 |
+| HBFT-ASSIGNED-OCCUPIED-LINES-ALL-CAPS | proved | Assigned occupied lines plus degenerate points | Fixed positive coefficient pair and q>=2 with q^3 dividing n, arbitrary caps | upper: O_epsilon(n^epsilon) |  |
+| HBFT-ASSIGNED-OCCUPIED-LINES-CRITICAL | proved | Assigned occupied lines plus degenerate points | Fixed positive coefficient pair and q>=2 with q^3 dividing n, the caps of Section 5 without (18) | upper: O(1) |  |
 
 ## Comparable improvements
 

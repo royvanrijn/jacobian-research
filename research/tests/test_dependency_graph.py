@@ -59,6 +59,27 @@ class DependencyGraphTests(unittest.TestCase):
     def graph(self):
         return DependencyGraph(self.data, self.root, self.repository)
 
+    def test_one_hypothesis_matches_simulation_with_joint_premises_and_blocked_routes(self):
+        for key in ("A", "B", "C", "D", "E", "F"):
+            self.node(key, status="open", kind="gap")
+        self.node("INPUT", assumptions=["H"])
+        self.rule("step", ["A", "INPUT"], "CLAIM")
+        self.rule("via-claim", ["CLAIM"], "B")
+        self.rule("needs-more", ["A", "C"], "D")
+        self.rule("pending", ["A"], "E", status="unverified")
+        self.rule("withdrawn", ["A"], "F", source="second-step")
+        (self.root / "second-step.md").write_text("Changed evidence")
+        graph = self.graph()
+        evaluation = graph.evaluate()
+        effects = graph.single_hypothesis_effects(evaluation, graph.endpoint_inventory(evaluation))
+        self.assertEqual(effects[0], {"hypothesis": "A", "additional_conditional_endpoints": ["B"]})
+        for row in effects:
+            key = row["hypothesis"]
+            simulated = graph.evaluate({key: "proved"})
+            expected = sorted(i for i, n in simulated.items() if i != key and n["kind"] == "gap"
+                              and evaluation[i]["state"] == "open" and n["state"] == "conditional")
+            self.assertEqual(row["additional_conditional_endpoints"], expected)
+
     def test_raw_closure_checks_both_assumed_and_unconditional_routes(self):
         self.node("A")
         self.node("B", assumptions=["H"])

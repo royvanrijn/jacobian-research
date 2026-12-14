@@ -1,6 +1,9 @@
 # Fixed-target line bounds and square-full sums at seventh powers
 
-For a prescribed positive integer target, the line method below gives a coefficient-uniform cube-divisor bound. After gcd normalization it proves r(M^7)<<M^(2+epsilon) for every positive integer M, including noncoprime square-full summands. The unrestricted all-target improvement remains open.
+For a prescribed positive integer target, the line method below gives a coefficient-uniform cube-divisor bound. After gcd normalization it proves r(M^7)<<M^(2+epsilon) for every positive integer M, including noncoprime square-full summands. The [joint radical argument](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles)
+separately gives a subpower bound at every target, including
+\(r(M^7)\ll_\varepsilon M^\varepsilon\) by using exponent
+\(\varepsilon/7\). The methods below retain their own inputs.
 
 ## 1. Setup and conclusions
 
@@ -37,7 +40,7 @@ This counts representations, before choosing a graph edge representative. It app
 
 Theorem 2 is a restricted-target result. It does not prove the full critical rectangular cycle bound, a bound for all normalized targets, or an unrestricted improvement of the prescribed-sum exponent 3/10.
 
-The remaining fixed-target transfer issue is made precise in Sections 6--7. Heath-Brown DOES prove a lattice-frequency theorem, Lemma 6.5. Its auxiliary generator quotient is variable even when n is fixed. An explicit minimal-basis example below disproves replacing that quotient by the fixed target quotient.
+The fixed-target transfer issue for the line method alone is made precise in Sections 6--7. Heath-Brown DOES prove a lattice-frequency theorem, Lemma 6.5. Its auxiliary generator quotient is variable even when n is fixed. An explicit minimal-basis example below disproves replacing that quotient by the fixed target quotient.
 
 ## 2. A coefficient-uniform fixed-level lemma
 
@@ -272,9 +275,9 @@ Their r in (20) is one. Neither generator quotient is the actual target quotient
 
 This example does not claim that a particular implementation of the finite covering algorithm selects precisely M. It disproves the purported inference from all the retained lattice/congruence properties, an actual level-n point, and successive-minimum normalization to a fixed generator value. A theorem about the algorithm's special selection would need an additional proved property.
 
-## 7. One explicit missing transfer lemma
+## 7. Assigned occupied lines at a fixed target
 
-The fixed-level gain in Lemma1 removes the need for a square-sieve factor on each rational line. What is still missing for a general fixed target is an economical bound for the number of OCCUPIED lines produced by the congruence construction, retaining the target condition.
+The fixed-level gain in Lemma1 removes the need for a square-sieve factor on each rational line. A proof using the line method alone would still need an economical bound for the number of OCCUPIED lines produced by the congruence construction, retaining the target condition.
 
 More precisely, fix q, the coefficients, the four shaped caps, and one finite line/lattice cover built as in Section3. For each (q,kappa) let L_n(q,kappa) be the subcollection containing at least one positive primitive point of (1). Assign a point to just one covering line if needed; do not count a point once per possible cover. The missing fixed-target frequency input is, for example,
 \[
@@ -291,7 +294,18 @@ Outside that interval the existing unconditional cover only supplies
 \]
 For q=n^{1/3}, its unavoidable displayed baseline q is n^{1/3}, larger than n^{5/17} by n^{2/51}. For targets with no nontrivial cube divisor, the only such q is one; the congruence construction has no q^3 leverage and the scale V^{2/3} is much too large. A treatment of arbitrary targets therefore also needs a different source of modulus if this route is to be used.
 
-The statement (FT) is an unresolved frequency input, not a claimed bound. As an unweighted occupied-cover count it is close to a reformulation of the original point frequency, because each occupied line contributes only n^epsilon actual points. Its potential arithmetic content must come from new control on its basis/quotient distribution, not from merely renaming points as lines.
+For the assigned version of (FT), the [fixed-coefficient bound](ERDOS_943_TRUNCATED_VOJTA.md#actual-kernel-graphs-and-six-cycles)
+gives \(O_\varepsilon(n^\varepsilon)\) for any caps. Indeed each
+point determines the unique unit \(\kappa=-ab/(cd)\bmod q\) by
+Section 3. Assign it either to one line in the cover or to the
+degenerate part, counting a degenerate point only once. Each counted
+line then has a different assigned point. Thus the left side is at
+most \(Z(n)\). With the caps in Section 5 the two root and two
+kernel products are exactly bounded as in the critical rectangle,
+so the shared radical estimate in dimension seven gives even
+\(O(1)\), with no range restriction (18). This controls occupied
+objects after assignment. It leaves the number of unassigned
+incidences and the distribution of generator quotients unrestricted.
 
 In particular, the natural attempt to apply Lemma6.5 while replacing f in (20) by18n/q^3 is invalid by (21). A valid refinement would have to count the joint incidence
 \[
@@ -309,7 +323,7 @@ Heath-Brown, *Counting Square-full Solutions to x+y=z*, arXiv2601.07817v1:
 https://arxiv.org/abs/2601.07817v1 .
 The exact mathematical inputs are Theorem1.3, the coefficient-uniform primitive signed diagonal-cubic bound, and Lemma2.8, the projective lattice-slicing theorem. The dual determinant and rational-line extraction follow the proof of Lemma4.2, printed pp20--22, retaining its first plus-one bound before the critical-range simplification. The forward lifting formulas of Lemma4.1 are derived directly in Section3 for every integer q. Its converse, the squarefree-q quadratic refinements, and the square-value estimate of Lemma6.1 are not needed.
 
-The discussion of the unresolved frequency step refers precisely to Lemmas6.2--6.5, printed pp27--30: generator values vary, and two-generator frequency is a separate argument from counting values on one line. The global triple-count theorem is not imported as a fixed-target estimate.
+The discussion of the independent generator-frequency step refers precisely to Lemmas6.2--6.5, printed pp27--30: generator values vary, and two-generator frequency is a separate argument from counting values on one line. The global triple-count theorem is not imported as a fixed-target estimate.
 
 Evertse, *Upper bounds for the numbers of solutions of certain Diophantine equations*, Seminaire de Theorie des Nombres, Paris1983--84, Birkhauser1985, pp71--90:
 https://ir.cwi.nl/pub/2463/2463D.pdf .

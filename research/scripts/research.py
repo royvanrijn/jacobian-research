@@ -908,6 +908,7 @@ def main() -> None:
             stale = graph.stale_evidence(evaluated)
             endpoints = graph.endpoint_inventory(evaluated)
             report = {"changed_evidence": stale,
+                      "single_hypothesis_effects": graph.single_hypothesis_effects(evaluated, endpoints),
                       "unlisted_unresolved_endpoints": [
                           row["id"] for row in endpoints
                           if row["disposition"] == "unresolved" and not row["listed_in_topics"]],
@@ -933,7 +934,14 @@ def main() -> None:
                 print(json.dumps(report, indent=2, ensure_ascii=False))
             else:
                 for key, items in report.items():
-                    print(key.replace("_", " ") + ": " + str(len(items)))
+                    if key == "single_hypothesis_effects":
+                        print(f"Tested {len(items)} open mathematical hypotheses individually.")
+                        for item in items[:5]:
+                            count = len(item["additional_conditional_endpoints"])
+                            if count:
+                                print(f"  Assuming {item['hypothesis']} reaches {count} more mathematical endpoints conditionally.")
+                    else:
+                        print(key.replace("_", " ") + ": " + str(len(items)))
                 for row in comparisons:
                     print(json.dumps(row, ensure_ascii=False))
                 print("Pending citations need application review; they are not automatically mathematical blockers.")

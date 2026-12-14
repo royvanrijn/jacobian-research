@@ -254,6 +254,41 @@ Frobenius transport. This proves the equivalence. In particular at
 summing \((-1)^k\binom{2k}{j}\binom{2k}{k-j}3^j\) for
 \(0\le j\le k=135\) modulo 13.
 
+There is a genuine exception at **\(p=23,\ t=3\)**. In fact the
+point test over \(\mathbb F_p\) needs only two products of small
+coefficients. Put \(a=(2p-1)/5,\ b=(3p-4)/5\) and
+\[
+ D_{m,j}(t)=[X^j]\big((1+X)(1+tX)\big)^m.
+\]
+Then \(k=a+2ap,\ 2k=2a+bp+p^2\). The binomial sum above is
+\((-1)^k D_{2k,k}(t)\). Since \(t^p=t\) and \(k<p^2\), the
+factor with exponents divisible by \(p^2\) contributes only its
+constant term. In the first factor the only degrees congruent
+to \(a\) modulo \(p\) up to \(4a\) are \(a,a+p\). Hence
+\[
+ (-1)^k C_p(t)=D_{2a,a}(t)D_{b,2a}(t)
+                 +D_{2a,a+p}(t)D_{b,2a-1}(t).
+\]
+At 23 we have \(a=9,\ b=13\). Summing
+\(\sum_{i=0}^j\binom mi\binom m{j-i}3^i\) modulo 23 gives
+\(D_{18,9}=5,\ D_{13,18}=20,\ D_{18,32}=11,\ D_{13,17}=16\).
+Thus the right hand side is \(100+176=276=12\cdot23\).
+The fixed curve misses the generic polygon at this good prime.
+The two-product formula applies on rational branch parameters.
+Over an extension field the second factor uses \(t^p\).
+
+When the test vanishes, the normalized return has trace divisible
+by \(p\) and determinant of valuation two. Both slopes are then
+one before restoring the factor \(p\), so all Jacobian slopes are
+\(1/2\). This agrees with [Li, Mantovan, Pries and Tang, §6.2,
+the M[11] row](https://web.math.princeton.edu/~yunqingt/specialM.pdf#page=20).
+Multiplying their inertia tuple by four modulo five and permuting
+it gives ours. In particular \(t=-1\) always gives a supersingular
+curve, since \(k\) is odd and \((z^2-1)^{2k}\) has only even powers.
+The parameter \(t=1/2\) gives the same conclusion by \(z\mapsto 2z-1\).
+The resulting scalar is a fifth power as above. These two parameters
+are distinct and admissible for \(p>3\).
+
 For \(t=3\), the [fixed-cover argument above](#a-fixed-cyclic-cover-and-a-positive-density-moment-test)
 supplies the additional varying-prime input. The one-balanced-pair
 theorem and the exclusion of potential CM give nonvanishing outside

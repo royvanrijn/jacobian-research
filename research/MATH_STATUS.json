@@ -136083,7 +136083,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-              "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+              "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
               "locator": "Proposition, fixed cover and radial transfer"
             },
             {
@@ -261461,7 +261461,7 @@
           },
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Sections 6–7: remaining fixed-target frequency transfer; Sections 9–10: restricted seventh-power result"
           },
           {
@@ -311395,7 +311395,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "EntireSections1--10;Lemma1;Theorems2--4"
           }
         ]
@@ -311435,7 +311435,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Sections1--2"
           }
         ]
@@ -311455,7 +311455,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section2"
           }
         ]
@@ -311475,7 +311475,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section2"
           }
         ]
@@ -311495,7 +311495,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section2"
           }
         ]
@@ -311515,7 +311515,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section2"
           }
         ]
@@ -311535,7 +311535,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Lemma1;Section2"
           }
         ]
@@ -311555,7 +311555,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section3"
           }
         ]
@@ -311575,7 +311575,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section3"
           }
         ]
@@ -311595,7 +311595,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section3"
           }
         ]
@@ -311615,7 +311615,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section4"
           }
         ]
@@ -311635,7 +311635,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Theorem2;Sections3--4"
           }
         ]
@@ -311655,7 +311655,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section9"
           }
         ]
@@ -311675,7 +311675,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section9"
           }
         ]
@@ -311695,7 +311695,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Theorem3;Section9"
           }
         ]
@@ -311715,7 +311715,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section10"
           }
         ]
@@ -311735,7 +311735,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section10"
           }
         ]
@@ -311755,7 +311755,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Theorem4;Section10"
           }
         ]
@@ -311775,7 +311775,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section5"
           }
         ]
@@ -311795,7 +311795,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-            "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
             "locator": "Section6"
           }
         ]
@@ -327124,7 +327124,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+            "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
             "locator": "Lemma, divided exterior crystalline Frobenius"
           }
         ],
@@ -337283,7 +337283,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+            "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
             "locator": "Blache's generic ordinarity and prescribed covers"
           }
         ]
@@ -420922,7 +420922,7 @@
       {
         "id": "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST",
         "title": "A directed coherent coefficient tests the quintic Hasse vertex",
-        "scope": "For p>3 congruent to 3 mod 5 and t in F_p outside 0,1,2, the monic branch chart (-1/2,-1,1/(t-2),0) with data (2,2,2,4) attains slopes 1/4,3/4 per character precisely when [z^(3k)]((z-1)(z-t))^(2k) is nonzero modulo p, k=(4p^2-1)/5.",
+        "scope": "For p>3 congruent to 3 mod 5 and t in F_p outside 0,1,2, the monic branch chart (-1/2,-1,1/(t-2),0) with data (2,2,2,4) attains slopes 1/4,3/4 per character precisely when [z^(3k)]((z-1)(z-t))^(2k) is nonzero modulo p, k=(4p^2-1)/5. On rational branch parameters two coefficient products suffice. Vanishing is equivalent to supersingularity and holds at -1 and 1/2. At t=3 the test succeeds at 13 and fails at 23.",
         "kind": "claim",
         "status": "open",
         "topic": "foundations",
@@ -420931,7 +420931,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-            "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+            "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
             "locator": "A test at the prescribed point"
           }
         ]
@@ -420955,6 +420955,56 @@
         "evidence_type": "external_theorem",
         "assumptions": [
           "Adamus–Hajto arXiv:2611.37416v1, Corollary 12.1(a), pending review of the structural proof"
+        ]
+      },
+      {
+        "id": "HBFT-ASSIGNED-OCCUPIED-LINES-ALL-CAPS",
+        "title": "Assigned occupied lines for arbitrary caps",
+        "scope": "Fixed positive coefficient pair and q>=2 with q^3 dividing n, arbitrary caps. Count occupied lines and degenerate points with each actual solution assigned once. Uniform bound O_epsilon(n^epsilon). No bound on all possible incidences is asserted.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+            "locator": "Section 7, assigned version of (FT)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Assigned occupied lines plus degenerate points",
+            "domain": "Fixed positive coefficient pair and q>=2 with q^3 dividing n, arbitrary caps",
+            "sense": "upper",
+            "expression": "O_epsilon(n^epsilon)"
+          }
+        ]
+      },
+      {
+        "id": "HBFT-ASSIGNED-OCCUPIED-LINES-CRITICAL",
+        "title": "Assigned occupied lines for the caps of Section 5 without (18)",
+        "scope": "Fixed positive coefficient pair and q>=2 with q^3 dividing n, the caps of Section 5 without (18). Count occupied lines and degenerate points with each actual solution assigned once. Uniform bound O(1). No bound on all possible incidences is asserted.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+            "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+            "locator": "Section 7, assigned version of (FT)"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Assigned occupied lines plus degenerate points",
+            "domain": "Fixed positive coefficient pair and q>=2 with q^3 dividing n, the caps of Section 5 without (18)",
+            "sense": "upper",
+            "expression": "O(1)"
+          }
         ]
       }
     ],
@@ -537713,7 +537763,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Sections1--2"
         },
         "dependency_coverage": "partial"
@@ -537727,7 +537777,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section2"
         },
         "dependency_coverage": "partial"
@@ -537744,7 +537794,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section2"
         },
         "dependency_coverage": "partial"
@@ -537758,7 +537808,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section2"
         },
         "dependency_coverage": "partial"
@@ -537775,7 +537825,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section2"
         },
         "dependency_coverage": "partial"
@@ -537791,7 +537841,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Lemma1;Section2"
         },
         "dependency_coverage": "partial"
@@ -537805,7 +537855,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section3"
         },
         "dependency_coverage": "partial"
@@ -537821,7 +537871,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section3"
         },
         "dependency_coverage": "partial"
@@ -537836,7 +537886,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section3"
         },
         "dependency_coverage": "partial"
@@ -537853,7 +537903,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section4"
         },
         "dependency_coverage": "partial"
@@ -537870,7 +537920,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Theorem2;Sections3--4"
         },
         "dependency_coverage": "partial"
@@ -537884,7 +537934,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section9"
         },
         "dependency_coverage": "partial"
@@ -537898,7 +537948,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section9"
         },
         "dependency_coverage": "partial"
@@ -537916,7 +537966,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Theorem3;Section9"
         },
         "dependency_coverage": "partial"
@@ -537930,7 +537980,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section10"
         },
         "dependency_coverage": "partial"
@@ -537944,7 +537994,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section10"
         },
         "dependency_coverage": "partial"
@@ -537961,7 +538011,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Theorem4;Section10"
         },
         "dependency_coverage": "partial"
@@ -537976,7 +538026,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section5"
         },
         "dependency_coverage": "partial"
@@ -537990,7 +538040,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Section6"
         },
         "dependency_coverage": "partial"
@@ -538005,7 +538055,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Theorem3;Section9"
         },
         "dependency_coverage": "partial"
@@ -538020,7 +538070,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "locator": "Theorem4;Section10"
         },
         "dependency_coverage": "partial"
@@ -570065,7 +570115,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
           "locator": "Lemma, divided exterior crystalline Frobenius"
         }
       },
@@ -570082,7 +570132,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
           "locator": "Proposition, fixed cover and radial transfer"
         }
       },
@@ -660097,7 +660147,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
           "locator": "A test at the prescribed point, polarized two-step matrices and quadratic Newton polygon"
         },
         "dependency_coverage": "partial"
@@ -660112,7 +660162,7 @@
         "status": "proved",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
           "locator": "A test at the prescribed point, specialization t=3 and additional one-balanced-pair input"
         },
         "dependency_coverage": "partial"
@@ -660218,6 +660268,76 @@
           "sha256": "e6c26233cbba60233e773ca08889257d3249305191c895e2fa77e2bbd776e85a",
           "locator": "Theorem (few dates with small variance)"
         }
+      },
+      {
+        "id": "DERIVE-HBFT-ASSIGNED-OCCUPIED-LINES-ALL-CAPS",
+        "premises": [
+          "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS"
+        ],
+        "conclusion": "HBFT-ASSIGNED-OCCUPIED-LINES-ALL-CAPS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+          "locator": "Section 7, assigned version of (FT), unique residue and distinct assigned points"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-HBFT-ASSIGNED-OCCUPIED-LINES-CRITICAL",
+        "premises": [
+          "ARITH-ERDOS943-RECTANGULAR-CONSTANT"
+        ],
+        "conclusion": "HBFT-ASSIGNED-OCCUPIED-LINES-CRITICAL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+          "locator": "Section 7, assigned version of (FT), unique residue and distinct assigned points"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FIXED-COEFFICIENT-TO-HBFT-UNIFORM-FIXED-LEVEL-LINE-COUNT",
+        "premises": [
+          "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS"
+        ],
+        "conclusion": "HBFT-UNIFORM-FIXED-LEVEL-LINE-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+          "locator": "Opening comparison and Section 7. Each count is a restriction of the all-caps solution count, and q>=1."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FIXED-COEFFICIENT-TO-HBFT-RECTANGULAR-CUBE-DIVISOR-BOUND",
+        "premises": [
+          "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS"
+        ],
+        "conclusion": "HBFT-RECTANGULAR-CUBE-DIVISOR-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+          "locator": "Opening comparison and Section 7. Each count is a restriction of the all-caps solution count, and q>=1."
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FIXED-COEFFICIENT-TO-HBFT-CRITICAL-RECTANGLE-DIVISOR-SECTOR",
+        "premises": [
+          "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS"
+        ],
+        "conclusion": "HBFT-CRITICAL-RECTANGLE-DIVISOR-SECTOR",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
+          "locator": "Opening comparison and Section 7. Each count is a restriction of the all-caps solution count, and q>=1."
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -759675,6 +759795,25 @@
               "role": "context"
             }
           ]
+        },
+        {
+          "id": "REF-CM-LMPT-M11",
+          "title": "Newton polygons arising from special families of cyclic covers of the projective line",
+          "citation": "W. Li, E. Mantovan, R. Pries and Y. Tang, §6.2, m=5, row M[11].",
+          "urls": [
+            "https://web.math.princeton.edu/~yunqingt/specialM.pdf#page=20"
+          ],
+          "verification": "source_read",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
+              "locator": "A test at the prescribed point, comparison with the M[11] polygon table",
+              "nodes": [
+                "CM-QUINTIC-BLACHE-DIRECTED-COEFFICIENT-TEST"
+              ],
+              "role": "context"
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -766968,7 +767107,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-              "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+              "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
               "locator": "Lemma1;Theorems2--4;Sections1--10"
             }
           ],
@@ -795433,7 +795572,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_FIXED_TARGET_LINES_AND_SEVENTH_POWER_SUMS.md",
-          "sha256": "838b987235343f2e668c6407d57e570b8e7e850151bfe9e7ab2bf36268286f64",
+          "sha256": "6face52eb365d16360b5db08369d4db19523b9cd2177682aa7633bd6410da82c",
           "role": "proof",
           "claims": [
             "SRC-HBFT-FIXED-TARGET-SEVENTH-POWER-WRITTEN-PROOF",
@@ -795457,11 +795596,16 @@
             "HBFT-CRITICAL-RECTANGLE-DIVISOR-SECTOR",
             "HBFT-GENERATOR-QUOTIENT-NOT-FIXED",
             "ARITH-ERDOS943-FIXED-TARGET-CUBE-DIVISOR-BOUND",
-            "ARITH-ERDOS943-SEVENTH-POWER-PRESCRIBED-SUMS-TWO-SEVENTHS"
+            "ARITH-ERDOS943-SEVENTH-POWER-PRESCRIBED-SUMS-TWO-SEVENTHS",
+            "HBFT-ASSIGNED-OCCUPIED-LINES-ALL-CAPS",
+            "HBFT-ASSIGNED-OCCUPIED-LINES-CRITICAL"
           ],
           "dependencies": [
             "EXT-HBFT-EVERTSE-1985-THREE-ROOT-THUE-MAHLER",
-            "EXT-HEATH-BROWN-OFFDIAGONAL-PRIMITIVE-CUBIC-AND-SLICING"
+            "EXT-HEATH-BROWN-OFFDIAGONAL-PRIMITIVE-CUBIC-AND-SLICING",
+            "ARITH-ERDOS943-UNIFORM-COEFFICIENT-REPRESENTATIONS",
+            "ARITH-ERDOS943-RECTANGULAR-CONSTANT",
+            "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS943-SQUAREFULL-SUBPOLYNOMIAL-REPRESENTATIONS",
@@ -871364,7 +871508,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_MU_ORDINARY_SELECTED_PATHS.md",
-          "sha256": "a9ccdf62103d1c5b139898111c7eacf392fe513ad41a373724bccdc02d9a4ca2",
+          "sha256": "60bf7d9506e9f9c09925465a42043aa217ff78d6a43f6fe1defcdb254bb71ef6",
           "role": "proof",
           "claims": [
             "CM-MU-ORDINARY-DIRECTED-COHERENT-PATH",

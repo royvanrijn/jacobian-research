@@ -190,6 +190,15 @@ The `gaps`, `source` and `impact` JSON lists retain support, routes and blockers
 Use `explain ID --json` for one expanded proof. Serializing every shared
 subproof as a separate tree can exhaust memory even on a small list of roots.
 
+The single-hypothesis comparison in `opportunities --json` assumes each
+open mathematical endpoint separately. It reports other open mathematical
+endpoints that would become conditional, counting each identifier once.
+All premises of one current rule must be available. Unverified and stale
+rules cannot propagate the hypothesis. Existing conditional results retain
+their assumptions. The counts measure reach in the recorded graph.
+Several endpoints may be equivalent. Check any individual
+case with `simulate --prove ID` before planning a proof.
+
 Use `opportunities --json` to locate unlisted unresolved endpoints, isolated
 nodes and principal results recorded as proved without unconditional graph
 support. A standalone question can legitimately be isolated. Inspect the scope

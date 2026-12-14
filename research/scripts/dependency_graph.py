@@ -658,6 +658,41 @@ class DependencyGraph:
 
         return {**provenance(node_id), "impact": self.impact(node_id)}
 
+    def single_hypothesis_effects(self, evaluation, endpoints):
+        """Newly reachable mathematical endpoints from each one open hypothesis.
+
+        This answers an availability question only. Existing conditional
+        premises retain their conditions. Use simulate for proof provenance.
+        """
+        candidates = {row["id"] for row in endpoints
+                      if row["kind"] == "mathematical" and row["state"] == "open"}
+        available = {key for key, row in evaluation.items() if row["state"] in AVAILABLE}
+        waiting = defaultdict(list)
+        for key, record in evaluation.items():
+            if key in available or record["state"] == "falsified":
+                continue
+            for route in record["routes"]:
+                if route["stale_sources"] or self.rules[route["id"]]["status"] != "proved":
+                    continue
+                missing = frozenset(route["premises"]) - available
+                for premise in missing:
+                    waiting[premise].append((key, missing))
+
+        effects = []
+        for hypothesis in candidates:
+            reached = {hypothesis}
+            pending = [hypothesis]
+            while pending:
+                for target, missing in waiting.get(pending.pop(), ()):
+                    if target not in reached and missing <= reached:
+                        reached.add(target)
+                        pending.append(target)
+            reached.remove(hypothesis)
+            effects.append({"hypothesis": hypothesis,
+                            "additional_conditional_endpoints": sorted(reached & candidates)})
+        return sorted(effects, key=lambda row: (-len(row["additional_conditional_endpoints"]),
+                                                row["hypothesis"]))
+
     def simulate(self, overrides: dict[str, str]) -> dict:
         """Compare a hypothetical scenario with current evaluation, read only."""
         baseline = self.evaluate(distinct_blockers=True)
