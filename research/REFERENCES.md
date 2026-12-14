@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2230 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2232 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-257 scoped comparisons name 625 DAG nodes, including 207 of 6464 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+257 scoped comparisons name 625 DAG nodes, including 207 of 6466 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1492,6 +1492,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On asymptotic density properties of the sequence (n!)](https://math.unideb.hu/sites/default/files/inline-files/factsqp_revised.pdf#page=5) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-FACT-ERDOS404-PRIME41-UNBOUNDED-JUMPS |
 | [On binomial sums, additive energies, and lazy random walks](https://arxiv.org/abs/2206.01591v5) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; CERT-FACT-ERDOS404-BALANCED-LAYER, FACT-ERDOS404-MIXED-RADIX-BOOLEAN-ENERGY, FACT-ERDOS404-PRESCRIBED-CUBE-ENERGY, FACT-ERDOS404-PRESCRIBED-SIGNED-CHANGE |
 | [On Bombieri's asymptotic sieve](https://www.ford126.web.illinois.edu/wwwpapers/asymsieve.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ROUGH-TWIN-SHIFTED-PRIME-PARITY-MODELS |
+| [On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences](https://hexagonmath.org/pdf/2611.00033v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-RESERVE-BOUND, EXT-ARITH-COLLATZ-FOUR-THIRDS |
 | [On Catalan Trees and the Jacobian Conjecture](https://doi.org/10.37236/1546) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-SHUFFLE-EXACT-SMALL-DEGREES |
 | [On character sums and L-series, II](https://doi.org/10.1112/plms/s3-13.1.524) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-PRIVATE-SQUARE-KERNEL-QUADRATIC-SIGNATURE-SECOND-MOMENT |
 | [On closed rational functions in several variables](https://arxiv.org/abs/math/0701588v2) | paper | source_read | [jacobian/monodromy-theory/sources/petravchuk-iena-math-0701588v2.pdf](jacobian/monodromy-theory/sources/petravchuk-iena-math-0701588v2.pdf) :: Remark 2 and Lemmas 1–2 and Theorem 1, author PDF v2 pages 2–4 | 11 uses; EXT-PETRAVCHUK-IENA-CLOSED-RATIONAL-FUNCTIONS, EXT-PETRAVCHUK-IENA-RATIONAL-SUBFIELD-PARAMETER, EXT-PETRAVCHUK-IENA-RELATIVE-ALGEBRAIC-CLOSEDNESS, JAC-QUINTIC-KELLER-RANK-TWO-QUARTIC-PENCIL, JAC-QUINTIC-RANK-ONE-QUARTIC-PENCIL-RESIDUAL, JAC-QUINTIC-RANK-TWO-REPEATED-LINE-PRIMITIVE-PENCIL, JAC-QUINTIC-VERONESE-BINARY-Z-EXCLUSION, JAC-QUINTIC-VERONESE-BINARY-Z-REDUCTION, JAC-SEXTIC-KELLER-644-REDUCED-LOWER-PENCIL, JAC-SEXTIC-KELLER-654-IRREDUCIBLE-QUINTIC, JAC-SEXTIC-KELLER-654-REDUCED-LOWER-PENCIL, JAC-SEXTIC-KELLER-655-REDUCED-LOWER-PENCIL, JAC-SEXTIC-KELLER-INDEPENDENT-LEADING-PENCIL-RESTRICTIONS, JAC-SEXTIC-KELLER-SQUAREFREE-QUARTIC-CUBIC-LEADING-RESTRICTION, JAC-SEXTIC-KELLER-SQUAREFREE-QUARTIC-MATE-SOURCE-DEGREES, JAC-SEXTIC-KELLER-SQUAREFREE-QUARTIC-QUADRATIC-AFFINE-EXCLUSION, JAC-SEXTIC-KELLER-SQUAREFREE-QUARTIC-TWO-QUADRATIC-MATES-EXCLUSION |
@@ -2147,6 +2148,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Tannakian categories](https://www.jmilne.org/math/xnotes/tc.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RANK-TWO-ORIENTED-LINKAGE-AND-COEFFICIENT-TWIST |
 | [Tannakian fundamental groups of blended extensions](https://arxiv.org/pdf/2407.01379) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-EIT-POWER-TRIANGLE-SLOPE-SEPARATION |
 | [Tensor structure on perverse Nori motives](https://arxiv.org/abs/2401.13547) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Ternary harmonic moments and Collatz orbit occupation](https://rstation.ai/problems/collatz/papers/176) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-RESERVE-BOUND |
 | [Ternary Syracuse laws: real localization, clock stability, and critical regularity](https://rstation.ai/problems/collatz/papers/9) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-WORD-COUNT-DEVIATIONS |
 | [Teräväinen's arXiv:1710.01195](https://arxiv.org/pdf/1710.01195) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Test ideals vs. multiplier ideals](https://arxiv.org/abs/0706.1124v3) | paper | source_read | [foundations/extended-geometry/sources/mustata-yoshida-0706.1124v3.pdf](foundations/extended-geometry/sources/mustata-yoshida-0706.1124v3.pdf) :: §2 principal Skoda identity | 1 uses; CM-HASSE-LEGENDRE-CONE-TEST-MULTIPLIER-EQUALITY, EXT-PRINCIPAL-TEST-IDEAL-SKODA |

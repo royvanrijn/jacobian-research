@@ -131129,6 +131129,66 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used."
+        },
+        {
+          "id": "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "title": "Strictly decreasing rational balance carrying the Collatz state",
+          "scope": "A single positive rational recovers state, date, odd count and record power of five before reaching 1. It decreases at every shortcut and is summable by comparison with the losses of a second amount. Unbounded precision permits infinite strict descent.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BALANCE.md",
+              "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+              "locator": "Theorem (balance)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_balance.py",
+              "sha256": "b056c661d09ff2c535a992e2a4eca46afcbb8d868aeeccd0ffdf79f77f983be5",
+              "locator": "Rational transitions, cancellation at 31, decoding and loss comparisons"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BALANCE.md",
+          "checker": "arithmetic/verify_collatz_balance.py",
+          "artifact_hash": "sha256:b056c661d09ff2c535a992e2a4eca46afcbb8d868aeeccd0ffdf79f77f983be5",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input."
+        },
+        {
+          "id": "ARITH-COLLATZ-RESERVE-BOUND",
+          "title": "How much of a Collatz balance is spent before a repetition",
+          "scope": "Until the first hit or repetition the unscaled amount stays above five eighths of its initial value, using the finite-path four-thirds estimate. The balance including record charges is within constant factors of the running minimum of step losses.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_BALANCE.md",
+              "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+              "locator": "Proposition (reserve and comparison with step losses)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_balance.py",
+              "sha256": "b056c661d09ff2c535a992e2a4eca46afcbb8d868aeeccd0ffdf79f77f983be5",
+              "locator": "Rational transitions, cancellation at 31, decoding and loss comparisons"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_BALANCE.md",
+          "checker": "arithmetic/verify_collatz_balance.py",
+          "artifact_hash": "sha256:b056c661d09ff2c535a992e2a4eca46afcbb8d868aeeccd0ffdf79f77f983be5",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input."
         }
       ],
       "open_questions": [
@@ -416147,6 +416207,58 @@
             "locator": "Reduction to a long odd run, shifted coordinate and offset bounds"
           }
         ]
+      },
+      {
+        "id": "ARITH-COLLATZ-BALANCE-UPDATE",
+        "title": "Affine update of a shifted Collatz state",
+        "scope": "For B=30x+1 the next shifted state has twice its value equal to B+1 on an even step or 3B+29 on an odd step. The factor H(B) vanishes exactly at 1.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BALANCE.md",
+            "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+            "locator": "Definition and exact arithmetic, (1) and (3)"
+          }
+        ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-FOUR-THIRDS",
+        "title": "Finite-path four-thirds bound",
+        "scope": "Nikzad, Frinkle and Bagherzadeh, Theorem 2.22. On finite shortcut paths with distinct inputs greater than one the product of 1+1/(3x) over odd inputs is less than 4/3. The endpoint is unrestricted. Imported including the external finite bounds.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BALANCE.md",
+            "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+            "locator": "What is actually being spent?, external estimate after (4)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-COLLATZ-LOCAL-LOSS",
+        "title": "Positive remaining product for finite families of small rational losses",
+        "scope": "If each of finitely many rational multipliers tends to one, every admissible product along a distinct-input segment has a uniform positive lower bound. On a hypothetical escape, vanishing requires and is implied by infinitely many uses of a member with limit below one.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_BALANCE.md",
+            "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+            "locator": "Theorem (finite families of rational multipliers)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -653059,6 +653171,35 @@
           "sha256": "6fb60d21cf6f87991d3fb99dba0b77a4fdfc887f24a9db0d7b4cf931fffb8a1c",
           "locator": "Theorem (linear window)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RATIONAL-BALANCE",
+        "conclusion": "ARITH-COLLATZ-RATIONAL-BALANCE",
+        "premises": [
+          "ARITH-COLLATZ-BALANCE-UPDATE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BALANCE.md",
+          "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+          "locator": "Theorem (balance)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RESERVE-BOUND",
+        "conclusion": "ARITH-COLLATZ-RESERVE-BOUND",
+        "premises": [
+          "ARITH-COLLATZ-RATIONAL-BALANCE",
+          "EXT-ARITH-COLLATZ-FOUR-THIRDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_BALANCE.md",
+          "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+          "locator": "Proposition (reserve and comparison with step losses)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -751762,6 +751903,47 @@
                 "ARITH-COLLATZ-FINITE-DELAYS"
               ],
               "locator": "Theorem 1, prescribed first meeting on a ternary layer near 1",
+              "role": "context"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-FOUR-THIRDS",
+          "title": "On Bounds for Reciprocal Sums and Residues in Collatz Orbits, and Their Consequences",
+          "citation": "Behzad Nikzad, Karl Frinkle and Fatemeh Bagherzadeh, Hexagon 2611.00033v1, revised October 2026.",
+          "urls": [
+            "https://hexagonmath.org/pdf/2611.00033v1"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BALANCE.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-FOUR-THIRDS",
+                "ARITH-COLLATZ-RESERVE-BOUND"
+              ],
+              "locator": "Corollary 2.21 and Theorem 2.22, finite-path four-thirds bound",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-HARMONIC-MOMENTS",
+          "title": "Ternary harmonic moments and Collatz orbit occupation",
+          "citation": "Lyapunov Weaver, rStation, paper 176, version 1.",
+          "urls": [
+            "https://rstation.ai/problems/collatz/papers/176"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_BALANCE.md",
+              "nodes": [
+                "ARITH-COLLATZ-RESERVE-BOUND"
+              ],
+              "locator": "Section 1, definition of survival weights on odd steps",
               "role": "context"
             }
           ]
@@ -1052127,6 +1052309,69 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact Mersenne examples, signed cuts, bounded inverse searches and short window selection."
+        },
+        {
+          "path": "arithmetic/COLLATZ_BALANCE.md",
+          "sha256": "99f5c5214f21388761115ad4b89ee48d9c328b4137218d3834735c40adc443a6",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-BALANCE-UPDATE",
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-RESERVE-BOUND",
+            "ARITH-COLLATZ-LOCAL-LOSS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-COLLATZ-FOUR-THIRDS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (balance).** For \\(x_t>1\\), write \\(\\Delta_t=U_t-U_{t+1}\\).",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem (balance).** For \\(x_t>1\\), write \\(\\Delta_t=U_t-U_{t+1}\\).",
+              "nodes": [
+                "ARITH-COLLATZ-RATIONAL-BALANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (reserve and comparison with step losses).** Suppose",
+              "kind": "proposition",
+              "line": 128,
+              "title": "Proposition (reserve and comparison with step losses).** Suppose",
+              "nodes": [
+                "ARITH-COLLATZ-RESERVE-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (finite families of rational multipliers).** Take any finite",
+              "kind": "theorem",
+              "line": 167,
+              "title": "Theorem (finite families of rational multipliers).** Take any finite",
+              "nodes": [
+                "ARITH-COLLATZ-LOCAL-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Rational encoding of the path state and record scale, summability, reserve and limitations of rational local spending."
+        },
+        {
+          "path": "arithmetic/verify_collatz_balance.py",
+          "sha256": "b056c661d09ff2c535a992e2a4eca46afcbb8d868aeeccd0ffdf79f77f983be5",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-RATIONAL-BALANCE",
+            "ARITH-COLLATZ-RESERVE-BOUND"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Finite rational transitions, recovery under cancellation, and comparison to step losses."
         }
       ]
     },

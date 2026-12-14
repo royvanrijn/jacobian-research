@@ -2305,6 +2305,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Delay decomposition after optimizing a long odd run | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
 | Unbounded finite delays for smaller visitors to Mersenne orbits | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
 | Smaller visitors can fail through a linear window beyond the input bits | Internal result | proved | [Source](COLLATZ_LONG_DELAYS.md) |
+| Strictly decreasing rational balance carrying the Collatz state | Internal result | proved | [Source](COLLATZ_BALANCE.md) |
+| How much of a Collatz balance is spent before a repetition | Internal result | proved | [Source](COLLATZ_BALANCE.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

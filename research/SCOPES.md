@@ -93559,6 +93559,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Checker exercises finite examples only, including direct bounded inverse enumeration. No external asymptotic result is used.
 
+### ARITH-COLLATZ-RATIONAL-BALANCE
+
+[Strictly decreasing rational balance carrying the Collatz state](arithmetic/COLLATZ_BALANCE.md)
+
+**Exact scope:** A single positive rational recovers state, date, odd count and record power of five before reaching 1. It decreases at every shortcut and is summable by comparison with the losses of a second amount. Unbounded precision permits infinite strict descent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input.
+
+### ARITH-COLLATZ-RESERVE-BOUND
+
+[How much of a Collatz balance is spent before a repetition](arithmetic/COLLATZ_BALANCE.md)
+
+**Exact scope:** Until the first hit or repetition the unscaled amount stays above five eighths of its initial value, using the finite-path four-thirds estimate. The balance including record charges is within constant factors of the running minimum of step losses.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Only the explicit reserve comparison imports the finite-path residue bound. Exact finite checks do not prove universal termination or verify that external input.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -93690,9 +93718,11 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-FIXED-AP-IDEAL-KERNELS | claim | proved / partial | Foridentity-classprimebanks chooseonecharacterperrestrictionclassmodfixedL. ConditionalcharacterGramhasnorm<=2,PSDframeandreproducesalllowconductor rationalphases. Fullsignedprobeconstructionandparameterordercarrywithtarget-prime deletion. ClassicalSWsuffices; noZF neededforthisnewAPlemma. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleI,AP1-AP14 |
 | ARITH-BINARY-LARGE-SHIFT-TRANSFER | claim | proved / partial | IFtheimportedk1graphmomentGholdsthenallnonzerokcoprimebankprimeshaveidenticalindependent-residuemoments. Interval-by-modkGramblocksremovekloss; contributingedgecutoffbeforeMellinallowsk=O(x),negativefirstendpointandunchangedshared-labelremoval. Thisisconditionaltransfer,notvalidationofG. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleG,LG1-LG3andparameterorder |
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
+| ARITH-COLLATZ-BALANCE-UPDATE | claim | proved / partial | For B=30x+1 the next shifted state has twice its value equal to B+1 on an even step or 3B+29 on an odd step. The factor H(B) vanishes exactly at 1. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Definition and exact arithmetic, (1) and (3) |
 | ARITH-COLLATZ-DIRECTED-PARITY | claim | proved / partial | For X=81t+2 and Y=9X+2, on a fixed i-bit prefix of t the free slopes after i shortcuts are 81 and 729 times the corresponding powers of three. Either next parity can be prescribed by the next bit. | [arithmetic/COLLATZ_PAIRED_RETURNS.md](arithmetic/COLLATZ_PAIRED_RETURNS.md): A finite set of exact returns, opening paragraph and equation (2) |
 | ARITH-COLLATZ-ENDPOINT-WORDS | claim | proved / partial | For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target. | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md): Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities |
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
+| ARITH-COLLATZ-LOCAL-LOSS | claim | proved / partial | If each of finitely many rational multipliers tends to one, every admissible product along a distinct-input segment has a uniform positive lower bound. On a hypothetical escape, vanishing requires and is implied by infinitely many uses of a member with limit below one. | [arithmetic/COLLATZ_BALANCE.md](arithmetic/COLLATZ_BALANCE.md): Theorem (finite families of rational multipliers) |
 | ARITH-COLLATZ-MERGER-CODING | claim | proved / partial | A forward word with j odd steps and length d specifies one input residue modulo 2^d and one legal endpoint ball modulo 3^j. The source equals the endpoint divided by the gain minus the normalized offset. | [arithmetic/COLLATZ_MERGER_TREE.md](arithmetic/COLLATZ_MERGER_TREE.md): Finite tests, first three paragraphs |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-COLLATZ-SHIFTED-OFFSET | claim | proved / partial | The shifted offset of a length r parity word with p odd letters is between zero and 3^r, and divided by 3^p is at most 2^(r-p)-1. Integral endpoints force the prescribed parities. | [arithmetic/COLLATZ_LONG_DELAYS.md](arithmetic/COLLATZ_LONG_DELAYS.md): Reduction to a long odd run, shifted coordinate and offset bounds |
