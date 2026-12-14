@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 18369 claim/source nodes, 15003 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17568.
+The graph contains 18370 claim/source nodes, 15004 implication rules and 138 documented equivalence components. conditional: 25; falsified: 42; open: 734; proved: 17569.
 
 The complete endpoint inventory contains 797 records. Curated topic obligation lists omit 91 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -12076,6 +12076,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | [CM-RM-DICKSON-FIRST-BLOCK-TERMINATION](foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) | proved | partial | none in declared routes |
 | [CM-RM-DICKSON-NONSPLIT-SUPPORT](foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) | proved | partial | none in declared routes |
 | [CM-RM-DICKSON-PARTIAL-ORDINARY-DENSITY](foundations/extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) | proved | partial | none in declared routes |
+| [CM-RM-DICKSON-FAILURE-ENCODING](foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12133,63 +12134,63 @@ flowchart LR
   class n11 proved
   n12["CM-RM-FROBENIUS-RATIONAL-<br/>DENOMINATOR-SIEVE<br/>proved"]
   class n12 proved
-  n13["CM-HASSE-LEGENDRE-CONE-TEST-<br/>MULTIPLIER-EQUALITY<br/>proved"]
+  n13["CM-RM-DICKSON-FAILURE-ENCODING<br/>proved"]
   class n13 proved
-  n14["CM-NEWTON-ADJOINT-WEIGHTED-<br/>FLAT-FACTOR-BOUND<br/>proved"]
+  n14["CM-HASSE-LEGENDRE-CONE-TEST-<br/>MULTIPLIER-EQUALITY<br/>proved"]
   class n14 proved
-  n15["CM-NEWTON-SMALL-TRACE-<br/>COFACTOR-ORDER<br/>proved"]
+  n15["CM-NEWTON-ADJOINT-WEIGHTED-<br/>FLAT-FACTOR-BOUND<br/>proved"]
   class n15 proved
-  n16["CM-NEWTON-PROJECTIVE-LINE-<br/>DETERMINANT-DISCRIMINANTS<br/>proved"]
+  n16["CM-NEWTON-SMALL-TRACE-<br/>COFACTOR-ORDER<br/>proved"]
   class n16 proved
-  n17["CM-NEWTON-A1-OVERLAPPING-<br/>TENSOR-SHIMURA-SURFACE<br/>proved"]
+  n17["CM-NEWTON-PROJECTIVE-LINE-<br/>DETERMINANT-DISCRIMINANTS<br/>proved"]
   class n17 proved
-  n18["CM-NONSPLIT-DISCONNECTED-<br/>ARBITRARY-RANK-NORM-<br/>INEQUALITIES<br/>proved"]
+  n18["CM-NEWTON-A1-OVERLAPPING-<br/>TENSOR-SHIMURA-SURFACE<br/>proved"]
   class n18 proved
-  n19["CM-NEWTON-ADJOINT-HALF-SLOPE-<br/>P-RANK<br/>proved"]
+  n19["CM-NONSPLIT-DISCONNECTED-<br/>ARBITRARY-RANK-NORM-<br/>INEQUALITIES<br/>proved"]
   class n19 proved
-  n20["CM-NEWTON-ADJOINT-TWO-ACTIVE-<br/>POTENTIAL-ORDINARY<br/>proved"]
+  n20["CM-NEWTON-ADJOINT-HALF-SLOPE-<br/>P-RANK<br/>proved"]
   class n20 proved
-  n21["CM-NEWTON-HIGHER-TORSION-LINE-<br/>DISCRIMINANTS<br/>proved"]
+  n21["CM-NEWTON-ADJOINT-TWO-ACTIVE-<br/>POTENTIAL-ORDINARY<br/>proved"]
   class n21 proved
-  n22["CM-NEWTON-RESIDUAL-<br/>DETERMINANT-SPIN<br/>proved"]
+  n22["CM-NEWTON-HIGHER-TORSION-LINE-<br/>DISCRIMINANTS<br/>proved"]
   class n22 proved
-  n23["CM-NEWTON-UNIFORM-RESIDUAL-<br/>ARTIN-CONDUCTORS<br/>proved"]
+  n23["CM-NEWTON-RESIDUAL-<br/>DETERMINANT-SPIN<br/>proved"]
   class n23 proved
-  n24["CM-MULTIPLICITY-ONE-EXACT-<br/>FROBENIUS-POWER<br/>proved"]
+  n24["CM-NEWTON-UNIFORM-RESIDUAL-<br/>ARTIN-CONDUCTORS<br/>proved"]
   class n24 proved
-  n25["CM-RANK-TWO-PROJECTIVE-TRACE-<br/>FIELD-BOUND<br/>proved"]
+  n25["CM-MULTIPLICITY-ONE-EXACT-<br/>FROBENIUS-POWER<br/>proved"]
   class n25 proved
-  n26["CM-RANK-TWO-PROJECTIVELY-<br/>LINKED-ORDINARITY<br/>proved"]
+  n26["CM-RANK-TWO-PROJECTIVE-TRACE-<br/>FIELD-BOUND<br/>proved"]
   class n26 proved
-  n27["CM-NEWTON-A1-TWO-ACTIVE-<br/>SHIMURA-SURFACE<br/>proved<br/>OR routes"]
+  n27["CM-RANK-TWO-PROJECTIVELY-<br/>LINKED-ORDINARITY<br/>proved"]
   class n27 proved
-  n28["CM-CYCLIC-COHERENT-BLOCK-RANK<br/>proved"]
+  n28["CM-NEWTON-A1-TWO-ACTIVE-<br/>SHIMURA-SURFACE<br/>proved<br/>OR routes"]
   class n28 proved
-  n29["CM-RM-DICKSON-NONSPLIT-SUPPORT<br/>proved"]
+  n29["CM-CYCLIC-COHERENT-BLOCK-RANK<br/>proved"]
   class n29 proved
-  n30["CM-RM-LEGENDRE-ORDER-SECTOR-<br/>SIGN<br/>proved"]
+  n30["CM-RM-DICKSON-NONSPLIT-SUPPORT<br/>proved"]
   class n30 proved
-  n31["CM-NEWTON-HIGHER-TORSION-<br/>UNIFORM-DIFFERENT<br/>proved"]
+  n31["CM-RM-LEGENDRE-ORDER-SECTOR-<br/>SIGN<br/>proved"]
   class n31 proved
-  n32["CM-RANK-FOUR-PFAFFIAN-<br/>ORIGINAL-BASE-MU-ORDINARITY<br/>proved"]
+  n32["CM-NEWTON-HIGHER-TORSION-<br/>UNIFORM-DIFFERENT<br/>proved"]
   class n32 proved
-  n33["CM-RANK-TWO-ORIENTED-LINKAGE-<br/>AND-COEFFICIENT-TWIST<br/>proved"]
+  n33["CM-RANK-FOUR-PFAFFIAN-<br/>ORIGINAL-BASE-MU-ORDINARITY<br/>proved"]
   class n33 proved
-  n34["CM-RANK-TWO-PROJECTIVE-BOUND-<br/>OVER-ACTION-FIELD<br/>proved"]
+  n34["CM-RANK-TWO-ORIENTED-LINKAGE-<br/>AND-COEFFICIENT-TWIST<br/>proved"]
   class n34 proved
-  n35["CM-RM-DEGREE-ONE-SINGLE-<br/>FAILURE-FROBENIUS-WEYL<br/>proved"]
+  n35["CM-RANK-TWO-PROJECTIVE-BOUND-<br/>OVER-ACTION-FIELD<br/>proved"]
   class n35 proved
-  n36["CM-CYCLIC-BLOCK-RANK-54-162<br/>proved"]
+  n36["CM-RM-DEGREE-ONE-SINGLE-<br/>FAILURE-FROBENIUS-WEYL<br/>proved"]
   class n36 proved
-  n37["CM-IMAGINARY-QUADRATIC-<br/>BALANCED-FOURFOLD-DENSITY-ONE<br/>proved<br/>OR routes"]
+  n37["CM-CYCLIC-BLOCK-RANK-54-162<br/>proved"]
   class n37 proved
-  n38["CM-NEWTON-SPLIT-LOW-WEIGHT-<br/>RESIDUAL-COINCIDENCES<br/>proved"]
+  n38["CM-IMAGINARY-QUADRATIC-<br/>BALANCED-FOURFOLD-DENSITY-ONE<br/>proved<br/>OR routes"]
   class n38 proved
-  n39["CM-RM-CUBIC-FINITE-LOCAL-ONE-<br/>FAILURE-PRESCRIPTIONS<br/>proved"]
+  n39["CM-NEWTON-SPLIT-LOW-WEIGHT-<br/>RESIDUAL-COINCIDENCES<br/>proved"]
   class n39 proved
-  n40["CM-RM-DICKSON-INDEPENDENT-<br/>FIBER<br/>proved"]
+  n40["CM-RM-CUBIC-FINITE-LOCAL-ONE-<br/>FAILURE-PRESCRIPTIONS<br/>proved"]
   class n40 proved
-  n41["CM-RM-LEVEL-97-SPLIT-FAILURE-<br/>WITH-FULL-JOINT-IMAGE<br/>proved"]
+  n41["CM-RM-DICKSON-INDEPENDENT-<br/>FIBER<br/>proved"]
   class n41 proved
   n42["CM-LINKED-RANK-FOUR-PFAFFIAN-<br/>MU-ORDINARITY<br/>proved"]
   class n42 proved
@@ -12272,11 +12273,11 @@ flowchart LR
   r0 --> n78
   r1{"AND<br/>DERIVE-CM-CYCLIC-BLOCK-<br/>RANK-54-162<br/>+1 omitted proof premise<br/>proved"}
   class r1 proved
-  n28 --> r1
-  r1 --> n36
+  n29 --> r1
+  r1 --> n37
   r2{"AND<br/>DERIVE-CM-CYCLIC-COHERENT-<br/>BLOCK-RANK<br/>+1 omitted proof premise<br/>proved"}
   class r2 proved
-  r2 --> n28
+  r2 --> n29
   r3{"AND<br/>DERIVE-CM-CYCLIC-COVER-<br/>INFINITE-MOMENT-FAMILIES<br/>+4 omitted proof premises<br/>proved"}
   class r3 proved
   r3 --> n55
@@ -12288,7 +12289,7 @@ flowchart LR
   r5 --> n54
   r6{"AND<br/>DERIVE-CM-FULL-IMAGINARY-<br/>QUADRATIC-FOURFOLD-DENSITY-<br/>CLASSIFICATION<br/>+2 omitted proof premises<br/>proved"}
   class r6 proved
-  n37 --> r6
+  n38 --> r6
   r6 --> n46
   r7{"AND<br/>DERIVE-CM-HASSE-LEGENDRE-CONE-<br/>F-PURE-THRESHOLDS<br/>+1 omitted proof premise<br/>proved"}
   class r7 proved
@@ -12296,23 +12297,23 @@ flowchart LR
   r8{"AND<br/>DERIVE-CM-HASSE-LEGENDRE-CONE-<br/>TEST-MULTIPLIER-EQUALITY<br/>+1 omitted proof premise<br/>proved"}
   class r8 proved
   n1 --> r8
-  r8 --> n13
+  r8 --> n14
   r9{"AND<br/>DERIVE-CM-IMAGINARY-QUADRATIC-<br/>BALANCED-FOURFOLD-DENSITY-ONE<br/>+3 omitted proof premises<br/>proved"}
   class r9 proved
-  n32 --> r9
-  r9 --> n37
+  n33 --> r9
+  r9 --> n38
   r10{"AND<br/>DERIVE-CM-IMAGINARY-QUADRATIC-<br/>FOURFOLD-DIRECT-COMPONENTS<br/>+5 omitted proof premises<br/>proved"}
   class r10 proved
-  r10 --> n37
+  r10 --> n38
   r11{"AND<br/>DERIVE-CM-LINKED-RANK-FOUR-<br/>PFAFFIAN-MU-ORDINARITY<br/>+5 omitted proof premises<br/>proved"}
   class r11 proved
-  n32 --> r11
-  n18 --> r11
+  n33 --> r11
+  n19 --> r11
   r11 --> n42
   r12{"AND<br/>DERIVE-CM-MULTIPLICITY-ONE-<br/>EXACT-FROBENIUS-POWER<br/>+4 omitted proof premises<br/>proved"}
   class r12 proved
-  n18 --> r12
-  r12 --> n24
+  n19 --> r12
+  r12 --> n25
   r13{"AND<br/>DERIVE-CM-NEWTON-A1-ADJOINT-<br/>BINOMIAL-SLOPES<br/>+3 omitted proof premises<br/>proved"}
   class r13 proved
   n43 --> r13
@@ -12344,33 +12345,33 @@ flowchart LR
   r20{"AND<br/>DERIVE-CM-<br/>NEWTON-A1-OVERLAPPING-TENSOR-<br/>SHIMURA-SURFACE<br/>+3 omitted proof premises<br/>proved"}
   class r20 proved
   n9 --> r20
-  r20 --> n17
+  r20 --> n18
   r21{"AND<br/>DERIVE-CM-NEWTON-A1-SINGLE-<br/>MIXED-TENSOR-SUPPORT<br/>+3 omitted proof premises<br/>proved"}
   class r21 proved
   r21 --> n43
   r22{"AND<br/>DERIVE-CM-NEWTON-A1-TWO-<br/>ACTIVE-SHIMURA-SURFACE<br/>+3 omitted proof premises<br/>proved"}
   class r22 proved
-  n20 --> r22
-  r22 --> n27
+  n21 --> r22
+  r22 --> n28
   r23{"AND<br/>DERIVE-CM-NEWTON-A1-TWO-<br/>ACTIVE-TWELVEFOLD-MANUSCRIPT<br/>+1 omitted proof premise<br/>proved"}
   class r23 proved
-  n20 --> r23
-  n14 --> r23
-  r23 --> n27
+  n21 --> r23
+  n15 --> r23
+  r23 --> n28
   r24{"AND<br/>DERIVE-CM-NEWTON-ADJOINT-HALF-<br/>SLOPE-P-RANK<br/>+2 omitted proof premises<br/>proved"}
   class r24 proved
-  n14 --> r24
-  r24 --> n19
+  n15 --> r24
+  r24 --> n20
   r25{"AND<br/>DERIVE-CM-NEWTON-ADJOINT-TWO-<br/>ACTIVE-POTENTIAL-ORDINARY<br/>+1 omitted proof premise<br/>proved"}
   class r25 proved
-  n14 --> r25
-  r25 --> n20
+  n15 --> r25
+  r25 --> n21
   r26{"AND<br/>DERIVE-CM-NEWTON-ADJOINT-<br/>WEIGHTED-FLAT-FACTOR-BOUND<br/>+3 omitted proof premises<br/>proved"}
   class r26 proved
-  r26 --> n14
+  r26 --> n15
   r27{"AND<br/>DERIVE-CM-NEWTON-DYADIC-<br/>FROBENIUS-ISOLATION<br/>+3 omitted proof premises<br/>proved"}
   class r27 proved
-  n35 --> r27
+  n36 --> r27
   r27 --> n65
   r28{"AND<br/>DERIVE-CM-NEWTON-DYADIC-<br/>NORMALIZED-FIELD-INDEPENDENCE<br/>+2 omitted proof premises<br/>proved"}
   class r28 proved
@@ -12379,12 +12380,12 @@ flowchart LR
   r29{"AND<br/>DERIVE-CM-NEWTON-HIGHER-<br/>TORSION-LINE-DISCRIMINANTS<br/>+2 omitted proof premises<br/>proved"}
   class r29 proved
   n8 --> r29
-  n16 --> r29
-  r29 --> n21
+  n17 --> r29
+  r29 --> n22
   r30{"AND<br/>DERIVE-CM-NEWTON-HIGHER-<br/>TORSION-UNIFORM-DIFFERENT<br/>+2 omitted proof premises<br/>proved"}
   class r30 proved
-  n21 --> r30
-  r30 --> n31
+  n22 --> r30
+  r30 --> n32
   r31{"AND<br/>DERIVE-CM-NEWTON-NONSPLIT-<br/>RESIDUE-ORDER-EXCLUSION<br/>+1 omitted proof premise<br/>proved"}
   class r31 proved
   n8 --> r31
@@ -12393,22 +12394,22 @@ flowchart LR
   r32{"AND<br/>DERIVE-CM-NEWTON-PROJECTIVE-<br/>LINE-DETERMINANT-DISCRIMINANTS<br/>+2 omitted proof premises<br/>proved"}
   class r32 proved
   n8 --> r32
-  r32 --> n16
+  r32 --> n17
   r33{"AND<br/>DERIVE-CM-NEWTON-RESIDUAL-<br/>DETERMINANT-SPIN<br/>+2 omitted proof premises<br/>proved"}
   class r33 proved
-  n16 --> r33
-  r33 --> n22
+  n17 --> r33
+  r33 --> n23
   r34{"AND<br/>DERIVE-CM-NEWTON-RESIDUE-<br/>PRIME-TORSION-RAMIFICATION<br/>+3 omitted proof premises<br/>proved"}
   class r34 proved
   r34 --> n8
   r35{"AND<br/>DERIVE-CM-NEWTON-SMALL-TRACE-<br/>COFACTOR-ORDER<br/>+2 omitted proof premises<br/>proved"}
   class r35 proved
-  r35 --> n15
+  r35 --> n16
   r36{"AND<br/>DERIVE-CM-NEWTON-SPLIT-LOW-<br/>WEIGHT-RESIDUAL-COINCIDENCES<br/>+2 omitted proof premises<br/>proved"}
   class r36 proved
   n8 --> r36
-  n35 --> r36
-  r36 --> n38
+  n36 --> r36
+  r36 --> n39
   r37{"AND<br/>DERIVE-CM-NEWTON-SPLIT-<br/>RESIDUE-ORDER-INTERPOLATION<br/>+4 omitted proof premises<br/>proved"}
   class r37 proved
   n48 --> r37
@@ -12416,8 +12417,8 @@ flowchart LR
   r38{"AND<br/>DERIVE-CM-NEWTON-SPLIT-<br/>TORSION-RESIDUE-DEGREE-SIEVE<br/>+1 omitted proof premise<br/>proved"}
   class r38 proved
   n8 --> r38
-  n38 --> r38
-  n35 --> r38
+  n39 --> r38
+  n36 --> r38
   r38 --> n48
   r39{"AND<br/>DERIVE-CM-NEWTON-TENSOR-<br/>ADJOINT-LABEL-FIELD<br/>+2 omitted proof premises<br/>proved"}
   class r39 proved
@@ -12435,11 +12436,11 @@ flowchart LR
   r42{"AND<br/>DERIVE-CM-NEWTON-UNIFORM-<br/>RESIDUAL-ARTIN-CONDUCTORS<br/>+3 omitted proof premises<br/>proved"}
   class r42 proved
   n8 --> r42
-  n16 --> r42
-  r42 --> n23
+  n17 --> r42
+  r42 --> n24
   r43{"AND<br/>DERIVE-CM-NONSPLIT-<br/>DISCONNECTED-ARBITRARY-RANK-<br/>NORM-INEQUALITIES<br/>+2 omitted proof premises<br/>proved"}
   class r43 proved
-  r43 --> n18
+  r43 --> n19
   r44{"AND<br/>DERIVE-CM-NONSPLIT-<br/>HOMOGENEOUS-ORDINARY-FORCING-<br/>ORBITS<br/>+1 omitted proof premise<br/>proved"}
   class r44 proved
   n61 --> r44
@@ -12450,26 +12451,26 @@ flowchart LR
   r45 --> n70
   r46{"AND<br/>DERIVE-CM-NONSPLIT-PROJECTIVE-<br/>COMPRESSED-NEWTON-INEQUALITIES<br/>+2 omitted proof premises<br/>proved"}
   class r46 proved
-  n18 --> r46
+  n19 --> r46
   r46 --> n61
   r47{"AND<br/>DERIVE-CM-NONSPLIT-RANK-THREE-<br/>EXACT-CM-M-ONE<br/>+1 omitted proof premise<br/>proved"}
   class r47 proved
-  n18 --> r47
+  n19 --> r47
   r47 --> n44
   r48{"AND<br/>DERIVE-CM-PFAFFIAN-SHARP-<br/>FINITE-FIELD-RANGE<br/>+2 omitted proof premises<br/>proved"}
   class r48 proved
   r48 --> n6
   r49{"AND<br/>DERIVE-CM-RANK-FOUR-EXPLICIT-<br/>TRIGONAL-JACOBIAN<br/>+2 omitted proof premises<br/>proved"}
   class r49 proved
-  n37 --> r49
+  n38 --> r49
   r49 --> n47
   r50{"AND<br/>DERIVE-CM-RANK-FOUR-PFAFFIAN-<br/>ORIGINAL-BASE-MU-ORDINARITY<br/>+4 omitted proof premises<br/>proved"}
   class r50 proved
-  n18 --> r50
-  r50 --> n32
+  n19 --> r50
+  r50 --> n33
   r51{"AND<br/>DERIVE-CM-RANK-FOUR-TENSOR-<br/>SPECTRUM-REDUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r51 proved
-  n32 --> r51
+  n33 --> r51
   r51 --> n58
   r52{"AND<br/>DERIVE-CM-RANK-FOUR-<br/>TYPE-C2-REAL-REALIZATION<br/>+3 omitted proof premises<br/>proved"}
   class r52 proved
@@ -12477,25 +12478,25 @@ flowchart LR
   r52 --> n56
   r53{"AND<br/>DERIVE-CM-RANK-THREE-<br/>PROJECTIVE-ONLY-ABSOLUTELY-<br/>SIMPLE-EXAMPLES<br/>+4 omitted proof premises<br/>proved"}
   class r53 proved
-  n33 --> r53
+  n34 --> r53
   r53 --> n60
   r54{"AND<br/>DERIVE-CM-RANK-TWO-ALL-<br/>BALANCED-FINITE-FIELD-<br/>SHARPNESS<br/>+2 omitted proof premises<br/>proved"}
   class r54 proved
   r54 --> n7
   r55{"AND<br/>DERIVE-CM-RANK-TWO-ORIENTED-<br/>LINKAGE-AND-COEFFICIENT-TWIST<br/>+1 omitted proof premise<br/>proved"}
   class r55 proved
-  n25 --> r55
-  r55 --> n33
+  n26 --> r55
+  r55 --> n34
   r56{"AND<br/>DERIVE-CM-RANK-TWO-PROJECTIVE-<br/>BOUND-OVER-ACTION-FIELD<br/>+2 omitted proof premises<br/>proved"}
   class r56 proved
-  n25 --> r56
-  r56 --> n34
+  n26 --> r56
+  r56 --> n35
   r57{"AND<br/>DERIVE-CM-RANK-TWO-PROJECTIVE-<br/>TRACE-FIELD-BOUND<br/>+3 omitted proof premises<br/>proved"}
   class r57 proved
-  r57 --> n25
+  r57 --> n26
   r58{"AND<br/>DERIVE-CM-RANK-TWO-<br/>PROJECTIVELY-LINKED-ORDINARITY<br/>+3 omitted proof premises<br/>proved"}
   class r58 proved
-  r58 --> n26
+  r58 --> n27
   r59{"AND<br/>DERIVE-CM-RM-ALL-GENERA-DISK-<br/>OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r59 proved
   n63 --> r59
@@ -12507,81 +12508,81 @@ flowchart LR
   r61{"AND<br/>DERIVE-CM-RM-CUBIC-FINITE-<br/>LOCAL-ONE-FAILURE-<br/>PRESCRIPTIONS<br/>+5 omitted proof premises<br/>proved"}
   class r61 proved
   n7 --> r61
-  n35 --> r61
-  r61 --> n39
+  n36 --> r61
+  r61 --> n40
   r62{"AND<br/>DERIVE-CM-RM-CYCLIC-<br/>ENDOMORPHISM-GENERATOR-<br/>ORDINARITY<br/>+3 omitted proof premises<br/>proved"}
   class r62 proved
   r62 --> n11
   r63{"AND<br/>DERIVE-CM-RM-DEGREE-ONE-<br/>SINGLE-FAILURE-FROBENIUS-WEYL<br/>proved"}
   class r63 proved
-  n25 --> r63
-  r63 --> n35
-  r64{"AND<br/>DERIVE-CM-RM-DICKSON-FIRST-<br/>BLOCK-TERMINATION<br/>+1 omitted proof premise<br/>proved"}
+  n26 --> r63
+  r63 --> n36
+  r64{"AND<br/>DERIVE-CM-RM-DICKSON-FAILURE-<br/>ENCODING<br/>+1 omitted proof premise<br/>proved"}
   class r64 proved
-  r64 --> n0
-  r65{"AND<br/>DERIVE-CM-RM-DICKSON-<br/>INDEPENDENT-FIBER<br/>+2 omitted proof premises<br/>proved"}
+  n0 --> r64
+  r64 --> n13
+  r65{"AND<br/>DERIVE-CM-RM-DICKSON-FIRST-<br/>BLOCK-TERMINATION<br/>+1 omitted proof premise<br/>proved"}
   class r65 proved
-  n35 --> r65
-  r65 --> n40
-  r66{"AND<br/>DERIVE-CM-RM-DICKSON-NONSPLIT-<br/>SUPPORT<br/>+2 omitted proof premises<br/>proved"}
+  r65 --> n0
+  r66{"AND<br/>DERIVE-CM-RM-DICKSON-<br/>INDEPENDENT-FIBER<br/>+2 omitted proof premises<br/>proved"}
   class r66 proved
-  r66 --> n29
-  r67{"AND<br/>DERIVE-CM-RM-DICKSON-PARTIAL-<br/>ORDINARY-DENSITY<br/>proved"}
+  n36 --> r66
+  r66 --> n41
+  r67{"AND<br/>DERIVE-CM-RM-DICKSON-NONSPLIT-<br/>SUPPORT<br/>+2 omitted proof premises<br/>proved"}
   class r67 proved
-  n0 --> r67
-  n29 --> r67
-  n40 --> r67
-  r67 --> n50
-  r68{"AND<br/>DERIVE-CM-RM-DISK-SCORE-<br/>OBSTRUCTION<br/>proved"}
+  r67 --> n30
+  r68{"AND<br/>DERIVE-CM-RM-DICKSON-PARTIAL-<br/>ORDINARY-DENSITY<br/>proved"}
   class r68 proved
-  n51 --> r68
-  r68 --> n63
-  r69{"AND<br/>DERIVE-CM-RM-DYADIC-LEGENDRE-<br/>LINE-GAP<br/>+1 omitted proof premise<br/>proved"}
+  n0 --> r68
+  n30 --> r68
+  n41 --> r68
+  r68 --> n50
+  r69{"AND<br/>DERIVE-CM-RM-DISK-SCORE-<br/>OBSTRUCTION<br/>proved"}
   class r69 proved
-  r69 --> n52
-  r70{"AND<br/>DERIVE-CM-RM-FINITE-ONE-<br/>FAILURE-PRESCRIPTIONS-WITH-<br/>FULL-JOINT-IMAGE<br/>+1 omitted proof premise<br/>proved"}
+  n51 --> r69
+  r69 --> n63
+  r70{"AND<br/>DERIVE-CM-RM-DYADIC-LEGENDRE-<br/>LINE-GAP<br/>+1 omitted proof premise<br/>proved"}
   class r70 proved
-  n39 --> r70
-  n12 --> r70
-  r70 --> n49
-  r71{"AND<br/>DERIVE-CM-RM-FINITE-<br/>PROJECTIVE-LIFTING<br/>+1 omitted proof premise<br/>proved"}
+  r70 --> n52
+  r71{"AND<br/>DERIVE-CM-RM-FINITE-ONE-<br/>FAILURE-PRESCRIPTIONS-WITH-<br/>FULL-JOINT-IMAGE<br/>+1 omitted proof premise<br/>proved"}
   class r71 proved
-  r71 --> n71
-  r72{"AND<br/>DERIVE-CM-RM-FINITE-<br/>PROJECTIVE-RADIUS-JETS<br/>+1 omitted proof premise<br/>proved"}
+  n40 --> r71
+  n12 --> r71
+  r71 --> n49
+  r72{"AND<br/>DERIVE-CM-RM-FINITE-<br/>PROJECTIVE-LIFTING<br/>+1 omitted proof premise<br/>proved"}
   class r72 proved
-  n71 --> r72
-  r72 --> n74
-  r73{"AND<br/>DERIVE-CM-RM-FIXED-CHEBOTAREV-<br/>SQRT-WEYL<br/>+3 omitted proof premises<br/>proved"}
+  r72 --> n71
+  r73{"AND<br/>DERIVE-CM-RM-FINITE-<br/>PROJECTIVE-RADIUS-JETS<br/>+1 omitted proof premise<br/>proved"}
   class r73 proved
-  r73 --> n3
-  r74{"AND<br/>DERIVE-CM-RM-FROBENIUS-<br/>RATIONAL-DENOMINATOR-SIEVE<br/>+5 omitted proof premises<br/>proved"}
+  n71 --> r73
+  r73 --> n74
+  r74{"AND<br/>DERIVE-CM-RM-FIXED-CHEBOTAREV-<br/>SQRT-WEYL<br/>+3 omitted proof premises<br/>proved"}
   class r74 proved
-  r74 --> n12
-  r75{"AND<br/>DERIVE-CM-RM-FULL-JET-<br/>PROJECTION-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
+  r74 --> n3
+  r75{"AND<br/>DERIVE-CM-RM-FROBENIUS-<br/>RATIONAL-DENOMINATOR-SIEVE<br/>+5 omitted proof premises<br/>proved"}
   class r75 proved
-  r75 --> n53
-  r76{"AND<br/>DERIVE-CM-RM-HECKE-BOUNDED-<br/>DEGREE-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
+  r75 --> n12
+  r76{"AND<br/>DERIVE-CM-RM-FULL-JET-<br/>PROJECTION-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r76 proved
-  r76 --> n5
-  r77{"AND<br/>DERIVE-CM-RM-HORIZONTAL-MINOR-<br/>RANK<br/>+1 omitted proof premise<br/>proved"}
+  r76 --> n53
+  r77{"AND<br/>DERIVE-CM-RM-HECKE-BOUNDED-<br/>DEGREE-OBSTRUCTION<br/>+1 omitted proof premise<br/>proved"}
   class r77 proved
-  n51 --> r77
-  r77 --> n64
-  r78{"AND<br/>DERIVE-CM-RM-HORIZONTAL-POWER-<br/>CONSTANT-REDUCTION<br/>proved"}
+  r77 --> n5
+  r78{"AND<br/>DERIVE-CM-RM-HORIZONTAL-MINOR-<br/>RANK<br/>+1 omitted proof premise<br/>proved"}
   class r78 proved
-  n71 --> r78
-  r78 --> n75
-  r79{"AND<br/>DERIVE-CM-RM-LEGENDRE-ORDER-<br/>POLE-MOVE<br/>+2 omitted proof premises<br/>proved"}
+  n51 --> r78
+  r78 --> n64
+  r79{"AND<br/>DERIVE-CM-RM-HORIZONTAL-POWER-<br/>CONSTANT-REDUCTION<br/>proved"}
   class r79 proved
-  n30 --> r79
-  r79 --> n45
-  r80{"AND<br/>DERIVE-CM-RM-LEGENDRE-ORDER-<br/>SECTOR-SIGN<br/>+2 omitted proof premises<br/>proved"}
+  n71 --> r79
+  r79 --> n75
+  r80{"AND<br/>DERIVE-CM-RM-LEGENDRE-ORDER-<br/>POLE-MOVE<br/>+2 omitted proof premises<br/>proved"}
   class r80 proved
-  r80 --> n30
-  r81{"AND<br/>DERIVE-CM-RM-LEVEL-97-SPLIT-<br/>FAILURE-WITH-FULL-JOINT-IMAGE<br/>+1 omitted proof premise<br/>proved"}
+  n31 --> r80
+  r80 --> n45
+  r81{"AND<br/>DERIVE-CM-RM-LEGENDRE-ORDER-<br/>SECTOR-SIGN<br/>+2 omitted proof premises<br/>proved"}
   class r81 proved
-  n35 --> r81
-  r81 --> n41
+  r81 --> n31
   classDef proved fill:#e6f4ea,stroke:#2e7d32
   classDef conditional fill:#fff8e1,stroke:#a66b00
   classDef open fill:#fff4e5,stroke:#bf6a00
@@ -12590,6 +12591,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (856 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (857 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

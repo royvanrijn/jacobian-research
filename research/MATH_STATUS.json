@@ -138031,6 +138031,36 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
+        },
+        {
+          "id": "CM-RM-DICKSON-FAILURE-ENCODING",
+          "title": "Squarefree encoding of Dickson failures",
+          "scope": "For the Dickson fiber at z=2, two successive scaled Taylor coefficients and a split prime modulus encode exactly the failed labels in the stated ranges. Of the 2409 split primes from 45442 to 127223 only 127189 is nonordinary. This count is finite.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md",
+              "sha256": "b3a3d132bb65a2628c1a49523cc9082adde42b2793cc8b6729d9f71078a029c4",
+              "locator": "Coefficient pair criterion and two finite intervals"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_failure_encoding.py",
+              "sha256": "2e3f6e9d356b8955f59383ef04a71410cd362a73918fd1d439c04cbc329af208",
+              "locator": "Two integer recurrence intervals and squarefree gcds"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_failure_encoding.py",
+          "artifact_hash": "sha256:2e3f6e9d356b8955f59383ef04a71410cd362a73918fd1d439c04cbc329af208",
+          "evidence": [],
+          "proof_type": "Coefficient pair criterion and two finite intervals",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument. Finite local check only, CPython 3.12.3."
         }
       ],
       "open_questions": [
@@ -644965,6 +644995,21 @@
           "sha256": "657693c09135d0d774cb1d1a3b8b1c0d451a22f733029a16096e233e292133dd",
           "locator": "Five-step obstruction and density theorem"
         }
+      },
+      {
+        "id": "DERIVE-CM-RM-DICKSON-FAILURE-ENCODING",
+        "conclusion": "CM-RM-DICKSON-FAILURE-ENCODING",
+        "premises": [
+          "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+          "CM-RM-DICKSON-HASSE-EQUATION"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md",
+          "sha256": "b3a3d132bb65a2628c1a49523cc9082adde42b2793cc8b6729d9f71078a029c4",
+          "locator": "Coefficient pair criterion and two finite intervals"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1041022,6 +1041067,48 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Exact trajectory examples and tails of the density sums."
+        },
+        {
+          "path": "foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md",
+          "sha256": "b3a3d132bb65a2628c1a49523cc9082adde42b2793cc8b6729d9f71078a029c4",
+          "role": "proof",
+          "claims": [
+            "CM-RM-DICKSON-FAILURE-ENCODING"
+          ],
+          "dependencies": [
+            "CM-RM-DICKSON-FIRST-BLOCK-TERMINATION",
+            "CM-RM-DICKSON-HASSE-EQUATION"
+          ],
+          "gaps": [
+            "GAP-CM-THREE-BALANCED-PAIR-DENSITY"
+          ],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Proposition.** The integer",
+              "kind": "proposition",
+              "line": 17,
+              "title": "Proposition.** The integer",
+              "nodes": [
+                "CM-RM-DICKSON-FAILURE-ENCODING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Converse to interval divisibility and exact squarefree set operations."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_failure_encoding.py",
+          "sha256": "2e3f6e9d356b8955f59383ef04a71410cd362a73918fd1d439c04cbc329af208",
+          "role": "evidence",
+          "claims": [
+            "CM-RM-DICKSON-FAILURE-ENCODING"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Integer recurrence and sieve for two explicit finite intervals."
         }
       ]
     },

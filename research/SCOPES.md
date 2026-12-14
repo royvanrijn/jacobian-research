@@ -99404,6 +99404,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. Finite local check only, CPython 3.12.3.
 
+### CM-RM-DICKSON-FAILURE-ENCODING
+
+[Squarefree encoding of Dickson failures](foundations/extended-geometry/CM_NEWTON_FAILURE_ENCODING.md)
+
+**Exact scope:** For the Dickson fiber at z=2, two successive scaled Taylor coefficients and a split prime modulus encode exactly the failed labels in the stated ranges. Of the 2409 split primes from 45442 to 127223 only 127189 is nonordinary. This count is finite.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Finite local check only, CPython 3.12.3.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -244,6 +244,7 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Fractional termination at split failures of the Dickson family | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) |
 | Short support of denominator blocks including nonsplit places | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) |
 | Positive lower density for one specified ordinary factor | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FRACTIONAL_TERMINATION.md) |
+| Squarefree encoding of Dickson failures | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FAILURE_ENCODING.md) |
 
 **Computed obligations:** 16 unresolved; 5 resolved within their exact scope.
 
