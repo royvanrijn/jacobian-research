@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19011 claim/source nodes, 15691 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 692; proved: 18166.
+The graph contains 19017 claim/source nodes, 15695 implication rules and 147 documented equivalence components. conditional: 108; falsified: 45; open: 692; proved: 18172.
 
 The complete endpoint inventory contains 841 records. Curated topic obligation lists omit 107 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8804,6 +8804,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
+**Authored scope assessment:** In two factors, all three choices of quadratic norm isolate the remaining directions. The missing estimate counts occupied fibres. An integer packing passes the size and overlap tests and admits higher additive lifts, but its labels do not solve the equation at the required height.
+
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
 | [ARITHMETIC-COMMON-ARITHMETIC-FIBERS](../unpublished/common-arithmetic-fibers/main.tex) | proved | partial | none in declared routes |
@@ -11221,6 +11223,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING](arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md) | proved | partial | none in declared routes |
 | [ARITH-ABC-AVERAGE-PRIME-OVERLAP](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS943-SINGLE-INPUT-CAP](arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
+| [ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11424,10 +11428,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-BINARY-GENERAL-SEMIGROUP-LEADING | mathematical | proved / discharged | partial | For every fixed evenL0, fixed abelian splitting subgroupsH1,H2, fixed residue filtersU,V and coprime bad-supported coefficientsA,B, the ordered numerical-value count is asymptotic to c1*c2*Gamma(N)*C_common*J_common(N)*N/[AB log^(2-rho1-rho2)N] uniformly on positive finite-density targets; zero-density targets have zero count. Includes the explicit primitiveGaussian formula, every fixed imaginaryquadraticorder with arbitrary conductor/ringclassgroup and primitive local VALUE Haar factors, and C12+C12 main12*c12^2*C_E*J_E*N/log^(3/2)N onN2mod12. Written proof uses the explicitly cited recent graph and fixed zero-free theorems after applicable source proof inspection; PartII7/8 is unnecessary. | none in declared routes |
 | GAP-ARITH-ERDOS942-GROWING-COPRIME-OCCUPANCY | mathematical | proved / discharged | complete | For each integer m>=2 an open square interval (q^2,(q+1)^2) with q>=m and log q=O(m^4) contains at least ceil(m/2) pairwise coprime nonsquare powerful integers. Along unbounded q the coprime occupancy is at least a positive absolute constant times (log q)^(1/4), and eventually exceeds (log q)^(1/5). | none in declared routes |
 | GAP-ARITH-GENUS-THREE-SIMPLE-EXACT-SIX-SIX-TORSION | mathematical | proved / discharged | partial | The explicit smooth degree-seven curve y^2=-2582630848*x^7+208927682544*x^6-824713407924*x^5+834992995021*x^4-1233258180*x^3+3062100*x^2+8000*x has a geometrically simple Jacobian over Q with EXACT full rational torsion (Z/6)^2. Two ramified marked cubic norm identities give independent three-torsion and rational branch points 0,2,infinity give two-rank two. Good-prime orders 1584,7128,84996 at11,19,43 have gcd36. Irreducible P11 and a complete root-of-unity-ratio exclusion certify absolute simplicity. The Mordell-Weil rank and entire Sha are not determined. This realizes the [6,6] exception in the inspected MR2023 statement; historical priority and external review are separate. HG17 also proves infinitely many geometric curve classes. | none in declared routes |
-| GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT | mathematical | proved / discharged | partial | For each 0<eta<1/200 the restricted least representatives E_eta(X) of Corollary 5.5 number O_epsilon(X^(3/8+17eta/2+epsilon)) even without V_3. This proves the requested power saving by retaining only conditions 1 and 2. | none in declared routes |
 | GOAL-ZETA-SIXTH-MOMENT-ASYMPTOTIC | goal | open | partial | Integral_0^T \|zeta(1/2+it)\|^6 dt ~42*a3*T*(logT)^9/9!, a3=product_p(1-1/p)^4(1+4/p+1/p^2). No proof is supplied; one sufficient exact averaged remainder is SM.15. | GAP-ZETA-SIXTH-MOMENT-AVERAGED-REMAINDER (open) |
 | GAP-C12-POINTWISE-LEADING | mathematical | proved / discharged | partial | B.12 holds for all sufficiently largeN2mod12, with explicitconstant12*c12^2*C_E*J_E(N) and scaleN/log^(3/2)N; other residueclasses have zero count. Supplied through the generic splitting theorem and inspected imported inputs. | none in declared routes |
 | GAP-PRIMITIVE-NORM-BINARY-CORRELATION | mathematical | proved / discharged | partial | LC.9 for fixed quadratic splitting cores, fixed periodic unit-square filters and fixed coprime bad coefficients, uniformly over all admissible target valuations. Supplied by B.4 and the source-input discharge in Section6 of the binary theorem. | none in declared routes |
+| GAP-ARITH-SQUAREFULL-THREE-FACTOR-EXCEPTIONAL-COUNT | mathematical | proved / discharged | partial | For each 0<eta<1/200 the restricted least representatives E_eta(X) of Corollary 5.5 number O_epsilon(X^(3/8+17eta/2+epsilon)) even without V_3. This proves the requested power saving by retaining only conditions 1 and 2. | none in declared routes |
 | GAP-ARITH-ERDOS365-BOUNDED-KERNEL-CORNER | mathematical | proved / discharged | partial | For every fixed D>=1, either sign and epsilon>0, the count of positive solutions of d^3*u^2 +/- 1=v^2*e^3 with squarefree d<=D and v<=X^(1/8) is O_(D,epsilon)(X^(1/8+epsilon)). | none in declared routes |
 | GAP-ARITH-GENUS-THREE-RATIONAL-BRANCH-THREE-INDEPENDENT | mathematical | open | partial | Find a smooth genus-three hyperelliptic curve over Q with a rational Weierstrass point and three independent rational Jacobian classes of order three. No requirement of geometric simplicity, exact full torsion or infinitely many curve classes. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open); GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS | mathematical | open | partial | For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)). | GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION (open) |
@@ -12060,7 +12064,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5767 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5773 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

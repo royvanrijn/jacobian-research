@@ -1,0 +1,343 @@
+# The two-factor problem for square-full triples
+
+[Quadratic norm spacing](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#spacing-for-two-square-terms-and-a-varying-cube)
+and [averaged amplification](ERDOS_943_RADICAL_AMPLIFICATION.md#charging-only-the-primes-that-occur)
+reduce the two-factor problem to counting isolated solutions in
+a restricted range. **The power saving on this remaining family
+is open.** There is an obstruction even to using all subfamilies
+and all probability weights in the average. A construction below
+locates the missing information in the additive equation at the
+specified height.
+
+Use only the two-coordinate case \(\mathrm V_2\) of the
+[joint radical theorem](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate)
+among product inequalities. We retain the classical conic box
+estimate and the quadratic 3-torsion mean. None of the pointwise
+subpower estimates in unbounded dimension enter the reduction.
+
+## The remaining family
+
+Use [least representatives](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#least-representatives-and-their-multipliers)
+of primitive triples \(q_1+q_2=q_3=w\). Write
+\[
+ q_i=d_i b_i^3 r_i^2,\quad y_i=d_i b_i,\quad d=d_1d_2d_3,\quad
+ a_i=d^2q_i=x_i^2y_i^3,\quad x_i=(d/d_i)r_i.
+\]
+Here \(d_i\) collects the primes of valuation one in \(q_i\),
+\(b_i\) those of odd valuation at least three. In particular
+\(W=\prod y_i\) is squarefree. Put \(H=d^2w\le X\),
+\(L=\operatorname{rad}(q_1q_2q_3)\), and for each permutation
+\((i,j,k)\) set
+\[
+       I_k=y_i y_j d_k r_k,\qquad
+       G_2(B)=\frac{(L/w)^2}{B}\quad (B\mid L).
+\]
+Fix \(0<\eta<1/200\). Let \(F_\eta(X)\) be the largest size of
+a family of these least representatives satisfying the following tests.
+
+1. \(W\ge X^{1/2-\eta}\) and all three \(I_k\ge X^{1/2-\eta}\).
+2. Every \(B\mid L\) with \(B\le X^{1/2-\eta}\) has
+   \(G_2(B)>X^{-\eta}\).
+3. For any two different members,
+   \[
+        (L,L')\le X^\eta (L/w)(L'/w').                         \tag{1}
+   \]
+
+**Reduction.** For \(0<\rho<1/2\), \(X\ge2,\ Z>0\), the number
+of least representatives with \(W>Z\) satisfies
+\[
+ \mathcal L_{>Z}(X)\ll_{\eta,\rho}
+ X^{1/2-\eta+\rho}
+ +\sqrt X\max(1,Z)^{-1/2+\rho}+ F_\eta(X).                       \tag{2}
+\]
+For each fixed \(\eta\) in this range, a power saving over
+\(\sqrt X\) for \(F_\eta\) is equivalent under the stated inputs to
+the [tail hypothesis](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#theorem-on-square-full-triples)
+\(\mathrm T(v,\sigma)\) for some \(0<v<1/6,\ \sigma>0\).
+All savings allow an arbitrary epsilon in the exponent.
+
+The three tests already force
+\[
+ \begin{split}
+ W &< X^{3/5+6\eta/5},\\
+ y_k &\ge X^{-4\eta/5} W^{1/5} d_k^{4/5},\qquad
+ y_k>W^2 X^{-1-2\eta}\quad(k=1,2,3).
+ \end{split}                                                    \tag{3}
+\]
+In each dyadic box, in **all three orientations**, at most one
+point occurs per fixed norm data, residual ideal, cube-root ideal
+class and unit coset once \(X\) is large. Thus a better separation
+between two points in the same part alone cannot finish the count.
+
+## The three choices of norm
+
+Partition \(y_i,d_i,r_i,q_i\) into dyadic intervals, each of
+the form \([T,2T)\). On \(W\ge X^{1/2-\eta}\) every \(y_i y_j>1\),
+since one cube factor alone is at most \(X^{1/3}\). Use (5) of the
+[norm argument](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#spacing-for-two-square-terms-and-a-varying-cube)
+with \(s=y_i,\ t=y_j\) and the remaining slot \(k\) carrying the
+varying cube. Any signs from permuting the equation are allowed.
+The ordering there was used only when summing. The two costs in
+this box are
+\[
+ \#\mathrm{box}\ll_\varepsilon X^\varepsilon
+ \left(I_k+\sqrt{a_k/W}\right)                                  \tag{4}
+\]
+using sizes at any point in a nonempty box. Indeed \(s,t\) cost
+\(O_\varepsilon(X^\varepsilon st)\) including the sum of
+\(h_3(\mathbb Q(\sqrt{\pm st}))\) by
+[Davenport–Heilbronn, Theorem 2](sources/bst-2013-davenport-heilbronn.pdf#page=2).
+There are divisor choices for \(d_i,d_j\) and \(O(d_k r_k)\)
+choices for \(d_k,r_k\). The identity
+\[
+ I_k\frac{b_k}{b_i b_j\sqrt{y_i y_j}}
+   =\frac{y_k r_k d_i d_j}{\sqrt{y_i y_j}}=\sqrt{a_k/W}           \tag{5}
+\]
+gives the second term. Since it is at most \(X^{1/4+\eta/2}\),
+the union of boxes meeting \(I_k<X^{1/2-\eta}\) for any
+\(k\) costs \(O_{\eta,\rho}(X^{1/2-\eta+\rho})\).
+
+For a surviving box, (5) bounds
+\(b_k/(b_i b_j\sqrt{y_i y_j})\) by \(O(X^{-1/4+3\eta/2})\).
+Fix \(s,t,d_i,d_j,d_k,r_k\), both signs and the parity of \(b_k\).
+Within one ideal and unit part the comparison element
+\(\gamma=(l+j_0\sqrt D)/2\) of the norm proof would give
+\[
+ \frac{|\gamma-\bar\gamma|}{\sqrt{bb'}}
+     \ge \frac{b_i b_j\sqrt{y_i y_j}}{6\sqrt{bb'}}
+     \gg X^{1/4-3\eta/2}
+\]
+for different solutions, with \(b,b'\) the odd parts of the two
+values of \(b_k\). In an imaginary field the left side is at most 2.
+In a real field,
+\[
+   \left|\frac{\alpha}{\bar\alpha}\right|
+        =\frac{(\sqrt{q_i}+\sqrt{q_j})^2}{q_k}.
+\]
+Thus two such absolute ratios in the box differ by a factor
+at most 4, even under near cancellation. Since
+\((\gamma/\bar\gamma)^3=(\alpha/\bar\alpha)/(\alpha'/\bar\alpha')\)
+and \(N\gamma>0\), the left side is bounded here as well.
+This proves isolation. The use of the \(q_i\)-intervals in the
+real case avoids losing a logarithm to the full range of the unit.
+
+To get the first lower bound on \(y_k\), note that
+\[
+ I_i\le\frac{\sqrt X\, W d_i}{y_i^{5/2}d_jd_k},\qquad
+ I_i I_j\le\frac{X y_k^{5/2}}{\sqrt W\,d_k^2}.
+\]
+Apply test 1 to both factors. Retaining the \(d_i\) in this
+calculation is necessary when the primitive triple needs a large
+common square to make its entries square-full.
+
+## The two-factor comparison
+
+For each \(B\le X^{1/2-\eta}\), the
+[shared-divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate)
+with \(m=2\) costs \(O_\eta(1)\) rows violating test 2 at that
+\(B\). For any \(k\) put \(B_k=\operatorname{rad}(a_k)\mid L\).
+As in the [four-factor reduction](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four),
+\[
+ B_k\le\sqrt{X/y_k},\qquad \frac{L}{wB_k}\le\sqrt{y_k/W},\qquad
+ G_2(B_k)\le\frac{\sqrt{Xy_k}}{W}.
+\]
+The lower bound just proved gives \(y_k\ge X^{1/10-\eta}\),
+so \(B_k\) is affordable in test 2. Hence \(y_k>W^2 X^{-1-2\eta}\).
+Multiply over \(k\) to finish (3).
+
+To impose test 3 we use the exceptional polynomial directly.
+For a pair violating (1),
+\[
+       \operatorname{lcm}(L,L')<X^{-\eta}ww'.
+\]
+For \(X\) large this contradicts \(\mathrm V_2\) with tolerance
+\(\eta/4\) unless the two distinct reduced fractions \(q_1/w,q'_1/w'\)
+lie on its fixed polynomial. Remove the finitely many first
+coordinates on which the polynomial vanishes identically in
+the second. A reduced fraction determines the least representative.
+In the remaining graph of violating pairs every vertex has bounded
+degree by the univariate root bound. Greedy coloring partitions the
+vertices into \(O_\eta(1)\) families satisfying (1). Bounded \(X\)
+is absorbed by the constants.
+
+The [conic box sum](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four)
+on \(Z<W<X^{1/2-\eta}\) gives the first two terms of (2) without
+any height inequality. Together with (4), the cost of test 2
+and the coloring, this proves (2). If
+\(F_\eta(X)\ll_\varepsilon X^{1/2-\lambda+\varepsilon}\)
+with \(\lambda>0\), use the same multiplier sum with
+\(V=X^{1/7}\), applying (2) at \(X/b^3,\ Z=V/b\).
+The error series converges since
+\(3(1/2-\min(\eta,\lambda))>1\), and the volume term gives
+\(X^{3/7+O(\rho)}\) including the divisor allowance. This proves
+\(\mathrm T(1/7,\min(\eta,\lambda))\). Conversely, suppose
+\(\mathrm T(v,\sigma)\) holds. Every least representative has
+primitive roots. Those with \(\max y_i>X^v\) are counted by the
+tail. The rest have \(W\le X^{3v}\), so the conic estimate on
+\(X^{1/2-\eta}\le W\le X^{3v}\) costs
+\(O_\varepsilon(X^\varepsilon(X^{3v}+X^{1/4+\eta/2}))\).
+Both exponents are below \(1/2\), giving the converse.
+
+## Why reweighting cannot supply the missing saving
+
+For any probabilities \(\pi_z\) on a family passing test 3 put
+\(f_p=\sum_{z:p\mid L_z}\pi_z\) and
+\(\ell_z=\log_X(L_z/w_z)\). Then
+\[
+ \sum_p f_p^2\log_X p - 2\sum_z\pi_z\ell_z
+   \le \eta + 2\sum_z\pi_z^2.                                  \tag{6}
+\]
+Indeed the left side is the expectation, on two independent
+draws, of \(\log_X(L_z,L_{z'})-\ell_z-\ell_{z'}\), where the
+parentheses denote gcd. Off the diagonal use (1), and on the
+diagonal use \(\log_X(w_z^2/L_z)\le2\). This is exactly the
+quantity in the [two-coordinate average](ERDOS_943_RADICAL_AMPLIFICATION.md#charging-only-the-primes-that-occur),
+up to the factor two. For weights with a large atom, that same
+atom can charge the exceptional diagonal. For diffuse weights
+the diagonal term is negligible. The tolerance \(\eta\) can be
+taken arbitrarily small in the reduction. In particular every
+subpool still has the same obstruction. This calculation concerns
+the original marked fractions. It says nothing about a new use
+of the equation to produce different fractions.
+
+## A family that passes the size and overlap tests
+
+The obstruction persists above \(X^{1/2}\) even with local
+conditions. The following **integer labels do not solve the
+additive equation**. They demonstrate the limitation of the
+listed inequalities. In particular the norm cardinality bounds
+can hold with every projected fibre a singleton. No claim is
+made that the prescribed labels give the norm identities.
+
+Put \(\theta=1/80\). For every sufficiently large \(X\) and
+any one prescribed integer \(1\le M\le X^\theta\), we construct
+\[
+                \gg X^{21/40}/(\log X)^3                       \tag{7}
+\]
+rows with the following properties.
+
+* Each consists of six distinct primes \(p_1<p_2<p_3<r_1<r_2<r_3\)
+  of size \(\asymp X^{1/5}\), with
+  \(q_1=p_1^3r_1^2,\ q_2=p_2^3r_2^2,\ q_3=2p_3^3r_3^2\).
+  The terms are pairwise coprime. Form the usual data from the
+  factorization, so \(d_3=d=2,\ d_1=d_2=1,\ H=4q_3\le X\).
+  The sums agree modulo \(M\), and
+  \(0<q_3-q_1-q_2\ll X^{1-\theta}\).
+* For any fixed \(\eta\) as above they obey tests 1–3,
+  and any three of the six primes, even without their roles,
+  specify at most one row.
+* Each row admits a primitive exact equation
+  \(q_1m_1^2+q_2m_2^2=q_3m_3^2\) with positive integers \(m_i\)
+  coprime to \(2\prod p_j r_j\). But every such solution has
+  \(\max m_i\gg X^{\theta/2}\). Thus even the existence of exact
+  solutions after adjoining new squares does not enforce the
+  height needed here.
+
+**Construction.** Use primes \(17\bmod 24\) in
+\([X^{1/5}/4,X^{1/5}/2]\). The
+[fixed-modulus prime number theorem, Theorem 2.1](../foundations/extended-geometry/sources/soprounov_pnt_arithmetic_progressions.pdf#page=1)
+gives \(\gg X^{1/5}/\log X\) choices. Split the interval into
+\(\lceil X^\theta\rceil\) equal pieces and split by residue modulo
+\(M\). One cell contains
+\(N\gg X^{1/5-2\theta}/\log X\) primes. This uses no distribution
+theorem with growing modulus.
+
+Color each pair by its Legendre symbol, symmetric by reciprocity.
+There are \(\gg N^6\) monochromatic six-sets. Indeed every
+252-set contains one, by the elementary Ramsey recursion
+\(R(s,t)\le R(s-1,t)+R(s,t-1)\) obtained by splitting the neighbors
+of one vertex by color, with \(R(1,t)=R(s,1)=1\).
+Double count the containing 252-sets. Greedily select a six-set
+and discard all those meeting it in at least three primes.
+Each selection removes \(O(N^3)\) candidates. This gives
+\(\gg N^3\) rows and proves (7).
+
+The order forces \(q_3>2\max(q_1,q_2)\). The common interval
+and residue give the asserted real and modular errors.
+We have \(W\asymp I_i\asymp X^{3/5}\),
+\(L/w\asymp X^{1/5}\) with \(w=q_3\).
+A divisor of \(L\) costing at most \(X^{1/2-\eta}\) uses at most
+two large primes, so it is \(O(X^{2/5})\), just at the comparison
+threshold. Two different rows also share at most two large primes.
+This gives tests 1–3. In fact (1) holds with a constant in place
+of \(X^\eta\), so the \(\eta\) term of (6) becomes \(O(1/\log X)\).
+Fixing \(y_i,y_j,r_k\) in any orientation fixes three large primes.
+Thus there is no packing of multiple solutions **inside** a norm
+fibre to exploit in this example.
+
+**Solubility and height.** The conic in the \(m_i\) is rationally
+equivalent by diagonal scaling to the form with coefficients
+\(p_1,p_2,-2p_3\). These are squarefree, pairwise coprime and
+of mixed signs. At each odd coefficient prime the negative
+product of the other coefficients is a square modulo that prime.
+Indeed \(-1,2\) are squares there and the two Legendre symbols
+agree. The condition at 2 is automatic. Apply
+[Legendre's theorem, Pollack, Theorem 4.11, p. 135](https://www.pollack-math.net/NABDofficial.pdf#page=148).
+
+There are local points with all \(m_i\) units at each of the
+six primes. At such a prime the two other terms cancel for
+suitable unit residues by the same symbol calculation. Set
+the remaining variable to one and lift at a nonzero derivative.
+At 2 take \(m_i=(r_i\sqrt{p_i^3})^{-1}\), since \(p_i\equiv1\bmod8\).
+A smooth conic with a rational point is parametrized by the
+lines through that point. On this projective parameter line
+simultaneous approximation in finitely many local open sets
+follows by the Chinese remainder theorem after choosing finite
+coordinates and clearing denominators. Thus a primitive integral
+representative has all coordinates units at the indicated primes.
+Take absolute values. At other primes primitivity precludes a
+common prime of any two terms by the equation.
+
+Finally \(q_1,q_2,q_3/2\) differ by relative \(O(X^{-\theta})\).
+Since \(q_3/2\) is strictly largest, every lift satisfies
+\[
+  1\le m_1^2+m_2^2-2m_3^2
+       \ll X^{-\theta}\max_i m_i^2.
+\]
+In particular its height is \(\gg X^{1+\theta}\). The missing
+step is to bound the number of **occupied** projected fibres at
+height \(X\), using the equation with its actual roots. Neither
+solubility at unrestricted height nor separation within each
+fibre provides that estimate.
+
+## Exact controls
+
+Run the [checker](verify_squarefull_norm_spacing.py) from the root with
+`python3 -B research/arithmetic/verify_squarefull_norm_spacing.py`
+and assertions enabled. The internal run used Python 3.12.3 and
+PARI/GP 2.15.4 via `gp -q -f`. All inputs are in the file.
+
+For the norm tests, take coprime squarefree \(s,t\le8,\ st>1\)
+and also \((1,23),(1,229)\), all \(d_1\mid s,d_2\mid t\),
+\(r_1,r_2\le60\), and both signs. Filter for primitive data with
+\(d_3\in\{1,2,3,5,6,7\},\ r_3\le6,\ b_3\le300\). Add the four
+explicit examples at \(D=\pm5\) from the norm argument. There
+were 569 samples in 378 batches over 28 fields. The program
+checks the ideal factorization, uses `bnfcertify` on each class and
+unit calculation at field level, and compares the predicted
+partition against exact roots of \(x^3-\alpha/\alpha'\) in the
+field. For every root it tests the integral comparison ideal,
+norm, coefficient identity and divisibility. It checks the
+algebraic distance identity in both signatures without using
+floating-point angles.
+
+* 136 selected ideals were nonprincipal. There were 24 even
+  \(b_3\), 47 overlaps of the odd part with \(r_3\), and 177
+  negative norms.
+* Among pairs with matching fixed data and residual ideal, 6
+  failed the class test, 91 more failed the unit test and the
+  remaining 63 imaginary and 32 real pairs had cube roots.
+  In 16 pairs all three roots lay in the field. There were
+  58 comparisons with odd \(j\) and 14 with nontrivial
+  \(b_1b_2/(b_1b_2,3)\).
+* Deliberately omitting the class test, omitting the unit test,
+  demanding divisibility also by 3, or forbidding odd \(j\)
+  each triggered an exact check failure.
+
+For the packing control, the 104 primes \(17\bmod24\) in
+\([100000,110000]\) gave 129,716 monochromatic six-sets and 759
+greedily retained rows. The checker verifies the symbol conditions,
+additive congruence modulo 24, strict real mismatch, uniqueness
+of the three-prime projections and the pair-frequency identity.
+These are finite controls. They do not prove the uniform estimates,
+the class-group mean, or a bound on actual occupied fibres.

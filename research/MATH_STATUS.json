@@ -136125,7 +136125,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "Uniform weighted sums and differences, (5)–(7)"
             }
           ],
@@ -136160,7 +136160,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "Mixed orders and moving coefficients, (8)"
             }
           ],
@@ -136193,7 +136193,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "The unit radical budget, (9) and the two-prime remainder"
             }
           ],
@@ -136217,7 +136217,9 @@
           "proof_type": "written",
           "evidence": [
             "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "arithmetic/verify_radical_amplification.py"
+            "arithmetic/verify_radical_amplification.py",
+            "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "arithmetic/verify_squarefull_norm_spacing.py"
           ],
           "checker": "arithmetic/verify_radical_amplification.py",
           "artifact_hash": "sha256:59cf20910116fd42a9f2e0f635526c0582bd451d021653c123db29294d0980e0",
@@ -136230,11 +136232,11 @@
           "sources": [
             {
               "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-              "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+              "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
               "locator": "Spacing for two square terms and a varying cube through Summing the norm estimate, (4)–(6)"
             }
           ],
-          "verification_note": "Written proof with the Davenport–Heilbronn first moment. Finite tests cover the norm identity and odd-prime coprimality. The class-group argument and asymptotic transfer are not formally verified.",
+          "verification_note": "Written proof with the Davenport–Heilbronn first moment. The integer controls check norm and coprimality. The separate PARI/GP controls compare ideal, class and unit data against exact cube-root solving in 28 fields. No formal check or independent review of the spacing or transfer.",
           "bounds": [
             {
               "quantity": "least representatives in the two size windows",
@@ -136263,7 +136265,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
             }
           ],
@@ -136296,7 +136298,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "Only one input bounded, (7a), normalization and reduction to a bounded box"
             }
           ],
@@ -136307,6 +136309,76 @@
               "domain": "P<=X, X>=1, Q unrestricted, u,v,N nonzero integers with gcd(u,v)=1",
               "sense": "upper",
               "expression": "O_epsilon((2X rad(gcd(u,N)))^epsilon)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
+          "title": "The two-factor tail reduced to counting isolated norm fibres",
+          "state": "proved",
+          "scope": "Using V_2, the conic box estimate and the quadratic 3-torsion mean, T(v,sigma) for some 0<v<1/6 and sigma>0 is equivalent to a power saving for F_eta in tests 1–3, for each fixed 0<eta<1/200. The surviving range is X^(1/2-eta)<=W<X^(3/5+6eta/5). This reduction leaves the saving open.",
+          "canonical_source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_squarefull_norm_spacing.py"
+          ],
+          "checker": "arithmetic/verify_squarefull_norm_spacing.py",
+          "artifact_hash": "sha256:da42b538ab107992ae60b5ff755635dac9fb86e960e2b121ccbc26d3253b4fc1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Using V_2, the conic box estimate and the quadratic 3-torsion mean, T(v,sigma) for some 0<v<1/6 and sigma>0 is equivalent to a power saving for F_eta in tests 1–3, for each fixed 0<eta<1/200. The surviving range is X^(1/2-eta)<=W<X^(3/5+6eta/5). This reduction leaves the saving open.",
+          "sources": [
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+              "locator": "The remaining family, (1)–(3), the three choices of norm and the two-factor comparison"
+            }
+          ],
+          "verification_note": "Written reduction only. Finite controls test the norm comparison and a model of the obstruction. They do not prove the missing power saving.",
+          "bounds": [
+            {
+              "quantity": "least representatives with H<=X and W>Z",
+              "domain": "V_2, X>=2, Z>0, 0<eta<1/200, 0<rho<1/2",
+              "sense": "upper",
+              "expression": "O_(eta,rho)(X^(1/2-eta+rho)+sqrt(X) max(1,Z)^(-1/2+rho)+F_eta(X))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION",
+          "title": "A support packing obstruction with soluble conics",
+          "state": "proved",
+          "scope": "For any one M<=X^(1/80), there are >> X^(21/40)/log^3 X nonadditive integer labels passing the size, projection and overlap tests. They satisfy the additive congruence modulo M and admit primitive additive lifts by squares, all of height >> X^(1+1/80). This obstructs the listed estimates alone, with no lower bound for actual additive triples.",
+          "canonical_source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "proof_type": "written",
+          "evidence": [
+            "arithmetic/verify_squarefull_norm_spacing.py"
+          ],
+          "checker": "arithmetic/verify_squarefull_norm_spacing.py",
+          "artifact_hash": "sha256:da42b538ab107992ae60b5ff755635dac9fb86e960e2b121ccbc26d3253b4fc1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For any one M<=X^(1/80), there are >> X^(21/40)/log^3 X nonadditive integer labels passing the size, projection and overlap tests. They satisfy the additive congruence modulo M and admit primitive additive lifts by squares, all of height >> X^(1+1/80). This obstructs the listed estimates alone, with no lower bound for actual additive triples.",
+          "sources": [
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+              "locator": "Why reweighting cannot supply the missing saving and A family that passes the size and overlap tests, (6)–(7)"
+            }
+          ],
+          "verification_note": "Written construction and exact finite packing check. The model omits equality at the specified height.",
+          "bounds": [
+            {
+              "quantity": "nonadditive labels passing the two-factor support tests",
+              "domain": "large X, one prescribed M<=X^(1/80), each fixed 0<eta<1/200",
+              "sense": "lower",
+              "expression": "Omega(X^(21/40)/log^3 X)"
             }
           ]
         }
@@ -137228,7 +137300,7 @@
           "node": "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL",
           "kind": "mathematical",
           "question": "Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?",
-          "source": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md"
+          "source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md"
         }
       ],
       "scope_notes": [
@@ -137423,7 +137495,8 @@
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
         "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.",
-        "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments."
+        "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.",
+        "In two factors, all three choices of quadratic norm isolate the remaining directions. The missing estimate counts occupied fibres. An integer packing passes the size and overlap tests and admits higher additive lifts, but its labels do not solve the equation at the required height."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -265944,7 +266017,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Least representatives and their multipliers"
           }
         ],
@@ -265969,7 +266042,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "The tail in dimension four"
           }
         ],
@@ -265994,7 +266067,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "The tail in dimension four"
           }
         ],
@@ -266022,7 +266095,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "A remaining family in dimension three"
           }
         ]
@@ -266041,7 +266114,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "A remaining family in dimension three, (4)"
           }
         ],
@@ -266064,7 +266137,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "A remaining family in dimension three, resolution and multiplier transfer"
           }
         ]
@@ -266086,7 +266159,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Common squares and the gcd distribution"
           }
         ],
@@ -266111,7 +266184,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Summing the conics, balanced pointwise criteria"
           }
         ],
@@ -288590,7 +288663,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "The unit radical budget, (9) at lambda=1"
           }
         ],
@@ -408484,7 +408557,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Uniform conic estimate and Verification of the projective error"
           },
           {
@@ -408514,7 +408587,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Primitive entries and primitive roots"
           }
         ],
@@ -408539,7 +408612,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Numerical comparisons, including Finite heights and the apparent second term"
           }
         ],
@@ -408599,7 +408672,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, Summing the conics and The tail in dimension four"
           },
           {
@@ -408624,7 +408697,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
           },
           {
@@ -408649,7 +408722,7 @@
         "sources": [
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Common squares and the gcd distribution"
           },
           {
@@ -413400,7 +413473,7 @@
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "Theorem on square-full triples and Common squares and the gcd distribution"
           }
         ]
@@ -433126,7 +433199,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "A grid with a shared prime support, (1)–(3)"
           }
         ],
@@ -433146,7 +433219,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "What the telescope preserves, rational specialization and pinned theorem link"
           }
         ],
@@ -433187,7 +433260,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "What the telescope preserves, (4) and coloring"
           }
         ],
@@ -433207,7 +433280,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Several summands and systems of equations, block chart"
           }
         ],
@@ -433227,7 +433300,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Several summands and systems of equations, affine fibre"
           }
         ],
@@ -433247,12 +433320,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Which inequality is needed, coloring in the three-factor argument"
           },
           {
             "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-            "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
             "locator": "A remaining family in dimension three, reduction with a strict power gap and (4)"
           }
         ],
@@ -433272,7 +433345,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "The unit radical budget, obstruction after (9)"
           }
         ],
@@ -433294,8 +433367,13 @@
         "dependency_coverage": "partial",
         "sources": [
           {
+            "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "locator": "The remaining family, tests 1–3 and the equivalence in (2)"
+          },
+          {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Which inequality is needed, two-factor obstruction"
           }
         ],
@@ -433304,7 +433382,7 @@
         "external_review": false,
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation",
-        "next_action": "Seek a saving at W near X^(1/2) with comparable cube factors. The norm spacing bound alone loses there."
+        "next_action": "Prove a power saving for occupied fibres in F_eta using the exact additive equation with the specified roots at height X. Same-fibre spacing and reweighting the original prime supports alone miss this restriction."
       },
       {
         "id": "ARITH-ABC-MOVING-BUDGET-ONE-THIRD",
@@ -433346,7 +433424,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Only one input bounded, two endpoints as fixed factors and (7b)"
           }
         ],
@@ -433366,7 +433444,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Only one input bounded, Theorem B at the five positions"
           }
         ],
@@ -433387,7 +433465,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Only one input bounded, four-position example"
           }
         ],
@@ -433408,7 +433486,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+            "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
             "locator": "Only one input bounded, moving divisor argument and four-position example"
           }
         ],
@@ -433694,6 +433772,87 @@
             "locator": "Theorem P1 matrices and Corollary P2 period table"
           }
         ]
+      },
+      {
+        "id": "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+        "title": "Norm spacing for one fixed fibre in either signature",
+        "scope": "For any permutation of the reduced entries, fixed s=y_i,t=y_j with st>1, d_i,d_j,d_k,r_k and signs, H<=X, y_k<=U, the count is O_epsilon(X^epsilon h_3(K)(1+U/(d_k b_i b_j sqrt(st)))) as in (5). The comparison divisor may use gcd(b_i b_j,3).",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
+            "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
+            "locator": "Spacing for two square terms and a varying cube and Checks on the cube-root comparison"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+        "title": "Three orientations and isolated norm directions",
+        "scope": "For W>=X^(1/2-eta), 0<eta<1/200, any dyadic box costs O_epsilon(X^epsilon(I_k+sqrt(a_k/W))) for each k, I_k=y_i y_j d_k r_k. If all I_k>=X^(1/2-eta), each fixed norm part in each orientation has at most one point in a box for large X.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "locator": "The three choices of norm, (4) and (5), isolation in the real and imaginary cases"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-SQUAREFULL-TWO-FACTOR-REWEIGHTING",
+        "title": "Two-coordinate overlap with arbitrary probability weights",
+        "scope": "For all families obeying (1), the averaged two-coordinate radical saving minus twice the mean excess is at most eta plus twice the diagonal probability. This applies to every subfamily of the same original fractions.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "locator": "Why reweighting cannot supply the missing saving, (6)"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
+      },
+      {
+        "id": "EXT-ARITH-LEGENDRE-TERNARY-DIAGONAL",
+        "title": "Legendre criterion for diagonal ternary conics",
+        "scope": "For squarefree, pairwise coprime nonzero integer coefficients of mixed sign, the diagonal conic has a rational point iff each negative product of two coefficients is a square modulo the other. Pollack, Theorem 4.11, p. 135.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+            "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+            "locator": "A family that passes the size and overlap tests, solubility and height"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -664849,7 +665008,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "A remaining family in dimension three, (4) and the multiplier transfer"
         }
       },
@@ -664881,7 +665040,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -665000,7 +665159,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "The tail in dimension four and Summing the conics"
         }
       },
@@ -665015,7 +665174,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "Primitive entries and primitive roots, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -665047,7 +665206,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "Uniform conic estimate, Fixed conics and the uniform majorant, and Summing the conics"
         }
       },
@@ -665078,7 +665237,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "Common squares and the gcd distribution"
         }
       },
@@ -678539,7 +678698,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "What the telescope preserves, inverse chart, content formula and coloring"
         }
       },
@@ -678554,7 +678713,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -678569,7 +678728,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -678583,7 +678742,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -678597,7 +678756,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -678612,7 +678771,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -678627,7 +678786,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -678642,7 +678801,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Several summands and systems of equations, block chart"
         }
       },
@@ -678656,14 +678815,14 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Several summands and systems of equations, affine fibre"
         }
       },
       {
         "id": "DERIVE-ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING",
         "premises": [
-          "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
+          "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
           "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN"
         ],
         "conclusion": "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING",
@@ -678671,7 +678830,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "Spacing for two square terms and a varying cube and Summing the norm estimate"
         }
       },
@@ -678685,7 +678844,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "locator": "A remaining family in dimension three, (4)"
         }
       },
@@ -678699,7 +678858,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "The unit radical budget, (9) at lambda=1"
         }
       },
@@ -678717,7 +678876,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Which inequality is needed, replacing the shared-divisor invocation by the colored estimate"
         }
       },
@@ -678747,7 +678906,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
         }
       },
@@ -678761,7 +678920,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Only one input bounded, interpolation and (7b)"
         }
       },
@@ -678775,7 +678934,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Only one input bounded, interpolation and nine cross gcds"
         }
       },
@@ -678790,7 +678949,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Only one input bounded, five positions and primitive progressions"
         }
       },
@@ -678805,7 +678964,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Only one input bounded, (7a), scaling of q by the squared radical"
         }
       },
@@ -678820,7 +678979,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "locator": "Only one input bounded, (7a) and the separate five-position input"
         }
       },
@@ -679012,6 +679171,68 @@
           "locator": "Changes of twist exponents, final paragraph on the conditional separation test"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+        "premises": [
+          "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
+          "locator": "Spacing for two square terms and a varying cube, (5) with the ideal and unit partitions"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+        "premises": [
+          "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+          "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "locator": "The three choices of norm"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
+        "premises": [
+          "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+          "EXT-ARITH-LEAN-JOINT-RADICAL",
+          "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
+          "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "locator": "The two-factor comparison, graph coloring, (2) and the multiplier transfer"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION",
+        "premises": [
+          "ARITH-SQUAREFULL-TWO-FACTOR-REWEIGHTING",
+          "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+          "EXT-ARITH-LEGENDRE-TERNARY-DIAGONAL"
+        ],
+        "conclusion": "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "locator": "A family that passes the size and overlap tests, (7), the local checks and the height cost"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -707205,6 +707426,15 @@
                 "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "locator": "The three choices of norm, (4) and Theorem 2, printed p. 440",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN",
+                "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -716321,7 +716551,8 @@
           "citation": "Not Always Buried Deep; author-hosted source.",
           "identifiers": {},
           "urls": [
-            "https://www.pollack-math.net/NABDofficial.pdf"
+            "https://www.pollack-math.net/NABDofficial.pdf",
+            "https://www.pollack-math.net/NABDofficial.pdf#page=148"
           ],
           "local_sources": [],
           "uses": [
@@ -716331,6 +716562,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-PRIMITIVE-NORM-THREE-FOUR-SQUARES"
+              ]
+            },
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "locator": "Legendre criterion, Theorem 4.11 on printed p. 135",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEGENDRE-TERNARY-DIAGONAL",
+                "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION"
               ]
             }
           ],
@@ -722691,6 +722931,15 @@
               "nodes": [
                 "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
                 "ARITH-PELL-GENUINE-PRIME-PRESCRIBED-RING-CLASS-INERTIA-DEPTH"
+              ]
+            },
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "locator": "Construction, Theorem 2.1 with fixed progression 17 modulo 24",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+                "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION"
               ]
             }
           ],
@@ -778029,6 +778278,15 @@
                 "ARITH-ABC-AVERAGE-PRIME-OVERLAP"
               ],
               "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+              "locator": "The two-factor comparison, V_2 on two primitive rational points",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-LEAN-JOINT-RADICAL",
+                "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION"
+              ]
             }
           ]
         },
@@ -790985,7 +791243,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+              "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
               "locator": "What the telescope preserves and Uniform weighted sums and differences"
             }
           ]
@@ -827078,7 +827336,7 @@
         },
         {
           "path": "arithmetic/SQUAREFULL_TRIPLE_ASYMPTOTICS.md",
-          "sha256": "b82fe6a9ee3eb364e73a62d55bdd9f8108b57c74e31965acad0cd3ed3162562a",
+          "sha256": "0767207cd7498319f0af1fb9ae43a8b5c1479226893ec3dd5294bebc3a6a5a32",
           "claims": [
             "ARITH-SQUAREFULL-UNIFORM-CONIC-ERROR",
             "ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC",
@@ -827095,7 +827353,8 @@
             "ARITH-SQUAREFULL-THREE-DIMENSIONAL-REDUCTION",
             "ARITH-SQUAREFULL-THREE-DIMENSIONAL-ASYMPTOTICS",
             "ARITH-SQUAREFULL-TRIPLES-FULL-RATES",
-            "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING"
+            "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING",
+            "ARITH-SQUAREFULL-NORM-FIXED-FIBRE"
           ],
           "dependencies": [
             "ARITH-ERDOS943-TRUNCATED-VOJTA-POINTWISE",
@@ -1088243,7 +1088502,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "450aa0354b18bff31b8db3d5631cd4bbe9096fff318eab38e298b69bf75d56db",
+          "sha256": "253f76bc289db694358df27ea97a82e57142fa50901fb531d7720cf1d755318f",
           "claims": [
             "ARITH-ERDOS943-SHARED-SUPPORT-GRID",
             "ARITH-ERDOS943-TELESCOPE-TRANSFER",
@@ -1088436,6 +1088695,47 @@
           "role": "evidence",
           "explanation": "Outward translation intervals, exact new braid and PD inputs, decorated signatures and source hashes for the complete finite reduction.",
           "sha256": "050ec4ca948c13b70de9338107d3e4d366c4b6d3e890f2ed57be9624eee0c484"
+        },
+        {
+          "path": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md",
+          "sha256": "0154d1fedf855076f5ac0389de7c4ad89c1b4e330ea02d3213f0f288db32142a",
+          "claims": [
+            "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+            "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
+            "ARITH-SQUAREFULL-TWO-FACTOR-REWEIGHTING",
+            "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+            "EXT-ERDOS365-QUADRATIC-THREE-TORSION-MEAN",
+            "EXT-ARITH-LEAN-JOINT-RADICAL",
+            "EXT-ARITH-BVV-DIAGONAL-CONIC-BOX",
+            "ARITH-SQUAREFULL-LEAST-REPRESENTATIVE",
+            "EXT-CLASSICAL-FIXED-MODULUS-PNT-AP",
+            "EXT-ARITH-LEGENDRE-TERNARY-DIAGONAL"
+          ],
+          "gaps": [
+            "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL"
+          ],
+          "statements": [],
+          "role": "proof",
+          "explanation": "Three norm orientations, a graph of exceptional pairs and a reduction of the two-factor problem. The nonadditive packing separates average support and local solubility from exact occupancy at the specified height."
+        },
+        {
+          "path": "arithmetic/verify_squarefull_norm_spacing.py",
+          "sha256": "da42b538ab107992ae60b5ff755635dac9fb86e960e2b121ccbc26d3253b4fc1",
+          "claims": [
+            "ARITH-SQUAREFULL-NORM-FIXED-FIBRE",
+            "ARITH-SQUAREFULL-NORM-THREE-ORIENTATIONS",
+            "ARITH-SQUAREFULL-TWO-FACTOR-REDUCTION",
+            "ARITH-SQUAREFULL-TWO-FACTOR-PACKING-OBSTRUCTION",
+            "ARITH-SQUAREFULL-RAMIFIED-CUBE-SPACING"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact finite ideal and cube-root controls, four deliberately incorrect variants and a prime packing check. No unrestricted estimate inferred from the samples."
         }
       ]
     },

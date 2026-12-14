@@ -690,7 +690,9 @@ without the condition on \(J\).
   the size bound \(L/w\le X^{1/4}\) would require a divisor
   larger than \(X^{1/2}\) in the two-factor test. For three
   comparable cube factors the first term of the norm estimate
-  also falls short. A two-factor proof remains a separate question.
+  also falls short. The [two-factor reduction](SQUAREFULL_TWO_FACTOR_TAIL.md)
+  uses all three choices of norm and the full pairwise comparison.
+  A power saving for the number of occupied fibres remains open.
 * The [unit count](#the-unit-radical-budget) takes only four-term
   sharp \(abc\) or two marked lines. No dimension choice in (3)
   saves on a pool with disjoint prime support and \(L\) comparable

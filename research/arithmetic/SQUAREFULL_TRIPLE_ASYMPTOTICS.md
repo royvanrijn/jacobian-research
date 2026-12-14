@@ -322,6 +322,51 @@ and \((22824,1853,451)\), with a minus sign. In both fields
 the comparison element \((22+5\sqrt D)(24-5\sqrt D)\) has
 \(j=20\), divisible by 5. This illustrates the spacing step only.
 
+### Checks on the cube-root comparison
+
+The residual ideal, its cube-root class and the unit coset are
+separate restrictions. At an odd prime of \(b\), one can take
+\(\mathfrak a=(b,\alpha)\) globally. Indeed the selected prime
+above each \(p\mid b\) occurs just once in this gcd of ideals.
+This uses squarefreeness of \(b\), even if \(p\mid r_3\) and
+\(\mathfrak f\) contains the same prime. In a fixed class, changing
+a generator of the principal ideal \(\mathfrak a/\mathfrak a_*\)
+changes the residual unit by a cube. After fixing the unit coset,
+the cube roots can all be taken relative to the same member of
+that coset. This avoids any choice of a principal branch over
+\(\mathbb C\). In the real case \(N\xi=b/b'>0\), including when
+both original norms are negative.
+
+Three examples distinguish the hypotheses. In each let \(z=\sqrt D\)
+and \(s=1,\ t=|D|\).
+
+* For \(D=-23,\ d_2=23,\ d_1=d_3=1,\ r_3=2,\ b_3=6\),
+  take \(\alpha=29+z,\ \alpha'=17+5z\). Both norms are \(864\).
+  The residual ideals are equal since their norm is \(32\) and
+  \(\alpha/\alpha'=(19-4z)/27\) is a unit at both primes above 2.
+  If the classes agreed the quotient would be a cube, since the
+  only units are \(\pm1\). This would give \(l^2+23j^2=36\)
+  with \(j\ne0\), impossible.
+* For \(D=2\), all \(d_i=1,\ b_3=r_3=1\), the two units
+  \(17+12z,\ 3+2z\) have quotient \(3+2z\). A cube root would
+  have norm one and integral trace \(l\) with \(l^3-3l=6\).
+  No integer satisfies this equation. The ideals and classes alone
+  do not justify taking a cube root.
+* For \(D=-3\), all \(d_i=1,\ r_3=1\), take
+  \(\alpha=28+45z,\ \alpha'=10+9z\), with \(b_3=19,7\).
+  Then \(\alpha\overline{\alpha'}=((23+z)/2)^3\).
+  Here \(b_2=3\) but \(j=1\). This both requires allowing half
+  integers and precludes imposing the missing factor 3 on every
+  comparison. At 2 one can strengthen the divisor to
+  \(b_1b_2/(b_1b_2,3)\), since even \(b_1b_2\) gives even
+  squarefree \(D\) and then \(j\) is even.
+
+The [exact checks](SQUAREFULL_TWO_FACTOR_TAIL.md#exact-controls)
+compare the ideal and unit partitions with direct cube-root solving.
+The [two-factor reduction](SQUAREFULL_TWO_FACTOR_TAIL.md#the-three-choices-of-norm)
+uses (5) in every orientation. It separates the cost of the
+isolated directions from the cost of packing many directions.
+
 ### Summing the norm estimate
 
 Put \(y_i\in[Y_i,2Y_i)\) and \(d_3\in[J,2J)\) in dyadic intervals.

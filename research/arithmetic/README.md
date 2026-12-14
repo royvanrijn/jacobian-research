@@ -2423,6 +2423,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Quadratic norm spacing for the three-factor square-full tail | Internal result | proved | [Source](SQUAREFULL_TRIPLE_ASYMPTOTICS.md) |
 | Average prime overlap and bounded degree at unit radical budget | Internal result | proved | [Source](ERDOS_943_RADICAL_AMPLIFICATION.md) |
 | Uniform weighted square-full lines with only one input bounded | Internal result | proved | [Source](ERDOS_943_RADICAL_AMPLIFICATION.md) |
+| The two-factor tail reduced to counting isolated norm fibres | Internal result | proved | [Source](SQUAREFULL_TWO_FACTOR_TAIL.md) |
+| A support packing obstruction with soluble conics | Internal result | proved | [Source](SQUAREFULL_TWO_FACTOR_TAIL.md) |
 
 **Computed obligations:** 223 unresolved; 84 resolved within their exact scope.
 
@@ -2621,6 +2623,7 @@ Scope limits:
 - The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.
 - Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.
 - Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Two marked lines or sharp four-term abc give the unit radical budget exponent 1/3 plus epsilon. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
+- In two factors, all three choices of quadratic norm isolate the remaining directions. The missing estimate counts occupied fibres. An integer packing passes the size and overlap tests and admits higher additive lifts, but its labels do not solve the equation at the required height.
 
 Tracked obligations (computed states):
 
@@ -2776,6 +2779,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. LY12 limits the original height box for the fifth individual function.](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) — GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT
 - **mathematical / open:** [For t=c n/(b v)^3 under the indicated coprimality and congruence conditions and n<<H, v<<H^(1/3), prove ≫ X^(2/15)/(log X)^2 distinct LY9-type pairs with the four LY11 splitting conditions for H of order X^(1/10). Parameter count alone does not control repeated squareclasses.](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) — GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS
 - **mathematical / open:** [Can one prove N_1(X) <<_epsilon X^epsilon for primitive positive a+b=c<=X with rad(abc)<c?](ERDOS_943_RADICAL_AMPLIFICATION.md) — GAP-ARITH-ABC-UNIT-BUDGET-SUBPOWER
-- **mathematical / open:** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](ERDOS_943_RADICAL_AMPLIFICATION.md) — GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL
+- **mathematical / open:** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](SQUAREFULL_TWO_FACTOR_TAIL.md) — GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
