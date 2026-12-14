@@ -2283,13 +2283,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A conditional law for Collatz fusion on the observed range scale | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
 | Early simultaneous Collatz fusion by reducing the count range | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
 | Simultaneously terminating binary blocks up to c D/log D bits | Internal result | proved | [Source](COLLATZ_EARLY_FUSION.md) |
-| Inverse Collatz words at extra ternary depth beyond central totals | Internal result | unmapped | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| First arrivals at a prescribed target, time and odd count | Internal result | open | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| Synchronized first arrivals at prescribed Collatz clocks | Internal result | open | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| The worst target for prescribed clocks via opposite endpoint counts | Internal result | unmapped | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| Prescribed leading bits and synchronous first arrival at growing targets | Internal result | open | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| Separated short intervals for ancestors of adjacent Collatz roots | Internal result | open | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
-| A clock obstruction for the directed Collatz pair in narrow real windows | Internal result | open | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| Inverse Collatz words at extra ternary depth beyond central totals | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| First arrivals at a prescribed target, time and odd count | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| Synchronized first arrivals at prescribed Collatz clocks | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| The worst target for prescribed clocks via opposite endpoint counts | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| Prescribed leading bits and synchronous first arrival at growing targets | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| Separated short intervals for ancestors of adjacent Collatz roots | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
+| A clock obstruction for the directed Collatz pair in narrow real windows | Internal result | proved | [Source](COLLATZ_PRESCRIBED_CLOCKS.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

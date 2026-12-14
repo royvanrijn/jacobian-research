@@ -412377,6 +412377,41 @@
             "locator": "Off-center common orientation"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-JOINT-FLOOR",
+        "title": "Joint fixed-total Syracuse floor on a unit cylinder",
+        "scope": "Weaver and Wren, rStation 48 v2, Section 9, Lemma 7, equation (76). For large n, 0<=r<=delta*n and |s-2n|<=2 sqrt(n), each beta residue above one fixed unit cylinder at depth n+r has joint mass at least c 3^(-n-r) pi_n(s) with total s, bounded real beta and letter cap ceil(1.5 log2(n+1)+C0). Imported theorem with the external renewal proof taken as input.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+            "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+            "locator": "The arithmetic input and its scope, statement and dependency audit of paper 48 v2 (76)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "ARITH-COLLATZ-ENDPOINT-WORDS",
+        "title": "Endpoint parity constraints for aligned Collatz blocks",
+        "scope": "For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+            "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+            "locator": "Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities"
+          }
+        ]
       }
     ],
     "implications": [
@@ -648424,6 +648459,34 @@
           "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
           "locator": "Proposition (a clock obstruction)"
         }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+        "conclusion": "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+        "premises": [
+          "EXT-ARITH-COLLATZ-JOINT-FLOOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Lemma (inverse word count)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-PRESCRIBED-UPPER",
+        "conclusion": "ARITH-COLLATZ-PRESCRIBED-UPPER",
+        "premises": [
+          "ARITH-COLLATZ-ENDPOINT-WORDS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
+          "sha256": "9bf3a013b4aadb3f1f5b0777c0bae4822dc5e35e83c0ef2ee0d6ebfcbfebb29a",
+          "locator": "Proposition (uniform upper bound)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -746663,7 +746726,8 @@
             {
               "path": "arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md",
               "nodes": [
-                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS"
+                "ARITH-COLLATZ-WORD-COUNT-DEVIATIONS",
+                "EXT-ARITH-COLLATZ-JOINT-FLOOR"
               ],
               "locator": "Section 9, Lemma 7, equation (76) and Theorem 8, using (63) and Theorem 6",
               "role": "mathematical_input"
@@ -1045728,7 +1045792,9 @@
             "ARITH-COLLATZ-PRESCRIBED-UPPER",
             "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
             "ARITH-COLLATZ-SEPARATED-WINDOWS",
-            "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION"
+            "ARITH-COLLATZ-DIRECTED-CLOCK-OBSTRUCTION",
+            "EXT-ARITH-COLLATZ-JOINT-FLOOR",
+            "ARITH-COLLATZ-ENDPOINT-WORDS"
           ],
           "dependencies": [
             "ARITH-COLLATZ-EARLY-FUSION",

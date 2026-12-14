@@ -93217,11 +93217,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** Using Weaver and Wren (76), all unit beta residues at depth n+r receive at least c 2^s 3^(-n-r) exp(-C(s-2n)^2/n)/sqrt(n) bounded-offset words for r and |s-2n| up to small fixed multiples of n, for n large. No letter cap claimed away from the center.
 
-**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93231,11 +93231,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** For each unit b, W=2^H/3^N, N large, |H-2N| and j at most cN, every residue modulo 3^j contributes at least c W exp(-C(H-2N)^2/N)/(3^j sqrt(N)) first hits from above in (Wb-W/4,Wb) at shortcut time H and count N. No merger input.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93245,11 +93245,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** For unit b, N large, |H-2N|<=cN, k<=cN/log N, at least c W exp(-C(k^2+(H-2N)^2)/N)/(2^k sqrt(N)) aligned width 2^k blocks in (Wb-W/4,Wb) fuse early and hit b from above at H with count N. Can impose a ternary class on the left endpoint at corresponding cost.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93259,11 +93259,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** In the prescribed range some unit b admits at most C W exp(-c(k+|H-2N|)^2/N)/(2^k sqrt(N)) aligned blocks with the given arrival and count, even without the window or first arrival. Elementary endpoint averaging.
 
-**Authored state:** proved. **Graph state:** unmapped. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-PRESCRIBED-UPPER (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93273,11 +93273,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** For d=D-log2 b large, b prime to three, each h-bit prefix starting in one with h<=0.12 log2 d and k<=c d/log d gives at least c 2^(D-h-k) exp(-C k^2/d)/b aligned blocks of width 2^k with common first arrival from above per block and central clocks. Quantitative rotation input for growing prefixes.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped); ARITH-COLLATZ-PRESCRIBED-UPPER (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93287,11 +93287,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** For adjacent units b,b+1 with b>=8 and S large, at least c min(b,(log S)^0.12) disjoint intervals of length O(S) each have at least c S/sqrt(log S) unit starts per target at shared clocks. No affine pairing follows.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93301,11 +93301,11 @@ Tracked obligations from the catalogue:
 
 **Exact scope:** All parameter classes modulo 2^K 3^j at small linear depths occur in both ancestor lists, but exact pairing of A(t),B(t) in the quarter-width windows for A(m),B(m) requires an odd count difference at least a constant times B(m)^(1/4.06), excluding polynomial central scales for large m. No claim for unrestricted offsets.
 
-**Authored state:** proved. **Graph state:** open. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** ARITH-COLLATZ-WORD-COUNT-DEVIATIONS (unmapped).
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument and finite examples only. External theorem statements checked, external proofs not replayed.
 
@@ -93440,6 +93440,7 @@ Tracked obligations from the catalogue:
 | ARITH-BINARY-FIXED-AP-IDEAL-KERNELS | claim | proved / partial | Foridentity-classprimebanks chooseonecharacterperrestrictionclassmodfixedL. ConditionalcharacterGramhasnorm<=2,PSDframeandreproducesalllowconductor rationalphases. Fullsignedprobeconstructionandparameterordercarrywithtarget-prime deletion. ClassicalSWsuffices; noZF neededforthisnewAPlemma. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleI,AP1-AP14 |
 | ARITH-BINARY-LARGE-SHIFT-TRANSFER | claim | proved / partial | IFtheimportedk1graphmomentGholdsthenallnonzerokcoprimebankprimeshaveidenticalindependent-residuemoments. Interval-by-modkGramblocksremovekloss; contributingedgecutoffbeforeMellinallowsk=O(x),negativefirstendpointandunchangedshared-labelremoval. Thisisconditionaltransfer,notvalidationofG. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleG,LG1-LG3andparameterorder |
 | ARITH-BINARY-PROJECTED-DENSITY-BANKS | claim | proved / partial | Forfixedabeliansubgroupdensityrho, roughHankelmodelwithallHperp/fixed-residuebranches has arbitrarylog principalcentering. DirectDDsieve givesactualGamma/singularseries; uniformreflectedbankenvelopeandrare-bankreconstructionretainthesparseNJ/log^(2-rho1-rho2)scale. These analytic reductions are proved, without assumingbinarycorrelation. | [arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md](arithmetic/PRIMITIVE_NORM_BINARY_CORRELATION_SUPPORT.md): ModuleD andModuleC |
+| ARITH-COLLATZ-ENDPOINT-WORDS | claim | proved / partial | For H>=k, left and right endpoints of a width 2^k aligned row begin with k even and k odd inputs respectively. At total count N each parity word determines one target residue modulo 3^N and at most one start per target. | [arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md](arithmetic/COLLATZ_PRESCRIBED_CLOCKS.md): Lemma (singletons), final averaging paragraph and Proposition (uniform upper bound), endpoint identities |
 | ARITH-COLLATZ-FAMILY-BIT-RULES | claim | proved / partial | Three trailing-zero states give all positive integers once with an extra spelling rule. A separate three-carry table computes the partial inverse of 3x+1. | [arithmetic/COLLATZ_FAMILY_MACHINE.md](arithmetic/COLLATZ_FAMILY_MACHINE.md): Three states for spelling and bit-level carry equation |
 | ARITH-COLLATZ-PEAK-AFFINE | claim | proved / partial | For a drop of valuation a and b subsequent rises the peak parameter changes by the stated affine rule. Each fixed word of such pairs has conditional residue density the product of 2^(−a−b). | [arithmetic/COLLATZ_PEAK_HEIGHTS.md](arithmetic/COLLATZ_PEAK_HEIGHTS.md): Encoding a rising run, affine formula and residue classes |
 | ARITH-CONNORS-KEATING-LOCAL-MODEL | claim | proved / partial | For b the sums-of-two-squares indicator, the projected rough model has principal and chi4 branches. Its fixed-h model product is asymptotic to C(h)x/log x by finite inert square/dyadic prefixes and a dimension-one fundamental-lemma sieve; delta2=W2/4 and delta_p=p/(p+1)(1-p^(-v_p(h)-1)). This arithmetic/model evaluation is independent of the centered graph comparison. | [arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md](arithmetic/CONNORS_KEATING_INDICATOR_CORRELATIONS.md): Sections 2 and 5, CK.4-CK.7 and CK.14-CK.16 |
