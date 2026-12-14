@@ -131193,17 +131193,17 @@
         {
           "id": "ARITH-COLLATZ-INTEGER-COST",
           "title": "Integer Collatz countdown with a sharp cost comparison",
-          "scope": "Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 5/6 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.",
+          "scope": "Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 1 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
               "locator": "Theorem (integer cost)"
             },
             {
               "path": "arithmetic/verify_collatz_integer_budget.py",
-              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "sha256": "60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
               "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
             }
           ],
@@ -131211,7 +131211,7 @@
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
           "checker": "arithmetic/verify_collatz_integer_budget.py",
-          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "artifact_hash": "sha256:60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -131228,12 +131228,12 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
               "locator": "Theorem (budget tail)"
             },
             {
               "path": "arithmetic/verify_collatz_integer_budget.py",
-              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "sha256": "60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
               "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
             }
           ],
@@ -131241,7 +131241,7 @@
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
           "checker": "arithmetic/verify_collatz_integer_budget.py",
-          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "artifact_hash": "sha256:60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -131258,12 +131258,12 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-              "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+              "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
               "locator": "Corollary (prepaid descent tests)"
             },
             {
               "path": "arithmetic/verify_collatz_integer_budget.py",
-              "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+              "sha256": "60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
               "locator": "Integer countdown, minimum budgets, dyadic parity tables and clipped cost identity"
             }
           ],
@@ -131271,7 +131271,7 @@
           "state": "proved",
           "canonical_source": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
           "checker": "arithmetic/verify_collatz_integer_budget.py",
-          "artifact_hash": "sha256:36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "artifact_hash": "sha256:60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
           "evidence": [],
           "proof_type": "written",
           "independent_replay": false,
@@ -131288,7 +131288,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
               "locator": "Proposition (minimum allocation)"
             },
             {
@@ -131318,7 +131318,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
               "locator": "Theorem (pooled tail)"
             },
             {
@@ -131348,7 +131348,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
               "locator": "Theorem (separation of settlement rules)"
             },
             {
@@ -131373,12 +131373,12 @@
         {
           "id": "ARITH-COLLATZ-REPEATED-DESCENT",
           "title": "Sharp budget for many descents on one orbit",
-          "scope": "For uniform b in [2^d,2^(d+1)) and 1<=r<=d/20 the cost to reach b/2^r or below has tail of order r(1+log K)/K for C r(1+log r)^2<=K<=2^(d/50). As r grows the cost is of order r(log r)^2 with probability 1-O(1/log r). The proof couples successive minima to gain cuts over a finite prefix. No fresh randomness is assumed at the reached integer.",
+          "scope": "For 0<delta<1-log_2(3)/2 and 0<lambda<1-H_2((1-delta)/log_2(3)), the reset cost of a drop by 2^r has tail of order r(1+log K)/K for uniform starts in [2^d,2^(d+1)), 1<=r<=delta d and C r(1+log r)^2<=K<=2^(lambda d). Typical cost is of order r(log r)^2 as r grows, also for r at the drift times d minus 3 sqrt(d ln ln d), rounded down.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-              "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+              "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
               "locator": "Theorem (cost of repeated descent)"
             },
             {
@@ -131523,12 +131523,12 @@
         {
           "id": "ARITH-COLLATZ-POWER-CHARGES",
           "title": "Exact power-of-five charges on Collatz prefixes",
-          "scope": "Every first-descent prefix has integer cost at least the sum of its record weights. Equality is characterized by a running threshold and holds through weight sum a/3 for leg start a. With small balances the update is subtract one then divide by the record factor with rounding down.",
+          "scope": "On every nonempty path with preterminal states above 1 the minimum integer budget is at least the sum W of continuous record weights. A running threshold characterizes equality, which holds if 3W is at most the smallest preterminal state.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
               "locator": "Theorem (exact power charges)"
             },
             {
@@ -131558,7 +131558,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
               "locator": "Theorem (deterministic phase test)"
             },
             {
@@ -131588,7 +131588,7 @@
           "sources": [
             {
               "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-              "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+              "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
               "locator": "Theorem (matching charge histories)"
             },
             {
@@ -131609,6 +131609,186 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only."
+        },
+        {
+          "id": "ARITH-COLLATZ-CONTINUOUS-RECORD",
+          "title": "Continuous-record cost down to a fixed power",
+          "scope": "For fixed 0<beta<1 the cost to b^beta equals the continuous weight sum with a power-saving exception. Its tail above u d is of order 1/u up to 2^(eta d) for some eta>0. The drop by 2^floor(d/20) has an elementary proof of these budget estimates.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Theorem (continuous record)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-SAME-PATH",
+          "title": "Comparing Collatz records on identical paths",
+          "scope": "At the first drop by 2^floor(d/20) the ratio of reset to continuous cost diverges in probability with fixed interior quantiles of order (log d)^2. The same holds for any fixed power threshold with the additional iterate and passage inputs.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Corollary (same path comparison)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-SUFFIX-CONTROL",
+          "title": "Uniform remaining time and growth above a floor",
+          "scope": "Under smooth passage, except with probability O_A((log Y)^(-A)), every state z before the first hit of Y or below has O(log z) steps remaining and subsequent peak through that hit at most 2 z^(9/8). The continuous charge equals the weight sum for sufficiently large Y on this event.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Lemma (remaining paths above a floor)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-TERMINAL-CONTINUOUS",
+          "title": "Continuous cost down to the actual minimum",
+          "scope": "For uniform d+1 bit starts, time to the minimum divided by d tends to the reciprocal drift in probability. The continuous cost divided by d differs by o_P(1) from the final weight times that reciprocal. Excess above the weight sum is tight. Reset to continuous cost quantiles have order (log d)^2, including conditional on reaching 1.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Theorem (terminal continuous cost)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-RECORD-LAWS",
+          "title": "Distinct subsequence laws for continuous costs",
+          "scope": "Along a convergent base-five phase of 2^d, normalized continuous costs have a limit from the fair gain maximum and an independent uniform mantissa. The limit depends on phase both for fixed positive powers below 1 and for the orbit minimum.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Proposition (subsequence laws)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
+        },
+        {
+          "id": "ARITH-COLLATZ-EXACTNESS-DEADLINE",
+          "title": "Exactness at one and a deterministic deadline",
+          "scope": "Under smooth passage and the prefix input, reaching 1 with continuous cost equal to the weight sum on a fraction tending to one of each octave is equivalent to hitting 1 within floor(1/e(z)) shortcut steps for every z>1 prime to 3. Neither side is established.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+              "locator": "Corollary (exactness at 1)"
+            },
+            {
+              "path": "arithmetic/verify_collatz_record_comparison.py",
+              "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+              "locator": "Continuous and reset costs, square-root sampling and exhaustive gain cuts"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "checker": "arithmetic/verify_collatz_record_comparison.py",
+          "artifact_hash": "sha256:d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems."
         }
       ],
       "open_questions": [
@@ -416937,7 +417117,7 @@
         "sources": [
           {
             "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-            "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+            "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
             "locator": "Lemma (positive drift bridges)"
           }
         ]
@@ -417214,6 +417394,24 @@
             "path": "arithmetic/COLLATZ_TERMINAL_BUDGET.md",
             "sha256": "5ec5f2ca6f94a5716859c6389abf7281ab53e039bb3e02827d365006d7a42a5f",
             "locator": "External input and distributions"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ARITH-COLLATZ-INSELMANN",
+        "title": "Simultaneous shortcut orbit approximation with power saving",
+        "scope": "Inselmann, arXiv:2402.03276, Definition 2.6 and Theorem 2.18. For fixed xi>0 and all integer dates through log_2 b/(1-log_2(3)/2), the shortcut iterates differ from b(sqrt(3)/2)^i by factors between b^(-xi) and b^xi outside a power-saving exceptional count.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+            "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+            "locator": "Conventions and inputs"
           }
         ],
         "evidence_type": "external_theorem"
@@ -654251,7 +654449,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
           "locator": "Theorem (integer cost)"
         }
       },
@@ -654265,7 +654463,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
           "locator": "Theorem (budget tail)"
         }
       },
@@ -654279,7 +654477,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
           "locator": "Corollary (prepaid descent tests)"
         }
       },
@@ -654293,7 +654491,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
           "locator": "Proposition (minimum allocation)"
         }
       },
@@ -654308,7 +654506,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
           "locator": "Theorem (pooled tail)"
         }
       },
@@ -654325,7 +654523,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
           "locator": "Theorem (separation of settlement rules)"
         }
       },
@@ -654340,7 +654538,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
           "locator": "Theorem (cost of repeated descent)"
         }
       },
@@ -654495,7 +654693,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
           "locator": "Theorem (exact power charges)"
         }
       },
@@ -654509,7 +654707,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
           "locator": "Theorem (deterministic phase test)"
         }
       },
@@ -654525,8 +654723,102 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
           "locator": "Theorem (matching charge histories)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-CONTINUOUS-RECORD",
+        "conclusion": "ARITH-COLLATZ-CONTINUOUS-RECORD",
+        "premises": [
+          "ARITH-COLLATZ-POWER-CHARGES",
+          "EXT-ARITH-COLLATZ-INSELMANN"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Theorem (continuous record)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SAME-PATH",
+        "conclusion": "ARITH-COLLATZ-SAME-PATH",
+        "premises": [
+          "ARITH-COLLATZ-CONTINUOUS-RECORD",
+          "ARITH-COLLATZ-REPEATED-DESCENT",
+          "ARITH-COLLATZ-BUDGET-FLOOR"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Corollary (same path comparison)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-SUFFIX-CONTROL",
+        "conclusion": "ARITH-COLLATZ-SUFFIX-CONTROL",
+        "premises": [
+          "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+          "ARITH-COLLATZ-POWER-CHARGES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Lemma (remaining paths above a floor)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-TERMINAL-CONTINUOUS",
+        "conclusion": "ARITH-COLLATZ-TERMINAL-CONTINUOUS",
+        "premises": [
+          "ARITH-COLLATZ-CONTINUOUS-RECORD",
+          "ARITH-COLLATZ-SUFFIX-CONTROL",
+          "ARITH-COLLATZ-BUDGET-MINIMUM",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Theorem (terminal continuous cost)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-RECORD-LAWS",
+        "conclusion": "ARITH-COLLATZ-RECORD-LAWS",
+        "premises": [
+          "ARITH-COLLATZ-CONTINUOUS-RECORD",
+          "ARITH-COLLATZ-TERMINAL-CONTINUOUS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Proposition (subsequence laws)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-COLLATZ-EXACTNESS-DEADLINE",
+        "conclusion": "ARITH-COLLATZ-EXACTNESS-DEADLINE",
+        "premises": [
+          "ARITH-COLLATZ-SUFFIX-CONTROL",
+          "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+          "ARITH-COLLATZ-POWER-CHARGES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "locator": "Corollary (exactness at 1)"
         }
       }
     ],
@@ -753330,6 +753622,35 @@
                 "ARITH-COLLATZ-BUDGET-FLOOR"
               ],
               "locator": "Section 3, smooth starts and Proposition 6 for the two endpoint source scales",
+              "role": "mathematical_input"
+            },
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "nodes": [
+                "ARITH-COLLATZ-SUFFIX-CONTROL"
+              ],
+              "locator": "Section 3, Proposition 6, comparison of the two source scales for the same landing test",
+              "role": "mathematical_input"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-COLLATZ-INSELMANN",
+          "title": "An approximation of the Collatz map and a lower bound for the average total stopping time",
+          "citation": "Manuel Inselmann, arXiv:2402.03276.",
+          "urls": [
+            "https://arxiv.org/pdf/2402.03276"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+              "nodes": [
+                "EXT-ARITH-COLLATZ-INSELMANN",
+                "ARITH-COLLATZ-CONTINUOUS-RECORD"
+              ],
+              "locator": "Definition 2.6 and Theorem 2.18, shortcut iterate inequalities only",
               "role": "mathematical_input"
             }
           ]
@@ -1053828,7 +1054149,7 @@
         },
         {
           "path": "arithmetic/COLLATZ_INTEGER_BUDGET.md",
-          "sha256": "27e313fb601696e9fa94f0cf878aa5fb05ad6205673e68314828644cab86c7bf",
+          "sha256": "b177cd5de2f3ef2e950df258d912232440cec5c2e86528de3e5b31846a787894",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-INTEGER-COST",
@@ -1053855,7 +1054176,7 @@
             {
               "locator": "Theorem (budget tail).** For every sufficiently large \\(d\\), uniformly",
               "kind": "theorem",
-              "line": 92,
+              "line": 88,
               "title": "Theorem (budget tail).** For every sufficiently large \\(d\\), uniformly",
               "nodes": [
                 "ARITH-COLLATZ-BUDGET-TAIL"
@@ -1053865,7 +1054186,7 @@
             {
               "locator": "Corollary (prepaid descent tests).** Put",
               "kind": "corollary",
-              "line": 165,
+              "line": 161,
               "title": "Corollary (prepaid descent tests).** Put",
               "nodes": [
                 "ARITH-COLLATZ-PREPAID-DESCENT"
@@ -1053877,7 +1054198,7 @@
         },
         {
           "path": "arithmetic/verify_collatz_integer_budget.py",
-          "sha256": "36babe65ff9c4013ec60141167db18f1922d81f778759a01e6189495b7112ef3",
+          "sha256": "60efca21a8cd05cecae45309100fa9bdb88bcd963cd0cd93269ec8f95db69306",
           "role": "evidence",
           "claims": [
             "ARITH-COLLATZ-INTEGER-COST",
@@ -1053892,7 +1054213,7 @@
         },
         {
           "path": "arithmetic/COLLATZ_POOLED_BUDGET.md",
-          "sha256": "8aa507a1694f5aadfd7f3a356bc6cab5bdf1f565a1a30e99655de1d9c85e14b4",
+          "sha256": "e828ed81f87ef1ab01a5bd32f4a8e756cfa4aa025cc733789fc8c71916d48378",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-MINIMUM-ALLOCATION",
@@ -1053951,7 +1054272,7 @@
             {
               "locator": "Theorem (cost of repeated descent).** Let \\(X=2^d\\), take a uniform",
               "kind": "theorem",
-              "line": 274,
+              "line": 273,
               "title": "Theorem (cost of repeated descent).** Let \\(X=2^d\\), take a uniform",
               "nodes": [
                 "ARITH-COLLATZ-REPEATED-DESCENT"
@@ -1054136,7 +1054457,7 @@
         },
         {
           "path": "arithmetic/COLLATZ_POWER_CHARGES.md",
-          "sha256": "95a6b4c1bfd64ad8ac7b98845565ccd56907cfc30e43c1f046e0eff24794ea48",
+          "sha256": "959fe1965bbe8b9be6f7121ec80b34026282d593cf1076f33007124e340053b0",
           "role": "proof",
           "claims": [
             "ARITH-COLLATZ-POWER-CHARGES",
@@ -1054154,7 +1054475,7 @@
             {
               "locator": "Theorem (exact power charges).** For every such prefix,",
               "kind": "theorem",
-              "line": 41,
+              "line": 42,
               "title": "Theorem (exact power charges).** For every such prefix,",
               "nodes": [
                 "ARITH-COLLATZ-POWER-CHARGES"
@@ -1054164,7 +1054485,7 @@
             {
               "locator": "Theorem (deterministic phase test).** With \\(K=\\lfloor b/6\\rfloor\\),",
               "kind": "theorem",
-              "line": 93,
+              "line": 94,
               "title": "Theorem (deterministic phase test).** With \\(K=\\lfloor b/6\\rfloor\\),",
               "nodes": [
                 "ARITH-COLLATZ-DETERMINISTIC-PHASE"
@@ -1054174,7 +1054495,7 @@
             {
               "locator": "Theorem (matching charge histories).** There is an absolute",
               "kind": "theorem",
-              "line": 145,
+              "line": 146,
               "title": "Theorem (matching charge histories).** There is an absolute",
               "nodes": [
                 "ARITH-COLLATZ-MATCHING-CHARGES"
@@ -1054200,6 +1054521,111 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Reverse recursion versus the running threshold, phase bounds and nearby lifts on complete parity words."
+        },
+        {
+          "path": "arithmetic/COLLATZ_RECORD_COMPARISON.md",
+          "sha256": "ed840f8be3f1d2d05185cb7e17a1db0e7e7dccab4d952c638b7e6477a53df450",
+          "role": "proof",
+          "claims": [
+            "ARITH-COLLATZ-CONTINUOUS-RECORD",
+            "ARITH-COLLATZ-SAME-PATH",
+            "ARITH-COLLATZ-SUFFIX-CONTROL",
+            "ARITH-COLLATZ-TERMINAL-CONTINUOUS",
+            "ARITH-COLLATZ-RECORD-LAWS",
+            "ARITH-COLLATZ-EXACTNESS-DEADLINE"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-POWER-CHARGES",
+            "ARITH-COLLATZ-REPEATED-DESCENT",
+            "ARITH-COLLATZ-BUDGET-FLOOR",
+            "ARITH-COLLATZ-BUDGET-MINIMUM",
+            "ARITH-COLLATZ-PRESCRIBED-PREFIXES",
+            "EXT-ARITH-COLLATZ-SMOOTH-PASSAGE",
+            "EXT-ARITH-COLLATZ-INSELMANN"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (continuous record).** Fix \\(0<\\beta<1\\). Stop on the",
+              "kind": "theorem",
+              "line": 75,
+              "title": "Theorem (continuous record).** Fix \\(0<\\beta<1\\). Stop on the",
+              "nodes": [
+                "ARITH-COLLATZ-CONTINUOUS-RECORD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (same path comparison).** For that specific threshold",
+              "kind": "corollary",
+              "line": 137,
+              "title": "Corollary (same path comparison).** For that specific threshold",
+              "nodes": [
+                "ARITH-COLLATZ-SAME-PATH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (remaining paths above a floor).** Use smooth passage.",
+              "kind": "lemma",
+              "line": 159,
+              "title": "Lemma (remaining paths above a floor).** Use smooth passage.",
+              "nodes": [
+                "ARITH-COLLATZ-SUFFIX-CONTROL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (terminal continuous cost).** Under (2) and smooth",
+              "kind": "theorem",
+              "line": 240,
+              "title": "Theorem (terminal continuous cost).** Under (2) and smooth",
+              "nodes": [
+                "ARITH-COLLATZ-TERMINAL-CONTINUOUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (subsequence laws).** Along any subsequence with",
+              "kind": "proposition",
+              "line": 310,
+              "title": "Proposition (subsequence laws).** Along any subsequence with",
+              "nodes": [
+                "ARITH-COLLATZ-RECORD-LAWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (exactness at 1).** Under the smooth passage and",
+              "kind": "corollary",
+              "line": 347,
+              "title": "Corollary (exactness at 1).** Under the smooth passage and",
+              "nodes": [
+                "ARITH-COLLATZ-EXACTNESS-DEADLINE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Continuous-record costs on identical paths, control to the minimum, phase laws and a deadline equivalence."
+        },
+        {
+          "path": "arithmetic/verify_collatz_record_comparison.py",
+          "sha256": "d25cedf18d6db52a7ecbd500b04c1f2e3461b0bc545d5e9345c87cf1f19b07ad",
+          "role": "evidence",
+          "claims": [
+            "ARITH-COLLATZ-CONTINUOUS-RECORD",
+            "ARITH-COLLATZ-SAME-PATH",
+            "ARITH-COLLATZ-POWER-CHARGES",
+            "ARITH-COLLATZ-REPEATED-DESCENT"
+          ],
+          "dependencies": [
+            "ARITH-COLLATZ-INTEGER-COST"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact record and reset bills on one path, limits of exactness at the square root and gain cuts on full octaves."
         }
       ]
     },

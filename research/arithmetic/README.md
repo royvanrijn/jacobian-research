@@ -2321,6 +2321,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact power-of-five charges on Collatz prefixes | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
 | A deterministic guarantee for a linear halving budget | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
 | Large costs on converging paths and matching charge histories | Internal result | proved | [Source](COLLATZ_POWER_CHARGES.md) |
+| Continuous-record cost down to a fixed power | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Comparing Collatz records on identical paths | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Uniform remaining time and growth above a floor | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Continuous cost down to the actual minimum | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Distinct subsequence laws for continuous costs | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
+| Exactness at one and a deterministic deadline | Internal result | proved | [Source](COLLATZ_RECORD_COMPARISON.md) |
 
 **Computed obligations:** 228 unresolved; 66 resolved within their exact scope.
 

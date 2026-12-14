@@ -59,7 +59,7 @@ def least_on_path(start, cap, finish=False):
     k = 1
     for n, d in reversed(edges[:-1]):
         k = (k*d+n-1)//n
-    assert 5*weight <= 6*k and 5*k <= 8*weight
+    assert weight <= k and 5*k <= 8*weight
     return k, len(edges), peak, weight, records
 
 

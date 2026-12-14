@@ -93601,7 +93601,7 @@ Tracked obligations from the catalogue:
 
 [Integer Collatz countdown with a sharp cost comparison](arithmetic/COLLATZ_INTEGER_BUDGET.md)
 
-**Exact scope:** Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 5/6 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.
+**Exact scope:** Carry the rounded units forward after every step. For first descent or first arrival at one the minimum successful integer budget is computable backwards on the path and lies between 1 and 8/5 times the sum of record weights. The upper constant uses the prior reserve estimate.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -93685,7 +93685,7 @@ Tracked obligations from the catalogue:
 
 [Sharp budget for many descents on one orbit](arithmetic/COLLATZ_POOLED_BUDGET.md)
 
-**Exact scope:** For uniform b in [2^d,2^(d+1)) and 1<=r<=d/20 the cost to reach b/2^r or below has tail of order r(1+log K)/K for C r(1+log r)^2<=K<=2^(d/50). As r grows the cost is of order r(log r)^2 with probability 1-O(1/log r). The proof couples successive minima to gain cuts over a finite prefix. No fresh randomness is assumed at the reached integer.
+**Exact scope:** For 0<delta<1-log_2(3)/2 and 0<lambda<1-H_2((1-delta)/log_2(3)), the reset cost of a drop by 2^r has tail of order r(1+log K)/K for uniform starts in [2^d,2^(d+1)), 1<=r<=delta d and C r(1+log r)^2<=K<=2^(lambda d). Typical cost is of order r(log r)^2 as r grows, also for r at the drift times d minus 3 sqrt(d ln ln d), rounded down.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -93755,7 +93755,7 @@ Tracked obligations from the catalogue:
 
 [Exact power-of-five charges on Collatz prefixes](arithmetic/COLLATZ_POWER_CHARGES.md)
 
-**Exact scope:** Every first-descent prefix has integer cost at least the sum of its record weights. Equality is characterized by a running threshold and holds through weight sum a/3 for leg start a. With small balances the update is subtract one then divide by the record factor with rounding down.
+**Exact scope:** On every nonempty path with preterminal states above 1 the minimum integer budget is at least the sum W of continuous record weights. A running threshold characterizes equality, which holds if 3W is at most the smallest preterminal state.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -93792,6 +93792,90 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proofs. The matching construction imports the inverse count used in the clock theorem. Finite tests verify charges and matched histories only.
+
+### ARITH-COLLATZ-CONTINUOUS-RECORD
+
+[Continuous-record cost down to a fixed power](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** For fixed 0<beta<1 the cost to b^beta equals the continuous weight sum with a power-saving exception. Its tail above u d is of order 1/u up to 2^(eta d) for some eta>0. The drop by 2^floor(d/20) has an elementary proof of these budget estimates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
+
+### ARITH-COLLATZ-SAME-PATH
+
+[Comparing Collatz records on identical paths](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** At the first drop by 2^floor(d/20) the ratio of reset to continuous cost diverges in probability with fixed interior quantiles of order (log d)^2. The same holds for any fixed power threshold with the additional iterate and passage inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
+
+### ARITH-COLLATZ-SUFFIX-CONTROL
+
+[Uniform remaining time and growth above a floor](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** Under smooth passage, except with probability O_A((log Y)^(-A)), every state z before the first hit of Y or below has O(log z) steps remaining and subsequent peak through that hit at most 2 z^(9/8). The continuous charge equals the weight sum for sufficiently large Y on this event.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
+
+### ARITH-COLLATZ-TERMINAL-CONTINUOUS
+
+[Continuous cost down to the actual minimum](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** For uniform d+1 bit starts, time to the minimum divided by d tends to the reciprocal drift in probability. The continuous cost divided by d differs by o_P(1) from the final weight times that reciprocal. Excess above the weight sum is tight. Reset to continuous cost quantiles have order (log d)^2, including conditional on reaching 1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
+
+### ARITH-COLLATZ-RECORD-LAWS
+
+[Distinct subsequence laws for continuous costs](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** Along a convergent base-five phase of 2^d, normalized continuous costs have a limit from the fair gain maximum and an independent uniform mantissa. The limit depends on phase both for fixed positive powers below 1 and for the orbit minimum.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
+
+### ARITH-COLLATZ-EXACTNESS-DEADLINE
+
+[Exactness at one and a deterministic deadline](arithmetic/COLLATZ_RECORD_COMPARISON.md)
+
+**Exact scope:** Under smooth passage and the prefix input, reaching 1 with continuous cost equal to the weight sum on a fraction tending to one of each octave is equivalent to hitting 1 within floor(1/e(z)) shortcut steps for every z>1 prime to 3. Neither side is established.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deductions. The source separates the elementary comparison from the imported iterate, passage and first-arrival estimates. Finite tests concern only accounting and coupling. No independent certification of external theorems.
 
 ### Supporting statements and targets
 

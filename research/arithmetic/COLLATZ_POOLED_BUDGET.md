@@ -234,9 +234,8 @@ at \(h\), with \(b/2<y<b\) and
 
 The peak is at least \(bH\) and all states up to descent are at
 most \(6bH\). From \(j\) to \(h-1\) each record weight is at
-least \(H/5\). The integer cost lower bound \(C\ge(5/6)\sum w_i\)
-follows by pairing each record crossing with the following
-noncrossing step, as in the [integer cost proof](COLLATZ_INTEGER_BUDGET.md).
+least \(H/5\). The [integer cost lower bound](COLLATZ_INTEGER_BUDGET.md)
+gives \(C\ge\sum w_i\).
 The short-path upper bound above also applies. Hence, with absolute
 constants independent of \(\eta\) for sufficiently large \(h\),
 \[
@@ -273,12 +272,19 @@ bits of the current integer. Conditioning on the charge and treating
 the remaining parity bits as independent would be unjustified.
 
 **Theorem (cost of repeated descent).** Let \(X=2^d\), take a uniform
-integer \(b\in[X,2X)\), and let \(1\le r\le d/20\) be an integer.
-Write \(Q_r(b)\) for the sum of the leg costs up to the first
+integer \(b\in[X,2X)\). Put \(\ell=\log 3\),
+\(\delta_*=1-\ell/2\), and \(H_2(p)=-p\log p-(1-p)\log(1-p)\).
+Fix
+\[
+ 0<\delta<\delta_*,\qquad
+ 0<\lambda<I(\delta)=1-H_2((1-\delta)/\ell).
+\]
+Let \(1\le r\le\delta d\) be an integer. Write \(Q_r(b)\)
+for the sum of the leg costs up to the first
 \(x_i\le b/2^r\), infinite if never reached. For some absolute
 \(C_0\), uniformly for large \(d\) and
 \[
-       C_0 r(1+\log r)^2\le K\le X^{1/50},
+       C_0 r(1+\log r)^2\le K\le X^\lambda,
 \qquad
        \Pr(Q_r(b)>K)\asymp \frac{r(1+\log K)}{K}.             \tag{4}
 \]
@@ -287,6 +293,12 @@ lies between two positive absolute multiples of \(r(\log r)^2\).
 In particular, for \(r=\lfloor d/20\rfloor\) a single initial
 budget of order \(d(\log d)^2\) typically pays all the way down
 to at most \(2b^{19/20}\). No new units are issued.
+Examples of admissible \((\delta,\lambda)\) include
+\((0.05,0.02),(0.075,0.02),(0.20,0.00005)\).
+The typical cost conclusion also holds at
+\(r=\lfloor\delta_*d-3\sqrt{d\ln\ln d}\rfloor\), reaching
+\(b^{\log_4 3+o(1)}\) or below. No exponential tail range is
+asserted at this moving endpoint.
 
 ### A comparison using only parity words
 
@@ -308,25 +320,34 @@ Then \(M\ge r\), \(\mathbb E M\le2r\) and
 \(\Pr(M>n)\le e^{-c n}\) for \(n\ge4r\), since each leg starting
 even has \(D_j=1\) and these are independent fair events.
 
-Put \(m=\lfloor9d/10\rfloor\). The chance the walk has not hit
-\(G_i\le2^{-r}\) by \(m\) is at most
+Put \(m=d-\lceil2\log d\rceil\). Missing the gain target
+\(G_i\le2^{-r}\) by \(m\) requires \(k_m>(m-r)/\ell\).
+The binomial Chernoff bound gives
 \[
-            2^{r/2}\chi^m=O(X^{-1/50}).                      \tag{5}
+ \Pr(\text{miss})\le
+  2^{-m(1-H_2((m-r)/(m\ell)))}
+  \le 2^{-dI(\delta)+O_\delta(\log d)}.                       \tag{5}
 \]
-On a hit by \(m\), all the cuts and the final stopping date coincide
-with the actual ones. To see this, up to and including the first
-actual or gain target hit, every preceding state exceeds
-\(b2^{-r}\). Thus the ratio between any actual growth factor on
-that segment and its gain lies in
+Indeed the threshold fraction stays above \(1/2\) and its minimum
+is at least \((1-\delta)/\ell-O_\delta((\log d)/d)\).
+
+Through \(m\) every cut agrees with the actual first descent from
+that cut's start. For a cut at \(j\) the start is \(x\ge2^{d-j}\).
+Until the first strict relative gain drop the actual states are
+at least \(x\). At the drop after \(h\le m-j\) steps the relative
+correction is bounded by \(\exp(h/(3x))-1=O(m2^{j-d})=o(2^{-h})\),
+smaller than the gap below one by the dyadic denominator. This
+proves the assertion by induction. At the first gain hit of
+\(2^{-r}\) or below the correction in units of the original start
+is at most
 \[
-      [1,\exp(m2^r/(3b))]=[1,1+o(2^{-m})].
+    2^{-r}\big(\exp(m2^r/(3b))-1\big)=O(m2^{-d})=o(2^{-m}).
 \]
-A gain strictly below 1 is at least \(2^{-m}\) below it by the
-denominator. Similarly a gain strictly below \(2^{-r}\) must occur
-at a date \(i\ge r\) and differs from this threshold by at least
-\(2^{-m}\). Equality at the target requires exactly \(r\) initial
-even steps, with zero correction. These comparisons prove the
-coincidence, including every first descent from a cut.
+Indeed all earlier states exceed \(b2^{-r}\). Strict undershoot
+has gap at least \(2^{-m}\) since a hit has date at least \(r\).
+Equality requires precisely \(r\) initial even steps with zero
+correction. Neither type of actual hit can occur earlier than its
+gain counterpart.
 
 Within each such leg, a record weight lies between \(1/5\) and
 10 times the corresponding running maximum of relative gain.
@@ -384,9 +405,17 @@ Finally take \(K=C_0 r(1+\log r)^2\), which is in range for
 large \(d\). The upper tail is \(O(1/\log r)\). For the lower
 side \(\sum_{j=1}^r Y_j\) has mean \(ra_K\asymp r(\log r)^2\)
 and variance \(O(rK(1+\log K))\). Chebyshev at half its mean and
-(6) prove the assertion. This argument uses a fixed fraction of
-the original parity information. It gives no license to repeat
-the probability estimate from the integer reached.
+(6) prove the assertion. At the moving endpoint,
+\((m-r)/\ell-m/2\ge 2\sqrt{d\ln\ln d}/\ell\) eventually.
+Hoeffding bounds the miss probability by
+\(\exp(-8d\ln\ln d/(m\ell^2))=o(1/\log d)\).
+The same truncated-sum argument at the typical budget still
+works, since it only needs this smaller error there. We do not
+assume fresh parity information beyond the original word.
+
+For a comparison with a continuous record on the identical path,
+and additional checks at this horizon, see the
+[record comparison](COLLATZ_RECORD_COMPARISON.md).
 
 ## Reproduction and limits
 

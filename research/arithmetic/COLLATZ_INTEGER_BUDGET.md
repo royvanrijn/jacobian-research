@@ -45,7 +45,7 @@ specified endpoint in \(s\) steps, put
 \]
 The least successful integer \(C\) satisfies
 \[
-                 \frac56 W\le C\le\frac85 W.                 \tag{2}
+                 W\le C\le\frac85 W.                 \tag{2}
 \]
 It is computed exactly by \(c_{s-1}=1\) and
 \(c_i=\lceil c_{i+1}/q_i\rceil\) in reverse for \(i<s-1\), with
@@ -64,15 +64,11 @@ than one. The [reserve comparison](COLLATZ_BALANCE.md) gives
 is needed for the displayed upper constant. The later distribution
 argument has an independent short-path estimate.
 
-For the other direction, \(w_i I_i\) never increases since \(U_i\)
-decreases. At each step without a record crossing it drops by at
-least \(w_i\). A crossing cannot be the final step, since neither
-endpoint sets a new record. Crossings cannot be consecutive, since
-each step multiplies a positive state by at most two and \(2^2<5\).
-Pair each crossing with the following noncrossing step, of weight
-five times as large. The noncrossing weights therefore contribute
-at least \(5W/6\). Telescoping gives the lower bound. This lower
-argument applies to every successful test without a residue estimate.
+For the lower bound \(U_i>U_{i+1}>0\) before the last
+step. Therefore \(c_i\ge1+(w_{i+1}/w_i)c_{i+1}\) since the
+record ratio and the next requirement are integers. Unrolling
+gives \(C\ge W\), sharp already on one step. The [exact charge
+criterion](COLLATZ_POWER_CHARGES.md) treats arbitrary prefixes.
 
 For clarity, the charges can be large even on a simple finite
 prefix. Starting from \(b=2^a-1\) for \(a\ge2\), the first \(a\)

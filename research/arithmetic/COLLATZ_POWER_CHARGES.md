@@ -18,8 +18,9 @@ convergence.
 
 Use the shortcut Collatz map, with odd step \((3x+1)/2\).
 A leg from \(a>1\) runs to its first strict descent. Take any
-nonempty prefix of \(s\) steps of a leg, even if the leg never
-ends. Write \(x_i=T^i(a)\), \(k_i\) for the odd count before
+nonempty path of \(s\) steps from \(a\) whose preterminal
+states exceed 1. Carry the original record even across leg
+boundaries. Write \(x_i=T^i(a)\), \(k_i\) for the odd count before
 date \(i\), and set
 \[
  m_i=\lfloor\log_5\max_{j\le i}x_j\rfloor,\quad
@@ -46,9 +47,9 @@ endpoint is allowed. Let \(C_s\) be the least successful \(K\).
  W_s\le \min_{0\le i<s}
        \left(W_i+w_i\lfloor1/e_i\rfloor\right).               \tag{1}
 \]
-In particular equality holds if \(W_s\le a/3\), and strict excess
-is forced for \(W_s>31a\). This improves the earlier lower
-constant \(5/6\) to 1 and includes unfinished legs.
+In particular equality holds if \(3W_s\le L=\min_{i<s}x_i\),
+and strict excess is forced for \(W_s>31a\). On a prefix
+of a single leg \(L=a\).
 
 Indeed start the backward minimum at \(c_{s-1}=1\).
 At earlier dates \(e_i<1\), so
@@ -62,7 +63,7 @@ Any strict discrepancy propagates to the beginning. Given
 \(c_{i+1}=v_{i+1}\), equality at \(i\) holds exactly when
 \((v_i-1)/(1-e_i)\le v_i\), or \(e_i v_i\le1\). This last
 condition also holds automatically at the final input. Taking
-all dates gives (1). The small-bill criterion uses \(x_i\ge a\)
+all dates gives (1). The small-bill criterion uses \(e_i\le3/L\)
 and \(v_i\le W_s\), and the large-bill obstruction uses \(i=0\).
 
 The right side of (1) is a running minimum of integers. It can
