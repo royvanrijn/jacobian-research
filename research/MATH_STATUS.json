@@ -79205,6 +79205,122 @@
               "expression": "10000"
             }
           ]
+        },
+        {
+          "id": "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+          "title": "Explicit support box at every fixed order for ordinary repeated roots",
+          "scope": "For each integer m>=2 a repeated root of A_(m;a,d), a>=0,d>=1, requires a>=1, at least two distinct prime divisors of d, d<max(512,3^m), (am+1)^2<=((dm−1)!)^(m−1) and d²<4(a+d)log(8m). This supplies an explicit support box given m. A numerical global order cutoff is still required.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated arithmetic inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each integer m>=2 a repeated root of A_(m;a,d), a>=0,d>=1, requires a>=1, at least two distinct prime divisors of d, d<max(512,3^m), (am+1)^2<=((dm−1)!)^(m−1) and d²<4(a+d)log(8m). This supplies an explicit support box given m. A numerical global order cutoff is still required.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+              "locator": "S2, cyclic determinant and deletion of prime maxima"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null,
+          "bounds": [
+            {
+              "quantity": "Support gap d",
+              "sense": "upper",
+              "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1",
+              "expression": "max(512,3^m)−1"
+            },
+            {
+              "quantity": "Squared shape (am+1)^2",
+              "sense": "upper",
+              "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1",
+              "expression": "((dm−1)!)^(m−1)"
+            },
+            {
+              "quantity": "Distinct prime divisors of d",
+              "sense": "lower",
+              "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1",
+              "value": 2
+            },
+            {
+              "quantity": "Lower exponent a",
+              "sense": "lower",
+              "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT",
+          "title": "Every ordinary individual moment polynomial is squarefree through order eight",
+          "scope": "For integers a>=0, d>=1 and 2<=m<=8, the actual reciprocal factorial moment polynomial A_(m;a,d) has no repeated roots over any characteristic-zero field. This is a within-order assertion at shape am+1.",
+          "proof_type": "written proof with internal replay",
+          "evidence": [
+            "factorial/image-rigidity/verify_repeated_root_box.py"
+          ],
+          "verification_note": "Internal CPython 3.12.3 replay of the exact 14030-triple modular gcd calculation and its inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For integers a>=0, d>=1 and 2<=m<=8, the actual reciprocal factorial moment polynomial A_(m;a,d) has no repeated roots over any characteristic-zero field. This is a within-order assertion at shape am+1.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+              "locator": "S4, exact reduction and finite verification"
+            },
+            {
+              "path": "factorial/image-rigidity/verify_repeated_root_box.py",
+              "sha256": "4f24db42b484b005165f843e4776b23e1c053954cf236016d056125a7df6fe39",
+              "locator": "coefficients, separable and main"
+            }
+          ],
+          "checker": "factorial/image-rigidity/verify_repeated_root_box.py",
+          "artifact_hash": "sha256:4f24db42b484b005165f843e4776b23e1c053954cf236016d056125a7df6fe39",
+          "bounds": [
+            {
+              "quantity": "Order m",
+              "sense": "lower",
+              "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1",
+              "value": 9
+            }
+          ]
+        },
+        {
+          "id": "FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS",
+          "title": "Two Gamma shape progressions through terminal eight",
+          "scope": "For integers 2<=m<=8, d>=1 and u>=0 over characteristic-zero fields, every nonzero A+BX^d at shape 1+um and X(A+BX^d) at shape 2+um has at least one nonzero moment at orders m−1,m. Each row keeps the same shape at both orders.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated arithmetic inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For integers 2<=m<=8, d>=1 and u>=0 over characteristic-zero fields, every nonzero A+BX^d at shape 1+um and X(A+BX^d) at shape 2+um has at least one nonzero moment at orders m−1,m. Each row keeps the same shape at both orders.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+              "locator": "S5, the two shape progressions and the all-real specialization"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
         }
       ],
       "open_questions": [
@@ -79338,14 +79454,14 @@
           "node": "GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER"
         },
         {
-          "question": "Decide whether the ordinary repeated-root set is empty. For all integers a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1 or exhibit an actual repeated-root triple. The all-index constant-plus-power theorem settles a=0. Only a>=1 remains. The support-uniform eventual cutoff does not give emptiness.",
-          "source": "factorial/image-rigidity/SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md",
+          "question": "Decide emptiness of the ordinary repeated-root set. Only m>=9, a>=1 and d with at least two distinct prime divisors remain. S1–S3 give explicit bounds at each m. A solution must exclude all remaining supports or verify a repeated factor over Q for an actual triple.",
+          "source": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
           "kind": "mathematical",
           "node": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS"
         },
         {
-          "question": "Give an explicit proved terminal cutoff and a numerical containing box for the finite actual repeated-root triple set. The current support-uniform asymptotic and compactness proofs provide neither evaluated constants nor a computed exceptional set.",
-          "source": "factorial/image-rigidity/SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md",
+          "question": "Give an explicit terminal cutoff and a numerical global containing box for actual ordinary repeated-root triples. S2 now gives an explicit support box at each m, so a proved numerical uniform order cutoff alone suffices. Existence of an unevaluated cutoff does not supply that input.",
+          "source": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
           "kind": "mathematical",
           "node": "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF"
         },
@@ -79559,7 +79675,7 @@
         "The original polynomial triangles give an equivalent ordinary binomial criterion. The sharp lower-exponent separation, both all-order support tails, terminal coverage through 12 and the support-uniform cutoff now confine every possible failure to the finite region (T5).",
         "LOCAL coalescing bridge: exact actual-pair critical circle/integral quadratic, amplitude jet and radial Airy transversality; uniform LOCAL Hermite branch/Gaussian bounds for a>=10000d²; exact two-order action drop. Full global contours, root localization and uniform endpoint/matching errors remain OPEN. The ordinary gap-two residual starts ata6 because retained lower-four/five results already close those families.",
         "The gap-two matched data, uniform inverse and U1 now give a complete-period bound 10000 M/m across the actual thin window for m>=10^16. The larger complex matched-data polydisc is outside this conclusion.",
-        "One unevaluated terminal cutoff now also gives individual squarefreeness at every ordinary binomial support. Fixed-terminal fiber finiteness makes the full repeated-root triple set finite; its emptiness and a numerical containing box remain open.",
+        "Individual ordinary binomial moment polynomials are squarefree at all supports through order eight. The repeated-root set is finite with an explicit support box at each order. Only m>=9, a>=1 and gaps having at least two distinct prime divisors remain. The numerical global order cutoff and emptiness are open.",
         "Positive polynomial Gamma tilts are closed under the classical translated zero-bias remainder-law transform with explicit coefficientwise positivity. This enlarged class already has an exact consecutive Appell collision, realized by a degree89 positive tilt; it is outside pure Gamma powers/products. Positive formal cumulants exclude only a fixed finite-band recurrence in the same fixed-law Appell basis. The coupled pure Gamma ordered-resultant problem remains open.",
         "Every ordinary binomial is covered at every terminal. Finite prime and Newton checks on the former residual leave 64 pairs for modular Euclid. The uniform estimates alone apply from terminal 3150.",
         "Prime-power divisibility, balanced private amplification and ramified polynomial pullback give separate all-order families. Fixed windows for general monomial-linear frames can exceed their support size.",
@@ -255490,7 +255606,7 @@
       {
         "id": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS",
         "title": "All-order individual squarefreeness or a repeated-root counterexample",
-        "scope": "Decide whether the ordinary repeated-root set is empty. For all integers a>=0,d>=1,m>=2, prove gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1 or exhibit an actual repeated-root triple. The all-index constant-plus-power theorem settles a=0. Only a>=1 remains. The support-uniform eventual cutoff does not give emptiness.",
+        "scope": "Decide emptiness of the ordinary repeated-root set. Only m>=9, a>=1 and d with at least two distinct prime divisors remain. S1–S3 give explicit bounds at each m. A solution must exclude all remaining supports or verify a repeated factor over Q for an actual triple.",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -255508,6 +255624,11 @@
             "path": "factorial/image-rigidity/BINARY_HOMOGENEOUS_QUADRATIC_STRONG_FACTORIAL.md",
             "sha256": "72292c1c2ae1c56f92373b374429a867f834669bff43ffd7b4c4ac67c0aea052",
             "locator": "Section 6, Further support restrictions, the reciprocal polynomial identifies the already covered lower exponent zero"
+          },
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "What remains to make the global bound effective"
           }
         ],
         "assessment": "Open obligation: no eventual or finite-exception theorem proves this stronger statement.",
@@ -255516,7 +255637,7 @@
       {
         "id": "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF",
         "title": "Evaluate the uniform individual-squarefree cutoff and exception box",
-        "scope": "Give an explicit proved terminal cutoff and a numerical containing box for the finite actual repeated-root triple set. The current support-uniform asymptotic and compactness proofs provide neither evaluated constants nor a computed exceptional set.",
+        "scope": "Give an explicit terminal cutoff and a numerical global containing box for actual ordinary repeated-root triples. S2 now gives an explicit support box at each m, so a proved numerical uniform order cutoff alone suffices. Existence of an unevaluated cutoff does not supply that input.",
         "kind": "gap",
         "status": "open",
         "origin": "internal",
@@ -255529,6 +255650,11 @@
             "path": "factorial/image-rigidity/SUPPORT_UNIFORM_EVENTUAL_ORDINARY_BINOMIAL_SQUAREFREENESS.md",
             "sha256": "eba17e08f06ac6d0c848ef80bfc552f8233c649e79ad754b078729210f8c023d",
             "locator": "Scope limits after Section15"
+          },
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "What remains to make the global bound effective"
           }
         ],
         "assessment": "Open obligation: no eventual or finite-exception theorem proves this stronger statement.",
@@ -435734,6 +435860,162 @@
             "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
             "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
             "locator": "M4, alternating groups, small actions and the product transfers"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "SRC-ORDINARY-SQUAREFREE-SYLVESTER-AND-VALUATIONS",
+        "title": "Proof of the repeated-factor constraints",
+        "scope": "Written argument in S1 using real Gamma moments, the valuations on either side of one factorial multiple and the discriminant at shape zero.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "S1, the coefficient jump and the Sylvester nullity at the actual shape"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ORDINARY-SQUAREFREE-EIGHT-BOX-REDUCTIONS",
+        "title": "Finite individual squarefree box through eight",
+        "scope": "All 14030 monic reductions at 4<=m<=8, 1<=d<=46, 0<=a<=60 have gcd one with their derivative modulo the verified prime 1000000007. Internal CPython 3.12.3 replay.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/verify_repeated_root_box.py",
+            "sha256": "4f24db42b484b005165f843e4776b23e1c053954cf236016d056125a7df6fe39",
+            "locator": "coefficients, separable and main"
+          }
+        ]
+      },
+      {
+        "id": "EXT-LAISHRAM-SHOREY-TWO-BLOCK-LENGTHS",
+        "title": "Prime factor above twice the block length",
+        "scope": "Laishram and Shorey, Acta Arithmetica 120 (2005), Theorem 1(a). For integers k>=2 and n>max(k+13,279k/262) the product of k consecutive integers starting at n has a prime factor exceeding 2k.",
+        "kind": "claim",
+        "status": "proved",
+        "topic": "factorial",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "S3, Theorem 1(a) and the residual rectangle"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+        "title": "Prime and shape divisibility for a repeated irreducible factor",
+        "scope": "For integers m>=2, a>=0, d>=1, a squared monic irreducible rational factor of degree h in the actual A_(m;a,d) implies even h>=2, 2h<=m, P((am+1)_(2dh))<=dm and (am+1)^h divides ((dm−1)!)^(m−1).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "S1, the coefficient jump and the Sylvester nullity at the actual shape"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+        "title": "Bound on the shape for large repeated factors",
+        "scope": "If 4h>=m in S1 then am+1<=max(2dh+13,279(2dh)/262). Every repeated-root triple through order eight would have 4<=m<=8, 1<=d<=46 and 0<=a<=60.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "S3, Theorem 1(a) and the residual rectangle"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "Shape am+1",
+            "sense": "upper",
+            "domain": "Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1, repeated irreducible rational factor of degree h with 4h>=m",
+            "expression": "max(2dh+13,279(2dh)/262)"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY",
+        "title": "Evaluate the uniform order threshold for individual squarefreeness",
+        "scope": "Give an explicit integer M>=9 with gcd_Q(A_(m;a,d),A_(m;a,d)_prime)=1 for every integer m>=M, a>=0 and d>=1. No support bound is requested here.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "What remains to make the global bound effective"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION",
+        "title": "Exclude every remaining repeated factor",
+        "scope": "Prove there is no squared monic irreducible rational factor of degree h at any actual triple with m>=9 satisfying the necessary conditions S1–S3, applying (3) only for 4h>=m.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "What remains to make the global bound effective"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation",
+        "endpoint_role": "alternative_method"
+      },
+      {
+        "id": "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-WITNESS",
+        "title": "Produce an actual repeated-root witness",
+        "scope": "Give integers m>=9, a>=1, d>=1 and a nonconstant rational polynomial H with H² dividing the actual A_(m;a,d) over Q. A modular repeated factor is insufficient.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "factorial",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+            "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+            "locator": "What remains to make the global bound effective"
           }
         ],
         "gap_kind": "mathematical",
@@ -682034,6 +682316,178 @@
           "locator": "M7, directional costs and deformation with transitive meridian images"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS-PROOF",
+        "premises": [
+          "SRC-ORDINARY-SQUAREFREE-SYLVESTER-AND-VALUATIONS"
+        ],
+        "conclusion": "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S1, the coefficient jump and the Sylvester nullity at the actual shape"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX-PROOF",
+        "premises": [
+          "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+          "FACT-LOWER-EXPONENT-INITIAL-AND-BOUNDARY-THM-SPARSE",
+          "EXT-ROSSER-SCHOENFELD-PRIME-UPPER-1962",
+          "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL",
+          "FACT-ALGEBRAIC-GAMMA-PRIME-POWER-DOMAINS-LEM-LOCAL-DOMAINS",
+          "FACT-GAP-THREE-HURWITZ-STRUCTURE-THM-DISCRIMINANT"
+        ],
+        "conclusion": "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S2, cyclic determinant and deletion of prime maxima"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-EXPLICIT-BOX-TO-FIXED-TERMINAL-FINITENESS",
+        "premises": [
+          "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX"
+        ],
+        "conclusion": "FACT-INDIVIDUAL-SQ-CI-T-FINITE",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S2, cyclic determinant and deletion of prime maxima"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND-PROOF",
+        "premises": [
+          "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+          "EXT-LAISHRAM-SHOREY-TWO-BLOCK-LENGTHS",
+          "FACT-LOWER-EXPONENT-INITIAL-AND-BOUNDARY-THM-SPARSE",
+          "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL"
+        ],
+        "conclusion": "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S3, Theorem 1(a) and the residual rectangle"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT-PROOF",
+        "premises": [
+          "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+          "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+          "SRC-ORDINARY-SQUAREFREE-EIGHT-BOX-REDUCTIONS"
+        ],
+        "conclusion": "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S4, exact reduction and finite verification"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-EXCLUDE-REPETITIONS-TO-DECISION",
+        "premises": [
+          "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION",
+          "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+          "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+          "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+          "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+        ],
+        "conclusion": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "What remains to make the global bound effective"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-CONFIRM-REPETITION-TO-DECISION",
+        "premises": [
+          "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-WITNESS"
+        ],
+        "conclusion": "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "What remains to make the global bound effective"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-EXCLUSION-ABOVE-EIGHT-TO-ORDER-NINE",
+        "premises": [
+          "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION",
+          "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+          "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+          "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND"
+        ],
+        "conclusion": "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "What remains to make the global bound effective"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS-PROOF",
+        "premises": [
+          "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+        ],
+        "conclusion": "FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S5, the two shape progressions and the all-real specialization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-POSITIVE-COFACTOR-TO-LOWER-ONE",
+        "premises": [
+          "GAP-BINOMIAL-SHAPE-REPEATED-PART-POSITIVE-ROOTS",
+          "FACT-BINOMIAL-SHAPE-RESULTANT-COR-REPEATED-PART"
+        ],
+        "conclusion": "FACTORIAL-LOWER-ONE-HIGHER-GAP",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S5, the two shape progressions and the all-real specialization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FACT-LOWER-ONE-TO-REPEATED-FACTOR-EXCLUSION",
+        "premises": [
+          "FACTORIAL-LOWER-ONE-HIGHER-GAP"
+        ],
+        "conclusion": "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+          "locator": "S5, the two shape progressions and the all-real specialization"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -692477,6 +692931,45 @@
               "path": "jacobian/monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md",
               "sha256": "716ac1d160dbf523aad628e3f1f16963e55395ac00856eb2b87ba205444b41c9",
               "locator": "M5, odd inertia and all-odd cubic regularity"
+            },
+            "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "ORDINARY-EXPLICIT-SQUAREFREE-ORDER-AND-BOX",
+        "members": [
+          "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF",
+          "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY"
+        ],
+        "directions": [
+          {
+            "id": "FACT-EXPLICIT-ORDER-TO-REPEATED-ROOT-BOX",
+            "premises": [
+              "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY",
+              "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+              "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+            ],
+            "conclusion": "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+              "locator": "What remains to make the global bound effective"
+            },
+            "dependency_coverage": "partial"
+          },
+          {
+            "id": "FACT-REPEATED-ROOT-BOX-TO-ORDER",
+            "premises": [
+              "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF"
+            ],
+            "conclusion": "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY",
+            "status": "proved",
+            "proof": {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3",
+              "locator": "What remains to make the global bound effective"
             },
             "dependency_coverage": "partial"
           }
@@ -726637,6 +727130,15 @@
               "nodes": [
                 "ARITH-ERDOS940-PROGRESSION-FIRST-MOMENT-LARGE-EXPONENTS"
               ]
+            },
+            {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "locator": "S2, Corollary 1, (3.6), p. 69",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+                "EXT-ROSSER-SCHOENFELD-PRIME-UPPER-1962"
+              ]
             }
           ],
           "verification": "source_read",
@@ -736467,6 +736969,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACT-SFC-BINOMIAL-PAPER-DEGREE-CAP"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+              "locator": "S3, Theorem 1(a), printed p. 299",
+              "role": "mathematical_input",
+              "nodes": [
+                "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+                "EXT-LAISHRAM-SHOREY-TWO-BLOCK-LENGTHS"
               ]
             }
           ],
@@ -1092753,6 +1093264,104 @@
           "role": "evidence",
           "explanation": "Internal finite permutation controls for disjoint partners and generation, including two sign refinements.",
           "sha256": "ef8c172cc2712cff656c07fe2765636d85efb9c36afb6a78fde0d89f55c0f4e6"
+        },
+        {
+          "path": "factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md",
+          "claims": [
+            "SRC-ORDINARY-SQUAREFREE-SYLVESTER-AND-VALUATIONS",
+            "EXT-LAISHRAM-SHOREY-TWO-BLOCK-LENGTHS",
+            "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS",
+            "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX",
+            "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND",
+            "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT",
+            "FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS"
+          ],
+          "dependencies": [
+            "FACT-LOWER-EXPONENT-INITIAL-AND-BOUNDARY-THM-SPARSE",
+            "EXT-ROSSER-SCHOENFELD-PRIME-UPPER-1962",
+            "FACT-ALL-UNIVARIATE-TWO-TERM-SFC-THM-ALL",
+            "FACT-ALGEBRAIC-GAMMA-PRIME-POWER-DOMAINS-LEM-LOCAL-DOMAINS",
+            "FACT-GAP-THREE-HURWITZ-STRUCTURE-THM-DISCRIMINANT",
+            "SRC-ORDINARY-SQUAREFREE-EIGHT-BOX-REDUCTIONS",
+            "GAP-BINOMIAL-SHAPE-REPEATED-PART-POSITIVE-ROOTS",
+            "FACT-BINOMIAL-SHAPE-RESULTANT-COR-REPEATED-PART",
+            "FACTORIAL-LOWER-ONE-HIGHER-GAP"
+          ],
+          "gaps": [
+            "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF",
+            "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS",
+            "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY",
+            "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION",
+            "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-WITNESS"
+          ],
+          "statements": [
+            {
+              "locator": "Lemma S1.** If the square of a monic irreducible rational polynomial",
+              "kind": "lemma",
+              "line": 12,
+              "title": "Lemma S1.** If the square of a monic irreducible rational polynomial",
+              "nodes": [
+                "FACT-REPEATED-FACTOR-PRIME-AND-DISCRIMINANT-RESTRICTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S2.** A repeated root requires \\(a\\ge1\\), \\(d\\) divisible",
+              "kind": "theorem",
+              "line": 71,
+              "title": "Theorem S2.** A repeated root requires \\(a\\ge1\\), \\(d\\) divisible",
+              "nodes": [
+                "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition S3.** If \\(4h\\ge m\\) in S1, then",
+              "kind": "proposition",
+              "line": 120,
+              "title": "Proposition S3.** If \\(4h\\ge m\\) in S1, then",
+              "nodes": [
+                "FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem S4.** For all integers \\(a\\ge0,\\ d\\ge1\\) and \\(2\\le m\\le8\\),",
+              "kind": "theorem",
+              "line": 139,
+              "title": "Theorem S4.** For all integers \\(a\\ge0,\\ d\\ge1\\) and \\(2\\le m\\le8\\),",
+              "nodes": [
+                "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary S5.** Write \\(\\mathcal L_\\beta(X^j)=(\\beta)_j\\).",
+              "kind": "corollary",
+              "line": 176,
+              "title": "Corollary S5.** Write \\(\\mathcal L_\\beta(X^j)=(\\beta)_j\\).",
+              "nodes": [
+                "FACTORIAL-ORDINARY-SQUAREFREE-GAMMA-PROGRESSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Prime and discriminant restrictions, numerical bounds at fixed order and individual squarefreeness up to order eight.",
+          "sha256": "f36fc3837cc3e6d7f32635bef186d2bfcbf919a4ff87f63d5020d53d6862eea3"
+        },
+        {
+          "path": "factorial/image-rigidity/verify_repeated_root_box.py",
+          "claims": [
+            "SRC-ORDINARY-SQUAREFREE-EIGHT-BOX-REDUCTIONS",
+            "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "role": "evidence",
+          "explanation": "Exact modular gcd checks with trial division for the whole order-four through order-eight residual box.",
+          "sha256": "4f24db42b484b005165f843e4776b23e1c053954cf236016d056125a7df6fe39"
         }
       ]
     },

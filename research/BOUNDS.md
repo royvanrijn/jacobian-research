@@ -810,6 +810,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | FACTORIAL-BINARY-SHIFTED-GAMMA-AXIS-COPRIMALITY | proved | consecutive coprimality starting order | Rate-one Gamma shapes (1,beta), beta>0, phase Y^u(aX+bY), u>=0 | range: all integers m>=1 |  |
 | FACTORIAL-LINKED-BETA-DIAGONAL-REGULAR-EUCLIDEAN-CHAIN | proved | regular Euclidean chain starting order | Actual linked beta profiles r=u>=0 integral | range: every n>=1, with degrees n-1,n-2,...,0 |  |
 | FACTORIAL-GAP-TWO-UNIFORM-COMPLETE-PERIOD-REMAINDER | proved | m \|R_m\| / (\|Ai(xi)\|+\|Ai_prime(xi)\|) | Actual gap-two orders m>=10^16, delta=2/sqrt(a)<=10^(-8), \|Re z\|<=10^(-5), 1.8999<=Im z<=2.1001, all \|xi\| in (E4) | upper: 10000 |  |
+| FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX | proved | Support gap d | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1 | upper: max(512,3^m)−1 |  |
+| FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX | proved | Squared shape (am+1)^2 | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1 | upper: ((dm−1)!)^(m−1) |  |
+| FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX | proved | Distinct prime divisors of d | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1 | lower: 2 |  |
+| FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX | proved | Lower exponent a | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1 | lower: 1 |  |
+| FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT | proved | Order m | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1 | lower: 9 |  |
 | DIX-POLYNOMIAL-GCD-THREE-INFINITY-DEGREE-BOUND | proved | degree of the common polynomial leading factor | actual polynomial scalar-commutator pairs of nondividing differential orders of gcd three (domain excluded by DIX-POLYNOMIAL-GCD-THREE-NONDIVIDING-ORDERS-EXCLUSION) | lower: 15 |  |
 | DIX-POLYNOMIAL-GCD-THREE-DEGREE-PAIR-BOUNDS | proved | larger normalized Bernstein degree | actual polynomial scalar-commutator pairs of nondividing differential orders of gcd three (domain excluded by DIX-POLYNOMIAL-GCD-THREE-NONDIVIDING-ORDERS-EXCLUSION) | lower: 105 |  |
 | DIX-POLYNOMIAL-WEYL-ORDER-EIGHT-GENERATION | proved | differential order | Members of proper characteristic-zero polynomial Weyl pairs with nonzero scalar commutator | lower: 10 |  |
@@ -1866,6 +1871,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | JAC-PLANE-ALTERNATING-AND-AFFINE-CONDITIONAL-DEGREES | conditional | Generic degree N | Complex plane Keller map with nontrivial abstract alternating monodromy | lower: 9 | Validity of Jaswal hexagon:2612.01596v1 Corollary 1.2, including the Puiseux and approximate-root arguments |
 | JAC-PLANE-ALTERNATING-AND-AFFINE-CONDITIONAL-DEGREES | conditional | Generic degree N | Complex plane Keller map with primitive affine monodromy on N>=8 original sheets | lower: 16 | Validity of Jaswal hexagon:2612.01596v1 Corollary 1.2, including the Puiseux and approximate-root arguments |
 | JAC-PLANE-ODD-INERTIA-ALTERNATING-QUOTIENT | proved | Number of blocks | Primitive block quotient of a noninvertible complex plane Keller map with all finite indices odd | lower: 6 |  |
+| FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND | proved | Shape am+1 | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1, repeated irreducible rational factor of degree h with 4h>=m | upper: max(2dh+13,279(2dh)/262) |  |
 
 ## Comparable improvements
 

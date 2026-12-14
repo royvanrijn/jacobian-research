@@ -481,6 +481,32 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(set(both["GOAL-JC2"]["assumptions"]), {blocks, even})
         self.assertEqual(both[general]["state"], "conditional")
 
+    def test_individual_squarefree_box_does_not_decide_the_all_order_question(self):
+        support = "FACTORIAL-ORDINARY-SQUAREFREE-EXPLICIT-SUPPORT-BOX"
+        prefix = "FACTORIAL-ORDINARY-INDIVIDUAL-SQUAREFREE-THROUGH-EIGHT"
+        cutoff = "GAP-ORDINARY-BINOMIAL-EXPLICIT-SQUAREFREE-CUTOFF"
+        order = "GAP-ORDINARY-BINOMIAL-EFFECTIVE-ORDER-ONLY"
+        decision = "GAP-ORDINARY-BINOMIAL-ALL-ORDER-SQUAREFREENESS"
+        positive = "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-EXCLUSION"
+        witness = "GAP-ORDINARY-BINOMIAL-REPEATED-FACTOR-WITNESS"
+        baseline = self.graph.evaluate()
+        for key in (support, prefix):
+            self.assertEqual(baseline[key]["state"], "proved", key)
+        for key in (cutoff, order, decision, positive, witness):
+            self.assertEqual(baseline[key]["state"], "open", key)
+        no_box = self.graph.evaluate({"SRC-ORDINARY-SQUAREFREE-EIGHT-BOX-REDUCTIONS": "open"})
+        self.assertEqual(no_box[prefix]["state"], "open")
+        self.assertEqual(no_box[support]["state"], "proved")
+        known_order = self.graph.evaluate({order: "proved"})
+        self.assertEqual(known_order[cutoff]["assumptions"], [order])
+        self.assertEqual(known_order[decision]["state"], "open")
+        counterexample = self.graph.evaluate({witness: "proved"})
+        self.assertEqual(counterexample[decision]["assumptions"], [witness])
+        self.assertEqual(counterexample[cutoff]["state"], "open")
+        exclusion = self.graph.evaluate({positive: "proved"})
+        for key in (cutoff, order, decision):
+            self.assertEqual(exclusion[key]["assumptions"], [positive], key)
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
