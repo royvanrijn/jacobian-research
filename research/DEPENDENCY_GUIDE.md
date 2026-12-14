@@ -125,7 +125,11 @@ different conditional assumptions are kept separate. A bound's own
 alongside route assumptions. In addition to numeric `value` fields, comparisons
 recognize literal fractions with positive denominator (up to 100 digits per
 integer) and the near-one widths `10^(-k)/2` and `2*10^(-k)` for a nonnegative
-integer k of up to seven digits. The original expression stays visible.
+integer k of up to seven digits. The checker also compares explicit powers
+of two and ten with integer exponents of absolute value at most 2048,
+including `2^-362`, `1-5*10^(-41)` and `537/10^8`. These use exact
+fractions. A letter such as `e` can denote a parameter, so write powers
+of ten explicitly. The original expression stays visible.
 Other formulas require an explicit mathematical comparison. Recorded `superseded_by`
 chains follow supported improvements in that same comparison group. Older bounds
 remain available as fallbacks; a stale or differently conditional intermediate

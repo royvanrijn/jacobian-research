@@ -35,6 +35,20 @@ def _number(bound):
     twice = re.fullmatch(r"2\*10\^\(-([0-9]{1,7})\)", expression)
     if twice:
         return Decimal((0, (2,), -int(twice[1])))
+    # Explicit dyadic and decimal cutoffs, including correlations close
+    # to one. Keep the exponent bounded before constructing a fraction.
+    # The letter e can be a parameter, so require a literal power here.
+    power = re.fullmatch(
+        r"(1-)?(?:([0-9]{1,100}(?:\.[0-9]{1,100})?)\*)?"
+        r"(2|10)\^(?:\((-?[0-9]{1,4})\)|(-?[0-9]{1,4}))", expression)
+    if power:
+        exponent = int(power[4] or power[5])
+        if abs(exponent) <= 2048:
+            value = Fraction(power[2] or 1) * Fraction(int(power[3])) ** exponent
+            return 1 - value if power[1] else value
+    scaled = re.fullmatch(r"([0-9]{1,100})/10\^([0-9]{1,4})", expression)
+    if scaled and int(scaled[2]) <= 2048:
+        return Fraction(int(scaled[1]), 10 ** int(scaled[2]))
     return None
 
 

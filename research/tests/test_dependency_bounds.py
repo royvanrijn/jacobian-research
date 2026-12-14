@@ -68,6 +68,14 @@ class BoundsTests(unittest.TestCase):
         self.assertEqual(number("3"), number("3/1"))
         self.assertEqual(number("393/500+1/700000"), number("550201/700000"))
         self.assertLess(number("197/250 + 1/20000000"), number("0.788000051"))
+        self.assertEqual(number("2^-362") * 2**362, 1)
+        self.assertEqual(number("2^(-1655)") * 2**1655, 1)
+        self.assertEqual(number("1-1.5*10^-11"), number("0.999999999985"))
+        self.assertEqual(number("1-10^-41") + number("10^(-41)"), 1)
+        self.assertEqual(number("537/10^8"), number("5.37*10^(-6)"))
+        for text in ("2^(-362", "2^-362)", "2^-n", "2^(2^15)", "2^-9999", "1/10^9999",
+                     "1-10^-41*x", "2*e^-9", "10^-2+1", "2^3/2"):
+            self.assertIsNone(number(text))
         for text in ("1/0", "1/2 + 1/0", "1/2 + f(x)", "2.0e3", "1/2 + 1/3 + 1/6", "1" * 101):
             self.assertIsNone(number(text))
 
@@ -205,7 +213,8 @@ class BoundsTests(unittest.TestCase):
                          ["old", "middle"])
 
     def test_exact_fractions_and_tiny_widths_keep_their_literals(self):
-        for old, new in (("9/11", "10/12"), ("10^(-750000)/2", "10^(-155702)/2"),
+        for old, new in (("9/11", "10/12"), ("2^-362", "1/6400000000"),
+                         ("10^(-750000)/2", "10^(-155702)/2"),
                          ("10^(-98)/2", "2*10^(-96)")):
             with self.subTest(old=old):
                 graph = self.graph([("A", "same", "lower", 0, "proved", []),

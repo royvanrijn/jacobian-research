@@ -13808,7 +13808,8 @@
                 "rho": "3/4",
                 "eta": "1/3"
               },
-              "units": "dimensionless"
+              "units": "dimensionless",
+              "superseded_by": "PIS-THREE-CELL-SIGNED-CONTACT-NORMALIZED-LOCAL-AT-THREE-QUARTERS"
             }
           ]
         },
