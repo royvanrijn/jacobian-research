@@ -2468,6 +2468,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Joint moments of square-interval counts at moving shifts | Internal result | proved | [Source](SQUARE_INTERVAL_FLUCTUATIONS.md) |
 | Square-full fluctuations at polynomially shifted starting points | Internal result | proved | [Source](SQUARE_INTERVAL_FLUCTUATIONS.md) |
 | Weak convergence in the initial range without a radical estimate | Internal result | proved | [Source](SQUARE_INTERVAL_FLUCTUATIONS.md) |
+| Subpower full five-Selmer size on the negative X_0(11) twist family | Internal result | proved | [Source](X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md) |
+| Near-linear upper bounds for every fixed positive five-Selmer moment | Internal result | proved | [Source](X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md) |
+| Pointwise Brumer–Silverman bound for rational isogeny classes | Internal result | proved | [Source](ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md) |
 
 **Computed obligations:** 220 unresolved; 84 resolved within their exact scope.
 

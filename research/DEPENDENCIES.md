@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19209 claim/source nodes, 15867 implication rules and 149 documented equivalence components. conditional: 119; falsified: 45; open: 698; proved: 18347.
+The graph contains 19215 claim/source nodes, 15871 implication rules and 149 documented equivalence components. conditional: 120; falsified: 45; open: 698; proved: 18352.
 
 The complete endpoint inventory contains 855 records. Curated topic obligation lists omit 116 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11314,6 +11314,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS942-MOVING-MOMENTS](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS942-ROOT-PROCESS](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
+| [ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER](arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md) | proved | partial | none in declared routes |
+| [ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS](arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md) | proved | partial | none in declared routes |
+| [ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN](arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11420,7 +11423,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES | mathematical | open | partial | Analyze rational points and infinite Hasse families on the exceptional base divisor A*B*R=0 (A has finitely many rational base pairs, including an explicit elliptic exceptional slice), and control the union of smooth genus2 slices as(pi,ell) varies. Fixed-slice finiteness provides no effective or uniform ambient count. | GAP-ARITH-RESOLVENT-EXCEPTIONAL-FAMILIES (open) |
 | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER | mathematical | open | partial | For all sufficiently large N=2 mod 6, prove the one-sided signed minor-arc bound (7) for the prime-pair exponential square minus four times the semiprime-pair exponential square, or another pointwise bound giving a strictly positive weighted one-mark margin at N^(1/3) roughness. The circle proof gives the margin off O_A(X/log^A X) exceptions for each fixed A. The exact integer computation covers all targets in this branch from 20 through 20000000. | GAP-ARITH-ROUGH-EISENSTEIN-MARKED-LOWER (open) |
 | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY | mathematical | open | partial | Prove a positive one-sided parity margin of order 1/(log X)^2 for the degree-at-most-three squarefree power-rough twin correlation. For the permissive column route, show d=o(b) and lower-bound the mean over prime shifts 2p at the same sparse scale, or obtain the margin directly. | GAP-ARITH-ROUGH-TWIN-ONE-SIDED-PARITY (open) |
-| GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL | mathematical | open | partial | Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? | GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL (open) |
+| GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL | mathematical | open | partial | Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38). | GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL (open) |
 | GAP-ARITHMETIC-1 | verification | open | partial | Review the manuscript against its formal theorem and external inputs. | GAP-ARITHMETIC-1 (open) |
 | GAP-ARITHMETIC-2 | workflow | open | partial | Complete editorial and priority review before submission. | GAP-ARITHMETIC-2 (open) |
 | GAP-ARITHMETIC-3 | verification | open | partial | Complete the priority and source review recorded in LITERATURE_AUDIT.md. | GAP-ARITHMETIC-3 (open) |
@@ -12156,7 +12159,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5854 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5859 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
@@ -13025,6 +13028,6 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 82 routes (996 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 82 routes (997 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.

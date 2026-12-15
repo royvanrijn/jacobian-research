@@ -337284,8 +337284,8 @@
       },
       {
         "id": "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
-        "title": "Joint fractional-power and Chebotarev count using Dedekind ERH",
-        "scope": "Theorem 1.1 and Remark 2 give joint fractional power equidistribution with explicit errors for Frobenius classes over a fixed number field under Dedekind-zeta GRH.",
+        "title": "Fractional Chebotarev estimate assuming GRH for the extension field",
+        "scope": "Malik–Prabhu, Theorem 1.1 and Remark 2. For a finite Galois extension L/K over a fixed number field, if Dedekind-zeta GRH holds for L and the parameter restriction in Theorem 1.1 holds, the fractional-power Chebotarev count for a fixed conjugacy class has the stated errors. The application must supply GRH for each L.",
         "dependency_coverage": "partial",
         "sources": [
           {
@@ -337303,7 +337303,9 @@
         "status": "proved",
         "kind": "claim",
         "topic": "foundations",
-        "origin": "external"
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "audit_boundary": "The proof is given over Q. Remark 2 states the same errors over a fixed number field. This node imports the implication, with the zero condition supplied separately at each use."
       },
       {
         "id": "JAC-MARKED-RULING-EXCESS-IDENTITIES",
@@ -673294,20 +673296,6 @@
         }
       },
       {
-        "id": "DERIVE-EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
-        "conclusion": "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
-        "premises": [
-          "EXT-CM-OAI-DEDEKIND-ERH"
-        ],
-        "status": "proved",
-        "dependency_coverage": "partial",
-        "proof": {
-          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md",
-          "sha256": "1755072622297d9bb34df8bf5cecafb05e2dfcb20a39b76c263a134a8d8c3008",
-          "locator": "Other consequences and limits of the import"
-        }
-      },
-      {
         "id": "DERIVE-GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
         "conclusion": "GAP-CM-RM-COFACTOR-NORMAL-LAW-IMPORTS",
         "premises": [
@@ -759936,7 +759924,8 @@
                 "CM-RM-FIXED-CHEBOTAREV-SQRT-WEYL"
               ]
             }
-          ]
+          ],
+          "verification_basis": "Read Theorem 1.1 and Remark 2. The general-field extension is stated in the remark. Each route to Proposition 4 supplies its own zero hypothesis for the torsion fields."
         },
         {
           "id": "EXT-CM-AKBAL-GULOGLU-IDEAL-VAUGHAN",

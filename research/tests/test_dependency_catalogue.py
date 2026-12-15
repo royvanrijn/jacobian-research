@@ -303,6 +303,47 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (*budgets, limits[0]):
             self.assertEqual(state[key]["state"], "proved", key)
 
+    def test_pointwise_torsion_transfers_and_moving_profile_hypotheses(self):
+        fifth = "ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT"
+        selmer = "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER"
+        moments = "ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS"
+        conductor = "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN"
+        profile = "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH"
+        alternative = "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT"
+        state = self.graph.evaluate()
+        for key in (fifth, selmer, moments, conductor, profile):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertFalse(self.graph.nodes[key]["formal_verification"], key)
+        for key in ("GAP-ARITH-ABC-FIFTH-PRIME-OCCUPANCY-SAVING",
+                    "GAP-CM-THREE-BALANCED-PAIR-DENSITY",
+                    "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL"):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual(state[alternative]["state"], "conditional")
+        self.assertCountEqual([route["assumptions"] for route in state[profile]["routes"]],
+                              [[], state[alternative]["assumptions"]])
+
+        state = self.graph.evaluate({"EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION": "open"})
+        for key in (fifth, selmer, moments, conductor):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in ("ARITH-X011-NEGATIVE-TWIST-FULL-FIVE-SELMER-MOMENTS",
+                    "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
+                    "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT"):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+        state = self.graph.evaluate({"EXT-PTBW-BRUMER-SILVERMAN-POINTWISE": "open",
+                                     "EXT-CM-OAI-DEDEKIND-ERH": "open"})
+        self.assertEqual(state[conductor]["state"], "open")
+        self.assertEqual(state[moments]["state"], "proved")
+        self.assertEqual(state[profile]["state"], "conditional")
+        self.assertEqual(state[profile]["assumptions"], state[alternative]["assumptions"])
+
+        state = self.graph.evaluate({"EXT-FREY-1988-NEGATIVE-FIVE-SELMER-COMPARISON": "open",
+                                     "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH": "open"})
+        for key in (selmer, moments, profile):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (fifth, conductor):
+            self.assertEqual(state[key]["state"], "proved", key)
+
     def test_degree_ten_fifth_class_is_arithmetic_and_preserves_four_tower_cuts(self):
         main = "ARITH-LYW-DEGREE-TEN-"
         ly2 = main + "FOUR-VIRTUAL-MIRROR-DIRECTIONS"

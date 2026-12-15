@@ -1190,6 +1190,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-LYW-VARIABLE-CUBE-PAIR-COUNT | conditional | Distinct quadratic mirror pairs | LY13 pairs with D<=X, H=δ X^(1/10) for fixed sufficiently small δ>0 | lower: ≫ X^(2/15) | U for the genus-four twists of the LY1 decic over Q |
 | ARITH-LYW-CUBE-BOX-ASYMPTOTIC | conditional | Distinct real quadratic fields | Box (4) in LY13 with n<=H, v<=floor(H^(1/3)), fixed CRT classes and gcd(n,v)=1 | exact: κ H^(4/3) + O_{f,M,b,c}(H log H) | Weak Bombieri–Lang for the single LY1 collision surface over Q |
 | ARITH-LYW-CUBE-BOX-ASYMPTOTIC | conditional | Off-diagonal ordered pairs representing the same field | Box (4) in LY13 with n<=H, v<=floor(H^(1/3)), fixed CRT classes and gcd(n,v)=1 | upper: O(H) | Weak Bombieri–Lang for the single LY1 collision surface over Q |
+| ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER | proved | Full five-Selmer size | E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1 | upper: O_eta(\|d\|^eta) for each eta>0 |  |
+| ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS | proved | Sum of full five-Selmer sizes to the power s | E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1, \|d\|<=X, X>=2, fixed real s>0 | upper: O_(s,epsilon)(X^(1+epsilon)) |  |
+| ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN | proved | Number of Q-isogeny classes of elliptic curves of conductor q | All integers q>=1 | upper: O_epsilon(q^epsilon) for every epsilon>0 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
@@ -1895,6 +1898,7 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT | proved | ordered primitive sums with residual radical <=c^(1-sigma) | 0<sigma<1 fixed, some integer 1<=S<=Y, all heights | upper: O_sigma(Y) |  |
 | ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT | proved | primitive triples in RR1–RR2 | rad(ABS)<=Z, all kernels and heights | upper: O(Z) |  |
 | ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT | proved | distinct primitive sums in the JD3 family | a>=2, X>=1, 0<F<1/3, L>0, S<=X^(FL) | upper: O(X^(FL)) |  |
+| ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT | proved | Fourth moment of quadratic fifth torsion | Either sign, squarefree radicands of absolute value <=X excluding 1 | upper: O_epsilon(X^(1+epsilon)) |  |
 
 ## Comparable improvements
 
