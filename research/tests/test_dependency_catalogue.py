@@ -271,24 +271,67 @@ class RetainedDependencyTests(unittest.TestCase):
         ly11 = main + "TENTH-EXPONENT-FOUR-CUT-TOWERS"
         ly12 = main + "FIFTH-CLASS-DENOMINATOR-BOUND"
         gap = "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR"
+        box = "ARITH-LYW-VARIABLE-CUBE-SPECIALIZATION"
+        count = "ARITH-LYW-VARIABLE-CUBE-PAIR-COUNT"
+        asymptotic = "ARITH-LYW-CUBE-BOX-ASYMPTOTIC"
+        variable = "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
+        uniformity = "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS"
+        surface = "EXT-LYW-COLLISION-SURFACE-NONDENSITY"
         state = self.graph.evaluate(distinct_blockers=True)
-        for key in (ly9, ly10, ly11, ly12, gap):
+        for key in (ly9, ly10, ly11, ly12, box, gap):
             self.assertEqual(state[key]["state"], "proved", key)
-        for key in (gap + "-FIFTH-EXPONENT", "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS",
+        for key in (gap + "-FIFTH-EXPONENT",
                     "GAP-ARITH-LYW-DEGREE-THIRTY-REAL-CLASS-RANK-FIVE",
                     "GAP-ARITH-MARKED-OCTIC-REAL-AND-MIRROR-CLASS-RANK-FOUR"):
             self.assertEqual(state[key]["state"], "open", key)
+        for key in (count, asymptotic, variable):
+            self.assertEqual(state[key]["state"], "conditional", key)
+        u, bl = state[uniformity]["assumptions"], state[surface]["assumptions"]
+        self.assertNotEqual(u, bl)
+        self.assertEqual(state[asymptotic]["assumptions"], bl)
+        self.assertCountEqual([r["assumptions"] for r in state[count]["routes"]], [u, bl])
         for source in (ly2, "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"):
             state = self.graph.evaluate({source: "open"}, distinct_blockers=True)
             self.assertEqual(state[ly9]["state"], "open" if source == ly2 else "proved")
-            for key in (ly10, ly11, gap):
+            for key in (ly10, ly11):
                 self.assertEqual(state[key]["state"], "open", key)
+            # Without Chebotarev, infinitude can still use the conditional box count.
+            for key in (variable, gap):
+                self.assertEqual(state[key]["state"], "open" if source == ly2 else "conditional")
             self.assertEqual(state[ly12]["state"], "proved")
         state = self.graph.evaluate({
             "ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS": "open",
         }, distinct_blockers=True)
-        self.assertEqual(state[ly11]["state"], "open")
+        for key in (ly11, box, variable):
+            self.assertEqual(state[key]["state"], "open", key)
         self.assertEqual(state[gap]["state"], "proved")
+        state = self.graph.evaluate({uniformity: "open", surface: "open"})
+        for key in (count, asymptotic, variable):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (ly10, ly11, box, gap):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+    def test_powerful_progressions_alternative_requires_both_lift_inputs(self):
+        lemma = "ARITH-ERDOS937-INTEGRAL-VALUES"
+        main = "ARITH-ERDOS937-TWO-TERM"
+        quarter = "ARITH-ERDOS937-QUARTER-POWER"
+        rational = "EXT-ARITH-UNIFORM-MORDELL-Q"
+        bounded = "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
+        fields = "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+        state = self.graph.evaluate({rational: "open"})
+        required = sorted(state[bounded]["assumptions"] + state[fields]["assumptions"])
+        self.assertEqual(len(required), 2)
+        for key in (lemma, quarter):
+            self.assertEqual(state[key]["state"], "conditional", key)
+            self.assertEqual(state[key]["assumptions"], required, key)
+        state = self.graph.evaluate({fields: "open"})
+        self.assertEqual(state[quarter]["state"], "conditional")
+        self.assertEqual({s.split()[0] for s in state[quarter]["assumptions"]}, {"(U)", "(E)"})
+        for premise in (fields, bounded):
+            state = self.graph.evaluate({rational: "open", premise: "open"})
+            for key in (lemma, quarter):
+                self.assertEqual(state[key]["state"], "open", key)
+            self.assertEqual(state[main]["state"], "proved")
 
     def test_kiselev_family_solves_existence_but_preserves_the_long_and_plane_scopes(self):
         family = "DIX-KISELEV-POLYNOMIAL-WEYL-FAMILY"

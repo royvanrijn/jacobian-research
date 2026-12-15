@@ -1182,6 +1182,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-GENUS-THREE-COMPANION-RESIDUE-MATRIX-BOUND | proved | Companion rank over Q | MC3 parameters, d=m−1+dim Sel2(E_R), n active primes, rho the MC4 matrix rank | upper: d+n−1−2rho (also s+n−m when MC6 full rational minor for an MCT16 target with s=dim Sel2(E_R) via ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR) |  |
 | ARITH-GENUS-THREE-COMPANION-FORCED-RATIONAL-MINOR | proved | Companion rank over Q | MC6 full rational minor for an MCT16 target with s=dim Sel2(E_R) | upper: s+n−m |  |
 | ARITH-GENUS-THREE-COMPANION-RANK-ZERO-785615 | proved | Companion rank over Q | R=785615 in MC8 | exact: 0 |  |
+| ARITH-LYW-VARIABLE-CUBE-SPECIALIZATION | proved | Distinct parameters | Box (4) in LY13 with n<=H, v<=floor(H^(1/3)), fixed CRT classes and gcd(n,v)=1 | exact: κ H^(4/3) + O_M(H log H) |  |
+| ARITH-LYW-VARIABLE-CUBE-PAIR-COUNT | conditional | Distinct quadratic mirror pairs | LY13 pairs with D<=X, H=δ X^(1/10) for fixed sufficiently small δ>0 | lower: ≫ X^(2/15) | U for the genus-four twists of the LY1 decic over Q |
+| ARITH-LYW-CUBE-BOX-ASYMPTOTIC | conditional | Distinct real quadratic fields | Box (4) in LY13 with n<=H, v<=floor(H^(1/3)), fixed CRT classes and gcd(n,v)=1 | exact: κ H^(4/3) + O_{f,M,b,c}(H log H) | Weak Bombieri–Lang for the single LY1 collision surface over Q |
+| ARITH-LYW-CUBE-BOX-ASYMPTOTIC | conditional | Off-diagonal ordered pairs representing the same field | Box (4) in LY13 with n<=H, v<=floor(H^(1/3)), fixed CRT classes and gcd(n,v)=1 | upper: O(H) | Weak Bombieri–Lang for the single LY1 collision surface over Q |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
@@ -1880,6 +1884,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | FACT-ORDINARY-SQUAREFREE-LARGE-FACTOR-BOUND | proved | Shape am+1 | Actual repeated root of the ordinary A_(m;a,d), integers m>=2, a>=0, d>=1, repeated irreducible rational factor of degree h with 4h>=m | upper: max(2dh+13,279(2dh)/262) |  |
 | PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-42 | proved | Sufficient width of the exact three-cell interval adjacent to one | Balanced three-cell partitions and uniqueness in every d>=2; {"k": 3} | lower: 2*10^(-42) |  |
 | PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-42 | proved | Sufficient correlation width adjacent to one for compact real-power persistence | Balanced Gaussian triples in d>=2, open parameter neighborhood of every compact subset at q=2 | lower: 2*10^(-42) |  |
+| ARITH-MARKED-OCTIC-UNIFORM-TWIST-COUNTS | conditional | Distinct imaginary quadratic fields | MO2a with absolute discriminant <=X | lower: ≫ X^(1/4) | (U) Uniform rational point bounds over Q in each genus at least two |
+| ARITH-MARKED-OCTIC-UNIFORM-TWIST-COUNTS | conditional | Distinct real discriminants | MO3 with D<=X and mirror discriminant −3D | lower: ≫ X^(1/12) | (U) Uniform rational point bounds over Q in each genus at least two |
+| ARITH-ERDOS937-GENUS-ONE-LIFT | conditional | Integral-value points | Genus-one case of Lemma 3.1 with the given bounds on degrees and polynomial heights | upper: Z^o(1) | (F) Subpower count of bounded-degree fields with discriminant primes dividing m, U_bd for genus at least two over bounded-degree number fields |
 
 ## Comparable improvements
 

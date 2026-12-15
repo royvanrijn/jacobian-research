@@ -1,4 +1,4 @@
-# Five cubic classes on an arithmetic progression of the degree-ten curve
+# Five cubic classes on the Levin–Yan–Wiljanen degree-ten curve
 
 The four ratios in [LY2](LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md#a-uniform-local-slice)
 are independent and locally cubic at three. A fifth direction is already
@@ -6,6 +6,12 @@ available on a **fixed-denominator progression**. Keep the valuation of
 the common leading term divisible by three at every pole of the parameter,
 make its unit part a cube at three and a noncube at seven. The last
 condition separates the fifth class from all four ratios.
+
+LY10–LY11 give the fixed-denominator bound \(\gg X^{1/10}/\log X\).
+With [variable cube denominators](#variable-cube-denominators), the
+bound becomes \(\gg X^{2/15}\) under uniformity for genus-four twists.
+A [separate asymptotic](#collisions-in-the-parameter-box) assumes weak
+Bombieri–Lang for one surface. Neither input enters LY10–LY11.
 
 The model and functions are those of
 [Levin–Yan–Wiljanen, Theorem 9, pp. 12–14](sources/levin-yan-wiljanen-large-three-rank.pdf).
@@ -179,16 +185,275 @@ This bounds the size of the usual parameter box only. It gives no
 upper bound on the number of fields of discriminant below \(X\)
 represented using parameters of unrestricted height.
 
-A separate intermediate target is to count the same five directions
-for variable denominators.
-More precisely take \(t=c n/(b v)^3\), \(v\equiv1\) at sufficient
-precision at every prime in (1), and \(\gcd(n,v)=1\).
-The proof of LY9 still works. At a new prime dividing \(v\) the
-negative branch has \(v_p(\gamma_5)=5v_p(t)\in3\mathbb Z\)
-and the cube norm handles the other branch. There are two different
-height ranges \(n\ll H\), \(v\ll H^{1/3}\). Can one obtain
-\(\gg X^{2/15}/(\log X)^2\) distinct pairs with the LY11 splitting
-conditions from this range with \(H=X^{1/10}\), up to a fixed scaling?
-The size of the parameter box alone gives no such lower bound.
-The real rank-five question on LY4 and the marked octic questions
-also remain separate.
+## Variable cube denominators
+
+Let \(M\) be the product of the pairwise coprime moduli in (1),
+using \(9\) at three. Write \(n_0\) for the least positive solution.
+For \(H\ge 2\), \(V=\lfloor H^{1/3}\rfloor\), take the box
+\[
+ 1\le n\le H,\quad 1\le v\le V,\quad n\equiv n_0\pmod M,\quad
+ v\equiv1\pmod M,\quad (n,v)=1,\qquad t=\frac{cn}{(bv)^3}.
+ \tag{4}
+\]
+
+**Proposition LY13.** Every pair in (4) gives a real quadratic field
+with the ranks and extensions of LY9 and LY11. The number of distinct
+parameters is
+\[
+ N(H)=\kappa H^{4/3}+O_M(H\log H),\qquad
+ \kappa=M^{-2}\prod_{p\nmid M}(1-p^{-2})>0.                 \tag{5}
+\]
+Their real fundamental discriminants satisfy \(D\ll H^{10}\).
+
+Indeed \(v\) is a unit at every \(p\in B\) and the four LY2 character
+tests are unchanged. Now
+\[
+ v_p(t)=-2v_p(c)-3\quad(p\in B),\qquad
+ ct^5=\left(\frac{c^2}{(bv)^5}\right)^3 n^5 .
+\]
+Thus (3) still applies. At every \(p\in B\) the negative branch
+gives \(v_p(\gamma_i)=v_p(ct^5)=-9v_p(c)-15\) for each \(i\).
+The functions are cubes at three and have the nontrivial class of
+\(2^5\equiv4\bmod 7\) at seven. The cube norms
+give the inverse classes on the opposite branches whenever nonzero.
+
+For a new \(p\mid v\), we have \(p\nmid 6a\operatorname{disc}(f)\)
+and \(v_p(t)=-3v_p(v)\). In the reciprocal equation the roots
+\(\pm a\bmod p\) are simple. On the negative branch
+\(t^{-5}\gamma_i\equiv-2a\bmod p\), a unit, so
+\(v_p(\gamma_i)=5v_p(t)\in3\mathbb Z\). Again use the cube norms
+on the other branch. Elsewhere \(t\) is integral and the good-prime
+argument of LY9 applies.
+
+In fact the square case is impossible. By (4), \(t\equiv4\bmod73\)
+and
+\[
+ x_5(4)\equiv22(23+68\cdot4+56\cdot4^2+29\cdot4^3)\equiv20\bmod73.
+\]
+Thus neither value of \(\gamma_5\) vanishes. If \(f(t)\) were a rational
+square, choose the sign of \(y\) on the negative branch at seven. The local
+argument applies to the two rational values separately, since their
+product is \(x_5(t)^3\). All finite valuations of the chosen value
+are multiples of three, making it a rational cube, a contradiction
+at seven.
+
+We can now apply LY2. The test at seven separates \(\gamma_5\) from
+the four ratios. LY9's unit and Kummer arguments give ranks at least
+four and five. Splitting at \(2,3,5,11\) in the real field gives
+mirror discriminant \(-3D\), inert primes \(2,5,11\) and ramified
+three. The inert prime ideals are principal and the ramified class
+has order dividing two. Thus the same four cuts as in LY11 work
+(the polynomial at \(2/5\) is at most \(-1/25\)). The infinite
+unramified pro-\(3\) extension is Galois over \(\mathbb Q\), retains
+the full three-primary class group as abelianization and splits all
+four primes completely.
+
+The fractions \(n/v^3\) are reduced with positive denominator.
+Hence the pairs give distinct \(t\). Möbius inversion counts them as
+\[
+ \sum_{\substack{e\le V\\(e,M)=1}}\mu(e)
+ \left(\frac H{Me}+O(1)\right)\left(\frac V{Me}+O(1)\right).
+\]
+Only such \(e\) can divide \(v\), and each imposes one residue
+modulo \(Me\) on each coordinate. The errors total \(O_M(H\log H)\).
+Extending the main sum and removing the floor each cost \(O_M(H)\).
+Finally for \(f(T)=\sum f_iT^i\),
+\[
+ 0<W=(bv)^{30} f(t)=\sum_{i=0}^{10} f_i(cn)^i(bv)^{3(10-i)}
+ \ll_{f,b,c} H^{10}.                                      \tag{6}
+\]
+This is a positive integer in the desired squareclass, since \(30\)
+is even. Each term satisfies the bound by \(v^3\le H\), and \(D\le4W\).
+
+### Counting fields under uniformity
+
+**Input U.** For smooth proper geometrically integral curves of genus
+\(g\ge2\) over number fields \(L\), assume a bound on the number of
+\(L\)-points depending only on \(g+[L:\mathbb Q]\). This is the
+mathematical reading of [UniformMordellCount.Statement](sources/alpoge-statements/UniformMordellCount.lean).
+Its points are sections over \(L\), and its genus counts differentials
+regular in every local ring. On a smooth curve the sheaf of differentials
+is locally free, so this intersection in rational differentials is
+the space of global regular forms.
+
+**Corollary LY14 (under U).** The box (4) gives \(\gg X^{2/15}\)
+distinct pairs of LY13 with \(D\le X\) for \(H=\delta X^{1/10}\)
+and a sufficiently small fixed \(\delta>0\). Only a uniform bound
+over \(\mathbb Q\) for the following genus-four twists is needed.
+
+For a positive squarefree integer \(d\), every parameter of squareclass
+\(d\) yields a rational point on the smooth projective model of
+\(dY^2=f(T)\). The ten simple roots are precisely the branch points
+over the algebraic closure, so the double cover is geometrically
+integral of genus four. Distinct \(t\)'s give distinct points.
+By U each field therefore occurs \(O(1)\) times. By (6), choosing
+\(\delta\) sufficiently small forces \(D\le X\) throughout the box.
+Now (5) gives \(\gg H^{4/3} \gg X^{2/15}\) fields and the mirror
+map \(D\mapsto-3D\) is injective. Rescaling \(X\) by three
+gives the same order of lower bound with mirror discriminant bounded
+in absolute value by \(X\). In particular U gives the target
+\(\gg X^{2/15}/(\log X)^2\) with both logarithms removed.
+An unconditional proof at that scale and the larger real rank-four
+target after LY11 remain separate questions.
+
+### The two marked-octic counts under U
+
+**Corollary MO-U (under U).** In [MO2a and MO4](QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md)
+the field bounds become \(\gg X^{1/4}\) and \(\gg X^{1/12}\),
+respectively. The first counts imaginary fields of class three-rank
+at least three with absolute discriminant at most \(X\). The second
+counts real fields with \(D\le X\) and distinct mirrors of discriminant
+\(-3D\), with ranks at least three and four, respectively, and the
+three positive-rank twists of MO3.
+
+Use \(F(t)\) and \(F(3u^3/7)\), clearing constants by squares.
+Both polynomials are squarefree by MO1 and \(F(0)\ne0\). For each
+local condition of MO2 or MO3 choose a sufficiently close pair of
+numerator and denominator residues with at least one a unit, using
+the \(u\)-coordinate for MO3. Combine them by CRT modulo a fixed \(m\).
+Both slices force odd valuation at five, excluding squares.
+Both polynomials are positive near zero, so a fixed rectangle of
+positive area inside \((0,1)^2\) can be chosen with its ratios in
+that real interval, avoiding the finite exceptional parameters.
+In its dilation by \(H\), the same inversion as in (5) gives
+\(\asymp H^2\) primitive pairs (the leading constant is the area
+times \(m^{-2}\prod_{p\nmid m}(1-p^{-2})\)). The homogeneous values
+have size \(O(H^r)\) for \(r=8,24\). U bounds multiplicity on twists
+of genus \(3,11\), respectively. Taking \(H\) a small fixed multiple
+of \(X^{1/r}\), allowing for the factor three in MO2a, proves both
+claims. This changes only the counting step.
+
+## Collisions in the parameter box
+
+**Theorem LY15 (conditional).** Assume that the rational points on
+the smooth projective resolution of \(z^2=f(t)f(u)\) are not Zariski
+dense (BL). Then the number of distinct real quadratic fields
+represented by (4), equivalently the number of pairs of LY13, is
+\[
+             \kappa H^{4/3}+O_{f,M,b,c}(H\log H).
+\]
+This counts the image of the specified box. It implies the lower
+bound of LY14 without U, but gives no asymptotic for all discriminants
+through \(X\).
+
+We adapt [Granville, Theorem 3 and the proof of Theorem 4(ii), pp. 11–12](sources/granville-quadratic-twists-hyperelliptic.pdf#page=11).
+Theorem 3 concerns twists with multiple automorphism orbits.
+Theorem 4(ii) additionally assumes Conjecture 1(ii) to count such
+twists by size. Here we count ordered pairs directly, since both
+projection heights are already \(O(H)\) by (4).
+
+**The surface.** Distinct \(t,u\) with the same squareclass give
+a rational point on the displayed surface, away from branch and
+infinity. The double cover of \(\mathbb P^1\times\mathbb P^1\)
+defined using \(\mathcal O(5,5)\) is geometrically integral (the
+branch has simple components). Its branch comprises ten vertical
+and ten horizontal lines. Blowing up their crossings and taking the
+double cover branched on the disjoint strict transforms resolves
+the ordinary double points. The canonical divisor of the blown-up
+base gains each exceptional divisor once, while half the branch
+divisor loses it once. By the double-cover canonical formula the
+resolution has canonical bundle pulled back from
+\(\mathcal O(-2,-2)\otimes\mathcal O(5,5)=\mathcal O(3,3)\).
+This is big, with at least \((3m+1)^2\) sections in degree \(m\).
+
+Thus BL is weak Bombieri–Lang for this one surface over \(\mathbb Q\).
+In the first conjunct of [BombieriLangConjecture.BombieriLangBound](sources/alpoge-statements/BombieriLangConjecture.lean)
+take a projective embedding, dimension two and both fields \(\mathbb Q\).
+The sections from \(1,t,u\) on the standard chart give regular top
+forms with algebraically independent ratios \(t,u\). Regularity
+persists in every indicated valuation ring since it has a centre
+by properness and contains the corresponding local ring. This gives
+the required divisorial condition. The conclusion supplies a homogeneous
+equation outside the defining ideal vanishing on all rational points.
+Alternatively [OpenAI, Theorem C(i)](sources/openai-vojta-2026-12-11.pdf#page=4)
+with empty boundary and both fields \(\mathbb Q\) would give finiteness
+off a proper closed subset. We use only BL as an explicit hypothesis.
+
+**The exceptional curves.** The closure in BL has finitely many
+components. Restrict to finite coordinates with \(z\ne0\) and \(t\ne u\).
+A geometric component not defined over \(\mathbb Q\) contributes only
+points in its intersection with a distinct conjugate. Discard these
+and the finitely many isolated and singular points, then normalize
+the remaining curves over \(\mathbb Q\). A constant projection with
+rational points fixes, say, \(t=t_0\in\mathbb Q\), leaving the genus-four
+twist \(z^2=f(t_0)f(u)\). This and all components of genus at least
+two contribute finitely many points by
+[Faltings, Satz 7](sources/faltings-1983-endlichkeitssaetze.pdf#page=17).
+
+For a genus-one component with a rational point, fix an elliptic
+model of rank \(r\). Its Weierstrass abscissa is algebraic over
+\(\mathbb Q(t)\) for a nonconstant projection \(t\). Clear denominators
+in a fixed polynomial relation and specialize at height \(O(H)\).
+Outside finitely many fibres the resulting nonzero polynomial has
+integer coefficients \(H^{O(1)}\), so any rational root has height
+\(H^{O(1)}\). The canonical height is therefore \(O(\log H)\).
+The Mordell–Weil lattice gives \(O((1+\log H)^{r/2})\) points, including
+the finite torsion factor. See [Milne, Chapter IV, §§4 and 6](sources/milne-elliptic-curves-2006.pdf),
+in particular Theorems 4.7 and 6.1.
+
+A genus-zero component with rational points has parameter \(s\)
+over \(\mathbb Q\). If a projection has degree \(e\ge2\), its
+logarithmic height is \(e h(s)+O(1)\) by Milne, IV, Proposition 4.1.
+Counting primitive representatives of height \(O(H^{1/e})\) gives
+\(O(H^{2/e})=O(H)\) points. If both degrees are one then \(u=A(t)\)
+for \(A\in\mathrm{PGL}_2(\mathbb Q)\). Since \(f(t)f(A(t))\) is a square
+in \(\mathbb Q(t)\), the two factors have identical odd-order support.
+The pole at infinity has even order ten, so \(A\) permutes the ten
+roots. We show next that this forces the discarded diagonal.
+
+**Branch symmetry certificate.** At 73 the leading coefficient and
+discriminant of \(f\) reduce to \(67,55\). In ascending order the
+coefficients are
+\[
+ (44,62,56,39,32,61,62,39,21,13,67).
+\]
+The only root in \(\mathbb F_{73}\) is \(26\). Over a local splitting
+field all ten roots are integral and have distinct reductions.
+Scale a matrix for \(A\) to be integral over \(\mathbb Z_{73}\)
+with at least one unit entry. Rank one on reduction would send
+at least nine roots (all except a possible kernel point) to the
+same point, contradicting distinctness. Reduction therefore gives
+an element of \(\mathrm{PGL}_2(\mathbb F_{73})\). It determines the
+original root permutation, hence \(A\) since three images suffice.
+
+Set \(t=26+1/x\). Divide \(x^{10}f(26+1/x)\) by its leading coefficient
+\(f'(26)\) and put \(x=w+41\). The result modulo 73 is
+\[
+ w^9+23w^7+64w^6+69w^5+11w^4+59w^3+5w^2+20w+67.
+\]
+The rational branch point is now infinity, so a reduced symmetry
+is affine. It fixes the mean of the nine finite roots, namely zero.
+For the displayed monic polynomial \(G\), a scaling must satisfy
+\(G(\lambda w)=\lambda^9G(w)\). Comparing degrees seven and six
+gives \(\lambda^2=\lambda^3=1\), hence \(\lambda=1\).
+
+Consequently there are \(O(H)\) off-diagonal ordered pairs.
+A class represented \(j\) times costs \(j-1\le j(j-1)\) repetitions.
+LY13 excludes squares, so subtracting the repetitions from (5)
+proves LY15.
+
+## Exact inputs and limits
+
+Run from the repository root with Python 3.12 and SymPy 1.14.0, and
+SageMath 10.9 for the marked octic.
+
+~~~sh
+.venv/bin/python research/arithmetic/verify_lyw_degree_ten_mirror_slice.py
+.venv/bin/python research/arithmetic/verify_lyw_cube_denominators.py
+sage -python research/arithmetic/verify_marked_octic_mirror_class_rank_four.py
+~~~
+
+Internal replay with Python 3.12.3 passed. The [box checker](verify_lyw_cube_denominators.py)
+uses the LY1 arrays, checks the fifth residue and \(x_5(4)\), tests
+all residues at 73 and verifies the transformed polynomial by equality
+at 73 points in degree at most ten. The modulus has 83 digits.
+For \(n=n_0+iM,\ v=1+jM\), \(0\le i<12,\ 1\le j\le8\), all 96 pairs
+were coprime and satisfied the valuations and congruences. No cleared
+value or product of two distinct examples was square. These examples
+play no role in the counts.
+
+The linked Lean files are the statement templates. [Sutherland's report](https://math.mit.edu/~drew/alpoge-anon-claude/)
+distinguishes the checks of separate solutions (projects 08 and 05)
+from the interpretation of their statements. The deductions here are
+written arguments assuming U or BL as indicated. No local Lean replay,
+independent review or priority claim is implied.
