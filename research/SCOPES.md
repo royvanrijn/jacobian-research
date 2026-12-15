@@ -103617,6 +103617,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded.
 
+### CM-SHIFT-SEPARATE-POLES
+
+[Simultaneous rational targets with separate bounded pole sets](foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md)
+
+**Exact scope:** Under the two tests for s affine scalar equations with bounded individual degrees, the common count satisfies (1). The constant depends only on the individual equation and target bounds, with the stated per-equation exceptions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded.
+
+### CM-SHIFT-TRANSFORMED-LEVELS
+
+[Quadratic Gauss and Kummer levels under fractional linear transformations](foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md)
+
+**Exact scope:** For the given quadratic families with fixed m and r distinct fractional linear input maps, every simultaneous bounded-height target has the bound (1) with s=ceil(r/6), or s=2r for Kummer and for translations or dilations in Gauss. Polynomially many maps give O(sqrt(p)). Two distinct translates give O(p^(5/9)).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded.
+
+### CM-SHIFT-ORBIT-EXPANSION
+
+[Square-root bound on orbit segments and expansion of large quadratic levels](foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md)
+
+**Exact scope:** In the quadratic families no distinct finite orbit segment in an agreement set with a rational target of bounded height is longer than O(sqrt(p)). For any subset of an agreement set, additive or multiplicative doubling K gives (9), in the corresponding group.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded.
+
+### CM-SHIFT-HEILBRONN
+
+[Multiple intersections of shifted Heilbronn cosets modulo p squared](foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md)
+
+**Exact scope:** For r+1 shifted unit cosets of the Teichmueller subgroup modulo p squared with shifts distinct modulo p, (10) holds. The exponent is (r+1)/(2r+1) for fixed positive r and one half for r>=p^delta with fixed positive delta.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded.
+
 ### CM-RM-GEOMETRIC-QUADRATIC-ORDINARY
 
 [Ordinary primes with only geometric real multiplication](foundations/extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md)
@@ -103902,6 +103958,7 @@ Tracked obligations from the catalogue:
 | W1-PURITY-IMPLIES-EVENTUAL-PURITY | claim | proved / partial | For the given phase,vanishing at every positive moment order implies eventual vanishing directly. No arithmetic or marker theorem is required. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Definitions and Theorem1 |
 | W1-SAFETY-IMPLIES-EVENTUAL-PURITY | claim | proved / partial | Taking the fixed marker1 proves full sphere-marker safety implies eventual purity,over every char0field. This direction is independent of arithmetic or ordinary reductions. | [foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md](foundations/extended-geometry/WINDING_ONE_LOW_DEGREE_PURITY_CLASSIFICATION.md): Definitions and Section5 classification assembly |
 | CM-ODE-TRANSLATIONS | claim | proved / partial | When the Lie algebra generated over K contains all coordinate translations, no nonzero polynomial condition of bounded weight over K can be an identity for large p. | [foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md](foundations/extended-geometry/CM_NEWTON_DIFFERENTIAL_SYSTEMS.md): Checking whether a condition is exceptional |
+| CM-SHIFT-COLUMN-DENOMINATORS | claim | proved / partial | For a downward closed support list and the two tests, the separate pole count (5) gives independence over k(x^p) under (4), allowing identical diagonal terms if every nonzero combination of their forcing terms satisfies the height test. | [foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md](foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md): Lemma (column denominators), including (4) and (5) |
 | CM-GW-VALUE-RELATION | claim | proved / partial | For the rescaled Kummer series S with N>2L and (6M+1)L+2M<p, M<p, no nonzero W of x,U degrees bounded by L,M vanishes on (x,x^p,S). | [foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md](foundations/extended-geometry/CM_NEWTON_KUMMER_AND_GAUSS.md): Lemma (no relation in the value alone) |
 | CM-NEWTON-TENSOR-SINGLE-ACTIVE-DERIVED-COMPARISON | claim | proved / partial | If an abelian variety has adjoint factors of type A1 and its Hodge cocharacter is nontrivial on exactly one geometric factor, filtered absolute Hodge tensors and the supported Sen projections provide a short derived comparison for every auxiliary prime. Vasiu’s established theorem covers a broader class. | [foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md](foundations/extended-geometry/CM_NEWTON_TENSOR_ADJOINT_LABEL_FIELD.md): Derived comparison for rank-one factors |
 | CM-FIXED-BOTH-FROBENIUS-ACTIONS | claim | proved / partial | For b in {2,3,4,6}, P_floor(p/b)(v) takes O(sqrt(p)) values with fibers of size O(X_p) on each of v^p=v and v^p=-v. | [foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md](foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md): Four curves with a common symmetry and Proposition (two Frobenius actions) |

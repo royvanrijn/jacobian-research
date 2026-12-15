@@ -147201,6 +147201,126 @@
           "verification_note": "Internal written proof applying the cited inputs. No formal verification, independent replay or external review recorded."
         },
         {
+          "id": "CM-SHIFT-SEPARATE-POLES",
+          "title": "Simultaneous rational targets with separate bounded pole sets",
+          "scope": "Under the two tests for s affine scalar equations with bounded individual degrees, the common count satisfies (1). The constant depends only on the individual equation and target bounds, with the stated per-equation exceptions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+              "locator": "Proposition (many equations) and monomial factors in (7)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+              "sha256": "6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+              "locator": "check_transforms, check_costs, check_repetitions and check_heilbronn"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+          "artifact_hash": "sha256:6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+          "evidence": [],
+          "proof_type": "Proposition (many equations) and monomial factors in (7)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded."
+        },
+        {
+          "id": "CM-SHIFT-TRANSFORMED-LEVELS",
+          "title": "Quadratic Gauss and Kummer levels under fractional linear transformations",
+          "scope": "For the given quadratic families with fixed m and r distinct fractional linear input maps, every simultaneous bounded-height target has the bound (1) with s=ceil(r/6), or s=2r for Kummer and for translations or dilations in Gauss. Polynomially many maps give O(sqrt(p)). Two distinct translates give O(p^(5/9)).",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+              "locator": "Theorem (transformed levels) and Checking the fractional linear transformations"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+              "sha256": "6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+              "locator": "check_transforms, check_costs, check_repetitions and check_heilbronn"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+          "artifact_hash": "sha256:6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+          "evidence": [],
+          "proof_type": "Theorem (transformed levels) and Checking the fractional linear transformations",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded."
+        },
+        {
+          "id": "CM-SHIFT-ORBIT-EXPANSION",
+          "title": "Square-root bound on orbit segments and expansion of large quadratic levels",
+          "scope": "In the quadratic families no distinct finite orbit segment in an agreement set with a rational target of bounded height is longer than O(sqrt(p)). For any subset of an agreement set, additive or multiplicative doubling K gives (9), in the corresponding group.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+              "locator": "Corollary (orbit segments and expansion), including (9)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+              "sha256": "6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+              "locator": "check_transforms, check_costs, check_repetitions and check_heilbronn"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+          "artifact_hash": "sha256:6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+          "evidence": [],
+          "proof_type": "Corollary (orbit segments and expansion), including (9)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded."
+        },
+        {
+          "id": "CM-SHIFT-HEILBRONN",
+          "title": "Multiple intersections of shifted Heilbronn cosets modulo p squared",
+          "scope": "For r+1 shifted unit cosets of the Teichmueller subgroup modulo p squared with shifts distinct modulo p, (10) holds. The exponent is (r+1)/(2r+1) for fixed positive r and one half for r>=p^delta with fixed positive delta.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+              "locator": "Corollary (shifted power residues) and (10)"
+            },
+            {
+              "path": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+              "sha256": "6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+              "locator": "check_transforms, check_costs, check_repetitions and check_heilbronn"
+            }
+          ],
+          "assumptions": [],
+          "state": "proved",
+          "canonical_source": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "checker": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+          "artifact_hash": "sha256:6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+          "evidence": [],
+          "proof_type": "Corollary (shifted power residues) and (10)",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "SageMath 10.9 internal checks of four ranks of 30, support counts, dimensions, repeated ratios and 42232 normalized shifted-coset cases. Uniform estimates use the written proofs. No independent review recorded."
+        },
+        {
           "id": "CM-RM-GEOMETRIC-QUADRATIC-ORDINARY",
           "title": "Ordinary primes with only geometric real multiplication",
           "scope": "For a geometrically non-CM surface over a real quadratic K with K acting over its algebraic closure, failure of good ordinary reduction anywhere above p has rational count O_A(Li(x)/E(x)^β), with β=1/4 split and 2/13 inert. When the action is defined over K one recovers 2/7 inert.",
@@ -433273,6 +433393,23 @@
         "origin": "internal"
       },
       {
+        "id": "CM-SHIFT-COLUMN-DENOMINATORS",
+        "title": "Bound the derivative determinant using the denominators that reach each column",
+        "scope": "For a downward closed support list and the two tests, the separate pole count (5) gives independence over k(x^p) under (4), allowing identical diagonal terms if every nonzero combination of their forcing terms satisfies the height test.",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+            "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+            "locator": "Lemma (column denominators), including (4) and (5)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "topic": "foundations",
+        "origin": "internal"
+      },
+      {
         "id": "SRC-CM-FIXED-COLLISION-POLYNOMIAL",
         "title": "An input collision imposes a nonzero polynomial condition on the parameters",
         "scope": "For two distinct inputs the cleared difference in each of the three ensembles is a nonzero parameter polynomial of total degree at most p-m, by its rising-product or leading coefficient.",
@@ -681106,6 +681243,79 @@
         }
       },
       {
+        "id": "DERIVE-CM-SHIFT-COLUMN-DENOMINATORS",
+        "conclusion": "CM-SHIFT-COLUMN-DENOMINATORS",
+        "premises": [
+          "CM-FIXED-INDIVIDUAL-EXPONENTS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "locator": "Lemma (column denominators), including (4) and (5)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SHIFT-SEPARATE-POLES",
+        "conclusion": "CM-SHIFT-SEPARATE-POLES",
+        "premises": [
+          "CM-SHIFT-COLUMN-DENOMINATORS",
+          "CM-SQRT-SIMULTANEOUS-VALUES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "locator": "Proposition (many equations) and monomial factors in (7)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SHIFT-TRANSFORMED-LEVELS",
+        "conclusion": "CM-SHIFT-TRANSFORMED-LEVELS",
+        "premises": [
+          "CM-SHIFT-SEPARATE-POLES",
+          "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+          "CM-FIXED-FULL-DEGREE"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "locator": "Theorem (transformed levels) and Checking the fractional linear transformations"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SHIFT-ORBIT-EXPANSION",
+        "conclusion": "CM-SHIFT-ORBIT-EXPANSION",
+        "premises": [
+          "CM-SHIFT-TRANSFORMED-LEVELS"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "locator": "Corollary (orbit segments and expansion), including (9)"
+        }
+      },
+      {
+        "id": "DERIVE-CM-SHIFT-HEILBRONN",
+        "conclusion": "CM-SHIFT-HEILBRONN",
+        "premises": [
+          "CM-SHIFT-SEPARATE-POLES"
+        ],
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "locator": "Corollary (shifted power residues) and (10)"
+        }
+      },
+      {
         "id": "DERIVE-CM-FIXED-INTEGRAL-UPPER",
         "conclusion": "CM-FIXED-INTEGRAL-UPPER",
         "premises": [
@@ -788711,6 +788921,46 @@
               ]
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-CM-SHIFT-1102-1172",
+          "title": "On additive shifts of multiplicative subgroups",
+          "citation": "I. D. Shkredov and I. V. Vyugin, arXiv:1102.1172.",
+          "urls": [
+            "https://arxiv.org/pdf/1102.1172"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "locator": "Corollary 1.2",
+              "role": "context",
+              "nodes": [
+                "CM-SHIFT-HEILBRONN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-PAPER-CM-SHIFT-1302-3839",
+          "title": "Intersections of multiplicative subgroups and Heilbronn’s exponential sum",
+          "citation": "I. D. Shkredov, E. V. Solodkova and I. V. Vyugin, arXiv:1302.3839.",
+          "urls": [
+            "https://arxiv.org/pdf/1302.3839"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "locator": "Lemma 15, (37)–(39)",
+              "role": "context",
+              "nodes": [
+                "CM-SHIFT-HEILBRONN"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -798309,6 +798559,39 @@
               "path": "foundations/extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md",
               "sha256": "4046e1fd90ba1838059b7800d556f1f2c7014784d9736e9fb4322a80bbe980c0",
               "locator": "The elliptic list through Why the logarithms matter"
+            }
+          ]
+        },
+        {
+          "id": "ANTECEDENT-CM-SHIFT",
+          "title": "Many shifts and the Heilbronn subgroup",
+          "relation": "classical_method",
+          "nodes": [
+            "CM-SHIFT-HEILBRONN",
+            "CM-SHIFT-COLUMN-DENOMINATORS",
+            "CM-SHIFT-SEPARATE-POLES"
+          ],
+          "application": "Use the shifted-coset reduction simultaneously, with separate pole sets for each finite logarithm. Charge the row denominators by column incidence and clear the auxiliary terms by monomial support.",
+          "novelty_limit": "The single-shift reduction and the general auxiliary method have precedents. No priority claim.",
+          "remaining_obligation": "Independent review of the local degree bounds and uniformity remains open. This leaves unrestricted quadratic Gauss and Kummer level size beyond exponent 3/5 unresolved.",
+          "inspection_scope": "Compared multiple prime-field shifts and the explicit congruence for a pair of unit cosets modulo p squared.",
+          "references": [
+            {
+              "paper_id": "EXT-PAPER-CM-SHIFT-1102-1172",
+              "locator": "Corollary 1.2",
+              "statement": "The intersection bound for additive shifts is for subgroups of prime-field units under size hypotheses."
+            },
+            {
+              "paper_id": "EXT-PAPER-CM-SHIFT-1302-3839",
+              "locator": "Lemma 15, (37)–(39)",
+              "statement": "One shifted-coset condition after choosing a base coset is a finite logarithm condition with a linear target. The calculation is included here."
+            }
+          ],
+          "proof_sources": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+              "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+              "locator": "A differential estimate with separate denominators and A second application modulo p squared"
             }
           ]
         }
@@ -1094647,6 +1094930,79 @@
           "explanation": "The elliptic list, the obstruction at zero, a binomial estimate and all-products separation for fixed-degree parameters."
         },
         {
+          "path": "foundations/extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md",
+          "sha256": "895f82f491ca47066e0011877825d8c900a7418e885026869d8525c2b178cbad",
+          "role": "proof",
+          "claims": [
+            "CM-SHIFT-COLUMN-DENOMINATORS",
+            "CM-SHIFT-SEPARATE-POLES",
+            "CM-SHIFT-TRANSFORMED-LEVELS",
+            "CM-SHIFT-ORBIT-EXPANSION",
+            "CM-SHIFT-HEILBRONN"
+          ],
+          "dependencies": [
+            "CM-FIXED-INDIVIDUAL-EXPONENTS",
+            "CM-SQRT-SIMULTANEOUS-VALUES",
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS",
+            "CM-FIXED-FULL-DEGREE"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [
+            {
+              "locator": "Theorem (transformed levels).** Let \\(g_1,\\ldots,g_r\\) be distinct",
+              "kind": "theorem",
+              "line": 40,
+              "title": "Theorem (transformed levels).** Let \\(g_1,\\ldots,g_r\\) be distinct",
+              "nodes": [
+                "CM-SHIFT-TRANSFORMED-LEVELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (column denominators).** Under the two tests the",
+              "kind": "lemma",
+              "line": 108,
+              "title": "Lemma (column denominators).** Under the two tests the",
+              "nodes": [
+                "CM-SHIFT-COLUMN-DENOMINATORS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (many equations).** Under the two tests the",
+              "kind": "proposition",
+              "line": 172,
+              "title": "Proposition (many equations).** Under the two tests the",
+              "nodes": [
+                "CM-SHIFT-SEPARATE-POLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (orbit segments and expansion).** For \\(g\\) a",
+              "kind": "corollary",
+              "line": 327,
+              "title": "Corollary (orbit segments and expansion).** For \\(g\\) a",
+              "nodes": [
+                "CM-SHIFT-ORBIT-EXPANSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (shifted power residues).** Suppose \\(a_0,\\ldots,a_r\\)",
+              "kind": "corollary",
+              "line": 399,
+              "title": "Corollary (shifted power residues).** Suppose \\(a_0,\\ldots,a_r\\)",
+              "nodes": [
+                "CM-SHIFT-HEILBRONN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "Per-column denominators and monomial clearing, quadratic orbits and expansion, and many shifted cosets."
+        },
+        {
           "path": "foundations/extended-geometry/verify_cm_newton_quarter_density.py",
           "sha256": "de455638301c7ca69054d711bb0ea13657bda31cb1676d06c1f6e7b28da5846c",
           "role": "evidence",
@@ -1094819,6 +1095175,26 @@
           "unmapped_statements": [],
           "statements": [],
           "explanation": "Checks rational maps, Frobenius and its composition with an isogeny, hypergeometric identities, integral upper parameters and ranks with colliding sums."
+        },
+        {
+          "path": "foundations/extended-geometry/verify_cm_newton_shifted_levels.py",
+          "sha256": "6b439b500517460e103a576422639aa036e55e6f65b2f175ea4b6713e4b0c4b7",
+          "role": "evidence",
+          "claims": [
+            "CM-SHIFT-COLUMN-DENOMINATORS",
+            "CM-SHIFT-SEPARATE-POLES",
+            "CM-SHIFT-TRANSFORMED-LEVELS",
+            "CM-SHIFT-ORBIT-EXPANSION",
+            "CM-SHIFT-HEILBRONN"
+          ],
+          "dependencies": [
+            "CM-FIXED-INDIVIDUAL-EXPONENTS",
+            "CM-SQRT-HYPERGEOMETRIC-LEVELS"
+          ],
+          "gaps": [],
+          "unmapped_statements": [],
+          "statements": [],
+          "explanation": "Exact tests for transformed systems, incidence counting, repeated ratios and the shifted-coset formula."
         },
         {
           "path": "arithmetic/COLLATZ_CYCLE_PRESSURE.md",

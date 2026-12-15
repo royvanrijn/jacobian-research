@@ -291,6 +291,10 @@ Formal developments and characteristic-zero Hopf/Image classifications: complete
 | Uniform square-root bound for a Gauss family with integral upper parameter | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
 | Full parameter degree in the exponent for Gauss and Kummer levels | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
 | Quadratic parameters have square-root largest level in root mean square | Internal result | proved | [Source](extended-geometry/CM_NEWTON_FIXED_DEGREE_LEVELS.md) |
+| Simultaneous rational targets with separate bounded pole sets | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md) |
+| Quadratic Gauss and Kummer levels under fractional linear transformations | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md) |
+| Square-root bound on orbit segments and expansion of large quadratic levels | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md) |
+| Multiple intersections of shifted Heilbronn cosets modulo p squared | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SHIFTED_LEVELS.md) |
 | Ordinary primes with only geometric real multiplication | Internal result | proved | [Source](extended-geometry/CM_NEWTON_SUPERSINGULAR_RATIONAL.md) |
 | The nearby cusps force denominator growth in every complete Taylor block | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
 | Every complete quarter-degree Taylor block at u=4 has positive linear height | Internal result | proved | [Source](extended-geometry/CM_NEWTON_QUARTER_BLOCK_HEIGHT.md) |
