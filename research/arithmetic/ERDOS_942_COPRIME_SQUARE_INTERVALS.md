@@ -6,8 +6,8 @@ open interval is \(h(q)-1\).
 [Erdős #942](https://www.erdosproblems.com/942), from
 [Erdős, printed p. 35](https://www.renyi.hu/~p_erdos/1976-39.pdf#page=11),
 asks for matching logarithmic power upper and infinitely often lower
-bounds. The logarithmic upper bound remains open. The uniform power
-upper bound with exponent \(48/211\) is proved below.
+bounds. The [joint radical argument](SMALL_RADICALS_IN_SHORT_INTERVALS.md#spacing-and-the-logarithmic-question) gives \(h(q)\ll_\varepsilon q^\varepsilon\) and [mixed moments](SQUARE_INTERVAL_FLUCTUATIONS.md).
+The logarithmic bound remains open. The local curve method below gives exponent \(48/211\).
 
 The [short power window theorem CPW1](ABC_COPRIME_SHORT_POWER_WINDOWS.md#a-positive-density-primitive-construction)
 gives positive density of intervals with any fixed number of pairwise

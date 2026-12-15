@@ -62144,7 +62144,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Consecutive powerful pairs satisfy N(X)=O_epsilon(X^(12127/49920+epsilon)), from a trace-to-cubic fixed fiber, the quadratic 3-torsion first moment and the original-width reduced determinant estimate at shift one. Both corner orientations and all dyadic windows are covered. The Erdős #365 polylogarithmic count remains open.
 
-**Authored scope assessment:** Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.
+**Authored scope assessment:** Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The joint radical estimate gives h(q) <<_epsilon q^epsilon. Only boundedly many occupants have squarefree cube factor at least q^eta for any fixed eta>0. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.
 
 **Authored scope assessment:** Coherent quadratic norms give an exact two-anchor pencil, a uniform fourth-prime bound in a fixed cube class and a rejected rank-one CRT record. Aggregate occupancy and the signed moment exponents remain open to improvement.
 
@@ -96586,6 +96586,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Granville Theorem 3 and proof of Theorem 4(ii) inspected. The exact mod-73 calculation excludes rational projective branch symmetries. The surface and height arguments are written, conditional on BL.
 
+### FORMAL-ARITH-SMALL-RADICAL-INTERVALS
+
+[Small radicals in intervals and the subpower bound for Erdős #942 in Lean](arithmetic/formal/square-full/SmallRadicalIntervals.lean)
+
+**Exact scope:** For X>=1, 0<=Y<=X and R>0, at most O_delta(1+Y R X^(-1+delta)) integers in [X,X+Y] have radical at most R. The count h(q) of square-full integers in [q^2,(q+1)^2) is O_epsilon(q^epsilon) for every epsilon>0. The fixed-dimensional theorem retains ProductBound m and its factor R^(1/m).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local Lean 4.34.1 check and axiom query for the explicit square interval bound using the #943 pins. Only propext, Classical.choice and Quot.sound. No independent replay or external review.
+
+### ARITH-ERDOS942-LARGE-CUBE-FACTORS
+
+[Localization between successive powers](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md)
+
+**Exact scope:** The square interval contribution from n=a^2 b^3 with squarefree b>D>=1 is O_epsilon(1+q^epsilon/sqrt(D)). For any fixed eta>0 only O_eta(1) have b>=q^eta. For any fixed k>=2 there are O_(k,epsilon)(q^epsilon) k-full integers between q^k inclusive and (q+1)^k exclusive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
+### ARITH-SHARP-KFULL-INTERVALS
+
+[Sharp bounds, asymptotics and extremal shifts for k-full numbers](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md)
+
+**Exact scope:** For fixed k>=2 and 1<=y<=x, Delta Q_k << y^(1/k) and equals C_k H+O_epsilon(x^epsilon(1+H^(k/(k+1)))) for H=(x+y)^(1/k)-x^(1/k). The exact bound, sharp ratio and eventual maximum (8) need only ordinary abc for k>=3 and V_2 for k=2. The asymptotic uses the family of product estimates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
+### ARITH-POWERED-SHARP-SUBADDITIVITY
+
+[Powered counts, strict subadditivity and extremal shifts](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md)
+
+**Exact scope:** For each real 0<theta<1 and 1<=y<=x, Delta S_theta << y^(theta+epsilon). The supremum over x>=y of Delta S_theta/S_theta(y) tends to 2^theta-1. Thus strict subadditivity holds eventually. The maximizing integer shift can be sought below the floor(1/(1-theta))-th counted number.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
+### ARITH-ERDOS942-MOVING-MOMENTS
+
+[Joint moments of square-interval counts at moving shifts](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md)
+
+**Exact scope:** For fixed r and A>=1, the empirical product of r counts h(q+j_i) averaged over 1<=q<=Q agrees with independent kernel rotations to O(Q^(-c(r,A))) for some c>0, uniformly for integer shifts in [0,Q^A] including repeats. Successive times on one circle share a phase.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
+### ARITH-ERDOS942-ROOT-PROCESS
+
+[Square-full fluctuations at polynomially shifted starting points](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md)
+
+**Exact scope:** For q uniform on 1,...,Q and 0<=M<=Q^A with fixed A>=1, the centered interpolated sums over H successive square intervals from q+M, divided by sqrt(v) H^(1/3), converge to fractional Brownian motion of Hurst parameter 1/3. H tends to infinity with log H=o(log Q). All fixed joint moments of evaluations converge.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
+### ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT
+
+[Weak convergence in the initial range without a radical estimate](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md)
+
+**Exact scope:** For M=O(Q), the same weak limit (F) follows from truncation at H^4 and the finite rotation argument alone. The transfer by rare events does not imply moment convergence.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -99413,7 +99511,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS365-BOUNDED-KERNEL-CORNER** (mathematical; proved / discharged): For every fixed D>=1, either sign and epsilon>0, the count of positive solutions of d^3*u^2 +/- 1=v^2*e^3 with squarefree d<=D and v<=X^(1/8) is O_(D,epsilon)(X^(1/8+epsilon)).
 - **GAP-ARITH-ERDOS365-SUBQUARTER-GLOBAL** (mathematical; proved / discharged): For some absolute delta>0 and every epsilon>0, N(X)=#{n<=X:n,n+1 powerful}=O_epsilon(X^(1/4-delta+epsilon)). The proved exponent is 12127/49920.
 - **GAP-ARITH-ERDOS942-GROWING-COPRIME-OCCUPANCY** (mathematical; proved / discharged): For each integer m>=2 an open square interval (q^2,(q+1)^2) with q>=m and log q=O(m^4) contains at least ceil(m/2) pairwise coprime nonsquare powerful integers. Along unbounded q the coprime occupancy is at least a positive absolute constant times (log q)^(1/4), and eventually exceeds (log q)^(1/5).
-- **GAP-ARITH-ERDOS942-LOGARITHMIC-RATE** (mathematical; open): Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The proved uniform power upper exponent is 48/211.
+- **GAP-ARITH-ERDOS942-LOGARITHMIC-RATE** (mathematical; open): Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform bound is now O_epsilon(q^epsilon) for every epsilon>0. At most O_eta(1) occupants have squarefree cube factor at least q^eta for any fixed eta>0.
 - **GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT** (mathematical; open): Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. A subquarter power bound would be a partial result and does not imply this target.
 - **GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT** (verification; open): Complete the standalone audit of Plymesser Theorem 1.1 at its k=2 hypotheses, including the Reuss Theorem 1 and Heath-Brown Theorem 15 estimates or Proposition 7.1(ii) optimization. Those parts are not used in the new subquarter argument. Independent review of the imported original-width window proof has not been recorded.
 - **VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS** (verification; open): Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed prime-path quadratic 3-torsion moment bounds.
@@ -99643,7 +99741,7 @@ Tracked obligations from the catalogue:
 - **GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER — mathematical; open.** [Test the fixed-quadratic square-product method on the #364 packed collision equations, tracking varying-polynomial constants and the coupled shift sum.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ERDOS-364-POINTWISE-ELLIPTIC-LIFT — mathematical; open.** [Can the averaged degree-ten saving be strengthened to the pointwise elliptic estimate?](arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md)
 - **GAP-ARITH-ABC-MIXED-EUCLIDEAN-EXACT-VALUATION-EXTRACTION — mathematical; open.** [From every original near-saturation sequence of primitive three-cap rows, extract an actual MP1, MP4, MP12 or MP13 packing family with certified count exponent at most 1/3-Delta and total retention/chart loss strictly less than Delta. Retain all three original radical caps and the least-repaired quotient labels, with actual exact valuation residues, divisor depths, coefficient and catalogue costs included. MP12 supplies the price-free two-orientation k<=2 minimum through a smallest parity role, weighted Hölder regimes and the 13/40 profile. MP13 permits stronger signed marginal prices and k=3 only in the stated high three-edge torsion sector. Weak degree measures and separate moments alone give no such extraction from arbitrary balanced profiles. Under the open AFM5 sharp-count hypothesis the full k<=3 moment would be available, but the exact extraction obligation would remain.](arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md)
-- **GAP-ARITH-ERDOS942-LOGARITHMIC-RATE — mathematical; open.** [Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform power upper exponent is 48/211.](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md)
+- **GAP-ARITH-ERDOS942-LOGARITHMIC-RATE — mathematical; open.** [Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform bound is now O_epsilon(q^epsilon) for every epsilon>0. At most O_eta(1) occupants have squarefree cube factor at least q^eta for any fixed eta>0.](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md)
 - **GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT — mathematical; open.** [Prove N(X)=#{n<=X:n,n+1 powerful}=O((log X)^C) for some fixed C. The exact Pell-period formula reduces this to a polynomial count of small periods. Convergence of the rate sum would give a logarithmic asymptotic. The proved global power bound has exponent 12127/49920+epsilon.](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md)
 - **GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT — verification; open.** [Complete the standalone audit of Plymesser Theorem 1.1 at its k=2 hypotheses, including the Reuss Theorem 1 and Heath-Brown Theorem 15 estimates or Proposition 7.1(ii) optimization. Those parts are not used in the new subquarter argument. Independent review of the imported original-width window proof has not been recorded.](arithmetic/ERDOS_365_CONSECUTIVE_POWERFUL_TARGET.md)
 - **VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS — verification; open.** [Independently review the coherent split-prime path count and full-modulus lattice proof behind the signed second and fourth quadratic 3-torsion moments and the conductor consequences.](arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md)

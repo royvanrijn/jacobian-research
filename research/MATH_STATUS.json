@@ -138119,6 +138119,191 @@
               "expression": "O(H)"
             }
           ]
+        },
+        {
+          "id": "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+          "title": "Small radicals in intervals and the subpower bound for Erdős #942 in Lean",
+          "state": "proved",
+          "scope": "For X>=1, 0<=Y<=X and R>0, at most O_delta(1+Y R X^(-1+delta)) integers in [X,X+Y] have radical at most R. The count h(q) of square-full integers in [q^2,(q+1)^2) is O_epsilon(q^epsilon) for every epsilon>0. The fixed-dimensional theorem retains ProductBound m and its factor R^(1/m).",
+          "canonical_source": "arithmetic/formal/square-full/SmallRadicalIntervals.lean",
+          "checker": "arithmetic/formal/square-full/check_intervals.sh",
+          "artifact_hash": "sha256:e6f17855a8f180634be78a2ae234f1a04e2dfd27ddda398896a4a26864ff34d3",
+          "evidence": [
+            "arithmetic/formal/square-full/SmallRadicalIntervals.lean",
+            "arithmetic/formal/square-full/SquareFull/Grid.lean",
+            "arithmetic/formal/square-full/SquareFull/Product.lean",
+            "arithmetic/formal/square-full/SquareFull/Canonical.lean"
+          ],
+          "proof_type": "formal",
+          "independent_replay": false,
+          "formal_verification": true,
+          "external_review": false,
+          "verification_note": "Local Lean 4.34.1 check and axiom query for the explicit square interval bound using the #943 pins. Only propext, Classical.choice and Quot.sound. No independent replay or external review.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For X>=1, 0<=Y<=X and R>0, at most O_delta(1+Y R X^(-1+delta)) integers in [X,X+Y] have radical at most R. The count h(q) of square-full integers in [q^2,(q+1)^2) is O_epsilon(q^epsilon) for every epsilon>0. The fixed-dimensional theorem retains ProductBound m and its factor R^(1/m).",
+          "sources": [
+            {
+              "path": "arithmetic/formal/square-full/SmallRadicalIntervals.lean",
+              "sha256": "d9073815c06320fccfef44aaf361cc3da999b6cb7a045d3ae9bd4e5d88d6864d",
+              "locator": "SmallRadicalIntervals.anchored, interval, uniform and squareInterval"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+          "title": "Localization between successive powers",
+          "state": "proved",
+          "scope": "The square interval contribution from n=a^2 b^3 with squarefree b>D>=1 is O_epsilon(1+q^epsilon/sqrt(D)). For any fixed eta>0 only O_eta(1) have b>=q^eta. For any fixed k>=2 there are O_(k,epsilon)(q^epsilon) k-full integers between q^k inclusive and (q+1)^k exclusive.",
+          "canonical_source": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The square interval contribution from n=a^2 b^3 with squarefree b>D>=1 is O_epsilon(1+q^epsilon/sqrt(D)). For any fixed eta>0 only O_eta(1) have b>=q^eta. For any fixed k>=2 there are O_(k,epsilon)(q^epsilon) k-full integers between q^k inclusive and (q+1)^k exclusive.",
+          "sources": [
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+              "locator": "Spacing and the logarithmic question, (L)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-SHARP-KFULL-INTERVALS",
+          "title": "Sharp bounds, asymptotics and extremal shifts for k-full numbers",
+          "state": "proved",
+          "scope": "For fixed k>=2 and 1<=y<=x, Delta Q_k << y^(1/k) and equals C_k H+O_epsilon(x^epsilon(1+H^(k/(k+1)))) for H=(x+y)^(1/k)-x^(1/k). The exact bound, sharp ratio and eventual maximum (8) need only ordinary abc for k>=3 and V_2 for k=2. The asymptotic uses the family of product estimates.",
+          "canonical_source": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed k>=2 and 1<=y<=x, Delta Q_k << y^(1/k) and equals C_k H+O_epsilon(x^epsilon(1+H^(k/(k+1)))) for H=(x+y)^(1/k)-x^(1/k). The exact bound, sharp ratio and eventual maximum (8) need only ordinary abc for k>=3 and V_2 for k=2. The asymptotic uses the family of product estimates.",
+          "sources": [
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+              "locator": "Counting the power-free parameters through How many factors are needed for the sharp bound?, (7) and (8)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-POWERED-SHARP-SUBADDITIVITY",
+          "title": "Powered counts, strict subadditivity and extremal shifts",
+          "state": "proved",
+          "scope": "For each real 0<theta<1 and 1<=y<=x, Delta S_theta << y^(theta+epsilon). The supremum over x>=y of Delta S_theta/S_theta(y) tends to 2^theta-1. Thus strict subadditivity holds eventually. The maximizing integer shift can be sought below the floor(1/(1-theta))-th counted number.",
+          "canonical_source": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For each real 0<theta<1 and 1<=y<=x, Delta S_theta << y^(theta+epsilon). The supremum over x>=y of Delta S_theta/S_theta(y) tends to 2^theta-1. Thus strict subadditivity holds eventually. The maximizing integer shift can be sought below the floor(1/(1-theta))-th counted number.",
+          "sources": [
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+              "locator": "Spacing and the logarithmic question and Powered numbers in unequal intervals through (8)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS942-MOVING-MOMENTS",
+          "title": "Joint moments of square-interval counts at moving shifts",
+          "state": "proved",
+          "scope": "For fixed r and A>=1, the empirical product of r counts h(q+j_i) averaged over 1<=q<=Q agrees with independent kernel rotations to O(Q^(-c(r,A))) for some c>0, uniformly for integer shifts in [0,Q^A] including repeats. Successive times on one circle share a phase.",
+          "canonical_source": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For fixed r and A>=1, the empirical product of r counts h(q+j_i) averaged over 1<=q<=Q agrees with independent kernel rotations to O(Q^(-c(r,A))) for some c>0, uniformly for integer shifts in [0,Q^A] including repeats. Successive times on one circle share a phase.",
+          "sources": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+              "locator": "Joint moments at moving shifts, (M), (C), (N) and (D)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS942-ROOT-PROCESS",
+          "title": "Square-full fluctuations at polynomially shifted starting points",
+          "state": "proved",
+          "scope": "For q uniform on 1,...,Q and 0<=M<=Q^A with fixed A>=1, the centered interpolated sums over H successive square intervals from q+M, divided by sqrt(v) H^(1/3), converge to fractional Brownian motion of Hurst parameter 1/3. H tends to infinity with log H=o(log Q). All fixed joint moments of evaluations converge.",
+          "canonical_source": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For q uniform on 1,...,Q and 0<=M<=Q^A with fixed A>=1, the centered interpolated sums over H successive square intervals from q+M, divided by sqrt(v) H^(1/3), converge to fractional Brownian motion of Hurst parameter 1/3. H tends to infinity with log H=o(log Q). All fixed joint moments of evaluations converge.",
+          "sources": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+              "locator": "A functional limit in the square-root coordinate, (F), transfer and tightness"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT",
+          "title": "Weak convergence in the initial range without a radical estimate",
+          "state": "proved",
+          "scope": "For M=O(Q), the same weak limit (F) follows from truncation at H^4 and the finite rotation argument alone. The transfer by rare events does not imply moment convergence.",
+          "canonical_source": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "checker": "arithmetic/verify_small_radical_intervals.py",
+          "artifact_hash": "sha256:4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "evidence": [
+            "arithmetic/verify_small_radical_intervals.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Internal written proof. The checker exercises finite identities only. No formal verification of this deduction, independent replay, external review or priority claim.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For M=O(Q), the same weak limit (F) follows from truncation at H^4 and the finite rotation argument alone. The transfer by rare events does not imply moment convergence.",
+          "sources": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+              "locator": "What survives without amplification? and the model and tightness proofs in (F)"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -138591,7 +138776,7 @@
           "source": "arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md"
         },
         {
-          "question": "Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform power upper exponent is 48/211.",
+          "question": "Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform bound is now O_epsilon(q^epsilon) for every epsilon>0. At most O_eta(1) occupants have squarefree cube factor at least q^eta for any fixed eta>0.",
           "source": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
           "kind": "mathematical",
           "node": "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
@@ -139162,7 +139347,7 @@
         "For every fixedk>=3 the explicit all-target prescribed-sum bound is33/(33k+35), with saving2/((k+1)(33k+35)) below1/(k+1). Primitive positive coefficients are uniform; original noncoprime values use exact gcd normalization. No coefficient1-to-uniform-primitive converse or carrier-capacity implication is asserted.",
         "Erdos #364 uses consecutive integers. With the stated preprint inputs, the averaged pair count is O_epsilon(X^((6/25-10^-7)+epsilon)), its small-coefficient extension gives the same all-width exponent for Erdos #137, and Pell repair gives a nonfundamental exponent of (6/25-10^-7)/3. The fixed-quadratic transfer uses its own explicit chart inputs. The separate joint collision estimate remains open.",
         "Consecutive powerful pairs satisfy N(X)=O_epsilon(X^(12127/49920+epsilon)), from a trace-to-cubic fixed fiber, the quadratic 3-torsion first moment and the original-width reduced determinant estimate at shift one. Both corner orientations and all dyadic windows are covered. The Erdős #365 polylogarithmic count remains open.",
-        "Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.",
+        "Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The joint radical estimate gives h(q) <<_epsilon q^epsilon. Only boundedly many occupants have squarefree cube factor at least q^eta for any fixed eta>0. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.",
         "Coherent quadratic norms give an exact two-anchor pencil, a uniform fourth-prime bound in a fixed cube class and a rejected rank-one CRT record. Aggregate occupancy and the signed moment exponents remain open to improvement.",
         "A coherent three-prime path lifts with free orientations exactly via the positive integral Heron defect and its incident-prime unit test. The squarefree part of that defect fixes the field.",
         "Singular balanced six-cycles have a coherent-gcd upper tail below the trivial bound for G above B^(13/4), with B=2T. The T^2 budget holds for G>=B^(43/12).",
@@ -345196,7 +345381,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Theorem (Growing coprime occupancy)."
           }
         ]
@@ -345213,7 +345398,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Theorem (Coprime occupancy with exponent one third)."
           }
         ]
@@ -345230,7 +345415,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Theorem (Coprime occupancy with exponent one half)."
           }
         ]
@@ -345248,7 +345433,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Theorem (Coprime occupancy density)."
           }
         ]
@@ -345263,20 +345448,25 @@
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "scope": "Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The proved uniform power upper exponent is 48/211.",
+        "scope": "Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform bound is now O_epsilon(q^epsilon) for every epsilon>0. At most O_eta(1) occupants have squarefree cube factor at least q^eta for any fixed eta>0.",
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Erdős #942 and coprime occupants of square intervals"
           },
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from two local cubics"
+          },
+          {
+            "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+            "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+            "locator": "Spacing and the logarithmic question, (L)"
           }
         ],
-        "next_action": "Find a logarithmic-power upper bound or produce faster-growing multiplicities. The power estimate now uses two local cubics whose first-order rounding terms cancel in the balanced blocks. The direct-phase third-derivative estimate and the two-error term of the second cubic determinant meet at beta=70/211."
+        "next_action": "Bound simultaneous hits of q on the circles of frequencies b^(-3/2) for squarefree b=q^o(1), or construct larger clusters. The constants for large b depend on eta and fixed moment bounds do not give a logarithmic maximum."
       },
       {
         "id": "ARITH-ERDOS942-FIXED-COPRIME-SQUARE-OCCUPANCY",
@@ -345290,7 +345480,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Erdős #942 and coprime occupants of square intervals"
           }
         ]
@@ -345376,7 +345566,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Opening paragraph on CPW1 and selecting larger centres"
           }
         ]
@@ -351597,12 +351787,12 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Balanced blocks and local conics, nonparabolic conic norm reduction"
           },
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Contact calculation for the narrower balanced range"
           }
         ],
@@ -351623,7 +351813,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Contact calculation for the narrower balanced range"
           }
         ],
@@ -351644,7 +351834,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from local conics, consequence of (8)"
           }
         ],
@@ -352055,7 +352245,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Integral points on a parabolic conic"
           }
         ],
@@ -352076,7 +352266,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Balanced blocks and local conics"
           }
         ],
@@ -352097,7 +352287,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from local conics, equation (8)"
           }
         ],
@@ -352430,7 +352620,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Intermediate cube-kernel blocks"
           }
         ],
@@ -352451,7 +352641,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Balanced blocks and local conics"
           }
         ],
@@ -352472,7 +352662,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from local conics, equation (8)"
           }
         ],
@@ -352725,7 +352915,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Intermediate cube-kernel blocks, rational-slope projection"
           }
         ],
@@ -352746,7 +352936,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Intermediate cube-kernel blocks, upper intermediate range"
           }
         ],
@@ -352767,7 +352957,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Balanced blocks and local conics"
           }
         ],
@@ -352788,7 +352978,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from local conics, equation (8)"
           }
         ],
@@ -353094,7 +353284,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Extending the intermediate counts"
           }
         ],
@@ -353115,7 +353305,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Canceling the single-error term of the cubic determinants"
           }
         ],
@@ -353136,7 +353326,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-            "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+            "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
             "locator": "Uniform upper bound from two local cubics"
           }
         ],
@@ -438934,6 +439124,48 @@
             "locator": "Poonen, revised 28 September 2003, pp. 1–3 (abc and positive boxes) and §6, p. 8, T_f,M and Lemma 6.1"
           }
         ]
+      },
+      {
+        "id": "EXT-ARITH-BRUDERN-ROBERT-POWERED-REGULAR-VARIATION",
+        "title": "Growth and uniform regular variation of powered numbers",
+        "scope": "For fixed 0<theta<1, t^theta << S_theta(t) << t^(theta+nu) for every nu>0, and S_theta(zt)/S_theta(t) tends to z^theta uniformly on positive compact sets.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/brudern-robert-powered-2306.05981v1.pdf",
+            "sha256": "f54af75a8a2c07d1da6eab8498a0aaf61b76ffb0847e0094c5e4c902587d6804",
+            "locator": "Equation (1.1) and Theorem 2 of arXiv:2306.05981v1"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-ERDOS942-TRUNCATED-ROTATIONS",
+        "title": "Finite rotations for square intervals and moments of the independent phase model",
+        "scope": "At each fixed moment order, truncation at squarefree b<=B gives the uniform discrepancy (D), with shifted copies of each rotation using the same phase. In the model the centered block variance is asymptotic to v H^(2/3) and the normalized moments are Gaussian.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+            "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+            "locator": "Small factors and A functional limit in the square-root coordinate, model variance and Gaussian moments"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -603681,7 +603913,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Erdős #942 and coprime occupants of square intervals"
         },
         "dependency_coverage": "partial"
@@ -603695,7 +603927,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Theorem (Coprime occupancy density)."
         },
         "dependency_coverage": "complete"
@@ -603709,7 +603941,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Opening paragraph on CPW1 and selecting larger centres"
         },
         "dependency_coverage": "partial"
@@ -604092,7 +604324,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "End of Coprime occupancy with quadratic logarithmic height, rescaling the multiplicity parameter"
         }
       },
@@ -604106,7 +604338,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Comparison of the two displayed height bounds; m^3 log(m+1)=O(m^4)"
         }
       },
@@ -604119,7 +604351,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Theorem (Growing coprime occupancy)."
         },
         "dependency_coverage": "complete"
@@ -608143,7 +608375,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Contact calculation for the narrower balanced range"
         }
       },
@@ -608157,7 +608389,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Uniform upper bound from local conics, comparison with 301/1255"
         }
       },
@@ -608475,7 +608707,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Balanced blocks and local conics"
         }
       },
@@ -608490,7 +608722,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Uniform upper bound from local conics"
         }
       },
@@ -608653,7 +608885,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Intermediate cube-kernel blocks"
         }
       },
@@ -608668,7 +608900,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Balanced blocks and local conics"
         }
       },
@@ -608684,7 +608916,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Uniform upper bound from local conics"
         }
       },
@@ -608941,7 +609173,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Rational-slope projection for the lower intermediate range"
         }
       },
@@ -608956,7 +609188,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Counting the ordinate difference in the upper intermediate range"
         }
       },
@@ -608971,7 +609203,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Balanced blocks and local conics"
         }
       },
@@ -608988,7 +609220,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Uniform upper bound from local conics"
         }
       },
@@ -609182,7 +609414,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Extending the intermediate counts"
         }
       },
@@ -609197,7 +609429,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Canceling the single-error term of the cubic determinants"
         }
       },
@@ -609214,7 +609446,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "locator": "Uniform upper bound from two local cubics"
         }
       },
@@ -686840,6 +687072,108 @@
           "locator": "Squarefree values and distinct conductors, direct Granville alternative in CP4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+        "premises": [
+          "EXT-ARITH-LEAN-JOINT-RADICAL"
+        ],
+        "conclusion": "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/formal/square-full/SmallRadicalIntervals.lean",
+          "sha256": "d9073815c06320fccfef44aaf361cc3da999b6cb7a045d3ae9bd4e5d88d6864d",
+          "locator": "SmallRadicalIntervals.anchored, interval, uniform and squareInterval"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+        "premises": [
+          "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+        ],
+        "conclusion": "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+          "locator": "Spacing and the logarithmic question, (L)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-SHARP-KFULL-INTERVALS",
+        "premises": [
+          "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+        ],
+        "conclusion": "ARITH-SHARP-KFULL-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+          "locator": "Counting the power-free parameters through How many factors are needed for the sharp bound?, (7) and (8)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-POWERED-SHARP-SUBADDITIVITY",
+        "premises": [
+          "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+          "EXT-ARITH-BRUDERN-ROBERT-POWERED-REGULAR-VARIATION"
+        ],
+        "conclusion": "ARITH-POWERED-SHARP-SUBADDITIVITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+          "locator": "Spacing and the logarithmic question and Powered numbers in unequal intervals through (8)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS942-MOVING-MOMENTS",
+        "premises": [
+          "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+          "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+          "SRC-ERDOS942-TRUNCATED-ROTATIONS"
+        ],
+        "conclusion": "ARITH-ERDOS942-MOVING-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+          "locator": "Joint moments at moving shifts, (M), (C), (N) and (D)"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS942-ROOT-PROCESS",
+        "premises": [
+          "ARITH-ERDOS942-MOVING-MOMENTS",
+          "SRC-ERDOS942-TRUNCATED-ROTATIONS"
+        ],
+        "conclusion": "ARITH-ERDOS942-ROOT-PROCESS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+          "locator": "A functional limit in the square-root coordinate, (F), transfer and tightness"
+        }
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT",
+        "premises": [
+          "SRC-ERDOS942-TRUNCATED-ROTATIONS"
+        ],
+        "conclusion": "ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+          "locator": "What survives without amplification? and the model and tightness proofs in (F)"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -738723,7 +739057,8 @@
             "https://arxiv.org/html/2609.17715v1#S1",
             "https://arxiv.org/html/2609.17715v1#S4.SS1",
             "https://arxiv.org/pdf/2609.17715v1",
-            "https://arxiv.org/abs/2609.17715"
+            "https://arxiv.org/abs/2609.17715",
+            "https://arxiv.org/pdf/2609.17715v1#page=2"
           ],
           "local_sources": [
             {
@@ -738784,6 +739119,14 @@
               "nodes": [
                 "ARITH-ERDOS942-TILTED-PARABOLA-LOCAL-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "Theorem 1 at theta=8/65+epsilon compared after (3)",
+              "nodes": [
+                "ARITH-SHARP-KFULL-INTERVALS"
+              ],
+              "role": "context"
             }
           ],
           "resource_type": "preprint",
@@ -746935,6 +747278,14 @@
                 "EXT-ABC-CHAN-POWERED-INTERVALS-I-CONDITIONAL-BOUND",
                 "ARITH-ABC-POWERED-UNIT-PROGRESSION-BLOCK-PAIR-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "Conjectures 1 and 2, p. 3, compared in Spacing and the logarithmic question and Sharp limiting ratios",
+              "nodes": [
+                "ARITH-POWERED-SHARP-SUBADDITIVITY"
+              ],
+              "role": "context"
             }
           ],
           "title_status": "source_title",
@@ -746974,6 +747325,14 @@
               "locator": "Chan, Powered numbers in short intervals II, Theorem 1 attested at line 438",
               "role": "application_unverified",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "Theorem 3 for ell>5/4, comparison in Spacing and the logarithmic question",
+              "nodes": [
+                "ARITH-POWERED-SHARP-SUBADDITIVITY"
+              ],
+              "role": "context"
             }
           ],
           "title_status": "source_title",
@@ -748306,6 +748665,14 @@
               "nodes": [
                 "ARITH-ABC-LOW-RADICAL-ARBITRARILY-SMALL-NORMALIZED-SHORT-INTERVAL-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "How many factors are needed for the sharp bound?, Conjecture 1 and the global estimate in (1) for the alternative four- and two-factor routes",
+              "nodes": [
+                "ARITH-SHARP-KFULL-INTERVALS"
+              ],
+              "role": "mathematical_input"
             }
           ],
           "title_status": "source_title",
@@ -764854,6 +765221,16 @@
                 "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "Spacing and the logarithmic question, half-open convention and logarithmic target",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+                "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+                "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
+              ],
+              "role": "context"
             }
           ],
           "verification": "citation_only",
@@ -771422,6 +771799,14 @@
               "nodes": [
                 "ARITH-ERDOS942-COPRIME-OCCUPANCY-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "locator": "Relation to earlier work and limits, antecedents of the one-time distribution",
+              "nodes": [
+                "ARITH-ERDOS942-MOVING-MOMENTS"
+              ],
+              "role": "context"
             }
           ]
         },
@@ -771567,6 +771952,14 @@
               "nodes": [
                 "ARITH-ERDOS942-COPRIME-OCCUPANCY-DENSITY"
               ]
+            },
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "locator": "Relation to earlier work and limits, antecedents of the one-time distribution",
+              "nodes": [
+                "ARITH-ERDOS942-MOVING-MOMENTS"
+              ],
+              "role": "context"
             }
           ]
         },
@@ -786322,6 +786715,14 @@
                 "ARITH-ABC-MOVED-MARK-DETERMINANT",
                 "ARITH-SQUAREFULL-GLOBAL-BILINEAR-EXCLUSION"
               ]
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "The common denominator, ProductBound via Rational.lean and Product.lean",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "role": "mathematical_input"
             }
           ]
         },
@@ -789802,6 +790203,14 @@
                 "ARITH-ERDOS943-WEIGHTED-LINES"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "The common denominator, independent telescope for #943",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "role": "context"
             }
           ]
         },
@@ -790678,6 +791087,121 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the positive integer boxes, abc convention and exact density formula. Section 6 attributes the proof of the one-variable variant to the method of Granville’s Theorem 1. No coefficient-uniform version is used."
+        },
+        {
+          "id": "REF-ARITH-BRUDERN-ROBERT-POWERED",
+          "title": "On the distribution of powered numbers",
+          "citation": "J. Brüdern and O. Robert, arXiv:2306.05981v1.",
+          "urls": [
+            "https://arxiv.org/abs/2306.05981v1",
+            "https://arxiv.org/pdf/2306.05981"
+          ],
+          "identifiers": {
+            "arxiv": "2306.05981v1"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+              "locator": "Equation (1.1) and Theorem 2, fixed real 0<theta<1 and compact dilation ratios in Powered numbers in unequal intervals",
+              "nodes": [
+                "EXT-ARITH-BRUDERN-ROBERT-POWERED-REGULAR-VARIATION",
+                "ARITH-POWERED-SHARP-SUBADDITIVITY"
+              ],
+              "role": "mathematical_input"
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Equation (1.1) and Theorem 2, fixed real 0<theta<1 and compact dilation ratios in Powered numbers in unequal intervals",
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/brudern-robert-powered-2306.05981v1.pdf",
+              "sha256": "f54af75a8a2c07d1da6eab8498a0aaf61b76ffb0847e0094c5e4c902587d6804",
+              "locator": "Equation (1.1) and Theorem 2, fixed real 0<theta<1 and compact dilation ratios in Powered numbers in unequal intervals"
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-CHAN-SQUAREFULL-VARIANCE-II",
+          "title": "Variance of squarefull numbers in short intervals II",
+          "citation": "Tsz Ho Chan, arXiv:2311.13463v1.",
+          "urls": [
+            "https://arxiv.org/abs/2311.13463v1",
+            "https://arxiv.org/pdf/2311.13463",
+            "https://arxiv.org/pdf/2311.13463#page=2"
+          ],
+          "identifiers": {
+            "arxiv": "2311.13463v1"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "locator": "Theorem 2, continuous starting point and fixed power range, compared with (F) in Relation to earlier work and limits",
+              "nodes": [
+                "ARITH-ERDOS942-ROOT-PROCESS"
+              ],
+              "role": "context"
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 2, continuous starting point and fixed power range, compared with (F) in Relation to earlier work and limits"
+        },
+        {
+          "id": "REF-ARITH-GMR-SQUAREFREES-GAUSSIAN",
+          "title": "Squarefrees are Gaussian in short intervals",
+          "citation": "Ofir Gorodetsky, Alexander P. Mangerel and Brad Rodgers, arXiv:2112.12234v3.",
+          "urls": [
+            "https://arxiv.org/abs/2112.12234v3",
+            "https://arxiv.org/pdf/2112.12234"
+          ],
+          "identifiers": {
+            "arxiv": "2112.12234v3"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "locator": "Theorem 1.14, B-free functional limit under regular variation, compared with (F) in Relation to earlier work and limits",
+              "nodes": [
+                "ARITH-ERDOS942-ROOT-PROCESS",
+                "ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT"
+              ],
+              "role": "context"
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.14, B-free functional limit under regular variation, compared with (F) in Relation to earlier work and limits"
+        },
+        {
+          "id": "REF-ARITH-MW-SQUAREFULL-VARIANCE",
+          "title": "Variance of square-full integers in short intervals and in arithmetic progressions",
+          "citation": "Yotsanan Meemark and Watcharakiete Wongcharoenbhorn, arXiv:2504.14511v2.",
+          "urls": [
+            "https://arxiv.org/abs/2504.14511v2",
+            "https://arxiv.org/pdf/2504.14511",
+            "https://arxiv.org/pdf/2504.14511#page=4"
+          ],
+          "identifiers": {
+            "arxiv": "2504.14511v2"
+          },
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+              "locator": "Section 1.2, equation (1.7), density-weighted process discussed in Relation to earlier work and limits",
+              "nodes": [
+                "ARITH-ERDOS942-ROOT-PROCESS"
+              ],
+              "role": "context"
+            }
+          ],
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Section 1.2, equation (1.7), density-weighted process discussed in Relation to earlier work and limits"
         }
       ],
       "internal_citations": [
@@ -994558,7 +995082,7 @@
         },
         {
           "path": "arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md",
-          "sha256": "1fa944f92add88864bea95e6198aa31335a56e1bf640437e86c6357964c22e91",
+          "sha256": "313233907798ac9e6599984743af424d32e7a863806d64f19a9c5eac56056a2e",
           "role": "proof",
           "claims": [
             "ARITH-ERDOS942-FIXED-COPRIME-SQUARE-OCCUPANCY",
@@ -994649,7 +995173,7 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Laurent cancellation, small-prime interpolation, and the rank of the evaluations in the cancellation coefficients give the strongest quantitative coprime occupancy bound. The source also records older proofs, the fixed multiplicity theorem, and the open uniform logarithmic upper bound. The uniform upper bound combines the local conic argument and the order-two Filaseta–Trifonov estimate. The 7/30 upper bound uses the wider local conic cover and quadratic congruences on tilted parabolas. The 3/13 upper bound uses the second integer condition in the intermediate cube-kernel gap count. A rational-slope projection reduces the tolerance in the lower intermediate blocks and gives exponent 109/474. In the strongest upper bound, cancellation between the two cubic determinants extends the balanced range and gives exponent 48/211. The fixed-multiplicity limiting density has a sharp large-multiplicity logarithmic asymptotic, including the linear term. This controls density with the window range sent to infinity at fixed multiplicity."
+          "explanation": "Laurent cancellation, small-prime interpolation, and the rank of the evaluations in the cancellation coefficients give the strongest quantitative coprime occupancy bound. The source also records older proofs, the fixed multiplicity theorem, and the open uniform logarithmic upper bound. The uniform upper bound combines the local conic argument and the order-two Filaseta–Trifonov estimate. The 7/30 upper bound uses the wider local conic cover and quadratic congruences on tilted parabolas. The 3/13 upper bound uses the second integer condition in the intermediate cube-kernel gap count. A rational-slope projection reduces the tolerance in the lower intermediate blocks and gives exponent 109/474. In the strongest upper bound, cancellation between the two cubic determinants extends the balanced range and gives exponent 48/211. The fixed-multiplicity limiting density has a sharp large-multiplicity logarithmic asymptotic, including the linear term. This controls density with the window range sent to infinity at fixed multiplicity. The interval proof gives a separate subpower bound using the joint radical estimate."
         },
         {
           "path": "jacobian/planar-degree-frontier/sources/niedbala-giraudin-2611.00709v1.pdf",
@@ -1099686,6 +1100210,191 @@
           "gaps": [],
           "statements": [],
           "explanation": "Poonen, revised 28 September 2003, pp. 1–3 (abc and positive boxes) and §6, p. 8, T_f,M and Lemma 6.1"
+        },
+        {
+          "path": "arithmetic/formal/square-full/SmallRadicalIntervals.lean",
+          "sha256": "d9073815c06320fccfef44aaf361cc3da999b6cb7a045d3ae9bd4e5d88d6864d",
+          "role": "formal-support",
+          "claims": [
+            "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "point",
+              "kind": "def",
+              "line": 11,
+              "title": "point",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "coord",
+              "kind": "lemma",
+              "line": 25,
+              "title": "coord",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "cover",
+              "kind": "lemma",
+              "line": 32,
+              "title": "cover",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "cancel",
+              "kind": "lemma",
+              "line": 45,
+              "title": "cancel",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "anchored",
+              "kind": "theorem",
+              "line": 58,
+              "title": "anchored",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "pack",
+              "kind": "lemma",
+              "line": 88,
+              "title": "pack",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "interval",
+              "kind": "theorem",
+              "line": 132,
+              "title": "interval",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "uniform",
+              "kind": "theorem",
+              "line": 178,
+              "title": "uniform",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "radSq",
+              "kind": "lemma",
+              "line": 231,
+              "title": "radSq",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            },
+            {
+              "locator": "squareInterval",
+              "kind": "theorem",
+              "line": 250,
+              "title": "squareInterval",
+              "nodes": [
+                "FORMAL-ARITH-SMALL-RADICAL-INTERVALS"
+              ],
+              "mapping_kind": "formal-support"
+            }
+          ],
+          "explanation": "Primitive reduction, anchored inequality, real interval packing, dimension choice and explicit half-open square count, compiled against the pinned square-full project."
+        },
+        {
+          "path": "arithmetic/sources/brudern-robert-powered-2306.05981v1.pdf",
+          "sha256": "f54af75a8a2c07d1da6eab8498a0aaf61b76ffb0847e0094c5e4c902587d6804",
+          "role": "imported-source",
+          "claims": [
+            "EXT-ARITH-BRUDERN-ROBERT-POWERED-REGULAR-VARIATION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Primary source for the growth and uniform regular variation of S_theta used for powered subadditivity."
+        },
+        {
+          "path": "arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md",
+          "sha256": "af53f0288f2fa5200f09e70bdf3cfb81b986e254b36d2cb32938966e4e74b75d",
+          "role": "proof",
+          "claims": [
+            "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+            "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+            "ARITH-SHARP-KFULL-INTERVALS",
+            "ARITH-POWERED-SHARP-SUBADDITIVITY"
+          ],
+          "dependencies": [
+            "EXT-ARITH-LEAN-JOINT-RADICAL",
+            "EXT-ARITH-BRUDERN-ROBERT-POWERED-REGULAR-VARIATION"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
+          ],
+          "statements": [],
+          "explanation": "Short-interval estimates, factor reductions, full and powered counts, comparison of exact valuation blocks and extremal shifts. The logarithmic maximum remains open."
+        },
+        {
+          "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
+          "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
+          "role": "proof",
+          "claims": [
+            "SRC-ERDOS942-TRUNCATED-ROTATIONS",
+            "ARITH-ERDOS942-MOVING-MOMENTS",
+            "ARITH-ERDOS942-ROOT-PROCESS",
+            "ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT"
+          ],
+          "dependencies": [
+            "FORMAL-ARITH-SMALL-RADICAL-INTERVALS",
+            "ARITH-ERDOS942-LARGE-CUBE-FACTORS"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS942-LOGARITHMIC-RATE"
+          ],
+          "statements": [],
+          "explanation": "Uniform comparison of mixed moments, the Gaussian process in square-root coordinates and a separate elementary weak limit. No inference about extreme multiplicities."
+        },
+        {
+          "path": "arithmetic/verify_small_radical_intervals.py",
+          "sha256": "4223c1163c365e8e1237a9899dbd85d16d27af97e94fa3a0ba0d428a5954e995",
+          "role": "evidence",
+          "claims": [
+            "ARITH-ERDOS942-LARGE-CUBE-FACTORS",
+            "ARITH-SHARP-KFULL-INTERVALS",
+            "ARITH-POWERED-SHARP-SUBADDITIVITY",
+            "SRC-ERDOS942-TRUNCATED-ROTATIONS",
+            "ARITH-ERDOS942-MOVING-MOMENTS",
+            "ARITH-ERDOS942-ROOT-PROCESS",
+            "ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Finite reductions, exact blocks, replacement directions, floor counts, arc intersections and centered variance identities. No asymptotic verification."
         }
       ]
     },

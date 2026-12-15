@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19200 claim/source nodes, 15860 implication rules and 149 documented equivalence components. conditional: 119; falsified: 45; open: 698; proved: 18338.
+The graph contains 19209 claim/source nodes, 15867 implication rules and 149 documented equivalence components. conditional: 119; falsified: 45; open: 698; proved: 18347.
 
 The complete endpoint inventory contains 855 records. Curated topic obligation lists omit 116 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8738,7 +8738,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** Consecutive powerful pairs satisfy N(X)=O_epsilon(X^(12127/49920+epsilon)), from a trace-to-cubic fixed fiber, the quadratic 3-torsion first moment and the original-width reduced determinant estimate at shift one. Both corner orientations and all dyadic windows are covered. The Erdős #365 polylogarithmic count remains open.
 
-**Authored scope assessment:** Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.
+**Authored scope assessment:** Erdős #942: small-prime interpolation and coefficient averaging give at least 3m/8 pairwise coprime nonsquare powerful integers in one open square interval with log q=O(m^2 log m), for all sufficiently large m. The joint radical estimate gives h(q) <<_epsilon q^epsilon. Only boundedly many occupants have squarefree cube factor at least q^eta for any fixed eta>0. The uniform logarithmic upper bound and matching exponent for ordinary occupancy remain open.
 
 **Authored scope assessment:** Coherent quadratic norms give an exact two-anchor pencil, a uniform fourth-prime bound in a fixed cube class and a rejected rank-one CRT record. Aggregate occupancy and the signed moment exponents remain open to improvement.
 
@@ -11307,6 +11307,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-LYW-VARIABLE-CUBE-SPECIALIZATION](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) | proved | partial | none in declared routes |
 | [ARITH-LYW-VARIABLE-CUBE-PAIR-COUNT](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) | conditional | partial | U for the genus-four twists of the LY1 decic over Q (open) |
 | [ARITH-LYW-CUBE-BOX-ASYMPTOTIC](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) | conditional | partial | Weak Bombieri–Lang for the single LY1 collision surface over Q (open) |
+| [FORMAL-ARITH-SMALL-RADICAL-INTERVALS](arithmetic/formal/square-full/SmallRadicalIntervals.lean) | proved | partial | none in declared routes |
+| [ARITH-ERDOS942-LARGE-CUBE-FACTORS](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md) | proved | partial | none in declared routes |
+| [ARITH-SHARP-KFULL-INTERVALS](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md) | proved | partial | none in declared routes |
+| [ARITH-POWERED-SHARP-SUBADDITIVITY](arithmetic/SMALL_RADICALS_IN_SHORT_INTERVALS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS942-MOVING-MOMENTS](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS942-ROOT-PROCESS](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS942-ELEMENTARY-WEAK-LIMIT](arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11371,7 +11378,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-EXISTENCE | mathematical | open | partial | Do three pairwise coprime positive 4-full integers satisfy a+b=c at unrestricted height? | GAP-ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-EXISTENCE (open) |
 | GAP-ARITH-ERDOS940-FIXED-CUBIC-POSITIVE-DENSITY | mathematical | open | partial | Prove positive upper density for F=x^3+2y^3+4z^3. The square-discriminant and sparse exceptional classes, short differences for fixed g, and unbalanced directions with a small primitive coordinate have negligible collision counts in the proved ranges. For the remaining nonsquare fibers, the critical congruence calculation on the balanced squarefree-coefficient family leaves the large-denominator three-coordinate discrepancy and a logarithmic loss for the two-coordinate terms. The other difference ranges also require summable actual counts. A small enough proportion of triples incident to a collision within a fixed relative distance would suffice in place of a full second moment. | GAP-ARITH-ERDOS940-FIXED-CUBIC-POSITIVE-DENSITY (open) |
 | GAP-ARITH-ERDOS940-HIGHER-DEGREE-COMPLEMENT | mathematical | open | partial | For each fixed r>=5, determine whether infinitely many positive integers fail to be sums of at most r positive r-full integers. The positive progression first moment for all r>=5 exceeds the progression size at r=5 and all sufficiently large r, leaving the support and a nonlocal complement argument open. | GAP-ARITH-ERDOS940-HIGHER-DEGREE-COMPLEMENT (open) |
-| GAP-ARITH-ERDOS942-LOGARITHMIC-RATE | mathematical | open | partial | Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The proved uniform power upper exponent is 48/211. | GAP-ARITH-ERDOS942-LOGARITHMIC-RATE (open) |
+| GAP-ARITH-ERDOS942-LOGARITHMIC-RATE | mathematical | open | partial | Determine a constant c>0 giving both h(q)<(log q)^(c+o(1)) generally and h(q)>(log q)^(c-o(1)) infinitely often. The ordinary lower exponent is at least one by Narumi–Tachiya. Coprime occupancy has lower bound of order (log q/log log q)^(1/2) along an unbounded sequence. The logarithmic upper bound remains open. The uniform bound is now O_epsilon(q^epsilon) for every epsilon>0. At most O_eta(1) occupants have squarefree cube factor at least q^eta for any fixed eta>0. | GAP-ARITH-ERDOS942-LOGARITHMIC-RATE (open) |
 | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER | mathematical | open | partial | For one fixed delta in(0,1/4], construct uniformly for ALL integers N comparable to T^5 an actual Q-auxiliary-curve cover of the exact NO-short/SOME-full witness complement, by J<=T^kappa NONZERO curves of fixed bidegrees (a,b), D=2a+3b>=1, whose post-cusp remainders satisfy N_G>=T^nu with nu>0 and 0<=kappa<min(1,nu/D). The conditional counting implication is proved; this actual cover and its effective-modulus gate are NOT established. A prime-only cover is not this uniform-N target. | GAP-ARITH-ERDOS943-ECONOMICAL-CONTENT-RETAINING-AUXILIARY-COVER (open) |
 | GAP-ARITH-ERDOS943-OFF-DIAGONAL-TWO | mathematical | open | partial | Bound the ordered distinct unit collisions c_1^2 d_1^3 = c_2^2 d_2^3 modulo b^3 summed over squarefree b between B and 2B, with squarefree d_i comparable to B and c_i comparable to B^(3/4), by O_epsilon(B^(2+epsilon)). The current bound is O_epsilon(B^(71/28+epsilon)). A sufficient asymmetric estimate for the full one-third pointwise goal is equation (9). | GAP-ARITH-ERDOS943-OFF-DIAGONAL-TWO (open) |
 | GAP-ARITH-ERDOS943-ONE-THIRD-CARRY-AVERAGE | mathematical | open | partial | Obtain the independent short-box carry or exact-square average sum of A_b over squarefree b comparable to B bounded by O_epsilon(M^(2/3+epsilon)/B) in the stated active boxes. At the balanced one-third scale this asks for O_epsilon(B^(1+epsilon)) amplified product pairs per modulus on average. The kernel-graph one-third theorem bypasses this estimate. | GAP-ARITH-ERDOS943-ONE-THIRD-CARRY-AVERAGE (open) |
@@ -12149,7 +12156,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5845 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5854 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
