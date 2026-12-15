@@ -123645,7 +123645,7 @@
           "sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+              "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
               "locator": "Discriminant conversion and the transferred moments"
             }
           ],
@@ -123693,7 +123693,7 @@
           "sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+              "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
               "locator": "Discriminant conversion and the transferred moments"
             }
           ],
@@ -125831,7 +125831,7 @@
           "sources": [
             {
               "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
               "locator": "The curve and the exact twist conditions; Comparison with the same family and quantity"
             }
           ]
@@ -125856,7 +125856,7 @@
           "sources": [
             {
               "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
               "locator": "Transferred moments, equations (3)-(4)"
             }
           ],
@@ -125916,7 +125916,7 @@
           "sources": [
             {
               "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
               "locator": "Large Selmer groups and Sha[5], equations (5)-(6)"
             }
           ]
@@ -136837,7 +136837,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "Uniform weighted sums and differences, (5)–(7)"
             }
           ],
@@ -136872,7 +136872,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "Mixed orders and moving coefficients, (8)"
             }
           ],
@@ -136905,7 +136905,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "The unit radical budget, (9) and the two-prime remainder"
             }
           ],
@@ -136977,7 +136977,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
             }
           ],
@@ -137010,7 +137010,7 @@
           "sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "Only one input bounded, (7a), normalization and reduction to a bounded box"
             }
           ],
@@ -138302,6 +138302,102 @@
               "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
               "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
               "locator": "What survives without amplification? and the model and tightness proofs in (F)"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER",
+          "title": "Subpower full five-Selmer size on the negative X_0(11) twist family",
+          "state": "proved",
+          "scope": "For E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1, S(d)=|Sel_5(E^(d)/Q)| is O_eta(|d|^eta) for every eta>0. Full multiplication-by-five Selmer group. No further restriction at 2 or on the nonzero symbol at 5.",
+          "canonical_source": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Frey pp. 650–652, the local checks in (1)–(2) and the imported class-group bound for degree two and order five. No occupancy estimate or lower comparison is used.",
+          "sources": [
+            {
+              "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
+              "locator": "Pointwise torsion and all positive moments, first corollary and Frey (1)–(2)"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Full five-Selmer size",
+              "domain": "E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1",
+              "sense": "upper",
+              "expression": "O_eta(|d|^eta) for each eta>0"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS",
+          "title": "Near-linear upper bounds for every fixed positive five-Selmer moment",
+          "state": "proved",
+          "scope": "For E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1, X>=2, each fixed real s>0 and every epsilon>0, the sum of |Sel_5(E^(d)/Q)|^s over |d|<=X is O_(s,epsilon)(X^(1+epsilon)). Includes s=2. No asymptotic or uniformity in s.",
+          "canonical_source": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Sum the pointwise estimate at exponent epsilon/s. The independent prime-path second moment still has exponent 53/26.",
+          "sources": [
+            {
+              "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
+              "locator": "Pointwise torsion and all positive moments, second corollary, eta=epsilon/s"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Sum of full five-Selmer sizes to the power s",
+              "domain": "E=X_0(11) (Cremona 11a1), squarefree d<0 with gcd(d,55)=1 and (d/11)=-1, |d|<=X, X>=2, fixed real s>0",
+              "sense": "upper",
+              "expression": "O_(s,epsilon)(X^(1+epsilon))"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN",
+          "title": "Pointwise Brumer–Silverman bound for rational isogeny classes",
+          "state": "proved",
+          "scope": "For every epsilon>0 and every positive integer q, the number E(q) of Q-isogeny classes of elliptic curves of conductor q is O_epsilon(q^epsilon). This uses the degree-two, order-three class-group bound for both signs. The sharper prescribed-set rate is outside this conclusion.",
+          "canonical_source": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Classical implication using the imported class-group component of project 11 and the pointwise comparison on p. 15. No local verification of the full imported proof.",
+          "sources": [
+            {
+              "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
+              "locator": "Pointwise bound at a fixed conductor, application of (6.1) with eta=epsilon/2"
+            }
+          ],
+          "bounds": [
+            {
+              "quantity": "Number of Q-isogeny classes of elliptic curves of conductor q",
+              "domain": "All integers q>=1",
+              "sense": "upper",
+              "expression": "O_epsilon(q^epsilon) for every epsilon>0"
             }
           ]
         }
@@ -144153,7 +144249,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-              "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+              "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
               "locator": "Theorem 1, cyclic induction and the ideal Type I and Type II estimates"
             }
           ],
@@ -144178,7 +144274,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-              "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+              "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
               "locator": "Theorem 2, bounded-width square-root profiles"
             }
           ],
@@ -144203,7 +144299,7 @@
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-              "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+              "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
               "locator": "Proposition 3, explicit widths for polynomial strips"
             }
           ],
@@ -144223,12 +144319,12 @@
         {
           "id": "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH",
           "title": "Power-width square-root cofactor profiles using Dedekind ERH",
-          "scope": "For a fixed exact real-cubic RM threefold, fixed nonzero lambda, and 0≤nu<1/42, split degree-one nonordinary primes with |N(a_v)/p−lambda sqrt(p)|≤p^nu have a power-saving count using Dedekind ERH.",
+          "scope": "Fix a threefold B/K with geometric rational endomorphism algebra a totally real cubic F and all endomorphisms defined over K. For fixed real lambda!=0 and 0<=nu<1/42, the good degree-one nonordinary v in (X,2X] with p split in F and |N(a_v)/p−lambda sqrt(p)|<=p^nu number O(X^(1−delta)) for some delta>0. Uses Malik–Prabhu Remark 2 over number fields and Dedekind-zeta GRH for K(B[ell]). The full one-failure density remains open.",
           "dependency_coverage": "partial",
           "sources": [
             {
               "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-              "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+              "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
               "locator": "Proposition 4, power widths under GRH"
             },
             {
@@ -144248,7 +144344,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written proof with internal audit."
+          "verification_note": "The Dedekind ERH theorem supplies the zero condition. The entire-function formulation is an alternative explicit hypothesis. Both use the general-field version stated in Malik–Prabhu Remark 2. Internal written proof only."
         },
         {
           "id": "CM-CYCLIC-NORMALIZER-INFINITE-SPHERE-MOMENTS",
@@ -291382,7 +291478,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "The unit radical budget, (9) at lambda=1"
           }
         ],
@@ -333743,7 +333839,7 @@
           },
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-            "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+            "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
             "locator": "Theorem 2 and Propositions 3–4, moving cofactor profiles"
           },
           {
@@ -337158,7 +337254,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-            "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+            "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
             "locator": "Square-root phase in a fixed Chebotarev class, Type I"
           }
         ],
@@ -337176,7 +337272,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-            "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+            "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
             "locator": "Square-root phase in a fixed Chebotarev class, Type II"
           }
         ],
@@ -337194,7 +337290,7 @@
         "sources": [
           {
             "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-            "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+            "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
             "locator": "Power widths under GRH, Theorem 1.1 and Remark 2"
           },
           {
@@ -348468,7 +348564,7 @@
         "sources": [
           {
             "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+            "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
             "locator": "Internal checks on the prime-path input"
           },
           {
@@ -350414,7 +350510,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-            "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
             "locator": "The cubic in the moduli at ell=5, equations (8)–(9)"
           }
         ]
@@ -350432,7 +350528,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-            "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
             "locator": "Coherent witnesses with a bounded unit logarithm; short trace interval and the full square-root congruence"
           }
         ]
@@ -350973,7 +351069,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-            "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
             "locator": "Exact full moduli and Proposition (Rank-independent triangle count)"
           }
         ]
@@ -369099,7 +369195,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-            "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
             "locator": "Prime occupancy with the field window retained, PO0--PO10"
           }
         ],
@@ -369112,13 +369208,13 @@
         "dependency_coverage": "partial",
         "id": "ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29",
         "title": "Fifth-torsion fourth moment at 59/29 from uniform occupancy",
-        "scope": "For each sign iota and epsilon>0, the fourth moment of |Cl(Q(sqrt(iota d)))[5]| over positive squarefree d<=X, excluding the rational field, is O_epsilon(X^(59/29+epsilon)). This is currently conditional on uniform residual occupancy PO7 throughout PO8. The current unconditional exponent remains 53/26.",
+        "scope": "For each sign iota and epsilon>0, the fourth moment of |Cl(Q(sqrt(iota d)))[5]| over positive squarefree d<=X, excluding the rational field, is O_epsilon(X^(59/29+epsilon)). This route requires uniform residual occupancy PO7 throughout PO8. The prime-path estimate without PO7 gives exponent 53/26. The separate pointwise torsion argument gives exponent 1+epsilon without proving PO7.",
         "kind": "claim",
         "status": "open",
         "sources": [
           {
             "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-            "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
             "locator": "Prime occupancy with the field window retained, PO0--PO10"
           }
         ]
@@ -369131,11 +369227,11 @@
         "dependency_coverage": "partial",
         "id": "ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29",
         "title": "Full five-Selmer second moment at 59/29 from uniform fifth-prime occupancy",
-        "scope": "For E=X_0(11), Cremona 11a1 (LMFDB 11.a2), negative squarefree radicands d with gcd(d,55)=1 and (d/11)=-1, X>=2 and every epsilon>0, sum_(|d|<=X) |Sel_5(E^(d)/Q)|^2 <<_epsilon X^(59/29+epsilon). This prospective improvement requires the open uniform occupancy estimate through the fifth-torsion fourth-moment premise. The current unconditional exponent remains 53/26.",
+        "scope": "For E=X_0(11), Cremona 11a1 (LMFDB 11.a2), negative squarefree radicands d with gcd(d,55)=1 and (d/11)=-1, X>=2 and every epsilon>0, sum_(|d|<=X) |Sel_5(E^(d)/Q)|^2 <<_epsilon X^(59/29+epsilon). This route requires the open uniform occupancy estimate through the fifth-torsion fourth moment. The separate pointwise bound bypasses occupancy.",
         "sources": [
           {
             "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+            "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
             "locator": "Conditional occupancy improvement, Corollary (Conditional five-Selmer second moment), (7)"
           }
         ]
@@ -369148,11 +369244,11 @@
         "dependency_coverage": "partial",
         "id": "ARITH-X011-OCCUPANCY-FIVE-SELMER-SHA-TAILS-59-29",
         "title": "Selmer and Sha tails at 59/29 from uniform fifth-prime occupancy",
-        "scope": "In the same negative X_0(11) twist family, uniformly X>=2,Y>=1, the count with full five-Selmer size or Sha[5] size at least Y is O_epsilon(min(X,X^(59/29+epsilon)/Y^2)). The dimension version replaces Y^(-2) by 5^(-2t); for fixed eta>0 the count is O_eta(X^(1-eta)) above size X^(15/29+eta). This requires the open occupancy-based moment premise. The unconditional exponent and size threshold remain 53/26 and 27/52.",
+        "scope": "In the same negative X_0(11) twist family, uniformly X>=2,Y>=1, the count with full five-Selmer size or Sha[5] size at least Y is O_epsilon(min(X,X^(59/29+epsilon)/Y^2)). The dimension version replaces Y^(-2) by 5^(-2t); for fixed eta>0 the count is O_eta(X^(1-eta)) above size X^(15/29+eta). This route requires the open occupancy-based moment premise. The threshold 27/52 pertains only to (5).",
         "sources": [
           {
             "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+            "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
             "locator": "Conditional occupancy improvement, Corollary (Conditional Selmer and Sha tails), (8)"
           }
         ]
@@ -373424,7 +373520,7 @@
         "sources": [
           {
             "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-            "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+            "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
             "locator": "AFM5 and the linear conductor moment target"
           }
         ]
@@ -436689,7 +436785,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "A grid with a shared prime support, (1)–(3)"
           }
         ],
@@ -436709,7 +436805,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "What the telescope preserves, rational specialization and pinned theorem link"
           }
         ],
@@ -436750,7 +436846,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "What the telescope preserves, (4) and coloring"
           }
         ],
@@ -436770,7 +436866,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Several summands and systems of equations, block chart"
           }
         ],
@@ -436790,7 +436886,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Several summands and systems of equations, affine fibre"
           }
         ],
@@ -436810,7 +436906,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Which inequality is needed, coloring in the three-factor argument"
           },
           {
@@ -436835,7 +436931,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "The unit radical budget, limitation of the original shared support test"
           },
           {
@@ -436853,7 +436949,7 @@
       {
         "id": "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL",
         "title": "A two-factor proof of the square-full triple tail",
-        "scope": "Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?",
+        "scope": "Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).",
         "kind": "gap",
         "status": "open",
         "topic": "arithmetic",
@@ -436867,8 +436963,8 @@
           },
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
-            "locator": "Which inequality is needed, two-factor obstruction"
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
+            "locator": "Which inequality is needed, two-factor obstruction, FourTermEquation and VojtaBothDegrees comparison"
           }
         ],
         "independent_replay": false,
@@ -436918,7 +437014,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Only one input bounded, two endpoints as fixed factors and (7b)"
           }
         ],
@@ -436938,7 +437034,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Only one input bounded, Theorem B at the five positions"
           }
         ],
@@ -436959,7 +437055,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Only one input bounded, four-position example"
           }
         ],
@@ -436980,7 +437076,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-            "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+            "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
             "locator": "Only one input bounded, moving divisor argument and four-position example"
           }
         ],
@@ -439166,6 +439262,76 @@
         "formal_verification": false,
         "external_review": false,
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT",
+        "title": "Near-linear fourth moment of quadratic fifth torsion for each sign",
+        "scope": "For each sign iota and every epsilon>0, sum of |Cl(Q(sqrt(iota d)))[5]|^4 over positive squarefree d<=X, iota d!=1, is O_epsilon(X^(1+epsilon)). This estimate does not give the prime occupancy statement PO7.",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
+            "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
+            "locator": "After conditional corollary PO3, subpower torsion with exponent epsilon/4"
+          }
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "evidence_type": "written_proof",
+        "bounds": [
+          {
+            "quantity": "Fourth moment of quadratic fifth torsion",
+            "domain": "Either sign, squarefree radicands of absolute value <=X excluding 1",
+            "sense": "upper",
+            "expression": "O_epsilon(X^(1+epsilon))"
+          }
+        ]
+      },
+      {
+        "id": "EXT-PTBW-BRUMER-SILVERMAN-POINTWISE",
+        "title": "Brumer–Silverman comparison with maximal quadratic three-torsion",
+        "scope": "For every integer q>=1 and eta>0, E(q) <<_eta q^eta H_3(1728q), where E counts Q-isogeny classes of conductor q and H_3(Y) is the maximum of |Cl(K)[3]| over real and imaginary quadratic fields of absolute discriminant at most Y.",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "topic": "arithmetic",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf",
+            "sha256": "9aa29e04ca7ff2727947789b17bb528c27ca1dbadbb64844719ff034931a2845",
+            "locator": "Pierce–Turnage-Butterbaugh–Wood, §6.1, p. 15, (6.1) and the definition of H_3"
+          }
+        ],
+        "evidence_type": "external_theorem",
+        "audit_boundary": "Equation (6.1) as stated by Pierce, Turnage-Butterbaugh and Wood, attributed there to Brumer and Silverman, pp. 99–100. Separate from their moment transfer."
+      },
+      {
+        "id": "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT",
+        "title": "Entire-function zero condition for the auxiliary torsion fields",
+        "scope": "For each L=K(B[ell]) used in Proposition 4, assume an entire Z_L equal to (s−1) zeta_L(s) for Re s>1 with every zero of positive real part on Re s=1/2.",
+        "assumptions": [
+          "ExtendedRiemannHypothesis.Statement restricted to the torsion fields K(B[ell]) of Proposition 4"
+        ],
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "topic": "foundations",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean",
+            "sha256": "babfb014ca22748a77c0146d93eb6f8bcc41b66f978052f0078a31bb8d8c477f",
+            "locator": "Statement, lines 8–12, entire continuation and the zero condition for Re s>0"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "audit_boundary": "Only the statement is used for this alternative deduction. The challenge contains a placeholder."
       }
     ],
     "implications": [
@@ -591642,7 +591808,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-          "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
           "locator": "Theorem 1, cyclic induction and the ideal Type I and Type II estimates"
         }
       },
@@ -591657,7 +591823,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-          "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
           "locator": "Theorem 2, bounded-width square-root profiles"
         }
       },
@@ -591673,7 +591839,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-          "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
           "locator": "Proposition 3, explicit widths for polynomial strips"
         }
       },
@@ -591690,7 +591856,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-          "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
           "locator": "Proposition 4, power widths under GRH"
         }
       },
@@ -605165,7 +605331,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
           "locator": "Discriminant conversion and the transferred moments; k=2, Theta_2=1"
         },
         "dependency_coverage": "partial"
@@ -605181,7 +605347,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
           "locator": "Discriminant conversion and the transferred moments; k=4 by pointwise interpolation"
         },
         "dependency_coverage": "partial"
@@ -607041,7 +607207,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "locator": "The cubic in the moduli at ell=5, singular and smooth branches"
         },
         "dependency_coverage": "partial"
@@ -607058,7 +607224,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "locator": "Coherent witnesses with a bounded unit logarithm; Counting by a coefficient divisor and the remaining prime; The lattice count at the fifth power; Summation and comparison"
         },
         "dependency_coverage": "partial"
@@ -607072,7 +607238,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "locator": "Summation and comparison, cap and exceptional contribution"
         },
         "dependency_coverage": "partial"
@@ -617976,7 +618142,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "locator": "The curve and the exact twist conditions; Comparison with the same family and quantity, quadratic restriction/corestriction"
         },
         "dependency_coverage": "partial"
@@ -617991,7 +618157,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "locator": "Transferred moments, nonnegative restriction and orders 3,4,5"
         },
         "dependency_coverage": "partial"
@@ -618006,7 +618172,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "locator": "Large Selmer groups and Sha[5], Markov inequality and the Kummer quotient"
         },
         "dependency_coverage": "partial"
@@ -618507,7 +618673,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "locator": "Prime occupancy with the field window retained, PO0--PO10"
         },
         "dependency_coverage": "partial"
@@ -618523,7 +618689,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "locator": "Conditional corollary PO3, PO5--PO10 and the two endpoint envelopes"
         },
         "dependency_coverage": "partial"
@@ -618587,7 +618753,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "locator": "Corollary (Conditional five-Selmer second moment), (7): comparison (2) and nonnegative restriction of (PO9)"
         }
       },
@@ -618602,7 +618768,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "locator": "Corollary (Conditional Selmer and Sha tails), (8): the Markov and Kummer-quotient proof of (5)--(6)"
         }
       },
@@ -624729,7 +624895,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
           "locator": "Discriminant conversion and the transferred moments; AFM5 and the linear conductor moment target"
         }
       },
@@ -684659,7 +684825,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "What the telescope preserves, inverse chart, content formula and coloring"
         }
       },
@@ -684674,7 +684840,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -684689,7 +684855,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Uniform weighted sums and differences, (5)–(7)"
         }
       },
@@ -684703,7 +684869,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -684717,7 +684883,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Mixed orders and moving coefficients, (8)"
         }
       },
@@ -684732,7 +684898,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -684747,7 +684913,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "The unit radical budget, (9)"
         }
       },
@@ -684762,7 +684928,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Several summands and systems of equations, block chart"
         }
       },
@@ -684776,7 +684942,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Several summands and systems of equations, affine fibre"
         }
       },
@@ -684819,7 +684985,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "The unit radical budget, (9) at lambda=1"
         }
       },
@@ -684837,7 +685003,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Which inequality is needed, replacing the shared-divisor invocation by the colored estimate"
         }
       },
@@ -684867,7 +685033,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Charging only the primes that occur, (3a)–(3b) and the all-height consequence"
         }
       },
@@ -684881,7 +685047,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Only one input bounded, interpolation and (7b)"
         }
       },
@@ -684895,7 +685061,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Only one input bounded, interpolation and nine cross gcds"
         }
       },
@@ -684910,7 +685076,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Only one input bounded, five positions and primitive progressions"
         }
       },
@@ -684925,7 +685091,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Only one input bounded, (7a), scaling of q by the squared radical"
         }
       },
@@ -684940,7 +685106,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "locator": "Only one input bounded, (7a) and the separate five-position input"
         }
       },
@@ -687173,6 +687339,81 @@
           "path": "arithmetic/SQUARE_INTERVAL_FLUCTUATIONS.md",
           "sha256": "d8d2cf9a4c5c838a372578334de6da7759fda5883838cb33c6fb9e56a1e823a9",
           "locator": "What survives without amplification? and the model and tightness proofs in (F)"
+        }
+      },
+      {
+        "id": "FREY-AND-QUADRATIC-FIVE-TORSION-TO-SUBPOWER-SELMER",
+        "premises": [
+          "EXT-FREY-1988-NEGATIVE-FIVE-SELMER-COMPARISON",
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+        ],
+        "conclusion": "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
+          "locator": "Pointwise torsion and all positive moments, first corollary and Frey (1)–(2)"
+        }
+      },
+      {
+        "id": "SUBPOWER-SELMER-TO-ALL-POSITIVE-X011-MOMENTS",
+        "premises": [
+          "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER"
+        ],
+        "conclusion": "ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
+          "locator": "Pointwise torsion and all positive moments, second corollary, eta=epsilon/s"
+        }
+      },
+      {
+        "id": "QUADRATIC-FIVE-TORSION-TO-NEAR-LINEAR-FOURTH-MOMENT",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+        ],
+        "conclusion": "ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
+          "locator": "After conditional corollary PO3, subpower torsion with exponent epsilon/4"
+        }
+      },
+      {
+        "id": "QUADRATIC-THREE-TORSION-TO-POINTWISE-BRUMER-SILVERMAN",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+          "EXT-PTBW-BRUMER-SILVERMAN-POINTWISE"
+        ],
+        "conclusion": "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+          "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
+          "locator": "Pointwise bound at a fixed conductor, application of (6.1) with eta=epsilon/2"
+        }
+      },
+      {
+        "id": "ENTIRE-ZETA-AND-FRACTIONAL-CHEBOTAREV-TO-CM-PROFILE",
+        "premises": [
+          "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
+          "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
+          "CM-RM-SPLIT-SQRT-COFACTOR-PROFILES",
+          "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT"
+        ],
+        "conclusion": "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
+          "locator": "Proposition 4 and the conditional specialization by analytic continuation following its proof"
         }
       }
     ],
@@ -746728,13 +746969,14 @@
           "citation": "Lillian B. Pierce, Caroline L. Turnage-Butterbaugh and Melanie Matchett Wood, arXiv:1902.02008v3.",
           "urls": [
             "https://arxiv.org/html/1902.02008v3",
-            "https://arxiv.org/abs/1902.02008"
+            "https://arxiv.org/abs/1902.02008",
+            "https://arxiv.org/pdf/1902.02008v3#page=15"
           ],
           "local_sources": [
             {
               "path": "arithmetic/sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf",
               "sha256": "9aa29e04ca7ff2727947789b17bb528c27ca1dbadbb64844719ff034931a2845",
-              "locator": "Conjecture 1.4, Theorem 1.7 and Corollary 1.8"
+              "locator": "Conjecture 1.4, Theorem 1.7 and Corollary 1.8, §6.1 (6.1), Theorem 1.12 and §6.3"
             }
           ],
           "identifiers": {},
@@ -746765,11 +747007,20 @@
                 "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
                 "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT"
               ]
+            },
+            {
+              "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Pierce–Turnage-Butterbaugh–Wood, §6.1, p. 15, (6.1) and the definition of H_3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PTBW-BRUMER-SILVERMAN-POINTWISE",
+                "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN"
+              ]
             }
           ],
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Primary theorem statement and application hypotheses inspected."
+          "verification_basis": "Primary theorem statement and application hypotheses inspected. In §6.1 checked the two signs, the maximum by absolute field discriminant and the argument 1728q."
         },
         {
           "id": "REF-ABC-TAO-VU-DISCRETE-JOHN",
@@ -773705,6 +773956,15 @@
                 "EXT-FREY-1988-NEGATIVE-FIVE-SELMER-COMPARISON",
                 "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-CLASS-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Pointwise torsion and all positive moments, first corollary and Frey (1)–(2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FREY-1988-NEGATIVE-FIVE-SELMER-COMPARISON",
+                "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -791054,6 +791314,33 @@
                 "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION",
                 "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
               ]
+            },
+            {
+              "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Pointwise torsion and all positive moments, first corollary and Frey (1)–(2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+                "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER"
+              ]
+            },
+            {
+              "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
+              "locator": "After conditional corollary PO3, subpower torsion with exponent epsilon/4",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+                "ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT"
+              ]
+            },
+            {
+              "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
+              "locator": "Pointwise bound at a fixed conductor, application of (6.1) with eta=epsilon/2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+                "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -791202,6 +791489,91 @@
           "title_status": "source_title",
           "verification": "source_read",
           "verification_basis": "Section 1.2, equation (1.7), density-weighted process discussed in Relation to earlier work and limits"
+        },
+        {
+          "id": "REF-ALPOGE-EXTENDEDRIEMANNHYPOTHESIS-STATEMENT",
+          "title": "ExtendedRiemannHypothesis.Statement",
+          "citation": "L. Alpöge, published Lean challenge, 7 December 2026. A. Sutherland, verification report, project zeros.",
+          "resource_type": "formal_statement",
+          "urls": [
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/logs/ExtendedRiemannHypothesis.lean"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean",
+              "sha256": "babfb014ca22748a77c0146d93eb6f8bcc41b66f978052f0078a31bb8d8c477f",
+              "locator": "Statement, lines 8–12, entire continuation and the zero condition for Re s>0"
+            }
+          ],
+          "uses": [
+            {
+              "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
+              "locator": "Proposition 4 and the conditional specialization by analytic continuation following its proof",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT",
+                "CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the published challenge with the statement copy in the verification report. The zero condition is a sufficient hypothesis for the torsion fields in Proposition 4. The existing Dedekind ERH theorem is a separate input. No solution replay."
+        },
+        {
+          "id": "REF-ALPOGE-FOURTERMEQUATION-STATEMENT",
+          "title": "FourTermEquation.Statement",
+          "citation": "L. Alpöge, published Lean challenge, 7 December 2026. A. Sutherland, verification report, project 12.",
+          "resource_type": "formal_statement",
+          "urls": [
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-12/logs/FourTermEquation.lean"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/FourTermEquation.lean",
+              "sha256": "d3f2dd28ba65e089b505f5f7b7d706464e4b41dcfa8828cb2b170cd33820ca2e",
+              "locator": "PlaneOctic.HeightLe, OffLines and Bound, lines 22–35"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
+              "locator": "Which inequality is needed, comparison with the four-entry telescope and the diagonal blowup",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the published challenge with the statement copy in the verification report. The exponent and noncancellation hypotheses concern diagonal powers. No implication to sharp four-term abc is used. No solution replay."
+        },
+        {
+          "id": "REF-ALPOGE-VOJTACONJECTURE-STATEMENT",
+          "title": "VojtaConjecture.Statement",
+          "citation": "L. Alpöge, published Lean challenge, 7 December 2026. A. Sutherland, verification report, project 06.",
+          "resource_type": "formal_statement",
+          "urls": [
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-06/logs/VojtaConjecture.lean"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/VojtaConjecture.lean",
+              "sha256": "85338fc1fa5666d25dfffaa21159c13a87d9a3db852a3f4a45e1ea6f7d69fcfd",
+              "locator": "truncatedCount, Inequality and first part of VojtaBothDegrees, lines 186, 322–325, 347–353"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
+              "locator": "Which inequality is needed, comparison with the four-entry telescope and the diagonal blowup",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the published challenge with the statement copy in the verification report. The geometric specialization for the blowup remains unverified. No implication to the two-factor signed estimate is used. No solution replay."
         }
       ],
       "internal_citations": [
@@ -798671,7 +799043,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+              "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
               "locator": "Discriminant conversion and Comparison at the same moments"
             }
           ],
@@ -798783,7 +799155,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-              "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+              "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
               "locator": "The curve and the exact twist conditions; Transferred moments; Large Selmer groups and Sha[5]; Comparison with the same family and quantity"
             }
           ],
@@ -798912,7 +799284,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-              "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+              "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
               "locator": "Prime occupancy with the field window retained, PO0--PO10"
             }
           ],
@@ -800502,7 +800874,7 @@
           "proof_sources": [
             {
               "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-              "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+              "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
               "locator": "What the telescope preserves and Uniform weighted sums and differences"
             }
           ]
@@ -844500,7 +844872,8 @@
           "sha256": "9aa29e04ca7ff2727947789b17bb528c27ca1dbadbb64844719ff034931a2845",
           "claims": [
             "EXT-ABC-DISCRIMINANT-MULTIPLICITY-CONJECTURE",
-            "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS"
+            "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS",
+            "EXT-PTBW-BRUMER-SILVERMAN-POINTWISE"
           ],
           "dependencies": [],
           "gaps": [],
@@ -903610,7 +903983,7 @@
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_MOVING_COFACTOR_PROFILES.md",
-          "sha256": "f6634d84db2f1a4ff8801192af5407a0c946004a46db8b2d26e3e7f1aacdbcc3",
+          "sha256": "af4b3dd68380c4922b8cd72fcd013dac675a7d52929ea03f36376c8539448d63",
           "role": "proof",
           "claims": [
             "CM-RM-FIXED-CHEBOTAREV-SQRT-WEYL",
@@ -903625,7 +903998,9 @@
             "EXT-CM-NEWTON-LOMBARDO-COMMON-DETERMINANT-IMAGE",
             "CM-RM-SPLIT-LOGARITHMIC-TRACE-COFACTOR",
             "EXT-CM-NEWTON-THORNER-ZAMAN-ABELIAN-SUBGROUP-CHEBOTAREV",
-            "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH"
+            "EXT-CM-MALIK-PRABHU-FRACTIONAL-CHEBOTAREV-GRH",
+            "EXT-CM-OAI-DEDEKIND-ERH",
+            "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT"
           ],
           "gaps": [],
           "unmapped_statements": [],
@@ -903671,7 +904046,7 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Proof and exact finite replay coverage for this part of the CM Newton campaign."
+          "explanation": "Proof and exact finite replay coverage for this part of the CM Newton campaign. Proposition 4 uses Dedekind ERH or the alternative zero condition just for the auxiliary torsion fields."
         },
         {
           "path": "foundations/extended-geometry/CM_NEWTON_MULTIPLE_ACTIVE_TENSOR_INCIDENCE.md",
@@ -997205,17 +997580,20 @@
         },
         {
           "path": "arithmetic/ELLIPTIC_CONDUCTOR_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "89d5b2b49ce1f2f9d9ead6d29514c67c27a1e4628add4b966458df65e4b73a78",
+          "sha256": "88d7e00dd66bddae99f50d5842c5ac2788d7e59bd922d0b18e43c60d7a6f94aa",
           "role": "proof",
           "claims": [
             "ARITH-ELLIPTIC-CONDUCTOR-2GAMMA-MOMENT",
-            "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT"
+            "ARITH-ELLIPTIC-CONDUCTOR-4GAMMA-MOMENT",
+            "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN"
           ],
           "dependencies": [
             "ARITH-ABC-SIGNED-QUADRATIC-THREE-TORSION-SECOND-FOURTH-MOMENTS-PRIME-PATHS",
             "EXT-PTBW-QUADRATIC-TORSION-TO-ELLIPTIC-CONDUCTOR-MOMENTS",
             "ARITH-FULL-QUADRATIC-PRIME-TORSION-SECOND-MOMENT-AFFINE-EQUIVALENCE",
-            "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION"
+            "EXT-ABC-SCHOLZ-QUADRATIC-THREE-TORSION-REFLECTION",
+            "EXT-PTBW-BRUMER-SILVERMAN-POINTWISE",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
           ],
           "gaps": [
             "VERIFY-ARITH-QUADRATIC-THREE-TORSION-PRIME-PATHS",
@@ -997224,7 +997602,19 @@
             "GAP-ARITH-DEGREE-NINE-SCALAR-MIRROR-FIELD-COUNT",
             "GAP-ARITH-COMMON-FUNDAMENTAL-DISCRIMINANT-CUBIC-PAIR-COUNT"
           ],
-          "explanation": "Proof of the conductor transfer, exact moment comparisons and the internal prime-path source audit."
+          "explanation": "Proof of the conductor transfer, exact moment comparisons and the internal prime-path source audit. Equation (6.1) and pointwise torsion give a separate fixed-conductor bound.",
+          "statements": [
+            {
+              "locator": "Corollary (Pointwise Brumer–Silverman bound).** For each",
+              "kind": "corollary",
+              "line": 48,
+              "title": "Corollary (Pointwise Brumer–Silverman bound).** For each",
+              "nodes": [
+                "ARITH-ELLIPTIC-CONDUCTOR-POINTWISE-BRUMER-SILVERMAN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "factorial/image-rigidity/SFC_UNIVARIATE_TRINOMIALS.md",
@@ -999660,7 +1000050,7 @@
         },
         {
           "path": "arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md",
-          "sha256": "1b734e8b6b1bd945cdc765aa6dec6e07ab1a5b069544b4aa1030e0bea73e891a",
+          "sha256": "8257761db8b42c971258b79c9980a5b49f8236834afafb4e0181e358715e58e9",
           "role": "proof",
           "claims": [
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-TAIL",
@@ -999668,12 +1000058,14 @@
             "ARITH-ABC-FIFTH-POWER-RANK-TWO-HESSE-COUNT",
             "ARITH-ABC-HIGHER-ODD-COEFFICIENT-DIVISOR-TRIANGLE-COUNT",
             "ARITH-ABC-FIFTH-PRIME-OCCUPANCY-REDUCTION",
-            "ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29"
+            "ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29",
+            "ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT"
           ],
           "dependencies": [
             "EXT-WALSH-COEFFICIENT-SENSITIVE-PLANE-CURVES",
             "EXT-ABC-HBP-SPLIT-PRIME-DENSITY-AND-ODD-RADICAL-COUNT",
-            "ARITH-ABC-SIGNED-PRIME-PAIR-ODD-EXPONENT-COUNT"
+            "ARITH-ABC-SIGNED-PRIME-PAIR-ODD-EXPONENT-COUNT",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
           ],
           "gaps": [
             "GAP-ARITH-ABC-OCCUPIED-RANK-ONE-NORM-RECORDS",
@@ -1010048,30 +1010440,53 @@
         },
         {
           "path": "arithmetic/X011_FIVE_SELMER_MOMENTS_FROM_QUADRATIC_TORSION.md",
-          "sha256": "94eeccce0a348215f9a4c1b4468b40bfc3d4e69a900524656e8107a578e03713",
+          "sha256": "648ad510aa9250e9b575a8f1583499cbebfc3d2cfe9515c50362ed662efb5055",
           "role": "proof",
           "claims": [
             "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-CLASS-COMPARISON",
             "ARITH-X011-NEGATIVE-TWIST-FULL-FIVE-SELMER-MOMENTS",
             "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-SHA-TAILS",
             "ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29",
-            "ARITH-X011-OCCUPANCY-FIVE-SELMER-SHA-TAILS-59-29"
+            "ARITH-X011-OCCUPANCY-FIVE-SELMER-SHA-TAILS-59-29",
+            "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER",
+            "ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS"
           ],
           "dependencies": [
             "EXT-FREY-1988-NEGATIVE-FIVE-SELMER-COMPARISON",
             "EXT-CESNAVICIUS-X011-QUADRATIC-SELMER-COMPARISON",
             "EXT-JAMES-ONO-FIVE-SELMER-KUMMER-SEQUENCE",
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS",
-            "ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29"
+            "ARITH-ABC-FIFTH-OCCUPANCY-FOURTH-MOMENT-59-29",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
           ],
           "gaps": [
             "GAP-ARITH-ABC-FIFTH-PRIME-OCCUPANCY-SAVING"
           ],
           "statements": [
             {
-              "locator": "Corollary (Full five-Selmer moments).** For \\(X\\ge2\\) and every",
+              "locator": "Corollary (Pointwise full five-Selmer bound).** For every \\(\\eta>0\\),",
               "kind": "corollary",
               "line": 71,
+              "title": "Corollary (Pointwise full five-Selmer bound).** For every \\(\\eta>0\\),",
+              "nodes": [
+                "ARITH-X011-NEGATIVE-TWIST-SUBPOWER-FIVE-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (All fixed positive five-Selmer moments).** For fixed real",
+              "kind": "corollary",
+              "line": 83,
+              "title": "Corollary (All fixed positive five-Selmer moments).** For fixed real",
+              "nodes": [
+                "ARITH-X011-NEGATIVE-TWIST-NEAR-LINEAR-FIVE-SELMER-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Full five-Selmer moments).** For \\(X\\ge2\\) and every",
+              "kind": "corollary",
+              "line": 97,
               "title": "Corollary (Full five-Selmer moments).** For \\(X\\ge2\\) and every",
               "nodes": [
                 "ARITH-X011-NEGATIVE-TWIST-FULL-FIVE-SELMER-MOMENTS"
@@ -1010081,7 +1010496,7 @@
             {
               "locator": "Corollary (Selmer and Sha tails).** Uniformly for \\(X\\ge2,Y\\ge1\\),",
               "kind": "corollary",
-              "line": 93,
+              "line": 119,
               "title": "Corollary (Selmer and Sha tails).** Uniformly for \\(X\\ge2,Y\\ge1\\),",
               "nodes": [
                 "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-SHA-TAILS"
@@ -1010091,7 +1010506,7 @@
             {
               "locator": "Corollary (Conditional five-Selmer second moment).** If the negative-sign",
               "kind": "corollary",
-              "line": 129,
+              "line": 155,
               "title": "Corollary (Conditional five-Selmer second moment).** If the negative-sign",
               "nodes": [
                 "ARITH-X011-OCCUPANCY-FULL-FIVE-SELMER-SECOND-MOMENT-59-29"
@@ -1010101,7 +1010516,7 @@
             {
               "locator": "Corollary (Conditional Selmer and Sha tails).** Under the same occupancy",
               "kind": "corollary",
-              "line": 142,
+              "line": 168,
               "title": "Corollary (Conditional Selmer and Sha tails).** Under the same occupancy",
               "nodes": [
                 "ARITH-X011-OCCUPANCY-FIVE-SELMER-SHA-TAILS-59-29"
@@ -1010109,7 +1010524,7 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Exact Frey local specialization, existing stronger comparison via quadratic descent, full five-Selmer moments, Sha[5] tails and same-family literature comparison. No priority or independent verification claim. The occupancy-based 59/29 improvement and its tails are mapped as open downstream consequences, separately from the unconditional bounds."
+          "explanation": "Exact Frey local specialization, existing stronger comparison via quadratic descent, full five-Selmer moments, Sha[5] tails and same-family literature comparison. No priority or independent verification claim. The occupancy-based 59/29 improvement and its tails are mapped as open downstream consequences, separately from the unconditional bounds. The pointwise torsion input gives a separate bound for each fixed positive moment."
         },
         {
           "path": "arithmetic/sources/frey-selmer-twists-1988.pdf",
@@ -1098968,7 +1099383,7 @@
         },
         {
           "path": "arithmetic/ERDOS_943_RADICAL_AMPLIFICATION.md",
-          "sha256": "63b343f76423e792f37755cd113783b8a99c348422f8fac7d755c89fb9d6e8dd",
+          "sha256": "c7727c995f43ad16f35f5e3a3cb97576bada8bbd7403f97bcd5376fbf2406f3f",
           "claims": [
             "ARITH-ERDOS943-SHARED-SUPPORT-GRID",
             "ARITH-ERDOS943-TELESCOPE-TRANSFER",
@@ -1099000,7 +1099415,7 @@
           ],
           "statements": [],
           "role": "proof",
-          "explanation": "Signed and colored telescopes, weighted lines, mixed orders, higher-dimensional extensions and the unit-budget count. Includes the comparison with Chey Loveday and the precise sharp five-term transfer."
+          "explanation": "Signed and colored telescopes, weighted lines, mixed orders, higher-dimensional extensions and the unit-budget count. Includes the comparison with Chey Loveday and the precise sharp five-term transfer. The like-power equation and alternative Vojta formulation are comparisons only."
         },
         {
           "path": "arithmetic/verify_radical_amplification.py",
@@ -1100395,6 +1100810,38 @@
           "gaps": [],
           "statements": [],
           "explanation": "Finite reductions, exact blocks, replacement directions, floor counts, arc intersections and centered variance identities. No asymptotic verification."
+        },
+        {
+          "path": "arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean",
+          "sha256": "babfb014ca22748a77c0146d93eb6f8bcc41b66f978052f0078a31bb8d8c477f",
+          "role": "reference",
+          "claims": [
+            "EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Statement template only. The zero condition is a sufficient hypothesis for the torsion fields in Proposition 4. The existing Dedekind ERH theorem is a separate input."
+        },
+        {
+          "path": "arithmetic/sources/alpoge-statements/FourTermEquation.lean",
+          "sha256": "d3f2dd28ba65e089b505f5f7b7d706464e4b41dcfa8828cb2b170cd33820ca2e",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Statement template only. The exponent and noncancellation hypotheses concern diagonal powers. No implication to sharp four-term abc is used."
+        },
+        {
+          "path": "arithmetic/sources/alpoge-statements/VojtaConjecture.lean",
+          "sha256": "85338fc1fa5666d25dfffaa21159c13a87d9a3db852a3f4a45e1ea6f7d69fcfd",
+          "role": "reference",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Statement template only. The geometric specialization for the blowup remains unverified. No implication to the two-factor signed estimate is used."
         }
       ]
     },

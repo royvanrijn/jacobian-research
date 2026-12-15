@@ -705,6 +705,26 @@ without the condition on \(J\).
   saves on a pool with disjoint prime support and \(L\) comparable
   to \(H\). Here the extra step is the elementary two-prime count.
 
+Two other published statements require care in this comparison.
+[FourTermEquation](sources/alpoge-statements/FourTermEquation.lean)
+bounds the height of solutions of \(\sum_{i=1}^4 c_i x_i^N=0\) with
+\(N\ge7,\ N\ne8\), all coefficients nonzero and no cancelling pair.
+The bound charges the coefficient heights and their bad primes.
+Taking the four telescope entries as coefficients and \(x_i=1\)
+leaves a zero point height. This gives no sharp radical bound
+\(\mathrm S_2\) for general primitive entries.
+
+The bounded-degree clause of
+[VojtaBothDegrees](sources/alpoge-statements/VojtaConjecture.lean)
+contains a truncated counting function. Using it for the
+[diagonal blowup](ABC_RADICAL_COUNTING_BY_DIAGONAL_REPULSION.md#a-blowup-of-the-marked-product)
+would require identifying the variety, canonical and boundary divisors,
+big divisor, local Weil functions and proper exceptional set in that
+formulation. This specialization is unverified. The existing geometric
+argument cites its own truncated Vojta input. Neither comparison gives
+the signed estimate (33) or the sufficient test (38) in the two-factor
+reduction.
+
 These are written implications. The original Lean project
 [verifies its own pointwise statements](formal/square-full/README.md)
 with the joint radical input. It does not certify the extensions here.

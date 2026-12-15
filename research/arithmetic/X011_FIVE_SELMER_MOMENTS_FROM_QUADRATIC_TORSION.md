@@ -1,11 +1,11 @@
 # Full five-Selmer moments in the negative twist family of X_0(11)
 
-Frey's class-group comparison transfers the quadratic fifth-torsion fourth
-moment to the second moment of full five-Selmer groups. The transfer is
-classical; the improved exponent comes from the retained
-[higher odd torsion moment theorem](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md#signed-tails-and-moments).
-All claims here have internal written-proof status. They inherit that
-input's assurance limits and make no claim of independent review or priority.
+Frey's comparison gives a pointwise subpower bound and near-linear
+upper bounds for all fixed positive moments using the imported class-group
+torsion theorem. Independently, the
+[higher odd torsion moment theorem](ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md#signed-tails-and-moments)
+gives the second moment with exponent \(53/26\). Both transfers are
+internal written deductions with the assurance limits of their inputs.
 
 ## The curve and the exact twist conditions
 
@@ -66,6 +66,32 @@ The same exponents hold if it is replaced by \(|D|\).
 The family has size \(\asymp X\): the upper bound is immediate and the
 lower bound follows, for example, from squarefree integers in the reduced
 class \(d\equiv-1\pmod{220}\), by the elementary squarefree sieve.
+
+## Pointwise torsion and all positive moments
+
+**Corollary (Pointwise full five-Selmer bound).** For every \(\eta>0\),
+uniformly on the family (1),
+\[
+                         S(d)\ll_\eta |d|^\eta.
+\]
+Use the [pointwise torsion input](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+only for imaginary quadratic fields and order five. With exponent
+\(\eta/2\), Frey's upper bound in (2) gives
+\(S(d)\le h_5(d)^2\ll_\eta |D|^\eta\le (4|d|)^\eta O_\eta(1)\).
+This needs neither the lower comparison nor a distribution hypothesis
+on the twists.
+
+**Corollary (All fixed positive five-Selmer moments).** For fixed real
+\(s>0\), every \(\varepsilon>0\) and \(X\ge2\),
+\[
+ \sum_{\substack{d\in\mathcal D_{11}\\ |d|\le X}} S(d)^s
+                 \ll_{s,\varepsilon} X^{1+\varepsilon}.
+\]
+Take \(\eta=\varepsilon/s\) and sum over at most \(X\) radicands.
+In particular \(s=2\) is included. This gives no leading constant
+or uniformity in \(s\). The pointwise torsion theorem is imported
+from the class-group component of project 11. The following moment
+and occupancy arguments work independently of that component.
 
 ## Transferred moments
 
@@ -137,8 +163,8 @@ uniform residual occupancy estimate (PO7) holds throughout the band (PO8) in
 \]
 Indeed the conditional fourth-moment bound (PO9), together with
 \(S(d)^2\le h_5(d)^4\) from (2), gives the same nonnegative-sum
-restriction used to prove (3). The occupancy estimate remains open;
-(3) is the current unconditional second-moment bound.
+restriction used to prove (3). The occupancy estimate remains open.
+The pointwise argument above bypasses it.
 
 **Corollary (Conditional Selmer and Sha tails).** Under the same occupancy
 hypothesis, each count in (5), including its \(\Sha[5]\) version, is
@@ -151,7 +177,7 @@ The dimension version has \(Y^{-2}=5^{-2t}\). The proof of (5)--(6)
 applies to (7) unchanged: use Markov's inequality and the same Kummer
 quotient. For fixed \(\eta>0\), taking \(\varepsilon=\eta\) gives
 \(O_\eta(X^{1-\eta})\) above size \(X^{15/29+\eta}\).
-The unconditional threshold recorded above remains \(27/52\).
+The threshold from (5) alone is \(27/52\).
 
 ## Comparison with the same family and quantity
 

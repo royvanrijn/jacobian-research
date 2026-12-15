@@ -42,7 +42,33 @@ supplies \(\beta=1/4\). Markov's inequality yields
        \ll_\varepsilon Q^{1+\varepsilon}T^{-2\gamma}
        \qquad (Q\ge2,\ T\ge1).
 \]
-The pointwise Brumer–Silverman conjecture remains open.
+These moment arguments alone leave the pointwise question open.
+
+## Pointwise bound at a fixed conductor
+
+**Corollary (Pointwise Brumer–Silverman bound).** For each
+\(\varepsilon>0\) and all integers \(q\ge1\),
+\[
+                         E(q)\ll_\varepsilon q^\varepsilon.
+\]
+Use the [pointwise torsion input](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+at degree two and order three, for both signs. Put
+\[
+ H_3(Y)=\max_{\substack{[K:\mathbb Q]=2\\|\operatorname{disc}K|\le Y}}
+                  |\operatorname{Cl}(K)[3]|.
+\]
+For \(Y\ge3\) the input gives \(H_3(Y)\ll_\eta Y^\eta\) for each
+\(\eta>0\), uniformly in the field. The Brumer–Silverman estimate in
+[Pierce–Turnage-Butterbaugh–Wood, §6.1, (6.1)](sources/pierce-turnage-butterbaugh-wood-1902.02008v3.pdf#page=15)
+now gives
+\[
+ E(q)\ll_\eta q^\eta H_3(1728q)\ll_\eta q^{2\eta}.
+\]
+Take \(\eta=\varepsilon/2\). This classical implication uses the
+class-group component of project 11 independently of the moment
+estimates above. It concerns a single conductor. The more precise
+rate for all curves with good reduction outside a prescribed set
+of primes is a separate question.
 
 ## Internal checks on the prime-path input
 

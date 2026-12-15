@@ -277,6 +277,19 @@ The remaining error is at most
 \(O(\ell^{10})\) separate conjugacy classes. All exponents of \(X\)
 are strictly below one. \(\square\)
 
+The [Dedekind ERH import](CM_NEWTON_MOVING_SQUARECLASS_SIEVES.md#arithmetic-inputs-and-their-scope)
+supplies this hypothesis for each \(L=K(B[\ell])\). There is also
+a direct conditional specialization of
+[ExtendedRiemannHypothesis.Statement](../../arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean).
+Assume its assertion for these fields. The entire \(Z_L(s)\) agrees
+with \((s-1)\zeta_L(s)\) for \(\Re s>1\), hence throughout the open
+critical strip by uniqueness of analytic continuation. There \(s-1\)
+is nonzero, so every zeta zero is a zero of \(Z_L\) with positive
+real part and therefore lies on \(\Re s=1/2\). This supplies exactly
+the zero condition used above. Both routes use the number-field
+extension in Malik–Prabhu, Remark 2. The linked Lean file records the
+statement only.
+
 These restrictions control specific moving profiles, including profiles
 with full Weil-size cofactor. They leave the density of the full
 one-failure locus unresolved.

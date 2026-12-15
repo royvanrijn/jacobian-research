@@ -493,8 +493,12 @@ correlated divisor records.
  \sum_{\substack{0<d\le X\\ d\text{ squarefree},\ \iota d\ne1}}
        h_5(\iota d)^4\ll_\varepsilon X^{59/29+\varepsilon}.      \tag{PO9}
 \]
-This implication does not assert (PO7) or improve the current
-unconditional exponent \(53/26\).
+The prime-path estimate without (PO7) has exponent \(53/26\).
+Separately, the [pointwise torsion input](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+at degree two, order five and exponent \(\varepsilon/4\) gives
+\(O_\varepsilon(X^{1+\varepsilon})\) in (PO9) by summing over at
+most \(X\) fields of absolute discriminant at most \(4X\).
+The residual occupancy question (PO7) remains open.
 
 Combine (PO5) and (PO7), divide by the path lower bound (4), and
 substitute \(Z=X^{1/2+4\eta}/H,V=Z^5/\sqrt X\). In (PO8) this gives
