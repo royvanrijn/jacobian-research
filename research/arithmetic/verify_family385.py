@@ -2,6 +2,7 @@
 """Exact finite checks for the Family 385 deductions, using only Python integers."""
 
 from fractions import Fraction as Q
+from itertools import combinations
 from math import gcd, isqrt
 
 
@@ -115,75 +116,127 @@ def check_center():
     print("progression comparisons: N < 254*10^37, s <= 3080844")
 
 
-def check_lattice_examples():
-    """Exercise all three (delta,rho) cases and a nontrivial cube in the basis 1, theta."""
-    from itertools import combinations, product
-    from functools import reduce
+def lattice_centers(s, height):
+    """Odd powerful centers with a powerful upper odd part at fixed squarefree s."""
+    d = 1 if s % 4 == 1 else 2
+    b, c = d - 1, (s + d - 1) // d**2  # theta^2 = b theta - c
+    ring = [(1, 0), (0, 1)]
 
-    # N, s, h, delta, rho, D, E, a, simple prime in lower test
-    for n, s, h, d, rho, D, E, a, p in (
-        (49, 1, 7, 1, 2, 5, 1, 1, 3),
-        (675, 3, 15, 2, 1, 13, 1, 1, 337),
-        (12167, 23, 23, 2, 2, 39, 1, 2, 7),
-        (1431125, 5, 535, 1, 2, 3, 43, 1, 357781),
-    ):
-        b, c = d - 1, (s + d - 1) // d**2  # theta^2 = b theta - c
+    def mul(z, w):
+        i, j = z
+        k, l = w
+        return i*k - c*j*l, i*l + j*k + b*j*l
 
-        def mul(x, y):
-            i, j = x
-            k, l = y
-            return i*k - c*j*l, i*l + j*k + b*j*l
+    def norm(z):
+        i, j = z
+        return i*i + b*i*j + c*j*j
 
-        def conjugate(x):
-            return x[0] + b*x[1], -x[1]
+    def bar(gens):
+        return [(i + b*j, -j) for i, j in gens]
 
-        def norm(x):
-            return mul(x, conjugate(x))[0]
+    def times(left, right):
+        return list({mul(z, w) for z in left for w in right})
 
-        def divide(x, k):
-            require(all(t % k == 0 for t in x), "nonintegral coordinates")
-            return x[0] // k, x[1] // k
+    def index(gens):
+        return gcd(*(i*l - j*k for (i, j), (k, l) in combinations(gens, 2)))
 
-        def index(gens):
-            return gcd(*(i*l - j*k for (i, j), (k, l) in combinations(gens, 2)))
+    def admissible(gens, size):
+        if index(times(gens, ring)) != size or index(gens) != size:
+            return False
+        pair = times(gens, bar(gens))
+        return index(pair) == size**2 and all(i % size == j % size == 0 for i, j in pair)
 
-        def ideal_product(*ideals):
-            return sorted({reduce(mul, terms) for terms in product(*ideals)})
+    def points(gens, scale, bound):
+        """Use a triangular basis (step,0),(u,v) to enumerate normalized norm <= bound."""
+        require(index(gens) == scale, "lattice index")
+        u = v = 0
+        for x, y in gens:
+            if y == 0:
+                continue
+            w = gcd(v, y)
+            if v == 0:
+                u = x if y > 0 else -x
+            else:
+                # k*y + ((w-k*y)/v)*v = w. The lattice contains (scale,0).
+                k = pow(y // w, -1, v // w)
+                u = (k*x + u*((w - k*y) // v)) % scale
+            v = w
+        step = scale // v
+        require(step*v == scale == index([*gens, (step, 0), (u, v)]), "basis")
+        # d^2 Nm(x+y theta) = (d*x+b*y)^2 + s*y^2.
+        budget = d*d*scale*bound
+        rows = isqrt(budget // s) // v
+        for j in range(-rows, rows + 1):
+            y = j*v
+            radius = isqrt(budget - s*y*y)
+            low = -((radius + b*y) // d)
+            high = (radius - b*y) // d
+            for x in range(low + (j*u - low) % step, high + 1, step):
+                if x or y:
+                    q, r = divmod(norm((x, y)), scale)
+                    require(r == 0 and 1 <= q <= bound, "normalized norm")
+                    yield (x, y), q
 
-        alpha = ((1 - b*h) // d, h)
-        m = norm(alpha)
-        require(n == s*h*h and h % s == 0 and n % 2, "center")
-        require(d*d*m == n+1 and m == rho*D**2*E**3, "upper test")
-        ring = [(1, 0), (0, 1)]
-        R = ideal_product(ring, [(rho, 0), alpha])
-        w = D*E
-        L = ideal_product(ring, [(D, 0), alpha], [(E, 0), alpha])
-        require(index(R) == rho and index(L) == w, "ideal index")
-        # d^2 Nm(i+j theta) = (d*i+b*j)^2 + s*j^2.
-        bound = isqrt(d*d*w*a)
-        z = min((x for x in product(range(-bound, bound+1), repeat=2)
-                 if x != (0, 0) and index([*L, x]) == w), key=norm)
-        require(norm(z) == w*a and 3*d*d*a*a <= 4*s, "shortest vector")
-        J = [divide(mul(z, conjugate(x)), w) for x in L]
-        U = ideal_product(list(map(conjugate, R)), J, J, J)
-        bar_J = list(map(conjugate, J))
-        V = ideal_product(R, bar_J, bar_J)
-        u = divide(mul(mul(z, mul(z, z)), conjugate(alpha)), m // rho)
-        v = divide(mul(conjugate(mul(z, z)), alpha), w**2)
-        require(index(J) == a, "auxiliary ideal")
-        for lattice, vector, size in ((U, u, rho*a**3), (V, v, rho*a**2)):
-            require(index(lattice) == index([*lattice, vector]) == size, "membership")
-        gamma = divide(mul(mul(u, u), mul(v, mul(v, v))), rho**2*a**6)
-        require(gamma == alpha and norm(u) == rho*a**3*D and norm(v) == rho*a*a*E,
-                "reconstruction")
-        lower = (n - 1) // d
-        require(all(p % q for q in range(2, isqrt(p) + 1))
-                and lower % p == 0 and lower % (p*p) != 0, "lower test")
-    print("lattice examples: 49, 675, 12167, 1431125 reconstructed, all fail the lower test")
+    for R in [ring, [(2, 0), (0, 1)], [(2, 0), (1, 1)], [(1, 0), (0, 2)]]:
+        rho = index(R)
+        if not admissible(R, rho):
+            continue
+        limit = (height + 1) // (rho*d*d)
+        for a in range(1, isqrt(4*s // (3*d*d)) + 1):
+            for x in range(-a, a + 1):
+                J = [(a, 0), (x, 1)]
+                if abs(2*x + b) > a or not admissible(J, a):
+                    continue
+                square = times(J, J)
+                U = times(bar(R), times(square, J))
+                V = times(R, bar(square))
+                den = rho**2 * a**6
+                us = sorted((q, mul(u, u)) for u, q in points(U, rho*a**3, isqrt(limit)))
+                for v, r in points(V, rho*a*a, cube_root(limit)):
+                    cube = mul(v, mul(v, v))
+                    for q, u2 in us:
+                        if q*q*r**3 > limit:
+                            break
+                        i, j = mul(u2, cube)
+                        require(i % den == j % den == 0, "nonintegral reconstruction")
+                        if d*i + b*j != den:
+                            continue
+                        h = j // den
+                        n = s*h*h
+                        if not h % 2 or h % s or n <= 1:
+                            continue
+                        require(n + 1 == d*d*rho*q*q*r**3 and n <= height, "norm identity")
+                        if (rho == 2) == (((n + 1) // d**2) % 4 == 2):
+                            yield n
+
+
+def cube_root(n):
+    lo, hi = 0, 1 << ((n.bit_length() + 2) // 3)
+    while hi - lo > 1:
+        mid = (hi + lo) // 2
+        if mid**3 <= n:
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
+def check_lattices():
+    height = 2_000_000
+    powerful = {a*a*b**3 for b in range(1, cube_root(height + 1) + 1)
+                for a in range(1, isqrt((height + 1) // b**3) + 1)}
+    direct = {n for n in powerful if 1 < n <= height and n % 2
+              and (n + 1) // (2 if n % 4 == 1 else 1) in powerful}
+    found = {n for s in range(1, cube_root(height) + 1, 2)
+             if all(s % (k*k) for k in range(2, isqrt(s) + 1))
+             for n in lattice_centers(s, height)}
+    require(found == direct == {49, 675, 1681, 12167, 57121, 1431125, 1940449}, "upper test")
+    require(all((n - 1) // (2 if n % 4 == 3 else 1) not in powerful for n in found), "lower test")
+    print(f"odd N <= {height}: direct and lattice upper tests agree on {sorted(found)}, 0 pass both")
 
 
 if __name__ == "__main__":
     check_summand()
     check_center()
     check_sums()
-    check_lattice_examples()
+    check_lattices()

@@ -87726,7 +87726,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written proof adapting the construction in §16.1 at 2. Four examples tested. No exhaustive enumeration in the conditional range.
+**Verification limits:** Written proof adapting the construction in §16.1 at 2. Forward lattice enumeration through N=2000000 matched the direct list of seven upper pairs, all failing the lower test. No exhaustive enumeration in the conditional range.
 
 ### ARITH-ERDOS939-ABC-HEIGHT
 

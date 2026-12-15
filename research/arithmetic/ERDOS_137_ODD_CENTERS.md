@@ -218,8 +218,31 @@ The step-two tables test \(N+2\) and cannot supply this list.
 Run `python3 research/arithmetic/verify_family385.py` at the repository root.
 The exact rational log bounds described in the [#939 note](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#the-sharper-summand-estimate)
 and integer square roots at scale \(10^{16}\) certify both numerical
-cutoffs, using lower bounds on \(\chi,A_0\). For the four examples the
-checker constructs \(R,L,J,U,V\) in
-the integral basis, verifies membership by the gcd of the two-row minors
-and reconstructs \(\alpha\). It checks the auxiliary indices \(a=1,1,2,1\), respectively. These examples test the formulas.
-They provide no exhaustive coverage of the lattice ranges.
+cutoffs, using lower bounds on \(\chi,A_0\).
+
+For a small forward test the checker uses \(H=2{,}000{,}000\). It tries
+all positive odd squarefree \(s\) with \(s^3\le H\) and constructs the
+lattices without using known centers. For a generating list, the gcd
+of its two-row minors gives the lattice index by integer elimination.
+Closure under \(\theta\) is equivalent to unchanged index on multiplying
+by \(O\). For the vector loops the checker uses a triangular basis
+\((l,0),(u,v)\) in coordinates on \(1,\theta\). The gcd \(v>0\) of
+the second coordinates and a Bézout combination give the second vector.
+The index divided by \(v\) gives \(l\). For each row \(y=jv\) we need
+only \(x\equiv ju\bmod l\) in the interval given by
+\[
+ \delta^2\operatorname{Nm}(x+y\theta)
+ =(\delta x+(\delta-1)y)^2+sy^2.
+\]
+The two normalized norm limits are the square and cube roots of
+\((H+1)/(\rho\delta^2)\), respectively. The checker imposes the joint
+product bound before reconstruction. This direct loop is for small tests.
+
+Independently the checker generates every \(a^2b^3\le H+1\) and applies
+the table. Both methods return exactly
+\[
+ 49,\ 675,\ 1681,\ 12167,\ 57121,\ 1431125,\ 1940449
+\]
+for the center and upper tests. All seven fail the lower test.
+This comparison checks the new search on a range already covered
+by the all-width exclusion. It does not extend that exclusion.

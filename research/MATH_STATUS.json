@@ -122974,7 +122974,7 @@
           "scope": "Assuming the unrelaxed four-fiber estimate, every primitive 4-full sum a+b=c has max(a,b)<8*10^21.",
           "canonical_source": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
           "checker": "arithmetic/verify_family385.py",
-          "artifact_hash": "sha256:e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "artifact_hash": "sha256:efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "evidence": [
             "arithmetic/sources/openai-beal-Rational-d8a83e95.lean",
             "arithmetic/sources/openai-beal-FiberNumbers-d8a83e95.lean",
@@ -122990,7 +122990,7 @@
           "sources": [
             {
               "path": "arithmetic/verify_family385.py",
-              "sha256": "e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+              "sha256": "efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
               "locator": "check_summand and log_bounds"
             }
           ]
@@ -123002,7 +123002,7 @@
           "scope": "There is no primitive positive 4-full sum a+b=c under any one of the order-three height bound, the public c4 height bound or the unrelaxed four-fiber inequality. Corollary 7.3 also states the exclusion directly.",
           "canonical_source": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
           "checker": "arithmetic/verify_family385.py",
-          "artifact_hash": "sha256:e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "artifact_hash": "sha256:efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "evidence": [
             "arithmetic/sources/openai-beal-2026-12-14.pdf",
             "arithmetic/sources/openai-beal-Rational-d8a83e95.lean",
@@ -123056,7 +123056,7 @@
           "scope": "Assuming Theorem 1.2(ii) of the progression manuscript and writing chi=5/3-sqrt(5/2), a powerful block of k>=3 consecutive positive integers ends at M<k-2+(1173*2^45*k^3)^(1/chi). At k=3 its center satisfies N<2345^(1/chi)<2.54*10^39.",
           "canonical_source": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "checker": "arithmetic/verify_family385.py",
-          "artifact_hash": "sha256:e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "artifact_hash": "sha256:efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "evidence": [
             "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
             "arithmetic/verify_family385.py",
@@ -123088,7 +123088,7 @@
           "sources": [
             {
               "path": "arithmetic/verify_family385.py",
-              "sha256": "e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+              "sha256": "efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
               "locator": "check_center and log_bounds"
             }
           ]
@@ -123100,7 +123100,7 @@
           "scope": "For odd N>=3 with N^3-N powerful, write N=r^2 s^3 with squarefree s. Assuming the weighted progression bound, s<=3080844 and N s^3.09<exp(15.625/A_0), A_0=2-19/(6 sqrt(3)).",
           "canonical_source": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "checker": "arithmetic/verify_family385.py",
-          "artifact_hash": "sha256:e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "artifact_hash": "sha256:efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "evidence": [
             "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
             "arithmetic/verify_family385.py"
@@ -123124,7 +123124,7 @@
           "sources": [
             {
               "path": "arithmetic/verify_family385.py",
-              "sha256": "e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+              "sha256": "efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
               "locator": "check_center and log_bounds"
             }
           ]
@@ -123136,7 +123136,7 @@
           "scope": "At any given finite upper bound H and odd squarefree s, the two-lattice enumeration recovers exactly the odd powerful centers 1<N<=H with parameter s and powerful odd part of N+1. Testing the lower neighbor as specified is necessary and sufficient for N^3-N to be powerful.",
           "canonical_source": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "checker": "arithmetic/verify_family385.py",
-          "artifact_hash": "sha256:e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "artifact_hash": "sha256:efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "evidence": [
             "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
             "arithmetic/verify_family385.py"
@@ -123146,7 +123146,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written proof adapting the construction in §16.1 at 2. Four examples tested. No exhaustive enumeration in the conditional range.",
+          "verification_note": "Written proof adapting the construction in §16.1 at 2. Forward lattice enumeration through N=2000000 matched the direct list of seven upper pairs, all failing the lower test. No exhaustive enumeration in the conditional range.",
           "dependency_coverage": "partial"
         },
         {
@@ -341423,7 +341423,7 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
             "locator": "What the progression estimates give, Theorem 1.1"
           }
         ],
@@ -410275,7 +410275,7 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
             "locator": "What the progression estimates give and Two lattices for the upper test"
           }
         ],
@@ -439584,7 +439584,7 @@
           },
           {
             "path": "arithmetic/verify_family385.py",
-            "sha256": "e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+            "sha256": "efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
             "locator": "prime_products, power_products, sums and check_sums"
           }
         ],
@@ -439777,7 +439777,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
             "locator": "Two lattices for the upper test, The enumeration and Why every eligible center occurs"
           }
         ],
@@ -687953,7 +687953,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
           "locator": "What the progression estimates give, individual terms and even centers"
         }
       },
@@ -687968,7 +687968,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
           "locator": "What the progression estimates give and Arbitrary widths"
         }
       },
@@ -687982,7 +687982,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
           "locator": "The weighted restriction"
         }
       },
@@ -687996,7 +687996,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
           "locator": "Odd center table, Two lattices for the upper test and the reconstruction in both directions"
         }
       }
@@ -1101578,7 +1101578,7 @@
         },
         {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "eb00e351e8ed7fffe04f58932bfe9d1146d3996c2c1103a61929f7f2c3383b13",
+          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
           "role": "proof",
           "explanation": "Progression hypotheses, odd-center lattice proof and all-width height deduction.",
           "claims": [
@@ -1101613,9 +1101613,9 @@
         },
         {
           "path": "arithmetic/verify_family385.py",
-          "sha256": "e0989bd8c25f85a7beba6653710162d5cf0d67d8ca5b6e88b0db39551f4b1da7",
+          "sha256": "efa40f1821015910c718122c4fd9b256df31de6a9aa1e4ec9debefdfa1ad5c2e",
           "role": "evidence",
-          "explanation": "Strict 2^42 enumeration, rational bounds and four reconstructions in quadratic rings.",
+          "explanation": "Strict 2^42 enumeration, rational bounds and a two-lattice search compared with direct enumeration through N=2000000.",
           "claims": [
             "SRC-ERDOS939-HEIGHT-42-SCAN",
             "ARITH-ERDOS939-LOG-SUMMAND-BOUND",
