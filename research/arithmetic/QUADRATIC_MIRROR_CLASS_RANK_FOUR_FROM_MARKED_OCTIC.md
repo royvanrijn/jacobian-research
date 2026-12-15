@@ -25,6 +25,11 @@ least three. Corollary MO2a below isolates this consequence
 and its comparison with Kulkarni–Levin's Theorem 1.5.
 Its proof and historical priority still require specialist review.
 
+The [joint radical argument](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#the-two-marked-octic-counts)
+removes both logarithms in MO2a and MO4, including the
+[conductor and tower counts](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#other-discriminant-and-tower-counts).
+The arguments here retain the Stewart–Top estimates.
+
 The subsequent [torsion calculation](MARKED_CUBIC_BASE_CHANGE_RATIONAL_THREE_TORSION.md)
 exhausts the rational cubic directions on this cover.
 The [scale classification](MARKED_OCTIC_BETA_CUBIC_SCALE_CLASSIFICATION.md)

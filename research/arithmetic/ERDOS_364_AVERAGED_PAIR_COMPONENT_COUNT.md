@@ -8,6 +8,8 @@ C(X)\ll_\varepsilon X^{\vartheta+\varepsilon},\qquad \vartheta=\frac6{25}-10^{-7
 
 The degree-ten components are counted by averaging over pair intervals. A large leading form gives a direct gain in the affine curve count. When both of two leading forms are small, a boundary point determines a short list of reduced lattice directions, which bounds the number of such intervals. A varying rectangle in the contact determinant keeps the few poorly balanced pair windows within this budget. The argument counts all pair points on the selected components, so it applies in particular to those that extend to fundamental triples.
 
+A [separate pointwise estimate](#scope-of-the-elliptic-estimate) gives a subpower bound on every smooth bidegree-two pair component using class-group torsion and a uniform cubic count.
+
 ## Pair selection and the contact width
 
 Use the notation and [stability estimate for the old pairwise bound](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md#the-only-maximizer-of-the-pairwise-bound). Work where the old envelope is greater than \(\vartheta\). The tolerance \(77/320-\vartheta=1/1600+10^{-7}\) is less than \(1/1500\). All three pair sums are within \(\kappa=(8/9)\sqrt{1/1600+10^{-7}}\) of \(1/3\), since the middle sum lies between the two adjacent sums in sorted order. Put the three exponents in increasing order, write \(s_* = 103/305\), and select whichever adjacent pair in this ordering has sum \(s\) farther from \(s_*\). The shifts in the original integers are still 1 or 2. If \(\Delta\) is the difference of the selected kernel exponents and \(\tau=s_*-s\), then \(\Delta\le 2|\tau|\): the difference of the two adjacent sums is the span of the three exponents. The bounds \(|\tau|\le\kappa+4/915<1/35\) and \(\Delta\le2\kappa<1/20\) have fixed slack.
@@ -101,8 +103,152 @@ In the kernel block \(S/S'\ll X^\Delta\), and in the square-part block \(S/S'\ll
 
 In the uncapped case the minimum of the quadratic part after the \(39/6100\) term is \(-18/3299\). In the capped case use \(|\tau|\le1/35\). The resulting upper exponent is less than \(0.239743504<\vartheta\) in both cases. This completes the degree-ten count. Curves with both bidegrees at least two other than \((2,2)\) have lifted degree at least 12 and summed exponent at most \(m+(1-5m/2)/12<0.231284162<\vartheta\) by the ordinary affine bound. A \(\mathbb Q\)-irreducible but geometrically reducible curve contributes only boundedly many rational intersections with its conjugate components. The fixed-ratio and bidegree-one cases are covered by the fixed-shift component estimates, and the exterior boxes by the old pairwise estimates. Summing the dyadic boxes yields the stated bound.
 
+## Uniform rational points on a smooth plane cubic
+
+For every \(\epsilon>0\), **every** smooth plane cubic \(C/\mathbb Q\)
+and \(T\ge3\),
+\[
+             \#\{P\in C(\mathbb Q):H(P)\le T\}\ll_\epsilon T^\epsilon,
+             \qquad H([x:y:z])=\max(|x|,|y|,|z|)
+\]
+in primitive integral coordinates. The constant is independent of the
+equation. This argument uses the [bounded-degree torsion input](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+at order two. It is separate from the averaged argument above.
+
+**A small model when there are many points.** With at most nine points
+there is nothing to prove. Otherwise evaluate the ten cubic monomials
+at ten distinct points in the box. The matrix has rank nine since any
+independent second cubic would give more than nine intersections with
+the smooth, hence geometrically integral, cubic by Bézout. The maximal
+minors of nine independent rows give an integral equation with
+coefficients \(O(T^{27})\). Choose one of the ten points and send
+\([0:0:1]\) to it by a linear substitution with this point as the last
+column and two coordinate vectors completing a basis. Coefficients
+remain \(T^{O(1)}\). The new equation has the form
+\[
+             L(X,Y) Z^2 + Q(X,Y)Z + R(X,Y)=0
+\]
+of degrees \(1,2,3\) in the indicated binary forms, with \(L\ne0\)
+by smoothness at the point. Projection to \([X:Y]\) is a degree-two
+map on the smooth curve, with function field given by a square root of
+\(\Delta=Q^2-4LR\). The source has genus one, so Riemann–Hurwitz
+gives four geometric branch points. These are precisely the odd
+multiplicity zeros of the binary quartic, which must therefore be
+squarefree. By testing five distinct bounded directions, arrange
+that infinity is not a root by a bounded linear substitution.
+
+**Uniform rank bound.** Write
+\(\Delta(x,1)=a\prod_{i=1}^4(x-\alpha_i)\) and let \(K\) be its
+splitting field. Then \([K:\mathbb Q]\le24\) and
+\(|D_K|\le T^{O(1)}\). Indeed the \(a\alpha_i\) are integral, with
+all conjugates polynomially bounded by the root bound. A linear
+combination of them with coefficients \(1,j,j^2,j^3\) generates \(K\)
+for some bounded integer \(j\), since each pair of distinct embeddings
+excludes at most three choices. Its polynomial discriminant bounds the
+field discriminant by the index formula.
+
+Over \(K\) take the branch point at \(\alpha_4\) for the origin.
+With \(w^2=\Delta(x,1)\), put \(u=1/(x-\alpha_4)\) and \(v=u^2w\).
+Then
+\[
+ v^2=a\prod_{i=1}^3(1+(\alpha_4-\alpha_i)u).
+\]
+Writing \(c\) for the leading coefficient on the right, scale
+\((u,v)\mapsto(cu,cv)\) to obtain the monic model
+\(E:y^2=\prod_{i=1}^3(x-e_i)\) of the Jacobian over \(K\).
+Let \(S\) consist of the primes of \(K\) over
+\(2a\operatorname{disc}(\Delta(x,1))\).
+Away from \(S\) the roots \(\alpha_i\) are integral with unit
+differences, so \(c\) is a unit and the \(e_i\) are integral with
+unit differences. For \(P=(x,y)\in E(K)\), every nonzero \(x-e_i\)
+has even valuation there. At a pole all three valuations coincide
+and their sum is even. At an integral \(x\) at most one is positive,
+and at a branch point the other differences are units.
+
+Here is the descent in detail. The homomorphism
+\[
+ E(K)/2E(K)\longrightarrow
+      \operatorname{Hom}_{\rm cont}(\operatorname{Gal}(\overline K/K),E[2]),
+ \qquad P\longmapsto(\sigma\mapsto\sigma A-A),\quad 2A=P
+\]
+is injective since all of \(E[2]\) is rational over \(K\), and a
+fixed half belongs to \(E(K)\). The origin has the trivial image.
+For a finite point choose \(r_i^2=x-e_i\) with \(\prod r_i=-y\).
+Writing \(s=\sum r_i\), \(t=\sum_{i<j}r_ir_j\), a half is
+\((x+t,-y-st)\). Indeed the line of ordinate \(-y-sz\) at abscissa
+\(x+z\) cuts out \(z(z-t)^2=0\) by expansion, including the flex
+case. Thus both quadratic characters of the image factor through
+the extension obtained by adjoining these square roots. The corresponding
+squareclasses lie in the span of the nonzero \(x-e_i\), since the
+sign characters on the roots generate the dual of the Galois group.
+
+Let \(V\) be the group of squareclasses in \(K^\times\) having even
+valuations outside \(S\). Recording parity on \(S\) gives
+\[
+                 |V|\le 2^{|S|+[K:\mathbb Q]}
+                            |\mathrm{Cl}(K)[2]|.
+\]
+Indeed in the kernel of parity the principal ideal is a square
+\(\mathfrak a^2\), giving the class of \(\mathfrak a\) in two-torsion.
+The remaining kernel is units modulo squares. Its size is at most
+\(2^{[K:\mathbb Q]}\) since the logarithmic unit image is discrete
+in the norm hyperplane (bounded conjugates give finitely many
+algebraic integers), with finite cyclic kernel. A discrete subgroup
+of a real vector space is free of rank at most its dimension.
+
+The rational integer defining \(S\) is nonzero of size \(T^{O(1)}\).
+Thus \(2^{|S|}\ll_\eta T^\eta\) for every \(\eta>0\), by bounding
+\(2^{24\omega(n)}\ll_\delta |n|^\delta\) for each fixed \(\delta>0\).
+The torsion input gives the same estimate for \(|\mathrm{Cl}(K)[2]|\).
+By [Mordell–Weil over number fields](sources/milne-elliptic-curves-2006.pdf),
+Chapter IV, finite basis theorem, for \(r=\operatorname{rank}\operatorname{Jac}(C)(\mathbb Q)\)
+we obtain, with exponents chosen sufficiently small,
+\[
+              2^r\le 2^{\operatorname{rank}E(K)}
+                   \le |E(K)/2E(K)|\le |V|^2\ll_\eta T^\eta
+                    \qquad(\eta>0).
+\]
+
+**Choosing the descent parameter.** [Tran, Theorem 1](sources/tran-smooth-cubic-curves-1605.07856v2.pdf#page=2)
+(J. Number Theory 189, p. 139) bounds the count on a smooth integral
+plane cubic equation uniformly by
+\[
+                      \ll m^r(T^{2/(3m^2)}+m^2)\log T
+\]
+for every integer \(m\ge1\). Choose \(m\ge2\) fixed with
+\(2/(3m^2)<\epsilon/3\), then take \(\eta<\epsilon/(3\log_2 m)\)
+above. This bounds \(m^r\ll_\epsilon T^{\epsilon/3}\) and proves
+the claim after absorbing the logarithm. The order of choices matters.
+The bound with \((\log T)^{r/2}\) alone would need finer rank control.
+
 ## Scope of the elliptic estimate
 
-The proof closes the averaged counting target. A uniform degree-ten exponent \(162/1625\) on each surviving smooth \((2,2)\) component would also suffice at \(m\downarrow57/305\), since \(57/305+(65/122)(162/1625)=6/25\). That pointwise estimate is a separate open question, as is the joint-cell collision bound.
+On any smooth geometrically integral \((2,2)\) curve over \(\mathbb Q\)
+in \(\mathbb P^1\times\mathbb P^1\), the number of rational points
+with both coordinate heights at most \(H\ge 3\) is
+\(O_\epsilon(H^\epsilon)\), uniformly in the curve. If there is a
+point in the box, send it to \((\infty,\infty)\) by separate linear
+fractional transformations with integral entries \(O(H)\) (use a
+primitive row vanishing at each coordinate and a coordinate row).
+The new heights are \(O(H^2)\). Apart from at most four points on
+the two infinity fibres, the equation is affine of total degree at
+most three, as the \(x^2y^2\) coefficient vanishes. Its plane closure
+is integral and birational to the original curve of genus one by
+adjunction. It is therefore a smooth cubic, since a line, conic or
+singular integral cubic has geometric genus zero. Clearing the two
+denominators puts its points at projective height \(O(H^4)\). Apply
+the uniform cubic bound with a smaller epsilon.
 
-For example, the smooth pair curve \((x^2+2)y^2-28x+2=0\) contains \((x,y)=(2,3)\) with primitive shift-1 coordinates. The projection to \(x\) has four distinct simple branch points, the two zeros and two poles of \((28x-2)/(x^2+2)\) on \(\mathbb P^1\). Its affine boundary has no rational point: on \((x,y)=(t^2,t^3)\) it is cut by the Eisenstein polynomial \(t^{10}+2t^6-28t^2+2\), with no additional point at infinity. A birational map over \(\mathbb Q\) to a Weierstrass model has a rational pole above the origin, so cannot convert this entire affine chart regularly to the affine Weierstrass curve. This is a pair example. The averaged bound above keeps the boundary in the coefficient and lattice counts.
+For a fixed interval of the pair argument use the original block
+ratios \([d:e]\), \([u:v]\). The lattice changes are invertible on
+each projective line, preserving smoothness and bidegree. The positive
+coordinates have height \(O(X)\) since \(d^3u^2,e^3v^2\le X+1\).
+Each ratio pair determines the four positive integers uniquely:
+the two common divisors have cube and square, respectively, dividing
+\(h\in\{1,2\}\) and hence are one. Thus there are \(O_\epsilon(X^\epsilon)\)
+primitive points per smooth component even before imposing extension
+to a fundamental triple. This implies the requested
+\(O_\epsilon(X^\epsilon(1+B^{162/1625}))\) with
+\(B=\max(1,L_1^3T_1^2)\). Singular components and the joint-cell
+collision question are outside this argument. The averaged proof
+of the global estimate above uses neither the torsion input nor Tran.

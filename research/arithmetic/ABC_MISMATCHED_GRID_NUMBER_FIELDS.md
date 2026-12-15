@@ -417,7 +417,9 @@ For \(S=1\) ordinary \(abc\) already gives finiteness by choosing
 \(0<\varepsilon<1/41\). This does not decide existence of a
 primitive \(4\)-full triple in Erdős #939. The argument supplies
 no fixed deficit for the Euclidean signature \((2,3,6)\) or for
-three square-full entries.
+three square-full entries. For divisible valuations and reciprocal
+sum exactly one, [the separate estimate (EP9)](ABC_EUCLIDEAN_GRID_POINT_COUNTS.md#arbitrary-bounded-degree-and-the-remaining-euclidean-case)
+gives \(O_\epsilon(YX^\epsilon)\) through height \(X\).
 
 ## A counting corollary with all orders variable
 

@@ -358,39 +358,115 @@ class RetainedDependencyTests(unittest.TestCase):
         variable = "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS"
         uniformity = "EXT-LYW-UNIFORM-GENUS-FOUR-TWISTS"
         surface = "EXT-LYW-COLLISION-SURFACE-NONDENSITY"
+        radical = "EXT-ARITH-LEAN-JOINT-RADICAL"
+        locus = "ARITH-BINARY-FORM-SQUAREFULL-COLLISION-LOCUS"
+        multiplicity = "ARITH-FIXED-BINARY-FORM-UNIFORM-POWER-CLASSES"
+        upper = "ARITH-LYW-FIFTH-CLASS-UNRESTRICTED-HEIGHT-BOUND"
+        octic = "ARITH-MARKED-OCTIC-UNIFORM-TWIST-COUNTS"
+        conductors = "ARITH-MARKED-OCTIC-LOG-FREE-CONDUCTOR-COUNT"
+        ly_towers = "ARITH-LYW-ORIGINAL-SLICES-LOG-FREE-TOWERS"
+        mo_towers = "ARITH-MARKED-OCTIC-LOG-FREE-SPLIT-TOWERS"
         state = self.graph.evaluate(distinct_blockers=True)
-        for key in (ly9, ly10, ly11, ly12, box, gap):
+        for key in (ly9, ly10, ly11, ly12, box, gap, count, asymptotic, variable,
+                    locus, multiplicity, upper, octic, conductors, ly_towers, mo_towers):
             self.assertEqual(state[key]["state"], "proved", key)
         for key in (gap + "-FIFTH-EXPONENT",
                     "GAP-ARITH-LYW-DEGREE-THIRTY-REAL-CLASS-RANK-FIVE",
                     "GAP-ARITH-MARKED-OCTIC-REAL-AND-MIRROR-CLASS-RANK-FOUR"):
             self.assertEqual(state[key]["state"], "open", key)
-        for key in (count, asymptotic, variable):
+        state = self.graph.evaluate({radical: "open"}, distinct_blockers=True)
+        for key in (locus, multiplicity, ly_towers):
+            self.assertEqual(state[key]["state"], "open", key)
+        # Ordinary abc still bounds the height for the fifth function.
+        self.assertEqual(state[upper]["state"], "proved")
+        for key in (count, asymptotic, variable, octic, conductors, mo_towers):
             self.assertEqual(state[key]["state"], "conditional", key)
         u, bl = state[uniformity]["assumptions"], state[surface]["assumptions"]
         self.assertNotEqual(u, bl)
         self.assertEqual(state[asymptotic]["assumptions"], bl)
-        self.assertCountEqual([r["assumptions"] for r in state[count]["routes"]], [u, bl])
+        self.assertCountEqual([r["assumptions"] for r in state[count]["routes"]
+                               if r["state"] == "conditional"], [u, bl])
         for source in (ly2, "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"):
             state = self.graph.evaluate({source: "open"}, distinct_blockers=True)
             self.assertEqual(state[ly9]["state"], "open" if source == ly2 else "proved")
             for key in (ly10, ly11):
                 self.assertEqual(state[key]["state"], "open", key)
-            # Without Chebotarev, infinitude can still use the conditional box count.
+            # Without Chebotarev, infinitude can still use the joint radical route.
             for key in (variable, gap):
-                self.assertEqual(state[key]["state"], "open" if source == ly2 else "conditional")
+                self.assertEqual(state[key]["state"], "open" if source == ly2 else "proved")
             self.assertEqual(state[ly12]["state"], "proved")
         state = self.graph.evaluate({
             "ARITH-IMAGINARY-QUADRATIC-ABELIANIZATION-PRESERVING-TOWER-CUTS": "open",
         }, distinct_blockers=True)
-        for key in (ly11, box, variable):
+        for key in (ly11, box, variable, ly_towers, mo_towers):
             self.assertEqual(state[key]["state"], "open", key)
         self.assertEqual(state[gap]["state"], "proved")
-        state = self.graph.evaluate({uniformity: "open", surface: "open"})
-        for key in (count, asymptotic, variable):
-            self.assertEqual(state[key]["state"], "open", key)
-        for key in (ly10, ly11, box, gap):
+        hypotheses = {uniformity: "open", surface: "open", "EXT-ARITH-UNIFORM-MORDELL-Q": "open"}
+        state = self.graph.evaluate(hypotheses)
+        for key in (count, asymptotic, variable, octic, ly_towers, mo_towers):
             self.assertEqual(state[key]["state"], "proved", key)
+        # The surface argument only needs the locus, even without interpolation.
+        state = self.graph.evaluate({**hypotheses, multiplicity: "open"})
+        for key in (count, asymptotic, variable):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state[octic]["state"], "open")
+        state = self.graph.evaluate({**hypotheses, locus: "open"})
+        for key in (count, asymptotic, variable, octic, conductors, ly_towers, mo_towers):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (ly10, ly11, box, gap, upper):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+    def test_dihedral_lower_bounds_use_split_rays_independently_of_torsion(self):
+        odd = "ARITH-GENERALIZED-DIHEDRAL-ALL-ODD-KERNELS-"
+        twisted = "ARITH-TWISTED-DIHEDRAL-ALL-ODD-PRIMES-"
+        exact = "ARITH-TWISTED-DIHEDRAL-CUBIC-COMPOSITA-ORDER"
+        upper = (odd + "UPPER", twisted + "UPPER")
+        lower = (odd + "LOWER", twisted + "LOWER")
+        state = self.graph.evaluate()
+        for key in (*upper, *lower, exact):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertFalse(self.graph.nodes[key]["formal_verification"], key)
+        for source, blocked, surviving in (
+            ("ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION", upper, (*lower, exact)),
+            ("ARITH-SPLIT-RAY-ODD-ABELIAN-INVERSION-QUOTIENT", (*lower, exact), upper),
+            ("EXT-PAGANO-QUADRATIC-THREE-TORSION-LINEAR-SECOND-MOMENT",
+             (exact,), (*upper, *lower)),
+        ):
+            state = self.graph.evaluate({source: "open"})
+            for key in blocked:
+                self.assertEqual(state[key]["state"], "open", key)
+            for key in surviving:
+                self.assertEqual(state[key]["state"], "proved", key)
+
+    def test_smooth_cubics_and_euclidean_boundary_have_distinct_routes(self):
+        cubic = "ARITH-UNIFORM-SMOOTH-PLANE-CUBIC-POINTS"
+        two = "ARITH-UNIFORM-SMOOTH-BIDEGREE-TWO-POINTS"
+        lift = "GAP-ERDOS-364-POINTWISE-ELLIPTIC-LIFT"
+        fixed = "ARITH-ABC-FIXED-ABELIAN-POINTS-BOUNDED-DEGREE"
+        mixed = "ARITH-ABC-EUCLIDEAN-236-DEFECT-COUNT"
+        boundary = "ARITH-ABC-EUCLIDEAN-ALL-SIGNATURES-DEFECT-COUNT"
+        both = "ARITH-ABC-NONSPHERICAL-VARIABLE-ORDERS-DEFECT-COUNT"
+        strict = "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        averaged = "ERDOS-364-AVERAGED-DEGREE-TEN-PAIR-COUNT"
+        all_new = (cubic, two, lift, fixed, mixed, boundary, both)
+        state = self.graph.evaluate()
+        for key in (*all_new, strict):
+            self.assertEqual(state[key]["state"], "proved", key)
+        # The averaged estimate still depends on the separate lattice-tail input.
+        self.assertEqual(state[averaged]["state"], "open")
+        self.assertEqual(state["GAP-ERDOS-364-COUPLED-COLLISIONS"]["state"], "open")
+        for source, blocked, surviving in (
+            ("ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION", all_new, (strict,)),
+            ("EXT-ARITH-TRAN-PLANE-CUBIC-DESCENT", (cubic, two, lift),
+             (fixed, mixed, boundary, both)),
+            (fixed, (fixed,), (cubic, lift, mixed, boundary, both)),
+            (strict, (both,), (cubic, lift, mixed, boundary)),
+        ):
+            state = self.graph.evaluate({source: "open"})
+            for key in blocked:
+                self.assertEqual(state[key]["state"], "open", key)
+            for key in surviving:
+                self.assertEqual(state[key]["state"], "proved", key)
 
     def test_powerful_progressions_alternative_requires_both_lift_inputs(self):
         lemma = "ARITH-ERDOS937-INTEGRAL-VALUES"

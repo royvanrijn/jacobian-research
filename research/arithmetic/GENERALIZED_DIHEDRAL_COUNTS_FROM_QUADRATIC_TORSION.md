@@ -122,6 +122,92 @@ For the regular count the outer exponent is
 for every \(\eta>0\). This is the uniform step that permits variation
 in the relative conductor.
 
+## Both signs and arbitrary fixed odd abelian kernels
+
+For either prescribed sign of the quadratic resolvent and every
+fixed odd abelian \(A\) of order \(n>1\), one has
+\[
+ Y^{2/(n-1)}\ll_A N_A(Y)\ll_{A,\epsilon}Y^{2/(n-1)+\epsilon},
+ \qquad
+ Y^{1/n}\ll_A\widetilde N_A(Y)\ll_{A,\epsilon}Y^{1/n+\epsilon}.
+ \tag{4a}
+\]
+The lower bounds allow a fixed finite set of relative ramification
+primes, chosen in the proof. The upper bounds include every conductor.
+
+**Upper bounds.** If \(A\) has cyclic factors of orders \(n_j\) for
+\(1\le j\le s\), the elementary divisors of the class group give
+\[
+ W_A(K)=\prod_j|\mathrm{Cl}(K)[n_j]|
+       \le |\mathrm{Cl}(K)[n]|^s \ll_{A,\eta}|D_K|^\eta
+\]
+by the [pointwise torsion bound](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+at exponent \(\eta/s\). Thus (1) applies with \(\Theta=1\).
+The same exponents also agree with the separate Malle upper bound
+in [CountsFiveExponentials](sources/alpoge-statements/ClassGroupsAndFields.lean).
+A reflection has index \((n-1)/2\) in degree \(n\), and each nonidentity
+translation has index at least \(2n/3\). In the regular action the
+minimum index is \(n\). The moment argument keeps the finer bound
+(4) for a prescribed resolvent and support.
+
+**Split primes and the minus part of the ray group.** We extend the
+prime cyclic construction of [Klüners, Lemma 3.4 and Theorem 3.5](https://arxiv.org/pdf/math/0512260#page=7).
+Choose \(s+1\) different primes \(q\equiv1\bmod n\), avoiding any
+fixed finite set. They may also be required to split in any one
+fixed quadratic field, by [Chebotarev](sources/lenstra-chebotarev-density-notes.pdf)
+at the identity of the compositum with \(\mathbb Q(\zeta_n)\).
+Write \(b_0\) for their product. For **every** quadratic \(K\) split
+at these primes we construct a Galois extension of \(\mathbb Q\) over
+\(K\) with kernel \(A\), inversion action and relative conductor
+dividing \(b_0\mathcal O_K\).
+
+Work on the \(p\)-part for each \(p^a\Vert n\). Projection onto the
+minus part for quadratic conjugation \(\tau\) is the idempotent
+\((1-\tau)/2\), so preserves exactness. In the ray sequence
+[Stevenhagen, §2, (2.1)–(2.3)](https://pmb.centre-mersenne.org/item/10.5802/pmb.a-56.pdf)
+\[
+ \mathcal O_K^\times\longrightarrow
+ (\mathcal O_K/b_0\mathcal O_K)^\times\longrightarrow
+ \mathrm{Cl}_{b_0}(K)\longrightarrow\mathrm{Cl}(K)\longrightarrow 1
+\]
+each split prime supplies a pair of cyclic factors of order \(q-1\)
+exchanged by \(\tau\). Their minus part on the \(p\)-primary component
+is cyclic of order at least \(p^a\). Hence the minus residue group
+\(B\) has \(s+1\) such factors. The image \(C\) of units after projection
+is cyclic. Indeed imaginary units form a finite cyclic group and
+real quadratic units modulo signs are cyclic (their absolute logarithms
+are discrete since bounded logarithms bound both embeddings).
+The ray minus group \(R\) contains \(B/C\). The map
+\(p^{a-1}B\to p^{a-1}(B/C)\) has cyclic kernel, so its target needs
+at least \(s\) generators, by lifting generators and adjoining one
+for the kernel. Thus \(p^{a-1}R\) has \(p\)-torsion dimension at
+least \(s\), since for finite abelian \(p\)-groups this dimension
+equals the minimum number of generators and is monotone on subgroups.
+Consequently \(R\) has at least \(s\) cyclic factors of order
+\(\ge p^a\), and surjects onto the \(p\)-part of \(A\).
+
+Combining the quotients gives a conjugation-stable kernel in the ray
+group with inversion on \(A\). Artin reciprocity and equivariance give
+a normal field over \(\mathbb Q\). A lift of \(\tau\) squares to an
+element of \(A\) fixed by inversion, hence squares to one. This proves
+the asserted realization, also when the ordinary class group has
+nontrivial \(p\)-torsion.
+
+**Lower bounds.** There are \(\gg_{b_0}X\) signed squarefree
+radicands \(d\) of the chosen sign with \(1<|d|\le X\) and
+\(d\equiv1\bmod 4b_0\). Indeed Möbius inversion gives the positive
+main coefficient \((4b_0)^{-1}\prod_{p\nmid4b_0}(1-p^{-2})\)
+with error \(O(\sqrt X)\) by summing over square divisors up to \(X\).
+The quadratic fields are distinct and split at all the chosen primes.
+Relative ramification is confined to this fixed tame set, so its
+relative discriminant norm is at most \(b_0^{2n}\). By (2) we have
+\(|D_L|\ll_A |d|^n\) and \(|D_F|\ll_A |d|^{(n-1)/2}\) with a fixed
+choice of primes. The unique quadratic field is recovered from either
+normal closure. Taking \(X\) a sufficiently small multiple of the
+appropriate power of \(Y\) proves the lower half of (4a). This does
+not give a lower bound of this order with **unramified** relative
+extensions.
+
 ## Consequences at orders 75, 125, 625 and 3125
 
 The [stronger estimates below](#stronger-moments-from-paganos-inputs)

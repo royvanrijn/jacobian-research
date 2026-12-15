@@ -1,5 +1,9 @@
 # Four and five virtual directions on the Levin–Yan–Wiljanen curves
 
+The [joint radical argument](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#other-discriminant-and-tower-counts)
+removes the logarithms in LY3, LY5 and LY6. The proofs below retain
+the separate Stewart–Top bounds.
+
 The degree-ten genus-four curve in Levin–Yan–Wiljanen admits a fixed
 nonempty rational parameter slice with four independent virtual cubic
 classes, all cubes above three. Consequently there are
@@ -846,12 +850,13 @@ constructions; the three fixed elliptic-twist properties of MO3 have
 not been transferred. No generic fifth direction on the exhausted
 cubic covers of the marked octic is asserted.
 
-A separate target on the faster degree-ten family is real
-class rank four on infinitely many LY2 fields. If \(W\) is its
+On the faster degree-ten family [LY14](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#counting-fields-under-uniformity)
+gives real class rank four on \(\gg X^{2/15}\) LY2 fields via a fifth
+arithmetic class. If \(W\) is its
 four-dimensional virtual space, \(W\cap\mathcal O_K^\times/
 \mathcal O_K^{\times3}=0\) suffices. As in MO7, a fundamental unit
 that is not a cube in one completion above three implies this
 separation, because all of \(W\) localizes to zero there. No such
-infinite subfamily is established here. Retaining the exponent
-\(1/5\) needs a uniform admissible slice or a separate quantitative
-argument; LY4–LY5's degree-thirty count does not settle that target.
+infinite subfamily with this unit condition is established here.
+Retaining the exponent \(1/5\) for real rank four needs another
+argument by [the unrestricted bound (8)](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md#an-obstruction-at-all-heights).

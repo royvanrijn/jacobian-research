@@ -1,5 +1,10 @@
 # Bounded-height counts on fixed abelian varieties over varying prime-power extensions
 
+The [bounded-degree extension](#arbitrary-bounded-degree-and-the-remaining-euclidean-case)
+also covers the mixed signature \((2,3,6)\) with an arbitrary epsilon
+loss, using the pointwise class-group theorem. We first keep the
+stronger prime-power estimate with its original inputs.
+
 Let \(A/K\) be a fixed abelian variety with a fixed symmetric ample
 line bundle and its absolute logarithmic canonical height \(\widehat h\).
 Fix a prime \(\ell\) and an integer \(d\ge1\). For every field \(F/K\)
@@ -262,7 +267,7 @@ counting results is separate from that general theorem.
 
 The remaining Euclidean signature \((2,3,6)\) has the analogous
 cover \(z^6=t^3(1-t)^2\), but its twists may require both a
-moving quadratic and a moving cubic field. The present
+moving quadratic and a moving cubic field. The prime-power
 rank argument does not bound the class torsion from a cyclic
 step of unequal prime degree. A uniform hereditary
 \(o(\log D_E)\) rank bound for this fixed elliptic curve over
@@ -289,6 +294,88 @@ The rank, regulator, coset data and error constants depend on
 \(F\). This does not supply a uniform rank or point bound
 when the coefficients move with \(X\), as required above.
 [Achenjang–Arango-Piñeros–Vemulapalli, Theorems 1.1 and 1.4](https://arxiv.org/html/2611.31699v1#S1)
+
+## Arbitrary bounded degree and the remaining Euclidean case
+
+For fixed \(A/K\) and fixed \(d\), uniformly over **all** extensions
+\([F:K]\le d\), one has
+\[
+           \#\{P\in A(F):\widehat h(P)\le B\}
+                       \ll_{A,K,d,\epsilon}\exp(\epsilon B)
+           \qquad(B\ge2,\ \epsilon>0).
+ \tag{EP8}
+\]
+This uses the [bounded-degree torsion theorem](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input).
+The prime-power proof of (EP1) gives a stronger rate in its own range.
+
+As before, enlarge the base once to contain \(A[2]\), replacing
+each extension by its compositum with that base. Its relative degree
+is still at most \(d\). For every intermediate field \(E\) the
+[proof of Milne, Theorem 20.10 and Remark 20.11](sources/milne-abelian-varieties-2022.pdf)
+gives the Kummer injection and the finite basis theorem. Only places
+over two and the fixed bad primes need be allowed in the squareclasses,
+since good reduction persists under base change. The unit and parity
+bounds used for (EP3) thus give
+\[
+  2^{r(E)}\le |A(E)/2A(E)|\ll_{A,K,d}
+              |\mathrm{Cl}(E)[2]|^{2\dim A}
+              \ll_{A,K,d,\eta}D_E^\eta
+                    \qquad(\eta>0).
+\]
+Here \(D_E\) is the absolute discriminant of the intermediate field
+**itself**. This gives the uniform little-oh bound required after
+(EP5). The normal closure over the enlarged base has degree at most
+\(d!\), so there are uniformly boundedly many subfields for the
+induction. This proves (EP8).
+
+For \((2,3,6)\) in any orientation take \(t\) to be the ratio of
+the signed square letter to the signed sixth-power letter, so
+\(1-t\) is the analogous cube ratio. For a primitive positive sum
+of height \(\le X\) with the required divisibilities outside \(S\),
+the valuations of \(t^3(1-t)^2\) there are multiples of six.
+In fact the pole multiplicity on the denominator is five times
+its valuation. Write this number as \(u^6 v\), \(u\in\mathbb Q^\times\),
+with \(v\) signed sixth-power-free supported on \(S\). There are
+at most \(2\cdot6^{\omega(S)}\) such labels. The curve
+\(z^6=t^3(1-t)^2\) is geometrically connected since the pole order
+five is prime to six. Riemann–Hurwitz with orders \(2,3,6\) gives
+genus one. Choose a fixed field containing a basepoint on its smooth
+model. Each lift \(z=u\sqrt[6]{v}\) lies over an extension of degree
+at most six, and has canonical height \(O(1+\log X)\) as for (EP6).
+The ratio recovers the primitive triple for each orientation.
+Applying (EP8) gives \(O_\epsilon(6^{\omega(S)}X^\epsilon)\).
+
+There is also a direct proof from the [uniform plane cubic count](ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md#uniform-rational-points-on-a-smooth-plane-cubic).
+Use signed coefficients in \(A x^2+B y^3=C z^6\), capturing the
+valuation residues modulo \(2,3,6\) respectively, with \(x,y,z>0\).
+At a prime of the allowed support at most one letter occurs, giving
+at most nine choices including absence. Fix the coefficients. Then
+\[
+               A (x/z^3)^2+B(y/z^2)^3=C
+\]
+is a smooth plane cubic after homogenizing, since \(ABC\ne0\).
+The projective point \([yz:x:z^3]\) has height \(O(X)\), and
+the two ratios recover the signed ratios of the letters. This gives
+\(O_\epsilon(X^\epsilon)\) points per coefficient tuple.
+
+For the sum over supports use only the **actual** radical of primes
+where the required divisibility fails. It is at most \(X^3\), even
+if the allowed support was much larger, and \(9^{\omega(S)}\ll_\eta
+S^\eta\). Hence for **every** Euclidean triple of orders and every
+\(Y\ge1\) the union over supports of size \(\le Y\) has count
+\[
+                         \ll_\epsilon Y X^\epsilon .
+ \tag{EP9}
+\]
+For \( (3,3,3)\) and \((2,4,4)\) this follows already from (EP6).
+Equivalently one can apply (EP8) to both original covers. Adding the
+[hyperbolic count](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md#hyperbolic-orders)
+gives the same (EP9) for variable orders at least two with reciprocal
+sum **at most** one, counting each triple once. The equality cases
+are exactly the three listed signatures up to permutation, by sorting
+the orders and solving for the largest. Divisibility of valuations
+is essential to this deduction on the boundary. It gives no
+height-free assertion there.
 
 ## A parity count using a fourth determinant
 

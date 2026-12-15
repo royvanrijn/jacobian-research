@@ -201,6 +201,59 @@ address different field families.
 [Wang, Theorem 1.1 and §2](https://wangjiuya.github.io/research/malle.pdf)
 [Individual dihedral quintics](https://msp.org/involve/2012/5-1/involve-v5-n1-p10-s.pdf)
 
+## Matching exponents for each fixed twist
+
+Keep \(t>1\) squarefree and \(\ell\) an odd prime, both fixed. For
+either prescribed sign of \(d\), denote the two counts of TD1 by
+\(C_E(Y)\) and \(C_N(Y)\). Then
+\[
+ \begin{aligned}
+ Y^{2/(\ell^2-1)}&\ll_{\ell,t} C_E(Y)
+       \ll_{\ell,t,\epsilon}Y^{2/(\ell^2-1)+\epsilon},\\
+ Y^{1/(2\ell^2)}&\ll_{\ell,t} C_N(Y)
+       \ll_{\ell,t,\epsilon}Y^{1/(2\ell^2)+\epsilon}.
+ \end{aligned}
+ \tag{4}
+\]
+At \(\ell=3\) the upper bounds hold with \(\epsilon=0\) by the
+signed second moment argument of TD2. Thus the orders here are
+\(Y^{1/4}\) and \(Y^{1/18}\). At \(\ell=5\) the exponents are
+\(1/12\) and \(1/50\) up to the upper epsilon loss.
+
+Indeed \(|D_{K_i}|\le4tX\) in (1). The [fixed-order torsion bound](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+with exponent \(\eta/2\) bounds the summand by
+\(O_{\ell,t,\eta}(X^\eta)\) for every \(\eta>0\). TD1 gives the
+upper estimates with \(\Theta=1\).
+
+For the lower bounds, use the [split-prime construction](GENERALIZED_DIHEDRAL_COUNTS_FROM_QUADRATIC_TORSION.md#both-signs-and-arbitrary-fixed-odd-abelian-kernels)
+for \(A=C_\ell\) with the two auxiliary primes split also in
+\(\mathbb Q(\sqrt t)\) and away from \(2\ell t\). On the same
+positive-density progression of signed squarefree \(d\), both
+quadratic fields split there. Omit the finitely many trivial fields.
+Apply the construction separately to \(K_1,K_2\). The closures are
+disjoint as in TD1 and their relative ramification is confined to
+the two chosen primes. Consequently
+\[
+    |\operatorname{Disc}(E)|\ll_{\ell,t}|d|^{(\ell^2-1)/2},
+    \qquad
+    |\operatorname{Disc}(N)|\ll_{\ell,t}|d|^{2\ell^2}.
+\]
+Indeed away from the fixed primes the only inertia is the simultaneous
+reflection of TD1 at primes of \(d\). At the chosen primes ramification
+is tame. At \(2\ell t\) the relative extensions are unramified, so the
+local compositum is unramified over the compositum of the two quadratic
+completions. The latter have only finitely many possibilities since
+local squareclasses are finite (units modulo odd primes or modulo eight
+at two suffice after removing powers of a uniformizer). This bounds
+the contributions at all fixed primes. Each \(N\) contains just three
+quadratic fields since its abelianization is \(C_2^2\), so accounts
+for at most three first radicands. The same holds for \(E\) via its
+normal closure. Scaling the radicand bound proves (4).
+
+The lower construction allows relative ramification. The unramified
+lower bounds and the exact individual discriminant ratio in TD2 are
+separate conclusions.
+
 ## Exact cubic control
 
 The irreducible cubics \(x^3-x^2+x+2\) and \(x^3-x^2-5\)

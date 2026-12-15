@@ -9,9 +9,11 @@ condition separates the fifth class from all four ratios.
 
 LY10–LY11 give the fixed-denominator bound \(\gg X^{1/10}/\log X\).
 With [variable cube denominators](#variable-cube-denominators), the
-bound becomes \(\gg X^{2/15}\) under uniformity for genus-four twists.
-A [separate asymptotic](#collisions-in-the-parameter-box) assumes weak
-Bombieri–Lang for one surface. Neither input enters LY10–LY11.
+bound becomes \(\gg X^{2/15}\). The [joint radical estimate](#joint-radicals-of-a-fixed-binary-form)
+bounds the multiplicity on the fixed twists and puts collisions on a
+proper closed subset. This also gives a [box asymptotic](#collisions-in-the-parameter-box).
+At unrestricted height, [the upper bound (8)](#an-obstruction-at-all-heights)
+limits what virtuality of the fifth function alone can achieve.
 
 The model and functions are those of
 [Levin–Yan–Wiljanen, Theorem 9, pp. 12–14](sources/levin-yan-wiljanen-large-three-rank.pdf).
@@ -265,9 +267,137 @@ Finally for \(f(T)=\sum f_iT^i\),
 This is a positive integer in the desired squareclass, since \(30\)
 is even. Each term satisfies the bound by \(v^3\le H\), and \(D\le4W\).
 
-### Counting fields under uniformity
+## Joint radicals of a fixed binary form
 
-**Input U.** For smooth proper geometrically integral curves of genus
+Let \(F\in\mathbb Z[X,Y]\) be a fixed squarefree binary form of degree
+\(r\ge 3\). Use \(t=x/y\in\mathbb Q\) in lowest terms with \(y>0\),
+\(H(t)=\max(|x|,y)\), and \(F_t=F(x,y)\ne0\).
+
+**Joint estimate.** For fixed \(m\ge1\) and \(\epsilon>0\), off the
+zero set of a fixed nonzero polynomial in \(t_1,\ldots,t_m\),
+\[
+ \left(\prod_i H(t_i)\right)^{r-2-\epsilon}
+     \ll_{F,m,\epsilon} \operatorname{rad}\left|\prod_i F_{t_i}\right|.
+ \tag{7}
+\]
+For \(m=1\) the finite exceptional set can be absorbed in the constant.
+This case is [Granville, Proposition 1](sources/granville-quadratic-twists-hyperelliptic.pdf#page=6)
+under ordinary rational \(abc\). We give the joint argument since the
+same prime must be counted only once across coordinates.
+
+Use the [joint radical estimate](ERDOS_943_RADICAL_AMPLIFICATION.md#a-grid-with-a-shared-prime-support)
+for \(m\) rational coordinates away from \(0,1,\infty\), as in
+[OpenAI, JointRadicalBound](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/JointRadical.lean)
+and its [proof](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/Vojta/Unbounded/LinearForms/Bounds.lean).
+Over \(\mathbb Q\) the field cost is constant. Exponentiating gives
+a lower bound with exponent \(1-\rho\) on the product of heights for
+the product of the distinct primes of contact with the three marks.
+For \(m=1\), ordinary \(abc\) alone gives this by sorting the absolute
+values of numerator, denominator and difference into a primitive sum,
+with \(\rho\) arbitrarily small.
+
+Following the fixed-map idea in [Granville, p. 2](sources/granville-quadratic-twists-hyperelliptic.pdf#page=2),
+choose a nonconstant polynomial \(\beta\in\mathbb Q[T]\) sending the
+zeros of \(F\) and all its own critical points into the three marks.
+Here is a construction. Track the finite roots together with the finite
+critical values of the composition so far, starting with the identity.
+If a nonrational orbit has size \(k\), postcompose with its minimal
+polynomial. The orbit maps to zero, rational entries stay rational
+and at most \(k-1\) new critical values enter. Thus the number of
+nonrational entries strictly decreases. Once all are rational, map
+the set affinely into \([0,1]\) and include the endpoints. For an
+interior entry \(a=p/(p+q)\) with \(p,q>0\) integral, postcompose with
+\[
+           \frac{T^p(1-T)^q}{a^p(1-a)^q}.
+\]
+It maps the interval into itself, sends the endpoints to zero and
+\(a\) to one, and has no finite critical values outside the endpoints
+by differentiation. The interior count decreases. The chain rule
+justifies tracking critical values at each step. Infinity stays fixed.
+
+Put \(e=\deg\beta\). The reduced inverse image of the marks has
+\(e+2\) geometric points. Indeed \(\beta(\beta-1)\) has degree \(2e\)
+and total excess multiplicity \(e-1\) by the derivative, and infinity
+adds one. Hence its reduced homogeneous support including infinity
+is cut out by \(FG\) with \(G\) integral of degree \(e+2-r\), up to a
+constant. For \(\beta(x/y)=A(x,y)/(c_0 y^e)\) in integral homogeneous
+coordinates, each factor of \(A Y(A-c_0Y^e)\) as a binary form
+divides \(FG\) over \(\mathbb Q\) when taken without multiplicity.
+Thus, outside fixed primes, contact implies divisibility of \(F_tG(x,y)\)
+even if the coordinates originally had a common divisor.
+
+Also \(H(\beta(t))\asymp_\beta H(t)^e\). Before cancellation this
+follows by compactness on \(\max(|x|,|y|)=1\) since \(A(1,0)\ne0\).
+At \(p\mid y\), if \(v_p(y)>v_p(A(1,0))\) then \(v_p(A(x,y))=v_p(A(1,0))\).
+Otherwise the denominator valuation is bounded by
+\(v_p(c_0)+e v_p(A(1,0))\). Primes outside \(y\) cost at most \(v_p(c_0)\),
+so the cancelled factor is bounded. Apply the joint estimate for
+the three marks to the \(\beta(t_i)\), with \(0<e\rho<\epsilon\).
+The factors \(G\) cost at most a constant times
+\((\prod_i H(t_i))^{e+2-r}\), proving (7). Substitution into the
+exceptional polynomial preserves nonvanishing because the coordinate
+maps are dominant. Include the finitely many marked fibres in each
+coordinate by multiplying by their equations.
+
+### Collisions and multiplicity
+
+For \(r\ge5\) **one nonzero polynomial** \(P_F(T,U)\) vanishes on
+every pair \((t,u)\) for which \(|F_t F_u|\) is square-full, including
+the diagonal. Indeed its radical is then at most
+\[
+        |F_t F_u|^{1/2}\ll_F (H(t)H(u))^{r/2}.
+\]
+In (7) take \(m=2\) and \(0<\epsilon<r/2-2\). Off the exceptional
+set the product of heights is bounded. Add the finitely many remaining
+pairs to that zero set by multiplying by linear factors. Degree four
+gives no positive gap.
+
+In particular for **any** \(k\ge2\) and any fixed class in
+\(\mathbb Q^\times/\mathbb Q^{\times k}\), there are \(O_F(1)\)
+such \(t\) with \(F_t\) in the class. In any pair of representatives
+the valuations agree modulo \(k\), so their sum cannot equal one.
+For any finite subset \(E\) of representatives, \(P_F\) vanishes on
+\(E^2\). If \(|E|\) exceeded both partial degrees, interpolation first
+in \(T\) and then in \(U\) would give \(P_F=0\). This argument bounds
+the full set and needs neither a height cap nor a constant depending
+on \(k\).
+
+For a fixed squarefree polynomial \(h\in\mathbb Q[T]\) of degree
+at least five, take the least even \(r\ge\deg h\) and use
+\(F(X,Y)=Y^r h(X/Y)\) after clearing coefficients by a square.
+The possible extra factor \(Y\) is simple. Thus \(F_t\) and \(h(t)\)
+have the same squareclass. Each twist \(dZ^2=h(T)\), \(d\ne0\) rational,
+has \(O_h(1)\) rational points on its smooth projective model, allowing
+two points over each parameter and the fixed branch and infinity
+fibres. The constant may depend on the entire polynomial.
+
+### An obstruction at all heights
+
+For the decic, the number of reduced LY2 parameters with \(\gamma_5\)
+virtual and real quadratic discriminant \(D\le X\) is
+\[
+                         O_\epsilon(X^{2/11+\epsilon}).
+ \tag{8}
+\]
+Write \(H=H(t)\) and \(W=y^{10}f(x/y)\). LY12 gives
+\(\operatorname{rad}(y)\ll H^{1/3}\). Since \(W\) has squarefree
+part at most \(D\), \(\operatorname{rad}(W)\le\sqrt{DW}\).
+Apply the one-coordinate bound (7) to the **degree-eleven** form
+\(Y^{11}f(X/Y)\), squarefree since \(f\) has degree ten and is separable.
+For any small \(\eta>0\),
+\[
+ H^{9-\eta}\ll_\eta\operatorname{rad}(yW)
+       \ll H^{1/3} X^{1/2} H^5 .
+\]
+Thus \(H\ll_\eta X^{1/(22/3-2\eta)}\). LY12 counts \(O(H^{4/3})\)
+fractions up to this height, proving (8) by choosing \(\eta\) small.
+Since \(2/11<1/5\), even allowing parameters of arbitrary height
+cannot recover the LY3 scale from virtuality of this fifth function.
+Real rank four itself does not require that virtuality.
+
+## Counting fields under uniformity
+
+**Alternative input U.** For smooth proper geometrically integral curves of genus
 \(g\ge2\) over number fields \(L\), assume a bound on the number of
 \(L\)-points depending only on \(g+[L:\mathbb Q]\). This is the
 mathematical reading of [UniformMordellCount.Statement](sources/alpoge-statements/UniformMordellCount.lean).
@@ -276,7 +406,7 @@ regular in every local ring. On a smooth curve the sheaf of differentials
 is locally free, so this intersection in rational differentials is
 the space of global regular forms.
 
-**Corollary LY14 (under U).** The box (4) gives \(\gg X^{2/15}\)
+**Corollary LY14.** The box (4) gives \(\gg X^{2/15}\)
 distinct pairs of LY13 with \(D\le X\) for \(H=\delta X^{1/10}\)
 and a sufficiently small fixed \(\delta>0\). Only a uniform bound
 over \(\mathbb Q\) for the following genus-four twists is needed.
@@ -286,19 +416,19 @@ For a positive squarefree integer \(d\), every parameter of squareclass
 \(dY^2=f(T)\). The ten simple roots are precisely the branch points
 over the algebraic closure, so the double cover is geometrically
 integral of genus four. Distinct \(t\)'s give distinct points.
-By U each field therefore occurs \(O(1)\) times. By (6), choosing
+The [multiplicity bound](#collisions-and-multiplicity) gives \(O(1)\)
+occurrences per field. U would also suffice. By (6), choosing
 \(\delta\) sufficiently small forces \(D\le X\) throughout the box.
 Now (5) gives \(\gg H^{4/3} \gg X^{2/15}\) fields and the mirror
 map \(D\mapsto-3D\) is injective. Rescaling \(X\) by three
 gives the same order of lower bound with mirror discriminant bounded
-in absolute value by \(X\). In particular U gives the target
-\(\gg X^{2/15}/(\log X)^2\) with both logarithms removed.
-An unconditional proof at that scale and the larger real rank-four
-target after LY11 remain separate questions.
+in absolute value by \(X\). This removes both logarithms in the
+variable-denominator target. The larger real rank-four target after
+LY11 remains open.
 
-### The two marked-octic counts under U
+### The two marked-octic counts
 
-**Corollary MO-U (under U).** In [MO2a and MO4](QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md)
+**Corollary MO-U.** In [MO2a and MO4](QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md)
 the field bounds become \(\gg X^{1/4}\) and \(\gg X^{1/12}\),
 respectively. The first counts imaginary fields of class three-rank
 at least three with absolute discriminant at most \(X\). The second
@@ -318,16 +448,15 @@ that real interval, avoiding the finite exceptional parameters.
 In its dilation by \(H\), the same inversion as in (5) gives
 \(\asymp H^2\) primitive pairs (the leading constant is the area
 times \(m^{-2}\prod_{p\nmid m}(1-p^{-2})\)). The homogeneous values
-have size \(O(H^r)\) for \(r=8,24\). U bounds multiplicity on twists
-of genus \(3,11\), respectively. Taking \(H\) a small fixed multiple
+have size \(O(H^r)\) for \(r=8,24\). The fixed-polynomial bound above
+(or U) bounds multiplicity on twists of genus \(3,11\), respectively.
+Taking \(H\) a small fixed multiple
 of \(X^{1/r}\), allowing for the factor three in MO2a, proves both
 claims. This changes only the counting step.
 
 ## Collisions in the parameter box
 
-**Theorem LY15 (conditional).** Assume that the rational points on
-the smooth projective resolution of \(z^2=f(t)f(u)\) are not Zariski
-dense (BL). Then the number of distinct real quadratic fields
+**Theorem LY15.** The number of distinct real quadratic fields
 represented by (4), equivalently the number of pairs of LY13, is
 \[
              \kappa H^{4/3}+O_{f,M,b,c}(H\log H).
@@ -356,7 +485,14 @@ resolution has canonical bundle pulled back from
 \(\mathcal O(-2,-2)\otimes\mathcal O(5,5)=\mathcal O(3,3)\).
 This is big, with at least \((3m+1)^2\) sections in degree \(m\).
 
-Thus BL is weak Bombieri–Lang for this one surface over \(\mathbb Q\).
+The rational points of this resolution lie in a proper closed subset
+(BL). Indeed on the finite chart off the branch divisor their
+projections satisfy \(P_F(t,u)=0\) by [the collision estimate](#collisions-and-multiplicity)
+with \(F=Y^{10}f(X/Y)\). The projection is dominant, so this cuts out
+a proper closed subset there. Take its closure and add the complement
+of the chart. The resolution is irreducible, so this union remains proper.
+
+Alternatively one may assume weak Bombieri–Lang for this one surface over \(\mathbb Q\).
 In the first conjunct of [BombieriLangConjecture.BombieriLangBound](sources/alpoge-statements/BombieriLangConjecture.lean)
 take a projective embedding, dimension two and both fields \(\mathbb Q\).
 The sections from \(1,t,u\) on the standard chart give regular top
@@ -367,7 +503,7 @@ the required divisorial condition. The conclusion supplies a homogeneous
 equation outside the defining ideal vanishing on all rational points.
 Alternatively [OpenAI, Theorem C(i)](sources/openai-vojta-2026-12-11.pdf#page=4)
 with empty boundary and both fields \(\mathbb Q\) would give finiteness
-off a proper closed subset. We use only BL as an explicit hypothesis.
+off a proper closed subset. The argument below needs only BL.
 
 **The exceptional curves.** The closure in BL has finitely many
 components. Restrict to finite coordinates with \(z\ne0\) and \(t\ne u\).
@@ -427,10 +563,36 @@ For the displayed monic polynomial \(G\), a scaling must satisfy
 \(G(\lambda w)=\lambda^9G(w)\). Comparing degrees seven and six
 gives \(\lambda^2=\lambda^3=1\), hence \(\lambda=1\).
 
-Consequently there are \(O(H)\) off-diagonal ordered pairs.
+Consequently there are \(O(H)\) off-diagonal ordered pairs even
+among all finite parameters of height \(\le H\) with the same nonzero
+squareclass within each pair. The parameters of (4) have height \(O(H)\).
 A class represented \(j\) times costs \(j-1\le j(j-1)\) repetitions.
 LY13 excludes squares, so subtracting the repetitions from (5)
 proves LY15.
+
+## Other discriminant and tower counts
+
+For the original [LY3 and LY5](LEVIN_YAN_WILJANEN_DEGREE_TEN_MIRROR_SLICE.md#the-degree-ten-count)
+slices, the counts of distinct pairs with \(D\le X\) are respectively
+\(\gg X^{1/5}\) and \(\gg X^{1/15}\), with the original rank thresholds
+\((3,4)\) and \((4,5)\). Indeed the same primitive rectangle count as
+in MO-U gives \(\asymp H^2\) parameters in the fixed congruences, since
+each local parameter can be represented with one coordinate a unit.
+Both \(f(t)\) and \(f(cu^3)\) are positive and separable, the latter
+because \(f(0)\ne0\). The squareclass of one costs only \(O(1)\)
+parameters by the same uniform bound. Take \(H\) a small multiple of
+\(X^{1/10}\) and \(X^{1/30}\), respectively. LY6 then gives the same
+two lower bounds for the corresponding imaginary towers split above
+\(2,3\) and \(2,3,5,11\), rescaling \(X\) by three. LY14 already gives
+the larger count of four-prime towers on the variable-denominator slice.
+
+Likewise MO4 gives \(\gg Z^{1/24}\) conductor triples with largest
+entry at most \(Z\), by taking \(D\le\sqrt{Z/252}\) in MO-U. Each
+triple determines \(D\). By [MO4a](QUADRATIC_MIRROR_CLASS_RANK_FOUR_FROM_MARKED_OCTIC.md#infinite-mirror-towers-split-above-three-and-five)
+the mirrors on this same MO3 slice carry the stated infinite towers
+split above three and five, so there are \(\gg X^{1/12}\) such fields
+of absolute discriminant at most \(X\). The tower arguments use
+the same class ranks and prime classes as before.
 
 ## Exact inputs and limits
 
@@ -454,6 +616,8 @@ play no role in the counts.
 
 The linked Lean files are the statement templates. [Sutherland's report](https://math.mit.edu/~drew/alpoge-anon-claude/)
 distinguishes the checks of separate solutions (projects 08 and 05)
-from the interpretation of their statements. The deductions here are
-written arguments assuming U or BL as indicated. No local Lean replay,
-independent review or priority claim is implied.
+from the interpretation of their statements. U and BL remain
+alternative inputs. The deductions from the pinned joint radical
+theorem are written proofs. The finite checks do not verify them
+and no formalization of these applications, independent review or
+priority claim is implied.
