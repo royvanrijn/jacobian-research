@@ -1,8 +1,70 @@
 # Primitive 4-full triples in Erdős problem 939
 
-The case \(r=4\) asks whether \(a+b=c\) is possible for positive 4-full integers with \(\gcd(a,b)=1\). An integer is 4-full if every prime in its factorization has exponent at least \(4\), so \(1\) is included. The equation makes the three terms pairwise coprime. One example would settle this existence question. The problem page records examples at \(r=5\) and an infinite construction for each \(r\ge6\), where coprimality is joint. The [Family 385 height estimates](#family-385-and-the-unrestricted-question) would each exclude the \(r=4\) case. Both finite ranges are checked here. Acceptance of an external height proof remains outstanding. [Erdős, p. 33](https://www.renyi.hu/~p_erdos/1976-39.pdf) · [Erdős Problems #939](https://www.erdosproblems.com/939)
+**Theorem (Erdős #939, primitive 4-full case).**
+
+There are no positive integers \(a,b\) with \(\gcd(a,b)=1\) such that
+\(a,b,a+b\) are all 4-full. Here every prime occurring in a 4-full
+integer has exponent at least four, and \(1\) is allowed.
+
+**Proof.** Put \(c=a+b\). The three terms are pairwise coprime. The
+[Lean height proof](Erdos939.lean) gives \(c<2^{74}\), so
+\(\max(a,b)\le 2^{74}-1\). The
+[exhaustive summand search](#direct-coverage-of-the-public-height-bound)
+excludes every such pair. The [odd-pair search](#a-second-search-by-parity)
+also excludes all primitive triples with \(c<2^{74}\) directly. Either computation
+suffices. \(\square\)
+
+This is an internal computer-assisted verification of the **\(r=4\) case**.
+The height and the reduction to the summand scan are formalized. The finite
+searches are C++ computations. [Corollary 7.3 of the Beal paper](sources/openai-beal-2026-12-14.pdf#page=35)
+already implies the same conclusion. Its larger computation is unnecessary
+here. The problem page records examples at \(r=5\) and an infinite
+construction for each \(r\ge6\), where coprimality is joint.
+[Erdős, p. 33](https://www.renyi.hu/~p_erdos/1976-39.pdf) · [Erdős Problems #939](https://www.erdosproblems.com/939)
 
 The Campana point is \((a:c)\) on \((\mathbb P^1,\frac34([0]+[1]+[\infty]))\) and has height \(c\). The [powerful-number manuscript](../../unpublished/powerful-number-representations/main.tex) gives the bound \(N_4(X)\ll_\varepsilon X^{2/5+\varepsilon}\). Its canonical factors and rational reconstruction also give an explicit search, described below. [Browning–Verzobio, §1](https://arxiv.org/html/2608.24512v1#S1)
+
+## Existence for each exponent
+
+**Corollary (Erdős #939, existence with joint coprimality).**
+
+For \(r\ge4\), a sum of \(r-2\) distinct positive \(r\)-full integers
+with joint gcd one can be \(r\)-full **if and only if \(r\ge5\)**.
+For every \(r\ge6\) there are infinitely many such sums. This leaves
+the separate finiteness question at \(r=5\) untreated.
+
+The theorem above supplies the negative case. Here are the known positive
+cases with the [joint gcd convention and construction credits](https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjectures/ErdosProblems/939.lean#L41-L130).
+The arguments below use no proof placeholders from that file.
+
+At \(r=5\), Cambie's example is
+\[
+  2^8 3^{10}5^7+2^{12}23^6+11^5 13^5=3^7 61^5.
+\]
+Both sides equal \(1\,847\,132\,110\,287\). Every exponent is at least
+five and the only prime common to the first two terms is absent from
+the third.
+
+For \(r\ge6\) use the binomial construction reported by Liam Price
+with GPT-5.5 Pro. In
+\[
+ (X+Y)^r=(X-Y)^r+\sum_{1\le j\le r,\ j\ {\rm odd}}
+  2\binom rj X^{r-j}Y^j
+\]
+split the coefficient \(2\binom r3\) into \(m=\lfloor r/2\rfloor-2\)
+distinct positive integers. Use \(1,\ldots,m-1\) and the remainder,
+which exceeds \(m-1\) since \(2\binom r3>m(m+1)/2\).
+There are now \(\lceil r/2\rceil+m=r-2\) summands.
+
+Let \(B\) be the product of the resulting monomial coefficients, take
+any prime \(q>2B\), and set \(X=q^r,\ Y=B^r\). The coefficient primes
+already divide \(Y\), so each monomial is \(r\)-full. Both outer powers
+are \(r\)-full. The term \((X-Y)^r\) is coprime to every monomial since
+\(\gcd(X-Y,qB)=1\). Distinct indices \(j\) have distinct \(q\)-orders
+\(r(r-j)\), and the split coefficients distinguish terms at \(j=3\).
+Only the term \(2Y^r\) for odd \(r\) can share the zero \(q\)-order of
+\((X-Y)^r\), and \(2Y^r<(X-Y)^r\). Varying \(q\) gives unbounded sums.
+These examples require only joint coprimality. \(\square\)
 
 ## Exhaustive search in a finite height range
 
@@ -16,8 +78,8 @@ At \(B=10^{22}\), the scan generated 2,671,046 possible summands and 3,191,130 p
 
 There are two distinct height inputs at
 [OpenAI release d8a83e95](https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676).
-Either would suffice with the finite checks below. Both remain external
-assumptions here. The [Lean guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)
+We use the public Lean estimate. The written order-three theorem
+gives a separate, shorter route conditional here on its proof. The [Lean guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)
 describes Beal and Fermat and distinguishes the written and formal proofs.
 Excluding sums of powers alone does not exclude full integers. For example
 \(2^4 3^5\) is 4-full and cannot be a nontrivial perfect power.
@@ -59,8 +121,19 @@ bounds the maximum of the three terms by \(<2^{74}\).
 this interface from `Global Shape.Local` via `rationalBounds`. The
 [main proof](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L31-L44)
 supplies that input from the spectral inequality and local bridge.
-This is source inspection only. No local build or axiom audit of this chain
-is claimed.
+The [specialization](Erdos939.lean) constructs `Global Shape.Local` from
+`global_of_spectral @Spectral.inequality localBridge`, then projects `c4_lt`
+from the resulting `rationalBounds`. Thus `fourFullHeight` needs no global
+estimate as a hypothesis. In `sumHeight` the only arithmetic assumptions
+are positivity, \(\gcd(a,b)=1\), and the prime-order conditions on
+\(a,b,a+b\). The proof supplies the two remaining gcd conditions by
+adding one summand to the other. The theorem `exclusionOfScan` takes
+`boundedExclusion` explicitly as a premise. It is not an axiom.
+
+We built the four required imports from the pinned source and checked the
+specialization in Lean 4.34.1. All three theorems use only `propext`,
+`Classical.choice` and `Quot.sound`. See the [replay details](#replay-for-family-385)
+for the scope of the kernel checks.
 
 **Proposition (Larger summand exclusion).** No primitive 4-full sum has
 \(\max(a,b)\le 2^{74}-1\).
@@ -72,8 +145,51 @@ reproduced its recorded counts. At \(B=2^{74}-1\), the native scan found
 Of 4,944,514,012,903 unordered pairs, 1,105,463,864,466 survived the
 residue tests. There were 378,145 exact 4-full sums among them and
 zero primitive hits. The canonical Python generator reproduced both
-sorted input digests. Since \(a,b<c\), this supplies the finite step
-assuming only the public height estimate. Neither scan is a Lean certificate.
+sorted input digests. The inputs include \(1\) and all targets up to
+\(2B\), including those beyond the height bound. Thus the scan supplies
+the full premise of `exclusionOfScan`. At this bound, every stored value
+and pair sum is below \(2^{75}\). The enumeration checks its multiplication
+budget by division, and the total pair count fits in 64 bits. Truncation
+in the bit index can only add collisions since both insertion and lookup
+apply the same function before the exact test.
+
+### A second search by parity
+
+The [odd-pair checker](verify_erdos_939_odd_pairs.cpp) bounds **all three
+terms** by \(B=2^{74}-1\). It generates \(u^4v^5w^6z^7\) with no restrictions
+on the four positive bases, sorts and removes duplicates. The exponent
+argument above proves coverage. The recursion tries bases in increasing
+order until the product exceeds \(B\). Even the first product above
+the limit is at most \(2^7 B\), since increasing a positive base by one
+at most doubles it. Signed 128-bit arithmetic suffices.
+
+Exactly one term is even in a primitive sum. It is divisible by 16.
+The two odd terms \(x,y\) are distinct since \(2x\) has order one at 2.
+The even term is either \(x+y\) or \(|x-y|\). For each odd \(x\) let
+\(s(x)\) be the unique choice of \(x\) or \(-x\) with residue
+\(1,3,5,7\bmod 16\). In the sum case \(x\equiv-y\bmod16\) and the
+chosen signs are opposite. In the difference case \(x\equiv y\bmod16\)
+and the signs agree. In both cases the signed values are in the same
+residue class and the even term equals \(|s(x)-s(y)|\).
+The gcd of the two odd terms is the gcd of either with the even term.
+
+In each class sort and take every positive difference. The checker
+compares bits 4 through 29 and 30 through 57 against two bit sets filled
+from the even values. A missing bit rules out membership. If both bits
+occur, binary search tests the complete difference in the sorted even
+list before taking the gcd. There is no sieve at 3. This explains why
+the counts below differ from those for the larger summand search.
+
+| Height | Values | Odd pairs in a common signed class | Exact sums with one even term | Coprime |
+| --- | ---: | ---: | ---: | ---: |
+| \(c<2^{42}\) | 9,325 | 879,339 | 2,966 | 0 |
+| \(c<2^{74}\) | 3,144,682 | 83,809,794,470 | 2,040,859 | 0 |
+
+Direct enumeration of \(a\le b\) below \(2^{42}\) gave the same 2,966
+after removing sums with both summands even. The checker also tests
+synthetic coprime inputs for a sum and both signs of a difference,
+and rejects the actual nonprimitive sum \(625+50000=50625\).
+The full run repeated with undefined-behavior checks gave the same counts.
 
 ### The sharper summand estimate
 
@@ -112,7 +228,54 @@ The geometric majorant for the remaining terms is
 
 ### Replay for Family 385
 
-Run from the root with Python 3.12.3 and GCC 13.3.0 with OpenMP.
+The [height verifier](verify_erdos_939_height.py) checks the source
+revisions, builds the four imported modules, compiles the specialization,
+checks the axiom lists and exports `Erdos939.exclusionOfScan` with its
+dependencies. The local run used the release manifest, including Mathlib
+`d13f23b723b8a846827a245b89c10fc7d3f11612`, with cached dependencies
+and a fresh build of the 809 required OAI modules. The release lakefile
+applies compatibility patches to eleven dependencies. The three retained
+Cyclic source excerpts match the checkout byte for byte.
+
+From the project root, use Elan with Lean 4.34.1 and the two Linux binaries
+from [the verified-mode replay instructions](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#scope-and-replay-of-the-external-input).
+Only the `con-ron` and `con-leche` executables from Lean 4.36.0 are needed
+from that download. The verifier checks their hashes. Use a fresh directory
+for the two Git checkouts on the first run.
+
+~~~sh
+d=.scratch/erdos939-height
+mkdir -p "$d"
+git init "$d/upstream"
+(
+  set -e
+  cd "$d/upstream"
+  git remote add origin https://github.com/openai/math.git
+  git sparse-checkout init --cone
+  git sparse-checkout set lean/patches lean/OAI/NumberTheory/Beal lean/OAI/NumberTheory/ABC \
+    lean/OAI/NumberTheory/Transcendence lean/OAI/NumberTheory/ExtendedRiemannHypothesis \
+    lean/OAI/SetTheory lean/OAI/Combinatorics
+  git fetch --filter=blob:none --depth 1 origin d8a83e95f2784780115951f4e26343f0de305676
+  git checkout --detach FETCH_HEAD
+  cd lean
+  lake exe cache get
+)
+git clone --depth=1 --branch v4.34.0 https://github.com/leanprover/lean4export.git "$d/exporter"
+(cd "$d/exporter" && ELAN_TOOLCHAIN=leanprover/lean4:v4.34.1 lake build)
+LEAN_NUM_THREADS=9 python3 research/arithmetic/verify_erdos_939_height.py \
+  "$d/upstream" "$d/exporter" .scratch/width3/lean-4.36.0-linux/bin
+~~~
+
+With lean4export `076e8e57707e813375e8f9da8bf989799ace9680` built under
+4.34.1 the export had SHA-256
+`374ba0c3766a8f0f0adddda28f4dd0df568b2984d48feeaeca1c8750955f8c9d`.
+In verified mode both checkers accepted 116,323 declarations each.
+They share the same export. These checks cover the reduction with its
+finite premise, and give no external review or verification of the
+C++ search. The other Beal signatures and the progression paper lie
+outside this replay.
+
+Run the finite checks from the root with Python 3.12.3 and GCC 13.3.0 with OpenMP.
 
 ~~~sh
 python3 research/arithmetic/verify_family385.py
@@ -122,13 +285,16 @@ B=18889465931478580854783
 OMP_NUM_THREADS=12 .scratch/family385/erdos939-bounded "$B" .scratch/family385/height74
 sha256sum .scratch/family385/height74-*.bin
 python3 research/arithmetic/verify_erdos_939.py enumeration "$B"
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp -fsanitize=undefined \
+  -fno-sanitize-recover=all research/arithmetic/verify_erdos_939_odd_pairs.cpp -o .scratch/family385/odd-pairs
+OMP_NUM_THREADS=6 .scratch/family385/odd-pairs
 ~~~
 
 The two SHA-256 values for the same 16-byte encoding are
 `dec80e84e84b9ba634291a006a37eaad9653b9294f6aae946272c5ebbf240a54` for summands and
 `3d3aa48be3a867cac1c4634cc1b060ba4637c665e0875d7b3ebd775ab96c2c85` for targets.
-These are internal checks. They do not replay the full preprint computation
-or verify the external height proofs.
+These are internal checks. Neither finite search is a Lean certificate.
+The written proof and its full computation remain separate.
 
 ## ABC triples
 
