@@ -9,7 +9,7 @@ f = 1 / (2 * pi).sqrt()
 R = A("1e19")
 U = R * A(".08")
 e = A("2e-41")
-g = A("2e-24")
+g = A("2e-21")
 lo = A("1.99e-48")
 
 
@@ -122,24 +122,28 @@ def contact():
     assert A("10.4") / (1 - 10000 * g * g - A("1e-55")) < 11
     assert A(".26") * A(".42") ** 2 > A(".045")
     assert (1 + 4 * A("1.421")) ** 2 < 46
-    assert (-16 * 3 * A("16e-6")).exp() > A(".99")
+    assert (-16 * 3 * A("4e-5")).exp() > A(".99")
     tilt = 2 * 46 * A(".921") ** 3 / (A(".99") * A(".045") ** 2)
     assert tilt < 40000
     assert A("2e4") * (-(A("15.39") ** 2) / 2).exp() / (10**9 * lo) < A(".001")
-    assert A(".99") * A(".26") * A("1e-18") * 4 * A("1e18") > 1
-    factor = 257 * A(11) * (A(40000) / 10**9 + 4 * A("1e18") * g)
+    radius = A("1e-5")
+    assert A(".42") * 4 * radius < A("2e-5")
+    assert A("15.4") - A("4.5") * 4 * radius > A("15.39")
+    assert A(3).sqrt() * radius - radius > A(".7") * radius
+    assert A(".99") * A(".26") * A(".7") * radius**3 * A("6e15") > 1
+    charge = A(40000) / 10**9 + A("6e15") * g
+    factor = 257 * 11 * charge
     print("Feedback", factor)
-    assert factor < A(".136")
+    assert factor < A(".148")
     assert 257 * (A(".005") + A(11) * A(".161")) < 540 * (1 - factor)
-    assert 540 * (A(40000) / 10**9 + 4 * A("1e18") * g) + A(".001") < A(".03")
-    assert (
-        A(".00003")
-        * A(".26")
-        * A("4e-10")
-        * (-(A("5.00002") ** 2) / 2).exp()
-        / (2 * pi)
-        > 540 * g
-    )
+    assert 540 * charge + A(".001") < A(".03")
+    for R, gap in ((1, ".00005"), (5, ".04")):
+        t = 2 * radius
+        assert (A(gap) - t) * A(".26") * t**2 * (
+            -((R + t) ** 2) / 2
+        ).exp() / (2 * pi) > 540 * g
+    assert A("2.65") * A(3).sqrt() / 2 - A("2.2") > A(".04")
+    assert A(3).sqrt() / 2 > A(".04")
     assert A(".00005") * 2 / A(3).sqrt() < A(".00007")
     assert A(".00005") + 3 * g < A(".0001") / A(2).sqrt()
     assert A("-.51").exp() / (2 * pi) > A(".03")
@@ -152,5 +156,5 @@ if __name__ == "__main__":
     matching()
     contact()
     print(
-        "Separation through e = 2e-41 and conditional contact through e = 2e-24 passed"
+        "Separation through e = 2e-41 and conditional contact through e = 2e-21 passed"
     )

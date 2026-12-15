@@ -4,20 +4,22 @@ Write \(e=\sqrt{2(1-r)}\) and \(h=\sqrt{1-r^2}\). Use the
 centered winner prices and the adjusted triple ties of
 [STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md).
 
-* **TRF1.** At \(0<e\le2\cdot10^{-24}\) every adjusted triple tie
+* **TRF1.** At \(0<e\le2\cdot10^{-21}\) every adjusted triple tie
   in \(B_{15.5}\) of an ordinary balanced planar maximizer is
-  regular. Distinct such ties have distance greater than \(10^9 e\).
+  regular. Distinct such ties have distance greater than \(6\cdot10^{10}e\).
 * **TRF2.** For every \(d\ge2\) and
-  \(1-2\cdot10^{-48}\le r<1\), the regular simplex cylinder
+  \(1-2\cdot10^{-42}\le r<1\), the regular simplex cylinder
   uniquely maximizes balanced three-cell Gaussian noise stability
   over ordinary measurable partitions, up to orthogonal maps,
   permutations and null sets. The balanced low-influence voting
   bound follows at each fixed rate.
 
 The issue in STT2 is the possibility of two genuine junctions
-separated by between \(.001h\) and \(10^9 e\). We obtain a
-common orientation at **all** the zeros in a disk by reducing
-the relative cut on successively smaller disks. A small relative
+separated by between \(.001h\) and \(10^9 e\). We separate two jobs.
+At each scale, sector inclusion
+confines every other zero to the next disk, even when the error
+is too large to control the derivative at a zero. Only on the
+last disk do we prove a common orientation. A small relative
 cut at the outer scale gives long strips in which only two labels
 win. Each strip can be cut at its own best transverse section.
 Three such sections determine a new regular tripod. The error
@@ -48,7 +50,7 @@ throughout. In particular every winner has area above \(.26t^2\)
 on its radius-\(t\) disk for \(16000\le t\le2\cdot10^{-5}/e\)
 at the centers in use.
 
-For \(10^{12}\le R\le1.2\cdot10^{17}+1000\) the unweighted
+For \(6.5\cdot10^{10}\le R\le2.4\cdot10^{14}+1000\) the unweighted
 disk cut at \(p\) is at most \(3.35R\), and every unweighted
 improvement supported there is at most
 \[
@@ -65,8 +67,8 @@ flattening both cuts of cost at most \(3.35R\).
 
 For much smaller errors use a domain \(\Omega\), with a regular
 tripod \(Y\) of apex \(o\). Let \(U=A\) on the domain and \(Y\)
-outside. Suppose \(\Omega\subset B_Q(o)\), \(10^9\le Q\le
-3.6\cdot10^{14}\), with \(o\) within \(4\cdot10^{14}\) of \(p\).
+outside. Suppose \(\Omega\subset B_Q(o)\), \(6\cdot10^6\le Q\le
+1.11\cdot10^{12}\), with \(o\) within \(1.11\cdot10^{12}\) of \(p\).
 Write \(m=|\{U\ne Y\}|\), \(J\ge0\) for the unweighted ordered
 relative cut of \(U\) against \(Y\), \(X=\sqrt J\). Normalize at
 \(o\). By [AG1](THREE_CELL_NEAR_ONE_ANNULAR_GLUING.md) and
@@ -89,9 +91,9 @@ applied after subtracting .99. The mass cost is below \(2e m\).
 
 We construct a pinned tripod on a disk of radius
 \[
-             a=1.2\cdot10^{13}\le H\le b=1.8\cdot10^{14}
+             a=6.5\cdot10^{10}\le H\le b=5.55\cdot10^{11}
 \]
-at \(p\), with \(Q=2H\) and \(.99J\le70e m+30000\).
+at \(p\), with \(Q=2H\) and \(I\le1430\).
 Here and below the additive budgets include the tails.
 
 Use [sharp ternary smoothing](THREE_CELL_NEAR_ONE_SHARP_WEIGHTED_BLEND_PACKING.md)
@@ -110,27 +112,39 @@ step trace of [MF4](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md#find-a-good-bou
 with confidence \(1-\gamma\), extended radially as \(T_q\).
 Its jumps cost at least \(1-2\gamma\) each. Put
 \[
- E_\gamma(q)=\int_{0}^{20} e^{-u^2/2}
+ E_\gamma(q)=\int_{0}^{20} \Phi(-u)
   \int_{\partial B_{q+u}}1_{\{A\ne T_q\}}\,ds\,du .
 \]
-This bounds the mixed crossing integral with only exterior
-mismatch and displacement through 20, by the planar Gaussian tail.
-For \(a\le l<L\le1.2\cdot10^{17}\) we have
+An exterior point at depth \(u\) can enter the disk only by
+crossing its supporting line normal to the radius. Thus this
+bounds the mixed integral with just exterior mismatch and
+displacement at most 20. The two moments of \(\Phi(-u)\) on
+the positive half-line are \(f,1/4\) by Fubini. For
+\(a\le l<L\le2.4\cdot10^{14}\),
 \[
  \int_l^L E_\gamma(q)dq\le C_\gamma L,\qquad
- C_{.01}=2100,\quad C_{.055}=400.                              \tag{3}
+ C_{.01}=350,\quad C_{.035}=98.                                \tag{3}
 \]
-One may take the explicit measurable upper bound from the
-following calculation in place of \(E_\gamma\) in all selections.
-At the trace use \(d(v,T_q)\le(2/\gamma)d(A,v)\). Integrate
-the radial variation to \(q+u\), then add \(d(A,v)\) there.
-The arc-length ratio is below 1.001. After integrating in \(q\)
-the radial term costs at most \(1.001u P(B_{L+20})\).
-Thus the bound is
-\(1.001[\sqrt{\pi/2}(2/\gamma+1)8.05+4.21](L+20)\).
+Here one can select using the measurable upper bound below.
+At the trace use
+\[
+ d(v,T_q)\le (1-v_{A})/\gamma .
+\]
+Indeed if the labels match then \(d(v,A)\le1-v_A\) since
+\(\sum v_i\le1\). Otherwise \(v_A<1-\gamma\) and the distance
+is at most one. For the smoothed probabilities \(u_i\) before
+the clock transformation, \(1-v_A\le1.2(1-u_A)\) pointwise.
+By domination of the smoothing kernel by twice \(G\),
+the integral of \(1-v_A\) is at most \(2.4K(R)\) on \(B_R\).
+This avoids paying twice for the lost sum of the clock scores.
+Integrate radial variation out to \(q+u\) and add \(d(A,v)\)
+there. The arc-length ratio is below 1.001, and after integration
+in \(q\) the variation term costs at most \(1.001u P(B_{L+20})\).
+The resulting bound is
+\(1.001[f(1/\gamma+1)8.05+4.21/4](L+20)\).
 
 First use \(\gamma=.01\) and call a radius acceptable when
-\(E_\gamma\le10^{10}\). On \([10^{16},1.2\cdot10^{17}]\)
+\(E_\gamma\le10^8\). On \([2\cdot10^{13},2.4\cdot10^{14}]\)
 there is an acceptable \(q_1\) with \(V<4.9\) by (3) and
 the disk variation bound. This gives at most four jumps. Use
 [JL1, Two circles](THREE_CELL_JUNCTION_LOCALIZATION.md#two-circles)
@@ -142,7 +156,7 @@ at \(z=.424\). For three or fewer jumps use at most three radii.
 For an acceptable filling of length \(kq\), \(q\ge b\), directional
 slicing of the filling with radial exterior gives
 \[
-  2fP(B_{q-40})\le2f(kq+80)+2\cdot10^{10}+120e q^2+1,
+  2fP(B_{q-40})\le2f(kq+80)+2\cdot10^8+120e q^2+1,
   \qquad P(B_{q-40})\le(k+.001)q .
 \]
 The continuation adds at most 80 in the width-20 shell. Crossing
@@ -155,22 +169,22 @@ To move this last estimate to the **fixed** radius \(b\), take
 the infimum \(q_*\) of such acceptable circles with \(V<3.92\)
 on that interval. Taking limits gives \(P(B_{q_*-40})\le
 3.001q_*\). Between \(b+100\) and \(q_*-40\) the variation
-is at least 3.92 except on length at most \(2100q_1/10^{10}\).
+is at least 3.92 except on length at most \(350q_1/10^8\).
 Subtracting this lower bound, or just using monotonicity when
 the interval is empty, gives
 \[
- P(B_b)\le3.001(b+140)+3.92(2100)q_1/10^{10}<3.01b .
+ P(B_b)\le3.001(b+140)+3.92(350)q_1/10^8<3.01b .
 \]
-Finally on \([a,b]\) use \(\gamma=.055\). Since
-\(3.01/3.56+400/5000<1-a/b\), we can take \(H\) with
-\(V<3.56,\ E_\gamma\le5000\). There are at most three jumps.
+Finally on \([a,b]\) use \(\gamma=.035\). Since
+\(3.01/3.72+98/1350<1-a/b\), we can take \(H\) with
+\(V<3.72,\ E_\gamma\le1350\). There are at most three jumps.
 
 Use the chord or Fermat construction of
 [MF6–MF7](THREE_CELL_NEAR_ONE_DIRECT_MESOSCOPIC_FIT.md#pin-the-configuration-outside-a-favorable-radius).
 At incidence at least .01 the arc swept per endpoint at radius
 \(H+u\) is at most \(101u\) for \(0\le u\le20\). Indeed the
 radial derivative along the line is increasing, and the
-arc-length ratio is at most 1.001. This adds at most 303 in
+arc-length ratio is at most 1.001. This adds at most \(303/4\) in
 the weighted shell integral. For constant, degenerate or grazing
 cases use the radial exterior with a default label on a halfspace
 containing \(B_{.35H}\), by the arc bound 2.25 in
@@ -178,18 +192,18 @@ containing \(B_{.35H}\), by the arc bound 2.25 in
 or the \(120^\circ\) bound in MF6.
 
 For these default cases and the chord, every unweighted gain
-inside the pinned disk is at most \(120eH^2+30000\) by (1)
-and the ordered crossing error of at most \(4(5400)\) plus
+inside the pinned disk is at most \(120eH^2+5900\) by (1)
+and the ordered crossing error of at most \(4(1430)\) plus
 tails. Apply [MQ3](THREE_CELL_NEAR_ONE_LOCAL_MESOSCOPIC_DEFECT.md)
 as in MF7, on the default side or on both sides of the chord.
 For the label absent from the model this bounds its area on
 the radius-\(tH\) disk by
 \[
- N tH^2\sqrt{30800(120eH+30000/H)}< .26(tH)^2
+ N tH^2\sqrt{30800(120eH+5900/H)}< .26(tH)^2
 \]
 with \((N,t)=(1,.35)\) or \((2,.9)\), respectively. This is
 impossible at \(p\). For the remaining tripod the apex lies
-in the disk, and (2) with \(I\le5400\) proves the asserted
+in the disk, and (2) with \(I\le1430\) proves the asserted
 initial inequality.
 
 ## Estimates on full fibers
@@ -228,29 +242,36 @@ gives \(3500(C+W)>4\) by
 A term above one gives this directly. Now integrate over the
 whole band, counting both ends with total weight one.
 
-For \(Q\ge10^9,\ X/\sqrt Q\le.0003\) we have
+Keep the quadratic term in the integrated chain bound in the following form.
 \[
-                       m\le520 Q^{3/2} X .                     \tag{6}
+                  m\le515 Q^{3/2} X+14920 QJ .                \tag{6}
 \]
 Indeed QJ7 applied to the two threshold shifts gives at most
 \(2\sqrt{285}(\sqrt{90}+\sqrt{33})Q^{3/2}X+
-36(220)QJ\). For the sorting cost charge \(2Q\) on fibers
-where either error reaches one, and use Cauchy–Schwarz on the
-others. This adds at most \(7000QJ+\sqrt{14000Q}X\).
-The initial inequality first with QJ6 (\(3000\) in place of
-\(520\)), then with (6), gives
+36(220)QJ\). For sorting charge the whole possible mismatch
+\(2Q\) on fibers where either error reaches one, and use
+Cauchy–Schwarz on the others. This adds at most
+\(7000QJ+\sqrt{14000Q}X\). Throughout, \(Q\ge6\cdot10^6\)
+and \(.99-70(14920)eQ>.987\). Thus (2) implies
 \[
- X/\sqrt H\le\sqrt{30001/H}+520(70/.99)e\,2^{3/2}H
-                <\epsilon=.00007 .
+ X\le36600 e Q^{3/2}+\sqrt{(4.04I+10^{-49})/.987}.
 \]
-The first pass gives less than .0003. The displayed convex
-bound can be tested at \(a,b\).
+Initially \(X/\sqrt H\le\sqrt{5900/H}+36600e\,2^{3/2}H
+<.00032\) by convexity and the tests at \(a,b\).
 
 ## A smaller comparison from three independent cuts
 
-Maintain the following data. The splice \(U\) equals \(A\)
-on \(B_H(p)\), equals \(Y\) off \(B_Q(o)\), \(Q\in[H,2.6H]\),
-and \(X\le\epsilon\sqrt H\). Work with \(H\ge1.053\cdot10^9\).
+Maintain the splice \(U=A\) on \(B_H(p)\), \(U=Y\) off
+\(B_Q(o)\), \(H\le Q\le qH,\ X\le E\sqrt H\). The first
+step uses the outer row. Thereafter use the inner row, stopping
+at the first \(H<1.2\cdot10^7\). The sector estimate applies
+also at this last scale, where \(H\ge6\cdot10^6\).
+
+| Step | \(q\) | \(E\) | sector error \(w\) | apex offset \(d_0\) | cut range \([l,u]\) | cap \(v\) | next \((H',Q')/H\) |
+|---|---:|---:|---:|---:|---|---:|---|
+| Outer | 2 | .00032 | .12 | .139 | [.47,.67] | .80 | (.33,.97) |
+| Inner | 3 | .000073 | .06 | .07 | [.58,.815] | .89 | (.50,.95) |
+
 If \(J=0\) the estimates involving choices with zero integral
 hold almost everywhere, or directly use \(U=Y\) by QJ6.
 
@@ -269,65 +290,78 @@ For the center alone use \(12\sqrt{90Q}X+1440J+
 of independent uniform points from the exterior cell using
 \(v\le\sqrt{\Psi(v)}+\Psi(v)\) for positive increments.
 
-Except on length \(10^5J/H\), (7) is below \(.03H\) by taking
-\(D_s\le10^{-5}H\). Thus every winner in \(B_{.97H}(p)\)
-has distance at most \(.06H\) from its own model sector.
-Indeed make that winner an outer label. On the radius-\(.03H\)
-disk at a proposed violation its sorted halfline misses the
-disk except on the exceptional fibers. By (5) its area is at most
+Except on length \(2\cdot10^5J/H\), (7) is below
+\((w-.03)H\) by taking \(D_s\le5\cdot10^{-6}H\).
+Thus every winner in \(B_{.97H}(p)\) has distance at most
+\(wH\) from its own model sector. Make it an outer label.
+On the radius-\(.03H\) disk at a proposed violation its sorted
+halfline misses the disk except on the exceptional fibers.
+By (5) its area is at most
 \[
- .06H(10^5J/H+3500J)+\sqrt{3500(.06H)J}<.26(.03H)^2 ,
+ .06H(2\cdot10^5J/H+3500J)+\sqrt{3500(.06H)J}<.26(.03H)^2 ,
 \]
-contradicting the winner estimate. In particular
-\(|o-p|<.07H\), since the farthest sector is at distance
-at least \(\sqrt3|o-p|/2\).
+contradicting the winner estimate. The farthest sector from
+a point is at distance at least \(\sqrt3/2\) times its distance
+from \(o\). In particular \(|o-p|<d_0 H\), and every adjusted
+triple tie in the closed disk of radius \(.96H\) about \(p\)
+has distance from \(p\) below
+\[
+                         2d_0 H < .96 H'.                     \tag{7a}
+\]
+This uses the next radius only before stopping. It is the annular exclusion. It compares distances from the
+same \(p\) at successive steps and requires no coherence between
+the orientations chosen at different scales.
 
-Assume now \(H\ge2.7\cdot10^9\). In each of the three frames
-choose a cut \(s\in[.46H,.80H]\). We will select its height
-\(c_s\) with \(|c_s|\le200\sqrt{JH}\). For the three choices
-write \(\tau_i\) for the old rays, \(n_i\) for their common
-quarter turns, \(s_i,c_i\) for the sections and heights.
-There is a new labeled regular tripod \(Y'\) with its lines
-given in the respective old frames by
+Before stopping choose one section \(s_i\in[lH,uH]\) per
+frame, with \(|c_i|=|c_{s_i}|\le M\sqrt{JH}\). Use these
+bounds, including the cut costs proved below.
+
+| Step | height \(M\) | slope \(K_0\) | apex motion \(d_1\) | available fraction \(D\) | mixed coefficient \(B_0\) |
+|---|---:|---:|---:|---:|---:|
+| Outer | 170 | 362 | .16 | .08 | 2300 |
+| Inner | 205 | 354 | .05 | .22 | 1600 |
+
+Write \(\tau_i\) for the old rays and \(n_i\) for their common
+quarter turns. There is a new labeled regular tripod \(Y'\)
+with its lines in the respective old frames given by
 \[
  x=c_i+k(t-s_i),\qquad
  k=\frac{\sum_i c_i}{\sum_i s_i},\qquad
-                    |k|\le435\sqrt{J/H}.                      \tag{8}
+                    |k|\le K_0\sqrt{J/H}.                     \tag{8}
 \]
-Indeed the three intercepts sum to zero and the normals
-\(n_i-k\tau_i\) form a regular triple. The apex \(o'\)
-satisfies
+Indeed \(M/l<K_0\), the three intercepts sum to zero and
+the normals \(n_i-k\tau_i\) form a regular triple. Their
+projections give
 \[
- |o'-o|\le (2/\sqrt3)(200+.80(435))\sqrt{JH}<.05H
+ |o'-o|\le (2/\sqrt3)(M+u K_0)\sqrt{JH}<d_1H .
 \]
-by projecting on these normals. All sections lie on the
-forward rays. Rotate by \(\arctan k\) and preserve the labels.
-
-Use the domain
+Rotate by \(\arctan k\) and preserve the labels. Use
 \[
- \Omega'=B_{.90H}(o)\cap\bigcap_i
+ \Omega'=B_{vH}(o)\cap\bigcap_i
                \{z:(z-o)\cdot\tau_i<s_i\}.
 \]
-It contains \(B_{.39H}(p)\) and lies in \(B_{.96H}(o')\).
-For a mixed pair of length at most 20, both endpoints lie in
-\(B_{.9001H}(o)\subset B_{.97H}(p)\), using
-the sharper \(|o-p|\le.12H/\sqrt3\) from the sector inclusion.
+It contains \(B_{H'}(p)\) and lies in \(B_{Q'}(o')\), since
+\(l-d_0>H'/H,\ v+d_1<Q'/H\). The new apex is within
+\((d_0+d_1)H\) of \(p\). For a mixed pair of length at
+most 20 both endpoints lie in \(B_{(v+.0001)H}(o)\)
+inside \(B_{.97H}(p)\).
 
-If the pair crosses the circular boundary, its interior point
-has norm at least \(.899H\) relative to \(o\) and projections
-at most \(.80H\) along the old rays. Its distance to each ray
-exceeds \(.40H\). It has the same label in \(A,Y,Y'\), by
-winner inclusion and the continuous change of pose in (8).
-Indeed the vertex moves less than \(.05H\) and the turn less
-than .031 radians. Such pairs pay nothing in (2).
+For a crossing of the circular boundary, the interior point
+has norm at least \((v-.001)H\) relative to \(o\), with
+projections at most \(uH\) on the rays. Its distance to each
+ray exceeds \(.35H\). Hence its label agrees in \(A,Y,Y'\)
+by winner inclusion and continuous change of pose. The motion
+of a ray at these distances costs at most \((d_1+K_0E)H<.35H\)
+by translating after rotating. Such pairs pay nothing in (2).
 
 On a flat cut both endpoints have tangential coordinate
 \(|t-s_i|\le20\). Here the spectator cannot win anywhere
-in the observation disk \(B_{.9001H}(o)\), since its old
-sector lies in \(t\le0\). The new tripod is binary there on
-these sections too, since its forward coordinate is positive.
-Consequently the length of the mismatch on this portion of
-each fiber is at most
+in the observation disk on these fibers, since its old sector
+lies in \(t\le0\) and \(l-.0001>w\). The new tripod is binary
+there too, since \(l-.0001>d_1+K_0 E\) keeps the forward
+coordinate positive. The cut heights themselves also lie on
+the forward rays. Consequently the length of the mismatch on
+this portion of each fiber is at most
 \[
   \delta_1(t)+\delta_2(t)+|c_t-c_{s_i}|+|k||t-s_i| .            \tag{9}
 \]
@@ -346,15 +380,15 @@ Let \(L_s\) be the integral of the right side of (9) at
 using the upper bound for \(|k|\) in (8). We show that
 each frame allows a choice with
 \[
-             |c_s|\le200\sqrt{JH},\qquad L_s\le900\sqrt{J/H}.
+             |c_s|\le M\sqrt{JH},\qquad L_s\le C_1\sqrt{J/H}.
                                                                     \tag{10}
 \]
 Call a quarter-cell bad if more than half of it has some
 \(\delta_i\ge1\). Their total length is at most \(7000J\)
 by (5). Remove the 20-neighborhood of all bad cells and
 the points with \(D_s>1000J/H\). The remaining set \(S\)
-has length at least \(.32H\) since
-\(.34-161(7000)\epsilon^2-.001>.32\). The center-only
+has length at least \(DH\) since
+\(u-l-161(7000)E^2-.001>D\). The center-only
 version of (7) gives the height bound there.
 
 On good cells the integral of \(\sum_i(\delta_i-2)_+\)
@@ -382,8 +416,11 @@ which adds one factor \(n\) under the square root.
 Thus with \(C_0=2\sum_{n=1}^{40}n^3\phi((n-1)/2)<62\)
 the average center cost is at most
 \(\sqrt{90C_0J/|S|}+90C_0J/|S|\).
-Add \(435(2f)\sqrt{J/H}\) for the tilt. The total is
-below \(900\sqrt{J/H}\) for \(J>0\). This proves (10).
+Including the tilt, (10) holds with
+\[
+ C_1=\sqrt{28000/D}+28800E/D+\sqrt{5580/D}
+                       +5580E/D+2f K_0 .
+\]
 
 ### Contraction
 
@@ -395,29 +432,30 @@ mixed cost per cut is bounded by the product of the two
 one-sided integrals in (10), at most \(L_s^2/4\).
 Overcounting pairs crossing two cuts is harmless.
 Apply (2) to \(U'=A\) inside \(\Omega'\), \(Y'\) outside.
-Use \(H'=.39H,\ Q'=.96H\). With \(X'=\sqrt{J'}\), QJ6
-first gives
+Using (6) and \(\sqrt{3(4.04)/(4(.987))}\,C_1<B_0\)
+gives, with \(g=2\cdot10^{-21}\),
 \[
- X'\le 3000(70/.99)e(.96H)^{3/2}
-                   +2300X/\sqrt H+10^{-24}.
+             X'\le35000g H^{3/2}+B_0 X/\sqrt H .             \tag{11}
 \]
-We have even used 8 for the mixed coefficient in (2).
-This gives \(X'/\sqrt{H'}<.0003\). Using (6) now yields
+The first term includes \(10^{-24}\) for the tail since
+\(Q'/H\le.97\) and \(H\ge1.2\cdot10^7\).
+For \(X'/\sqrt{H'}\) use the largest \(H\) in the first
+term and the smallest in the second. The ranges are \([a,b]\)
+and \([1.2\cdot10^7,.33b]\). Both rows give less than
+.000073 and \(Q'/H'<3\), proving the induction.
+
+For absolute error set \(N=X/(g H^{3/2})\). The first step
+gives \(N'<400000\) by (11) at \(H\ge a\). Thereafter
 \[
-       X'\le7\cdot10^{-20}H^{3/2}
-                   +2300X/\sqrt H+10^{-24}.                    \tag{11}
+             N'\le\sqrt8(35000+1600 N/\sqrt H).
 \]
-In particular \(X'\le\epsilon\sqrt{H'}\), and
-\(Q'/H'<2.6\), as needed to repeat the argument.
-After the first step and thereafter
-\[
-                        X'\le4\cdot10^{-19}(H')^{3/2}.
-\]
-For the first step insert \(H\ge a\), \(X\le\epsilon\sqrt H\)
-in (11). Subsequently insert \(X\le4\cdot10^{-19}H^{3/2}\)
-and \(H\ge2.7\cdot10^9\). At the first radius below
-\(2.7\cdot10^9\) we obtain \(H\ge1.053\cdot10^9\) and
-\(X<.000057\).
+This preserves 400000 while \(H\ge16H_*\), with
+\(H_*=1.2\cdot10^7\). On the last five steps the parent
+radii are at least \(16,8,4,2,1\) times \(H_*\) respectively,
+since the radius halves and \(.33a>32H_*\). Direct substitution
+gives successive upper bounds
+\(240000,220000,250000,340000,550000\).
+Thus the final \(X<550000g H_*^{3/2}<.000057\).
 
 ## A common orientation on the last disk
 
@@ -490,14 +528,15 @@ homotopy between the centered adjusted scores and the centered
 linear scores would require **every** lowest linear label to win.
 This is impossible. The absolute
 degree is one as in STT1, so the disk contains exactly one
-zero, necessarily \(p\). Its radius exceeds \(10^9\).
-This proves TRF1 at every proposed tie.
+zero, necessarily \(p\). By (7a) every tie in the original
+closed disk of radius \(.96H_{\rm initial}\) belongs to this
+last disk. Since \(.96a>6\cdot10^{10}\), this proves TRF1.
 
 ## Consequence for the correlation interval
 
 Use [STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) for
 \(e\le2\cdot10^{-41}\). At any remaining failure through
-\(e=2\cdot10^{-24}\) the
+\(e=2\cdot10^{-21}\) the
 [rightmost contact argument AC6](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
 gives a nonsimplex maximizer with fixed-partition derivative
 no greater than the tripod derivative, including in the case
@@ -514,7 +553,7 @@ each compact subset of this interval at power two also admits
 an open neighborhood of unique tripod optimality for real
 powers. This gives no uniform power neighborhood at one.
 
-The intermediate interval \((.92,1-2\cdot10^{-48})\) remains
+The intermediate interval \((.9325,1-2\cdot10^{-42})\) remains
 open. At larger noise both the starting comparison and (11)
 require improvement, as does the global conversion of
 separation into rigidity in STT2.

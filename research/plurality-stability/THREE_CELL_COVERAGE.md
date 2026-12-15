@@ -11,16 +11,16 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le373/400=.9325\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) |
-| \(1-2\cdot10^{-48}\le r<1\) | Same unrestricted scope and equality statement. | [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
+| \(1-2\cdot10^{-42}\le r<1\) | Same unrestricted scope and equality statement. | [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9325,1-2\cdot10^{-48})\).
+\((.9325,1-2\cdot10^{-42})\).
 [TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) exclude
-pairs of adjusted triple ties at distance at most \(10^9 e\)
-in \(B_{15.5}\) for \(0<e=\sqrt{2(1-r)}\le2\cdot10^{-24}\).
-Fitting three transverse sections independently at successive
-scales gives a common orientation at the zeros without any
-network hypothesis. This supplies the separation needed by
+pairs of adjusted triple ties at distance at most \(6\cdot10^{10}e\)
+in \(B_{15.5}\) for \(0<e=\sqrt{2(1-r)}\le2\cdot10^{-21}\).
+Each fit confines all triple ties in its disk to the next
+disk. Only the innermost fit needs a common orientation at the
+zeros. No network hypothesis is needed. This supplies the separation needed by
 [STT2](THREE_CELL_SEPARATED_TRIPLE_TIES.md) at a rightmost contact.
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
@@ -870,8 +870,8 @@ partition. The integrated correction remains open.
    \(h/(1000\sqrt r)\), isolated in the same disk.
    [STT2](THREE_CELL_SEPARATED_TRIPLE_TIES.md) obtains this
    geometry from separation of clusters of arbitrary cardinality for
-   \(2\cdot10^{-48}<e\le2\cdot10^{-24}\). [TRF1](THREE_CELL_TRANSVERSE_REFITTING.md)
-   now proves the required separation throughout that range.
+   \(2\cdot10^{-48}<e\le2\cdot10^{-21}\). [TRF1](THREE_CELL_TRANSVERSE_REFITTING.md)
+   proves the required separation throughout that range.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops

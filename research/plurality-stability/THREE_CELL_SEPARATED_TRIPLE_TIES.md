@@ -14,7 +14,7 @@ winner sets. It is an adjusted tie.
 * **STT1.** For \(0<e\le2\cdot10^{-41}\), all adjusted triple ties
   in \(B_{15.5}\) are regular, and distinct ones are more than
   \(10^{18}e\) apart. This uses only maximality.
-* **STT2.** For \(2\cdot10^{-48}<e\le2\cdot10^{-24}\), suppose
+* **STT2.** For \(2\cdot10^{-48}<e\le2\cdot10^{-21}\), suppose
   \(S'_r(A)\le S'_r(T)\) at fixed partitions. If no pair of
   genuine junctions in \(B_{15.5}\) has distance in
   \((.001h,10^9 e)\), then \(A=T\) up to symmetries and null sets.
@@ -49,7 +49,7 @@ and prescribed volumes. We use the weighted binary argument below.
 ## A replacement bound and winner disks
 
 If a replacement has mass distance \(D\) from balance in total variation,
-its gain in stability is at most \(1.5eD\) for \(e\le2\cdot10^{-24}\).
+its gain in stability is at most \(1.5eD\) for \(e\le2\cdot10^{-21}\).
 Indeed for \(0<D<1/3\), write its mass vector as a combination of
 balance and the vector obtained by extending the displacement by
 \(1/(3D)\). Every negative coordinate change has size at most \(D\).
@@ -69,7 +69,7 @@ radius-\(t\) disk exceeds \(.26t^2\). Use the proof of
 with the same [SE (1)–(2)](THREE_CELL_SECTOR_ESCAPE.md).
 The log corrections are below .0009 on the lower test and
 \(.0009+.0001|z|\) above since \(17t\le.00034\) and
-\(e\le2\cdot10^{-24}\). The initial score exceeds .331.
+\(e\le2\cdot10^{-21}\). The initial score exceeds .331.
 The same outward bound .411 from radius 200, first coefficient
 .84 through 300 and second coefficient 1.36 apply. These use
 only the one-rate fill comparison and prices. The replacement
@@ -380,12 +380,15 @@ on disks inside the clip.
 ### Deleting close pairs and paying for the rim
 
 Start with the centers counted by \(W\), at separation
-\(b=10^9 e\). At each current separation \(d<8\cdot10^{-6}\),
+\(b=10^9 e\). At each current separation \(d<4\cdot10^{-5}\),
 first discard centers of radius at least \(a-4d\). From the
-remaining centers retain a maximal \(2d\)-separated subset.
+remaining centers retain a maximal \(d'\)-separated subset,
+where \(d'=\min(2d,4\cdot10^{-5})\).
 Associate each deletion to a retained center at distance
-\(s\in[d,2d)\). Double \(d\) and repeat, also making the rim
-discard at the final scale \(8\cdot10^{-6}\le d<16\cdot10^{-6}\).
+\(s\in[d,d')\). Move to \(d'\) and repeat, also making the rim
+discard at the final scale \(4\cdot10^{-5}\). This last capped
+step ensures \(.42s<2\cdot10^{-5}\) for the winner disks while
+preserving the dyadic series for all pair charges.
 
 The radius-\(d/2\) disks of the rim discards are disjoint in an
 annulus between radii \(a-4.5d\) and \(a+d\), giving at most
@@ -409,28 +412,32 @@ By disjoint radius-\(d/2\) disks the overlap is at most
 \((1+4(1.421))^2<46\). Summing the geometric series gives a
 total weight at most \(40000Y/b\) for these deletions.
 
-At most one final center has radius below \(4\cdot10^{-6}\).
+At most one final center has radius below \(2\cdot10^{-5}\).
 At each other final center use its least linear label. On the
-radius-\(10^{-6}\) disk the gap for that label exceeds \(10^{-6}\)
-by the projection bound. These disks are disjoint and inside
+radius-\(10^{-5}\) disk the gap for that label exceeds
+\(.7\cdot10^{-5}\) by the projection bound and unit Lipschitz
+constant. These disks are disjoint and inside
 the clip. The winner area estimate gives total weight of
-these centers at most \(4\cdot10^{18}Y\). Thus
+these centers at most \(6\cdot10^{15}Y\). Thus
 \[
- W\le .161+(40000/b+4\cdot10^{18})Y .
+ W\le .161+(40000/b+6\cdot10^{15})Y .
 \]
-In (3) the coefficient returned to \(Y\) is below .136.
+In (3) the coefficient returned to \(Y\) is below .148.
 Consequently \(Y<540h\), and the combined weight of all centers
 except possibly the single final center near zero is below .03.
 In particular at most one cluster meets \(B_1\).
 
 ### Existence and escape
 
-On \(B_5\) no winner has linear gap above .00005. Otherwise
-its disk of radius \(2\cdot10^{-5}\) would contribute at least
+Use two gap thresholds. No winner has gap above .00005 on
+\(B_1\) or above .04 on \(B_5\). For either pair \((R,g)\)
+a violation would contribute at least
 \[
- .00003(.26)(2\cdot10^{-5})^2\rho((5.00002,0))>540h
+ (g-t)(.26)t^2\rho((R+t,0))>540h,\qquad t=2\cdot10^{-5},
 \]
-to \(L\). The same straight homotopy as in STT1 on the circle
+to \(L\) by the winner disk estimate. The finer test is needed
+only to locate the central cluster.
+The same straight homotopy as in STT1 on the circle
 of radius .1 gives a triple zero. To get a genuine junction,
 use the three closed sets given by the closures of strict
 winners on the closed disk. They cover it by analyticity and
@@ -444,13 +451,18 @@ absolute value one about the barycenter, by straight interpolation
 after centering to the linear scores. An omitted lowest coordinate
 is negative after centering in both maps. This is impossible.
 Every genuine junction in \(B_5\) has norm at most
-\(2(.00005)/\sqrt3<.00007\), since all three labels win there.
+\(2(.04)/\sqrt3<1\), hence at most \(2(.00005)/\sqrt3<.00007\),
+since all three labels win there.
 Thus they form a single nonempty cluster.
 
 Use just [AS4, Uniform propagation](THREE_CELL_AXIS_SEPARATION.md#uniform-propagation)
 as in [FR2](THREE_CELL_FINITE_ARM_RIGIDITY.md).
-Its pure radius-2 balls and wedge omissions use the gap test,
-PRJ2 and ILC1. Every receiver beyond radius three now has an
+The .04 test suffices to start the propagation. On the radius-2.2
+balls centered at radius 2.65 on the axes the competing gaps
+are at least \(2.65\sqrt3/2-2.2>.04\). In each wedge between
+axes the opposite gap is at least \(\sqrt3|x|/2\) for
+\(2\le |x|\le4.2\). The rest uses PRJ2 and ILC1.
+Every receiver beyond radius three now has an
 omitted label of raw score below .283, excluding a triple by
 the price bound. Thus this cluster is isolated in
 \(B_{21}\) and its diameter is at most \(h/(1000\sqrt r)\).
@@ -476,11 +488,11 @@ has an open neighborhood in the power and correlation parameters
 with unique tripod optimality. This gives no uniform power
 neighborhood up to correlation one.
 
-On \(2\cdot10^{-41}<e\le2\cdot10^{-24}\) a nonsimplex contact
+On \(2\cdot10^{-41}<e\le2\cdot10^{-21}\) a nonsimplex contact
 must have two genuine junctions in \(B_{15.5}\) at distance in
 \((.001h,10^9 e)\). [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md)
 excludes all such pairs throughout this range and gives the
-unrestricted extension down to \(1-2\cdot10^{-48}\).
+unrestricted extension down to \(1-2\cdot10^{-42}\).
 At larger noise even the global estimates
 here require further work. The aligned-arc method alone has a
 [positive witness at .9613](THREE_CELL_FINITE_AMPLITUDE_ALIGNED_OBSTRUCTION.md).
