@@ -62248,7 +62248,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. An equivalent tail test only uses characters retaining a large product of prime cubes in their conductors. The signed sum remains open. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. An equivalent tail test only uses characters retaining a large product of prime cubes in their conductors. At a prime cube the periodic weight including the square test is Fourier self-dual. Termwise absolute completion can cost one direction per occupied tuple. The signed sum remains open. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -96463,6 +96463,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof under the stated inputs. Finite tests of conductor inversion, quotient encodings and complete slices only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-PROJECTIVE-FOURIER-DUALITY
+
+[Fourier self-duality of the last digit and the square test](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** Over p^a the normalized determinant Fourier transform fixes functions supported on primitive vectors, invariant under unit scaling, with zero sum on each last reduction fibre of directions (total zero for a=1). Products over coprime prime powers retain this property. This applies to (40), including the Jacobi twist and centered odd prime-power divisibility factors with both inputs units at those powers. The other weights in the tail are separate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Finite tests of the Fourier identity by cyclotomic division only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-ABSOLUTE-COMPLETION-FLOOR
+
+[The cost of absolute values after Fourier completion](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** For (40), Q=Lm of polynomial size, Q>=12 R_i R_k and a nonnegative weight of mass W_0 on the indicated rectangle, any point x_0 in the rectangle with F(x_0) nonzero forces the termwise absolute sum in (41) to be at least X^(-o(1)) |F(x_0)| W_0/(R_i R_k). This obstructs termwise absolute completion at a prime cube with a surviving square hit and coprime test modulus. No lower bound for the signed sum or number of occupied tuples.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Finite tests of the Fourier identity by cyclotomic division only. No independent review, formal proof or priority claim.
 
 ### Supporting statements and targets
 

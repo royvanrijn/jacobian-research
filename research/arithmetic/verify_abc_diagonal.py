@@ -564,6 +564,73 @@ def check_square_filter():
     print("complete slices: quadratic, linear, singular:", regular, linear, singular)
 
 
+
+def check_projective_fourier():
+    # Test the transform by reducing exact root-of-unity polynomials.
+    def quotient(poly, divisor):
+        rem = poly[:]
+        out = [0]*(len(rem)-len(divisor)+1)
+        for i in reversed(range(len(out))):
+            a = out[i] = rem[i+len(divisor)-1]
+            for j, b in enumerate(divisor):
+                rem[i+j] -= a*b
+        assert not any(rem)
+        return out
+
+    @cache
+    def cyclotomic(n):
+        poly = [-1]+[0]*(n-1)+[1]
+        for d in range(1, n):
+            if n % d == 0:
+                poly = quotient(poly, cyclotomic(d))
+        return poly
+
+    def symbol(z, p):
+        v = pow(z, (p-1)//2, p)
+        return -1 if v == p-1 else v
+
+    cases = [(1, 3), (1, 5), (1, 15), (9, 1), (27, 1), (27, 5),
+             (27, 7), (125, 1), (125, 3), (225, 1)]
+    freq = orbits = active = 0
+    for L, m in cases:
+        Q = L*m
+        units = [u for u in range(Q) if gcd(u, Q) == 1]
+
+        def weight(x, y):
+            if gcd(x*y, L) != 1:
+                return 0
+            T = x*x-y*y
+            return (prod(p*(T % (p**a) == 0)-(T % (p**(a-1)) == 0)
+                         for p, a in factors(L))
+                    * prod(symbol(L*T, p) for p, _ in factors(m)))
+
+        points = {(x, y): w for x in range(Q) for y in range(Q)
+                  if (w := weight(x, y))}
+        assert points
+        seen = set()
+        for u in range(Q):
+            for v in range(Q):
+                if (u, v) in seen:
+                    continue
+                W = points.get((u, v), 0)
+                for k in units:
+                    t = k*u % Q, k*v % Q
+                    assert points.get(t, 0) == W
+                    seen.add(t)
+                hist = [0]*Q
+                for (x, y), w in points.items():
+                    hist[(x*v-y*u) % Q] += w
+                hist[0] -= Q*W
+                quotient(hist, cyclotomic(Q))
+                orbits += 1
+        assert len(seen) == Q*Q
+        freq += len(seen)
+        active += len(points)
+    assert sum(symbol(x*x+y*y, 5) for x in range(1, 5) for y in range(1, 5)) == -8
+    print("projective Fourier: cases, frequencies, orbits, nonzero:", len(cases),
+          freq, orbits, active)
+
+
 if __name__ == "__main__":
     assert __debug__
     pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
@@ -583,3 +650,4 @@ if __name__ == "__main__":
     check_incomplete_labels()
     check_moved_marks()
     check_square_filter()
+    check_projective_fourier()

@@ -21,7 +21,10 @@ form must then carry at least \(X^{1/4-o(1)}\) in new primes
 of valuation one on every distinct pair.
 The [test for a square quotient](#detecting-the-square-left-by-reconstruction)
 reduces the tail to one signed sum over characters whose conductors
-retain a large product of prime cubes.
+retain a large product of prime cubes. The
+[Fourier identity](#fourier-self-duality-of-the-last-digit)
+shows why termwise absolute completion still costs a full
+direction per occupied tuple at a prime cube.
 **The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
@@ -1794,6 +1797,128 @@ values separately on the few remaining directions therefore
 loses precisely the cancellation needed across label tuples.
 Neither (34) nor (38) proves that cancellation.
 
+### Fourier self-duality of the last digit
+
+There is a structural obstruction to estimating (35) by
+ordinary completion followed by absolute values. The last-digit
+weight, **including** the Jacobi test, is its own finite Fourier
+transform when frequencies are indexed by the determinant.
+We give the general identity because it explains both the prime
+cubes and the auxiliary squarefree moduli.
+
+For \(Q\ge2\) put \(e_Q(t)=\exp(2\pi i t/Q)\) and
+\[
+  \mathcal F_Q F(y)=Q^{-1}\sum_{x\bmod Q} F(x)e_Q(\det(x,y)),
+                \qquad x,y\in(\mathbb Z/Q)^2 .
+\]
+First let \(Q=p^a\). Support \(F\) on primitive vectors
+(at least one unit coordinate), constant on their unit multiples.
+Identify the resulting values with a function on projective
+directions. Assume that for \(a=1\) its sum over directions
+is zero. For \(a\ge2\) assume that the sum over each fibre of
+reduction to directions modulo \(p^{a-1}\) is zero. Then
+\[
+                       \mathcal F_Q F=F .                       \tag{39}
+\]
+Indeed each direction \(z\) contributes its value times
+\[
+          \mathbf1_{p^a\mid\det(z,y)}
+                 -p^{-1}\mathbf1_{p^{a-1}\mid\det(z,y)}
+\]
+by subtracting the multiples of \(p\) from a full additive sum.
+The second term sums to zero. For primitive \(y\) the first
+picks out exactly its direction, by solving with a unit
+coordinate. For imprimitive \(y\) it also sums to zero, since
+it is constant on each fibre. This includes \(y=0\). Products
+of such functions for coprime prime powers satisfy (39) by
+CRT. The unit factors in the additive characters merely
+rescale the frequency in each component.
+
+**Application.** Let \(L\) be an odd product of distinct prime
+powers \(p^a\) with \(a\ge2\), and \(m\) odd and squarefree,
+\((L,m)=1\). Take \((AB,Lm)=(M,m)=1\), and write \(x=(r,s)\)
+and \(T(x)=\epsilon_i A r^2+\epsilon_k B s^2\) as in (30).
+For \(Q=Lm>1\), (39) holds for
+\[
+ F(x)=\left(\frac{M T(x)}m\right)
+ \prod_{p^a\parallel L}\mathbf1_{p\nmid rs}
+       \left(\mathbf1_{p^a\mid T(x)}
+                   -p^{-1}\mathbf1_{p^{a-1}\mid T(x)}\right).   \tag{40}
+\]
+At \(p^a\parallel L\), directions with a nonunit coordinate
+give zero. On the other directions use \(r/s\). Each root
+modulo \(p^{a-1}\) lifts in exactly one of the \(p\) directions
+since the derivative is a unit. This gives the required zero
+sum on that fibre. At \(p\mid m\), sum the quadratic symbol
+over \((t,1)\) for \(t\bmod p\) and include \((1,0)\).
+The affine sum is minus the symbol of the leading coefficient
+by the count in (36), cancelled by the point at infinity.
+Keeping the axes here matters. Removing them from the sum of
+the symbol of \(r^2+s^2\) over all vectors modulo 5 leaves
+\(-8\), whereas (39) would force zero at the zero frequency.
+
+For \(M=p^3\), \(p\) odd, take \(L=M\). This gives exactly
+the periodic factor of (35) times one Jacobi test on the
+required units. In general take \(L\) to be the product of
+the **odd** prime cubes of \(M\) retained in \(f\). The divisor
+formula (32) factors by CRT, so (40) is the corresponding
+factor of the summand, with the other local weights separate.
+For (38), \(M/L\le8d_j(M/f)^3\ll X^{10\nu}\) in the surviving
+boxes. Indeed each missing odd cube costs at least its prime
+in \(M/f\). No self-duality of the other local weights, the
+coprimality restrictions or the height cutoff is asserted.
+
+Compare the scalar averaging in
+[Heath-Brown (2.5)–(2.7)](sources/heath-brown-squarefull-2601.07817v1.pdf#page=7).
+Odd degree there introduces a quadratic character of the scalar.
+Here the scalar action is trivial and the vanishing sums over
+lifts give an identity. The
+[homogeneous cone calculation](ABC_MODULAR_FALSE_INCIDENCES.md#dictionaries-and-the-homogeneous-cone-fourier-estimate)
+also sums along projective directions, in three variables over
+a field.
+
+**The cost of absolute values.** Let \(w\ge0\) be any weight on
+the integer rectangle for \(r,s\), of mass \(W_0\). In the
+completion
+\[
+ \sum_x w(x)F(x)=\frac1Q\sum_{y\bmod Q} F(y)
+                      \sum_x w(x)e_Q(\det(y,x)),                \tag{41}
+\]
+suppose the rectangle contains even one \(x_0\) with
+\(F(x_0)\ne0\), and \(Q\ge12P\) with \(P=R_iR_k\).
+Then the right side with absolute values **around each
+frequency term** is at least
+\[
+                 X^{-o(1)} |F(x_0)|\, W_0/P                     \tag{42}
+\]
+for \(Q\) of polynomial size in \(X\).
+
+Indeed use the frequencies \(y=kx_0\) for
+\(1\le k\le Q/(12P)\), \((k,Q)=1\). They are distinct since
+\(x_0\) is primitive locally everywhere, and \(F(y)=F(x_0)\).
+There are at least \((Q/P)X^{-o(1)}\) such \(k\). Use
+inclusion and exclusion with error \(O(\tau(Q))\) when the
+main term dominates and \(k=1\) otherwise. For any \(x\)
+in the rectangle,
+\(\left|\det(x_0,x)\right|\le3P\). The full range of these
+determinants as \(x\) varies has length at most \(4P\).
+The phases thus lie on an arc of length at most \(2\pi/3\).
+Projecting onto its midpoint gives at least \(W_0/2\) in
+absolute value. Equation (39) gives (41) directly, and summing
+these terms proves (42).
+
+For example take \(M=L=p^3\) at equal scales and a test modulus
+\(m\) of fixed positive exponent. Then \(Q/P\) grows by a power.
+An actual square hit coprime to \(m\) in its quotient gives
+\(|F(x_0)|=1-1/p\). For a full rectangle \(W_0=P\), so
+even a single such direction costs at least \(X^{-o(1)}\)
+under termwise absolute completion. This explains why a change
+to the dual side alone supplies no uniform power saving per
+occupied label tuple. There may still be cancellation between
+frequencies or between labels. The lower bound is for the
+absolute majorant, with no assertion that many tuples are
+occupied.
+
 ## Why reweighting cannot supply the missing saving
 
 For any probabilities \(\pi_z\) on a family passing test 3 put
@@ -1917,6 +2042,20 @@ solubility at unrestricted height nor separation within each
 fibre provides that estimate.
 
 ## Exact controls
+
+For (39)–(40) the [determinant checker](verify_abc_diagonal.py)
+uses \(T=r^2-s^2,\ M=L\) and
+\[
+ (L,m)=(1,3),(1,5),(1,15),(9,1),(27,1),(27,5),(27,7),
+              (125,1),(125,3),(225,1).
+\]
+After clearing the prime denominators it accumulates the
+polynomial of the phase residues at every frequency up to unit
+scaling. It subtracts the predicted constant and checks exact
+division by the cyclotomic polynomial. All 261,890 frequencies
+in 2,716 orbits passed, including 18,044 nonzero weights.
+The test also checks the failure after removing the axes at 5.
+These are finite controls of the identity only.
 
 For (30)–(38) the [same checker](verify_abc_diagonal.py) uses
 all \(1\le d_l\le4,\ 1\le b_l\le7,\ 1\le r,s\le18\), with
