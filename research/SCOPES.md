@@ -96454,7 +96454,7 @@ Tracked obligations from the catalogue:
 
 [A sufficient square sieve confined to conductors near the full modulus](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
 
-**Exact scope:** With V_2 and the conic box estimate, a one-sided power saving for the two-prime test (38) in (30) with D_j<=X^nu, restricted to conductors f>M X^(-3nu), suffices for T(1/7,sigma) for some sigma>0. This implication uses no Burgess bound. Cancellation and the converse for this shorter test are open here.
+**Exact scope:** With V_2 and the conic box estimate, a one-sided power saving for the two-prime test (38) in (30) with D_j<=X^nu, restricted to conductors f>M X^(-3nu), suffices for T(1/7,sigma) for some sigma>0. This implication uses neither Burgess nor Weil bounds. Cancellation and the converse for this shorter test are open here.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

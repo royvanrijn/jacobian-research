@@ -1752,8 +1752,8 @@ Keep the convention of discarding \(D_j>X^\nu\). In (33) use
                                                                \tag{38}
 \]
 A one-sided power saving for this new sum restricted to
-\(f>M X^{-3\nu}\) suffices for the tail. This version works
-independently of Burgess. Indeed \(|\mathcal P|=X^{\nu/2+o(1)}\)
+\(f>M X^{-3\nu}\) suffices for the tail. The proof needs
+neither Burgess nor the Weil bound. Indeed \(|\mathcal P|=X^{\nu/2+o(1)}\)
 by the elementary Chebyshev lower bound, since only \(O(\log X)\)
 primes are excluded. For example \(\binom{2n}{n}\ge 4^n/(2n+1)\)
 and each prime power contributed by a single prime is at most
@@ -1761,8 +1761,25 @@ and each prime power contributed by a single prime is at most
 gives a nonnegative square, \(1-o(1)\) on square hits. Removing
 it costs at most \(1/|\mathcal P|\) per divisible pair. The
 average of \(1/(pq)\) is at most
-\(O((1+\log Y_0)^2/|\mathcal P|^2)\), so (36) again gives (37)
-with \(Y_0\). This proves sufficiency by (31). We have no
+\(O((1+\log Y_0)^2/|\mathcal P|^2)=X^{-\nu+o(1)}\).
+
+Here the complete periods in the proof of (36) suffice.
+On each progression bound the remaining interval by its length
+\(m_0\) instead of completing it at nonzero frequencies.
+The count of \(y^2=x^2-c\) and the vanishing complete sum
+for a linear polynomial give the full-period bound directly.
+This gives \(X^{o(1)}(1+D/m+\sqrt D\,m)\) in place of (36).
+Thus for each discarded \(f\le M X^{-3\nu}\), (32) gives a
+cost per label tuple of at most
+\[
+ X^{o(1)}\left(\frac fM+\frac{P}{M Y_0}
+                          +\frac{\sqrt{P f}\,Y_0}M\right)
+ \le X^{-\nu/2+\eta+o(1)} .
+\]
+This still saves a power after summing over all label tuples.
+The restored diagonal costs \(X^{1/2+3\eta-\nu/2+o(1)}\)
+by (31). The large-\(D_j\) count and the transfer above use
+neither character bound. This proves sufficiency. We have no
 matching bound on false positives in this shorter test.
 
 **The remaining problem.** In (35) the average over the
