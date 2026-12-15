@@ -2493,8 +2493,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A simple prime throughout a polynomial range in Erdős #137 | Internal result | proved | [Source](ERDOS_137_EXPLICIT_WIDTH.md) |
 | Conditional single exponential bounds for Erdős #137 | Internal result | conditional | [Source](ERDOS_137_EXPLICIT_WIDTH.md) |
 | Counting primitive 5-full sums in Erdős #939 | Internal result | proved | [Source](ERDOS_939_FIVE_FULL.md) |
+| Conditional square-center exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional cube-full-center exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional even-power exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional valuation restriction at width three in #137 and square successors in #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional perfect-power center exclusion in Erdős #364 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional restriction on Pell traces in Erdős #365 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional exclusion of even Mersenne exponents in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional non-Wieferich primes of prescribed prime order | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 
-**Computed obligations:** 218 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 221 unresolved; 87 resolved within their exact scope.
 
 
 Scope limits:
@@ -2696,6 +2704,7 @@ Scope limits:
 - The joint radical estimate gives O(Y) ordered primitive sums across all hyperbolic signatures and exceptional supports up to Y, with no height bound. This includes the full RR and JD3 counts. The RR6, twisted fifth and JD6 moments use the separate project 11 torsion theorem. The vanishing argument for JD6 requires the high-torsion dictionary and a fixed positive threshold exponent. Rational abc and Poonen give the fixed CP4 squarefree tail. These applications are internal written deductions.
 - For every fixed odd abelian kernel of order n>1 and either resolvent sign, the degree-n and regular generalized dihedral exponents are 2/(n−1) and 1/n. With a fixed nontrivial positive squarefree twist between the two dihedral resolvents, the degree-ℓ² and regular exponents are 2/(ℓ²−1) and 1/(2ℓ²) for fixed odd primes ℓ. Lower bounds permit fixed relative ramification. Upper bounds cost an arbitrary epsilon, removable for the twisted cubic counts by the signed second moment.
 - Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.
+- For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses.
 
 Tracked obligations (computed states):
 

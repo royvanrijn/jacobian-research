@@ -213,7 +213,13 @@ For a finite search under the height inputs one may use
 \(H=254\cdot10^{37}-1\) and the stated bound on \(s\). The full weight
 can further restrict the enumeration. A practical exhaustive implementation
 and a certified check of the lower neighbor for each survivor are outstanding.
-The step-two tables test \(N+2\) and cannot supply this list.
+The step-two tables test \(N+2\) and do not supply this list.
+
+The [square and cube-full center exclusion](ERDOS_366_EVEN_POWERS.md#the-square-successor-equivalence)
+now removes \(s=1\) and every cube-full \(N\) under Theorems 1.2(ii) and
+15.3. The remaining odd centers require both a valuation exactly two
+and an odd valuation at least three. They are exactly the remaining odd
+centers in the square-successor case of #366.
 
 Run `python3 research/arithmetic/verify_family385.py` at the repository root.
 The exact rational log bounds described in the [#939 note](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#the-sharper-summand-estimate)

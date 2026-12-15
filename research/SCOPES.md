@@ -61866,7 +61866,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 218 open; 86 proved / discharged.
+**Computed obligation progress:** 1 falsified; 221 open; 86 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -62261,6 +62261,8 @@ Tracked obligations from the catalogue:
 **Authored scope assessment:** For every fixed odd abelian kernel of order n>1 and either resolvent sign, the degree-n and regular generalized dihedral exponents are 2/(n−1) and 1/n. With a fixed nontrivial positive squarefree twist between the two dihedral resolvents, the degree-ℓ² and regular exponents are 2/(ℓ²−1) and 1/(2ℓ²) for fixed odd primes ℓ. Lower bounds permit fixed relative ramification. Upper bounds cost an arbitrary epsilon, removable for the twisted cubic counts by the signed second moment.
 
 **Authored scope assessment:** Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.
+
+**Authored scope assessment:** For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses.
 
 ### ARITHMETIC-COMMON-ARITHMETIC-FIBERS
 
@@ -97044,6 +97046,134 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The geometric and counting arguments are written. SymPy and Singular check the finite algebra. The imported theorem is used on the plane, normalizations and a four-point divisor. No exceptional set was computed.
 
+### ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION
+
+[Conditional square-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Assuming the product inequality in Family 385 Theorem 1.2(ii), N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii).
+
+**Verification limits:** Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses.
+
+### ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION
+
+[Conditional cube-full-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3), N^2-1 has a simple odd prime for every cube-full integer N>1.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers.
+
+### ARITH-ERDOS366-EVEN-POWER-EXCLUSION
+
+[Conditional even-power exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary.
+
+### ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS
+
+[Conditional valuation restriction at width three in #137 and square successors in #366](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3, every width-three powerful product has center N with a prime of valuation two and another of odd valuation at least three. Equivalently, a square successor in #366 must have a prime of valuation four and another of valuation 2 modulo 4 at least six.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** Coprimality gives the exact equivalence with square successors. Oddness of all surviving centers uses a separate theorem. The two existence questions stay open.
+
+### ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION
+
+[Conditional perfect-power center exclusion in Erdős #364](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under the even-power exclusion, no triple of consecutive individually powerful positive integers has center a^r for integers a,r>=2. In particular the base-two order sweep does not stabilize.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** This route uses the two progression inequalities and the local even-power search. The sweep assertion uses the established exact prime-order criterion.
+
+### ARITH-ERDOS365-MIXED-PELL-TRACE
+
+[Conditional restriction on Pell traces in Erdős #365](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under Family 385 Theorems 1.2(ii) and 15.3, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate.
+
+### ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION
+
+[Conditional exclusion of even Mersenne exponents in Erdős #936](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under the even-power exclusion, 2^(2r)-1 has a simple odd prime for every integer r>=2. Odd exponents, the plus sign and the factorial sequences remain outside this result.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** Specialization at a=2.
+
+### ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER
+
+[Conditional non-Wieferich primes of prescribed prime order](arithmetic/ERDOS_366_EVEN_POWERS.md)
+
+**Exact scope:** Under the even-power exclusion, for every integer a>=2 with a^2-1 powerful and every prime q there is an odd prime p with ord_p(a^2)=q, p exactly dividing Phi_q(a^2), and p^2 not dividing a^(p-1)-1. In particular this holds for a=3 and every prime q.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii); Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** Prime valuation one persists from a^(2q)-1 to a^(p-1)-1 by the order and lifting argument.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -100033,6 +100163,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS** (mathematical; proved / discharged): Obtain ≫ X^(2/15)/(log X)^2 distinct pairs with the four LY11 splitting conditions in the variable cube-denominator box (4) for H of order X^(1/10). LY14 and LY15 give the stronger log-free bound via joint radicals.
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL** (mathematical; open): Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS** (mathematical; open): Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.
+- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? The conditional exclusions cover restricted square shapes only. Jain’s Theorem 1.1 reports no solution with n+1<=10^31.
+- **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
+- **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? Under the two progression inequalities a center must have a valuation two and an odd valuation at least three. The separate step-one theorem would also force N odd.
 
 Tracked obligations from the catalogue:
 

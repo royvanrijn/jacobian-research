@@ -1,0 +1,16 @@
+SURVIVOR Pell fourth power base 1184384449
+SURVIVOR Pell fourth power base 1385331749802026
+SURVIVOR Pell fourth power base 1730726404001
+SURVIVOR Pell fourth power base 189750626
+SURVIVOR Pell fourth power base 2805533046066067201
+SURVIVOR Pell fourth power base 3117419602578001
+SURVIVOR Pell fourth power base 3220013013190122249
+SURVIVOR Pell fourth power base 3650401
+SURVIVOR Pell fourth power base 416483346590304049
+SURVIVOR Pell fourth power base 456335045
+SURVIVOR Pell fourth power base 5964153172084899
+SURVIVOR Pell fourth power base 72010600134783751
+SURVIVOR Pell fourth power base 9863382151
+cube-full centers > 1: 22657733 survivors 0
+large kernels: b 1502477 oriented cases 558000670 prefiltered 61493930 powerful other parts 0 survivors 0
+small kernels: D 1750821 solutions 247228 powerful pairs of odd parts 63 survivors 13

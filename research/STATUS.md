@@ -4198,7 +4198,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 218 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 221 unresolved; 87 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -6687,6 +6687,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [A simple prime throughout a polynomial range in Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md) | proved | proved | For integers M>=k with log k>=10^6 and M<=k^28.4, the product of k consecutive integers ending at M has a prime of exponent one. |
 | [Conditional single exponential bounds for Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md) | proved | conditional | Assuming (15.21) at step one, a powerful block of width k>=3 ending at M has log k<10^6 and log M<28400000. |
 | [Counting primitive 5-full sums in Erdős #939](arithmetic/ERDOS_939_FIVE_FULL.md) | proved | proved | Using the imported truncated Vojta inequality, the number of ordered positive 5-full triples with gcd one and 5-full sum at most X is O(X^(1/8)). Repeated entries are allowed. Boundedness is open. |
+| [Conditional square-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Assuming the product inequality in Family 385 Theorem 1.2(ii), N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2. |
+| [Conditional cube-full-center exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3), N^2-1 has a simple odd prime for every cube-full integer N>1. |
+| [Conditional even-power exclusion in Erdős #366](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under Family 385 Theorems 1.2(ii) and 15.3, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366. |
+| [Conditional valuation restriction at width three in #137 and square successors in #366](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under Family 385 Theorems 1.2(ii) and 15.3, every width-three powerful product has center N with a prime of valuation two and another of odd valuation at least three. Equivalently, a square successor in #366 must have a prime of valuation four and another of valuation 2 modulo 4 at least six. |
+| [Conditional perfect-power center exclusion in Erdős #364](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under the even-power exclusion, no triple of consecutive individually powerful positive integers has center a^r for integers a,r>=2. In particular the base-two order sweep does not stabilize. |
+| [Conditional restriction on Pell traces in Erdős #365](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under Family 385 Theorems 1.2(ii) and 15.3, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide. |
+| [Conditional exclusion of even Mersenne exponents in Erdős #936](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under the even-power exclusion, 2^(2r)-1 has a simple odd prime for every integer r>=2. Odd exponents, the plus sign and the factorial sequences remain outside this result. |
+| [Conditional non-Wieferich primes of prescribed prime order](arithmetic/ERDOS_366_EVEN_POWERS.md) | proved | conditional | Under the even-power exclusion, for every integer a>=2 with a^2-1 powerful and every prime q there is an odd prime p with ord_p(a^2)=q, p exactly dividing Phi_q(a^2), and p^2 not dividing a^(p-1)-1. In particular this holds for a=3 and every prime q. |
 
 Tracked obligations (computed states):
 

@@ -139122,6 +139122,158 @@
           "review_status": "internal_only",
           "verification_note": "The geometric and counting arguments are written. SymPy and Singular check the finite algebra. The imported theorem is used on the plane, normalizations and a four-point divisor. No exceptional set was computed.",
           "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+          "title": "Conditional square-center exclusion in Erdős #366",
+          "state": "proved",
+          "scope": "Assuming the product inequality in Family 385 Theorem 1.2(ii), N^2-1 has a simple odd prime for every square N>1. Equivalently, x^4-1 has a simple odd prime for each integer x>=2.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": "arithmetic/erdos366/certify.py",
+          "artifact_hash": "sha256:e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
+          "evidence": [
+            "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
+            "arithmetic/erdos366/check.cpp",
+            "arithmetic/erdos366/certify.py",
+            "arithmetic/erdos366/expected.txt",
+            "arithmetic/erdos366/replay.sh",
+            "arithmetic/erdos366/cross.cpp",
+            "arithmetic/erdos366/cross-expected.txt"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Finite base cutoff 51*10^18. Both searches matched their transcripts in WSL using GNU C++ 13.3.0 with OpenMP and Python 3.12.3 on 2026-12-15. The exact verifier checked the cutoff and all 13 simple-prime witnesses.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+          "title": "Conditional cube-full-center exclusion in Erdős #366",
+          "state": "proved",
+          "scope": "Assuming Family 385 Theorem 15.3 at D=1 and b=sqrt(3), N^2-1 has a simple odd prime for every cube-full integer N>1.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": "arithmetic/erdos366/certify.py",
+          "artifact_hash": "sha256:e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
+          "evidence": [
+            "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
+            "arithmetic/erdos366/check.cpp",
+            "arithmetic/erdos366/certify.py",
+            "arithmetic/erdos366/expected.txt",
+            "arithmetic/erdos366/replay.sh",
+            "arithmetic/erdos366/cross.cpp",
+            "arithmetic/erdos366/cross-expected.txt"
+          ],
+          "proof_type": "hybrid",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Finite center cutoff 3*10^19. The rational cutoff check and both exhaustive enumerations replayed internally on 2026-12-15. The first run checked 14,056,013 distinct cube-full centers.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+          "title": "Conditional even-power exclusion in Erdős #366",
+          "state": "proved",
+          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3, a^(2r)-1 has a simple odd prime for all integers a>=2 and r>=2. Thus no successor a^(2r) in that range can witness #366.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Apply the square-center theorem at r=2 and the cube-full-center theorem for r>=3. The step-one and step-two searches of the imported manuscript are unnecessary.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS",
+          "title": "Conditional valuation restriction at width three in #137 and square successors in #366",
+          "state": "proved",
+          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3, every width-three powerful product has center N with a prime of valuation two and another of odd valuation at least three. Equivalently, a square successor in #366 must have a prime of valuation four and another of valuation 2 modulo 4 at least six.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Coprimality gives the exact equivalence with square successors. Oddness of all surviving centers uses a separate theorem. The two existence questions stay open.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION",
+          "title": "Conditional perfect-power center exclusion in Erdős #364",
+          "state": "proved",
+          "scope": "Under the even-power exclusion, no triple of consecutive individually powerful positive integers has center a^r for integers a,r>=2. In particular the base-two order sweep does not stabilize.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "This route uses the two progression inequalities and the local even-power search. The sweep assertion uses the established exact prime-order criterion.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS365-MIXED-PELL-TRACE",
+          "title": "Conditional restriction on Pell traces in Erdős #365",
+          "state": "proved",
+          "scope": "Under Family 385 Theorems 1.2(ii) and 15.3, for each consecutive powerful pair n,n+1 with n>=1, T=2n+1 has a prime of valuation one or two and some prime of odd valuation. The two primes may coincide.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "T^2-1=4n(n+1) is powerful, so T is neither square nor cube-full under the same hypotheses. This does not yield a counting estimate.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION",
+          "title": "Conditional exclusion of even Mersenne exponents in Erdős #936",
+          "state": "proved",
+          "scope": "Under the even-power exclusion, 2^(2r)-1 has a simple odd prime for every integer r>=2. Odd exponents, the plus sign and the factorial sequences remain outside this result.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Specialization at a=2.",
+          "dependency_coverage": "complete"
+        },
+        {
+          "id": "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER",
+          "title": "Conditional non-Wieferich primes of prescribed prime order",
+          "state": "proved",
+          "scope": "Under the even-power exclusion, for every integer a>=2 with a^2-1 powerful and every prime q there is an odd prime p with ord_p(a^2)=q, p exactly dividing Phi_q(a^2), and p^2 not dividing a^(p-1)-1. In particular this holds for a=3 and every prime q.",
+          "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Prime valuation one persists from a^(2q)-1 to a^(p-1)-1 by the order and lifting argument.",
+          "dependency_coverage": "complete"
         }
       ],
       "open_questions": [
@@ -140211,7 +140363,8 @@
         "On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.",
         "The joint radical estimate gives O(Y) ordered primitive sums across all hyperbolic signatures and exceptional supports up to Y, with no height bound. This includes the full RR and JD3 counts. The RR6, twisted fifth and JD6 moments use the separate project 11 torsion theorem. The vanishing argument for JD6 requires the high-torsion dictionary and a fixed positive threshold exponent. Rational abc and Poonen give the fixed CP4 squarefree tail. These applications are internal written deductions.",
         "For every fixed odd abelian kernel of order n>1 and either resolvent sign, the degree-n and regular generalized dihedral exponents are 2/(n−1) and 1/n. With a fixed nontrivial positive squarefree twist between the two dihedral resolvents, the degree-ℓ² and regular exponents are 2/(ℓ²−1) and 1/(2ℓ²) for fixed odd primes ℓ. Lower bounds permit fixed relative ramification. Upper bounds cost an arbitrary epsilon, removable for the twisted cubic counts by the signed second moment.",
-        "Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free."
+        "Tran’s fixed descent parameter and bounded-degree class torsion give uniform O_ε(T^ε) rational points on smooth plane cubics through projective height T. This resolves the smooth (2,2) pointwise gap in Erdős #364. For divisible valuations outside S≤Y, the union over all orders of reciprocal sum ≤1 has O_ε(Y X^ε) primitive triples through height X. Only the strict hyperbolic case here is height-free.",
+        "For Erdős #366, two exhaustive searches exclude the finite square and cube-full center ranges. The Family 385 progression inequalities extend these exclusions to unrestricted height for those shapes, including all successors a^(2r) with a,r>=2. The exact equivalence with width three in #137 restricts surviving centers to mixed valuations. The consequences for #364, #365, #936 and prescribed non-Wieferich orders inherit the same hypotheses."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -140518,7 +140671,10 @@
         "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
         "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS",
         "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL",
-        "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS"
+        "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS",
+        "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+        "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+        "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -341939,7 +342095,7 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+            "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
             "locator": "What the progression estimates give, Theorem 1.1"
           }
         ],
@@ -341967,9 +342123,15 @@
             "path": "arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md",
             "sha256": "290a335e55e720831a514985d5d85752b7d2c914b382b28dabbc8cf9b58ba17e",
             "locator": "Theorem (Cubic Wieferich burden for power-of-two centers)."
+          },
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "Power centers in #364"
           }
         ],
-        "gap_kind": "mathematical"
+        "gap_kind": "mathematical",
+        "next_action": "Audit the two imported progression inequalities to discharge the hypotheses of the conditional non-stabilization route."
       },
       {
         "id": "SRC-ERDOS364-POWER-CENTER-ORDER-PROOF",
@@ -346353,9 +346515,15 @@
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
             "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
             "locator": "Erdős #365 and the Pell periods"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "Pell traces in #365"
           }
         ],
-        "next_action": "Use the equivalent polynomial count of squarefree kernels with small Pell period. The effective abc route gives subpower pair growth and leaves the polynomial period count and rate convergence open."
+        "next_action": "Use the equivalent polynomial count of squarefree kernels with small Pell period. The effective abc route gives subpower pair growth and leaves the polynomial period count and rate convergence open.",
+        "assessment": "The conditional exclusion of square and cube-full Pell traces restricts individual pairs. The polylogarithmic count remains open."
       },
       {
         "id": "GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT",
@@ -410792,16 +410960,21 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+            "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
             "locator": "What the progression estimates give and Two lattices for the upper test"
           },
           {
             "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
             "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
             "locator": "Conditional cutoff for all widths"
+          },
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "The square-successor equivalence"
           }
         ],
-        "next_action": "Check the progression estimate and resolve the remaining finite region. At width three enumerate the odd-center lattices and test the lower neighbor. Larger widths need a uniform exclusion or a witness."
+        "next_action": "Check the progression estimate and resolve the remaining finite region. At width three use the square-successor equivalence and search the remaining odd mixed-valuation centers under the progression hypotheses. Larger widths need a uniform exclusion or a witness."
       },
       {
         "id": "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
@@ -440447,8 +440620,8 @@
       },
       {
         "id": "EXT-ERDOS137-PROGRESSION-WEIGHT",
-        "title": "Odd column of the weighted progression bound",
-        "scope": "For odd N>1 with P(N)=P(N^2-1)=1, (2-19/(6 sqrt(3))) log W_*(N)<15.625 using D=1 and b=sqrt(3).",
+        "title": "Weighted progression bound at step one",
+        "scope": "For all integers N>1 with P(N)=P(N^2-1)=1, (2-19/(6 sqrt(3))) log W_*(N)<15.625 using D=1 and b=sqrt(3). Here W_*(N)=N T(N)^3.09 E_+(N)^1.801 as in Definition 15.2.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -440458,14 +440631,14 @@
           {
             "path": "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
             "sha256": "e761086241d8bdd6d9fd0009a4fec6be7eae86393e5eb5a9598257ac16d8d6ce",
-            "locator": "Definition 15.2 p. 159 and Theorem 15.3 p. 160, v_2(N)=0 and D odd"
+            "locator": "Definition 15.2 p. 159 and Theorem 15.3 p. 160, b=sqrt(3) and all columns for odd D"
           }
         ],
         "evidence_type": "external_hypothesis",
         "assumptions": [
           "Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3)"
         ],
-        "audit_boundary": "Statement and specialization inspected at d8a83e95. No acceptance of the full proof chain, Lean replay or preprint computation."
+        "audit_boundary": "Statement and specialization inspected at d8a83e95. For D=1 the largest constant across all four valuation columns is 15.625. The imported analytic proof remains a hypothesis."
       },
       {
         "id": "SRC-ERDOS137-ODD-UPPER-IDEAL-FACTORIZATION",
@@ -440479,7 +440652,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+            "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
             "locator": "Two lattices for the upper test, The enumeration and Why every eligible center occurs"
           }
         ],
@@ -440826,6 +440999,150 @@
           }
         ],
         "next_action": "Exclude infinite admissible subsets on the remaining rational and elliptic curves, or produce one infinite family."
+      },
+      {
+        "id": "SRC-ERDOS366-FOURTH-POWER-SCAN",
+        "title": "Exact fourth-power exclusion through the base cutoff",
+        "scope": "Every integer 2<=x<=51*10^18 has an odd prime of valuation one in x^4-1. The exhaustive split leaves 13 Pell candidates, all eliminated by the retained prime certificates.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "Fourth powers through the cutoff"
+          },
+          {
+            "path": "arithmetic/erdos366/check.cpp",
+            "sha256": "af568447b2b3c10420f1e1e890bde9f35aa82efd5b9e5ea10278fcc8f8928a07",
+            "locator": "pell, large, oddPowerful and zPass"
+          },
+          {
+            "path": "arithmetic/erdos366/expected.txt",
+            "sha256": "cbfb905b03a5862035e8fc4604d69366e303af13f6b1ad06abb635df1384dfed",
+            "locator": "First-run large-kernel and Pell totals and the 13 survivors"
+          },
+          {
+            "path": "arithmetic/erdos366/certify.py",
+            "sha256": "e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
+            "locator": "bounds, prime and main: rational base cutoff and all 13 valuations"
+          }
+        ]
+      },
+      {
+        "id": "SRC-ERDOS366-CUBEFULL-CENTER-SCAN",
+        "title": "Exact exclusion at cube-full centers through the center cutoff",
+        "scope": "If 1<N<=3*10^19 is cube-full, the odd part of at least one of N-1,N+1 is not powerful. The exact enumeration tests 14,056,013 distinct centers. The verifier also certifies the strict numerical comparison used to pass from the weighted inequality to this cutoff.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "Cube-full centers through the cutoff"
+          },
+          {
+            "path": "arithmetic/erdos366/check.cpp",
+            "sha256": "af568447b2b3c10420f1e1e890bde9f35aa82efd5b9e5ea10278fcc8f8928a07",
+            "locator": "cube_visit and oddPowerful"
+          },
+          {
+            "path": "arithmetic/erdos366/expected.txt",
+            "sha256": "cbfb905b03a5862035e8fc4604d69366e303af13f6b1ad06abb635df1384dfed",
+            "locator": "First-run cube-full center count and zero survivors"
+          },
+          {
+            "path": "arithmetic/erdos366/certify.py",
+            "sha256": "e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
+            "locator": "bounds, rational enclosure for the cube-full cutoff"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE",
+        "title": "Exact equivalence of square-successor #366 and width-three #137",
+        "scope": "For every integer N>=2, N^2 is cube-full and N^2-1 is powerful if and only if (N-1)N(N+1) is powerful.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "The square-successor equivalence"
+          }
+        ]
+      },
+      {
+        "id": "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+        "title": "Existence of a powerful predecessor of a cube-full integer in Erdős #366",
+        "scope": "Does a positive powerful integer n have n+1 cube-full? The conditional exclusions cover restricted square shapes only. Jain’s Theorem 1.1 reports no solution with n+1<=10^31.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "The square-successor equivalence"
+          }
+        ],
+        "next_action": "For square successors use the equivalent width-three problem and its conditional valuation restrictions. Nonsquare successors require a separate argument."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+        "title": "Existence of a square successor in Erdős #366",
+        "scope": "Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "The square-successor equivalence"
+          }
+        ],
+        "next_action": "Resolve the width-three endpoint. Under the two inequalities a square successor must have valuations four and 2 modulo 4 at least six at distinct primes."
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+        "title": "Existence of a powerful product of width three in Erdős #137",
+        "scope": "Is (N-1)N(N+1) powerful for some integer N>=2? Under the two progression inequalities a center must have a valuation two and an odd valuation at least three. The separate step-one theorem would also force N odd.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+            "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+            "locator": "The square-successor equivalence"
+          }
+        ],
+        "next_action": "Verify the imported progression bounds and cover the remaining centers. In the conditional odd-center lattice search impose s>1 and retain only centers with a prime of valuation exactly two."
       }
     ],
     "implications": [
@@ -689250,7 +689567,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+          "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
           "locator": "What the progression estimates give, individual terms and even centers"
         }
       },
@@ -689265,7 +689582,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+          "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
           "locator": "What the progression estimates give and Arbitrary widths"
         }
       },
@@ -689279,7 +689596,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+          "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
           "locator": "The weighted restriction"
         }
       },
@@ -689293,7 +689610,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+          "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
           "locator": "Odd center table, Two lattices for the upper test and the reconstruction in both directions"
         }
       },
@@ -689535,6 +689852,167 @@
           "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
           "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
           "locator": "Counting the remaining points through Four weak points"
+        }
+      },
+      {
+        "id": "RULE-ERDOS366-SQUARE-CENTER-EXCLUSION",
+        "premises": [
+          "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
+          "SRC-ERDOS366-FOURTH-POWER-SCAN"
+        ],
+        "conclusion": "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Reduction to finite ranges"
+        }
+      },
+      {
+        "id": "RULE-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+        "premises": [
+          "EXT-ERDOS137-PROGRESSION-WEIGHT",
+          "SRC-ERDOS366-CUBEFULL-CENTER-SCAN"
+        ],
+        "conclusion": "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Reduction to finite ranges"
+        }
+      },
+      {
+        "id": "RULE-ERDOS366-EVEN-POWER-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+          "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Proposition (Square and cube-full centers)."
+        }
+      },
+      {
+        "id": "RULE-ERDOS137-MIXED-WIDTH-THREE-CENTERS",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE",
+          "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+          "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "The square-successor equivalence"
+        }
+      },
+      {
+        "id": "RULE-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+          "ARITH-ERDOS364-POWER-CENTER-ORDER-CRITERION"
+        ],
+        "conclusion": "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Power centers in #364"
+        }
+      },
+      {
+        "id": "RULE-ERDOS365-MIXED-PELL-TRACE",
+        "premises": [
+          "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+          "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS365-MIXED-PELL-TRACE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Pell traces in #365"
+        }
+      },
+      {
+        "id": "RULE-ERDOS936-EVEN-MERSENNE-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS366-EVEN-POWER-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Even Mersenne exponents in #936"
+        }
+      },
+      {
+        "id": "RULE-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER",
+        "premises": [
+          "ARITH-ERDOS366-EVEN-POWER-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "Prescribed orders"
+        }
+      },
+      {
+        "id": "RULE-ERDOS366-SQUARE-SUCCESSOR-TO-EXISTENCE",
+        "premises": [
+          "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "The square-successor equivalence"
+        }
+      },
+      {
+        "id": "RULE-ERDOS137-WIDTH-THREE-TO-ALL-WIDTHS-EXISTENCE",
+        "premises": [
+          "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "The square-successor equivalence"
+        }
+      },
+      {
+        "id": "RULE-ERDOS364-TRIPLE-TO-ERDOS137-WIDTH-THREE-EXISTENCE",
+        "premises": [
+          "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"
+        ],
+        "conclusion": "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "locator": "The square-successor equivalence"
         }
       }
     ],
@@ -700020,6 +700498,46 @@
               "locator": "What remains to make the global bound effective"
             },
             "dependency_coverage": "partial"
+          }
+        ]
+      },
+      {
+        "id": "ERDOS137-WIDTH-THREE-AND-ERDOS366-SQUARE-SUCCESSOR",
+        "title": "Width-three #137 and square-successor #366",
+        "members": [
+          "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+          "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR"
+        ],
+        "directions": [
+          {
+            "id": "RULE-ERDOS137-WIDTH-THREE-TO-ERDOS366-SQUARE-SUCCESSOR",
+            "premises": [
+              "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+              "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+            "status": "proved",
+            "dependency_coverage": "complete",
+            "proof": {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+              "locator": "The square-successor equivalence"
+            }
+          },
+          {
+            "id": "RULE-ERDOS366-SQUARE-SUCCESSOR-TO-ERDOS137-WIDTH-THREE",
+            "premises": [
+              "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+              "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+            ],
+            "conclusion": "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+            "status": "proved",
+            "dependency_coverage": "complete",
+            "proof": {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+              "locator": "The square-successor equivalence"
+            }
           }
         ]
       }
@@ -767605,6 +768123,14 @@
                 "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
               ],
               "role": "context"
+            },
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Pell traces in #365",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS365-MIXED-PELL-TRACE"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -793876,6 +794402,25 @@
                 "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT",
                 "ARITH-ERDOS137-EXPONENTIAL-CUTOFF"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Reduction to finite ranges",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
+                "EXT-ERDOS137-PROGRESSION-WEIGHT",
+                "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+                "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Prescribed orders, comparison with Corollary 15.16",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER"
+              ]
             }
           ],
           "verification": "source_read"
@@ -794078,6 +794623,133 @@
             }
           ],
           "verification": "source_read"
+        },
+        {
+          "id": "REF-ARITH-JAIN-CUBEFULL-NEIGHBOURS",
+          "title": "Cube-full numbers with a powerful neighbour up to 10^31: an exhaustive search for Erdős problems #366, #364 and #137",
+          "citation": "Bhav Jain, December 2026, Theorem 1.1 and Corollary 1.2(a), (e).",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {
+            "doi": "10.5281/zenodo.25139770"
+          },
+          "urls": [
+            "https://doi.org/10.5281/zenodo.25139770",
+            "https://aixiv.online/abs/2612.04352"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Prior bounded computation",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+                "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Inspected the statements, orientations, and cutoff conventions in Theorem 1.1 and Corollary 1.2. The external search is background and was not replayed here."
+        },
+        {
+          "id": "EXT-ERDOS-PROBLEM-137-STATEMENT",
+          "title": "Erdős Problem 137",
+          "citation": "T. F. Bloom, Erdős Problems, Problem 137.",
+          "identifiers": {},
+          "urls": [
+            "https://www.erdosproblems.com/137"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "The square-successor equivalence",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+                "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "Problem catalogue used to identify the question and its numbering."
+        },
+        {
+          "id": "EXT-ERDOS-PROBLEM-364-STATEMENT",
+          "title": "Erdős Problem 364",
+          "citation": "T. F. Bloom, Erdős Problems, Problem 364.",
+          "identifiers": {},
+          "urls": [
+            "https://www.erdosproblems.com/364"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "The square-successor equivalence and Power centers in #364",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+                "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "Problem catalogue used to identify the question and its numbering."
+        },
+        {
+          "id": "EXT-ERDOS-PROBLEM-366-STATEMENT",
+          "title": "Erdős Problem 366",
+          "citation": "T. F. Bloom, Erdős Problems, Problem 366.",
+          "identifiers": {},
+          "urls": [
+            "https://www.erdosproblems.com/366"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Opening problem and The square-successor equivalence",
+              "role": "context",
+              "nodes": [
+                "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+                "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "Problem catalogue used to identify the question and its numbering."
+        },
+        {
+          "id": "EXT-ERDOS-PROBLEM-936-STATEMENT",
+          "title": "Erdős Problem 936",
+          "citation": "T. F. Bloom, Erdős Problems, Problem 936.",
+          "identifiers": {},
+          "urls": [
+            "https://www.erdosproblems.com/936"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+              "locator": "Even Mersenne exponents in #936",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION"
+              ]
+            }
+          ],
+          "verification": "citation_only",
+          "resource_type": "webpage",
+          "title_status": "source_title",
+          "verification_basis": "Problem catalogue used to identify the question and its numbering."
         }
       ],
       "internal_citations": [
@@ -1103458,7 +1104130,7 @@
         },
         {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
+          "sha256": "1eaabf69f5757597efeb46d6f04e3a604b37d1a91bf56e97a0955c63a6b0ba55",
           "role": "proof",
           "explanation": "Progression hypotheses, odd-center lattice proof and all-width height deduction.",
           "claims": [
@@ -1103472,11 +1104144,13 @@
             "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
             "EXT-ERDOS137-PROGRESSION-WEIGHT",
             "SRC-ERDOS137-ODD-UPPER-IDEAL-FACTORIZATION",
-            "SRC-ERDOS137-DISJOINT-TRIPLES"
+            "SRC-ERDOS137-DISJOINT-TRIPLES",
+            "ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
-            "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"
+            "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+            "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
           ],
           "statements": [
             {
@@ -1103973,6 +1104647,117 @@
           "explanation": "Height count on fixed elliptic curves and Hasse bound for the quartic sieve.",
           "claims": [
             "EXT-ERDOS939-GROSS-HEIGHT-HASSE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
+          "sha256": "a1093ea98e2c7bbbbedbe58983cb506c8dba257e16bdcfd54066f71f0108ebd7",
+          "role": "proof",
+          "explanation": "Family 385 finite reductions, exact search completeness, square-successor equivalence and the downstream valuation, order and Pell implications.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "SRC-ERDOS366-CUBEFULL-CENTER-SCAN",
+            "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE",
+            "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+            "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+            "ARITH-ERDOS366-EVEN-POWER-EXCLUSION",
+            "ARITH-ERDOS137-MIXED-WIDTH-THREE-CENTERS",
+            "ARITH-ERDOS365-MIXED-PELL-TRACE",
+            "ARITH-ERDOS936-EVEN-MERSENNE-EXCLUSION",
+            "ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION",
+            "ARITH-ERDOS366-PRESCRIBED-NON-WIEFERICH-ORDER"
+          ],
+          "dependencies": [
+            "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
+            "EXT-ERDOS137-PROGRESSION-WEIGHT",
+            "ARITH-ERDOS364-POWER-CENTER-ORDER-CRITERION"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
+            "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+            "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+            "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
+            "GAP-ARITH-ERDOS365-POLYLOGARITHMIC-COUNT"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition (Square and cube-full centers).",
+              "kind": "proposition",
+              "line": 8,
+              "title": "Proposition (Square and cube-full centers).",
+              "nodes": [
+                "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+                "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION",
+                "ARITH-ERDOS366-EVEN-POWER-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/erdos366/check.cpp",
+          "sha256": "af568447b2b3c10420f1e1e890bde9f35aa82efd5b9e5ea10278fcc8f8928a07",
+          "role": "evidence",
+          "explanation": "First exhaustive search of both finite domains.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "SRC-ERDOS366-CUBEFULL-CENTER-SCAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/erdos366/cross.cpp",
+          "sha256": "366b12dd077c9632c358c019d88b7844dec7b64ab29da57a2b48fd66100ac44a",
+          "role": "evidence",
+          "explanation": "Second search configuration, including a different cube-full generator. Both searches share code.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "SRC-ERDOS366-CUBEFULL-CENTER-SCAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/erdos366/certify.py",
+          "sha256": "e1eb9b49615c3b0518998a263779b33f4d1dddf367d1601c16621061c36b486e",
+          "role": "evidence",
+          "explanation": "Rational cutoff enclosures, transcript counts and the 13 simple-prime certificates.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "ARITH-ERDOS366-SQUARE-CENTER-EXCLUSION",
+            "ARITH-ERDOS366-CUBEFULL-CENTER-EXCLUSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/erdos366/expected.txt",
+          "sha256": "cbfb905b03a5862035e8fc4604d69366e303af13f6b1ad06abb635df1384dfed",
+          "role": "evidence",
+          "explanation": "Exact expected transcript from the first search.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "SRC-ERDOS366-CUBEFULL-CENTER-SCAN"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/erdos366/cross-expected.txt",
+          "sha256": "153d94efe4f61bc6df54e7685b1464f909c1d8cfee8eb9d28991eb9099866859",
+          "role": "evidence",
+          "explanation": "Exact expected transcript from the second search.",
+          "claims": [
+            "SRC-ERDOS366-FOURTH-POWER-SCAN",
+            "SRC-ERDOS366-CUBEFULL-CENTER-SCAN"
           ],
           "dependencies": [],
           "gaps": [],
