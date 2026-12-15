@@ -72,7 +72,7 @@ g++ -std=c++20 -O3 research/arithmetic/verify_erdos_364_power_centers.cpp -o /tm
 python3 research/arithmetic/verify_erdos_364_power_center_certificate.py /tmp/erdos364-base2.csv
 ~~~
 
-The order criterion does not establish non-stabilization. A full exclusion of power-of-two centers, and the existence question for general centers in Erdős #364, remain open.
+The order criterion does not establish non-stabilization. The [Family 385 progression theorem](ERDOS_137_ODD_CENTERS.md#what-the-progression-estimates-give) would exclude all centers and hence imply non-stabilization. Its proof and finite computation remain external assumptions here.
 
 ### Odd valuations at least three
 

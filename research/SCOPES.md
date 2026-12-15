@@ -62226,7 +62226,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 
-**Authored scope assessment:** Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
+**Authored scope assessment:** Family 385 gives conditional negative answers to #364 and the primitive 4-full case of #939. The finite scans through c<2^42 and max(a,b)<2^74 passed. Its height inputs are separate from the replayed EffectiveABC export. For #137 the odd-center lattice reduction still needs enumeration and the polynomial endpoint estimate alone does not bound the width. The polylogarithmic count in #365 remains open.
 
 **Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
@@ -87620,11 +87620,119 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deduction from the replayed external log inequality with the indicated additional inputs. No formal check of the application.
 
+### ARITH-ERDOS939-SUMMAND-74-EXCLUSION
+
+[Larger summand exclusion through 2^74-1 in Erdős #939](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md)
+
+**Exact scope:** No positive primitive 4-full sum a+b=c has max(a,b)<2^74. Both summand and target lists were reproduced by canonical factorization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local C++ replay at 10^22 and 2^74-1, with exact Python enumeration and matching SHA-256 digests. No imported height bound needed.
+
+### ARITH-ERDOS939-LOG-SUMMAND-BOUND
+
+[Conditional larger summand bound from the unrelaxed logarithm](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md)
+
+**Exact scope:** Assuming the unrelaxed four-fiber estimate, every primitive 4-full sum a+b=c has max(a,b)<8*10^21.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 Global Shape.Local and the four-fiber estimate before relaxing the archimedean bound (open).
+
+**Conditional assumptions:** Family 385 Global Shape.Local and the four-fiber estimate before relaxing the archimedean bound.
+
+**Verification limits:** Written specialization of a private lemma. Rational interval comparisons passed. No proof assistant replay.
+
+### ARITH-ERDOS939-FAMILY385-EXCLUSION
+
+[Conditional exclusion of primitive 4-full sums in Erdős #939](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md)
+
+**Exact scope:** There is no primitive positive 4-full sum a+b=c under any one of the order-three height bound, the public c4 height bound or the unrelaxed four-fiber inequality. Corollary 7.3 also states the exclusion directly.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 Beal manuscript, Theorem 1.2, total product bound (open).
+
+**Conditional assumptions:** Family 385 Beal manuscript, Theorem 1.2, total product bound.
+
+**Verification limits:** Separate conditional deductions. The full preprint computation and the external Lean project were not replayed. The two large native scans and the small Python check ran locally.
+
+### ARITH-ERDOS364-FAMILY385-EXCLUSION
+
+[Conditional exclusion of #364 and even centers at width three in #137](arithmetic/ERDOS_137_ODD_CENTERS.md)
+
+**Exact scope:** Assuming the progression manuscript’s Theorem 1.1, no three consecutive integers are individually powerful, so no even N>=2 has N^3-N powerful.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.1 including the finite searches (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.1 including the finite searches.
+
+**Verification limits:** The step-one progression implication uses pairwise coprimality for even N. The source computation remains an assumption.
+
+### ARITH-ERDOS137-POLYNOMIAL-HEIGHT
+
+[Conditional polynomial height at every width in Erdős #137](arithmetic/ERDOS_137_ODD_CENTERS.md)
+
+**Exact scope:** Assuming Theorem 1.2(ii) of the progression manuscript and writing chi=5/3-sqrt(5/2), a powerful block of k>=3 consecutive positive integers ends at M<k-2+(1173*2^45*k^3)^(1/chi). At k=3 its center satisfies N<2345^(1/chi)<2.54*10^39.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 1.2(ii) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 1.2(ii).
+
+**Verification limits:** Both products in Theorem 1.2(ii) matched separately. The disjoint triples argument is elementary. The bound by itself allows arbitrarily large widths.
+
+### ARITH-ERDOS137-ODD-KERNEL-BOUND
+
+[Conditional squarefree parameter bound at odd centers in Erdős #137](arithmetic/ERDOS_137_ODD_CENTERS.md)
+
+**Exact scope:** For odd N>=3 with N^3-N powerful, write N=r^2 s^3 with squarefree s. Assuming the weighted progression bound, s<=3080844 and N s^3.09<exp(15.625/A_0), A_0=2-19/(6 sqrt(3)).
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open).
+
+**Conditional assumptions:** Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3).
+
+**Verification limits:** The odd column applies with D=1. The integer threshold was checked by exact rational enclosures. There is no bound of 3080844 on the number of centers.
+
+### ARITH-ERDOS137-ODD-CENTER-LATTICES
+
+[Two lattices for the odd-center search in Erdős #137](arithmetic/ERDOS_137_ODD_CENTERS.md)
+
+**Exact scope:** At any given finite upper bound H and odd squarefree s, the two-lattice enumeration recovers exactly the odd powerful centers 1<N<=H with parameter s and powerful odd part of N+1. Testing the lower neighbor as specified is necessary and sufficient for N^3-N to be powerful.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof adapting the construction in §16.1 at 2. Four examples tested. No exhaustive enumeration in the conditional range.
+
 ### ARITH-ERDOS939-ABC-HEIGHT
 
 [Effective abc cutoff for primitive 4-full triples in Erdős #939](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 
-**Exact scope:** Every primitive 4-full solution a+b=c has c<=B_4=tow_6(4*10^15). The known bounded exclusion at max(a,b)<=10^22 leaves the residual existence question.
+**Exact scope:** Every primitive 4-full solution a+b=c has c<=B_4=tow_6(4*10^15). This effective abc route alone leaves the range above the finite summand exclusion.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 

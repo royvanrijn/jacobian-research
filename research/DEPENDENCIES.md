@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19215 claim/source nodes, 15871 implication rules and 149 documented equivalence components. conditional: 120; falsified: 45; open: 698; proved: 18352.
+The graph contains 19232 claim/source nodes, 15880 implication rules and 149 documented equivalence components. conditional: 131; falsified: 45; open: 698; proved: 18358.
 
 The complete endpoint inventory contains 855 records. Curated topic obligation lists omit 116 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -8820,7 +8820,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 **Authored scope assessment:** The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 
-**Authored scope assessment:** Existence in #137, #364 and #939 and the polylogarithmic count in #365 remain open. The local kernel runs check the external EffectiveABC export. The applications are written proofs. The separate manuscript audit and the earlier determinant-method audits remain distinct.
+**Authored scope assessment:** Family 385 gives conditional negative answers to #364 and the primitive 4-full case of #939. The finite scans through c<2^42 and max(a,b)<2^74 passed. Its height inputs are separate from the replayed EffectiveABC export. For #137 the odd-center lattice reduction still needs enumeration and the polynomial endpoint estimate alone does not bound the width. The polylogarithmic count in #365 remains open.
 
 **Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
@@ -10666,6 +10666,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS137-942-SCALED-OCCUPANCY](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-FOUR-LEVEL-CUTOFF](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS939-SUMMAND-74-EXCLUSION](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS939-LOG-SUMMAND-BOUND](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) | conditional | partial | Family 385 Global Shape.Local and the four-fiber estimate before relaxing the archimedean bound (open) |
+| [ARITH-ERDOS939-FAMILY385-EXCLUSION](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) | conditional | partial | Family 385 Beal manuscript, Theorem 1.2, total product bound (open) |
+| [ARITH-ERDOS364-FAMILY385-EXCLUSION](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 1.1 including the finite searches (open) |
+| [ARITH-ERDOS137-POLYNOMIAL-HEIGHT](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 1.2(ii) (open) |
+| [ARITH-ERDOS137-ODD-KERNEL-BOUND](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open) |
+| [ARITH-ERDOS137-ODD-CENTER-LATTICES](arithmetic/ERDOS_137_ODD_CENTERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS939-ABC-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-ABC-CENTER-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-ABC-WIDTH-THREE-HEIGHT](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) | proved | partial | none in declared routes |
@@ -12159,7 +12166,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (5859 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (5876 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -1084,6 +1084,10 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ERDOS-137-SMALL-COEFFICIENT-TRIPLES | proved | repaired consecutive centers | Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. | upper: O_epsilon(Y^((6/25-10^-7)+epsilon)) (also O(Y^epsilon) when Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. via ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE) |  |
 | ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS | proved | starts of a powerful consecutive product | Positive n<=X admitting a width k>=3. | upper: O_epsilon(X^((6/25-10^-7)+epsilon)) (also O(1) when Positive n<=X admitting a width k>=3. via ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS) |  |
 | ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE | proved | repaired consecutive centers | Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. | upper: O(Y^epsilon) |  |
+| ARITH-ERDOS939-SUMMAND-74-EXCLUSION | proved | larger summand | Positive primitive 4-full sums a+b=c | lower: 2^74 |  |
+| ARITH-ERDOS137-POLYNOMIAL-HEIGHT | conditional | block endpoint | Powerful block of k>=3 consecutive positive integers | upper: k-2+(1173*2^45*k^3)^(1/chi), chi=5/3-sqrt(5/2) | Family 385 progressions, Theorem 1.2(ii) |
+| ARITH-ERDOS137-POLYNOMIAL-HEIGHT | conditional | width-three center | N>=2 with N^3-N powerful | upper: 254*10^37 | Family 385 progressions, Theorem 1.2(ii) |
+| ARITH-ERDOS137-ODD-KERNEL-BOUND | conditional | squarefree parameter s | Odd N>=3 with N^3-N powerful and N=r^2 s^3, s squarefree | upper: 3080844 | Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) |
 | ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS | proved | consecutive powerful centers | Powerful triples n-1,n,n+1 with 2<=n<=X. | upper: O(1) |  |
 | ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS | proved | nonfundamental consecutive powerful centers | Positive powerful triples n-1,n,n+1 with 2<=n<=X and nonfundamental outer-kernel Pell index. | upper: O(1) |  |
 | ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS | proved | starts of a powerful consecutive product | Positive n<=X admitting a width k>=3. | upper: O(1) |  |

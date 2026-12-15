@@ -1,6 +1,6 @@
 # Primitive 4-full triples in Erdős problem 939
 
-The case \(r=4\) asks whether \(a+b=c\) is possible for positive 4-full integers with \(\gcd(a,b)=1\). An integer is 4-full if every prime in its factorization has exponent at least \(4\), so \(1\) is included. The equation makes the three terms pairwise coprime. One example would settle this existence question. The problem page records examples at \(r=5\) and an infinite construction for each \(r\ge6\), where coprimality is joint. The \(r=4\) existence question remains open. [Erdős, p. 33](https://www.renyi.hu/~p_erdos/1976-39.pdf) · [Erdős Problems #939](https://www.erdosproblems.com/939)
+The case \(r=4\) asks whether \(a+b=c\) is possible for positive 4-full integers with \(\gcd(a,b)=1\). An integer is 4-full if every prime in its factorization has exponent at least \(4\), so \(1\) is included. The equation makes the three terms pairwise coprime. One example would settle this existence question. The problem page records examples at \(r=5\) and an infinite construction for each \(r\ge6\), where coprimality is joint. The [Family 385 height estimates](#family-385-and-the-unrestricted-question) would each exclude the \(r=4\) case. Both finite ranges are checked here. Acceptance of an external height proof remains outstanding. [Erdős, p. 33](https://www.renyi.hu/~p_erdos/1976-39.pdf) · [Erdős Problems #939](https://www.erdosproblems.com/939)
 
 The Campana point is \((a:c)\) on \((\mathbb P^1,\frac34([0]+[1]+[\infty]))\) and has height \(c\). The [powerful-number manuscript](../../unpublished/powerful-number-representations/main.tex) gives the bound \(N_4(X)\ll_\varepsilon X^{2/5+\varepsilon}\). Its canonical factors and rational reconstruction also give an explicit search, described below. [Browning–Verzobio, §1](https://arxiv.org/html/2608.24512v1#S1)
 
@@ -11,6 +11,124 @@ For a maximum-summand scan through \(B\), generate each 4-full value through \(2
 At \(B=10^{22}\), the scan generated 2,671,046 possible summands and 3,191,130 possible targets. Of 3,567,244,702,581 unordered pairs, 798,439,545,154 survived the residue tests. The checker found 318,157 exact 4-full sums among those survivors and zero primitive triples. Thus any solution has \(\max(a,b)>10^{22}\). A second generator based on the canonical factorization reproduced both input lists.
 
 [Manji-Jung's search through \(c\le9\cdot10^{18}\)](https://github.com/joaquimmj/erdos-939) · [Earlier computational report](https://www.erdosproblemaday.com/report/939) · [Full search checker](verify_erdos_939_bounded.cpp)
+
+## Family 385 and the unrestricted question
+
+There are two distinct height inputs at
+[OpenAI release d8a83e95](https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676).
+Either would suffice with the finite checks below. Both remain external
+assumptions here. The [Lean guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)
+describes Beal and Fermat and distinguishes the written and formal proofs.
+Excluding sums of powers alone does not exclude full integers. For example
+\(2^4 3^5\) is 4-full and cannot be a nontrivial perfect power.
+
+### The order-three theorem
+
+In [*Beal’s conjecture and primes of order three*, Theorem 1.2](sources/openai-beal-2026-12-14.pdf#page=1)
+put \((T_1,T_2,T_3)=(a,b,-c)\). The terms are nonzero, pairwise coprime
+and 3-full. The product over \(p\ge5\) with \(v_p(T_1T_2T_3)=3\) is one
+because every positive order is at least four. The second bound is therefore
+\(c=\max |T_i|<2^{42}\).
+[Corollary 7.3](sources/openai-beal-2026-12-14.pdf#page=35) explicitly
+excludes these triples by requiring such a prime in each of at least two
+terms of every primitive 3-full sum. Its computation covers a larger
+problem. Only the height bound is needed for the following local check.
+
+**Proposition (Small height exclusion).** Below \(2^{42}\) there are
+9,325 positive 4-full integers, including 1. Exactly 33,077 pairs \(a\le b\)
+from this set have their sum in it, none with \(\gcd(a,b)=1\).
+
+The [checker](verify_family385.py) compares the full sets from increasing
+prime products and from unrestricted \(u^4v^5w^6z^7\). The first generator
+chooses all exponents at least four with each new prime at most the fourth
+root of the remaining budget. For the second, write an exponent
+\(4q+r\ge4\), \(0\le r<4\), as \(4(q-1)+(4+r)\).
+Conversely every positive exponent in such a product is at least four.
+Duplicates are removed, the two sets agree, and every unordered sum through
+the largest element is tested without residue filtering. The endpoint is
+strict since \(2^{42}\) itself is 4-full.
+
+### Direct coverage of the public height bound
+
+The [definitions](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/PrimitiveSum.lean)
+use positive natural numbers, pairwise coprimality, any orientation of the
+sum, and a lower bound on each positive prime order.
+[RationalBounds.c4_lt](sources/openai-beal-RationalBounds-d8a83e95.lean)
+bounds the maximum of the three terms by \(<2^{74}\).
+[The implementation](sources/openai-beal-Rational-d8a83e95.lean) gives
+this interface from `Global Shape.Local` via `rationalBounds`. The
+[main proof](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Main.lean#L31-L44)
+supplies that input from the spectral inequality and local bridge.
+This is source inspection only. No local build or axiom audit of this chain
+is claimed.
+
+**Proposition (Larger summand exclusion).** No primitive 4-full sum has
+\(\max(a,b)\le 2^{74}-1\).
+
+The [same exhaustive algorithm](#exhaustive-search-in-a-finite-height-range)
+now covers the public bound directly. The original \(10^{22}\) scan also
+reproduced its recorded counts. At \(B=2^{74}-1\), the native scan found
+3,144,682 possible summands and 3,756,398 targets through \(2B\).
+Of 4,944,514,012,903 unordered pairs, 1,105,463,864,466 survived the
+residue tests. There were 378,145 exact 4-full sums among them and
+zero primitive hits. The canonical Python generator reproduced both
+sorted input digests. Since \(a,b<c\), this supplies the finite step
+assuming only the public height estimate. Neither scan is a Lean certificate.
+
+### The sharper summand estimate
+
+The earlier scan alone also suffices under an intermediate estimate.
+Suppose \(a\ge b>0\), \(a\ge8\cdot10^{21}\). In the private lemma
+`Fiber.on_PrimSum` (line 67 of the implementation), use
+\((T,U,V)=(c,a,b)\), \(m=u=v=4\), \(r=0\), \(j=0.54638\).
+The [four-fiber constants](sources/openai-beal-FiberNumbers-d8a83e95.lean)
+give \(d=4\), validity and expense at most \(2.020\). The two rate tests
+are equalities. Take \(A=\log(\sqrt a+\sqrt b)\), which exceeds 9 since
+\(\log a>50\). This meets the archimedean hypothesis with equality,
+before the relaxation to \(\log(2c)/2\) in `Fiber.c4`. We get
+\[
+ j\log c\le A+2.020,\qquad
+ 0.04638\log a-2.020\le f(t)=\log(1+t)-j\log(1+t^2),
+ \qquad t=\sqrt{b/a}\in(0,1].
+\]
+The numerator of \(f'\) over \((1+t)(1+t^2)\) is
+\(1-1.09276t-0.09276t^2\), strictly decreasing and changing sign
+between \(0.853\) and \(0.854\). Hence
+\[
+ f(t)\le\log(1.854)-j\log(1+0.853^2)<0.3189
+ <0.3191<0.04638\log(8\cdot10^{21})-2.020.
+\]
+The contradiction gives \(\max(a,b)<8\cdot10^{21}\).
+This written specialization is conditional on the intermediate input.
+The public bound on \(c\) alone does not give this sharper implication.
+Formalizing the improvement would require making the private step available
+or reproducing it. The direct larger scan avoids that extra step.
+
+For the rational checks, extract powers of two to reduce each logarithm
+to arguments \(1\le x\le2\). With \(u=(x-1)/(x+1)\), the sum
+\(2\sum_{j=0}^{39}u^{2j+1}/(2j+1)\) bounds \(\log x\) from below.
+The geometric majorant for the remaining terms is
+\(2u^{81}/(81(1-u^2))\). This also verifies the [width-three cutoffs](ERDOS_137_ODD_CENTERS.md#the-weighted-restriction).
+
+### Replay for Family 385
+
+Run from the root with Python 3.12.3 and GCC 13.3.0 with OpenMP.
+
+~~~sh
+python3 research/arithmetic/verify_family385.py
+mkdir -p .scratch/family385
+g++ -std=c++20 -O3 -march=native -fopenmp research/arithmetic/verify_erdos_939_bounded.cpp -o .scratch/family385/erdos939-bounded
+B=18889465931478580854783
+OMP_NUM_THREADS=12 .scratch/family385/erdos939-bounded "$B" .scratch/family385/height74
+sha256sum .scratch/family385/height74-*.bin
+python3 research/arithmetic/verify_erdos_939.py enumeration "$B"
+~~~
+
+The two SHA-256 values for the same 16-byte encoding are
+`dec80e84e84b9ba634291a006a37eaad9653b9294f6aae946272c5ebbf240a54` for summands and
+`3d3aa48be3a867cac1c4634cc1b060ba4637c665e0875d7b3ebd775ab96c2c85` for targets.
+These are internal checks. They do not replay the full preprint computation
+or verify the external height proofs.
 
 ## ABC triples
 

@@ -124,7 +124,7 @@ Suppose \(a+b=c\) is a positive primitive \((p,q,r)\)-full triple with integers 
 
 The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, by (1). A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
 
-For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The retained bounded search rules out \(\max(a,b)\le 10^{22}\). An unrestricted negative answer still requires excluding the residual range.
+For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The [extended search](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#direct-coverage-of-the-public-height-bound) rules out \(\max(a,b)<2^{74}\). The effective \(abc\) bound alone leaves a residual range. Either Family 385 height input would close it.
 
 ## Erdős #364 and width three in #137
 
@@ -137,6 +137,8 @@ For an integer \(t\ge2\),
 This is already a positive primitive sum. If \(t-1,t,t+1\) are powerful, \(R\le((t-1)t(t+1))^{1/2}<t^{3/2}\). Thus (1) at \(\delta=1/3\) gives **\(t^2\le B_4\)**. This is the effective version of [Granville’s reduction on p. 996](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=6). It makes the [existence question](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) a finite test with an astronomical upper limit. Equation (2) uses spacing one.
 
 For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md), the hypothesis is that the product in (2) is powerful. Any odd prime divides at most one term. When \(t\) is even the terms are pairwise coprime, so all three are powerful. When \(t\) is odd, one even neighbor has 2-adic valuation one and the other has valuation at least two. The middle term and the other even neighbor are powerful, and dividing the valuation-one neighbor by two makes it powerful. These conditions also suffice for the product to be powerful. In both parity cases the product itself gives \(R<t^{3/2}\), so **\(t^2\le B_4\)** here as well. A witness for #364 is a width-three witness for #137 with start \(n=t-2\). The converse for width three requires the odd-center alternative to be excluded, or the particular witness to satisfy individual powerfulness.
+
+The [progression estimates and odd-center reduction](ERDOS_137_ODD_CENTERS.md) separate the conditional exclusion of #364 from the remaining upper and lower neighbor tests in #137.
 
 ## The all-width exclusion through ten to the nineteenth
 
