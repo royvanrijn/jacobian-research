@@ -1,0 +1,104 @@
+{
+  "zip": "chat-log-package.zip",
+  "sha256": "sha256:105fb6a0629b059dba3060faf73d991b578f3730d4233a40c16d394ef30d7af1",
+  "compressed_bytes": 92646036,
+  "unpacked_bytes": 179127759,
+  "entry_count": 80,
+  "checks": {
+    "exact_proof_linkage": {
+      "status": "passed",
+      "evidence": {
+        "event_id": "6b211b2a-f6c8-83eb-b30e-3960931ad3f8:5d213098-90f6-5a05-aa31-07e8199f2e3a",
+        "timestamp": "2026-12-15T13:43:17.331685+00:00",
+        "timestamp_basis": "Original Work turn completion at which the attachment was delivered",
+        "archive_creation_activity": "6b211b2a-f6c8-83eb-b30e-3960931ad3f8:visible-work-activity",
+        "archive_sha256": "sha256:013a746c65b0f81370e54ea9a0b7a8260bc447800792d0a98b384ec7b49ca078",
+        "member": "Main.lean",
+        "proof_sha256": "sha256:c4fb93822883efcb873da1a47c64b050e5ad9611f53182dadc5cc45d06fd7e51",
+        "replay": "Incremental build and later repairs are reported by original chat; exact final replay skipped as requested."
+      }
+    },
+    "source_completeness": {
+      "status": "failed",
+      "evidence": [
+        "The Work chat reader exposed top-level messages and turn timestamps. The browser capture includes displayed progress and the archive creation activity label. Its lower-level native command bodies, outputs, exact command timestamps, reasoning fields, and any subagent or continuation logs were unavailable for complete reconciliation.",
+        "Erdos943-local.zip was referenced in the Work transcript, but no original downloadable attachment was located for that version. Other historical scratch versions and unlinked sessions remain unverified.",
+        "The previous Codex sources are preserved. Two native tool results lack matching calls and source-side truncation remains as recorded.",
+        "The Codex history includes a private Palomar receipt/capability-like link. The prior manifest lists candidate locations. Authorization to distribute that context remains unverified."
+      ]
+    },
+    "sensitive_content": {
+      "status": "failed",
+      "evidence": "Heuristic scan performed; private-link candidate records require review. Exact locations in manifest."
+    },
+    "lean_replay": {
+      "status": "not checked",
+      "evidence": "The original chat reports incremental compilation and that final single-file replay was skipped."
+    },
+    "independent_verification": {
+      "status": "not checked"
+    },
+    "server_validation": {
+      "status": "not checked",
+      "evidence": "An earlier upload of the old package was rejected for missing timestamped proof linkage, as shown by contributor. The repaired package has not been submitted."
+    },
+    "archive_structure_and_schema": {
+      "status": "passed",
+      "evidence": "Reopened archive checked locally for ZIP paths, uniqueness, CRC, size and official v2 schema."
+    },
+    "references_and_hashes": {
+      "status": "passed",
+      "evidence": "All references and included artifact hashes checked. The proof artifact equals the original archive member and committed proof digest."
+    },
+    "included_source_round_trip": {
+      "status": "passed",
+      "evidence": "Retained native Codex records reproduce all ten source digests. Both Work-source captures match their manifest digests."
+    }
+  },
+  "counts": {
+    "events": 15674,
+    "event_types": {
+      "session_meta": 10,
+      "task_started": 68,
+      "additional_tools": 12,
+      "message": 707,
+      "world_state": 318,
+      "turn_context": 79,
+      "thread_settings_applied": 87,
+      "item_completed": 4110,
+      "tool_call": 2058,
+      "token_usage_record": 2146,
+      "tool_result": 2060,
+      "token_count": 2150,
+      "reasoning": 1736,
+      "task_complete": 67,
+      "summary": 12,
+      "inter_agent_communication_metadata": 26,
+      "agent_message": 26,
+      "configuration_update": 1,
+      "display_capture": 1
+    },
+    "canonicality": {
+      "empty_normalized_payload": 10836,
+      "runtime_metadata": 4951,
+      "source_event": 6612,
+      "display_mirror": 4111
+    },
+    "indexed_artifacts": 99,
+    "included_artifacts": 73,
+    "duplicate_artifacts": 26,
+    "episodes": 5
+  },
+  "source_files": 12,
+  "final_proof_delivery": {
+    "event_id": "6b211b2a-f6c8-83eb-b30e-3960931ad3f8:5d213098-90f6-5a05-aa31-07e8199f2e3a",
+    "timestamp": "2026-12-15T13:43:17.331685+00:00",
+    "timestamp_basis": "Original Work turn completion at which the attachment was delivered",
+    "archive_creation_activity": "6b211b2a-f6c8-83eb-b30e-3960931ad3f8:visible-work-activity",
+    "archive_sha256": "sha256:013a746c65b0f81370e54ea9a0b7a8260bc447800792d0a98b384ec7b49ca078",
+    "member": "Main.lean",
+    "proof_sha256": "sha256:c4fb93822883efcb873da1a47c64b050e5ad9611f53182dadc5cc45d06fd7e51",
+    "replay": "Incremental build and later repairs are reported by original chat; exact final replay skipped as requested."
+  },
+  "credential_or_private_content_matches": 5
+}
