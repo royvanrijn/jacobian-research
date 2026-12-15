@@ -203,6 +203,16 @@ For the balanced reverse transfer, if \(H_R(c)\le Y\) and
 \((1/3-\delta)/[R(1/3-\xi)]+\varepsilon\), strictly less than
 \(1/R+\varepsilon\) at sufficiently small fixed \(\xi\).
 
+**The count without either odd-kernel restriction.** The
+[linear hyperbolic count](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md#hyperbolic-orders)
+applies since \(1/6+1/2+1/3^a\le7/9\). The support cap
+\(S\le X^{FL}\) alone gives \(O(X^{FL})\) distinct triples,
+even across all \(a\ge2\) and orientations. This uses neither the
+total radical cap nor a modulus on \(T\). For \(F<1/3\) the
+saving from \(1/3\) in units of \(L\) is \(1/3-F\). The proof of
+(JD3) below uses only first moments for the torsion step and
+does not use the joint radical estimate.
+
 ### Torsion splitting and first-moment compression
 
 Put \(n=X^L\). Work first in a dyadic height shell, so restrictions
@@ -329,7 +339,7 @@ by the uniform first-moment bound.
 
 For fully diffuse odd-kernel degrees of positive numerical weight,
 a sparse list of total parity kernels need not give a sparse
-bounded-window projection. The unresolved moment can be stated
+bounded-window projection. The moment needed by this method can be stated
 directly. Use the same high-torsion threshold \(n^\theta\) and the
 raw odd mass \(f\) in a refined box. For a fixed cheap full modulus
 \(M\) on \(T\), let \(\mathcal D_{\rm odd}(M)\) be the joint odd
@@ -352,8 +362,27 @@ rounding costs smaller than \(\sigma/2\). This would handle the
 residual mixed-grid families that admit these moduli without a
 shortness or window condition on their odd kernels. In the branch
 where \(T\) has no such modulus and both square letters are wholly
-nonatomic, a different joint estimate is needed unless their odd
-mass is smaller than the Markov threshold.
+nonatomic, this locking argument alone needs another estimate
+unless the odd mass is smaller than the Markov threshold.
+
+**Vanishing for a fixed high-torsion threshold.** In (JD5) suppose
+\(AB=|\kappa|\le n^f\), \(f\le F\), for fixed \(F\ge0\). The two
+absolute discriminants are at most \(12n^F\), since reducing the
+radicands to squarefree parts can only decrease their magnitude.
+Apply [the pointwise torsion bound (T)](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+with \(\ell=3\) and exponent \(\theta/(4(1+F))\). Then
+\[
+ h_3(\kappa)h_3(-3\kappa)
+ \ll_{F,\theta} n^{F\theta/(2(1+F))}
+ \le n^{\theta/2}.
+\]
+Thus for large \(n\) the product cannot exceed \(n^\theta\).
+The high-torsion dictionary is empty even before restricting to
+units, so the left side of (JD6) is zero uniformly in **every**
+modulus. A subpower rounding loss in the cap is harmless by first
+enlarging \(F\) by one. This requires fixed \(\theta>0\) and
+\(n\to\infty\). It gives no such conclusion for arbitrary residue
+dictionaries or a threshold exponent tending to zero.
 
 
 ### Conditional first moments and short retained ratios
@@ -423,8 +452,8 @@ whose collision energy is \(n^{2(f-rf/s)+o(1)}>n^f\) for large
 \(q\). Along \(s\to\infty\), evenly spaced labels for the scaled
 degrees put \(o(s)\) positions in any bounded number of shrinking
 windows. The model uses assigned residue signatures and weights.
-It isolates the failure of the abstract implication and leaves
-the actual root congruence and class-number problem open.
+It isolates the failure of the abstract implication without using
+the actual root congruence or the pointwise class-group bound.
 
 For actual roots, fix a full modulus \(M\ge X^\nu\) at raw cost
 \(\mu\). Omit prescribed odd positions of combined raw cost \(u\).

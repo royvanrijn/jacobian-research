@@ -100498,7 +100498,7 @@
         },
         {
           "id": "ARITH-ABC-VARIABLE-HYPERBOLIC-VALUATION-SIGNATURE-DEFECT-COUNT",
-          "title": "Subpower height count for primitive exact-power triples of variable orders",
+          "title": "Variable orders by the bounded-height number-field argument",
           "state": "proved",
           "scope": "At height X, allowing every hyperbolic signature with combined defective radical at most Y gives O_epsilon(X^epsilon Y^B_epsilon). In particular primitive positive Fermat–Catalan exact-power triples have O_epsilon(X^epsilon) count over all exponents. The proof keeps both thresholds fixed before the height limit and reduces the one-large-order case to a fixed signature.",
           "canonical_source": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
@@ -100510,7 +100510,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Written argument with scoped theorem inputs.",
+          "verification_note": "The polynomial support estimate retains the field route. The separate joint radical argument gives O(Y) at all heights.",
           "dependency_coverage": "partial",
           "graph_scope_note": "At height X, allowing every hyperbolic signature with combined defective radical at most Y gives O_epsilon(X^epsilon Y^B_epsilon). In particular primitive positive Fermat–Catalan exact-power triples have O_epsilon(X^epsilon) count over all exponents. The proof keeps both thresholds fixed before the height limit and reduces the one-large-order case to a fixed signature.",
           "bounds": [
@@ -100521,6 +100521,38 @@
               "expression": "O_epsilon(X^epsilon Y^B_epsilon); exact powers Y=1"
             }
           ]
+        },
+        {
+          "id": "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+          "title": "Linear count for variable hyperbolic orders without a height bound",
+          "scope": "Count ordered primitive positive a+b=c once if off some 1<=S<=Y every positive valuation is at least the corresponding order P,Q,R>=2 with reciprocal sum below one. The union over orders and all heights is O(Y). For a prescribed S the union is O_epsilon(S^epsilon) and O_alpha(1) above S^alpha for fixed alpha>0.",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "The shared radical lemma allows unused primes in S. Apply it at sigma=1/42 after splitting at sqrt(Y). Written application of the joint radical estimate, without a new Lean check.",
+          "bounds": [
+            {
+              "quantity": "primitive triples admitting variable hyperbolic valuation signature",
+              "domain": "all heights and some support S<=Y with valuation lower bounds, Y>=1",
+              "sense": "upper",
+              "expression": "O(Y)"
+            },
+            {
+              "quantity": "primitive triples admitting variable hyperbolic valuation signature",
+              "domain": "all heights, prescribed S and valuation lower bounds",
+              "sense": "upper",
+              "expression": "O_epsilon(S^epsilon)"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "review_status": "internal_only",
+          "graph_scope_note": "Count ordered primitive positive a+b=c once if off some 1<=S<=Y every positive valuation is at least the corresponding order P,Q,R>=2 with reciprocal sum below one. The union over orders and all heights is O(Y). For a prescribed S the union is O_epsilon(S^epsilon) and O_alpha(1) above S^alpha for fixed alpha>0."
         },
         {
           "id": "ARITH-ABC-COPRIME-PAIRS-SMALL-ARBITRARY-SHIFT-KERNEL-PRODUCT-SAVING",
@@ -107909,6 +107941,32 @@
           "verification_note": "Written argument with scoped theorem inputs.",
           "dependency_coverage": "partial",
           "graph_scope_note": "In any finite compositum of distinct quadratic fields, infinitely many common completely split rational primes can be oriented to realize any prescribed odd-order ideal classes in those fields. Norms of extended odd classes vanish across distinct quadratic characters and Chebotarev gives the required primes. There is an explicit pair at 41. No global additive relation is imposed."
+        },
+        {
+          "id": "ARITH-ABC-ROOT-RATIO-FULL-WEIGHTED-CLASS-MOMENT",
+          "title": "The full RR6 weighted class-group moment is subpower",
+          "scope": "For fixed K0, d>=2, prime p and real K>0, sum |Cl(K0(rho))[p]|^K / rad(AB) over coprime canonical d-free A,B with rad(AB)<=Z and rho^d=±B/A. Either sign gives O_xi(Z^xi) for every xi>0. No fixed-class restriction.",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Written consequence of the project 11 torsion theorem, a polynomial discriminant bound and the allocation count. Independent of the RR5 descent.",
+          "bounds": [
+            {
+              "quantity": "weighted class-group moment RR6",
+              "domain": "coprime d-free kernels with rad(AB)<=Z, fixed base, d, p and K>0",
+              "sense": "upper",
+              "expression": "O_xi(Z^xi) for every xi>0"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "review_status": "internal_only",
+          "graph_scope_note": "For fixed K0, d>=2, prime p and real K>0, sum |Cl(K0(rho))[p]|^K / rad(AB) over coprime canonical d-free A,B with rad(AB)<=Z and rho^d=±B/A. Either sign gives O_xi(Z^xi) for every xi>0. No fixed-class restriction."
         },
         {
           "id": "ARITH-ABC-FIXED-LETTER-HALF-EFFECTIVE-RADICAL-PRICE-COUNT",
@@ -130318,7 +130376,7 @@
           "id": "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
           "title": "The fixed quartic Pell octic has full wreath splitting group and a positive squarefree sieve product",
           "state": "proved",
-          "scope": "For w=1/48 the degree-eight splitting group is D4 wreath C2 with root count densities (89,20,14,4,1)/128 at 0,2,4,6,8. Refining N=2 mod25 eliminates fixed square divisors. The local squarefree product is positive; under abc it gives the stated asymptotic for squarefree values, quadratic fields and exact conductors 9D². Unconditional large-square control remains open.",
+          "scope": "For w=1/48 the degree-eight splitting group is D4 wreath C2 with root count densities (89,20,14,4,1)/128 at 0,2,4,6,8. Refining N=2 mod25 eliminates fixed square divisors. The local squarefree product is positive; under abc it gives the stated asymptotic for squarefree values, quadratic fields and exact conductors 9D².",
           "canonical_source": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
           "evidence": [],
           "checker": "arithmetic/verify_quartic_pell_two_class_directions.py",
@@ -130329,8 +130387,8 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial",
-          "graph_scope_note": "For w=1/48 the degree-eight splitting group is D4 wreath C2 with root count densities (89,20,14,4,1)/128 at 0,2,4,6,8. Refining N=2 mod25 eliminates fixed square divisors. The local squarefree product is positive; under abc it gives the stated asymptotic for squarefree values, quadratic fields and exact conductors 9D². Unconditional large-square control remains open.",
-          "verification_note": "Four independent squareclasses from Gaussian valuations at 101 and 1297, exact root orbit counts, and CRT and simple-root checks. The abc consequence uses Granville’s precise conditional theorem."
+          "graph_scope_note": "For w=1/48 the degree-eight splitting group is D4 wreath C2 with root count densities (89,20,14,4,1)/128 at 0,2,4,6,8. Refining N=2 mod25 eliminates fixed square divisors. The local squarefree product is positive; under abc it gives the stated asymptotic for squarefree values, quadratic fields and exact conductors 9D².",
+          "verification_note": "The local product uses CRT and simple-root lifting. The implication from abc uses Granville. The separate large-prime-square tail uses Poonen and rational abc."
         },
         {
           "id": "ARITH-PELL-SHIFTED-POWER-TRACE-FUNDAMENTAL-UNIT-ALMOST-ALWAYS",
@@ -130475,6 +130533,32 @@
           "dependency_coverage": "partial",
           "graph_scope_note": "For the fixed refined CP4 slice, at least (7/32-o(1)) T distinct rank-at-least-three Mordell conductors arise on T<j<=2T and ≫ X^(1/16) up to conductor X. A usable large prime stays in the conductor after deletion by Proposition 1.4 of the 2026 polynomial power-free preprint. Opposite roots cut the conductor multiplicity to four.",
           "verification_note": "Logarithmic prime mass via transitive Chebotarev, exact content ten of the selected octic, precise imported sixth-power bound, and uniform at-most-four preimages of a visible conductor prime."
+        },
+        {
+          "id": "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC",
+          "title": "Squarefree values give a conductor asymptotic on the fixed Pell slice",
+          "scope": "In the refined CP4 progression with local product delta>0 and octic leading coefficient A_f, squarefree values at 1<=j<=T number asymptotically delta T. Their distinct fields with D<=X number asymptotically delta (X/(4 A_f))^(1/8), and distinct conductors <=X number asymptotically delta (X/(144 A_f^2))^(1/16). Here D=4f(j) and N=9D². CP5 retains the exponent without abc.",
+          "dependency_coverage": "partial",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "verification_note": "Written tail-to-density argument, eventual monotonicity and PM2. Internal Sage 10.9 replay of CP1–CP5 certificates and PM2 local conductor exponents. No replay of the imported proofs.",
+          "bounds": [
+            {
+              "quantity": "distinct Mordell conductors up to X",
+              "domain": "squarefree subfamily of the fixed CP4 progression with j positive",
+              "sense": "exact",
+              "expression": "~ delta (X/(144 A_f^2))^(1/16)"
+            }
+          ],
+          "state": "proved",
+          "canonical_source": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "review_status": "internal_only",
+          "graph_scope_note": "In the refined CP4 progression with local product delta>0 and octic leading coefficient A_f, squarefree values at 1<=j<=T number asymptotically delta T. Their distinct fields with D<=X number asymptotically delta (X/(4 A_f))^(1/8), and distinct conductors <=X number asymptotically delta (X/(144 A_f^2))^(1/16). Here D=4f(j) and N=9D². CP5 retains the exponent without abc."
         },
         {
           "id": "ARITH-PELL-VIRTUAL-SPECIALIZATION-SINGLE-AFFINE-FIBER-SUPPORT",
@@ -139133,7 +139217,8 @@
         "Heimrath correlations. Fixed prime pairs suffice to test the Gaussian third moment and the Poisson process for every fixed genus or class, taking the integer sample limit first. The signed differences remain open. The bounded void test on small unions also characterizes joint exponential gaps.",
         "Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.",
         "Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. An equivalent tail test only uses characters retaining a large product of prime cubes in their conductors. At a prime cube the periodic weight including the square test is Fourier self-dual. Termwise absolute completion can cost one direction per occupied tuple. The signed sum remains open. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.",
-        "On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate."
+        "On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.",
+        "The joint radical estimate gives O(Y) ordered primitive sums across all hyperbolic signatures and exceptional supports up to Y, with no height bound. This includes the full RR and JD3 counts. The RR6, twisted fifth and JD6 moments use the separate project 11 torsion theorem. The vanishing argument for JD6 requires the high-torsion dictionary and a fixed positive threshold exponent. Rational abc and Poonen give the fixed CP4 squarefree tail. These applications are internal written deductions."
       ],
       "gap_ids": [
         "GAP-ARITHMETIC-1",
@@ -324635,9 +324720,9 @@
       {
         "id": "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER",
         "title": "Support-subpower bound for arbitrary fixed hyperbolic orders",
-        "scope": "For fixed hyperbolic orders, the primitive count on a prescribed squarefree defect support S is O_(signature,epsilon)(S^epsilon). This node is conditional on discriminant multiplicity in the needed degrees.",
+        "scope": "For any fixed hyperbolic signature, primitive positive sums with off-S valuations divisible by the respective orders number O_(signature,epsilon)(S^epsilon) for prescribed squarefree S at all heights.",
         "kind": "claim",
-        "status": "open",
+        "status": "proved",
         "topic": "arithmetic",
         "origin": "internal",
         "evidence_type": "written_proof",
@@ -324645,7 +324730,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
             "locator": "A weighted number-field estimate for the rational points"
           }
         ]
@@ -324663,7 +324748,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
             "locator": "An \\(\\ell\\)-group covering with controlled inertia"
           }
         ]
@@ -324681,7 +324766,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
             "locator": "Why a solvable cover cannot handle pairwise coprime orders"
           }
         ]
@@ -324699,7 +324784,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
             "locator": "Transfer to a powerful third letter"
           }
         ]
@@ -328580,21 +328665,29 @@
       {
         "id": "GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT",
         "title": "A diagonal moment for the whole high-torsion odd-kernel dictionary",
-        "scope": "JD6 asks for a fixed power saving below X^(fL) in the second residue moment of the full joint odd-kernel dictionary of high quadratic 3-torsion records. Uniformity for arbitrarily cheap full moduli would remove the bounded-window or small numerical height condition in the mixed (6,2,3^a) sector with a cheap modulus. The open case of a third letter without such moduli is separate.",
+        "scope": "JD6 for the JD5 high-torsion dictionary with fixed theta>0 and |kappa|=AB<=n^f, f<=F fixed above, n=X^L tending to infinity. Its second residue moment is eventually zero uniformly in the modulus, hence saves a fixed power. No assertion for a vanishing threshold exponent or unrestricted dictionaries.",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "gap_kind": "mathematical",
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "evidence_type": "mathematical_obligation",
+        "evidence_type": "written_proof",
         "sources": [
           {
             "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-            "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+            "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
             "locator": "The unrestricted kernel group in this mixed signature"
+          },
+          {
+            "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
+            "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
+            "locator": "Vanishing for a fixed high-torsion threshold"
           }
-        ]
+        ],
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       },
       {
         "id": "ARITH-ABC-BRANCH-CYCLE-PRIME-DIVISIBILITY-MASS-INDEX-INEQUALITY",
@@ -344172,7 +344265,7 @@
           },
           {
             "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-            "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
             "locator": "A counting corollary with all orders variable"
           }
         ],
@@ -351214,7 +351307,7 @@
         "sources": [
           {
             "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
-            "sha256": "bdd101fbf3f078aff65349176f9fd9d7cc26f890f980f0170fba9383cde34500",
+            "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
             "locator": "Class ranks at the first layer; Kishi Main Theorem, pp. 1–2"
           }
         ]
@@ -351222,18 +351315,18 @@
       {
         "id": "GAP-ARITH-ABC-ROOT-RATIO-FIFTH-TWISTED-QUADRATIC-MOMENT",
         "title": "Near-linear fifth-twisted quadratic class-group moment",
-        "scope": "For the fixed positive order nu required by the (10,2,5) cyclic isogeny descent, prove a near-linear bound up to epsilon on the sum over signed squarefree |kappa|<=X of (h5(Q(sqrt(kappa)))*h5(Q(sqrt(sf(5 kappa)))))^(2 nu), for the respective signature signs. This is equivalent to the subpower weighted moving-kernel class cost (RR6) in that layer; higher layers have a sufficient, generally higher, quadratic moment order.",
+        "scope": "For either sign and every fixed nu>0, the sum of (h5(kappa) h5(sf(5 kappa)))^(2 nu) over signed squarefree 1<=|kappa|<=X is O_(nu,epsilon)(X^(1+epsilon)). This includes the order needed in the (10,2,5) descent.",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "gap_kind": "mathematical",
         "topic": "arithmetic",
         "origin": "internal",
         "dependency_coverage": "partial",
-        "evidence_type": "mathematical_obligation",
+        "evidence_type": "written_proof",
         "sources": [
           {
             "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
-            "sha256": "bdd101fbf3f078aff65349176f9fd9d7cc26f890f980f0170fba9383cde34500",
+            "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
             "locator": "Transfer of moments and the support budget, equation (4)"
           },
           {
@@ -351250,9 +351343,16 @@
             "path": "arithmetic/QUINTIC_NORM_JACOBIAN_SELMER_MOMENTS.md",
             "sha256": "38dc1f73d2a399af0f800f91a1af583abb499b77061324f5d2b506b8da3d266a",
             "locator": "A signed rank moment and the witness-height issue; equivalent squarefree Selmer-size moment"
+          },
+          {
+            "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
+            "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
+            "locator": "The twisted moment from pointwise torsion"
           }
         ],
-        "next_action": "Find a uniform joint bound on the fifth torsion of the fixed pair of quadratic twists. Shared edges have a power-saving count at the separate fifth moment crossover. Exact fixed-field realizations show that large separate parts and genus compatibility alone do not force overlap. Count occupied generator lattices for distinct endpoints, or use actual prime and field scales to find another joint invariant."
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       },
       {
         "id": "ARITH-ABC-SHARED-INERTIA-PAIRED-HECKE-CHARACTERS",
@@ -372666,7 +372766,7 @@
           },
           {
             "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-            "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+            "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
             "locator": "CP1 and scope, exact two-direction partial construction"
           },
           {
@@ -375206,23 +375306,30 @@
       {
         "id": "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL",
         "title": "Control the large-prime-square tail of the explicit quartic Pell octic",
-        "scope": "For the CP4 integral octic f in the refined progression, prove that the upper density of parameters j with p² dividing f(j) at some p>z tends to zero as z tends to infinity. This suffices for the unconditional squarefree value asymptotic and the exact conductor-discriminant relation on its positive-density subfamily.",
+        "scope": "For the CP4 integral octic f on the fixed refined progression the density over positive j with some p>z satisfying p²|f(j) is O(1/z) for sufficiently large z. In particular its upper density tends to zero.",
         "topic": "arithmetic",
         "kind": "gap",
         "origin": "internal",
-        "status": "open",
+        "status": "proved",
         "dependency_coverage": "partial",
-        "evidence_type": "open_obligation",
+        "evidence_type": "written_proof",
         "sources": [
           {
             "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-            "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+            "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
             "locator": "CP4, fixed octic and squarefree sieve"
+          },
+          {
+            "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+            "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
+            "locator": "The large-prime-square tail"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Use the paired quartic Gaussian factors and the restriction p≡1 mod4 to bound large squares; finite congruence densities and root splitting alone supply no large-prime tail."
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false
       },
       {
         "id": "EXT-ARITH-BKLOS-THREE-ISOGENY-LOCAL-RATIO-AND-GOOD-TWISTS",
@@ -438635,6 +438742,198 @@
         "formal_verification": false,
         "independent_replay": false,
         "external_review": false
+      },
+      {
+        "id": "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
+        "title": "A fixed residual radical deficit gives a linear union over supports",
+        "scope": "For 0<sigma<1 and positive integer S, count ordered primitive positive a+b=c with the radical off S at most c^(1-sigma). Uniformly O_(sigma,alpha)(1) have c>=S^alpha for fixed alpha>0. There are O_(sigma,epsilon)(S^epsilon) at all heights and O_sigma(Y) in the union over S<=Y, counting each triple once.",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "bounds": [
+          {
+            "quantity": "ordered primitive sums with residual radical <=c^(1-sigma)",
+            "domain": "0<sigma<1 fixed, positive integer S, c>=S^alpha, alpha>0 fixed",
+            "sense": "upper",
+            "expression": "O_(sigma,alpha)(1)"
+          },
+          {
+            "quantity": "ordered primitive sums with residual radical <=c^(1-sigma)",
+            "domain": "0<sigma<1 fixed, some integer 1<=S<=Y, all heights",
+            "sense": "upper",
+            "expression": "O_sigma(Y)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+            "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+            "locator": "A linear count with moving exceptional primes"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT",
+        "title": "The combined support counts all root-ratio kernels linearly",
+        "scope": "In RR1–RR2 the number of distinct primitive triples across rad(ABS)<=Z is O(Z) at all heights, with varying kernels and no restriction on ratio classes. Signed orientations cost a bounded number of permutations.",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "bounds": [
+          {
+            "quantity": "primitive triples in RR1–RR2",
+            "domain": "rad(ABS)<=Z, all kernels and heights",
+            "sense": "upper",
+            "expression": "O(Z)"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+            "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
+            "locator": "All kernels under a combined support cap"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT",
+        "title": "The JD3 support bound alone counts the full moving-kernel family",
+        "scope": "For every orientation of (6,2,3^a) across a>=2 the JD3 defect cap S<=X^(FL) alone gives O(X^(FL)) distinct primitive triples, without an odd-degree window, numerical-height condition or cheap modulus. For F<1/3 this saves (1/3-F)L in the exponent.",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "bounds": [
+          {
+            "quantity": "distinct primitive sums in the JD3 family",
+            "domain": "a>=2, X>=1, 0<F<1/3, L>0, S<=X^(FL)",
+            "sense": "upper",
+            "expression": "O(X^(FL))"
+          }
+        ],
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
+            "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
+            "locator": "The count without either odd-kernel restriction"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION",
+        "title": "Class group torsion in CountsFiveExponentials",
+        "scope": "Alpöge–Anonymous–Claude, project 11, ClassGroupsAndFields.Statement, first conjunct and last factor. For integer e,l>=1 and g>=0, every field of degree e has |Cl(K)[l]| <= fiveExponentialsConstant((e+1)l,g) |Disc K|^(1/(g+1)). Only this component is imported.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean",
+            "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af",
+            "locator": "Published challenge, lines 118–120 and 129–138, Torsion.ClassGroupTorsionWith and CountsFiveExponentials. Solution retained separately."
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean",
+            "sha256": "5204dd9817dc79626d3bdd651a5c5dcd1b9e74373cc38a7f717756d5de383aaa",
+            "locator": "Statements/ClassGroupsAndFieldsProved.lean, w193900.w685450, w118672 and w765667 identify and prove the two published conjuncts"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-11/M24334.lean",
+            "sha256": "b94ecdc2dd42aca8fd7b96039b9e7837ad486faf9a81304ba8a3939304a2ffb2",
+            "locator": "P/M24334.lean, w915776 assembles CountsFiveExponentials"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-11/M81583.lean",
+            "sha256": "54388bf3ba15ba39b4b03438e24b35c831fc08f674499adc3d430f7340dade6f",
+            "locator": "P/M81583.lean, w792482 and w756217, last conjunct with argument (d+1)l"
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-11/M23269.lean",
+            "sha256": "214d3d99abe08fa8748da0fb66eb7d06907bdbe8380b746c2be99a9c068e4fa3",
+            "locator": "P/M23269.lean, w547393, ordinary class torsion at exact degree d with l positive and exponent 1/(g+1)"
+          }
+        ],
+        "audit_boundary": "The proof target and definitions were inspected against the published statement and Sutherland comparison report. The retained modules are excerpts of the project. No local transitive proof audit or Lean replay."
+      },
+      {
+        "id": "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+        "title": "Subpower torsion for bounded degree and fixed order",
+        "scope": "For fixed D,l>=1 and eta>0, |Cl(K)[l]| is O_(D,l,eta)(|Disc K|^eta) for all number fields of degree at most D.",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+            "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
+            "locator": "The pointwise torsion input"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "ARITH-ABC-FIFTH-REFLECTION-NEAR-LINEAR-MOMENTS",
+        "title": "Near-linear FR6 moments at every fixed cyclotomic layer",
+        "scope": "For fixed a>=1, nu>0 and either sign, the sum of |Cl(Q(zeta_(5^a),sqrt(kappa)))[5]|^nu over squarefree 1<=|kappa|<=X is O_(a,nu,epsilon)(X^(1+epsilon)).",
+        "dependency_coverage": "partial",
+        "independent_replay": false,
+        "formal_verification": false,
+        "external_review": false,
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "topic": "arithmetic",
+        "sources": [
+          {
+            "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
+            "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
+            "locator": "The twisted moment from pointwise torsion"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL",
+        "title": "Poonen’s prime-square tail density under rational abc",
+        "scope": "Lemma 6.1. Assuming rational abc, for f in Z[x] squarefree over Q, the density over 1<=j<=T of a square prime divisor p² of f(j) with p>=M equals one minus the product of 1-rho_f(p²)/p² over those primes, for each fixed M>=1.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "evidence_type": "external_theorem",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/poonen-squarefree-values-2003.pdf",
+            "sha256": "af84857efd6f17681f501180825e853e63eed42a8f2b4f43d1f9f354407825c5",
+            "locator": "Poonen, revised 28 September 2003, pp. 1–3 (abc and positive boxes) and §6, p. 8, T_f,M and Lemma 6.1"
+          }
+        ]
       }
     ],
     "implications": [
@@ -562145,7 +562444,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -562159,7 +562458,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -562174,7 +562473,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "A weighted number-field estimate for the rational points"
         },
         "dependency_coverage": "partial"
@@ -562191,7 +562490,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "Counting the specialization fields of the tower"
         },
         "dependency_coverage": "partial"
@@ -562221,7 +562520,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "Why a solvable cover cannot handle pairwise coprime orders"
         },
         "dependency_coverage": "partial"
@@ -562236,7 +562535,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "A counting corollary with all orders variable"
         },
         "dependency_coverage": "partial"
@@ -562250,7 +562549,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "locator": "Transfer to a powerful third letter"
         },
         "dependency_coverage": "partial"
@@ -570033,7 +570332,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "An auxiliary cover of the root ratio"
         },
         "dependency_coverage": "partial"
@@ -570050,7 +570349,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Specialization and the moving kernel cost"
         },
         "dependency_coverage": "partial"
@@ -570065,7 +570364,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "The height-free support bound"
         },
         "dependency_coverage": "partial"
@@ -570079,7 +570378,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Specialization and the moving kernel cost"
         },
         "dependency_coverage": "partial"
@@ -570093,7 +570392,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Why splitting the remaining branch is insufficient by itself"
         },
         "dependency_coverage": "partial"
@@ -570332,7 +570631,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Cyclic isogeny descent for"
         },
         "dependency_coverage": "partial"
@@ -570348,7 +570647,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "A signed joint dictionary estimate"
         },
         "dependency_coverage": "partial"
@@ -570364,7 +570663,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "Consequences at the balanced endpoint"
         },
         "dependency_coverage": "partial"
@@ -570383,7 +570682,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "An unconditional sector with fully moving square kernels"
         },
         "dependency_coverage": "partial"
@@ -570398,7 +570697,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "A necessary odd-degree mass at saturation"
         },
         "dependency_coverage": "partial"
@@ -570412,7 +570711,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Bounded-degree composita and class records"
         },
         "dependency_coverage": "partial"
@@ -570427,7 +570726,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "locator": "Bounded-degree composita and class records"
         },
         "dependency_coverage": "partial"
@@ -570718,7 +571017,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "Conditional first moments and short retained ratios"
         },
         "dependency_coverage": "partial"
@@ -570733,7 +571032,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "Conditional first moments and short retained ratios"
         },
         "dependency_coverage": "partial"
@@ -570748,7 +571047,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "locator": "Conditional first moments and short retained ratios"
         },
         "dependency_coverage": "partial"
@@ -607632,7 +607931,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
-          "sha256": "bdd101fbf3f078aff65349176f9fd9d7cc26f890f980f0170fba9383cde34500",
+          "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
           "locator": "Class ranks at the first layer, equations (1)–(2)"
         },
         "dependency_coverage": "partial"
@@ -607649,7 +607948,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
-          "sha256": "bdd101fbf3f078aff65349176f9fd9d7cc26f890f980f0170fba9383cde34500",
+          "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
           "locator": "Transfer of moments and the support budget, equations (3)–(4)"
         },
         "dependency_coverage": "partial"
@@ -624133,7 +624432,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
           "locator": "Theorem CP1"
         }
       },
@@ -624148,7 +624447,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
           "locator": "Corollary CP2"
         }
       },
@@ -626122,7 +626421,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
           "locator": "Theorem CP3"
         }
       },
@@ -626140,8 +626439,8 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
-          "locator": "Corollary CP4, including the explicit abc hypothesis for the value asymptotics"
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
+          "locator": "Corollary CP4, local squarefree product and Granville implication under abc"
         }
       },
       {
@@ -626391,7 +626690,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
           "locator": "Corollary CP5, large visible prime and four-preimage bound"
         }
       },
@@ -686321,6 +686620,226 @@
           "sha256": "4512ce81d8c79166990c261167b3c274ae4b65d61fe9acaa50c1965a2853b64c",
           "locator": "AP-Lift, genus one via the cover, higher genera via U_bd and genus zero as in companion Lemma 3.1"
         }
+      },
+      {
+        "id": "SHARED-RADICAL-GRID-TO-MOVING-SUPPORT-DEFICIT",
+        "premises": [
+          "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR"
+        ],
+        "conclusion": "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+          "locator": "A linear count with moving exceptional primes"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RECIPROCAL-GAP-TO-HYPERBOLIC-FULL-ORDERS",
+        "premises": [
+          "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT"
+        ],
+        "conclusion": "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+          "locator": "Hyperbolic orders"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "HYPERBOLIC-FULL-ORDERS-TO-FIXED-GRID",
+        "premises": [
+          "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+          "locator": "Hyperbolic orders, divisibility implies the positive valuation lower bounds"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "FIXED-COVER-COUNT-VIA-FIELDS-AND-UNIFORM-POINTS",
+        "premises": [
+          "EXT-ABC-DARMON-GRANVILLE-THREE-POINT-SPECIALIZATION",
+          "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+          "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
+        ],
+        "conclusion": "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+          "locator": "The specialization fields, alternative with uniform point and field bounds"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "LINEAR-SUPPORT-COUNT-TO-BOUNDED-HEIGHT-COUNT",
+        "premises": [
+          "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-VARIABLE-HYPERBOLIC-VALUATION-SIGNATURE-DEFECT-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
+          "locator": "Hyperbolic orders, take S to be the joint defect support"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "HYPERBOLIC-ORDERS-TO-ALL-ROOT-RATIO-KERNELS",
+        "premises": [
+          "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
+          "locator": "All kernels under a combined support cap"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "HYPERBOLIC-ORDERS-TO-FULL-JD3-COUNT",
+        "premises": [
+          "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
+        ],
+        "conclusion": "ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
+          "locator": "The count without either odd-kernel restriction"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "COUNTS-FIVE-EXPONENTIALS-TO-BOUNDED-DEGREE-TORSION",
+        "premises": [
+          "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
+        ],
+        "conclusion": "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
+          "locator": "The pointwise torsion input"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "BOUNDED-DEGREE-TORSION-TO-FULL-RR6",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+        ],
+        "conclusion": "ARITH-ABC-ROOT-RATIO-FULL-WEIGHTED-CLASS-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
+          "locator": "The full weighted moment"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "POINTWISE-FIFTH-TORSION-TO-TWISTED-MOMENT",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+        ],
+        "conclusion": "GAP-ARITH-ABC-ROOT-RATIO-FIFTH-TWISTED-QUADRATIC-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
+          "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
+          "locator": "The twisted moment from pointwise torsion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "POINTWISE-QUADRATIC-TORSION-AND-FR6-TO-ALL-LAYERS",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+          "ARITH-ABC-ROOT-RATIO-FIFTH-REFLECTION-MOMENT-TRANSFER"
+        ],
+        "conclusion": "ARITH-ABC-FIFTH-REFLECTION-NEAR-LINEAR-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
+          "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
+          "locator": "The twisted moment from pointwise torsion"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "POINTWISE-THIRD-TORSION-TO-EMPTY-JD5-DICTIONARY",
+        "premises": [
+          "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+        ],
+        "conclusion": "GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
+          "locator": "Vanishing for a fixed high-torsion threshold"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RATIONAL-ABC-AND-POONEN-TO-CP4-TAIL",
+        "premises": [
+          "GOAL-ARITH-ABC-FINITENESS",
+          "EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL",
+          "ARITH-QUARTIC-PELL-EXACT-TWO-CLASS-DIRECTIONS",
+          "ARITH-QUARTIC-PELL-REFLECTED-PENCIL-OCTIC-IRREDUCIBILITY"
+        ],
+        "conclusion": "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
+          "locator": "The large-prime-square tail and the refined affine substitution in CP4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CP4-FINITE-SIEVES-AND-TAIL-TO-CONDUCTOR-ASYMPTOTIC",
+        "premises": [
+          "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
+          "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL",
+          "ARITH-QUARTIC-PELL-MORDELL-EXACT-CONDUCTOR-RANK-THREE-COUNT"
+        ],
+        "conclusion": "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
+          "locator": "Squarefree values and distinct conductors"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GRANVILLE-CP4-WITH-RATIONAL-ABC-TO-CONDUCTOR-ASYMPTOTIC",
+        "premises": [
+          "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
+          "GOAL-ARITH-ABC-FINITENESS",
+          "ARITH-QUARTIC-PELL-MORDELL-EXACT-CONDUCTOR-RANK-THREE-COUNT"
+        ],
+        "conclusion": "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
+          "locator": "Squarefree values and distinct conductors, direct Granville alternative in CP4"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -776688,11 +777207,12 @@
           "uses": [
             {
               "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-              "locator": "CP4, conditional consequence only",
+              "locator": "CP4, direct implication from abc in Squarefree values and distinct conductors",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-ARITH-GRANVILLE-ABC-SQUAREFREE-POLYNOMIAL-VALUES",
-                "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE"
+                "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
+                "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC"
               ]
             },
             {
@@ -790015,6 +790535,14 @@
                 "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
                 "ARITH-ERDOS937-GENUS-ONE-LIFT"
               ]
+            },
+            {
+              "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
+              "locator": "The specialization fields, alternative under UnramifiedOutsideWith and UniformPoints",
+              "role": "application_unverified",
+              "nodes": [
+                "ARITH-ABC-ARBITRARY-HYPERBOLIC-GRID-SUPPORT-SUBPOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -790070,6 +790598,86 @@
           ],
           "verification": "source_read",
           "verification_basis": "Theorem 1.5 bounds the relative discriminant for covers unramified away from the poles of x. The common support argument in AP-Lift is given directly."
+        },
+        {
+          "id": "REF-ARITH-ALPOGE-PROJECT-11-CLASS-TORSION",
+          "title": "ClassGroupsAndFields.Statement and the project 11 solution",
+          "citation": "Alpöge–Anonymous–Claude, Arithmetic, project 11, source received 12 December 2026. A. Sutherland, verification report for ClassGroupsAndFieldsProved.",
+          "resource_type": "formal_statement",
+          "urls": [
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/logs/ClassGroupsAndFields.lean",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/#ClassGroupsAndFieldsProved",
+            "https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean",
+              "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af",
+              "locator": "Published challenge, lines 118–120 and 129–138, Torsion.ClassGroupTorsionWith and CountsFiveExponentials. Solution retained separately."
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean",
+              "sha256": "5204dd9817dc79626d3bdd651a5c5dcd1b9e74373cc38a7f717756d5de383aaa",
+              "locator": "Statements/ClassGroupsAndFieldsProved.lean, w193900.w685450, w118672 and w765667 identify and prove the two published conjuncts"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-11/M24334.lean",
+              "sha256": "b94ecdc2dd42aca8fd7b96039b9e7837ad486faf9a81304ba8a3939304a2ffb2",
+              "locator": "P/M24334.lean, w915776 assembles CountsFiveExponentials"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-11/M81583.lean",
+              "sha256": "54388bf3ba15ba39b4b03438e24b35c831fc08f674499adc3d430f7340dade6f",
+              "locator": "P/M81583.lean, w792482 and w756217, last conjunct with argument (d+1)l"
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-11/M23269.lean",
+              "sha256": "214d3d99abe08fa8748da0fb66eb7d06907bdbe8380b746c2be99a9c068e4fa3",
+              "locator": "P/M23269.lean, w547393, ordinary class torsion at exact degree d with l positive and exponent 1/(g+1)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
+              "locator": "The pointwise torsion input",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION",
+                "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the 7 December challenge with the solution statement (only the placeholder is omitted), its definitional equalities and P/M23269, M81583 and M24334. The solution uses w193900.w765667. Sutherland reports kernel replays, comparison passes and checker limits with successful follow-up runs. No local replay. Source root Arithmetic/project-11/src in Arithmetic_part10of14.tar.gz (SHA-256 2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc) and Arithmetic_part11of14.tar.gz (d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62)."
+        },
+        {
+          "id": "REF-ARITH-POONEN-SQUAREFREE-VALUES",
+          "title": "Squarefree values of multivariable polynomials",
+          "citation": "B. Poonen, Duke Math. J. 118 (2003), 353–373, author revision of 28 September 2003.",
+          "resource_type": "paper",
+          "urls": [
+            "https://math.mit.edu/~poonen/papers/sqfree.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/poonen-squarefree-values-2003.pdf",
+              "sha256": "af84857efd6f17681f501180825e853e63eed42a8f2b4f43d1f9f354407825c5",
+              "locator": "Poonen, revised 28 September 2003, pp. 1–3 (abc and positive boxes) and §6, p. 8, T_f,M and Lemma 6.1"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
+              "locator": "The large-prime-square tail, Lemma 6.1 with M=floor(z)+1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL",
+                "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the positive integer boxes, abc convention and exact density formula. Section 6 attributes the proof of the one-variable variant to the method of Granville’s Theorem 1. No coefficient-uniform version is used."
         }
       ],
       "internal_citations": [
@@ -814287,7 +814895,7 @@
         },
         {
           "path": "arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md",
-          "sha256": "9ef4061b7cc116f411963c359236e71781aeb0f485ef9bf79821a4ec3dcf7808",
+          "sha256": "19c393793b62e5ade97ffa489f7d18dee08b9a6162ed509ea8999a94dc0e840f",
           "claims": [
             "ARITH-ABC-SIGNED-CROSS-LETTER-JOINT-DICTIONARIES-FULL-MODULUS",
             "ARITH-ABC-BALANCED-CROSS-LETTER-ROOT-ENTROPY-SATURATION",
@@ -814296,7 +814904,8 @@
             "GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT",
             "ARITH-ABC-QUADRATIC-THIRD-TORSION-UNIFORM-DIVISOR-SECTION-COUNT",
             "ARITH-ABC-ABSTRACT-RARE-JOINT-DICTIONARY-HEREDITARY-MOMENT-RESIDUE-OBSTRUCTION",
-            "ARITH-ABC-MOVING-KERNEL-ODD-MOMENT-SHORT-RETAINED-RATIO"
+            "ARITH-ABC-MOVING-KERNEL-ODD-MOMENT-SHORT-RETAINED-RATIO",
+            "ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT"
           ],
           "dependencies": [
             "ARITH-ABC-BOUNDED-VARIABLE-FULL-MODULUS",
@@ -814310,12 +814919,16 @@
             "ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-ONE-THIRD-GAP-EQUIVALENCE",
             "ARITH-ABC-MOVING-SQUARE-KERNELS-QUADRATIC-THIRD-TORSION-AVERAGE-SECTOR",
             "ARITH-ABC-BALANCED-CROSS-LETTER-ROOT-ENTROPY-SATURATION",
-            "ARITH-ABC-QUADRATIC-THIRD-TORSION-UNIFORM-DIVISOR-SECTION-COUNT"
+            "ARITH-ABC-QUADRATIC-THIRD-TORSION-UNIFORM-DIVISOR-SECTION-COUNT",
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
           ],
-          "gaps": [],
+          "gaps": [
+            "GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT"
+          ],
           "statements": [],
           "role": "proof",
-          "explanation": null
+          "explanation": "Joint dictionaries, first-moment sector, support-only JD3 count, and vanishing of the fixed-threshold JD6 dictionary by pointwise torsion."
         },
         {
           "path": "arithmetic/ABC_JOINT_REAL_RESIDUE_MOMENTS.md",
@@ -814645,7 +815258,7 @@
         },
         {
           "path": "arithmetic/ABC_MISMATCHED_GRID_NUMBER_FIELDS.md",
-          "sha256": "866b451696fb95bb9f1035d2b6c890700d083a0ba1a38456a1861edeb0ff40c4",
+          "sha256": "bd7b298f9e89110f5c0fd7f2d59c1476eeb9bffb49171dc5bf138cfa10c6987d",
           "claims": [
             "ARITH-ABC-HYPERBOLIC-VALUATION-GRID-HEIGHT-FREE-SUPPORT-POLYNOMIAL",
             "ARITH-ABC-DISCRIMINANT-MULTIPLICITY-IMPLIES-GRID-SUPPORT-SUBPOWER",
@@ -814658,7 +815271,9 @@
             "ARITH-ABC-TWO-EXACT-POWERS-POWERFUL-THIRD-GRID-TRANSFER",
             "ARITH-ABC-PRIME-PRIMARY-THREE-ORDER-VALUATION-ROW",
             "ARITH-ABC-THREE-POINT-TAME-DENSE-VALUATION-CONDUCTOR-FRONTIER",
-            "ARITH-ABC-MOVING-REGULAR-COVER-TWIST-RETAINS-TAME-INERTIA-COST"
+            "ARITH-ABC-MOVING-REGULAR-COVER-TWIST-RETAINS-TAME-INERTIA-COST",
+            "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT"
           ],
           "dependencies": [
             "EXT-ABC-DARMON-GRANVILLE-THREE-POINT-SPECIALIZATION",
@@ -814669,12 +815284,17 @@
             "ARITH-ABC-PRIME-PRIMARY-HYPERBOLIC-GALOIS-COVER",
             "ARITH-ABC-PURE-PRIME-POWER-FIELD-MATCHING-CLASS-TORSION",
             "ARITH-ABC-PRIMITIVITY-NECESSARY-FOR-MISMATCHED-GRID-RATIOS",
-            "ARITH-ABC-SUPPORTED-LETTER-BOUNDED-COORDINATES"
+            "ARITH-ABC-SUPPORTED-LETTER-BOUNDED-COORDINATES",
+            "ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR",
+            "ARITH-ABC-MOVING-SUPPORT-RADICAL-DEFICIT",
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+            "EXT-ARITH-UNIFORM-MORDELL-BOUNDED-DEGREE"
           ],
           "gaps": [],
           "statements": [],
           "role": "proof",
-          "explanation": null
+          "explanation": "Three-point specialization and fixed-order field estimates, with an independent all-height argument for moving support and orders from the joint radical estimate."
         },
         {
           "path": "arithmetic/ABC_MIXED_COMPLETION_STAR_OCCUPANCY.md",
@@ -817268,7 +817888,7 @@
         },
         {
           "path": "arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md",
-          "sha256": "4205abe9f2850d4302ca0a72675096fff18610f077644192796a74fbc37ebe96",
+          "sha256": "b916bcd20754d21befd34dbbd283528e8da399fc805e5c5ec23cdae918d847a8",
           "claims": [
             "ARITH-ABC-ROOT-RATIO-FIXED-HYPERBOLIC-P-COVER",
             "ARITH-ABC-ROOT-RATIO-MIXED-VALUATIONS-MOVING-CLASS-MOMENT",
@@ -817277,7 +817897,10 @@
             "ARITH-ABC-ROOT-RATIO-TWO-EXACT-SQUARES-ODD-POWER-EMPTY-SUPPORT-MODEL",
             "ARITH-ABC-ROOT-RATIO-MIXED-CYCLIC-POWER-ISOGENY-DESCENT",
             "ARITH-ABC-BOUNDED-DEGREE-COMPOSITA-PRESERVE-BASE-CLASS-TORSION",
-            "ARITH-ABC-COMMON-SPLIT-PRIME-ODD-CLASS-RECORD-INDEPENDENCE"
+            "ARITH-ABC-COMMON-SPLIT-PRIME-ODD-CLASS-RECORD-INDEPENDENCE",
+            "ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+            "ARITH-ABC-ROOT-RATIO-FULL-WEIGHTED-CLASS-MOMENT"
           ],
           "dependencies": [
             "ARITH-ABC-PRIME-PRIMARY-HYPERBOLIC-GALOIS-COVER",
@@ -817289,12 +817912,15 @@
             "ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-ONE-THIRD-GAP-EQUIVALENCE",
             "ARITH-ABC-ROOT-RATIO-663-QUADRATIC-THIRD-TORSION-REDUCTION",
             "ARITH-ABC-BOUNDED-DEGREE-COMPOSITA-PRESERVE-BASE-CLASS-TORSION",
-            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION"
           ],
           "gaps": [],
           "statements": [],
           "role": "proof",
-          "explanation": null
+          "explanation": "The root-ratio cover and its fixed-class count, direct linear bound over all kernels, and weighted moment via bounded-degree torsion."
         },
         {
           "path": "arithmetic/ABC_SAME_TARGET_COLOURED_PRODUCT_ENERGY.md",
@@ -999067,11 +999693,12 @@
         },
         {
           "path": "arithmetic/ABC_FIFTH_REFLECTION_MOVING_KERNELS.md",
-          "sha256": "bdd101fbf3f078aff65349176f9fd9d7cc26f890f980f0170fba9383cde34500",
+          "sha256": "3c6f6b51803c22f064bbb7a1d3258d67ba61897913beba8fe9c436bcba87eac2",
           "role": "proof",
           "claims": [
             "ARITH-ABC-ROOT-RATIO-FIFTH-REFLECTION-CLASS-RANK",
-            "ARITH-ABC-ROOT-RATIO-FIFTH-REFLECTION-MOMENT-TRANSFER"
+            "ARITH-ABC-ROOT-RATIO-FIFTH-REFLECTION-MOMENT-TRANSFER",
+            "ARITH-ABC-FIFTH-REFLECTION-NEAR-LINEAR-MOMENTS"
           ],
           "statements": [
             {
@@ -999099,12 +999726,14 @@
             "EXT-ARITH-KISHI-QUADRATIC-FIFTH-REFLECTION",
             "ARITH-ABC-ROOT-RATIO-MIXED-CYCLIC-POWER-ISOGENY-DESCENT",
             "ARITH-ABC-HIGHER-ODD-PRIME-PATH-SIGNED-TORSION-MOMENTS",
-            "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION"
+            "EXT-ARITH-PERMUTATION-ARTIN-DISCRIMINANT-RELATION",
+            "ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION",
+            "ARITH-ABC-ROOT-RATIO-FIFTH-REFLECTION-MOMENT-TRANSFER"
           ],
           "gaps": [
             "GAP-ARITH-ABC-ROOT-RATIO-FIFTH-TWISTED-QUADRATIC-MOMENT"
           ],
-          "explanation": "Kishi fifth reflection, prime-to-five class decomposition and a pro-five tower give the signed moment transfer and identify the first-layer twisted moment obstruction."
+          "explanation": "Fifth reflection and the signed FR6 transfer, with the separate pointwise proof of the twisted moment for either sign."
         },
         {
           "path": "arithmetic/ABC_PAIRED_TWIST_CONDUCTORS.md",
@@ -1017339,14 +1017968,15 @@
         },
         {
           "path": "arithmetic/QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md",
-          "sha256": "c6e7b7ee722276bf328a64d669b8224e0030812379f0c37f2ddf7544755375db",
+          "sha256": "e63cc80cc247ac28f93f953f6638bc69d05b07965a844fcd16258e005603bdaa",
           "role": "proof",
           "claims": [
             "ARITH-QUARTIC-PELL-EXACT-TWO-CLASS-DIRECTIONS",
             "ARITH-QUARTIC-PELL-TWO-ORDINARY-ONE-WILD-MIRROR-DISCRIMINANTS",
             "ARITH-QUARTIC-PELL-REFLECTED-PENCIL-OCTIC-IRREDUCIBILITY",
             "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
-            "ARITH-QUARTIC-PELL-LARGE-PRIME-DISTINCT-RANK-THREE-CONDUCTORS"
+            "ARITH-QUARTIC-PELL-LARGE-PRIME-DISTINCT-RANK-THREE-CONDUCTORS",
+            "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC"
           ],
           "dependencies": [
             "ARITH-PELL-SQUARE-PLUS-ONE-NONCUBE-UNIT",
@@ -1017357,7 +1017987,13 @@
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "EXT-ARITH-GRANVILLE-ABC-SQUAREFREE-POLYNOMIAL-VALUES",
             "ARITH-QUARTIC-PELL-MORDELL-EXACT-CONDUCTOR-RANK-THREE-COUNT",
-            "EXT-ARITH-OPENAI-POLYNOMIAL-LARGE-PRIME-POWER-FREE-2026"
+            "EXT-ARITH-OPENAI-POLYNOMIAL-LARGE-PRIME-POWER-FREE-2026",
+            "GOAL-ARITH-ABC-FINITENESS",
+            "EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL",
+            "ARITH-QUARTIC-PELL-EXACT-TWO-CLASS-DIRECTIONS",
+            "ARITH-QUARTIC-PELL-REFLECTED-PENCIL-OCTIC-IRREDUCIBILITY",
+            "ARITH-QUARTIC-PELL-OCTIC-EXACT-GALOIS-AND-SQUAREFREE-SIEVE",
+            "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL"
           ],
           "gaps": [
             "GAP-ARITH-PELL-FIVE-CLASS-NONCUBE-UNIT-FAMILY",
@@ -1017415,7 +1018051,7 @@
               "mapping_kind": "exact-statement"
             }
           ],
-          "explanation": "Explicit reflected Pell norm sections, joint local and unit controls, and their affine mirror strata. The five-direction endpoint stays open. CP3–CP4 give the factorization obstruction and separate the exact local squarefree product from the large-square tail. CP5 transfers a large prime of visible valuation to at most four preimages of a conductor."
+          "explanation": "Pell sections and mirror strata, CP3 irreducibility, CP4 local product and fixed-slice tail via rational abc, and the distinct CP5 large-prime argument. The five-direction endpoint stays open."
         },
         {
           "path": "arithmetic/verify_quartic_pell_two_class_directions.py",
@@ -1098957,13 +1099593,14 @@
           "path": "arithmetic/sources/alpoge-statements/ClassGroupsAndFields.lean",
           "role": "reference",
           "claims": [
-            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE"
+            "EXT-ARITH-FIELDS-UNRAMIFIED-OUTSIDE",
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "sha256": "f9639ab93cd0eabaa42d1cdc0296d9b809e9c266a888864785048431947370af",
-          "explanation": "Published Lean challenge, project 11 statement only. Statement, CountsFiveExponentials and UnramifiedOutsideWith. The solution is separate and the mathematical input remains conditional."
+          "explanation": "Published statement template for project 11. UnramifiedOutsideWith is an explicit hypothesis on the cover route. The torsion component has a separate external proof source in ClassGroupsAndFieldsProved."
         },
         {
           "path": "arithmetic/sources/granville-quadratic-twists-hyperelliptic.pdf",
@@ -1098989,6 +1099626,66 @@
           "statements": [],
           "sha256": "8551a93b194c7c717e4dd10303bed8526252753d14215735ea39d0c7e08398cf",
           "explanation": "Exact fifth residue, nonvanishing, mod-73 branch certificate and a finite 96-pair control. The counts are written arguments."
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean",
+          "sha256": "5204dd9817dc79626d3bdd651a5c5dcd1b9e74373cc38a7f717756d5de383aaa",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Statements/ClassGroupsAndFieldsProved.lean, w193900.w685450, w118672 and w765667 identify and prove the two published conjuncts"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-11/M24334.lean",
+          "sha256": "b94ecdc2dd42aca8fd7b96039b9e7837ad486faf9a81304ba8a3939304a2ffb2",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "P/M24334.lean, w915776 assembles CountsFiveExponentials"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-11/M81583.lean",
+          "sha256": "54388bf3ba15ba39b4b03438e24b35c831fc08f674499adc3d430f7340dade6f",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "P/M81583.lean, w792482 and w756217, last conjunct with argument (d+1)l"
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-11/M23269.lean",
+          "sha256": "214d3d99abe08fa8748da0fb66eb7d06907bdbe8380b746c2be99a9c068e4fa3",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "P/M23269.lean, w547393, ordinary class torsion at exact degree d with l positive and exponent 1/(g+1)"
+        },
+        {
+          "path": "arithmetic/sources/poonen-squarefree-values-2003.pdf",
+          "sha256": "af84857efd6f17681f501180825e853e63eed42a8f2b4f43d1f9f354407825c5",
+          "role": "reference",
+          "claims": [
+            "EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Poonen, revised 28 September 2003, pp. 1–3 (abc and positive boxes) and §6, p. 8, T_f,M and Lemma 6.1"
         }
       ]
     },

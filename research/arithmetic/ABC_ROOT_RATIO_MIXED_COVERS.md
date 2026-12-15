@@ -24,6 +24,22 @@ satisfy (RR2) form an upward-closed subset of \(\mathbf Z_{\ge0}^3\). It
 has finitely many minimal elements by Dickson's lemma, so one can always
 use one of finitely many covers.
 
+## All kernels under a combined support cap
+
+Let \(H=\operatorname{rad}(ABS)\). Away from \(H\), (RR1)
+forces the valuations on \(U,V,T\) to be multiples of
+\(dm_0,dm_\infty,m_T\), respectively. Dividing (RR2) by \(d\)
+makes their reciprocal sum less than one, in particular \(m_T>1\).
+Move the negative term, if any, to get an ordinary positive sum
+and permute the orders along with the letters. By the
+[linear count for hyperbolic orders](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md#hyperbolic-orders),
+the number of distinct primitive triples across \(H\le Z\) is
+\(O(Z)\), without a height bound or any condition on ratio classes.
+Even allowing all orders and orientations together costs at most
+a fixed number of permutations. This uses the joint radical estimate.
+The following cover argument retains a more precise dependence on
+\(\omega(H)\) in restricted classes.
+
 ## The height-free support bound
 
 For fixed \(A,B\) and either orientation satisfying (RR2), the number of
@@ -202,7 +218,72 @@ for the fixed moment order \(K\) needed in (RR5). In fact for
 \(r=\operatorname{rad}(AB)\) at most \(Z/r\) possible total supports
 \(H\le Z\) are divisible by \(r\). One can apply (RR5) with \(S=H\),
 absorbing \(\exp O(\omega(H))\) in an arbitrarily small power of \(Z\).
-No estimate for (RR6) is assumed in the unconditional statements.
+The fixed-class estimates above do not require (RR6).
+
+### The pointwise torsion input
+
+Use the torsion component of Alpöge–Anonymous–Claude,
+[ClassGroupsAndFields.Statement](sources/alpoge-statements/ClassGroupsAndFields.lean),
+as an external theorem. In the first conjunct CountsFiveExponentials
+take the last factor ClassGroupTorsionWith in the Torsion namespace.
+For a number field \(K\) of degree \(e\), integer \(\ell\ge1\)
+and any integer \(g\ge0\), the ordinary ideal class group satisfies
+\[
+  |\operatorname{Cl}(K)[\ell]|\le
+  C((e+1)\ell,g)\,|\operatorname{Disc}K|^{1/(g+1)}.
+\]
+Here \(C\) is fiveExponentialsConstant. For every \(\eta>0\),
+choosing \(1/(g+1)\le\eta\) and taking a finite maximum gives
+\[
+ |\operatorname{Cl}(K)[\ell]|\ll_{D,\ell,\eta}
+ |\operatorname{Disc}K|^\eta\qquad ([K:\mathbb Q]\le D).
+ \tag{T}
+\]
+The bound does not require the fields to be Galois.
+
+The linked challenge ends in a placeholder. The separate
+[solution](sources/alpoge-project-11/ClassGroupsAndFieldsProved.lean)
+identifies the definitions and the two conjuncts by reflexivity
+and assembles them in `w193900.w765667`. Its [first conjunct](sources/alpoge-project-11/M24334.lean)
+is `w915776`. The [five bounds](sources/alpoge-project-11/M81583.lean)
+and the [torsion predicate](sources/alpoge-project-11/M23269.lean)
+give precisely the quantifiers used here. These are selected source
+files from [project 11](https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html).
+The full build requires the upstream project.
+[Sutherland's report](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/#ClassGroupsAndFieldsProved)
+records the comparisons and kernel replays, including step limits
+of two bundled checkers and successful follow-up checks. No local
+Lean replay or formal verification of these applications is claimed.
+
+### The full weighted moment
+
+Fix \(K_0,d,p\) and any real \(K>0\) in (RR6). The estimate holds
+for both signs. Indeed, writing \(r=\operatorname{rad}(AB)\),
+\[
+ [F:\mathbb Q]\le D=d[K_0:\mathbb Q],\quad AB\le r^{d-1},
+ \qquad (A\rho)^d=\pm A^{d-1}B .
+\]
+Thus \(A\rho\) is integral and all its conjugates have size at
+most a fixed power of \(r\). Fix an integral primitive element \(z_0\)
+of \(K_0\). For any pair of different embeddings of \(F\), at most
+one integer \(j\) gives equal images of \(z_0+jA\rho\), since the
+two generators distinguish the embeddings. Some \(0\le j\le
+\binom D2\) therefore gives an integral primitive element of \(F\).
+Its polynomial discriminant is a product of boundedly many squared
+differences of conjugates. The field discriminant divides it, so
+\(|\operatorname{Disc} F|\ll_{K_0,d}r^b\) for some fixed \(b\ge1\).
+
+For any \(\eta>0\), apply (T) at exponent \(\eta/(bK)\) to bound
+the numerator by \(O(r^\eta)\). At fixed squarefree \(r\), each
+prime chooses a side and a nonzero exponent below \(d\). There are
+\((2(d-1))^{\omega(r)}\ll_{d,\eta} r^\eta\) pairs, by absorbing
+the finitely many primes with \(q^\eta<2(d-1)\) into the constant.
+The unit pair at \(r=1\) is included. Summing \(r^{-1+2\eta}\)
+up to \(Z\) with \(0<2\eta<\xi\) proves (RR6). This argument
+estimates the class groups themselves, independently of the direct
+count of triples.
+
+### Quadratic reduction at the cubic layer
 
 For the height-free support bound in signature \((6,6,3)\), the
 moving fields in this criterion can be taken to be biquadratic.

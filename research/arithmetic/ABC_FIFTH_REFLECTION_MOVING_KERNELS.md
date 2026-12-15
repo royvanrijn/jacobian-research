@@ -131,8 +131,8 @@ by \(O_{a,\nu,\epsilon}(Z^{\Theta-1+\epsilon})\); the allocation
 factor is absorbed in \(Z^\epsilon\). Thus a near-linear quadratic
 moment at order \(4\cdot5^{a-1}\nu\), for the fixed order \(\nu\)
 required by (RR5), suffices for the moving-kernel defect-budget bound
-in signature \((10,2,5^a)\). The new unconditional first-layer
-first moment only bounds its weighted cost with exponent \(27/26\).
+in signature \((10,2,5^a)\). The prime-path first-layer
+first moment alone bounds its weighted cost with exponent \(27/26\).
 
 At \(a=1\), (1) in fact identifies the exact arithmetic moment behind
 (RR6) for every fixed \(\nu>0\). The weighted estimate with exponent
@@ -150,7 +150,25 @@ dyadic summation. Necessity follows by retaining one allocation for
 each \(r\), using the lower bound in (1) and multiplying the weighted
 sum by \(Z\). The two quadratics vary with the same radicand up to a
 fixed twist. A bound for one field or a bounded catalogue of fields
-would leave (4) open, as would the unconditional bound (3).
+alone would not suffice, nor do the three prime-path examples in (3).
+
+### The twisted moment from pointwise torsion
+
+In fact (4) holds for each sign and every fixed real \(\nu>0\).
+By the quadratic discriminant formula both discriminants are at
+most \(20X\) in absolute value. Apply the
+[pointwise torsion bound (T)](ABC_ROOT_RATIO_MIXED_COVERS.md#the-pointwise-torsion-input)
+with \(\ell=5\), degree at most two and exponent
+\(\epsilon/(4\nu)\) to each field. Each summand in (4) is then
+\(O_{\nu,\epsilon}(X^\epsilon)\), including the rational field
+with trivial class group. There are at most \(X\) terms per sign.
+No independence or reflection theorem is needed for this estimate.
+
+Likewise, for any fixed \(s>0\), using \(\epsilon/s\) in (T)
+bounds the signed sum of \(h_5^s\) over quadratic discriminants
+of magnitude at most \(X\) by \(O_{s,\epsilon}(X^{1+\epsilon})\).
+Each discriminant specifies one field. Taking \(s=4\cdot5^{a-1}\nu\)
+in FR6 gives (3) with \(\Theta=1\) for every fixed \(a,\nu\).
 
 ## Exact illustrations
 

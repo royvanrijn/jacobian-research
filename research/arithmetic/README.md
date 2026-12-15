@@ -612,7 +612,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An exponential support-count bound on three unequal prime-primary grids | Internal result | proved | [Source](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md) |
 | A three-order all-depth inequality on valuation mass | Internal result | proved | [Source](ABC_ALL_DEPTH_VALUATION_TRANSFER.md) |
 | A geometric and a primitive obstruction for coprime valuation orders | Internal result | proved | [Source](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md) |
-| Subpower height count for primitive exact-power triples of variable orders | Internal result | proved | [Source](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md) |
+| Variable orders by the bounded-height number-field argument | Internal result | proved | [Source](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md) |
+| Linear count for variable hyperbolic orders without a height bound | Internal result | proved | [Source](ABC_MISMATCHED_GRID_NUMBER_FIELDS.md) |
 | Coprime pairs at small nonzero shift with a fixed kernel-product scale | Internal result | proved | [Source](ABC_SMALL_NONUNIT_DETERMINANTS.md) |
 | A small-budget saving on small arbitrary nonzero determinants | Internal result | proved | [Source](ABC_SMALL_NONUNIT_DETERMINANTS.md) |
 | Compression of a signed grid in a valuation strip to two coordinates | Internal result | proved | [Source](ABC_SPARSE_VALUATION_GRID_COMPRESSION.md) |
@@ -1000,6 +1001,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The remaining mixed-grid endpoint requires a positive diffuse odd-valuation mass | Internal result | proved | [Source](ABC_JOINT_FREE_LETTER_DICTIONARIES.md) |
 | Bounded-degree composita retain class-group torsion up to a bounded factor | Internal result | proved | [Source](ABC_ROOT_RATIO_MIXED_COVERS.md) |
 | Common split primes can realize independently prescribed odd classes | Internal result | proved | [Source](ABC_ROOT_RATIO_MIXED_COVERS.md) |
+| The full RR6 weighted class-group moment is subpower | Internal result | proved | [Source](ABC_ROOT_RATIO_MIXED_COVERS.md) |
 | The fixed-letter fibre bound allows effective prime prices | Internal result | proved | [Source](ABC_GROWING_PRIVATE_PRIME_PACKETS.md) |
 | One growing selection retains private prime packets in actual triples | Internal result | proved | [Source](ABC_GROWING_PRIVATE_PRIME_PACKETS.md) |
 | Growing affine fibres have fresh single and pair power defects | Internal result | proved | [Source](ABC_GROWING_AFFINE_DEFECT_FIBRES.md) |
@@ -2184,6 +2186,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Explicit rational HLP family has unbounded dual three-isogeny Selmer ratio | Internal result | proved | [Source](GENUS_THREE_RANK_ZERO_THREE_SHA.md) |
 | Rank-zero genus-three Jacobians with arbitrarily large elementary three-Sha | Internal result | proved | [Source](GENUS_THREE_RANK_ZERO_THREE_SHA.md) |
 | A visible large prime counts distinct rank-three Mordell conductors without an exponent loss | Internal result | proved | [Source](QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md) |
+| Squarefree values give a conductor asymptotic on the fixed Pell slice | Internal result | proved | [Source](QUARTIC_PELL_TWO_CLASS_DIRECTIONS.md) |
 | An infinite set of virtual quadratic norm specializations permits at most one exceptional affine fiber | Internal result | proved | [Source](PELL_VIRTUAL_ROWS_AND_AFFINE_FIBERS.md) |
 | Affine Picard torsion and at most one split rational fiber bound fixed Pell class directions | Internal result | proved | [Source](PELL_VIRTUAL_ROWS_AND_AFFINE_FIBERS.md) |
 | An l-divisible rational split-fiber class gives a new Jacobian direction under one ramified change of parameter | Internal result | proved | [Source](PELL_VIRTUAL_ROWS_AND_AFFINE_FIBERS.md) |
@@ -2658,6 +2661,7 @@ Scope limits:
 - Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 - Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. An equivalent tail test only uses characters retaining a large product of prime cubes in their conductors. At a prime cube the periodic weight including the square test is Fourier self-dual. Termwise absolute completion can cost one direction per occupied tuple. The signed sum remains open. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 - On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
+- The joint radical estimate gives O(Y) ordered primitive sums across all hyperbolic signatures and exceptional supports up to Y, with no height bound. This includes the full RR and JD3 counts. The RR6, twisted fifth and JD6 moments use the separate project 11 torsion theorem. The vanishing argument for JD6 requires the high-torsion dictionary and a fixed positive threshold exponent. Rational abc and Poonen give the fixed CP4 squarefree tail. These applications are internal written deductions.
 
 Tracked obligations (computed states):
 

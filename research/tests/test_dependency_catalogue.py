@@ -20,6 +20,46 @@ class RetainedDependencyTests(unittest.TestCase):
         cls.data = json.loads((ROOT / "MATH_STATUS.json").read_text())
         cls.graph = DependencyGraph(cls.data, ROOT)
 
+    def test_hyperbolic_counts_torsion_moments_and_pell_tail_have_separate_inputs(self):
+        counts = (
+            "ARITH-ABC-HYPERBOLIC-FULL-ORDERS-LINEAR-COUNT",
+            "ARITH-ABC-ROOT-RATIO-ALL-KERNELS-LINEAR-COUNT",
+            "ARITH-ABC-MOVING-SQUARE-KERNELS-FULL-SUPPORT-COUNT",
+        )
+        moments = (
+            "GAP-ARITH-ABC-ROOT-RATIO-FIFTH-TWISTED-QUADRATIC-MOMENT",
+            "GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT",
+            "ARITH-ABC-ROOT-RATIO-FULL-WEIGHTED-CLASS-MOMENT",
+            "ARITH-ABC-FIFTH-REFLECTION-NEAR-LINEAR-MOMENTS",
+        )
+        tail = "GAP-ARITH-QUARTIC-PELL-OCTIC-LARGE-PRIME-SQUARE-TAIL"
+        asymptotic = "ARITH-QUARTIC-PELL-SQUAREFREE-CONDUCTOR-ASYMPTOTIC"
+        state = self.graph.evaluate()
+        for key in (*counts, *moments, tail, asymptotic):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertFalse(self.graph.nodes[key]["formal_verification"], key)
+
+        state = self.graph.evaluate({"EXT-ARITH-ALPOGE-CLASS-GROUP-TORSION": "open"})
+        for key in moments:
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (*counts, tail, asymptotic):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+        state = self.graph.evaluate({"ARITH-SQUAREFULL-COMMON-RADICAL-DIVISOR": "open"})
+        for key in counts:
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (*moments, "ARITH-ABC-VARIABLE-HYPERBOLIC-VALUATION-SIGNATURE-DEFECT-COUNT"):
+            self.assertEqual(state[key]["state"], "proved", key)
+
+        state = self.graph.evaluate({"EXT-ARITH-POONEN-ABC-PRIME-SQUARE-TAIL": "open"})
+        self.assertEqual(state[tail]["state"], "open")
+        self.assertEqual(state[asymptotic]["state"], "proved")  # Direct Granville route.
+        state = self.graph.evaluate({"GOAL-ARITH-ABC-FINITENESS": "open"})
+        for key in (tail, asymptotic):
+            self.assertEqual(state[key]["state"], "open", key)
+        cp5 = "ARITH-QUARTIC-PELL-LARGE-PRIME-DISTINCT-RANK-THREE-CONDUCTORS"
+        self.assertEqual(state[cp5]["state"], "proved")
+
     def test_unconditional_inputs_do_not_decide_the_open_transfer_targets(self):
         state = self.graph.evaluate(distinct_blockers=True)
         for component in ("ERDOS943-EXISTENCE-OF-A-POSITIVE-PAIR-SAVING",

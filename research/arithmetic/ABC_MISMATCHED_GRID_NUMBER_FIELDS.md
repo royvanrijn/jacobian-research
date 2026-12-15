@@ -18,6 +18,11 @@ by an arbitrary positive \(\varepsilon\), with the constant
 then depending on \(\varepsilon\). This applies to arbitrary
 fixed hyperbolic signatures, including pairwise coprime ones.
 
+The [joint radical argument below](#a-linear-count-with-moving-exceptional-primes)
+gives a linear count over all supports and orders together, even
+with lower bounds in place of divisibility. The field arguments
+isolate what can be obtained without this input.
+
 ## The specialization fields
 
 Choose a fixed connected regular cover \(\pi:Y\to\mathbb P^1\)
@@ -38,7 +43,25 @@ Darmon–Granville Proposition 3.2 now gives that \(L_t\)
 is unramified outside the places over \(S\) and the fixed bad set.
 [Darmon–Granville, §3 and Propositions 3.1–3.2](https://www.math.mcgill.ca/darmon/pub/Articles/Research/12.Granville/pub12.pdf)
 
-Let \(E_0/K_0\) be a fixed finite extension containing
+**Alternative with uniform point and field bounds.** Assume the
+[restricted ramification bound](sources/alpoge-statements/ClassGroupsAndFields.lean)
+(CountsFiveExponentials, first conjunct) and
+[UniformMordellCount](sources/alpoge-statements/UniformMordellCount.lean)
+(UniformPoints). Take \(m=BS\) where \(B\) includes all fixed bad
+primes and those ramified in \(K_0\). By the tower law and the
+specialization just proved, every discriminant prime of \(L_t\)
+divides \(m\). Choose \(g\) with \(1/(g+1)\le\varepsilon\) in
+UnramifiedOutsideWith and sum over degrees at most
+\([K_0:\mathbb Q]\deg\pi\). This gives \(O_{P,Q,R,\varepsilon}
+(S^\varepsilon)\) embedded fields. The smooth projective
+geometrically integral curve \(Y\) keeps its genus under base change,
+so the point bound, depending only on genus plus field degree,
+is bounded on this finite list of degrees. Each \(t\) has a point
+above it in \(Y(L_t)\), and a reduced \(t\) recovers the triple.
+This proves the same subpower bound for a prescribed support under
+these two inputs. The cover and orders here are fixed.
+
+**Polynomial bound without the two inputs.** Let \(E_0/K_0\) be a fixed finite extension containing
 \(J[2]\) for the Jacobian \(J\) of \(Y\), and a basepoint
 of \(Y\). For each \(t\), put \(E_t=L_t E_0\).
 Both \([E_t:\mathbb Q]\) and its ramification set, up to the
@@ -328,6 +351,74 @@ Thus counting the weighted ratio before the primitive
 local conditions would count all rational ratios
 instead of the desired exceptional set.
 
+## A linear count with moving exceptional primes
+
+For \(0<\sigma<1\) and a positive integer \(S\), write
+\[
+ L=\operatorname{rad}(abc),\qquad L_S=\prod_{p\mid abc,\ p\nmid S}p.
+\]
+Count ordered primitive positive sums \(a+b=c\) with
+\(L_S\le c^{1-\sigma}\). For each fixed \(\alpha>0\), at most
+\(O_{\sigma,\alpha}(1)\) of them have \(c\ge S^\alpha\), uniformly
+in \(S\). Over **all** heights the count for a given \(S\) is
+\(O_{\sigma,\varepsilon}(S^\varepsilon)\) for every \(\varepsilon>0\).
+The union for \(1\le S\le Y\) has size \(O_\sigma(Y)\), for every
+real \(Y\ge1\). Each triple counts once regardless of its witnesses.
+
+Use the [shared radical divisor estimate](ERDOS_943_TRUNCATED_VOJTA.md#the-shared-radical-divisor-estimate),
+specifically the final variant of [the grid lemma](../../results/square-full-sums-and-triples/main.tex).
+Choose an integer \(m>1/(\alpha\sigma)\) and put
+\(\delta=\sigma-1/(m\alpha)>0\). For \(c\ge S^\alpha\),
+\[
+ L\mid S L_S,\qquad S^{1/m} L_S\le c^{1-\delta}.
+\]
+These are the lemma's hypotheses with \(B=S\) and residual factor
+\(L_S\). In particular no prime of \(S\) has to occur in the sum.
+
+Indeed on any \(m\)-tuple, allowing repetition, the joint radical
+divides \(S\prod_i L_{S,i}\) and is at most \(\prod_i c_i^{1-\delta}\).
+Use the rational joint radical estimate \(\mathrm V_m\) with a fixed
+rational \(0<\rho<\delta\). Off its exceptional polynomial in the
+coordinates \(a_i/c_i\) this forces
+\(\prod_i c_i^{\delta-\rho}\le C_{m,\rho}\). Discarding all heights
+up to a fixed constant therefore leaves a Cartesian power on which
+the polynomial vanishes. If its maximum individual degree is \(D\),
+any \(D+1\) distinct fractions would give a finite grid forcing the
+polynomial to be zero by successive univariate interpolation.
+Primitivity recovers \(a,c\) and then \(b\) from \(a/c\). This proves
+the uniform bound, including the bounded number of discarded pairs.
+
+There are \(O(H^2)\) possible pairs \(1\le a<c<H\). Taking
+\(H=S^{\varepsilon/2}\) proves the fixed-support estimate. For the
+union, count all pairs below \(H=\sqrt Y\) **before** choosing \(S\).
+Above or at \(H\) we have \(c\ge S^{1/2}\), so each of the at most
+\(\lfloor Y\rfloor\) supports contributes \(O_\sigma(1)\).
+
+### Hyperbolic orders
+
+Suppose that, off \(S\), every positive valuation on \(a,b,c\)
+is at least \(P,Q,R\), respectively. Allow these integers to vary
+with the triple, subject to \(P,Q,R\ge2\) and reciprocal sum below
+one. Sorted in increasing order they dominate one of
+\((3,3,4),(2,3,7),(2,4,5)\) componentwise. Indeed the smallest
+order two forces the second to be at least three, and equality
+forces the third to be at least seven. If the first two are \(2,4\),
+the third is at least five. For smallest order at least three,
+the only excluded minimum is \((3,3,3)\). Thus
+\[
+ L_S\le a^{1/P} b^{1/Q} c^{1/R}\le c^{41/42}.
+\]
+The preceding bounds apply with \(\sigma=1/42\). For the linear
+count \(m=85\) gives \(\delta=1/3570\), or \(m=169\) allows
+\(\rho=1/84\). In particular \(\mathcal F(X,Y)\) below is \(O(Y)\)
+independently of \(X\). The constants here are qualitative.
+
+For \(S=1\) ordinary \(abc\) already gives finiteness by choosing
+\(0<\varepsilon<1/41\). This does not decide existence of a
+primitive \(4\)-full triple in Erdős #939. The argument supplies
+no fixed deficit for the Euclidean signature \((2,3,6)\) or for
+three square-full entries.
+
 ## A counting corollary with all orders variable
 
 Let \(\mathcal F(X,Y)\) count primitive positive triples \(a+b=c\le X\)
@@ -341,8 +432,8 @@ a constant \(B_\varepsilon\) such that
 \]
 In particular the primitive exact-power triples of Fermat–Catalan
 up to height \(X\), with all three exponents variable, have count
-\(O_\varepsilon(X^\varepsilon)\). This is a counting statement,
-and leaves global finiteness open. Under the discriminant
+\(O_\varepsilon(X^\varepsilon)\). This field argument alone does
+not give global finiteness. Under the discriminant
 multiplicity hypothesis one can take \(B_\varepsilon=1+\varepsilon\).
 
 Use the canonical decompositions \(a=A x^P\), \(b=B y^Q\),

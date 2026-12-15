@@ -378,11 +378,41 @@ we get \(\rho(p^2)<p^2\) everywhere, and \(\rho(p^2)\le8\)
 at all but finitely many primes by simple-root lifting.
 This proves positivity of \(\delta=\prod_p(1-\rho(p^2)/p^2)\).
 
-**Conditional consequence.** Assume the \(abc\) conjecture.
-[Granville's Theorem 1](sources/granville-count-squarefrees-1998-excerpt.pdf)
-applies to \(f\), which is separable, integral and has fixed
-divisor squarefree. The number of squarefree values for
-\(1\le j\le T\) is asymptotic to \(\delta T\).
+### The large-prime-square tail
+
+Use [rational \(abc\)](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum)
+only in its finiteness form. For each \(\varepsilon>0\), finitely
+many exceptions to \(c\le\operatorname{rad}(abc)^{1+\varepsilon}\)
+can be absorbed into one strictly larger multiplier. This is the
+hypothesis in [Poonen, pp. 1–2 and Lemma 6.1](sources/poonen-squarefree-values-2003.pdf#page=8).
+The integer boxes in §2 count \(1\le j\le T\).
+
+The refined substitution is affine with nonzero slope, so the
+integral \(f\) remains squarefree over \(\mathbb Q\) by CP3.
+Its content \(10\) does not affect that hypothesis. Take
+\(M=\lfloor z\rfloor+1\) for \(z\ge1\) in the lemma. For all
+sufficiently large \(z\),
+\[
+ \lim_{T\to\infty}\frac1T
+ \#\{1\le j\le T:\exists p>z,\ p^2\mid f(j)\}
+ =1-\prod_{p>z}\left(1-\frac{\rho(p^2)}{p^2}\right)
+ \le 8\sum_{p>z}p^{-2}=O(1/z).
+\]
+Here \(p\) ranges over primes. For primes dividing neither the leading
+coefficient nor the discriminant there are at most eight roots
+and each lifts uniquely. The lemma gives the infinite-prime density before this
+bound is applied. The Chinese remainder theorem alone gives only
+the finite sieve.
+
+### Squarefree values and distinct conductors
+
+Avoiding all squares for \(p\le z\) has density equal to the
+corresponding finite product. The upper density lost by also
+excluding the larger squares tends to zero by the tail estimate.
+Thus the number of squarefree values at \(1\le j\le T\) is
+asymptotic to \(\delta T\). This agrees with the direct application
+of [Granville's Theorem 1](sources/granville-count-squarefrees-1998-excerpt.pdf)
+under \(abc\), since the fixed divisor is squarefree.
 If \(A_f\) is the leading coefficient, the number of
 distinct quadratic fields from these squarefree values of
 discriminant at most \(X\) is asymptotic to
@@ -393,9 +423,12 @@ The corresponding Mordell models of
 Thus the same subfamily gives asymptotically
 \(\delta(X/(144 A_f^2))^{1/16}\) distinct conductors up to \(X\).
 Both counts use eventual strict monotonicity of \(f\).
-The unconditional argument gives all fixed finite sieves.
-For squarefree values themselves it leaves the large-prime-square
-tail of Granville's sieve.
+Indeed \(f(j)\sim A_f j^8\) with \(A_f>0\), and the two
+cutoffs for \(j\) are asymptotic to the indicated powers of \(X\).
+The discriminant formula uses \(f(j)\equiv2\bmod4\) and the
+conductor uses \(R_6(f(j))=f(j)/2\) in PM2. These asymptotics
+only count the squarefree subfamily of the fixed progression.
+There is no assertion of uniformity in its coefficients.
 
 ## Distinct conductors from large primes that remain visible
 
@@ -464,8 +497,9 @@ at most four preimages in \(I\). Divide the parameter bound
 this interval, giving the height count.
 
 The proposition is used at its stated fixed-polynomial interface.
-This application leaves the large-prime-square tail in CP4 open.
-It uses no uniformity in the coefficients of \(f\).
+CP5 gives the same exponent without using \(abc\) or controlling
+the squarefree tail. The asymptotic and exact relation to \(D\)
+above concern the more restricted subfamily.
 
 ## Scope and verification
 
@@ -473,7 +507,11 @@ The [exact checker](verify_quartic_pell_two_class_directions.py)
 verifies the polynomial identities, denominators and local data,
 the residue-class independence and finite-field Frobenius calculation,
 the symbolic squareclasses, two local descents and the fixed octic sieve data.
-Run it with Sage's Python. The prime-to-three ramification and the
+Run it with Sage's Python. The CP1–CP5 certificate and
+the PM2 [local conductor check](verify_pell_norm_sections_mordell_rank.py)
+(`verify_conductor_exponents`) passed internally with
+Sage 10.9. The tail and passage to the asymptotics are written
+deductions. The prime-to-three ramification and the
 class-group and field-count conclusions use the written arguments.
 The five-direction replacement in LY9 remains open. In particular
 the exact \(3\)-torsion calculation prevents obtaining a third
