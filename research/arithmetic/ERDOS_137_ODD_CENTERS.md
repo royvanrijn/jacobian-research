@@ -87,7 +87,7 @@ The **first** inequality of Theorem 1.2(ii) now yields
 This polynomial estimate alone gives no upper bound for \(k\).
 One can intersect it with the [existing width-independent cutoff](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md#a-sharper-explicit-cutoff-in-every-width)
 and the [exclusion through \(M=10^{19}\)](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#the-all-width-exclusion-through-ten-to-the-nineteenth).
-The existence question remains open here.
+Using (15.21) at all centers gives [a smaller conditional cutoff](ERDOS_137_EXPLICIT_WIDTH.md). The existence question remains open here.
 
 ## Two lattices for the upper test
 

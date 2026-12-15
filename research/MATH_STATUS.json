@@ -139042,6 +139042,86 @@
               "expression": "O_ε(Y X^ε)"
             }
           ]
+        },
+        {
+          "id": "ARITH-ERDOS137-POLYNOMIAL-RANGE",
+          "title": "A simple prime throughout a polynomial range in Erdős #137",
+          "state": "proved",
+          "scope": "For integers M>=k with log k>=10^6 and M<=k^28.4, the product of k consecutive integers ending at M has a prime of exponent one.",
+          "canonical_source": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+          "checker": "arithmetic/verify_erdos137_width.py",
+          "artifact_hash": "sha256:d7af0adc9a1d9cc26d3aff254f5e5ae3379120eba28b09ba7e662e63f0a28ecb",
+          "evidence": [
+            "arithmetic/verify_erdos137_width.py",
+            "arithmetic/sources/dusart-primes-1002.0442v1.pdf"
+          ],
+          "proof_type": "written+exact_certificate+imported_theorems",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The analytic proof uses Dusart and an explicit mean value induction. Rational arithmetic checks numerical margins. This range is independent of the progression paper.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-EXPONENTIAL-CUTOFF",
+          "title": "Conditional single exponential bounds for Erdős #137",
+          "state": "proved",
+          "scope": "Assuming (15.21) at step one, a powerful block of width k>=3 ending at M has log k<10^6 and log M<28400000.",
+          "canonical_source": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+          "checker": "arithmetic/verify_erdos137_width.py",
+          "artifact_hash": "sha256:d7af0adc9a1d9cc26d3aff254f5e5ae3379120eba28b09ba7e662e63f0a28ecb",
+          "evidence": [
+            "arithmetic/verify_erdos137_width.py",
+            "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/sources/dusart-primes-1002.0442v1.pdf"
+          ],
+          "proof_type": "written+exact_certificate+imported_theorems",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Averaging all centers uses the full block budget and the middle exponent in Corollary 15.14. The finite interval remains unresolved.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "width",
+              "domain": "Powerful block with k>=3 under (15.21)",
+              "sense": "upper",
+              "expression": "exp(1000000)",
+              "units": "integer"
+            },
+            {
+              "quantity": "endpoint",
+              "domain": "Powerful block with k>=3 under (15.21)",
+              "sense": "upper",
+              "expression": "exp(28400000)",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS939-FIVE-FULL-COUNT",
+          "title": "Counting primitive 5-full sums in Erdős #939",
+          "state": "proved",
+          "scope": "Using the imported truncated Vojta inequality, the number of ordered positive 5-full triples with gcd one and 5-full sum at most X is O(X^(1/8)). Repeated entries are allowed. Boundedness is open.",
+          "canonical_source": "arithmetic/ERDOS_939_FIVE_FULL.md",
+          "checker": "arithmetic/verify_erdos939_five.py",
+          "artifact_hash": "sha256:e4e832a5e0297eab5b86ab47631b25b164b2992ab9193fc22f8ed7fe2f741308",
+          "evidence": [
+            "arithmetic/verify_erdos939_five.py",
+            "arithmetic/sources/openai-vojta-2026-12-11.pdf",
+            "arithmetic/sources/reznick-quadratics-1903.11569v1.pdf",
+            "arithmetic/sources/gross-bsd-lectures-pcmi.pdf"
+          ],
+          "proof_type": "written+exact_certificate+imported_theorems",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "The geometric and counting arguments are written. SymPy and Singular check the finite algebra. The imported theorem is used on the plane, normalizations and a four-point divisor. No exceptional set was computed.",
+          "dependency_coverage": "partial"
         }
       ],
       "open_questions": [
@@ -139840,7 +139920,7 @@
         {
           "node": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
           "kind": "mathematical",
-          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).",
+          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.",
           "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
         },
         {
@@ -139926,6 +140006,12 @@
           "kind": "mathematical",
           "question": "Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?",
           "source": "arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md"
+        },
+        {
+          "node": "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS",
+          "kind": "mathematical",
+          "question": "Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.",
+          "source": "arithmetic/ERDOS_939_FIVE_FULL.md"
         }
       ],
       "scope_notes": [
@@ -140108,7 +140194,7 @@
         "Z1–Z5 of POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md classify every positive first deficit withk2, all cycle counts, under full and fixed-order pure braids. Hubs and outside buffers reduce the heavy forest to three edges; leaf transfers select the canonical path; a pure component-rotation loop corrects the refinement ambiguity of labeled one-heavy cabling. Allp>=5 have oneS_N component. The only extra component is Y'sp4 repeated-pair quadratic lift. Groups, blocks, decks and separate exact sizes are explicit. C5 covers all k>=3 positive first deficits. C6 counts the entire index of the individual cycles when at least two are present, including a transposition.",
         "Varying the multiquadratic quotient gives an extra (log X)^2 in the lower bounds for degrees 36, 27 and 108. The upper bounds still lose X^epsilon. The lower construction applies to all odd abelian kernels with elementary abelian two-group complement.",
         "The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.",
-        "In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. Finiteness at r=5 is a separate question. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 the odd-center lattice reduction still needs enumeration and the polynomial endpoint estimate alone does not bound the width. The polylogarithmic count in #365 remains open.",
+        "In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. At r=5 the imported truncated Vojta theorem gives a count O(X^(1/8)) through height X. Finiteness remains open. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 equation (15.21) gives log k<10^6 and log M<28400000 via a separate simple-prime theorem in a polynomial range. Even the odd-center search remains unfinished. The polylogarithmic count in #365 remains open.",
         "At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.",
         "The full-triple expansion and primitive quotient law now hold for all fixed orders at least six, with no ratio condition. The elementary valuation-one proof uses the checked external log inequality. The separate cumulative argument uses BBLT Theorem 1.2.",
         "Truncated Vojta on products gives a positive main term for fixed fullness orders at least three. Walsh and Castryck–Cluckers–Dittmann–Nguyen enter at minimum three, where 17/(18M) gives two terms and an exact total variation rate for M>=18. From order four both conclusions hold for every M. Primitive four-full existence remains open.",
@@ -140431,7 +140517,8 @@
         "GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT",
         "GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT",
         "GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS",
-        "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL"
+        "GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL",
+        "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -269082,7 +269169,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Exhaustive search in a finite height range, Fixed-coefficient quartics, and Squares among the three terms"
           },
           {
@@ -269115,7 +269202,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Height bound for 4-full tangent images, ABC@home archive scope"
           }
         ]
@@ -269133,7 +269220,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Tangent seeds with bounded prime support, Theorem B"
           }
         ]
@@ -269151,7 +269238,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Proposition (Odd valuations and the first 4-full iterate)."
           }
         ]
@@ -269169,7 +269256,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Corollary (Height bound for 4-full tangent images)."
           },
           {
@@ -269197,7 +269284,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Corollary (Tangent seeds with bounded prime support)."
           },
           {
@@ -269226,7 +269313,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Theorem (Erdős #939, primitive 4-full case) and proof"
           },
           {
@@ -269241,7 +269328,7 @@
           },
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Family 385 and the unrestricted question"
           },
           {
@@ -341852,7 +341939,7 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
             "locator": "What the progression estimates give, Theorem 1.1"
           }
         ],
@@ -410676,7 +410763,7 @@
         "origin": "internal",
         "evidence_type": "mathematical_obligation",
         "dependency_coverage": "partial",
-        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).",
+        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.",
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
@@ -410705,11 +410792,16 @@
           },
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
             "locator": "What the progression estimates give and Two lattices for the upper test"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+            "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
+            "locator": "Conditional cutoff for all widths"
           }
         ],
-        "next_action": "Verify the progression inputs. Enumerate the odd-center lattices and test the lower neighbor. Handle widths k>=4 within the intersection of the available bounds."
+        "next_action": "Check the progression estimate and resolve the remaining finite region. At width three enumerate the odd-center lattices and test the lower neighbor. Larger widths need a uniform exclusion or a witness."
       },
       {
         "id": "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
@@ -440177,7 +440269,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "The order-three theorem, enumeration and strict endpoint"
           },
           {
@@ -440200,7 +440292,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Exhaustive search in a finite height range, Direct coverage of the public height bound and Replay for Family 385"
           },
           {
@@ -440260,7 +440352,7 @@
           },
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Direct coverage of the public height bound, including Global Shape.Local"
           },
           {
@@ -440275,7 +440367,7 @@
           },
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Replay for Family 385"
           }
         ],
@@ -440387,7 +440479,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-            "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+            "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
             "locator": "Two lattices for the upper test, The enumeration and Why every eligible center occurs"
           }
         ],
@@ -440527,7 +440619,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "A second search by parity and Replay for Family 385"
           },
           {
@@ -440550,12 +440642,190 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-            "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+            "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
             "locator": "Existence for each exponent"
           }
         ],
         "evidence_type": "written_proof",
         "audit_boundary": "Known examples reproduced by direct arguments. The Formal Conjectures file supplies the convention and attribution only."
+      },
+      {
+        "id": "EXT-ERDOS137-DUSART-67",
+        "title": "Dusart bounds on the third term in the prime count",
+        "scope": "For x>=10^10, with L=log x, pi(x) is between x(1/L+1/L^2+2/L^3) and x(1/L+1/L^2+2.334/L^3).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
+            "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
+            "locator": "Theorem 6.9, (6.7), p. 9"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT",
+        "title": "Progression estimate retaining the middle exponent",
+        "scope": "For t>=2 the step-one inequality (15.21) implies t^(5/3-sqrt(5/2)) < 1173 P(t-1)P(t)^(2-sqrt(5/2))P(t+1).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-powerful-progressions-2026-12-14.pdf",
+            "sha256": "e761086241d8bdd6d9fd0009a4fec6be7eae86393e5eb5a9598257ac16d8d6ce",
+            "locator": "Definition 15.2 and (15.1), p. 159, Corollary 15.14 (15.21), p. 172"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "assumptions": [
+          "Family 385 progressions, Corollary 15.14 (15.21) at D=1"
+        ],
+        "audit_boundary": "Specialization and exponents inspected. The full proof chain has not been replayed. The finite search in the progression paper is not needed."
+      },
+      {
+        "id": "SRC-ERDOS137-RECIPROCAL-CONSTANTS",
+        "title": "Margins for two reciprocal sums",
+        "scope": "Exact rational inequalities for prime counts, the degree-29 mean value, box overlap, phase errors and the endpoint deduction at log k=1000000.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_width.py",
+            "sha256": "d7af0adc9a1d9cc26d3aff254f5e5ae3379120eba28b09ba7e662e63f0a28ecb",
+            "locator": "log_upper and main"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+            "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
+            "locator": "A mean value with constants through Detecting a simple prime"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "SRC-ERDOS137-SIMPLE-PRIME-BUDGET",
+        "title": "Individual simple-prime parts over the whole block",
+        "scope": "The sum of log P(m) over a powerful block of length k is at most k log(256k).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "locator": "Erdős #137 with growing width, first displayed prime budget"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-ERDOS939-REZNICK-QUADRATICS",
+        "title": "Reznick classification for four fifth powers of quadratics",
+        "scope": "Up to similarity, four pairwise nonproportional binary quadratics with dependent fifth powers over the complex numbers have the exceptional shape of (1.8).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/reznick-quadratics-1903.11569v1.pdf",
+            "sha256": "7dff0c0a98d4162e393166f311ad73978ff9540af5e703c73f9107e94a77ef58",
+            "locator": "Theorem 1.7 and (1.8)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-ERDOS939-GROSS-HEIGHT-HASSE",
+        "title": "Elliptic curve heights and finite field counts",
+        "scope": "Mordell–Weil finite generation over Q, comparison with the canonical height and positive definite height pairing modulo torsion, and Hasse’s bound over finite fields.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/sources/gross-bsd-lectures-pcmi.pdf",
+            "sha256": "253d7d2ac106f5f73ba55059154f767160518a84116faf55aa1145b37c087ee4",
+            "locator": "Lecture 1 §4, Theorem 1.5 and Theorem 2.1"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-ERDOS939-FIVE-CURVE-CHECKS",
+        "title": "Low degree contact and elliptic minor checks",
+        "scope": "Rational contact enumeration through degree seven gives 87 unit ideals and two exceptional patterns. Checks also cover the one-mark degree-ten discriminants, both mixed degree-fifteen cases, the degree 8–15 orbit table and 165 elliptic degree-six configurations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos939_five.py",
+            "sha256": "e4e832a5e0297eab5b86ab47631b25b164b2992ab9193fc22f8ed7fe2f741308",
+            "locator": "rational_models, degree_ten, degree_fifteen, orbit_table and elliptic_six"
+          },
+          {
+            "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+            "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+            "locator": "Degrees through seven, The two degree-ten tests, Degree fifteen with no weak point, Elliptic components of low degree and Remaining orbit sizes"
+          }
+        ],
+        "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
+        "title": "Supporting curves for primitive 5-full sums",
+        "scope": "Outside finitely many points all primitive positive 5-full sums a+b+c=d lie on finitely many plane curves over Q of degree at least eight and geometric genus zero or one satisfying (1). A nonlinear rational parametrization with all contact orders at least five requires degree at least 16 over Q.",
+        "topic": "arithmetic",
+        "kind": "claim",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+            "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+            "locator": "The exceptional curves through Elliptic components of low degree"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS",
+        "title": "Finiteness at exponent five in Erdős #939",
+        "kind": "gap",
+        "status": "open",
+        "gap_kind": "mathematical",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "evidence_type": "mathematical_obligation",
+        "dependency_coverage": "partial",
+        "scope": "Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+            "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+            "locator": "Replay and remaining question"
+          }
+        ],
+        "next_action": "Exclude infinite admissible subsets on the remaining rational and elliptic curves, or produce one infinite family."
       }
     ],
     "implications": [
@@ -516341,7 +516611,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Exhaustive search in a finite height range, Fixed-coefficient quartics, and Squares among the three terms"
         },
         "dependency_coverage": "partial"
@@ -516355,7 +516625,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Proposition (Odd valuations and the first 4-full iterate)."
         },
         "dependency_coverage": "partial"
@@ -516371,7 +516641,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Corollary (Height bound for 4-full tangent images)."
         },
         "dependency_coverage": "partial"
@@ -516387,7 +516657,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Corollary (Tangent seeds with bounded prime support)."
         },
         "dependency_coverage": "partial"
@@ -688907,7 +689177,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Direct coverage of the public height bound and the exhaustive search argument"
         }
       },
@@ -688921,7 +689191,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "The sharper summand estimate"
         }
       },
@@ -688936,7 +689206,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "The order-three theorem"
         }
       },
@@ -688951,7 +689221,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Opening theorem, Direct coverage of the public height bound and exclusionOfScan"
         }
       },
@@ -688966,7 +689236,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "The sharper summand estimate and the 10^22 scan"
         }
       },
@@ -688980,7 +689250,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
           "locator": "What the progression estimates give, individual terms and even centers"
         }
       },
@@ -688995,7 +689265,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
           "locator": "What the progression estimates give and Arbitrary widths"
         }
       },
@@ -689009,7 +689279,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
           "locator": "The weighted restriction"
         }
       },
@@ -689023,7 +689293,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
           "locator": "Odd center table, Two lattices for the upper test and the reconstruction in both directions"
         }
       },
@@ -689183,7 +689453,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Opening theorem and A second search by parity"
         }
       },
@@ -689198,8 +689468,73 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "locator": "Existence for each exponent"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS137-POLYNOMIAL-RANGE",
+        "premises": [
+          "EXT-ERDOS137-DUSART-67",
+          "SRC-ERDOS137-RECIPROCAL-CONSTANTS"
+        ],
+        "conclusion": "ARITH-ERDOS137-POLYNOMIAL-RANGE",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+          "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
+          "locator": "Prime counts and small heights through Detecting a simple prime"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS137-EXPONENTIAL-CUTOFF",
+        "premises": [
+          "ARITH-ERDOS137-POLYNOMIAL-RANGE",
+          "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT",
+          "SRC-ERDOS137-SIMPLE-PRIME-BUDGET",
+          "SRC-ERDOS137-RECIPROCAL-CONSTANTS"
+        ],
+        "conclusion": "ARITH-ERDOS137-EXPONENTIAL-CUTOFF",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+          "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
+          "locator": "From the progression estimate to the corollary"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
+        "premises": [
+          "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+          "EXT-ERDOS939-REZNICK-QUADRATICS",
+          "SRC-ERDOS939-FIVE-CURVE-CHECKS"
+        ],
+        "conclusion": "ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+          "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+          "locator": "The exceptional curves through Elliptic components of low degree"
+        }
+      },
+      {
+        "id": "RULE-ARITH-ERDOS939-FIVE-FULL-COUNT",
+        "premises": [
+          "ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
+          "SRC-ERDOS939-FIVE-CURVE-CHECKS",
+          "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+          "EXT-ERDOS939-GROSS-HEIGHT-HASSE"
+        ],
+        "conclusion": "ARITH-ERDOS939-FIVE-FULL-COUNT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+          "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+          "locator": "Counting the remaining points through Four weak points"
         }
       }
     ],
@@ -701034,6 +701369,15 @@
               "nodes": [
                 "ARITH-ERDOS137-942-SCALED-OCCUPANCY",
                 "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+              "locator": "Prime counts and small heights",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS137-DUSART-67",
+                "ARITH-ERDOS137-POLYNOMIAL-RANGE"
               ]
             }
           ],
@@ -743207,6 +743551,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-ERDOS365-ABC-PELL-KERNEL-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+              "locator": "Introduction, reciprocal phases in Lemma 3.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS137-POLYNOMIAL-RANGE"
               ]
             }
           ],
@@ -787911,6 +788263,16 @@
                 "EXT-LYW-COLLISION-SURFACE-NONDENSITY",
                 "ARITH-LYW-CUBE-BOX-ASYMPTOTIC"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+              "locator": "The exceptional curves and Four weak points",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+                "ARITH-ERDOS939-FIVE-CURVE-REDUCTION",
+                "ARITH-ERDOS939-FIVE-FULL-COUNT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -793505,6 +793867,15 @@
                 "ARITH-ERDOS137-POLYNOMIAL-HEIGHT",
                 "ARITH-ERDOS137-ODD-CENTER-LATTICES"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+              "locator": "From the progression estimate to the corollary",
+              "role": "application_unverified",
+              "nodes": [
+                "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT",
+                "ARITH-ERDOS137-EXPONENTIAL-CUTOFF"
+              ]
             }
           ],
           "verification": "source_read"
@@ -793641,6 +794012,68 @@
               "nodes": [
                 "SRC-ERDOS939-POSITIVE-CASES",
                 "ARITH-ERDOS939-EXISTENCE-CLASSIFICATION"
+              ]
+            }
+          ],
+          "verification": "source_read"
+        },
+        {
+          "id": "REF-ARITH-ERDOS939-REZNICK",
+          "title": "Linearly dependent powers of binary quadratic forms",
+          "citation": "Bruce Reznick, arXiv:1903.11569v1 (2019), Theorem 1.7 and (1.8).",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "identifiers": {
+            "arxiv": "1903.11569"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1903.11569"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/reznick-quadratics-1903.11569v1.pdf",
+              "sha256": "7dff0c0a98d4162e393166f311ad73978ff9540af5e703c73f9107e94a77ef58",
+              "locator": "Theorem 1.7 and (1.8)"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+              "locator": "The two degree-ten tests",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS939-REZNICK-QUADRATICS",
+                "ARITH-ERDOS939-FIVE-CURVE-REDUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read"
+        },
+        {
+          "id": "REF-ARITH-ERDOS939-GROSS",
+          "title": "Lectures on the Conjecture of Birch and Swinnerton-Dyer",
+          "citation": "Benedict H. Gross, PCMI lectures, Lecture 1 §4 and Theorem 2.1.",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://people.math.harvard.edu/~gross/preprints/lectures-pcmi.pdf"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/gross-bsd-lectures-pcmi.pdf",
+              "sha256": "253d7d2ac106f5f73ba55059154f767160518a84116faf55aa1145b37c087ee4",
+              "locator": "Theorems 1.5 and 2.1"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+              "locator": "Counting the remaining points and Four weak points",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ERDOS939-GROSS-HEIGHT-HASSE",
+                "ARITH-ERDOS939-FIVE-FULL-COUNT"
               ]
             }
           ],
@@ -829322,7 +829755,7 @@
         },
         {
           "path": "arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md",
-          "sha256": "8bddbc368135a43e29bed3e96d299296d307b376900ac59417890352ccdc4e61",
+          "sha256": "47e23ddbf52cd49b0835a377d98bd3c9d96ee384581cae16d64262aff635ff27",
           "claims": [
             "ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-BOUNDS",
             "ARITH-ERDOS939-COHN-VALUATIONS",
@@ -1085885,7 +1086318,8 @@
             "ARITH-ABC-MOVING-BUDGET-COUNT",
             "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
             "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT",
-            "ARITH-ABC-MOVING-BUDGET-ONE-THIRD"
+            "ARITH-ABC-MOVING-BUDGET-ONE-THIRD",
+            "SRC-ERDOS137-SIMPLE-PRIME-BUDGET"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
@@ -1086059,7 +1086493,8 @@
           "path": "arithmetic/sources/dusart-primes-1002.0442v1.pdf",
           "sha256": "3f11eca84613ad00e6a447f99b318d5c3d76e360283efcc6d3eebdda25ff3923",
           "claims": [
-            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+            "EXT-ERDOS137-DUSART-67"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1103023,7 +1103458,7 @@
         },
         {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
-          "sha256": "8e431fc86edaf6b3f02dd54409473a4c0b1a9d1824eb1637685f33cccee36c32",
+          "sha256": "3f3e318be0ae8104c4fd43073acba314cf7e2b38f743a8a0fea98061c947596d",
           "role": "proof",
           "explanation": "Progression hypotheses, odd-center lattice proof and all-width height deduction.",
           "claims": [
@@ -1103094,7 +1103529,8 @@
             "EXT-ERDOS364-PROGRESSION-STEPS",
             "EXT-ERDOS137-PROGRESSION-SIMPLE-PRIMES",
             "EXT-ERDOS137-PROGRESSION-WEIGHT",
-            "ARITH-ERDOS137-ODD-CENTER-LATTICES"
+            "ARITH-ERDOS137-ODD-CENTER-LATTICES",
+            "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1103420,6 +1103856,127 @@
               "mapping_kind": "formal-support"
             }
           ]
+        },
+        {
+          "path": "arithmetic/ERDOS_137_EXPLICIT_WIDTH.md",
+          "sha256": "308c88db3207a03e7f57ec7a69613b10b1ebbc498b6e5a88eaf2c22bb72adeb9",
+          "role": "proof",
+          "explanation": "Explicit reciprocal phases and the conditional weighted-center deduction.",
+          "claims": [
+            "ARITH-ERDOS137-POLYNOMIAL-RANGE",
+            "ARITH-ERDOS137-EXPONENTIAL-CUTOFF"
+          ],
+          "dependencies": [
+            "EXT-ERDOS137-DUSART-67",
+            "SRC-ERDOS137-RECIPROCAL-CONSTANTS",
+            "EXT-ERDOS137-PROGRESSION-CENTER-DISCOUNT",
+            "SRC-ERDOS137-SIMPLE-PRIME-BUDGET"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (A simple prime in the polynomial range).",
+              "kind": "theorem",
+              "line": 5,
+              "title": "Theorem (A simple prime in the polynomial range).",
+              "nodes": [
+                "ARITH-ERDOS137-POLYNOMIAL-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional cutoff for all widths).",
+              "kind": "corollary",
+              "line": 8,
+              "title": "Corollary (Conditional cutoff for all widths).",
+              "nodes": [
+                "ARITH-ERDOS137-EXPONENTIAL-CUTOFF"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/ERDOS_939_FIVE_FULL.md",
+          "sha256": "778278746608ae844b72d172eb3840931fd4555a474157d3b81a4d216cd507d1",
+          "role": "proof",
+          "explanation": "Exceptional curves, low-degree obstructions, norm counts and a sieve on a quartic.",
+          "claims": [
+            "ARITH-ERDOS939-FIVE-FULL-COUNT",
+            "ARITH-ERDOS939-FIVE-CURVE-REDUCTION"
+          ],
+          "dependencies": [
+            "EXT-ARITH-VOJTA-A-AND-WEAK-LANG",
+            "EXT-ERDOS939-REZNICK-QUADRATICS",
+            "SRC-ERDOS939-FIVE-CURVE-CHECKS",
+            "EXT-ERDOS939-GROSS-HEIGHT-HASSE"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (Counting primitive 5-full sums).",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (Counting primitive 5-full sums).",
+              "nodes": [
+                "ARITH-ERDOS939-FIVE-FULL-COUNT",
+                "ARITH-ERDOS939-FIVE-CURVE-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/verify_erdos137_width.py",
+          "sha256": "d7af0adc9a1d9cc26d3aff254f5e5ae3379120eba28b09ba7e662e63f0a28ecb",
+          "role": "evidence",
+          "explanation": "Rational bounds on numerical constants in the prime and width estimates.",
+          "claims": [
+            "SRC-ERDOS137-RECIPROCAL-CONSTANTS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/verify_erdos939_five.py",
+          "sha256": "e4e832a5e0297eab5b86ab47631b25b164b2992ab9193fc22f8ed7fe2f741308",
+          "role": "evidence",
+          "explanation": "Exact contact patterns, saturated ideals, discriminant tests and elliptic minors.",
+          "claims": [
+            "SRC-ERDOS939-FIVE-CURVE-CHECKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/reznick-quadratics-1903.11569v1.pdf",
+          "sha256": "7dff0c0a98d4162e393166f311ad73978ff9540af5e703c73f9107e94a77ef58",
+          "role": "imported-source",
+          "explanation": "Classification for the degree-ten case without weak points.",
+          "claims": [
+            "EXT-ERDOS939-REZNICK-QUADRATICS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/gross-bsd-lectures-pcmi.pdf",
+          "sha256": "253d7d2ac106f5f73ba55059154f767160518a84116faf55aa1145b37c087ee4",
+          "role": "imported-source",
+          "explanation": "Height count on fixed elliptic curves and Hasse bound for the quartic sieve.",
+          "claims": [
+            "EXT-ERDOS939-GROSS-HEIGHT-HASSE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": []
         }
       ]
     },

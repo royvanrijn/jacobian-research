@@ -1213,6 +1213,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-UNIFORM-SMOOTH-BIDEGREE-TWO-POINTS | proved | Rational points with both heights ≤H | Smooth geometrically integral curves of bidegree (2,2) over Q, H≥3, ε>0 | upper: O_ε(H^ε) |  |
 | ARITH-ABC-FIXED-ABELIAN-POINTS-BOUNDED-DEGREE | proved | Points of canonical height ≤B | Fixed A/K and d, any extension of degree ≤d, B≥2, ε>0 | upper: O_{A,K,d,ε}(exp(εB)) |  |
 | ARITH-ABC-NONSPHERICAL-VARIABLE-ORDERS-DEFECT-COUNT | proved | Ordered primitive triples with divisible valuations off some S≤Y | Variable orders ≥2 of reciprocal sum ≤1, c≤X, X≥2, Y≥1 | upper: O_ε(Y X^ε) |  |
+| ARITH-ERDOS137-EXPONENTIAL-CUTOFF | conditional | width | Powerful block with k>=3 under (15.21) | upper: exp(1000000) | Family 385 progressions, Corollary 15.14 (15.21) at D=1 |
+| ARITH-ERDOS137-EXPONENTIAL-CUTOFF | conditional | endpoint | Powerful block with k>=3 under (15.21) | upper: exp(28400000) | Family 385 progressions, Corollary 15.14 (15.21) at D=1 |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |

@@ -61866,7 +61866,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 217 open; 86 proved / discharged.
+**Computed obligation progress:** 1 falsified; 218 open; 86 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -62226,7 +62226,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The replayed OpenAI log radical inequality gives #935(i),(iii), #367(i), effective height bounds for repaired triples and all-width finiteness for #137. The known Pell family supplies #935(ii). The eventual minimum in #137 equals the Ramanujan prime count, with an explicit onset. The deficient-block total in (7) is bounded.
 
-**Authored scope assessment:** In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. Finiteness at r=5 is a separate question. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 the odd-center lattice reduction still needs enumeration and the polynomial endpoint estimate alone does not bound the width. The polylogarithmic count in #365 remains open.
+**Authored scope assessment:** In #939 with joint coprimality, existence holds exactly for r≥5 among r≥4. At r=5 the imported truncated Vojta theorem gives a count O(X^(1/8)) through height X. Finiteness remains open. The Family 385 Lean height proof and two exact C++ searches give an internal computer-assisted exclusion at r=4. The progression paper remains a separate conditional input for #364 and #137. For #137 equation (15.21) gives log k<10^6 and log M<28400000 via a separate simple-prime theorem in a polynomial range. Even the odd-center search remains unfinished. The polylogarithmic count in #365 remains open.
 
 **Authored scope assessment:** At the m^(5/3) threshold in #935, the exceptional count has exponent 7/12 through width four and 3/5 for all fixed widths, up to epsilon. A further improvement reduces to the five-prime case. The three-prime estimate (T) is sufficient and remains open.
 
@@ -97000,6 +97000,50 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deduction using the stated inputs. No formal check of the application or independent review.
 
+### ARITH-ERDOS137-POLYNOMIAL-RANGE
+
+[A simple prime throughout a polynomial range in Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md)
+
+**Exact scope:** For integers M>=k with log k>=10^6 and M<=k^28.4, the product of k consecutive integers ending at M has a prime of exponent one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The analytic proof uses Dusart and an explicit mean value induction. Rational arithmetic checks numerical margins. This range is independent of the progression paper.
+
+### ARITH-ERDOS137-EXPONENTIAL-CUTOFF
+
+[Conditional single exponential bounds for Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md)
+
+**Exact scope:** Assuming (15.21) at step one, a powerful block of width k>=3 ending at M has log k<10^6 and log M<28400000.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Family 385 progressions, Corollary 15.14 (15.21) at D=1 (open).
+
+**Conditional assumptions:** Family 385 progressions, Corollary 15.14 (15.21) at D=1.
+
+**Verification limits:** Averaging all centers uses the full block budget and the middle exponent in Corollary 15.14. The finite interval remains unresolved.
+
+### ARITH-ERDOS939-FIVE-FULL-COUNT
+
+[Counting primitive 5-full sums in Erdős #939](arithmetic/ERDOS_939_FIVE_FULL.md)
+
+**Exact scope:** Using the imported truncated Vojta inequality, the number of ordered positive 5-full triples with gcd one and 5-full sum at most X is O(X^(1/8)). Repeated entries are allowed. Boundedness is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The geometric and counting arguments are written. SymPy and Singular check the finite algebra. The imported theorem is used on the plane, normalizations and a four-point divisor. No exceptional set was computed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -98060,6 +98104,7 @@ Tracked obligations from the catalogue:
 | DMP-DIVISOR-PRESENTATION-FIBERS | claim | proved / partial | Each fixed positive U has at mosttau(U) presentations a^k*b^j: b^j\|U impliesb\|U and fixes a. Same divisor argument covers the positive reduced exponents k/g,j/g in the common-gcd branch, including exponent1. U,V<=N yields subpower fibers. This is a total presentation count, not a noncanonical dyadic optimizer assertion. | [arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md](arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md): Lemma2;Sections1,7--8 |
 | DMP-FULL-POSITIVE-COEFFICIENT-RESIDUE-NORMALIZATION | claim | proved / partial | For originalκ1U+κ2V=N withU,VinP, h=gcd(fullsummands)\|N. Outsideh newcoefficient primeparts are DETERMINED byoriginalκ_i,h; ath use TOTALquotientvaluationsmodk, putresidue into newcoefficient and multiplek into root, omitkernelprime. NewvaluesremaininP andsummandsprimitive. AtmosttauN*(2k-1)^omegaN coefficientchoices; no hfullness orκ_i\|h. A UNIFORMprimitiveexponent bound transfers to fulloriginalweightedVALUEcounts, and via separately proved presentationfibers to parameters. This is a conditional transfer independent of common-gcd arithmetic. | [arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md](arithmetic/ERDOS_943_DUAL_GRAPHS_MIXED_POWER_PRODUCTS.md): Lemma7;Section8;Equations16--17 |
 | ARITH-EISENSTEIN-BALANCED-FLAT-TOP | claim | proved / partial | The even continuous weight f equals 1 for \|t\|<=1/4, 12(1/3-\|t\|) for 1/4<\|t\|<1/3, and 0 for \|t\|>=1/3. Its mean is 7/24 and its nonconstant Legendre coefficient sum is less than 25/2. Exact integration gives the even-degree sum through 100 less than 23/4; the written distributional Legendre argument bounds the infinite tail by 27/4 and proves absolute uniform convergence. Finite arithmetic alone does not establish the infinite tail. | [arithmetic/EISENSTEIN_SIFTED_ANGULAR_DISTRIBUTION.md](arithmetic/EISENSTEIN_SIFTED_ANGULAR_DISTRIBUTION.md): A flat-topped central weight, EB5 and distributional variation 45 |
+| ARITH-ERDOS939-FIVE-CURVE-REDUCTION | claim | proved / partial | Outside finitely many points all primitive positive 5-full sums a+b+c=d lie on finitely many plane curves over Q of degree at least eight and geometric genus zero or one satisfying (1). A nonlinear rational parametrization with all contact orders at least five requires degree at least 16 over Q. | [arithmetic/ERDOS_939_FIVE_FULL.md](arithmetic/ERDOS_939_FIVE_FULL.md): The exceptional curves through Elliptic components of low degree |
 | ARITH-ERDOS942-BALANCED-CONIC-UPPER | claim | proved / partial | For the two monomial aspects of square-interval occupancy, N<=O(q^(2/5)) and T=X/N^s<=N^(1+1/100), the band \|v-X/u^s\|<=O(T/q), N<u<=2N contributes O_epsilon(N^(599/1000+epsilon)). Uses local conics, nonparabolic fourth-order contact, and a three-point spacing bound for parabolic clusters. | [arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md): Contact calculation for the narrower balanced range |
 | ARITH-ERDOS942-BALANCED-CURVATURE-CONIC-COUNT | claim | proved / partial | For q^(1/3)<=N<<q^(2/5), occupants represented by a^2*b^3 in a square-root window of fixed width number O_epsilon(q^(7/30+epsilon)) per b-aspect block or O_epsilon(q^(11/50+epsilon)) per a-aspect block. The grouped determinant uses the actual normalized error O(1/q). | [arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md): Balanced blocks and local conics |
 | ARITH-ERDOS942-INNER-CONIC-COUNT-109-474 | claim | proved / partial | For b-aspect N>=q^(83/237) and a-aspect N>=q^(1/3), N<<q^(2/5), the two monomial bands have O_epsilon(q^(109/474+epsilon)) and O_epsilon(q^(11/50+epsilon)) points, respectively. | [arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md](arithmetic/ERDOS_942_COPRIME_SQUARE_INTERVALS.md): Balanced blocks and local conics |
@@ -99969,7 +100014,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-GENUS-THREE-HG23-GLOBAL-OBSTRUCTIONS** (verification; open): Externally audit the Cardano divisor and all full torsion descents overQ,K, positive-rank inference, direct disjoint-divisor Weil evaluations, two-step Galois filtration and all quadratic characters, all Qbar tangent directions and conic parametrization, the good-curve-reduction-at2 proof including specialization in characteristic2, and the exact four-equation chart equivalence. Internal exact checks pass; no global maximal-rank rational curve is constructed.
 - **GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT** (mathematical; open): Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences.
 - **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND** (verification; open): Check the written derivation of the maximum bound (1) through Vojta Appendix A and its imported nonvanishing estimates.
-- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE** (mathematical; open): Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.
 - **GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL** (mathematical; proved / discharged): Prove rad((u-1)u(u+1))>=u^(48/25) for all sufficiently large integers u.
 - **GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION** (mathematical; proved / discharged): For each j=1,...,400 exclude all sufficiently large integers t for which both u(t) and u(t+5j), u(x)=(x^3-3x)/2, satisfy (4) in the five-entry test.
 - **GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING** (mathematical; proved / discharged): Exclude all sufficiently large t with both t and t+5 exceptional, meaning rad((u-1)u(u+1))<u^(48/25) at both cubic images u(x)=(x^3-3x)/2.
@@ -99987,6 +100032,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT** (mathematical; open): Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).
 - **GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS** (mathematical; proved / discharged): Obtain ≫ X^(2/15)/(log X)^2 distinct pairs with the four LY11 splitting conditions in the variable cube-denominator box (4) for H of order X^(1/10). LY14 and LY15 give the stronger log-free bound via joint radicals.
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL** (mathematical; open): Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).
+- **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS** (mathematical; open): Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.
 
 Tracked obligations from the catalogue:
 
@@ -100122,7 +100168,7 @@ Tracked obligations from the catalogue:
 - **VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION — verification; open.** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md)
 - **VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT — verification; open.** [Independently audit/replay the all-k2 positive first-deficit classification.](arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md)
 - **EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND — verification; open.** [Check the separate written Vojta Appendix A derivation of the maximum bound. The numerical theorem already follows from the replayed log inequality.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
-- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
+- **GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE — mathematical; open.** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md)
 - **GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION — mathematical; open.** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS — mathematical; open.** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md)
 - **GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON — mathematical; open.** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md)
@@ -100137,6 +100183,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT — mathematical; open.** [Prove ≫ X^(1/4)/(log X)^2 distinct quadratic mirror pairs as in W2 with r=3, for each fixed S containing three and each fixed collection of local squareclasses on the imaginary field. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, \|disc k\|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md)
 - **GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT — mathematical; open.** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md)
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL — mathematical; open.** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+- **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS — mathematical; open.** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](arithmetic/ERDOS_939_FIVE_FULL.md)
 
 ## Formal verification
 

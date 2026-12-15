@@ -30,8 +30,8 @@ The Campana point is \((a:c)\) on \((\mathbb P^1,\frac34([0]+[1]+[\infty]))\) an
 
 For \(r\ge4\), a sum of \(r-2\) distinct positive \(r\)-full integers
 with joint gcd one can be \(r\)-full **if and only if \(r\ge5\)**.
-For every \(r\ge6\) there are infinitely many such sums. This leaves
-the separate finiteness question at \(r=5\) untreated.
+For every \(r\ge6\) there are infinitely many such sums. See also
+the [counting bound at \(r=5\)](ERDOS_939_FIVE_FULL.md), where finiteness remains open.
 
 The theorem above supplies the negative case. Here are the known positive
 cases with the [joint gcd convention and construction credits](https://github.com/google-deepmind/formal-conjectures/blob/91804c04e56b45f7b1a8c398737b9df77a3118d8/FormalConjectures/ErdosProblems/939.lean#L41-L130).

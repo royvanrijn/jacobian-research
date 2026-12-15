@@ -4198,7 +4198,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 217 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 218 unresolved; 87 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -6684,6 +6684,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Uniform subpower count on smooth curves of bidegree (2,2)](arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md) | proved | proved | On any smooth geometrically integral (2,2) in P¹×P¹ over Q, the number of rational points with each coordinate of height ≤H is O_ε(H^ε) uniformly. A small point gives a smooth plane cubic of point height O(H^4). |
 | [Subpower point counts on a fixed abelian variety over any bounded-degree extension](arithmetic/ABC_EUCLIDEAN_GRID_POINT_COUNTS.md) | proved | proved | For fixed A/K with symmetric ample canonical height, fixed d and every ε>0, uniformly for [F:K]≤d, the number of A(F) points of canonical height ≤B is O_{A,K,d,ε}(exp(εB)), B≥2. The rank estimate is applied to each intermediate field with its own discriminant. EP1 has a stronger rate for bounded prime-power towers. |
 | [Variable orders with reciprocal sum at most one](arithmetic/ABC_EUCLIDEAN_GRID_POINT_COUNTS.md) | proved | proved | For X≥2 and Y≥1, count ordered primitive positive triples a+b=c≤X once if some S≤Y and some orders P,Q,R≥2 with reciprocal sum ≤1 have all valuations outside S divisible by the assigned orders. The count is O_ε(Y X^ε). Strict hyperbolicity separately permits a height-free bound and lower bounds on positive valuations. |
+| [A simple prime throughout a polynomial range in Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md) | proved | proved | For integers M>=k with log k>=10^6 and M<=k^28.4, the product of k consecutive integers ending at M has a prime of exponent one. |
+| [Conditional single exponential bounds for Erdős #137](arithmetic/ERDOS_137_EXPLICIT_WIDTH.md) | proved | conditional | Assuming (15.21) at step one, a powerful block of width k>=3 ending at M has log k<10^6 and log M<28400000. |
+| [Counting primitive 5-full sums in Erdős #939](arithmetic/ERDOS_939_FIVE_FULL.md) | proved | proved | Using the imported truncated Vojta inequality, the number of ordered positive 5-full triples with gcd one and 5-full sum at most X is O(X^(1/8)). Repeated entries are allowed. Boundedness is open. |
 
 Tracked obligations (computed states):
 
@@ -6819,7 +6822,7 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](arithmetic/POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION
 - **verification / open:** [Independently audit/replay the all-k2 positive first-deficit classification.](arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT
 - **verification / open:** [Check the separate written Vojta Appendix A derivation of the maximum bound. The numerical theorem already follows from the replayed log inequality.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND
-- **mathematical / open:** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6).](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
+- **mathematical / open:** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
 - **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 - **mathematical / open:** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](arithmetic/HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) — GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON
@@ -6834,6 +6837,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove ≫ X^(1/4)/(log X)^2 distinct quadratic mirror pairs as in W2 with r=3, for each fixed S containing three and each fixed collection of local squareclasses on the imaginary field. Distinct imaginary quadratic K of absolute fundamental discriminant <=X paired with real k=K mirrored by -3, |disc k|<=3X. Both class 3-ranks >=r, with an everywhere unramified elementary rank-r quotient split over S on the real side. Any fixed W1 prescriptions on K.](arithmetic/WEIERSTRASS_CUBIC_SPECIALIZATION_AND_MIRROR_PAIRS.md) — GAP-ARITH-MIRROR-PAIRS-BOTH-THREE-QUARTER-EXPONENT
 - **mathematical / open:** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) — GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT
 - **mathematical / open:** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md) — GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL
+- **mathematical / open:** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](arithmetic/ERDOS_939_FIVE_FULL.md) — GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS
 
 ## Formal verification
 
