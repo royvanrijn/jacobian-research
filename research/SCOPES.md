@@ -62248,7 +62248,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** Chey Loveday’s independent telescope preserves the product height on common-denominator families of either sign. Coloring gives the bounded-height transfer with subpower loss for varying denominators. Using a finite list of polynomial maps to control common powers on a pair, two marked lines or sharp four-term abc give the subpower unit radical budget bound. In mixed orders with reciprocal sum below one the all-height weighted count is bounded by a constant times the divisor count of the part of the target with exponents at least the smaller order. In particular squarefree targets give an absolute constant. These are written arguments.
 
-**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
+**Authored scope assessment:** Two marked lines give X^(2/5+epsilon) for balanced least representatives by comparing two ratios with the same determinant. Failure of a power saving at W near sqrt(X) would require high multiplicities at every entry in all three orientations with nearly full new radical in the normalized short differences. The common square d^2 has d at most X^(1/12+o(1)). The same family can be required to have induced matchings even across different targets, with new valuation-one primes of product at least X^(1/4-o(1)) in each prescribed nonsingular bilinear form on distinct rows. An equivalent tail test only uses characters retaining a large product of prime cubes in their conductors. The signed sum remains open. With two marked lines three linked square-full sums have count exponent 1/2 including the diagonal when the shared target and the two crossed summands have joint gcd one. No pairwise primitivity is needed.
 
 **Authored scope assessment:** On a blowup of the marked product, the small diagonal measures real clustering in addition to the shared-prime saving. OpenAI’s geometric Theorem A gives O_(A,epsilon)(B X^epsilon) with L/gcd(L,F)<=Bc, fixed squarefree F<=X^A. This gives the exponent in Mazur’s question, the unit endpoint, and the balanced square-full upper exponent 1/5. These are written deductions using that import. Independent review and priority are separate.
 
@@ -96421,6 +96421,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument with the stated arithmetic inputs and any linked internal controls. No formal verification or independent review.
+
+### ARITH-SQUAREFULL-QUADRATIC-LATTICE-SLICES
+
+[Quadratic character sums on narrow primitive lattices](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** In the boxes (30), for each fixed label tuple, e dividing M and odd squarefree m coprime to ABM of polynomial size, the sum of (TM/m) over base pairs with e dividing T is O(X^o(1) (1+D/m+sqrt(Dm))) with D=R_i R_k/e. The estimate includes a possible isolated primitive direction and the singular slices at primes of m. No product height inequality.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof under the stated inputs. Finite tests of conductor inversion, quotient encodings and complete slices only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-SQUARE-QUOTIENT-CONDUCTORS
+
+[A large-conductor character criterion for the two-factor tail](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** For 0<nu<1/100 and 0<eta<nu^2/100, (34) compares the square hits in (30) to the signed character sum (33) up to a power-saving error and subpower weights, without a height input. The boxes with D_j>X^nu can be discarded. Every remaining conductor retains a product of cubed primes with bases of product at least b_j/(Y X^(2nu)), where Y=sqrt(R_j) X^nu. Using V_2 and the conic box estimate, a uniform one-sided power saving for (33) is equivalent to the existence of T(v,sigma). No such saving is proved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof under the stated inputs. Finite tests of conductor inversion, quotient encodings and complete slices only. No independent review, formal proof or priority claim.
+
+### ARITH-SQUAREFULL-SHORT-QUADRATIC-TEST
+
+[A sufficient square sieve confined to conductors near the full modulus](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
+
+**Exact scope:** With V_2 and the conic box estimate, a one-sided power saving for the two-prime test (38) in (30) with D_j<=X^nu, restricted to conductors f>M X^(-3nu), suffices for T(1/7,sigma) for some sigma>0. This implication uses no Burgess bound. Cancellation and the converse for this shorter test are open here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof under the stated inputs. Finite tests of conductor inversion, quotient encodings and complete slices only. No independent review, formal proof or priority claim.
 
 ### Supporting statements and targets
 

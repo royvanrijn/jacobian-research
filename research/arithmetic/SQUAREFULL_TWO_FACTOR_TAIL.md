@@ -19,6 +19,9 @@ extends this exclusion to every pair of rows, even with
 different targets. Any prescribed fixed nonsingular bilinear
 form must then carry at least \(X^{1/4-o(1)}\) in new primes
 of valuation one on every distinct pair.
+The [test for a square quotient](#detecting-the-square-left-by-reconstruction)
+reduces the tail to one signed sum over characters whose conductors
+retain a large product of prime cubes.
 **The power saving on this remaining family
 is open.** There is an obstruction even to using all subfamilies
 and all probability weights in the average. A construction below
@@ -1419,6 +1422,361 @@ A contradiction would follow from forcing even one distinct
 pair violating (28) for a fixed finite list in every family
 of critical size. No such inverse theorem is proved here.
 
+## Detecting the square left by reconstruction
+
+The power-saving tail has an equivalent formulation involving
+only characters of large conductor. At the equal scales, with
+\(d_l=1\) and the omitted cube label a prime \(p\), **only
+primitive characters modulo \(p^3\)** remain. Their combined contribution can also be written
+without characters, as a signed difference between two divisibility
+tests. The estimate for that difference is open.
+
+The key is to use two different moduli. One enforces divisibility by
+the cube. A second, much shorter modulus tests the quotient for
+squareness. For a character induced from a smaller divisor of the
+first modulus, the two unknown roots have more room to vary. This
+gives cancellation in the second test even on very narrow lattices.
+
+[Heath-Brown, §§2, 4 and 6](sources/heath-brown-squarefull-2601.07817v1.pdf#page=18)
+also starts from divisibility by a cube. He varies both roots and
+both labels on linear sections and applies a square sieve to
+binary quintics. His Lemma 2.2 requires odd degree at least three
+and no repeated factor. Here the two labels are fixed, the form
+is quadratic and the full congruence can leave a single primitive
+direction. Instead we estimate the contributions from smaller
+moduli before trying to count squares. Compare the
+[visible-fraction character calculation](ERDOS_943_VISIBLE_FRACTION_ENERGY_AND_MODULAR_CUSP.md#2-removing-the-diagonal-before-estimating)
+for a different kernel problem. Here the cutoff is on the
+**conductor**, independently of the character order.
+
+### Boxes and the two moduli
+
+Fix \(0<\nu<1/100\) and \(0<\eta<\nu^2/100\).
+Use dyadic intervals \([D_l,2D_l),[B_l,2B_l),[R_l,2R_l)\)
+for \(d_l,b_l,r_l\), respectively, with lower endpoints powers
+of two at least one. Put
+\[
+ D_*=\prod_l D_l,\quad W_*=\prod_l D_l B_l,\quad
+ C_l=D_l B_l^3,\qquad
+ X^{1/2-\eta}\le W_*\le X^{1/2+\eta},\qquad
+ D_*^2 \max_l C_l R_l^2\le X .                                \tag{30}
+\]
+Choose \(j\) maximizing \(C_l\), breaking ties by index.
+Denote the remaining indices by \(i,k\) in increasing order.
+For every choice of the six labels with \(\prod_l d_lb_l\)
+squarefree, put
+\[
+ A=d_i b_i^3,\qquad B=d_k b_k^3,\qquad M=d_j b_j^3,\qquad
+ T=\epsilon_i A r^2+\epsilon_k B s^2 .
+\]
+The signs solve \(q_1+q_2=q_3\) for \(q_j=T\), so use
+\(T=Ar^2+Bs^2\) if \(j=3\), and \(T=Bs^2-Ar^2\) otherwise. Take \(r,s\) in the \(R_i,R_k\) intervals,
+with
+\[
+ (r,s)=(r,BM)=(s,AM)=1,\qquad M R_j^2\le T<4M R_j^2 .
+\]
+These are the **base pairs**, before requiring \(M\mid T\).
+For a divisible pair the remaining test is exactly whether
+\(n=T/M\) is a square. Let \(N\) count the square hits summed
+over the labels in this box. Write \(P=R_iR_k\). Then
+\[
+ C_j\ge W_*/D_*^{2/3},\qquad
+ \frac{P}{M}\le\frac{X}{D_* W_*^{3/2} C_j^{1/2}}
+           \le X^{2\eta},\qquad
+ R_j\le\frac{\sqrt X}{D_*\sqrt{C_j}} .                        \tag{31}
+\]
+Indeed \(\prod C_l=W_*^3/D_*^2\). Thus the number of divisible
+base pairs over the whole box is at most \(X^{1/2+3\eta+o(1)}\).
+For each label tuple use the unit square roots and primitive
+fraction spacing of (25) with modulus \(M\), costing
+\(X^{o(1)}(1+P/M)\). This choice of orientation works even when
+the three scales differ.
+
+For \(f\mid M\) define the real weight
+\[
+  \Pi_f(T;M)=\frac{1}{\varphi(M)}
+       \sum_{\substack{e\mid f\\e\mid T}}\mu(f/e)\varphi(e).
+                                                               \tag{32}
+\]
+Then \(\sum_{f\mid M}\Pi_f(T;M)=\mathbf1_{M\mid T}\).
+More precisely, \(\Pi_f\) is the sum of the characters modulo
+\(M\) of exact conductor \(f\), evaluated at
+\(-\epsilon_i A r^2/(\epsilon_k B s^2)\) and divided by
+\(\varphi(M)\). All inputs are units. Orthogonality on the
+characters induced from \(e\), followed by Möbius inversion,
+gives (32). In particular the weight can be negative.
+
+For each label tuple take
+\[
+ Y=R_j^{1/2}X^\nu,\qquad
+ \mathcal M=\{1\le m\le Y:\ m\ \text{odd squarefree},\
+                                    (m,ABM)=1\},\qquad
+ K(T)=\frac1Y\sum_{m\in\mathcal M}\left(\frac{TM}{m}\right),
+\]
+using Jacobi symbols with value one at modulus one. Define
+\[
+ \mathcal H=\sum_{\rm labels}\ \sum_{\rm base\ pairs}
+           K(T)\sum_{\substack{f\mid M\\ f>M/(YX^{2\nu})}}
+                  \Pi_f(T;M).                                  \tag{33}
+\]
+No square testing or divisibility by \(M\) occurs in the
+definition of the base pairs. In particular use \(TM\) even
+where the quotient is not integral.
+
+**Square detection theorem.** Uniformly in (30), for some
+\(\gamma=\gamma(\nu)>0\),
+\[
+ X^{-o(1)}N-O_\nu(X^{1/2-\gamma})\le\mathcal H
+                       \le N+O_\nu(X^{1/2-\gamma}).             \tag{34}
+\]
+This comparison uses no product height inequality. With
+\(\mathrm V_2\) and the classical conic box estimate, the
+existence of a tail \(\mathrm T(v,\sigma)\)
+is equivalent to a **one-sided** bound
+\(\mathcal H\le C X^{1/2-\delta}\) for some \(\delta>0\) in all
+boxes (30), for any one fixed admissible \(\nu,\eta\).
+
+We may set \(\mathcal H=0\) in boxes with \(D_j>X^\nu\),
+as proved below. In every remaining box all cube-free conductors
+are below the cutoff. In the equal-scale case \(d_l=1\),
+\(B_l=X^{1/6+o(1)}\), \(R_l=X^{1/4+o(1)}\), the displayed
+threshold alone is \(X^{3/8-3\nu+o(1)}\). For \(M=p^3\)
+in these boxes the inner sum is exactly
+\[
+      \Pi_{p^3}(T;p^3)=\mathbf1_{p^3\mid T}
+                            -p^{-1}\mathbf1_{p^2\mid T}.        \tag{35}
+\]
+On \(p^2\mid T\) this equals
+\(p^{-1}\sum_{h=1}^{p-1}e_p(hT/p^2)\), where
+\(e_p(x)=\exp(2\pi i x/p)\). The outstanding cancellation
+is in the last base-\(p\) digit, averaged across label tuples.
+The subtracted term in (35), summed with \(K\), already saves
+a power by (37).
+
+### Proof of the square detection theorem
+
+**Detecting squares at the full modulus.** If \(M\mid T\) then
+\((TM/m)=(n/m)\) in Jacobi notation. For \(n\) square, the
+average is between \(X^{-o(1)}\) and one. Indeed for
+\(F=2ABMn\), the number of squarefree \(m\le Y\) coprime to \(F\)
+is
+\[
+ Y\frac{\varphi(F)}F\prod_{p\nmid F}(1-p^{-2})
+                         +O(\sqrt Y\,\tau(F)).
+\]
+Expand squarefreeness by \(\sum_{a^2\mid m}\mu(a)\), count the
+remaining coprime integers by inclusion and exclusion, and
+bound the tail of \(\sum a^{-2}\).
+
+For a nonsquare write \(n=2^b e z^2\) with \(b=0,1\) and
+\(e\) odd squarefree. On each odd residue class modulo 8,
+quadratic reciprocity expresses the symbol as a fixed sign
+times \((m/e)\) with the extra restriction \((m,z)=1\).
+If \(e>1\) this is a primitive character of squarefree
+conductor \(e\) in the variable \(m\). Use
+[Burgess's interval bound, Heath-Brown (1)](https://arxiv.org/pdf/1203.5219#page=1).
+With integer \(l=\lceil 1/\nu\rceil\) it gives
+\[
+  |K(T)|\ll_{\nu,\epsilon}
+   X^\epsilon Y^{-1/l}e^{(l+1)/(4l^2)} .
+\]
+Indeed after squarefree expansion and inclusion and exclusion
+for \((m,ABMz)=1\), put \(m=[a^2,d]u\), where brackets mean
+lcm and \(d\mid ABMz\). Multipliers divisible by a prime of
+\(e\) contribute zero. For the others the class of \(u\bmod8\)
+becomes an ordinary character interval by inverting 8 modulo
+\(e\). Use \([a^2,d]\ge a^2\) and \(\sum a^{-2+2/l}<\infty\).
+The divisor cost and the character-bound epsilon are absorbed
+in \(X^\epsilon\). If \(e=1\), then \(b=1\). The nonprincipal
+character modulo 8 sums to \(O(1)\) on each unrestricted interval
+after removing the multipliers, giving
+\(O(X^{o(1)}Y^{-1/2})\) in the average.
+As \(e\le4R_j^2\le4X\), the first bound saves at least
+\(X^{\nu^2/3}\) for small enough epsilon and large \(X\).
+Thus the full sum with all \(f\mid M\) satisfies (34), by (31).
+
+**Cancellation at a smaller divisor.** For any \(e\mid M\)
+write \(D=P/e\). For fixed labels and any allowed \(m\) we claim
+\[
+ \left|\sum_{\substack{\rm base\ pairs\\ e\mid T}}
+                   \left(\frac{TM}{m}\right)\right|
+     \ll X^{o(1)}\left(1+\frac Dm+\sqrt{Dm}\right).            \tag{36}
+\]
+There are \(X^{o(1)}\) slopes \(r\equiv t s\bmod e\), by the
+unit quadratic congruence. Each defines a lattice of determinant
+\(e\). After scaling the coordinates by \(1/R_i,1/R_k\)
+the determinant is \(1/D\). Use a shortest vector and a
+completing basis vector reduced along it, so their angle has
+sine at least \(\sqrt3/2\). In fact a shortest vector is
+primitive in the lattice and the projection of the second
+along it can be made at most half the first length. In this
+basis the two integer parameters satisfy
+\[
+ |u|\le U,\quad |v|\le V,\qquad U\ge V,\quad UV\asymp D,
+\]
+by taking suitable constant multiples of the reciprocal lengths.
+If \(V<1\), primitivity allows only \(u=\pm1,\ v=0\).
+The same two possibilities cover the central line for any \(V\).
+
+Write the original vector as \(u g+v h\) in the unscaled
+basis. Primitivity is equivalent to \((u,v)=1\) once the unit
+restrictions at primes of \(M\) hold, since the determinant is
+\(\pm e\). For fixed \(v\ne0\) the box and the two bounds on \(T\)
+cut out a bounded number of intervals in \(u\). The unit and
+coprimality conditions remove residue classes at primes dividing
+\(ABMv\). Inclusion and exclusion gives \(X^{o(1)}\) progressions
+with steps supported on those primes. An identically forbidden
+line is simply empty.
+
+Set \(m_0=m/(m,v)\). At a prime of \((m,v)\), since \(u\)
+must be a unit, the symbol is constant, possibly zero. Remove
+these factors **before** expanding the coprimality conditions.
+The steps of the resulting progressions are prime to \(m_0\).
+At every \(p\mid m_0\) the discriminant of \(T\) as a polynomial
+in \(u\) is
+\(-4\epsilon_i\epsilon_k AB e^2 v^2\ne0\bmod p\).
+This holds also after an invertible linear change up to a
+unit square. A linear polynomial is allowed.
+
+For clarity, the complete sum of the Legendre symbol of this
+polynomial has absolute value at most one. For a genuine
+quadratic, complete the square and count
+\(y^2=x^2-c\), \(c\ne0\), by \((x-y)(x+y)=c\).
+At a nonzero additive frequency \(a\), the same parametrization
+turns the sum, up to a unit phase and sign, into
+\(\sum_{t\ne0} e_p(a(t+c/t)/2)\), with \(e_p(z)=\exp(2\pi i z/p)\)
+and division by 2 taken in the field. Its absolute value is at most
+\(2\sqrt p\) by the [Weil bound as stated on p. 44 of
+Heath-Brown](sources/heath-brown-d3-progressions-1986.pdf#page=9).
+For a linear polynomial use the quadratic Gauss sum of
+absolute value \(\sqrt p\), obtained by squaring and summing
+over the ratio of the two arguments. CRT and Fourier completion
+now give \(O(X^{o(1)}(U/m_0+\sqrt{m_0}))\) per progression.
+Indeed full periods cost at most one each, and for the remaining
+interval the sum of absolute normalized Fourier coefficients
+is \(O(\log(2m_0))\) by a geometric progression. This includes
+\(m_0=1\) trivially. Finally
+\(\sum_{1\le |v|\le V}(m,v)\le2V\tau(m)\) and \(V\ll\sqrt D\).
+This proves (36), including the possible long thin boxes.
+
+**Removing the smaller conductors.** Average (36) over \(m\)
+and use (32). For each \(f\mid M\) the absolute contribution
+per fixed label tuple is at most
+\[
+ X^{o(1)}\left(\frac fM+\frac{P}{MY}
+                          +\frac{\sqrt{P fY}}M\right).          \tag{37}
+\]
+Indeed \(\sum_{m\le Y}1/m\ll\log(2Y)\), and a term with
+\(e\mid f\) carries weight at most \(X^{o(1)}e/M\).
+For \(f\le M/(YX^{2\nu})\) this costs \(X^{-\nu+2\eta+o(1)}\)
+by (31). There are at most \(O(X^{1/2+\eta})\) label tuples
+and \(X^{o(1)}\) divisors per tuple. This proves (34), for
+example with \(\gamma=\nu^2/5\).
+
+**Large valuation-one labels.** We may set \(\mathcal H=0\)
+in boxes with \(D_j>X^\nu\), retaining (34). Indeed omit
+\(d_j\) in the count of divisible base pairs, as in (25).
+For each choice of the other five labels and of the two roots
+there are at most \(\tau(T)\) choices for this divisor. Using
+\(b_j^3\) in the spacing bound gives a total of at most
+\[
+ X^{1/2+\eta+o(1)}
+       \left(D_j^{-1}+\frac{P}{C_j}\right)
+ \ll X^{1/2+3\eta-2\nu/3+o(1)}
+\]
+by the stronger \(P/C_j\le X^{2\eta}D_*^{-2/3}\) from (31).
+In all other boxes,
+\[
+ \frac{b_j}{Y X^{2\nu}}\gg
+ X^{-1/4-10\nu/3}D_*^{1/2} C_j^{7/12}
+ \ge X^{1/24-7\eta/12-10\nu/3}D_*^{1/9}.
+\]
+This tends to infinity, so \(M/b_j=d_j b_j^2\) is below the
+cutoff. In fact for each remaining conductor \(f\), the product
+of the primes of \(b_j\) occurring to exponent three in \(f\)
+is at least \(b_j/(YX^{2\nu})\). Every omitted third power costs
+its prime in \(M/f\). In particular each remaining character has order
+at least this product, so bounded orders disappear for large
+\(X\). On the kernel of reduction from \(p^3\) to \(p^2\), of order \(p\), a character
+of conductor divisible by \(p^3\) is nontrivial.
+
+**Returning to the tail.** A square hit gives a primitive
+additive triple by setting \(r_j=\sqrt{T/M}\). Its product of
+odd-valuation labels is exactly \(\prod_l d_lb_l\).
+The actual valuation-one product divides \(\prod_l d_l\), with
+possible strict divisibility if a root shares a prime with its
+\(d_l\). The least representative therefore has height at most
+\(2^{12}X\) by (30). There are only divisor-many encodings per
+least representative, since the odd-valuation labels are fixed
+and specifying their splits determines the roots.
+
+If \(\mathrm T(v,\sigma)\) holds, the representatives with
+\(\max y_l>(2^{12}X)^v\) already have a power saving.
+For the others \(W\le(2^{12}X)^{3v}\), while \(W\ge
+X^{1/2-\eta}\), so the conic estimate in the converse of (2)
+saves a power as well. Hence \(N\) and then \(\mathcal H\)
+have upper bounds with a power saving. Conversely a one-sided
+saving for \(\mathcal H\) gives one for \(N\) by (34). For
+\(X^{1/2-\eta/4}\le W\le X^{1/2+\eta/4}\) every least
+representative of height at most \(X\) lies in one of (30)
+for large \(X\), using its canonical encoding. The dyadic
+rounding in \(W_*\) costs at most \(2^6\), and there are only
+\(O((1+\log X)^9)\) boxes. Above this window use (9) with
+\(K=1\) and sum over dyadic distances from the endpoints,
+giving \(O_\epsilon(X^{1/2-\eta/4+\epsilon})\). Below the
+window use the [conic box sum](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#the-tail-in-dimension-four)
+as in (2). Thus for some \(\delta'>0\), which can be taken
+less than \(1/6\), and any sufficiently small \(\rho>0\),
+\[
+ \mathcal L_{>Z}(X)\ll_\rho X^{1/2-\delta'}+
+                   \sqrt X\max(1,Z)^{-1/2+\rho}.
+\]
+As in (2), sum at \(X/b^3,\ Z=X^{1/7}/b\) over the
+[least-representative multipliers](SQUAREFULL_TRIPLE_ASYMPTOTICS.md#least-representatives-and-their-multipliers).
+The two series are majorized by \(\sum b^{-3/2+3\delta'}\)
+and \(\sum b^{-1-\rho}\), respectively, up to the divisor
+allowance. This gives a power-saving tail at \(v=1/7\).
+This route avoids the quadratic 3-torsion mean because (30)
+retains all shapes of the three labels in the critical window.
+
+### A sufficient test arbitrarily close to the full conductor
+
+There is a second option if only sufficiency is desired.
+Keep the convention of discarding \(D_j>X^\nu\). In (33) use
+\(Y_0=X^\nu\) in place of \(Y\) in the cutoff and replace
+\(K(T)\) by
+\[
+   \frac1{|\mathcal P|^2}\sum_{\substack{p,q\in\mathcal P\\p\ne q}}
+             \left(\frac{TM}{pq}\right),\qquad
+   \mathcal P=\{p\le \sqrt{Y_0}:p\text{ odd prime},\ p\nmid ABM\}.
+                                                               \tag{38}
+\]
+A one-sided power saving for this new sum restricted to
+\(f>M X^{-3\nu}\) suffices for the tail. This version works
+independently of Burgess. Indeed \(|\mathcal P|=X^{\nu/2+o(1)}\)
+by the elementary Chebyshev lower bound, since only \(O(\log X)\)
+primes are excluded. For example \(\binom{2n}{n}\ge 4^n/(2n+1)\)
+and each prime power contributed by a single prime is at most
+\(2n\) by the factorial formula. Restoring the diagonal in (38)
+gives a nonnegative square, \(1-o(1)\) on square hits. Removing
+it costs at most \(1/|\mathcal P|\) per divisible pair. The
+average of \(1/(pq)\) is at most
+\(O((1+\log Y_0)^2/|\mathcal P|^2)\), so (36) again gives (37)
+with \(Y_0\). This proves sufficiency by (31). We have no
+matching bound on false positives in this shorter test.
+
+**The remaining problem.** In (35) the average over the
+congruence modulo \(p^2\) has about \(p\) times the available
+area of the one modulo \(p^3\). At the latter modulus
+\(D=R_iR_k/p^3=X^{o(1)}\) at equal scales. The central line
+of (36) can already cost one direction, and the term
+\(\sqrt{Dm}\) gives no improvement either. The subtraction
+in (35) is forced by character orthogonality. After inserting
+\(K\), its second term is already small. Bounding absolute
+values separately on the few remaining directions therefore
+loses precisely the cancellation needed across label tuples.
+Neither (34) nor (38) proves that cancellation.
+
 ## Why reweighting cannot supply the missing saving
 
 For any probabilities \(\pi_z\) on a family passing test 3 put
@@ -1542,6 +1900,22 @@ solubility at unrestricted height nor separation within each
 fibre provides that estimate.
 
 ## Exact controls
+
+For (30)–(38) the [same checker](verify_abc_diagonal.py) uses
+all \(1\le d_l\le4,\ 1\le b_l\le7,\ 1\le r,s\le18\), with
+squarefree label product, \(M\ge\max(A,B)\), the two signs
+\(Ar^2\pm Bs^2\ge M\) and the displayed coprimalities.
+It checks Möbius inversion on every divisor of \(M\) and
+(35) for prime cubes. Of 9,785 tests over 14 moduli, 525 had a
+negative full-conductor weight. Of 720 divisible pairs, 69
+gave squares, including 28 differences and 17 nonminimal
+encodings. Jacobi symbols were compared at every allowed
+\(3\le m\le31\), and the least multiplier and \(W\) were
+checked by factorization. For (36), all binary quadratic forms
+of nonzero discriminant modulo \(3,5,7,11,13\) gave the exact
+zero-frequency sums on 35,320 quadratic, 3,316 linear and
+3,650 singular slices. This tests the finite identities. It
+does not test Burgess, Weil or the required cancellation in (33).
 
 For (25) the [determinant checker](verify_abc_diagonal.py) tests
 every primitive row through denominator 240, each omitted role

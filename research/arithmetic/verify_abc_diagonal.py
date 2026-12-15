@@ -468,6 +468,102 @@ def check_moved_marks(cap=22):
     print("marked pairs, G_M>1, auxiliary gcd, K>1, failures without K:", *counts)
 
 
+
+def check_square_filter():
+    from itertools import product
+    from math import isqrt
+
+    def mu(n):
+        return 0 if rad(n) != n else (-1)**len(factors(n))
+
+    def phi(n):
+        return prod((p-1)*p**(k-1) for p, k in factors(n))
+
+    @cache
+    def divisors(n):
+        return [t for t in range(1, n+1) if n % t == 0]
+
+    @cache
+    def projection(M, g):
+        # g=gcd(T,M). These are the numerators in (32).
+        weights = {f: sum(mu(f//e)*phi(e) for e in divisors(f) if g % e == 0)
+                   for f in divisors(M)}
+        assert sum(weights.values()) == phi(M)*(g == M)
+        for t in divisors(M):
+            assert sum(weights[f] for f in divisors(t)) == phi(t)*(g % t == 0)
+        if len(factors(M)) == 1 and factors(M)[0][1] == 3:
+            p = factors(M)[0][0]
+            assert weights[M]*p == phi(M)*(p*(g == M)-(g % (p*p) == 0))
+        return weights[M]
+
+    @cache
+    def jac(x, m):
+        v = 1
+        for p, e in factors(m):
+            t = pow(x, (p-1)//2, p)
+            v *= (-1 if t == p-1 else t)**e
+        return v
+
+    # The same odd valuation may have different d and b encodings.
+    letters = [(d, b, d*b**3) for d in range(1, 5) for b in range(1, 8)
+               if rad(d*b) == d*b]
+    total = hit = squares = diff = noncanonical = negative = 0
+    mods = set()
+    for (d, b, A), (e, c, B), (h, k, M) in product(letters, repeat=3):
+        if M < max(A, B) or gcd(A, B)*gcd(A*B, M) > 1:
+            continue
+        tests = [m for m in range(3, 32, 2) if mu(m) and gcd(m, A*B*M) == 1]
+        for r, s in product(range(1, 19), repeat=2):
+            if gcd(r, s*B*M)*gcd(s, A*M) != 1:
+                continue
+            x, y = A*r*r, B*s*s
+            for sign in (1, -1):
+                T = x+sign*y
+                if T < M:
+                    continue
+                total += 1
+                g = gcd(T, M)
+                negative += projection(M, g) < 0
+                mods.add(M)
+                if g < M:
+                    continue
+                hit += 1
+                n = T//M
+                square = isqrt(n)**2 == n
+                for m in tests:
+                    assert jac(T*M, m) == jac(n, m)
+                    if square:
+                        assert jac(n, m) == (gcd(n, m) == 1)
+                if square:
+                    squares += 1
+                    diff += sign < 0
+                    row = (x, y, T) if sign > 0 else (T, y, x)
+                    assert row[0]+row[1] == row[2] and gcd(*row) == 1
+                    W = prod(p for p, v in factors(prod(row)) if v % 2)
+                    assert W == d*b*e*c*h*k
+                    least = prod(p for p, v in factors(prod(row)) if v == 1)
+                    assert d*e*h % least == 0
+                    noncanonical += least < d*e*h
+    assert min(diff, squares-diff, noncanonical, negative) > 0
+    print("square filter: tests, moduli, negative projections, lifts, squares, "
+          "difference squares, noncanonical:", total, len(mods), negative,
+          hit, squares, diff, noncanonical)
+
+    # Complete quadratic sums and the singular slices v=0 mod p.
+    regular = singular = linear = 0
+    for p in (3, 5, 7, 11, 13):
+        for a, b, c in product(range(p), repeat=3):
+            if (b*b-4*a*c) % p == 0:
+                continue
+            for v in range(p):
+                S = sum(jac((a*u*u+b*u*v+c*v*v) % p, p) for u in range(p))
+                assert S == ((p-1) if not v else -1)*jac(a, p)
+                singular += not v
+                linear += bool(v and not a)
+                regular += bool(v and a)
+    print("complete slices: quadratic, linear, singular:", regular, linear, singular)
+
+
 if __name__ == "__main__":
     assert __debug__
     pairs = [check_pair(x, y) for x, y in combinations(triples(48), 2)]
@@ -486,3 +582,4 @@ if __name__ == "__main__":
     check_scaled()
     check_incomplete_labels()
     check_moved_marks()
+    check_square_filter()
