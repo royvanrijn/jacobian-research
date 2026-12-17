@@ -1,0 +1,663 @@
+job 1-4000-3-4-0-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=94875313 E=1 N=36005300067391875
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=256353060613 E=1 N=262867566742609807743075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=692665874901013 E=1 N=1919144057009543164290193704675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=1871582937629476513 E=1 N=14011290769703123885369432169674556675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+done hits 42 triples 1 lattices 1 shorts 1100082 cones 3300246 visits 371350332 wide 9
+job 1-4000-3-4-1-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+done hits 3 triples 1 lattices 1 shorts 549714 cones 1649142 visits 177180126 wide 0
+job 1-4000-3-4-2-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=13 E=1 N=675
+done hits 3 triples 1 lattices 1 shorts 1099032 cones 3297096 visits 350481774 wide 0
+job 1-4000-3-4-3-64
+done hits 0 triples 1 lattices 1 shorts 549600 cones 1648800 visits 173309844 wide 0
+job 1-4000-3-4-4-64
+done hits 0 triples 1 lattices 1 shorts 1094550 cones 3283650 visits 345149982 wide 0
+job 1-4000-3-4-5-64
+done hits 0 triples 1 lattices 1 shorts 547854 cones 1643562 visits 172166004 wide 0
+job 1-4000-3-4-6-64
+done hits 0 triples 1 lattices 1 shorts 1097106 cones 3291318 visits 343600626 wide 0
+job 1-4000-3-4-7-64
+done hits 0 triples 1 lattices 1 shorts 549774 cones 1649322 visits 172313358 wide 0
+job 1-4000-3-4-8-64
+done hits 0 triples 1 lattices 1 shorts 1099926 cones 3299778 visits 342779958 wide 0
+job 1-4000-3-4-9-64
+done hits 0 triples 1 lattices 1 shorts 547386 cones 1642158 visits 171557910 wide 0
+job 1-4000-3-4-10-64
+done hits 0 triples 1 lattices 1 shorts 1095276 cones 3285828 visits 342145146 wide 0
+job 1-4000-3-4-11-64
+done hits 0 triples 1 lattices 1 shorts 547980 cones 1643940 visits 172152120 wide 0
+job 1-4000-3-4-12-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+done hits 3 triples 1 lattices 1 shorts 1093968 cones 3281904 visits 342433662 wide 0
+job 1-4000-3-4-13-64
+done hits 0 triples 1 lattices 1 shorts 547806 cones 1643418 visits 170508792 wide 0
+job 1-4000-3-4-14-64
+done hits 0 triples 1 lattices 1 shorts 1092930 cones 3278790 visits 343471560 wide 0
+job 1-4000-3-4-15-64
+done hits 0 triples 1 lattices 1 shorts 547122 cones 1641366 visits 170173020 wide 0
+job 1-4000-3-4-16-64
+done hits 0 triples 1 lattices 1 shorts 1092840 cones 3278520 visits 344316180 wide 0
+job 1-4000-3-4-17-64
+done hits 0 triples 1 lattices 1 shorts 548028 cones 1644084 visits 172972308 wide 0
+job 1-4000-3-4-18-64
+done hits 0 triples 1 lattices 1 shorts 1094400 cones 3283200 visits 340625580 wide 0
+job 1-4000-3-4-19-64
+done hits 0 triples 1 lattices 1 shorts 545388 cones 1636164 visits 170304132 wide 0
+job 1-4000-3-4-20-64
+done hits 0 triples 1 lattices 1 shorts 1091526 cones 3274578 visits 340441260 wide 0
+job 1-4000-3-4-21-64
+done hits 0 triples 1 lattices 1 shorts 546534 cones 1639602 visits 171329250 wide 0
+job 1-4000-3-4-22-64
+done hits 0 triples 1 lattices 1 shorts 1092930 cones 3278790 visits 340435422 wide 0
+job 1-4000-3-4-23-64
+done hits 0 triples 1 lattices 1 shorts 546864 cones 1640592 visits 170744016 wide 0
+job 1-4000-3-4-24-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+done hits 3 triples 1 lattices 1 shorts 1090200 cones 3270600 visits 338971758 wide 0
+job 1-4000-3-4-25-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=188383 E=7 N=48689748233307
+done hits 3 triples 1 lattices 1 shorts 544368 cones 1633104 visits 170684910 wide 0
+job 1-4000-3-4-26-64
+done hits 0 triples 1 lattices 1 shorts 1088910 cones 3266730 visits 337441470 wide 0
+job 1-4000-3-4-27-64
+done hits 0 triples 1 lattices 1 shorts 544476 cones 1633428 visits 170287614 wide 0
+job 1-4000-3-4-28-64
+done hits 0 triples 1 lattices 1 shorts 1092396 cones 3277188 visits 338022498 wide 0
+job 1-4000-3-4-29-64
+done hits 0 triples 1 lattices 1 shorts 544488 cones 1633464 visits 170983920 wide 0
+job 1-4000-3-4-30-64
+done hits 0 triples 1 lattices 1 shorts 1089750 cones 3269250 visits 337154346 wide 0
+job 1-4000-3-4-31-64
+done hits 0 triples 1 lattices 1 shorts 544500 cones 1633500 visits 171361890 wide 0
+job 1-4000-3-4-32-64
+done hits 0 triples 1 lattices 1 shorts 1088292 cones 3264876 visits 337043424 wide 0
+job 1-4000-3-4-33-64
+done hits 0 triples 1 lattices 1 shorts 544284 cones 1632852 visits 169481292 wide 0
+job 1-4000-3-4-34-64
+done hits 0 triples 1 lattices 1 shorts 1085490 cones 3256470 visits 335625036 wide 0
+job 1-4000-3-4-35-64
+done hits 0 triples 1 lattices 1 shorts 544446 cones 1633338 visits 169596918 wide 0
+job 1-4000-3-4-36-64
+done hits 0 triples 1 lattices 1 shorts 1088856 cones 3266568 visits 336293124 wide 0
+job 1-4000-3-4-37-64
+done hits 0 triples 1 lattices 1 shorts 544500 cones 1633500 visits 169571880 wide 0
+job 1-4000-3-4-38-64
+done hits 0 triples 1 lattices 1 shorts 1087656 cones 3262968 visits 336247110 wide 0
+job 1-4000-3-4-39-64
+done hits 0 triples 1 lattices 1 shorts 541824 cones 1625472 visits 169514730 wide 0
+job 1-4000-3-4-40-64
+done hits 0 triples 1 lattices 1 shorts 1084908 cones 3254724 visits 335671956 wide 0
+job 1-4000-3-4-41-64
+done hits 0 triples 1 lattices 1 shorts 542442 cones 1627326 visits 168693348 wide 0
+job 1-4000-3-4-42-64
+done hits 0 triples 1 lattices 1 shorts 1086366 cones 3259098 visits 336617910 wide 0
+job 1-4000-3-4-43-64
+done hits 0 triples 1 lattices 1 shorts 543444 cones 1630332 visits 171486780 wide 0
+job 1-4000-3-4-44-64
+done hits 0 triples 1 lattices 1 shorts 1083576 cones 3250728 visits 335686686 wide 0
+job 1-4000-3-4-45-64
+done hits 0 triples 1 lattices 1 shorts 541026 cones 1623078 visits 169478070 wide 0
+job 1-4000-3-4-46-64
+done hits 0 triples 1 lattices 1 shorts 1085028 cones 3255084 visits 334890990 wide 0
+job 1-4000-3-4-47-64
+done hits 0 triples 1 lattices 1 shorts 541830 cones 1625490 visits 170767842 wide 0
+job 1-4000-3-4-48-64
+done hits 0 triples 1 lattices 1 shorts 1084632 cones 3253896 visits 334454010 wide 0
+job 1-4000-3-4-49-64
+done hits 0 triples 1 lattices 1 shorts 540834 cones 1622502 visits 169903170 wide 0
+job 1-4000-3-4-50-64
+done hits 0 triples 1 lattices 1 shorts 1083426 cones 3250278 visits 335791992 wide 0
+job 1-4000-3-4-51-64
+done hits 0 triples 1 lattices 1 shorts 540984 cones 1622952 visits 168996780 wide 0
+job 1-4000-3-4-52-64
+done hits 0 triples 1 lattices 1 shorts 1082436 cones 3247308 visits 334923702 wide 0
+job 1-4000-3-4-53-64
+done hits 0 triples 1 lattices 1 shorts 541344 cones 1624032 visits 169453284 wide 0
+job 1-4000-3-4-54-64
+done hits 0 triples 1 lattices 1 shorts 1077600 cones 3232800 visits 334640748 wide 0
+job 1-4000-3-4-55-64
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+hit s=3 delta=2 rho=1 R=0 a=1 x=0 D=35113 E=1 N=4931691075
+done hits 3 triples 1 lattices 1 shorts 539298 cones 1617894 visits 167889408 wide 0
+job 1-4000-3-4-56-64
+done hits 0 triples 1 lattices 1 shorts 1080402 cones 3241206 visits 336479916 wide 0
+job 1-4000-3-4-57-64
+done hits 0 triples 1 lattices 1 shorts 541044 cones 1623132 visits 168665724 wide 0
+job 1-4000-3-4-58-64
+done hits 0 triples 1 lattices 1 shorts 1083072 cones 3249216 visits 338046108 wide 0
+job 1-4000-3-4-59-64
+done hits 0 triples 1 lattices 1 shorts 539250 cones 1617750 visits 167666550 wide 0
+job 1-4000-3-4-60-64
+done hits 0 triples 1 lattices 1 shorts 1078710 cones 3236130 visits 335650980 wide 0
+job 1-4000-3-4-61-64
+done hits 0 triples 1 lattices 1 shorts 539214 cones 1617642 visits 168574008 wide 0
+job 1-4000-3-4-62-64
+done hits 0 triples 1 lattices 1 shorts 1077504 cones 3232512 visits 335144292 wide 0
+job 1-4000-3-4-63-64
+done hits 0 triples 1 lattices 1 shorts 544032 cones 1632096 visits 170426376 wide 0
+job 1-4000-5-16-0-32
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=3 E=43 N=1431125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=3 E=43 N=1431125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=783776987 E=3 N=33172543728943101125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=783776987 E=3 N=33172543728943101125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=17173503 E=43 N=46897872650144505125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=98309752270503 E=43 N=1536839682550020319802427382653125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=3 E=43 N=1431125
+hit s=5 delta=1 rho=2 R=0 a=2 x=1 D=54108429 E=7 N=2008417352949756125
+hit s=5 delta=1 rho=2 R=0 a=2 x=1 D=54108429 E=7 N=2008417352949756125
+hit s=7 delta=2 rho=1 R=0 a=1 x=0 D=65288164 E=1 N=17050177433963583
+hit s=7 delta=2 rho=1 R=0 a=1 x=0 D=65288164 E=1 N=17050177433963583
+hit s=7 delta=2 rho=2 R=1 a=1 x=0 D=26041 E=1 N=5425069447
+hit s=7 delta=2 rho=2 R=1 a=1 x=0 D=565096933903349 E=1 N=2554676357655727907786187326407
+hit s=7 delta=2 rho=2 R=2 a=1 x=0 D=26041 E=1 N=5425069447
+hit s=7 delta=2 rho=2 R=2 a=1 x=0 D=565096933903349 E=1 N=2554676357655727907786187326407
+hit s=11 delta=2 rho=1 R=0 a=1 x=0 D=49806018509945 E=1 N=9922557919251935832255612099
+hit s=11 delta=2 rho=1 R=0 a=1 x=0 D=49806018509945 E=1 N=9922557919251935832255612099
+hit s=15 delta=2 rho=1 R=0 a=2 x=0 D=6918787630562 E=1 N=191478489107270936785743375
+hit s=15 delta=2 rho=1 R=0 a=2 x=0 D=6918787630562 E=1 N=191478489107270936785743375
+done hits 19 triples 8 lattices 14 shorts 4718969 cones 14156907 visits 1322161301 wide 24
+job 1-4000-5-16-1-32
+hit s=7 delta=2 rho=2 R=1 a=1 x=0 D=77252531985721 E=11 N=63546770978485202245472331026967
+hit s=7 delta=2 rho=2 R=2 a=1 x=0 D=77252531985721 E=11 N=63546770978485202245472331026967
+done hits 2 triples 8 lattices 14 shorts 2346656 cones 7039968 visits 652897988 wide 0
+job 1-4000-5-16-2-32
+done hits 0 triples 8 lattices 14 shorts 4695639 cones 14086917 visits 1301505955 wide 0
+job 1-4000-5-16-3-32
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=3 E=43 N=1431125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=98309752270503 E=43 N=1536839682550020319802427382653125
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=17173503 E=43 N=46897872650144505125
+done hits 3 triples 8 lattices 14 shorts 2340028 cones 7020084 visits 650247888 wide 0
+job 1-4000-5-16-4-32
+done hits 0 triples 8 lattices 14 shorts 4713272 cones 14139816 visits 1309344084 wide 0
+job 1-4000-5-16-5-32
+done hits 0 triples 8 lattices 14 shorts 2328365 cones 6985095 visits 647150875 wide 0
+job 1-4000-5-16-6-32
+done hits 0 triples 8 lattices 14 shorts 4704786 cones 14114358 visits 1308556130 wide 0
+job 1-4000-5-16-7-32
+done hits 0 triples 8 lattices 14 shorts 2337953 cones 7013859 visits 648741777 wide 0
+job 1-4000-5-16-8-32
+done hits 0 triples 8 lattices 14 shorts 4696223 cones 14088669 visits 1304068879 wide 0
+job 1-4000-5-16-9-32
+done hits 0 triples 8 lattices 14 shorts 2326482 cones 6979446 visits 647086332 wide 0
+job 1-4000-5-16-10-32
+done hits 0 triples 8 lattices 14 shorts 4701318 cones 14103954 visits 1304635436 wide 0
+job 1-4000-5-16-11-32
+done hits 0 triples 8 lattices 14 shorts 2321859 cones 6965577 visits 644338057 wide 0
+job 1-4000-5-16-12-32
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=17173503 E=43 N=46897872650144505125
+done hits 1 triples 8 lattices 14 shorts 4676895 cones 14030685 visits 1299306077 wide 0
+job 1-4000-5-16-13-32
+done hits 0 triples 8 lattices 14 shorts 2326500 cones 6979500 visits 648097322 wide 0
+job 1-4000-5-16-14-32
+done hits 0 triples 8 lattices 14 shorts 4669505 cones 14008515 visits 1296089887 wide 0
+job 1-4000-5-16-15-32
+done hits 0 triples 8 lattices 14 shorts 2320180 cones 6960540 visits 645496984 wide 0
+job 1-4000-5-16-16-32
+done hits 0 triples 8 lattices 14 shorts 4679219 cones 14037657 visits 1299759839 wide 0
+job 1-4000-5-16-17-32
+done hits 0 triples 8 lattices 14 shorts 2313477 cones 6940431 visits 641937827 wide 0
+job 1-4000-5-16-18-32
+done hits 0 triples 8 lattices 14 shorts 4672719 cones 14018157 visits 1300404795 wide 0
+job 1-4000-5-16-19-32
+done hits 0 triples 8 lattices 14 shorts 2317659 cones 6952977 visits 643307685 wide 0
+job 1-4000-5-16-20-32
+done hits 0 triples 8 lattices 14 shorts 4648434 cones 13945302 visits 1291794722 wide 0
+job 1-4000-5-16-21-32
+done hits 0 triples 8 lattices 14 shorts 2313162 cones 6939486 visits 643799100 wide 0
+job 1-4000-5-16-22-32
+hit s=7 delta=2 rho=2 R=1 a=1 x=0 D=16322041 E=2 N=17050177433963583
+hit s=7 delta=2 rho=2 R=2 a=1 x=0 D=16322041 E=2 N=17050177433963583
+done hits 2 triples 8 lattices 14 shorts 4654154 cones 13962462 visits 1291589880 wide 0
+job 1-4000-5-16-23-32
+done hits 0 triples 8 lattices 14 shorts 2302132 cones 6906396 visits 639179916 wide 0
+job 1-4000-5-16-24-32
+hit s=7 delta=2 rho=2 R=1 a=1 x=0 D=26041 E=1 N=5425069447
+hit s=7 delta=2 rho=2 R=2 a=1 x=0 D=26041 E=1 N=5425069447
+done hits 2 triples 8 lattices 14 shorts 4643611 cones 13930833 visits 1287443671 wide 0
+job 1-4000-5-16-25-32
+done hits 0 triples 8 lattices 14 shorts 2310926 cones 6932778 visits 642323382 wide 0
+job 1-4000-5-16-26-32
+done hits 0 triples 8 lattices 14 shorts 4635748 cones 13907244 visits 1286583900 wide 0
+job 1-4000-5-16-27-32
+done hits 0 triples 8 lattices 14 shorts 2299988 cones 6899964 visits 638063072 wide 0
+job 1-4000-5-16-28-32
+hit s=5 delta=1 rho=2 R=0 a=1 x=0 D=17173503 E=43 N=46897872650144505125
+done hits 1 triples 8 lattices 14 shorts 4653848 cones 13961544 visits 1293008772 wide 0
+job 1-4000-5-16-29-32
+done hits 0 triples 8 lattices 14 shorts 2293232 cones 6879696 visits 637464274 wide 0
+job 1-4000-5-16-30-32
+done hits 0 triples 8 lattices 14 shorts 4631229 cones 13893687 visits 1283244581 wide 0
+job 1-4000-5-16-31-32
+done hits 0 triples 8 lattices 14 shorts 2318979 cones 6956937 visits 644917279 wide 0
+job 1-4000-17-100-0-32
+hit s=17 delta=1 rho=2 R=0 a=3 x=1 D=1702294703613843 E=1 N=5795614515903483168248122457297
+hit s=19 delta=2 rho=1 R=0 a=1 x=0 D=150563281 E=35 N=3887785221910670811499
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=39 E=1 N=12167
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=1898091 E=1 N=28821995554247
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=4496138926373679 E=1 N=161722121962021270972777151960327
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=39 E=1 N=12167
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=92380088931 E=1 N=68272646647195749782087
+hit s=79 delta=2 rho=1 R=0 a=2 x=0 D=15682 E=23 N=11968683934831
+done hits 8 triples 115 lattices 173 shorts 10254136 cones 30762408 visits 2505585506 wide 3
+job 1-4000-17-100-1-32
+done hits 0 triples 115 lattices 173 shorts 4792454 cones 14377362 visits 1172905886 wide 0
+job 1-4000-17-100-2-32
+done hits 0 triples 115 lattices 173 shorts 10106471 cones 30319413 visits 2473168263 wide 0
+job 1-4000-17-100-3-32
+done hits 0 triples 115 lattices 173 shorts 4768522 cones 14305566 visits 1166882144 wide 0
+job 1-4000-17-100-4-32
+hit s=19 delta=2 rho=1 R=0 a=1 x=0 D=150563281 E=35 N=3887785221910670811499
+hit s=79 delta=2 rho=1 R=0 a=2 x=0 D=15682 E=23 N=11968683934831
+done hits 2 triples 115 lattices 173 shorts 10225342 cones 30676026 visits 2496437124 wide 0
+job 1-4000-17-100-5-32
+done hits 0 triples 115 lattices 173 shorts 4706803 cones 14120409 visits 1152985549 wide 0
+job 1-4000-17-100-6-32
+done hits 0 triples 115 lattices 173 shorts 10193275 cones 30579825 visits 2493722345 wide 0
+job 1-4000-17-100-7-32
+done hits 0 triples 115 lattices 173 shorts 4746865 cones 14240595 visits 1164528369 wide 0
+job 1-4000-17-100-8-32
+done hits 0 triples 115 lattices 173 shorts 10124340 cones 30373020 visits 2474568012 wide 0
+job 1-4000-17-100-9-32
+done hits 0 triples 115 lattices 173 shorts 4685689 cones 14057067 visits 1150282455 wide 0
+job 1-4000-17-100-10-32
+done hits 0 triples 115 lattices 173 shorts 10155191 cones 30465573 visits 2483221739 wide 0
+job 1-4000-17-100-11-32
+done hits 0 triples 115 lattices 173 shorts 4677633 cones 14032899 visits 1148188365 wide 0
+job 1-4000-17-100-12-32
+done hits 0 triples 115 lattices 173 shorts 10006455 cones 30019365 visits 2450017723 wide 0
+job 1-4000-17-100-13-32
+done hits 0 triples 115 lattices 173 shorts 4683175 cones 14049525 visits 1148635833 wide 0
+job 1-4000-17-100-14-32
+done hits 0 triples 115 lattices 173 shorts 9954081 cones 29862243 visits 2434056691 wide 0
+job 1-4000-17-100-15-32
+hit s=23 delta=2 rho=2 R=2 a=2 x=0 D=1898091 E=1 N=28821995554247
+done hits 1 triples 115 lattices 173 shorts 4663156 cones 13989468 visits 1144460690 wide 0
+job 1-4000-17-100-16-32
+done hits 0 triples 115 lattices 173 shorts 10043325 cones 30129975 visits 2456902857 wide 0
+job 1-4000-17-100-17-32
+done hits 0 triples 115 lattices 173 shorts 4631074 cones 13893222 visits 1138345880 wide 0
+job 1-4000-17-100-18-32
+done hits 0 triples 115 lattices 173 shorts 10000108 cones 30000324 visits 2446617886 wide 0
+job 1-4000-17-100-19-32
+done hits 0 triples 115 lattices 173 shorts 4635421 cones 13906263 visits 1138227497 wide 0
+job 1-4000-17-100-20-32
+done hits 0 triples 115 lattices 173 shorts 9838260 cones 29514780 visits 2409451796 wide 0
+job 1-4000-17-100-21-32
+done hits 0 triples 115 lattices 173 shorts 4627496 cones 13882488 visits 1135355778 wide 0
+job 1-4000-17-100-22-32
+done hits 0 triples 115 lattices 173 shorts 9867415 cones 29602245 visits 2416667605 wide 0
+job 1-4000-17-100-23-32
+done hits 0 triples 115 lattices 173 shorts 4571069 cones 13713207 visits 1123151085 wide 0
+job 1-4000-17-100-24-32
+done hits 0 triples 115 lattices 173 shorts 9817295 cones 29451885 visits 2404750621 wide 0
+job 1-4000-17-100-25-32
+done hits 0 triples 115 lattices 173 shorts 4608594 cones 13825782 visits 1132065150 wide 0
+job 1-4000-17-100-26-32
+done hits 0 triples 115 lattices 173 shorts 9787957 cones 29363871 visits 2398513043 wide 0
+job 1-4000-17-100-27-32
+done hits 0 triples 115 lattices 173 shorts 4550494 cones 13651482 visits 1117588826 wide 0
+job 1-4000-17-100-28-32
+done hits 0 triples 115 lattices 173 shorts 9893088 cones 29679264 visits 2420891316 wide 0
+job 1-4000-17-100-29-32
+done hits 0 triples 115 lattices 173 shorts 4524473 cones 13573419 visits 1110883407 wide 0
+job 1-4000-17-100-30-32
+done hits 0 triples 115 lattices 173 shorts 9758249 cones 29274747 visits 2390918637 wide 0
+job 1-4000-17-100-31-32
+done hits 0 triples 115 lattices 173 shorts 4645826 cones 13937478 visits 1141020656 wide 0
+job 1-4000-101-1000-0-32
+done hits 0 triples 3085 lattices 4789 shorts 26996049 cones 80988147 visits 5638818401 wide 0
+job 1-4000-101-1000-1-32
+done hits 0 triples 3085 lattices 4789 shorts 13170429 cones 39511287 visits 2779646341 wide 0
+job 1-4000-101-1000-2-32
+done hits 0 triples 3085 lattices 4789 shorts 25859054 cones 77577162 visits 5432443874 wide 0
+job 1-4000-101-1000-3-32
+done hits 0 triples 3085 lattices 4789 shorts 12920813 cones 38762439 visits 2723459159 wide 0
+job 1-4000-101-1000-4-32
+done hits 0 triples 3085 lattices 4789 shorts 26731697 cones 80195091 visits 5654063051 wide 0
+job 1-4000-101-1000-5-32
+done hits 0 triples 3085 lattices 4789 shorts 12270008 cones 36810024 visits 2593793352 wide 0
+job 1-4000-101-1000-6-32
+done hits 0 triples 3085 lattices 4789 shorts 26383900 cones 79151700 visits 5567566382 wide 0
+job 1-4000-101-1000-7-32
+done hits 0 triples 3085 lattices 4789 shorts 12742422 cones 38227266 visits 2698545096 wide 0
+job 1-4000-101-1000-8-32
+done hits 0 triples 3085 lattices 4789 shorts 25962314 cones 77886942 visits 5503454886 wide 0
+job 1-4000-101-1000-9-32
+done hits 0 triples 3085 lattices 4789 shorts 12107355 cones 36322065 visits 2557639387 wide 0
+job 1-4000-101-1000-10-32
+done hits 0 triples 3085 lattices 4789 shorts 26332547 cones 78997641 visits 5593762161 wide 0
+job 1-4000-101-1000-11-32
+done hits 0 triples 3085 lattices 4789 shorts 12058556 cones 36175668 visits 2554788926 wide 0
+job 1-4000-101-1000-12-32
+done hits 0 triples 3085 lattices 4789 shorts 24868306 cones 74604918 visits 5266972192 wide 0
+job 1-4000-101-1000-13-32
+done hits 0 triples 3085 lattices 4789 shorts 12148760 cones 36446280 visits 2577073942 wide 0
+job 1-4000-101-1000-14-32
+done hits 0 triples 3085 lattices 4789 shorts 24403736 cones 73211208 visits 5169341782 wide 0
+job 1-4000-101-1000-15-32
+done hits 0 triples 3085 lattices 4789 shorts 12035318 cones 36105954 visits 2551731408 wide 0
+job 1-4000-101-1000-16-32
+done hits 0 triples 3085 lattices 4789 shorts 25315201 cones 75945603 visits 5385436317 wide 0
+job 1-4000-101-1000-17-32
+done hits 0 triples 3085 lattices 4789 shorts 11665230 cones 34995690 visits 2460382506 wide 0
+job 1-4000-101-1000-18-32
+done hits 0 triples 3085 lattices 4789 shorts 24693086 cones 74079258 visits 5247267122 wide 0
+job 1-4000-101-1000-19-32
+done hits 0 triples 3085 lattices 4789 shorts 11745643 cones 35236929 visits 2483950809 wide 0
+job 1-4000-101-1000-20-32
+done hits 0 triples 3085 lattices 4789 shorts 23441803 cones 70325409 visits 4957977119 wide 0
+job 1-4000-101-1000-21-32
+done hits 0 triples 3085 lattices 4789 shorts 11735928 cones 35207784 visits 2481511948 wide 0
+job 1-4000-101-1000-22-32
+done hits 0 triples 3085 lattices 4789 shorts 23782540 cones 71347620 visits 5061573402 wide 0
+job 1-4000-101-1000-23-32
+done hits 0 triples 3085 lattices 4789 shorts 11176050 cones 33528150 visits 2354145422 wide 0
+job 1-4000-101-1000-24-32
+done hits 0 triples 3085 lattices 4789 shorts 23269114 cones 69807342 visits 4927018852 wide 0
+job 1-4000-101-1000-25-32
+done hits 0 triples 3085 lattices 4789 shorts 11571405 cones 34714215 visits 2445609089 wide 0
+job 1-4000-101-1000-26-32
+done hits 0 triples 3085 lattices 4789 shorts 22917145 cones 68751435 visits 4845198719 wide 0
+job 1-4000-101-1000-27-32
+done hits 0 triples 3085 lattices 4789 shorts 11033745 cones 33101235 visits 2319410975 wide 0
+job 1-4000-101-1000-28-32
+done hits 0 triples 3085 lattices 4789 shorts 23988377 cones 71965131 visits 5093151323 wide 0
+job 1-4000-101-1000-29-32
+done hits 0 triples 3085 lattices 4789 shorts 10790402 cones 32371206 visits 2259699072 wide 0
+job 1-4000-101-1000-30-32
+done hits 0 triples 3085 lattices 4789 shorts 22816987 cones 68450961 visits 4821611169 wide 0
+job 1-4000-101-1000-31-32
+done hits 0 triples 3085 lattices 4789 shorts 11687619 cones 35062857 visits 2460839859 wide 0
+job 1-4000-1001-2000-0-1
+done hits 0 triples 5553 lattices 8739 shorts 294732599 cones 884197797 visits 56161630907 wide 0
+job 1-4000-2001-3000-0-1
+done hits 0 triples 6990 lattices 10986 shorts 207753221 cones 623259663 visits 37625269999 wide 0
+job 1-4000-3001-4000-0-1
+done hits 0 triples 8256 lattices 12976 shorts 168535523 cones 505606569 visits 29594434241 wide 0
+job 1-4000-4001-5000-0-1
+done hits 0 triples 9178 lattices 14554 shorts 144505785 cones 433517355 visits 24657402641 wide 0
+job 1-4000-5001-6000-0-1
+done hits 0 triples 10220 lattices 16076 shorts 126725275 cones 380175825 visits 21108301227 wide 0
+job 1-4000-6001-7000-0-1
+done hits 0 triples 10913 lattices 17361 shorts 114249134 cones 342747402 visits 18746823244 wide 0
+job 1-4000-7001-8000-0-1
+done hits 0 triples 11826 lattices 18628 shorts 104645139 cones 313935417 visits 16826717989 wide 0
+job 1-4000-8001-9000-0-1
+done hits 0 triples 12456 lattices 19756 shorts 96643798 cones 289931394 visits 15248267160 wide 0
+job 1-4000-9001-10000-0-1
+done hits 0 triples 13161 lattices 20843 shorts 90289876 cones 270869628 visits 14097521218 wide 0
+job 1-4000-10001-15000-0-1
+done hits 0 triples 74912 lattices 118764 shorts 384116889 cones 1152350667 visits 57929186457 wide 0
+job 1-4000-15001-20000-0-1
+done hits 0 triples 87964 lattices 140032 shorts 310973790 cones 932921370 visits 44767310690 wide 0
+job 1-4000-20001-25000-0-1
+done hits 0 triples 99654 lattices 158460 shorts 266463445 cones 799390335 visits 37075021505 wide 0
+job 1-4000-25001-30000-0-1
+done hits 0 triples 109456 lattices 173840 shorts 235134953 cones 705404859 visits 31665502115 wide 0
+job 1-4000-30001-35000-0-1
+done hits 0 triples 118849 lattices 189149 shorts 212193006 cones 636579018 visits 27550166446 wide 0
+job 1-4000-35001-40000-0-1
+done hits 0 triples 127114 lattices 202482 shorts 194036973 cones 582110919 visits 24520550685 wide 0
+job 1-4000-40001-45000-0-1
+done hits 0 triples 136149 lattices 216209 shorts 180753782 cones 542261346 visits 22305737078 wide 0
+job 1-4000-45001-50000-0-1
+done hits 0 triples 142881 lattices 227919 shorts 168724654 cones 506173962 visits 20277344226 wide 0
+job 1-4000-50001-55000-0-1
+done hits 0 triples 150065 lattices 238767 shorts 158749583 cones 476248749 visits 18651229845 wide 0
+job 1-4000-55001-60000-0-1
+done hits 0 triples 156429 lattices 249951 shorts 150441889 cones 451325667 visits 17349298089 wide 0
+job 1-4000-60001-65000-0-1
+done hits 0 triples 163899 lattices 260979 shorts 143210396 cones 429631188 visits 16244237792 wide 0
+job 1-4000-65001-70000-0-1
+done hits 0 triples 170009 lattices 270681 shorts 136287889 cones 408863667 visits 15077229987 wide 0
+job 1-4000-70001-75000-0-1
+done hits 0 triples 176112 lattices 280692 shorts 130740320 cones 392220960 visits 14162127268 wide 0
+job 1-4000-75001-80000-0-1
+done hits 0 triples 181274 lattices 288228 shorts 124764094 cones 374292282 visits 13229116080 wide 0
+job 1-4000-80001-85000-0-1
+done hits 0 triples 187593 lattices 299601 shorts 121062526 cones 363161951 visits 12598309833 wide 0
+job 1-4000-85001-90000-0-1
+done hits 0 triples 192605 lattices 306347 shorts 115811183 cones 347355214 visits 11800916584 wide 0
+job 1-4000-90001-95000-0-1
+done hits 0 triples 198123 lattices 315721 shorts 112730817 cones 338064830 visits 11281201992 wide 0
+job 1-4000-95001-100000-0-1
+done hits 0 triples 203355 lattices 324823 shorts 109278879 cones 327649394 visits 10743510754 wide 0
+job 1-4000-100001-120000-0-1
+done hits 0 triples 863123 lattices 1376279 shorts 405679491 cones 1215862143 visits 38071274059 wide 0
+job 1-4000-120001-140000-0-1
+done hits 0 triples 936883 lattices 1494815 shorts 364173445 cones 1091828357 visits 32044426311 wide 0
+job 1-4000-140001-160000-0-1
+done hits 0 triples 1004719 lattices 1602589 shorts 333332668 cones 998730172 visits 27531911800 wide 0
+job 1-4000-160001-180000-0-1
+done hits 0 triples 1069553 lattices 1705607 shorts 307946542 cones 922189858 visits 23937431278 wide 0
+job 1-4000-180001-200000-0-1
+done hits 0 triples 1128311 lattices 1801987 shorts 287310773 cones 859654767 visits 21288770063 wide 0
+job 1-4000-200001-220000-0-1
+done hits 0 triples 1186529 lattices 1893843 shorts 270628558 cones 809205401 visits 19257866223 wide 0
+job 1-4000-220001-240000-0-1
+done hits 0 triples 1242992 lattices 1984578 shorts 256439474 cones 766375700 visits 17572161554 wide 0
+job 1-4000-240001-260000-0-1
+done hits 0 triples 1292123 lattices 2060899 shorts 242574669 cones 724686889 visits 16089950717 wide 0
+job 1-4000-260001-280000-0-1
+done hits 0 triples 1343580 lattices 2143438 shorts 231673621 cones 691776983 visits 14909613041 wide 0
+job 1-4000-280001-300000-0-1
+done hits 0 triples 1391790 lattices 2222536 shorts 222347561 cones 663602403 visits 13945919503 wide 0
+job 1-4000-300001-320000-0-1
+done hits 0 triples 1440119 lattices 2299841 shorts 213930662 cones 638254489 visits 13097071597 wide 0
+job 1-4000-320001-340000-0-1
+done hits 0 triples 1483743 lattices 2371113 shorts 205915485 cones 614251091 visits 12319890883 wide 0
+job 1-4000-340001-360000-0-1
+done hits 0 triples 1527862 lattices 2438066 shorts 198390201 cones 591770479 visits 11627121981 wide 0
+job 1-4000-360001-380000-0-1
+done hits 0 triples 1567918 lattices 2504490 shorts 191675272 cones 571636564 visits 10989068478 wide 0
+job 1-4000-380001-400000-0-1
+done hits 0 triples 1610246 lattices 2571410 shorts 185881650 cones 554248497 visits 10474641937 wide 0
+job 1-4000-400001-420000-0-1
+done hits 0 triples 1651382 lattices 2639222 shorts 180364302 cones 537721803 visits 9955627725 wide 0
+job 1-4000-420001-440000-0-1
+done hits 0 triples 1692802 lattices 2702902 shorts 175322464 cones 522526815 visits 9500624973 wide 0
+job 1-4000-440001-460000-0-1
+done hits 0 triples 1729962 lattices 2759654 shorts 170341447 cones 507504566 visits 9066264092 wide 0
+job 1-4000-460001-480000-0-1
+done hits 0 triples 1765957 lattices 2823537 shorts 166187553 cones 494985245 visits 8711378641 wide 0
+job 1-4000-480001-500000-0-1
+done hits 0 triples 1803991 lattices 2879677 shorts 161712660 cones 481506000 visits 8348330768 wide 0
+job 1-4000-500001-520000-0-1
+done hits 0 triples 1840678 lattices 2941920 shorts 158177406 cones 470814828 visits 8026855426 wide 0
+job 1-4000-520001-540000-0-1
+done hits 0 triples 1878132 lattices 2996384 shorts 154434676 cones 459559741 visits 7724212235 wide 0
+job 1-4000-540001-560000-0-1
+done hits 0 triples 1910510 lattices 3051956 shorts 151099277 cones 449519756 visits 7451331270 wide 0
+job 1-4000-560001-580000-0-1
+done hits 0 triples 1943075 lattices 3104721 shorts 147687101 cones 439255015 visits 7184332751 wide 0
+job 1-4000-580001-600000-0-1
+done hits 0 triples 1979857 lattices 3160805 shorts 144783436 cones 430570206 visits 6944011460 wide 0
+job 1-4000-600001-620000-0-1
+done hits 0 triples 2012334 lattices 3215412 shorts 141921953 cones 421952304 visits 6720893150 wide 0
+job 1-4000-620001-640000-0-1
+done hits 0 triples 2042508 lattices 3262988 shorts 139086900 cones 413438267 visits 6509051179 wide 0
+job 1-4000-640001-660000-0-1
+done hits 0 triples 2076170 lattices 3319244 shorts 136635140 cones 406061019 visits 6315231255 wide 0
+job 1-4000-660001-680000-0-1
+done hits 0 triples 2104423 lattices 3362331 shorts 133856174 cones 397708711 visits 6104662201 wide 0
+job 1-4000-680001-700000-0-1
+done hits 0 triples 2137180 lattices 3414254 shorts 131650864 cones 391034939 visits 5937728223 wide 0
+job 1-4000-700001-720000-0-1
+done hits 0 triples 2170402 lattices 3469902 shorts 129646581 cones 384966295 visits 5780236627 wide 0
+job 1-4000-720001-740000-0-1
+done hits 0 triples 2199254 lattices 3513784 shorts 127392450 cones 378180291 visits 5615615199 wide 0
+job 1-4000-740001-760000-0-1
+done hits 0 triples 2227239 lattices 3555735 shorts 125100421 cones 371273714 visits 5453808600 wide 0
+job 1-4000-760001-780000-0-1
+done hits 0 triples 2255957 lattices 3606701 shorts 123329103 cones 365925562 visits 5325576284 wide 0
+job 1-4000-780001-800000-0-1
+done hits 0 triples 2289621 lattices 3657611 shorts 121582314 cones 360665074 visits 5182512638 wide 0
+job 1-4000-800001-820000-0-1
+done hits 0 triples 2313490 lattices 3696644 shorts 119579749 cones 354608633 visits 5046341595 wide 0
+job 1-4000-820001-840000-0-1
+done hits 0 triples 2345566 lattices 3748672 shorts 117975535 cones 349734971 visits 4936315507 wide 0
+job 1-4000-840001-860000-0-1
+done hits 0 triples 2369757 lattices 3783185 shorts 116067470 cones 344014202 visits 4800425642 wide 0
+job 1-4000-860001-880000-0-1
+done hits 0 triples 2398046 lattices 3829694 shorts 114452138 cones 339100913 visits 4697438871 wide 0
+job 1-4000-880001-900000-0-1
+done hits 0 triples 2424749 lattices 3871287 shorts 112964793 cones 334639070 visits 4583355320 wide 0
+job 1-4000-900001-920000-0-1
+done hits 0 triples 2454471 lattices 3923471 shorts 111595716 cones 330513464 visits 4486696478 wide 0
+job 1-4000-920001-940000-0-1
+done hits 0 triples 2479297 lattices 3962477 shorts 110032588 cones 325765906 visits 4388515354 wide 0
+job 1-4000-940001-960000-0-1
+done hits 0 triples 2504933 lattices 4005983 shorts 108674215 cones 321670619 visits 4295517817 wide 0
+job 1-4000-960001-980000-0-1
+done hits 0 triples 2533566 lattices 4045950 shorts 107219471 cones 317290459 visits 4201064409 wide 0
+job 1-4000-980001-1000000-0-1
+done hits 0 triples 2556182 lattices 4086828 shorts 105920008 cones 313344884 visits 4118602972 wide 0
+job 1-4000-1000001-1060000-0-1
+done hits 0 triples 7823481 lattices 12501243 shorts 310309296 cones 917513399 visits 11849991485 wide 0
+job 1-4000-1060001-1120000-0-1
+done hits 0 triples 8044945 lattices 12860569 shorts 300132270 cones 886643749 visits 11184511893 wide 0
+job 1-4000-1120001-1180000-0-1
+done hits 0 triples 8267110 lattices 13210558 shorts 290647025 cones 857886832 visits 10583695576 wide 0
+job 1-4000-1180001-1240000-0-1
+done hits 0 triples 8476861 lattices 13543329 shorts 281811359 cones 831080166 visits 10033525874 wide 0
+job 1-4000-1240001-1300000-0-1
+done hits 0 triples 8680123 lattices 13872407 shorts 273686001 cones 806432252 visits 9534445622 wide 0
+job 1-4000-1300001-1360000-0-1
+done hits 0 triples 8884203 lattices 14196413 shorts 266088018 cones 783389492 visits 9079972900 wide 0
+job 1-4000-1360001-1420000-0-1
+done hits 0 triples 9089425 lattices 14527083 shorts 259296297 cones 762710727 visits 8679457663 wide 0
+job 1-4000-1420001-1480000-0-1
+done hits 0 triples 9275893 lattices 14832357 shorts 252802126 cones 742947180 visits 8298725768 wide 0
+job 1-4000-1480001-1540000-0-1
+done hits 0 triples 9456704 lattices 15103490 shorts 246314187 cones 723242292 visits 7937372340 wide 0
+job 1-4000-1540001-1600000-0-1
+done hits 0 triples 9655617 lattices 15434825 shorts 241075363 cones 707223610 visits 7631205160 wide 0
+job 1-4000-1600001-1660000-0-1
+done hits 0 triples 9825350 lattices 15710526 shorts 235552452 cones 690410862 visits 7332240956 wide 0
+job 1-4000-1660001-1720000-0-1
+done hits 0 triples 10002059 lattices 15991421 shorts 230452927 cones 674861278 visits 7046348418 wide 0
+job 1-4000-1720001-1780000-0-1
+done hits 0 triples 10185406 lattices 16275536 shorts 225720568 cones 660369554 visits 6794049394 wide 0
+job 1-4000-1780001-1840000-0-1
+done hits 0 triples 10359357 lattices 16551489 shorts 221188477 cones 646527874 visits 6551577806 wide 0
+job 1-4000-1840001-1900000-0-1
+done hits 0 triples 10528296 lattices 16837026 shorts 217069329 cones 633853337 visits 6334856643 wide 0
+job 1-4000-1900001-1960000-0-1
+done hits 0 triples 10692081 lattices 17089267 shorts 212770828 cones 620755037 visits 6114831799 wide 0
+job 1-4000-1960001-2020000-0-1
+done hits 0 triples 10861237 lattices 17361109 shorts 209031305 cones 609219904 visits 5923163734 wide 0
+job 1-4000-2020001-2080000-0-1
+done hits 0 triples 11010751 lattices 17609545 shorts 205270992 cones 597736255 visits 5732475069 wide 0
+job 1-4000-2080001-2140000-0-1
+done hits 0 triples 11173430 lattices 17861588 shorts 201664127 cones 586675404 visits 5560870238 wide 0
+job 1-4000-2140001-2200000-0-1
+done hits 0 triples 11333091 lattices 18113767 shorts 198326218 cones 576451962 visits 5390927450 wide 0
+job 1-4000-2200001-2260000-0-1
+done hits 0 triples 11487849 lattices 18365739 shorts 195163057 cones 566756961 visits 5235548481 wide 0
+job 1-4000-2260001-2320000-0-1
+done hits 0 triples 11644477 lattices 18613527 shorts 192054824 cones 557198870 visits 5088200870 wide 0
+job 1-4000-2320001-2380000-0-1
+done hits 0 triples 11794016 lattices 18852772 shorts 189036091 cones 547955399 visits 4945377743 wide 0
+job 1-4000-2380001-2440000-0-1
+done hits 0 triples 11939389 lattices 19093019 shorts 186244722 cones 539307294 visits 4816862692 wide 0
+job 1-4000-2440001-2500000-0-1
+done hits 0 triples 12090994 lattices 19325630 shorts 183447340 cones 530722843 visits 4683942679 wide 0
+job 1-4000-2500001-2560000-0-1
+done hits 0 triples 12229242 lattices 19548802 shorts 180775633 cones 522493275 visits 4561477871 wide 0
+job 1-4000-2560001-2620000-0-1
+done hits 0 triples 12378293 lattices 19793435 shorts 178454766 cones 515272661 visits 4447900497 wide 0
+job 1-4000-2620001-2680000-0-1
+done hits 0 triples 12520796 lattices 20017206 shorts 175893106 cones 507332930 visits 4333264414 wide 0
+job 1-4000-2680001-2740000-0-1
+done hits 0 triples 12654409 lattices 20226109 shorts 173437165 cones 499787921 visits 4225570699 wide 0
+job 1-4000-2740001-2800000-0-1
+done hits 0 triples 12797569 lattices 20452295 shorts 171260297 cones 493038962 visits 4122399586 wide 0
+job 1-4000-2800001-2860000-0-1
+done hits 0 triples 12933585 lattices 20679843 shorts 169110759 cones 486368646 visits 4028377876 wide 0
+job 1-4000-2860001-2920000-0-1
+done hits 0 triples 13073601 lattices 20899361 shorts 166972603 cones 479766212 visits 3934085402 wide 0
+job 1-4000-2920001-2980000-0-1
+done hits 0 triples 13210941 lattices 21117277 shorts 165009053 cones 473663707 visits 3846078099 wide 0
+job 1-4000-2980001-3040000-0-1
+done hits 0 triples 13330359 lattices 21317735 shorts 162910477 cones 467199186 visits 3755694514 wide 0
+job 1-4000-3040001-3080844-0-1
+done hits 0 triples 9161284 lattices 14643794 shorts 109833546 cones 314696764 visits 2512137792 wide 0
+job 1-4000-3080845-3140844-0-1
+done hits 0 triples 13560664 lattices 21670026 shorts 159671878 cones 457139550 visits 3620569842 wide 0
+job 1-4000-3140845-3200844-0-1
+done hits 0 triples 13682365 lattices 21873755 shorts 157886559 cones 451595817 visits 3539447299 wide 0
+job 1-4000-3200845-3260844-0-1
+done hits 0 triples 13820972 lattices 22099560 shorts 156202096 cones 446284487 visits 3461192903 wide 0
+job 1-4000-3260845-3320844-0-1
+done hits 0 triples 13944542 lattices 22300642 shorts 154467192 cones 440898532 visits 3390362636 wide 0
+job 1-4000-3320845-3380844-0-1
+done hits 0 triples 14073346 lattices 22502990 shorts 152797020 cones 435674950 visits 3319521598 wide 0
+job 1-4000-3380845-3440844-0-1
+done hits 0 triples 14195558 lattices 22697388 shorts 151156185 cones 430588234 visits 3248996856 wide 0
+job 1-4000-3440845-3500844-0-1
+done hits 0 triples 14320286 lattices 22900592 shorts 149593339 cones 425672373 visits 3185246539 wide 0
+job 1-4000-3500845-3560844-0-1
+done hits 0 triples 14438987 lattices 23085341 shorts 148000575 cones 420731899 visits 3119855763 wide 0
+job 1-4000-3560845-3620844-0-1
+done hits 0 triples 14561151 lattices 23284027 shorts 146588033 cones 416323832 visits 3056992802 wide 0
+job 1-4000-3620845-3680844-0-1
+done hits 0 triples 14690182 lattices 23487812 shorts 145163278 cones 411798596 visits 3000748882 wide 0
+job 1-4000-3680845-3740844-0-1
+done hits 0 triples 14796591 lattices 23649893 shorts 143590922 cones 406926109 visits 2936934201 wide 0
+job 1-4000-3740845-3800844-0-1
+done hits 0 triples 14928931 lattices 23858425 shorts 142307017 cones 402859220 visits 2883940912 wide 0
+job 1-4000-3800845-3860844-0-1
+done hits 0 triples 15043530 lattices 24058374 shorts 141016435 cones 398817164 visits 2830772144 wide 0
+job 1-4000-3860845-3878286-0-1
+done hits 0 triples 4398297 lattices 7021371 shorts 40710326 cones 115049178 visits 811863866 wide 0

@@ -1,0 +1,38 @@
+Replay of the finite searches for Proposition 16.1 in
+OpenAI, The Erdos-Mollin-Walsh conjecture and gaps in powerful progressions
+(December 14, 2026), computational supplement at openai/math commit
+d8a83e95f2784780115951f4e26343f0de305676, directory
+preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/verification/computations
+
+Command: sh replay.sh, unmodified, from that directory.
+Date: 2026-12-17, 10:32:34Z to 10:43:18Z (10 min 45 s wall).
+Machine: x86-64 Linux (WSL2 6.18.33.2), 16 hardware threads.
+CPU time: 6431 s user (about 1.8 core-hours).
+Toolchain: Python 3.12.3, g++ 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.2),
+Ubuntu clang 18.1.3 (package clang-18, invoked as clang++).
+Source digests (checked by the drivers):
+  7f24de33a7cf012dcf6102b7abb4f8d8c294f7b43b37acfdb84cc502c0fb454e  verify/check.cpp
+  f2321ac94d2adc065c22fbfcc91c2befa415162f3d132680faa6d3cb96363ef9  step2/step2.cpp
+
+What ran:
+- sha256sum --check of all 2225 manifest entries: OK.
+- check.sh (tables, Lucas/Pratt certificates, log partitions, numerical
+  bounds): "All checks of the recorded data and numerical bounds passed."
+- Step one (d=1, 4 | n, n b^3 <= 2^114): clean GCC run, Clang run,
+  and paired run of a GCC -fsanitize=undefined build against a Clang build
+  printing each hit; blocks 1..1000 of the parameter a, 109 blocks.
+  "Total per run 137"; "137 hits, 46 distinct even powerful pairs,
+  75 non-base Lucas certificates verified"; "Both unmodified full runs cover
+  1 through 1000 and agree on all 109 blocks."
+- Step two (d=2, n odd, n b^3 <= 3*2^126): 2198 fresh jobs with Clang
+  -O3 -march=native, "success 43 15"; verify.py: "Verified 15 pairs from
+  43 raw hits." and "Verified domain coverage and output of 2198 job logs."
+- Direct enumerations through n b^3 <= 2^42 (11 and 5 distinct pairs).
+- Byte comparisons: new pairs-raw.txt, step2/hits.txt, all 2198 step-two
+  logs, record.cpp, direct-check.log and small.log equal the recorded files.
+Final line: "Both searches and the direct comparisons reproduced the
+recorded outputs." Exit status 0.
+
+Scope. This reruns OpenAI's own programs on a second machine and compiler
+build. It is not an independent implementation of the Section 16 lattice
+reduction, and it does not check Theorem 15.4 or the analytic proof chain.

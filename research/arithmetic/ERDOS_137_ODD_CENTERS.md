@@ -10,8 +10,10 @@ The height estimates below use the December 14 manuscript
 [OpenAI, *The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions*](sources/openai-powerful-progressions-2026-12-14.pdf)
 at [release d8a83e95](https://github.com/openai/math/commit/d8a83e95f2784780115951f4e26343f0de305676).
 They are conditional here. The theorem statements and their specializations
-were checked. The spectral estimates and the step-one and step-two searches
-were not independently verified. The [Lean guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)
+were checked. The spectral estimates were not independently verified.
+OpenAI's step-one and step-two search programs were rerun unmodified here
+and reproduced every recorded output ([replay record](erdos366/openai-replay.txt));
+no independent implementation of those searches exists here. The [Lean guide](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/385.md)
 does not cover the progression results. The lattice argument below is
 elementary and works with any supplied finite bounds.
 
@@ -211,8 +213,10 @@ and \(N-1=4\cdot357781\) has simple prime \(357781\).
 
 For a finite search under the height inputs one may use
 \(H=254\cdot10^{37}-1\) and the stated bound on \(s\). The full weight
-can further restrict the enumeration. A practical exhaustive implementation
-and a certified check of the lower neighbor for each survivor are outstanding.
+restricts the enumeration further, to \(Ns^3<5\cdot2^{129}\). The
+[odd nonsquare centers](ERDOS_366_EVEN_POWERS.md#odd-nonsquare-centers)
+section gives an exhaustive implementation at that height with a
+certified lower-neighbor witness for each survivor.
 The step-two tables test \(N+2\) and do not supply this list.
 
 The [square and cube-full center exclusion](ERDOS_366_EVEN_POWERS.md#the-square-successor-equivalence)

@@ -2497,10 +2497,19 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional cube-full-center exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional even-power exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional valuation restriction at width three in #137 and square successors in #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional odd nonsquare center exclusion in Erdős #366 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional exclusion of odd square centers without Theorem 1.2(ii) | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Conditional square-successor exclusion in Erdős #366 and width three in #137 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Heights of consecutive integers of orders three and five or six | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Primes of order three in consecutive 3-full integers | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Effective abc cutoffs for Erdős #366 and consecutive 3-full integers | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Conditional perfect-power center exclusion in Erdős #364 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional restriction on Pell traces in Erdős #365 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional exclusion of even Mersenne exponents in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional non-Wieferich primes of prescribed prime order | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
+| Maximum form of Alpöge's rational abc statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
+| Conditional abc cutoff for primitive 4-full triples in Erdős #939 from Alpöge's statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
+| Conditional abc center cutoff for Erdős #364 from Alpöge's statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
 
 **Computed obligations:** 221 unresolved; 87 resolved within their exact scope.
 

@@ -10,11 +10,11 @@ followed by the balanced low-influence voting consequence.
 
 | Correlations | Scope | Proof |
 | --- | --- | --- |
-| \(0<r\le373/400=.9325\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) |
+| \(0<r\le1867/2000=.9335\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) · [Refined widths RF1–RF4](THREE_CELL_REFINED_WIDTHS.md) |
 | \(1-2\cdot10^{-42}\le r<1\) | Same unrestricted scope and equality statement. | [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9325,1-2\cdot10^{-42})\).
+\((.9335,1-2\cdot10^{-42})\).
 [TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) exclude
 pairs of adjusted triple ties at distance at most \(6\cdot10^{10}e\)
 in \(B_{15.5}\) for \(0<e=\sqrt{2(1-r)}\le2\cdot10^{-21}\).
@@ -62,6 +62,8 @@ and through .935 for \(\sqrt E\le.00028\).
 [AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) allow the rounding
 charge to vary jointly with radius and width. They give a strict
 deficit at all positive energies through .9325.
+[RF1–RF4](THREE_CELL_REFINED_WIDTHS.md) refine the width knots and
+continue both statements through .9335.
 
 [One fixed moment through .95](THREE_CELL_FIXED_MOMENT_095.md)
 gives a necessary condition on the whole band from .9035 to .95.
@@ -101,7 +103,8 @@ The [shared Gram bound](THREE_CELL_GRAM_PRICES.md) closes the
 band through .92 and [RW2](THREE_CELL_RECIPROCAL_WIDTHS.md) continues
 through .928. [LR1](THREE_CELL_LOCAL_ROUNDING.md) gives the direct
 comparison through .93. [AR4](THREE_CELL_ADAPTIVE_ROUNDING.md)
-continues it through .9325. Beyond .9325, a
+continues it through .9325 and [RF2 and RF4](THREE_CELL_REFINED_WIDTHS.md)
+through .9335. Beyond .9335, a
 right-contact exclusion still requires optimality at the upper
 endpoint. [AC6 and the compact-band consequence](THREE_CELL_CONTACT_CORRELATION_ANCHORS.md)
 
@@ -820,9 +823,10 @@ partition. The integrated correction remains open.
 
 ## Three missing implications
 
-1. **Extend the comparison above .9325.** On \([.9325,.935]\) only
-   \(\sqrt E>.00028\) remains. Refine the width grid near the six
-   knots in AR2 (5) and check the new common pair prices.
+1. **Extend the comparison above .9335.** On \([.9335,.935]\) only
+   \(\sqrt E>.00028\) remains. [RF2 and RF4](THREE_CELL_REFINED_WIDTHS.md) use a
+   refined width grid through .9335. Search pair prices at the next rate
+   with [the recorded search](search_three_cell_gram_prices.py).
 2. **Control angular compatibility beyond the aligned comparison.**
    The aligned-arc upper has a positive witness at .9613.
    [WT2–WT3](THREE_CELL_WIDTH_TRACE.md) recover the sign under
@@ -884,4 +888,4 @@ partition. The integrated correction remains open.
    · [Relative slope current](THREE_CELL_NEAR_ONE_ROTATION_GAUGE.md)
 
 No conditional interval in this ledger fills the unrestricted gap
-above .9325 without its missing implication.
+above .9335 without its missing implication.
