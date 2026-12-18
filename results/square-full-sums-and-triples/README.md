@@ -1,6 +1,10 @@
 # Erdős Problem 943 and the Asymptotics of Square-Full Triples
 
-[Paper](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
+**Published preprint · 14 December 2026 · [Hexagon 2612.02061v1](https://hexagonmath.org/2612.02061v1)**
+
+[Published PDF](published/paper.pdf) · [Deposited files and checksums](published/) · [Palomar proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1)
+
+[Local PDF](paper.pdf) · [LaTeX source](main.tex) · [Metadata](metadata.json) · [Review record](verification.json)
 
 ## Draft and submission history
 
@@ -8,9 +12,11 @@
 |---|---|
 | 2026-12-13 10:01:03 | [First standalone draft committed](https://github.com/royvanrijn/jacobian-research/commit/43ddef08fa3a3c3b3784b1de0d875fd815898803). This draft assumed the truncated Vojta inequality on products of projective lines. |
 | 2026-12-13 22:44:50 | Palomar received the [Lean proof of the Erdős 943 upper bound](https://github.com/royvanrijn/jacobian-research/commit/6f4b70168ca5613fe06c02062d35f09acc12c220). The time comes from the submission receipt. |
-| 2026-12-14 15:20 | Hexagon received [the paper’s source archive](Erdos-943-source.zip) and assigned `hexagon:2612.02061`. Publication is pending. |
+| 2026-12-14 15:20 | Hexagon received [the paper’s source archive](Erdos-943-source.zip) and assigned `hexagon:2612.02061`. |
+| 2026-12-14 20:15:43 | Hexagon published [version 1](https://hexagonmath.org/2612.02061v1) under CC BY 4.0. |
+| 2026-12-18 06:21:04 | Palomar registered [the Lean proof of the Erdős 943 upper bound](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1). |
 
-The archive contains only `main.tex` under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) source archive contains only `main.tex`, identical to the repository source.
 The Lean supplements below are separate from the Hexagon submission.
 
 ## Counts and notation
@@ -113,12 +119,14 @@ and a pinned compatibility port of OpenAI's joint radical theorem.
 It includes its own proof of the divisor estimate. Apache-2.0 applies to
 the isolated source snapshot only.
 
-Use the contents of the extracted `erdos943-palomar` directory as the
-root of a standalone Git snapshot. Its Comparator path is `comparator.json`.
-The full research checkout exceeds Palomar's size limit. The author reported
-successful automated checks for the selected theorem in Palomar.
-The [verification record](verification.json)
-separates this report from local checks and independent human review.
+The [registry record](https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000012-v1.json) identifies
+the [exact source snapshot](https://github.com/royvanrijn/jacobian-research/tree/6f4b70168ca5613fe06c02062d35f09acc12c220) and
+[mechanical verification run](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49174353494).
+The registration covers the upper bound for sums. The triple asymptotics
+and joint law rely on the written proofs.
+
+To reproduce the check, use the extracted `erdos943-palomar` directory as
+the project root with `comparator.json` as the Comparator configuration.
 
 Rebuild the archive from this paper directory with `python3 palomar/export.py`.
 The script derives the solution from the canonical Lean development.
@@ -155,6 +163,6 @@ latexmk -pdf -jobname=paper -interaction=nonstopmode -halt-on-error main.tex
 The bibliography is included in the source. The build needs no other
 project files. Section 5.1 compares the published text of [3]. Section 4.3
 distinguishes the sharper box estimate in arXiv Lemma 3 from journal
-Lemma 4.1. Either suffices for the stated asymptotics. Review to date is internal. The normalization in Section 4.2,
+Lemma 4.1. Either suffices for the stated asymptotics. The normalization in Section 4.2,
 the inversion, Appendix A and the local factors still need independent
 specialist review.

@@ -145,17 +145,31 @@
     "sha256": "c3371d66c07d0aa711ce6466fb908e100aa1896092a12ecaf018529468e08f63",
     "git_tree": "8146d94f7fc666dcda6f862f1eee72239b73e428",
     "target": "Erdos943.erdos_943",
-    "status": "The author reported submission of commit 6f4b70168ca5613fe06c02062d35f09acc12c220 on 13 December 2026 and successful mechanical verification and automated review for the selected theorem. This report does not establish registration or independent human review.",
+    "status": "Registered",
     "license": "Apache-2.0 for the isolated source snapshot only.",
     "build": "Run python3 palomar/export.py from this paper directory. In the extracted project run lake exe cache get, lake build, lake env lean Audit.lean and lake comparator. The extracted replay rebuilt local modules using the pinned dependency build cache.",
     "inputs": "Lean 4.35.0-rc2 with matching Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55. The pinned Erdos208 package at 9b28466e157ed400f12ef1a4721d5a193a9690aa supplies only its OAI library. Of 646 upstream files, 642 match openai/math 0a7d702ba75db81ba09de7600adeefcd637588c1 byte for byte. The four documented compatibility changes were checked. SquareFull.tau_fifth supplies the divisor estimate locally.",
     "statement": "The challenge imports Mathlib only. Its deliberate placeholder is absent from the solution. The definitions and proposition were checked against bench-v1-lean4.27.0 and dafc97c41c5b3807281840878d096534769e7876, allowing the affirmative answer and the Set notation change. Both deletion controls in palomar/check.py passed.",
     "checks": "The solution uses only propext, Classical.choice and Quot.sound. Comparator and the Lean kernel accepted the theorem. On the full export produced with Palomar's target list, con-ron --jobs=2 --verified accepted 101928 declarations and NanoDa exited successfully. These local runs do not reproduce the hosted review or rendering.",
-    "preflight": "Local PalomarSubmission e54accd4d2753bddebc7a485cad6f6ca73ec6df5 checks covered all 13 Lean sources, Comparator configuration, toolchain, Mathlib and dependency pins, source preservation, licence identification and metadata. The metadata also passed formalization.yaml v0.4 at 99c678e569c7c4c0772db297c5ddd5e4c9b6322e."
+    "preflight": "Local PalomarSubmission e54accd4d2753bddebc7a485cad6f6ca73ec6df5 checks covered all 13 Lean sources, Comparator configuration, toolchain, Mathlib and dependency pins, source preservation, licence identification and metadata. The metadata also passed formalization.yaml v0.4 at 99c678e569c7c4c0772db297c5ddd5e4c9b6322e.",
+    "identifier": "PALOMAR-2026-12-18-000012",
+    "version": 1,
+    "registered_at": "2026-12-18T06:21:04Z",
+    "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1",
+    "record": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-18-000012-v1.json",
+    "commit": "6f4b70168ca5613fe06c02062d35f09acc12c220",
+    "verification_run": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49174353494",
+    "registration_scope": "The registered theorem covers the upper bound in Erdős problem 943. The challenge and solution hashes in the registry match the files at the recorded commit. Registration does not establish independent human review of the paper."
   },
   "hexagon_preview": {
     "date": "2026-12-14",
     "sha256": "5d82abda7b6da13c9a127106276d9623bd0333ae325134755328c2819b0e26df",
     "scope": "Private preview only. The uploaded main.tex matches the frozen source byte for byte. All 19 pages matched the local PDF in whitespace-normalized text. All 12,155 extracted words matched in order with bounding box shifts below 0.011 pt. The PDF bytes differ. Final compilation and moderation are separate."
+  },
+  "hexagon_publication": {
+    "record": "https://hexagonmath.org/2612.02061v1",
+    "checked_on": "2026-12-18",
+    "files": "published/deposited-files.json",
+    "scope": "The PDF, original upload ZIP and main.tex match Hexagon’s SHA-256 records. The public source ZIP contains the same main.tex as the original upload and the current repository. The public PDF adds the Hexagon identifier on page 1. After removing that identifier, whitespace-normalized text from pdftotext -layout matches the local build on all 19 pages."
   }
 }

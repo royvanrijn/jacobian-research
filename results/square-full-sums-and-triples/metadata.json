@@ -5,7 +5,7 @@
     "orcid": "0009-0000-2808-0645"
   },
   "summary": "Proves the subpower bound for sums and bounded differences of square-full numbers in Lean and derives asymptotics for square-full triples.",
-  "status": "submission-pending",
+  "status": "ready-for-review",
   "published": false,
   "catalogued_on": "2026-12-13",
   "source": "main.tex",
@@ -20,8 +20,7 @@
     "limits": "Lean verifies the pointwise theorem, large-cube tail and selected reductions for triples. The full triple asymptotics rely on the written conic analysis. Section 5.1 compares the published inversion on p. 209 of [3]. The numerical comparisons use partial sums and leave an uncontrolled integral tail for D. There is no independent specialist review, certified value of the full constants or nonvanishing assertion for D."
   },
   "next_steps": [
-    "Obtain independent specialist review, particularly of Section 4.2, equation (8), both choices of divisor and the three-dimensional reduction, the joint law and Appendices A and B.",
-    "After publication, verify the public Hexagon version and archive its exact files, metadata and checksums."
+    "Obtain independent specialist review, particularly of Section 4.2, equation (8), both choices of divisor and the three-dimensional reduction, the joint law and Appendices A and B."
   ],
   "lean_supplement": "erdos943-lean.zip",
   "source_bundle": "Erdos-943-source.zip",
@@ -31,9 +30,9 @@
   "submission": {
     "venue": "Hexagon",
     "reserved_identifier": "hexagon:2612.02061",
-    "status": "pending",
+    "status": "published",
     "received_at_utc": "2026-12-14T15:20Z",
-    "public_record_verified": false,
+    "public_record_verified": true,
     "license": "CC-BY-4.0",
     "primary_subject": "math.NT",
     "msc2020": [
@@ -53,6 +52,14 @@
       "OpenAI Codex",
       "Lean"
     ],
-    "provenance": "Roy van Rijn directed the research and checked the logic and exponents in parts of the argument. OpenAI’s ChatGPT and Codex assisted with the proofs, literature searches, drafting, review, computations and Lean formalization. Lean verifies the pointwise bound for sums and differences and the estimate for triples with a large cube factor. The conic estimates, the triple asymptotics and the joint limit law are proved in the paper and are outside the scope of the Lean formalization."
-  }
+    "provenance": "Roy van Rijn directed the research and checked the logic and exponents in parts of the argument. OpenAI’s ChatGPT and Codex assisted with the proofs, literature searches, drafting, review, computations and Lean formalization. Lean verifies the pointwise bound for sums and differences and the estimate for triples with a large cube factor. The conic estimates, the triple asymptotics and the joint limit law are proved in the paper and are outside the scope of the Lean formalization.",
+    "identifier": "hexagon:2612.02061v1",
+    "url": "https://hexagonmath.org/2612.02061v1",
+    "publication_date": "2026-12-14",
+    "verified_on": "2026-12-18"
+  },
+  "submitted": true,
+  "hexagon": "https://hexagonmath.org/2612.02061v1",
+  "published_edition": "published/",
+  "publication_record_checked": "2026-12-18"
 }

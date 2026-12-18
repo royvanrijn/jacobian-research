@@ -1,0 +1,35 @@
+{
+  "title": "Erdős Problem 943 and the Asymptotics of Square-Full Triples",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "Proves the subpower bound for sums and bounded differences of square-full numbers in Lean and derives asymptotics for square-full triples.",
+  "status": "published-preprint",
+  "publication_date": "2026-12-14",
+  "hexagon": "https://hexagonmath.org/2612.02061v1",
+  "license": "CC-BY-4.0",
+  "pdf": "paper.pdf",
+  "source": "source.zip",
+  "source_bundle": "source.zip",
+  "source_member_sha256": {
+    "main.tex": "b2961a10b09e63c5b8931e39a2e0fef3fd91b89de5daff77890f6ab8a93fafb1"
+  },
+  "verification": {
+    "scope": "The PDF, original upload ZIP and main.tex match Hexagon’s SHA-256 records. The public source ZIP contains the same main.tex as the original upload and the current repository. The public PDF adds the Hexagon identifier on page 1. After removing that identifier, whitespace-normalized text from pdftotext -layout matches the local build on all 19 pages.",
+    "limits": "Palomar registered the Lean proof of the Erdős 943 upper bound. The triple asymptotics and joint law rely on the written proofs. Independent specialist review remains open.",
+    "evidence": [
+      "../verification.json"
+    ]
+  },
+  "publication_record_checked": "2026-12-18",
+  "current_edition": "../",
+  "abstract": "We prove that the number of ordered pairs of positive square-full integers \\(a,b\\le X\\) with \\(a+b=N\\) or \\(a-b=N\\) is \\(O_\\eps(X^\\eps)\\), uniformly for \\(1\\le N\\le 2X\\). This gives the upper bound in Erd\\H{o}s problem~943. The proof uses OpenAI's joint radical theorem on products of marked lines. A Lean formalization verifies the pointwise bound and the resulting estimate for triples with a large cube factor. For \\(a+b=c\\le X\\), write each entry as \\(x^2y^3\\) with \\(y\\) squarefree. We obtain asymptotics with error \\(O_\\eps(X^{3/7+\\eps})\\) both for primitive entries and for primitive roots \\(x\\). The first count has the conic constant of Browning and Van Valckenborgh. Without a coprimality condition the count is \\((C/2)\\sqrt X\\log X+D\\sqrt X+O_\\eps(X^{7/16+\\eps})\\). The logarithm of the common divisor, divided by \\(\\log X\\), has a uniform limit on \\([0,1]\\).",
+  "abstract_format": "latex",
+  "resource_type": {
+    "title": "Preprint",
+    "type": "publication",
+    "subtype": "preprint"
+  },
+  "original_upload": "uploaded-source.zip"
+}
