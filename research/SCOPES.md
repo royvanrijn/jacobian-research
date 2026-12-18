@@ -61868,7 +61868,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 221 open; 86 proved / discharged.
+**Computed obligation progress:** 1 falsified; 224 open; 86 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -97316,6 +97316,134 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written deduction from an unproved Lean statement. The hypothesis is Alpöge's AbcInequalityRationals.lean, whose theorem is sorry. No formal check of the application.
 
+### ARITH-SLICE-TWO-NETS-1-4-3
+
+[Two algebras of Hilbert function (1,4,3) separated by the discriminant of their net of forms](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** Over a field k let A and B have basis 1,a,b,c,d,w1,w2,w3, m^3=0, and nonzero products of generators a^2=c^2=w2, ad=w3, bc=w1 for A and a^2=bd=w1, ab=cd=w2, ad=w3 for B. Both have dimension 8, embedding dimension 4, socle m^2 of dimension 3 and Hilbert function (1,4,3). For mu=x w1*+y w2*+z w3* the form mu(vw) on m/m^2 has determinant x^2 z^2 for A and y^4 for B. In the projective plane of mu the reduced locus of degenerate forms is the pair of lines xz=0 for A and the line y=0 for B, so A and B are not isomorphic over any field, algebraically closed fields included. Over F_q the nonzero mu of rank 4, 3, 2 number q(q-1)^2, 2(q-1)^2, 3(q-1) for A and q^2(q-1), q(q-1), q-1 for B. Over F_2 the slice profiles are 1,1,30,0,96,64,64,0,0 and 1,1,30,0,32,64,128,0,0.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by the two determinants. The Gram ranks, the profiles over F_2 and non-isomorphism over F_2 are also checked by enumeration. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review.
+
+### ARITH-HECKE-SLICE-TABLES-4481-11321
+
+[The decoded tables at levels 4481 and 11321 are the algebras A and B](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** The multiplication tables decoded from the Kilford–Wiese records at levels 4481 and 11321 (weight 2, characteristic 2, residue field F_2), and the tables of the non-Gorenstein blocks in the retained modular-symbols outputs at those levels, are isomorphic over F_2 to the algebras A and B of ARITH-SLICE-TWO-NETS-1-4-3. Among the 153 decoded tables the seven of Hilbert function (1,4,3) form three isomorphism classes: 4481 and 27673 of type A, 11321 of type B, and 2071, 4087, 4415, 25409 isomorphic to F_2[u1,u2,u3]/(u)^2 tensor F_2[t]/(t^2). The statement concerns the retained tables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Canonical form of the three-dimensional space of forms under GL_4(F_2), computed by the checker. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review. The tables themselves were produced in the originating session and that production was not repeated.
+
+### ARITH-HECKE-SLICE-FACTORS-4481-11321
+
+[Two mod 2 Hecke local factors with equal invariants and different slice profiles](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** Assuming that the Kilford–Wiese records at levels 4481 and 11321, read as in HECKE_SLICE_PROFILES.md, or the retained modular-symbols tables at those levels, present local factors of the weight 2 Hecke algebra mod 2: these two local factors have the same dimension 8, embedding dimension 4, nilpotency order 2, Gorenstein defect 2 and Hilbert function (1,4,3). The determinant of the net of forms on m/m^2 is x^2 z^2 at level 4481 and y^4 at level 11321, with reduced degenerate locus two projective lines and one line. So the factors are not isomorphic over any extension of F_2, the algebraic closure included, and their slice profiles are 1,1,30,0,96,64,64,0,0 and 1,1,30,0,32,64,128,0,0.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** Kilford–Wiese database records and the reading of their relation format (open).
+
+**Conditional assumptions:** Kilford–Wiese database records and the reading of their relation format.
+
+**Verification limits:** Consequence of the two preceding results under either hypothesis. The database and the modular-symbols computation are independent and give isomorphic tables at both levels, which the checker confirms. Neither computation was replayed here and no Magma comparison was made.
+
+### ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS
+
+[Slice ranks are lengths of Gorenstein quotients](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** Let A be a finite commutative local k-algebra with residue field k, n=dim A, e=dim m/m^2, t=dim soc A. For a nonzero functional lam the form lam(xy) has radical Ann(lam) and rank dim A/Ann(lam), the quotient is Gorenstein, and every Gorenstein quotient arises. If lam is nonzero on m and mu is its restriction to m^2, the rank is 2 + rank of mu(xy) on m, at most n-t+1. Over F_q the profile is: one functional of rank 0, q-1 of rank 1, q(q^e-1) of rank 2, and q^(e+1) of rank r+2 for each nonzero mu whose form has rank r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. The profile formula was compared with enumeration of all functionals on the 85 decoded tables of dimension at most 10. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review.
+
+### ARITH-SLICE-SQUARE-ZERO-CAP
+
+[Square-zero cap on slice ranks and elements forced into every tight ideal](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** With s=dim m/soc: a subspace U of m/soc of dimension u with all products zero gives rank G_mu <= 2(s-u) over every extension field. If the bound is attained over k, it is the largest rank over every extension, the square-zero subspaces of dimension u are the tight ones, and their preimages are ideals containing the socle and the kernel of every form of that rank. For k perfect of characteristic 2 and a square-zero ideal J inside every tight ideal, with X={x in m: x^2=0, xJ=0}: tight ideals over K correspond to subspaces of (X/J)_K of the complementary dimension d on which products vanish; every x in X with xX=0, and the radical of every slice of rank 2(dim X/J - d) on X/J, lies in every tight ideal over every extension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. No formal check.
+
+### ARITH-SLICE-FREE-RANK-TWO-SUBMODULES
+
+[Self-adjoint alternating forms vanish on half-length submodules of a free module of rank two](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** Let K be a field, R=K[tau]/(tau^k), V free of rank 2 over R, and B a K-bilinear form on V with B(tau x,y)=B(x,tau y) and B(tau^i x,x)=0 for all x and i>=0. Then B vanishes on every R-submodule of V of length k. Over F_q there are (q^(k+1)-1)/(q-1) such submodules.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof. No formal check.
+
+### ARITH-HECKE-SLICE-TOP-RANK-153
+
+[Largest slice rank of the 153 decoded mod 2 Hecke tables](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** For the 153 decoded Kilford–Wiese tables with residue field F_2, of dimension n and socle dimension 3: no slice is invertible and the type bound is n-2; 131 tables have a functional over F_2 of rank n-2; for the other 22 the largest slice rank over every extension field is n-2-delta with delta=2 for 17 tables, 4 for four and 6 at level 3471, attained over F_2 and capped by an explicit tight ideal. The 22 are all 13 tables of the squarefree-level file and 9 of the 140 of the prime-level file. Among the 142 tables of dimension at most 26, thirteen groups share dimension, embedding dimension and nilpotency order, and seven of them contain two tables of equal Hilbert function and different profiles. The statement concerns the retained tables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The cap and the reduction are written proofs; certificates, attaining functionals and 134 of the 142 profiles are recomputed by the checker. The last sentence on groups uses eight stored profiles in dimensions 24 and 26 that were not recomputed. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review.
+
+### ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES
+
+[Families of tight ideals of the 22 deficient mod 2 Hecke tables](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** For the 22 decoded tables below the type bound, let C be the intersection of the tight ideals over F_2, V={x in m: x^2=0, xC=0}/C and d=dim(tight ideal)-dim C. The forced-core rules reach C, dim V=2d, and over every extension K the tight ideals are the d-dimensional subspaces of V_K on which products vanish. Over F_2 there are 1 (levels 2071, 3471, 4087, 4415, 15641, 25409), 3 (1727, 2631, 2991, 3095, 4031, 4119, 32009), 7 (21737, 35401), 15 (1055), 31 (3639), 45 (37087), 55 (39023), 87 (3431), 115 (36191) and 183 (18097). Over F_q: one when d=0; q+1 at the seven levels with dim V=2; (q^(k+1)-1)/(q-1) at 21737, 1055, 3639 with k=2,3,4, where V is free of rank 2 over F_2[h]/(h^k) for some h in m and the tight ideals are the submodules of length k; q^2+q+1 at 35401, where they are the planes stable under a pencil operator of square zero and rank 2. At the other five levels V is not free of rank 2 over F_2[h]/(h^d) for any h in m. The statement concerns the retained tables.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Counts over F_2, the forced core, dimensions and module structure are recomputed by the checker with an enumeration independent of the originating scripts; the statements over extension fields follow by the written propositions. The values at q=4 agree with enumerations over F_4 recorded by the originating session. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review.
+
+### ARITH-SPLIT-ORDER-INTEGRAL-DEPTH
+
+[Integral depth of the multiplication tensor of a split order](arithmetic/HECKE_SLICE_PROFILES.md)
+
+**Exact scope:** Let O be a subring of finite index in Z^n. The least c>=1 such that c times the multiplication tensor of O is a sum of n tensors alpha x beta x z with alpha, beta in the dual of O and z in O is the exponent of Z^n/O. The orders a=b, c=d mod 2 and a=b=c mod 2 in Z^4 have equal index and discriminant and slice profiles 1,2,5,4,4 and 1,2,7,6,0 mod 2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof; the two profiles are checked by enumeration. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -100309,6 +100437,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Square successors are excluded conditionally on Family 385 Theorems 1.1 and 15.3. Jain's Theorem 1.1 reports no solution with n+1<=10^31. By ERDOS_366_FULL_NEIGHBORS.md every solution has n+1<=T_4(6*10^7), and a solution with n 6-full has n+1<2^65.
 - **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
 - **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? Under Family 385 Theorems 1.1 at step one and 15.3 there is no such N, by the even-center exclusion, the square-center exclusion and the odd search.
+- **GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY** (verification; open): Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction, (b) the tables of T/2T at levels 431, 503, 2089, 4481 and 11321 from modular symbols, (c) the eight stored profiles in dimensions 24 and 26, and (d) the counts 425 and 661 of tight ideals over F_4 at levels 37087 and 39023. For the pair at levels 4481 and 11321 the database and the modular-symbols tables are two independent supports that give isomorphic algebras, so a Magma run there is a cross-check on the database; neither support has been replayed here.
+- **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES** (mathematical; open): Describe over every extension of F_2 the tight ideals of the decoded tables at levels 37087, 39023, 3431, 36191 and 18097, which number 45, 55, 87, 115 and 183 over F_2. They are the subspaces of dimension d of V on which all products vanish, with dim V = 2d = 8, 8, 10, 10, 10, and the image of the algebra in End(V) has Hilbert function (1,1,1), (1,2,1), (1,2), (1,2), (1,2).
+- **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT** (mathematical; open): Do the non-Gorenstein local factors with residue field F_2 of weight 2 Hecke algebras mod 2 at squarefree composite level always have largest slice rank below the type bound? All 13 such database tables do, and 9 of the 140 at prime level do. No mechanism is recorded.
 
 Tracked obligations from the catalogue:
 
@@ -100460,6 +100591,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT — mathematical; open.** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md)
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL — mathematical; open.** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS — mathematical; open.** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](arithmetic/ERDOS_939_FIVE_FULL.md)
+- **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES — mathematical; open.** [What structure describes the tight ideals of the mod 2 Hecke tables at levels 37087, 39023, 3431, 36191 and 18097 over every extension field? Over F_2 they number 45, 55, 87, 115 and 183.](arithmetic/HECKE_SLICE_PROFILES.md)
+- **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT — mathematical; open.** [Does squarefree composite level force the largest slice rank of a non-Gorenstein mod 2 Hecke local factor below the type bound? All 13 database tables at such levels fall below it.](arithmetic/HECKE_SLICE_PROFILES.md)
 
 ## Formal verification
 

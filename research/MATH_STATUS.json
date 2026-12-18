@@ -139461,6 +139461,184 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "partial"
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "artifact_hash": "sha256:9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/check_slice_profiles.py"
+          ],
+          "id": "ARITH-SLICE-TWO-NETS-1-4-3",
+          "title": "Two algebras of Hilbert function (1,4,3) separated by the discriminant of their net of forms",
+          "scope": "Over a field k let A and B have basis 1,a,b,c,d,w1,w2,w3, m^3=0, and nonzero products of generators a^2=c^2=w2, ad=w3, bc=w1 for A and a^2=bd=w1, ab=cd=w2, ad=w3 for B. Both have dimension 8, embedding dimension 4, socle m^2 of dimension 3 and Hilbert function (1,4,3). For mu=x w1*+y w2*+z w3* the form mu(vw) on m/m^2 has determinant x^2 z^2 for A and y^4 for B. In the projective plane of mu the reduced locus of degenerate forms is the pair of lines xz=0 for A and the line y=0 for B, so A and B are not isomorphic over any field, algebraically closed fields included. Over F_q the nonzero mu of rank 4, 3, 2 number q(q-1)^2, 2(q-1)^2, 3(q-1) for A and q^2(q-1), q(q-1), q-1 for B. Over F_2 the slice profiles are 1,1,30,0,96,64,64,0,0 and 1,1,30,0,32,64,128,0,0.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written proof by the two determinants. The Gram ranks, the profiles over F_2 and non-isomorphism over F_2 are also checked by enumeration. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "artifact_hash": "sha256:9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_lattice.json",
+            "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_11321.json"
+          ],
+          "id": "ARITH-HECKE-SLICE-TABLES-4481-11321",
+          "title": "The decoded tables at levels 4481 and 11321 are the algebras A and B",
+          "scope": "The multiplication tables decoded from the Kilford–Wiese records at levels 4481 and 11321 (weight 2, characteristic 2, residue field F_2), and the tables of the non-Gorenstein blocks in the retained modular-symbols outputs at those levels, are isomorphic over F_2 to the algebras A and B of ARITH-SLICE-TWO-NETS-1-4-3. Among the 153 decoded tables the seven of Hilbert function (1,4,3) form three isomorphism classes: 4481 and 27673 of type A, 11321 of type B, and 2071, 4087, 4415, 25409 isomorphic to F_2[u1,u2,u3]/(u)^2 tensor F_2[t]/(t^2). The statement concerns the retained tables.",
+          "proof_type": "computational",
+          "verification_note": "Canonical form of the three-dimensional space of forms under GL_4(F_2), computed by the checker. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review. The tables themselves were produced in the originating session and that production was not repeated."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "arithmetic/hecke-slice-profiles/data/records.json",
+            "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_lattice.json",
+            "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_11321.json"
+          ],
+          "id": "ARITH-HECKE-SLICE-FACTORS-4481-11321",
+          "title": "Two mod 2 Hecke local factors with equal invariants and different slice profiles",
+          "scope": "Assuming that the Kilford–Wiese records at levels 4481 and 11321, read as in HECKE_SLICE_PROFILES.md, or the retained modular-symbols tables at those levels, present local factors of the weight 2 Hecke algebra mod 2: these two local factors have the same dimension 8, embedding dimension 4, nilpotency order 2, Gorenstein defect 2 and Hilbert function (1,4,3). The determinant of the net of forms on m/m^2 is x^2 z^2 at level 4481 and y^4 at level 11321, with reduced degenerate locus two projective lines and one line. So the factors are not isomorphic over any extension of F_2, the algebraic closure included, and their slice profiles are 1,1,30,0,96,64,64,0,0 and 1,1,30,0,32,64,128,0,0.",
+          "proof_type": "written",
+          "verification_note": "Consequence of the two preceding results under either hypothesis. The database and the modular-symbols computation are independent and give isomorphic tables at both levels, which the checker confirms. Neither computation was replayed here and no Magma comparison was made."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+          "title": "Slice ranks are lengths of Gorenstein quotients",
+          "scope": "Let A be a finite commutative local k-algebra with residue field k, n=dim A, e=dim m/m^2, t=dim soc A. For a nonzero functional lam the form lam(xy) has radical Ann(lam) and rank dim A/Ann(lam), the quotient is Gorenstein, and every Gorenstein quotient arises. If lam is nonzero on m and mu is its restriction to m^2, the rank is 2 + rank of mu(xy) on m, at most n-t+1. Over F_q the profile is: one functional of rank 0, q-1 of rank 1, q(q^e-1) of rank 2, and q^(e+1) of rank r+2 for each nonzero mu whose form has rank r.",
+          "proof_type": "written",
+          "verification_note": "Written proof. The profile formula was compared with enumeration of all functionals on the 85 decoded tables of dimension at most 10. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-SLICE-SQUARE-ZERO-CAP",
+          "title": "Square-zero cap on slice ranks and elements forced into every tight ideal",
+          "scope": "With s=dim m/soc: a subspace U of m/soc of dimension u with all products zero gives rank G_mu <= 2(s-u) over every extension field. If the bound is attained over k, it is the largest rank over every extension, the square-zero subspaces of dimension u are the tight ones, and their preimages are ideals containing the socle and the kernel of every form of that rank. For k perfect of characteristic 2 and a square-zero ideal J inside every tight ideal, with X={x in m: x^2=0, xJ=0}: tight ideals over K correspond to subspaces of (X/J)_K of the complementary dimension d on which products vanish; every x in X with xX=0, and the radical of every slice of rank 2(dim X/J - d) on X/J, lies in every tight ideal over every extension.",
+          "proof_type": "written",
+          "verification_note": "Written proof. No formal check."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES",
+          "title": "Self-adjoint alternating forms vanish on half-length submodules of a free module of rank two",
+          "scope": "Let K be a field, R=K[tau]/(tau^k), V free of rank 2 over R, and B a K-bilinear form on V with B(tau x,y)=B(x,tau y) and B(tau^i x,x)=0 for all x and i>=0. Then B vanishes on every R-submodule of V of length k. Over F_q there are (q^(k+1)-1)/(q-1) such submodules.",
+          "proof_type": "written",
+          "verification_note": "Written proof. No formal check."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "artifact_hash": "sha256:9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "arithmetic/hecke-slice-profiles/data/singular_factor_certificates.json",
+            "arithmetic/hecke-slice-profiles/data/profiles_gf2.json"
+          ],
+          "id": "ARITH-HECKE-SLICE-TOP-RANK-153",
+          "title": "Largest slice rank of the 153 decoded mod 2 Hecke tables",
+          "scope": "For the 153 decoded Kilford–Wiese tables with residue field F_2, of dimension n and socle dimension 3: no slice is invertible and the type bound is n-2; 131 tables have a functional over F_2 of rank n-2; for the other 22 the largest slice rank over every extension field is n-2-delta with delta=2 for 17 tables, 4 for four and 6 at level 3471, attained over F_2 and capped by an explicit tight ideal. The 22 are all 13 tables of the squarefree-level file and 9 of the 140 of the prime-level file. Among the 142 tables of dimension at most 26, thirteen groups share dimension, embedding dimension and nilpotency order, and seven of them contain two tables of equal Hilbert function and different profiles. The statement concerns the retained tables.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The cap and the reduction are written proofs; certificates, attaining functionals and 134 of the 142 profiles are recomputed by the checker. The last sentence on groups uses eight stored profiles in dimensions 24 and 26 that were not recomputed. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "artifact_hash": "sha256:9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "arithmetic/hecke-slice-profiles/data/singular_factor_certificates.json",
+            "arithmetic/hecke-slice-profiles/data/tight_ideals.json",
+            "arithmetic/hecke-slice-profiles/data/forced_core.json"
+          ],
+          "id": "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES",
+          "title": "Families of tight ideals of the 22 deficient mod 2 Hecke tables",
+          "scope": "For the 22 decoded tables below the type bound, let C be the intersection of the tight ideals over F_2, V={x in m: x^2=0, xC=0}/C and d=dim(tight ideal)-dim C. The forced-core rules reach C, dim V=2d, and over every extension K the tight ideals are the d-dimensional subspaces of V_K on which products vanish. Over F_2 there are 1 (levels 2071, 3471, 4087, 4415, 15641, 25409), 3 (1727, 2631, 2991, 3095, 4031, 4119, 32009), 7 (21737, 35401), 15 (1055), 31 (3639), 45 (37087), 55 (39023), 87 (3431), 115 (36191) and 183 (18097). Over F_q: one when d=0; q+1 at the seven levels with dim V=2; (q^(k+1)-1)/(q-1) at 21737, 1055, 3639 with k=2,3,4, where V is free of rank 2 over F_2[h]/(h^k) for some h in m and the tight ideals are the submodules of length k; q^2+q+1 at 35401, where they are the planes stable under a pencil operator of square zero and rank 2. At the other five levels V is not free of rank 2 over F_2[h]/(h^d) for any h in m. The statement concerns the retained tables.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Counts over F_2, the forced core, dimensions and module structure are recomputed by the checker with an enumeration independent of the originating scripts; the statements over extension fields follow by the written propositions. The values at q=4 agree with enumerations over F_4 recorded by the originating session. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "artifact_hash": "sha256:9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/check_slice_profiles.py"
+          ],
+          "id": "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH",
+          "title": "Integral depth of the multiplication tensor of a split order",
+          "scope": "Let O be a subring of finite index in Z^n. The least c>=1 such that c times the multiplication tensor of O is a sum of n tensors alpha x beta x z with alpha, beta in the dual of O and z in O is the exponent of Z^n/O. The orders a=b, c=d mod 2 and a=b=c mod 2 in Z^4 have equal index and discriminant and slice profiles 1,2,5,4,4 and 1,2,7,6,0 mod 2.",
+          "proof_type": "written",
+          "verification_note": "Written proof; the two profiles are checked by enumeration. check_slice_profiles.py ran here once on 18 December 2026 with Python 3.12.3 and printed ALL PASS. No independent replay, formal check or external review."
         }
       ],
       "open_questions": [
@@ -140351,6 +140529,18 @@
           "kind": "mathematical",
           "question": "Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.",
           "source": "arithmetic/ERDOS_939_FIVE_FULL.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES",
+          "kind": "mathematical",
+          "question": "What structure describes the tight ideals of the mod 2 Hecke tables at levels 37087, 39023, 3431, 36191 and 18097 over every extension field? Over F_2 they number 45, 55, 87, 115 and 183.",
+          "source": "arithmetic/HECKE_SLICE_PROFILES.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT",
+          "kind": "mathematical",
+          "question": "Does squarefree composite level force the largest slice rank of a non-Gorenstein mod 2 Hecke local factor below the type bound? All 13 database tables at such levels fall below it.",
+          "source": "arithmetic/HECKE_SLICE_PROFILES.md"
         }
       ],
       "scope_notes": [
@@ -140861,7 +141051,10 @@
         "GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS",
         "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL",
         "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
-        "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"
+        "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+        "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY",
+        "GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES",
+        "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -441793,6 +441986,271 @@
           }
         ],
         "evidence_type": "finite_exact_computation"
+      },
+      {
+        "id": "SRC-HECKE-SLICE-WRITTEN-PROOFS",
+        "title": "Written proofs on slice ranks, square-zero ideals and free modules of rank two",
+        "scope": "Written proofs for a finite commutative local algebra A with residue field k: rank of the slice lam(xy) equals dim A/Ann(lam), a Gorenstein quotient, and every Gorenstein quotient arises; rank B_lam = 2 + rank G_mu <= n-t+1 with the resulting profile over F_q; the cap 2(s-u) from a square-zero subspace of dimension u of m/soc, tight ideals and the two rules for elements lying in every tight ideal in characteristic 2; vanishing of tau-self-adjoint forms with B(tau^i x,x)=0 on submodules of length k of a free module of rank 2 over K[tau]/(tau^k), with their number over F_q; determinants x^2 z^2 and y^4 of the two nets of forms on the algebras A and B of Hilbert function (1,4,3); the exponent of Z^n/O as integral depth of the multiplication tensor of a split order.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Slices and Gorenstein quotients"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Square-zero ideals"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Two algebras with Hilbert function (1,4,3)"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Tensor rank does not isolate congruences"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-SLICE-TABLE-CHECKS",
+        "title": "Exact checks on the 153 decoded tables and the modular-symbols tables",
+        "scope": "check_slice_profiles.py, Python standard library, exact over F_2 on the retained tables: the 153 decoded tables are commutative associative local algebras with the stored dimension, embedding dimension, nilpotency order, Hilbert function and socle dimension 3; the reduction formula equals enumeration of all functionals on the 85 tables of dimension at most 10; 134 of the 142 stored profiles are recomputed; the 22 certificates hold and the other 131 tables attain the type bound; the seven tables of Hilbert function (1,4,3) fall into three isomorphism classes, with 4481 of type A, 11321 of type B and four of type C; the retained modular-symbols tables are faithful blocks that match the decoded tables at 431, 503, 2089, 4481 and 11321; the tight ideals over F_2 of the 22 deficient tables are recounted, the forced core equals their intersection, and the module structure of the quotient V is determined. Eight stored profiles in dimensions 24 and 26 are not recomputed without the option --full, which was not run.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "finite_exact_computation",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "sha256": "9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+            "locator": "main, sections 1 to 7"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "sha256": "39f42360498e67ba17e8c479dc3dbbe22eec02db3930ed0727c33266121a6ce0",
+            "locator": "153 multiplication tables"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/singular_factor_certificates.json",
+            "sha256": "5ed0e83cc6238e9bdd526e852f8ea2c5ade736bc935b56a9393f70403befb380",
+            "locator": "22 certificates"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/profiles_gf2.json",
+            "sha256": "6c092055e8a252a3233eb8714e2f357dcb0bc720c6af61705dade04968d7ddfa",
+            "locator": "142 profiles"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_lattice.json",
+            "sha256": "9a9a73e8af9ae162db72aff025b659186830fa535d760ef7b8dc27de2ef4930c",
+            "locator": "block of dimension 8"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_11321.json",
+            "sha256": "99641baa828b0deed99efab185a8ecff10907790b0649b265baa11d40ef2a413",
+            "locator": "block of dimension 8"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "What was run, and what is open"
+          }
+        ]
+      },
+      {
+        "id": "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS",
+        "title": "Kilford–Wiese records as local factors of mod 2 Hecke algebras",
+        "scope": "The Kilford–Wiese database lists 384 non-Gorenstein local factors of Hecke algebras over finite fields in weight equal to the characteristic, all of Gorenstein defect 2. With the relation format read as in HECKE_SLICE_PROFILES.md, decoded_gf2_lexdesc.json holds multiplication tables of the 153 factors of characteristic 2 with residue field F_2, in particular of local factors of the weight 2 Hecke algebra mod 2 at levels 4481 and 11321.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_hypothesis",
+        "assumptions": [
+          "Kilford–Wiese database records and the reading of their relation format"
+        ],
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/records.json",
+            "sha256": "8f6a5d03a9a22775e4dfaae57cd4a9263a19f1276e5e492e776ea7a7d081a931",
+            "locator": "384 parsed records"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/parse.py",
+            "sha256": "32a022cd4215459518c96f4d09322b0de419d49b04e3ba9024798d274b3c13e2",
+            "locator": "FIELDS and record parser"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/decode2.py",
+            "sha256": "3c5078dd3b62cb42f654cd7ded524641d897c75bff6df0278b36a065751c9d24",
+            "locator": "decoder in lexicographically descending monomial order"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+            "sha256": "39f42360498e67ba17e8c479dc3dbbe22eec02db3930ed0727c33266121a6ce0",
+            "locator": "153 decoded tables"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "The database of Kilford and Wiese"
+          }
+        ],
+        "audit_boundary": "The article's abstract, Definition 1.4 and its statement that all 384 examples have defect 2 were read, and the format was compared with HomogeneousBasis, AffineAlgebraTup and StoreData in the package source of 11 September 2006. The archive is not retained, the parser and decoder were not rerun here, the package's own reconstruction was not run, and the Magma computation behind the records was not audited. Modular-symbols tables from the originating session agree at five levels; those runs were not repeated here."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY",
+        "title": "Replay of the decoding and of the modular-symbols tables for mod 2 Hecke factors",
+        "scope": "Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction, (b) the tables of T/2T at levels 431, 503, 2089, 4481 and 11321 from modular symbols, (c) the eight stored profiles in dimensions 24 and 26, and (d) the counts 425 and 661 of tight ideals over F_4 at levels 37087 and 39023. For the pair at levels 4481 and 11321 the database and the modular-symbols tables are two independent supports that give isomorphic algebras, so a Magma run there is a cross-check on the database; neither support has been replayed here.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "verification_obligation",
+        "gap_kind": "verification",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "What was run, and what is open"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/decode2.py",
+            "sha256": "3c5078dd3b62cb42f654cd7ded524641d897c75bff6df0278b36a065751c9d24",
+            "locator": "decoder"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msroute.py",
+            "sha256": "f86bd3f9bc1fd2fa82c7520cf8bfaab6eb1c4a312638307840406d5d6351a9ea",
+            "locator": "lattice mode"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msB.py",
+            "sha256": "cc6ccccdd36571aaae53bf21d6ac571148ffc4c78f05ffe80ad64514784986bc",
+            "locator": "2-adic lattice and blocks"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "sha256": "9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+            "locator": "option --full"
+          }
+        ],
+        "next_action": "Run check_slice_profiles.py --full for (c). For (a), (b) and (d) the scripts in src need their absolute root replaced and the packages galois, numpy, sympy and cypari; the level 11321 run took about 40 minutes on two cores in the originating session. Replaying (b) at levels 4481 and 11321 is the step that would make the lead pair independent of both unreplayed inputs. A Magma run of the package would test the records and the reading of the format for all 153 tables."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES",
+        "title": "Tight ideals of the five unexplained mod 2 Hecke tables over extension fields",
+        "scope": "Describe over every extension of F_2 the tight ideals of the decoded tables at levels 37087, 39023, 3431, 36191 and 18097, which number 45, 55, 87, 115 and 183 over F_2. They are the subspaces of dimension d of V on which all products vanish, with dim V = 2d = 8, 8, 10, 10, 10, and the image of the algebra in End(V) has Hilbert function (1,1,1), (1,2,1), (1,2), (1,2), (1,2).",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Families of tight ideals"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "sha256": "9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+            "locator": "section 7"
+          }
+        ],
+        "next_action": "Find the structure on V that plays the role of the free module of rank two, starting from the space of alternating forms on V and the image of the algebra. Identify which Hecke operators act as h at levels 21737, 1055 and 3639."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT",
+        "title": "Slice-rank deficit at squarefree composite level",
+        "scope": "Do the non-Gorenstein local factors with residue field F_2 of weight 2 Hecke algebras mod 2 at squarefree composite level always have largest slice rank below the type bound? All 13 such database tables do, and 9 of the 140 at prime level do. No mechanism is recorded.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "The largest slice rank"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+            "sha256": "9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+            "locator": "section 4"
+          }
+        ],
+        "next_action": "Test whether the tight ideal comes from old forms: compare with the factors of the Hecke algebras at the prime divisors of the level, and decode the records with larger residue fields."
+      },
+      {
+        "id": "EXT-HECKE-SLICE-MODULAR-SYMBOLS-TABLES-4481-11321",
+        "title": "Modular-symbols tables as local factors of T/2T at levels 4481 and 11321",
+        "scope": "For N=4481 and N=11321 let T be the ring generated by all T_n on weight 2 cusp forms of level Gamma_0(N). The retained files ms_4481_lattice.json and msB_11321.json hold multiplication tables of local factors of T/2T, computed from PARI modular symbols as the lattice Tv of a cuspidal vector with T_n up to the Sturm bound, without the Kilford–Wiese database. In particular the block of dimension 8 in each file, of socle dimension 3, is a local factor of T/2T with residue field F_2.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "evidence_type": "external_hypothesis",
+        "assumptions": [
+          "Modular-symbols computation of T/2T at levels 4481 and 11321 in the originating session"
+        ],
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_lattice.json",
+            "sha256": "9a9a73e8af9ae162db72aff025b659186830fa535d760ef7b8dc27de2ef4930c",
+            "locator": "blocks of T/2T at level 4481"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_11321.json",
+            "sha256": "99641baa828b0deed99efab185a8ecff10907790b0649b265baa11d40ef2a413",
+            "locator": "blocks of T/2T at level 11321"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msroute.py",
+            "sha256": "f86bd3f9bc1fd2fa82c7520cf8bfaab6eb1c4a312638307840406d5d6351a9ea",
+            "locator": "lattice mode"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msA.py",
+            "sha256": "54409140de786ff7b8270a0048d4b9d74730cab984f0f1da509c203d430b4dff",
+            "locator": "first stage"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msworker.py",
+            "sha256": "36de2f0c37f3565f9e2d14957faa9238c8e62a6998f47b57b88b364efdcfef1e",
+            "locator": "worker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/src/msB.py",
+            "sha256": "cc6ccccdd36571aaae53bf21d6ac571148ffc4c78f05ffe80ad64514784986bc",
+            "locator": "second stage"
+          },
+          {
+            "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+            "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+            "locator": "Levels 4481 and 11321"
+          }
+        ],
+        "audit_boundary": "The computation was made in the originating session and was not repeated in this checkout; cypari is not installed here and the run at level 11321 took about 40 minutes on two cores. The scripts were read but not run. The checker confirms from the retained tables that every block carries an algebra of its own dimension and that the blocks of dimension 8 are isomorphic to the decoded database tables at the same levels. That the lattice Tv and the Sturm bound were handled correctly rests on the scripts."
       }
     ],
     "implications": [
@@ -690834,6 +691292,154 @@
           "sha256": "53d9a08275a9bb27722ac48e592f5e10b4ad4f426d11ed3d786efa96773c1a84",
           "locator": "Two instances"
         }
+      },
+      {
+        "id": "RULE-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+        "premises": [
+          "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+        ],
+        "conclusion": "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Slices and Gorenstein quotients"
+        }
+      },
+      {
+        "id": "RULE-SLICE-SQUARE-ZERO-CAP",
+        "premises": [
+          "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+        ],
+        "conclusion": "ARITH-SLICE-SQUARE-ZERO-CAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Square-zero ideals, first proposition"
+        }
+      },
+      {
+        "id": "RULE-SLICE-FREE-RANK-TWO-SUBMODULES",
+        "premises": [
+          "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+        ],
+        "conclusion": "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Square-zero ideals, second proposition"
+        }
+      },
+      {
+        "id": "RULE-SLICE-TWO-NETS-1-4-3",
+        "premises": [
+          "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+          "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+        ],
+        "conclusion": "ARITH-SLICE-TWO-NETS-1-4-3",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Two algebras with Hilbert function (1,4,3)"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SLICE-TABLES-4481-11321",
+        "premises": [
+          "ARITH-SLICE-TWO-NETS-1-4-3",
+          "SRC-HECKE-SLICE-TABLE-CHECKS"
+        ],
+        "conclusion": "ARITH-HECKE-SLICE-TABLES-4481-11321",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Levels 4481 and 11321"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SLICE-FACTORS-4481-11321",
+        "premises": [
+          "ARITH-HECKE-SLICE-TABLES-4481-11321",
+          "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
+        ],
+        "conclusion": "ARITH-HECKE-SLICE-FACTORS-4481-11321",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Levels 4481 and 11321, corollary, database support"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SLICE-TOP-RANK-153",
+        "premises": [
+          "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+          "ARITH-SLICE-SQUARE-ZERO-CAP",
+          "SRC-HECKE-SLICE-TABLE-CHECKS"
+        ],
+        "conclusion": "ARITH-HECKE-SLICE-TOP-RANK-153",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "The largest slice rank"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SLICE-TIGHT-IDEAL-FAMILIES",
+        "premises": [
+          "ARITH-SLICE-SQUARE-ZERO-CAP",
+          "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES",
+          "SRC-HECKE-SLICE-TABLE-CHECKS"
+        ],
+        "conclusion": "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Families of tight ideals"
+        }
+      },
+      {
+        "id": "RULE-SPLIT-ORDER-INTEGRAL-DEPTH",
+        "premises": [
+          "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+        ],
+        "conclusion": "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Tensor rank does not isolate congruences"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SLICE-FACTORS-4481-11321-MODULAR-SYMBOLS",
+        "premises": [
+          "ARITH-HECKE-SLICE-TABLES-4481-11321",
+          "EXT-HECKE-SLICE-MODULAR-SYMBOLS-TABLES-4481-11321"
+        ],
+        "conclusion": "ARITH-HECKE-SLICE-FACTORS-4481-11321",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "locator": "Levels 4481 and 11321, corollary, modular-symbols support"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -795579,6 +796185,173 @@
           "resource_type": "webpage",
           "title_status": "source_title",
           "verification_basis": "Problem catalogue used to identify the question and its numbering."
+        },
+        {
+          "id": "REF-ARITH-KILFORD-WIESE-NONGORENSTEIN",
+          "title": "On the failure of the Gorenstein property for Hecke algebras of prime weight",
+          "citation": "L. J. P. Kilford and Gabor Wiese, arXiv:math/0612317.",
+          "identifiers": {
+            "arxiv": "math/0612317"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/0612317"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "The database of Kilford and Wiese",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Abstract, Definition 1.4 of the Gorenstein defect and the statement that all 384 examples have defect 2. The algorithms and tables were not audited.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-WIESE-HECKEALGEBRA-PACKAGE",
+          "title": "HeckeAlgebra, a Magma package for Hecke algebras of mod p modular forms, with its database",
+          "citation": "Gabor Wiese, HeckeAlgebra Magma package and data; old/HeckeAlgebra.mg, version of 11 September 2006.",
+          "identifiers": {},
+          "urls": [
+            "https://math.uni.lu/wiese/programs/HeckeAlgebra/",
+            "https://math.uni.lu/wiese/programs/HeckeAlgebra/old/HeckeAlgebra.mg"
+          ],
+          "resource_type": "software",
+          "title_status": "descriptive",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "The database of Kilford and Wiese",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Functions HomogeneousBasis, AffineAlgebraTup, AffineAlgebra and StoreData of old/HeckeAlgebra.mg read online. The file was not retained or run, and the later package version and its manual were not read.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-CALEGARI-STEIN-HECKE-DISCRIMINANTS",
+          "title": "Conjectures about discriminants of Hecke algebras at prime level",
+          "citation": "Frank Calegari and William Stein, arXiv:math/0406243.",
+          "identifiers": {
+            "arxiv": "math/0406243"
+          },
+          "urls": [
+            "https://arxiv.org/abs/math/0406243"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "What was run, and what is open",
+              "role": "context",
+              "nodes": []
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-WAKE-WANG-ERICKSON-EISENSTEIN-RANK",
+          "title": "The rank of Mazur's Eisenstein ideal",
+          "citation": "Preston Wake and Carl Wang-Erickson, arXiv:1707.01894.",
+          "identifiers": {
+            "arxiv": "1707.01894"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1707.01894"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "What was run, and what is open",
+              "role": "context",
+              "nodes": []
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-CONTI-GRAF-DEEP-CONGRUENCES",
+          "title": "L-invariants and deep congruences between newforms",
+          "citation": "Andrea Conti and Peter Mathias Gräf, arXiv:2602.15211.",
+          "identifiers": {
+            "arxiv": "2602.15211"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2602.15211"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "What was run, and what is open",
+              "role": "context",
+              "nodes": []
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-AGASHE-HECKE-NORMALIZATION-INDEX",
+          "title": "The index of a certain quotient of the Hecke algebra in its normalization",
+          "citation": "Amod Agashe, arXiv:2602.02954.",
+          "identifiers": {
+            "arxiv": "2602.02954"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2602.02954"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "What was run, and what is open",
+              "role": "context",
+              "nodes": []
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Listing page only. Read for orientation in the originating session; no statement is used.",
+          "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-ALDER-STRASSEN-ALGEBRA-RANK",
+          "title": "On the algorithmic complexity of associative algebras",
+          "citation": "A. Alder and V. Strassen, Theoretical Computer Science 15 (1981), 201–211.",
+          "identifiers": {},
+          "urls": [],
+          "resource_type": "paper",
+          "title_status": "citation_label",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "Tensor rank does not isolate congruences",
+              "role": "context",
+              "nodes": []
+            }
+          ],
+          "verification": "citation_only",
+          "verification_basis": "Cited from memory for the lower bound 2 dim A minus the number of maximal ideals; not read.",
+          "local_sources": []
         }
       ],
       "internal_citations": [
@@ -1106985,6 +1107758,752 @@
             "GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN"
           ],
           "explanation": "Enumeration of 6-full integers and of 3-full integers without a prime p>=5 of order three below 2^65, with exact neighbor tests and controls. Written and not yet run; it supports no claim.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+          "sha256": "16309576fa35500ecae6d19ceaebfd4af7bf409a24ab3e4063d743713ede1a2f",
+          "role": "proof",
+          "claims": [
+            "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
+            "ARITH-SLICE-SQUARE-ZERO-CAP",
+            "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES",
+            "ARITH-SLICE-TWO-NETS-1-4-3",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321",
+            "ARITH-HECKE-SLICE-FACTORS-4481-11321",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES",
+            "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH",
+            "SRC-HECKE-SLICE-WRITTEN-PROOFS"
+          ],
+          "dependencies": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS",
+            "EXT-HECKE-SLICE-MODULAR-SYMBOLS-TABLES-4481-11321"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY",
+            "GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES",
+            "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
+          ],
+          "explanation": "Two algebras of Hilbert function (1,4,3) that are not isomorphic over any field, realised by the database tables and by the modular-symbols tables at levels 4481 and 11321; then slice ranks as lengths of Gorenstein quotients, the reduction to forms on the maximal ideal, square-zero caps and tight ideals, the largest slice rank of the 153 decoded tables, the families of tight ideals, the reading of the Kilford–Wiese record format, and what was and was not replayed.",
+          "statements": [
+            {
+              "locator": "Theorem (Two nets of forms).",
+              "kind": "theorem",
+              "line": 59,
+              "title": "Theorem (Two nets of forms).",
+              "nodes": [
+                "ARITH-SLICE-TWO-NETS-1-4-3"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Tables at levels 4481 and 11321).",
+              "kind": "theorem",
+              "line": 118,
+              "title": "Theorem (Tables at levels 4481 and 11321).",
+              "nodes": [
+                "ARITH-HECKE-SLICE-TABLES-4481-11321"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Hecke factors at levels 4481 and 11321).",
+              "kind": "corollary",
+              "line": 129,
+              "title": "Corollary (Hecke factors at levels 4481 and 11321).",
+              "nodes": [
+                "ARITH-HECKE-SLICE-FACTORS-4481-11321"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Slice rank and Gorenstein quotients).",
+              "kind": "proposition",
+              "line": 224,
+              "title": "Proposition (Slice rank and Gorenstein quotients).",
+              "nodes": [
+                "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Reduction to the square of the maximal ideal).",
+              "kind": "theorem",
+              "line": 253,
+              "title": "Theorem (Reduction to the square of the maximal ideal).",
+              "nodes": [
+                "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Square-zero cap and forced elements).",
+              "kind": "proposition",
+              "line": 287,
+              "title": "Proposition (Square-zero cap and forced elements).",
+              "nodes": [
+                "ARITH-SLICE-SQUARE-ZERO-CAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Free modules of rank two).",
+              "kind": "proposition",
+              "line": 337,
+              "title": "Proposition (Free modules of rank two).",
+              "nodes": [
+                "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Top slice rank of the 153 tables).",
+              "kind": "theorem",
+              "line": 359,
+              "title": "Theorem (Top slice rank of the 153 tables).",
+              "nodes": [
+                "ARITH-HECKE-SLICE-TOP-RANK-153"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Families of tight ideals).",
+              "kind": "theorem",
+              "line": 397,
+              "title": "Theorem (Families of tight ideals).",
+              "nodes": [
+                "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Integral depth of a split order).",
+              "kind": "proposition",
+              "line": 474,
+              "title": "Proposition (Integral depth of a split order).",
+              "nodes": [
+                "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
+          "sha256": "9f7e7ac11e9e2f07603b8a31ee6fa449653026de9a0eb3aa09dbdd59710d6255",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-SLICE-TWO-NETS-1-4-3",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES",
+            "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Standard-library checker: structure of the 153 tables, profiles by the reduction formula, certificates, isomorphism classes of the tables of Hilbert function (1,4,3), comparison with the modular-symbols tables, and an independent recount of the tight ideals with their forced core and module structure.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/decoded_gf2_lexdesc.json",
+          "sha256": "39f42360498e67ba17e8c479dc3dbbe22eec02db3930ed0727c33266121a6ce0",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
+          ],
+          "dependencies": [
+            "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Multiplication tables of the 153 records of characteristic 2 with residue field F_2, as bit masks, with the stored invariants. Produced by src/decode2.py in the originating session.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/records.json",
+          "sha256": "8f6a5d03a9a22775e4dfaae57cd4a9263a19f1276e5e492e776ea7a7d081a931",
+          "role": "imported-source",
+          "claims": [
+            "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Parsed copy of the 384 Kilford–Wiese database records, made by src/parse.py in the originating session. The archive itself is not retained.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/singular_factor_certificates.json",
+          "sha256": "5ed0e83cc6238e9bdd526e852f8ea2c5ade736bc935b56a9393f70403befb380",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "For each of the 22 deficient tables: the table, a square-zero ideal and a functional whose slice rank equals the cap from that ideal.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/profiles_gf2.json",
+          "sha256": "6c092055e8a252a3233eb8714e2f357dcb0bc720c6af61705dade04968d7ddfa",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Slice profiles of the 142 tables of dimension at most 26. The checker recomputes 134; eight in dimensions 24 and 26 need the option --full.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/generic_rank.json",
+          "sha256": "c198ac45c66e514d3162c51ff688a520eaec828ec67eecdf150dee911e7b8bba",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Generic rank and size of the Gram matrix on m/soc for the 153 tables; the checker confirms each equals the largest slice rank minus 2.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/tight_ideals.json",
+          "sha256": "83c32b09daadcdb6c8e9d15551350ce5110e104477151830f048d5ab77f18107",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Numbers of tight ideals over F_2 of the 22 deficient tables from src/pencil2.py; recounted by the checker.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/forced_core.json",
+          "sha256": "7339078de9257854d60d9822a6dc3f6df13660e8554fe339e448792de5a5a3ab",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Dimensions of the forced core and of the common intersection of the tight ideals from src/forced.py; recomputed by the checker.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/canonical_U.json",
+          "sha256": "7846386caf7b31b93b8c162cd25914ffe29f362e22a43fb9e2b4f4db08420a4e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Output of src/canonical.py for the 22 deficient tables, the input from which src/certs.py built the certificates. Not read by the checker; it supports no claim by itself.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/level_431.json",
+          "sha256": "be9836f4c1c294fb653210d5e60c7d4533f7bb7d4a76152a9e464dcb87063f39",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 431 from the first modular-symbols route, with tables. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/level_503.json",
+          "sha256": "a8deafa942e0d3d9f328b28bf998e17f08b724d88e3336f57546664bbe97b42a",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Invariants and profile of the non-Gorenstein block of T/2T at level 503, without a table. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_431_lattice.json",
+          "sha256": "e1f4699af1437be6fa3a3ce638a06ae7257a816571c29ee1c47d28780ef3405a",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 431 from the lattice route. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_503_lattice.json",
+          "sha256": "6a771f9a50365bc4c038a403a228227277d9cd777c9aae500efa4e91c2b673d1",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 503 from the lattice route. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_2089_lattice.json",
+          "sha256": "8d385920a183105ad9f9fec6844687fb369ba8c1444149c5c3a2125e270a27d4",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 2089 from the lattice route. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_2089.json",
+          "sha256": "47f43f9a6af9cb25412c1f024efcd24623ed8ef549f2591d3f09f790c2633c8e",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 2089 from the two-stage 2-adic route. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_lattice.json",
+          "sha256": "9a9a73e8af9ae162db72aff025b659186830fa535d760ef7b8dc27de2ef4930c",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321",
+            "EXT-HECKE-SLICE-MODULAR-SYMBOLS-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 4481 from the lattice route, including the block of dimension 8. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/ms_4481_symbols.json",
+          "sha256": "26df86b4e52d4d7fac65734c4562c4b9724189bd615985a4729c108845c46f90",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "The action on integral +1 cuspidal symbols mod 2 at level 4481: a block of dimension 8 carrying an algebra of dimension 5. Kept as the record of a shortcut that is not faithful. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/modular_symbols/msB_11321.json",
+          "sha256": "99641baa828b0deed99efab185a8ecff10907790b0649b265baa11d40ef2a413",
+          "role": "evidence",
+          "claims": [
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "ARITH-HECKE-SLICE-TABLES-4481-11321",
+            "EXT-HECKE-SLICE-MODULAR-SYMBOLS-TABLES-4481-11321"
+          ],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Blocks of T/2T at level 11321 from the two-stage 2-adic route, including the block of dimension 8. Computed with PARI modular symbols in the originating session; not recomputed here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/parse.py",
+          "sha256": "32a022cd4215459518c96f4d09322b0de419d49b04e3ba9024798d274b3c13e2",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Parses the Kilford–Wiese Magma archive into records.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/decode2.py",
+          "sha256": "3c5078dd3b62cb42f654cd7ded524641d897c75bff6df0278b36a065751c9d24",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Decodes the records of characteristic 2 with residue field F_2 into multiplication tables in the lexicographically descending monomial order and compares the stored invariants. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/prof.c",
+          "sha256": "a0b5b2ac543da1ebd5289b13d8598783d9084d961ba27a206a3814402b724d45",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Slice profile of a table by enumeration of all functionals in Gray-code order. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/runall.py",
+          "sha256": "4ca4fc2a632a200b5268353b4dbb863a6d234a7a85deacc2bb9225ab19ebfef7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Runs prof on every decoded table up to a dimension bound and writes profiles_gf2.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/prof2.c",
+          "sha256": "8627e984d37d257e7d96dec295123f693f99bb63b5768d06de06167a44966654",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Rank distribution over all F_2-combinations of a list of matrices. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/reduce.py",
+          "sha256": "0678233c41911ca174fd7970a86a099a51a9eca6f1bef30c5807497796898e27",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Library: the forms on m/soc in coordinates of m^2, the profile from their rank distribution by the reduction theorem, and a sampled maximal rank over extension fields. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/generic.py",
+          "sha256": "1965be4da39fd3bdc35bfc3fab3a5a86d66d17fc7bf1f43ec7081e0d13e912cc",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Generic rank of the Gram matrix on m/soc at random points over F_65536 and the largest rank over F_2; writes generic_rank.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/isotropic.py",
+          "sha256": "68e628e53fe3e6351ba4e723fc83af22673f1ef4ca5108c2f195c52ee7392f21",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Randomised search for large square-zero subspaces of the deficient tables; gives a lower bound on their dimension. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/canonical.py",
+          "sha256": "c2065505818721d8db5a2a62382d55d91f94874bce88bd62fe03aec6770d53bb",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Span of the kernels of sampled forms of generic rank for each deficient table; writes canonical_U.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/certs.py",
+          "sha256": "588689e8be8d88e139d4dd56a57f2a77d7e2aea3564bfc52af775b36a9e2cff0",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Builds the two-sided certificates: a square-zero ideal and a functional attaining the cap, for each deficient table. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/uniq.py",
+          "sha256": "d0c307a86739effa341408e5f7a1c33a6fa7c301359205acd38193b8050a38a7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Randomised search for several square-zero subspaces of the tight dimension where the kernel span falls short. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/ideals.py",
+          "sha256": "7a79a01849fb21ec0d810c952defd947461aa55ab533494a030b8a2666a5fac9",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Tests whether an annihilator of a power of the maximal ideal is a square-zero ideal of the tight dimension. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/pencil.py",
+          "sha256": "03fc04fb8bd1d1954baedc02a1aa49bb121488569e2ca9f95b2b39c049be74aa",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "First version of the core by sampled kernels and radical closure with a capped count of tight ideals; its helpers are reused by later scripts. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/pencil2.py",
+          "sha256": "522314f028969314709b7d345305f145977befff43e977d570aef1fa57087f0e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Core by sampled kernels and radical closure, then a count of the square-zero subspaces of the tight dimension over F_2 with a node cap; writes tight_ideals.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/forced.py",
+          "sha256": "cb32af4a77087c47bc04ea090b1b7c2a00b54185329cab898d20441de5ca7168",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Iterates the two forced-element rules from the socle and compares the result with the common intersection of the tight ideals; writes forced_core.json. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/iso4.c",
+          "sha256": "4a18cbb9ec2e7e8c4b156cab54aaa804bdbfeb1a0317cb75332f358f2453768b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Counts the totally isotropic subspaces of a given dimension over F_2 or F_4 for a vector-valued alternating form, one reduced basis per subspace. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/l21737.py",
+          "sha256": "ec365fc4591f02a8c0ce9807da82784b86cf2c58e1a8df9eeca5da6d2306423f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Quotient analysis at level 21737: tight ideals over F_2, their common intersection, counts in the quotient over F_2 and F_4 and pairwise intersections. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/lfam.py",
+          "sha256": "b919ca2f6804ab403b405c55f17b4ed0a6512822e7e6aadad3caa1d5a786b5be",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "The same quotient analysis for a level given as argument, with the dimension of the space of alternating forms. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/module.py",
+          "sha256": "dbbee21f80ce179dabdb3e5ab82443b4be1f547bc942bb3044d1f866b2cc3c18",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Image of the algebra in the endomorphisms of the quotient V, its Hilbert function, and a count of the submodules of the tight dimension. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/opcheck.py",
+          "sha256": "d94966c220f5b701d015b840ccafa9aab37c0a545f906fd8422e2b3b23ef39e0",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Tests whether one multiplication operator makes V free of rank 2 and whether the forms B(H^i x, y) span the space of alternating forms. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/pencilop.py",
+          "sha256": "f08335f2edaae4af069ec04d6ec29ba6766fb29bba59c236caef01d707d0db75",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "For a pencil of alternating forms on a quotient of dimension 4: member ranks, the operator relating two members, and comparison of the common isotropic planes with the tight ideals. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/dim8.py",
+          "sha256": "72dd2948e8362fd07802aab1470ab6a5432bd772f87f14ac1f484be86f6db86b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "The seven tables of Hilbert function (1,4,3): ranks of the seven forms, elements of square zero, tensor-product witnesses and a search for sparse presentations at 4481 and 11321. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/iso8.py",
+          "sha256": "4d5803a273e6391b28b5ce79603755da7902d4001228a8d6db9d5c6715c99f9f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Isomorphism classes of those seven tables by a canonical form under GL_4(F_2). Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/f4check.py",
+          "sha256": "bf1042ae88f779049c0af12731d53346cdda3df3982352a162d29f739a8c5b22",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Slice profiles over F_2 and F_4 by enumeration for four of those tables and for the tensor-product algebra. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/hecke2.py",
+          "sha256": "7270de2185d3fad677db704fcb2100905193c5fbf17b6238fb0f0c2d5fdad092",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Modular-forms route to T/2T and the shared code that splits a commutative algebra into blocks and builds multiplication tables. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/msroute.py",
+          "sha256": "f86bd3f9bc1fd2fa82c7520cf8bfaab6eb1c4a312638307840406d5d6351a9ea",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "T/2T from the lattice generated by a cuspidal vector under Hecke operators on PARI modular symbols, for levels up to about 4500; its symbols mode is the action that is not faithful. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/msA.py",
+          "sha256": "54409140de786ff7b8270a0048d4b9d74730cab984f0f1da509c203d430b4dff",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "First stage of the 2-adic lattice route for level 11321: Hecke images of a base vector, distributed over workers. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/msworker.py",
+          "sha256": "36de2f0c37f3565f9e2d14957faa9238c8e62a6998f47b57b88b364efdcfef1e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Worker of the first stage: Hecke matrices on PARI modular symbols of weight 2 and sign +1 for the primes of one job, applied to the base vectors. Kept byte for byte from the originating session, which used one absolute root; not run here.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/src/msB.py",
+          "sha256": "cc6ccccdd36571aaae53bf21d6ac571148ffc4c78f05ffe80ad64514784986bc",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY"
+          ],
+          "explanation": "Second stage of the 2-adic lattice route: lattice modulo a power of 2, the algebra T/2T, its blocks and their tables. Kept byte for byte from the originating session, which used one absolute root; not run here.",
           "statements": []
         }
       ]

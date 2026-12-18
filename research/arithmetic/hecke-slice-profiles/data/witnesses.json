@@ -1,0 +1,151 @@
+{
+ "presentations": [
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 2071,
+   "presentation": "C",
+   "generators": [
+    2,
+    4,
+    8,
+    16
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 4087,
+   "presentation": "C",
+   "generators": [
+    2,
+    4,
+    24,
+    8
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 4415,
+   "presentation": "C",
+   "generators": [
+    2,
+    8,
+    16,
+    4
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 4481,
+   "presentation": "A",
+   "generators": [
+    10,
+    14,
+    16,
+    28
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 11321,
+   "presentation": "B",
+   "generators": [
+    4,
+    12,
+    14,
+    16
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 25409,
+   "presentation": "C",
+   "generators": [
+    2,
+    8,
+    20,
+    4
+   ]
+  },
+  {
+   "source": "decoded",
+   "file": "decoded_gf2_lexdesc.json",
+   "level": 27673,
+   "presentation": "A",
+   "generators": [
+    6,
+    24,
+    12,
+    8
+   ]
+  },
+  {
+   "source": "originating",
+   "file": "ms_4481_lattice.json",
+   "level": 4481,
+   "presentation": "A",
+   "generators": [
+    2,
+    48,
+    16,
+    38
+   ]
+  },
+  {
+   "source": "originating",
+   "file": "msB_11321.json",
+   "level": 11321,
+   "presentation": "B",
+   "generators": [
+    18,
+    80,
+    88,
+    16
+   ]
+  },
+  {
+   "source": "replay",
+   "file": "ms_replay_4481.json",
+   "level": 4481,
+   "presentation": "A",
+   "generators": [
+    2,
+    48,
+    16,
+    38
+   ]
+  },
+  {
+   "source": "replay",
+   "file": "ms_replay_11321.json",
+   "level": 11321,
+   "presentation": "B",
+   "generators": [
+    18,
+    80,
+    88,
+    16
+   ]
+  }
+ ],
+ "tight_family_models": {
+  "37087": {
+   "functional0": 65632,
+   "functional1": 96,
+   "functional_idempotent": 32864
+  },
+  "39023": {
+   "a": 2,
+   "b": 4,
+   "e": 18768,
+   "f": 65536,
+   "g": 8192,
+   "functional": 69632
+  }
+ }
+}

@@ -2510,8 +2510,17 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Maximum form of Alpöge's rational abc statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
 | Conditional abc cutoff for primitive 4-full triples in Erdős #939 from Alpöge's statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
 | Conditional abc center cutoff for Erdős #364 from Alpöge's statement | Internal result | conditional | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
+| Two algebras of Hilbert function (1,4,3) separated by the discriminant of their net of forms | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| The decoded tables at levels 4481 and 11321 are the algebras A and B | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Two mod 2 Hecke local factors with equal invariants and different slice profiles | Internal result | conditional | [Source](HECKE_SLICE_PROFILES.md) |
+| Slice ranks are lengths of Gorenstein quotients | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Square-zero cap on slice ranks and elements forced into every tight ideal | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Self-adjoint alternating forms vanish on half-length submodules of a free module of rank two | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Largest slice rank of the 153 decoded mod 2 Hecke tables | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Families of tight ideals of the 22 deficient mod 2 Hecke tables | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
-**Computed obligations:** 221 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 224 unresolved; 87 resolved within their exact scope.
 
 
 Scope limits:
@@ -2865,5 +2874,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) — GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT
 - **mathematical / open:** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](SQUAREFULL_TWO_FACTOR_TAIL.md) — GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL
 - **mathematical / open:** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](ERDOS_939_FIVE_FULL.md) — GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS
+- **mathematical / open:** [What structure describes the tight ideals of the mod 2 Hecke tables at levels 37087, 39023, 3431, 36191 and 18097 over every extension field? Over F_2 they number 45, 55, 87, 115 and 183.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES
+- **mathematical / open:** [Does squarefree composite level force the largest slice rank of a non-Gorenstein mod 2 Hecke local factor below the type bound? All 13 database tables at such levels fall below it.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
