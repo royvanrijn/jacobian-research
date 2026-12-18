@@ -5,10 +5,12 @@
     check_arithmetic_fingerprints.py --write    rewrite data/arithmetic_fingerprint.json
 
 Inputs, all under data/: decoded_gf2_lexdesc.json and singular_factor_certificates.json (the 153 database tables
-and the 22 deficiency certificates), class_field_fingerprint.json (PARI output, see fingerprint/), the replayed
-blocks named/named_<N>.json with named operators T_2, T_p (p <= 37) and U_l (see replay/), and
-fresh_level_predictions.json.  Python 3.10 or later; no other dependency.  The checks are finite computations on
-these files.  They do not prove the statements for other levels.
+and the 22 deficiency certificates), class_field_fingerprint.json and block_fields.json (PARI output, see
+fingerprint/), the replayed blocks named/named_<N>.json with named operators T_2, T_p (p <= 37) and U_l (see
+replay/), and the prediction files fresh_level_predictions.json and even_part_predictions.json.  Python 3.10 or
+later; no other dependency.  The checks are finite computations on these files.  They do not prove the statements
+for other levels.  A level of even_part_predictions.json that has been computed is compared with its prediction and
+reported; a refuted prediction is not a failure of the checker.
 """
 import collections
 import itertools
@@ -211,6 +213,45 @@ def constrained_derivation(basis, n, constraints):
         if particular[0] >> i & 1:
             D = add(D, basis[i])
     return D, len(ker) - 1
+
+
+def certify_grading(M, maps, generators, degrees):
+    """A grading of the whole algebra by (Z/2)^k, checked without using that the k given linear maps are derivations.
+
+    The part A_g is the common eigenspace of the maps for the eigenvalues given by the bits of g.  Checked: the parts
+    have dimensions adding up to n and together span the algebra, so that a basis of homogeneous elements exists;
+    1 lies in A_0; the product of every two elements of that basis lies in the part of the sum of their degrees;
+    and the given generators lie in the parts of the given degrees and generate the algebra."""
+    n = len(M)
+    parts = []
+    for g in range(1 << len(maps)):
+        cur = [1 << i for i in range(n)]
+        for i, D in enumerate(maps):
+            cur = echelon(kernel_of(cur, [combine(D, v) ^ (v if g >> i & 1 else 0) for v in cur]))
+        parts.append(cur)
+    basis = [(g, v) for g, part in enumerate(parts) for v in part]
+    spans = len(basis) == n and rank([v for _, v in basis]) == n
+    return {"dims": [len(part) for part in parts], "homogeneous_basis": spans, "one_in_degree_0": inside(parts[0], [1]),
+            "products_of_basis": spans and all(inside(parts[g ^ h], [mul(M, x, y)]) for g, x in basis for h, y in basis),
+            "generators_homogeneous": all(inside(parts[g], [x]) for x, g in zip(generators, degrees)),
+            "generators_generate": len(closure(M, generators)) == n}
+
+
+def legendre(d, p):
+    """(d/p) for an odd prime p and any integer d."""
+    if d % p == 0:
+        return 0
+    return 1 if pow(d % p, (p - 1) // 2, p) == 1 else -1
+
+
+def twist_derivation_exists(M, basis, ops, primes, character, skip=()):
+    """Is there a derivation D with D(T_p) = T_p if character(p) = -1 and 0 if character(p) = 1, for the named
+    primes p with character(p) != 0 outside skip?  For the algebra of dimension 1 the only derivation is 0."""
+    n = len(M)
+    constraints = [(ops[p], ops[p] if character(p) == -1 else 0) for p in primes if p not in skip and character(p)]
+    if n == 1:
+        return all(target == 0 for _, target in constraints)
+    return constrained_derivation(basis, n, constraints)[0] is not None
 
 
 def conductor(M, sub, y):
@@ -463,6 +504,16 @@ def analyse_block(N, ell, primes, block, deficit_known):
         twists.append(entry)
     out["twists"] = twists
     out["twists_additive"] = len(D) == len(chars) and all(add(D[a], D[b]) == D[a ^ b] for a in D for b in D if a != b)
+    # the grading on the whole block by the dual of the characters, with T_2 and the T_p, p prime to 2N, as generators
+    if len(D) == len(chars):
+        outside = [p for p in primes if N % p]
+        out["grading"] = certify_grading(M, [D[1 << i] for i in range(len(ell))], [ops[p] for p in outside],
+                                         [sum((kronecker(star(l), p) == -1) << i for i, l in enumerate(ell)) for p in outside])
+    # characters ramified at 2: discriminants -4 d*, 8 d*, -8 d* for d | N, with T_2 left free
+    ramified_at_2 = [two * d for two in (-4, 8, -8) for d in [1] + [d for _, d in chars]]
+    out["ramified_at_2"] = {"tested": len(ramified_at_2),
+                            "exist": sorted(d for d in ramified_at_2
+                                            if twist_derivation_exists(M, basis, ops, primes, lambda p, d=d: legendre(d, p), skip=(2,)))}
     # units of odd degree: characters chi_1..chi_r and units u_1..u_r, homogeneous for all of them, with an
     # invertible degree matrix.  A named operator is a unit exactly when its eigenvalue is 1.
     units = {p: ops[p] for p, ev in zip(primes, block["eigen"]) if ev}
@@ -575,6 +626,13 @@ def check_even_part_7223(blocks, tables):
            "over F_2 and second socle of dimension 5, and derivation spaces of dimensions 35 and 38, so they are not isomorphic")
 
 
+def two_part(cyc):
+    out = 1
+    for c in cyc:
+        out *= c & -c
+    return out
+
+
 def check_replayed(blocks, records):
     report(all(b["found"] for b in blocks), f"each of the {len(blocks)} replayed levels has exactly one block whose eigenvalues "
            "are the traces of the S_3 representation of the cubic field (T_2 and U_l with eigenvalue 1)")
@@ -592,11 +650,6 @@ def check_replayed(blocks, records):
            "T' has embedding dimension e - 1 and the conductor of T in T' has dimension n - 2w, at every replayed block")
     report(all(b["anemic"]["socle"] == 2 for b in db), f"T' has socle dimension 2 at the {len(db)} replayed database levels")
     print("     socle dimension of T' at the levels outside the database:", {b["level"]: b["anemic"]["socle"] for b in fresh})
-    def two_part(cyc):
-        out = 1
-        for c in cyc:
-            out *= c & -c
-        return out
     odd_cubic = [b for b in blocks if b["disc"] < 0 and two_part(b["class_group_cubic"]) == 1]
     report(all(b["weight_one_dimension"] == two_part(b["class_group_quadratic"]) for b in odd_cubic),
            f"w = dim T - dim T' is the order of the 2-Sylow subgroup of Cl(Q(sqrt D)) at the {len(odd_cubic)} replayed levels with D < 0 and Cl(K3) of odd order")
@@ -606,6 +659,14 @@ def check_replayed(blocks, records):
                and b["twists_additive"] for b in blocks),
            "twist gradings: for every chi_d, d | N, d > 1, there is exactly one derivation D with D(T_p) = [chi_d(p) = -1] T_p for all named "
            "primes p not dividing d (T_2 and U_l included); D^2 = D, and D for chi chi' is the sum, at every replayed block")
+    report(all("grading" in b and all(v is True for k, v in b["grading"].items() if k != "dims") and sum(b["grading"]["dims"]) == b["n"]
+               for b in blocks),
+           "the grading by the dual of the characters chi_d, d | N, is certified on the entire block without using the derivation "
+           "property: a basis of homogeneous elements, 1 in degree 0, all products of basis elements in the degree of the sum, and "
+           "homogeneous generators T_2 and T_p (p <= 37 prime to N) in the degrees (chi_l(p))_l")
+    report(all(b["ramified_at_2"]["exist"] == [] for b in blocks) and sum(b["ramified_at_2"]["tested"] for b in blocks) == 240,
+           "for none of the 240 characters of discriminant -4d*, 8d* or -8d*, d | N, does a replayed block have a derivation with "
+           "D(T_p) = [chi(p) = -1] T_p for the named odd primes p prime to d, T_2 left free")
     special = {b["level"]: [l for x in b["twists"] for l, v in x["ramified_level_operators"].items() if v is not None and len(prime_factors(abs(x["disc"]))) == 1]
                for b in blocks}
     print("     levels where U_l is homogeneous for the character ramified only at l:", {N: v for N, v in special.items() if v})
@@ -687,16 +748,134 @@ def check_predictions(fresh, by_level):
     return outcomes
 
 
+def stored_block_twists():
+    """Every block of every stored level against the cubic fields of data/block_fields.json.
+
+    A block whose T_p, p prime to 2N, all have eigenvalue 0 is recorded as reducible.  Any other block is matched to
+    the fields of the list at its level by those eigenvalues, and the divisors d > 1 of N for which a derivation
+    with D(T_p) = [chi_d(p) = -1] T_p for the named p prime to d exists are recorded."""
+    listed = json.loads((DATA / "block_fields.json").read_text())
+    out = []
+    for path in sorted((DATA / "named").glob("named_*.json"), key=lambda p: int(p.stem.split("_")[1])):
+        rec = json.loads(path.read_text())
+        N, primes, ell = rec["level"], rec["primes"], rec["level_primes"]
+        if N not in listed["levels"]:
+            continue
+        good = [i for i, p in enumerate(primes) if p != 2 and N % p]
+        candidates = [f for f in listed["fields"] if f["level"] == N]
+        for block in rec["blocks"]:
+            M = block["M"]
+            n = len(M)
+            ops = {p: x ^ e for p, x, e in zip(primes, block["named"], block["eigen"])}
+            basis = derivations(M) if n > 1 else []
+            exists = sorted(d for _, d in twist_characters(ell)
+                            if twist_derivation_exists(M, basis, ops, primes, lambda p, d=d: kronecker(d, p)))
+            entry = {"level": N, "n": n, "socle": structure(M)["t"], "eigenvalue_of_T2": block["eigen"][0],
+                     "reducible": not any(block["eigen"][i] for i in good), "derivations_exist": exists}
+            if not entry["reducible"]:
+                hits = [f["disc"] for f in candidates
+                        if all(block["eigen"][i] == (1 if roots_mod(f["polynomial"], primes[i]) == 0 else 0) for i in good)]
+                entry["field_discriminants"] = hits
+                if len(hits) == 1:
+                    odd = abs(hits[0])
+                    while odd % 2 == 0:
+                        odd //= 2
+                    entry["odd_conductor"] = odd
+                    entry["predicted"] = sorted(d for _, d in twist_characters(ell) if odd % abs(d) == 0)
+            out.append(entry)
+    return out
+
+
+def check_conductor_law(entries):
+    irreducible = [x for x in entries if not x["reducible"]]
+    matched = [x for x in irreducible if len(x["field_discriminants"]) == 1]
+    partial = [x for x in matched if x["odd_conductor"] != x["level"]]
+    report(len(matched) == len(irreducible),
+           f"each of the {len(irreducible)} stored blocks with a unit T_p, p prime to 2N, has the eigenvalues of exactly one cubic field "
+           "of data/block_fields.json")
+    report(all(x["derivations_exist"] == x["predicted"] for x in matched),
+           f"conductor law on the {len(matched)} matched blocks: the derivation for chi_d exists exactly when d divides the odd part of "
+           f"the discriminant of the field; at {len(partial)} of them that odd part is a proper divisor of N")
+    print("     blocks whose field is unramified at a prime of N (level, n, odd conductor, d with a derivation):",
+          [(x["level"], x["n"], x["odd_conductor"], x["derivations_exist"]) for x in partial])
+    print("     reducible blocks (level, n, d with a derivation):",
+          [(x["level"], x["n"], x["derivations_exist"]) for x in entries if x["reducible"]])
+
+
+def check_even_part_predictions(blocks, by_level):
+    """Outcomes for data/even_part_predictions.json.  A refuted prediction is reported and is not a failure of the
+    checker; an inconsistency between the file and the class-field list is."""
+    predictions = json.loads((DATA / "even_part_predictions.json").read_text())["predictions"]
+    consistent = True
+    for p in predictions:
+        f = by_level[p["level"]][0]
+        ell = prime_factors(p["level"])
+        consistent = consistent and (len(by_level[p["level"]]) == 1 and p["factorisation"] == ell and p["disc"] == f["disc"]
+                                     and p["selmer_dim"] == len(f["cubic"]["selmer"])
+                                     and p["embedding_dimension"] == p["even_part_embedding_dimension"] == len(ell) + p["selmer_dim"]
+                                     and not predicted_odd_units(ell)
+                                     and p.get("confounded_by_embedding_dimension_5", False) == (p["embedding_dimension"] == 5)
+                                     and ("weight_one_dimension" in p) == (two_part(f["cubic"]["class_group"]) == 1)
+                                     and p.get("weight_one_dimension", two_part(f["quadratic"]["class_group"]))
+                                     == two_part(f["quadratic"]["class_group"]))
+    report(consistent, f"the {len(predictions)} predictions of even_part_predictions.json are the ones its rules give from the class-field list")
+    done = {b["level"]: b for b in blocks}
+    outcomes = []
+    for p in predictions:
+        N = p["level"]
+        if N not in done:
+            outcomes.append({"level": N, "computed": False})
+            continue
+        b = done[N]
+        if not b["found"]:
+            outcomes.append({"level": N, "computed": True, "found": False})
+            continue
+        a0 = b["even_part"]
+        delta0 = a0["type_bound"] - a0["max_rank"]
+        result = {"level": N, "computed": True, "found": True,
+                  "embedding_dimension": [p["embedding_dimension"], b["e"]], "socle": [p["socle"], b["socle"]],
+                  "even_part_embedding_dimension": [p["even_part_embedding_dimension"], a0["e"]],
+                  "even_part_socle": [p["even_part_socle"], a0["socle"]],
+                  "even_part_deficient": [p["even_part_deficient"], delta0 > 0],
+                  "twist_gradings": [True, all(x["exists"] and x["unique"] and x["toral"] for x in b["twists"]) and b["twists_additive"]],
+                  "even_operators": [True, not b["odd_units"]],
+                  "even_part": {"dim": a0["dim"], "hilbert": a0["hilbert"], "max_rank": a0["max_rank"], "type_bound": a0["type_bound"],
+                                "deficit": delta0, "certified": a0["certified"]},
+                  "n": b["n"], "hilbert": b["hilbert"], "type_bound": b["type_bound"], "max_rank": b["max_rank"],
+                  "sampled_max_rank": b["sampled_max_rank"]}
+        if "weight_one_dimension" in p:
+            result["weight_one_dimension"] = [p["weight_one_dimension"], b["weight_one_dimension"]]
+        if b["max_rank"] is not None:
+            result["block_deficit_at_least"] = [p["block_deficit_at_least"], b["type_bound"] - b["max_rank"]]
+        pairs = {k: v for k, v in result.items() if isinstance(v, list) and len(v) == 2 and k not in ("hilbert", "block_deficit_at_least")}
+        result["confirmed"] = sorted(k for k, v in pairs.items() if v[0] == v[1])
+        result["refuted"] = sorted(k for k, v in pairs.items() if v[0] != v[1])
+        if "block_deficit_at_least" in result:
+            (result["confirmed"] if result["block_deficit_at_least"][1] >= result["block_deficit_at_least"][0] else result["refuted"]).append(
+                "block_deficit_at_least")
+        outcomes.append(result)
+        print(f"     level {N}: A_0 of dimension {a0['dim']}, Hilbert function {a0['hilbert']}, largest slice rank {a0['max_rank']} of "
+              f"{a0['type_bound']} ({a0['certified']}); confirmed {result['confirmed']}, refuted {result['refuted']}")
+    print(f"     {sum(1 for o in outcomes if o['computed'])} of the {len(predictions)} levels of even_part_predictions.json are computed")
+    return outcomes
+
+
 def main(argv):
     tables = json.loads((DATA / "decoded_gf2_lexdesc.json").read_text())
     certs = {c["level"]: c for c in json.loads((DATA / "singular_factor_certificates.json").read_text())["certificates"]}
     fingerprint = json.loads((DATA / "class_field_fingerprint.json").read_text())
     records, by_level = database_records(tables, certs, fingerprint)
     check_database(tables, certs, fingerprint, records, by_level)
-    blocks = replayed_blocks(by_level, records)
+    all_blocks = replayed_blocks(by_level, records)
+    # the levels of the second prediction file are reported separately and do not enter the statements on the 21 levels
+    second_round = {p["level"] for p in json.loads((DATA / "even_part_predictions.json").read_text())["predictions"]}
+    blocks = [b for b in all_blocks if b["level"] not in second_round]
     fresh = check_replayed(blocks, records)
     check_even_part_7223(blocks, tables)
     outcomes = check_predictions(fresh, by_level)
+    even_outcomes = check_even_part_predictions([b for b in all_blocks if b["level"] in second_round], by_level)
+    stored = stored_block_twists()
+    check_conductor_law(stored)
     lo, hi = fingerprint["range"]
     top = max(r["level"] for r in records if len(r["factorisation"]) > 1)
     candidates = [{"level": f["level"], "disc": f["disc"], "factorisation": prime_factors(f["level"]),
@@ -704,7 +883,9 @@ def main(argv):
                    "odd_units": predicted_odd_units(prime_factors(f["level"]))}
                   for f in fingerprint["fields"] if len(prime_factors(f["level"])) > 1 and f["level"] > top]
     dataset = {"description": "Recomputed by check_arithmetic_fingerprints.py --write; see HECKE_SLICE_PROFILES.md for the meaning of the fields.",
-               "records": records, "replayed_blocks": blocks, "fresh_level_outcomes": outcomes, "composite_candidates_beyond_database": candidates}
+               "records": records, "replayed_blocks": all_blocks, "fresh_level_outcomes": outcomes,
+               "even_part_prediction_outcomes": even_outcomes, "stored_block_twists": stored,
+               "composite_candidates_beyond_database": candidates}
     text = json.dumps(dataset, separators=(",", ":"), sort_keys=True).replace('},{"', '},\n{"') + "\n"
     if "--write" in argv:
         STORED.write_text(text)

@@ -1,0 +1,39 @@
+{
+  "purpose": "Predictions for the even part of the mod-2 Hecke factor at the 13 composite levels up to 40000, beyond 7223, at which T_2 and every U_l are expected to have even degree for the twist gradings. Written on 18 December 2026, after the outcomes at levels 5095, 5497, 5543 and 7223 were known and before level 13823 or any other level of this file was computed.",
+  "written_before_computation": true,
+  "notation": "N = l l' is the level, D = -N, K3 the cubic field of class_field_fingerprint.json, A the local factor of the weight-two level-N Hecke algebra modulo 2 at the S_3 representation of K3, A_0 its part of degree 0 for the twist grading by the character ramified only at the smaller prime of N, delta_0 = (dim A_0 - dim soc A_0 + 1) - (largest slice rank of A_0), the deficit of A_0.",
+  "known_before": {
+    "even_part_deficient": "level 7223 (delta_0 = 2, dim A_0 = 12, Hilbert function (1,4,5,2)), the only one of 17 computed composite levels at which T_2 and all U_l have even degree",
+    "even_part_not_deficient": "the 16 other computed composite levels, at each of which T_2 or some U_l has odd degree",
+    "prime_levels": "at a prime level A_0 = A; 9 of 140 database tables are deficient, among them all 5 with embedding dimension 5"
+  },
+  "rules": {
+    "embedding_dimension": "e(A) = omega(N) + dim Sel_2(K3) (153 database tables and four further levels)",
+    "socle": "soc A and soc A_0 have dimension 3 (all 157 factors seen, and all 21 even parts)",
+    "twist_grading": "for d | N, d > 1, there is a derivation D_d of A with D_d(T_p) = T_p if chi_d(p) = -1 and 0 if chi_d(p) = 1 for the named primes p not dividing d; A is free of rank 2 over A_0 (21 levels)",
+    "even_operators": "T_2, U_l and U_l' have degree 0 for the characters prime to them (the defining condition of the 13 levels; a consequence of twist_grading)",
+    "even_part_embedding_dimension": "e(A_0) = e(A) - (rank of the degrees of the U_l that are odd), so e(A_0) = e(A) here (21 levels)",
+    "even_part_deficient": "MAIN PREDICTION, a guess from one example: delta_0 > 0, that is, the largest slice rank of A_0 is strictly below dim A_0 - 2. The deficit of A is then 2 + 2 delta_0 >= 4, not merely >= 2.",
+    "weight_one": "for Cl(K3) of odd order, w = dim A - dim T' is the order of the 2-Sylow subgroup of Cl(Q(sqrt D)) (17 levels with D < 0 and Cl(K3) odd)"
+  },
+  "reading_of_outcomes": {
+    "delta_0 = 0 at some level": "even degree of T_2 and of all U_l does not force a deficient even part; the rule even_part_deficient is refuted",
+    "delta_0 > 0 at a level with predicted e(A_0) = 4": "supports the rule; one more example, not a proof",
+    "delta_0 > 0 at a level with predicted e(A_0) = 5": "weak support only: at prime level every factor of embedding dimension 5 seen so far is deficient, so embedding dimension 5 of A_0 may explain the deficit by itself. Levels 13823, 24727 and 34559 are of this kind; the others are the sharper tests."
+  },
+  "predictions": [
+    {"level": 13823, "factorisation": [23, 601], "disc": -13823, "selmer_dim": 3, "embedding_dimension": 5, "even_part_embedding_dimension": 5, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "confounded_by_embedding_dimension_5": true},
+    {"level": 14351, "factorisation": [113, 127], "disc": -14351, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 16},
+    {"level": 19847, "factorisation": [89, 223], "disc": -19847, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 32},
+    {"level": 21623, "factorisation": [7, 3089], "disc": -21623, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 4},
+    {"level": 21959, "factorisation": [7, 3137], "disc": -21959, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 8},
+    {"level": 24727, "factorisation": [79, 313], "disc": -24727, "selmer_dim": 3, "embedding_dimension": 5, "even_part_embedding_dimension": 5, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "confounded_by_embedding_dimension_5": true},
+    {"level": 26207, "factorisation": [73, 359], "disc": -26207, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 4},
+    {"level": 26231, "factorisation": [17, 1543], "disc": -26231, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 64},
+    {"level": 26519, "factorisation": [23, 1153], "disc": -26519, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 16},
+    {"level": 26791, "factorisation": [73, 367], "disc": -26791, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 32},
+    {"level": 32543, "factorisation": [7, 4649], "disc": -32543, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 4},
+    {"level": 34207, "factorisation": [79, 433], "disc": -34207, "selmer_dim": 2, "embedding_dimension": 4, "even_part_embedding_dimension": 4, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "weight_one_dimension": 4},
+    {"level": 34559, "factorisation": [7, 4937], "disc": -34559, "selmer_dim": 3, "embedding_dimension": 5, "even_part_embedding_dimension": 5, "socle": 3, "even_part_socle": 3, "even_part_deficient": true, "block_deficit_at_least": 4, "confounded_by_embedding_dimension_5": true}
+  ]
+}

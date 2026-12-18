@@ -20,8 +20,12 @@
 \\
 \\ The work is one block, so that an error stops it before the final line is printed.
 
+\\ HECKE_STACKMAX (bytes) raises the limit of PARI's stack and HECKE_THREADS sets the number of threads.  With
+\\ several threads the kernel computations of mscuspidal ran out of thread stack at level 13823; one thread uses
+\\ the main stack, which can grow.
 default(parisize, 400000000);
-default(parisizemax, 8000000000);
+default(parisizemax, if(getenv("HECKE_STACKMAX"), eval(getenv("HECKE_STACKMAX")), 8000000000));
+if(getenv("HECKE_THREADS"), default(nbthreads, eval(getenv("HECKE_THREADS"))));
 solveL(Y) = {
   my(X = Y % q);
   forstep(t = #sp, 1, -1,

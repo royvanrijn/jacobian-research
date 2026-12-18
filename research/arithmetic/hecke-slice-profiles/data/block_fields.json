@@ -1,0 +1,51 @@
+{"pari_version": "[2, 15, 4]", "levels": [431, 503, 1055, 1727, 2071, 2089, 2631, 2991, 3095, 3431, 3471, 3639, 4031, 4087, 4119, 4415, 4481, 5095, 5497, 5543, 7223], "fields": [
+{"level": 431, "disc": -431, "polynomial": "x^3 - x - 8"}
+,{"level": 503, "disc": -503, "polynomial": "x^3 - x^2 + 2*x + 8"}
+,{"level": 1055, "disc": -211, "polynomial": "x^3 - 2*x - 3"}
+,{"level": 1055, "disc": -1055, "polynomial": "x^3 - x^2 - 6*x + 16"}
+,{"level": 1727, "disc": -44, "polynomial": "x^3 - x^2 + x + 1"}
+,{"level": 1727, "disc": -628, "polynomial": "x^3 - x^2 + 4*x + 8"}
+,{"level": 1727, "disc": -1727, "polynomial": "x^3 - x - 16"}
+,{"level": 2071, "disc": -76, "polynomial": "x^3 - 2*x - 2"}
+,{"level": 2071, "disc": -436, "polynomial": "x^3 + x - 4"}
+,{"level": 2071, "disc": -2071, "polynomial": "x^3 + 7*x - 16"}
+,{"level": 2089, "disc": 2089, "polynomial": "x^3 - 13*x - 4"}
+,{"level": 2631, "disc": 3508, "polynomial": "x^3 - x^2 - 11*x + 13"}
+,{"level": 2631, "disc": -2631, "polynomial": "x^3 - x^2 + 14*x - 8"}
+,{"level": 2991, "disc": 3988, "polynomial": "x^3 - 16*x - 4"}
+,{"level": 2991, "disc": -2991, "polynomial": "x^3 - x^2 - 6*x + 24"}
+,{"level": 3095, "disc": -2476, "polynomial": "x^3 - x^2 - 9*x - 19"}
+,{"level": 3095, "disc": -3095, "polynomial": "x^3 - 13*x - 28"}
+,{"level": 3431, "disc": -3431, "polynomial": "x^3 - x^2 + 14*x - 16"}
+,{"level": 3471, "disc": -356, "polynomial": "x^3 - x^2 + x + 7"}
+,{"level": 3471, "disc": -1068, "polynomial": "x^3 - x^2 - x + 13"}
+,{"level": 3471, "disc": 4628, "polynomial": "x^3 - x^2 - 13*x - 9"}
+,{"level": 3471, "disc": -3471, "polynomial": "x^3 - x^2 + 6*x - 24"}
+,{"level": 3639, "disc": 4852, "polynomial": "x^3 - x^2 - 17*x + 13"}
+,{"level": 3639, "disc": -3639, "polynomial": "x^3 - x^2 - 2*x + 24"}
+,{"level": 4031, "disc": -116, "polynomial": "x^3 - x^2 - 2"}
+,{"level": 4031, "disc": -139, "polynomial": "x^3 - x^2 + x + 2"}
+,{"level": 4031, "disc": -4031, "polynomial": "x^3 + 11*x - 20"}
+,{"level": 4087, "disc": -244, "polynomial": "x^3 + x - 6"}
+,{"level": 4087, "disc": -268, "polynomial": "x^3 - x^2 - 3*x + 5"}
+,{"level": 4087, "disc": -4087, "polynomial": "x^3 - x^2 + 2*x + 24"}
+,{"level": 4119, "disc": 1373, "polynomial": "x^3 - 8*x - 5"}
+,{"level": 4119, "disc": -5492, "polynomial": "x^3 - x^2 - 19*x - 37"}
+,{"level": 4119, "disc": -4119, "polynomial": "x^3 - x^2 - 2*x - 24"}
+,{"level": 4415, "disc": -883, "polynomial": "x^3 - x^2 + 2*x - 12"}
+,{"level": 4415, "disc": -4415, "polynomial": "x^3 - x^2 - 10*x + 32"}
+,{"level": 4481, "disc": 4481, "polynomial": "x^3 - 17*x - 8"}
+,{"level": 5095, "disc": -4076, "polynomial": "x^3 - x^2 + 11*x + 17"}
+,{"level": 5095, "disc": -5095, "polynomial": "x^3 - x^2 + 14*x - 24"}
+,{"level": 5095, "disc": 20380, "polynomial": "x^3 - x^2 - 36*x + 76"}
+,{"level": 5497, "disc": -23, "polynomial": "x^3 - x^2 + 1"}
+,{"level": 5497, "disc": -239, "polynomial": "x^3 - x - 3"}
+,{"level": 5497, "disc": 5497, "polynomial": "x^3 - x^2 - 18*x + 16"}
+,{"level": 5497, "disc": -21988, "polynomial": "x^3 - x^2 - 28*x - 72"}
+,{"level": 5543, "disc": -23, "polynomial": "x^3 - x^2 + 1"}
+,{"level": 5543, "disc": -964, "polynomial": "x^3 - 2*x - 12"}
+,{"level": 5543, "disc": -5543, "polynomial": "x^3 - x^2 + 18*x - 8"}
+,{"level": 7223, "disc": -31, "polynomial": "x^3 + x - 1"}
+,{"level": 7223, "disc": -932, "polynomial": "x^3 + 5*x - 4"}
+,{"level": 7223, "disc": -7223, "polynomial": "x^3 - x^2 - 2*x - 32"}
+]}
