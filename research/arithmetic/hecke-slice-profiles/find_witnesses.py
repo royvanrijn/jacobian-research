@@ -7,7 +7,9 @@ The witnesses are verified by check_slice_profiles.py, which does not trust this
   presentations         generators a, b, c, d of a table satisfying the relations of the presentation A, B or C;
   tight_family_models   at level 39023 elements a, b of the maximal ideal, elements e, f, g of X and a
                         functional that exhibit V as the module A + A^* with its hyperbolic form; at level
-                        37087 three functionals whose slices w0, w1, w_E give the operators T and E.
+                        37087 three functionals whose slices w0, w1, w_E give the operators T and E; at level
+                        36191 four functionals whose slices give the operators Z, S, T, and elements e, f, g
+                        of X that exhibit (1+E)V as a hyperbolic module.
 Only the Python standard library is used.  The search is deterministic.
 """
 import json
@@ -116,6 +118,43 @@ def find_split(M, J, comp):
     raise SystemExit("no split model found")
 
 
+def find_f4_split(M, J, comp):
+    y = len(comp)
+    forms = members(tagged_forms(M, comp))
+    ap = C.combine
+    for _, lam0 in forms:
+        G0 = C.gram(M, comp, lam0)
+        if C.rank(G0) != y:
+            continue
+        ops = [(C.form_operator(G0, C.gram(M, comp, lam)), lam) for _, lam in forms]
+        cubes = [(op, lam) for op, lam in ops if C.rank(op) == 4 and C.compose(op, C.compose(op, op)) != op]
+        nil = [(op, lam) for op, lam in ops if C.rank(op) == 2 and not any(C.compose(op, op))]
+        for Z, lamz in cubes:
+            E = C.compose(Z, C.compose(Z, Z))
+            E1 = [col ^ (1 << j) for j, col in enumerate(E)]
+            V2 = C.echelon(list(E1))
+            for S, lams in nil:
+                for T, lamt in nil:
+                    if lams == lamt:
+                        continue
+                    w = {"functional0": lam0, "functional_z": lamz, "functional_s": lams, "functional_t": lamt}
+                    vectors = [ap(V2, c) for c in range(1, 1 << len(V2))]
+                    for e in vectors:
+                        if C.rank([ap(S, e), ap(T, e)]) < 2:
+                            continue
+                        for f in vectors:
+                            z = ap(S, f)
+                            if not z or ap(T, f) or not C.parity(ap(G0, e) & z):
+                                continue
+                            for g in vectors:
+                                if ap(S, g) or ap(T, g) != z:
+                                    continue
+                                w.update({"e": ap(comp, e), "f": ap(comp, f), "g": ap(comp, g)})
+                                if C.f4_split_model(M, J, comp, w):
+                                    return w
+    raise SystemExit("no F_4 split model found")
+
+
 def main():
     decoded = C.load("decoded_gf2_lexdesc.json")
     by_level = {}
@@ -145,7 +184,7 @@ def main():
     certs = {c["level"]: c for c in C.load("singular_factor_certificates.json")["certificates"]}
     core = {x["Level"]: x["common_intersection"] for x in C.load("forced_core.json")}
     rng = random.Random(39023)
-    for lv, search in ((37087, find_split), (39023, find_hyperbolic)):
+    for lv, search in ((36191, find_f4_split), (37087, find_split), (39023, find_hyperbolic)):
         (rec,) = by_level[lv]
         M, n, c = rec["M"], rec["Dim"], certs[lv]
         J, comp = C.forced_core(M, c["ideal_dim"], [int(c["functional_hex"], 16)] + [rng.getrandbits(n) for _ in range(400)])

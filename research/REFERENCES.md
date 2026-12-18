@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2360 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2363 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6770 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6778 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -863,6 +863,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Deterministic Pair-Synchronization Horizons, All-Horizon Block Coalescence Capacity, and Sign-Separated Supercritical Mergers for Collatz Trajectories](https://rstation.ai/problems/collatz/papers/287) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-COMMON-EXTENSION |
 | [Deterministic von Neumann fair extractor](https://github.com/long-mathematics/deterministic-von-neumann-fair-extractor/tree/6c5b43349cf96973d434d4cf43d6f92568b6c0ef) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP |
 | [Diagram uniqueness for highly twisted plats](https://users.monash.edu/~jpurcell/papers/DiagramUnique082017.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; MRC-MORIAH-PURCELL-HIGHLY-TWISTED-BRIDGE |
+| Die Anzahl der durch 4 teilbaren Invarianten der Klassengruppe eines beliebigen quadratischen Zahlkörpers | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Die Typen der Multiplikatorenringe elliptischer Funktionenkörper](https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische.1941.Deuring.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-DEURING-CM-ORDINARITY-BY-SPLITTING, HOPF-WINDING-ONE-CUBIC-QUINTIC-BIELLIPTIC-CM |
 | [Dieulefait–Soto, §3](https://arxiv.org/pdf/1811.05957v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Differentiably finite power series](https://math.mit.edu/~rstan/pubs/pubfiles/45.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; NC-ALGEBRAIC-SUPPORT-IMPLICATION |
@@ -1453,7 +1454,9 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Missing-mass extremizers and canonical Good–Turing risk](https://github.com/long-mathematics/missing-mass-good-turing/tree/0bf8182b32e057b1e5c7c61c9355606e16bedcf6) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-RANDOM-PRIME-CRITICAL-EMPIRICAL-INTENSITY, GAP-ARITH-RANDOM-PRIME-CRITICAL-SUPPORT-OVERLAP |
 | Mixed Hodge modules | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Mod l non-vanishing of self-dual Hecke L-values over CM fields and applications](https://arxiv.org/html/2508.19706v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN |
+| [Mod-2 Hecke algebras of level 3 and 5](https://arxiv.org/abs/2208.00429) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [Modular elliptic curves and Fermat's Last Theorem](https://annals.math.princeton.edu/1995/141-3/p01) | paper | source_read | [arithmetic/sources/wiles-modular-elliptic-curves-1995.pdf](arithmetic/sources/wiles-modular-elliptic-curves-1995.pdf) :: Propositions 1.6 and 1.9 and §2, finite global duality and the local ordinary quotient | 7 uses; ARITH-ABC-CRITICAL-MIXED-BIN-THREE-CAP-FALSE-INDUCED-MATCHINGS, ARITH-ABC-FREY-ADJOINT-RESIDUAL-TOWER-FINITE, ARITH-ABC-FREY-CLASSICAL-ADJOINT-TAME-TOWER, ARITH-ABC-FREY-CLASSICAL-DUAL-ORDINARY-CARTAN, ARITH-ABC-FREY-COEFFICIENT-ADJOINT-LOCAL-MASS, ARITH-ABC-FREY-FIXED-WEIGHT-TAME-DETERMINANT-SPLIT, ARITH-ABC-FREY-MULTIPLICATIVE-COEFFICIENT-ADJOINT-DEGREE, ARITH-ABC-FREY-SATURATED-ADJOINT-PRIMAL-DUALITY, ARITH-ABC-FREY-STRICT-ADJOINT-POITOU-TATE, ARITH-ABC-FREY-UNRAMIFIED-DUAL-DENOMINATOR-AT-EXACT-DEPTH |
+| [Modular Forms, a Computational Approach](https://wstein.org/books/modform/modform/newforms.html) | book | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-STEIN-HECKE-GENERATORS-AND-SYMBOL-PAIRING |
 | [Modular Functions and Modular Forms](https://www.jmilne.org/math/CourseNotes/MF.pdf) | book | source_read | [arithmetic/sources/milne-modular-functions-131.pdf](arithmetic/sources/milne-modular-functions-131.pdf) :: Section12 printed/PDFp123 and Corollary12.15 printed/PDFp125; [arithmetic/sources/milne-modular-functions-131.json](arithmetic/sources/milne-modular-functions-131.json) :: Exact primary version, hash and directly read theorem locators | 1 uses; EXT-ELLIPTIC-CM-ENDOMORPHISMS-AND-INTEGRAL-J |
 | [Modèles de Néron et monodromie](https://grothendiecksga.com/read/sga7/fr/9-2.html) | book | source_read | [arithmetic/sources/grothendieck-sga7-ix-2-toric-part.html](arithmetic/sources/grothendieck-sga7-ix-2-toric-part.html) :: Open French source, Proposition 2.2.6 and Corollary 2.2.7 | 1 uses; ARITH-TOTALLY-TORIC-IRREDUCIBLE-ODD-INERTIA-ABSOLUTE-SIMPLICITY, EXT-ARITH-GROTHENDIECK-SGA7-ISOGENY-OF-NERON-TORIC-PART |
 | [Mollin, DOI 10.1155/S0161171287000152](https://doi.org/10.1155/S0161171287000152) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS364-PELL-TRACE-ORDER-CRITERION |

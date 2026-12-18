@@ -1,0 +1,43 @@
+{
+  "purpose": "Predictions for mod-2 Hecke factors at levels outside the database, written before those levels were computed. Each factor is the local factor of the weight-two level-N Hecke algebra modulo 2 whose residual representation has image S_3 = GL_2(F_2) and cuts out the cubic field of discriminant D listed in class_field_fingerprint.json.",
+  "written_before_computation": true,
+  "rules": {
+    "embedding_dimension": "e = omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even (observed on all 153 database records)",
+    "socle": "the socle has dimension 3 (observed on all 153 database records)",
+    "twist_grading": "for each quadratic character chi of conductor d | N, d > 1, there is a derivation D_chi of the factor with D_chi(T_p) = T_p if chi(p) = -1 and D_chi(T_p) = 0 if chi(p) = 1, for all primes p not dividing d, where T_p means U_p for p | N (observed at the 17 replayed database levels for the primes p <= 37 and p | N)",
+    "odd_unit": "if chi(p) = -1 for some chi as above and some p in {2} or p | N/d, then T_p is a unit of odd degree, the factor is free of rank two over its even part, and every slice has rank at most n - 2(t - 1); with t = 3 this is a slice deficit of at least 2 (a theorem once the grading exists)",
+    "no_odd_unit": "guess: a factor of embedding dimension 4 whose level has no odd unit, and whose Selmer group has no class that is a square at all three primes above 2, attains the type bound n - t + 1 (this contradicts the earlier guess that every composite level forces a deficit)",
+    "weight_one": "for D < 0 and Cl(K3) of odd order, w = dim T - dim T' equals the order of the 2-Sylow subgroup of Cl(Q(sqrt D)) (observed at the replayed imaginary levels with Cl(K3) odd)"
+  },
+  "predictions": [
+    {
+      "level": 5095, "factorisation": [5, 1019], "disc": -5095, "omega": 2, "selmer_dim": 2,
+      "embedding_dimension": 4, "socle": 3,
+      "odd_units": [{"character": 5, "operator": 2}, {"character": -1019, "operator": 2}],
+      "deficient": true, "deficit_at_least": 2, "weight_one_dimension": 16,
+      "basis": ["embedding_dimension", "twist_grading", "odd_unit", "weight_one"]
+    },
+    {
+      "level": 5497, "factorisation": [23, 239], "disc": 5497, "omega": 2, "selmer_dim": 3,
+      "embedding_dimension": 5, "socle": 3,
+      "odd_units": [{"character": -239, "operator": 23}],
+      "deficient": true, "deficit_at_least": 2, "tensor_split_by": [23],
+      "basis": ["embedding_dimension", "twist_grading", "odd_unit"]
+    },
+    {
+      "level": 5543, "factorisation": [23, 241], "disc": -5543, "omega": 2, "selmer_dim": 2,
+      "embedding_dimension": 4, "socle": 3,
+      "odd_units": [{"character": -23, "operator": 241}, {"character": 241, "operator": 23}],
+      "deficient": true, "deficit_at_least": 2, "tensor_split_by": [23, 241], "weight_one_dimension": 2,
+      "basis": ["embedding_dimension", "twist_grading", "odd_unit", "weight_one"]
+    },
+    {
+      "level": 7223, "factorisation": [31, 233], "disc": -7223, "omega": 2, "selmer_dim": 2,
+      "embedding_dimension": 4, "socle": 3,
+      "odd_units": [],
+      "deficient": false, "weight_one_dimension": 4,
+      "basis": ["embedding_dimension", "twist_grading", "no_odd_unit", "weight_one"],
+      "competing_guess": "every factor at a squarefree composite level is deficient (13 of 13 database records); it predicts deficient: true here"
+    }
+  ]
+}

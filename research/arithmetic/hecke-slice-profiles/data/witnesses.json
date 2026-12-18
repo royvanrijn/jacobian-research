@@ -134,6 +134,15 @@
   }
  ],
  "tight_family_models": {
+  "36191": {
+   "functional0": 64,
+   "functional_z": 4194944,
+   "functional_s": 128,
+   "functional_t": 2240,
+   "e": 24114222,
+   "f": 6291456,
+   "g": 68721272128
+  },
   "37087": {
    "functional0": 65632,
    "functional1": 96,
