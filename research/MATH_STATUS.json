@@ -383089,17 +383089,17 @@
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "The angular inequality and an exact positive certificate, AT2–AT3"
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "A balanced mixed-radius counterexample and A strict gain on an explicit correlation band, AT4–AT6"
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "Two necessary conditions that reject this kernel, AT7"
           },
           {
@@ -387884,17 +387884,17 @@
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "The angular inequality and an exact positive certificate, AT2–AT3"
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "A balanced mixed-radius counterexample and A strict gain on an explicit correlation band, AT4–AT6"
           },
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "Two necessary conditions that reject this kernel, AT7"
           },
           {
@@ -400592,7 +400592,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "The angular inequality and an exact positive certificate, AT2–AT3"
           }
         ]
@@ -400607,7 +400607,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "A balanced mixed-radius counterexample and A strict gain on an explicit correlation band, AT4–AT6"
           }
         ]
@@ -400656,7 +400656,7 @@
         "sources": [
           {
             "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-            "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+            "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
             "locator": "A balanced mixed-radius counterexample and A strict gain on an explicit correlation band, AT4–AT6"
           }
         ],
@@ -650591,7 +650591,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-          "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+          "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
           "locator": "Two necessary conditions that reject this kernel, AT7"
         }
       },
@@ -1051442,7 +1051442,7 @@
         },
         {
           "path": "plurality-stability/GAUSSIAN_AGREEMENT_TRIANGLE_RELAXATION.md",
-          "sha256": "54a4081b5ee63cbe42c4990b5d57450dbd25a498a37fbdaa43b9aca451727739",
+          "sha256": "2f9e4006c26c7fe36491035ce6df7e5ff81a8cd5ad1033b573ae79c6e3a6c8aa",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-ANGULAR-AGREEMENT-TRIANGLE-DUAL",
