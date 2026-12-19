@@ -1,0 +1,86 @@
+{
+  "level": 38519,
+  "cubic": "x^3-x^2+18*x+64",
+  "quadratic_class_group": [
+    288
+  ],
+  "cubic_class_number": 7,
+  "unit_residues_mod_8": [
+    1,
+    1,
+    7
+  ],
+  "basis": [
+    "-1",
+    "-9*x^2-5*x+41",
+    "2963",
+    "13"
+  ],
+  "good_rows": {
+    "3": "1110",
+    "5": "0011",
+    "37": "0100"
+  },
+  "status": "Prospective choice of the largest of three possible blocks, by analogy with 5447 and 8759. Made from the fields before testing the norm counts. Sharpness is a hypothesis.",
+  "field": "F2",
+  "variables": [
+    "W",
+    "Z",
+    "a",
+    "b",
+    "X"
+  ],
+  "relations": [
+    "W^17",
+    "Z^2+W*Z+W^2",
+    "W*a",
+    "W*b",
+    "Z*a",
+    "Z*b",
+    "a^2+W^16",
+    "b^2+W^16",
+    "X^2+W+W^2",
+    "W^16*Z"
+  ],
+  "coordinates": "For Frobenius F at 2 take an order-three lift R and put v=tr(FR), X=1+1/v, W=tr(F)/v, Z=1+T2/v. Take a,b in the invariant kernel of the dihedral quotient with level rows 2963 and 13.",
+  "dimension": 72,
+  "hilbert_function": [
+    1,
+    4,
+    5,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+  ],
+  "socle_dimension": 3,
+  "maximum_slice_rank": 68,
+  "test": "Predict independent (T5+1)^33 and (T5+1)(T3+1)T37 in the full block. Predict every element with nonzero twist direction has nonzero 32nd power and zero 64th power."
+}
