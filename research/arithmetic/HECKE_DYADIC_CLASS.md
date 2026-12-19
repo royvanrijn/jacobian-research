@@ -989,3 +989,24 @@ Run the three symbol checks and the field-only calculation at
 ~~~sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
 ~~~
+
+## An order-seven prediction at 17831
+
+**Prediction from the fields alone.** At \(N=17831=11\cdot1621\)
+induce a primitive order-seven character of the cyclic class group
+of order 140 of \(\mathbb Q(\sqrt{-N})\). The projected class of 2
+generates \(P=C_4\), and the class of 2 is killed by the character.
+Use the reflection field
+\[
+ x^7-2x^6+38x^5-140x^4+217x^3+14x^2-128x-1408.
+\]
+Let \(t\in\mathbb F_8^\times\) be the residual value at 17, and
+put \(Y=T_{17}/t+1\) and \(B=U_{1621}+1+Y^2\).
+Predict odd length 12, full length 16, type three and
+\[
+  Y^2J=J^2,\qquad Y^5,\ Y^3 B\ \text{linearly independent}.
+\]
+Here \(J\) is the dihedral kernel of the odd trace algebra.
+The unit gives nonproportional dyadic matrices. Its upper right
+Frobenius coefficient differs from the sign coefficient at 1621.
+This prediction uses no Hecke data at this level.
