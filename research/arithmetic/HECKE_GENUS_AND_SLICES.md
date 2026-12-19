@@ -499,6 +499,10 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py
    Every \(y\) with \(\pi(y)=1\) satisfies \(y^4=w^4\).
    Thus \(V_2=0\) whereas \(V_3=G\). Predicting this delay requires
    arithmetic beyond the exponent of the quadratic class group.
+   The [higher-power theorem](HECKE_ONE_CYCLIC_FACTOR.md) reduces
+   this question to the square of a kernel for a family of 4-rank
+   one. At 38519 the exponent is 32 and the first vanishing power
+   of two for the twist direction is 64.
 5. **Beyond complete intersections.** The quotient-length lower bound
    holds for every Gorenstein fibre. The upper bound used a deformation
    over the given base to a product of copies of that base. Does the

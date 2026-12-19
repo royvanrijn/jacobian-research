@@ -2530,6 +2530,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lengths of quotients of bounded type under a free extension with complete intersection fibre | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Quadratic 4-rank counts the obstruction to square-zero coordinates detected by twists | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Complete ordinary Hecke blocks for elementary quadratic 2-class group and distinct cubic unit residues | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
+| Three possible Hecke presentations with one cyclic 2-class factor of order at least four | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
+| The 72-dimensional Hecke block at 38519 from two norm-count witnesses | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
