@@ -38,8 +38,9 @@ The comparison covers two nonisomorphic blocks of length eight and
 two families specified by class groups, units and residue symbols.
 We give extensions of the sign criterion to higher weights and
 exact divisors. We compare slice ranks in 153 tables and use a
-Frobenius obstruction and two theta certificates to prove geometric
-tensor indecomposability at level 26855.
+ramified quadratic character and two level signs to recover a
+mixed power and prove geometric tensor indecomposability at
+level 26855.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -97,7 +98,8 @@ dimensions. For a family with surviving cubics we will instead
 measure what must remain after setting several signs equal to one
 (Theorem~\ref{prop:elim}).
 
-The same comparison identifies a deformation ring integrally (Theorem~\ref{th:comparison}). The choice of ordinary
+The same comparison identifies a deformation ring integrally
+(Theorem~\ref{th:comparison} and Section 9). The choice of ordinary
 parameter in this assertion is essential.
 
 \subsection{The local sign theorem}
@@ -2085,22 +2087,27 @@ completely in the cubic field and
 \]
 In \(C\) put \(J=\ker(\theta|_C)\), the kernel of the odd trace
 map to the dihedral quotient. The prediction in commit
-\texttt{a85871f3b} fixed the following two operators, the equation
-and its nonvanishing before the Hecke action at this level was
-computed. Here \(d\) will denote a class above 3.
+\texttt{a85871f3b} fixed \(w,z\) and the prediction
+\(w^{16}z^2=z^6\ne0\) before the Hecke action at this level
+was computed. The stronger identity below came later. We will recover the nonvanishing from two sign
+operators and distinguish the powers by differentiating one
+of those operators. Here \(d\) will denote a class above 3.
 
 \begin{theorem}[A mixed power]\label{th:mixed}
 For \(w=T_{23}+1\) and \(z=T_3T_{23}^4+1\) in the ordinary block,
 \[
  0\ne w^{16}z^2=z^6\in J^2,\qquad w^{18}=z^8=0 .
 \]
-This class dies in \(A/(w)\) and \(A/(z)\). Over any field
+In fact \(z^4+w^{16}=z^2w^{16}=1+T_3^4\). Thus the two powers
+\(z^4,w^{16}\) are linearly independent. The block has length
+160 and type three. The common mixed class dies in \(A/(w)\) and \(A/(z)\). Over any field
 extension there is no tensor product decomposition placing
 these two operators in separate factors.
 \end{theorem}
 
 \paragraph{Field computations.}
-We use \texttt{check\_mixed\_26855.py} here and for the witness. Genus theory requires at least
+The field calculation uses \texttt{check\_field\_26855.py}.
+Genus theory requires at least
 three prime divisors and splitting requires \(N\equiv7\bmod8\).
 Among the 704 squarefree integers in this range through 26855
 with at least three prime divisors, 24 have 4-rank two and ten of
@@ -2153,7 +2160,8 @@ Since all \(U_p^2=1\),
            z^4=a^2+b^2+a^2b^2 .\tag{*}
 \]
 
-\begin{proof}[Proof of the equality and vanishing bounds]
+\begin{proof}
+\emph{The equality and vanishing bounds.}
 Put \(\mathfrak n=\mathfrak m_C\). In the basis
 \((-1,\eta,5,41,131)\), where \(\eta\) is a fundamental unit of
 norm \(-1\), the level rows at 5 and 41 are both \(01000\),
@@ -2229,102 +2237,172 @@ Substitution from \((*)\) proves
 \(w^{16}z^2=z^6\). Equation \((*)\) also gives the two asserted
 vanishing bounds since \(w^{16},z^4\in J^2\). This proves the
 equality without using the dimension of the block.
+
+\emph{Using two signs on the kernel.}
+Write \(T=T_2\). The bound on \(eJ\) gives \(TJ\subset J\), so
+\(J\) is already an ideal of \(A=C[T]\). The quotient \(A/J\)
+is exactly the full dihedral quotient of length 128. Indeed
+the equation for \(T\) is monic quadratic and the dihedral
+quotient is free of rank two over \(C/J\).
+
+Extend scalars to \(k=\overline{\F}_2\). The subgroup generated
+by the signs at 41 and 131 has order four and misses Fricke.
+By Theorem~\ref{th:free} the block is free over its group ring.
+So is \(A/J\), since \(c^8,d^2\) generate a subgroup of order
+four in \(P\) and the quotient is free over \(k[P]\).
+Thus the surjection splits as a module map and \(J\) is free
+over this sign ring. No homogeneity of either level operator
+is being assumed.
+
+Put \(u=U_{41}+1,\ u'=U_{131}+1\). On \(J\) multiplication by
+\(u=b+w^8\) is multiplication by \(b\), since
+\(w^4J\subset\mathfrak n^2J^3=0\). As the sign ring is
+\(k[u,u']/(u^2,(u')^2)\), freeness gives
+\[
+ bJ=\ker(u|_J),\qquad bJ\text{ is free over }k[u']/((u')^2).
+\]
+But \(bJ\subset J^2\subset\ker(u|_J)\) since \(J^3=0\).
+Thus \(J^2=bJ\) and multiplication by \(b\) identifies
+\(J/J^2\) with \(J^2\). On \(J^2\) the action of \(u'\) is
+that of \(z^2\). Indeed \(U_{131}=a+T_3^2\) and
+\(1+z^2=T_3^2(1+w^8)\).
+
+\emph{From sign freeness to a basis.}
+Let \(L=k[w,z]/(w^2,z^4)\). We claim
+\[
+                 J^2=L\,ab\ \oplus\ L\,b^2
+                 \quad\text{freely over }L .
+\]
+The action is defined by the vanishing bounds. The two displayed
+elements generate since \(J^2=bJ\). The ideal \(J^2\) is graded
+by the two genus directions, as \(J\) is the kernel of a graded
+map. The units \(1+w,1+z\) have independent degrees. Consequently,
+with \(L_0=k[z^2]/((z^2)^2)\) and \(V=(J^2)_0\), multiplication
+gives
+\[
+              L\otimes_{L_0} V\xrightarrow{\ \sim\ } J^2 .
+\]
+Indeed \(1,1+w,1+z,(1+w)(1+z)\) give a basis over \(L_0\)
+and carry \(V\) bijectively onto the four components.
+The module \(V\) is a direct summand of the free \(L_0\)-module
+\(J^2\) by the preceding sign calculation. Hence \(J^2\) is free
+over \(L\) of some rank at most two.
+
+The socle forces rank two. The socle of \(A/J\) has dimension
+one, since \(k[P]\) has a one-dimensional socle and the monic
+quadratic extension has fibre \(k[Y]/(Y+1)^2\).
+Explicitly, the annihilator of the base radical is the base
+socle times \(1,Y\), on which \(Y+1\) has rank one.
+As \(t(A)\ge3\), at least two independent socle elements lie
+in \(J\). These lie in \(\ker(u|_J)=J^2\) and are killed by
+\(w,z\). Each free \(L\)-summand contributes only one such
+dimension, spanned in \(L\) by \(wz^3\). This proves the claim
+and also gives \(t(A)=3\). In particular
+\[
+ z^2w^{16}=z^2b^2\ne0,\qquad
+ \dim J=2\dim J^2=32,\qquad \dim A=160 .
+\]
+
+\emph{Differentiating a ramified level operator.}
+Let \(\chi\) be the additive quadratic character of conductor 41
+and let \(\partial=D_\chi\) be the derivation of Section 6.
+Since 23 is a square modulo 41 and 3 is a nonsquare,
+\[
+ \partial w=0,\qquad \partial z=1+z .
+\]
+We will show
+\[
+                  \partial(b+b')\equiv b\bmod\mathfrak nJ .
+\]
+Here the way inertia changes under twisting is essential.
+
+Over \(C[\epsilon]/(\epsilon^2)\) the representation obtained by
+applying \(1+\epsilon\partial\) to coefficients has the same
+traces as the twist by \(1+\epsilon\chi\), first on good
+Frobenius elements and then everywhere by Chebotarev.
+The four-matrix argument of Section 5
+identifies the two matrix algebras with their marked group
+elements. This identification is inner. Indeed one obtains a
+basis from the transported matrix units by choosing a generator
+of the image of the first diagonal unit and applying the lower
+off-diagonal unit to it. The action on a free inertia coinvariant
+line therefore computes the derivative of the level eigenvalue.
+At 5 the local character is trivial, so \(\partial U_5=0\).
+
+At 41 choose a Frobenius lift \(\Phi\) with residual image 1.
+Here \(-26855/41=-655\equiv1\bmod41\), so the residual local
+quadratic field is \(\Q_{41}(\sqrt{41})\). Thus
+\(\chi(\Phi)=0\), whereas \(\chi(\tau_{41})=1\).
+In the inertia basis of Section 5, writing \(E_{12}\) for the
+matrix unit, we have
+\[
+ \rho(\tau_{41})=1+E_{12},\qquad
+ \rho(\Phi)=U_{41}I+\beta E_{12},\qquad \beta\in\mathfrak n .
+\]
+Indeed Frobenius commutes with the transvection in characteristic
+two. After twisting, the two columns of the inertia difference
+are \(\epsilon e_1\) and \((1+\epsilon)e_1+\epsilon e_2\).
+The first is \(\epsilon\) times the second. Thus on coinvariants
+\(e_1=\epsilon e_2\), giving \(\partial U_{41}=\beta\).
+
+To read \(\beta\) to first order, use the cocycle matrix \(L(v)\)
+of Section 5, with the simple place numbered first. Its upper
+right entry is \(v_1+v_3\). Since \(\Phi\) is residually trivial,
+these entries of the vector are the Frobenius evaluations at
+the simple and ramified places. Both have residue degree one.
+Use representatives \((-1,\eta,5,-655,131)\) for these evaluations,
+replacing 41 by \(D/41\) modulo the discriminant. All entries are
+units at 41. The two rows are
+\[
+               00000,\qquad 01000 .
+\]
+Indeed the rational entries are squares. The unit is a nonsquare
+at the ramified place by the level row, and a square at the
+simple place since its norm is \(-1\), a square modulo 41.
+Thus \(\beta\equiv b\bmod\mathfrak n^2\). Both lie in \(J\)
+since \(\partial J\subset J\) and \(\partial b=\beta\).
+The intersection formula and \(\partial b'=0\) give the desired
+congruence.
+
+\emph{Reading the square.}
+In the expansion \(b+b'=wA_1+zA_2+A_3\) above, differentiating
+modulo \(\mathfrak nJ\) gives \(A_2\equiv b\bmod\mathfrak nJ\).
+Squaring now gives
+\[
+ z^4+w^{16}=(b+b')^2=z^2 A_2^2=z^2 b^2=z^2w^{16}\ne0 .
+\]
+Here \(w^2J^2=J^3=0\) removes the other terms and
+\(z^2\) kills squares from \(\mathfrak nJ\). Thus \(z^4\)
+and \(w^{16}\) are independent, since they are \(1+z^2\)
+and \(1\) times the same free basis element. In particular
+\(T_3^4+1=z^2w^{16}\) by \((*)\).
+This proof uses the general dihedral quotient of Section 6
+and no separate theta witnesses at this level.
 \end{proof}
 
-\begin{proof}[Proof of nonvanishing]
-We exhibit one cusp form on which the mixed operator has a specified
-nonzero image. Let \(g\) be the weight-one ideal theta series of
-the cubic class character. Its coefficients are integral by
-conjugation. In the doubling construction above,
-\(F_0=\overline{g\Theta_0+g^2}\) has first coefficient 1 and
-\(T_2F_0=F_0\) since the weight-one coefficient at 2 is 2.
-Its odd eigenvalues are the residual traces and 1 at the level
-primes. Thus \(F_0\) belongs to this block. For reproducibility
-set \(c_1=1\), \(c_r=1\) for \(r\mid2N\) and at other primes
-take \(c_r=1\) precisely when the cubic has no root modulo \(r\).
-The index two justifies factoring at every odd good prime.
-Use \(c_{rn}=c_rc_n+[r\nmid2N,\ r\mid n]c_{n/r}\) modulo 2,
-omitting the last term when its indicator vanishes.
-
-\emph{The source forms.}
-On the lattice \(\Lambda\) with basis rows
+\paragraph{The integral comparison at 26855.}
+The isomorphism of Theorem~\ref{th:comparison} holds at this
+level too. To see the upper bound, take a finite quotient \(S\)
+of \(R/2R\) mapping onto \(A\), with trace subalgebra \(C_S\)
+and ordinary unit \(T\) as in that proof. Use the same \(w,z,a,b\) and put
+\(J_S=(a,b)\) in \(C_S\). The field rows, the level scalars
+and the ordinary identities apply to \(S\) by Section 7.1.
+In particular \(C_S/J_S\) has length at most 64 by \((*)\),
+with equality by its map through \(A\) to the dihedral target.
+Thus the intersection argument and the calculation through
+\(J^3=0\) apply unchanged to \(J_S\). They use only this target,
+the row bound and the local equations. They give
 \[
- (4,0,0,0),\quad (0,4,0,0),\quad (2,2,2,0),\quad(2,1,0,1)
+ TJ_S\subset J_S,\quad w^2J_S\subset J_S^2,\quad
+ w^2J_S^2=z^4J_S=0,\quad h^2\in\m_{C_S}J_S^2 .
 \]
-take \(Q(a,b,c,d)=(a^2+2b^2+5c^2+10d^2)/16\).
-For \(X=(X_{41},X_{131})\) a pair of projective columns impose
-\[
- (-2,1)M_q(a,b,c,d)X_q=0\bmod q,\qquad
- M_q=\begin{pmatrix}a+tb&-5(c+td)\\ c-td&a-tb\end{pmatrix}
-\]
-with \((q,t)=(41,11),(131,28)\), so \(t^2=-2\bmod q\).
-For each pair the checker computes successive kernel bases of
-indices 41 and 131, verifies that the Gram matrix \(G_X\) and
-\(NG_X^{-1}\) are even integral and that \(\det G_X=N^2\).
-Thus the full theta series \(\Theta_X\) has weight two, level
-dividing \(N\) and trivial character \cite[\S2]{Rouse}.
-
-Use \(f_X=(T_3-4)\Theta_X/2\). By the cusp calculation of
-Section 3 the constant multiplier of \(T_3\) is four at every cusp,
-so \(f_X\) is cuspidal. Positive theta
-coefficients are even by sign symmetry, proving integrality.
-
-\emph{The operator calculation.}
-For \(r=3,23\) the program constructs \(r+1\) integral substitutions
-\(R_i\) on the coefficient rows in the displayed basis. For each
-it checks determinant \(\pm r^2\) and norm multiplier \(r\).
-Modulo \(r\) their image planes meet pairwise only at zero and
-exhaust the isotropic cone, checked on all \(r^4\) vectors.
-For each \(q\) it also checks on the four basis rows that the
-substitution multiplies \(M_q\) on the right by an invertible
-matrix \(D_{i,q}\) up to nonzero scalar. The same substitutions
-are used in the same order at both places. They can be found by
-right multiplication by vectors of norm \(r\) in the quaternion
-basis \(1,i,j,ij\) with \(i^2=-2,\ j^2=-5,\ ij=-ji\),
-dividing the coordinate product by four.
-
-The index makes each image the full inverse image of its plane.
-Thus a vector of norm \(rn\) satisfying the two line conditions
-is counted once unless divisible by \(r\), when it occurs \(r+1\)
-times. Division by \(r\) preserves the conditions and gives norm
-\(n/r\). This is the weight-two coefficient formula, including
-the constant term by counting all \(r+1\) planes at zero. Hence
-\[
- T_r\Theta_X=\sum_i\Theta_{(D_{i,41}X_{41},D_{i,131}X_{131})}.
-\]
-It holds also for \(f_X\) by commutation.
-
-\emph{Finite certificate.}
-Index the columns at \(q\) by \((1,j)^t\) for \(0\le j<q\),
-then \((0,1)^t\) at index \(q\). Sum \(f_X\) using bit \(132i+j\)
-of the hexadecimal integer \texttt{MASK} in
-\texttt{check\_mixed\_26855.py}, least significant bit first,
-for the two indices \(i,j\). Call the reduction \(f\).
-The mask can be found by solving the binary linear system with
-columns \(w^{16}z^2 f_X\). Verification uses the given sum.
-Counting one sign per nonzero vector accounts for division by two.
-The checker obtains
-\[
- w^{16}z^2 f=F_0\quad\text{through degree }
- \frac{2}{12}(5+1)(41+1)(131+1)=5544
-\]
-with 1691 odd coefficients and zero constant. This is the Sturm
-bound \cite[Theorem 9.18]{Stein}, so equality holds in every
-degree. Projecting \(f\) to the block preserves the image \(F_0\),
-which proves nonvanishing.
-\end{proof}
-
-\paragraph{A second, separate certificate.}
-A further calculation uses the same cusp forms and the same
-column numbering with the integer \texttt{FOURTH\_MASK}.
-Call this sum \(f'\). The checker verifies
-\[
-                   (T_3^4+1)f'=F_0
-\]
-through the same bound of 5544 with the same 1691 odd coefficients.
-Sturm and projection give \(T_3^4+1\ne0\) in \(A\). This test
-was added after the original prediction. Its purpose is to tell
-two fourth-power contributions apart.
+Each of \(J_S/J_S^2,J_S^2\) is therefore a module over
+\(\F_2[w,z]/(w^2,z^4)\) generated by at most two elements.
+For the second use \(J_S=(h,j)\) and Nakayama to discard \(h^2\).
+The monic quadratic equation bounds the quotient by \(J_S\)
+by 128. Hence \(\dim S\le128+16+16=160\). Equality on the
+modular side gives the integral isomorphism as in Section 7.1.
+No sign action on the deformation ring was required.
 
 \subsection{A test that survives a change of generators}
 
@@ -2389,13 +2467,8 @@ In particular \(\dim I_4(A)=8\), and \(I_5(A)=0\).
 \end{theorem}
 \begin{proof}
 Extend all rings and ideals to \(k\). Theorem~\ref{th:mixed}
-gives \(w^{16}z^2=z^6\ne0\). The second theta calculation gives
-\[
- z^4+w^{16}=(1+w^{16})(1+T_3^4)\ne0 .
-\]
-Thus \(z^4,w^{16}\) are linearly independent. Indeed any
-proportionality constant would have to be 1 upon multiplication
-by \(z^2\). This is where the second witness is needed.
+gives \(w^{16}z^2=z^6\ne0\). It also gives the independence
+of \(z^4,w^{16}\) over \(k\).
 
 \emph{The Frobenius ideals.}
 Write \(T=T_2\), \(s=\operatorname{tr}F=T+T^{-1}\) and
@@ -2422,16 +2495,11 @@ Put \(A_*=A/\operatorname{Ann} I_4\). From the ordinary equations
 above, \(e=T+1+v\) satisfies \(eJ\subset w^2J+\mathfrak nJ^2\).
 Thus \(eJ^2=0\), so \(T=1+v\) in \(A_*\), with \(v\in C\).
 Consequently \(A_*\) is a quotient of \(k[w,z]/(w^2,z^4)\).
-For the opposite bound use the genus grading of Section 6.
-The units \(1+w,1+z\) have independent degrees since the classes
-of 23 and 3 form a basis modulo squares. The ideal \(I_4\)
-is generated by the homogeneous element \(w^{16}\) of degree zero.
-Its degree-zero part contains the two independent elements
-\(w^{16},z^2w^{16}\), since \(z^2\) is nilpotent and the latter
-product is nonzero. Multiplication by homogeneous units gives
-at least two dimensions in each of four degrees. As \(A_*\)
-maps bijectively to \(I_4\) by multiplication by \(w^{16}\),
-both have dimension eight. The Hilbert series of \(A_*\) is
+By the basis of \(J^2\) in the proof of Theorem~\ref{th:mixed},
+\(w^{16}=b^2\) freely generates a copy of this algebra as a
+module. Hence the quotient is an isomorphism and multiplication
+by \(w^{16}\) identifies \(A_*\) with the eight-dimensional
+ideal \(I_4\). The Hilbert series of \(A_*\) is
 \((1+x)(1+x+x^2+x^3)\).
 
 \emph{Fourth powers in the full block.}
@@ -2472,16 +2540,18 @@ applies with \(r=2\) and index \(4\) for the nonzero ideal.
 
 In particular the obstruction uses only the last nonzero Frobenius
 ideal and the image of the fourth-power kernel on its annihilator
-quotient. No dimension of the ambient block entered the proof.
+quotient.
 The relation that led to the test is
 \[
  \boxed{\quad (T_{23}+1)^{16}(T_3T_{23}^4+1)^2
                   =(T_3T_{23}^4+1)^6\ne0 .\quad}
 \]
 The two directions cannot be separated by any change of generators.
-The remaining arithmetic question is whether one can detect the
-independence of \(z^4\) and \(w^{16}\) directly from the field
-and the level conditions, without the two theta witnesses.
+The sign calculation and the character at 41 explain
+why the two powers are independent. The next question is how
+to recover the full multiplication law. In particular, can the
+field determine the action of \(w^2\) on \(J\) with values in
+\(J^2\), beyond the inclusion \(w^2J\subset\mathfrak n J^2\)?
 
 \clearpage
 \paragraph{AI assistance and review.}

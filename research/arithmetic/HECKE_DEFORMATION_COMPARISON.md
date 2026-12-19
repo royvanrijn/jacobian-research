@@ -116,6 +116,10 @@ explains why this contains information beyond the unrestricted
 global cup class. The opening matrices are the annihilator of
 the local quadrics once completeness is proved.
 
+The [two-factor case at 26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-26855)
+also satisfies the refined comparison. Its length is 160. The lower
+bound uses two signs acting on the dihedral kernel.
+
 ## Separate regular-action calculation
 
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)

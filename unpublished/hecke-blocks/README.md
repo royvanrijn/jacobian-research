@@ -7,11 +7,12 @@ the multiplication table from above. Freeness for level involutions
 bounds its length from below. Theorem 2.1 gives a residual criterion without an
 ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
-in the three reconstruction cases.
+in the three reconstruction cases. The same proof extends to 26855 in §9.
 Proposition 9.2 uses Frobenius powers to test tensor decompositions.
-Together with two theta certificates the test proves that the full
-ordinary block at 26855 stays tensor indecomposable over an algebraic
-closure.
+Two level signs and the quadratic character of conductor 41 show that
+`z^4 + w^16 = z^2 w^16 = 1 + T_3^4` is nonzero. The two powers are
+independent and the full block of dimension 160 stays tensor
+indecomposable over an algebraic closure.
 
 ## Results and evidence
 
@@ -25,7 +26,7 @@ closure.
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
-| 9 | [Mixed power and geometric tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the mixed power. The [checker](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py) uses `MASK` for that product and the later `FOURTH_MASK` for the fourth power of the shift at 3. Both use the [integer substitutions](../../research/arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py). |
+| 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the original mixed power. |
 
 ## Companion data for Section 8
 
@@ -50,17 +51,17 @@ python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
 python3 check_slice_profiles.py
-python3 replay/check_mixed_26855.py
+python3 replay/check_field_26855.py
 ```
 
-The named-operator checker passed on both levels. The other five
-checks passed in earlier drafts. The default survey run checks the top
+The field checker passed at 26855. The other five checks passed
+in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
-distributions. The mixed calculation checks both images through degree 5544. The
-proof excludes arbitrary tensor factors. Computing the complete
-presentation at 26855 and replacing the two nonvanishing certificates
-by a field-only argument remain open.
+distributions. The [two theta calculations](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py)
+through degree 5544 are optional cross-checks. The proof uses
+the general dihedral quotient of §6 and requires neither special
+witness. A full multiplication table at 26855 remains open.
 
 To regenerate the two regular actions from modular symbols in a fresh
 directory, run the following in the same profile directory in Bash.
