@@ -1,0 +1,19 @@
+{
+  "level": 26855,
+  "cubic": "x^3-x^2-30*x-80",
+  "selection": "Least positive N with negative odd squarefree cubic field discriminant -N, 2 completely split and quadratic 4-rank two. The additional tests of odd cubic class number, norm -1 unit residues 1,1,7, maximal order at 2 and maximal possible level-row rank hold at this first field.",
+  "quadratic_class_group": [
+    48,
+    4
+  ],
+  "basis": "c the 2-component of a prime over 2, d that of a prime over 3. Use d times c^4 (up to inversion or choice of primes) for the short factor with square the ramified class at 5.",
+  "coordinates": {
+    "w": "T_23 + 1",
+    "z": "T_3 T_23^4 + 1"
+  },
+  "operator": "w^16 z^2",
+  "prediction": "w^16 z^2 = z^6 != 0",
+  "reason": "The shifts U_41+T_23^8 and U_5+T_3^2 T_23^8 belong to the dihedral kernel and have the same first-order row. Predict that multiplying their squares by z^2 removes the effect of the higher terms and that the common product survives.",
+  "comparison": "The independent tensor product in these coordinates would have w^16 z^2 nonzero and z^6 zero. The predicted equality would require a new relation. This test concerns specified lifts. It does not assert an intrinsic classification up to changes of generators.",
+  "status": "Prospective field-based hypothesis before computing Hecke action at 26855. A proof or counterexample is required."
+}
