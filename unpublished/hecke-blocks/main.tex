@@ -38,9 +38,9 @@ with a refined finite-flat deformation ring under explicit
 hypotheses. When the dyadic class generates a direct factor we
 reconstruct the block for arbitrary complementary factors.
 When a square root of the dyadic class generates a direct
-factor, an integral trace and a Fricke quotient force two
-independent products. This gives exact lengths from field
-data by lowering weight on the doubled supersingular divisor.
+factor, a Fricke quotient gives exact lengths from field data
+by lowering weight on the doubled supersingular divisor.
+Three products recover marked dyadic data of a dihedral extension.
 For simultaneous quadratic twists we determine the integral
 order by alternating sums on the branches, with examples of
 residual images \(S_3\) and \(A_5\).
@@ -227,7 +227,8 @@ ring \(B\). For \(B\) without 2-torsion we obtain
 Here \(\Delta_D\) is the alternating sum on the face indexed
 by \(D\). The Hecke assertion starts at odd prime level in
 weight two with trivial character. Corollaries~\ref{cor:square67}--\ref{cor:change4481}
-give the four-branch example and the two comparisons at 7.
+give examples. Theorem~\ref{th:separateprimes} uses separate
+split primes to kill the dual Selmer group.
 
 \paragraph{Reconstruction and integral comparison.}
 Theorem~\ref{th:comparison} compares the block with a finite-flat
@@ -235,15 +236,13 @@ deformation ring \(R\) carrying a chosen ordinary unit.
 The isomorphism \(R\simeq\mathcal T\) follows when the local
 upper bound is attained. Theorem~\ref{th:complement} treats
 a direct dyadic factor with arbitrary complement under unit
-and level-sign conditions. Theorem~\ref{th:indexrange} handles
-an index-two subgroup of a cyclic group. Dividing a trace
-identity by 2 in a fixed-sign quotient forces \(Y^3j^2\ne0\).
-Proposition~\ref{prop:separator} tests \(Y^3hj\) by a scalar twist.
-Theorem~\ref{th:frickecancel} proves survival throughout
-this family, including the complements of Theorem~\ref{th:squarefactor}.
-Fricke moves the obstruction to ordinary fixed points, where
-the two orientations cancel. The field data alone give lengths
-32 at 546431 and 64 at 433223.
+and level-sign conditions. When a square root generates the
+factor, Theorem~\ref{th:frickecancel} proves independence of
+the two kernel generators by a scalar twist. Fricke moves
+the obstruction to ordinary fixed points, where two orientations
+cancel. The lengths are 32 at 546431 and 64 at 433223.
+Theorem~\ref{th:markedD4} recovers local data of a dihedral
+extension of order eight from three products.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -305,12 +304,12 @@ Elementary \(P\), Thm.~\ref{th:elementary}
 \(26855,231519\), Thms.~\ref{th:kernel}, \ref{th:powers231519}
  & \(160,\ 320\) & \(G_4,\ G_8\) & \(3\)\\
 \addlinespace
-\(C_m,\ \langle c\rangle=P^2\), Thm.~\ref{th:indexrange}
+\(C_m,\ \langle c\rangle=P^2\), Thm.~\ref{th:frickecancel}
  & \(2m+16\) & \(H_{\rm ind}\), \eqref{eq:indhilb} & \(3\)\\
-\(c=d_0^2,\ P=C_m\times Q\), Thm.~\ref{th:squarefactor}
+\(c=d_0^2,\ P=C_m\times Q\), Thm.~\ref{th:frickecancel}
  & \((2m+16)|Q|\) & Undetermined & \(3\)\\
-\(14351,345991\), Thms.~\ref{th:indextwo}, \ref{th:top345991}
- & \(48,\ 32\) & \(H_{\rm ind}\) at \(r=2\) & \(3\)\\
+\(14351,345991\), Thms.~\ref{th:indextwo}, \ref{th:frickecancel}
+ & \(48,\ 32\) & \(H_{\rm ind}\) & \(3\)\\
 \addlinespace
 Raised \(M_P\), Thm.~\ref{th:transport}
  & \(2^{|P|}\dim A_0\) & \((1+z)^{|P|}H_{A_0}\) & \(t(A_0)\)\\
@@ -345,8 +344,8 @@ with product \(c^{m/2}\) must have odd sum of nonsquare bits
 at the corresponding ramified cubic places.
 \item For \(c=d_0^2\) in a factor of order \(m\ge8\),
 take \(1,7,1\) or \(5,7,5\) and the odd sum condition for
-\(d_0^{m/2}\). Theorem~\ref{th:frickecancel} gives
-\(r=2\) on the fibre of \(J^2\) in both rows.
+\(d_0^{m/2}\). Theorem~\ref{th:frickecancel} gives two free
+kernel layers also in the presence of a complement.
 \end{itemize}
 
 \paragraph{How the arguments depend on one another.}
@@ -354,8 +353,8 @@ The sign criterion gives Theorem~\ref{th:free}. Its lower
 bound and the ordinary equations of Section 5 prove completeness
 in the real and elementary examples and in Theorem~\ref{prop:elim}.
 Theorems~\ref{th:twofactors} and~\ref{th:complement} use freeness
-on the kernel itself. At index two the integral comparison
-requires \(r=2\) in our proof.
+on the kernel itself. Section 12 adds the Fricke argument
+when the dyadic class is a square.
 
 The last row is independent of the cubic hypotheses. Here \(P\)
 denotes a set of added primes, \(M_P=N\prod_{q\in P}q^2\) and
@@ -3162,7 +3161,7 @@ There are integral module identifications
 where the group generator acts by \(\delta_q\).
 If \((N/q)=-1\), the actual level involution \(W_N\)
 acts by \(W_N^0\delta_q\) and \(S_+\) is free over its
-integral sign algebra as well. In contrast, the restriction
+integral sign algebra as well. The restriction
 of the dual Selmer group to the dual of the new ramified
 tangent line at \(q\) is zero. At \(N=37087,\ q=11\)
 both the sign assertion and a nonzero surviving dual class occur.
@@ -3229,6 +3228,135 @@ dot-product cup pairing is the sum of the local pairings on
 the orbits, by Shapiro and corestriction. This proves the
 claimed orthogonality.
 \end{proof}
+
+\subsection{Two sets of auxiliary primes}
+
+In Proposition~\ref{prop:scalarcontrol} adding more scalar
+primes cannot reduce the dual group. For the negative prime
+discriminants of Theorem~\ref{th:oct} we can compute this group
+and use a different local condition to kill it.
+
+\begin{theorem}[Class characters and auxiliary primes]\label{th:separateprimes}
+Let \(K\) have discriminant \(-N\) with \(N\) prime and 2
+split completely. For the local tangent spaces of Section 7.5,
+\[
+ H^1_{\mathcal L^\perp}(\Q,V^\vee(1))
+      \simeq\operatorname{Hom}(\operatorname{Cl}(K),\F_2).
+\]
+Write \(h\) for this dimension. At a completely split good
+prime \(t\), relaxing to unrestricted ramification cuts out the
+kernel of evaluation on the three primes above \(t\). For any
+\(a\ge1\) one can kill the entire group with \(\lceil h/2\rceil\)
+such primes \(t\equiv1\bmod 2^a\). This number is minimal among
+completely split primes.
+
+Let \(D\) be such a set and let \(q\) be a separate prime of
+Theorem~\ref{th:transport}, with \((N/q)=-1\).
+At level \(M=N\prod_{t\in D}t^2\) keep the residual system
+away from \(D\), retaining \emph{all} local factors at \(D\).
+At \(Mq^2\) also require residual \(U_q=0\). The full integral
+orders and cusp lattices satisfy
+\[
+  \mathcal T_{Mq^2}=\mathcal T_M[C_2],\qquad
+  S_{Mq^2}\simeq S_M\otimes_{\Z_2}\Z_2[C_2],\qquad
+  S_{Mq^2}/(\delta_q-1)S_{Mq^2}\simeq S_M .
+\]
+The level involution \(W_N\) acts freely, and the dual group
+for the relaxed problem including \(q\) remains zero.
+\end{theorem}
+
+\begin{proof}
+Identify both coefficient modules with the permutation module
+on the embeddings of \(K\), paired by the dot product as in
+Section 7.5. Shapiro identifies a dual class with a quadratic
+character of \(K\). Locally the pairing is the sum of Hilbert
+pairings on the factors. We check the annihilators.
+
+At infinity the dual character must split. At good odd primes
+unramified classes annihilate exactly the unramified classes.
+At 2 each of the three primal coordinates ranges over the
+unit classes. Necessity follows from Section 5. Conversely
+for any unit \(u\) the two components \(x^2=u^i\), \(i=0,1\),
+with product \((i,x)(j,y)=(i+j\bmod2,xy/u^{ij})\)
+give a finite flat extension killed by 2 with character
+\([u]\). This realises a cocycle \([u]n_i\) for each of the
+three rank-one nilpotents of Section 5, adding trivial factors
+in the underlying four-dimensional binary module. Both ordered
+factors vanish residually, and the trace equation holds with
+refinement 1. Thus the dual characters at 2 must be unramified,
+since the annihilator of units is the unramified line.
+
+At \(N\) the singleton and the exchanged pair give respectively
+\(\Q_N\) and a ramified quadratic completion. The inertia trace
+condition is exactly that the primal character on the second
+factor be unramified. Indeed for a transposition it reads the
+sum on the exchanged pair, the value on the square of a tame
+generator. Even powers have zero trace variation, and wild
+inertia contributes nothing. The singleton is unrestricted.
+The dual character must therefore vanish on the singleton
+and be unramified on the second factor. The singleton condition
+is automatic for an everywhere unramified character split at
+infinity. Its Kummer class has positive square norm by parity
+of all valuations. The unit part of the norm from the ramified
+quadratic factor has square residue, after removing squares.
+This proves the asserted identification by class field theory.
+
+At \(t\) the enlarged tangent condition is full, so a dual
+class must vanish locally. The three evaluations add to zero
+by principality of \((t)\). For existence let \(E\) be the
+normal closure of \(K\) and take a basis of \(h\) class
+characters. Over \(E\), adjoining the conjugate square roots
+of their Kummer representatives gives Galois group a submodule
+of \(U^h\), with \(U\) the sum-zero permutation plane. It is
+all of \(U^h\). Indeed \(U\) is simple with endomorphism ring
+\(\F_2\) by the transitive action on its three nonzero vectors
+and their stabilisers. A proper submodule of this sum of
+simples is killed by a nonzero combination of projections.
+That would make a nonzero class character trivial over \(E\),
+excluded as in Theorem~\ref{th:oct}. The intersection over
+\(E\) with \(E(\mu_{2^a})\)
+is trivial, since the latter has trivial conjugation action
+and \(U^h\) has no trivial quotient. Chebotarev now prescribes
+any three evaluation columns of sum zero for a split prime
+congruent to one. Group a dual basis in pairs, padding with
+zero if needed, and take their sum as the third column.
+This proves both existence and minimality.
+
+It remains to check the integral assertion in the presence
+of the other old spaces. Locally at \(t\) the residual action
+is trivial, so wild inertia dies on every lift and the
+conductor exponent is at most two. Decompose the characteristic-zero
+cusp space by primitive systems, retaining each entire space
+of divisor translates at \(D\). The calculation of
+Theorem~\ref{th:transport} applies on the separate \(q\)-index.
+The zero branch there is precisely the depleted lower space,
+and twisting gives the other branch. In fact twisting an entire
+space multiplies the translate with divisor \(d\) by \((d/q)\)
+as well as twisting its primitive form. Hence it intertwines
+each \(U_t\) with \((t/q)U_t\), even on generalised eigenspaces.
+Untwisting preserves all exponents away from \(q\), and the
+exponent at \(N\) is one by residual ramification.
+
+This gives the inclusion in \(\mathcal T_M[C_2]\) on whole
+spaces. The two good trace tuples at \(g_q,\tau_qg_q\)
+are scalar on each primitive space including its translates.
+Chebotarev and closedness give both tuples integrally as
+before, and their ratio gives \(\delta_q\). Removing this
+sign recovers the lower generators including the full \(U_t\)'s.
+Coefficient duality and \(W_N=-U_N\) now give the lattice
+statements as in Proposition~\ref{prop:scalarcontrol}.
+Finally an enlarged primal condition at \(q\) only decreases
+the dual group. This proves the last assertion.
+\end{proof}
+
+For \((N,D,q)=(37087,\{193\},11)\) the three class columns
+are \(1,0,1\). For \((36191,\{257\},3)\) they are
+\((1,1),(1,0),(0,1)\) in a suitable basis. The script
+\texttt{check\_separate\_primes.py} verifies these columns.
+Here unrestricted primes supply the dual restriction and
+a separate scalar prime controls the lattice. No smoothness
+of the unrestricted local rings or comparison with the full
+old operators at \(D\) follows from this argument.
 
 \section{What slice ranks detect}
 
@@ -5292,6 +5420,119 @@ Theorem~\ref{th:twofactors} are 192 and 320 and equal the
 proved lengths.
 \end{proof}
 
+\subsection{Which local data do the products recover?}
+
+The three bits of Theorem~\ref{th:norm} have a converse
+interpretation. Fix the ordering of the cubic places and
+write \(b=[-\eta]\). For a norm solution \(\delta\) let
+\[
+ u=\delta+\operatorname{res}_{K'/F_0}N_{K'/F_0}\delta
+      \quad\text{in }K'^\times/K'^{\times2},\qquad
+ D=K'(\sqrt b,\sqrt u).
+\]
+We use additive notation for classes and choose representatives
+under square roots. Mark \(K'/K\), \(K(\sqrt b)/K\), and the
+three ordered dyadic places. The extra local data are the
+inertia and unramified bits of \(u\) at the triple over one
+place of \(F_0\), modulo adding \(b\) simultaneously.
+
+\begin{theorem}[Recovering the dyadic restrictions]\label{th:markedD4}
+The extension \(D/K\) is independent of the solution and
+dihedral of order eight. The marked local data above are
+equivalent to the three products
+\[
+                    h^2,\qquad X^2h,\qquad Zh
+                  \qquad\text{in }J^2/Y^4J^2
+\]
+in the marked bases of Theorem~\ref{th:twofactors}.
+All three are values of a single connecting homomorphism
+for derived base change on the two kernel layers.
+\end{theorem}
+
+\begin{proof}
+The projection defining \(u\) kills base classes from \(F_0\)
+and gives square norm to \(F_0\). Its norm to \(K\) is \(b\),
+since the absolute norm of \(\delta\) is square. The ambiguity
+in \(\delta\) descends to a class on \(K\) generated by the
+rational level primes, \(-1\) and \(\eta\), by the parity
+argument in Theorem~\ref{th:norm}. Projection therefore leaves
+only \(0,b\). The latter is nonzero even on \(K'\) by its
+dyadic residues \(7,1,7\). Conjugation over \(K\) sends
+\(u\) to \(u+b\), so \(u,b\) are independent. Thus \(D/K\)
+is Galois of order eight with a Klein four subgroup on which
+conjugation is nontrivial. This identifies the dihedral group.
+Its central quadratic step lies over \(K'(\sqrt b)\).
+The radicands over \(K'\) have even valuations, allowing
+ramification at 2 and infinity.
+
+Let \(e_i,f_i\) be the inertia and Frobenius bits of \(u\).
+Both triples have sum zero. Adding \(b\) changes just the first
+and third inertia bits, and interchanging the two places of
+\(F_0\) has this same effect. Consequently the entire ambiguity
+is displayed by
+\[
+ (e_1,e_2,e_3)=(i,\kappa,i+\kappa),\quad
+ (f_1,f_2,f_3)=(\beta,\alpha,\alpha+\beta),\qquad i\in\F_2 .
+\]
+By Theorem~\ref{th:norm} the coefficients of \(Y^2j^2\)
+in the first product and of \(Y^2hj\) in the other two
+are \(\kappa,\alpha,\alpha+\beta\). They recover the triples
+modulo the indicated ambiguity and conversely determine all
+three products. The ordering and the marked generators matter.
+
+For the connecting map let \(P_0\) be a polynomial ring over
+\(\F_2\) in symbols \(X,Y,Z,h,j\) acting by the indicated
+operators, and let \(I=(X^2,Y^n,Z,h,j)\). Then \(P_0/I=L\)
+and \(I\) kills both \(M=J/J^2\) and \(J^2\). The exact
+sequence of the layers induces
+\[
+ \partial\colon
+ \operatorname{Tor}_1^{P_0}(L,M)
+       =(I/I^2)\otimes_L M\longrightarrow J^2,\qquad
+ [a]\otimes v\longmapsto a\tilde v .
+\]
+Indeed tensor the presentation of \(L\) by \(M\), then lift
+the relation to \(J\) and take its boundary
+\cite[Tag 00M0]{Stacks}. Changing the lift adds an element
+of \(J^2\), killed by \(a\). Evaluate at
+\([h],[X^2],[Z]\) tensored with \(h\) and reduce the target
+modulo \(Y^4\). This gives precisely the asserted products.
+\end{proof}
+
+\paragraph{Equal abelian marks and different products.}
+Compare 165783 with \(67802599=113\cdot4027\cdot149\)
+and cubic \(x^3-x^2+210x-3016\). In both rows
+\(P=\langle c\rangle\times\langle d\rangle=C_4\times C_4\),
+where \(c\) is the dyadic class and \(d\) is read by \(\ell\).
+Mark the three level classes in order \(c^2,d^2,c^2d^2\).
+Their rational primes have residues \(1,3,5\bmod8\) and
+nonsquare bits \(1,0,1\). Both unit triples are \(1,7,1\)
+and both lengths are \(48,64\) for the odd and full algebras.
+The odd parts of the class groups are not among these marks.
+\[
+\begin{array}{r|rrrr|ccc|r}
+ N&p&r&\ell&v&\kappa&\alpha&\beta&\operatorname{rank} X^2\\\hline
+ 165783&73&3&31&71&1&1&1&8\\
+ 67802599&113&4027&5&11&1&0&0&0
+\end{array}
+\]
+The rank is from \(J/J^2\) to \(J^2\). The field checker
+\texttt{check\_two\_factors.py} gives residues \(771,177\)
+for a norm solution in the second row, with the cubic roots
+ordered \(108,210,195\bmod256\). The class at \(v\) is
+\(c^{\pm1}\), with \(v\) inert in the cubic, so
+\(T_v+1-X\in(X^2,J)\). The level shift \(U_r+T_\ell^2\)
+belongs to \(J\) and has row \(h\). Thus
+\[
+ (T_v+1)^2(U_r+T_\ell^2)
+ \quad\text{is nonzero at 165783 and zero at 67802599}.
+\]
+Indeed the squared trace shift acts as \(X^2\) on \(J\)
+since \(J^3=X^4J=0\). The first matrix is \(Y^2 B_0\) with \(B_0\) invertible
+and the shifted level operator is primitive in \(M\).
+The second matrix vanishes. This distinguishes the indicated
+dyadic restrictions, without recovering an unmarked global tower.
+
 \section{Reconstruction with a direct dyadic factor}
 
 Suppose the class above 2 generates a direct factor of the
@@ -5599,51 +5840,63 @@ reconstruction would still need the local equations at each
 dyadic place, a comparison with the trace algebra, and a
 lower bound on the Hilbert modular side.
 
-\section{When the dyadic class has index two}
+\section{A square in a cyclic direct factor}
 
-Suppose \(K\) has negative odd squarefree discriminant \(-N\),
-2 splits completely, the cubic class number is odd and
-\(P\) is cyclic of order \(m\ge8\). Assume that \(c\) has
-order \(m/2\), and that a norm \(-1\) fundamental unit
-\(\eta\) has dyadic residues \(1,7,1\) or \(5,7,5\).
-Require a level prime \(p\) of nontrivial ramified class
-at whose ramified cubic place \(\eta\) is nonsquare.
-Choose a good odd prime \(\ell\) inert in \(K\) whose projected
-class generates \(P\), possible by Chebotarev. Put
-\(Y=T_\ell+1\).
+Let \(K\) have negative odd squarefree discriminant \(-N\),
+with 2 split completely, odd cubic class number and a fundamental
+unit \(\eta\) of norm \(-1\) with dyadic residues \(1,7,1\)
+or \(5,7,5\). With the notation of Section 11 assume
+\[
+ P=\langle d_0\rangle\times Q,\qquad
+ |d_0|=m\ge8,\qquad c=d_0^2,\qquad
+ Q=\prod_{i=1}^{d-1}\langle d_i\rangle,\quad |d_i|=n_i\ge2 .
+\]
+Use \(n_0=m\) and the sets \(I_i\) of Section 11 for these
+generators, including \(\sum_{p\in I_0}\epsilon_p=1\).
+Thus the product for \(I_0\) is \(d_0^{m/2}\).
+Choose good odd primes inert in \(K\) reading each \(d_i\)
+up to inversion, and write \(Y,Z_i\ (i>0)\) for their trace
+shifts, respectively. Write \(\ell\) for the first prime. Put
+\[
+ D=\F_2[Z_i:i>0]/(Z_i^{n_i}:i>0),\qquad
+ V_*=V/(Z_i:i>0)V
+\]
+for the coefficient ring and the fibre of a \(D\)-module \(V\).
 
-\begin{theorem}[A length criterion at index two]\label{th:indexrange}
-The odd trace kernel \(J\) is stable under \(T_2\) and
-\(J^3=0\). The layers \(J/J^2\) and \(J^2\) are isomorphic
-as \(\F_2[Y]\)-modules. Each is a sum of two cyclic modules
-of lengths two or four. Thus
+\begin{theorem}[Survival from the dyadic class]\label{th:frickecancel}
+Put \(L=D[Y]/Y^4\). The odd trace kernel \(J\) is stable
+under \(T_2\), with \(J^3=0\) and
 \[
- t(A)=3,\qquad
- \dim A=2m+8+4r,\qquad \dim C=m+8+4r,
- \qquad r=\dim Y^3J^2\in\{1,2\}.
+            J/J^2=Lh\oplus Lj,\qquad J^2=Lhj\oplus Lj^2 .
 \]
-The rank \(r\) counts the length-four Jordan blocks on \(J^2\).
-In the coordinates of Section 10 one has
+In particular \(Y^3hj,Y^3j^2\) are independent in the
+complementary fibre and \(Y^3j^2=Y^{m+3}\) there. We have
 \[
-           Y^{m+3}=Y^3j^2\ne0,\qquad
-           r=2\quad\Longleftrightarrow\quad Y^3hj\ne0 .
+  \dim C=(m+16)|Q|,\qquad\dim A=(2m+16)|Q|,\qquad
+  t(A)=3,\qquad R\simeq\mathcal T
 \]
-If \(r=2\), the refined integral comparison of
-Theorem~\ref{th:comparison} is an isomorphism.
+for the refined integral problem of Section 7.1.
 \end{theorem}
 
-The two possible lengths are \(2m+12\) and \(2m+16\).
-These are the alternatives left by the kernel argument.
-Theorem~\ref{th:frickecancel} will exclude \(r=1\).
+The class above 2 now has index two in the first factor.
+Its trace vanishes to order four, leaving more room for
+kernel products. We will construct a functional with values
+in the entire ring \(L\) which sends \(h\) to one and \(j\)
+to zero. One sign will then force both generators to be free.
 
 \begin{proof}
-\emph{The change of Frobenius.}
-The dihedral image of \(Y\) is a parameter. Indeed over
-\(\F_4\) the trace at \(\ell\) has the form
-\(\zeta d+\zeta^2 d^{-1}\) for a generator \(d\).
-The image of the trace \(s\) is \(c+c^{-1}\) and has order of
-vanishing four in \(Y\), since \(c\) is an odd power of
-\(d^2\) and \(c+c^{-1}=c^{-1}(c+1)^2\).
+\emph{The local bound.}
+Use \(S,J_S,\mathfrak n\) of Theorem~\ref{th:complement}.
+Writing \(Z_0=Y\) temporarily, we have
+\[
+ B_i=U(I_i)+1+Z_i^{n_i/2}\in J_S,\qquad B_i^2=Z_i^{n_i}.
+\]
+The trace shifts give independent genus rows. Reduction of a
+polynomial modulo the dihedral power relations as in that proof
+gives \(J_S=(h,j)\) and \(J_S\cap\mathfrak n^2=\mathfrak nJ_S\).
+Since \(d_0^{m/2}\) is a square, the sign for \(I_0\) vanishes
+on the positive genus divisors. Its unit bit gives
+\(B_0\equiv j+\sigma h\bmod\mathfrak nJ_S\).
 
 In both residue patterns the inertia bits of \(\eta\) are
 \(0,1,0\). For \(1,7,1\) take \(F'=F\), since the Frobenius
@@ -5655,28 +5908,14 @@ In either case \(F'\) has scalar first order and the same
 dihedral image and trace as \(F\), since \(FH=T^{-1}H\)
 and \(\Tr H=0\). The ordered equations are unchanged.
 
-As in Theorem~\ref{th:complement}, work in \(A\) or a deep
-finite quotient \(S\) of \(R/2R\) above it. Write \(J_S\)
-for the odd kernel and \(\mathfrak n\) for the trace radical.
-The rows of \(h,j,Y\) span by the inertia calculation
-and the generator at \(\ell\). The sign at \(p\) gives
-\[
- b=U_p+1+Y^{m/2}\in J_S,\qquad b^2=Y^m .
-\]
-The same polynomial reduction gives \(J_S=(h,j)\) and
-\(J_S\cap\mathfrak n^2=\mathfrak nJ_S\). Since the ramified
-class lies in \(P^2\), the sign row vanishes on the positive
-genus divisors. Thus \(b\equiv j+\sigma_p h\bmod\mathfrak nJ_S\).
-As \(k\in\mathfrak nJ_S\) and \(h^2=kj\), we have
-\(j^2\in Y^m+\mathfrak nJ_S^2\).
-
-\emph{The upper bound.}
 Write \(l,g\) for the off-diagonal entries of \(F'\).
-Commutation with the order-three matrix modulo \(J_S\)
-and scalar first order show that \(s,l,g\) are \(Y^4\)
-times units modulo \(\mathfrak nJ_S\). This is where the
-change of Frobenius matters. Without it a linear term in the
-kernel could remain in \(l\) or \(g\) for the pattern \(5,7,5\).
+Modulo \(J_S\), the trace \(s=c+c^{-1}\) is \(Y^4\) times
+a unit since \(c=d_0^2\) and \(Y\) is a parameter in this
+factor. Commutation with the order-three matrix modulo \(J_S\)
+gives the same estimate for \(l,g\). The scalar first order
+upgrades the three estimates to congruences modulo
+\(\mathfrak nJ_S\). Also \(k\in\mathfrak nJ_S\) and
+\(h^2=kj\) as in Section 11.
 Put\enspace\(e=T+F'_{11}\) using the first diagonal entry.
 From \(eh=kg,\ ej=hg\) we get
 \(eJ_S\subset Y^4J_S+\mathfrak nJ_S^2\).
@@ -5687,664 +5926,52 @@ Nakayama gives
   Y^4J_S\subset\mathfrak nJ_S^2,\qquad
   Y^8J_S\subset\mathfrak n^2 J_S^3,\qquad TJ_S\subset J_S .
 \]
-Here \(m\ge8\) is essential to the argument. We have
-\(Y^mJ_S\subset Y^8J_S\subset\mathfrak n^2J_S^3\).
-Thus \(J_S^3=(h^2,j^2)J_S\subset\mathfrak nJ_S^3\),
-and \(J_S^3=0\). Each layer has at most two generators
-over \(\F_2[Y]/Y^4\), using \(h^2\in\mathfrak nJ_S^2\).
-Consequently \(\dim S\le2m+16\). In \(A\) the two dihedral
-quotients have lengths \(m,2m\) by Section 6.
+Squaring the row for \(B_0\) gives
+\(j^2\in Y^m+\mathfrak nJ_S^2\). As \(m\ge8\),
+\(J_S^3=(h^2,j^2)J_S\subset\mathfrak nJ_S^3\), hence \(J_S^3=0\).
+All complementary powers \(Z_i^{n_i}\) kill \(J_S\).
+Each layer needs at most two generators over \(D[Y]/Y^4\),
+so \(\dim S\le 2|P|+16|Q|\).
 
-\emph{The possible layers.}
-Both \(A\) and \(A/J\) are free over the sign algebra
-generated by \(u=U_p+1\), by Theorem~\ref{th:free} and the
-coset basis for the quotient. Splitting gives freeness of \(J\).
-Since \(Y^{m/2}J\subset J^2\) and \(Y^{m/2}J^2=0\),
+\emph{One sign.}
+In \(A\) let \(u=U(I_0)+1\). Theorem~\ref{th:free} makes
+\(A\) free over \(\F_2[u]/u^2\). The dihedral quotient \(A/J\)
+has its full quadratic size by Section 6 and the upper bound.
+It is free over the same algebra by a coset basis for
+\(\langle d_0^{m/2}\rangle\) after scalar extension. Hence
+the sequence splits and \(J\) is free. Now
 \[
-                  uJ\subset J^2\subset\ker(u|_J)=uJ .
+ uJ\subset J^2\subset\ker(u|_J)=uJ
 \]
-This identifies the layers. The socle maps to a space of
-dimension at most one in the complete intersection \(A/J\).
-Its intersection with \(J\) lies in \(J^2\) and is killed by
-\(Y\). The type bound of Theorem~\ref{th:free} therefore forces
-two Jordan blocks on \(J^2\) and gives type three.
+by \(Y^{m/2}J\subset J^2\) and \(Y^4J^2=0\).
+Thus \(u\) identifies \(M=J/J^2\) and \(J^2\) over \(L\).
+The two generators \(hj,j^2\) of \(J^2\) also show that
+multiplication by \(j\) gives a surjection \(M\to J^2\),
+hence an isomorphism.
 
-Put \(q=Y^2\) and let \(B\) be the genus-invariant algebra.
-The unit \(1+Y\) has odd degree. Thus \(J^2=D\oplus YD\)
-for \(D=B\cap J^2\). A length-\(a\) Jordan chain for \(q\)
-in \(D\) gives a length-\(2a\) chain for \(Y\) by interleaving
-its \(Y\)-multiples. Since \(q^2D=0\), the two lengths are
-two or four. Exactly \(r\) have length four. Counting proves
-the length formulas.
-
-\emph{One class forced by the integral order.}
-It remains to exclude \(r=0\). We prove a little more. Put
-\(M=J/J^2\) for the rest of this section. We claim that
+\emph{The scalar test with all complementary variables.}
+Project the class algebra of Section 6 to \(L\), and write
+\(a_n\in L\) for the projected ideal sums. The image of \(c\)
+is its own inverse since \((d_0-1)^4=0\) after scalar extension.
+Put \(E=L[\delta]/\delta^2\), and write
+\(\xi(n)=(n-1)/2\bmod2\) for the additive character of
+\(\Q(i)\) at odd \(n\). On the good odd trace generators set
 \[
-                        Y^3(h+j)\ne0\quad\text{in }M .
+              \Phi(T_v)=(1+\delta\xi(v))a_v .
 \]
-We will divide an integral trace by 2 before reducing it.
+It suffices for descent to \(C\) that for every binary linear
+functional \(\lambda:L\to\F_2\) there be a weight-two cusp
+form in the block with odd coefficients \(\xi(n)\lambda(a_n)\).
+Indeed the untwisted term already descends. Every polynomial
+in good traces is a linear combination of good \(T_n\) by
+the Hecke recursions, which also hold for the twisted sums
+since the twist squares to one. The coefficient pairing
+therefore tests every linear reading of the remaining term.
 
-Fix the sign \(U_p=1\) and put
-\(\Lambda=\mathcal T/(U_p-1)\).
-This ring is 2-torsion-free. Indeed lift a free basis of \(A\)
-over the group ring of this involution, given by
-Theorem~\ref{th:free}. It generates \(\mathcal T\) over
-\(\Z_2[C_2]\) by Nakayama. The free source and target have the
-same \(\Z_2\)-rank by reduction, so the map is an isomorphism.
-Passing to coinvariants proves the assertion.
-
-In \(\bar\Lambda=A/uA\) the image of \(J\) is precisely \(M\),
-since the splitting over the sign algebra gives \(J\cap uA=uJ=J^2\).
-In particular \(M^2=0\) and \(Y^4M=0\). Let \(I\) be its
-inverse image in \(\Lambda\) and let \(\mathfrak a=(I,Y)\),
-lifting \(Y\) by the same operator. Then
-\[
- I^2\subset 2\Lambda,\qquad Y^4 I\subset 2\Lambda,\qquad
- \Lambda/\mathfrak a=\F_2[T_2]/(T_2+1)^2 .
-\]
-For the last equality start with \(A/J\), free quadratic over
-\(\F_2[Y]/Y^m\). The image of \(u\) is \(Y^{m/2}\), and at
-\(Y=0\) the dihedral Frobenius at 2 is the identity.
-
-Lift the chosen matrix basis to the integral order. Keep
-\(H=\rho(\tau)-1\) and use the same choice of \(F'\) as above.
-The integral ordinary identities of Section 5.1 give
-\[
- H=\begin{pmatrix}h&k\\j&-2-h\end{pmatrix},\qquad
- F'=\begin{pmatrix}a&l\\g&d\end{pmatrix},\qquad
- F'H=\lambda H,\quad \lambda=\pm\alpha^{-1},
-\]
-where \(\alpha\) is the ordinary unit root. Indeed
-\(\Tr H=-2,\ H^2=-2H\), so replacing \(F\) by \(F(1+H)\)
-changes the sign. Taking traces in \(\Lambda\) gives
-\[
-                 2(d-\lambda)=(a-d)h+lj+gk .
-\]
-The left side does not belong to \(2\mathfrak a\).
-After division by 2 its image in \(\Lambda/\mathfrak a\)
-is \(1+T_2^{-1}\ne0\).
-
-On the right, \(k\in YI+2\Lambda\) and each of \(a-d,l,g\)
-belongs to
-\[
-                Y^4+Y^5\Lambda+YI+2\Lambda .
-\]
-Indeed the estimates modulo \(\mathfrak n J\) above have leading
-coefficient one, and \(\mathfrak n J\) maps to \(YM\).
-Multiplying the error terms by \(I\) gives elements of
-\(2\mathfrak a\), since \(Y^5I+YI^2+2I\subset 2\mathfrak a\).
-Also \(Y^4k\in2\mathfrak a\). Thus the right side is
-\(Y^4(h+j)\) modulo \(2\mathfrak a\).
-If \(Y^3(h+j)=0\) in \(M\), then \(Y^3(h+j)\in2\Lambda\),
-a contradiction after multiplication by \(Y\).
-
-Finally \(Y^3j\ne0\) in \(M\), since otherwise \(Y^3\)
-would kill both \(hj,j^2\), which generate \(J^2\) by
-\(h^2\in\mathfrak nJ^2\) and Nakayama. This would contradict
-the isomorphism \(u:M\to J^2\) and the claim.
-On \(Y^3M\) multiplication by \(u\) sends \(Y^3h\) to \(Y^3hj\)
-and \(Y^3(j+\sigma_p h)\) to \(Y^3j^2\), by the row for \(b\)
-and \(Y^4J^2=0\). The term \(Y^{m/2+3}J\) vanishes by
-\(Y^4J\subset YJ^2\). Both \(Y^3j\) and \(Y^3(j+h)\) survive.
-Their images are \(Y^3j^2\) and \(Y^3(j^2+hj)\) in some order.
-Thus \(Y^3j^2\ne0\) and \(Y^3hj\ne Y^3j^2\). Over \(\F_2\)
-independence is now equivalent to \(Y^3hj\ne0\). Squaring the row for
-\(b\) gives \(Y^{m+3}=Y^3j^2\).
-For \(r=2\) the bound on \(S\) is attained and the integral
-argument of Theorem~\ref{th:comparison} applies.
-\end{proof}
-
-The proof separates two tasks. The field hypotheses and the
-integral trace already give \(D_1=Y^{m+3}\ne0\). To prove
-\(r=2\) it now suffices to find one vector killed by \(D_1\)
-on which another element of \(Y^3J^2\) acts nontrivially.
-We keep both columns of the certificates below as checks.
-
-\paragraph{Hilbert series at index two.}
-Put \(a=2r\). In \(M\) the \(j\)-chain has length four and
-the \(h\)-chain has length \(a\). Indeed if \(r=1\), the argument
-above gives \(Y^3h=0\). As \(h\) and \(Y^2h\) are invariant,
-\(Y^2h=0\) in \(M\) by the grading (the unit \(1+Y\) has odd
-degree). The two chains span and their lengths add to
-\(\dim M\), so there are no other dependencies. For \(r=2\)
-both lengths are four by the same count.
-
-In \(J^2\) take the chains beginning at \(hj,Y^m\).
-They have the same lengths \(a,4\), since \(Y^ahj=0\),
-\(Y^{m+3}\ne0\) and \(Y^m\equiv j^2\bmod YJ^2\).
-Define \(\epsilon=1\) if at least one of \(Y^ah,Y^4j\)
-has nonzero image in the quotient of \(J^2\) by the \(Y^m\)-chain. Otherwise put \(\epsilon=0\). Then
-\begin{equation}\label{eq:indhilb}
- H_{\rm ind}=(1+z)[m]+z([a]+[4])+z^2[a]+z^m[4]
-                  +\epsilon(z-1)z^a[2].
-\end{equation}
-Indeed use the word count of \eqref{eq:dirhilb} with \(F'\),
-since \(eJ^2=0\). The words entering \(J^2\) from outside the
-three chains begin at \(Y^m,Y^ah,Y^4j\). The first gives the
-term \(z^m[4]\), as \(t=T_2+1\) acts on \(J^2\) by a multiple
-of \(Y\). The other two words are invariant and
-\(Y^4J\subset YJ^2\). Thus modulo the \(Y^m\)-chain their only
-possible nonzero value is \(Y^{a-2}hj\). Indeed the invariant
-part of each chain consists of the even powers, by the grading
-and the odd unit \(1+Y\). When \(a=2\), \(Y^4j\) therefore
-contributes nothing in this quotient. When \(\epsilon=1\),
-the last two entries of the \(hj\)-chain move from degrees
-\(a,a+1\) to \(a+1,a+2\). The correction in the formula
-records exactly this change.
-
-\subsection{Length and slice rank at 14351}
-
-For \(x^3-x^2-20x-92\), the field discriminant is \(-14351\),
-the class number is one and the unit residues are \(5,7,5\).
-The quadratic class group is \(C_{144}\). On its 2-part
-the classes above \(2,3,11\) have exponents \(6,13,6\)
-up to signs. The cubic splitting types at \(3,7,11\) are
-\((3),(1,2),(3)\). The class at 113 is the involution and the
-unit is nonsquare at the ramified cubic place there. Thus
-\(m=16,\ \ell=3,\ p=113\). The field inputs and witnesses are
-checked by \texttt{check\_index\_two\_14351.py}.
-
-\begin{theorem}[Length and slice rank at 14351]\label{th:indextwo}
-For \(N=113\cdot127=14351\) put \(Y=T_3+1\).
-The odd trace kernel \(J\) is also the full kernel, and
-\[
-  J^3=0,\qquad J/J^2,\ J^2\ \text{are free of rank two over }
-   \F_2[Y]/Y^4 .
-\]
-The lengths of \(C,A\) are \(32,48\). The refined integral
-comparison of Theorem~\ref{th:comparison} is an isomorphism.
-The genus-invariant algebra \(B\) and \(A\) have type three.
-Their maximum slice ranks over every field extension are
-respectively 20 and 40, giving deficits 2 and 6. In \(B\)
-the embedding dimension is four and the second socle has dimension
-eight.
-\end{theorem}
-
-\begin{proof}
-\emph{The two lower witnesses.}
-In \(A\) consider the two operators
-\[
-             Y^{19},\qquad Y^3T_7(T_{11}+T_3^2).
-\]
-The stored multiplication table suggested these operators.
-We give a separate finite proof of independence. Let \(f\)
-be the residual normalised weight-two eigenform from the cubic.
-There are two mod 2 cusp forms for which the ordered pairs
-of images under the displayed operators are
-\((f,0),(0,f)\). Here are the details of the certificate.
-
-Take \(p=127,\ r=113\). For each triple \((d,a,b)\) in the list
-\[
- \begin{gathered}
- (1,2,0),\ (5,6,\pm4),\
- (13,22,-16),\ (13,-18,0),\ (13,\pm10,-4),\\
- (17,-10,\pm32),\ (17,2,24),\ (17,-6,0)
- \end{gathered}
-\]
-take the lattice with rows
-\((4d,0,0,0),(0,4d,0,0),(a,b,2,0),(-b,a,0,2)\) and form
-\[
- Q(x)=\frac{x_1^2+x_2^2+p(x_3^2+x_4^2)}{16d}.
-\]
-Let \(i\) be the least positive square root of \(-1\) modulo
-\(r\). For each line \(L\) of \(\F_r^2\) take the sublattice
-cut out by
-\[
- (-2,1)
- \begin{pmatrix}
- x_1+i x_2&-p(x_3+i x_4)\\
- x_3-i x_4&x_1-i x_2
- \end{pmatrix} L=0 .
-\]
-The checker verifies even integral Gram matrices of determinant
-\(N^2\) with \(N\) times the inverse even integral. Thus the
-1254 theta series \(\Theta\) have weight two, level dividing
-\(N\) and trivial character \cite[\S2]{Rouse}.
-
-Use \(H_\Theta=(T_3-4)\Theta/2\). Each positive coefficient
-is integral by pairing opposite vectors. At every cusp \(T_3\)
-acts on the constant by 4. Indeed the four determinant-three
-representatives preserve the gcd of the cusp denominator with
-squarefree \(N\), hence its cusp class. This classification
-follows by choosing the translation between two scaling matrices
-prime by prime. On a primitive column one representative gives
-content 3 and the others content 1. The weight-two factors
-are \(3,1/3,1/3,1/3\). Thus \(H_\Theta\) is cuspidal.
-
-For \(s=3,7,11\) the checker exhibits \(s+1\) integral
-similarities into each original lattice, multiplying the form
-by \(s\). Their images have index \(s^2\), contain \(s\)
-times the lattice and partition the nonzero isotropic vectors
-modulo \(s\) into planes with the origin removed. They transport
-the line conditions by invertible matrices modulo \(r\).
-Consequently summing the corresponding theta series gives
-\(T_s\Theta\). Indeed in counting norm \(sn\), a nonzero
-residue occurs once and a zero residue occurs \(s+1\) times,
-giving exactly the extra \(s\) copies of the norm \(n/s\)
-coefficient. The same calculation works after imposing the
-line condition since \(s\ne r\).
-
-The two binary masks specify sums of the \(H_\Theta\) in the
-lattice and line order recorded in the checker. Counting one sign of each nonzero vector and
-applying the verified substitutions gives the two asserted
-pairs through
-\((p+1)(r+1)/6=2432\). The coefficients of \(f\) use the
-cubic splitting test at good odd primes, coefficient one at
-\(2,p,r\), and the weight-two recursions. The polynomial has
-index four, so reduction suffices at the good odd primes.
-Sturm's theorem \cite[Theorem 9.18]{Stein} proves the two
-identities. Localisation fixes \(f\). The second column
-\((0,f)\) alone suffices because \(Y^{19}\ne0\) by
-Theorem~\ref{th:indexrange}.
-
-\emph{Filling the two layers.}
-Put \(b=U_{113}+1+Y^8\) and \(\mathfrak n=\m_C\).
-Both operators belong to \(Y^3J^2\). For the first use \(Y^{16}=b^2\).
-For the second, \(T_7\in J\) and \(T_{11}+T_3^2\in J+(Y^4)\).
-Indeed the class at 11 is the square of that at 3 up to inversion.
-The two possible traces on this square differ by the sum of
-the square and its inverse, of order four in \(Y\).
-Also \(Y^7J\subset Y^3\mathfrak nJ^2=0\).
-Thus the two generators of \(J^2\) are independent even after
-multiplication by \(Y^3\), forcing a free module of rank two.
-Thus \(r=2\). Theorem~\ref{th:indexrange} gives both lengths,
-the type and the integral comparison. It also gives freeness
-of the first layer.
-
-\emph{The extra deficit.}
-Use \(F'=F(I+H)\) as in the proof of Theorem~\ref{th:indexrange}.
-Set \(q=Y^2,\ V=\Tr(F'R),\ Z=1+T_2/V\), where \(R\) here
-is the order-three matrix. The normalisation in Section 10
-makes \(h,j\) invariant, and \(V,T_2\) are even since
-\(c\in P^2\). Put \(I=B\cap J\).
-The unit \(1+Y\) gives \(A=B\oplus YB\) and \(J=I\oplus YI\).
-Consequently \(I^2=B\cap J^2\),
-\(I/I^2,I^2\) are free over \(\F_2[q]/q^2\) on the indicated
-pairs of generators and \(t(B)=t(A)=3\). A basis of \(B\) is
-\[
- q^i,\ q^iZ\ (0\le i<8),\qquad h,j,qh,qj,\qquad hj,j^2,qhj,qj^2 .
-\]
-Indeed the pure words are a basis modulo \(I\) by the free
-ordinary quotient. The upper bound and the expression for
-\(V\) give
-\[
- q^2 I+ZI\subset qI^2,\qquad q^3I=ZI^2=q^2I^2=0 .
-\]
-For \(Z\), the difference \(V+F'_{11}\) is a combination of
-\(s,l,g\), so use the estimate for \(eJ\) and take invariants
-in \(\mathfrak nJ^2=YJ^2\).
-Also \(q^8=b^2\in I^2\) with \(q^8\equiv j^2\bmod qI^2\).
-Modulo \(I\) the trace equation \(V^2+Vs+s^2=1\) gives
-\(Z^2=(s/V)Z+(s/V)^2\), with \(s/V\in(q^2)\) there.
-These equations imply \(q^6 Z^2=0\), since \(q^8Z=q^{10}=0\).
-
-Now the following 14-dimensional subspace has all products zero.
-\[
-    qI+I^2+
-       \langle q^5,q^6,q^7,\ q^3 Z,q^4 Z,q^5 Z,q^6 Z,q^7 Z\rangle .
-\]
-Here \(qI+I^2\) has dimension six. This gives the upper bound
-\(2(24-14)=20\) for any slice, over any field extension.
-
-For equality choose a functional taking value one on
-\(q^7Z,qhj\) and zero on \(q^8,q^9\). These prescriptions
-are compatible since \(q^9=qj^2\) and \(q^8\) has leading
-term \(j^2\) in \(I^2\). Restrict the pairing to the sixteen
-pure words and \(h,j,qh,qj\). A vector in its radical has zero
-pure coefficients in degrees \(0,\ldots,4\) in \(q\).
-Indeed test successively against \(q^{7-i},q^{7-i}Z\) for
-\(i=0,\ldots,4\). The \(I\)-part pairs to zero, higher terms
-do not contribute, and the two by two matrix on degree \(i\)
-has off-diagonal entries one and lower diagonal entry zero.
-The remaining pure terms kill \(I\). On the four other vectors
-the cross pairing of \(h,j\) with \(qh,qj\) is invertible
-since \(h^2\in qI^2\) and the functional detects \(qhj\).
-Their coefficients therefore vanish. The same pure-word
-test finishes degrees \(5,6,7\). This proves rank at least 20.
-
-In \(A\) adjoining the \(Y\)-multiples doubles the zero-product
-space. Extending the functional to read only the coefficient
-of \(Y\) doubles its rank, proving the rank assertion.
-
-\emph{The second socle.}
-Write \(\mathfrak b=\m_B\). The three independent elements
-\(qhj,qj^2,q^7Z\) exhaust the socle by the type calculation.
-We claim
-\[
- \operatorname{Ann}_B(\mathfrak b^2)
-      =I^2+\langle qh,qj,q^6Z,q^7Z\rangle .
-\]
-Each displayed element multiplies \(\mathfrak b\) into the
-socle by the relations above. Conversely \(q^2x=0\) leaves only
-degrees six and seven in the pure words of \(x\) modulo \(I\).
-Discard the displayed subspace. Pairing with \(qh,qj\) now
-forces the coefficients of \(j,h\) to vanish, in that order.
-The remaining terms \(q^6,q^7\) have independent products
-\(q^8,q^9\) with \(q^2\). This proves the claim.
-
-Finally \(V^2+Vs+s^2=1\) holds even modulo \(I^2\), by taking
-the determinant in the eigenbasis of \(R\). Both off-diagonal
-entries of \(F'\) there belong to \(I\) after scalar extension.
-Write \(\xi(q)\in(q^2)\) for a polynomial lifting \(s/V\)
-modulo \(I\). Modulo \(qI+I^2\) we have
-\(q^8=0,\ Z^2=\xi Z+\xi^2\), since \(ZI\subset qI^2\).
-Thus the pure words split off a subalgebra isomorphic to
-\(B/I\) in this quotient. Its radical kills the two remaining
-classes \(h,j\), which multiply to zero there. This gives
-\(e(B)=2+2=4\), so the second socle modulo the socle has
-dimension \(5>e(B)\).
-\end{proof}
-
-\subsection{Testing the prediction at 345991}
-
-Take \(x^3-x^2+46x-208\), with field discriminant
-\(-345991=-31\cdot11161\). The cubic class number is one and
-the dyadic residues are \(5,7,5\) in the required order.
-The quadratic class group is \(C_{312}\), with \(m=8\)
-and \(|c|=4\). The sign at 11161 and \(\ell=11\) meet the
-hypotheses of Theorem~\ref{th:indexrange}, as verified by
-\texttt{check\_residue\_patterns.py}.
-The \href{https://github.com/royvanrijn/jacobian-research/blob/d546ae437ea37b3b58f6a185c929d8ed2392c88f/research/arithmetic/HECKE_DYADIC_CLASS.md\#L84-L93}{archived prediction at 345991}
-records length 32 before any Hecke computation at this level.
-Theorem~\ref{th:indexrange} leaves 28 or 32.
-
-\begin{theorem}[The top layer at 345991]\label{th:top345991}
-With \(Y=T_{11}+1\), the classes \(Y^3hj,Y^3j^2\) are
-independent. Thus \(\dim C=24,\ \dim A=32\), and the refined
-integral comparison of Theorem~\ref{th:comparison} is an isomorphism.
-\end{theorem}
-
-\begin{proof}
-\emph{Choosing two operators.}
-We test
-\[
-  D_1=Y^{11},\qquad D_2=Y^3T_3(T_{37}+T_{11}^5).
-\]
-Both belong to \(Y^3J^2\). Indeed \(Y^8=(U_{11161}+1+Y^4)^2\)
-is in \(J^2\), and 3 is inert in the quadratic field, so
-\(T_3\in J\). For the last factor the dihedral trace of Section 6
-only uses the cubic character and the projection to \(C_8\).
-These factor through \(C_{24}\). With respect to a common generator the
-exponents of the two primes above 11 are \(13,11\) modulo 24
-and those above 37 are \(1,23\). Passing from 13 to 1 preserves
-the cubic character and multiplies the projected class \(d\)
-by \(d^4\). With \(\zeta\) the character value at the first prime,
-\[
-  t=\theta(T_{11})=\zeta d+\zeta^2 d^{-1},
-  \qquad t^4=d^4,\qquad \theta(T_{37})=d^4t=t^5.
-\]
-Thus \(T_{37}+T_{11}^5\in J\).
-
-\emph{Separating them.}
-Use the theta construction of Section 12.1
-with \(p=31\), line prime \(11161\), \(i=4045\), triples
-\((1,2,0),(5,-6,0),(5,10,-4)\) and left row \((-4,1)\).
-Take \(H_\Theta=(T_{11}-12)\Theta/2\). The cusp argument
-now has one factor 11 and eleven factors \(1/11\).
-Two binary masks on the \(3\cdot11162\) lines specify sums
-\(g_1,g_2\) of these cusp forms. For the residual normalised
-eigenform \(f\) the certificate gives
-\[
- \begin{pmatrix}D_1g_1&D_1g_2\\D_2g_1&D_2g_2\end{pmatrix}
-       =\begin{pmatrix}f&0\\0&f\end{pmatrix}\pmod 2 .
-\]
-Indeed \texttt{check\_index\_two\_345991.py} checks the prime
-classes, the level of every lattice and the similarity partitions
-at \(3,11,37\). It applies the operators to the masks first.
-A vector whose left row after matrix multiplication is \((a,b)\)
-modulo 11161 contributes to the line \(a+bX=0\), including
-infinity when \(b=0\), or to every line if \(a=b=0\).
-Counting one sign gives all four expansions in one pass.
-They agree with the displayed matrix through the Sturm bound
-\(\lfloor32\cdot11162/6\rfloor=59530\), using the same
-coefficient rule as at 14351 with polynomial index two.
-Localising fixes \(f\). Here \(D_1=Y^{11}\ne0\) already by
-Theorem~\ref{th:indexrange}. Thus \(D_1g_2=0\) and \(D_2g_2=f\)
-alone prove independence in the block. This gives \(r=2\)
-and the conclusions.
-\end{proof}
-
-\subsection{Where the kernel argument stops}
-Theorem~\ref{th:indexrange} gives two facts about the odd trace kernel.
-It is stable under \(T_2\), and its cube vanishes. The two smaller cases
-in the table below have \(m=4\). They show why the index of the dyadic
-class alone cannot give these conclusions.
-
-The field inputs are checked by \texttt{check\_index\_two\_14351.py}.
-Write \(h_K\) for the cubic class number and
-\(m=|P|\). In all three rows \(P\) is cyclic. The last column
-gives the residues of a norm \(-1\) fundamental unit.
-\[
- \begin{array}{r|l|rrrr}
- N&\text{polynomial}&h_K&m&|c|&\text{residues}\\\hline
- 7223 &x^3-x^2-2x-32&1&4&2&5,5,7\\
- 13823&x^3-x^2+22x+16&2&4&2&3,3,7\\
- 14351&x^3-x^2-20x-92&1&16&8&5,5,7
- \end{array}
-\]
-The following calculation uses the stored named tables.
-Write \(J_C\) for the kernel in the odd trace algebra,
-\(J_A=AJ_C\), and take \(Y=T_\ell+1\) for the indicated \(\ell\).
-All entries after \(\ell\) are dimensions except the last,
-which is the maximum slice rank in \(B\).
-\[
-\begin{array}{r|r|rrrrrrrr|rrr}
- N&\ell&C&A&J_C&J_A&J_C^2&J_A^2&J_A^3&Y^4J_A&B&W&r_B\\\hline
- 7223 &3&20&24&16&16& 8& 8& 4& 4&12& 8& 8\\
- 13823&7&44&52&40&44&30&32&24&16&26&15&22\\
- 14351&3&32&48&16&16& 8& 8& 0& 0&24&14&20
-\end{array}
-\]
-The checker \texttt{check\_index\_two\_tables.py} generates
-\(C\) using only good odd traces. In it take the ideal generated
-by \(Y^m\), both \(U_v+1+Y^{m/2}\) for \(v\mid N\) and the
-listed traces at primes inert in the quadratic field.
-Modulo this ideal the first \(m\) powers of \(Y\) are a basis,
-and all odd operators have the prescribed images in
-\(\F_4[P]\). Extending the ideal gives its sum with its
-\(T_2\)-multiple. The checker verifies the doubled basis
-and the ordinary equation in this quotient. This identifies
-both kernels in the stored tables.
-
-There is a common rank certificate. For the level prime
-\(p\equiv3\bmod4\) put \(u=U_p+1\), and let \(\mathfrak b\)
-be the radical of the even part for the other prime's character.
-Set
-\[
- W=\operatorname{Ann}_B(\mathfrak b^2)+
-       \bigl(\mathfrak b^2\cap\operatorname{Ann}_B(u\mathfrak b)\bigr).
-\]
-In each table \(W^2=0\) and a binary functional attains
-\(2(\dim B-\dim W)\). Thus the extra deficit of two in \(B\)
-has a common linear algebra explanation, even though the
-kernel products differ.
-
-At 7223 the recorded length 24 agrees numerically with
-\(2(m+4)\), yet \(\dim J_A^3=4\). The sign square now gives
-\(Y^4\), and the estimate on \(Y^8J_A\) cannot kill
-\(Y^4J_A\). At 13823 the cubic class group contributes an
-additional square-class direction, since \(h_K=2\). The unit
-pattern differs as well. Here the argument breaks earlier.
-Adjoining \(T_2\) enlarges the kernel from dimension 40 to 44,
-so \(T_2J_C\not\subset J_C\).
-
-For \(m\ge8\) under the hypotheses of Theorem~\ref{th:indexrange}
-both steps hold. Section 10.5 determined coefficients on layers
-already known to be free. Here \(Y^2h,Y^3h\) could both vanish in
-\(J/J^2\). We need to detect a class on the actual layer.
-
-\subsection{Separating the two products}
-
-Write \(L=Y^3j^2=Y^{m+3}\) and \(W=Y^3hj\).
-The target is the image of \(W\) in
-\[
-                  Y^3J^2/\F_2 L .
-\]
-Both products belong to the same kernel layer. The genus grading
-does not separate them either. The elements \(hj,j^2\) are
-invariant, and \(Y^3=Y^2+(1+Y)Y^2\) has both parities.
-The radical filtration does separate their initial forms when
-\(W\ne0\). By the chain calculation for \eqref{eq:indhilb},
-\[
-      \operatorname{ord}_{\m_A} L=m+3,\qquad
-      \operatorname{ord}_{\m_A} W=5+\epsilon\quad(W\ne0).
-\]
-Here \(\epsilon\) is the degree shift in that calculation.
-Thus nonvanishing suffices. Theorem~\ref{th:indexrange} also
-proved \(W\ne L\) without the Hilbert series.
-
-\paragraph{What the second column reads.}
-In each example write \(D_1=L,\ D_2=Y^3T_b(T_s+T_\ell^d)\), with
-\[
-\begin{array}{c|rrrr}
- N&\ell&b&s&d\\\hline
- 14351&3&7&11&2\\
- 345991&11&3&37&5
-\end{array}
-\qquad\qquad \boxed{D_2=L+W.}
-\]
-Indeed the rows of \(T_b,T_s+T_\ell^d\) are \(j,h+j\),
-respectively. To check the first row, the degree-two prime
-kills rational classes. At the simple root \(1\bmod b\)
-the norm \(-1\) unit has square residue in both fields.
-Thus its degree-two residue is nonsquare, since \(-1\) is
-nonsquare modulo \(b\). For the second row, at a degree-three
-prime the bit on the unit is that on \(-1\), by the norm.
-The combination at \(s,\ell\) gives one on both and zero on
-the positive genus character by its dihedral image modulo \(Y^2\).
-These three tests suffice by Section 5, since the residues are
-\(5,7,5\) and the quadratic 2-class group is cyclic.
-
-The dihedral calculations in Sections 12.1--12.2 put
-\(T_b\) in \(J\) and \(T_s+T_\ell^d\) in \(J+(Y^4)\).
-After removing a multiple of \(Y^4\), the row errors lie in
-\(J\cap\mathfrak n^2=\mathfrak nJ\), where \(\mathfrak n=\m_C\).
-Now \(Y^7J=Y^3\mathfrak nJ^2=0\), giving the boxed identity.
-For the second test form \(g_2\), the functional
-\(x\mapsto a_1(xg_2)\) therefore has values \(0,1\) on \(L,W\).
-This identifies the required functional before asking how to
-construct it from the field.
-
-\paragraph{A scalar twist.}
-Put \(k=\F_2,\ S=k[z]/z^4,\ E=S[\delta]/\delta^2\).
-Reduce the dihedral representation of Section 6 to \(S\) by
-\(Y\mapsto z\), and call it \(\rho_z\).
-Let \(\xi\) be the additive character of \(\Q(i)\), so
-\(\xi(n)=(n-1)/2\bmod 2\) for positive odd \(n\).
-Write \(\mathcal P=k[X_v:v\text{ prime},\ v\nmid2N]\)
-and \(\mathcal I=\ker(\mathcal P\to C,\ X_v\mapsto T_v)\).
-Consider the following map, defined before taking any Hecke quotient,
-\[
- \Phi:\mathcal P\longrightarrow E,\qquad
- X_v\longmapsto (1+\delta\xi(v))\Tr\rho_z(\operatorname{Frob}_v).
-\]
-
-\begin{proposition}[A scalar twist detecting the mixed product]\label{prop:separator}
-Under the hypotheses of Theorem~\ref{th:indexrange},
-\[
-             \Phi(\mathcal I)=(\delta z^{2r})\quad\text{in }E.
-\]
-Thus \(W\) survives modulo \(kL\) if and only if
-\([\delta z^2]\Phi\) vanishes on all odd trace relations.
-When this holds, \(\Phi\) descends to \(C\), and a separating
-functional on \(J^2\) is given by
-\[
-         \lambda(jx)=[\delta z^3]\Phi(x)\qquad(x\in J).
-\]
-In particular \(\lambda(L)=0,\ \lambda(W)=1\).
-\end{proposition}
-
-\begin{proof}
-\emph{The deformation.}
-The representation \((1+\delta\xi)\rho_z\) is a point of the
-refined problem of Section~\ref{sec:deform}. Its determinant
-is unchanged and its twist is unramified at the level primes.
-At 2 the untwisted representation is unramified and scalar.
-Indeed in the class group algebra a generator \(d\) has
-\((d-1)^4=0\) after truncation, since \(Y\) is a parameter.
-The two Frobenius values \(c,c^{-1}\) both become \(d^2\)
-as \(c\) generates \(P^2\). Call this scalar \(v_0\in S\).
-Take \(\alpha=v_0\). The trace equation holds since \(v_0^2=1\),
-and both factors in the ordered equation are divisible by \(\delta\).
-
-For flatness first ignore the unramified scalar. A model for
-one copy of \(k[\delta]/\delta^2\) with action \(1+\delta\xi\)
-has components \(x^2=(-1)^i\), \(i=0,1\), over \(\Z_2\), with law
-\[
-       (i,x)(j,y)=(i+j\bmod2,\,(-1)^{ij}xy).
-\]
-This is a finite flat group killed by 2. A lift of the nonidentity
-component uses a square root of \(-1\), giving exactly the stated
-action. Take copies indexed by a binary basis of \(S^2\) and
-descend over the unramified quadratic extension by the matrix
-of multiplication by \(v_0\). This restores the scalar, since
-binary matrices act on products of a group killed by 2.
-Consequently if \(r=2\), the integral comparison in
-Theorem~\ref{th:indexrange} gives \(\Phi(\mathcal I)=0\).
-
-\emph{The common quotient.}
-Modulo \(\delta\) the map always factors through \(C\).
-It also factors modulo \(z^2\). Indeed \(Y,h,j\) are a cotangent
-basis of \(C\), by the two chains in \(M=J/J^2\) and the dihedral
-quotient. The row space in Section 5 has dimension three by
-genus theory and the odd cubic class number. Hence the class
-\(-1\) gives an actual map \(C\to k[\delta]/\delta^2\) with
-\(T_v\mapsto(1+\delta\xi(v))\Tr\bar\rho(\operatorname{Frob}_v)\).
-First multiply each homogeneous element of genus degree \(i\)
-by \((1+z)^i\) modulo \(z^2\), then apply this map to the
-coefficients. The result is \(\Phi\bmod z^2\), since modulo
-\(z^2\) the dihedral trace of degree \(i\) is its residue
-times \((1+z)^i\). Thus \(\Phi(\mathcal I)\subseteq(\delta z^2)\).
-
-\emph{The first possible obstruction.}
-We can lift \(h,j,Y\) to \(\mathcal P\) with simultaneous
-images in \(E\) equal to
-\[
-         \delta,\quad 0,\quad z+\delta\xi(\ell)(1+z).
-\]
-Indeed in the actual and twisted representations simultaneously,
-Chebotarev gives all word traces from good primes, since the two
-images are finite. The normalised matrix coordinates of Section 10
-are obtained from these traces by the trace pairing and inversion
-of units. Such inverses are polynomials in the joint image since
-the residues agree and the radicals are nilpotent. On the twisted
-side \(\tau\) acts by \(1+\delta\), independently of the basis.
-These three images generate \(E\). In particular \(\Phi(\mathcal I)\)
-is an ideal, and every lift of an element of \(J\) maps into
-\((\delta)\).
-
-If \(r=1\), then \(Y^2h\in J^2\). Express it as a sum of products
-of elements of \(J\) and lift the equality to \(\mathcal P\).
-The products map to zero and the left side to \(\delta z^2\).
-This proves the formula for the ideal and the coefficient test.
-
-Finally multiplication by \(j\) gives an isomorphism
-\(M\to J^2\). Indeed \(hj,j^2\) generate and the lengths agree.
-When \(r=2\), the descended map kills \(J^2\), so the formula
-for \(\lambda\) is well defined. Apply it to \(j(Y^3j)\) and
-\(j(Y^3h)\) to obtain the asserted values.
-\end{proof}
-
-\paragraph{One prescribed list of coefficients.}
-Let \(a_n(z)\) be the dihedral ideal sum of Section 6 in \(S\).
-Equivalently, \(r=2\) if and only if a mod 2 weight-two cusp form
-\(G\) in the residual block satisfies
-\[
-           a_n(G)=\xi(n)[z^2]a_n(z)\qquad(n\text{ odd}).
-\]
-Indeed the good \(T_n\) span \(C\), and a functional on \(C\)
-extends to \(A\). By the perfect pairing of Section 4 the good
-indices alone test descent of \([\delta z^2]\Phi\). The Hecke
-recursions preserve the twist since its square is one. When
-\(r=2\) the formula extends to all odd indices since the twist
-is unramified at each \(p\mid N\) and multiplies \(U_p\) on
-inertia coinvariants by \(1+\delta\xi(p)\).
-
-\paragraph{A weight-four realisation.}
-Lift \([z^2]\) integrally on the class order of Section 6,
+\emph{A weight-four realisation.}
+Lift \(\lambda\) integrally on the class order of Section 6,
 giving a weight-one form \(f\) reducing to
-\(\sum_n [z^2]a_n(z)q^n\). With \(a=\Theta_0\) the principal
+\(\sum_n \lambda(a_n)q^n\). With \(a=\Theta_0\) the principal
 norm theta series and \(\partial=q\,d/dq\), put
 \[
  B=\tfrac12\bigl(a\partial f-f\partial a-a^3 f+f^4\bigr).
@@ -6353,7 +5980,7 @@ The first two terms form a Rankin--Cohen bracket. Differentiating
 the slash laws cancels the extra terms at every cusp. Thus \(B\)
 is cuspidal of weight four, level \(N\) and trivial character.
 
-Since \(c=c^{-1}\) in \(S\), the weight-one trace at 2 vanishes.
+Since \(c=c^{-1}\) in \(L\), the weight-one trace at 2 vanishes.
 The ideal recursion gives \(\bar f_{2n}=\bar f_{n/2}\), with
 nonintegral subscripts read as zero. The even part of \(\bar f\)
 is \(\bar f(q^4)=\bar f^4\). As \(a\equiv1\bmod2\), the numerator
@@ -6363,90 +5990,32 @@ For \(i+j=n\) the correction to \(\partial f-f\) in the other
 terms is \(2(i-j-3)f_i b_j\bmod4\), again zero. Thus
 \(\bar B\) has exactly the prescribed odd coefficients.
 
-For a proposed lift \(G_0\) of \(G\), put
-\(D_k u=a\partial u-ku\partial a\). Compare \(aD_4 B\) and
-\(a^3D_2G_0\) modulo 2 through the weight-eight Sturm bound
-\cite[Theorem 9.18]{Stein}. Both have trivial character and
-their reductions retain exactly the odd terms.
+\emph{Corrections on the doubled supersingular divisor.}
+To include levels with elliptic points take \(X_1(N)\)
+modulo the Sylow 2-subgroup of the diamonds, including
+\(-1\), and call the resulting curve \(X'\). Its remaining
+diamond group \(\Delta\) has odd order. The effective
+2-subgroup acts freely. Indeed \(N\equiv7\bmod8\) has a prime
+factor \(3\bmod4\), excluding a square root of \(-1\). An
+automorphism of effective order two stabilising the level
+would give such a root on the cyclic subgroup. At the cusps
+use squarefreeness as in Section 2. Thus \(X'\) is smooth,
+with the Hodge bundle twisted by \(\chi_{-N}\) descending
+to a bundle \(\mathcal L\), since \(-1\) acts trivially.
+Kodaira--Spencer gives \(\mathcal L^2=\Omega^1(C_\infty)\),
+normalised at the Tate curve by \(dq/q\). Use the same
+character twist on the residual diamond action. It reduces
+to the trivial character. In characteristic two take
+\(\Delta\)-invariants throughout. Invariant regular differentials
+are precisely those on the coarse curve, by tame descent
+(locally use a parameter raised to an odd ramification index).
+They lift in weight two by base change. These conventions
+include level 345991, where both prime factors are \(1\bmod3\).
 
-\paragraph{What restriction of the twist can test.}
-The scalar twist already exists on the deformation side before
-we know \(r\). On every subgroup the relative cocycle is still
-\[
- [\delta]\big((1+\delta\xi(g))\rho_z(g)\rho_z(g)^{-1}\big)
-       =\xi(g)I\quad\text{in }M_2(S),
-\]
-so all its positive \(z\)-coefficients vanish. The projection
-\(\Pi\) of Section 10 kills this cocycle. In cubic square-class
-coordinates the scalar is the pullback of \([-1]\), killed by
-\(x\mapsto x+\operatorname{res}N_{E/F}x\) in additive notation
-since the degree is odd. Hence the relative tests of
-Theorem~\ref{th:rowspace} on this cocycle give zero for either
-rank. The mixed trace coefficient comes from multiplication
-by the untwisted trace.
-
-The splitting hypothesis also matters here.
-In the cyclic subextension of degree four or eight over
-\(k_0=\Q(\sqrt{-N})\) cut out by \(P\), Frobenius above 2
-has order two or four respectively. Thus 2 does not split
-completely there. Restriction to such an extension kills the truncated
-2-primary character but leaves the order-three characters
-of the induced representation.
-Restriction alone supplies no test that the twist kills
-the Hecke relations.
-
-The theta columns give \(r=2\) at both levels. We now give a
-second proof at 14351 by testing this odd part in weight two.
-
-\clearpage
-\subsection{Correction on the doubled supersingular divisor}
-
-Multiplying a weight-two form by the square of the Hasse
-invariant preserves its expansion. We only need the odd terms
-of \(\bar B\), so we may first change it by a square. We give
-the resulting obstruction and compute it at \(14351\).
-For background on restriction to the reduced supersingular
-locus at full level see \cite[\S2.1]{Ghitza}. Here we need
-both the first derivatives and the space of allowed corrections.
-
-\begin{theorem}[Supersingular correction at 14351]\label{th:ss14351}
-At \(N=14351\) put \(A_1=\bar a\), and let \(e\) project to the
-given residual system for the good odd primes. There exist
-mod 2 weight-two cusp forms \(H,G\) in this summand such that
-\[
-                       e\bar B+H^2=A_1^2G .
-\]
-In fact one can omit \(e\) if the correction is allowed in
-the whole space. Consequently \(Y^3hj\) survives modulo
-\(\F_2Y^3j^2\), with \(Y=T_3+1\).
-\end{theorem}
-
-\begin{proof}
-We use the field inputs of Section 12.1, Theorem~\ref{th:indexrange}
-and Proposition~\ref{prop:separator}. We do not use the length,
-the quaternary theta witnesses or the operator table at this level.
-
-\emph{The curve and the corrections.}
-Work on \(X=X_0(N)\) at 2 with cusp divisor \(C_\infty\).
-Let \(\mathcal L\) be the weight-one bundle with character
-\(\chi_{-N}\). Concretely, descend the Hodge bundle from
-\(X_1(N)\), twisting its diamond action by this odd character
-so that \(-1\) acts trivially. The effective diamonds act freely.
-Indeed an elliptic stabiliser in characteristic zero would require
-a root of \(X^2+1\) modulo 127 or of \(X^2+X+1\) modulo 113,
-at an order-two or order-three point, respectively. Both are impossible. The cusp and special fibre
-arguments of Section 2 apply to the entire effective group.
-Thus the quotient is smooth and the descent is along an
-\'etale torsor even at 2. We have
-\(\mathcal L^2=\Omega^1(C_\infty)\) by Kodaira--Spencer,
-normalised at the Tate curve by \(dq/q\). The characteristic-zero
-isomorphism extends since it is a unit at the Tate cusp and the
-special fibre is irreducible. The same extension argument applies
-to sections integral at infinity. Regular differentials on the
-special fibre lift, by base change for a smooth proper curve.
-Write \(S_i=H^0(X_{\F_2},\mathcal L^i(-C_\infty))\).
-
-The section \(A_1\) is the Hasse invariant by its expansion.
+Write \(S_i=H^0(X'_{\F_2},\mathcal L^i(-C_\infty))\).
+The integral sections used here extend from the Tate cusp by
+the irreducible special fibre, as in Section 2.
+The section \(A_1=\bar a\) is the Hasse invariant by its expansion.
 Write \(\Sigma\) for its simple zero divisor. A weight-four
 cusp form with zero odd coefficients is exactly a square from
 \(S_2\). Indeed divide it by \(A_1^4\). The resulting function
@@ -6456,7 +6025,7 @@ square root has poles of order at most two along \(\Sigma\)
 and vanishes at the cusps. Multiplying by \(A_1^2\) gives the
 assertion. Both squaring and multiplication by powers of
 \(A_1\) commute over \(\F_2\) with the good odd Hecke operators,
-by the expansion formulas. Thus it suffices to solve
+on invariants by the expansion formulas. Thus it suffices to solve
 \[
                   H^2|_{2\Sigma}=\bar B|_{2\Sigma}
 \]
@@ -6501,7 +6070,7 @@ condition is necessary and sufficient:
 \begin{equation}\label{eq:ssobstruction}
    \mathcal B(\bar B,g)=\sum_{x\in\Sigma}
          \frac{\bar B(x)g(x)^2}{K_x^2}=0
-             \qquad(g\in H^0(X_{\F_2},\mathcal L)).
+             \qquad(g\in H^0(X'_{\F_2},\mathcal L)).
 \end{equation}
 Indeed, for prescribed values \(b_x=\sqrt{\bar B(x)}\),
 the conditions on a regular differential are
@@ -6524,22 +6093,25 @@ Indeed the isogenies between copies of \(E_0\) are defined
 over \(\F_4\), since the fourth-power Frobenius is \([-2]\)
 by the point count over \(\F_2\). Reversal by duality pairs
 the edges with multiplicities since the level stabilisers are
-only \(\{\pm1\}\). The usual factor \(1/v\) is one modulo 2.
+only \(\{\pm1\}\) on the marked cover. The usual factor \(1/v\) is one modulo 2.
 
 Modulo squares, \(\bar B\) lies in the prescribed good summand.
-In fact the odd coefficients are the \(\delta z^2\) reading
+In fact the odd coefficients are the \(\lambda\) reading of the \(\delta\) part
 of the twisted ideal sums. The Hecke recursion at \(v\nmid2N\)
-acts on these sums by the scalar \(\Phi(X_v)\) over the
+acts on these sums by the scalar \(\Phi(T_v)\) over the
 truncated ring, before taking the reading. Its difference from its residue has
-fourth power zero. Thus
-\((T_v-\Tr\bar\rho(\operatorname{Frob}_v))^4\bar B\) has zero
-odd coefficients. Since the pairing kills squares, it suffices
-to test the corresponding weight-one summand.
-
-This summand is cuspidal. At each cusp \(T_3\) kills the
-constant term modulo 2, by the squarefree cusp calculation of
-Section 12.1 with the character reduced to one, and \(T_3\)
-is invertible on the summand. Denote it by \(V_1\).
+power \(2|P|\) zero, by the dimension of \(E\). Thus
+\((T_v-\Tr\bar\rho(\operatorname{Frob}_v))^{2|P|}\bar B\) has zero
+odd coefficients. The pairing is invariant under simultaneous
+diamond translation by the residue description, and
+\(|\Delta|\) is odd. Thus we can average the test forms
+and the corrections. On invariants the pairing kills
+squares, so it suffices to test the corresponding weight-one
+summand \(V_1\). This summand is
+cuspidal because \(T_\ell\) acts invertibly and kills the
+cusp constants on invariants. Indeed at each squarefree
+level cusp the prime-to-level isogenies preserve its divisor
+label and contribute \(\ell+1\) equal terms modulo 2.
 The two copies \(A_1 V_1,V_1^2\) in weight two meet trivially.
 Indeed if \(A_1g\) has only even terms, \(g/A_1\) is a square
 with at most simple poles, hence constant and then zero by
@@ -6553,13 +6125,12 @@ They preserve the copies by the Hecke recursion. Both lie
 in the required full block by uniqueness over the good system.
 Thus \(J\) kills \(V_1\). The odd coefficients of \(A_1g\)
 determine \(g\), and all odd operators belong to \(C\).
-Consequently \(\dim V_1\le\dim C/J=16\).
-Section 6 supplies sixteen independent integral class series
-after reduction, so equality holds. In particular every test
-form lifts with character \(\chi_{-N}\). The module is dual to
-\(\F_2[Y]/Y^{16}\). For the particular form \(\bar f\)
-reading \([z^2]\) we have \(\bar f\in Y^{13}V_1\), by applying
-\(Y^{13}\) to the functional reading the coefficient of \(Y^{15}\).
+Consequently \(\dim V_1\le\dim C/J=|P|\).
+Section 6 gives equality by the integral class series.
+Thus \(V_1\) is the dual of the descended class algebra.
+Over \(\overline{\F}_2\) it is cyclic over
+\(\overline{\F}_2[P]\), since taking the identity coefficient
+of a product gives a perfect pairing on a group algebra.
 
 \emph{Removing the integral lifts by residues.}
 Choose an integral lift \(\tilde g\) as above. The divisor of
@@ -6590,389 +6161,13 @@ In particular the test depends only on the two reduced
 weight-one evaluations. The division used the sum of the
 integral residues. Individual terms need not be even.
 
-\emph{A calculation on level structures.}
-Here is a finite test that avoids evaluating either modular
-form. On the weight-one supersingular functions over \(\F_4\)
-form
-\[
- V=\ker T_7\cap\ker (T_3+1)^{16},\qquad U=(T_3+1)^{13}V .
-\]
-The evaluation of \(V_1\) lies in \(V\) because 7 is inert in
-the quadratic field and the class at 3 gives the parameter.
-Thus \(\bar f\) evaluates in \(U\). We may omit the common
-factor \(1/K_x\) in testing vanishing.
-
-For clarity we describe the entire calculation. Level structures
-are pairs of lines in
-\(\mathbb P^1(\F_{113})\times\mathbb P^1(\F_{127})\) modulo
-\(\operatorname{Aut}(E_0)/\{\pm1\}\).
-The automorphisms preserving the differential are
-\[
-       (x,y)\mapsto(x+s^2,y+sx+b),\qquad
-       s\in\F_4,\quad b^2+b=s^3 .
-\]
-The Weierstrass changes of variables give these eight maps and
-their translates by \(x\mapsto\zeta x\). The eight form the
-quaternion group. Choose generators \(i,j\) and put \(k=ij\).
-Then \(w=(1+i+j+k)/2\) acts projectively by an order-three
-automorphism. Indeed the order-three automorphism cycles the three
-pairs of noncentral units. Choose \(i,j\) successively in its
-orbit, changing both signs if needed so that \(j\) goes to \(ij\).
-Conjugation by \(w\) gives the same cycle. The ratio commutes
-with \(i,j\), which span the full matrix algebra with \(1,ij\)
-on an odd Tate module over its fraction field. The ratio is
-scalar with determinant one, hence \(\pm1\). Choose the notation
-\(\zeta\) for the differential multiplier of \(w\).
-
-At each odd prime used, represent \(i,j\) by
-\[
-   \begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
-   \begin{pmatrix}a&b\\b&-a\end{pmatrix},
-             \qquad a^2+b^2=-1 .
-\]
-The four basis matrices \(1,i,j,ij\) are independent under
-the trace pairing at odd primes. Thus the abstract quaternion
-algebra modulo the prime is the full matrix algebra, and
-its action on the two-dimensional torsion is unique up to basis. For each orbit keep one
-representative \(x\). The value at \(w^d u x\), for
-\(u=1,i,j,k\), is \(\zeta^{-d}\) times its value at \(x\).
-
-For \(v=3,7\) enumerate integral quaternions of norm \(v\)
-and take one for each kernel line modulo \(v\). Their degrees
-are the sums of four squares by duality, and their differential
-multipliers are one since the sum of the coefficients is odd.
-All \(v+1\) lines occur. Each isogeny therefore identifies the
-quotient by its kernel with \(E_0\) in the prescribed differential
-frame. Summing the values at the transported level structures
-gives \(T_v\). The resulting dimensions over
-\(\F_4\) are
-\[
- \begin{array}{c|rrrr}
-       &\#\Sigma&\dim\ker T_7&\dim V&\dim U\\\hline
- 14351 &1216&101&20&3
- \end{array}
-\]
-
-The exact calculation in \texttt{check\_supersingular\_14351.py}
-uses binary bases of \(U,V\). For all \(6\cdot40\) basis pairs
-\(u,v\) it gives \(\sum u_x^2v_x=0\) and equal counts modulo 4
-of the three nonzero values of \(u_x^2v_x\).
-For a list of sum zero in \(\F_4\), this count condition is
-equivalent to vanishing of the second elementary symmetric
-function. Indeed lift the nonzero values to cube roots of unity.
-The sum of the lifts is even, so the sum of their squares
-modulo 4 is \(-2\) times the lifted second elementary symmetric
-function. It vanishes exactly when the three counts agree
-modulo 4, using \(1+\zeta+\zeta^2=0\).
-
-Finally the same calculation gives \(\sum u_xv_xv'_x=0\) for
-all \(6\cdot40^2\) basis triples. This last test is needed.
-With the first sums zero, polarising the second elementary
-symmetric function in \(v\) gives \(\sum u_x^4v_xv'_x\),
-the tested triple sum. Polarising in \(u\) gives
-\((\sum u_xu'_xv_x)^2\), also zero since \(U\subset V\).
-Thus the obstruction vanishes for every required pair.
-This proves \eqref{eq:ssobstruction} and supplies the correction.
-Projecting and applying Proposition~\ref{prop:separator} finishes
-the proof.
-\end{proof}
-
-\paragraph{Size of the correction space.}
-We can now count the choices in the localised problem.
-Proposition~\ref{prop:separator} gives \(r=2\), so the
-weight-two summand has dimension 48. Its kernel on restriction
-to \(\Sigma\) is \(A_1 V_1\), of dimension 16. Thus the
-squares with zero odd coefficients have restriction rank 32
-on \(2\Sigma\). The possible corrections form an affine space
-of dimension 16. This count follows the vanishing proof and
-is not an input to it.
-
-Section 12.7 will replace the calculation for the actual test
-forms by an argument on a quotient curve.
-
-\subsection{A square in one factor with an arbitrary complement}
-
-A nonidentity square cannot itself generate a direct factor.
-Projecting to that factor would make a generator of a cyclic
-2-group a square. We instead split off a square root.
-
-Keep the cubic, class number and unit hypotheses at the start
-of Section 12. Replace cyclicity and the condition at the
-single level prime by
-\[
- P=\langle d_0\rangle\times Q,\qquad
- |d_0|=m\ge8,\qquad c=d_0^2,\qquad
- Q=\prod_{i=1}^{d-1}\langle d_i\rangle,\quad |d_i|=n_i\ge2 .
-\]
-Use \(n_0=m\) and the sets \(I_i\) of Section 11 for these
-generators, including \(\sum_{p\in I_0}\epsilon_p=1\).
-Thus the product for \(I_0\) is \(d_0^{m/2}\).
-Choose good odd primes inert in \(K\) reading each \(d_i\)
-up to inversion, and write \(Y,Z_i\ (i>0)\) for their trace
-shifts, respectively. Put
-\[
- D=\F_2[Z_i:i>0]/(Z_i^{n_i}:i>0),\qquad
- V_*=V/(Z_i:i>0)V
-\]
-for the coefficient ring and the fibre of a \(D\)-module \(V\).
-
-\begin{theorem}[A square in a cyclic direct factor]\label{th:squarefactor}
-The odd trace kernel \(J\) is stable under \(T_2\), and \(J^3=0\).
-The layers \(M=J/J^2\) and \(J^2\) are isomorphic over \(D[Y]\)
-and free of rank \(4+2r\) over \(D\), where
-\(r=\dim_{\F_2}Y^3(J^2)_*\in\{1,2\}\). In particular
-\[
- \dim C=|P|+(8+4r)|Q|,\qquad
- \dim A=2|P|+(8+4r)|Q|,\qquad t(A)=3 .
-\]
-In \((J^2)_*\) we have
-\(Y^{m+3}=Y^3j^2\ne0\) and \(r=2\) if and only if \(Y^3hj\ne0\).
-In that case the refined integral comparison is an isomorphism.
-\end{theorem}
-
-\begin{proof}
-\emph{Bounds on the layers.}
-Use \(S,J_S,\mathfrak n\) of Theorem~\ref{th:complement}.
-Writing \(Z_0=Y\) temporarily, we have
-\[
- B_i=U(I_i)+1+Z_i^{n_i/2}\in J_S,\qquad B_i^2=Z_i^{n_i}.
-\]
-The trace shifts give independent genus rows. Reduction of a
-polynomial modulo the dihedral power relations as in that proof
-gives \(J_S=(h,j)\) and \(J_S\cap\mathfrak n^2=\mathfrak nJ_S\).
-Since \(d_0^{m/2}\) is a square, the sign for \(I_0\) vanishes
-on the positive genus divisors. Its unit bit gives
-\(B_0\equiv j+\sigma h\bmod\mathfrak nJ_S\).
-
-Use \(F'=F\) or \(F(I+H)\) as in Theorem~\ref{th:indexrange}.
-The dihedral image \(c+c^{-1}\) has order four in \(Y\)
-and involves no \(Z_i\) for \(i>0\). Thus \(s,l,g\) are
-\(Y^4\) times units modulo \(\mathfrak nJ_S\), with the same
-scalar first order for \(F'\). The ordered equations of that
-proof give
-\[
- k\in\mathfrak nJ_S,\quad h^2=kj,\quad TJ_S\subset J_S,\quad
- Y^4J_S\subset\mathfrak nJ_S^2,\quad
- Y^8J_S\subset\mathfrak n^2J_S^3 .
-\]
-Squaring the row for \(B_0\) gives
-\(j^2\in Y^m+\mathfrak nJ_S^2\). As \(m\ge8\),
-\(J_S^3=(h^2,j^2)J_S\subset\mathfrak nJ_S^3\), hence \(J_S^3=0\).
-All complementary powers \(Z_i^{n_i}\) kill \(J_S\).
-Each layer needs at most two generators over \(D[Y]/Y^4\),
-so \(\dim S\le 2|P|+16|Q|\).
-
-\emph{Freeness before taking the fibre.}
-In \(A\) the sign group reads a basis of \(P[2]\).
-Theorem~\ref{th:free} and the coset basis of the quadratic
-dihedral quotient give freeness of \(A\) and \(A/J\) over
-the same sign algebra. Splitting gives freeness of \(J\).
-For \(u=U(I_0)+1\), the inclusions
-\[
-                uJ\subset J^2\subset\ker(u|_J)=uJ
-\]
-follow from \(Y^{m/2}J\subset J^2\) and \(Y^4J^2=0\).
-Thus \(u:M\to J^2\) is an isomorphism and \(J^2\) is free
-over the remaining sign algebra, acting by the shifts
-\(Z_i^{n_i/2}\). The half-power Jordan argument in
-Theorem~\ref{th:complement} replaces each such shift by \(Z_i\)
-in turn. This proves freeness over \(D\) on both layers.
-
-Multiplication by \(\prod_{i>0} Z_i^{n_i-1}\) now identifies
-\((J^2)_*\) with the subspace killed by all the \(Z_i\),
-equivariantly for \(Y\). The socle of \(A\) meets \(J\)
-inside \(J^2\) by the kernel of \(u\). Its image in \(A/J\)
-has dimension at most one. Hence the type bound forces two
-\(Y\)-chains in \((J^2)_*\) and gives type three. The genus
-character of \(d_0\) is trivial on the other generators, so
-the grading passes to this fibre. Interleaving the chains for
-\(Y^2\) with their \(Y\)-multiples as in Theorem~\ref{th:indexrange}
-gives lengths two or four. Thus the \(D\)-rank is \(4+2r\).
-Counting over the dihedral quotients gives the stated lengths.
-
-\emph{The trace survives in the fibre.}
-Fix only \(U(I_0)=1\) and put
-\(\Lambda=\mathcal T/(U(I_0)-1)\).
-Lifting the free sign basis as in Theorem~\ref{th:indexrange}
-gives 2-torsion freeness. The splitting gives
-\(J\cap uA=uJ\), so \(M\) embeds as an ideal in
-\(\Lambda/2\Lambda\). Let \(I\) be its inverse image and put
-\(\mathfrak b=(Y,Z_i:i>0)\), \(\mathfrak a=I+\mathfrak b\)
-using the same operators integrally. We have
-\[
- I^2+Y^4I\subset 2\Lambda,\qquad
- Z_i^{n_i}\in2\Lambda\quad(i>0),\qquad
- \Lambda/\mathfrak a=\F_2[T_2]/(T_2+1)^2 .
-\]
-Indeed \(B_i^2\in J^2=uJ\), and setting all trace parameters
-to zero leaves the ordinary dual numbers.
-
-We need the additional inclusion
-\[
-            2\Lambda\cap\sum_{i>0}Z_i I\ \subset\ 2\mathfrak a .
-\]
-Lift a \(D\)-basis of \(M\) to \(I\). Modulo \(2\mathfrak a\)
-each sum on the left is a binary combination of the lifts
-times nonconstant monomials \(Z^\nu\), \(0\le\nu_i<n_i\).
-Indeed the ambiguity in lifting an element of \(M\) contributes
-\(2Z_i\Lambda\), and an overflowing power contributes
-\(2I\). The indicated products are independent modulo \(2\Lambda\)
-by freeness. All coefficients therefore vanish.
-
-Write \(F'_{22}=a'\) and \(F'H=\lambda H\) integrally.
-The trace calculation of Theorem~\ref{th:indexrange} gives
-\[
-  2(a'-\lambda)\equiv Y^4(h+j)\pmod{2\mathfrak a},\qquad
-  a'-\lambda\equiv 1+T_2^{-1}\ne0\pmod{\mathfrak a}.
-\]
-Indeed \(k\in\mathfrak bI+2\Lambda\), and the errors in
-\(F'_{11}-a',l,g\) from \(Y^4\) belong to
-\(Y^4\mathfrak b+\mathfrak bI+2\Lambda\), whose product
-with \(I\) lies in \(2\mathfrak a\).
-If \(Y^3(h+j)\) vanished in \(M_*\), its lift would lie in
-\(\sum Z_iI+2\Lambda\). Multiplying by \(Y\) and using the
-additional inclusion would contradict the trace congruence.
-
-Consequently \(Y^3j\ne0\) in \(M_*\), since otherwise
-\(Y^3\) kills both generators \(hj,j^2\) of \((J^2)_*\),
-contrary to the isomorphism induced by \(u\). On the fibre,
-\(Y^3\mathfrak n J^2\) vanishes, as does \(Y^{m/2+3}J\)
-by \(Y^4J\subset\mathfrak nJ^2\). Thus the row for \(B_0\)
-sends the two surviving vectors \(Y^3j,Y^3(h+j)\) under \(u\)
-to \(Y^3j^2,Y^3(j^2+hj)\) in some order. This excludes
-\(r=0\) and proves the test for \(r=2\). Squaring the same
-row gives the power identity in the fibre. For \(r=2\) the
-bound for \(S\) is attained and Theorem~\ref{th:comparison}
-gives the integral assertion.
-\end{proof}
-
-\paragraph{An example with two factors.}
-For \(x^3-x^2+14x+248\) the discriminant of the field is
-\(-433223=-7\cdot199\cdot311\), the class number is one and
-the dyadic residues are \(5,7,5\). The quadratic class group
-has invariant factors \(216,2\). In coordinates modulo \(8,2\)
-one can take \(c=(6,0)\), \(d_0=(7,0)\), \(d_1=(0,1)\).
-The primes 83 and 251 read \(d_0,d_1\) up to inversion.
-The ramified classes at 7 and 311 are \((4,0),(0,1)\)
-and the unit is nonsquare at the ramified cubic place at 7.
-These field calculations are reproduced by
-\texttt{check\_index\_two\_complement.py}. Thus \(J^2\) has
-dimension 12 or 16 and the kernel argument leaves full length 56 or 64.
-
-\paragraph{One product deciding the length.}
-Set \(Y=T_{83}+1,\ Z=T_{251}+1\). Then
-\[
- \begin{aligned}
-           ZY^3T_{13}^2&=ZY^{11}\ne0,\\
-           \dim A=64&\quad\Longleftrightarrow\quad
-                      ZY^3T_{13}(T_{359}+1+T_{13})\ne0 .
- \end{aligned}
-\]
-Indeed 13 has splitting type \(1+2\) in the cubic and the
-unit is nonsquare at the degree-two place. Hence \(T_{13}\)
-belongs to \(J\) and reads \(j\), since the degree-two place
-kills rational classes. The prime 359 is inert in the cubic
-with trivial projected quadratic ideal class. Hence
-\(T_{359}+1\in J\), and its row vanishes on the positive
-genus divisors. It reads one on \(-1\) and on the unit by
-the norm, since \(359\equiv3\bmod4\). Its row is therefore
-\(h+j\), as in Section 12.4. The checker verifies both inputs.
-
-The row errors lie in \(\mathfrak nJ\), and
-\(ZY^3\mathfrak nJ^2=0\) since \(Y^4J^2=Z^2J^2=J^3=0\).
-Multiplication by \(Z\) embeds \((J^2)_*\) in \(J^2\) by
-freeness over \(\F_2[Z]/Z^2\). Thus the first product detects
-the forced class in the fibre, and the second detects \(Y^3hj\)
-there. We decide this second test in the next section.
-
-\subsection{The Fricke cancellation}
-
-The calculation at 14351 tested more functions than necessary.
-For the actual weight-one forms the obstruction vanishes
-uniformly. The reason is that the class above 2 acts by an
-involution after truncation. We first move a sum over
-supersingular pairs to the ordinary fixed points of Fricke.
-There the Hecke correspondences reduce to permutations by
-quadratic ideals.
-
-\begin{theorem}[Survival from the dyadic class]\label{th:frickecancel}
-Under the hypotheses of Theorem~\ref{th:indexrange} or, more
-generally, Theorem~\ref{th:squarefactor}, one has \(r=2\).
-In particular, writing \(Q=1\) in the cyclic case,
-\[
- \dim C=(m+16)|Q|,\qquad \dim A=(2m+16)|Q|,\qquad
- R\simeq\mathcal T .
-\]
-In the complementary fibre \(Y^3hj\) and \(Y^3j^2\) are
-independent. The divided form of Section 12.4, with the
-complementary class variables specialised to zero, has the
-odd coefficients of a weight-two cusp form in the block.
-\end{theorem}
-
-\begin{proof}
-\emph{The test and the curve.}
-In the dihedral quotient set \(Z_i=0\) for \(i>0\) and
-\(Y=z\) modulo \(z^4\). The image of \(c=d_0^2\) is its own
-inverse, so the construction of \(f,a,B\) in Section 12.4
-applies unchanged. In particular \(\bar f\) is killed by the
-weight-one trace \(c+c^{-1}\). Put \(A_1=\bar a\).
-
-Here we justify use of the obstruction of Section 12.5 also
-when the coarse level has elliptic points. Take \(X_1(N)\)
-modulo the Sylow 2-subgroup of the diamonds, including
-\(-1\), and call the resulting curve \(X'\). Its remaining
-diamond group \(\Delta\) has odd order. The effective
-2-subgroup acts freely. Indeed \(N\equiv7\bmod8\) has a prime
-factor \(3\bmod4\), excluding a square root of \(-1\). An
-automorphism of effective order two stabilising the level
-would give such a root on the cyclic subgroup. At the cusps
-use squarefreeness as in Section 2. Thus \(X'\) is smooth,
-with the twisted weight-one bundle \(\mathcal L\) of Section
-12.5 and \(\mathcal L^2=\Omega^1(C_\infty)\). Use the same
-character twist on the residual diamond action. It reduces
-to the trivial character. In characteristic two take
-\(\Delta\)-invariants throughout. Invariant regular differentials
-are precisely those on the coarse curve, by tame descent
-(locally use a parameter raised to an odd ramification index).
-They lift in weight two by base change. These conventions
-include level 345991, where both prime factors are \(1\bmod3\).
-
-All local calculations through \eqref{eq:ssobstruction}
-apply on \(X'\), since the effective cover from \(X_1(N)\)
-is \'etale. In particular the derivative is zero and the
-allowed changes of the weight-four class are exactly squares
-from weight two. The restriction criterion is unchanged
-on invariants by averaging over \(\Delta\). The pairing moves
-the good odd Hecke operators to the other argument as in
-Section 12.5, now counting edges with the extra level marking.
-The same fourth-power recursion for the odd coefficients
-projects the test to the residual weight-one space \(V_1\).
-The cusp constants there vanish using \(T_\ell\) for the
-inert cubic prime defining \(Y\), whose residual trace is one.
-
-For clarity, the dimension argument uses only stability
-\(T_2J\subset J\), already proved before deciding the rank.
-The disjoint copies \(A_1V_1,V_1^2\) and
-\((T_2x)g^2=A_1(xg)\) for \(x\in J\) give \(JV_1=0\).
-Odd coefficients separate \(V_1\) and hence bound its
-dimension by \(|P|\). Section 6 gives equality by the integral
-class series. Thus \(V_1\) is the dual of the descended class
-algebra. Over \(\overline{\F}_2\) it is cyclic over
-\(\overline{\F}_2[P]\), since taking the identity coefficient
-of a product gives a perfect pairing on a group algebra.
-Good odd traces generate this algebra.
-
 \emph{Pairing the supersingular residues.}
-Take \(g\in V_1\) over \(\F_2\). The integral residue argument
-of Section 12.5 on \(X'\) identifies the obstruction with
+The numbers \(r_x\) are the residues of
 \[
- e_2((r_x)_{x\in\Sigma}),\qquad
- r_x=\operatorname{res}_x\omega,\qquad
  \omega=\frac{\bar f^{\,2}g}{A_1}
        =(\bar f/A_1)^2(g/A_1)\,\Omega,\qquad
  \Omega=\operatorname{KS}(A_1^2).
 \]
-Here \(e_2\) denotes the second elementary symmetric function.
 All ratios of class forms to \(A_1\) are Fricke invariant.
 Indeed for a binary ideal norm lattice with Gram matrix \(G\),
 \(\det G=N\), the matrix \(NG^{-1}\) is integrally equivalent
@@ -6999,11 +6194,15 @@ degree \(N\) with kernel \(C_N\) and
 \]
 Since \(N>4\) is squarefree and \(0\le 2+\Tr b\le4\),
 \(\Tr\beta=0\), so \(\beta^2=-N\). This is impossible at a
-supersingular point. The quaternion algebra there is division
-at 2 whereas \(-N\) is a square in \(\Q_2\). Equivalently
-the norm in the basis \(1,i,j,ij\) of Section 12.5 is
-anisotropic over \(\Q_2\), by reducing a primitive sum of four
-squares modulo 8. The endomorphism cannot be scalar by its trace.
+supersingular point. Indeed on \(E_0\) the changes
+\((x,y)\mapsto(x+s^2,y+sx+b)\), \(s\in\F_4,\ b^2+b=s^3\),
+form a quaternion group by composition. Two generators
+\(i,j\) span with \(1,ij\) a quaternion algebra of dimension
+four, exhausting the endomorphism algebra by the Tate module
+bound. Its norm is anisotropic at 2 by reducing a primitive
+sum of four squares modulo 8. Thus \(\beta^2=-N\) would make
+\(\beta\) scalar there since \(-N\) is a 2-adic square,
+contradicting trace zero.
 All fixed points are therefore ordinary. Each has exactly
 one fixed lift to \(X'\), since the fibre is a torsor under
 \(\Delta\) and squaring is bijective there.
@@ -7126,36 +6325,77 @@ no evaluation of a class form at an individual point.
 
 \emph{Returning to the kernel.}
 The corrected form descends to weight two by
-\eqref{eq:ssobstruction}. In the cyclic case apply
-Proposition~\ref{prop:separator}. For the complement, take
-the map \(\Phi\) of that proposition with the additional
-specialisations \(Z_i=0\) in the untwisted trace. A weight-two
-form with the stated odd coefficients implies
-\([\delta z^2]\Phi(\mathcal I)=0\) by the same good recursions.
-Every lift of \(J\) and each \(Z_i\) maps into \((\delta)\).
-If \(r=1\), the two chains in \(M_*\) have lengths two and
-four, with \(Y^3h=0\) there. The grading and the odd unit
-\(1+Y\) imply \(Y^2h=0\) there too. Indeed an invariant
-vector killed by \(Y\) is zero since \(1+Y\) interchanges
-the parities. Thus
-\[
-                     Y^2h\in J^2+\sum_{i>0} Z_iJ .
-\]
-Lift this equality using the simultaneous trace coordinates
-of Proposition~\ref{prop:separator}. Its right side maps to
-zero while its left side maps to \(\delta z^2\), a contradiction.
-Theorem~\ref{th:squarefactor} now gives all the assertions.
+\eqref{eq:ssobstruction}. Projection preserves the prescribed
+odd part by the same Hecke recursion. This works for every
+\(\lambda\), so \(\Phi\) descends.
+
+We have \(\Phi(h)=\delta,\ \Phi(j)=0\).
+Indeed make the simultaneous trace calculation in the block
+and the twisted representation. Chebotarev gives all word
+traces by good primes since the two images are finite.
+The matrix coordinates of Section 10 are obtained by the trace
+pairing and inverses of units. These inverses are polynomials
+in the joint image since the radicals are nilpotent. On the
+twisted side the chosen inertia acts by the scalar \(1+\delta\)
+in every basis. Reduction modulo \(\delta\) is the class
+projection, so \(J\) maps to \(\delta L\) and \(J^2\) to zero.
+Thus the coefficient of \(\delta\) gives the promised
+\(L\)-linear map \(M\to L\).
+
+A relation \(ah+bj=0\) in \(M\) first gives \(a=0\).
+Then \(b\) kills \(hj,j^2\), hence all of \(J^2\), hence
+\(M\) by the sign isomorphism. Evaluating at \(h\) gives
+\(b=0\). This proves both asserted bases. Squaring the
+row for \(B_0\) gives \(Y^m=j^2\bmod\mathfrak nJ^2\),
+which proves the power identity in the fibre.
+The socle meets \(J\) inside \(J^2\) by the kernel of \(u\),
+hence in dimension at most two by the two free summands over
+the complete intersection \(L\). Its image in \(A/J\) has
+dimension at most one. Theorem~\ref{th:free} gives equality.
+Counting now attains the upper bound on every sufficiently
+deep \(S\), so the argument of Theorem~\ref{th:comparison}
+gives the integral assertion.
 \end{proof}
 
-\paragraph{The two original controls.}
-At 14351 the calculation on 1216 points verified the test
-even on an enlarged space. At 345991 one can take the same
-test on \(X'\), with \(m=8\) and \(\ell=11\). In both cases
-the half sum is zero for every required \(g\). The localised
-correction spaces have affine dimensions 16 and 8 respectively,
-and the restriction ranks are 32 and 24, by subtracting
-\(\dim A_1 V_1\) from the full length. The two original theta
-columns provide separate checks.
+\subsection{The comparison on the scalar twist}
+
+The scalar twist exists as a refined deformation before one
+knows that its traces descend. The unramified dyadic matrix
+of the projected induction is scalar, with eigenvalues
+\(c=c^{-1}\) in the class algebra after extension. Call
+the scalar \(v_0\in L\). Take the refinement \(v_0\). The
+trace equation holds and both ordered factors are multiples
+of \(\delta\). For flatness use the model of Section 7.6
+for the unit \(-1\), one copy per binary basis vector of
+\(L^2\), and descend over the unramified quadratic extension
+by multiplication by \(v_0\). Binary matrices act on products
+of a group killed by 2. At the level primes the twist is
+unramified. The relative cocycle is \(\xi I\) on every
+subgroup, killed by the projection of Section 10.1.
+
+The obstruction with prescribed good traces is another
+instance of the boundary in Theorem~\ref{th:markedD4}.
+Let \(\mathcal P\to C\) be the polynomial presentation on
+good odd traces with kernel \(\mathcal I\). Make
+\(0\to\delta L\to E\to L\to0\) a sequence of
+\(\mathcal P\)-modules by the prescribed twist, without
+assuming descent. Then
+\[
+ \operatorname{Tor}_1^{\mathcal P}(C,L)
+  =(\mathcal I/\mathcal I^2)\otimes_C L
+   \longrightarrow \delta L,\qquad
+             [a]\otimes v\longmapsto \Phi(a)\tilde v .
+\]
+This follows by the same lift of a relation. On the
+automorphic side its reading at \(v=1\) against each
+\(\lambda\) vanishes exactly when the corresponding good
+coefficients occur in weight two, by the coefficient pairing.
+The Fricke argument gives the stronger assertion for every
+odd index. The boundary vanishes here, whereas the kernel
+extension of Section 10.7 has nonzero boundary. These are
+calculations on modules over a polynomial presentation.
+A compatible action on the automorphic complex would require
+further work.
 
 \paragraph{What arithmetic is needed?}
 Once the field hypotheses are certified, a finite marked
@@ -7198,32 +6438,92 @@ the squares. Their unit patterns \(557,117\) differ, but the
 product survives in both. This comparison keeps only the
 indicated abelian marks.
 
-\paragraph{The first relative relation.}
-For the test ring of Proposition~\ref{prop:separator} put
-\(D=(\delta z^2)\subset E\). Then \(D^2=0\).
-With the good traces prescribed, the obstruction over
-\(E/D\) is the conormal map
-\[
-     (\mathcal I/\mathcal I^2)\otimes_C E/D\longrightarrow D,
-                    \qquad [u]\longmapsto\Phi(u).
-\]
-Indeed \(\Phi(\mathcal I)\subset D\) and products of relations
-die. With the complementary variables present the same
-inclusion follows by the genus twist modulo \(z^2\) in the
-first direction. Indeed the trace shifts and \(h,j\) give
-a cotangent basis by the two chains on the fibre and
-\(J\cap\mathfrak n^2=\mathfrak nJ\), so the row for \(-1\)
-is realised before using the comparison. The first coefficient in \(D/zD\) is exactly the
-odd weight-two test. The cancellation above kills it, and
-the refined comparison kills the whole map, since the scalar
-twist is a finite-flat point as in Section 12.4. This is a
-calculation with prescribed lifts of the generators. It does
-not construct an action on a derived automorphic complex.
+\subsection{Named products and lengths}
 
-\paragraph{Two predictions.}
-At 433223 the product at the end of Section 12.6 is nonzero
-and the full length is 64. For a cyclic example with the other
-unit pattern take \(x^3-x^2-22x-280\) at
+For \(Q=1\) write \(L_1=Y^3j^2\) and \(W=Y^3hj\).
+Multiplication by \(j\) identifies the two layers, so
+\(\lambda(jx)=[\delta Y^3]\Phi(x)\) for \(x\in J\)
+gives a functional on \(J^2\) with values \(0,1\) on
+\(L_1,W\).
+
+\paragraph{The cyclic Hilbert series.}
+In \(J^2\) take the length-four chains beginning at \(hj,Y^m\).
+Define \(\epsilon=1\) if at least one of \(Y^4h,Y^4j\)
+has nonzero image modulo the \(Y^m\)-chain, and zero otherwise.
+Then
+\begin{equation}\label{eq:indhilb}
+ H_{\rm ind}=(1+z)[m]+2z[4]+z^2[4]+z^m[4]
+                  +\epsilon(z-1)z^4[2].
+\end{equation}
+Indeed use the word count of \eqref{eq:dirhilb} with \(F'\),
+since \(eJ^2=0\). The words entering \(J^2\) from outside the
+three chains begin at \(Y^m,Y^4h,Y^4j\). The first gives the
+term \(z^m[4]\), as \(t=T_2+1\) acts on \(J^2\) by a multiple
+of \(Y\). The other two words are invariant and
+\(Y^4J\subset YJ^2\). Thus modulo the \(Y^m\)-chain their only
+possible nonzero value is \(Y^2hj\). Indeed the invariant
+part of each chain consists of the even powers, by the grading
+and the odd unit \(1+Y\). When \(\epsilon=1\),
+the last two entries of the \(hj\)-chain move from degrees
+\(4,5\) to \(5,6\). The correction in the formula
+records exactly this change.
+
+Thus \(L_1,W\) have radical orders \(m+3,5+\epsilon\).
+
+\paragraph{The two controls.}
+At 14351 (Section 12.3) and 345991 the lengths are 48 and 32.
+For \(x^3-x^2+46x-208\) the field discriminant is
+\(-345991=-31\cdot11161\), the cubic class number is one and
+the dyadic residues are \(5,7,5\). The quadratic class group
+is \(C_{312}\), with \(m=8\) and \(|c|=4\). Take
+\(I_0=\{11161\}\) and \(\ell=11\), as checked by
+\texttt{check\_residue\_patterns.py}.
+The correction spaces in the localised diamond invariants
+have affine dimensions 16 and 8, since a weight-two
+correction vanishing on \(\Sigma\) belongs to \(A_1V_1\).
+The restriction ranks are 32 and 24. Separate theta checks
+of the two products and a supersingular calculation at 14351
+are given in the supporting data.
+
+\paragraph{A nontrivial complement at 433223.}
+For \(x^3-x^2+14x+248\) the discriminant of the field is
+\(-433223=-7\cdot199\cdot311\), the class number is one and
+the dyadic residues are \(5,7,5\). The quadratic class group
+has invariant factors \(216,2\). In coordinates modulo \(8,2\)
+one can take \(c=(6,0)\), \(d_0=(7,0)\), \(d_1=(0,1)\).
+The primes 83 and 251 read \(d_0,d_1\) up to inversion.
+The ramified classes at 7 and 311 are \((4,0),(0,1)\)
+and the unit is nonsquare at the ramified cubic place at 7.
+These field calculations are reproduced by
+\texttt{check\_index\_two\_complement.py}. Thus \(J^2\) has
+dimension 16 and the full length is 64.
+
+Set \(Y=T_{83}+1,\ Z=T_{251}+1\). Then
+\[
+ \begin{aligned}
+           ZY^3T_{13}^2&=ZY^{11}\ne0,\\
+           ZY^3T_{13}(T_{359}+1+T_{13})&\ne0 .
+ \end{aligned}
+\]
+Indeed 13 has splitting type \(1+2\) in the cubic and the
+unit is nonsquare at the degree-two place. Hence \(T_{13}\)
+belongs to \(J\) and reads \(j\), since the degree-two place
+kills rational classes. The prime 359 is inert in the cubic
+with trivial projected quadratic ideal class. Hence
+\(T_{359}+1\in J\), and its row vanishes on the positive
+genus divisors. It reads one on \(-1\) and on the unit by
+the norm, since \(359\equiv3\bmod4\). Its row is therefore
+\(h+j\), by the row rule in Section 5. The checker verifies both inputs.
+
+The row errors lie in \(\mathfrak nJ\), and
+\(ZY^3\mathfrak nJ^2=0\) since \(Y^4J^2=Z^2J^2=J^3=0\).
+Multiplication by \(Z\) embeds \((J^2)_*\) in \(J^2\) by
+freeness over \(\F_2[Z]/Z^2\). Thus the first product detects
+the forced class in the fibre, and the second detects \(Y^3hj\)
+there.
+
+\paragraph{The other unit pattern at 546431.}
+Take \(x^3-x^2-22x-280\) at
 \(546431=17\cdot32143\). The
 \href{https://github.com/royvanrijn/jacobian-research/blob/8fbe53198fe78e87e76c0198d414ca0725a309f8/research/arithmetic/HECKE_DYADIC_CLASS.md\#arithmetic-prediction-at-546431}{prediction}
 and \texttt{check\_fricke\_546431.py} use only field data.
@@ -7234,7 +6534,7 @@ up to sign, and the ramified unit bit at 17 is one.
 Put \(Y=T_3+1\). The degree-two place at 31 reads a nonsquare
 unit, while 83 is inert in the cubic and \(3\bmod4\) with
 trivial projected class. Thus \(T_{31},T_{83}+1\) belong to
-\(J\) and read \(j,h+j\) as in Section 12.4. Since
+\(J\) and read \(j,h+j\) by Section 5. Since
 \(Y^3\mathfrak n J^2=0\), the two independent products are
 \[
         Y^3T_{31}^2=Y^{11},\qquad
@@ -7243,7 +6543,185 @@ trivial projected class. Thus \(T_{31},T_{83}+1\) belong to
 The odd and full lengths are 24 and 32. No Hecke table at
 this level is needed.
 
-\clearpage
+\subsection{Slice rank and the limits of the argument}
+
+For \(x^3-x^2-20x-92\), the field discriminant is \(-14351\),
+the class number is one and the unit residues are \(5,7,5\).
+The quadratic class group is \(C_{144}\). On its 2-part
+the classes above \(2,3,11\) have exponents \(6,13,6\)
+up to signs. The cubic splitting types at \(3,7,11\) are
+\((3),(1,2),(3)\). The class at 113 is the involution and the
+unit is nonsquare at the ramified cubic place there. Thus
+\(m=16,\ \ell=3,\ p=113\). The field inputs are
+checked by \texttt{check\_index\_two\_14351.py}.
+
+\begin{corollary}[Length and slice rank at 14351]\label{th:indextwo}
+For \(N=113\cdot127=14351\) put \(Y=T_3+1\).
+The odd trace kernel \(J\) is also the full kernel, and
+\[
+  J^3=0,\qquad J/J^2,\ J^2\ \text{are free of rank two over }
+   \F_2[Y]/Y^4 .
+\]
+The lengths of \(C,A\) are \(32,48\). The refined integral
+comparison of Theorem~\ref{th:comparison} is an isomorphism.
+The genus-invariant algebra \(B\) and \(A\) have type three.
+Their maximum slice ranks over every field extension are
+respectively 20 and 40, giving deficits 2 and 6. In \(B\)
+the embedding dimension is four and the second socle has dimension
+eight.
+\end{corollary}
+
+\begin{proof}
+Apply Theorem~\ref{th:frickecancel}, with \(I_0=\{113\}\).
+Put \(b=U_{113}+1+Y^8\), so \(b^2=Y^{16}\).
+
+\emph{The extra deficit.}
+Use \(F'=F(I+H)\) as in the proof of Theorem~\ref{th:frickecancel}.
+Set \(q=Y^2,\ V=\Tr(F'R),\ Z=1+T_2/V\), where \(R\) here
+is the order-three matrix. The normalisation in Section 10
+makes \(h,j\) invariant, and \(V,T_2\) are even since
+\(c\in P^2\). Put \(I=B\cap J\).
+The unit \(1+Y\) gives \(A=B\oplus YB\) and \(J=I\oplus YI\).
+Consequently \(I^2=B\cap J^2\),
+\(I/I^2,I^2\) are free over \(\F_2[q]/q^2\) on the indicated
+pairs of generators and \(t(B)=t(A)=3\). A basis of \(B\) is
+\[
+ q^i,\ q^iZ\ (0\le i<8),\qquad h,j,qh,qj,\qquad hj,j^2,qhj,qj^2 .
+\]
+Indeed the pure words are a basis modulo \(I\) by the free
+ordinary quotient. The upper bound and the expression for
+\(V\) give
+\[
+ q^2 I+ZI\subset qI^2,\qquad q^3I=ZI^2=q^2I^2=0 .
+\]
+For \(Z\), the difference \(V+F'_{11}\) is a combination of
+\(s,l,g\), so use the estimate for \(eJ\) and take invariants
+in \(\mathfrak nJ^2=YJ^2\).
+Also \(q^8=b^2\in I^2\) with \(q^8\equiv j^2\bmod qI^2\).
+Modulo \(I\) the trace equation \(V^2+Vs+s^2=1\) gives
+\(Z^2=(s/V)Z+(s/V)^2\), with \(s/V\in(q^2)\) there.
+These equations imply \(q^6 Z^2=0\), since \(q^8Z=q^{10}=0\).
+
+Now the following 14-dimensional subspace has all products zero.
+\[
+    qI+I^2+
+       \langle q^5,q^6,q^7,\ q^3 Z,q^4 Z,q^5 Z,q^6 Z,q^7 Z\rangle .
+\]
+Here \(qI+I^2\) has dimension six. This gives the upper bound
+\(2(24-14)=20\) for any slice, over any field extension.
+
+For equality choose a functional taking value one on
+\(q^7Z,qhj\) and zero on \(q^8,q^9\). These prescriptions
+are compatible since \(q^9=qj^2\) and \(q^8\) has leading
+term \(j^2\) in \(I^2\). Restrict the pairing to the sixteen
+pure words and \(h,j,qh,qj\). A vector in its radical has zero
+pure coefficients in degrees \(0,\ldots,4\) in \(q\).
+Indeed test successively against \(q^{7-i},q^{7-i}Z\) for
+\(i=0,\ldots,4\). The \(I\)-part pairs to zero, higher terms
+do not contribute, and the two by two matrix on degree \(i\)
+has off-diagonal entries one and lower diagonal entry zero.
+The remaining pure terms kill \(I\). On the four other vectors
+the cross pairing of \(h,j\) with \(qh,qj\) is invertible
+since \(h^2\in qI^2\) and the functional detects \(qhj\).
+Their coefficients therefore vanish. The same pure-word
+test finishes degrees \(5,6,7\). This proves rank at least 20.
+
+In \(A\) adjoining the \(Y\)-multiples doubles the zero-product
+space. Extending the functional to read only the coefficient
+of \(Y\) doubles its rank, proving the rank assertion.
+
+\emph{The second socle.}
+Write \(\mathfrak b=\m_B\). The three independent elements
+\(qhj,qj^2,q^7Z\) exhaust the socle by the type calculation.
+We claim
+\[
+ \operatorname{Ann}_B(\mathfrak b^2)
+      =I^2+\langle qh,qj,q^6Z,q^7Z\rangle .
+\]
+Each displayed element multiplies \(\mathfrak b\) into the
+socle by the relations above. Conversely \(q^2x=0\) leaves only
+degrees six and seven in the pure words of \(x\) modulo \(I\).
+Discard the displayed subspace. Pairing with \(qh,qj\) now
+forces the coefficients of \(j,h\) to vanish, in that order.
+The remaining terms \(q^6,q^7\) have independent products
+\(q^8,q^9\) with \(q^2\). This proves the claim.
+
+Finally \(V^2+Vs+s^2=1\) holds even modulo \(I^2\), by taking
+the determinant in the eigenbasis of \(R\). Both off-diagonal
+entries of \(F'\) there belong to \(I\) after scalar extension.
+Write \(\xi(q)\in(q^2)\) for a polynomial lifting \(s/V\)
+modulo \(I\). Modulo \(qI+I^2\) we have
+\(q^8=0,\ Z^2=\xi Z+\xi^2\), since \(ZI\subset qI^2\).
+Thus the pure words split off a subalgebra isomorphic to
+\(B/I\) in this quotient. Its radical kills the two remaining
+classes \(h,j\), which multiply to zero there. This gives
+\(e(B)=2+2=4\), so the second socle modulo the socle has
+dimension \(5>e(B)\).
+\end{proof}
+
+Theorem~\ref{th:frickecancel} gives two facts about the odd trace kernel.
+It is stable under \(T_2\), and its cube vanishes. The two smaller cases
+in the table below have \(m=4\). They show why the index of the dyadic
+class alone cannot give these conclusions.
+
+The field inputs are checked by \texttt{check\_index\_two\_14351.py}.
+Write \(h_K\) for the cubic class number and
+\(m=|P|\). In all three rows \(P\) is cyclic. The last column
+gives the residues of a norm \(-1\) fundamental unit.
+\[
+ \begin{array}{r|l|rrrr}
+ N&\text{polynomial}&h_K&m&|c|&\text{residues}\\\hline
+ 7223 &x^3-x^2-2x-32&1&4&2&5,5,7\\
+ 13823&x^3-x^2+22x+16&2&4&2&3,3,7\\
+ 14351&x^3-x^2-20x-92&1&16&8&5,5,7
+ \end{array}
+\]
+The following calculation uses the stored named tables.
+Write \(J_C\) for the kernel in the odd trace algebra,
+\(J_A=AJ_C\), and take \(Y=T_\ell+1\) for the indicated \(\ell\).
+All entries after \(\ell\) are dimensions except the last,
+which is the maximum slice rank in \(B\).
+\[
+\begin{array}{r|r|rrrrrrrr|rrr}
+ N&\ell&C&A&J_C&J_A&J_C^2&J_A^2&J_A^3&Y^4J_A&B&W&r_B\\\hline
+ 7223 &3&20&24&16&16& 8& 8& 4& 4&12& 8& 8\\
+ 13823&7&44&52&40&44&30&32&24&16&26&15&22\\
+ 14351&3&32&48&16&16& 8& 8& 0& 0&24&14&20
+\end{array}
+\]
+The checker \texttt{check\_index\_two\_tables.py} generates
+\(C\) using only good odd traces. In it take the ideal generated
+by \(Y^m\), both \(U_v+1+Y^{m/2}\) for \(v\mid N\) and the
+listed traces at primes inert in the quadratic field.
+Modulo this ideal the first \(m\) powers of \(Y\) are a basis,
+and all odd operators have the prescribed images in
+\(\F_4[P]\). Extending the ideal gives its sum with its
+\(T_2\)-multiple. The checker verifies the doubled basis
+and the ordinary equation in this quotient. This identifies
+both kernels in the stored tables.
+
+There is a common rank certificate. For the level prime
+\(p\equiv3\bmod4\) put \(u=U_p+1\), and let \(\mathfrak b\)
+be the radical of the even part for the other prime's character.
+Set
+\[
+ W=\operatorname{Ann}_B(\mathfrak b^2)+
+       \bigl(\mathfrak b^2\cap\operatorname{Ann}_B(u\mathfrak b)\bigr).
+\]
+In each table \(W^2=0\) and a binary functional attains
+\(2(\dim B-\dim W)\). Thus the extra deficit of two in \(B\)
+has a common linear algebra explanation, even though the
+kernel products differ.
+
+At 7223 the recorded length 24 agrees numerically with
+\(2(m+4)\), yet \(\dim J_A^3=4\). The sign square now gives
+\(Y^4\), and the estimate on \(Y^8J_A\) cannot kill
+\(Y^4J_A\). At 13823 the cubic class group contributes an
+additional square-class direction, since \(h_K=2\). The unit
+pattern differs as well. Here the argument breaks earlier.
+Adjoining \(T_2\) enlarges the kernel from dimension 40 to 44,
+so \(T_2J_C\not\subset J_C\).
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -7337,6 +6815,7 @@ T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
 \href{https://arxiv.org/abs/math/0612077v2}{arXiv:math/0612077v2}.
 \bibitem{Stacks}
 The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/00M0}{Tag 00M0},
 \href{https://stacks.math.columbia.edu/tag/07S7}{Tag 07S7}
 and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
 \bibitem{Stein}

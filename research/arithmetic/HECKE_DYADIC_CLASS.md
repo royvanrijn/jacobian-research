@@ -8,7 +8,10 @@ In the weight-two cubic setting let \(C\) denote the algebra generated
 by good odd traces and \(A=C[T_2]\) the full ordinary block over
 \(k=\mathbb F_2\). The dihedral quotient contributes \(|P|\) to
 \(C\) and \(2|P|\) to \(A\). The position of \(c\) matters for
-everything beyond these contributions.
+everything beyond these contributions. For the strongest index-two
+result go directly to [Fricke cancellation and survival](#fricke-cancellation-and-survival).
+The earlier length bounds, integral trace and separate local checks below
+record which conclusions remain available before the weight-lowering step.
 
 ## Arbitrary complementary factors
 
@@ -70,7 +73,7 @@ Write \(r=\dim Y^3J^2\). Then
 \]
 For \(r=2\) the refined integral comparison is an isomorphism.
 
-The proof is in [Theorem 12.1](../../unpublished/hecke-blocks/main.tex).
+The stronger conclusion and the local bound are in [Theorem 12.1](../../unpublished/hecke-blocks/main.tex).
 Use \(F\) or \(F(I+H)\) to make the first-order Frobenius scalar.
 The dyadic trace has order four in \(Y\). The ordered equations
 bound \(Y^8J\) by \(\mathfrak m_C^2J^3\). The sign square is
@@ -155,7 +158,7 @@ relations, the descended map gives
   (\lambda(L),\lambda(W))=(0,1).
 \]
 
-**Proof.** The detailed proof is in [§12.4](../../unpublished/hecke-blocks/main.tex).
+**Proof.** Compare [§12 and §12.1](../../unpublished/hecke-blocks/main.tex).
 Modulo \(\delta\) the trace is dihedral. Modulo \(z^2\) the
 cotangent class of \(-1\) and the genus grading give the map
 on \(C\). For \(r=1\) a relation expressing \(Y^2h\) in
@@ -184,10 +187,12 @@ lift from the class order, and \(\partial=q\,d/dq\), use
 \]
 The even part of \(\bar f\) is \(\bar f^4\) by the vanishing
 weight-one trace at 2, giving integrality. At odd indices the
-numerator agrees with \(\partial f-f\) modulo 4. Section 12.4
-proves both assertions and reduces verification of a proposed
-weight-two lift to [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
-in weight eight. Section 12.7 proves descent to weight two under
+numerator agrees with \(\partial f-f\) modulo 4. Section 12
+proves both assertions. For an integral candidate \(G_0\) set
+\(D_k u=a\partial u-ku\partial a\). Compare \(aD_4 B\) and
+\(a^3D_2G_0\) modulo 2. They have trivial character and retain
+only the odd coefficients. Apply [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
+in weight eight. Theorem 12.1 proves descent to weight two under
 the field hypotheses. In particular a finite-flat deformation in the
 larger ring by itself does not prove that the prescription is
 modular in weight two.
@@ -250,6 +255,82 @@ integral trace now leaves 28 or 32. The prediction **32** was
 calculation. This fixed the claim that \(Y^3hj,Y^3j^2\) are
 independent. The operators and witnesses below were chosen afterwards.
 
+### The two theta controls
+
+The following control is independent of the weight-lowering proof.
+The choices of triples and masks are part of the individual checkers.
+At 14351 the two operators \(Y^{19},Y^3T_7(T_{11}+T_3^2)\) give
+image pairs \((f,0),(0,f)\) on the two masks, with \(f\) the
+normalised residual eigenform.
+
+Take \(p=127,\ r=113\). For each triple \((d,a,b)\) in the list
+\[
+ \begin{gathered}
+ (1,2,0),\ (5,6,\pm4),\
+ (13,22,-16),\ (13,-18,0),\ (13,\pm10,-4),\\
+ (17,-10,\pm32),\ (17,2,24),\ (17,-6,0)
+ \end{gathered}
+\]
+take the lattice with rows
+\((4d,0,0,0),(0,4d,0,0),(a,b,2,0),(-b,a,0,2)\) and form
+\[
+ Q(x)=\frac{x_1^2+x_2^2+p(x_3^2+x_4^2)}{16d}.
+\]
+Let \(i\) be the least positive square root of \(-1\) modulo
+\(r\). For each line \(L\) of \(\mathbb F_r^2\) take the sublattice
+cut out by
+\[
+ (-2,1)
+ \begin{pmatrix}
+ x_1+i x_2&-p(x_3+i x_4)\\
+ x_3-i x_4&x_1-i x_2
+ \end{pmatrix} L=0 .
+\]
+The checker verifies even integral Gram matrices of determinant
+\(N^2\) with \(N\) times the inverse even integral. Thus the
+1254 theta series \(\Theta\) have weight two, level dividing
+\(N\) and trivial character by Rouse §2.
+
+Use \(H_\Theta=(T_3-4)\Theta/2\). Each positive coefficient
+is integral by pairing opposite vectors. At every cusp \(T_3\)
+acts on the constant by 4. Indeed the four determinant-three
+representatives preserve the gcd of the cusp denominator with
+squarefree \(N\), hence its cusp class. This classification
+follows by choosing the translation between two scaling matrices
+prime by prime. On a primitive column one representative gives
+content 3 and the others content 1. The weight-two factors
+are \(3,1/3,1/3,1/3\). Thus \(H_\Theta\) is cuspidal.
+
+For \(s=3,7,11\) the checker exhibits \(s+1\) integral
+similarities into each original lattice, multiplying the form
+by \(s\). Their images have index \(s^2\), contain \(s\)
+times the lattice and partition the nonzero isotropic vectors
+modulo \(s\) into planes with the origin removed. They transport
+the line conditions by invertible matrices modulo \(r\).
+Consequently summing the corresponding theta series gives
+\(T_s\Theta\). Indeed in counting norm \(sn\), a nonzero
+residue occurs once and a zero residue occurs \(s+1\) times,
+giving exactly the extra \(s\) copies of the norm \(n/s\)
+coefficient. The same calculation works after imposing the
+line condition since \(s\ne r\).
+
+The two binary masks specify sums of the \(H_\Theta\) in the
+lattice and line order recorded in the checker. Counting one sign of each nonzero vector and
+applying the verified substitutions gives the two asserted
+pairs through
+\((p+1)(r+1)/6=2432\). The coefficients of \(f\) use the
+cubic splitting test at good odd primes, coefficient one at
+\(2,p,r\), and the weight-two recursions. The polynomial has
+index four, so reduction suffices at the good odd primes.
+The weight-two Sturm bound proves both identities. Localisation
+preserves the residual eigenform. See the [paper bibliography](../../unpublished/hecke-blocks/main.tex)
+for Rouse and Stein. At 345991 use the same argument with
+\(p=31,\ r=11161,\ i=4045\). The cusp factors are 11 and
+eleven copies of \(1/11\). The index of the cubic polynomial is two.
+After transporting the masks a vector with left row \((a,b)\)
+contributes to the line \(a+bX=0\) in the projective line, or to
+all lines if the row is zero.
+
 ## The top layer at 345991
 
 **Theorem (The top layer at 345991).**
@@ -276,7 +357,7 @@ Both operators therefore belong to \(Y^3J^2\).
 
 The [checker](hecke-slice-profiles/replay/check_index_two_345991.py)
 uses the two [masks](hecke-slice-profiles/replay/masks_345991.txt)
-in the theta construction of [§12.2](../../unpublished/hecke-blocks/main.tex).
+in [the construction above](#the-two-theta-controls).
 In order of triples \((1,2,0),(5,-6,0),(5,10,-4)\), take one
 bit per line of \(\mathbb P^1(\mathbb F_{11161})\), low bit first,
 slopes \(0,\ldots,11160,\infty\). Use row \((-4,1)\) and
@@ -285,8 +366,7 @@ justify applying \(T_3,T_{11},T_{37}\) directly to the masks.
 The [norm count](hecke-slice-profiles/replay/theta_345991.cpp)
 then computes the four output expansions simultaneously.
 Against the residual eigenform \(f\) the pairs are \((f,0),(0,f)\)
-through the Sturm bound 59530. Section 12.1 gives the modularity,
-cusp and localisation arguments. This proves independence, and
+through the Sturm bound 59530. The same modularity and cusp arguments apply. This proves independence, and
 Theorem 12.1 gives the lengths and comparison.
 
 Run from the root with Python 3.12, PARI/GP 2.15.4 and g++ with OpenMP.
@@ -338,8 +418,7 @@ give images \((f,0),(0,f)\) for the residual eigenform \(f\).
 The field and theta checker verifies the lattice conditions and
 Hecke substitutions and compares through coefficient 2432.
 The second column alone suffices since \(Y^{19}\ne0\) by Theorem 12.1.
-Theorem 12.2 gives the cusp calculation and applies Rouse §2 and
-Stein Theorem 9.18 for theta transformation and Sturm comparison.
+See [the two theta controls](#the-two-theta-controls) for the modularity and cusp calculation.
 There is no modular-symbol input to this certificate.
 Independence gives dimension eight for \(J^2\), and the free
 sign action identifies it with \(J/J^2\).
@@ -368,8 +447,8 @@ index-two theorem, independently of the quaternary theta column,
 the length and the multiplication table at 14351. The original
 weight-one dihedral class series still enter the argument.
 
-**Proof.** See [§12.5 of the manuscript](../../unpublished/hecke-blocks/main.tex)
-for the full argument. A weight-four cusp form with zero odd
+**Proof.** See [the geometric part of Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
+for the reduction to residues. A weight-four cusp form with zero odd
 coefficients is a square. Divide by the fourth power of the
 Hasse invariant and take the square root in the function field.
 The root has poles of order at most two at the supersingular
@@ -405,6 +484,50 @@ factor \(1/K_x\) can be omitted. For a list of sum zero over
 \(\mathbb F_4\), vanishing is equivalent to equality modulo 4
 of the counts of \(1,\zeta,\zeta^2\), by lifting the nonzero
 values to cube roots of unity.
+
+On the curve \(E_0:y^2+y=x^3\), level structures
+are pairs of lines in
+\(\mathbb P^1(\mathbb F_{113})\times\mathbb P^1(\mathbb F_{127})\) modulo
+\(\operatorname{Aut}(E_0)/\{\pm1\}\).
+The automorphisms preserving the differential are
+\[
+       (x,y)\mapsto(x+s^2,y+sx+b),\qquad
+       s\in\mathbb F_4,\quad b^2+b=s^3 .
+\]
+The Weierstrass changes of variables give these eight maps and
+their translates by \(x\mapsto\zeta x\). The eight form the
+quaternion group. Choose generators \(i,j\) and put \(k=ij\).
+Then \(w=(1+i+j+k)/2\) acts projectively by an order-three
+automorphism. Indeed the order-three automorphism cycles the three
+pairs of noncentral units. Choose \(i,j\) successively in its
+orbit, changing both signs if needed so that \(j\) goes to \(ij\).
+Conjugation by \(w\) gives the same cycle. The ratio commutes
+with \(i,j\), which span the full matrix algebra with \(1,ij\)
+on an odd Tate module over its fraction field. The ratio is
+scalar with determinant one, hence \(\pm1\). Choose the notation
+\(\zeta\) for the differential multiplier of \(w\).
+
+At each odd prime used, represent \(i,j\) by
+\[
+   \begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+   \begin{pmatrix}a&b\\b&-a\end{pmatrix},
+             \qquad a^2+b^2=-1 .
+\]
+The four basis matrices \(1,i,j,ij\) are independent under
+the trace pairing at odd primes. Thus the abstract quaternion
+algebra modulo the prime is the full matrix algebra, and
+its action on the two-dimensional torsion is unique up to basis. For each orbit keep one
+representative \(x\). The value at \(w^d u x\), for
+\(u=1,i,j,k\), is \(\zeta^{-d}\) times its value at \(x\).
+
+For \(v=3,7\) enumerate integral quaternions of norm \(v\)
+and take one for each kernel line modulo \(v\). Their degrees
+are the sums of four squares by duality, and their differential
+multipliers are one since the sum of the coefficients is odd.
+All \(v+1\) lines occur. Each isogeny therefore identifies the
+quotient by its kernel with \(E_0\) in the prescribed differential
+frame. Summing the values at the transported level structures
+gives \(T_v\).
 
 The [supersingular checker](hecke-slice-profiles/replay/check_supersingular_14351.py)
 uses only the 1216 orbits of pairs of lines at 113 and 127 under
@@ -460,7 +583,7 @@ respectively. Both power relations are in one summand generated
 by \(X^{16}\). Thus the series is
 \((1+z)[16][n]+(2z+z^2+z^{16})[2][n]\).
 
-At index two under Theorem 12.1 let \(a=2r\). Set \(\epsilon=1\)
+In the cyclic index-two bound let \(a=2r\). Theorem 12.1 gives \(a=4\). Set \(\epsilon=1\)
 if \(Y^a h\) or \(Y^4j\) survives modulo the \(Y^m\)-chain in \(J^2\)
 and zero otherwise. Then
 \[
@@ -531,7 +654,7 @@ The lengths are
 In the fibre \(Y^{m+3}=Y^3j^2\ne0\) and \(r=2\) precisely
 when \(Y^3hj\ne0\). Rank two implies the refined integral comparison.
 
-The [proof in §12.6](../../unpublished/hecke-blocks/main.tex) uses
+The earlier bound uses
 the order-four estimate in the first factor and the sign group
 in all factors. The exact sequence splits because the quotient
 has a coset basis over the sign algebra. Passing from the
@@ -558,11 +681,10 @@ the [field checker](hecke-slice-profiles/replay/check_index_two_complement.py)
 certifies class numbers 1 and 432, quadratic invariant factors
 216 and 2, the unit pattern 557, generators at 83 and 251, the
 square relation above 2, and the two ramified classes at 7 and
-311 with the required nonsquare bit at 7. The full length is
-56 or 64. The checker also tests the unit at
+311 with the required nonsquare bit at 7. This leaves 56 or 64 before weight lowering. The checker also tests the unit at
 the degree-two place at 13 and the trivial projected class of
 the inert cubic prime 359. Writing \(Y=T_{83}+1,\ Z=T_{251}+1\),
-the rows in §12.6 and the identification of the fibre by
+the rows in §12.2 and the identification of the fibre by
 multiplication by \(Z\) give
 \[
  ZY^3T_{13}^2=ZY^{11}\ne0,\qquad
@@ -594,8 +716,10 @@ coefficients or Hecke tables at this level entered this prediction.
 
 **Theorem (Survival from the dyadic class).**
 
-Under the hypotheses of Theorem 12.6, including the cyclic case
-of Theorem 12.1, the rank is always two. The complementary fibre
+Under [the preceding field hypotheses](#a-square-in-a-cyclic-direct-factor),
+including the cyclic case, put \(L=D[Y]/Y^4\). Both layers are free
+over the full \(L\) with bases \(h,j\) and \(hj,j^2\).
+The complementary fibre
 has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 \[
   \dim C=(m+16)|Q|,\qquad \dim A=(2m+16)|Q|.
@@ -603,7 +727,7 @@ has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 The refined integral comparison is an isomorphism. The proof uses
 no modular-form computation at the target level.
 
-The [proof of Theorem 12.7](../../unpublished/hecke-blocks/main.tex)
+The [proof of Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
 uses the following reduction of the weight-four obstruction.
 
 1. Work modulo squares, precisely the forms with zero odd terms.
@@ -629,9 +753,16 @@ uses the following reduction of the weight-four obstruction.
    pairings with \(F^{\pm1}\) are balanced over the class algebra,
    hence symmetric on its cyclic dual. Thus the sum uses
    \((F+F^{-1})v_{\bar f}\), zero because \(c=c^{-1}\) in the
-   truncation. For a complementary factor the scalar twist kills
-   \(Z_iJ\) as well as \(J^2\), so the coefficient detects
-   nonvanishing in the fibre.
+   truncation. The argument works simultaneously for every binary
+   linear reading of \(L\), since the complementary variables do
+   not enter the trace of the dyadic class.
+5. The sign for \(I_0\) is free on the kernel by splitting off
+   its free quotient. Its shift identifies \(M=J/J^2\) with
+   \(J^2\). The scalar twist gives an \(L\)-linear map \(M\to L\)
+   sending \(h,j\) to \(1,0\). In a relation \(ah+bj=0\)
+   first \(a=0\). Then \(b\) kills \(hj,j^2\), hence all of
+   \(J^2\) and thus \(M\). Evaluating on \(h\) gives \(b=0\).
+   This bypasses both Jordan counting and the integral trace.
 
 The localised correction dimensions at 14351 and 345991 are
 16 and 8, with restriction ranks 32 and 24. The 14351
@@ -657,8 +788,16 @@ acts trivially, so transfer from the quadratic field gives the
 same cyclic 2-class group. Every finite 2-group quotient with
 cyclic abelianisation is cyclic.
 
-The first relative test with fixed trace lifts is the map on
-the conormal module of the odd trace relations into
-\(D=(\delta z^2)\), a square-zero ideal of the test ring.
-Its first coefficient modulo \(zD\) is the descent test.
-This comparison does not establish a derived Hecke action.
+For fixed good trace lifts in \(E=L[\delta]/\delta^2\) take the
+polynomial presentation \(\mathcal P\to C\) with kernel \(\mathcal I\).
+The extension \(0\to\delta L\to E\to L\to0\) gives the boundary
+\[
+ \operatorname{Tor}^{\mathcal P}_1(C,L)=
+ (\mathcal I/\mathcal I^2)\otimes_C L\longrightarrow\delta L,\qquad
+ [a]\otimes v\mapsto \Phi(a)\tilde v .
+\]
+At \(v=1\) every binary reading tests the corresponding weight-two
+descent on good coefficients by duality. The boundary vanishes here.
+The [two-factor calculation](HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions)
+has nonzero boundaries by the same construction. This comparison does
+not establish a derived Hecke action.

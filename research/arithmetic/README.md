@@ -2545,6 +2545,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reconstruction with two cyclic factors in the quadratic class group | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | A relative norm over a cubic field determines the first kernel products | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Different kernel products at 165783 and 26855 and the first coefficient at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| Three products recover marked dihedral restrictions | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | A relative norm lift through degree seven at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Hilbert reciprocity forces the cancellation at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Completeness of reciprocity tests for linear constraints on dyadic readings | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
@@ -2565,6 +2566,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Simultaneous changes of ramification at a finite set of primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral specialisation and zero dual restriction at scalar primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Separate split primes and integral sign control | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four new quadratic products from allowing ramification at 7 for the cubic at 4481 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A mixed quadratic in the A5 example from level 67 to 3283 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The four branches over level 67 and the mixed coefficient of T5 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

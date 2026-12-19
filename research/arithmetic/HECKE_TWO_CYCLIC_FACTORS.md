@@ -255,6 +255,7 @@ Squaring gives the formula. ∎
 | 26855 | \(x^3-x^2-30x-80\) | 16,4 | 3,41,131 | 1,0,1 | 96,160 |
 | 165783 | \(x^3-x^2-48x-624\) | 4,4 | 31,73,3 | 1,1,1 | 48,64 |
 | 231519 | \(x^3-x^2+58x-96\) | 16,8 | 11,337,3 | 1,0,1 | 192,320 |
+| 67802599 | \(x^3-x^2+210x-3016\) | 4,4 | 5,113,4027 | 1,0,0 | 48,64 |
 
 In each case \(\chi\) has conductor \(p\). The checker verifies
 the hypotheses and supplies a sextic unit. Multiplying its two
@@ -665,6 +666,61 @@ coefficient. The ordered equations and the length calculation give
 the remaining relations and completeness. The reciprocity argument
 alone proves the vanishing of the kernel action. The full presentation
 also uses the global unit calculation.
+
+## Recovering the dyadic restrictions
+
+**Theorem (Recovering the dyadic restrictions).**
+In the setting of [the relative norm](#the-first-coefficient-by-a-relative-norm),
+let \(b=[-\eta]\) and take a solution \(\delta\) in \(K'=KF_0\).
+In additive square classes put
+\[
+ u=\delta+\operatorname{res}_{K'/F_0}N_{K'/F_0}\delta,\qquad
+ D=K'(\sqrt b,\sqrt u).
+\]
+Then \(D/K\) is dihedral of order eight and independent of the
+solution. Mark \(K'\), the character of \(b\), and the ordered
+dyadic places. The restrictions of the remaining character over
+one place of \(F_0\), modulo adding \(b\) simultaneously, are
+equivalent to \(h^2,X^2h,Zh\) in \(J^2/Y^4J^2\) in the marked bases.
+
+**Proof.** The projection removes classes from \(F_0\).
+The norm to \(K\) is \(b\), and the ambiguity from the parity
+argument in Theorem 10.2 projects into \(\{0,b\}\). Conjugation
+adds the nonzero class \(b\), giving the nontrivial action on the
+Klein subgroup. The two triples of \(u\) are
+\[
+ (i,\kappa,i+\kappa),\qquad(\beta,\alpha,\alpha+\beta).
+\]
+Only \(i\) changes. Read the coefficients of \(Y^2j^2\) in
+\(h^2\) and of \(Y^2hj\) in \(X^2h,Zh\). They give respectively
+\(\kappa,\alpha,\alpha+\beta\). Conversely Theorem 10.2 gives
+all three products from these bits.
+
+With \(P_0=k[X,Y,Z,h,j]\), \(I=(X^2,Y^n,Z,h,j)\),
+\(M=J/J^2\) and \(L=P_0/I\), the boundary on the two layers is
+\[
+ \operatorname{Tor}_1^{P_0}(L,M)=(I/I^2)\otimes_L M
+ \longrightarrow J^2,\qquad [a]\otimes v\longmapsto a\tilde v .
+\]
+Both layers are killed by \(I\), so this is independent of the lift.
+Taking \(a=h,X^2,Z\), \(v=h\) gives the three readings. Compare the
+[scalar descent test](HECKE_DYADIC_CLASS.md#limits-of-the-comparison).
+This is a connecting map for modules over a polynomial presentation.
+No derived automorphic action is assumed.
+
+At 165783 and 67802599 mark \(P=C_4\times C_4\), \(c,d\),
+the level classes \(c^2,d^2,c^2d^2\), the residues \(1,3,5\)
+of their rational primes, the ramified unit bits \(1,0,1\)
+and the dyadic unit triple \(1,7,1\). These marks agree. They
+omit the odd class groups. The [field checker](hecke-slice-profiles/replay/check_two_factors.py)
+gives distinct triples \(111,100\), hence ranks 8 and 0 for
+multiplication by \(X^2\) on the first layer. Choose \(v=71,11\)
+respectively. Both primes read \(c^{\pm1}\), so
+\((T_v+1)^2(U_r+T_\ell^2)\) is nonzero in the first block and
+zero in the second, since the level shift reads \(h\) and
+\(X^4J=J^3=0\). See [Theorem 10.7](../../unpublished/hecke-blocks/main.tex).
+This distinguishes dyadic data of a marked extension with possible
+ramification at 2 and infinity. It does not reconstruct the unramified tower.
 
 ## Reproduction and limits
 

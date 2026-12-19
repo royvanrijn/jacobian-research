@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the two-factor theorem's three field examples (PARI/GP 2.15.4).
+"""Check the two-factor theorem's four field examples (PARI/GP 2.15.4).
 
 The sextic computation needs a unit, not a basis or a class-number claim.
 Its relative norm is a cubic unit. The cubic units modulo squares inject
@@ -19,7 +19,8 @@ PROGRAM = r"""
 {
   fields=[[26855,x^3-x^2-30*x-80,16,4,3,41,131],
           [165783,x^3-x^2-48*x-624,4,4,31,73,3],
-          [231519,x^3-x^2+58*x-96,16,8,11,337,3]];
+          [231519,x^3-x^2+58*x-96,16,8,11,337,3],
+          [67802599,x^3-x^2+210*x-3016,4,4,5,113,4027]];
   result=vector(#fields,t,
     my(N=fields[t][1],P=fields[t][2],m=fields[t][3],n=fields[t][4],
        ell=fields[t][5],p=fields[t][6],r=fields[t][7],K,B,A,S,w,pr,cls,g,U,T,rr);
@@ -41,10 +42,16 @@ PROGRAM = r"""
     if(nfeltnorm(K,w)!=-1,error("norm"));
     g=vector(2,i,my(u=pr[i+2],h=select(z->z.e==2,idealprimedec(K,u))[1]);
         nfmodpr(K,w,h)^((u-1)/2)!=1);
+    if(N==165783||N==67802599,
+      my(l=if(N==165783,71,11),v=bnfisprincipal(A,idealprimedec(A,l)[1],0),
+         s=N/(p*r),h=select(z->z.e==2,idealprimedec(K,s))[1]);
+      if(#idealprimedec(K,l)!=1||!sum(i=0,1,(v[1]-(-1)^i*cls[1][1])%4==0&&
+         (v[2]-(-1)^i*cls[1][2])%4==0),error("first trace prime"));
+      if([p%8,r%8,s%8]!=[1,3,5]||nfmodpr(K,w,h)^((s-1)/2)==1,error("other level marks")));
     S=polcompositum(P,x^2-p,1)[1];
     B=bnfinit(S[1],1);
     if(poldegree(S[1])!=6,error("sextic"));
-    U=lift(B.fu[1]*B.fu[3]);
+    U=lift(if(N==67802599,B.fu[3],B.fu[1]*B.fu[3]));
     if(denominator(nfalgtobasis(B,U))!=1||abs(nfeltnorm(B,U))!=1,error("unit"));
     rr=polrootspadic(S[1],2,350);
     if(#rr!=6,error("dyadic places"));
@@ -63,6 +70,7 @@ def check(level, classes, symbols, rows):
         26855: (16, 4, (43, 14, 200), (1, 0, 1)),
         165783: (4, 4, (36, 60, 161), (1, 1, 1)),
         231519: (16, 8, (46, 112, 99), (1, 0, 1)),
+        67802599: (4, 4, (108, 210, 195), (1, 0, 0)),
     }[level]
     c, d, p, r = classes
 
@@ -86,6 +94,19 @@ def check(level, classes, symbols, rows):
         bits = e[0] ^ e[2], g[0] ^ g[2], g[1] ^ g[2]
         require(bits == expected, "sextic bits")
     require(tuple(u*v % 8 for u, v in zip(*pairs)) == (7, 1, 7), "relative norm")
+    # Projection to cubic norm one adds the sum of each triple to all
+    # entries. The two orientations must differ by the inertia of -eta.
+    local = set()
+    for triple in pairs:
+        e = tuple(int(u % 4 == 3) for u in triple)
+        g = tuple(int(u in (3, 5)) for u in triple)
+        local.add((tuple(x ^ (sum(e) % 2) for x in e),
+                   tuple(x ^ (sum(g) % 2) for x in g)))
+    k, a, b = expected
+    # epsilon_2=k, gamma=(b,a,a+b). The common central change
+    # epsilon -> epsilon + (1,0,1) is the only remaining ambiguity.
+    require(local == {((i, k, i ^ k), (b, a, a ^ b)) for i in [0, 1]},
+            "marked dyadic restrictions")
     print(f"PASS {level}  classes={classes}  unit={pairs}  bits={expected}")
     print(f"  lengths C,A = {m*n+8*n},{2*m*n+8*n}  "
           f"X^2 rank modulo Y^4 = {8*expected[1]}")
@@ -94,7 +115,7 @@ def check(level, classes, symbols, rows):
 def main():
     results = json.loads(subprocess.check_output(
         ["gp", "-fq", "-s", "128M"], text=True, input=PROGRAM))
-    require([r[0] for r in results] == [26855, 165783, 231519], "examples")
+    require([r[0] for r in results] == [26855, 165783, 231519, 67802599], "examples")
     for record in results:
         check(*record)
 

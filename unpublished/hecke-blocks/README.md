@@ -68,40 +68,30 @@ Theorem 10.4 uses the element found in §10.5. Theorem 10.6
 fixes the orientation using Frobenius at 11 and reads the two
 powers at 337 and 3, completing the length-320 presentation.
 
-Theorem 11.1 gives a presentation and the integral comparison for
-arbitrary complementary cyclic factors when the class above 2
-generates a direct factor of order at least four and the stated
-unit and sign conditions hold. At 14351 this subgroup has index
-two in a cyclic group of order 16 and no complement. Theorem 12.1
-uses a fixed-sign integral trace to prove that Y³j² = Y^(m+3)
-survives. Theorem 12.7 proves that the mixed product survives
-as well. The full length is (2m+16)|Q|, including when a square
-root of the dyadic class generates a direct factor with complement Q.
-The proof pairs supersingular residues and transfers the remaining
-sum to ordinary Fricke fixed points. Inverse ideal actions cancel
-there by the truncated trace at 2. Theorem 12.2 proves length
-48, maximum slice rank 40 and the refined
-integral comparison. Theorem 12.3 verifies the length-32 prediction
-at 345991 and the same comparison by testing two products.
-Both examples have two length-four Jordan blocks on the second layer.
-The theta witnesses are separate controls at both levels. The checkers
-retain both columns of the original certificates.
+Theorem 10.7 goes in the other direction. Three products recover
+the marked dyadic restrictions of an order-eight dihedral extension.
+At 165783 and 67802599 the marked abelian 2-data agree, but the
+kernel actions have ranks eight and zero. The same connecting
+homomorphism on relations describes this action and the obstruction
+to weight-two descent in §12.1. This comparison concerns modules
+over a polynomial presentation.
 
-[Proposition 12.4](../../research/arithmetic/HECKE_DYADIC_CLASS.md#separating-the-two-products)
-identifies the exact obstruction to descending a scalar twist of the
-truncated dihedral representation. Multiplication by j transports the
-coefficient functional to the second kernel layer. It kills Y³j²
-and reads one on Y³hj when descent holds. The prescribed odd
-coefficients always occur in weight four. Section 12.7 lowers the odd part
-to weight two throughout this family.
+Theorem 11.1 reconstructs the block for a direct dyadic factor
+under the stated unit and sign hypotheses. Theorem 12.1 covers
+a square of a generator of a direct factor of order at least eight.
+It keeps every complementary variable through weight lowering.
+One sign identifies the two layers, and the scalar twist proves
+freeness of both over the full truncated ring. This proves lengths
+48, 32, 64 and 32 at 14351, 345991, 433223 and 546431 respectively.
+The earlier integral lower bound, two theta controls and finite
+supersingular calculation are retained in the supporting notes.
 
-[Theorem 12.5](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351)
-gives a second proof at 14351. The first derivatives of the divided
-bracket vanish at the supersingular points. Global square corrections
-are then tested by residues on the doubled divisor. Two isogeny
-correspondences suffice, with no quaternary theta column or stored
-weight-two table. The proof retains the weight-one class series and
-the arithmetic of the level structures.
+Theorem 7.8 separates the jobs of two kinds of auxiliary primes.
+At negative prime discriminant the trace-zero dual Selmer group
+is the dual of the cubic class group modulo 2. Split primes test
+two independent characters at a time. A separate scalar prime
+controls the integral lattice while all split-prime operators are
+retained.
 
 The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
@@ -121,20 +111,22 @@ the ordinary operator enlarges the kernel.
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 7.2–7.4 | [Changing ramification at several primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#changing-ramification-at-several-primes). The order is determined by the alternating sums on the faces. Each squarefree monomial shifts the lower filtration by its degree. | [One-prime inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py) and [the level-67 coefficients for the square](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py). The raised Hecke orders follow from the written proof. |
 | 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in the companion data concerns only the original mixed power. |
+| 7.5 | [Integral sign control and dual restriction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-specialisation-and-dual-restriction). | At 37087 and 11 the sign controls the lattice but the dual unit class survives. |
+| 7.6 | [Class characters and auxiliary primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#class-characters-and-auxiliary-primes). | [Class columns and sign primes at 37087 and 36191](../../research/arithmetic/hecke-slice-profiles/replay/check_separate_primes.py). |
 | 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
 | 10 | [Two cyclic factors](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). Theorem 10.1 computes the length and reduces reconstruction to a finite linear system. Theorem 10.2 gives the relative norm formula. At 165783 the map from the first layer to the second has binary rank eight. | [Field checks at 26855, 165783 and 231519](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). At 231519 the smaller calculation gives the two actions modulo the fourth power of the second parameter. |
 | 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. Section 10.6 fixes the orientation for the individual coefficients. |
 | 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and the element from §10.5 give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) gives a separate test of the same two equations in all eight vertex orders. |
 | 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). If the composite is injective on global classes, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
 | 10.6 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519). The two powers follow from the coinvariant line. | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py). |
+| 10.7 | [Recovering the dyadic restrictions](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions). | [Matched fields and products](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). |
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
-| 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
-| 7.5 | [Integral sign control and dual restriction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-specialisation-and-dual-restriction). | At 37087 and 11 the sign controls the lattice but the dual unit class survives. |
-| 12.7 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival). The mixed product survives at 433223 and 546431. | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py). The proof needs no Hecke computation at either new level. |
-| 12.6 | [A square in a cyclic direct factor](../../research/arithmetic/HECKE_DYADIC_CLASS.md#a-square-in-a-cyclic-direct-factor). The rank test takes place after killing the complementary trace parameters. | [Field inputs at 433223](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_complement.py). Section 12.7 selects length 64. |
-| 12.5 | [Weight lowering at 14351](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351). The doubled supersingular restriction is cancelled by a square. | [Two isogeny correspondences](../../research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py) on 1216 points. |
-| 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The second theta column supplies the remaining lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
+| Control | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
+| 12 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival). The mixed product survives at 433223 and 546431. | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py). The proof needs no Hecke computation at either new level. |
+| 12.2 | [A square in a cyclic direct factor](../../research/arithmetic/HECKE_DYADIC_CLASS.md#a-square-in-a-cyclic-direct-factor). The theorem gives bases before passing to the fibre. | [Field inputs at 433223](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_complement.py). Theorem 12.1 gives length 64. |
+| Control | [Weight lowering at 14351](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351). The doubled supersingular restriction is cancelled by a square. | [Two isogeny correspondences](../../research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py) on 1216 points. |
+| 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
 
@@ -160,6 +152,7 @@ python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
 python3 replay/check_ramification_7.py
+python3 replay/check_separate_primes.py
 python3 check_slice_profiles.py
 python3 replay/check_field_26855.py
 python3 replay/check_kernel_26855.py
@@ -236,15 +229,13 @@ The field-only function in the 14351 checker was rerun separately.
 The field checker at 433223 passed with PARI/GP 2.15.4. The
 root tests at 11 and 19 for the level-4481 cubic passed. The
 unramified twist of the finite flat model and the integral
-intersection in §12.6 are written arguments. The totally real
-calculation in §11 concerns the Galois side only. Restriction
-of the scalar twist in §12.4 gives zero under the relative
-projection and does not settle weight lowering.
+intersection in the supporting note are written arguments. The
+totally real calculation in §11 concerns the Galois side only.
 
 The field checker at 546431 and the unit checker including 37087
-passed locally. The proof in §12.7 uses the geometric reduction
-in §12.5 up to the residue formula. It does not assume the computed
-dimensions at 14351. The prediction is recorded in revision
+passed locally. The two-factor field checker now includes 67802599.
+It and the new auxiliary prime checker passed with PARI/GP 2.15.4.
+Theorem 12.1 uses no precomputed dimensions at 14351. The prediction is recorded in revision
 8fbe53198fe78e87e76c0198d414ca0725a309f8. There is no independent
 table calculation for 546431 or 433223.
 

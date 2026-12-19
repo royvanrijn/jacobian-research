@@ -420,3 +420,55 @@ the norm \(-1\) fundamental unit gives a nonzero surviving
 dual class. The proof checks the singleton and exchanged orbit
 at the ramified prime separately. Further auxiliary conditions
 would be necessary for a patching theorem.
+
+## Class characters and auxiliary primes
+
+**Theorem (Class characters and auxiliary primes).**
+Let the cubic field \(K\) have discriminant
+\(-N<0\), with \(N\) prime and 2 split completely. Use the fixed determinant
+trace-zero tangent spaces of [§7.5](../../unpublished/hecke-blocks/main.tex),
+projecting off the ordinary refinement and dividing only by trace-zero
+coboundaries. The dual Selmer group is
+\(\operatorname{Hom}(\operatorname{Cl}(K),\mathbb F_2)\).
+Write \(h\) for its dimension. Relaxing to unrestricted ramification
+at split good primes \(t\equiv1\bmod 2^a\) kills this group with
+exactly \(\lceil h/2\rceil\) primes for any \(a\ge1\), optimally
+among completely split primes.
+
+**Proof.** By Shapiro, local orthogonality at 2 pairs the three
+unit spaces with the three unramified lines. At \(N\) inertia trace
+allows the full singleton and only unramified classes on the
+exchanged pair. The extra dual condition on the singleton follows by
+taking norms of everywhere unramified classes split at infinity.
+Evaluation at \(t\) reads three columns summing to zero. Over the
+normal closure the simultaneous Kummer group of the conjugate classes
+is a direct sum of \(h\) copies of the simple sum-zero plane.
+Any missing copy would force a nonzero class character to die in the
+normal closure, impossible by ramification. This group has no trivial
+quotient, so one can prescribe pairs of independent columns and the
+cyclotomic condition simultaneously by Chebotarev. See
+[Theorem 7.8](../../unpublished/hecke-blocks/main.tex) for the local
+models and the full argument.
+
+Keep **all** old operators at these primes at
+\(M=N\prod t^2\). At a separate regular scalar prime \(q\) of
+Theorem 7.3 with \((N/q)=-1\), the order with residual \(U_q=0\)
+at \(Mq^2\) is \(\mathcal T_M[C_2]\). Integral cusp lattices are
+free over the level sign, with scalar augmentation giving the
+lattice at \(M\). On each full space of divisor translates the
+twist multiplies a translate by its divisor character as well.
+This intertwines the full \(U_t\), even on generalised eigenspaces.
+Extraction of the scalar by the two good trace tuples and coefficient
+duality work before splitting any such eigenspace. The auxiliary
+diamonds remain trivial. This proves neither smoothness of the
+split local rings nor an integral deformation comparison there.
+
+The [field checker](hecke-slice-profiles/replay/check_separate_primes.py)
+certifies the columns, up to basis and ordering. The entries are
+class coordinates modulo 2. Both scalar primes leave the old group
+intact when used alone.
+
+| \(N\) | \(h\) | \(t\) | columns | \(q\) |
+|---|---|---|---|---|
+| 37087 | 1 | 193 | 1, 0, 1 | 11 |
+| 36191 | 2 | 257 | 11, 10, 01 | 3 |
