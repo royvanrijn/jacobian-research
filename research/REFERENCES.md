@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2369 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2370 cited resources; 675 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -675,6 +675,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Catalogue of GP/PARI Functions: Elliptic curves](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html) | documentation | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-CUBIC-TANGENT-COMPANION-EXACT-SHA-EXAMPLES, ARITH-ABC-WEIGHTED-TANGENT-RANK-ONE-COLLISION-EXAMPLES |
 | [Catalogue of GP/PARI Functions: General number fields](https://pari.math.u-bordeaux.fr/dochtml/ref/General_number_fields.html) | documentation | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-CUBIC-TANGENT-PRIME-GAP-HASSE-FAILURES-101-167, ARITH-ABC-CUBIC-TANGENT-REAL-HASSE-EXTRA-SIMULTANEOUS-TESTER |
 | [Catalogue of GP/PARI Functions: General number fields](https://pari.math.u-bordeaux.fr/dochtml/html/General_number_fields.html) | documentation | source_read | [arithmetic/sources/pari-general-number-fields-local-powers.html](arithmetic/sources/pari-general-number-fields-local-powers.html) :: nfislocalpower; nfmodpr; idealprimedec/nfeltval; class-group GRH/completeness warning | 1 uses; ARITH-MORDELL-RAY-FULL-MATRIX-CERTIFICATE-EVALUATOR, ARITH-MORDELL-RAY-RANK-ZERO-71-355, EXT-ARITH-PARI-EXACT-LOCAL-POWER-AND-RESIDUE-ARITHMETIC |
+| [Catalogue of GP/PARI Functions: Modular symbols](https://pari.math.u-bordeaux.fr/dochtml/html/Modular_symbols.html#mspathgens) | documentation | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER, GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL |
 | [Cauchy-type integrals of algebraic functions](https://doi.org/10.1007/BF02916714) | paper | citation_only | not retained; citation/application boundary recorded | 3 uses;  |
 | [Changement de base CM et series discretes](https://webusers.imj-prg.fr/~michael.harris/CBCM.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN |
 | [Character varieties of knot complements and branched double-covers via the cord ring](https://arxiv.org/abs/1509.04962v1) | paper | source_read | [meridional-rank/representations/sources/cornwell-character-cord-1509.04962v1.pdf](meridional-rank/representations/sources/cornwell-character-cord-1509.04962v1.pdf) :: Section3 Theorem3.2 and Definitions3.3-3.4; Theorems1.1,5.5 separately contextual | 7 uses; EXT-CORNWELL-REFLECTIVE-CORD-PRESENTATION, MRC-REFLECTIVE-AUGMENTATION-GAP |
