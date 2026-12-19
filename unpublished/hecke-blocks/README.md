@@ -6,11 +6,13 @@
 
 This single-paper draft starts from `5078cb2be3a0eef97b82c7a2c7910eaf7e03b787` on a separate worktree and branch, `editorial/hecke-structure`.
 
+The reading revision starts at `80e6eb875` on this branch. Start with pages 1–5. The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
+
 **Main claim.** Under the stated splitting, class-number, unit and sign hypotheses, a reader can compute a presentation of the ordinary mod 2 block after scalar extension from the field and the residual character before computing modular forms at that level.
 
 | Part | Purpose |
 |---|---|
-| §1 | The rank split at 354871 leads to five results. The two real matrices show what the Hilbert function can miss. |
+| §1 | The rank split at 354871 leads to five results. The two real cubic examples show what the Hilbert function can miss. |
 | §2 | Prove sign freeness. Lemma 2.6 supplies the fixed-point geometry to the Fricke quotient and scalar descent separately. |
 | §3 | Establish the ordered equations, elementary presentation, refined deformation map and reciprocity theorem. |
 | §4 | Prove reconstruction once for odd-order inductions, then specialise to cubics and give the transfer and cyclic classification results. |
