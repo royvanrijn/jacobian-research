@@ -2553,6 +2553,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reconstruction and integral comparison for arbitrary complements to the dyadic class | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A length criterion for a dyadic class of index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A square in a cyclic direct factor with arbitrary complement | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Survival of the mixed product by Fricke cancellation | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Weight lowering on the doubled supersingular divisor at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Radical Hilbert series from the level powers and kernel chains | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
@@ -2563,6 +2564,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Simultaneous changes of ramification at a finite set of primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Integral specialisation and zero dual restriction at scalar primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four new quadratic products from allowing ramification at 7 for the cubic at 4481 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A mixed quadratic in the A5 example from level 67 to 3283 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The four branches over level 67 and the mixed coefficient of T5 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

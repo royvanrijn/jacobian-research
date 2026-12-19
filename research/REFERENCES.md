@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2395 cited resources; 708 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2396 cited resources; 709 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6828 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6830 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2134,6 +2134,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Serre's question on thin sets in projective space](https://arxiv.org/pdf/2506.13471v2) | paper | source_read | [arithmetic/sources/buggenhout-et-al-thin-projective-2506.13471v2.pdf](arithmetic/sources/buggenhout-et-al-thin-projective-2506.13471v2.pdf) :: Theorem1.1 PDFp4 | 3 uses; ARITH-AMBIENT-LOCAL-GLOBAL-COUNT-ORDER, ARITH-FIXED-PLANE-LOCAL-HASSE-COUNTS, ARITH-RATIONAL-PLANE-SECTION-CLASSIFICATION, EXT-PROJECTIVE-THIN-COVER-BOUND |
 | [Serre's uniformity conjecture for elliptic curves with rational cyclic isogenies](https://arxiv.org/abs/1702.01985) | paper | source_read | [arithmetic/sources/lemos-cyclic-isogeny-1702.01985v2.pdf](arithmetic/sources/lemos-cyclic-isogeny-1702.01985v2.pdf) :: Theorem 1.1, comparison at primes above 37 | 1 uses; ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5 |
 | [Serre, Local Fields, Chapter VI, §2](https://link.springer.com/book/10.1007/978-1-4612-2241-9) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Serre-Tate local moduli](https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HECKE-SERRE-TATE-PARAMETER |
 | [Serre–Tate theory for moduli spaces of PEL type](https://www.numdam.org/article/ASENS_2004_4_37_2_223_0.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; CM-RANK-FOUR-CRYSTALLINE-PFAFFIAN-PARITY, EXT-CM-MOONEN-DIEUDONNE-TYPE |
 | [Serre’s modularity conjecture (I)](https://www.math.ucla.edu/~shekhar/papers/results.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [Serre’s modularity conjecture (II)](https://www.math.ucla.edu/~shekhar/papers/proofs.pdf) | paper | source_read | [arithmetic/sources/khare-wintenberger-serre-ii.pdf](arithmetic/sources/khare-wintenberger-serre-ii.pdf) :: Corollary 7.5, pp. 65–66 | 3 uses;  |

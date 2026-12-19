@@ -386,3 +386,37 @@ include regeneration from modular symbols. The two-line locus is at
 4481 and the one-line locus at 11321. This check uses the same PARI
 implementation as the stored data. None of the three results above
 uses this numerical check.
+
+## Integral specialisation and dual restriction
+
+**Proposition (Integral control and the scalar restriction).**
+
+For the prime-level cubic problem and one eligible auxiliary prime
+of Theorem 7.3, the integral upper cusp lattice is the lower
+lattice tensored with \(\mathbb Z_2[C_2]\) for the inertia sign
+\(\delta_q\). The quotient by \(\delta_q-1\) is the original
+lattice. If \((N/q)=-1\), the actual level involution \(W_N\)
+acts by \(W_N^0\delta_q\) and its integral sign action is free.
+The auxiliary diamond action here is trivial.
+
+The [proof of Proposition 7.7](../../unpublished/hecke-blocks/main.tex)
+uses coefficient duality over the integral order. The quotient
+by the inertia sign specialises by augmentation. Pullback of a
+lower functional gives the norm copy. These maps differ integrally.
+
+For the determinant-fixed trace-zero tangent conditions with
+transported ordinary refinement the local ramified line is
+\(\epsilon_q I\). Its pairing with an old dual Selmer class
+\(b\) is \(b(I)(\operatorname{Frob}_q)\). This entry vanishes
+by global reciprocity because the same scalar twist exists
+globally and satisfies all other local conditions. No set of
+these scalar primes cuts the old dual group.
+
+At 37087 take \(q=11\). The polynomial \(x^3-x^2+28x+128\)
+has no root modulo 11 and \(37087\bmod 11=6\) is nonsquare.
+The [unit checker](hecke-slice-profiles/replay/check_residue_patterns.py)
+certifies pattern 777. The Kummer class of the negative of
+the norm \(-1\) fundamental unit gives a nonzero surviving
+dual class. The proof checks the singleton and exchanged orbit
+at the ramified prime separately. Further auxiliary conditions
+would be necessary for a patching theorem.

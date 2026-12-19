@@ -86,8 +86,8 @@ The integral trace excludes rank zero. In fact
              Y^{m+3}=Y^3j^2\ne0,\qquad
              r=2\ \Longleftrightarrow\ Y^3hj\ne0 .
 \]
-Thus the full length is \(2m+12\) or \(2m+16\). We do not know
-whether the smaller length occurs. Both 14351 and 345991 have \(r=2\).
+Thus the full length is \(2m+12\) or \(2m+16\). The Fricke cancellation below rules
+out the smaller length. Both 14351 and 345991 have \(r=2\).
 
 ### Why the first product survives
 
@@ -187,8 +187,8 @@ weight-one trace at 2, giving integrality. At odd indices the
 numerator agrees with \(\partial f-f\) modulo 4. Section 12.4
 proves both assertions and reduces verification of a proposed
 weight-two lift to [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
-in weight eight. Deciding descent to weight two from the field
-remains open. In particular a finite-flat deformation in the
+in weight eight. Section 12.7 proves descent to weight two under
+the field hypotheses. In particular a finite-flat deformation in the
 larger ring by itself does not prove that the prescription is
 modular in weight two.
 
@@ -206,7 +206,7 @@ of degrees four and eight cut out by these class groups have
 dyadic residue degrees two and four respectively. They fail the
 complete splitting assumption in Theorem 10.5. Restricting this
 cocycle and pairing its projection therefore leaves the weight
-lowering problem open.
+lowering problem untouched.
 
 ### The two separating columns
 
@@ -437,9 +437,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_supersingular_1435
 ~~~
 
 Both checks passed internally. This uses the arithmetic of level
-structures on the supersingular curve. Deriving the count
-congruences from class field and local symbols alone is open.
-The argument has not been applied at 345991.
+structures on the supersingular curve. The argument below proves the
+required vanishing for the actual test forms at both levels.
 
 ## Hilbert series and the kernel filtration
 
@@ -569,7 +568,7 @@ multiplication by \(Z\) give
  ZY^3T_{13}^2=ZY^{11}\ne0,\qquad
  \dim A=64\iff ZY^3T_{13}(T_{359}+1+T_{13})\ne0 .
 \]
-The second nonvanishing remains open.
+The second product survives by the Fricke cancellation below.
 
 ## Arithmetic prediction at 546431
 
@@ -590,3 +589,76 @@ residues by Fricke and transfers their half sum to ordinary
 fixed points. The weight-one trace at 2 vanishes on the
 truncated class series. No modular symbols, modular-form
 coefficients or Hecke tables at this level entered this prediction.
+
+## Fricke cancellation and survival
+
+**Theorem (Survival from the dyadic class).**
+
+Under the hypotheses of Theorem 12.6, including the cyclic case
+of Theorem 12.1, the rank is always two. The complementary fibre
+has independent classes \(Y^3hj,Y^3j^2\). The lengths are
+\[
+  \dim C=(m+16)|Q|,\qquad \dim A=(2m+16)|Q|.
+\]
+The refined integral comparison is an isomorphism. The proof uses
+no modular-form computation at the target level.
+
+The [proof of Theorem 12.7](../../unpublished/hecke-blocks/main.tex)
+uses the following reduction of the weight-four obstruction.
+
+1. Work modulo squares, precisely the forms with zero odd terms.
+   Pass to the odd-degree diamond cover obtained after quotienting
+   by the 2-Sylow subgroup. This handles order-three stabilisers
+   at 345991. The first derivative vanishes and the remaining
+   pairing with weight-one forms is the second elementary symmetric
+   function of the residues of \(\bar f^2g/A_1\) on the Hasse divisor.
+2. The Fricke involution pairs the supersingular points. The
+   obstruction is the square of a half sum. The ordinary fixed
+   points supply the entire half sum by residues on the quotient.
+   At such a point the Serre–Tate coordinate is inverted, so
+   the descended Hasse differential has a simple pole. Its
+   Cartier invariance gives residue one.
+3. On the fixed points put \(v_g=g/A_1\). Nonstable isogeny kernels
+   occur in cancelling pairs. Split ideal kernels act by mutually
+   inverse permutations. For a prime representing the dyadic class
+   these are Frobenius \(F\) and its inverse. The half sum is the
+   dot product of \(Fv_{\bar f}\) with \(v_g\).
+4. Split the operator for the chosen generating prime into its two
+   orientations by the generalised eigenspaces for the primitive
+   cube roots of unity. Each part is isotropic. The two cross
+   pairings with \(F^{\pm1}\) are balanced over the class algebra,
+   hence symmetric on its cyclic dual. Thus the sum uses
+   \((F+F^{-1})v_{\bar f}\), zero because \(c=c^{-1}\) in the
+   truncation. For a complementary factor the scalar twist kills
+   \(Z_iJ\) as well as \(J^2\), so the coefficient detects
+   nonvanishing in the fibre.
+
+The localised correction dimensions at 14351 and 345991 are
+16 and 8, with restriction ranks 32 and 24. The 14351
+supersingular calculation and the theta columns at both levels
+are separate controls. For 433223 this proves the second product
+above and full length 64. It proves the
+[546431 prediction](https://github.com/royvanrijn/jacobian-research/blob/8fbe53198fe78e87e76c0198d414ca0725a309f8/research/arithmetic/HECKE_DYADIC_CLASS.md#arithmetic-prediction-at-546431)
+from the field inputs, including the operator names. There is no
+independent Hecke computation in either new example.
+
+### Limits of the comparison
+
+The unramified data for the trace come from the \(C_3\times P\)
+quotient over the quadratic field with conjugation by inversion.
+Add the scalar character of \(\mathbb Q(i)\) and the conjugate
+Kummer extensions of the unit for the local bits. Mark the primes
+in the formula and retain the class-number and unit hypotheses.
+In the cyclic case the full unramified pro-2 tower over the
+normal closure has no additional nonabelian layer. Each
+transposition acts by inversion on its 2-class group by norm
+to a cubic field of odd class number. The order-three subgroup
+acts trivially, so transfer from the quadratic field gives the
+same cyclic 2-class group. Every finite 2-group quotient with
+cyclic abelianisation is cyclic.
+
+The first relative test with fixed trace lifts is the map on
+the conormal module of the odd trace relations into
+\(D=(\delta z^2)\), a square-zero ideal of the test ring.
+Its first coefficient modulo \(zD\) is the descent test.
+This comparison does not establish a derived Hecke action.

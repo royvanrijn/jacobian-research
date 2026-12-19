@@ -74,14 +74,17 @@ generates a direct factor of order at least four and the stated
 unit and sign conditions hold. At 14351 this subgroup has index
 two in a cyclic group of order 16 and no complement. Theorem 12.1
 uses a fixed-sign integral trace to prove that Y³j² = Y^(m+3)
-survives. The two remaining lengths are 2m+12 and 2m+16.
-The larger one occurs exactly when Y³hj survives. A field criterion
-for this second product remains open. Theorem 12.2 proves length
+survives. Theorem 12.7 proves that the mixed product survives
+as well. The full length is (2m+16)|Q|, including when a square
+root of the dyadic class generates a direct factor with complement Q.
+The proof pairs supersingular residues and transfers the remaining
+sum to ordinary Fricke fixed points. Inverse ideal actions cancel
+there by the truncated trace at 2. Theorem 12.2 proves length
 48, maximum slice rank 40 and the refined
 integral comparison. Theorem 12.3 verifies the length-32 prediction
 at 345991 and the same comparison by testing two products.
 Both examples have two length-four Jordan blocks on the second layer.
-One separating theta witness now suffices at each level. The checkers
+The theta witnesses are separate controls at both levels. The checkers
 retain both columns of the original certificates.
 
 [Proposition 12.4](../../research/arithmetic/HECKE_DYADIC_CLASS.md#separating-the-two-products)
@@ -89,8 +92,8 @@ identifies the exact obstruction to descending a scalar twist of the
 truncated dihedral representation. Multiplication by j transports the
 coefficient functional to the second kernel layer. It kills Y³j²
 and reads one on Y³hj when descent holds. The prescribed odd
-coefficients always occur in weight four. A field criterion for
-their occurrence in weight two is open.
+coefficients always occur in weight four. Section 12.7 lowers the odd part
+to weight two throughout this family.
 
 [Theorem 12.5](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351)
 gives a second proof at 14351. The first derivatives of the divided
@@ -127,7 +130,9 @@ the ordinary operator enlarges the kernel.
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
-| 12.6 | [A square in a cyclic direct factor](../../research/arithmetic/HECKE_DYADIC_CLASS.md#a-square-in-a-cyclic-direct-factor). The rank test takes place after killing the complementary trace parameters. | [Field inputs at 433223](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_complement.py). The second product in §12.6 decides between 56 and 64. Its nonvanishing remains open. |
+| 7.5 | [Integral sign control and dual restriction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-specialisation-and-dual-restriction). | At 37087 and 11 the sign controls the lattice but the dual unit class survives. |
+| 12.7 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival). The mixed product survives at 433223 and 546431. | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py). The proof needs no Hecke computation at either new level. |
+| 12.6 | [A square in a cyclic direct factor](../../research/arithmetic/HECKE_DYADIC_CLASS.md#a-square-in-a-cyclic-direct-factor). The rank test takes place after killing the complementary trace parameters. | [Field inputs at 433223](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_complement.py). Section 12.7 selects length 64. |
 | 12.5 | [Weight lowering at 14351](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351). The doubled supersingular restriction is cancelled by a square. | [Two isogeny correspondences](../../research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py) on 1216 points. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The second theta column supplies the remaining lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
@@ -169,6 +174,7 @@ python3 replay/check_index_two_14351.py
 python3 replay/check_supersingular_14351.py
 python3 replay/check_index_two_345991.py
 python3 replay/check_index_two_complement.py
+python3 replay/check_fricke_546431.py
 python3 replay/check_index_two_tables.py
 ```
 
@@ -234,6 +240,13 @@ intersection in §12.6 are written arguments. The totally real
 calculation in §11 concerns the Galois side only. Restriction
 of the scalar twist in §12.4 gives zero under the relative
 projection and does not settle weight lowering.
+
+The field checker at 546431 and the unit checker including 37087
+passed locally. The proof in §12.7 uses the geometric reduction
+in §12.5 up to the residue formula. It does not assume the computed
+dimensions at 14351. The prediction is recorded in revision
+8fbe53198fe78e87e76c0198d414ca0725a309f8. There is no independent
+table calculation for 546431 or 433223.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

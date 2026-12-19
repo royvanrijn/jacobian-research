@@ -37,9 +37,10 @@ system. For cubic fields split at 2 we prove integral comparisons
 with a refined finite-flat deformation ring under explicit
 hypotheses. When the dyadic class generates a direct factor we
 reconstruct the block for arbitrary complementary factors.
-At index two an integral trace forces one of two top products
-to survive. We prove lengths 48 and 32 at 14351 and 345991.
-At 14351 we lower the weight on the doubled supersingular divisor.
+When a square root of the dyadic class generates a direct
+factor, an integral trace and a Fricke quotient force two
+independent products. This gives exact lengths from field
+data by lowering weight on the doubled supersingular divisor.
 For simultaneous quadratic twists we determine the integral
 order by alternating sums on the branches, with examples of
 residual images \(S_3\) and \(A_5\).
@@ -238,10 +239,11 @@ and level-sign conditions. Theorem~\ref{th:indexrange} handles
 an index-two subgroup of a cyclic group. Dividing a trace
 identity by 2 in a fixed-sign quotient forces \(Y^3j^2\ne0\).
 Proposition~\ref{prop:separator} tests \(Y^3hj\) by a scalar twist.
-At 14351 two supersingular correspondences suffice to prove
-descent to weight two (Theorem~\ref{th:ss14351}).
-Theorem~\ref{th:squarefactor} allows a complementary group
-when a square root of \(c\) generates a direct factor.
+Theorem~\ref{th:frickecancel} proves survival throughout
+this family, including the complements of Theorem~\ref{th:squarefactor}.
+Fricke moves the obstruction to ordinary fixed points, where
+the two orientations cancel. The field data alone give lengths
+32 at 546431 and 64 at 433223.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -304,9 +306,9 @@ Elementary \(P\), Thm.~\ref{th:elementary}
  & \(160,\ 320\) & \(G_4,\ G_8\) & \(3\)\\
 \addlinespace
 \(C_m,\ \langle c\rangle=P^2\), Thm.~\ref{th:indexrange}
- & \(2m+8+4r\) & \(H_{\rm ind}\), \eqref{eq:indhilb} & \(3\)\\
+ & \(2m+16\) & \(H_{\rm ind}\), \eqref{eq:indhilb} & \(3\)\\
 \(c=d_0^2,\ P=C_m\times Q\), Thm.~\ref{th:squarefactor}
- & \((2m+8+4r)|Q|\) & Undetermined & \(3\)\\
+ & \((2m+16)|Q|\) & Undetermined & \(3\)\\
 \(14351,345991\), Thms.~\ref{th:indextwo}, \ref{th:top345991}
  & \(48,\ 32\) & \(H_{\rm ind}\) at \(r=2\) & \(3\)\\
 \addlinespace
@@ -343,8 +345,8 @@ with product \(c^{m/2}\) must have odd sum of nonsquare bits
 at the corresponding ramified cubic places.
 \item For \(c=d_0^2\) in a factor of order \(m\ge8\),
 take \(1,7,1\) or \(5,7,5\) and the odd sum condition for
-\(d_0^{m/2}\). The rank of \(Y^3\) on the fibre of \(J^2\)
-is 1 or 2. Both named cyclic examples have \(r=2\).
+\(d_0^{m/2}\). Theorem~\ref{th:frickecancel} gives
+\(r=2\) on the fibre of \(J^2\) in both rows.
 \end{itemize}
 
 \paragraph{How the arguments depend on one another.}
@@ -3136,6 +3138,98 @@ and Theorem~\ref{th:real}. Theorem~\ref{th:comparison}
 therefore gives this same product in the refined deformation
 problem, without computing forms at the raised level.
 
+\subsection{Integral specialisation and a limit on auxiliary primes}
+
+For the cubic problem take \(N\) prime and one eligible \(q\)
+as in Theorem~\ref{th:transport}. Write \(B=\mathcal T_0\) and
+let \(S_0,S_+\) be the integral local cusp lattices, with
+\(U_q=0\) upstairs. Let \(V=\operatorname{ad}^0\bar\rho\),
+and let \(\mathcal L_v\subset H^1(G_v,V)\) be the local tangent
+conditions of Section 7.1 before dividing out changes of basis
+of nonzero trace. Thus take cocycles satisfying the linearised
+conditions with some variation of the refinement, modulo
+trace-zero coboundaries. Use unramified conditions at good
+odd primes and no condition at infinity. Denote by
+\(H^1_{\mathcal L^\perp}(\Q,V^\vee(1))\) the classes orthogonal
+to these spaces under the local cup products.
+
+\begin{proposition}[Integral control and the scalar restriction]\label{prop:scalarcontrol}
+There are integral module identifications
+\[
+  S_+\simeq S_0\otimes_{\Z_2}\Z_2[C_2],\qquad
+  S_+/(\delta_q-1)S_+\simeq S_0 ,
+\]
+where the group generator acts by \(\delta_q\).
+If \((N/q)=-1\), the actual level involution \(W_N\)
+acts by \(W_N^0\delta_q\) and \(S_+\) is free over its
+integral sign algebra as well. In contrast, the restriction
+of the dual Selmer group to the dual of the new ramified
+tangent line at \(q\) is zero. At \(N=37087,\ q=11\)
+both the sign assertion and a nonzero surviving dual class occur.
+\end{proposition}
+
+\begin{proof}
+The coefficient pairing identifies each lattice with the
+integral dual of its order. Indeed a functional over \(\Q_2\)
+is represented by a cusp form and its values on the \(T_n\)
+are exactly the coefficients, which test integrality.
+Theorem~\ref{th:transport} gives \(B[C_2]\) upstairs.
+The pairing taking the coefficient of 1 in a product identifies
+the group ring with its integral dual. This proves both
+identifications, with the second given in this basis by
+augmentation. Dually the pullback of a lower functional along
+the order quotient has the same value on both basis elements,
+so the depleted lower copy is the norm submodule.
+All lines are new at \(N\) by the conductor. Thus
+\(W_N=-U_N\), giving the asserted action. Applying \(W_N^0\)
+on the second copy conjugates this action to exchange of the
+copies. The specialisation imposes \(W_N=W_N^0\).
+The auxiliary diamond action on these trivial-character forms
+is trivial. It is distinct from both the level sign and the
+inertia scalar.
+
+At \(q\) the quotient of the relaxed tangent space by its
+unramified subspace is the line of \(\epsilon_q I\), by the
+tame calculation. Its dual restriction on a class \(b\) is
+\[
+ b\longmapsto
+ \operatorname{inv}_q\bigl(\epsilon_q\cup b(I)\bigr)
+             =b(I)(\operatorname{Frob}_q)\in\F_2 .
+\]
+Here \(I\) is the identity matrix and the last equality uses
+the unramified character paired with a class of odd valuation.
+The same scalar cocycle exists globally. Away from \(q\)
+it satisfies all the local tangent conditions, including
+finite flatness with the transported refinement. Thus the
+other local pairings vanish. Global reciprocity for the
+scalar cup product forces this entry to vanish too. The
+argument works separately at every added prime. This prevents
+these relaxations from killing any old dual class. Compare the
+primes of norm \(1\bmod 2^n\) in the nonsolvable setting of
+\cite[Lemma 5.10]{KhWII}.
+
+For \(x^3-x^2+28x+128\) at 37087 the unit calculation of
+Section 6 gives residues \(7,7,7\) for the norm \(-1\)
+fundamental unit \(\eta\). The cubic has no root modulo 11
+and \(37087\equiv6\bmod11\) is a nonsquare. In the permutation
+basis of Section 5 identify \(V^\vee(1)\) with the same
+permutation module by the dot product. Shapiro sends the class
+of \(-\eta\) to a nonzero dual class, since a fundamental
+unit is not a square up to sign. It vanishes at 2 by the
+residues, and at infinity by positivity at the real place.
+At good odd places both sides are unramified. At 37087 the
+permutation module has a singleton and a two-letter orbit.
+The singleton component of this dual class vanishes since
+the norm is square and the ramified quadratic place contributes
+a square residue to the norm. On the two-letter orbit the
+primal character over the ramified completion is unramified
+by the inertia trace equation on the exchanged coordinates
+in Section 5. The dual unit is also unramified there. The
+dot-product cup pairing is the sum of the local pairings on
+the orbits, by Shapiro and corestriction. This proves the
+claimed orthogonality.
+\end{proof}
+
 \section{What slice ranks detect}
 
 For a finite local algebra \(R\) with residue field \(k\), a
@@ -5539,8 +5633,8 @@ Theorem~\ref{th:comparison} is an isomorphism.
 \end{theorem}
 
 The two possible lengths are \(2m+12\) and \(2m+16\).
-Both examples below have \(r=2\). We do not know whether
-\(r=1\) occurs.
+These are the alternatives left by the kernel argument.
+Theorem~\ref{th:frickecancel} will exclude \(r=1\).
 
 \begin{proof}
 \emph{The change of Frobenius.}
@@ -6593,9 +6687,8 @@ on \(2\Sigma\). The possible corrections form an affine space
 of dimension 16. This count follows the vanishing proof and
 is not an input to it.
 
-The calculation uses the geometry of the level through two
-small-degree correspondences. Can one derive the equality of
-the three counts modulo 4 from class field and local data alone?
+Section 12.7 will replace the calculation for the actual test
+forms by an argument on a quotient curve.
 
 \subsection{A square in one factor with an arbitrary complement}
 
@@ -6764,7 +6857,7 @@ The ramified classes at 7 and 311 are \((4,0),(0,1)\)
 and the unit is nonsquare at the ramified cubic place at 7.
 These field calculations are reproduced by
 \texttt{check\_index\_two\_complement.py}. Thus \(J^2\) has
-dimension 12 or 16 and the full length is 56 or 64.
+dimension 12 or 16 and the kernel argument leaves full length 56 or 64.
 
 \paragraph{One product deciding the length.}
 Set \(Y=T_{83}+1,\ Z=T_{251}+1\). Then
@@ -6790,7 +6883,365 @@ The row errors lie in \(\mathfrak nJ\), and
 Multiplication by \(Z\) embeds \((J^2)_*\) in \(J^2\) by
 freeness over \(\F_2[Z]/Z^2\). Thus the first product detects
 the forced class in the fibre, and the second detects \(Y^3hj\)
-there. Whether this second product survives remains open.
+there. We decide this second test in the next section.
+
+\subsection{The Fricke cancellation}
+
+The calculation at 14351 tested more functions than necessary.
+For the actual weight-one forms the obstruction vanishes
+uniformly. The reason is that the class above 2 acts by an
+involution after truncation. We first move a sum over
+supersingular pairs to the ordinary fixed points of Fricke.
+There the Hecke correspondences reduce to permutations by
+quadratic ideals.
+
+\begin{theorem}[Survival from the dyadic class]\label{th:frickecancel}
+Under the hypotheses of Theorem~\ref{th:indexrange} or, more
+generally, Theorem~\ref{th:squarefactor}, one has \(r=2\).
+In particular, writing \(Q=1\) in the cyclic case,
+\[
+ \dim C=(m+16)|Q|,\qquad \dim A=(2m+16)|Q|,\qquad
+ R\simeq\mathcal T .
+\]
+In the complementary fibre \(Y^3hj\) and \(Y^3j^2\) are
+independent. The divided form of Section 12.4, with the
+complementary class variables specialised to zero, has the
+odd coefficients of a weight-two cusp form in the block.
+\end{theorem}
+
+\begin{proof}
+\emph{The test and the curve.}
+In the dihedral quotient set \(Z_i=0\) for \(i>0\) and
+\(Y=z\) modulo \(z^4\). The image of \(c=d_0^2\) is its own
+inverse, so the construction of \(f,a,B\) in Section 12.4
+applies unchanged. In particular \(\bar f\) is killed by the
+weight-one trace \(c+c^{-1}\). Put \(A_1=\bar a\).
+
+Here we justify use of the obstruction of Section 12.5 also
+when the coarse level has elliptic points. Take \(X_1(N)\)
+modulo the Sylow 2-subgroup of the diamonds, including
+\(-1\), and call the resulting curve \(X'\). Its remaining
+diamond group \(\Delta\) has odd order. The effective
+2-subgroup acts freely. Indeed \(N\equiv7\bmod8\) has a prime
+factor \(3\bmod4\), excluding a square root of \(-1\). An
+automorphism of effective order two stabilising the level
+would give such a root on the cyclic subgroup. At the cusps
+use squarefreeness as in Section 2. Thus \(X'\) is smooth,
+with the twisted weight-one bundle \(\mathcal L\) of Section
+12.5 and \(\mathcal L^2=\Omega^1(C_\infty)\). Use the same
+character twist on the residual diamond action. It reduces
+to the trivial character. In characteristic two take
+\(\Delta\)-invariants throughout. Invariant regular differentials
+are precisely those on the coarse curve, by tame descent
+(locally use a parameter raised to an odd ramification index).
+They lift in weight two by base change. These conventions
+include level 345991, where both prime factors are \(1\bmod3\).
+
+All local calculations through \eqref{eq:ssobstruction}
+apply on \(X'\), since the effective cover from \(X_1(N)\)
+is \'etale. In particular the derivative is zero and the
+allowed changes of the weight-four class are exactly squares
+from weight two. The restriction criterion is unchanged
+on invariants by averaging over \(\Delta\). The pairing moves
+the good odd Hecke operators to the other argument as in
+Section 12.5, now counting edges with the extra level marking.
+The same fourth-power recursion for the odd coefficients
+projects the test to the residual weight-one space \(V_1\).
+The cusp constants there vanish using \(T_\ell\) for the
+inert cubic prime defining \(Y\), whose residual trace is one.
+
+For clarity, the dimension argument uses only stability
+\(T_2J\subset J\), already proved before deciding the rank.
+The disjoint copies \(A_1V_1,V_1^2\) and
+\((T_2x)g^2=A_1(xg)\) for \(x\in J\) give \(JV_1=0\).
+Odd coefficients separate \(V_1\) and hence bound its
+dimension by \(|P|\). Section 6 gives equality by the integral
+class series. Thus \(V_1\) is the dual of the descended class
+algebra. Over \(\overline{\F}_2\) it is cyclic over
+\(\overline{\F}_2[P]\), since taking the identity coefficient
+of a product gives a perfect pairing on a group algebra.
+Good odd traces generate this algebra.
+
+\emph{Pairing the supersingular residues.}
+Take \(g\in V_1\) over \(\F_2\). The integral residue argument
+of Section 12.5 on \(X'\) identifies the obstruction with
+\[
+ e_2((r_x)_{x\in\Sigma}),\qquad
+ r_x=\operatorname{res}_x\omega,\qquad
+ \omega=\frac{\bar f^{\,2}g}{A_1}
+       =(\bar f/A_1)^2(g/A_1)\,\Omega,\qquad
+ \Omega=\operatorname{KS}(A_1^2).
+\]
+Here \(e_2\) denotes the second elementary symmetric function.
+All ratios of class forms to \(A_1\) are Fricke invariant.
+Indeed for a binary ideal norm lattice with Gram matrix \(G\),
+\(\det G=N\), the matrix \(NG^{-1}\) is integrally equivalent
+to \(G\) by rotation through a right angle. Poisson summation
+gives the same factor \(\sqrt N\,\tau/i\) under
+\(\tau\mapsto-1/(N\tau)\) for each theta series, including
+\(a\). This proves invariance of the ratios of the integral
+linear combinations in Section 6, hence also after reduction.
+The differential \(\Omega\) is invariant by functoriality
+of the Hasse invariant and Kodaira--Spencer under the
+degree-\(N\) isogeny, whose degree is one in the residue field.
+
+Work over the algebraic closure, choosing a primitive \(N\)-th
+root for the Fricke lift \(w\) on \(X'\). The Weil pairing
+gives the dual generator up to our subgroup, \(w^2=1\), and
+\(w\) inverts \(\Delta\). The cusps downstairs are paired
+by complementary divisors. A fixed noncuspidal pair
+\((E,C_N)\) downstairs gives an endomorphism \(\beta\) of
+degree \(N\) with kernel \(C_N\) and
+\(\beta(E[N])=C_N\). Thus \(\beta^2=[N]b\) for an automorphism
+\(b\), and
+\[
+              (\Tr\beta)^2=N(2+\Tr b).
+\]
+Since \(N>4\) is squarefree and \(0\le 2+\Tr b\le4\),
+\(\Tr\beta=0\), so \(\beta^2=-N\). This is impossible at a
+supersingular point. The quaternion algebra there is division
+at 2 whereas \(-N\) is a square in \(\Q_2\). Equivalently
+the norm in the basis \(1,i,j,ij\) of Section 12.5 is
+anisotropic over \(\Q_2\), by reducing a primitive sum of four
+squares modulo 8. The endomorphism cannot be scalar by its trace.
+All fixed points are therefore ordinary. Each has exactly
+one fixed lift to \(X'\), since the fibre is a torsor under
+\(\Delta\) and squaring is bijective there.
+
+It follows that the \(r_x\) occur in equal pairs. Thus
+\[
+           e_2((r_x))=\left(\sum_{\Sigma/w}r_x\right)^2 .
+\]
+The half sum requires care. The invariant differential
+\(\omega\) descends through the separable quotient by \(w\).
+At a fixed point a Serre--Tate parameter \(q\) centred at 1
+transforms by \(q\mapsto q^{-1}\). Indeed the quotient
+isogeny at the point identifies with \(\beta\), and its dual
+with \(-\beta\). Their actions on the \'etale Tate module
+are opposite units. The deformation pairing and its
+functoriality in \cite[Theorem 2.1(2)--(4)]{KatzST} give the
+assertion, since the prime-to-2 marking lifts uniquely.
+A quotient parameter is \(u=q+q^{-1}\), with
+\(du/u=dq/q\). Hence the descent of the nonvanishing
+differential \(\Omega\) has a simple pole. Its residue is
+one. Indeed Cartier fixes \(\Omega\) by its Tate expansion
+\(dq_{\rm Tate}/q_{\rm Tate}\), and commutes with separable
+pullback. The nonzero residue downstairs is therefore fixed
+by square root.
+
+The residue theorem on the quotient now gives the exact
+remaining test. Write \(\mathcal D\) for the ordinary fixed
+pairs downstairs and \(v_g=(g/A_1)|_{\mathcal D}\). Then
+\begin{equation}\label{eq:frickehalf}
+        \sum_{\Sigma/w}r_x
+        =\sum_{x\in\mathcal D} v_{\bar f}(x)^2v_g(x)
+        =\langle Fv_{\bar f},v_g\rangle ,
+\end{equation}
+where \(F\) is pullback by squaring the geometric points and
+the pairing is the ordinary sum of products. The final equality
+uses rationality over \(\F_2\). There are no cusp residues by
+cuspidality. Each supersingular pair contributes just one
+residue downstairs because it is unramified.
+
+\emph{The two orientations.}
+We describe the operators on \(\mathcal D\) needed to
+evaluate \eqref{eq:frickehalf}. At an ordinary fixed pair
+the ring \(\Z[\beta]\) extends to \(\mathcal O_{k_0}\).
+Indeed \(\beta\) is the identity on \(E[2]\), since it acts
+invertibly on the connected and \'etale factors
+\(\mu_2,\Z/2\) over the algebraic closure. Thus \(1+\beta\)
+factors through multiplication by 2. This gives
+\((1+\beta)/2\), generating the maximal order. Choose the sign
+of \(\beta\) by fixing its 2-adic eigenvalue on the \'etale
+Tate module. This orientation is unique since the ordinary
+automorphisms are \(\{\pm1\}\). It is preserved by isogenies
+transporting the action and by Frobenius.
+
+For a good odd prime \(v\), the action on the ratios is
+the sum over order-\(v\) subgroups. The Hasse invariant
+identifies the frames and the normalising factor reduces to one.
+The nonstable subgroups cancel in pairs. In fact \(\beta\)
+acts projectively as an involution, and for a subgroup \(D\)
+the isogeny induced by \(\beta\) from \(E/D\) to \(E/\beta D\)
+is the Fricke isogeny with the transported level. The two
+ratios agree. For inert \(v\) no subgroup remains. For
+\(v=\mathfrak v\bar{\mathfrak v}\) split, the two stable
+lines are the kernels of the two ideals, giving
+\[
+             v_{T_vg}=(S_{\mathfrak v}+S_{\mathfrak v}^{-1})v_g .
+\]
+Indeed the \(v\)-torsion has the two distinct eigenlines
+of \(\beta\), and quotient by either transports the order
+and the kernel of \(\beta\). The operators are pullbacks by
+the ideal quotients, inverse since their product is the
+quotient by \(E[v]\). They commute with each other and with
+\(F\), by composing the coprime kernels and transporting
+the orientation.
+
+Choose an odd prime ideal representing the class of a prime
+above 2, of rational prime norm \(b\nmid 2N\), by Chebotarev.
+Its two permutations are \(F,F^{-1}\) in some order.
+To see this directly, multiply the ideal by the conjugate
+dyadic prime to get a principal ideal. The two coprime
+kernels together are the kernel of its generator, so the
+composition gives the original marked pair. Of the two
+dyadic kernels the connected one gives relative Frobenius
+and the other its inverse on pairs. Section 6 therefore gives
+\[
+                 (F+F^{-1})v_{\bar f}=v_{T_b\bar f}=0,
+\]
+because the cubic character is trivial at 2 and
+\(c+c^{-1}=0\) in the truncation.
+
+Put \(S=S_{\mathfrak l}\) for one prime over \(\ell\), so
+\(S+S^{-1}\) acts on the evaluations as \(T_\ell\) with
+residual value one. Over \(\overline{\F}_2\) write
+\(v_g=v_g^++v_g^-\) using the generalised eigenspaces of
+\(S\) for the two primitive cube roots. These suffice since
+a power of \(S+S^{-1}+1\) kills the evaluations. Each space
+is totally isotropic for the dot product, as the adjoint
+of \(S\) is \(S^{-1}\). The projections commute with \(F\)
+and every surviving ideal correspondence.
+
+For either sign of the exponent define
+\[
+             B_{\pm}(h,g)=\langle F^{\pm1}v_h^+,v_g^-\rangle .
+\]
+Both pairings are symmetric on \(V_1\) after scalar extension.
+Indeed every good odd operator moves across the pairing by
+the permutation formula, so they are balanced over the class
+algebra. On a cyclic module over a commutative ring a balanced
+bilinear form is symmetric, by moving both multipliers to a
+single cyclic generator. Thus
+\[
+ \begin{aligned}
+ \langle Fv_{\bar f},v_g\rangle
+   &= B_+(\bar f,g)+B_-(g,\bar f)\\
+   &=\langle (F+F^{-1})v_{\bar f}^+,v_g^-\rangle=0 .
+ \end{aligned}
+\]
+This proves the required vanishing. In particular it uses
+no choice of a generator for the set of fixed points and
+no evaluation of a class form at an individual point.
+
+\emph{Returning to the kernel.}
+The corrected form descends to weight two by
+\eqref{eq:ssobstruction}. In the cyclic case apply
+Proposition~\ref{prop:separator}. For the complement, take
+the map \(\Phi\) of that proposition with the additional
+specialisations \(Z_i=0\) in the untwisted trace. A weight-two
+form with the stated odd coefficients implies
+\([\delta z^2]\Phi(\mathcal I)=0\) by the same good recursions.
+Every lift of \(J\) and each \(Z_i\) maps into \((\delta)\).
+If \(r=1\), the two chains in \(M_*\) have lengths two and
+four, with \(Y^3h=0\) there. The grading and the odd unit
+\(1+Y\) imply \(Y^2h=0\) there too. Indeed an invariant
+vector killed by \(Y\) is zero since \(1+Y\) interchanges
+the parities. Thus
+\[
+                     Y^2h\in J^2+\sum_{i>0} Z_iJ .
+\]
+Lift this equality using the simultaneous trace coordinates
+of Proposition~\ref{prop:separator}. Its right side maps to
+zero while its left side maps to \(\delta z^2\), a contradiction.
+Theorem~\ref{th:squarefactor} now gives all the assertions.
+\end{proof}
+
+\paragraph{The two original controls.}
+At 14351 the calculation on 1216 points verified the test
+even on an enlarged space. At 345991 one can take the same
+test on \(X'\), with \(m=8\) and \(\ell=11\). In both cases
+the half sum is zero for every required \(g\). The localised
+correction spaces have affine dimensions 16 and 8 respectively,
+and the restriction ranks are 32 and 24, by subtracting
+\(\dim A_1 V_1\) from the full length. The two original theta
+columns provide separate checks.
+
+\paragraph{What arithmetic is needed?}
+Once the field hypotheses are certified, a finite marked
+quotient for this test is the compositum of the unramified
+extension of \(k_0\) cut out by the cubic character and \(P\),
+with \(\Q(i)\) and the normal closure of
+\(K(\sqrt{\eta})\). Mark the cubic subfield, the projections
+to the cyclic factors and the chosen unit class. Mark the
+dyadic decomposition groups, the ramified prime classes
+and the Frobenius elements at the good primes used in the
+product. Over \(k_0\) the first part has group \(C_3\times P\)
+and conjugation acts by inversion. It gives the trace parameter
+and \(c\). The character of \(\Q(i)\) supplies the scalar
+inertia bit. At the three dyadic places the unit characters
+read the unit classes in \(\Q_2^\times/\Q_2^{\times2}\).
+At the ramified cubic places their unramified Frobenius bits
+give the sign test. These extra quadratic extensions require
+no odd finite ramification over the fields carrying the units.
+The odd cubic class number and completeness of the chosen
+class group and unit data are separate hypotheses.
+The proof forces the same answer throughout this regime, so
+this survival test cannot distinguish successive unramified
+nonabelian layers within it.
+
+\paragraph{A restriction on the tower question.}
+Let \(L\) be the normal closure of the cubic. On
+\(\operatorname{Cl}(L)[2^\infty]\) every transposition acts
+by inversion, since the norm to its cubic fixed field has
+odd order and is 2-primary. Thus the three-cycles act trivially.
+Extension and norm between \(L\) and \(k_0\) compose to cubing
+in either direction on these groups, so the 2-primary group
+of \(L\) is \(P\). If \(P\) is cyclic the maximal unramified
+pro-2 group over \(L\) is itself cyclic. Indeed every finite
+2-group quotient has cyclic abelianisation, hence is cyclic
+by the Frattini quotient criterion. The same holds over
+\(k_0\). Thus in the cyclic family there are no two different
+second unramified 2-layers to compare. For instance 345991
+and 546431 both give \(C_8\) with the dyadic class generating
+the squares. Their unit patterns \(557,117\) differ, but the
+product survives in both. This comparison keeps only the
+indicated abelian marks.
+
+\paragraph{The first relative relation.}
+For the test ring of Proposition~\ref{prop:separator} put
+\(D=(\delta z^2)\subset E\). Then \(D^2=0\).
+With the good traces prescribed, the obstruction over
+\(E/D\) is the conormal map
+\[
+     (\mathcal I/\mathcal I^2)\otimes_C E/D\longrightarrow D,
+                    \qquad [u]\longmapsto\Phi(u).
+\]
+Indeed \(\Phi(\mathcal I)\subset D\) and products of relations
+die. With the complementary variables present the same
+inclusion follows by the genus twist modulo \(z^2\) in the
+first direction. Indeed the trace shifts and \(h,j\) give
+a cotangent basis by the two chains on the fibre and
+\(J\cap\mathfrak n^2=\mathfrak nJ\), so the row for \(-1\)
+is realised before using the comparison. The first coefficient in \(D/zD\) is exactly the
+odd weight-two test. The cancellation above kills it, and
+the refined comparison kills the whole map, since the scalar
+twist is a finite-flat point as in Section 12.4. This is a
+calculation with prescribed lifts of the generators. It does
+not construct an action on a derived automorphic complex.
+
+\paragraph{Two predictions.}
+At 433223 the product at the end of Section 12.6 is nonzero
+and the full length is 64. For a cyclic example with the other
+unit pattern take \(x^3-x^2-22x-280\) at
+\(546431=17\cdot32143\). The
+\href{https://github.com/royvanrijn/jacobian-research/blob/8fbe53198fe78e87e76c0198d414ca0725a309f8/research/arithmetic/HECKE_DYADIC_CLASS.md\#arithmetic-prediction-at-546431}{prediction}
+and \texttt{check\_fricke\_546431.py} use only field data.
+The cubic and quadratic class numbers are 1 and 840, the
+quadratic group is cyclic and the unit residues are \(1,7,1\).
+The projected exponents at \(2,3,83,17\) are \(6,3,0,4\)
+up to sign, and the ramified unit bit at 17 is one.
+Put \(Y=T_3+1\). The degree-two place at 31 reads a nonsquare
+unit, while 83 is inert in the cubic and \(3\bmod4\) with
+trivial projected class. Thus \(T_{31},T_{83}+1\) belong to
+\(J\) and read \(j,h+j\) as in Section 12.4. Since
+\(Y^3\mathfrak n J^2=0\), the two independent products are
+\[
+        Y^3T_{31}^2=Y^{11},\qquad
+        Y^3T_{31}(T_{83}+1+T_{31})=Y^3hj .
+\]
+The odd and full lengths are 24 and 32. No Hecke table at
+this level is needed.
 
 \clearpage
 \paragraph{AI assistance and review.}
@@ -6848,6 +7299,11 @@ of units}, appendix with R. Foote,
 \bibitem{Ghitza}
 A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
 modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
+\bibitem{KatzST}
+N. M. Katz, \emph{Serre--Tate local moduli}, in
+\emph{Surfaces alg\'ebriques}, Lecture Notes in Mathematics
+868, Springer (1981), 138--202.
+\href{https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf}{Author's copy}.
 \bibitem{KhW}
 C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
 conjecture (I)}},
