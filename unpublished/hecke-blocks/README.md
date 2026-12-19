@@ -18,12 +18,15 @@ linear reciprocity tests in relative 2-Selmer groups. Propositions
 tensor decompositions.
 
 Theorem 7.3 allows simultaneous ramification at any finite set
-of eligible primes. Restoring unramifiedness sets the corresponding
+of primes congruent to 3 modulo 4 with nonzero unramified residual
+trace and twist-stable remaining conditions. Primes congruent to 3
+modulo 8 transport the refinement at 2. The example at 4481 uses
+11 and 19 to see a mixed term in the level difference of T2. Restoring unramifiedness sets the corresponding
 variables to zero in any order. The diagram on page 2 shows how
 the two branches for one prime agree modulo 2 in the lower block
 B. For two primes the alternating sum around the square must also
 belong to 4B. Corollary 7.4 applies this to the twists at 7 and 23 over
-level 67. The table on page 36 separates the alternating sum of
+level 67. The table on page 37 separates the alternating sum of
 branch values in B from the difference ΔT₅ of the four transported
 operators. All four entries of ΔT₅ vanish modulo 2B, yet ΔT₅
 retains a mixed quadratic term and its cubic correction in the
@@ -124,6 +127,7 @@ the ordinary operator enlarges the kernel.
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
+| 12.6 | [A square in a cyclic direct factor](../../research/arithmetic/HECKE_DYADIC_CLASS.md#a-square-in-a-cyclic-direct-factor). The rank test takes place after killing the complementary trace parameters. | [Field inputs at 433223](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_complement.py). The second product in §12.6 decides between 56 and 64. Its nonvanishing remains open. |
 | 12.5 | [Weight lowering at 14351](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351). The doubled supersingular restriction is cancelled by a square. | [Two isogeny correspondences](../../research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py) on 1216 points. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The second theta column supplies the remaining lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
@@ -164,6 +168,7 @@ python3 replay/check_prime_directions.py
 python3 replay/check_index_two_14351.py
 python3 replay/check_supersingular_14351.py
 python3 replay/check_index_two_345991.py
+python3 replay/check_index_two_complement.py
 python3 replay/check_index_two_tables.py
 ```
 
@@ -221,6 +226,14 @@ The supersingular replay with Python 3.12.3 verified the dimensions
 101, 20 and 3 over the four-element field, the count congruences
 for 240 binary basis pairs and the polarisations on 9600 triples.
 The field-only function in the 14351 checker was rerun separately.
+
+The field checker at 433223 passed with PARI/GP 2.15.4. The
+root tests at 11 and 19 for the level-4481 cubic passed. The
+unramified twist of the finite flat model and the integral
+intersection in §12.6 are written arguments. The totally real
+calculation in §11 concerns the Galois side only. Restriction
+of the scalar twist in §12.4 gives zero under the relative
+projection and does not settle weight lowering.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

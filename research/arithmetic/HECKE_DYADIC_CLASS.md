@@ -192,6 +192,22 @@ remains open. In particular a finite-flat deformation in the
 larger ring by itself does not prove that the prescription is
 modular in weight two.
 
+### What relative reciprocity reads
+
+With \(\rho_z\) held fixed, the coefficient of \(\delta\) in
+\((1+\delta\xi(g))\rho_z(g)\rho_z(g)^{-1}\) is \(\xi(g)I\)
+even after restriction. The projection of §10 kills scalars.
+Equivalently the pullback of \([-1]\) from the base goes to zero
+under the norm-kernel projection for a cubic extension. The
+positive powers of \(z\) in the relative cocycle have zero
+coefficient. The mixed trace coefficient comes from the trace
+of the base representation. Furthermore the cyclic extensions
+of degrees four and eight cut out by these class groups have
+dyadic residue degrees two and four respectively. They fail the
+complete splitting assumption in Theorem 10.5. Restricting this
+cocycle and pairing its projection therefore leaves the weight
+lowering problem open.
+
 ### The two separating columns
 
 In both examples \(D_1=L,\ D_2=L+W\) for the ordered operators
@@ -491,3 +507,66 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.p
 ```
 
 Internal proofs and replays only. No independent review or formal verification.
+
+## A square in a cyclic direct factor
+
+**Theorem (A square in a cyclic direct factor).**
+
+Keep the split cubic of negative odd squarefree discriminant,
+odd cubic class number and norm \(-1\) unit pattern 117 or 557
+from the index-two case. Suppose \(P=\langle d_0\rangle\times Q\)
+with \(c=d_0^2\), \(m=|d_0|\ge8\). Write \(Q=\prod_{i>0}\langle
+d_i\rangle\) with orders \(n_i\). Choose sets of level primes
+representing the half-powers as in §11, with odd nonsquare sum
+for \(d_0^{m/2}\). For good inert primes representing these
+generators up to inversion write \(Y,Z_i\) for the corresponding
+trace shifts. Put \(D=\mathbb F_2[Z_i]/(Z_i^{n_i})\) and
+\(V_*=V/(Z_i)V\). Then \(T_2J\subset J\), \(J^3=0\) and the two
+layers \(J/J^2,J^2\) are isomorphic over \(D[Y]\), free of rank
+\(4+2r\) over \(D\) for \(r=\dim Y^3(J^2)_*\in\{1,2\}\).
+The lengths are
+\[
+  \dim C=|P|+(8+4r)|Q|,\qquad
+  \dim A=2|P|+(8+4r)|Q|,\qquad t(A)=3 .
+\]
+In the fibre \(Y^{m+3}=Y^3j^2\ne0\) and \(r=2\) precisely
+when \(Y^3hj\ne0\). Rank two implies the refined integral comparison.
+
+The [proof in §12.6](../../unpublished/hecke-blocks/main.tex) uses
+the order-four estimate in the first factor and the sign group
+in all factors. The exact sequence splits because the quotient
+has a coset basis over the sign algebra. Passing from the
+complementary half-powers to the variables proves freeness on
+the layers. The socle bound counts chains after killing the
+complementary variables, via the top monomial of \(D\).
+
+The point requiring a separate proof is that the integral
+trace survives this last operation. Fix only the first sign in
+\(\Lambda\). Let \(I\) lift the image of \(J/J^2\) there modulo
+2 and \(\mathfrak a=(I,Y,Z_i)\). Then
+\[
+ 2\Lambda\cap\sum_i Z_i I\subset 2\mathfrak a .
+\]
+Expand in lifts of a free \(D\)-basis. Terms with an overflowing
+power lie in \(2I\) because \(Z_i^{n_i}\) vanishes after reduction
+and the sign quotient. Ambiguity of the lifts contributes
+\(2Z_i\Lambda\). The remaining nonconstant monomials times basis
+vectors are independent modulo 2. This keeps \(Y^3(h+j)\)
+nonzero in the fibre by the divided trace argument.
+
+For \(x^3-x^2+14x+248\) at \(433223=7\cdot199\cdot311\)
+the [field checker](hecke-slice-profiles/replay/check_index_two_complement.py)
+certifies class numbers 1 and 432, quadratic invariant factors
+216 and 2, the unit pattern 557, generators at 83 and 251, the
+square relation above 2, and the two ramified classes at 7 and
+311 with the required nonsquare bit at 7. The full length is
+56 or 64. The checker also tests the unit at
+the degree-two place at 13 and the trivial projected class of
+the inert cubic prime 359. Writing \(Y=T_{83}+1,\ Z=T_{251}+1\),
+the rows in §12.6 and the identification of the fibre by
+multiplication by \(Z\) give
+\[
+ ZY^3T_{13}^2=ZY^{11}\ne0,\qquad
+ \dim A=64\iff ZY^3T_{13}(T_{359}+1+T_{13})\ne0 .
+\]
+The second nonvanishing remains open.

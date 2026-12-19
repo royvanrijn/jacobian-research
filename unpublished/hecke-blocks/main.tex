@@ -214,7 +214,7 @@ an application outside the cubic family.
 \paragraph{Changing several local conditions.}
 For an absolutely irreducible residual representation in
 characteristic two, fix cyclotomic determinant and twist-stable
-conditions away from \(Q\). At each \(q\in Q\) require \(q\equiv7\bmod8\)
+conditions away from \(Q\). At each \(q\in Q\) require \(q\equiv3\bmod4\)
 and an unramified residual representation of nonzero trace there.
 Theorem~\ref{th:transport} computes the new order over the old
 ring \(B\). For \(B\) without 2-torsion we obtain
@@ -240,6 +240,8 @@ identity by 2 in a fixed-sign quotient forces \(Y^3j^2\ne0\).
 Proposition~\ref{prop:separator} tests \(Y^3hj\) by a scalar twist.
 At 14351 two supersingular correspondences suffice to prove
 descent to weight two (Theorem~\ref{th:ss14351}).
+Theorem~\ref{th:squarefactor} allows a complementary group
+when a square root of \(c\) generates a direct factor.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -303,6 +305,8 @@ Elementary \(P\), Thm.~\ref{th:elementary}
 \addlinespace
 \(C_m,\ \langle c\rangle=P^2\), Thm.~\ref{th:indexrange}
  & \(2m+8+4r\) & \(H_{\rm ind}\), \eqref{eq:indhilb} & \(3\)\\
+\(c=d_0^2,\ P=C_m\times Q\), Thm.~\ref{th:squarefactor}
+ & \((2m+8+4r)|Q|\) & Undetermined & \(3\)\\
 \(14351,345991\), Thms.~\ref{th:indextwo}, \ref{th:top345991}
  & \(48,\ 32\) & \(H_{\rm ind}\) at \(r=2\) & \(3\)\\
 \addlinespace
@@ -337,10 +341,10 @@ and independent level rows.
 \(1,7,1\) in the chosen order. A set of ramified classes
 with product \(c^{m/2}\) must have odd sum of nonsquare bits
 at the corresponding ramified cubic places.
-\item At index two, \(m=|P|\ge8\). Take residues \(1,7,1\)
-or \(5,7,5\) and a nontrivial ramified class with nonsquare
-unit residue. The rank \(r=\dim Y^3J^2\) is 1 or 2.
-Both named levels have \(r=2\), with two proofs at 14351.
+\item For \(c=d_0^2\) in a factor of order \(m\ge8\),
+take \(1,7,1\) or \(5,7,5\) and the odd sum condition for
+\(d_0^{m/2}\). The rank of \(Y^3\) on the fibre of \(J^2\)
+is 1 or 2. Both named cyclic examples have \(r=2\).
 \end{itemize}
 
 \paragraph{How the arguments depend on one another.}
@@ -2555,14 +2559,15 @@ Fix an absolutely irreducible residual representation of \(G_\Q\)
 over \(k\) and cyclotomic determinant for the lifts. Let \(Q\)
 be a finite set of primes such that for every \(q\in Q\)
 \[
- q\equiv7\pmod8,\qquad
+ q\equiv3\pmod4,\qquad
  \bar\rho\text{ is unramified at }q,\qquad
  \Tr\bar\rho(\operatorname{Frob}_q)\ne0.
 \]
 Write \(\epsilon_q\colon G_\Q\to\Z/2\) for the additive character
 of \(\Q(\sqrt{-q})\). Thus \((-1)^{\epsilon_q(l)}=(l/q)\)
-at primes \(l\ne q\). It is trivial at 2 and ramified at no
-other finite prime than \(q\).
+at primes \(l\ne q\), including 2. Its only finite ramified
+prime is \(q\). In particular \(\epsilon_q(2)\) is 1 for
+\(q\equiv3\bmod8\) and 0 for \(q\equiv7\bmod8\).
 
 Let \(R_0\) represent a problem unramified at every \(q\in Q\),
 with strict equivalence as above. For \(P\subseteq Q\) allow
@@ -2572,9 +2577,9 @@ Assume all remaining conditions, including any refinements
 and the condition at infinity, are stable under the twists
 \(z^{\epsilon_q}\) for every \(q\in Q\) and every \(z\equiv1\)
 with \(z^2=1\) over Artinian local coefficient rings. This
-holds in Section 7.1. The twist preserves the determinant,
-is trivial at 2 and is unramified at the primes dividing \(N\).
-No sign of a chosen vector at infinity is fixed.
+holds in Section 7.1 with the refinement transported as below.
+The twist preserves the determinant and is unramified at the
+primes dividing \(N\). No sign at infinity is prescribed.
 
 \begin{theorem}[Simultaneous changes of ramification]\label{th:transport}
 For a coefficient algebra \(B\) put
@@ -2603,6 +2608,12 @@ for \(q\in P\). The resulting full integral block satisfies
            \quad(l\notin P),\qquad U_q=0\quad(q\in P),
 \]
 where \(H_N=U_N\) and \(H_l=T_l\) at good primes.
+In particular, writing \(\alpha\) for the ordinary unit root
+when it exists, we have
+\[
+ \eta_P=\prod_{\substack{q\in P\\ q\equiv3\bmod8}}\delta_q,
+ \qquad T_2^P=\eta_P T_2^0,\qquad \alpha_P=\eta_P\alpha_0 .
+\]
 Restriction to the lines unramified at \(Q\setminus P\)
 gives the same split map from the top level. A lower
 comparison matching representations and local data extends
@@ -2650,6 +2661,27 @@ representability and the formula for \(R_P\). The sections
 include the remaining variables. The twists commute and the
 trace ratio reads the scalar independently of both choices,
 since the denominator is a unit.
+
+\emph{The refinement at 2.}
+In Section 7.1 twist \(\psi\) by the same unramified character
+as \(\rho\). Its square is one, so both sides of the trace
+equation acquire the same scalar, as does each factor of the
+ordered equation separately. This transports the refinement
+in both directions. Fixing its value in advance could destroy
+twist stability.
+
+For finite flatness let \(V\) be the underlying generic fibre
+and \(z\) the twisting value on Frobenius. Over the unramified
+quadratic extension take two copies of a finite flat model.
+Descend their product with the two factors interchanged by the
+nontrivial automorphism. In its generic fibre
+\(x\mapsto(x,zx)\) embeds the twist of \(V\), since
+\((zx,x)=(zx,z^2x)\). The schematic closure of the subgroup
+is finite flat over \(\Z_2\) by torsion freeness. This requires
+no extension of the scalar \(z\) to the chosen model.
+On the Hecke side the formula for \(T_2\) follows from the
+coefficient twist below. Multiplication by \(\eta_P\) carries
+the unit root of \(X^2-T_2^0X+2\) to that for \(T_2^P\).
 
 \emph{Recovering coefficients from branches.}
 Write \(v_D=\prod_{q\in D}v_q\). The monic equations make
@@ -3082,6 +3114,27 @@ uses the recovered Frobenius trace, while \(U_7=0\).
 The formula for the radical powers gives the Hilbert function
 and the four products. Finally \((3/7)=-1\) and \(T_3^0=b\).
 \end{proof}
+
+\paragraph{A square detected at 2.}
+At 4481 take \(Q=\{11,19\}\). The cubic \(x^3-17x-8\)
+has no root modulo either prime, so both residual traces are
+one. Both characters are nontrivial at 2. In the common order
+at \(4481\cdot11^2\cdot19^2=195734561\), use the sections of
+Theorem~\ref{th:transport} to form
+\[
+ \Delta T_2=T_2^Q-T_2^{\{11\}}-T_2^{\{19\}}+T_2^\emptyset
+            =v_{11}v_{19}T_2^\emptyset .
+\]
+The same difference for the refinement is
+\(v_{11}v_{19}\alpha_\emptyset\). The branch values of \(T_2^Q\)
+are \(T_2^\emptyset,-T_2^\emptyset,-T_2^\emptyset,T_2^\emptyset\)
+in subset order, with alternating sum \(4T_2^\emptyset\).
+In the upper special fibre \(\Delta T_2\) is
+\(v_{11}v_{19}+t v_{11}v_{19}\) with \(t=T_2^\emptyset+1\).
+The terms have orders two and three by the monomial basis
+and Theorem~\ref{th:real}. Theorem~\ref{th:comparison}
+therefore gives this same product in the refined deformation
+problem, without computing forms at the raised level.
 
 \section{What slice ranks detect}
 
@@ -5348,7 +5401,7 @@ Then the radical Hilbert series is
 \end{equation}
 
 Indeed put \(t=T_2+1\), \(\mathfrak n=\m_C\).
-Put \(e=T_2+F_{11}\).
+Write \(e=T_2+F_{11}\) for the error term.
 The trace \(s\) at 2 lies in \(\mathfrak n^2\) by the
 first-order calculation in Section 5, so \(t^2=s(1+t)\)
 does not lower total degree. Also \(tJ\subset\mathfrak nJ\)
@@ -5398,6 +5451,59 @@ and \(c+c^{-1}\) vanishes to order two in the corresponding trace
 parameter. If \(c\in P^2\), the first direction disappears
 and the trace can vanish to higher order. The next section
 examines both effects.
+
+\paragraph{The Galois calculation over a totally real base.}
+Let \(F\) be totally real and \(E/F\) cubic with \(S_3\) closure,
+with the splitting and signature in Theorem~\ref{th:rowspace}.
+Write \(k_0/F\) for the quadratic resolvent. Suppose we have a
+quotient \((C_3\times P)\rtimes C_2\) of \(G_F\) extending
+the given \(S_3\) quotient, with \(P\) an abelian 2-group and
+the involution acting by inversion. This condition on \(P\)
+matters. In a class group the product of a class and its
+conjugate is extended from \(F\), and need not be trivial.
+
+Over \(\F_4[P]\) induce the product of the cubic character
+and the tautological character of \(P\) from \(G_{k_0}\).
+For each \(d\in P\), Chebotarev gives traces
+\(\zeta d+\zeta^2 d^{-1}\) and \(\zeta^2 d+\zeta d^{-1}\).
+The coefficient matrix is invertible, so these span the group
+algebra. The binary trace algebra is the fixed form for the
+semilinear involution squaring coefficients and inverting \(P\).
+Indeed the displayed traces are fixed and span after extending
+scalars. For every \(\chi:P\to\F_2\) additive,
+\(D_\chi(d)=\chi(d)d\) is a derivation commuting with descent.
+This proves the grading on the dihedral quotient.
+
+There is also a finite linear calculation for a specified
+square-zero layer. Fix a representation \(\rho\) over a finite
+\(\F_2\)-algebra \(B\) and a finite \(B\)-module \(M\).
+Lifts to \(B\oplus M\), \(M^2=0\), with the same determinant
+are \((1+a)\rho\) for cocycles \(a\) in the trace-zero
+matrices \(V\) over \(M\) with conjugation by \(\rho\).
+Choose a finite Galois extension
+\(L/F\) killing the action and containing the residual splitting
+field. For a finite set of allowed places including all dyadic,
+archimedean and ramified places, adjoin to \(L\) square roots
+of all classes with even valuations outside this set. This
+extension is finite by the unit and class group sequences and
+Galois over \(F\). Every allowed cocycle with values in \(V\)
+factors through it, since its restriction over \(L\) is an
+elementary abelian character in each coordinate. Thus cocycle,
+linearised local and prescribed trace equations are a finite
+binary system. For uniqueness of the output the trace rows
+must vanish on the homogeneous solution space. At the residual
+step the three matrices of Section~\ref{sec:rows} give the same
+permutation module, hence square classes of \(E\) modulo the
+resolvent class for changes of basis. Theorem~\ref{th:rowspace}
+applies to the relative part under its global injectivity condition.
+
+For comparison, Deo, Dimitrov and Wiese
+\cite[Theorem 0.1]{DDW} give dyadic unramifiedness of the
+cuspidal parallel weight-one Hilbert pseudo-representation
+at level prime to the coefficient prime. A parallel weight-two
+reconstruction would still need the local equations at each
+dyadic place, a comparison with the trace algebra, and a
+lower bound on the Hilbert modular side.
 
 \section{When the dyadic class has index two}
 
@@ -6169,6 +6275,32 @@ For a proposed lift \(G_0\) of \(G\), put
 \cite[Theorem 9.18]{Stein}. Both have trivial character and
 their reductions retain exactly the odd terms.
 
+\paragraph{What restriction of the twist can test.}
+The scalar twist already exists on the deformation side before
+we know \(r\). On every subgroup the relative cocycle is still
+\[
+ [\delta]\big((1+\delta\xi(g))\rho_z(g)\rho_z(g)^{-1}\big)
+       =\xi(g)I\quad\text{in }M_2(S),
+\]
+so all its positive \(z\)-coefficients vanish. The projection
+\(\Pi\) of Section 10 kills this cocycle. In cubic square-class
+coordinates the scalar is the pullback of \([-1]\), killed by
+\(x\mapsto x+\operatorname{res}N_{E/F}x\) in additive notation
+since the degree is odd. Hence the relative tests of
+Theorem~\ref{th:rowspace} on this cocycle give zero for either
+rank. The mixed trace coefficient comes from multiplication
+by the untwisted trace.
+
+The splitting hypothesis also matters here.
+In the cyclic subextension of degree four or eight over
+\(k_0=\Q(\sqrt{-N})\) cut out by \(P\), Frobenius above 2
+has order two or four respectively. Thus 2 does not split
+completely there. Restriction to such an extension kills the truncated
+2-primary character but leaves the order-three characters
+of the induced representation.
+Restriction alone supplies no test that the twist kills
+the Hecke relations.
+
 The theta columns give \(r=2\) at both levels. We now give a
 second proof at 14351 by testing this odd part in weight two.
 
@@ -6465,6 +6597,201 @@ The calculation uses the geometry of the level through two
 small-degree correspondences. Can one derive the equality of
 the three counts modulo 4 from class field and local data alone?
 
+\subsection{A square in one factor with an arbitrary complement}
+
+A nonidentity square cannot itself generate a direct factor.
+Projecting to that factor would make a generator of a cyclic
+2-group a square. We instead split off a square root.
+
+Keep the cubic, class number and unit hypotheses at the start
+of Section 12. Replace cyclicity and the condition at the
+single level prime by
+\[
+ P=\langle d_0\rangle\times Q,\qquad
+ |d_0|=m\ge8,\qquad c=d_0^2,\qquad
+ Q=\prod_{i=1}^{d-1}\langle d_i\rangle,\quad |d_i|=n_i\ge2 .
+\]
+Use \(n_0=m\) and the sets \(I_i\) of Section 11 for these
+generators, including \(\sum_{p\in I_0}\epsilon_p=1\).
+Thus the product for \(I_0\) is \(d_0^{m/2}\).
+Choose good odd primes inert in \(K\) reading each \(d_i\)
+up to inversion, and write \(Y,Z_i\ (i>0)\) for their trace
+shifts, respectively. Put
+\[
+ D=\F_2[Z_i:i>0]/(Z_i^{n_i}:i>0),\qquad
+ V_*=V/(Z_i:i>0)V
+\]
+for the coefficient ring and the fibre of a \(D\)-module \(V\).
+
+\begin{theorem}[A square in a cyclic direct factor]\label{th:squarefactor}
+The odd trace kernel \(J\) is stable under \(T_2\), and \(J^3=0\).
+The layers \(M=J/J^2\) and \(J^2\) are isomorphic over \(D[Y]\)
+and free of rank \(4+2r\) over \(D\), where
+\(r=\dim_{\F_2}Y^3(J^2)_*\in\{1,2\}\). In particular
+\[
+ \dim C=|P|+(8+4r)|Q|,\qquad
+ \dim A=2|P|+(8+4r)|Q|,\qquad t(A)=3 .
+\]
+In \((J^2)_*\) we have
+\(Y^{m+3}=Y^3j^2\ne0\) and \(r=2\) if and only if \(Y^3hj\ne0\).
+In that case the refined integral comparison is an isomorphism.
+\end{theorem}
+
+\begin{proof}
+\emph{Bounds on the layers.}
+Use \(S,J_S,\mathfrak n\) of Theorem~\ref{th:complement}.
+Writing \(Z_0=Y\) temporarily, we have
+\[
+ B_i=U(I_i)+1+Z_i^{n_i/2}\in J_S,\qquad B_i^2=Z_i^{n_i}.
+\]
+The trace shifts give independent genus rows. Reduction of a
+polynomial modulo the dihedral power relations as in that proof
+gives \(J_S=(h,j)\) and \(J_S\cap\mathfrak n^2=\mathfrak nJ_S\).
+Since \(d_0^{m/2}\) is a square, the sign for \(I_0\) vanishes
+on the positive genus divisors. Its unit bit gives
+\(B_0\equiv j+\sigma h\bmod\mathfrak nJ_S\).
+
+Use \(F'=F\) or \(F(I+H)\) as in Theorem~\ref{th:indexrange}.
+The dihedral image \(c+c^{-1}\) has order four in \(Y\)
+and involves no \(Z_i\) for \(i>0\). Thus \(s,l,g\) are
+\(Y^4\) times units modulo \(\mathfrak nJ_S\), with the same
+scalar first order for \(F'\). The ordered equations of that
+proof give
+\[
+ k\in\mathfrak nJ_S,\quad h^2=kj,\quad TJ_S\subset J_S,\quad
+ Y^4J_S\subset\mathfrak nJ_S^2,\quad
+ Y^8J_S\subset\mathfrak n^2J_S^3 .
+\]
+Squaring the row for \(B_0\) gives
+\(j^2\in Y^m+\mathfrak nJ_S^2\). As \(m\ge8\),
+\(J_S^3=(h^2,j^2)J_S\subset\mathfrak nJ_S^3\), hence \(J_S^3=0\).
+All complementary powers \(Z_i^{n_i}\) kill \(J_S\).
+Each layer needs at most two generators over \(D[Y]/Y^4\),
+so \(\dim S\le 2|P|+16|Q|\).
+
+\emph{Freeness before taking the fibre.}
+In \(A\) the sign group reads a basis of \(P[2]\).
+Theorem~\ref{th:free} and the coset basis of the quadratic
+dihedral quotient give freeness of \(A\) and \(A/J\) over
+the same sign algebra. Splitting gives freeness of \(J\).
+For \(u=U(I_0)+1\), the inclusions
+\[
+                uJ\subset J^2\subset\ker(u|_J)=uJ
+\]
+follow from \(Y^{m/2}J\subset J^2\) and \(Y^4J^2=0\).
+Thus \(u:M\to J^2\) is an isomorphism and \(J^2\) is free
+over the remaining sign algebra, acting by the shifts
+\(Z_i^{n_i/2}\). The half-power Jordan argument in
+Theorem~\ref{th:complement} replaces each such shift by \(Z_i\)
+in turn. This proves freeness over \(D\) on both layers.
+
+Multiplication by \(\prod_{i>0} Z_i^{n_i-1}\) now identifies
+\((J^2)_*\) with the subspace killed by all the \(Z_i\),
+equivariantly for \(Y\). The socle of \(A\) meets \(J\)
+inside \(J^2\) by the kernel of \(u\). Its image in \(A/J\)
+has dimension at most one. Hence the type bound forces two
+\(Y\)-chains in \((J^2)_*\) and gives type three. The genus
+character of \(d_0\) is trivial on the other generators, so
+the grading passes to this fibre. Interleaving the chains for
+\(Y^2\) with their \(Y\)-multiples as in Theorem~\ref{th:indexrange}
+gives lengths two or four. Thus the \(D\)-rank is \(4+2r\).
+Counting over the dihedral quotients gives the stated lengths.
+
+\emph{The trace survives in the fibre.}
+Fix only \(U(I_0)=1\) and put
+\(\Lambda=\mathcal T/(U(I_0)-1)\).
+Lifting the free sign basis as in Theorem~\ref{th:indexrange}
+gives 2-torsion freeness. The splitting gives
+\(J\cap uA=uJ\), so \(M\) embeds as an ideal in
+\(\Lambda/2\Lambda\). Let \(I\) be its inverse image and put
+\(\mathfrak b=(Y,Z_i:i>0)\), \(\mathfrak a=I+\mathfrak b\)
+using the same operators integrally. We have
+\[
+ I^2+Y^4I\subset 2\Lambda,\qquad
+ Z_i^{n_i}\in2\Lambda\quad(i>0),\qquad
+ \Lambda/\mathfrak a=\F_2[T_2]/(T_2+1)^2 .
+\]
+Indeed \(B_i^2\in J^2=uJ\), and setting all trace parameters
+to zero leaves the ordinary dual numbers.
+
+We need the additional inclusion
+\[
+            2\Lambda\cap\sum_{i>0}Z_i I\ \subset\ 2\mathfrak a .
+\]
+Lift a \(D\)-basis of \(M\) to \(I\). Modulo \(2\mathfrak a\)
+each sum on the left is a binary combination of the lifts
+times nonconstant monomials \(Z^\nu\), \(0\le\nu_i<n_i\).
+Indeed the ambiguity in lifting an element of \(M\) contributes
+\(2Z_i\Lambda\), and an overflowing power contributes
+\(2I\). The indicated products are independent modulo \(2\Lambda\)
+by freeness. All coefficients therefore vanish.
+
+Write \(F'_{22}=a'\) and \(F'H=\lambda H\) integrally.
+The trace calculation of Theorem~\ref{th:indexrange} gives
+\[
+  2(a'-\lambda)\equiv Y^4(h+j)\pmod{2\mathfrak a},\qquad
+  a'-\lambda\equiv 1+T_2^{-1}\ne0\pmod{\mathfrak a}.
+\]
+Indeed \(k\in\mathfrak bI+2\Lambda\), and the errors in
+\(F'_{11}-a',l,g\) from \(Y^4\) belong to
+\(Y^4\mathfrak b+\mathfrak bI+2\Lambda\), whose product
+with \(I\) lies in \(2\mathfrak a\).
+If \(Y^3(h+j)\) vanished in \(M_*\), its lift would lie in
+\(\sum Z_iI+2\Lambda\). Multiplying by \(Y\) and using the
+additional inclusion would contradict the trace congruence.
+
+Consequently \(Y^3j\ne0\) in \(M_*\), since otherwise
+\(Y^3\) kills both generators \(hj,j^2\) of \((J^2)_*\),
+contrary to the isomorphism induced by \(u\). On the fibre,
+\(Y^3\mathfrak n J^2\) vanishes, as does \(Y^{m/2+3}J\)
+by \(Y^4J\subset\mathfrak nJ^2\). Thus the row for \(B_0\)
+sends the two surviving vectors \(Y^3j,Y^3(h+j)\) under \(u\)
+to \(Y^3j^2,Y^3(j^2+hj)\) in some order. This excludes
+\(r=0\) and proves the test for \(r=2\). Squaring the same
+row gives the power identity in the fibre. For \(r=2\) the
+bound for \(S\) is attained and Theorem~\ref{th:comparison}
+gives the integral assertion.
+\end{proof}
+
+\paragraph{An example with two factors.}
+For \(x^3-x^2+14x+248\) the discriminant of the field is
+\(-433223=-7\cdot199\cdot311\), the class number is one and
+the dyadic residues are \(5,7,5\). The quadratic class group
+has invariant factors \(216,2\). In coordinates modulo \(8,2\)
+one can take \(c=(6,0)\), \(d_0=(7,0)\), \(d_1=(0,1)\).
+The primes 83 and 251 read \(d_0,d_1\) up to inversion.
+The ramified classes at 7 and 311 are \((4,0),(0,1)\)
+and the unit is nonsquare at the ramified cubic place at 7.
+These field calculations are reproduced by
+\texttt{check\_index\_two\_complement.py}. Thus \(J^2\) has
+dimension 12 or 16 and the full length is 56 or 64.
+
+\paragraph{One product deciding the length.}
+Set \(Y=T_{83}+1,\ Z=T_{251}+1\). Then
+\[
+ \begin{aligned}
+           ZY^3T_{13}^2&=ZY^{11}\ne0,\\
+           \dim A=64&\quad\Longleftrightarrow\quad
+                      ZY^3T_{13}(T_{359}+1+T_{13})\ne0 .
+ \end{aligned}
+\]
+Indeed 13 has splitting type \(1+2\) in the cubic and the
+unit is nonsquare at the degree-two place. Hence \(T_{13}\)
+belongs to \(J\) and reads \(j\), since the degree-two place
+kills rational classes. The prime 359 is inert in the cubic
+with trivial projected quadratic ideal class. Hence
+\(T_{359}+1\in J\), and its row vanishes on the positive
+genus divisors. It reads one on \(-1\) and on the unit by
+the norm, since \(359\equiv3\bmod4\). Its row is therefore
+\(h+j\), as in Section 12.4. The checker verifies both inputs.
+
+The row errors lie in \(\mathfrak nJ\), and
+\(ZY^3\mathfrak nJ^2=0\) since \(Y^4J^2=Z^2J^2=J^3=0\).
+Multiplication by \(Z\) embeds \((J^2)_*\) in \(J^2\) by
+freeness over \(\F_2[Z]/Z^2\). Thus the first product detects
+the forced class in the fibre, and the second detects \(Y^3hj\)
+there. Whether this second product survives remains open.
+
 \clearpage
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -6509,6 +6836,10 @@ S. V. Deo and G. Wiese, \emph{Dihedral universal deformations},
 B. de Smit and H. W. Lenstra, Jr.,
 \href{https://pub.math.leidenuniv.nl/~smitbde/papers/bu-fermat-1995-desmit-lenstra.pdf}{\emph{Explicit construction of universal deformation rings}},
 in Modular Forms and Fermat's Last Theorem, Springer, 1997, 313--326.
+\bibitem{DDW}
+S. V. Deo, M. Dimitrov and G. Wiese, \emph{Unramifiedness of
+weight one Hilbert Hecke algebras},
+\href{https://arxiv.org/abs/1911.11196}{arXiv:1911.11196}.
 \bibitem{DV}
 D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks

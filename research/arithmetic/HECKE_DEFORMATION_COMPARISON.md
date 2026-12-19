@@ -127,7 +127,7 @@ bound uses two signs acting on the dihedral kernel.
 Fix an absolutely irreducible two-dimensional representation of
 \(G_{\mathbb Q}\) over a finite field \(k\) of characteristic two,
 cyclotomic determinant for the lifts and a finite set \(Q\) of
-unramified primes \(q\equiv7\bmod8\) with nonzero residual trace.
+unramified primes \(q\equiv3\bmod4\) with nonzero residual trace.
 Take a representable strict deformation problem unramified at \(Q\).
 Keep all remaining conditions, including any refinement and the
 condition at infinity, stable under twists through
@@ -165,7 +165,7 @@ is prime. It uses three facts.
    dividing the 2-part of \(q-1\) and coincide by the determinant.
    On the chosen generators \(\tau_l\), the additive characters
    \(\epsilon_q\) have matrix the identity. Untwisting therefore
-   commutes on strict classes and is trivial at 2.
+   commutes on strict classes. At 2 it is unramified.
 2. The prime-to-2 conductor exponent at each \(q\) is zero or two.
    In the first case only the simple zero of \(X(X^2-a_qX+q)\)
    contributes. In the second case the eigenvalue at \(q\) is zero.
@@ -211,6 +211,42 @@ inertia matrix with diagonal \(1+x,(1+x)^{-1}\) modulo \(x^3\)
 is allowed for diagonal Frobenius after splitting. The first
 nonscalar term occurs in degree two. Global realisation of this
 term is a separate problem.
+
+### Transport of the refinement at 2
+
+The local scalar argument needs exactly \(v_2(q-1)=1\) in the
+nonzero-trace case. By quadratic reciprocity \(\epsilon_q(2)\)
+is 1 for \(q\equiv3\bmod8\) and 0 for \(q\equiv7\bmod8\).
+Thus the ordinary character must move with the representation.
+Put \(\eta_P=\prod_{q\in P,\ q\equiv3\bmod8}(1+v_q)\).
+Then \(T_2^P=\eta_P T_2^0\) and \(\alpha_P=\eta_P\alpha_0\).
+The trace identity and each ordered factor scale by the same
+character as the corresponding matrix because the twist squares
+to one. An independently prescribed value of the refinement
+requires a separate stability check.
+
+For a coefficient involution \(z\), descend two copies of a finite
+flat model from the unramified quadratic extension with descent
+interchanging the copies. On the generic fibre the twisted module
+embeds by \(x\mapsto(x,zx)\). Its schematic closure is finite
+flat over the DVR. This argument works over Artinian coefficients
+even without an action of those coefficients on the chosen model.
+
+At 4481 the sets of roots of \(x^3-17x-8\) in the two prime fields
+of sizes 11 and 19 are both empty. One can verify the two trace
+inputs with the following finite test.
+
+~~~python
+for q in (11, 19):
+    assert all((x**3 - 17*x - 8) % q for x in range(q))
+~~~
+
+In the common upper order at 195734561 take the level difference
+(top minus the two sides plus the base). For \(T_2\) it gives
+\(v_{11}v_{19}T_2^0\), and for the unit root it gives
+\(v_{11}v_{19}\alpha_0\). The first reduces to the sum of terms
+of orders two and three, \(v_{11}v_{19}+tv_{11}v_{19}\).
+The alternating sum of branch values in the old order is \(4T_2^0\).
 
 ### Cubic at 4481
 
