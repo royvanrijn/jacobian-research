@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2393 cited resources; 706 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2394 cited resources; 707 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6826 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6827 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2154,6 +2154,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Shifted convolutions of divisor functions](https://arxiv.org/pdf/2610.40439v1) | paper | source_read | [arithmetic/sources/walsh-2610.40439v2.pdf](arithmetic/sources/walsh-2610.40439v2.pdf) :: Theorem1.1integerorders/fixedshift;Sections2-7methodreconstructed;actualv1/v2mathdiffchecked; [arithmetic/sources/walsh-2610.40439v1.pdf](arithmetic/sources/walsh-2610.40439v1.pdf) :: Exactv1forversionedproofcomparison | 16 uses; ARITH-CONNORS-KEATING-FIXED-SHIFT, ARITH-HECKE-WEIGHTED-MARKED-COMPARISON, ARITH-MS-FLAGSHIP-LEM-GR-IDEAL, ARITH-MS-FLAGSHIP-LEM-GR-LARGE, ARITH-SPARSE-FIXED-SHIFT-COMPARISON-ENERGY, ARITH-SPLITTING-LOGARITHMIC-CORRELATION, ARITH-SQUARED-HECKE-FIXED-SHIFT, EXT-BINARY-WALSH-ELEMENTARY-COMPARISONS |
 | [Shimura curves and the abc conjecture](https://arxiv.org/abs/1705.09251) | paper | source_read | [arithmetic/sources/pasten-shimura-abc-1705.09251v4.pdf](arithmetic/sources/pasten-shimura-abc-1705.09251v4.pdf) :: Published numbering as in arXiv version 4, §§6 and 16 | 11 uses; ARITH-ABC-CUBIC-ADJOINT-SHIMURA-TRANSFER-IDENTITY, ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5, ARITH-ABC-FREY-MONODROMY-GCD-TRANSFER, ARITH-ABC-FREY-SIGNED-NEW-DEGREE-DIVISIBILITY, ARITH-ABC-FREY-TORIC-GLOBAL-PERIODS, ARITH-ABC-FREY-TORIC-PROJECTOR-EXACT, ARITH-ABC-FREY-UNIFORM-SHIMURA-DEGREE-HEIGHT, ARITH-ABC-RATIONAL-MODULAR-DEGREE-ADJOINT-QUOTIENT, ARITH-ABC-TOTALLY-REAL-CYCLIC-RADICAL-TRANSFER, ARITH-ABC-TOTALLY-REAL-TRACE-FREY-MODULARITY, GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT, GAP-ARITH-ABC-LEGENDRE-ISOGENY-POINTWISE-DISCRIMINANT, GAP-ARITH-ABC-SHIMURA-SMALL-LEVEL-PROJECTOR, GAP-ARITH-ABC-TOTALLY-REAL-SOLVABLE-TRUNCATED-DISCRIMINANT |
 | [Shnidman and Weiss](https://arxiv.org/abs/2112.12864) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [Siegel modular forms (mod p) and algebraic modular forms](https://arxiv.org/abs/math/0306224) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [Siegel's theorem via the Lawrence-Venkatesh method](https://arxiv.org/abs/2101.07111v2) | preprint | source_read | [arithmetic/sources/noordman-siegel-2101.07111v2.pdf](arithmetic/sources/noordman-siegel-2101.07111v2.pdf) :: Corollary4.3p9: finiteness of S-integral points on elliptic curves. Supports a scoped genus-one squareclass obstruction, not existence for675 | 1 uses; ARITH-ERDOS675-FINITE-SQUARECLASS-OBSTRUCTION, EXT-ERDOS675-SIEGEL-ELLIPTIC-INTEGRAL-POINTS |
 | [Sieve Methods](https://books.google.com/books?id=keKvAAAAQBAJ&pg=PA310) | book | citation_only | not retained; citation/application boundary recorded | 2 uses; GAP-ERDOS675-HR-NUMERICAL-CHOICE |
 | [Signed counts of real simple rational functions](https://arxiv.org/pdf/1712.05639v2) | paper | source_read | [arithmetic/sources/el-hilany-rau-real-simple-1712.05639v2.pdf](arithmetic/sources/el-hilany-rau-real-simple-1712.05639v2.pdf) :: Introduction and Theorem2.4 pp1,5: existing real-dessin realization framework | 1 uses;  |

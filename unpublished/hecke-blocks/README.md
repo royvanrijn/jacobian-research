@@ -89,6 +89,14 @@ and reads one on Y³hj when descent holds. The prescribed odd
 coefficients always occur in weight four. A field criterion for
 their occurrence in weight two is open.
 
+[Theorem 12.5](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351)
+gives a second proof at 14351. The first derivatives of the divided
+bracket vanish at the supersingular points. Global square corrections
+are then tested by residues on the doubled divisor. Two isogeny
+correspondences suffice, with no quaternary theta column or stored
+weight-two table. The proof retains the weight-one class series and
+the arithmetic of the level structures.
+
 The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
@@ -116,6 +124,7 @@ the ordinary operator enlarges the kernel.
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
+| 12.5 | [Weight lowering at 14351](../../research/arithmetic/HECKE_DYADIC_CLASS.md#supersingular-correction-at-14351). The doubled supersingular restriction is cancelled by a square. | [Two isogeny correspondences](../../research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py) on 1216 points. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The second theta column supplies the remaining lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
@@ -153,15 +162,15 @@ python3 replay/check_powers_231519.py
 python3 replay/check_residue_patterns.py
 python3 replay/check_prime_directions.py
 python3 replay/check_index_two_14351.py
+python3 replay/check_supersingular_14351.py
 python3 replay/check_index_two_345991.py
 python3 replay/check_index_two_tables.py
 ```
 
-Both §12 checks passed. The first uses PARI/GP 2.15.4 and verifies
+The original §12 checks passed. The first uses PARI/GP 2.15.4 and verifies
 1254 lattices and two pairs of images through coefficient 2432.
 The choice of operators used the stored table. The verification of
-the two pairs is independent of it. The comparison at the end of
-§12 uses the three stored tables.
+the two pairs is independent of it. The comparison in §12.3 uses the three stored tables.
 
 The two-factor field check and the search in §10.5 suffice for §10.4. Both passed with PARI/GP 2.15.4. The power and residue checks also passed.
 The projected system and one-unit calculation
@@ -207,6 +216,11 @@ PARI/GP 2.15.4. The table replay checks the scalar twist on the
 32-dimensional odd algebra at 14351, the values 0 and 1 on the two
 products and their radical orders 19 and 5. The proof of the general
 criterion and weight-four construction is internal. It uses no table.
+
+The supersingular replay with Python 3.12.3 verified the dimensions
+101, 20 and 3 over the four-element field, the count congruences
+for 240 binary basis pairs and the polarisations on 9600 triples.
+The field-only function in the 14351 checker was rerun separately.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

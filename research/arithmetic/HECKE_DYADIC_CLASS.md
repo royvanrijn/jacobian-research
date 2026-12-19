@@ -312,7 +312,7 @@ The sign at 113 gives a square equal to \(Y^{16}\) and forces
 the cube to vanish. These bounds give at most eight dimensions
 per layer, hence at most 48 in the full block.
 
-The lower bound uses the two operators
+The original lower bound uses the two operators
 \[
               Y^{19},\qquad Y^3T_7(T_{11}+T_3^2).
 \]
@@ -333,6 +333,97 @@ for the changed lift, the second socle is
 \(I^2+\langle qh,qj,q^6Z,q^7Z\rangle\). A zero-product
 subspace of dimension 14 and a rank-20 restriction give the sharp
 rank in \(B\). The free basis \(1,Y\) doubles both certificates.
+
+## Supersingular correction at 14351
+
+**Theorem (Supersingular correction at 14351).**
+
+For \(N=14351\)
+let \(A_1\) be the mod 2 Hasse invariant, \(\Sigma\) its simple
+zero divisor and \(e\) the projector for the good odd residual
+system. For the divided bracket \(B\) above there exist weight-two
+cusp forms \(H,G\) in the summand with
+\[
+                   e\bar B+H^2=A_1^2G .
+\]
+This gives \(Y^3hj\ne0\bmod \mathbb F_2Y^3j^2\) by the scalar
+twist criterion. The proof uses the field hypotheses and the
+index-two theorem, independently of the quaternary theta column,
+the length and the multiplication table at 14351. The original
+weight-one dihedral class series still enter the argument.
+
+**Proof.** See [§12.5 of the manuscript](../../unpublished/hecke-blocks/main.tex)
+for the full argument. A weight-four cusp form with zero odd
+coefficients is a square. Divide by the fourth power of the
+Hasse invariant and take the square root in the function field.
+The root has poles of order at most two at the supersingular
+points, so multiplying it by \(A_1^2\) gives the weight-two
+cusp form. Good odd Hecke operators commute with the corrections.
+The question is therefore restriction of squares to \(2\Sigma\).
+
+In the local family \(y^2+txy+y=x^3\) the Hasse coefficient is
+\(t\). Write Kodaira–Spencer as \(dt/D(t)\) in the invariant
+differential frame. The order-three symmetry gives \(D(t)\) in
+the power series ring in \(t^3\). Differentiating the bracket
+numerator at zero gives a multiple of 4. In particular
+\(a''(0)\) is divisible by 4 since \(a\equiv t\bmod 2\).
+The linear term of \(\bar B\) on the doubled divisor is zero.
+
+Write \(K_x=(Da')(x)\) at each supersingular point. The values
+admit a global square correction if and only if
+\(\sum_x\bar B(x)g(x)^2/K_x^2=0\) for every weight-one test
+form \(g\), by residues and Riemann–Roch. Moving the good
+operators across the pairing reduces to the prescribed system.
+There the weight-one forms are cuspidal. The Hasse and square
+copies are disjoint, and \(T_2\) sends the square copy to the
+Hasse copy. Because \(T_2J\subset C\), the ideal \(J\) kills
+weight one. Thus the dihedral class series exhaust this space
+and supply integral lifts. As a module it is dual to
+\(\mathbb F_2[Y]/Y^{16}\).
+
+At the lifted zeros of \(a\), sum residues of
+\(f\tilde g^2/a\) and \(f^2\tilde g/a\) before dividing by two.
+The remaining obstruction is the second elementary symmetric
+function of \(r_x=\bar f(x)^2g(x)/K_x\). The common nonzero
+factor \(1/K_x\) can be omitted. For a list of sum zero over
+\(\mathbb F_4\), vanishing is equivalent to equality modulo 4
+of the counts of \(1,\zeta,\zeta^2\), by lifting the nonzero
+values to cube roots of unity.
+
+The [supersingular checker](hecke-slice-profiles/replay/check_supersingular_14351.py)
+uses only the 1216 orbits of pairs of lines at 113 and 127 under
+the projective automorphism group of \(y^2+y=x^3\). It forms
+the degree-3 and degree-7 correspondences from integral
+quaternions, retaining the weight-one differential multiplier.
+On these functions put \(V=\ker T_7\cap\ker Y^{16}\),
+\(U=Y^{13}V\). The test forms evaluate in \(V\) since 7 is inert
+in the quadratic field. The form reading \([z^2]\) evaluates in
+\(U\) since it is obtained by applying \(Y^{13}\) to the reading
+of \(Y^{15}\). The dimensions of \(\ker T_7,V,U\) over
+\(\mathbb F_4\) are 101, 20 and 3. For all 240 binary basis
+pairs \(u,v\) in \(U,V\), the list \(u_x^2v_x\) sums to zero
+and its three counts agree modulo 4. The 9600 basis triples give
+\(\sum_x u_xv_xv'_x=0\). These identities kill both polarisations
+since \(u_x^4=u_x\) and \(U\subset V\). Thus the obstruction
+vanishes on the required spaces.
+
+Only after descent do we use the resulting length 48. Restriction
+of squares in the localised space to \(2\Sigma\) has kernel of
+dimension 16 from the Hasse copy in weight two. The image has
+dimension 32 and the corrections form an affine space of
+dimension 16.
+
+Run from the root with Python 3.12 and PARI/GP 2.15.4.
+
+~~~sh
+(cd research/arithmetic/hecke-slice-profiles/replay && python3 -c 'from check_index_two_14351 import fields; fields()')
+python3 research/arithmetic/hecke-slice-profiles/replay/check_supersingular_14351.py
+~~~
+
+Both checks passed internally. This uses the arithmetic of level
+structures on the supersingular curve. Deriving the count
+congruences from class field and local symbols alone is open.
+The argument has not been applied at 345991.
 
 ## Hilbert series and the kernel filtration
 

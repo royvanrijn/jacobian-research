@@ -39,6 +39,7 @@ hypotheses. When the dyadic class generates a direct factor we
 reconstruct the block for arbitrary complementary factors.
 At index two an integral trace forces one of two top products
 to survive. We prove lengths 48 and 32 at 14351 and 345991.
+At 14351 we lower the weight on the doubled supersingular divisor.
 For simultaneous quadratic twists we determine the integral
 order by alternating sums on the branches, with examples of
 residual images \(S_3\) and \(A_5\).
@@ -51,7 +52,7 @@ in the presentation of a length-320 block at 231519.
 For local Artin algebras we bound the maximum slice rank,
 equivalently the largest length of a Gorenstein quotient.
 We test tensor decompositions by Frobenius powers. We compare 153 tables and prove geometric
-tensor indecomposability for a length-160 block at 26855.
+tensor indecomposability at 26855.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -237,6 +238,8 @@ and level-sign conditions. Theorem~\ref{th:indexrange} handles
 an index-two subgroup of a cyclic group. Dividing a trace
 identity by 2 in a fixed-sign quotient forces \(Y^3j^2\ne0\).
 Proposition~\ref{prop:separator} tests \(Y^3hj\) by a scalar twist.
+At 14351 two supersingular correspondences suffice to prove
+descent to weight two (Theorem~\ref{th:ss14351}).
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -337,7 +340,7 @@ at the corresponding ramified cubic places.
 \item At index two, \(m=|P|\ge8\). Take residues \(1,7,1\)
 or \(5,7,5\) and a nontrivial ramified class with nonsquare
 unit residue. The rank \(r=\dim Y^3J^2\) is 1 or 2.
-At both named levels a theta test gives \(r=2\).
+Both named levels have \(r=2\), with two proofs at 14351.
 \end{itemize}
 
 \paragraph{How the arguments depend on one another.}
@@ -6166,9 +6169,301 @@ For a proposed lift \(G_0\) of \(G\), put
 \cite[Theorem 9.18]{Stein}. Both have trivial character and
 their reductions retain exactly the odd terms.
 
-The theta column still proves \(r=2\) in our examples. Can one
-decide from the field when the odd part of \(\bar B\) occurs
-in weight two?
+The theta columns give \(r=2\) at both levels. We now give a
+second proof at 14351 by testing this odd part in weight two.
+
+\clearpage
+\subsection{Correction on the doubled supersingular divisor}
+
+Multiplying a weight-two form by the square of the Hasse
+invariant preserves its expansion. We only need the odd terms
+of \(\bar B\), so we may first change it by a square. We give
+the resulting obstruction and compute it at \(14351\).
+For background on restriction to the reduced supersingular
+locus at full level see \cite[\S2.1]{Ghitza}. Here we need
+both the first derivatives and the space of allowed corrections.
+
+\begin{theorem}[Supersingular correction at 14351]\label{th:ss14351}
+At \(N=14351\) put \(A_1=\bar a\), and let \(e\) project to the
+given residual system for the good odd primes. There exist
+mod 2 weight-two cusp forms \(H,G\) in this summand such that
+\[
+                       e\bar B+H^2=A_1^2G .
+\]
+In fact one can omit \(e\) if the correction is allowed in
+the whole space. Consequently \(Y^3hj\) survives modulo
+\(\F_2Y^3j^2\), with \(Y=T_3+1\).
+\end{theorem}
+
+\begin{proof}
+We use the field inputs of Section 12.1, Theorem~\ref{th:indexrange}
+and Proposition~\ref{prop:separator}. We do not use the length,
+the quaternary theta witnesses or the operator table at this level.
+
+\emph{The curve and the corrections.}
+Work on \(X=X_0(N)\) at 2 with cusp divisor \(C_\infty\).
+Let \(\mathcal L\) be the weight-one bundle with character
+\(\chi_{-N}\). Concretely, descend the Hodge bundle from
+\(X_1(N)\), twisting its diamond action by this odd character
+so that \(-1\) acts trivially. The effective diamonds act freely.
+Indeed an elliptic stabiliser in characteristic zero would require
+a root of \(X^2+1\) modulo 127 or of \(X^2+X+1\) modulo 113,
+at an order-two or order-three point, respectively. Both are impossible. The cusp and special fibre
+arguments of Section 2 apply to the entire effective group.
+Thus the quotient is smooth and the descent is along an
+\'etale torsor even at 2. We have
+\(\mathcal L^2=\Omega^1(C_\infty)\) by Kodaira--Spencer,
+normalised at the Tate curve by \(dq/q\). The characteristic-zero
+isomorphism extends since it is a unit at the Tate cusp and the
+special fibre is irreducible. The same extension argument applies
+to sections integral at infinity. Regular differentials on the
+special fibre lift, by base change for a smooth proper curve.
+Write \(S_i=H^0(X_{\F_2},\mathcal L^i(-C_\infty))\).
+
+The section \(A_1\) is the Hasse invariant by its expansion.
+Write \(\Sigma\) for its simple zero divisor. A weight-four
+cusp form with zero odd coefficients is exactly a square from
+\(S_2\). Indeed divide it by \(A_1^4\). The resulting function
+has zero differential by its expansion, hence is a square
+in the function field over the perfect ground field. Its
+square root has poles of order at most two along \(\Sigma\)
+and vanishes at the cusps. Multiplying by \(A_1^2\) gives the
+assertion. Both squaring and multiplication by powers of
+\(A_1\) commute over \(\F_2\) with the good odd Hecke operators,
+by the expansion formulas. Thus it suffices to solve
+\[
+                  H^2|_{2\Sigma}=\bar B|_{2\Sigma}
+\]
+before projecting. The quotient \((\bar B+H^2)/A_1^2\)
+is then regular and cuspidal.
+
+\emph{First derivatives.}
+At a geometric supersingular point use the local family
+\[
+             y^2+txy+y=x^3,\qquad \omega=dx/(2y+tx+1).
+\]
+In characteristic two the Hasse coefficient is \(t\), as one
+sees by applying Cartier to \(dx/(tx+1)\). The supersingular
+curve is \(E_0:y^2+y=x^3\). Indeed when the \(xy\) coefficient
+vanishes, scale the nonzero \(y\) coefficient to one and
+translate \(x,y\), allowing a linear term in the change of
+\(y\), to remove the remaining terms over the algebraic closure.
+Prime-to-2 level lifts uniquely in the strict local family.
+The simple Hasse coefficient makes \(t\) a parameter by
+smoothness and the formal inverse function theorem. Use this
+frame at every point, fixing a local generator for the level.
+
+Write \(\operatorname{KS}(\omega^2)=dt/D(t)\), with \(D\) a
+unit. The change \(x\mapsto\zeta x,\ t\mapsto\zeta^{-1}t\)
+for a primitive cube root of unity multiplies \(\omega\) by
+\(\zeta\). Hence \(D\) is a series in \(t^3\), independent of
+the level structure. In these coordinates the bracket in
+\(2B\) is \(D(af'-fa')\), where primes denote \(t\)-derivatives.
+This follows also by writing the bracket as \(a^2d(f/a)\)
+using Kodaira--Spencer. The derivative of the numerator at
+zero is divisible by 4. Indeed \(D'(0)=0\), \(a(0)\) is even,
+\(f''(0)\) is even and \(a''(0)\) is divisible by 4 since
+\(\bar a=t\). The terms \(-a^3f+f^4\) have the same divisibility
+after differentiation. Thus \(\bar B\) has zero linear term
+at every point. A square also has zero linear term.
+This is why the remaining conditions involve only the values.
+
+\emph{The global condition on the values.}
+Write \(K_x=(Da')(x)\) at \(x\in\Sigma\), reduced modulo 2.
+In our frames this is a common nonzero constant. The following
+condition is necessary and sufficient:
+\begin{equation}\label{eq:ssobstruction}
+   \mathcal B(\bar B,g)=\sum_{x\in\Sigma}
+         \frac{\bar B(x)g(x)^2}{K_x^2}=0
+             \qquad(g\in H^0(X_{\F_2},\mathcal L)).
+\end{equation}
+Indeed, for prescribed values \(b_x=\sqrt{\bar B(x)}\),
+the conditions on a regular differential are
+\(\sum b_xg(x)/K_x=0\), by the residues of \(Hg/A_1\).
+They suffice by Riemann--Roch. The kernel of restriction on
+differentials is \(H^0(\Omega^1(-\Sigma))\), so the image has
+codimension \(h^0(\mathcal L)-1\), exactly the rank of the
+conditions since only multiples of \(A_1\) vanish on \(\Sigma\).
+Squaring gives \eqref{eq:ssobstruction}. This argument works
+over the algebraic closure, and the restriction problem descends
+by linear algebra since the square roots are unique.
+
+\emph{Which test forms are needed?}
+The pairing in \eqref{eq:ssobstruction} moves a good \(T_v\)
+from one argument to the other. In the supersingular frames,
+an isogeny with differential multiplier \(u\) contributes
+\(u^4\) in weight four. Its dual contributes \(u^{-2}\)
+after squaring in weight one. These agree since \(u^3=1\).
+Indeed the isogenies between copies of \(E_0\) are defined
+over \(\F_4\), since the fourth-power Frobenius is \([-2]\)
+by the point count over \(\F_2\). Reversal by duality pairs
+the edges with multiplicities since the level stabilisers are
+only \(\{\pm1\}\). The usual factor \(1/v\) is one modulo 2.
+
+Modulo squares, \(\bar B\) lies in the prescribed good summand.
+In fact the odd coefficients are the \(\delta z^2\) reading
+of the twisted ideal sums. The Hecke recursion at \(v\nmid2N\)
+acts on these sums by the scalar \(\Phi(X_v)\) over the
+truncated ring, before taking the reading. Its difference from its residue has
+fourth power zero. Thus
+\((T_v-\Tr\bar\rho(\operatorname{Frob}_v))^4\bar B\) has zero
+odd coefficients. Since the pairing kills squares, it suffices
+to test the corresponding weight-one summand.
+
+This summand is cuspidal. At each cusp \(T_3\) kills the
+constant term modulo 2, by the squarefree cusp calculation of
+Section 12.1 with the character reduced to one, and \(T_3\)
+is invertible on the summand. Denote it by \(V_1\).
+The two copies \(A_1 V_1,V_1^2\) in weight two meet trivially.
+Indeed if \(A_1g\) has only even terms, \(g/A_1\) is a square
+with at most simple poles, hence constant and then zero by
+cuspidality. For \(x\in J\) both \(x,T_2x\) belong to \(C\).
+As \(T_2\) sends \(g^2\) to \(A_1g\) by coefficient extraction,
+\[
+           (T_2x)g^2=A_1(xg)\in V_1^2\cap A_1V_1 .
+\]
+Here \(C\) acts through good odd operators on both copies.
+They preserve the copies by the Hecke recursion. Both lie
+in the required full block by uniqueness over the good system.
+Thus \(J\) kills \(V_1\). The odd coefficients of \(A_1g\)
+determine \(g\), and all odd operators belong to \(C\).
+Consequently \(\dim V_1\le\dim C/J=16\).
+Section 6 supplies sixteen independent integral class series
+after reduction, so equality holds. In particular every test
+form lifts with character \(\chi_{-N}\). The module is dual to
+\(\F_2[Y]/Y^{16}\). For the particular form \(\bar f\)
+reading \([z^2]\) we have \(\bar f\in Y^{13}V_1\), by applying
+\(Y^{13}\) to the functional reading the coefficient of \(Y^{15}\).
+
+\emph{Removing the integral lifts by residues.}
+Choose an integral lift \(\tilde g\) as above. The divisor of
+\(a\) consists, after unramified extension, of simple lifts
+\(\tilde x\) of the points of \(\Sigma\) by Hensel's lemma.
+Write \(\tilde K_x=(Da')(\tilde x)\) and set
+\[
+ R_x=\frac{f(\tilde x)^2\tilde g(\tilde x)}{\tilde K_x}.
+\]
+The residue theorem applied to \(f\tilde g^2/a\) and
+\(f^2\tilde g/a\), both differentials regular at the cusps, gives
+\[
+ \sum_x\frac{f(\tilde x)\tilde g(\tilde x)^2}{\tilde K_x}=0,
+                       \qquad \sum_xR_x=0 .
+\]
+At a zero of \(a\), the numerator \(2B\) equals
+\(-\tilde K_x f(\tilde x)+f(\tilde x)^4\).
+Multiply by \(\tilde g(\tilde x)^2/\tilde K_x^2\) and sum.
+The first term disappears. The second gives
+\(\sum R_x^2=-2\sum_{x<y}R_xR_y\).
+Only now divide by 2 and reduce. Thus the obstruction is
+\[
+        \mathcal B(\bar B,g)=
+        \sum_{x<y} r_xr_y,\qquad
+        r_x=\bar f(x)^2 g(x)/K_x .
+\]
+In particular the test depends only on the two reduced
+weight-one evaluations. The division used the sum of the
+integral residues. Individual terms need not be even.
+
+\emph{A calculation on level structures.}
+Here is a finite test that avoids evaluating either modular
+form. On the weight-one supersingular functions over \(\F_4\)
+form
+\[
+ V=\ker T_7\cap\ker (T_3+1)^{16},\qquad U=(T_3+1)^{13}V .
+\]
+The evaluation of \(V_1\) lies in \(V\) because 7 is inert in
+the quadratic field and the class at 3 gives the parameter.
+Thus \(\bar f\) evaluates in \(U\). We may omit the common
+factor \(1/K_x\) in testing vanishing.
+
+For clarity we describe the entire calculation. Level structures
+are pairs of lines in
+\(\mathbb P^1(\F_{113})\times\mathbb P^1(\F_{127})\) modulo
+\(\operatorname{Aut}(E_0)/\{\pm1\}\).
+The automorphisms preserving the differential are
+\[
+       (x,y)\mapsto(x+s^2,y+sx+b),\qquad
+       s\in\F_4,\quad b^2+b=s^3 .
+\]
+The Weierstrass changes of variables give these eight maps and
+their translates by \(x\mapsto\zeta x\). The eight form the
+quaternion group. Choose generators \(i,j\) and put \(k=ij\).
+Then \(w=(1+i+j+k)/2\) acts projectively by an order-three
+automorphism. Indeed the order-three automorphism cycles the three
+pairs of noncentral units. Choose \(i,j\) successively in its
+orbit, changing both signs if needed so that \(j\) goes to \(ij\).
+Conjugation by \(w\) gives the same cycle. The ratio commutes
+with \(i,j\), which span the full matrix algebra with \(1,ij\)
+on an odd Tate module over its fraction field. The ratio is
+scalar with determinant one, hence \(\pm1\). Choose the notation
+\(\zeta\) for the differential multiplier of \(w\).
+
+At each odd prime used, represent \(i,j\) by
+\[
+   \begin{pmatrix}0&1\\-1&0\end{pmatrix},\qquad
+   \begin{pmatrix}a&b\\b&-a\end{pmatrix},
+             \qquad a^2+b^2=-1 .
+\]
+The four basis matrices \(1,i,j,ij\) are independent under
+the trace pairing at odd primes. Thus the abstract quaternion
+algebra modulo the prime is the full matrix algebra, and
+its action on the two-dimensional torsion is unique up to basis. For each orbit keep one
+representative \(x\). The value at \(w^d u x\), for
+\(u=1,i,j,k\), is \(\zeta^{-d}\) times its value at \(x\).
+
+For \(v=3,7\) enumerate integral quaternions of norm \(v\)
+and take one for each kernel line modulo \(v\). Their degrees
+are the sums of four squares by duality, and their differential
+multipliers are one since the sum of the coefficients is odd.
+All \(v+1\) lines occur. Each isogeny therefore identifies the
+quotient by its kernel with \(E_0\) in the prescribed differential
+frame. Summing the values at the transported level structures
+gives \(T_v\). The resulting dimensions over
+\(\F_4\) are
+\[
+ \begin{array}{c|rrrr}
+       &\#\Sigma&\dim\ker T_7&\dim V&\dim U\\\hline
+ 14351 &1216&101&20&3
+ \end{array}
+\]
+
+The exact calculation in \texttt{check\_supersingular\_14351.py}
+uses binary bases of \(U,V\). For all \(6\cdot40\) basis pairs
+\(u,v\) it gives \(\sum u_x^2v_x=0\) and equal counts modulo 4
+of the three nonzero values of \(u_x^2v_x\).
+For a list of sum zero in \(\F_4\), this count condition is
+equivalent to vanishing of the second elementary symmetric
+function. Indeed lift the nonzero values to cube roots of unity.
+The sum of the lifts is even, so the sum of their squares
+modulo 4 is \(-2\) times the lifted second elementary symmetric
+function. It vanishes exactly when the three counts agree
+modulo 4, using \(1+\zeta+\zeta^2=0\).
+
+Finally the same calculation gives \(\sum u_xv_xv'_x=0\) for
+all \(6\cdot40^2\) basis triples. This last test is needed.
+With the first sums zero, polarising the second elementary
+symmetric function in \(v\) gives \(\sum u_x^4v_xv'_x\),
+the tested triple sum. Polarising in \(u\) gives
+\((\sum u_xu'_xv_x)^2\), also zero since \(U\subset V\).
+Thus the obstruction vanishes for every required pair.
+This proves \eqref{eq:ssobstruction} and supplies the correction.
+Projecting and applying Proposition~\ref{prop:separator} finishes
+the proof.
+\end{proof}
+
+\paragraph{Size of the correction space.}
+We can now count the choices in the localised problem.
+Proposition~\ref{prop:separator} gives \(r=2\), so the
+weight-two summand has dimension 48. Its kernel on restriction
+to \(\Sigma\) is \(A_1 V_1\), of dimension 16. Thus the
+squares with zero odd coefficients have restriction rank 32
+on \(2\Sigma\). The possible corrections form an affine space
+of dimension 16. This count follows the vanishing proof and
+is not an input to it.
+
+The calculation uses the geometry of the level through two
+small-degree correspondences. Can one derive the equality of
+the three counts modulo 4 from class field and local data alone?
 
 \clearpage
 \paragraph{AI assistance and review.}
@@ -6219,6 +6514,9 @@ D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks
 of units}, appendix with R. Foote,
 \href{https://arxiv.org/pdf/1702.00092}{arXiv:1702.00092}.
+\bibitem{Ghitza}
+A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
+modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
 \bibitem{KhW}
 C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
 conjecture (I)}},
