@@ -9,13 +9,21 @@ ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
 in the three reconstruction cases. The same proof extends to 26855 in §9.
 
+Pages 3–4 group the main results by application and give a one-page
+chart of hypotheses, lengths, radical Hilbert series and types.
+[The two filtration formulas](../../research/arithmetic/HECKE_DYADIC_CLASS.md#hilbert-series-and-the-kernel-filtration)
+track the degree shifts from the level powers. Theorem 10.5 treats
+linear reciprocity tests in relative 2-Selmer groups. Propositions
+8.1 and 9.2 bound the size of Gorenstein quotients and obstruct
+tensor decompositions.
+
 Theorem 7.3 allows simultaneous ramification at any finite set
 of eligible primes. Restoring unramifiedness sets the corresponding
 variables to zero in any order. The diagram on page 2 shows how
 the two branches for one prime agree modulo 2 in the lower block
 B. For two primes the alternating sum around the square must also
 belong to 4B. Corollary 7.4 applies this to the twists at 7 and 23 over
-level 67. The table on page 34 separates the alternating sum of
+level 67. The table on page 36 separates the alternating sum of
 branch values in B from the difference ΔT₅ of the four transported
 operators. All four entries of ΔT₅ vanish modulo 2B, yet ΔT₅
 retains a mixed quadratic term and its cubic correction in the
@@ -62,11 +70,16 @@ arbitrary complementary cyclic factors when the class above 2
 generates a direct factor of order at least four and the stated
 unit and sign conditions hold. At 14351 this subgroup has index
 two in a cyclic group of order 16 and no complement. Theorem 12.1
-gives a rank criterion under the stated index-two hypotheses.
-It leaves open whether every permitted length occurs. Theorem 12.2 proves length 48, maximum slice rank 40 and the refined
+uses a fixed-sign integral trace to prove that Y³j² = Y^(m+3)
+survives. The two remaining lengths are 2m+12 and 2m+16.
+The larger one occurs exactly when Y³hj survives. A field criterion
+for this second product remains open. Theorem 12.2 proves length
+48, maximum slice rank 40 and the refined
 integral comparison. Theorem 12.3 verifies the length-32 prediction
 at 345991 and the same comparison by testing two products.
 Both examples have two length-four Jordan blocks on the second layer.
+One separating theta witness now suffices at each level. The checkers
+retain both columns of the original certificates.
 The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
@@ -94,7 +107,7 @@ the ordinary operator enlarges the kernel.
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
-| 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). Two theta witnesses give the lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
+| 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). The second theta column supplies the remaining lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
 

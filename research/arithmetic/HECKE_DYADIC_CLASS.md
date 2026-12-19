@@ -65,7 +65,7 @@ projected class generates \(P\), set \(Y=T_\ell+1\).
 The odd kernel \(J\) is stable under \(T_2\), with cube zero.
 Write \(r=\dim Y^3J^2\). Then
 \[
- r\in\{0,1,2\},\quad
+ r\in\{1,2\},\quad
  \dim C=m+8+4r,\quad \dim A=2m+8+4r,\quad t(A)=3 .
 \]
 For \(r=2\) the refined integral comparison is an isomorphism.
@@ -79,8 +79,57 @@ algebra makes \(J\) free over it. Its shift identifies the layers.
 The socle bound forces two Jordan blocks on \(J^2\). Interleaving
 the invariant chains for \(Y^2\) with their \(Y\)-multiples gives
 length two or four for each chain. The number of length-four chains
-is \(r\). This restricts the length to three values without proving
-that each occurs. Both 14351 and 345991 have \(r=2\).
+is \(r\).
+
+The integral trace excludes rank zero. In fact
+\[
+             Y^{m+3}=Y^3j^2\ne0,\qquad
+             r=2\ \Longleftrightarrow\ Y^3hj\ne0 .
+\]
+Thus the full length is \(2m+12\) or \(2m+16\). We do not know
+whether the smaller length occurs. Both 14351 and 345991 have \(r=2\).
+
+### Why the first product survives
+
+Lift the free sign basis from Theorem 1.1 over the integral
+group ring. Nakayama gives surjectivity and the two free
+\(\mathbb Z_2\)-modules have equal rank. Hence the quotient
+\(\Lambda=\mathcal T/(U_p-1)\) has no 2-torsion. Write \(u=U_p+1\)
+modulo 2. Since the dihedral quotient is free over the same sign
+ring, the sign sequence splits and \(J\cap uA=uJ=J^2\).
+Consequently the image of \(J\) in \(\Lambda/2\) is \(M=J/J^2\).
+For its inverse image \(I\) and \(\mathfrak a=(I,Y)\) in \(\Lambda\),
+\[
+ I^2+Y^4 I\subset 2\Lambda,\qquad
+ \Lambda/\mathfrak a=\mathbb F_2[T_2]/(T_2+1)^2 .
+\]
+The last statement uses the free ordinary dihedral quotient at \(Y=0\),
+where the sign is already trivial and Frobenius at 2 is the identity.
+
+With integral matrices \(H=(h,k;j,-2-h)\) and \(F'=(a,l;g,d)\)
+in row order, the ordered ordinary identity gives
+\(F'H=\lambda H\) for \(\lambda=\pm\alpha^{-1}\), since
+\((1+H)H=-H\). Taking the trace gives
+\[
+ 2(d-\lambda)=(a-d)h+lj+gk\equiv Y^4(h+j)\pmod{2\mathfrak a}.
+\]
+Indeed \(k\in YI+2\Lambda\), and \(a-d,l,g\) are each \(Y^4\)
+modulo \(Y^5\Lambda+YI+2\Lambda\). The error terms times \(I\)
+land in \(2\mathfrak a\). After division the left side gives
+\(1+T_2^{-1}\ne0\) in the dual numbers. If \(Y^3(h+j)=0\) in
+\(M\), the right side belongs to \(2\mathfrak a\), a contradiction.
+
+Also \(Y^3j\ne0\) in \(M\), since otherwise \(Y^3\) kills both
+generators of \(J^2\), contradicting the sign isomorphism
+\(M\to J^2\). The two surviving elements map to \(Y^3j^2\) and
+\(Y^3(j^2+hj)\) in some order. This proves the equivalence above.
+Squaring the sign row identifies the first product with \(Y^{m+3}\).
+
+The open question is whether the field determines survival of
+\(Y^3hj\). Theorem 10.5 certifies linear constraints on readings
+inside an established layer. In the rank-one case \(Y^2h=0\) in
+\(M\) by the grading. Evaluating a coefficient on a formal free
+lift would still require proving it survives in \(M\).
 
 ### Field-only prediction at 345991
 
@@ -88,9 +137,9 @@ For \(x^3-x^2+46x-208\), \(N=345991=31\cdot11161\),
 the [field checker](hecke-slice-profiles/replay/check_residue_patterns.py)
 certifies \(h_K=1\), residues \(5,5,7\), quadratic class group
 \(C_{312}\), \(m=8\), \(|c|=4\), the sign at 11161 and generator
-at 11. The theorem permits 24, 28 or 32. The prediction
-**32** was recorded in this section in revision
-`d546ae437ea37b3b58f6a185c929d8ed2392c88f` before the Hecke
+at 11. The original prediction considered 24, 28 and 32. The
+integral trace now leaves 28 or 32. The prediction **32** was
+[recorded in this section](https://github.com/royvanrijn/jacobian-research/blob/d546ae437ea37b3b58f6a185c929d8ed2392c88f/research/arithmetic/HECKE_DYADIC_CLASS.md#L84-L93) before the Hecke
 calculation. This fixed the claim that \(Y^3hj,Y^3j^2\) are
 independent. The operators and witnesses below were chosen afterwards.
 
@@ -140,7 +189,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.p
 ```
 
 The search filtered sums of line labels using the residual eigenvalues
-at 3, 5 and 11. Only the two input masks enter the proof. A change
+at 3, 5 and 11. The checker retains both masks. The second alone
+suffices because \(Y^{11}\) is nonzero by Theorem 12.1. A change
 of the left row from \((-2,1)\) to \((-4,1)\) separated the two
 images in the search. A rank drop for a particular choice of forms
 would give no upper bound on the layer. The certificate uses neither
@@ -180,6 +230,7 @@ Two sums of cuspidal projections of positive quaternary theta series
 give images \((f,0),(0,f)\) for the residual eigenform \(f\).
 The field and theta checker verifies the lattice conditions and
 Hecke substitutions and compares through coefficient 2432.
+The second column alone suffices since \(Y^{19}\ne0\) by Theorem 12.1.
 Theorem 12.2 gives the cusp calculation and applies Rouse §2 and
 Stein Theorem 9.18 for theta transformation and Sturm comparison.
 There is no modular-symbol input to this certificate.
@@ -191,6 +242,41 @@ for the changed lift, the second socle is
 \(I^2+\langle qh,qj,q^6Z,q^7Z\rangle\). A zero-product
 subspace of dimension 14 and a rank-20 restriction give the sharp
 rank in \(B\). The free basis \(1,Y\) doubles both certificates.
+
+## Hilbert series and the kernel filtration
+
+**Corollary (Hilbert series of the two reconstructions).**
+
+Write \([a]=1+z+\cdots+z^{a-1}\). Under the direct-factor
+hypotheses above, let \(n_0=m\), let \(B_i^2=Y_i^{n_i}\) be the
+level power relations of Theorem 11.1, and take \(\mathfrak l\) the
+radical of the layer ring \(L\). With nonpositive powers meaning \(L\),
+put \(V_i=\mathfrak l^{i-2}J^2+\sum_b\mathfrak l^{i-n_b}B_b^2\).
+Then
+\[
+ H_A=(1+z)\prod_{i\ge0}[n_i]+2z[2]\prod_{i>0}[n_i]
+       +\sum_{i\ge0}(\dim V_i-\dim V_{i+1})z^i ,
+\]
+where the products run over the chosen cyclic factors only.
+At 26855 and 231519 the complementary orders are \(n=4,8\),
+respectively. Both power relations are in one summand generated
+by \(X^{16}\). Thus the series is
+\((1+z)[16][n]+(2z+z^2+z^{16})[2][n]\).
+
+At index two under Theorem 12.1 let \(a=2r\). Set \(\epsilon=1\)
+if \(Y^a h\) or \(Y^4j\) survives modulo the \(Y^m\)-chain in \(J^2\)
+and zero otherwise. Then
+\[
+ H_A=(1+z)[m]+z([a]+[4])+z^2[a]+z^m[4]+\epsilon(z-1)z^a[2].
+\]
+The proof in [§§11–12](../../unpublished/hecke-blocks/main.tex)
+counts the words entering \(J^2\) with their original degrees.
+In the first case these are the two quadratic generators and
+the level powers, so \(V_i=\mathfrak m_A^i\cap J^2\). In the
+second case the last two places on the \(hj\)-chain each move
+up one degree exactly when \(\epsilon=1\). These are formulas
+for the radical filtration, which can differ from the filtration
+obtained by giving both generators of \(J^2\) degree two throughout.
 
 ## Comparison of the three tables
 
