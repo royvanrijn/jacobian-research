@@ -570,3 +570,23 @@ multiplication by \(Z\) give
  \dim A=64\iff ZY^3T_{13}(T_{359}+1+T_{13})\ne0 .
 \]
 The second nonvanishing remains open.
+
+## Arithmetic prediction at 546431
+
+Before a Hecke computation, take \(x^3-x^2-22x-280\) and
+\(N=17\cdot32143=546431\). The [field input check](hecke-slice-profiles/replay/check_fricke_546431.py)
+gives class numbers 1 and 840, \(P=C_8\), a dyadic class
+generating \(P^2\), residues 117 and the required sign at 17.
+Set \(Y=T_3+1\). The prediction is
+\[
+ Y^3T_{31}^2=Y^{11}\ne0,\qquad
+ Y^3T_{31}(T_{83}+1+T_{31})\ne0 .
+\]
+The two products should be independent, the odd and full lengths
+24 and 32, and the refined integral map an isomorphism. The
+first product follows from the index-two trace bound. For the
+second, the proposed cancellation pairs the supersingular
+residues by Fricke and transfers their half sum to ordinary
+fixed points. The weight-one trace at 2 vanishes on the
+truncated class series. No modular symbols, modular-form
+coefficients or Hecke tables at this level entered this prediction.
