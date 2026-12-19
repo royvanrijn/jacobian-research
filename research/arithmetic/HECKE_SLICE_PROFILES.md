@@ -19,6 +19,14 @@ degenerate forms is two lines in the first case and one line in the second. So
 the two factors are not isomorphic over the algebraic closure of
 \(\mathbb F_2\). Their slice profiles differ as well.
 
+The local equations from the two cubic fields recover both multiplication
+laws in fixed Hecke coordinates. Their linear multiples kill all cubics, so
+the identification follows from the first-order check and dimension eight.
+A separate blind test at 5447 recovered the exact quadratic truncation.
+Five cubics survive in that model and three in the measured block. The
+section on [ordinary descent](#ordinary-descent-at-2) gives the conditional
+argument and distinguishes the prediction from the subsequent cubic proof.
+
 Beyond the pair, slices give the following for the 153 database tables with
 residue field \(\mathbb F_2\).
 
@@ -74,12 +82,12 @@ residue field \(\mathbb F_2\).
   gradings remains open for the odd characters, and the conjecture on the
   embedding dimension remains open.
 
-Every finite statement about tables is checked by
+The slice calculations are checked by
 [check_slice_profiles.py](hecke-slice-profiles/check_slice_profiles.py), which
 uses the Python standard library and the files in
-[hecke-slice-profiles/data](hecke-slice-profiles/data). The statements of the
-section on arithmetic are checked by
-[check_arithmetic_fingerprints.py](hecke-slice-profiles/check_arithmetic_fingerprints.py).
+[hecke-slice-profiles/data](hecke-slice-profiles/data). The arithmetic checks use
+[check_arithmetic_fingerprints.py](hecke-slice-profiles/check_arithmetic_fingerprints.py) and
+[check_reconstruction.py](hecke-slice-profiles/replay/check_reconstruction.py).
 The tables at levels 431, 503, 2089, 4481 and 11321 were recomputed in this
 repository from PARI modular symbols, without the database, by the scripts in
 [hecke-slice-profiles/replay](hecke-slice-profiles/replay). A second script
@@ -2215,40 +2223,284 @@ five both vanish there. The proof was not reviewed outside this project.
 In any finite Galois quotient through which \(\rho\bmod\mathfrak m^3\)
 and \(\bar\rho\) factor, Chebotarev realizes each conjugacy class in the
 residual kernel by a prime that splits completely in \(K_3\). Item 2 gives
-the quadratic expression for its trace in the Hecke algebra. A derivation of
-the vanishing relations from the Galois side still requires the second-order
-deformation relations under the local conditions at \(2N\) and a comparison
-with the Hecke quotient at that order.
+the quadratic expression for its trace in the Hecke algebra.
 
-*The pilot: levels 4481 and 11321 from the two cubic fields.* The goal is to
-predict the multiplication of a factor from \(K_3\) and its local data,
-without computing modular forms. The first test is the pair 4481 and 11321.
-Both factors have Hilbert function \((1,4,3)\) and \(\mathfrak m^3=0\), so
-each is determined by its quadratic multiplication, a space of seven
-relations among the ten products of four generators. Over the algebraic
-closure the Gram determinant vanishes on two lines at 4481 and on one line at
-11321. The task is to derive that difference from the fields
-\(x^3-17x-8\) and \(x^3-29x-44\) without using either table. It is not done.
+#### Ordinary descent at 2
 
-At 4481 the named operators give the table in arithmetic coordinates. A
-scratch computation, not part of the checker, finds the following. The
-generators are \(t=T_2-1\), \(a=T_7-1\), \(b=T_3\) and \(c=T_{17}\). For the
-grading by \(\chi_D\), \(t\) and \(a\) have degree 0, and \(b\) and \(c\),
-at primes inert in \(k\), have degree 1. \(U_N-1\equiv b\) modulo
-\(\mathfrak m^2\). With \(P=t^2\), \(Q=tb\), \(R=ab\) a basis of
-\(\mathfrak m^2\), of degrees 0, 1, 1, the relations are
+Here is the integral step behind the six equations at 2. Keep the hypotheses
+and facts of the embedding dimension bound, including absolute irreducibility,
+and take an ordinary factor with residual \(T_2=1\). Write \(H\) for the
+local factor of the **full** \(\mathbb Z_2\)-Hecke algebra and
+\(\mathbb T=H/2H\). Extend the representation of fact (a) along \(T'\to H\).
+All statements about \(\rho\) over \(\mathbb T\) use this base change.
+
+The inclusion of \(H\) into the product of its characteristic-zero
+eigenform fields is injective. Indeed the integral algebra acts faithfully
+on a lattice, hence is torsion-free, and so is its local direct summand.
+After inverting 2 the forms here are new by (b), so a simultaneous
+eigenbasis diagonalises the full algebra including the bad operators.
+For each eigenform \(f\) the specialised representation has the traces of
+\(\rho_f\) away from \(2N\). Chebotarev and continuity give equality of
+characters. By characteristic-zero semisimplicity of the irreducible
+eigenform representation and Brauer–Nesbitt, the specialisation has
+irreducible semisimplification and thus is itself isomorphic to \(\rho_f\).
+
+In the complete local ring \(H\), the simple root 1 modulo its maximal
+ideal lifts uniquely to a unit root \(\alpha\) of \(X^2-T_2X+2\).
+Consequently \(\alpha=T_2-2/\alpha\). Define the unramified character
+\(\psi\) of \(G_{\mathbb Q_2}\) with arithmetic Frobenius value \(\alpha\)
+by passage to the finite unit groups of the Artinian quotients of \(H\).
+Write \(\chi\) for the 2-adic cyclotomic character.
+
+For the ordinary input see Calegari and Specter,
+[Pseudo-representations of weight one are unramified, Definition 2.5(3),
+Lemma 2.6 and Fact 2.7(2)](https://arxiv.org/pdf/1906.10473#page=5).
+Use \(p=2\), weight 2, trivial character and odd tame level \(N\ge5\).
+For a tame eigenform \(f\), its old stabilisation
+\(f(q)-(2/\alpha_f)f(q^2)\) has \(U_2\)-eigenvalue \(\alpha_f\).
+Fact 2.7(2) gives an unramified quotient with character \(\psi_f\)
+and a line with character \(\chi\psi_f^{-1}\). The paper uses the
+ordered product in a trace identity with an arbitrary global multiplier.
+Here the matrix identity follows directly. For all \(g,h\in G_{\mathbb Q_2}\),
 
 \[
-  ta=tc=b^2=0,\qquad a^2=c^2=bc=P,\qquad ac=R.
+  \big(\rho(g)-\chi(g)\psi(g)^{-1}I\big)
+  \big(\rho(h)-\psi(h)I\big)=0\quad\text{in }M_2(H).
 \]
 
-For the functional with coordinates \((x,y,z)\) on \((P,Q,R)\) the Gram
-determinant is \((x+y)^2(x+z)^2\), two double lines. A rule from the Galois
-side has to produce these seven relations from the classes of
-\(X/\langle D\rangle\) and \(T_2\). One of them is accounted for:
-\(b^2=0\) because \((U_N-1)^2=0\). There is no prime \(p\le37\) that splits
-completely in this field, so the proposition above has no instance at 4481
-among the named operators. Level 11321 has no named operators.
+Indeed the right factor maps into the line killed by the left factor at
+every eigenform, in any basis. Apply the integral injection entry by entry
+**before** reduction. This uses neither a common ordinary line over \(H\)
+nor any injectivity on reducing the product of eigenform fields modulo 2.
+In particular it allows the residual local characters to coincide.
+
+Choose inertia \(\tau\) and a Frobenius lift \(\sigma\) corresponding in
+local reciprocity to \(-1\) and 2, with uniformisers giving arithmetic
+Frobenius. Now work modulo 2. Put \(A=\rho(\tau)-I,\ C=\rho(\sigma)-I\),
+\(t=T_2-1\) and \(s=T_2+T_2^{-1}=t^2/(1+t)\). The four ordered choices
+of \(g,h\) give exact identities
+
+\[
+ A^2=0,\qquad AC=tA,\qquad CA=(t+s)A,\qquad
+ (C+(t+s)I)(C+tI)=0 .
+\]
+
+Also \(\operatorname{tr}A=0,\ \operatorname{tr}C=s\), by the same
+specialisations. In particular \(AC+CA=sA\) in the full block. Replacing
+\(CA\) by \(tA\) is justified to quadratic order only.
+
+Since 2 splits completely, \(A,C\) have entries in \(\mathfrak m\).
+In the notation of the split-prime proof write
+\(L(v)=\sum v_i n_i=\left(\begin{smallmatrix}v_3&v_1+v_3\\v_2+v_3&v_3\end{smallmatrix}\right)\).
+The first-order Kummer calculation gives \(A_1=L(\varepsilon)\),
+\(C_1=L(\gamma)\). At the three 2-adic places the bits on a unit \(x\)
+are respectively \(x\equiv3\bmod4\) and \(x\equiv\pm3\bmod8\), by
+the Hilbert symbols with \(-1\) and 2. Thus in degree two we impose
+\(\det A_1=0,\ \det C_1=t^2\) and the four entries of \(A_1 C_1+tA_1=0\).
+These six equations can be dependent. For
+\(B_{ij}=\varepsilon_i\gamma_j+\varepsilon_j\gamma_i\) and
+\(R_{ij}=B_{ij}+t(\varepsilon_i+\varepsilon_j)\), the **diagonal** sum
+is \(\sum_{i<j}B_{ij}\), the off-diagonal entries are \(R_{13},R_{23}\),
+and the sum of all four entries is \(R_{12}\). The reverse product
+interchanges the diagonal entries. The checker uses the matrix entries.
+
+Add \(u_\ell^2=0\) for \(u_\ell=U_\ell-1\), using the squarefree newform
+identity \(U_\ell^2=1\) as an input. For \(D>0\) also impose
+\(\det L(v)=0\) for the three real sign bits, since complex conjugation
+has residual image 1 and square 1. This argument proves necessity under the
+stated inputs. Completeness in degree two remains open in general.
+
+#### Reconstruction in fixed Hecke coordinates
+
+[check_reconstruction.py](hecke-slice-profiles/replay/check_reconstruction.py)
+uses residue symbols in the specified coordinates, forms the local equations
+above, and compares their entire row space with the kernel of multiplication
+into \(\mathfrak m^2/\mathfrak m^3\). All ranks are over \(\mathbb F_2\).
+It recomputes the three cubic fields and calls `bnfcertify` on each.
+Their class groups are trivial. The basis of \(X\) is \(-1\), the fundamental
+units and the level primes, so \(\dim X=4\) in each case.
+
+For each field exactly one stored block matches the specified eigenvalues
+at the retained primes. The comparison uses the residual traces at the good
+odd primes, \(T_2=1\) and, when retained, \(U_\ell=1\) in the residue field.
+The finite tests concern these blocks. The Galois interpretation assumes
+the associated ordinary factor exists, so uniqueness among the matches
+identifies it. A finite list of traces alone would not prove equality
+of global representations.
+
+**The first-order check.** The three indicated odd rows have rank three,
+and their operators together with \(t\) give a basis modulo
+\(\mathfrak m^2\) by a rank computation in each block. Under the hypotheses
+of the cotangent corollary the map from the cotangent space of \(T''\) to
+that of the full block therefore has rank at least three. Its source has
+dimension at most \(\dim X-1=3\). Hence it is injective, the dual map to
+\(X/\langle D\rangle\) is an isomorphism, and \(t\) supplies the remaining
+coordinate. This justifies using the local functionals in these coordinates.
+
+**4481 and 11321.** The original modular-symbols runs retained, in order,
+the matrices at every prime through 37 at
+[4481](hecke-slice-profiles/data/replay/hecke_mod2_4481.json.gz) and
+[11321](hecke-slice-profiles/data/replay/hecke_mod2_11321.json.gz).
+The operator order is set in
+[hecke_vectors.gp](hecke-slice-profiles/replay/hecke_vectors.gp) and
+[hecke_lattice.gp](hecke-slice-profiles/replay/hecke_lattice.gp).
+Restrict these matrices to the matched block and express them in its
+regular representation. At 11321 the rows at \(7,11,23\) are
+\((1,0,0,0),(0,0,1,0),(0,1,1,0)\), in the order above. In the basis
+\(t,p=T_7-1,q=T_{11},r=T_{23}\) the shifted operators at the twelve
+primes, in increasing order, have classes
+\[
+ t,\ 0,\ 0,\ p,\ q,\ q,\ 0,\ p,\ r,\ q+r,\ q,\ 0 .
+\]
+This check needs no \(U_{11321}\) matrix. All eleven odd coordinates at
+each level and all ten pair products agree without a change of basis.
+
+Explicitly, at 4481 use \(a=T_7-1,b=T_3,c=T_{17}\). With
+\(P=t^2,Q=tb,R=ab\) the field \(x^3-17x-8\) gives
+\[
+ ta=tc=b^2=0,\qquad a^2=c^2=bc=P,\qquad ac=R .
+\]
+Here \(U_{4481}-1\equiv b\bmod\mathfrak m^2\) by the level symbol.
+At 11321 use the basis just given. With \(P=t^2,Q=tq,R=tr\) the
+field \(x^3-29x-44\) gives
+\[
+ tp=qr=P,\qquad p^2=q^2=r^2=0,\qquad pq=pr=Q+R .
+\]
+
+At each level the field equations have rank seven in degree two and
+their linear multiples have rank twenty in degree three. The associated
+graded algebra is a quotient of the homogeneous model because the four
+classes span degree one. Thus \(\mathfrak m^3=\mathfrak m^4\), hence
+\(\mathfrak m^3=0\) by nilpotence. The quadratic relations now hold
+exactly on the named lifts. These generate the block, by successive
+lifting through the powers of \(\mathfrak m\). The resulting surjection
+from the model of dimension \(1+4+3=8\) to the measured eight-dimensional
+block is an isomorphism. This argument uses no general completeness
+conjecture. Both tables were known before this comparison.
+
+**One blind test at \(5447=13\cdot419\).**
+[The prediction](hecke-slice-profiles/data/pilot/prediction_5447.json)
+was committed as `5e4d79eaf` before starting modular symbols. The selection
+rule was the least composite level above 4415 in the field list with no
+named table. The field \(x^3-x^2-14x+40\) has discriminant \(-5447\).
+For \(t=T_2-1,\ a=T_3-1,\ b=T_5,\ c=T_{11}-1\), put \(d=t+c\).
+The symbols give
+\[
+ \varepsilon=(a+b,a,a+b),\qquad \gamma=(a+c,a+c,a+c),\qquad
+ (u_{13},u_{419})=(b,a)
+\]
+in degree one. The predicted kernel is
+\[
+ \langle a^2,b^2,d^2,ad,bd+ab\rangle.
+\]
+Indeed the homogeneous quotient is free over \(\mathbb F_2[t]\)
+on \(1,a,b,d,ab\). In the other three variables the only surviving
+quadratic is \(ab=bd\), and all its products with those variables vanish.
+The degree-three rank of the ideal is 15 out of 20. The prediction is
+**only** the truncation with Hilbert function \((1,4,5)\).
+
+The [matrices](hecke-slice-profiles/data/pilot/hecke_named_5447.json.gz)
+give two blocks with residue field \(\mathbb F_2\) of dimensions 3 and 16.
+The second matches. All twelve odd coordinates and the full five-dimensional
+kernel agree. The observed Hilbert function is \((1,4,5,3,2,1)\) and the
+socle has dimension 3. In particular the quadratic initial forms cannot be
+read as exact equations on the named lifts. In this block
+\(a^2=b^2=t^4\ne0\), even though \(u_{13}^2=u_{419}^2=0\).
+
+#### What removes two cubics at 5447
+
+**Argument found after the test.** Put \(G_i=\mathfrak m^i/\mathfrak m^{i+1}\).
+The homogeneous model leaves \(t^3,t^2d,tab,t^2a,t^2b\) in degree three.
+The matrices give a basis of \(G_3\) from the first three. In fact
+\(t^2a=t^2b=0\) even on the named lifts. The following conditional
+argument explains the statement in \(G_3\). It uses the first-order
+identification, the ordinary and level identities, the quadratic
+calculation and two gradings. The survival argument also uses the
+dihedral quotient below. No cubic multiplication data enter the proof.
+
+On \((T_2,T_3,T_5,T_{11})\) assume gradings with the degrees prescribed
+by \(\chi_{-5447}\) and \(\chi_{13}\), respectively
+\((0,0,1,0)\) and \((1,0,1,1)\). The checker verifies each by spanning
+the even and odd words in these four operators and checking a direct sum
+of dimensions \(12+4\) and \(8+8\), respectively. The even-character
+theorem below applies to 13 under its hypotheses since \(419\equiv3\bmod4\).
+The odd-character grading is a finite input here and remains open in general.
+
+Write \(X=t^2a,\ Y=t^2b,\ Z=tab,\ W=t^2d\) in \(G_3\).
+The first grading preserves \(\mathfrak m\) since \(t,a,b,c\) are
+homogeneous of degrees \(0,0,1,0\). Thus \(X\) is even and \(Y,Z\) are odd.
+The second grading gives a derivation \(\partial\) with
+\(\partial t=1+t,\ \partial a=0,\ \partial b=b\). It lowers the filtration
+by at most one. From \(G_3\) to \(G_2\) it kills \(X,Y\) and sends \(Z\)
+to \(ab\ne0\). In particular no relation among \(X,Y,Z\) can involve \(Z\).
+
+From the local symbols and the exact trace identities,
+\[
+ A_1=(a+b)I+bE_{21},\qquad C_1=(a+c)I,\qquad
+ A_{11}=A_{22},\qquad C_{11}+C_{22}=s .
+\]
+Let \(F\) and \(K\) be the degree-two classes of \(C_{12}\) and \(A_{12}\).
+Use \(t^2,ta,tb,td,ab\) as basis of \(G_2\) and let \(f,k\) be the
+coefficients of \(t^2\) in \(F,K\).
+
+1. The upper left entry of \(AC+CA=sA\) gives \(bF=X+Y\).
+   Here \(A_{12}C_{21}\) has order at least four. Since
+   \(bF\in fY+\langle Z\rangle\), the two gradings give \(X=0\)
+   and \((1+f)Y=0\).
+2. The upper left entry of \(A^2=0\) gives \(bK=0\). Indeed
+   \(A_{11}^2\equiv a^2+b^2\equiv0\bmod\mathfrak m^4\) because
+   \(a,b\) agree modulo \(\mathfrak m^2\) with square-zero level
+   operators. Thus \(kY\in\langle Z\rangle\).
+3. If \(Y\ne0\) then \(f=1,\ k=0\). The upper right entry of
+   \(AC=tA\) gives \((a+b)F+(a+d)K=0\) in \(G_3\).
+   By the five quadrics the left side belongs to
+   \(f(X+Y)+kW+\langle Z\rangle=Y+\langle Z\rangle\), impossible.
+   This proves \(Y=0\).
+
+For survival, the quadratic field of discriminant \(-5447\) has cyclic
+class group of order 60 (`bnfcertify` in the checker). Apply the dihedral
+quotient below after extending to \(\mathbb F_4\). The class of a prime
+above 2 generates the cyclic 2-part of order four since its genus
+character at 13 is \(-1\). With \(1+x\) this generator and \(1+t\)
+the image of \(T_2\), the quotient has relations
+\[
+  x^4=0,\qquad t^2=(1+t)(x^2+x^3).
+\]
+Indeed the weight-one trace at 2 is \((1+x)+(1+x)^{-1}\).
+Its associated graded ring is
+\(\mathbb F_4[x,t]/(x^4,t^2+x^2)\) by the initial relations and equality
+of dimensions eight. The prime 5 is inert in the quadratic field, so
+\(b\) maps to zero. At 11 the genus character at 13 is \(-1\), and the
+residual trace is 1. Thus \(c\) maps to \(x\) in degree one, by expanding
+\(\zeta(1+x)^j+\zeta^{-1}(1+x)^{-j}-1\) for odd \(j\) and a primitive
+cube root \(\zeta\). The images of \(t^3,W\) are \(x^2t,x^2t+x^3\),
+independent, while \(Z\) maps to zero and \(\partial Z=ab\) in degree
+two. This proves \(\dim G_3=3\) with the stated basis.
+
+One further check on the lifts follows from the scalar \(C_1\).
+Modulo \(\mathfrak m^4\) one has \(C^2=(a+c)^2 I\), while the exact
+Frobenius identity gives \(C^2=sC+t(t+s)I\). Hence
+\(d^2\equiv t^2(a+d)\equiv t^2d\bmod\mathfrak m^4\), as observed.
+The argument leaves the higher layers and a general completeness
+criterion unresolved. For comparison, [Taylor, Theorem 1.1](https://arxiv.org/pdf/2001.01814#page=1)
+bounds dimensions at odd prime level. The argument here needs a quotient
+with specified operators at composite level.
+
+**Replay.** From `research/arithmetic/hecke-slice-profiles` run
+`python3 replay/check_reconstruction.py` with PARI/GP 2.15.4 and
+Python 3.12. This rebuilds the blocks from retained matrices. To regenerate
+the new matrices set `HECKE_LEVEL=5447`, `HECKE_SEED=1`,
+`HECKE_PRECISION=256`, `HECKE_THREADS=4` and `HECKE_WORK` to a fresh
+empty directory for `gp -q replay/hecke_squarefree.gp`, without extra
+primes. The run gave dimension 489, bound 980 and index valuation 22.
+Pass `--raw-5447 WORK/named_5447.json` to the checker to compare every
+column and the metadata with the retained record. The block extraction uses
+[named_tables.py](hecke-slice-profiles/replay/named_tables.py).
+The prediction and the subsequent cubic checks are separate in the code.
+This is internal evidence. The modular-symbols runs have no independent
+replay here and the conditional arguments have no external review.
+
+#### Comparison with deformation results
 
 The initial literature search identified Mazur's description of the
 quadratic relations of a deformation ring by the cup product; Böckle and
@@ -2260,8 +2512,7 @@ by Massey products in Galois cohomology; and Calegari and Geraghty,
 "Modularity lifting beyond the Taylor–Wiles method" (arXiv 1207.4224), with
 Kilford and Wiese, "On the failure of the Gorenstein property for Hecke
 algebras of prime weight" (arXiv math/0612317), for Hecke algebras of this
-kind and forms of weight one. The initial search did not inspect the
-theorem statements.
+kind and forms of weight one. The first search was followed by the comparisons below.
 In Wake and Wang-Erickson, Theorems 1.2.1 and 14.0.1 connect the rank of the
 prime-level Eisenstein Hecke algebra to cup and higher Massey products.
 The deformation problem here has absolutely irreducible residual image
