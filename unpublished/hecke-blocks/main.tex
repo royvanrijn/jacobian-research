@@ -40,8 +40,8 @@ quadratic 2-class group and \(c\) the projected class above 2.
 Under unit and sign conditions with \(|c|\ge4\), we reconstruct
 the block in every position of \(c\). Its length is
 \(2|P|+8|P|/|c|\). For class characters of odd order a projected unit gives
-the same length under explicit local conditions. Two coefficients
-explain different kernel actions at 6527 and 17831.
+the same length under explicit local conditions. At 354871 two characters of
+the same extension give different multiplication ranks, zero and four.
 The lower bound uses weight lowering
 on the doubled supersingular divisor and Fricke cancellation.
 Three products recover marked dyadic data of a dihedral extension.
@@ -244,7 +244,10 @@ requiring the dyadic class to generate a direct factor.
 Theorems~\ref{th:markedD4} and~\ref{th:transfer} relate products
 to marked Galois quotients. Theorem~\ref{th:oddorder} uses a
 unit of a reflection field for odd order class characters.
-At 6527 it gives \(T_5^2=(T_7^2+T_7+1)^{16}\ne0\).
+At 17831 Proposition~\ref{prop:pencil} checks the predicted
+products by modular symbols. In Theorem~\ref{th:orbit17} we
+fix even the extension. Changing the character changes the
+quadratic part of the algebra at 354871.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -4362,9 +4365,13 @@ In \(A\), put \(u=U(I)+1\). This is an allowed sign since
 \(c^{m/2}\ne1\), whereas the full Fricke product maps to 1.
 Theorem~\ref{th:free} makes \(A\) free over \(\F_2[u]/u^2\).
 The quotient \(A/J\) has the full quadratic size by Section 6
-and the upper bound. It too is free over the sign algebra by
-a coset basis for \(\langle c^{m/2}\rangle\) after scalar
-extension. Hence the sequence splits and \(J\) is free.
+and the upper bound. After scalar extension it consists of
+two copies of the regular class module. On each, the sign
+permutes the class basis in pairs by \(c^{m/2}\), regardless
+of the position of \(c\) in \(P\). Thus \(u\) has rank
+\(|P|\) on the quotient, also before extension. All Jordan
+blocks have size two, so the quotient is free. The sequence
+therefore splits over the sign algebra and \(J\) is free.
 Since \(X^{m/2}J\subset J^2\) and \(X^2J^2=0\),
 \[
              uJ\subset J^2\subset\ker(u|_J)=uJ .
@@ -5980,6 +5987,9 @@ over the algebraic closure, and the restriction problem descends
 by linear algebra since the square roots are unique.
 
 \emph{Which test forms are needed?}
+Work on \(\Delta\)-invariants. Reversing a marked isogeny
+by its dual returns the marking \(vP\) in place of \(P\).
+The resulting diamond acts trivially here.
 The pairing in \eqref{eq:ssobstruction} moves a good \(T_v\)
 from one argument to the other. In the supersingular frames,
 an isogeny with differential multiplier \(u\) contributes
@@ -6125,11 +6135,11 @@ pullback. The nonzero residue downstairs is therefore fixed
 by square root.
 
 The residue theorem on the quotient now gives the exact
-remaining test. Write \(\mathcal D\) for the ordinary fixed
-pairs downstairs and \(v_g=(g/A_1)|_{\mathcal D}\). Then
+remaining test. Write \(\mathcal F\) for the ordinary fixed
+pairs downstairs and \(v_g=(g/A_1)|_{\mathcal F}\). Then
 \begin{equation}\label{eq:frickehalf}
         \sum_{\Sigma/w}r_x
-        =\sum_{x\in\mathcal D} v_{\bar f}(x)^2v_g(x)
+        =\sum_{x\in\mathcal F} v_{\bar f}(x)^2v_g(x)
         =\langle Fv_{\bar f},v_g\rangle ,
 \end{equation}
 where \(F\) is pullback by squaring the geometric points and
@@ -6139,7 +6149,7 @@ cuspidality. Each supersingular pair contributes just one
 residue downstairs because it is unramified.
 
 \emph{The two orientations.}
-We describe the operators on \(\mathcal D\) needed to
+We describe the operators on \(\mathcal F\) needed to
 evaluate \eqref{eq:frickehalf}. At an ordinary fixed pair
 the ring \(\Z[\beta]\) extends to \(\mathcal O_{k_0}\).
 Indeed \(\beta\) is the identity on \(E[2]\), since it acts
@@ -7198,6 +7208,272 @@ quadratic parts of the relations always kill
 \(\lambda\ne0\). There are no linear relations.
 \end{proof}
 
+\subsection{An automorphic boundary at 17831}
+
+The following check starts with modular symbols. It uses neither the
+length in Theorem~\ref{th:oddorder} nor its unit calculation to
+isolate the summand. It also gives an automorphic operation with
+which to compare the boundary in Theorem~\ref{th:markedD4}.
+
+\begin{proposition}[The pencil at 17831]\label{prop:pencil}
+On sign-plus symbols for the order-seven orbit at 17831 let \(t=\bar T_{17}\),
+\(Y=T_{17}/t+1,\ B=U_{1621}+1+Y^2,\ B'=U_{11}+1+Y^2\).
+The full length over \(k=\F_8\) is 16. The operators
+\(a=Y^5,\ b_0=Y^3B\) both have rank two. The pencil
+\(a+c b_0\) has rank two for \(c\in k\) except for rank one
+at \(c=t^4\). In the Hecke algebra itself
+\[
+                      Y^3 B=t^6 YBB'+t^5Y^5 .
+\]
+\end{proposition}
+
+\begin{proof}
+Use the order-seven system of the preceding corollary.
+The ideal classes at \(3,17\) have nonzero exponents modulo 7,
+so both residual traces satisfy \(Q(T)=T^3+T^2+1=0\).
+On the binary reduction of integral sign-plus symbols
+\texttt{check\_17831\_symbols.py} uses only \(T_3,T_{17}\)
+and \(W_{1621}\) for the pencil. It
+checks saturation by evaluation on the path generators.
+The ambient rank is 1624 and the evaluations have full column
+rank modulo 2. The kernel of \(Q(T_3)^3\) has dimension 48
+and is unchanged at the next power. Call it \(V\).
+The target residual orbit occurs here by weight-one doubling
+and newness as in Section 4. We have yet to exclude companions.
+
+On \(V\), \(t=T_{17}^{64}\) satisfies \(Q(t)=0\), so gives
+a coefficient field. With \(U=W_{1621}+1\) the computation gives
+\(Y^6=U^2=0\). For now use \(B=U+Y^2\).
+The binary ranks of \([Y\ U]\) and its vertically stacked
+counterpart are both 42. The ranks of \(a,b_0\) and of
+\(a+t^ib_0\), \(1\le i\le7\), are
+\[
+                         6,\ 6,\quad 6,6,6,3,6,6,6 .
+\]
+Both products are killed by \(Y,U\).
+
+Over \(k\) the top and socle for the commuting nilpotents
+\(Y,U\) therefore both have dimension two. In any nontrivial
+direct sum there would be two summands, each with a line at
+the top and a line in the socle. The products factor through
+these lines and each has full rank from top to socle. Thus
+each summand contributes one nonzero exceptional ratio.
+Coincident ratios give rank zero, distinct ones give rank one
+twice. Both contradict the pencil. The target idempotent
+commutes with these operators by newness at both level primes
+on its summand and preservation of the primitive spaces by
+the involution. Hence it exhausts \(V\), and \(U=U_{1621}+1\)
+there. Integral idempotents, characteristic-zero multiplicity
+one and division by the residue degree give \(48/3=16\).
+The pencil already proves independence in the algebra.
+
+To infer an equality we also check faithfulness. Adjoin
+\(U_{11},T_2\) on the same subspace. The matrix algebra
+generated by \(Y,B,B'\) over \(k\) has dimension 12, rising
+to 16 on adjoining \(T_2\). The latter equals the full length.
+The checker verifies the stated equality of matrices, hence
+of operators in the reduced order.
+\end{proof}
+
+\paragraph{Constructing the operation on forms.}
+Take the reduced weight-two cusp block, quotient first by
+forms supported on even indices, then by the odd expansions
+of the class forms of Section 6 with the order-seven character.
+Call the result \(W_0\). On these expansions take the common
+kernel \(W_1\) of \(B,B'\). Use the two-term complex
+\([W\to W]\) with differential \(d=Y^2\). It is defined by
+the usual Hecke correspondence. Indeed its coefficient at an
+odd \(n\) on a form with coefficients \(a_n\) is
+\[
+ a_n+t^{-2}\bigl(a_{17^2 n}+a_n+
+       {\bf1}_{17\mid n}a_n+{\bf1}_{17^2\mid n}a_{n/17^2}\bigr).
+\]
+Thus all the inputs are automorphic. These operators preserve
+the subspaces by the coefficient formulas and the class action.
+
+The differential kills \(W_1\) and \(W_0/W_1\). The degree-zero
+to degree-one connecting map for their short exact sequence
+of complexes is
+\[
+                    W_0/W_1\longrightarrow W_1,\qquad
+                   [f]\longmapsto df .
+\]
+It has rank four over \(k\). To check this independently of
+the field prediction, the coefficient pairing identifies
+the first quotient with \(C^\vee\). The odd Hecke operators
+lie in \(C\) and span it by the recursions. Its dimension
+is at most twelve by the four independent even class forms
+and is attained by the matrices above. Removing the odd class
+forms gives \(W_0=J^\vee\). In that algebra \(B,B'\) vanish
+on the class quotient and generate an ideal of dimension eight
+by the matrix calculation, hence generate \(J\). The square
+of this ideal, its image under \(d\), and their sum all have
+dimension four. Thus \(dJ=J^2\). To see directly that \(dJ^2=0\),
+use the matrix check of \(d^2J=0\).
+Consequently \(W_1=(J/J^2)^\vee\), and the connecting map
+is the transpose of the relation boundary for \([Y^2]\)
+in the construction of Theorem~\ref{th:markedD4}.
+Here one may take the polynomial ring on \(Y,B,B'\) and
+the ideal \((Y^2,B,B')\), with quotient \(k[Y]/Y^2\).
+Since \(Y^2\) and \(X^2\) act identically on \(J\), it also
+tests the dyadic relation. This compares one boundary on
+a quotient of cusp forms. It gives no action of the full
+derived Hecke algebra.
+
+\paragraph{Checking a coefficient.}
+The field calculation predicts the displayed identity of
+Proposition~\ref{prop:pencil} as well. In the polygon of
+Corollary~\ref{cor:dihedral} the square of Frobenius at 17
+moves one step, so \(t_1=t^4,t_2=t,t_3=t^2\).
+At 11 only the ramified place at distance three has nonsquare
+unit. The distance-three factor at the simple 11-adic root
+reduces to \((x-8)^2\). Thus the first readings of \(B,B'\)
+are \(bj,h+b'j\), with \(b=t^4+t,\ b'=1+t^2\).
+Since \(Y\mathfrak n J^2=0\), the cyclic presentation gives
+\[
+ Y^3B=\lambda YBB'+\lambda(1+b')Y^5/b .
+\]
+Using \(\lambda=t+t^2\) gives precisely \(t^6,t^5\).
+
+
+\subsection{Two characters of the same extension}
+
+\begin{theorem}[Two actions at one level]\label{th:orbit17}
+Let \(N=354871=11\cdot32261\). Take the two orbits of
+order-17 characters of the class group of \(k_0=\Q(\sqrt{-N})\),
+up to inversion and coefficient Frobenius. Both cut out the
+same extension. Both blocks over \(\F_{16}\) have length 16
+and type three, with \(\dim C=12\). Put \(t=\bar T_7\)
+and \(Y=T_7/t+1\). Then
+\[
+\begin{array}{c|c|c}
+ \text{minimal polynomial of }t&
+ \operatorname{rank}(Y^2:J/J^2\to J^2)&
+ \dim\mathfrak m_A^2/\mathfrak m_A^3\\\hline
+ T^4+T+1&0&5\\
+ T^4+T^3+T^2+T+1&4&4
+\end{array}
+\]
+The same ranks hold for \(X^2\) after scalar extension.
+Even the unmarked algebras stay distinct over the algebraic closure.
+\end{theorem}
+
+\begin{proof}
+\emph{The field and the marks.}
+All the finite calculations below are specified in
+\texttt{check\_order17\_orbits.py}. The quadratic class group
+is cyclic of order 476. In one choice of generator the
+exponents at \(2,32261,7\) are \(17,238,453\), respectively.
+Thus all order-17 characters kill the dyadic class, \(P=\langle
+c\rangle\) has order four and \(I=\{32261\}\) represents \(c^2\).
+Since \(2^4=-1\bmod17\), the sixteen faithful characters
+of this quotient give two orbits.
+
+For reproducibility the checker starts from a monic polynomial
+\(p\) of degree 17. Its coefficients below the leading one, in
+descending order, are
+\[
+\begin{gathered}
+ -1,186,-40,13034,36958,465852,3605872,8543837,\\
+ 146715163,179092578,1032121936,4481239360,5101669232,\\
+ 605137056,55397211776,-29138402304,62786469888 .
+\end{gathered}
+\]
+It is irreducible, with field discriminant \(N^8\) and
+signature \((1,8)\). Over \(K=\Q[y]/p(y)\) take the quadratic
+factor \(f(x,y)\) of \(p(x)\) specified in the checker.
+It excludes \(y\) and divides \(f(y,x)\) in \(K[x]\).
+This defines an invariant undirected graph of degree two on
+the roots. Its cycles all have the same size by transitivity,
+so it is a 17-gon. The faithful Galois action is transitive
+and contains a reflection by complex conjugation. It is
+therefore the full dihedral group of order 34. Both ramified
+primes are tame and inertia has order two by the discriminant
+exponents. Thus the quadratic subfield is \(k_0\) and the
+cyclic extension above it is unramified, necessarily the
+one just specified.
+
+\emph{Certifying odd class number.}
+We give details since a list of candidate units alone would
+not suffice. The checker verifies integrality and absolute norm
+one for eight units. Together with \(-1\) their dyadic bits
+modulo four have rank nine. Thus they generate a subgroup
+of odd index \(e\) in the units. Let \(R_*\) be its regulator,
+using \(2\log|\sigma(u)|\) at the eight complex places.
+We prove \(h_K R_K=R_*=e R_K\).
+
+Take the reduced forms \([a_j,b_j,c_j]\) representing powers
+\(0\le j<476\) of \([35,-13,2536]\), checked to be distinct.
+Put \(z_j=(-b_j+i\sqrt N)/(2a_j)\) and
+\(F_j=\log(\sqrt{\Im z_j}\,|\eta(z_j)|^2)\), with Dedekind's
+eta function. Then
+\[
+ h_K R_K=\prod_{\ell=1}^8
+ \left|\sum_{j=0}^{475}F_j\cos(2\pi\ell j/17)\right| .
+\]
+Indeed the permutation representation gives
+\(\zeta_K(s)/\zeta(s)=\prod_{\ell=1}^8 L_{k_0}(s,\psi^\ell)\)
+by pairing inverse characters. At a ramified prime the
+reflection fixes one vertex and pairs the others, and the
+ramified ideal has trivial character. The partial zeta function
+of a class is half the Epstein sum for its form, up to inversion
+of the class. By the first limit formula
+\cite[(15)--(19)]{DIT} its constant term at one, up to a
+common summand, is \(-2\pi F_j/\sqrt N\). In fact the form
+is \(\sqrt N/(2\Im z_j)\) times the squared lattice norm.
+The common term cancels, and inverse classes have equal sums.
+The analytic class number formula \cite[Theorem 19.12]{AVS}
+now gives the display since \(K\) has only two roots of unity.
+
+Arb interval evaluation of the determinant and product at
+3072 and 1024 bits respectively gives
+\(\left|R_*-h_KR_K\right|<10^{-150}\).
+For a simple separation bound put \(M=10^{17}\) and
+\(\delta=1/(8M)\). If a nontorsion unit has all eight log
+coordinates smaller than \(\delta\) in absolute value, the
+omitted real log is smaller than \(8\delta\). Its powers
+from zero through \(M\) then have all seventeen real coordinates
+in \([-3,3]\), separating real and imaginary parts. Divide
+each interval into ten equal bins. Two powers lie in the same
+box, so their nonzero integral difference has absolute value
+less than one at every place at infinity, impossible by norm.
+An open cube of side \(\delta\) therefore embeds in the log
+torus. Hence \(R_K\ge\delta^8>10^{-144}\), proving the equality
+of the integer multiples. In particular \(h_K\) is odd.
+
+\emph{Changing only the character.}
+The square of Frobenius at 7 moves one edge. Take it as \(r\)
+and write \(z=\zeta^2\), so \(z+z^{-1}=t^4\).
+The first unit of the checker has the following residues
+modulo eight in the displayed polygon order.
+\[
+                  1,7,5,3,5,5,1,5,5,5,1,1,1,1,3,1,1 .
+\]
+At 32261 precisely distances five and six give nonsquares.
+The checker uses the same quadratic factor to order the
+dyadic roots and the pairs at the ramified prime. For
+\(E=D_{12}, H=G_{12}\) put \(A_0=E^{17}\). Inversion on the
+roots is sixteenth powering. Thus
+\[
+ \lambda=(EH^{16}+HE^{16})/A_0,\qquad
+ b=(z^5+z^{-5}+z^6+z^{-6})/A_0^8 .
+\]
+Reducing modulo the two factors of \(\Phi_{17}\) in the order
+of the table gives
+\[
+\begin{array}{c|c|c|c}
+ \text{polynomial of }z & A_0 &\lambda& b\\\hline
+ T^8+T^5+T^4+T^3+1&z^6+z^5+z^2+1&0&z^7+z^4+z^3+z^2+z+1\\
+ T^8+T^7+T^6+T^4+T^2+T+1&z^5+z^4+z^2&A_0&1
+\end{array}
+\]
+In each case \(A_0\ne0\) and \(b\ne\lambda\). Apply
+Theorem~\ref{th:oddorder}. In its cyclic presentation the
+quadratic relations kill \(h^2,j^2,Zh,Zj,Z^2\) and also
+\(hj\) exactly in the second row. This gives the last column
+and proves the distinction without computing either Hecke space.
+\end{proof}
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -7207,6 +7483,10 @@ The author also used Claude (Anthropic) through Claude Code.
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1.1pt}\setlength{\parsep}{0pt}
 \raggedright
+\bibitem{AVS}
+A. V. Sutherland,
+\href{https://math.mit.edu/classes/18.785/2021fa/LectureNotes19.pdf}{\emph{The analytic class number formula}},
+MIT 18.785, Lecture 19 (2021).
 \bibitem{BG}
 M. Bhargava and E. Ghate, \href{https://mathweb.tifr.res.in/~eghate/exotic.pdf}{\emph{On the average number of
 octahedral newforms of prime level}},
@@ -7230,6 +7510,10 @@ J. B. Conrey and H. Iwaniec, \emph{Spacing of zeros of Hecke
 \bibitem{Conrad}
 B. Conrad, \href{https://math.stanford.edu/~conrad/papers/kmpaper.pdf}{\emph{Arithmetic moduli of generalized elliptic curves}},
 J. Inst. Math. Jussieu 6 (2007), 209--278.
+\bibitem{DIT}
+W. Duke, \"O. \.Imamo\u{g}lu and \'A. T\'oth,
+\href{https://people.math.ethz.ch/~oezlemi/pdf/papers/2018-DIT-KroneckerLF.pdf}{\emph{Kronecker's first limit formula, revisited}},
+equations (15)--(19).
 \bibitem{DDT}
 H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
 in Elliptic Curves, Modular Forms and Fermat's Last Theorem,

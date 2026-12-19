@@ -2560,6 +2560,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Length forty for a dihedral image of order ten at 6527 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Reconstruction for odd order class characters | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Two kernel actions for images of orders six, ten and fourteen | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| An automorphic connecting map at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Different multiplication for two characters of one order-17 extension | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Independent symbol calculation of the product pencil at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Trivial dyadic group and two failed length predictions | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Weight lowering on the doubled supersingular divisor at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
@@ -2573,6 +2576,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous changes of ramification at a finite set of primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral specialisation and zero dual restriction at scalar primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Separate split primes and integral sign control | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The integral old operator over the modular point image at 193 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four new quadratic products from allowing ramification at 7 for the cubic at 4481 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A mixed quadratic in the A5 example from level 67 to 3283 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The four branches over level 67 and the mixed coefficient of T5 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

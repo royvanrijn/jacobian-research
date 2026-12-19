@@ -98149,7 +98149,49 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** PARI/GP checked field data. Multiplication and independence are internal written deductions. The order-seven prediction was recorded at 3b880b410 without a Hecke computation. The separate order-five length certificate is not used.
+**Verification limits:** PARI/GP checked field data. Multiplication and independence are internal written deductions. The order-seven prediction was recorded at 3b880b410 without a Hecke computation. The separate order-five length certificate is not used. A subsequent separate internal computation on symbols checks both products and length at 17831.
+
+### ARITH-HECKE-BOUNDARY-17831
+
+[An automorphic connecting map at 17831](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** On the quotient of weight-two forms by even expansions and the odd class subspace, filter by the simultaneous kernel of B and Bprime. The two-term complex with differential 1+t^(-2)T17^2 induces a rank-four connecting map dual to the Y^2 relation on the two kernel layers. The field formula reproduces both coefficients of the symbol identity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal check of one relation on filtered cusp forms, without a derived Hecke action.
+
+### ARITH-HECKE-TWO-ORBITS-354871
+
+[Different multiplication for two characters of one order-17 extension](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** The two order-17 orbits at 354871 have length 16 over F16, odd length 12 and type three. For residual T7 polynomials T^4+T+1 and T^4+T^3+T^2+T+1 the ranks of X^2 from the first kernel layer to the second are zero and four. The quadratic Hilbert coefficients are five and four, distinguishing even the geometric algebras.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Field calculations and interval bounds checked locally. Neither modular symbols nor the class number returned by the degree-17 unit search are used.
+
+### ARITH-HECKE-PENCIL-17831
+
+[Independent symbol calculation of the product pencil at 17831](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** For the order-seven orbit with t the residue of T17 put Y=T17/t+1 and B,Bprime equal to the sign shifts at 1621,11 plus Y^2. The full length over F8 is 16. The pencil Y^5+cY^3B has rank two on plus symbols except for rank one at t^4. Both products are independent and Y^3B=t^6YBBprime+t^5Y^5.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local symbol calculation independent of the unit reconstruction. Prediction recorded in 3b880b410. This is an internal check by a different method.
 
 ### ARITH-HECKE-TRIVIAL-CLASS-CONTROLS
 
@@ -98332,6 +98374,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof. PARI/GP 2.15.4 checked class columns for 193 at 37087 and 257 at 36191 with separate scalar primes 11 and 3. No smoothness at the split primes or patching conclusion.
+
+### ARITH-HECKE-POINT-ORDER-193
+
+[The integral old operator over the modular point image at 193](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** For the residual system at 37087 with unrestricted t=193, the simultaneous modular point image B equals the integral U_t=0 summand at Nt^2. The unit part over the exponent-at-most-one image has the Frobenius quadratic and exactly the additional linear relations bX=ub supported at exponent one with b and ub in the congruence ideal. Restricting to old conductor zero gives a double root on the unit branch in the closed fibre.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Point image only. No injectivity of the universal refined ring, computation of the exponent-one lattice or general patching is asserted.
 
 ### ARITH-HECKE-RAMIFICATION-4481
 
@@ -99566,6 +99622,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-LEM-RETRACTION | claim | proved / complete | An equivariant composite invertible on a projected summand splits the summand off a free module over a finite 2-group in characteristic two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:ret |
 | ARITH-HECKE-MS-ONE-PRIME-TRANSPORT | claim | proved / complete | For absolutely irreducible two-dimensional residual systems in characteristic two, fix cyclotomic determinant and conditions stable under quadratic scalar twists through Q(sqrt(-q)) at each of a finite set Q of unramified primes q = 3 mod 4 with nonzero residual trace. Relaxing at P in Q adjoins v_q with v_q^2 = -2v_q for q in P. Restoring any unramified conditions sets those variables to zero, in any order. The formula persists on nonempty twist-stable point quotients. In weight two with trivial character over odd prime level N outside Q it gives the full integral Hecke block at N times the product of q^2 over P with residual U_q = 0 for each q in P. Integral branch tuples are characterised by alternating differences on d-dimensional faces in 2^d times the lower order. Each squarefree monomial shifts the special-fibre filtration by its degree. The dyadic T2 and any transported ordinary unit root acquire the product of 1+v_q for q in P congruent to 3 modulo 8. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:transport |
 | ARITH-HECKE-MS-RECIPROCITY-COMPLETENESS | claim | proved / complete | Let E/F be cubic with [F:Q]=t, 2 completely split and each real fibre R times C. For the relative group of square-norm classes with even finite valuations the dyadic image C has dimension t+a-a_S where a is the relative ordinary class group 2-rank difference and a_S the difference after inverting 2. Global tests with even valuations outside 2 give exactly the annihilator of C. On any subspace U the testable functionals are exactly those killing U intersect C. If localisation followed by the t inertia readings is injective on global classes then the square-norm 2-units modulo squares map isomorphically to this annihilator. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:rowspace |
+| ARITH-HECKE-MS-PENCIL-17831 | claim | proved / complete | For the order-seven orbit with t the residue of T17 put Y=T17/t+1 and B,Bprime equal to the sign shifts at 1621,11 plus Y^2. The full length over F8 is 16. The pencil Y^5+cY^3B has rank two on plus symbols except for rank one at t^4. Both products are independent and Y^3B=t^6YBBprime+t^5Y^5. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:pencil |
 | ARITH-HURWITZ-TREE-SUPPORT-CODE-CRITERION | claim | proved / partial | For any polynomial DT tree on N=2r+1 vertices, the binary factor-support span has dimension r and is invariant under the generated permutation group if and only if every pair of factor supports has even intersection. The tree incidence isomorphism also excludes every single tree-edge incidence from that span. One-cut complementary phase covers alone do not imply invariance. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Lemma 14. The tree support code has an exact invariance test |
 | ARITH-HURWITZ-EVEN-OVERLAP-CODE-INVARIANT | claim | proved / partial | For a DT tuple whose support intersections are all even, their binary span is selforthogonal, Hurwitz invariant and invariant under the generated group. FullA_N,N>=5 cannot preserve such a code containing a weight4 support, so every fullalternatingDTtuple has an odd-overlap pair. The code does not distinguish fullalternating orbits. | [arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md](arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md): Lemma4 |
 | ARITH-HURWITZ-OVERLAP-ONE-SECONDARY-EXCHANGE | claim | proved / partial | On seven distinct labels Q³((uv)(pq),(vw)(rs))=((uv)(rs),(vw)(pq)). At an already adjacent overlapone pair this retains the entire uncolored tree while exchanging secondary edges and the two branchlabels. The bringing operation needed to make an arbitrary pair adjacent can alter the surrounding tree. | [arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md](arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md): Lemma6 |
@@ -100910,6 +100967,7 @@ Tracked obligations from the catalogue:
 | GAP-ARITH-SPLIT-PRIMES-MOD-SIX-ORDER-SEVEN | gap | open / partial | The asymptotic basis order of zero together with the primes congruent to 1 modulo 6 is exactly seven. | [arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md](arithmetic/PRIME_SPLITTING_DECOMPOSITIONS.md): PrimeBasisDichotomy at L=6 |
 | ARITH-EISENSTEIN-MACROSCOPIC-VALUE-COUNTS | claim | proved / partial | For every fixed interval I in[0,1] of positive length and every nu>0, all sufficiently large admissible pure or prescribed mixed targets have >>_(I,nu) n/(log n)^(log4+nu) distinct ordered value pairs with first actual summand in nI. A compact interior subinterval supplies coordinate mass from EisAngle; the higher-moment/Holder transfer gives the unweighted lower count. This includes thirds balance but does not prove an unweighted angular equidistribution law or a numerical onset. | [arithmetic/EISENSTEIN_POINTWISE_VALUE_COUNTS.md](arithmetic/EISENSTEIN_POINTWISE_VALUE_COUNTS.md): Corollary EisMacroscopicCounts; compact interior subinterval and Holder transfer |
 | ARITH-HECKE-MS-DIHEDRAL-FOUR-BLOCKS | claim | proved / complete | At levels 2631, 12599, 6527 and 17831 the ordinary lengths are 40,40,40,16. The squared trace shift sends J onto the second layer at 2631 and 17831 and kills it at the other two. Over F16 the algebras at 12599 and 6527 are isomorphic while 2631 differs in degree two. At 6527 T5^2=D7^16 for D7=T7^2+T7+1, and D7^17 and D7 T5(U107+1) are independent. At 17831 Y^5 and Y^3(U1621+1+Y^2) are independent with Y=T17 divided by its residue plus one. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:dihedral |
+| ARITH-HECKE-MS-TWO-ORBITS-354871 | claim | proved / complete | The two order-17 orbits at 354871 have length 16 over F16, odd length 12 and type three. For residual T7 polynomials T^4+T+1 and T^4+T^3+T^2+T+1 the ranks of X^2 from the first kernel layer to the second are zero and four. The quadratic Hilbert coefficients are five and four, distinguishing even the geometric algebras. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:orbit17 |
 | ARITH-HECKE-MS-MARKED-D4 | claim | proved / complete | Under the hypotheses of the two-factor relative norm theorem the projected norm solution gives a choice-independent order-eight dihedral extension of the cubic field. The inertia and Frobenius triples over one real-genus dyadic place modulo the common quadratic character are equivalent to h^2, X^2h and Zh modulo Y^4 on the second kernel layer in marked bases. They are readings of a single Tor boundary. At 165783 and 67802599 the specified abelian 2-marks agree but the X^2 actions have ranks eight and zero and the named mixed products differ in survival. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:markedD4 |
 | ARITH-DEGREE26-AFFINE-CURVE-GEOMETRIC-S12-GENUS-BOUND | claim | proved / partial | The geometric splitting group is normal in arithmeticS12 and contains a transposition, hence isS12. The smooth projective root-curve normalization is geometrically integral ofdegree12 over the slope line. Its2124 distinct simple branch contributions give2g-2>=-24+2124, henceg>=1051. Other ramification may increase genus; no exact genus is asserted. | [arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md](arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md): Theorem2, geometric group and Riemann-Hurwitz bound |
 | ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT-COMPLETE-COMPONENTS | claim | proved / partial | For every positive first deficit with two non-transposition factors, p>=4,s=p-3,N=sum(a)+sum(b)-2, allp>=5 have exactly one actualS_N component, also under fixed-order pure braids, blocks1,N anddeck1. The p4 base has one primitive component and only the known both-repeated two-cycle profiles have a second quadratic component. Ordered literal totalH=N^(s+1)*(u+B0-3)!/((B0-2)!prod ma!)*(v+A0-3)!/((A0-2)!prod mb!). Forp>=5 this is the pure literal size, pure absoluteH/N; full placements multiply by(s+2)(s+1)/(1+indicator(equal heavy profiles)). Pure transitivity uses Q^3 literal stabilizers exchanging hub-T strand marks; the pure full twist supplies literal centralizer rotations. | [arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md](arithmetic/POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md): Theorem Z5. Complete two-heavy first-deficit classification |

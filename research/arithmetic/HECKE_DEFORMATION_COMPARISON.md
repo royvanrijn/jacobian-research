@@ -472,3 +472,106 @@ intact when used alone.
 |---|---|---|---|---|
 | 37087 | 1 | 193 | 1, 0, 1 | 11 |
 | 36191 | 2 | 257 | 11, 10, 01 | 3 |
+
+## The unrestricted prime at 37087
+
+**Proposition (Integral order on the modular points at 193).**
+Take the preceding system at \(N=37087\), \(t=193\), with
+\(M=Nt^2\). Use the refined problem above with unrestricted
+ramification at \(t\), and no scalar prime yet. Let \(B\) be
+the simultaneous image of this deformation ring in the product of
+the rings of integers on its **modular characteristic-zero points**.
+Use the weight-two primitive systems with trivial character,
+residual representation as above and the ordinary unit refinement.
+For a subset of conductor exponents at \(t\), use subscripts for
+the restricted image, with \(B_0\) the unramified image. Write
+\(F\in B\) for the trace of a fixed arithmetic Frobenius lift at
+\(t\). Put \(K=\ker(B_{\le1}\to B_0)\), and let \(u\) denote
+the tuple of primitive \(U_t\) signs at exponent one, extended by
+zero at exponent zero in the ambient product.
+
+The full order at \(M\), keeping both residual values of
+\(U_t\), is the following product, with \(U_t=(0,X)\).
+Here \(F\) in the second factor denotes its restriction.
+\[
+ B\ \times\
+ B_{\le1}[X]\big/
+ \big(X^2-FX+t,\ bX-ub\ \text{for } b\in K,\ ub\in K\big).
+\]
+The condition on \(b\) means \(b\in K\cap uK\) on the
+exponent-one support. This lattice contains \(2K\). Restricting
+to divisor translates of systems unramified at \(t\) gives exactly
+\[
+ B_0\times B_0[X]/(X^2-FX+t).
+\]
+In particular even after fixing the old residual trace system
+the unit factor contains a double root, with fibre
+\(\mathbb F_2[X]/((X+1)^2)\).
+
+**Proof.**
+The residual image at \(t\) is trivial. Wild inertia is pro-\(t\)
+and a lift of the trivial image lands on inertia in a pro-2 group.
+Hence the conductor exponent is at most two. At \(N\) inertia
+has trace two with a residual transvection, hence conductor
+exponent one. At 2 take the ordinary weight-two crystalline
+refinement. Use [Darmon, Diamond and Taylor](sources/darmon-diamond-taylor-fermat.pdf),
+Theorems 1.22, 1.27 and 3.1(d,e), for the decomposition, Hecke
+values and prime-to-2 compatibility, and
+[Saito](sources/saito-hilbert-0612077.pdf), Theorem 1, at 2.
+Old and new primitive systems contributing at this residual
+system have precisely these local conditions. The ordinary
+finite-flat and ordered identities are those of §7.1, unchanged
+by the new prime. Conversely each modular point as specified
+contributes its entire space of divisor translates at \(M\).
+
+The trace argument of §7.1 works in the simultaneous order.
+Four residual matrices span the matrix algebra. Lifting them
+and using the inverse trace Gram matrix expresses the
+multiplication constants and every group element in terms of
+traces. The resulting free algebra over the trace order splits
+by lifting matrix units from the residual matrix algebra. Thus,
+up to the fixed residual basis, traces and the refinement
+generate the image. All traces are limits of good traces by
+Chebotarev and closedness. The refinement and \(T_2\) determine
+one another by \(T_2=\alpha+2/\alpha\) and Hensel lifting.
+The level sign at \(N\) also belongs to this order by the
+residual transvection calculation of §5.1. Thus \(B\) is exactly
+the simultaneous integral order generated away from \(t\).
+On each translate space it acts by the same scalars.
+
+For clarity the cyclic polynomials for \(U_t\) on the spaces of
+translates of one primitive form are as follows.
+
+| Exponent | Polynomial | Trace on this support |
+|---|---|---|
+| 0 | \(X(X^2-FX+t)\) | \(F=a_t\) |
+| 1 | \(X(X-u)\) | \(F=(1+t)u\), \(u=\pm1\) |
+| 2 | \(X\) | No trace condition needed |
+
+Indeed \(U_t\) moves \(f(t^i z)\) to \(f(t^{i-1}z)\) for
+\(i>0\). At exponent zero the first column comes from the
+good Hecke recursion. At exponent one the special representation
+has Frobenius eigenvalues \(u,tu\), independent of the lift
+for the trace. At exponent two the primitive value is zero.
+Thus the last translate is cyclic even for a repeated root.
+
+All unit roots satisfy \(X^2-FX+t=0\), including the sign at
+exponent one. Since \(t\) is a unit the projector
+\((U_t^2-FU_t+t)/t\) onto zero is integral. Every primitive
+system has this zero summand, proving the first factor.
+For the remaining factor divide by the monic quadratic.
+A linear remainder \(a+bX\) vanishes on the exponent-zero
+support exactly when \(a,b\in K\), by cyclicity. It then
+vanishes on the exponent-one support exactly when \(a=-ub\).
+This gives every integral relation. In particular
+\((1+t)ub=Fb\in K\) for \(b\in K\), and \(194/2\) is a unit.
+The last assertion follows by restriction and \(F\bmod\mathfrak m=0\).
+
+This computes how to adjoin the missing old operator to the
+point image. The quotient with \(U_t=0\) retains all conductors.
+It does not impose unramifiedness. At the separate scalar prime
+11 the preceding sign theorem applies to both factors together.
+No diamond action or smoothness at 193 is assumed. The calculation
+does not identify the kernel of the universal refined ring on
+these points, or compute the exponent-one congruence lattice
+\(K\) from the field. Both limitations matter for patching.

@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19557 claim/source nodes, 16108 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 707; proved: 18633.
+The graph contains 19571 claim/source nodes, 16114 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 707; proved: 18647.
 
 The complete endpoint inventory contains 870 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11425,6 +11425,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-ORDER-FIVE-6527](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-ODD-ORDER-RECONSTRUCTION](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-DIHEDRAL-FOUR-BLOCKS](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BOUNDARY-17831](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-TWO-ORBITS-354871](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-PENCIL-17831](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-TRIVIAL-CLASS-CONTROLS](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-INDEX-TWO-SEPARATOR](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SUPERSINGULAR-14351](arithmetic/HECKE_DYADIC_CLASS.md) | proved | complete | none in declared routes |
@@ -11438,6 +11441,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-ONE-PRIME-TRANSPORT](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SCALAR-CONTROL](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SEPARATE-PRIMES](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-POINT-ORDER-193](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-RAMIFICATION-4481](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-RAMIFICATION-A5-67](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-TWIST-SQUARE-67](arithmetic/HECKE_DEFORMATION_COMPARISON.md) | proved | complete | none in declared routes |
@@ -12298,7 +12302,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6150 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6164 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

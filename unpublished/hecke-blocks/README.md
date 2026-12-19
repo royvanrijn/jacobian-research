@@ -122,6 +122,11 @@ The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
 
+At 354871 Theorem 13.4 keeps the extension fixed. The two
+order-17 character orbits give length 16 over \(\mathbb F_{16}\)
+but ranks zero and four for the same squared trace shift. The
+algebras already differ in degree two after scalar extension.
+
 ## Results and evidence
 
 | Sections | Result and proof | Reproducible part |
@@ -149,6 +154,7 @@ the ordinary operator enlarges the kernel.
 | 11 | [Transfer from marked finite quotients](../../research/arithmetic/HECKE_DYADIC_CLASS.md#transfer-from-marked-finite-quotients). | The larger quotient uses two elementary abelian steps and the local map at 2. |
 | 12.3 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351). | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py). |
 | 13 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) and [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831). | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py). |
+| 13.3–13.4 | [Symbols and a connecting map at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) and [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871). | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) and [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py). |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | Control | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
 | 12 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival). The mixed product survives at 433223 and 546431. | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py). The proof needs no Hecke computation at either new level. |
@@ -278,9 +284,18 @@ reconstruction and transfer proofs are written arguments.
 
 The field checker for Section 13 passed with PARI/GP 2.15.4.
 It uses no Hecke data. The prediction at 17831 is recorded in
-revision 3b880b410. There is no independent block computation
-at 17831. The unit projection, coefficient descent and two
-multiplication laws are written arguments.
+revision 3b880b410. A separate local symbol calculation at
+17831 gave binary dimension 48 and separated the two products
+over \(\mathbb F_8\). The connecting map in §13.3 is on filtered
+forms. The checker at 354871 passed with PARI/GP 2.15.4 and
+python-flint 0.9.0. It uses only field inputs.
+
+A separate internal reader checked the nonprimitive case of
+the lower bound in Theorem 10.1. The revision makes explicit the
+Jordan blocks on the quotient and the diamond introduced by
+dualising marked isogenies in §12. The comparison at the
+[unrestricted prime 193](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-unrestricted-prime-at-37087)
+in the supporting note is on modular points only.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

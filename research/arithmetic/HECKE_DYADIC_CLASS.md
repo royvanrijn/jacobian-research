@@ -1017,8 +1017,9 @@ Frobenius coefficient differs from the sign coefficient at 1621.
 This prediction uses no Hecke data at this level.
 
 [Corollary 13.2](../../unpublished/hecke-blocks/main.tex)
-proves the prediction. The calculation below uses no symbol space
-at 17831.
+proves the prediction. The field argument uses no modular symbols.
+The [separate symbol test](#the-symbol-pencil-at-17831) checks
+the prediction and a further coefficient.
 
 ## Odd order class characters
 
@@ -1105,4 +1106,103 @@ relations from those inputs is mathematical.
 
 ~~~sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py
+~~~
+
+## The symbol pencil at 17831
+
+**Proposition (The pencil at 17831).**
+The prediction above passes a separate calculation starting
+from the integral plus symbols. The ranks of \(Y^5,Y^3B\)
+over the coefficient field are both two. Among
+\(Y^5+cY^3B\) for \(c\in\mathbb F_8\) only \(c=t^4\) has
+rank one, and none has rank zero. With \(B'=U_{11}+1+Y^2\)
+one has
+\[
+             Y^3B=t^6YBB'+t^5Y^5 .
+\]
+
+Run the [symbol checker](hecke-slice-profiles/replay/check_17831_symbols.py)
+with PARI/GP 2.15.4 and Python 3.12. It uses no stored table
+or unit readings. The binary ranks are as follows.
+
+| Calculation | Rank |
+|---|---:|
+| Integral plus lattice on 3245 paths, reduced modulo 2 | 1624 |
+| Stable kernel of \((T_3^3+T_3^2+1)^3\) | 48 |
+| Images together, and dual images together, for \(Y,W_{1621}+1\) | 42, 42 |
+| \(Y^5+t^i Y^3B\) for \(1\le i\le7\) | 6, 6, 6, 3, 6, 6, 6 |
+| Algebra on \(Y,B,B'\), then also \(T_2\) | 36, 48 |
+
+As explained in [§13.3](../../unpublished/hecke-blocks/main.tex),
+a splitting of the primary part would force two exceptional
+ratios counted with multiplicity. Coincidence would give rank
+zero. Thus the desired system exhausts this part. The degree
+of the residue field is three, giving full length 16.
+The last line checks faithfulness before inferring the identity
+of operators. The two matrices alone already prove independence.
+
+## An automorphic connecting map at 17831
+
+**Proposition (The squared trace on odd expansions).**
+Quotient the weight-two block by the even expansions and
+then by the odd class expansions. Take the common kernel of
+\(B,B'\) inside this quotient. Applying \(1+t^{-2}T_{17}^2\)
+to lifts from the remaining quotient into that kernel gives
+a connecting map of rank four over \(\mathbb F_8\). It is dual
+to the relation boundary for \(Y^2\) on the two layers of \(J\).
+
+The coefficient pairing identifies this filtration with the
+dual of \(J^2\subset J\). The checker above verifies
+\(Y^4J=0\) and computes binary dimension 12 for each of
+\(Y^2J,J^2\) and their sum. Thus the correspondence is defined
+before using the predicted action. For the arithmetic comparison
+the square of Frobenius at 17 moves one polygon edge. Only
+distance three has nonsquare unit at 11. The
+[field checker](hecke-slice-profiles/replay/check_dihedral_fields.py)
+verifies both marks. The two readings are \(bj,h+b'j\) with
+\(b=t^4+t,\ b'=1+t^2\). The coefficients
+\(\lambda,\lambda(1+b')/b\) are exactly \(t^6,t^5\) as in
+the matrix identity. This compares one relation on filtered
+forms, without constructing a derived Hecke action.
+
+## Two characters at 354871
+
+**Theorem (Two actions at one level).**
+The cyclic class group of order 476 at discriminant \(-354871\)
+has two orbits of order-17 characters up to inversion and
+coefficient Frobenius. The same extension, polygon, unit, dyadic
+class of order four and ramified prime 32261 serve for both.
+Let \(t=\bar T_7,\ Y=T_7/t+1\).
+
+| Polynomial of \(t\) | Full length over \(\mathbb F_{16}\) | Rank of \(Y^2:J/J^2\to J^2\) | Second radical coefficient |
+|---|---:|---:|---:|
+| \(T^4+T+1\) | 16 | 0 | 5 |
+| \(T^4+T^3+T^2+T+1\) | 16 | 4 | 4 |
+
+In both cases the odd length is 12 and the type is three.
+Changing the character changes whether the projected unit
+has \(\lambda=0\). In the second orbit \(\lambda=\det D\ne0,1\)
+and \(b=1\). In the first \(b\ne0\). Apply Theorem 13.1
+including its cyclic presentation. In degree two it kills
+\(hj\) only in the second row, so no change of coordinates
+or common coefficient extension erases the distinction.
+
+[§13.4](../../unpublished/hecke-blocks/main.tex) gives the
+polynomial, odd class number proof and projected coefficients.
+The [field checker](hecke-slice-profiles/replay/check_order17_orbits.py)
+checks the 17-gon by symmetric divisibility. It certifies the
+unit subgroup has odd index and identifies this index with the
+class number by an interval calculation using the
+[first limit formula](sources/duke-imamoglu-toth-kronecker.pdf)
+and [analytic class number formula](sources/sutherland-analytic-class-number.pdf).
+The degree-17 class number reported by a conditional class
+group routine is not a premise. No Hecke space at 354871
+was computed.
+
+Run from the repository root with PARI/GP 2.15.4, Python 3.12
+and python-flint 0.9.0 for the last command.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py
+.venv/bin/python research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py
 ~~~

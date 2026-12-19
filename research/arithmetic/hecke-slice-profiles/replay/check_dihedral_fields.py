@@ -52,6 +52,23 @@ for(i=1,2,
        if(b.f!=2||(nfmodpr(K,x^2+x+2,b)==0)!=(nfmodpr(K,u,b)^12!=1),error("5 pairs"))));
     t=nfmodpr(K,x,idealprimedec(K,7)[1]);
     if(subst(lift(subst(f,x,t^7)),y,t)==0,error("7 distance")));
+  if(i==2,
+    if(K.index%17==0,error("17 index"));
+    t=nfmodpr(K,x,idealprimedec(K,17)[1]);
+    if(subst(lift(subst(f,x,t^(17^2))),y,t)!=0,error("17 squared"));
+    ff=nffactor(nfinit(subst(p,x,y)),p)[3,1];
+    if(poldegree(ff)!=2,error("distance three"));
+    for(j=1,n,h=subst(lift(subst(ff,x,r[a[j]])),y,r[a[1]]);
+      if(padicprec(h,2)<40||(valuation(h,2)>=40)!=(j==4||j==5),error("edge at 11")));
+    rr=polrootspadic(p,11,45);
+    if(#rr!=1||valuation(rr[1],11)<=0,error("11 simple place"));
+    w11=subst(lift(ff),y,rr[1])-(x-8)^2;
+    for(j=0,1,h=polcoef(w11,j);
+      if(padicprec(h,11)<1||valuation(h,11)<1,error("11 specialisation")));
+    roots11=[0,1,3,8]; z=idealprimedec(K,11);
+    for(j=1,4,ss=select(b->nfmodpr(K,x,b)==roots11[j],z);
+      if(#ss!=1||ss[1].e!=if(j==1,1,2)||ss[1].f!=1,error("11 places"));
+      if((nfmodpr(K,u,ss[1])^5!=1)!=(j==4),error("11 unit"))));
   print([N,c,vector(n,j,lift(v[j])%8),bits]));
 for(i=1,2,
   N=[2631,12599][i]; q=[877,293][i]; ell=[5,3][i];
