@@ -40,7 +40,8 @@ indecomposability at 26855. For two cyclic factors under explicit
 field hypotheses a finite linear system gives a presentation.
 One relative norm in a sextic field determines the first kernel
 products and, when the second factor has order four, the entire
-algebra.
+algebra. At level 231519 a second norm determines the action
+of \(X^2\) on the kernel through degree seven.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -192,7 +193,8 @@ generators and gives a general test in Proposition~\ref{prop:frob}.
 It ends by computing the action of the odd traces and of
 \(T_2\) on the dihedral kernel at 26855. Section 10 gives a
 two-factor reconstruction theorem and explains why the zero
-action found there becomes a rank-eight map at 165783.
+action found there becomes a rank-eight map at 165783. A second
+norm at 231519 explains a cancellation in degrees four and six.
 
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
@@ -3562,8 +3564,8 @@ At 165783 the two actions exchange roles. We get
 \[
       \boxed{X^2h=Y^2hj,\qquad X^2j=Y^2(hj+j^2),\qquad ZJ=0.}
 \]
-The image has binary dimension eight since \(B_0\) is invertible
-and \(qL\) has dimension four.
+Both kernel layers have binary dimension sixteen at each of these
+levels.
 
 We can read this change on named operators at 165783. Set
 \[
@@ -3582,14 +3584,276 @@ in \(M/qM\). Since \(q^2J=0\) the products are
 \[
     \boxed{w^2a=qB ab,\qquad w^2b=q(ab+B b^2).}
 \]
-In particular these \(a,b\) and \(ab,b^2\) are bases of
-the two layers by reduction at the maximal ideal.
+These \(a,b\) and \(ab,b^2\) are bases by reduction at the
+maximal ideal. Here are the actions side by side, with the
+operators named separately at each level.
+\[
+ \begin{array}{c|c|c|c}
+ N &[w^2]\ \text{in the named bases}&\text{image}&\F_2\text{-rank}\\\hline
+ 26855&0&0&0\\[2pt]
+ 165783&Y^2\begin{pmatrix}B&1\\0&B\end{pmatrix}&Y^2L^2&8
+ \end{array}
+\]
+Indeed \(B\) is a unit and \(\dim Y^2L=4\). The layer dimensions
+alone do not distinguish these actions. The class groups of
+the two examples differ, so this comparison does not fix the
+class group.
 
-At 231519 we obtain length 320
-and \(X^2J\subset Y^4J^2\). The norm calculation alone leaves
-the higher coefficients undetermined. Can those coefficients
-also be read from small relative norm equations, without forming
-the full finite group of Theorem~\ref{th:twofactors}?
+At 231519 the length is 320. The zero from Theorem~\ref{th:norm}
+is only the zero map modulo \(Y^4\), namely
+\(X^2J\subset Y^4J^2\). We now compute the missing coefficients.
+
+
+\subsection{Lifting the zero at 231519}
+
+Use \(K=\Q(\xi)\), \(\xi^3-\xi^2+58\xi-96=0\),
+\(Y=T_{11}+1\), \(q=Y^2\), and \(S=\F_2[q]/q^4\).
+The three places are ordered by \(\xi\equiv46,112,99\bmod256\).
+Write \(F_0=\Q(\sqrt{337})\) and \(K'=KF_0\). We will need
+one further quadratic extension
+\[
+  F_1=\Q(z),\qquad z^2=849+48\sqrt{337},\qquad E=KF_1 .
+\]
+
+\begin{theorem}[A lift through degree seven]\label{th:lift231519}
+At 231519 the map \(X^2\colon J/J^2\to J^2\) vanishes exactly.
+Its coefficients of \(Y^4,Y^5,Y^6,Y^7\) are all zero.
+The calculation can be made either by projecting the finite
+linear system of Theorem~\ref{th:twofactors} or by one more
+relative norm and dyadic evaluations. For the latter calculation
+any even-valuation first norm solution in Theorem~\ref{th:norm}
+may be used after removing its scalar part. The resulting
+normalised readings in fixed coordinates are independent of
+both norm choices. This determines one action in the length-320
+block, leaving the other relations to be computed.
+\end{theorem}
+
+\begin{proof}
+\emph{The order-four quotient.}
+The norm of \(849+48\sqrt{337}\) is \(-687\cdot9^2\).
+Thus the splitting field of \(f=Z^4-1698Z^2-55647\) is
+dihedral of order eight, cyclic of order four over
+\(k_0=\Q(\sqrt{-231519})\)
+\cite[Lemma 5.1(1)]{Stevenhagen}. Explicitly the other pair
+of roots comes from the conjugate radicand and the rotation
+interchanges the pairs with a sign change on the return.
+The quartic field discriminant is \(-687\cdot337^2\).
+There is no other finite ramification, and at the three odd
+ramified primes inertia in the splitting field is a reflection.
+Indeed the faithful action on the four roots is tame. At 3 and
+229 the discriminant exponent one gives a transposition, and
+at 337 the exponent two gives two transpositions. The latter
+inertia exchanges the two pairs since \(F_0\) ramifies, so it
+is not the central half-turn. All reflections act nontrivially
+on \(k_0\). Hence the cyclic extension of \(k_0\) is unramified.
+All four roots are dyadic, so the cyclic quotient kills \(c\).
+It is therefore the quotient of \(\langle d\rangle\) of order
+four, up to inversion. Complex conjugation fixes a vertex since
+two roots are real.
+
+\emph{Projecting the finite system.}
+Remove the scalar summand of the trace-zero matrices by \(\Pi\)
+as in Theorem~\ref{th:norm}. On the residual plane \(V_0\)
+write \((x,y)\) for the upper and lower off-diagonal entries in
+the original basis. Thus
+\[
+ (v_1,v_2,v_3)\longmapsto(v_1+v_3,v_2+v_3),\qquad
+ R_*(x,y)=(x+y,x)
+\]
+for the quotient by scalars and the action of \(R\).
+The projected coefficients on \(h,j\) of the cocycle of
+Theorem~\ref{th:twofactors} take values in the plane over \(S\)
+with action by the dihedral adjoint. Indeed the cocycle is
+invariant for the genus grading. This action preserves the two
+summands since the induced matrices permute the two eigenlines
+of \(R\).
+
+We identify this binary module with \(V_0\) tensored with the
+permutation module on the four vertices. Let \(U\) shift a vertex
+forward in the cyclic order. Multiplication by \(q\) becomes
+\[
+                     Q=1+R_* U+R_*^{-1}U^{-1}.
+\]
+To see this, work over \(\F_4\), set \(t=d^2\), and orient the
+rotation so that \(T_{11}\) maps to \(\zeta d+\zeta^2 d^{-1}\)
+with \(\zeta\) the first eigenvalue of \(R\). In the \(R\)-eigenbasis
+send the two entries of a vector at vertex \(i\) to
+\((v_+t^i,v_-t^{-i})\), placing vertex zero at a fixed point of
+complex conjugation. This intertwines the rotations by the ratio
+of class factors and the reflection by exchange of the lines.
+It is an isomorphism since \(1,t,t^2,t^3\) form a basis, and
+descends by simultaneous conjugation and inversion. The identity
+\(q=1+\zeta^2t+\zeta t^{-1}\) gives the displayed \(Q\).
+In particular \(Q^2=1+U^2\). Constant plane vectors correspond
+to vectors supported at vertex zero. This also specifies how
+to read two polynomials in \(q\) from a four-tuple of vectors.
+
+
+\emph{Why four columns suffice.}
+Consider projected cocycle classes with the unramified, inertia
+square and dyadic unit conditions of Theorem~\ref{th:twofactors}.
+The lower left reading on \(\tau\) injects this space into \(S\).
+Indeed modulo \(q\) the class is an ordinary residual plane class.
+Under Shapiro it lies in the sum-zero part of the cubic square
+classes of Section 5. Projection kills the rational generators
+and leaves only \([-\eta]\), detected by the lower left reading.
+If the reading vanishes, subtract a lifted coboundary so the
+cocycle vanishes modulo \(q\), then divide by \(q\) and repeat
+over the shorter ring. This preserves the conditions since
+inertia squares at level primes and the dyadic group act
+trivially on the coefficient module. Hence the original class
+vanishes. In particular the \(h\) coefficient is zero and
+the \(j\) coefficient is the unique class with lower left
+reading one.
+
+The permutation description and Shapiro supply classes from
+elements of \(E^\times/E^{\times2}\) with even finite valuations.
+Indeed the three cubic letters times the four vertices form
+the embeddings of \(E\), since the degrees are coprime. Project
+off the scalar part in the cubic letters. Away from 2 the
+characters are unramified over \(E\). In particular any square
+of level inertia fixes every letter and vertex and reads zero
+in each Shapiro coordinate. At 2 all twelve completions are
+\(\Q_2\), so the unit condition holds. For a unit \(u\) write
+\(e(u),f(u)\) for its two four-tuples, obtained by applying
+\[
+  (b_1,b_2,b_3)\longmapsto(b_1+b_3,b_2+b_3)
+\]
+to the inertia and Frobenius bits in each triple. Thus the
+readings of a projected class in \(S^2\) are
+\[
+                 e=(a,b),\qquad f=(l,g).
+\]
+Scalar removal leaves these differences unchanged.
+
+Here is the finite calculation. Use vertex labels
+\(z\equiv129,81,383,431\bmod512\) in that order. Opposite
+vertices have opposite roots. There are eight possible orders
+with this property. The checker \texttt{check\_lift\_231519.py}
+specifies two exact units \(u,v\) in the basis
+\(\xi^i z^j\), \(0\le i<3,\ 0\le j<4\), and verifies integrality
+and norm. A prime on a unit replaces \(z\) by \(-z\).
+The last four columns encode a polynomial \(\sum c_i q^i\)
+by the integer \(\sum c_i2^i\).
+\[
+ \begin{array}{c|cccc|rrrr}
+  &129&81&383&431&a&b&l&g\\\hline
+ u &551&557&133&733&10&3&4&14\\
+ u'&133&733&551&557&2&15&4&6\\
+ v &531&511&551&317&12&2&8&4\\
+ v'&551&317&531&511&12&10&8&4
+ \end{array}
+\]
+The lower left entries \(3,15,2,10\) are a binary basis of
+\(S\). By injectivity this solves the relevant part of the
+finite system, without assuming these units generate the full
+group of square classes. The solution with \(b=1\) is \(uv\).
+Writing \(k=K_1j,\ l_*=L_1j,\ g_*=G_1j\), it gives
+\[
+       K_1=q+q^2,\qquad L_1=q^2+q^3,\qquad G_1=q+q^3 .
+\]
+These are the readings for the displayed order. The scalar in
+the dyadic Frobenius is removed by division by \(V\), as in
+Theorem~\ref{th:norm}.
+
+\emph{Where the higher terms cancel.}
+Put \(d_*=L_1+K_1G_1\). Eliminating \(E_0\) in the ordered
+equations of Theorem~\ref{th:twofactors} gives
+\[
+ \begin{pmatrix}1+K_1&K_1\\1&1+K_1\end{pmatrix}
+ \binom{P_0(h)}{P_0(j)}=d_*\binom{hj}{j^2}.
+\]
+Thus in the original bases
+\[
+ [X^2]=\frac{d_*}{1+K_1+K_1^2}
+       \begin{pmatrix}1+K_1&1\\K_1&1+K_1\end{pmatrix}.
+\]
+Here \(L_1=K_1G_1=q^2+q^3\). Both the \(Y^4\) and the \(Y^6\)
+terms cancel. Odd degrees cannot occur by the grading.
+The checker solves the ordered equations for every choice of
+vertex zero and orientation and finds the zero matrix each time.
+
+
+\emph{The relative norm calculation.}
+There is a shorter route to the same decision. For a first
+solution \(\delta\) from Theorem~\ref{th:norm}, write
+\(\widehat\delta=\delta\,N_{K'/F_0}(\delta)\) in square classes.
+This projects off scalars in the cubic letters. Use the one
+further equation
+\[
+             N_{E/K'}\lambda=\widehat\delta,\qquad
+             v_{\mathfrak p}(\lambda)\equiv0\bmod2
+             \quad\text{at finite places}.
+\]
+It suffices to solve this in square classes. The analogous
+projection on \(E\) multiplies by the norm to \(F_1\) and commutes
+with the two relative norms. Even valuations are preserved.
+
+We verify existence for every first solution. The two opposite
+pairs of columns of \(u\) give the relative norm triples
+\(573,375\), whose product is \(717\). Thus
+\(\delta_*=N_{E/K'}u\) is a valid first solution by the cubic
+unit test. Any other first solution differs by a class of square
+relative norm. By the descent in Theorem~\ref{th:norm} this
+comes from \(K\), with odd valuations possible only where
+\(K'/K\) ramifies. The only such finite prime is the simple
+prime at 337. The rational number 337 removes that parity and
+is square upstairs. The remaining possibilities come from
+\(-1,\eta\) by odd class number. After projection the difference
+is therefore either trivial or \([-\eta]\) pulled back from \(K\).
+
+Both possibilities lift. For the first take the projection
+of \(u\). For the second multiply it by the projection of \(v\).
+Indeed the norm triples of \(v\) are \(171,717\) with product
+\(777\), so its total norm to \(K\) represents \(-1\).
+After projection the norm to \(K'\) has trivial norm to \(K\)
+and triples \(717,717\). By the same descent it represents
+\([-\eta]\). For the particular first solution printed in
+Section 10.2, projection gives \(573,375\), so \(u\) alone
+suffices after projection.
+
+\emph{Choice independence and a rule for the next order.}
+Take any such lift and read \(e=(a,b), f=(l,g)\) as above.
+The augmentation on the vertices, equivalently reduction
+modulo \(q\), reads the norm to \(K\), so \(b\equiv1\bmod q\).
+Indeed \(Q\) has zero augmentation and a constant vector at
+vertex zero has its own augmentation. The class divided by
+\(b\) has lower left reading one. Injectivity proves that
+\[
+           (K_1,L_1,G_1)=(a,l,g)/b
+\]
+is independent of both choices, without changing generators.
+The same reasoning applies to an unprojected representative
+before taking the bit differences.
+
+More explicitly the first calculation gives \(K_1\equiv q\),
+\(L_1\equiv0\), \(G_1\equiv q\bmod q^2\). Hence
+\(f+Qe\) belongs to \(q^2 S^2\). The extra local data required
+are its next two vector coefficients and the inertia vector.
+Write
+\[
+   \det(e,f+Qe)=d_2 q^2+d_3 q^3 .
+\]
+This is \(b^2 d_*=d_*\) since \(b^2\equiv1\bmod q^2\).
+The multiplication matrix through degree seven is therefore
+\[
+ [X^2]=q^2 d_2 B_0+
+ q^3\left(d_3 B_0+d_2\begin{pmatrix}0&1\\1&0\end{pmatrix}\right).
+\]
+In particular the coefficient of \(q^2\) uses only the first
+new vector coefficient and \(e\bmod q\). To evaluate the rule
+one need not solve for four classes. For \(u\) in the displayed
+order the triples directly give
+\[
+ e=(00,11,10,00),\qquad f=(11,11,10,10),\qquad
+ f+Qe=(01,01,01,01)=Q^3e .
+\]
+Here each pair is a binary vector. Thus both determinant coefficients
+vanish. A cyclic shift commutes with \(Q\), and reversing the
+order replaces \(Q\) by \(Q+Q^2+Q^3\) since \(U^4=1\).
+The dependence of the two vectors over \(S\) is unchanged.
+This proves the exact vanishing by the norm route.
+\end{proof}
 
 
 \clearpage

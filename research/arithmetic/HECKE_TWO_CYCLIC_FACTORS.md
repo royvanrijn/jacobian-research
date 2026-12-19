@@ -271,19 +271,164 @@ in §9 of the paper. Hence
 \[
  w^2a=qB ab,\qquad w^2b=q(ab+B b^2),\qquad ZJ=0 .
 \]
-This action of \(w^2\) has binary rank eight. At 231519 the
-small norm calculation gives \(X^2J\subset Y^4J^2\).
-The larger finite system for the higher coefficients has not
-been run. The two-factor result assumes that the projected class
-above 2 generates a direct factor and the indicated unit tests.
-It gives no assertion for all class groups of 4-rank two.
+Here \(B\) is a unit. The matrix at 165783 is
+\(Y^2\left(\begin{smallmatrix}B&1\\0&B\end{smallmatrix}\right)\),
+so its image is exactly \(Y^2L^2\) of dimension eight. At 26855
+the image is zero. The two examples have equal layer dimensions
+and different class groups. At 231519 the first norm gives
+**zero modulo \(Y^4\)**, meaning \(X^2J\subset Y^4J^2\).
+The exact result at that level needs the calculation below.
+
+## Lifting the zero at 231519
+
+**Theorem (A lift through degree seven).**
+For the third field above, with \(Y=T_{11}+1,\ q=Y^2\),
+\(X^2J=0\) in the full block. The coefficients in degrees
+4 through 7 all vanish. The finite system and a further norm
+calculation give the same answer. After scalar projection the
+normalised local readings in fixed coordinates are independent
+of both norm choices.
+
+*Proof.* See [Theorem 10.3](../../unpublished/hecke-blocks/main.tex)
+for the full argument and the [exact unit inputs and both calculations](hecke-slice-profiles/replay/check_lift_231519.py).
+Put \(S=\mathbb F_2[q]/q^4\) and
+\[
+ F_0=\mathbb Q(\sqrt{337}),\quad K'=KF_0,\quad
+ F_1=\mathbb Q(z),\quad z^2=849+48\sqrt{337},\quad E=KF_1.
+\]
+The norm of the radicand is \(-687\cdot9^2\).
+[Stevenhagen, Lemma 5.1(1)](https://arxiv.org/pdf/1806.06250)
+gives the dihedral closure, cyclic of order four over the
+imaginary quadratic field. The discriminant of \(F_1\) is
+\(-687\cdot337^2\). Tame inertia acts by a transposition at 3 and
+229 and by two transpositions at 337. At 337 it exchanges the two
+pairs since \(F_0\) ramifies, excluding the central half-turn.
+These are all reflections, so the cyclic extension is unramified.
+The four dyadic roots show it kills \(c\), identifying the quotient
+of \(\langle d\rangle\) of order four up to inversion.
+
+### Solving the relevant part of the finite system
+
+Project off scalars in the two cocycles on \(h,j\). The projected
+adjoint plane over \(S\) identifies over the binary field with the
+residual plane tensored with the four vertices. For the shift
+\(U\) of the vertices and \(R_*(x,y)=(x+y,x)\), multiplication by
+\(q\) is
+\[
+ Q=1+R_* U+R_*^{-1}U^{-1},\qquad Q^2=1+U^2 .
+\]
+Indeed in the eigenbasis of \(R\) send a vector at vertex \(i\)
+to \((v_+t^i,v_-t^{-i})\) with \(t=d^2\). The ratio of class
+characters gives the shift and complex conjugation reverses it.
+Use \(q=1+\zeta^2t+\zeta t^{-1}\). This identifies \(S^2\) by
+putting constant vectors at vertex zero and applying \(Q\).
+
+For projected classes satisfying the local conditions, the lower
+left inertia reading injects into \(S\). Modulo \(q\) only the
+projected unit class \([-\eta]\) survives the cubic row bound,
+detected by that reading. A class with zero reading can therefore
+be represented by a cocycle divisible by \(q\), by subtracting
+a lifted coboundary. Divide by \(q\) and repeat, using triviality
+of the dyadic action and the level inertia squares on the module
+to preserve the conditions. Thus the \(h\) class is zero and
+the \(j\) class has lower reading one.
+
+By Shapiro, an everywhere even finite valuation class of \(E\)
+gives a permitted projected class. The three letters and four
+vertices index its twelve embeddings. Level inertia squares
+fix all of them and give zero on the unramified local characters
+at odd places. The three dyadic letters are ordered \(46,112,99\)
+modulo 256. At each vertex apply
+\((b_1,b_2,b_3)\mapsto(b_1+b_3,b_2+b_3)\) to the inertia and
+Frobenius bits. Write \(e=(a,b), f=(l,g)\) in \(S^2\) for the
+resulting two four-tuples. Here \(a,b\) are local coefficients.
+The following columns encode a polynomial by its binary mask,
+with constant term first in the low bit. A prime sends \(z\) to
+\(-z\). The columns headed by roots give triples of residues
+modulo 8.
+
+| Unit | 129 | 81 | 383 | 431 | \(a\) | \(b\) | \(l\) | \(g\) |
+|---|---|---|---|---|---|---|---|---|
+| \(u\) | 551 | 557 | 133 | 733 | 10 | 3 | 4 | 14 |
+| \(u'\) | 133 | 733 | 551 | 557 | 2 | 15 | 4 | 6 |
+| \(v\) | 531 | 511 | 551 | 317 | 12 | 2 | 8 | 4 |
+| \(v'\) | 551 | 317 | 531 | 511 | 12 | 10 | 8 | 4 |
+
+The four lower readings are independent. The unique solution
+for the \(j\) class is \(uv\), without a class-number assumption
+on \(E\). In the displayed order this gives
+\[
+ k=K_1j,\quad l_*=L_1j,\quad g_*=G_1j,\qquad
+ (K_1,L_1,G_1)=(q+q^2,q^2+q^3,q+q^3).
+\]
+Eliminating \(E_0\) in the ordinary equations yields
+\[
+ [X^2]=\frac{L_1+K_1G_1}{1+K_1+K_1^2}
+       \begin{pmatrix}1+K_1&1\\K_1&1+K_1\end{pmatrix}.
+\]
+Thus two nonzero contributions cancel in both degrees four and
+six. The genus grading excludes odd degrees. The checker solves
+the equations for all eight cyclic orders.
+
+### One more norm and the lifting rule
+
+For any first solution \(\delta\), put
+\(\widehat\delta=\delta N_{K'/F_0}\delta\) to remove scalars.
+Solve \(N_{E/K'}\lambda=\widehat\delta\) in square classes with
+even finite valuations. Projection on \(E\) multiplies by the
+norm to \(F_1\) and commutes with the relative norm.
+
+The norm of \(u\) gives triples \(573,375\) at the two places
+of \(F_0\), multiplying to \(717\). This gives a first solution.
+Another one differs by a class of square relative norm descending
+from \(K\). Odd valuations downstairs are possible only at the
+simple prime above 337 and can be removed by 337, a square in
+\(K'\). By the odd cubic class number, after projection the
+difference is zero or \([-\eta]\). Both lift. The norm of \(v\)
+has triples \(171,717\) and total norm class \([-1]\). After
+projection this gives a class of square relative norm with
+triples \(717,717\), hence \([-\eta]\) by the same descent.
+Thus use the projection of \(u\) or of \(uv\).
+
+For any permitted second solution, summing over the four vertices
+reads the total norm. This is reduction modulo \(q\), since \(Q\)
+has zero augmentation. Hence \(b\equiv1\bmod q\), and dividing
+by \(b\) gives the unique class with lower inertia reading one.
+Consequently \((a,l,g)/b\) is fixed in the chosen coordinates,
+including when the first solution changes.
+
+The first norm gives \(f+Qe\in q^2 S^2\). Compute
+\[
+ \det(e,f+Qe)=d_2 q^2+d_3 q^3 .
+\]
+This is \(b^2(L_1+K_1G_1)=L_1+K_1G_1\) since
+\(b^2\equiv1\bmod q^2\). The two new coefficients give
+\[
+ [X^2]=q^2d_2 B_0+
+ q^3\left(d_3 B_0+d_2\begin{pmatrix}0&1\\1&0\end{pmatrix}\right).
+\]
+The first new term needs only the new vector coefficient at
+\(q^2\) and \(e\bmod q\). Here the single unit \(u\) gives
+\(f+Qe=(01,01,01,01)=Q^3e\). Hence \(d_2=d_3=0\) without
+the four-column solve. Cyclic shifts commute with \(Q\) and
+reversal replaces it by \(Q+Q^2+Q^3\), preserving the dependence.
+This proves the claimed vanishing. ∎
+
+## Reproduction and limits
+
+The two-factor result assumes that the projected class above 2
+generates a direct factor and the indicated unit tests. It gives
+no assertion for all class groups of 4-rank two. At 231519 the
+projected system suffices for this action. The remaining relations
+of the length-320 block have not all been computed.
 
 Run from the root with Python 3.12 and PARI/GP 2.15.4.
 
 ```sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py
+python3 research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py
 ```
 
-This is an internal field calculation. The presentation and the
-lengths use the written proof. No independent replay, formal
-verification or external review is claimed.
+The arithmetic calculations and proof review are internal.
+The field checks use no Hecke matrices. No independent replay,
+formal verification or external review is claimed.
