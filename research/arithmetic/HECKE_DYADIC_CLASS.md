@@ -818,3 +818,24 @@ This tests the numerical extrapolation \(2|P|+8|P|/|c|\) at
 \(P=1\). There is no prediction of two free layers here. In this
 case \(k[P]/(c-1)^2=k\) has dimension one, whereas \(2|P|/|c|=2\).
 A result other than 10 at either level refutes this extrapolation.
+
+## A mixed dyadic class at 893751
+
+**Field-only prediction.** For \(x^3-x^2+94x+72\), discriminant
+\(-893751=-3\cdot29\cdot10273\) of the field, put
+\(Y=T_{23}+1,\ Z=T_{131}+1\). The cubic class number is one and
+the norm −1 unit has pattern 557. In \(P=C_8\times C_2\) take
+the trace primes to read \(d=(7,0), f=(0,1)\) up to inversion.
+The dyadic class is \(c=d^2f\) up to inversion. It has order four
+and generates no direct factor. It is not a square.
+The sign at 10273 reads \(c^2\) with nonsquare unit bit one.
+
+Predict odd and full lengths 48 and 64, type three and the
+following independent elements of the second kernel layer.
+\[
+ Y^3 Z T_{59}^2=Y^{11} Z,\qquad
+ Y^3 Z T_{59}(T_{67}+1+T_{59}).
+\]
+Here 59 reads the unit on the degree-two prime, and 67 is inert
+in the cubic with trivial projected class. This prediction uses
+no Hecke data at the level.
