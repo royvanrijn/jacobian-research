@@ -496,6 +496,127 @@ The new input is the global product formula with the displayed
 test, verifiable by field arithmetic and local data. The argument
 does not determine the individual higher readings.
 
+## Completeness of the reciprocity tests
+
+**Theorem (Completeness of the reciprocity tests).**
+Let \(E/F\) be cubic, \([F:\mathbb Q]=t\), with 2 split
+completely in \(E\) and cubic algebra \(\mathbb R\times\mathbb C\)
+over each real place of \(F\). Use square classes throughout.
+
+* \(\mathcal H\) consists of the classes of square norm to \(F\)
+  with even valuations at **all** finite places.
+* \(\mathcal T\) consists of all classes with even valuations
+  **away from 2** at finite places. No norm or sign restriction
+  is needed for these tests.
+* \(W\) is the space of formal dyadic unit readings. At each
+  of the \(t\) places use two sum-zero triples, one each for
+  inertia and Frobenius. Let \(C\) be the image of \(\mathcal H\)
+  in this \(4t\)-dimensional space.
+
+Suppose \(b:W\to\mathbb F_2^t\) is linear, depends only on inertia,
+and its composite with localisation is injective on \(\mathcal H\).
+Then \(\dim C=t\) and the rows of \(\mathcal T\) give exactly
+\(C^\perp\subset W^\vee\). Already the 2-units of \(E\) with
+square norm, modulo squares, map isomorphically to this annihilator.
+
+*Proof.* The row of \(\omega\) pairs each triple entry
+\((e_v,f_v)\) against \((\varepsilon(u_v),m_v\bmod2)\) for
+\(\omega_v=2^{m_v}u_v\), then sums. The square norm of the
+tested class forces positivity at every real place. Both classes
+have even valuations at odd places. Thus Hilbert reciprocity
+gives the inclusion, using the same local formula as above.
+
+For ordinary units and then for 2-units modulo squares the norm
+is split by inclusion, since the degree is odd. The ranks of the
+two norm kernels modulo squares are \(t,3t\) by
+[Milne, Algebraic Number Theory, Theorem 5.11](https://www.jmilne.org/math/CourseNotes/ANT.pdf).
+The difference in archimedean place counts is \(t\). Inverting 2
+adds another \(2t\). The roots of unity contribute one bit on
+both sides. These unit quotients embed into field square classes
+by valuations. The ordinary kernel lies in \(\mathcal H\), so
+injectivity gives \(\dim C=\dim\mathcal H=t\).
+
+If an element of the 2-unit kernel has zero row on \(W\), then
+each coefficient triple is constant by orthogonality to the
+sum-zero plane. Its sum is zero by the norm, so each entry
+vanishes. The class thus lies in \(\mathcal H\) with zero inertia,
+hence zero \(b\). Injectivity makes it trivial. We have produced
+\(3t\) independent global tests, the entire annihilator. ∎
+
+[Dummit and Voight, Theorem 6.1](https://arxiv.org/pdf/1702.00092)
+gives maximal isotropy for 2-Selmer signatures. Here we retain
+both dyadic unit bits and use tests with possibly odd dyadic
+valuations to detect the Frobenius bits. The extra hypothesis
+on \(b\) is essential to the dimension argument given here.
+
+### Targeting a linear combination
+
+For known data \(p_0\) write the true reading as \(p=p_0+u\in C\).
+If \(u\in U\subset\ker b\), any linear form on \(U\) extends
+to a row annihilating \(C\), since \(U\cap C=0\). A certificate
+for that form needs only its restriction to \(U\). Its value on
+\(p_0\) gives the answer. This is equivalent to working modulo
+all rows fixed by the known data.
+
+In coordinates \(W=S^4\), \(S=\mathbb F_2[q]/q^t\), assume
+\(qC\subset C\). Take \(p=(a,1,l,g)\), known through \(q^{h-1}\),
+with \(h<t\le2h\). Put \(U=q^h(S\times0\times S\times S)\).
+For \(D=l+ag\), the difference from \(D(p_0)\) is
+\(\lambda(u)=u_l+g(p_0)u_a+a(p_0)u_g\), since \(u_a u_g=0\).
+Choose a test restricting to \([q^{t-1}]\lambda\). Then
+\[
+ [q^{t-1-j}]D(p)=[q^{t-1-j}]D(p_0)+r_\omega(q^j p_0),
+ \qquad 0\le j<t-h.
+\]
+Indeed \(r_\omega(q^j p)=0\) and \(\lambda\) is \(S\)-linear.
+For \(2h<t\) the quadratic error can survive. No general
+claim about nonlinear constraints or small representatives follows.
+
+### Solving for the two rows at 231519
+
+Here \(F=F_1,\ t=4\). The [projection and injection](#solving-the-relevant-part-of-the-finite-system)
+apply because Shapiro identifies the norm kernel with the sum-zero
+summand, and even valuations give the required local conditions.
+The [fixed-pair argument](#reciprocity-at-231519) gives the converse
+and stability under \(q\). These inputs precede any lifted unit table.
+
+The [search](hecke-slice-profiles/replay/synthesize_reciprocity_231519.py)
+uses only \(p_0=(q,1,0,q)\). Order the unknowns as
+\(a_2,a_3,l_2,l_3,g_2,g_3\). The target corrections to the two
+coefficients of \(D(p_0)=q^2\) are the binary rows
+\[
+ \lambda_2=(0,0,1,0,0,0),\qquad \lambda_3=(1,0,0,1,1,0).
+\]
+In the reduced integral basis take constant term in \([-2,2]\),
+one to four other coefficients in \(\{\pm1\}\) and all others zero,
+with first nonconstant coefficient positive. Of 17105 candidates
+12 pass the odd valuation test and have nonconstant dyadic
+valuation parity on some cubic triple. Only these enter the
+dyadic unit calculation. This box was selected after exploring
+a larger set of short integers. The example is retrospective.
+
+For each element take the two restricted rows \(r,rQ\). The binary
+system has rank six. In search order starting at zero, for vertices
+\(129,81,383,431\) elimination gives
+\(\lambda_2=r_2+r_3+r_8\) and
+\(\lambda_3=r_0+r_1+r_2+r_{10}\). Only then minimise the number
+of elements, counting the shift as free. A single element works
+in all eight orders. Its PARI/GP 2.15.4 vector is
+\((2,0,0,1,0,0,0,1,1,0,-1,0)\).
+The [paper, §10.5](../../unpublished/hecke-blocks/main.tex) and script
+give its exact polynomial independent of the search basis.
+It is integral of absolute norm \(2^{29}3^2\), with valuation
+two at one prime over 3 and zero at all other odd primes.
+
+| Starting vertex | Restricted rows | Values on \(p_0\) |
+|---|---|---|
+| 129 or 383 | \(\lambda_3+\lambda_2,\ \lambda_2\) | \(1,1\) |
+| 81 or 431 | \(\lambda_3,\ \lambda_2\) | \(0,1\) |
+
+Thus the corrections are \(1,0\), cancelling both coefficients.
+Only the two selected rows need to be evaluated on the known data.
+The search never solves for any of the six higher readings.
+
 ## Reproduction and limits
 
 The two-factor result assumes that the projected class above 2
@@ -510,10 +631,12 @@ Run from the root with Python 3.12 and PARI/GP 2.15.4.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py
+python3 research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py
 ```
 
 The first two commands suffice for the reciprocity proof. The third
-checks the separate unit and second norm calculation.
+checks the separate unit and second norm calculation. The first
+and fourth suffice for the new calculation in §10.5.
 
 The arithmetic calculations and proof review are internal.
 The field checks use no Hecke matrices. No independent replay,

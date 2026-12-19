@@ -195,6 +195,8 @@ It ends by computing the action of the odd traces and of
 two-factor reconstruction theorem and explains why the zero
 action found there becomes a rank-eight map at 165783. At 231519
 reciprocity forces cancellation in degrees four and six.
+Theorem~\ref{th:rowspace} explains which linear constraints
+can be certified in this way.
 
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
@@ -4021,6 +4023,170 @@ verified data. It recovers the action without determining
 the individual higher readings.
 
 
+\subsection{Which products can reciprocity certify?}
+
+The calculation above used one element with a particular row.
+We now describe the entire space of rows. A related result of
+Dummit and Voight \cite[Theorem 6.1]{DV} gives maximal isotropy
+for the image of the 2-Selmer signature map. Here we retain
+both dyadic unit bits and allow odd dyadic valuations on the
+test side, so that the Frobenius bits can be read.
+
+Let \(E/F\) be a cubic extension with \([F:\Q]=t\).
+Assume 2 splits completely in \(E\) and that above each real
+place of \(F\) the algebra is \(\mathbb R\times\mathbb C\).
+In the application \(F=F_1\) and \(t=4\).
+Consider the following groups in \(E^\times/E^{\times2}\).
+\[
+ \begin{aligned}
+ \mathcal H&=\{x:N_{E/F}x=1\text{ in square classes},
+                 \ v(x)\text{ even at every finite place}\},\\
+ \mathcal T&=\{\omega:v(\omega)\text{ even at every finite place away from }2\}.
+ \end{aligned}
+\]
+For \(x\in\mathcal H\) the dyadic unit classes give two sum-zero
+triples at each of the \(t\) places, one for each of
+\(\varepsilon,\gamma\). Write \(W\) for the space of all such
+formal readings, of dimension \(4t\), and \(C\subset W\) for
+the global image of \(\mathcal H\). Each test gives a binary row
+\[
+ r_\omega(e,f)=\sum_{v\mid2}
+ \bigl(\varepsilon(u_v)e_v+(m_v\bmod2)f_v\bigr),
+ \qquad \omega_v=2^{m_v}u_v .
+\]
+Here \(e_v,f_v\) are the individual entries of the triples.
+
+\begin{theorem}[Completeness of the reciprocity tests]\label{th:rowspace}
+Suppose a linear reading \(b:W\to\F_2^t\) depends only on
+inertia and is injective on \(\mathcal H\) after localisation. Then \(\dim C=t\) and
+\[
+       \{r_\omega:\omega\in\mathcal T\}=C^\perp\subset W^\vee .
+\]
+In fact the square classes of 2-units of \(E\) with square
+norm to \(F\) map isomorphically to this annihilator.
+For any subspace \(U\subset\ker b\), every linear form on \(U\)
+is the restriction of a test row.
+\end{theorem}
+
+\begin{proof}
+Every class in \(\mathcal H\) is positive at the real places
+by the norm condition. At odd places both valuations are even,
+so the local symbol is trivial. Hilbert reciprocity therefore
+gives the inclusion in \(C^\perp\).
+
+Let \(U_i(D)\) denote ordinary units for \(i=0\) and units after
+inverting 2 for \(i=2\), modulo squares. They embed in the field
+square classes by valuations. In both cases the norm to \(F\)
+is split by inclusion since the degree is odd. The difference
+in the numbers of archimedean places is \(t\), with one extra
+place over each real place and two over each complex place.
+The difference at 2 is \(2t\). Hence the kernels of the two norms
+have dimensions \(t,3t\), respectively, by the unit theorem
+\cite[Theorem 5.11]{MilneANT}. The roots of unity contribute
+one bit to each field. The first kernel lies in \(\mathcal H\),
+so injectivity gives \(\dim C=\dim\mathcal H=t\).
+
+Suppose an element of the second kernel gives the zero row on \(W\).
+Then both coefficient triples at every place are constant, since
+they annihilate the sum-zero plane. Both have sum zero by the
+square norm, hence both vanish. In particular all valuations
+are even and all inertia bits vanish.
+Thus the element belongs to \(\mathcal H\) and has \(b=0\),
+so is square. The resulting \(3t\) independent rows fill
+\(C^\perp\). Finally \(U\cap C=0\), so any linear form on \(U\)
+extends to \(W\) by first declaring it zero on \(C\).
+\end{proof}
+
+Equivalently, on any affine set \(p_0+U\) of readings fixed by
+earlier calculations, one can prescribe an arbitrary linear
+combination of the remaining entries of \(u=p-p_0\) if
+\(U\subset\ker b\). Solve for the row on \(U\) first. Evaluating
+that row on \(p_0\) then recovers the combination on \(u\),
+since it vanishes on \(p\in C\). A product can be treated this
+way once the dependence on the remaining entries is affine linear.
+
+
+\paragraph{One row for several coefficients.}
+Assume \(W=S^4\) in the coordinates \((a,b,l,g)\), where
+\(S=\F_2[q]/q^t\), and assume \(qC\subset C\).
+Suppose the readings \(p\in C\) with \(b=1\) are known modulo
+\(q^h\), with \(h<t\le2h\). Write \(p=p_0+u\) with \(b(p_0)=1\)
+and \(u\in U=q^h(S\times0\times S\times S)\). Then
+\[
+  D(p)=l+ag=D(p_0)+\lambda(u),\qquad
+  \lambda(u)=u_l+g(p_0)u_a+a(p_0)u_g .
+\]
+Indeed \(u_a u_g=0\). Choose a test whose restriction to \(U\)
+is \([q^{t-1}]\lambda\), possible by Theorem~\ref{th:rowspace}.
+Since \(r_\omega(q^j p)=0\), \(q^j u\in U\) and \(\lambda\)
+is \(S\)-linear,
+\[
+ [q^{t-1-j}]D(p)=[q^{t-1-j}]D(p_0)+r_\omega(q^j p_0),
+              \qquad 0\le j<t-h .
+\]
+Only the row on the unknown coordinates is prescribed. Its
+values on the known coordinates supply the answer. When
+\(2h<t\), the omitted quadratic term can survive.
+
+\paragraph{Finding a certificate at 231519.}
+Here the lower inertia reading is injective on \(\mathcal H\)
+by Section 10.3. Indeed Shapiro embeds these classes into the
+projected cocycle space, since the norm removes the scalar
+component and the finite valuations are even. Conversely the
+argument with fixed pairs in Section 10.4 puts the projected
+classes in \(\mathcal H\), also after multiplication by \(q\).
+Thus the hypotheses hold. We use only \(t=4,\ h=2\) and
+\(p_0=(q,1,0,q)\) for the calculation.
+
+Order the unknown coordinates as \(a_2,a_3,l_2,l_3,g_2,g_3\).
+The two rows sought are
+\[
+  \lambda_2=(0,0,1,0,0,0),\qquad \lambda_3=(1,0,0,1,1,0).
+\]
+The offsets of the determinant are \(1,0\). For each candidate
+use the two rows \(r_\omega,r_\omega Q\) restricted to these
+six columns. Solve for \(\lambda_2,\lambda_3\) in their binary span before
+minimising the number of test elements.
+
+In the reduced integral basis used by
+\texttt{synthesize\_reciprocity\_231519.py}, take constant
+coefficient between \(-2\) and 2 and one to four other nonzero
+coefficients equal to \(\pm1\), the first positive.
+Of 17105 candidates, 12 have even valuations away from 2 and
+nonconstant valuation parity in some dyadic triple.
+The 24 restricted rows have rank six. In the displayed
+order of vertices, number the rows from zero in the order of the
+search, with each test followed by its shift. Elimination gives
+\[
+  \lambda_2=r_2+r_3+r_8,\qquad
+  \lambda_3=r_0+r_1+r_2+r_{10}.
+\]
+Searching the pairs of rows for a common source then leaves
+one element for both targets. In the fixed basis of Section 10.4 it is
+\[
+ 266709888\,\omega'=\sum_{j=0}^3\sum_{i=0}^2 c'_{ji}\xi^i z^j,
+ \qquad
+ (c'_{ji})=\begin{pmatrix}
+ -2640351222&-94581351&-66584727\\
+ -406961790&-23170503&-5317791\\
+ 2403126&72135&39159\\
+ 205246&16679&2815
+ \end{pmatrix}.
+\]
+It is integral of absolute norm \(2^{29}3^2\), with a single
+nonzero valuation 2 over 3. In the order of Section 10.4 the
+pairs of triples \((m,u\bmod4)\) are
+\[
+       (400,331),\quad (212,311),\quad (552,311),\quad (116,113).
+\]
+Its two rows on \(U\) are \(\lambda_2+\lambda_3,\lambda_2\), with values \(1,1\)
+on \(p_0\). Thus \(\lambda_2(u)=1\) and \(\lambda_3(u)=0\), cancelling both
+offsets. For orders starting at \(81\) or \(431\), the first row
+becomes \(\lambda_3\) with value zero on \(p_0\). The second restricted row and its value
+are unchanged. This search never solves for the six coefficients.
+The dimension count guarantees a test in the full group.
+It gives no bound on the height of a representative.
+
 \clearpage
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -4028,8 +4194,9 @@ exposition, proof review and verification code.
 The author also consulted Claude Code Fable (Anthropic), which
 contributed to the research.
 
-\small
+\fontsize{10}{11}\selectfont
 \begin{thebibliography}{99}
+\setlength{\itemsep}{1.1pt}\setlength{\parsep}{0pt}
 \raggedright
 \bibitem{BG}
 M. Bhargava and E. Ghate, \href{https://mathweb.tifr.res.in/~eghate/exotic.pdf}{\emph{On the average number of
@@ -4061,6 +4228,11 @@ S. V. Deo and G. Wiese, \emph{Dihedral universal deformations},
 B. de Smit and H. W. Lenstra, Jr.,
 \href{https://pub.math.leidenuniv.nl/~smitbde/papers/bu-fermat-1995-desmit-lenstra.pdf}{\emph{Explicit construction of universal deformation rings}},
 in Modular Forms and Fermat's Last Theorem, Springer, 1997, 313--326.
+\bibitem{DV}
+D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
+field and heuristics for narrow class groups and signature ranks
+of units}, appendix with R. Foote,
+\href{https://arxiv.org/pdf/1702.00092}{arXiv:1702.00092}.
 \bibitem{KhW}
 C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
 conjecture (I)}},
@@ -4092,6 +4264,9 @@ and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
 \bibitem{Stein}
 W. Stein, \href{https://wstein.org/books/modform/modform/newforms.html}{\emph{Modular Forms, a Computational Approach}},
 Grad. Stud. Math. 79, Amer. Math. Soc., 2007.
+\bibitem{MilneANT}
+J. S. Milne, \href{https://www.jmilne.org/math/CourseNotes/ANT.pdf}{\emph{Algebraic Number Theory}},
+version 3.08 (2020).
 \bibitem{MilneCFT}
 J. S. Milne, \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{\emph{Class Field Theory}},
 version 4.03 (2020).

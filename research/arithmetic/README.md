@@ -2546,6 +2546,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Different kernel products at 165783 and 26855 and the first coefficient at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | A relative norm lift through degree seven at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Hilbert reciprocity forces the cancellation at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| Completeness of reciprocity tests for linear constraints on dyadic readings | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| Constructing both determinant rows at 231519 by a binary search | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Sign groups for absolutely irreducible residual representations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
