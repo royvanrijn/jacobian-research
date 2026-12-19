@@ -50290,7 +50290,7 @@
       "id": "jacobian",
       "title": "Jacobian and Keller maps",
       "summary": "Polynomial Keller maps, their fibres, monodromy and boundary geometry.",
-      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and conditional plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H. Adding the Adachi IV pencil minimum excludes J and gives at least twenty-two sheets. With both degree tests the profile bound through 120 is 383 without that minimum or 346 with it, in either case without the local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
+      "status": "Explicit ordinary characteristic-zero Keller collisions give an internal failure of the unrestricted Jacobian conjecture under the retained proofs. JC2, universal classifications and minimum bounds remain open; external review remains separate. For the Orevkov class, the boundary theorem and numerical relations of Adachi I imply at least fifteen sheets. The degree formula and conditional plane inversion through 124 raise this to twenty-one using the ruled surface and partial-degree arguments. The rulings exclude G and H, the simple pole excludes J and the differential equality case excludes the last row at 22. There is no row at 23. This gives at least twenty-four sheets under the same hypotheses as twenty-one. One label remains at 24. With both degree tests the profile bound through 120 is 342 without the Adachi IV pencil minimum or 334 with it. Neither route uses the three local tests of III. Cubic homogeneous cube-zero Jacobians now have sharp dimension-independent inverse degree29; the cubic length-three shuffle threshold is exactly15. Higher nilpotency-index cases remain open. A standalone48-variable rational cubic now attains inverse degree29 with exact Jacobian nilpotency index3; its complete direct symbolic check takes under one second. At cubic Jacobian nilpotency index4 an explicit58-variable map has inverse degree207, so every dimension-uniform bound is>=207; a uniform bound or an unbounded family remains open. Small7/9 maps obstruct affine/quadratic fibre reduction over cube-zero bases in every linear frame. The explicit index-four block now has exact localized scalar-extension criteria: after its degree207 coordinate, independence ofS plus the pre-S joint-kernel condition is necessary and sufficient; independence alone fails. Infinite parallel repeatability remains open. The homogeneous exact-index17 collision now yields explicit triangular jet families of unbounded inverse degree, so all-path cubic uniformity is false; fixed4 remains open. A separate repeatable index4 block has exact inverse reset and bounded degree207, and two full cubic-helper restart fibres admit no old polynomial correction.",
       "readme": "jacobian/README.md",
       "results": [
         {
@@ -56969,11 +56969,11 @@
         {
           "id": "JAC-OREVKOV-INTEGER-ROWS-120",
           "title": "Integer Orevkov boundary data through 120 sheets",
-          "scope": "In the stated positive integer system, 857 labeled rows have N<=120. The coprimality tests leave 587, the conditional pencil minimum test leaves 501 and deleting S(e) leaves 492. The three local patterns remove two more, leaving 490. At N<=9 only S(1) occurs before filtering. At N=10 there are two rows before and one after coprimality. There are none at eleven. The affine chain tests alone leave 581. After all gcds and the strict chain bound there are 405. Removing the series and the two small pencil profiles leaves 394, or 357 with the minimum test and 355 with the local patterns too. The degree formula cutoff leaves 354. Removing F leaves respectively 393, 356 and 354 before the degree cutoff, and 353 with all filters. Two labeled rows at eighteen survive. No rows at nineteen. Removing the two markings at eighteen gives counts 391, 354, 352 and 351. Applying the common partial-degree filter to these gives 388, 351, 349 and 348. The sole row at twenty has partial degrees 21 and 14 under that formula. Removing G and H gives 389, 352, 350, 349 before and 386, 349, 347, 346 after the partial-degree test. With both degree tests and no local patterns there are 383, or 346 with the minimum. The chain and coprimality tests leave one row at 22 and none at 23.",
+          "scope": "In the stated positive integer system, 857 labeled rows have N<=120. The coprimality tests leave 587, the conditional pencil minimum test leaves 501 and deleting S(e) leaves 492. The three local patterns remove two more, leaving 490. At N<=9 only S(1) occurs before filtering. At N=10 there are two rows before and one after coprimality. There are none at eleven. The affine chain tests alone leave 581. After all gcds and the strict chain bound there are 405. Removing the series and the two small pencil profiles leaves 394, or 357 with the minimum test and 355 with the local patterns too. The degree formula cutoff leaves 354. Removing F leaves respectively 393, 356 and 354 before the degree cutoff, and 353 with all filters. Two labeled rows at eighteen survive. No rows at nineteen. Removing the two markings at eighteen gives counts 391, 354, 352 and 351. Applying the common partial-degree filter to these gives 388, 351, 349 and 348. The sole row at twenty has partial degrees 21 and 14 under that formula. Removing G and H gives 389, 352, 350, 349 before and 386, 349, 347, 346 after the partial-degree test. With both degree tests and no local patterns there are 383, or 346 with the minimum. The chain and coprimality tests leave one row at 22 and none at 23. SP, DD and EQ exclude 30, 17 and 1 disjoint labels among 405. Removing those labels from the four lists after G and H leaves 344, 336, 336, 335 before partial degrees and 343, 335, 335, 334 after. With both degree filters and no local patterns there are 342, or 334 with the minimum. DD alone leaves one of the three labels at 24 after the strict chain and gcd tests.",
           "state": "proved",
           "canonical_source": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
           "checker": "jacobian/monodromy-theory/verify_orevkov_boundary_data.py",
-          "artifact_hash": "sha256:5d149decb89ad44da43dce201b09b761efee2c5aff60a56ff3157ff2f5b37ae1",
+          "artifact_hash": "sha256:6cb232e2eeada2c8bcca33ef548217af078612a3e4dc1869da959e4d5d3e1c67",
           "evidence": [],
           "proof_type": "written+exact_certificate",
           "dependency_coverage": "partial",
@@ -57229,6 +57229,83 @@
               "domain": "Orevkov system at N=23 after only the strict chain and coprimality tests",
               "sense": "exact",
               "value": 0,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series and C, D, F, both markings at eighteen, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 344,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series and C, D, F, both markings at eighteen, common-axis partial degrees, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 343,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F and minimum test, both markings at eighteen, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 336,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F and minimum test, both markings at eighteen, common-axis partial degrees, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 335,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test and local patterns, both markings at eighteen, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 336,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test and local patterns, both markings at eighteen, common-axis partial degrees, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 335,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test, local patterns and degree cutoff, both markings at eighteen, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 335,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after the strict affine chain and gcd tests, series, C, D, F, minimum test, local patterns and degree cutoff, both markings at eighteen, common-axis partial degrees, then G and H removed, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 334,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after chain, gcd, series, C, D, F, eighteen, G and H and both degree tests without local patterns, without the minimum, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 342,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system with N<=120 after chain, gcd, series, C, D, F, eighteen, G and H and both degree tests without local patterns, with the minimum, then SP, DD and EQ removed",
+              "sense": "exact",
+              "value": 334,
+              "units": "rows"
+            },
+            {
+              "quantity": "Labeled positive integer boundary rows",
+              "domain": "Orevkov system at N=24 after the strict chain, coprimality and DD tests",
+              "sense": "exact",
+              "value": 1,
               "units": "rows"
             }
           ]
@@ -57575,6 +57652,31 @@
               "expression": "a+1"
             }
           ]
+        },
+        {
+          "id": "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "title": "Exclusion of the marked profile with transverse index six at 22",
+          "scope": "No actual Orevkov profile has (N,n,m,dH)=(22,6,1,5), first determinants 2 and 3, d2=5 and dQ=24. This uses the equality case for the differential, distinct from the excluded pattern at transverse index ten.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "No actual Orevkov profile has (N,n,m,dH)=(22,6,1,5), first determinants 2 and 3, d2=5 and dQ=24. This uses the equality case for the differential, distinct from the excluded pattern at transverse index ten.",
+          "sources": [
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+              "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+              "locator": "Theorem EQ, The equality case at twenty-two"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
         }
       ],
       "open_questions": [
@@ -57669,16 +57771,10 @@
           "node": "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23"
         },
         {
-          "question": "Exclude the actual J profile at N=21 without the positive-genus minimum of Adachi IV.",
+          "question": "Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.",
           "kind": "mathematical",
           "source": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "node": "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM"
-        },
-        {
-          "question": "Exclude the full labeled profile at N=22 with n=6, dH=5, n2=3, d2=5 and dQ=24.",
-          "kind": "mathematical",
-          "source": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "node": "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"
+          "node": "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
         }
       ],
       "scope_notes": [
@@ -57765,7 +57861,8 @@
         "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES",
         "GAP-JC2-COMMON-SOURCE-FRAME-THROUGH-23",
         "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
-        "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"
+        "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE",
+        "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
       ]
     },
     {
@@ -433267,7 +433364,7 @@
       {
         "id": "SRC-OREVKOV-INTEGER-ROWS-120",
         "title": "Divisor enumeration and numerical filters for Orevkov data",
-        "scope": "Complete labeled tuple generation in the explicit positive integer system, verification of all original relations, counts, small rows and intersection with the full series. Includes overlaps at twelve through twenty-one, degree cutoffs and ray checks. Includes the full G and H labels in all eight lists, the direct degree overlap without the local tests and the remaining rows through twenty-three.",
+        "scope": "Complete labeled tuple generation in the explicit positive integer system, verification of all original relations, counts, small rows and intersection with the full series. Includes overlaps at twelve through twenty-one, degree cutoffs and ray checks. Includes the full G and H labels in all eight lists, the direct degree overlap without the local tests and the remaining rows through twenty-three. Includes the distinct SP, DD and EQ losses, predicate controls, all four updated lists and the full surviving label at 24.",
         "kind": "source",
         "status": "proved",
         "topic": "jacobian",
@@ -433276,12 +433373,12 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Finite calculation"
           },
           {
             "path": "jacobian/monodromy-theory/verify_orevkov_boundary_data.py",
-            "sha256": "5d149decb89ad44da43dce201b09b761efee2c5aff60a56ff3157ff2f5b37ae1",
+            "sha256": "6cb232e2eeada2c8bcca33ef548217af078612a3e4dc1869da959e4d5d3e1c67",
             "locator": "enumerate_data, relations, obstructions, series and check, check_overlap and check_fans"
           }
         ]
@@ -433424,7 +433521,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ]
@@ -433441,7 +433538,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ]
@@ -433458,7 +433555,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ]
@@ -433475,7 +433572,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -433502,7 +433599,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -433529,7 +433626,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps, row A and both contradictions"
           }
         ],
@@ -433547,7 +433644,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434202,7 +434299,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The affine chain and the twigs, affine chain bound"
           },
           {
@@ -434224,7 +434321,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The affine chain and the twigs"
           }
         ]
@@ -434241,7 +434338,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The affine chain and the twigs, branch determinants"
           }
         ]
@@ -434258,7 +434355,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The affine chain and the twigs"
           }
         ]
@@ -434370,7 +434467,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434397,7 +434494,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434423,7 +434520,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434450,7 +434547,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434477,7 +434574,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Implications for maps"
           }
         ],
@@ -434504,7 +434601,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -434531,7 +434628,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ]
@@ -434548,7 +434645,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles, the quartic square exclusion"
           }
         ],
@@ -434566,7 +434663,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -434699,7 +434796,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet profiles, the two markings"
           }
         ],
@@ -434717,7 +434814,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet question"
           }
         ],
@@ -434744,7 +434841,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -434771,7 +434868,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -434798,7 +434895,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -434825,7 +434922,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The next two profiles"
           }
         ],
@@ -436474,7 +436571,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The partial-degree filter"
           }
         ],
@@ -436484,7 +436581,8 @@
             "domain": "One dicritical, one branch place at infinity with two characteristic pairs, L1 unsplit as in Adachi I Definition 1.1",
             "sense": "lower",
             "value": 21,
-            "units": "sheets"
+            "units": "sheets",
+            "superseded_by": "JAC-OREVKOV-TWENTY-FOUR-SHEETS"
           }
         ]
       },
@@ -436500,7 +436598,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "At twenty-one sheets"
           }
         ]
@@ -436517,7 +436615,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "At twenty-one sheets"
           }
         ],
@@ -436535,7 +436633,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "At twenty-one sheets"
           }
         ],
@@ -436545,7 +436643,8 @@
             "domain": "One dicritical, one branch place at infinity with two characteristic pairs, L1 unsplit as in Adachi I Definition 1.1",
             "sense": "lower",
             "value": 22,
-            "units": "sheets"
+            "units": "sheets",
+            "superseded_by": "JAC-OREVKOV-TWENTY-FOUR-SHEETS"
           }
         ]
       },
@@ -436561,7 +436660,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet profiles"
           }
         ],
@@ -436588,7 +436687,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The partial-degree filter"
           }
         ],
@@ -436615,7 +436714,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet profiles"
           }
         ],
@@ -436642,7 +436741,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The partial-degree filter"
           }
         ],
@@ -436669,7 +436768,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet profiles"
           }
         ],
@@ -436696,7 +436795,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The partial-degree filter"
           }
         ],
@@ -436723,7 +436822,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The eighteen-sheet profiles"
           }
         ],
@@ -436750,7 +436849,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The partial-degree filter"
           }
         ],
@@ -443498,7 +443597,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-            "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+            "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
             "locator": "Input through The branch at infinity and coprimality in The polynomial lemma"
           },
           {
@@ -443530,7 +443629,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-            "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+            "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
             "locator": "The polynomial lemma, proof by exact calculation"
           },
           {
@@ -443552,7 +443651,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-            "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+            "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
             "locator": "Lemma (no constant term)"
           }
         ]
@@ -443569,7 +443668,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-            "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+            "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
             "locator": "Theorem (two profile exclusions) and proof of the theorem"
           }
         ]
@@ -443586,7 +443685,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-            "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+            "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
             "locator": "Corollary (the normal form at j=3)"
           }
         ]
@@ -443603,7 +443702,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "At twenty-one sheets, conditional corollary"
           }
         ]
@@ -443620,7 +443719,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The remaining profiles below twenty-four"
           }
         ]
@@ -443637,11 +443736,15 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The remaining profiles below twenty-four"
+          },
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Theorem SP, J with x=7"
           }
         ],
-        "next_action": "Use its marked indices and the positive-genus pencil with t1=1, t2=3 and L=2 to seek an independent obstruction.",
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation"
@@ -443658,11 +443761,15 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "The remaining profiles below twenty-four"
+          },
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Theorem EQ, The equality case at twenty-two"
           }
         ],
-        "next_action": "Analyze the marked connector of index 18 and the affine chain. The inequality for the pencil fails and the G and H genus-zero proof does not transfer.",
         "endpoint_role": "active_goal",
         "gap_kind": "mathematical",
         "evidence_type": "mathematical_obligation"
@@ -443670,7 +443777,7 @@
       {
         "id": "JAC-OREVKOV-TWENTY-FOUR-SHEETS",
         "title": "At least twenty-four sheets in the Orevkov class",
-        "scope": "Every complex plane Orevkov map has topological degree at least 24. This route still requires the separate exclusion at 22.",
+        "scope": "Every complex plane Orevkov map has topological degree at least 24.",
         "kind": "claim",
         "status": "open",
         "topic": "jacobian",
@@ -443679,8 +443786,8 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
-            "locator": "The remaining profiles below twenty-four"
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
           }
         ],
         "bounds": [
@@ -443705,7 +443812,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443715,7 +443822,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 389,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-344"
           }
         ]
       },
@@ -443731,7 +443839,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443741,7 +443849,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 352,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336"
           }
         ]
       },
@@ -443757,7 +443866,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443767,7 +443876,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 350,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336"
           }
         ]
       },
@@ -443783,7 +443893,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443810,7 +443920,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443820,7 +443930,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 386,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-343"
           }
         ]
       },
@@ -443836,7 +443947,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443846,7 +443957,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 383,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342"
           }
         ]
       },
@@ -443862,7 +443974,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443872,7 +443984,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 349,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335"
           }
         ]
       },
@@ -443888,7 +444001,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443898,7 +444011,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 346,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334"
           }
         ]
       },
@@ -443914,7 +444028,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443924,7 +444038,8 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 347,
-            "units": "profiles"
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335"
           }
         ]
       },
@@ -443940,7 +444055,7 @@
         "sources": [
           {
             "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-            "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
             "locator": "Profile counts through 120"
           }
         ],
@@ -443950,6 +444065,437 @@
             "domain": "All complex plane Orevkov maps of topological degree N<=120",
             "sense": "upper",
             "value": 346,
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-SIMPLE-POLE-PENCIL",
+        "title": "Polar divisor, reduced tree and the full pencil",
+        "scope": "Derivation of the integral fiber and the restriction with one simple pole from the actual marked data. Internal surface argument independent of the positive-genus minimum.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Theorem SP, A pencil with one simple pole"
+          },
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Coordinates on the target and lattices of the covers"
+          },
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_TWO_SMALL_PENCILS.md",
+            "sha256": "b83f04e10a41b79605c8b13137a4263157a03f6010432f2a80f26446ec6e71c8",
+            "locator": "Fourteen sheets, contraction and restriction to the full divisor"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+        "title": "A simple pole excludes the marked positive-genus family",
+        "scope": "For actual data with the stated relations, t1=kD=1, dD>dR, tD>n+dH, L>=2 and t2>=2 are incompatible. Includes D at fourteen and J at twenty-one.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Theorem SP, A pencil with one simple pole"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-LOCAL-EXCESS-BOUND",
+        "title": "Euler count and a generic polar slice",
+        "scope": "Internal derivation of the local degree estimate by intersection multiplicities on the smooth cover and summation over the omitted curve.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Lemma LD, Local degree and the parametrization"
+          },
+          {
+            "path": "jacobian/monodromy-theory/KELLER_BOUNDARY_CUSP_PROFILES_AND_OREVKOV_INVARIANT.md",
+            "sha256": "9fc8e903268fb3fe8b32eb50453e9539517b15dfcee848a04902ad1b0f9c49ec",
+            "locator": "Small ramification indices at a contracted endpoint, end curvette in a cyclic quotient"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+        "title": "A bound for excess in terms of the branch parametrization",
+        "scope": "For actual data with m=1, N-1-n+[dH>1] <= (n-1) deg gcd(P',Q') on the affine normalization, counting different parameters separately. For n=2 and dH=1 this is equality and each singular branch has characteristic pair (alpha,alpha+1).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Lemma LD, Local degree and the parametrization"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-DIFFERENTIAL-BOUND",
+        "title": "Cancellation at infinity and degree of the differential",
+        "scope": "Internal derivation of the translated equation, degree of the remainder and the nonzero differential from the two characteristic pairs and birational parametrization.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Proposition DD, A low-degree differential"
+          },
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_BOUNDARY_REDUCTION.md",
+            "sha256": "1ff8fdd152fa20c5e72669feb50052ce27e670e483c3e99d11f8cd36cacfc738",
+            "locator": "Coordinates on the target and lattices of the covers"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+        "title": "Differential bound for first determinants two and three",
+        "scope": "For actual data with m=1, first determinants 2 and 3, d=d2>1 and 0<p2<2d, the nonzero differential D has degree at most d-1 and N-1-n+[dH>1] <= (n-1)(d-1).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Proposition DD, A low-degree differential"
+          }
+        ]
+      },
+      {
+        "id": "SRC-OREVKOV-TWENTY-TWO-EQUALITY",
+        "title": "Weight calculation in the cover of order five",
+        "scope": "For the equality case, a generic node yields high contact along the lifted divisor. The resulting zero derivative of the ratio contradicts its exact degree one. Internal analytic argument.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+            "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+            "locator": "Theorem EQ, The equality case at twenty-two"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-TWENTY-FOUR-FRONTIER",
+        "title": "One possible marked profile at 24",
+        "scope": "Under the boundary relations, the chain, coprimality and differential tests force the displayed label with n=2, m=dH=1, dR=4, dD=11, d2=7 and dQ=100 at N=24. Its branch parametrization would have derivative gcd degree 21 with residual degrees 55 and 6.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ]
+      },
+      {
+        "id": "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE",
+        "title": "Exclude the remaining twenty-four-sheet profile",
+        "scope": "Exclude the actual marked profile at N=24 with n=2, m=dH=1, n1=2, dR=4, dD=11, d2=7 and dQ=100.",
+        "kind": "gap",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "next_action": "Test the local excess requirement deg gcd(P',Q') = 21 with individual branch pairs (r+1,r+2) for roots of multiplicity r, degrees 77 and 28 and the second characteristic order 100, or exploit the ruling with L=1 and t1=2.",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
+      },
+      {
+        "id": "JAC-OREVKOV-TWENTY-FIVE-SHEETS",
+        "title": "At least twenty-five sheets in the Orevkov class",
+        "scope": "Every complex plane Orevkov map has topological degree at least 25. This route needs the separate exclusion at 24.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Topological degree of a complex plane Orevkov map",
+            "domain": "One dicritical, one branch place at infinity with two characteristic pairs, L1 unsplit as in Adachi I Definition 1.1",
+            "sense": "lower",
+            "value": 25,
+            "units": "sheets"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+        "title": "The numerical local exclusions follow from the differential bound",
+        "scope": "Within actual data satisfying the integer relations, none of the seven-entry patterns at N=16,21,22 in Adachi III Corollary 3.3 occurs. In all three m=1, and DD gives contradictions 11>8, 16>12 and 11>9.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-344",
+        "title": "At most 344 profiles before the degree tests after the differential and equality tests",
+        "scope": "Through 120 sheets at most 344 labeled profiles can occur before the degree tests, without the pencil minimum and without the three local exclusions. The set differences are computed from the full 389-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 344,
+            "units": "profiles"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-343",
+        "title": "At most 343 profiles with the total degree cutoff",
+        "scope": "Through 120 sheets at most 343 labeled profiles can occur without the pencil minimum and without the three local exclusions after applying the total degree cutoff. This removes E and uses no partial degrees.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 343,
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336",
+        "title": "At most 336 profiles before the degree tests after the differential and equality tests",
+        "scope": "Through 120 sheets at most 336 labeled profiles can occur before the degree tests, with the pencil minimum and without the three local exclusions. The set differences are computed from the full 352-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 336,
+            "units": "profiles"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-335",
+        "title": "At most 335 profiles with the total degree cutoff",
+        "scope": "Through 120 sheets at most 335 labeled profiles can occur with the pencil minimum and without the three local exclusions after applying the total degree cutoff. This removes E and uses no partial degrees.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 335,
+            "units": "profiles",
+            "superseded_by": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-343",
+        "title": "At most 343 profiles with the partial-degree test after the differential and equality tests",
+        "scope": "Through 120 sheets at most 343 labeled profiles can occur with the partial-degree test, without the pencil minimum and without the three local exclusions. The set differences are computed from the full 386-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 343,
+            "units": "profiles"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335",
+        "title": "At most 335 profiles with the partial-degree test after the differential and equality tests",
+        "scope": "Through 120 sheets at most 335 labeled profiles can occur with the partial-degree test, with the pencil minimum and without the three local exclusions. The set differences are computed from the full 349-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 335,
+            "units": "profiles"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342",
+        "title": "At most 342 profiles with both degree tests after the differential and equality tests",
+        "scope": "Through 120 sheets at most 342 labeled profiles can occur with both degree tests, without the pencil minimum and without the three local exclusions. The set differences are computed from the full 383-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 342,
+            "units": "profiles"
+          }
+        ]
+      },
+      {
+        "id": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334",
+        "title": "At most 334 profiles with both degree tests after the differential and equality tests",
+        "scope": "Through 120 sheets at most 334 labeled profiles can occur with both degree tests, with the pencil minimum and without the three local exclusions. The set differences are computed from the full 346-label list.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "jacobian",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+            "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+            "locator": "The new counts"
+          }
+        ],
+        "bounds": [
+          {
+            "quantity": "Realizable labeled Orevkov boundary profiles",
+            "domain": "All complex plane Orevkov maps of topological degree N<=120",
+            "sense": "upper",
+            "value": 334,
             "units": "profiles"
           }
         ]
@@ -685236,7 +685782,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Finite calculation, divisor exhaustion and full tuple comparison"
         },
         "dependency_coverage": "partial"
@@ -685251,7 +685797,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, the sole row below ten is S(1)"
         },
         "dependency_coverage": "partial"
@@ -685266,7 +685812,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, apply the separate preprint enumeration in I Section 9"
         },
         "dependency_coverage": "partial"
@@ -685282,7 +685828,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, B fails gcd(t2,a)=1"
         },
         "dependency_coverage": "partial"
@@ -685297,7 +685843,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, evaluate the formula on A"
         },
         "dependency_coverage": "partial"
@@ -685312,7 +685858,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, the integer system has no row at eleven"
         },
         "dependency_coverage": "partial"
@@ -685330,7 +685876,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, apply both external tests then remove the excluded series"
         },
         "dependency_coverage": "partial"
@@ -685349,7 +685895,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, the pattern at 22 has already failed coprimality, leaving two additional removals"
         },
         "dependency_coverage": "partial"
@@ -685366,7 +685912,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, remove ten and eleven from the lower interval"
         },
         "dependency_coverage": "partial"
@@ -685666,7 +686212,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The affine chain and the twigs, affine chain bound"
         },
         "dependency_coverage": "partial"
@@ -685680,7 +686226,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The affine chain and the twigs, branch determinants"
         },
         "dependency_coverage": "partial"
@@ -685739,7 +686285,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, row A has 3>2"
         },
         "dependency_coverage": "partial"
@@ -685753,7 +686299,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, the minimal resolution over the smooth surface has empty chain"
         },
         "dependency_coverage": "partial"
@@ -685769,7 +686315,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, exclude B by the two branch determinants"
         },
         "dependency_coverage": "partial"
@@ -685786,7 +686332,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, only C at twelve and no row at thirteen"
         },
         "dependency_coverage": "partial"
@@ -685803,7 +686349,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, the only row at fourteen is D"
         },
         "dependency_coverage": "partial"
@@ -685820,7 +686366,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, D fails the minimum test"
         },
         "dependency_coverage": "partial"
@@ -685839,7 +686385,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, use the two determinant lemmas for the gcds"
         },
         "dependency_coverage": "partial"
@@ -685859,7 +686405,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, use the two determinant lemmas for the gcds"
         },
         "dependency_coverage": "partial"
@@ -685878,7 +686424,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, filter overlaps, no pencil minimum or local tests"
         },
         "dependency_coverage": "partial"
@@ -685898,7 +686444,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, filter overlaps, with the pencil minimum test"
         },
         "dependency_coverage": "partial"
@@ -685919,7 +686465,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Implications for maps, filter overlaps, with the minimum test and local patterns"
         },
         "dependency_coverage": "partial"
@@ -685942,7 +686488,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, filter overlaps, with the minimum test, local patterns and plane degree cutoff"
         },
         "dependency_coverage": "partial"
@@ -685961,7 +686507,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, the degree cutoff removes E and the surviving sixteen-sheet row"
         },
         "dependency_coverage": "partial"
@@ -685977,7 +686523,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, exclude F in the remaining interval"
         },
         "dependency_coverage": "partial"
@@ -686107,7 +686653,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, the index-three exclusion uses exactly F"
         },
         "dependency_coverage": "partial"
@@ -686127,7 +686673,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, exclude both markings and use the empty row at nineteen"
         },
         "dependency_coverage": "partial"
@@ -686147,7 +686693,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, remove F from the previous integer filter on the same domain"
         },
         "dependency_coverage": "partial"
@@ -686168,7 +686714,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, remove F from the previous integer filter on the same domain"
         },
         "dependency_coverage": "partial"
@@ -686190,7 +686736,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, remove F from the previous integer filter on the same domain"
         },
         "dependency_coverage": "partial"
@@ -686214,7 +686760,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The next two profiles, remove F from the previous integer filter on the same domain"
         },
         "dependency_coverage": "partial"
@@ -687688,7 +688234,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, the ruling excludes both labeled profiles"
         },
         "dependency_coverage": "partial"
@@ -687740,7 +688286,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The partial-degree filter, the only twenty-sheet row violates the common partial-degree test"
         },
         "dependency_coverage": "partial"
@@ -687760,7 +688306,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "At twenty-one sheets, the small degree row and J are excluded"
         },
         "dependency_coverage": "partial"
@@ -687776,7 +688322,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "At twenty-one sheets, apply the conditional frontier and exclude both remaining profiles"
         },
         "dependency_coverage": "partial"
@@ -687797,7 +688343,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, remove both markings from the corresponding integer filter"
         },
         "dependency_coverage": "partial"
@@ -687819,7 +688365,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The partial-degree filter, one row at twenty and two at thirty-six fail the common partial-degree test"
         },
         "dependency_coverage": "partial"
@@ -687841,7 +688387,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, remove both markings from the corresponding integer filter"
         },
         "dependency_coverage": "partial"
@@ -687864,7 +688410,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The partial-degree filter, one row at twenty and two at thirty-six fail the common partial-degree test"
         },
         "dependency_coverage": "partial"
@@ -687887,7 +688433,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, remove both markings from the corresponding integer filter"
         },
         "dependency_coverage": "partial"
@@ -687911,7 +688457,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The partial-degree filter, one row at twenty and two at thirty-six fail the common partial-degree test"
         },
         "dependency_coverage": "partial"
@@ -687936,7 +688482,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The eighteen-sheet profiles, remove both markings from the corresponding integer filter"
         },
         "dependency_coverage": "partial"
@@ -687962,7 +688508,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The partial-degree filter, one row at twenty and two at thirty-six fail the common partial-degree test"
         },
         "dependency_coverage": "partial"
@@ -693417,7 +693963,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-          "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+          "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
           "locator": "Lemma (no constant term)"
         },
         "dependency_coverage": "partial"
@@ -693432,7 +693978,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-          "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+          "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
           "locator": "Theorem (two profile exclusions) and proof of the theorem"
         },
         "dependency_coverage": "partial"
@@ -693446,7 +693992,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-          "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+          "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
           "locator": "Corollary (the normal form at j=3)"
         },
         "dependency_coverage": "partial"
@@ -693460,7 +694006,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_TWENTY_ONE_RULINGS.md",
-          "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572",
+          "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd",
           "locator": "Theorem (two profile exclusions)"
         },
         "dependency_coverage": "partial"
@@ -693480,7 +694026,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "At twenty-one sheets, conditional corollary"
         },
         "dependency_coverage": "partial"
@@ -693497,7 +694043,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The remaining profiles below twenty-four"
         },
         "dependency_coverage": "partial"
@@ -693513,7 +694059,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "The remaining profiles below twenty-four"
         },
         "dependency_coverage": "partial"
@@ -693529,8 +694075,8 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
-          "locator": "The remaining profiles below twenty-four"
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
         },
         "dependency_coverage": "partial"
       },
@@ -693551,7 +694097,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693574,7 +694120,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693598,7 +694144,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693624,7 +694170,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693647,7 +694193,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693672,7 +694218,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693696,7 +694242,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693722,7 +694268,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693747,7 +694293,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
         },
         "dependency_coverage": "partial"
@@ -693774,8 +694320,715 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "locator": "Profile counts through 120"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+        "premises": [
+          "SRC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Theorem SP, A pencil with one simple pole"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+        "premises": [
+          "SRC-OREVKOV-LOCAL-EXCESS-BOUND",
+          "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN"
+        ],
+        "conclusion": "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Lemma LD, Local degree and the parametrization"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-DIFFERENTIAL-BOUND",
+        "premises": [
+          "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+          "SRC-OREVKOV-DIFFERENTIAL-BOUND"
+        ],
+        "conclusion": "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Proposition DD, A low-degree differential"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION-PROOF",
+        "premises": [
+          "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "SRC-OREVKOV-TWENTY-TWO-EQUALITY"
+        ],
+        "conclusion": "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Theorem EQ, The equality case at twenty-two"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
+        "premises": [
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Theorem SP, J with x=7"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE",
+        "premises": [
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+        ],
+        "conclusion": "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Theorem EQ, The equality case at twenty-two"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-OREVKOV-FOURTEEN-SIMPLE-POLE",
+        "premises": [
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "JAC-OREVKOV-FOURTEEN-PROFILE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Theorem SP applied to D, x=7 and tD=13"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ROUTE-OREVKOV-EIGHTEEN-DIFFERENTIAL",
+        "premises": [
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND"
+        ],
+        "conclusion": "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402",
+          "locator": "Proposition DD at d=13 and h=22"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-TWENTY-FOUR-FRONTIER",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-LOCAL-EXCESS-BOUND"
+        ],
+        "conclusion": "JAC-OREVKOV-TWENTY-FOUR-FRONTIER",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-TWENTY-FIVE-SHEETS",
+        "premises": [
+          "JAC-OREVKOV-TWENTY-FOUR-SHEETS",
+          "JAC-OREVKOV-TWENTY-FOUR-FRONTIER",
+          "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
+        ],
+        "conclusion": "JAC-OREVKOV-TWENTY-FIVE-SHEETS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+        "premises": [
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-INTEGER-ROWS-120"
+        ],
+        "conclusion": "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-COMBINED-PROFILE-COUNT-120",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "EXT-ADACHI-OREVKOV-COPRIMALITY",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL"
+        ],
+        "conclusion": "JAC-OREVKOV-COMBINED-PROFILE-COUNT-120",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DETERMINANTS-TO-JAC-OREVKOV-COMBINED-PROFILE-COUNT-120",
+        "premises": [
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL"
+        ],
+        "conclusion": "JAC-OREVKOV-COMBINED-PROFILE-COUNT-120",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-PROFILE-COUNT-120-355",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL"
+        ],
+        "conclusion": "JAC-OREVKOV-PROFILE-COUNT-120-355",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-PROFILE-COUNT-120-354",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124"
+        ],
+        "conclusion": "JAC-OREVKOV-PROFILE-COUNT-120-354",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-SQUARE-COUNT-120-354",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-SQUARE-COUNT-120-354",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-SQUARE-COUNT-120-353",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-SQUARE-COUNT-120-353",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-RULING-COUNT-120-352",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-RULING-COUNT-120-352",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-349",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-349",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-RULING-COUNT-120-351",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-RULING-COUNT-120-351",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-348",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-348",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-GH-RULING-COUNT-120-350",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-GH-RULING-COUNT-120-350",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-GH-RULING-COUNT-120-349",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-GH-RULING-COUNT-120-349",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-347",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-347",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DD-INSTEAD-OF-III-DERIVE-JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-344",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-344",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-343",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-343",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-335",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-335",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-343",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-343",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWO-PENCIL-EXCLUSIONS",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+          "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334",
+        "premises": [
+          "EXT-ADACHI-OREVKOV-BOUNDARY-RELATIONS",
+          "JAC-OREVKOV-INTEGER-ROWS-120",
+          "JAC-OREVKOV-AFFINE-CHAIN-BOUND",
+          "JAC-OREVKOV-BRANCH-COPRIMALITY",
+          "JAC-OREVKOV-SERIES-EXCLUSION",
+          "JAC-OREVKOV-TWELVE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM",
+          "JAC-OREVKOV-FIFTEEN-PROFILE-F-EXCLUSION",
+          "JAC-OREVKOV-EIGHTEEN-PROFILE-EXCLUSION",
+          "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
+          "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+          "EXT-ADACHI-OREVKOV-DEGREE-FORMULA",
+          "JC2-DEGREE-124",
+          "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+          "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+        ],
+        "conclusion": "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
+          "locator": "The new counts"
         },
         "dependency_coverage": "partial"
       }
@@ -771764,6 +773017,15 @@
                 "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
                 "JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+              "locator": "LD, Propositions 6.2 and 6.3, cyclic quotient chart",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN",
+                "JAC-OREVKOV-LOCAL-EXCESS-BOUND"
+              ]
             }
           ],
           "verification": "source_read",
@@ -796098,6 +797360,17 @@
               "nodes": [
                 "SRC-OREVKOV-TWENTY-ONE-RULINGS"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+              "locator": "Actual data, Definitions 2.10 and 5.17",
+              "role": "context",
+              "nodes": [
+                "JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+                "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+                "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+                "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+              ]
             }
           ],
           "local_sources": [
@@ -796227,6 +797500,16 @@
               "nodes": [
                 "JAC-OREVKOV-AFFINE-CHAIN-BOUND"
               ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+              "locator": "LD, DD and EQ, comparison with Lemmas 3.1, 3.2 and 5.1 and Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+                "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+                "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+              ]
             }
           ],
           "local_sources": [
@@ -796289,6 +797572,14 @@
               "role": "context",
               "nodes": [
                 "SRC-OREVKOV-TWENTY-ONE-RULINGS"
+              ]
+            },
+            {
+              "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+              "locator": "Theorem SP, comparison with Theorem 4.9 and Corollaries 1.4 and 1.5",
+              "role": "context",
+              "nodes": [
+                "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
               ]
             }
           ],
@@ -1103553,7 +1104844,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/OREVKOV_SMALL_BOUNDARY_DATA.md",
-          "sha256": "43e144d99ba2d3fd16f4a27eded95bb233d1214222f9e0e4edcf9c66fcf304ff",
+          "sha256": "6c5404d70e2be39eb742a88cb55d3583b69bb5bc8f3c0d573e134d5c3872fb19",
           "role": "proof",
           "claims": [
             "JAC-OREVKOV-INTEGER-ROWS-120",
@@ -1103611,7 +1104902,18 @@
             "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-349",
             "JAC-OREVKOV-BOTH-DEGREES-WITHOUT-LOCAL-COUNT-120-346",
             "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-347",
-            "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346"
+            "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346",
+            "JAC-OREVKOV-TWENTY-FOUR-FRONTIER",
+            "JAC-OREVKOV-TWENTY-FIVE-SHEETS",
+            "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-344",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-343",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-BASIC-COUNT-120-336",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-TOTAL-COUNT-120-335",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-343",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-PARTIAL-COUNT-120-335",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-342",
+            "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-334"
           ],
           "dependencies": [
             "EXT-ADACHI-OREVKOV-THREE-LOCAL-TESTS",
@@ -1103647,7 +1104949,11 @@
             "JAC-OREVKOV-PARTIAL-DEGREE-TEST",
             "JAC-OREVKOV-TWENTY-ONE-SHEETS",
             "JAC-OREVKOV-TWENTY-ONE-FRONTIER",
-            "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION"
+            "JAC-OREVKOV-TWENTY-ONE-PROFILE-EXCLUSION",
+            "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+            "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+            "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION",
+            "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
           ],
           "gaps": [
             "GAP-JAC-OREVKOV-TEN-SHEET-REALIZATION",
@@ -1103655,13 +1104961,14 @@
             "GAP-JAC-OREVKOV-EIGHTEEN-PROFILES",
             "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES",
             "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
-            "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"
+            "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE",
+            "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
           ],
           "statements": [
             {
               "locator": "Theorem (integer rows through 120).** There are 857 labeled",
               "kind": "theorem",
-              "line": 13,
+              "line": 16,
               "title": "Theorem (integer rows through 120).** There are 857 labeled",
               "nodes": [
                 "JAC-OREVKOV-INTEGER-ROWS-120"
@@ -1103671,7 +1104978,7 @@
             {
               "locator": "Lemma (affine chain bound).** Suppose a smooth completion of a",
               "kind": "lemma",
-              "line": 107,
+              "line": 110,
               "title": "Lemma (affine chain bound).** Suppose a smooth completion of a",
               "nodes": [
                 "JAC-OREVKOV-AFFINE-CHAIN-BOUND"
@@ -1103681,7 +1104988,7 @@
             {
               "locator": "Lemma (branch determinants).** For the full boundary shape of I",
               "kind": "lemma",
-              "line": 146,
+              "line": 149,
               "title": "Lemma (branch determinants).** For the full boundary shape of I",
               "nodes": [
                 "JAC-OREVKOV-BRANCH-COPRIMALITY"
@@ -1103691,7 +1104998,7 @@
             {
               "locator": "Corollary (conditional floor).** Assuming the boundary shape and",
               "kind": "corollary",
-              "line": 196,
+              "line": 199,
               "title": "Corollary (conditional floor).** Assuming the boundary shape and",
               "nodes": [
                 "JAC-OREVKOV-FIFTEEN-SHEETS"
@@ -1103701,7 +1105008,7 @@
             {
               "locator": "Corollary (conditional eighteen sheets).** Assume in addition",
               "kind": "corollary",
-              "line": 257,
+              "line": 260,
               "title": "Corollary (conditional eighteen sheets).** Assume in addition",
               "nodes": [
                 "JAC-OREVKOV-EIGHTEEN-SHEETS"
@@ -1103711,7 +1105018,7 @@
             {
               "locator": "Corollary (conditional twenty sheets).** The [ruled surface",
               "kind": "corollary",
-              "line": 288,
+              "line": 291,
               "title": "Corollary (conditional twenty sheets).** The [ruled surface",
               "nodes": [
                 "JAC-OREVKOV-TWENTY-SHEETS"
@@ -1103721,7 +1105028,7 @@
             {
               "locator": "Corollary (conditional twenty-one sheets).** Under the same",
               "kind": "corollary",
-              "line": 309,
+              "line": 312,
               "title": "Corollary (conditional twenty-one sheets).** Under the same",
               "nodes": [
                 "JAC-OREVKOV-TWENTY-ONE-SHEETS"
@@ -1103731,7 +1105038,7 @@
             {
               "locator": "Corollary (conditional twenty-two sheets).** Under the hypotheses",
               "kind": "corollary",
-              "line": 342,
+              "line": 345,
               "title": "Corollary (conditional twenty-two sheets).** Under the hypotheses",
               "nodes": [
                 "JAC-OREVKOV-TWENTY-TWO-SHEETS"
@@ -1103739,22 +1105046,22 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question (independent exclusion of J).** Can one exclude",
-              "kind": "open question",
-              "line": 392,
-              "title": "Open question (independent exclusion of J).** Can one exclude",
+              "locator": "Corollary (conditional twenty-four sheets).** Under the same",
+              "kind": "corollary",
+              "line": 446,
+              "title": "Corollary (conditional twenty-four sheets).** Under the same",
               "nodes": [
-                "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM"
+                "JAC-OREVKOV-TWENTY-FOUR-SHEETS"
               ],
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Open question (the row at twenty-two).** Can one exclude the",
+              "locator": "Open question (the row at twenty-four).** Can one exclude the",
               "kind": "open question",
-              "line": 396,
-              "title": "Open question (the row at twenty-two).** Can one exclude the",
+              "line": 453,
+              "title": "Open question (the row at twenty-four).** Can one exclude the",
               "nodes": [
-                "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"
+                "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1103763,7 +1105070,7 @@
         },
         {
           "path": "jacobian/monodromy-theory/verify_orevkov_boundary_data.py",
-          "sha256": "5d149decb89ad44da43dce201b09b761efee2c5aff60a56ff3157ff2f5b37ae1",
+          "sha256": "6cb232e2eeada2c8bcca33ef548217af078612a3e4dc1869da959e4d5d3e1c67",
           "role": "evidence",
           "claims": [
             "SRC-OREVKOV-INTEGER-ROWS-120"
@@ -1112638,7 +1113945,7 @@
           ],
           "role": "proof",
           "explanation": "Reduction to ruled charts and polynomial obstruction for actual G and H at twenty-one sheets.",
-          "sha256": "5af661708b21894e105e1bb57e4bdcdaf952485d998fb15c35d107f979f39572"
+          "sha256": "5d1e5d89a6e9194535346e6821162aeefdc1541c7d3a2ca61015506ddb65f1dd"
         },
         {
           "path": "jacobian/monodromy-theory/verify_orevkov_twenty_one_rulings.py",
@@ -1112691,6 +1113998,71 @@
           ],
           "explanation": "Mod 2 regular representation at 8759 with labelled operators through 37 and at 461. Retained for the full comparison and finite tests of all three gradings.",
           "statements": []
+        },
+        {
+          "path": "jacobian/monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md",
+          "claims": [
+            "SRC-OREVKOV-SIMPLE-POLE-PENCIL",
+            "JAC-OREVKOV-SIMPLE-POLE-PENCIL",
+            "SRC-OREVKOV-LOCAL-EXCESS-BOUND",
+            "JAC-OREVKOV-LOCAL-EXCESS-BOUND",
+            "SRC-OREVKOV-DIFFERENTIAL-BOUND",
+            "JAC-OREVKOV-DIFFERENTIAL-BOUND",
+            "SRC-OREVKOV-TWENTY-TWO-EQUALITY",
+            "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+          ],
+          "dependencies": [
+            "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN"
+          ],
+          "gaps": [
+            "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM",
+            "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem SP (one pole).** No actual profile satisfying the displayed",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Theorem SP (one pole).** No actual profile satisfying the displayed",
+              "nodes": [
+                "JAC-OREVKOV-SIMPLE-POLE-PENCIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma LD (excess bound).** For the one dicritical and linear",
+              "kind": "lemma",
+              "line": 162,
+              "title": "Lemma LD (excess bound).** For the one dicritical and linear",
+              "nodes": [
+                "JAC-OREVKOV-LOCAL-EXCESS-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition DD (first determinants two and three).** Suppose",
+              "kind": "proposition",
+              "line": 258,
+              "title": "Proposition DD (first determinants two and three).** Suppose",
+              "nodes": [
+                "JAC-OREVKOV-DIFFERENTIAL-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem EQ (the remaining 22-sheet profile).** No actual profile",
+              "kind": "theorem",
+              "line": 317,
+              "title": "Theorem EQ (the remaining 22-sheet profile).** No actual profile",
+              "nodes": [
+                "JAC-OREVKOV-TWENTY-TWO-EQUALITY-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "A positive-genus pencil with a simple pole, a local excess estimate, a polynomial differential and the cyclic quotient argument for the equality case at 22.",
+          "sha256": "11a306c9902569d21260ce8d429fa70e998acf09922450e18beac5bd1ee8f402"
         }
       ]
     },

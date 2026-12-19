@@ -801,9 +801,13 @@ class RetainedDependencyTests(unittest.TestCase):
         local = "EXT-ADACHI-OREVKOV-THREE-LOCAL-TESTS"
         count = "JAC-OREVKOV-BOTH-DEGREES-WITHOUT-LOCAL-COUNT-120-"
         state = self.graph.evaluate()
-        self.assertEqual(state[higher]["assumptions"], sorted(set(
-            state[floor]["assumptions"] + state[pencil]["assumptions"])))
-        self.assertEqual(state[target]["state"], "open")
+        with_minimum = sorted(set(state[floor]["assumptions"] + state[pencil]["assumptions"]))
+        for key in (higher, target):
+            self.assertEqual(state[key]["state"], "conditional")
+            self.assertEqual(state[key]["assumptions"], state[floor]["assumptions"])
+        self.assertEqual(state["GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM"]["state"],
+                         "proved")
+        self.assertEqual(state["GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE"]["state"], "proved")
         for source in ("SRC-OREVKOV-TWENTY-ONE-RULINGS",
                        "SRC-OREVKOV-TWENTY-ONE-POLYNOMIAL-SYSTEMS"):
             missing = self.graph.evaluate({source: "open"})
@@ -823,18 +827,46 @@ class RetainedDependencyTests(unittest.TestCase):
         plain = self.graph.evaluate({pencil: "open", local: "open"})
         self.assertEqual(plain[gh]["state"], "proved")
         self.assertEqual(plain[floor]["state"], "conditional")
-        self.assertEqual(plain[higher]["state"], "open")
+        self.assertEqual(plain[higher]["state"], "conditional")
+        self.assertEqual(plain[target]["state"], "conditional")
         self.assertEqual(plain[count + "383"]["assumptions"], state[floor]["assumptions"])
         self.assertEqual(plain[count + "346"]["state"], "open")
         simple = self.graph.evaluate({local: "open"})
-        self.assertEqual(simple[count + "346"]["assumptions"], state[higher]["assumptions"])
-        self.assertEqual(simple["JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346"]["state"],
-                         "open")
-        alternate = self.graph.evaluate({
-            pencil: "open", "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM": "proved",
-            "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE": "proved",
-        })
-        self.assertEqual(alternate[target]["state"], "conditional")
+        self.assertEqual(simple[count + "346"]["assumptions"], with_minimum)
+        # DD recovers all three numerical exclusions without the local input of III.
+        legacy = "JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346"
+        triplet = "JAC-OREVKOV-THREE-PATTERNS-BY-DIFFERENTIAL"
+        self.assertEqual(simple[triplet]["state"], "proved")
+        self.assertEqual(simple[legacy]["assumptions"], with_minimum)
+        neither = self.graph.evaluate({local: "open", "SRC-OREVKOV-DIFFERENTIAL-BOUND": "open"})
+        self.assertEqual(neither[triplet]["state"], "open")
+        self.assertEqual(neither[legacy]["state"], "open")
+        self.assertEqual(neither[count + "346"]["state"], "conditional")
+        updated = "JAC-OREVKOV-AFTER-DIFFERENTIAL-BOTH-COUNT-120-"
+        self.assertEqual(plain[updated + "342"]["assumptions"], state[floor]["assumptions"])
+        self.assertEqual(plain[updated + "334"]["state"], "open")
+        self.assertEqual(simple[updated + "334"]["assumptions"], with_minimum)
+        sp = "SRC-OREVKOV-SIMPLE-POLE-PENCIL"
+        alternate = self.graph.evaluate({sp: "open"})
+        self.assertEqual(alternate[target]["assumptions"], with_minimum)
+        self.assertEqual(alternate[updated + "342"]["state"], "open")
+        self.assertEqual(alternate[updated + "334"]["state"], "conditional")
+        missing = self.graph.evaluate({sp: "open", pencil: "open"})
+        self.assertEqual(missing[higher]["state"], "open")
+        for source in ("SRC-OREVKOV-TWENTY-TWO-EQUALITY", "SRC-OREVKOV-DIFFERENTIAL-BOUND",
+                       "EXT-POPESCU-PAMPU-HIRZEBRUCH-JUNG-CHAIN"):
+            missing = self.graph.evaluate({source: "open"})
+            self.assertEqual(missing[higher]["state"], "conditional")
+            self.assertEqual(missing[target]["state"], "open")
+            self.assertEqual(missing[updated + "342"]["state"], "open")
+            self.assertEqual(missing[updated + "334"]["state"], "open")
+        next_floor = "JAC-OREVKOV-TWENTY-FIVE-SHEETS"
+        gap = "GAP-JAC-OREVKOV-TWENTY-FOUR-PROFILE"
+        self.assertEqual(state[gap]["state"], "open")
+        self.assertEqual(state[next_floor]["state"], "open")
+        future = self.graph.evaluate({gap: "proved"}, distinct_blockers=True)
+        self.assertEqual(future[next_floor]["state"], "conditional")
+        self.assertIn(gap, future[next_floor]["assumptions"])
 
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
@@ -1052,10 +1084,19 @@ class RetainedDependencyTests(unittest.TestCase):
         for source in ("SRC-OREVKOV-RULED-SURFACE", "SRC-OREVKOV-QUARTIC-GRAPH"):
             missing = self.graph.evaluate({source: "open"}, distinct_blockers=True)
             self.assertEqual(missing[eighteen]["state"], "conditional")
-            self.assertEqual(missing[pair]["state"], "open")
-            self.assertEqual(missing[twenty]["state"], "open")
-            self.assertEqual(missing["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "open")
-        extended = self.graph.evaluate({next_profile: "proved"}, distinct_blockers=True)
+            # DD excludes both eighteen-sheet markings independently.
+            self.assertEqual(missing[pair]["state"], "proved")
+            self.assertEqual(missing[twenty]["state"], "conditional")
+            self.assertEqual(missing["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"],
+                             "conditional")
+            both = self.graph.evaluate({source: "open", "SRC-OREVKOV-DIFFERENTIAL-BOUND": "open"})
+            self.assertEqual(both[pair]["state"], "open")
+            self.assertEqual(both[twenty]["state"], "open")
+            self.assertEqual(both["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "open")
+        # Force the original route through the G/H endpoint and the minimum.
+        extended = self.graph.evaluate({
+            next_profile: "proved", "SRC-OREVKOV-SIMPLE-POLE-PENCIL": "open",
+        }, distinct_blockers=True)
         self.assertEqual(extended[next_bound]["state"], "conditional")
         self.assertIn(next_profile, extended[next_bound]["assumptions"])
         self.assertEqual(extended["GOAL-JC2"]["state"], "open")

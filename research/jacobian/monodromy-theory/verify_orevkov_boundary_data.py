@@ -273,6 +273,55 @@ def check_overlap(rows, good, retained, removed, remaining, hits):
             and first in after[3] - failures and j not in after[1], "next frontiers")
     require(degrees(first) == (240, 160) and partial(first) == (75, 50), "22 degrees")
     require(min(v.N for v in after[3] - failures - {first}) == 24, "no 23")
+    # Actual-profile obstructions. Each predicate uses the full row from the
+    # enumeration. The implications for maps are proved in the written note.
+    def simple_pole(v):
+        return (v.t1 == v.kD == 1 and v.L >= 2 and v.t2 >= 2
+                and v.dD > v.dR and v.tD > v.n + v.dH)
+
+    def differential(v):
+        if v.m != 1 or {v.dR, v.dD} != {2, 3} or v.d2 <= 1 or v.p2 >= 2*v.d2:
+            return False
+        return v.N - 1 - v.n + int(v.dH > 1) > (v.n - 1)*(v.d2 - 1)
+
+    base = tail(good)
+    poles = {v for v in base if simple_pole(v)}
+    diff = {v for v in base if differential(v)}
+    losses = poles | diff | {first}
+    require(len(base) == 405 and len(poles) == 30 and {d, j} <= poles, "simple poles")
+    require(sorted(v.N for v in diff) == [
+        16, 18, 18, 21, 24, 24, 36, 36, 45, 72, 72, 72, 72, 80, 99, 120, 120
+    ], "strict differential failures")
+    require(all(differential(v) for v in hits), "DD covers all three local patterns")
+    require({(v.n, v.d2, v.p2) for v in diff if v.N == 24} == {(3, 9, 16)},
+            "24 pattern")
+    require(len(losses) == 48 and first in base and not differential(first),
+            "disjoint losses and separate equality case")
+    require(not simple_pole(j._replace(kD=2)) and
+            not any(differential(v._replace(m=2)) for v in pair), "predicate controls")
+    require(poles - after[0] == {d} and not poles & after[1], "minimum overlap")
+    require(diff - after[0] == pair and diff & hits == {sixteen, old},
+            "ruled and local overlaps")
+    require(diff & failures == failures - {twenty} and losses & low == {sixteen, old},
+            "degree overlaps")
+    updated = [data - losses for data in after]
+    require(list(map(len, updated)) == [344, 336, 336, 335], "new counts")
+    require(updated[1] == updated[2], "no further local losses")
+    require([len(data - failures) for data in updated] == [343, 335, 335, 334],
+            "new counts with partial degrees")
+    for data, size in zip(updated[:2], [342, 334]):
+        require(data & low == {e} and data & failures == {twenty}, "only E and twenty")
+        require(len(data - low - failures) == size, "both degree tests")
+    require(updated[1] - low == updated[3], "same final set without local tests")
+    require(sorted(v.N for v in updated[0] if v.N <= 24) == [15, 20, 24], "low sheets")
+    last24 = Data(24, 2, 1, 1, 2, 12, 1, 8, 4, 11, 7, 100, 1, 3, 1, 4, 8, 1, 1, 2,
+                  2, 11, 7, 25, 1, 208)
+    require({v for v in base - diff if v.N == 24} == {last24}, "24 after DD alone")
+    require(degrees(last24) == (308, 112) and partial(last24) == (77, 28), "24 degrees")
+    for data in updated[:2]:
+        surviving = data - low - failures
+        require({v for v in surviving if v.N <= 24} == {last24} and
+                min(v.N for v in surviving - {last24}) == 25, "next frontier")
 
 
 def check():
@@ -322,7 +371,10 @@ def check():
     print("PASS 857 rows through 120 and fans C, D, F and both markings at eighteen. "
           "Excluding G and H leaves 389, 352, 350, 349. "
           "With partial degrees: 386, 349, 347, 346. "
-          "Both degree tests without III: 383, or 346 with the minimum.")
+          "Both degree tests without III: 383, or 346 with the minimum. "
+          "After SP, DD and EQ: 344, 336, 336, 335 before partial degrees. "
+          "Both degree tests without III: 342, or 334 with the minimum. "
+          "First remaining label at 24.")
 
 
 if __name__ == "__main__":

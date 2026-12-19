@@ -389,6 +389,10 @@ minimum test of Adachi IV. So, under the hypotheses of the
 together with that pencil minimum, every complex plane Orevkov map has
 \(N\ge22\). The theorem above uses none of the conditional inputs.
 It concerns actual data of a map of the class of I.
+The [simple pole argument](OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md#a-pencil-with-one-simple-pole)
+also excludes J without the minimum. The
+[updated bound](OREVKOV_SMALL_BOUNDARY_DATA.md#the-new-counts)
+includes the separate exclusion at 22.
 
 ## Calculation
 
@@ -419,5 +423,3 @@ parameters and the same radical. It is not part of the checker.
 * For the family of G, can the obstruction to \(\mu_0\ne0\) be
   proved uniformly in \(j\)? This checker treats \(j=3\) and uses
   a single published example at \(j=2\) as a control.
-* Row J at twenty-one sheets is excluded only through the pencil
-  minimum of IV.

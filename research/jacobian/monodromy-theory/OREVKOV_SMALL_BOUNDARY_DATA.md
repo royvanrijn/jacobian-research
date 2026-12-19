@@ -1,9 +1,12 @@
-# Small Orevkov data and conditional bounds through twenty-two sheets
+# Small Orevkov data and conditional bounds through twenty-four sheets
 
 For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
 the boundary theorem and numerical relations of I imply \(N\ge15\).
 With the extra coordinate and inversion hypotheses
-[below](#the-next-two-profiles) one gets \(N\ge21\), using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md). Adding the pencil minimum gives [\(N\ge22\)](#at-twenty-one-sheets).
+[below](#the-next-two-profiles) one gets [\(N\ge24\)](#the-new-counts)
+using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md),
+the [rulings](OREVKOV_TWENTY_ONE_RULINGS.md) and
+[the simple pole and differential](OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md).
 The key steps are a strict determinant bound on the contracted affine
 chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
 We separate the integer calculation, the exclusions of marked
@@ -344,8 +347,9 @@ the minimum test of IV since \(t_1=1,\ x=7<t_D=20,\ L=2\) and
 of the twenty-one-sheet corollary and the pencil minimum of IV,
 \(N\ge22\). The [two rulings](OREVKOV_TWENTY_ONE_RULINGS.md)
 exclude G and H as actual profiles. The minimum excludes J as above.
-The three local tests of III are unnecessary. Without the minimum,
-J is the sole remaining possibility at 21 under these hypotheses.
+The three local tests of III are unnecessary. At this stage,
+omitting the minimum leaves just J at 21. The direct simple-pole
+argument below excludes it.
 
 ### Profile counts through 120
 
@@ -390,10 +394,85 @@ Its partial degrees are \(75,50\), its total degrees \(240,160\).
 The pencil hypothesis \(n+d_H<t_D\) fails since \(11>3\).
 The genus-zero calculation for G and H does not apply here.
 
-**Open question (independent exclusion of J).** Can one exclude
-the actual J profile above without the minimum of IV? This would
-give 22 sheets under the hypotheses for 21 alone.
+### The new counts
 
-**Open question (the row at twenty-two).** Can one exclude the
-actual row displayed here? Under the hypotheses for 22, that would
-give \(N\ge24\) in one step.
+Apply [SP, DD and EQ](OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md).
+For the integer calculation start with the 405 labels left by the
+chain and coprimality tests. The [checker](verify_orevkov_boundary_data.py)
+forms three disjoint sets.
+
+* SP removes 30 labels with \(t_1=k_D=1,\ d_D>d_R,\ t_D>n+d_H\)
+  and \(L,t_2\ge2\). These include D at fourteen and J at twenty-one.
+  Only D was already absent from the first list of 389. The minimum
+  of IV covers all 30.
+* DD removes 17 labels with \(m=1,\ \{d_R,d_D\}=\{2,3\},\
+  1<d_2,\ p_2<2d_2\) and
+  \(N-1-n+[d_H>1]>(n-1)(d_2-1)\).
+  The sheet numbers with repetitions are
+  \(16,18,18,21,24,24,36,36,45,72,72,72,72,80,99,120,120\).
+  The two at eighteen were already absent from the 389. The ones
+  at sixteen and twenty-one were removed by the local tests of III
+  or by total degree. Both at thirty-six fail the partial-degree test.
+* EQ removes exactly the displayed label at 22. It passes the
+  inequality of DD since \(16\le20\). Its proof uses the equality
+  of the gcd degree and the degree of the differential.
+
+In fact DD can replace all three local exclusions of III in each
+earlier count that used them. The third of the three, with
+\(N=22,n=10\), satisfies \(11>9\) and was already absent from
+the 405 by coprimality. The other two are in the list of 17.
+For this substitution we use just those three consequences of DD.
+
+The following table applies those deletions to the four rows of
+[the preceding table](#profile-counts-through-120), before and
+after the partial-degree test. The counts bound the number of
+realizable labels under the same respective hypotheses.
+
+| Filters through 120 | After G,H | After SP, DD, EQ | Also partial degrees |
+|---|---:|---:|---:|
+| Basic | 389 | 344 | 343 |
+| Also the minimum of IV | 352 | 336 | 335 |
+| Also the local tests of III | 350 | 336 | 335 |
+| Also total degree | 349 | 335 | 334 |
+
+In each of the first two new lists the only remaining loss by total
+degree is E at fifteen, leaving 343 and 335 respectively.
+The only remaining loss by partial degrees
+is the label at twenty. Applying both degree tests therefore leaves
+at most **342** labels without the minimum and **334** with it.
+Neither count uses the three local exclusions of III. These
+calculations use full tuples throughout, including when a later
+obstruction supplies another proof of an earlier exclusion.
+
+**Corollary (conditional twenty-four sheets).** Under the same
+boundary, coordinate and plane inversion hypotheses as for the
+twenty-one-sheet corollary, \(N\ge24\). Indeed the rulings
+exclude G and H, SP excludes J, EQ excludes the sole remaining
+row at 22 and there is no label at 23. This route uses neither
+the minimum of IV nor the three local exclusions of III.
+
+**Open question (the row at twenty-four).** Can one exclude the
+actual profile
+\[
+\begin{aligned}
+ &(n,m,d_H,n_1,m_1,n_2,m_2)=(2,1,1,2,12,1,8),\\
+ &(d_R,d_D,d_2,d_Q,p_2)=(4,11,7,100,208),\\
+ &(i_D,k_R,k_D,i_Q,k_Q,i_2,k_2,i_\Lambda)=(1,3,1,4,8,1,1,2),\\
+ &(t_1,t_D,t_2,t_Q,L)=(2,11,7,25,1)?
+\end{aligned}
+\]
+Already the chain and coprimality tests followed by DD leave just
+this label at 24. Both other markings have \(d_2=9,p_2=16,n=3\)
+and violate DD. The displayed row has total degrees \(308,112\)
+and common partial degrees \(77,28\). It passes both degree tests
+and the minimum.
+
+By LD the normalization polynomials of degrees \(77,28\) would
+satisfy \(\deg\gcd(P',Q')=21\). Thus after dividing the two derivatives
+by their gcd one gets coprime polynomials of degrees \(55,6\).
+Each root of the gcd of multiplicity \(r\) gives an individual
+branch of characteristic pair \((r+1,r+2)\). These constraints
+must hold together with the order \(d_Q=100\) at infinity.
+
+Excluding this label would give \(N\ge25\) under the same
+hypotheses. No realization is asserted.
