@@ -4,23 +4,22 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "A proposed unified treatment of reconstruction of mod 2 Hecke blocks. The current text proves the sign theorem inside a residual congruence class, gives a retraction through an auxiliary level, and states conditional presentation tests. The full arithmetic identifications and evidence chapters remain in the research sources.",
-  "status": "partial-draft",
+  "summary": "Local Galois equations and Atkin–Lehner freeness determine multiplication at 4481 and 11321 and in two negative-discriminant families. The paper proves sign balance within a residual class subject to the Fricke restriction, compares 153 decoded tables and proves a nonzero mixed-power identity at 26855 for two specified operators.",
+  "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-19",
   "source": "main.tex",
   "pdf": "hecke-blocks.pdf",
   "build": "SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex",
-  "abstract": "Local equations for Hecke operators give upper bounds on congruence algebras. We give a lower bound using groups of Atkin--Lehner involutions. For the residual representation of a cubic field of odd squarefree discriminant in which 2 splits completely, we prove freeness of the ordinary weight-two block over the group algebra of every subgroup avoiding the Fricke involution. For positive discriminant the full group is allowed. This gives equal sign multiplicities inside one residual congruence class on restriction to any such subgroup. The proof exhibits a retraction through logarithmic differentials at an auxiliary level. We show how the result distinguishes candidate presentations with identical type and how a mixed power can obstruct separation of two specified Hecke directions.",
+  "abstract": "We recover multiplication in ordinary weight-two Hecke blocks modulo 2 from cubic fields of odd squarefree discriminant in which 2 splits completely. Local Galois equations give a candidate algebra. Freeness over groups of Atkin--Lehner involutions bounds its length from below and gives exact sign multiplicities within one residual class, subject to a Fricke restriction. This determines two nonisomorphic blocks of length eight and gives presentations for families with at most one cyclic factor of order greater than two in the quadratic 2-class group. We compare multiplication by slice ranks in 153 tables. At level 26855 two specified directions satisfy \\(w^{16}z^2=z^6\\ne0\\). The equality follows from the ordinary equations and the nonvanishing from a theta series.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal proof review and inspection of all rendered pages. Research checkers for field rows, sign auxiliaries and the mixed-power witness were run separately.",
-    "limits": "Partial manuscript. No independent review, formal verification or blind reader review."
+    "scope": "Internal review of the integrated proofs, a local PDF build and visual page checks. The sign, genus, one-factor, mixed-power and default slice checkers passed. The mixed witness was checked through the Sturm bound of 5544.",
+    "limits": "The 153-table comparison is for decoded inputs. Eight full distributions were not recomputed by the default run. No independent replay, blind reader review, external review or formal verification."
   },
   "next_steps": [
-    "Review the order of the single article and integrate the field-to-operator proofs into the text.",
-    "Check the integral retraction, the oldspace exclusion and the character transfer with an independent reader.",
-    "Integrate the quotient-length results and the two-factor witness. Audit all references and replay paths against the resulting manuscript."
+    "Obtain an independent reading of the integral descent, the ordinary matrix identities and the level-shift elimination.",
+    "Independently replay the field and theta certificates and audit the survey archive encoding before submission."
   ]
 }

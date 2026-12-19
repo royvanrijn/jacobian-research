@@ -445232,7 +445232,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "lem:middle"
           }
         ]
@@ -445249,7 +445249,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "lem:ret"
           }
         ]
@@ -445266,7 +445266,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "prop:split"
           }
         ]
@@ -445283,7 +445283,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "th:free"
           }
         ]
@@ -445300,15 +445300,15 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "cor:sign"
           }
         ]
       },
       {
         "id": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
-        "title": "Elimination for the three displayed presentations",
-        "scope": "Subject to the candidate presentation and level-shift hypotheses in the proposition, only the largest presentation occurs.",
+        "title": "Complete presentation with one higher cyclic factor",
+        "scope": "For D=-N and the three field conditions of Theorem 7.1, the three candidates and the expression for the last level shift follow from arithmetic. Sign coinvariants force the largest presentation, of length 2^d(m+4) and type three, with the stated Hilbert series.",
         "kind": "claim",
         "topic": "arithmetic",
         "status": "proved",
@@ -445317,8 +445317,59 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
             "locator": "prop:elim"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-THM-REAL-PRESENTATIONS",
+        "title": "Two named real cubic presentations",
+        "scope": "The fields and named operators of Section 1 give both complete length-eight algebras with Hilbert function (1,4,3), type three and multiplicity two.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "locator": "th:real"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
+        "title": "Complete presentation for elementary quadratic 2-class group",
+        "scope": "Under the hypotheses of Theorem 6.1 the specified level shifts split off d dual-number factors with a remaining length-four square-zero radical algebra.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "locator": "th:elementary"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-THM-MIXED-POWER",
+        "title": "Nonzero mixed power for the two specified operators at 26855",
+        "scope": "For w=T_23+1 and z=T_3 T_23^4+1 the common nonzero class w^16 z^2=z^6 belongs to J^2. The vanishing bounds and obstruction to separating these lifts hold over all extensions.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "locator": "th:mixed"
           }
         ]
       }
@@ -695907,7 +695958,8 @@
           "SRC-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
           "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
           "SRC-HECKE-TWO-PRIME-COMPLETENESS",
-          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION"
         ],
         "conclusion": "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
         "status": "proved",
@@ -695978,7 +696030,8 @@
           "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
           "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
           "SRC-HECKE-TWO-PRIME-COMPLETENESS",
-          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "ARITH-HECKE-THM-REAL-PRESENTATIONS"
         ],
         "conclusion": "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
         "status": "proved",
@@ -696015,7 +696068,8 @@
           "SRC-HECKE-TWO-PRIME-COMPLETENESS",
           "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
           "EXT-HECKE-THETA-TRANSFORMATION-STURM",
-          "EXT-HECKE-REDEI-RANK"
+          "EXT-HECKE-REDEI-RANK",
+          "ARITH-HECKE-THM-MIXED-POWER"
         ],
         "conclusion": "ARITH-HECKE-MIXED-POWER-26855",
         "status": "proved",
@@ -696038,7 +696092,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "lem:middle"
         }
       },
@@ -696052,7 +696106,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "lem:ret"
         }
       },
@@ -696069,7 +696123,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "prop:split"
         }
       },
@@ -696087,7 +696141,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "th:free"
         }
       },
@@ -696102,7 +696156,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "cor:sign"
         }
       },
@@ -696110,15 +696164,74 @@
         "id": "RULE-HECKE-PROP-ELIMINATION-CRITERION",
         "premises": [
           "ARITH-HECKE-THM-LOCAL-FREENESS",
-          "SRC-HECKE-ONE-CYCLIC-ELIMINATION"
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "ARITH-HECKE-ONE-CYCLIC-FACTOR",
+          "SRC-HECKE-ONE-CYCLIC-ELIMINATION",
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
         ],
         "conclusion": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "locator": "prop:elim"
+        }
+      },
+      {
+        "id": "RULE-HECKE-THM-REAL-PRESENTATIONS",
+        "premises": [
+          "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
+        ],
+        "conclusion": "ARITH-HECKE-THM-REAL-PRESENTATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "locator": "th:real"
+        }
+      },
+      {
+        "id": "RULE-HECKE-THM-ELEMENTARY-PRESENTATION",
+        "premises": [
+          "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "SRC-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
+        ],
+        "conclusion": "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "locator": "th:elementary"
+        }
+      },
+      {
+        "id": "RULE-HECKE-THM-MIXED-POWER",
+        "premises": [
+          "SRC-HECKE-MIXED-POWER-26855",
+          "SRC-HECKE-MIXED-WITNESS-26855",
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+          "EXT-HECKE-REDEI-RANK"
+        ],
+        "conclusion": "ARITH-HECKE-THM-MIXED-POWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "locator": "th:mixed"
         }
       }
     ],
@@ -733391,6 +733504,14 @@
             {
               "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
               "locator": "Nonvanishing by two line conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-blocks/main.tex",
+              "locator": "bibitem Rouse",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-THETA-TRANSFORMATION-STURM"
@@ -777652,6 +777773,14 @@
               "nodes": [
                 "EXT-HECKE-REDEI-RANK"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-blocks/main.tex",
+              "locator": "bibitem Stevenhagen",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-REDEI-RANK"
+              ]
             }
           ],
           "verification": "source_read",
@@ -801099,6 +801228,14 @@
               "nodes": [
                 "SRC-HECKE-ELEMENTARY-GENUS-COMPLETENESS"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-blocks/main.tex",
+              "locator": "bibitem KW",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SLICE-TOP-RANK-153"
+              ]
             }
           ],
           "verification": "source_read",
@@ -801286,6 +801423,14 @@
             {
               "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
               "locator": "Nonvanishing by two line conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-blocks/main.tex",
+              "locator": "bibitem Stein",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-THETA-TRANSFORMATION-STURM"
@@ -801574,6 +801719,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "SRC-HECKE-GENUS-TWIST-DIRECTIONS"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-blocks/main.tex",
+              "locator": "bibitem CI",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
               ]
             }
           ]
@@ -817801,7 +817954,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Index of manuscripts in preparation with links to their current bundles.",
-          "sha256": "ee141bfde1e0976208396fd1fafc0fde3e70c55a1a4fc8bcf6dd735f40b96169",
+          "sha256": "83ba474a1074567486dadcf952e6decfe2affbd3d61f6d399ec389342ea39ef9",
           "unmapped_statements": []
         },
         {
@@ -1116208,62 +1116361,94 @@
         },
         {
           "path": "../unpublished/hecke-blocks/README.md",
-          "sha256": "34c101905b73213bfa3a832e507f9192dab5d5bc9a6f5e9713f4ef1a2f8ae4c6",
+          "sha256": "1052e594be98fddc3d5f60a13854df34b4e995f621fda411d892c18f485a4ef7",
           "role": "documentation",
           "claims": [
-            "ARITH-HECKE-ATKIN-LEHNER-FREENESS"
+            "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
+            "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-MIXED-POWER-26855"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Provisional integrated article structure, reading order, evidence and review plan.",
+          "explanation": "Reading guide, evidence, replay commands and links to the full companion tables.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-blocks/metadata.json",
-          "sha256": "210090415e2b8ad06c41211cc3a84566778392af929f93d71e2fc55bbab5bd6d",
+          "sha256": "213a0718bf251e7a43501ee9d5a890d7ce35421f7148e45805e3a817d7758701",
           "role": "evidence",
           "claims": [
-            "ARITH-HECKE-ATKIN-LEHNER-FREENESS"
+            "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
+            "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-MIXED-POWER-26855"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Partial manuscript status, evidence limits and build command.",
+          "explanation": "Unpublished draft metadata, verification scope and reproducible build command.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-blocks/hecke-blocks.pdf",
-          "sha256": "211545852e33151a29915768ee47716a7f840ab78b5ed0200e4e662fd04453d3",
+          "sha256": "135e1cc59fae654d2076d989d5fbbd2e617ced6298564f677b2b1fcb481081d5",
           "role": "documentation",
           "claims": [
-            "ARITH-HECKE-ATKIN-LEHNER-FREENESS"
+            "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
+            "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-MIXED-POWER-26855"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Rendered partial article on residual sign balance and the presentation criterion.",
+          "explanation": "Typeset draft with the complete reconstructions and the named-operator obstruction at 26855.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "cd9ffe6044defc1ea64f5744f8c908cd89bbcea14af40c6501e21dcc72ba59bf",
+          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
             "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
+            "ARITH-HECKE-SLICE-TOP-RANK-153",
+            "ARITH-HECKE-MIXED-POWER-26855",
             "ARITH-HECKE-LEM-LOGARITHMIC-COVER",
             "ARITH-HECKE-LEM-RETRACTION",
             "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
             "ARITH-HECKE-THM-LOCAL-FREENESS",
             "ARITH-HECKE-COR-SIGN-MULTIPLICITIES",
-            "ARITH-HECKE-PROP-ELIMINATION-CRITERION"
+            "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
+            "ARITH-HECKE-THM-REAL-PRESENTATIONS",
+            "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
+            "ARITH-HECKE-THM-MIXED-POWER"
           ],
           "dependencies": [
             "SRC-HECKE-ATKIN-LEHNER-FREENESS",
             "SRC-HECKE-ONE-CYCLIC-ELIMINATION",
             "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
-            "EXT-HECKE-KATZ-AND-STABLE-MODELS"
+            "EXT-HECKE-KATZ-AND-STABLE-MODELS",
+            "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+            "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+            "ARITH-HECKE-ONE-CYCLIC-FACTOR",
+            "EXT-HECKE-REDEI-RANK",
+            "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+            "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "SRC-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
+            "SRC-HECKE-MIXED-POWER-26855",
+            "SRC-HECKE-MIXED-WITNESS-26855",
+            "SRC-HECKE-SLICE-TABLE-CHECKS"
           ],
           "gaps": [],
-          "explanation": "Provisional single article. The sign theorem has a proof. The two presentations are used as algebraic criteria pending integration of the field arguments.",
+          "explanation": "Single manuscript with the retraction, sign counts, field-to-operator proof, elementary and higher cyclic presentations, decoded-table survey and mixed-power equality and witness at 26855.",
           "statements": [
             {
               "locator": "th:free",
@@ -1116278,7 +1116463,7 @@
             {
               "locator": "cor:sign",
               "kind": "corollary",
-              "line": 140,
+              "line": 160,
               "title": "cor:sign",
               "nodes": [
                 "ARITH-HECKE-COR-SIGN-MULTIPLICITIES"
@@ -1116288,7 +1116473,7 @@
             {
               "locator": "lem:middle",
               "kind": "lemma",
-              "line": 337,
+              "line": 347,
               "title": "lem:middle",
               "nodes": [
                 "ARITH-HECKE-LEM-LOGARITHMIC-COVER"
@@ -1116298,7 +1116483,7 @@
             {
               "locator": "lem:ret",
               "kind": "lemma",
-              "line": 367,
+              "line": 377,
               "title": "Retraction criterion",
               "nodes": [
                 "ARITH-HECKE-LEM-RETRACTION"
@@ -1116308,7 +1116493,7 @@
             {
               "locator": "prop:split",
               "kind": "proposition",
-              "line": 479,
+              "line": 489,
               "title": "Splitting at an ordinary residual system",
               "nodes": [
                 "ARITH-HECKE-PROP-RESIDUAL-SPLITTING"
@@ -1116316,12 +1116501,42 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "th:real",
+              "kind": "theorem",
+              "line": 822,
+              "title": "The two real cubics",
+              "nodes": [
+                "ARITH-HECKE-THM-REAL-PRESENTATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:elementary",
+              "kind": "theorem",
+              "line": 1040,
+              "title": "Elementary case",
+              "nodes": [
+                "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "prop:elim",
-              "kind": "proposition",
-              "line": 673,
-              "title": "prop:elim",
+              "kind": "theorem",
+              "line": 1073,
+              "title": "One higher cyclic factor",
               "nodes": [
                 "ARITH-HECKE-PROP-ELIMINATION-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:mixed",
+              "kind": "theorem",
+              "line": 1420,
+              "title": "A mixed power",
+              "nodes": [
+                "ARITH-HECKE-THM-MIXED-POWER"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1128465,55 +1128680,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:split; reference lem:middle at line 488",
-          "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
-          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
-          "dependency": "ARITH-HECKE-LEM-LOGARITHMIC-COVER",
-          "dependency_path": "../unpublished/hecke-blocks/main.tex",
-          "reference": "lem:middle",
-          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:485",
-          "routes": [
-            "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hecke-blocks/main.tex",
-          "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:split; reference lem:ret at line 500",
-          "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
-          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
-          "dependency": "ARITH-HECKE-LEM-RETRACTION",
-          "dependency_path": "../unpublished/hecke-blocks/main.tex",
-          "reference": "lem:ret",
-          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:485",
-          "routes": [
-            "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hecke-blocks/main.tex",
-          "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:free; reference prop:split at line 608",
-          "conclusion": "ARITH-HECKE-THM-LOCAL-FREENESS",
-          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
-          "dependency": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
-          "dependency_path": "../unpublished/hecke-blocks/main.tex",
-          "reference": "prop:split",
-          "proof_locator": "proof of th:free beginning at ../unpublished/hecke-blocks/main.tex:607",
-          "routes": [
-            "RULE-HECKE-THM-LOCAL-FREENESS"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hecke-blocks/main.tex",
-          "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of cor:sign; reference th:free at line 619",
+          "locator": "proof of cor:sign; reference th:free at line 629",
           "conclusion": "ARITH-HECKE-COR-SIGN-MULTIPLICITIES",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of cor:sign beginning at ../unpublished/hecke-blocks/main.tex:618",
+          "proof_locator": "proof of cor:sign beginning at ../unpublished/hecke-blocks/main.tex:628",
           "routes": [
             "RULE-HECKE-COR-SIGN-MULTIPLICITIES"
           ]
@@ -1128521,15 +1128694,99 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:elim; reference th:free at line 696",
+          "locator": "proof of prop:elim; reference th:free at line 1253",
           "conclusion": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:694",
+          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1100",
           "routes": [
             "RULE-HECKE-PROP-ELIMINATION-CRITERION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of prop:elim; reference th:free at line 1288",
+          "conclusion": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:free",
+          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1100",
+          "routes": [
+            "RULE-HECKE-PROP-ELIMINATION-CRITERION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of prop:split; reference lem:middle at line 498",
+          "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-LEM-LOGARITHMIC-COVER",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "lem:middle",
+          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:495",
+          "routes": [
+            "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of prop:split; reference lem:ret at line 510",
+          "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-LEM-RETRACTION",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "lem:ret",
+          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:495",
+          "routes": [
+            "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:elementary; reference th:free at line 1065",
+          "conclusion": "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:free",
+          "proof_locator": "proof of th:elementary beginning at ../unpublished/hecke-blocks/main.tex:1052",
+          "routes": [
+            "RULE-HECKE-THM-ELEMENTARY-PRESENTATION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:free; reference prop:split at line 618",
+          "conclusion": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "prop:split",
+          "proof_locator": "proof of th:free beginning at ../unpublished/hecke-blocks/main.tex:617",
+          "routes": [
+            "RULE-HECKE-THM-LOCAL-FREENESS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:real; reference th:free at line 886",
+          "conclusion": "ARITH-HECKE-THM-REAL-PRESENTATIONS",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:free",
+          "proof_locator": "proof of th:real beginning at ../unpublished/hecke-blocks/main.tex:837",
+          "routes": [
+            "RULE-HECKE-THM-REAL-PRESENTATIONS"
           ]
         }
       ],
