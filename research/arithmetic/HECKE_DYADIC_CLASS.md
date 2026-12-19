@@ -839,3 +839,15 @@ following independent elements of the second kernel layer.
 Here 59 reads the unit on the degree-two prime, and 67 is inert
 in the cubic with trivial projected class. This prediction uses
 no Hecke data at the level.
+
+## An order-five class character at 6527
+
+**Prediction before inspecting modular symbols.** The quadratic
+field of discriminant \(-6527=-61\cdot107\) has cyclic class
+group of order 80. The dyadic class has order 16. Induce either
+primitive order-five class character up to inverse and use its
+modulo-2 traces over \(\mathbb F_4\), with residual \(T_2=1\).
+Test the numerical prediction of full length \(2\cdot16+8=40\)
+over this residue field. The two choices are conjugate over
+\(\mathbb F_2\). This extrapolates only the numerical formula.
+No analogue of the cubic unit or sign hypotheses is assumed.
