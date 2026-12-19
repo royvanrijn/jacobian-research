@@ -15,7 +15,9 @@ Proposition 9.2 uses Frobenius powers to test tensor decompositions.
 Two level signs and the quadratic character of conductor 41 show that
 `z^4 + w^16 = z^2 w^16 = 1 + T_3^4` is nonzero. The two powers are
 independent and the full block of dimension 160 stays tensor
-indecomposable over an algebraic closure.
+indecomposable over an algebraic closure. Theorem 9.4 computes the
+zero action of `w^2` on the dihedral kernel. It gives presentations of
+the odd trace algebra of length 96 and of the full ordinary block.
 
 ## Results and evidence
 
@@ -31,6 +33,7 @@ indecomposable over an algebraic closure.
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
 | 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the original mixed power. |
+| 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
 
 ## Companion data for Section 8
 
@@ -56,17 +59,19 @@ python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
 python3 check_slice_profiles.py
 python3 replay/check_field_26855.py
+python3 replay/check_kernel_26855.py
 python3 replay/check_prime_directions.py
 ```
 
-The two examples in §§6.3–6.4 passed. The other six checks passed
-in earlier drafts. The default survey run checks the top
+The kernel checker passed for both dyadic embeddings of the real
+quadratic field and the two abstract regular actions. The other seven
+checks passed in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
 distributions. The [two theta calculations](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py)
 through degree 5544 are optional cross-checks. The proof uses
 the general dihedral quotient of §6 and requires neither special
-witness. A full multiplication table at 26855 remains open.
+witness. Only the original mixed product was predicted in advance.
 
 To regenerate the two regular actions from modular symbols in a fresh
 directory, run the following in the same profile directory in Bash.

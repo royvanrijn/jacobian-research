@@ -97861,7 +97861,7 @@ Tracked obligations from the catalogue:
 
 [Geometric tensor indecomposability of the full ordinary block at 26855](arithmetic/HECKE_MIXED_PRODUCT.md)
 
-**Exact scope:** For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. The full presentation remains open.
+**Exact scope:** For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -97870,6 +97870,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** The independence proved by the two signs and the character at 41 supplies the input to the fourth-power argument on the full block. The Frobenius obstruction and the free two-term quotient exclude arbitrary tensor factors. Internal review only.
+
+### ARITH-HECKE-KERNEL-MAP-26855
+
+[Multiplication on the dihedral kernel and the two presentations at 26855](arithmetic/HECKE_MIXED_PRODUCT.md)
+
+**Exact scope:** At 26855 set J=ker(theta on C), a=U131+T3^2, b=U41+T23^8, w=T23+1, z=T3 T23^4+1, q=z^2. The matrix of w^2 from J/J^2 to J^2 in bases a,b and ab,b^2 over F2[w,z]/(w^2,z^4) vanishes. The odd trace ring C of length 96 is presented by w^2a=w^2b=0, b^2=w^16, a^2=q w^16 and z^4=(1+q)w^16. In A, JA=J. For V=tr(FR) with R an order-three lift as in the paper, X=1+1/V, Z=1+T2/V, W=X^2+X^4+X^8+X^16 and B=(1+X)(1+z), the length-160 full block has the same relations in X replacing w and Z^2=WZ+W^2, Za=qB ab, Zb=q(ab+B b^2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by restriction to Q(sqrt(41)), square classes over the sextic compositum and the ordered ordinary equations. The field checker certifies class numbers and local bits in PARI/GP and constructs commuting regular actions for the abstract presentations. The Hecke identification uses the proof and the earlier sign and socle argument, with no special theta witnesses. Retrospective, without independent review or replay.
 
 ### ARITH-HECKE-GALOIS-SIGN-CRITERION
 
@@ -100314,7 +100328,8 @@ Tracked obligations from the catalogue:
 | PC4-FIXED-EXCEPTION-UNION-T-BOUND | claim | proved / partial | The TOTAL unionE of both fixedexceptions isO(T^(1+epsilon)). DirectCor14actualM proof and a separate oldfixedrawTheorem2+normalization proof both establish this exacttotal bound; only the first gives the stronger individual linear2/3 component. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section42;equation99 and explicitalternateparagraph |
 | UCT-GIVEN-QUADRATIC-FAMILY-COVER-SAVING | claim | proved / partial | A GIVEN ACTUAL cover by J<=T^kappa quadratic families gives covered count O(T^(1+kappa+epsilon)), hence saving1-kappa when kappa<1. No actual cover, economy or frequency estimate is asserted. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section22;after equation49 |
 | USH-QUADRATIC-COUNT-EXPONENT-OPTIMALITY | claim | proved / partial | The new coefficient-uniform quadraticT^(1+epsilon) upper bound and matching fixed-familycT lower show power exponent1 optimal within this actual-family class. No nearquadraticfullK lower or full-cover theorem follows. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Proposition16 part1;Section26 |
-| ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855 | claim | proved / complete | For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. The full presentation remains open. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:indecomp |
+| ARITH-HECKE-MS-KERNEL-MAP-26855 | claim | proved / complete | At 26855 set J=ker(theta on C), a=U131+T3^2, b=U41+T23^8, w=T23+1, z=T3 T23^4+1, q=z^2. The matrix of w^2 from J/J^2 to J^2 in bases a,b and ab,b^2 over F2[w,z]/(w^2,z^4) vanishes. The odd trace ring C of length 96 is presented by w^2a=w^2b=0, b^2=w^16, a^2=q w^16 and z^4=(1+q)w^16. In A, JA=J. For V=tr(FR) with R an order-three lift as in the paper, X=1+1/V, Z=1+T2/V, W=X^2+X^4+X^8+X^16 and B=(1+X)(1+z), the length-160 full block has the same relations in X replacing w and Z^2=WZ+W^2, Za=qB ab, Zb=q(ab+B b^2). | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:kernel |
+| ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855 | claim | proved / complete | For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:indecomp |
 | ARITH-HURWITZ-EQUALITY-SINGLETON-REDUCTION | claim | proved / partial | For N>=15, terminal-to-terminal factors are impossible at a minimizing cut: their middle strictly contains the chosen middle and their mass drops by at least two. The equal-terminal family is therefore excluded. Any positive global orbit minimum has only singleton cuts (1,t;2t), even t, N=3t+1 and m=t-1=(N-4)/3 (Theorem 17). Extraction holds for N not congruent to 1 modulo 6. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Theorem 17. Only the equality singleton family can remain |
 | CGR-BALANCED-MAXBOX-SECTOR | claim | proved / partial | When R1=R2=K1=T and2T^4<n, the actual cycle tail is O_epsilon(n^epsilon T^5/Y), so the sector alpha^4 gamma>=T^3 meets the T^2*n^epsilon budget. The joint cap then forces alpha>>T^(2/3); neither this necessary cutoff nor the sector exhausts all cycles. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section4,final paragraph |
 | CGR-CRITICAL-SHAPED-CYCLE-SECTOR | claim | proved / partial | In the current coefficient-shaped critical rectangle, cycles with SAME-path alpha^4 gamma>=n^(86/153)/(kappa1^(22/9) kappa2^(20/9)) number O_epsilon(n^(26/51+epsilon)), uniformly in each fixed positive coefficient pair. The shared-left gate swaps coefficient exponents. Thresholds below1 are handled by the weighted bound. This is a restricted sector, not hypothesisH or its residual. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section4,Corollary2,equations12--13 |

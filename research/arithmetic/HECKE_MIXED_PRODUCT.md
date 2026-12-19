@@ -9,6 +9,9 @@ is equal to a pure power. Two level signs and the character at 41
 give a stronger equality. The
 [Frobenius test](#the-frobenius-test-for-tensor-factors) excludes any
 nontrivial tensor product over the algebraic closure.
+[Multiplication on the kernel](#multiplication-on-the-dihedral-kernel)
+gives the complete odd trace and full presentations via square classes
+in a sextic field.
 
 ## The first level and the prediction
 
@@ -194,12 +197,18 @@ monic quadratic equation over \(C/J=k[P]\) gives the upper bound
 attained by the dihedral target.
 
 The signs at 41 and 131 generate a subgroup missing Fricke.
-Write \(u=U_{41}+1,\ u'=U_{131}+1\). Both \(A\) and \(D'\) are
-free over \(k[u,u']/(u^2,(u')^2)\). For \(A\) use
-[local sign freeness](HECKE_ATKIN_LEHNER_FREENESS.md).
-For \(D'\) use the independent order-two classes \(c^8,d^2\)
-and freeness of a group ring over a subgroup ring. Hence the
-surjection splits over the sign ring and \(J\) is free too.
+Write \(u=U_{41}+1,\ u'=U_{131}+1\), and put
+\(S=k[u,u']/(u^2,(u')^2)\). In the exact sequence of \(S\)-modules
+\[
+ 0\longrightarrow J\longrightarrow A\longrightarrow D'\longrightarrow0
+\]
+[local sign freeness](HECKE_ATKIN_LEHNER_FREENESS.md) applies to \(A\).
+To split the sequence one needs a separate argument for \(D'\).
+The two signs act there by the independent involutions \(c^8,d^2\).
+A transversal of their subgroup in \(P\), multiplied by \(1,Y\),
+is a free \(S\)-basis of 32 elements. Arbitrary lifts to \(A\)
+extend to an \(S\)-linear section. Consequently \(J\) is a direct
+summand of a free module, hence free since \(S\) is local.
 
 On \(J\), \(u=b+w^8\) acts by \(b\) since \(w^4J=0\). Thus
 \[
@@ -225,12 +234,21 @@ Indeed annihilating the base radical leaves the base socle times
 the regular quadratic fibre \(k[Y]/(Y+1)^2\). Since \(t(A)\ge3\),
 at least two socle dimensions lie in \(J\), hence in \(\ker(u|_J)=J^2\).
 Each free \(L\)-summand contributes at most one, the line
-killed by \(w,z\). Therefore
+killed by \(w,z\). Thus the free rank is exactly two and \(t(A)=3\).
+Now the surjection \(L^2\to J^2,\ (x,y)\mapsto xab+yb^2\)
+is an isomorphism by equal lengths. In particular
 \[
- J^2=L\,ab\oplus L\,b^2,\qquad
- t(A)=3,\qquad \dim J=32,\qquad \dim A=160 .
+ \operatorname{Ann}_L(b^2)=0,\qquad
+ \operatorname{Ann}_C(b^2)=(w^2,z^4,J).
 \]
-In particular \(z^2b^2=z^2w^{16}\ne0\).
+This is where the extra annihilator is excluded. It proves
+\(z^2b^2=z^2w^{16}\ne0\) without the first theta witness.
+Both \(J/J^2\) and \(J^2\) have dimension 16, with bases
+\(a,b\) and \(ab,b^2\) over \(L\) identified by multiplication
+by \(b\). Thus \(J\) has dimension 32 and rank eight over \(S\).
+The trace algebra has dimension \(64+32=96\) and the full block
+\(128+32=160\). These identities descend to \(\mathbb F_2\).
+No vanishing of \(w^2J\) is used for these dimensions.
 
 ### The character at 41 distinguishes the powers
 
@@ -383,6 +401,136 @@ Independence gives \(S'(0)=0\). Hence \(y=(P+Q)+Q(T+1)\)
 lies in \(JA+\mathfrak m_A^2\), and the proposition applies
 with indices 2 and 4. ∎
 
+## Multiplication on the dihedral kernel
+
+**Theorem (Multiplication on the dihedral kernel).**
+Let \(q=z^2\). The action of \(w^2\) is the zero map over \(L\).
+In the arithmetic bases its two columns are
+\[
+  w^2a=0\cdot ab+0\cdot b^2,\qquad
+  w^2b=0\cdot ab+0\cdot b^2.
+\]
+The complete presentation of \(C\) in \(w,z,a,b\) is
+\[
+ w^2a=w^2b=0,\quad b^2=w^{16},\quad a^2=q w^{16},
+ \quad z^4=(1+q)w^{16}.
+\]
+It has length 96. For the full block \(A=C[T_2]\) use instead
+\(X,z,a,b,Z\) where \(R\) is a lift of a residual three-cycle
+raised to a sufficiently large power of two in the finite image,
+\[
+ V=\operatorname{tr}(FR),\quad X=1+1/V,\quad Z=1+T_2/V,\quad
+ W=X^2+X^4+X^8+X^{16},\quad B=(1+X)(1+z).
+\]
+Use the same relations with \(X\) replacing \(w\), together with
+\[
+ Z^2=WZ+W^2,\qquad Za=qB ab,\qquad Zb=q(ab+B b^2).
+\]
+Here \(X\) is an odd trace coordinate. The extra generator gives
+\(T_2=(1+Z)/(1+X)\). This is a retrospective reconstruction.
+
+*Proof.* The detailed argument is [Theorem 9.4 of the paper](../../unpublished/hecke-blocks/main.tex).
+We give the arithmetic calculation and the lift here. Write
+\(M=J/J^2\). The quotient \(C/J^2\to C/J\) has a section using
+\(w,z\) since \(w^{16},z^4\in J^2\). Thus \(C/(w^2,J^2)=L\oplus M\)
+with square-zero kernel, retaining all of \(M\) because \(w^2M=0\).
+The calculation below uses \(J\subset C\). Earlier we proved
+\(T_2J\subset J\), so its extension \(JA\) is the same ideal, with
+no extra copy \(T_2J\) to count.
+
+### Arithmetic in the sextic field
+
+Use the induced model over the trace quotient after extending scalars
+to \(\mathbb F_4\). Take matrix units from the two eigenprojectors
+of \(R\) and complex conjugation as in the paper. They give a constant
+\(R\), the induced basis modulo \(J\) up to a constant change, and
+invariant entries of \(H\) by the genus degrees of the traces.
+Keep the residual basis with the exceptional unit place second.
+
+In \(L\), \(c=1+w,\ c^2=1,\ d^2=1+q\). Over
+\(F_0=\mathbb Q(\sqrt{41})\) the exponent of \(d\) in a class
+\(c^i d^j\) is even by the genus character at 41. On the imaginary
+quadratic subgroup the two class factors are then equal. Complex
+conjugation fixes \(F_0\), so on \(G_{F_0}\) the representation
+modulo \(M\) is a scalar twist of the residual one. Remove the
+scalar character via the section. The remaining cocycle has
+trace-zero values in \(M\), hence gives square classes over
+\(K'=K_3(\sqrt{41})\) by the permutation basis and Shapiro, one
+for every binary functional on the coefficient space.
+
+The square classes have even valuations away from the simple
+primes over 5 and 131. At 41 and at ramified cubic places over
+5 and 131, inertia maps through the square of a tame generator
+and is killed by the transvection relation. At 2 pass to the
+unramified quadratic extension to kill the scalar twist. In the
+finite flat representation on \((L\oplus M)^2\) take the subspace
+\(\mathbb F_2 y+M^{\oplus 2}\) for a nonzero constant vector \(y\),
+then divide by a hyperplane in \(M^{\oplus 2}\). The order-four
+argument in §5 of the paper works over this unramified base and
+gives unit classes. The extension preserves valuation parity.
+
+The [field and algebra checker](hecke-slice-profiles/replay/check_kernel_26855.py)
+certifies class number one for \(K'\) and evaluates the eight
+generators given by \(-1\), three fundamental units and generators
+of the four simple primes. At the three dyadic places with the
+cubic root congruent to \(43,14,200\) modulo 256, in that order,
+both signs of \(\sqrt{41}\) give columnwise
+\[
+ \gamma_1=\gamma_3,\qquad
+ \gamma_2+\gamma_3=\varepsilon_1+\varepsilon_3 .
+\]
+Here \(\gamma\) tests residues 3 and 5 modulo 8, and
+\(\varepsilon\) tests residue 3 modulo 4. The scalar at Frobenius
+is \(1+w\). Thus \(l=s=0,\ g=(1+w)k\) modulo \((w^2,J^2)\).
+Modulo \(q\) both class factors agree already over the rationals,
+so we can use \(K_3\) itself. The five classes
+\(-1,\eta,5,41,131\) all satisfy \(\varepsilon_1=\varepsilon_3\).
+This gives \(k\in qJ+J^2\).
+
+### The lift and the ordinary products
+
+In \(C\), \(l\) is \(w^2\) times a unit modulo \(J^2\),
+\(s\in(w^2,J^2)\) and \(k^2=0\) since \(q^2J=J^3=0\).
+Use \(e=T_2+1+v\) in \(A\). From \(eh=kg,\ ej=hg\) we get
+\(eJ\subset w^2J+qJ^2\) and \(eJ^2=0\). Then
+\[
+ lh=(e+s)k\in q w^2J,\qquad lj=kg+sh\in q w^2J.
+\]
+The second inclusion uses the first to control \(sh\).
+Thus \(w^2J=q w^2J=0\) by nilpotence. This use of \(T_2\)
+is through the ordered equations. If \(k=xh+yj\), eliminate
+\(ek\) by \(xkg+yhg\). The result holds in \(C\).
+The relations now leave at most 64 quotient words and 32 ideal
+words, attaining \(64+\dim J=96\).
+
+In the eigenbasis of \(R\) the off-diagonal entries of \(F\)
+lie in \(J\) by commutation modulo \(J\), and in \(qJ+J^2\)
+by scalarity in \(L/qL\oplus M/qM\). Their product vanishes,
+so \(V^2+Vs+s^2=1\) by the determinant. In the trace quotient
+\(V=\zeta c+\zeta^2 c^{-1}\) up to inversion. Hence
+\(X-w\in(w^2,J)\), \(X^{16}=w^{16}\) and \(X^2J=0\).
+Iterating \(X^2=s/V+(s/V)^2\) gives \(W=s/V\) and the monic
+equation for \(T_2\) gives that for \(Z\).
+
+In \(M/qM\) each genus component is a unit multiple of the
+constant span of the invariant basis \(h,j\), using \(1+w,1+z\)
+of degrees \((1,0),(1,1)\). Reduction to \(J/\mathfrak nJ\)
+identifies each component with the residue space. Both characters
+are trivial at 131 and the character at 5 is trivial at 41.
+The derivative at 41 computed above therefore gives
+\(a=h,\ b=Bj\) modulo \(qJ+J^2\). Squaring yields
+\(h^2=q b^2,\ j^2=(1+q)b^2\). Multiplication by \(j\) identifies
+\(M\) with \(J^2\) by reduction modulo \(q\) and Nakayama.
+Hence \(kj=h^2=qj^2\) implies \(k=qj\bmod J^2\).
+On \(J\) we have \(VZ=e+g\) since \(l,s\) kill \(J\).
+Using \(g=(1+w)k\) on this ideal and \(V=1+w\) on \(J^2\)
+gives \(Zh=qhj,\ Zj=q(hj+j^2)\).
+Thus \(Z\) kills \(J^2+qJ\). Substituting \(a,b\) gives the two
+claimed products. The new parameter \(X\) still generates with
+\(z\) modulo \(J\) and acts as \(w\) on both layers. The full
+presentation adds at most 64 words \(X^i z^j Z\) with
+\(i<16,\ j<4\). Length 160 proves completeness. ∎
+
 ## Nonvanishing by two line conditions
 
 These optional checks document the two earlier certificates.
@@ -445,11 +593,12 @@ certificate obtained after the original prediction.
 
 ## Reproduction and scope
 
-The field inputs alone can be checked from the repository root
+Check the field inputs and abstract regular actions from the repository root
 with Python 3.12 and PARI/GP 2.15.4.
 
 ```sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py
+python3 research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py
 ```
 
 The optional theta cross-check is available separately.
@@ -458,7 +607,7 @@ The optional theta cross-check is available separately.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py
 ```
 
-The computations and proof review are internal. A complete
-presentation of the block remains open. In particular, the
-calculation bounds the image of multiplication by \(w^2\) on
-\(J\) inside \(\mathfrak n J^2\) without explicitly giving that map.
+The computations and proof review are internal. The kernel checker
+constructs commuting regular actions for the two proposed presentations.
+Their identification with the Hecke algebras uses the written proof.
+No independent replay, formal verification or external review is claimed.

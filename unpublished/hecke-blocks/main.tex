@@ -41,8 +41,9 @@ At negative prime discriminant we realise the unramified cubic
 class characters as independent Hecke tangent directions using
 octahedral forms. We compare slice ranks in 153 tables and use a
 ramified quadratic character and two level signs to recover a
-mixed power and prove geometric tensor indecomposability at
-level 26855.
+mixed power at level 26855. We prove geometric tensor
+indecomposability there and use square classes in a sextic field
+to determine the full multiplication law.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -191,6 +192,8 @@ a class group quotient at prime level (Theorem~\ref{th:oct}).
 Section 7 proves the integral comparison. Section 8 tests slice ranks. Section 9 asks whether
 two arithmetic directions can be separated after changing
 generators and gives a general test in Proposition~\ref{prop:frob}.
+It ends by computing the action of the odd traces and of
+\(T_2\) on the dihedral kernel at 26855.
 
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
@@ -2493,6 +2496,7 @@ Substitution from \((*)\) proves
 vanishing bounds since \(w^{16},z^4\in J^2\). This proves the
 equality without using the dimension of the block.
 
+
 \emph{Using two signs on the kernel.}
 Write \(T=T_2\). The bound on \(eJ\) gives \(TJ\subset J\), so
 \(J\) is already an ideal of \(A=C[T]\). The quotient \(A/J\)
@@ -2500,19 +2504,27 @@ is exactly the full dihedral quotient of length 128. Indeed
 the equation for \(T\) is monic quadratic and the dihedral
 quotient is free of rank two over \(C/J\).
 
-Extend scalars to \(k=\overline{\F}_2\). The subgroup generated
-by the signs at 41 and 131 has order four and misses Fricke.
-By Theorem~\ref{th:free} the block is free over its group ring.
-So is \(A/J\), since \(c^8,d^2\) generate a subgroup of order
-four in \(P\) and the quotient is free over \(k[P]\).
-Thus the surjection splits as a module map and \(J\) is free
-over this sign ring. No homogeneity of either level operator
-is being assumed.
+Extend scalars to \(k=\overline{\F}_2\). Put
+\(u=U_{41}+1,\ u'=U_{131}+1\) and \(S=k[u,u']/(u^2,(u')^2)\).
+We need freeness of the kernel in the sequence of \(S\)-modules
+\[
+ 0\longrightarrow J\longrightarrow A
+   \xrightarrow{\ \pi\ } D'=k[P][Y]/((Y-c)(Y-c^{-1}))
+   \longrightarrow 0 .
+\]
+The two signs generate a subgroup missing Fricke, so
+Theorem~\ref{th:free} makes \(A\) free. This by itself gives
+no freeness assertion for \(J\). In \(D'\) the signs act by
+\(c^8,d^2\), independent involutions. The sixteen coset representatives
+for their subgroup, each multiplied by \(1,Y\), form an
+\(S\)-basis of \(D'\). Lift these 32 elements arbitrarily to
+\(A\) and extend \(S\)-linearly. This gives a section of \(\pi\).
+Thus \(J\) is projective, hence free since \(S\) is local.
 
-Put \(u=U_{41}+1,\ u'=U_{131}+1\). On \(J\) multiplication by
+On \(J\) multiplication by
 \(u=b+w^8\) is multiplication by \(b\), since
-\(w^4J\subset\mathfrak n^2J^3=0\). As the sign ring is
-\(k[u,u']/(u^2,(u')^2)\), freeness gives
+\(w^4J\subset\mathfrak n^2J^3=0\). On each copy of \(S\)
+the kernel and image of \(u\) are both \(uS\). Thus
 \[
  bJ=\ker(u|_J),\qquad bJ\text{ is free over }k[u']/((u')^2).
 \]
@@ -2551,8 +2563,18 @@ socle times \(1,Y\), on which \(Y+1\) has rank one.
 As \(t(A)\ge3\), at least two independent socle elements lie
 in \(J\). These lie in \(\ker(u|_J)=J^2\) and are killed by
 \(w,z\). Each free \(L\)-summand contributes only one such
-dimension, spanned in \(L\) by \(wz^3\). This proves the claim
-and also gives \(t(A)=3\). In particular
+dimension, spanned in \(L\) by \(wz^3\). This forces rank two and gives \(t(A)=3\).
+
+In particular the surjection
+\[
+ L^2\longrightarrow J^2,\qquad (x,y)\longmapsto xab+yb^2
+\]
+is an isomorphism by equal lengths. This is the step that rules
+out any extra annihilator of the specified element \(b^2\).
+In \(C\) its annihilator is exactly \((w^2,z^4,J)\), the kernel
+of \(C\to L\). Multiplication by \(b\) identifies the basis
+\(a,b\) of \(J/J^2\) with \(ab,b^2\). These assertions descend
+to \(\F_2\) by faithful scalar extension. We obtain
 \[
  z^2w^{16}=z^2b^2\ne0,\qquad
  \dim J=2\dim J^2=32,\qquad \dim A=160 .
@@ -2634,6 +2656,7 @@ and \(1\) times the same free basis element. In particular
 This proof uses the general dihedral quotient of Section 6
 and no separate theta witnesses at this level.
 \end{proof}
+
 
 \paragraph{The integral comparison at 26855.}
 The isomorphism of Theorem~\ref{th:comparison} holds at this
@@ -2796,17 +2819,279 @@ applies with \(r=2\) and index \(4\) for the nonzero ideal.
 In particular the obstruction uses only the last nonzero Frobenius
 ideal and the image of the fourth-power kernel on its annihilator
 quotient.
-The relation that led to the test is
+
+
+\subsection{Multiplication on the dihedral kernel}
+
+There is still a multiplication problem even after the length
+is known. The equation \(w^2J^2=0\) makes \(w^2\) act from one
+layer to the next. To compute this action we restrict the Galois
+representation to a real quadratic field. This turns the dihedral
+representation into a scalar twist of the residual one modulo
+\(w^2\), so that the row method works again, now over a sextic field.
+
+\begin{theorem}\label{th:kernel}
+At level 26855 put \(q=z^2\), \(L=\F_2[w,z]/(w^2,z^4)\).
+For the odd trace kernel \(J\subset C\) of Theorem~\ref{th:mixed}
+the \(L\)-linear map has matrix
+\[
+  w^2\colon J/J^2\longrightarrow J^2,\qquad
+  \begin{array}{c|cc}
+     &a&b\\\hline ab&0&0\\ b^2&0&0
+  \end{array}
+  \qquad
+  (a=U_{131}+T_3^2,\ b=U_{41}+T_{23}^8).
+\]
+In particular \(C\) has length 96 and complete presentation
+on \(w,z,a,b\) with relations
+\begin{equation}\label{eq:odd96}
+ w^2a=w^2b=0,\qquad b^2=w^{16},\qquad
+ a^2=q w^{16},\qquad z^4=(1+q)w^{16}.
+\end{equation}
+In the full block \(A\), \(JA=J\). Choose an order-three lift
+\(R\) as in Section 7, and use
+\[
+ \begin{gathered}
+ V=\Tr(FR),\qquad X=1+1/V,\qquad Z=1+T_2/V,\\
+ W=X^2+X^4+X^8+X^{16},\qquad B=(1+X)(1+z).
+ \end{gathered}
+\]
+For \(A\) use the generators \(X,z,a,b,Z\). Replace \(w\) by \(X\)
+in \eqref{eq:odd96} and complete the presentation by
+\begin{equation}\label{eq:full160}
+ Z^2=WZ+W^2,\qquad Za=qB ab,\qquad Zb=q(ab+B b^2).
+\end{equation}
+Thus \(T_2=(1+Z)/(1+X)\). The coordinate \(X\) belongs to \(C\).
+\end{theorem}
+
+\begin{proof}
+\emph{The square-zero extension.}
+Put \(M=J/J^2\). In \(C/J^2\) the quotient map to \(C/J\)
+has a ring section given by \(w,z\), since \(w^{16},z^4\in J^2\).
+As \(w^2M=0\), killing \(w^2\) in this split extension leaves
+the whole kernel layer intact. Thus
+\[
+             C/(w^2,J^2)=L\oplus M,\qquad M^2=0 .
+\]
+This construction uses the odd trace algebra. We will use the
+ordered ordinary equations in \(A\) to lift its consequences.
+
+\emph{Choice of matrix coordinates.}
+Work over \(\F_4\) when diagonalising \(R\). We can arrange that
+\(R\) is constant, that the basis modulo \(J\) agrees with the
+induced model up to a constant change, and that \(H\) has entries
+of genus degree zero. Here are details. Take \(R\) by raising
+a lift to a large power of two, and let \(D_c\) denote the image
+of complex conjugation. Both elements have trivial genus degree,
+as does \(\tau\). If \(P_1,P_2\) are the spectral projectors of
+\(R\), use them as diagonal matrix units and take
+\[
+ P_2D_cP_1,\qquad P_1D_cP_2/\Tr(P_2D_cP_1D_c)
+\]
+as the other units. The denominator reduces to 1, since in the
+induced model \(R\) has trivial 2-class component and \(D_c\)
+exchanges its two lines. These are matrix units by multiplication
+on the two free eigenlines. Pairing \(H\) with them gives
+degree-zero entries by homogeneity of traces in Section 6.
+Make the constant change to the residual basis of Section 5,
+with the exceptional dyadic place numbered second. We keep the
+letters \(h,k,j,v,l,g,s,e\) in this basis. In particular
+\(h+a,j+b,k\in\mathfrak nJ\) still hold.
+
+\emph{Restriction to the kernel of the character at 41.}
+Let \(F_0=\Q(\sqrt{41})\), \(K'=KF_0\).
+On \(G_{k_0}\), for \(k_0=\Q(\sqrt{-26855})\), the two class
+factors in the induced model are \(c^i d^j\) and its inverse.
+In \(L\) we have
+\[
+ c=1+w,\qquad c^2=1,\qquad d^2=1+q,\qquad d^4=1 .
+\]
+Indeed \(r\) is an odd power of \(c\) and \(w\) generates the
+augmentation ideal on that cyclic factor. The character at 41
+is trivial on \(c\) and nontrivial on \(d\), so \(j\) is even
+on \(G_{k_0}\cap G_{F_0}\). There the two factors coincide.
+Complex conjugation fixes \(F_0\), giving the same scalar twist
+description on all of \(G_{F_0}\). Hence over \(L\oplus M\)
+\[
+ \rho|_{G_{F_0}}=\lambda(1+\varphi)\bar\rho,\qquad
+ \lambda^2=1,\qquad
+ \varphi\in Z^1(G_{F_0},M\otimes_{\F_2}\mathfrak{sl}_2(\F_2)).
+\]
+Here \(\lambda\) uses the section above and the trace-zero
+condition follows from the determinant. At 2 it is unramified
+with \(\lambda(\sigma)=1+w\). Modulo \(q\) the same construction
+works on all of \(G_{\Q}\), since then \(d^2=1\).
+
+
+\emph{Which square classes can occur?}
+The residual image over \(F_0\) is still \(S_3\) since the
+quadratic subfield of the normal closure is imaginary. Apply
+any binary linear functional on \(M\), including the scalar
+extension in its underlying binary space. The permutation basis
+\(n_i\) of Section 5, Shapiro and Kummer give a square class of
+\(K'\). It has even valuations except possibly at the two simple
+primes over each of 5 and 131.
+
+Indeed there is no ramification away from \(2N\). At 41 the
+inertia of \(F_0\) is killed since \(F_0\) is ramified quadratic
+there and tame inertia acts by an involution. At 5 and 131
+the field \(F_0\) splits. At a ramified cubic place inertia
+uses the square of a tame generator, again killed by \(\rho\).
+In both arguments the scalar character is also trivial on the
+indicated inertia, by reduction to \(L\).
+
+At 2 pass locally to the unramified quadratic extension to kill
+\(\lambda\). The representation on \((L\oplus M)^2\) is finite
+flat by the lattice argument of Section 5 applied to this finite
+quotient of the trace ring. Extending coefficients just takes copies on underlying
+binary spaces. For a nonzero constant vector \(y\) take the stable
+subspace \(\F_2y+M^{\oplus2}\) and quotient by the kernel of a
+nonzero binary functional on \(M^{\oplus2}\). The resulting
+order-four extension reads a coefficient of \(\varphi\). The
+order-two models and torsor argument of Section 5 apply over the
+unramified base too, since 2 is still a uniformiser. Thus its
+Kummer class is a unit class there. Valuation parity is unchanged
+by the unramified extension. This proves the assertion at all
+dyadic places.
+
+\emph{The two residue identities.}
+The field \(K'\) has signature \((2,2)\) and class number one.
+Thus we need just eight columns, from \(-1\), three fundamental
+units and generators of the four simple primes. The following
+table gives their residues modulo 8, one digit per column.
+Write \(\xi\) for the root of the cubic polynomial defining \(K\).
+The checker \texttt{check\_kernel\_26855.py} certifies the class
+number and checks the identities for both signs of \(\sqrt{41}\).
+\[
+ \begin{array}{c|r|c|cc}
+ i&\xi\bmod256&\eta\bmod8&\sqrt{41}\equiv3&\sqrt{41}\equiv5\\\hline
+ 1&43 &1&77153175&71757357\\
+ 2&14 &7&77775737&71111573\\
+ 3&200&1&77133113&71737331
+ \end{array}
+\]
+With the bits of Section 5, each column satisfies
+\[
+  \gamma_1+\gamma_3=0,\qquad
+  \gamma_2+\gamma_3=\varepsilon_1+\varepsilon_3 .
+\]
+The three completions use the same choice of \(\sqrt{41}\).
+The local residual action is trivial, so coboundaries do not
+affect the evaluations. Since \(H=\varphi(\tau)\) and
+\(F=(1+w)(1+\varphi(\sigma))\) here, the matrix \(L(v)\)
+of Section 5 gives
+\[
+              l=s=0,\qquad g=(1+w)k
+                     \quad\bmod (w^2,J^2).
+\]
+Repeat the argument modulo \(q\) on \(G_{\Q}\). The classes
+now come from \(K\), with generators \(-1,\eta,5,41,131\)
+as in Theorem~\ref{th:mixed}. All have
+\(\varepsilon_1=\varepsilon_3\), giving \(k=0\) in \(M/qM\).
+In particular \(k\in qJ+J^2\) back in \(C\).
+
+\emph{Lifting to an exact zero.}
+Because the image of \(l\) modulo \(J\) generates \((w^2)\),
+we have \(l=w^2u_0\bmod J^2\) for a unit \(u_0\).
+Also \(s\in(w^2,J^2)\), \(g\in (1+w)k+(w^2,J^2)\) and
+\(k^2=0\) since \(q^2J=J^3=0\). The ordered equations
+\(eh=kg,\ ej=hg\) give
+\[
+ eJ\subset w^2J+qJ^2,\qquad eJ^2=0 .
+\]
+Here \(e=T_2+1+v\) belongs to the full block. Using \(k\in qJ+J^2\)
+and \(w^2J^2=0\), we get successively
+\[
+ lh=(e+s)k\in q w^2J,\qquad
+ lj=kg+sh\in q w^2J .
+\]
+For the second inclusion use \(w^2h\in q w^2J\) from the first.
+Thus \(w^2J=q w^2J=0\) by nilpotence. The map vanishes in
+the original odd trace ring by injectivity into \(A\).
+We used \(T_2\) only through the ordinary identities in this lift.
+Indeed for \(k=xh+yj\) one may replace \(ek\) by \(xkg+yhg\)
+throughout. No matrix of \(T_2\) was computed.
+
+The remaining relations of \eqref{eq:odd96} follow from
+\((*)\), \(J^3=0\) and Theorem~\ref{th:mixed}.
+They suffice. In the proposed quotient \(w^{18}=0\).
+Modulo \((a,b)\) there are at most 64 words and the ideal is
+spanned by \(a,b,ab,b^2\) times \(w^i z^j\) for \(i<2,j<4\),
+using the squares to reduce all triples to zero. This gives
+\(64+32=96=\dim C\).
+
+\emph{The additional ordinary operator.}
+In an eigenbasis of \(R\) the off-diagonal entries of \(F\)
+belong to \(J\) since \(F\) commutes with \(R\) modulo \(J\).
+They lie in \(qJ+J^2\), because \(F\) is scalar modulo
+\((w^2,J^2,q)\) and the section identifies the surviving layer
+with \(M/qM\). Their product is therefore zero. The diagonal
+entries \(d_1,d_2\) have product one. As in Section 7,
+\(V=\zeta d_1+\zeta^2 d_2\) and \(s=d_1+d_2\) give
+\[
+ V^2+Vs+s^2=1,\qquad X^2=s/V+(s/V)^2 .
+\]
+Modulo \(J\), \(V\) is \(\zeta c+\zeta^2 c^{-1}\) up to
+inverting \(c\). Its linear term in \(c-1\) agrees with that of \(1+w\).
+Thus \(X-w\in(w^2,J)\) and
+\(X^2J=0,\ X^{16}=w^{16},\ X^{18}=0\). Iterating the last
+display gives \(s/V=W\). Dividing \(T_2^2+sT_2+1=0\) by
+\(V^2\) gives \(Z^2=WZ+W^2\).
+
+To keep \(a,b\) as named, compare them with \(h,j\) in \(M/qM\).
+The latter are an invariant basis over \(L/qL\). The units
+\(1+w,1+z\) have degrees \((1,0),(1,1)\) for the characters
+at 5 and 41. Their products with exponents zero or one form the
+four one-dimensional components of \(L/qL\). Both characters
+are locally trivial at 131, and the character at 5 is locally
+trivial at 41. Hence \(a\) is invariant and \(b\) has only
+degrees \((0,0),(0,1)\). By the derivative at 41 computed in
+Theorem~\ref{th:mixed}, the second component of \(b\) reduces to
+\(b\) modulo \(\mathfrak nJ\). Reduction on each individual
+component of \(M/qM\) is an isomorphism to \(J/\mathfrak nJ\),
+since its spanning unit reduces to 1. We get
+\[
+        a=h,\qquad b=Bj\qquad\text{in }M/qM ,
+\]
+where \(B\) acts there as \((1+w)(1+z)\). Squaring gives
+\(h^2=q b^2,\ j^2=(1+q)b^2\). Multiplication by \(j\)
+identifies \(M\) with \(J^2\), since it does so modulo \(q\)
+by the result for \(b\), and both modules are free of rank two.
+Now \(kj=h^2=qj^2\) forces \(k=qj\bmod J^2\).
+
+In the residual basis the two off-diagonal entries of the constant
+order-three matrix \(R\) are 1. Thus
+\(VZ=e+l+g+\alpha s\) for some \(\alpha\in\F_2\).
+On \(J\), \(l,s\) act by zero and \(g\) acts by \((1+w)k\).
+The equations for \(eh,ej\) give
+\[
+       Zh=qhj,\qquad Zj=q(hj+j^2),
+\]
+since \(V\) acts by \(1+w\) on \(J^2\).
+In particular \(ZJ\subset qJ^2\) and \(ZJ^2=0\).
+We can therefore substitute \(a=h,\ b=Bj\) modulo \(qJ+J^2\)
+in these products. As \(qB^2=q\) on \(J^2\), this gives
+\eqref{eq:full160}.
+
+Finally \(X,z\) generate \(C/J\), and \(a,b,ab,b^2\) generate
+its two kernel layers over \(L\) with the same action of \(X\)
+as of \(w\). Thus \(X,z,a,b\) generate \(C\) and give the same
+presentation by length. The extra relations leave at most the
+64 further words \(X^i z^j Z\), \(i<16,\ j<4\), since
+\(Zb^2=Za^2=0\). The full length 160 proves completeness.
+All presentation generators are defined over \(\F_2\), so the
+calculation after scalar extension suffices.
+\end{proof}
+
+The relation that led to this calculation was
 \[
  \boxed{\quad (T_{23}+1)^{16}(T_3T_{23}^4+1)^2
                   =(T_3T_{23}^4+1)^6\ne0 .\quad}
 \]
 The two directions cannot be separated by any change of generators.
-The sign calculation and the character at 41 explain
-why the two powers are independent. The next question is how
-to recover the full multiplication law. In particular, can the
-field determine the action of \(w^2\) on \(J\) with values in
-\(J^2\), beyond the inclusion \(w^2J\subset\mathfrak n J^2\)?
+For other levels with two higher cyclic factors, which restrictions
+of square classes determine the action on the dihedral kernel?
+
 
 \clearpage
 \paragraph{AI assistance and review.}

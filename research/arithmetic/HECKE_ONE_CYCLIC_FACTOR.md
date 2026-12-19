@@ -523,5 +523,6 @@ with no independent replay, formal verification or priority claim.
 The [mixed-product theorem at 26855](HECKE_MIXED_PRODUCT.md)
 handles the first mixed power for two cyclic factors of order at
 least four. The same freeness theorem still computes the length
-ratio after killing all but one level shift. A complete presentation
-in this case remains open.
+ratio after killing all but one level shift. At 26855 the
+[sextic field calculation](HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel)
+gives the complete presentation. A general two-factor theorem remains open.
