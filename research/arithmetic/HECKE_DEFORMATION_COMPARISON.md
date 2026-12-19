@@ -155,10 +155,36 @@ the 2-part of \(q-1\), hence are equal by the determinant condition.
 If \(g\) lifts Frobenius and \(\tau\) is a tame generator, then
 \(1+v=\operatorname{tr}(\tau g)/\operatorname{tr}(g)\).
 Global quadratic reciprocity supplies a twist removing this inertia
-and trivial at 2. On the Hecke side there is one depleted old line
-and one primitive quadratic twist per lower eigenform. The ratio
-of traces recovers \((1,-1)\) integrally by Chebotarev. This
-proves equality of orders inside the two sets of lines.
+and trivial at 2.
+
+The diagram in the introduction describes the integral order.
+Write \(B=\mathcal T_0\) and \(A_0=B/2B\). The precise claim is
+\[
+ \mathcal T_+=B\times_{A_0} B,\qquad
+ a+bv\longmapsto(a,a-2b).
+\]
+Here are the two steps that identify this order.
+
+1. For the primitive system the prime-to-2 conductor exponent at
+   \(q\) is zero or two. In the first case only the simple zero
+   root of \(X(X^2-a_q X+q)\) contributes to the localisation.
+   In the second case the eigenvalue at \(q\) is zero. Twisting
+   by the quadratic character modulo \(q\) interchanges the types
+   and squares to the identity on the kernel of \(U_q\).
+   This gives one depleted old line and one twisted new line per
+   lower eigenform.
+2. On those lines the operators away from \(q\) have pairs
+   \((H_l,(l/q)H_l)\), hence agree in \(A_0\). Conversely choose
+   \(g\) with trivial quadratic character. Chebotarev gives both
+   \((T_q,T_q)\) and \((T_q,-T_q)\) in the upper order. The first
+   is a unit. Division recovers \((1,-1)\), which removes the
+   twist signs and recovers the diagonal \(B\). Every congruent
+   pair is \((x,x)+(0,-2)(b,b)\) for \(x,b\in B\).
+
+The branches after inverting 2 have \(v=0,-2\). The class of
+\(v=(0,-2)\) survives reduction of the order because its half
+\((0,-1)\) fails the congruence. The same calculation gives
+\(vx\ne0\) modulo 2 for every \(x\notin 2B\).
 
 The integral kernel is free of rank one over the old algebra with
 \(I^2=2I\). Modulo 2, the degree \(j\ge1\) part for the induced
@@ -200,8 +226,8 @@ on inertia at 67, crystallinity of weights 0 and 1 at 2 and
 ramification allowed only at \(2,67,\infty\), take the image
 of the deformation ring in the product over all integral
 characteristic-zero points. Compare with the same point quotient
-allowing ramification also at 7. These are the integral full blocks
-at 67 and 3283 with the specified upper localisation. The reduction
+allowing ramification also at 7. These characteristic-zero point quotients are the integral full
+blocks at 67 and 3283 with the specified upper localisation. The reduction
 of the quotient is
 \[
  \mathbb F_4[u,v]/(u^2,v^2)\longrightarrow
@@ -222,13 +248,17 @@ the kernel of passage to the point quotient at 67.
   Corollary 7.5, gives auxiliary-level module freeness and coinvariants
   in their Taylor–Wiles setting. Here both the scalar inertia and the
   fixed-character Hecke order at square level are computed directly.
+- [Carayol](sources/carayol-hilbert-galois-1986.pdf), §0.7,
+  Theorem A, gives compatibility away from the coefficient prime.
+  We use it at the auxiliary prime \(q\ne2\) in the conductor
+  formulation of Darmon, Diamond and Taylor, Theorem 3.1(d).
 - [Darmon, Diamond and Taylor](sources/darmon-diamond-taylor-fermat.pdf),
   Theorems 1.22, 1.27 and 3.1(a)–(e), give old translates,
   bad-prime coefficients, determinants and conductors away from 2.
 - [Tung](sources/tung-1908.06174v3.pdf), Theorem A, applies to the
   odd irreducible lifts with distinct weights and modular nonsolvable
-  reduction. [Saito](sources/saito-hilbert-0612077.pdf), Theorems 0
-  and 1 over the degree-one base, gives the local compatibility
+  reduction. [Saito](sources/saito-hilbert-0612077.pdf), Theorem 1
+  over the degree-one base, gives the local compatibility
   needed to read the level at 2. These results are used for points.
 - [Milne, ANT](sources/milne-ant308.pdf), Theorem 4.3, and
   [Milne, CFT](sources/milne-cft403.pdf), Theorems 0.4 and 0.8,

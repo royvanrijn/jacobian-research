@@ -2,6 +2,8 @@
 \usepackage[T1]{fontenc}
 \usepackage[margin=28mm,headheight=14pt]{geometry}
 \usepackage{amsmath,amssymb,amsthm,microtype,booktabs,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
 \definecolor{ink}{HTML}{164E61}
 \usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
 pdftitle={Multiplication in mod 2 Hecke blocks attached to cubic fields},
@@ -36,8 +38,9 @@ multiplication and identify an integral finite-flat deformation
 ring with a chosen ordinary parameter. For twist-stable conditions
 and cyclotomic determinant, allowing ramification at a new prime
 congruent to 7 modulo 8 with nonzero residual trace adjoins a
-quadratic twist parameter. We compute its products
-both for a cubic system and for an \(A_5\) system. We realise cubic class
+quadratic twist parameter. At 7 we compute its mixed products
+for an \(S_3\) system at 4481 and an \(A_5\) system at 67.
+The latter comparison uses the characteristic-zero point quotient. We realise cubic class
 characters as tangent directions at negative prime discriminant,
 compare slice ranks in 153 tables and prove geometric tensor
 indecomposability at 26855. Under explicit hypotheses a direct factor
@@ -109,6 +112,71 @@ measure what must remain after setting several signs equal to one
 The same comparison identifies a deformation ring integrally
 (Theorem~\ref{th:comparison} and Sections 9, 11 and 12). The choice of ordinary
 parameter in this assertion is essential.
+
+\paragraph{What changes when we allow ramification at 7?}
+Keep the residual representation fixed. In weight two with trivial
+character, pass from level \(N\) to \(49N\), retaining the residual
+system away from 7 and taking the summand with residual \(U_7=0\).
+The same change produces a new quadratic product for two different
+residual images. A tame generator at 7 acts by the scalar
+\(1+v\). Write \(T_3^0,T_3^+\) for the lower and upper
+operators, with the lower block embedded diagonally.
+\begin{center}
+\begin{tabular}{@{}clcl@{}}
+\toprule
+Image & Levels & Lengths & Nonzero product modulo 2\\
+\midrule
+\(S_3\) & \(4481\to219569\) & \(8\to16\)
+  & \(vT_3^0=T_3^+-T_3^0\)\\
+\(A_5\) & \(67\to3283\) & \(2\to4\)
+  & \(v(U_{67}-1)\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the first row the product survives modulo the radical cube.
+In the second it spans the radical square. The cubic comparison
+uses a refined universal deformation ring. For \(A_5\) we use
+the characteristic-zero point quotient, formed before reduction
+(Corollaries~\ref{cor:change4481} and~\ref{cor:change67}).
+
+Let \(B\) be the lower integral Hecke block and \(A_0=B/2B\).
+The two ways to lift each eigenform are to remove the coefficients
+at multiples of 7 or to twist by the quadratic character modulo 7.
+Theorem~\ref{th:transport} determines exactly how the resulting
+branches meet. The two entries of an integral pair must agree
+in \(A_0\), and every such pair occurs. Evaluating \(a+bv\)
+on the two branches gives \((a,a-2b)\).
+
+\begin{center}
+\begin{tikzpicture}[x=1.09cm,y=1cm,font=\small,
+  map/.style={-{Stealth[length=2mm]},draw=ink,line width=.65pt},
+  lab/.style={font=\small\itshape,text=ink,inner sep=2pt,fill=white}]
+  \node[fill=ink!6,draw=ink!65,line width=.5pt,inner xsep=12pt,
+    inner ysep=7pt,align=center] (ring) at (0,0)
+    {\textcolor{ink}{\textbf{Integral order}}\\[4pt]
+     \(B\times_{A_0}B\)\\[3pt]\(v=(0,-2)\)};
+  \draw[map] (ring.east) -- (3.0,0) |- (5.35,.85);
+  \draw[map] (3.0,0) |- (5.35,-.94);
+  \node[lab] at (4.11,1.15) {invert \(2\)};
+  \node[lab] at (4.11,-.64) {modulo \(2\)};
+  \node at (9.14,.85) {\(B[1/2]\)};
+  \node at (6.84,.85) {\(B[1/2]\)};
+  \node at (7.99,.85) {\(\times\)};
+  \node[text=ink] at (6.84,1.42) {untwisted};
+  \node[text=ink] at (9.14,1.42) {twisted};
+  \node at (6.84,.28) {\(v=0\)};
+  \node at (9.14,.28) {\(v=-2\)};
+  \draw[ink!40] (5.67,-.19) -- (10.34,-.19);
+  \node at (8,-.94) {\(A_0\oplus vA_0,\qquad v^2=0\)};
+\end{tikzpicture}
+\end{center}
+Why does \(v\) survive reduction? Its two coordinates are even,
+but its half \((0,-1)\) fails the congruence. More generally
+\((0,-2x)\) is twice an element of the order exactly when
+\(x\in2B\). Thus \(v^2=-2v\) becomes zero modulo 2 while
+\(vA_0\) retains a full copy of the lower block. Multiplying
+a basis of the lower cotangent space by \(v\) gives independent
+quadratic products.
 
 \subsection{The local sign theorem}
 
@@ -194,11 +262,8 @@ Section 4 supplies the cubic hypotheses. Section 5 derives the
 matrices from local obstructions and gives a modular-symbol check.
 Section 6 gives unbounded lengths at squarefree levels and
 a class group quotient at prime level (Theorem~\ref{th:oct}).
-Section 7 proves the integral comparison. It then asks how
-multiplication changes if ramification is allowed at one more
-prime. At 7 we compute the kernel for the cubic at 4481 and
-for a system of image \(A_5\) at 67. The latter comparison uses
-the quotient detected by characteristic-zero lifts.
+Section 7 proves the integral comparison and identifies the
+order in the two branches by recovering a sign from two traces.
 Section 8 tests slice ranks. Section 9 asks whether
 two arithmetic directions can be separated after changing
 generators and gives a general test in Proposition~\ref{prop:frob}.
@@ -2370,12 +2435,14 @@ There is also a Hecke version. Take weight two, trivial character,
 odd prime level \(N\ne q\), and a full residual block with the above
 representation. At level \(Nq^2\) retain the same residual values
 away from \(q\), including at 2 and \(N\), and impose residual
-\(U_q=0\). For the integral full blocks
+\(U_q=0\). For the integral full blocks, put \(A_0=\mathcal T_0/2\mathcal T_0\).
+Then
 \[
- \mathcal T_+\simeq\mathcal T_0[v]/(v^2+2v)
-       \longrightarrow\mathcal T_0
+ \mathcal T_+\simeq \mathcal T_0\times_{A_0}\mathcal T_0
+   \simeq\mathcal T_0[v]/(v^2+2v),\qquad v=(0,-2).
 \]
-is restriction to the old forms with \(U_q=0\).
+The two projections are evaluation at \(v=0,-2\) respectively.
+The first restricts to the old forms with \(U_q=0\).
 For \(l\ne q\) a prime, the upper operator is the lower operator
 times \((1+v)^{\epsilon(l)}\), where
 \((-1)^{\epsilon(l)}=(l/q)\). This includes \(U_N\).
@@ -2414,52 +2481,113 @@ is \(B\), evaluation at both signs embeds \(B[v]/(v^2+2v)\)
 in \(B\times B\) by \(a+bv\mapsto(a,a-2b)\), since \(B\)
 is 2-torsion-free. This proves the assertion about points.
 
-\emph{The two sets of eigenlines.}
-Use newforms, the bad-prime coefficient rule and conductor
-compatibility \cite[Theorems 1.22, 1.27 and 3.1]{DDT}.
-Each characteristic-zero eigensystem in the upper block has the
-specified residual representation by Chebotarev and absolute
-irreducibility. In particular the reduction of a stable lattice is already
-irreducible. The local calculation applied to all its finite
-reductions gives either trivial inertia at \(q\) or scalar
-quadratic inertia. In the latter case the quadratic twist is
-unramified at \(q\). The respective conductor exponents are
-zero and two, since the nontrivial scalar is tame with no
-invariants. Untwisting changes no other finite conductor.
-Twisting a newform here means taking the primitive system of
-the twist by the Dirichlet character \((\,\cdot\,/q)\).
-Indeed the character-weighted sum of translations by \(a/q\),
-divided by the Gauss sum, multiplies coefficients by that
-character and is cuspidal at some level. Newform decomposition
-and the good traces identify its Galois representation with the
-twist. The lower primitive level must be \(N\), since there is
-no weight-two cusp form of level one.
+\emph{Which lines survive?}
+Work first in characteristic zero over a common splitting field.
+The primitive system of each upper eigenform has residual
+representation \(\bar\rho\) by the good traces, Chebotarev and
+absolute irreducibility. Thus the reduction of a stable lattice
+is already irreducible. Applying the tame calculation to its
+finite reductions shows that inertia at \(q\) acts either
+trivially or by the ramified quadratic scalar. The Artin conductor
+exponents are respectively zero and two. In the second case
+there are no inertia invariants and the Swan conductor is zero.
+Since \(q\ne2\), use Carayol's compatibility
+\cite[\S0.7, Theorem A]{Carayol} in the conductor form of
+\cite[Theorem 3.1(d)]{DDT}. These are exactly the exponents
+of \(q\) in the primitive level. In particular exponent one
+cannot occur.
 
-On the three old translates of \(f\) the polynomial of \(U_q\)
-is \(X(X^2-a_qX+q)\). Only the simple zero root contributes.
-Its line is generated by
-\(f(z)-a_q f(qz)+q f(q^2z)\). The primitive twist of level
-\(Nq^2\) has \(U_q=0\) as well. This accounts for every line,
-with one of each kind per lower eigenform. Quadratic reciprocity
-gives the claimed multipliers, including the value 1 at 2.
+For exponent zero the primitive level must be \(N\), since
+\(N\) is prime and weight two has no cusp forms at level one.
+The residual \(T_q\) is fixed by \(\bar\rho\). For each lower
+eigenform \(f\) the old space has basis \(f(z), f(qz), f(q^2z)\)
+by \cite[Theorem 1.22]{DDT}. On this space \(U_q\) has
+characteristic polynomial \(X(X^2-a_q(f)X+q)\).
+The quadratic factor has unit constant term. Hence only the
+simple zero root survives localisation at residual \(U_q=0\),
+on the line generated by
+\[
+             f(z)-a_q(f)f(qz)+q f(q^2z).
+\]
+For exponent two the primitive eigenvalue at \(q\) is zero
+by \cite[Theorem 1.27(d)]{DDT}. This remains true on translates
+at \(N\). Thus the localised space lies in the actual kernel
+of \(U_q\).
 
-\emph{The integral order.}
-In \(\mathcal T_0\times\mathcal T_0\), ordered by these two
-sets of lines, put \(\delta=(1,-1)\). The image of \(\mathcal T_+\)
-lies in the algebra generated by the diagonal copy of
-\(\mathcal T_0\) and \(\delta\). To recover \(\delta\) integrally,
-choose \(g\) at \(q\) lifting Frobenius with \(\epsilon(g)=0\)
-and a tame generator \(\tau\) with \(\epsilon(\tau)=1\).
-Let \(t\) be the lower trace at \(g\), namely \(T_q\).
-The upper traces at \(g,\tau g\) are \((t,t),(t,-t)\).
-Both belong to the upper algebra by Chebotarev applied to the
-finite reductions of the simultaneous representations. Indeed
-the integral Hecke order is closed in the product of the
-coefficient rings. The first trace is a unit. Division gives
-\(\delta\), and removing its powers gives every diagonal generator,
-including \(T_q\) by the first trace itself. This proves equality
-of orders. The calculation on points now applies with
-\(1+v=\delta\). The trace ratio is independent
+Write \(\xi(n)=(n/q)\). We pair the two types by twisting
+coefficients by \(\xi\). Set
+\(M=Nq^2\) and \(P_a=\left(\begin{smallmatrix}1&a/q\\0&1\end{smallmatrix}\right)\).
+The sum of the translates by \(P_a\), weighted by \(\xi(a)\)
+and divided by the Gauss sum, multiplies coefficient \(n\)
+by \(\xi(n)\). It preserves the cusp space of level \(M\).
+Indeed, for \(\gamma=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)
+\in\Gamma_0(M)\) one has
+\(P_a\gamma P_{a'}^{-1}\in\Gamma_0(M)\) if
+\(a'\equiv D^2a\bmod q\), since \(q^2\mid C\) and \(AD\equiv1\bmod q\).
+This permutation preserves the weights, and each rational
+translate vanishes at the cusps. On the kernel of \(U_q\)
+this operation squares to the identity. At primes \(l\ne q\)
+it multiplies the eigenvalue by \(\xi(l)\), including at \(2,N\),
+by the coefficient formulas. Thus it preserves the residual
+system and twists the Galois representation by the character
+of \(\Q(\sqrt{-q})\), by quadratic reciprocity and the good traces.
+
+The twist interchanges the two inertia actions at \(q\) and
+preserves the other prime-to-2 conductor exponents.
+Consequently every ramified system untwists to one of the
+lower systems just described. Conversely the twist of each
+displayed old line has primitive level \(Nq^2\) and hence
+multiplicity one there. This gives exactly one untwisted and
+one twisted line per lower eigenform.
+
+\emph{Which pairs occur integrally?}
+Put \(B=\mathcal T_0\) and \(A_0=B/2B\).
+All operators act diagonally on the lines just found.
+The integral Hecke algebra acts faithfully there, since the
+cusp lattice is torsion-free. List the untwisted lines first,
+then their twists in the same order. For each prime \(l\ne q\)
+the upper operator gives the pair
+\[
+          (H_l,\xi(l)H_l),\qquad H_N=U_N,\quad
+          H_l=T_l\ \ (l\ne N,q).
+\]
+These generators and \(U_q=0\) give the first inclusion
+\[
+          \mathcal T_+\ \subseteq\
+          B\times_{A_0} B
+          =\{(x,y)\in B^2:x-y\in2B\}.
+\]
+The congruence thus includes the nilpotent layers of \(A_0\).
+
+For the reverse inclusion choose a Frobenius lift \(g\) at \(q\)
+with \(\epsilon(g)=0\), adjusting by a tame generator \(\tau\)
+if necessary. The lower trace at \(g\) is \(t=T_q\). The upper
+traces at \(g,\tau g\) are
+\[
+                     (t,t),\qquad (t,-t).
+\]
+Both belong to \(\mathcal T_+\). For each power of 2 reduce
+the finitely many representations simultaneously on stable
+lattices. Chebotarev supplies a good prime whose Frobenius
+has the prescribed conjugacy class in this finite image.
+Its upper Hecke operator approximates the entire tuple of traces
+to that precision. The integral Hecke order is a finite
+\(\cO\)-module, hence closed in the product of coefficient rings.
+Since the residual trace is nonzero, \((t,t)\) is a unit of
+this local order. Division gives \(\delta=(1,-1)\).
+Multiplying the pairs above by \(\delta\) when \(\xi(l)=-1\)
+recovers the diagonal copy of every lower generator away from
+\(q\). The first trace already recovers the missing \(T_q\).
+
+Thus the diagonal copy of \(B\) and \(v=\delta-1=(0,-2)\)
+belong to \(\mathcal T_+\). For any congruent pair,
+\[
+           (x,y)=(x,x)+v(b,b),\qquad x-y=2b,\quad b\in B .
+\]
+This proves the reverse inclusion. Since \(B\) is
+2-torsion-free, the expression is unique. It identifies the
+order with \(B[v]/(v^2+2v)\), and restriction to the old
+lines is evaluation at \(v=0\). The trace ratio is independent
 of both choices since inertia acts by scalars and the denominator
 is a unit. Twisting the lower representation gives exactly these
 traces and the prescribed local data.
@@ -2536,10 +2664,12 @@ allow ramification also at 7. Denote these two point quotients
 by \(B_0,B_+\).
 
 \begin{corollary}[An \(A_5\) system at 67]\label{cor:change67}
-The residual image is \(A_5\). The rings \(B_0,B_+\) are the
-integral full Hecke blocks at 67 and 3283 of
-Theorem~\ref{th:transport}. Modulo 2 the comparison of the
-two problems is
+The residual image is \(A_5\). The characteristic-zero point
+quotient \(B_0\) is the integral full Hecke block at 67.
+After allowing ramification at 7, the characteristic-zero point
+quotient \(B_+\) is the integral full block at 3283 with residual
+\(U_7=0\) from Theorem~\ref{th:transport}. Reducing the map
+\(B_+\to B_0\) modulo 2 gives
 \[
  k[u,v]/(u^2,v^2)\longrightarrow k[u]/u^2,\qquad
       u=U_{67}-1,\qquad v\longmapsto0 .
@@ -2592,7 +2722,8 @@ Hilbert class field theorem \cite[Theorems 0.4 and 0.8]{MilneCFT}
 excludes the cyclic extension.
 
 \emph{Which deformation quotient?}
-We use modularity only for points. Each lower lift is irreducible
+We first determine the points, then their integral order.
+Each lower lift is irreducible
 by its reduction and odd by its determinant. Its residual image
 is nonsolvable and modular. Hence \cite[Theorem A]{Tung} applies.
 The possible twist in that theorem is a character. It is
@@ -2602,13 +2733,16 @@ the form to have weight two. Comparing determinants now shows
 that the square of the character has finite order, so the twist
 can be absorbed in a newform with trivial character.
 
-By \cite[Theorems 0 and 1]{Saito}, crystallinity gives level
-prime to 2. Here the base field has degree one, so the additional
-hypothesis in even degree is vacuous. At 67 the inertia matrices
-are unipotent, as they have trace 2 and determinant one.
-The conductor exponent is at most one by tame unipotence.
-Thus the primitive level is 67 by \cite[Theorem 3.1]{DDT}.
-Conversely both lower eigenlines meet these conditions. Restricting
+At the coefficient prime 2 use \cite[Theorem 1]{Saito}.
+Crystallinity gives unramified Weil--Deligne parameter with
+zero monodromy, hence level prime to 2. The base field has
+degree one, so the additional hypothesis in even degree is
+vacuous. Away from 2 use \cite[Theorem 3.1(d)]{DDT}.
+At 67 the inertia matrices are unipotent, as they have trace 2
+and determinant one. Tame unipotence gives conductor exponent
+at most one. Thus the primitive level is 67. Conversely both
+lower eigenlines are crystalline at 2 by the same compatibility
+and have unipotent inertia at 67 by \cite[Theorem 3.1(e)]{DDT}. Restricting
 to the chosen residual representation picks out exactly the class
 of Corollary~\ref{cor:67}, by the trace at 7.
 
@@ -5396,6 +5530,10 @@ Math. Ann. 344 (2009), 749--768.
 F. Calegari and D. Geraghty, \emph{Modularity lifting beyond
 the Taylor--Wiles method},
 \href{https://arxiv.org/abs/1207.4224}{arXiv:1207.4224}.
+\bibitem{Carayol}
+H. Carayol, \href{https://doi.org/10.24033/asens.1512}{\emph{Sur les
+repr\'esentations \(\ell\)-adiques associ\'ees aux formes modulaires
+de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
 \bibitem{CS}
 F. Calegari and J. Specter, \emph{Pseudo-representations of
 weight one are unramified},

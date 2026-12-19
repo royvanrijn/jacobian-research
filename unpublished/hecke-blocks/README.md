@@ -9,14 +9,19 @@ ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
 in the three reconstruction cases. The same proof extends to 26855 in §9.
 
-Theorem 7.3 compares unramified and unrestricted lifts at one prime.
-For the stated twist-stable problems, allowing ramification at 7
-adjoins `v` with `v^2 = -2v`. The two examples give full Hecke
-blocks with residual `U_7 = 0` at levels 219569 and 3283. The cubic
-case uses the refined universal comparison. For the system at 67
-with image A5, the comparison uses the image on characteristic-zero
-crystalline lifts before reduction. Requiring only inertia trace two
-leaves additional 2-torsion invisible on those points.
+The introduction compares the two products created by allowing
+ramification at 7. The diagram on page 2 shows how the untwisted
+and twisted branches meet modulo 2. For the lower integral block
+`B`, Theorem 7.3 identifies the upper order with all pairs in
+`B × B` agreeing modulo 2. Sections 7.2–7.3 give the two examples.
+
+| Residual image | Levels | New nonzero product modulo 2 | Deformation comparison |
+|---|---|---|---|
+| S₃ | 4481 → 219569 | vT₃, the change in T₃ | Refined universal ring |
+| A₅ | 67 → 3283 | v(U₆₇ − 1), spanning the radical square | Characteristic-zero point quotient |
+
+Both upper blocks have residual U₇ = 0. The comparison at 67
+takes the image on crystalline lifts before reducing modulo 2.
 
 Corollary 6.2 constructs blocks of unbounded length at squarefree levels.
 At negative prime discriminant Theorem 6.3 gives a quotient realising
@@ -161,7 +166,7 @@ Local regeneration with seed 1 gave byte-identical matrices and block
 summaries for both levels. This repeats the same implementation.
 The Galois proof and the freeness bound use no modular symbols.
 
-Build with TeX Live and latexmk from this paper directory.
+Build with TeX Live (including TikZ) and latexmk from this paper directory.
 
 ```sh
 SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex
