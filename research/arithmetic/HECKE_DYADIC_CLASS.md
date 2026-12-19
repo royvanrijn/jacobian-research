@@ -701,8 +701,19 @@ At 7223 the numerical agreement with the one-factor length formula
 coexists with a nonzero cube. At 13823 the odd kernel is not an
 ideal of the full block. In all three tables the [second-socle
 certificate](HECKE_SLICE_PROFILES.md) attains the extra deficit of
-two. Recovering the first two rows from the fields and predicting
-the extra deficit more generally remain open.
+two. The same checker gives ranks \(8,22,8\) for \(1+W_N\) and
+dimensions \(8,8,32\) for its kernel modulo image. The latter
+are twice the respective orders of \(P\), as proved by the
+[Fricke quotient](HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient).
+At 13823 multiplication by \(T_2\) takes
+\(1,y,y^2,y^3,y^4,y^5,b,yb\) to a basis modulo \(C\),
+where \(y=T_7+1,\ b=T_5\). It sends \(y^2b,b^2+y^4\)
+and \(1+W_N+yb+y^5\) into \(C\). Thus the
+[conductor quotient](HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor)
+has dimension eight. Its ideal \((b)\) has basis \(b,yb,y^4,y^5\)
+and accounts for the jump from 40 to 44. This gives
+\(52=44+8=2\cdot4+2\cdot22\). Recovering the first two rows
+from the fields and predicting the extra deficit remain open.
 
 Run from the repository root with Python 3.12 and PARI/GP 2.15.4.
 
@@ -922,6 +933,16 @@ generalised eigenspaces until the indicated dimensions. There are
 two equal Jordan blocks. Any proper local summand would have one
 block and hence a monogenic algebra by multiplicity one in
 characteristic zero, contradicting Theorem 6.3. See [§12.3](../../unpublished/hecke-blocks/main.tex).
+
+The additional Fricke check uses \(x=T_3-\bar T_3,\ u=1+U_N\).
+In order 2351, 5791 the ranks of \(ux^i\) are \(2,1,0\)
+and \(3,2,1,0\). The matrices \(x^i\) for \(0\le i<r\),
+\(ux^i\) for \(0\le i<r-1\) and \(T_2-1\) together have
+rank \(2r\) as vectors. This certifies faithfulness and the
+[normal forms](HECKE_COTANGENT_DIRECTIONS.md#a-prime-level-normal-form)
+with zero power correction. The two Jordan blocks refer to
+symbols. The regular algebra has three blocks of sizes
+\(r,r-1,1\).
 
 ## A mixed dyadic class at 893751
 
@@ -1206,3 +1227,27 @@ and python-flint 0.9.0 for the last command.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py
 .venv/bin/python research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py
 ~~~
+
+## Geometric classification and its limit
+
+**Corollary (Cyclic classification and a two-factor obstruction).**
+For cyclic \(P=\langle c\rangle\) in Theorem 13.1 the geometric
+algebra depends only on \(m,\lambda,b\). For \(m\ge8\) and
+fixed \(m\), precisely the vanishing of \(\lambda\) matters.
+Scale \(X\) by \(d\) and \(h,j\) together by \(v\).
+The coefficients change to \(d^2\lambda/v,d^{m/2}b/v\).
+Scale \(Z\) by the unit ratio of the two \(W\) polynomials
+after removing \(X^2\). The second Hilbert coefficient
+distinguishes the cases, both realised at \(m=16\).
+
+For general \(P\) the proposed data fail even after forgetting
+all markings. The [two fields with matching abelian marks](HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions)
+at 165783 and 67802599 have \(P=C_4^2,\ c\) the first
+generator, \(\lambda=0,\ b=1\). The minimum rank of
+multiplication by \(a^2\) over radical elements with \(a^4\ne0\)
+is 28 and 24 respectively over every coefficient extension.
+[Section 13.5](../../unpublished/hecke-blocks/main.tex) bounds
+the rank using the class quotient and two kernel layers.
+The minimum is attained by \(X\) since
+\(X^2 A\cap J=j^2L+X^2J\). This distinguishes the unmarked
+algebras using the previously computed relative norm bits.

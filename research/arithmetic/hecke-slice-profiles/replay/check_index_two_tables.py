@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import sys
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -161,6 +162,35 @@ def audit(field, ell, mask):
     v = quotient_coordinates(J, powers[:m] + ordinary)(mul(M, T[2], T[2]))
     assert v % (1 << m) == 1
     assert evaluate(combine(powers[:m], v >> m)) == image(2)
+    # Fricke Tate quotient. Use the full kernel, including its T2 translates.
+    fricke = mul(M, T[p], T[d]) ^ 1
+    ker = annihilator(M, [fricke])
+    im = product([fricke], [1 << i for i in range(len(M))])
+    assert len(ker) - len(im) == 2*m and inside(im, product(J, ker))
+    assert [len(echelon(im + product([v], ker))) - len(im)
+            for v in powers] == [2*(m-i) for i in range(m+1)]
+    print("PASS Fricke", N, "rank and defect", len(im), 2*m)
+
+    if N == 13823:
+        # x in C goes to T2*x modulo C. Its kernel is the conductor.
+        y, b = op[7], T[5]
+        p5 = mul(M, y, powers[4])
+        basis = powers + [p5, b, mul(M, y, b)]
+        lift = lambda v: mul(M, T[2], v)
+        reps = list(map(lift, basis))
+        assert len(echelon(C + reps)) == len(C) + len(reps) == len(M)
+        assert inside(C, [b, lift(mul(M, b, b) ^ powers[4]),
+                          lift(mul(M, powers[2], b)), lift(mul(M, p5, y)),
+                          lift(fricke ^ p5 ^ mul(M, y, b))])
+        assert evaluate(b) == 0
+        # The degree-two prime at 5 is the nonprincipal class.
+        gp = """K=bnfinit(x^3-x^2+22*x+16,1);
+z=select(q->q.f==2,idealprimedec(K,5));
+print([K.disc,bnfcertify(K),K.cyc,#z,bnfisprincipal(K,z[1],0)[1]])
+"""
+        run = subprocess.run(["gp", "-fq"], input=gp, text=True, capture_output=True, check=True)
+        assert not run.stderr and json.loads(run.stdout) == [-13823, 1, [2], 1, 1]
+        print("PASS 13823 conductor quotient: y^2 b=0, b^2=y^4, Fricke shift=yb+y^5")
     JJ = product(J, J)
     stats = (len(C), len(M), len(I), len(J), len(product(I, I)), len(JJ),
              len(product(J, JJ)), len(product([powers[4]], J)), len(B), len(W), top)

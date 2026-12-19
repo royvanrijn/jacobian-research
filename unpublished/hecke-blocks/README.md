@@ -127,6 +127,12 @@ order-17 character orbits give length 16 over \(\mathbb F_{16}\)
 but ranks zero and four for the same squared trace shift. The
 algebras already differ in degree two after scalar extension.
 
+Theorem 12.3 computes the Fricke quotient from the ordinary
+fixed points. Theorem 12.4 gives a normal form at prime level
+for odd cubic class number. Proposition 12.5 isolates the four
+extra directions at 13823. Corollary 13.5 distinguishes the
+unmarked algebras at 165783 and 67802599.
+
 ## Results and evidence
 
 | Sections | Result and proof | Reproducible part |
@@ -152,6 +158,8 @@ algebras already differ in degree two after scalar extension.
 | 10.6 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519). The two powers follow from the coinvariant line. | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py). |
 | 10.7 | [Recovering the dyadic restrictions](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions). | [Matched fields and products](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). |
 | 11 | [Transfer from marked finite quotients](../../research/arithmetic/HECKE_DYADIC_CLASS.md#transfer-from-marked-finite-quotients). | The larger quotient uses two elementary abelian steps and the local map at 2. |
+| 12.4–12.6 | [Fricke quotient, normal form and conductor](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient). | [Fricke ranks and conductor quotient](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
+| 13.5 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit). | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). |
 | 12.3 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351). | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py). |
 | 13 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) and [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831). | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py). |
 | 13.3–13.4 | [Symbols and a connecting map at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) and [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871). | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) and [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py). |
@@ -296,6 +304,12 @@ Jordan blocks on the quotient and the diamond introduced by
 dualising marked isogenies in §12. The comparison at the
 [unrestricted prime 193](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-unrestricted-prime-at-37087)
 in the supporting note is on modular points only.
+
+The extended symbol and table checks passed locally using Python
+3.12 and PARI/GP 2.15.4. The Fricke quotient, conductor argument
+and geometric rank minimum are written proofs. The 13823 quotient
+uses the stored table. The two prime-level lengths and vanishing
+power corrections still use modular symbols.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

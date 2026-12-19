@@ -42,8 +42,8 @@ the block in every position of \(c\). Its length is
 \(2|P|+8|P|/|c|\). For class characters of odd order a projected unit gives
 the same length under explicit local conditions. At 354871 two characters of
 the same extension give different multiplication ranks, zero and four.
-The lower bound uses weight lowering
-on the doubled supersingular divisor and Fricke cancellation.
+The Fricke fixed points give an exact defect formula
+and a prime-level normal form for odd cubic class number.
 Three products recover marked dyadic data of a dihedral extension.
 For simultaneous quadratic twists we determine the integral
 order by alternating sums on the branches, with examples of
@@ -248,6 +248,9 @@ At 17831 Proposition~\ref{prop:pencil} checks the predicted
 products by modular symbols. In Theorem~\ref{th:orbit17} we
 fix even the extension. Changing the character changes the
 quadratic part of the algebra at 354871.
+Theorem~\ref{th:frickequot} computes the failure of freeness
+for the full Fricke sign. At prime level this yields the
+normal form of Theorem~\ref{th:primenormal}.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -6689,6 +6692,320 @@ would have a single block of size \(b\), so the powers through
 degree \(b-1\) of the shifted operator would span the algebra
 of length \(b\). This contradicts Theorem~\ref{th:oct}.
 
+\subsection{The defect of the Fricke sign}
+
+The one sign excluded from the freeness theorem still gives a
+length formula. Work under the negative discriminant hypotheses
+of Section 6, with no restriction on the cubic class number.
+Write \(u=1+W_N=1+\prod_{p\mid N}U_p\) in \(A\). For a module
+with this involution write \(\widehat H(M)=\ker(u|M)/uM\).
+
+\begin{theorem}[Fricke quotient]\label{th:frickequot}
+As a module over the good odd traces, after scalar extension
+\[
+           \widehat H(A)\simeq\mathcal D\oplus\mathcal D ,
+       \qquad \dim A=2|P|+2\dim uA .
+\]
+Here the action on both copies is the class projection of
+Section 6. In particular \(J_C\ker(u|A)\subset uA\).
+\end{theorem}
+
+\begin{proof}
+\emph{The fixed set.}
+Work over an algebraic closure of \(\F_2\) on the good reduction
+of \(X=X_0(N)\). Write \(w\) for Fricke, \(D_f\) for its reduced
+fixed set and \(Y_f=X/w\). The fixed-point calculation in the
+proof of Theorem~\ref{th:frickecancel} is independent of its
+trace hypothesis. All fixed points are ordinary, with local
+action \(q\mapsto q^{-1}\) and different exponent two.
+The odd cover used there is unramified at these points. We claim
+that \(D_f\) is a torsor under \(\operatorname{Cl}(k_0)\), with
+\(k_0=\Q(\sqrt{-N})\).
+
+Here are details of the count. The fixed scheme on the smooth
+proper integral model is finite flat. Indeed the fibres are
+finite, and locally on the special fibre its equation is
+\(w(t)-t\) for a smooth parameter \(t\), of order two modulo 2.
+Thus the geometric generic count is \(2|D_f|\). In characteristic
+zero the same trace argument gives an endomorphism squaring to
+\(-N\), with the marked cyclic group its kernel. Conversely this
+condition gives a fixed pair. The two signs give the same kernel.
+Over \(\mathbb C\) the lattices are precisely those in \(k_0\),
+up to homothety, stable under
+\(\Z[\sqrt{-N}]=\Z+2\cO_{k_0}\). If \(\Lambda\) is such a
+lattice and \(M=\cO_{k_0}\Lambda\), then
+\(2M\subset\Lambda\subset M\). In \(M/2M\) both projections
+must be nonzero, since 2 splits. The only choices are the
+whole plane and the diagonal, both stable. This gives exactly
+two lattices per ideal class. Generic fixed points are simple
+since a nonidentity involution in characteristic zero has
+derivative \(-1\) at a fixed point.
+
+On the special fibre choose the orientation by the \'etale
+dyadic eigenvalue as above. The full quadratic order acts.
+Its ideal quotients away from \(2N\) act on pairs and principal
+ideals act trivially. The action is free. Indeed any returning
+quotient gives an endomorphism of the ordinary curve, whose
+endomorphism ring is already the maximal quadratic order.
+Its kernel determines the ideal. Locally away from \(2N\) the
+Tate lattice has rank one over the quadratic order, by the
+distinct eigenvalues of \(\sqrt{-N}\) and maximality, so the
+annihilator of the ideal kernel is that ideal. Thus a returning
+ideal is principal. The count proves the claim.
+
+\emph{Logarithmic differentials.}
+The freeness calculation here is a special case of the weakly
+ramified setting of \cite[Corollary 4.8]{Koeck}. We give it
+directly to keep track of the Hecke action. Put
+\(S=H^0(X,\Omega_X^1)\) and \(V=H^0(X,\Omega_X^1(D_f))\).
+Invariant rational differentials descend through the separable
+quotient. The order of a pullback at a fixed point is twice the
+order downstairs plus two. Thus \(V^w\) consists of the
+pullbacks of logarithmic differentials on \(Y_f\) with poles
+allowed at the branch points. By Riemann--Roch and Hurwitz,
+\[
+ \dim V^w=g(Y_f)-1+|D_f|,\qquad
+ \dim V=g(X)-1+|D_f|=2\dim V^w .
+\]
+It follows that \(\ker(1+w|V)=(1+w)V\).
+Taking residues gives an isomorphism
+\[
+ \left\{(a_x)_{x\in D_f}:\sum_xa_x=0\right\}
+    \longrightarrow\widehat H(S),\qquad
+  a\longmapsto [(1+w)\omega_a],
+\]
+where \(\omega_a\in V\) has residues \(a\).
+Indeed the norm is holomorphic, every invariant holomorphic
+form is a norm in \(V\), and every invariant element of \(V\)
+is holomorphic by the order formula. These give respectively
+well-definedness, surjectivity and injectivity.
+
+\emph{Moving the correspondence.}
+The operator \(T_v\), \(v\nmid2N\), need not preserve \(V\).
+Apply the pullback and trace correspondence to \(\omega_a\)
+as a rational differential. Its only possible poles are simple,
+at ordinary neighbours of \(D_f\), since the two maps are
+\'etale there. Its norm is holomorphic by commutation with
+Fricke. Hence residues at any nonfixed pair coincide. Cancel
+all such poles by subtracting an invariant differential.
+Indeed prescribe these residues downstairs, balancing their
+sum at one branch point. The pullback is regular at the branch
+points and has exactly the required residues elsewhere.
+
+At a fixed pair the residue sum over order-\(v\) subgroups
+cancels on nonstable pairs exchanged by the endomorphism
+\(\sqrt{-N}\). Its prime-to-\(v\) isogeny identifies the two
+targets up to Fricke. The remaining terms act on the torsor
+by the two inverse ideal translations when \(v\) splits,
+and give zero when \(v\) is inert. All normalising factors
+reduce to one. This proves equivariance of the residue
+description, including the correction outside the fixed set.
+
+The sum-zero condition removes only a trivial quotient.
+The requested good system has a nonzero trace and selects
+exactly the two characters \(\psi,\psi^{-1}\) of the odd
+class group. Indeed Chebotarev tests every class, and
+characters of the odd group are linearly independent. On each
+summand the translations give the regular module of \(P\).
+Inverting the group basis on the second identifies the two
+good actions with the projection of Section 6. Localisation
+commutes with kernels and images, and the good system fixes
+the full projector. Coefficient duality transfers the result
+to \(A\) since Fricke acts by the level product modulo 2
+on the new summand and the regular class module is self-dual.
+Finally \(u^2=0\) gives the length formula.
+\end{proof}
+
+\subsection{A prime-level normal form}
+
+\begin{theorem}[One sign at prime level]\label{th:primenormal}
+Suppose \(N\) is prime, \(D=-N\), 2 splits completely in \(K\)
+and the cubic class number is odd. Then \(T_2\mathfrak n\subset
+\mathfrak n\) for \(\mathfrak n=\m_C\), so scalar descent applies.
+Put \(u=1+U_N\). Choose any \(x\) completing \(u\) to a basis
+of \(\mathfrak n/\mathfrak n^2\). For
+\(r=\dim C/uC\ge2\) there is a presentation
+\[
+ C=\F_2[u,x]/(u^2,ux^{r-1},x^r-u f(x)),\qquad
+ A=C\oplus\F_2 z,\qquad z\m_A=0 ,
+\]
+where \(f\in x\F_2[x]\) has degree less than \(r-1\) or is zero,
+and \(z=T_2-1\bmod C\). In particular
+\[
+                \dim A=2r,\qquad t(A)=3 .
+\]
+In fact \(r=2\) exactly for the pattern \(135\). In the
+two repeated patterns \(117,557\) we have \(r\ge3\).
+For \(N=2351,5791\) take \(x=T_3-\bar T_3\). Then \(r=3,4\)
+respectively and \(f=0\) in both cases.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{th:oct} both Selmer directions occur.
+The entries of \(H\) span the trace cotangent space since
+the inertia map on the two classes is injective. The row
+bound on \(C\) and independence in \(A\) show that this space
+has dimension two. The ordered identity
+\((T_2-1)H=H(F-I)\) now gives
+\((T_2-1)\mathfrak n\subset\mathfrak n^2\).
+Here \(P=1\) by genus theory, so \(J_C=\mathfrak n\).
+Theorem~\ref{th:frickecancel} applies without a sign argument.
+The ordinary quadratic and the doubled class quotient give
+\(A=C\oplus\F_2(T_2-1)\) as vector spaces. Finally \(u\) is
+primitive since its row reads \(-1\) at the ramified prime,
+where \(N\equiv7\bmod8\).
+
+The module \(uC\) is cyclic over \(\F_2[x]\) because \(u^2=0\).
+So is \(C/uC\). Hence \(\dim\soc C\le2\), by restricting to
+the kernels of \(x\) in the two modules. But
+\(\soc A\cap C\subset\soc C\), and \(A/C\) is one-dimensional.
+The type bound of Theorem~\ref{th:free} forces equality
+throughout. In particular there is a socle lift \(z\) of
+\(T_2-1\bmod C\), so \(uA=uC\).
+Writing \(s_0=\dim uC\), Theorem~\ref{th:frickequot} gives
+\[
+               r+s_0+1=2+2s_0,\qquad s_0=r-1 .
+\]
+Thus \(x^r=uf(x)\) with the indicated degree bound. A nonzero
+constant term would put \(u\) in \(\mathfrak n^2\). The resulting
+presentation spans at most \(r+(r-1)\) words, giving equality.
+
+The distinct pattern gives \(r=2\) by Theorem~\ref{th:elementary}.
+For the converse there is an integral obstruction. In the
+notation of Section 5, before reduction take
+\[
+  P_\tau=\rho(\tau)+I,\qquad
+  F_*=\rho(\sigma)\ \text{or}\ \rho(\sigma\tau)
+\]
+for \(117,557\), respectively. The inertia element corresponds
+to \(-1\), so its cyclotomic value is \(-1\). Hence
+\[
+ \Tr P_\tau=2,\qquad P_\tau F_*=\alpha P_\tau .
+\]
+We claim \(F_*\) cannot be scalar in \(M_2(A)\). Otherwise take
+\(d\) its first diagonal entry in \(C_0\) and write
+\(F_*=dI+2Q\) with \(Q\in M_2(\mathcal T)\).
+Taking traces gives \(2(\alpha-d)=2\Tr(P_\tau Q)\).
+Cancel 2 in the torsion-free order. After reduction the right
+side of \(\alpha-d=\Tr(P_\tau Q)\) belongs to \(\mathfrak n\),
+since every entry of \(P_\tau\) reduces into \(\mathfrak n\)
+and this is now an ideal of \(A\). This would give \(T_2\in C\),
+contrary to the doubled quotient.
+
+But \(F_*\) is scalar modulo \(\mathfrak n^2\). For \(117\)
+the unit Frobenius bits are zero. For \(557\) the sum of its
+Frobenius and inertia triples is constant, and the same is true
+on rational classes. These first orders exhaust the rows.
+Thus \(\mathfrak n^2\ne0\), excluding \(r=2\).
+
+For the last assertion use the two primary spaces in Section 12.3.
+The additional checks in \texttt{check\_dyadic\_position.py}
+give ranks \(2,1,0\) and \(3,2,1,0\) for \(ux^i\), starting
+at zero. The matrices
+\[
+  1,x,\ldots,x^{r-1},\quad u,ux,\ldots,ux^{r-2},\quad T_2-1
+\]
+are linearly independent. Their number is the full length, so
+these actions are faithful. They give the required basis modulo
+\(uC\), and the observed \(x^r=0\) now holds in the algebra.
+\end{proof}
+
+The theorem leaves \(r\) and the correction \(f\) to be determined
+arithmetically. It explains how the length is recovered from one
+trace quotient. The two equal Jordan blocks in the examples are on
+plus symbols. In the regular algebra when \(f=0\) the sizes are
+\(r,r-1,1\). Raising the level as in
+Proposition~\ref{prop:scalarcontrol} gives the free sign
+\(W_N^0\delta_q\), whose shift still squares to zero. The scalar
+augmentation restores \(W_N^0\), so freeness upstairs gives
+no power relation downstairs.
+
+\subsection{The conductor and the extra direction at 13823}
+
+Use the conductor \(\mathfrak f=\{a\in C:T_2a\in C\}\) of
+\(C\subset A\), and put \(D_1=C/\mathfrak f\).
+The ordinary quadratic gives
+\[
+ C/\mathfrak f\xrightarrow{\ \sim\ } A/C,\qquad
+       a\longmapsto T_2a\bmod C ,
+ \qquad
+ A/\mathfrak f=D_1[T]/(T^2+sT+1).
+\]
+The first is an isomorphism of \(C\)-modules. The second follows
+by reducing to a linear remainder and using the first.
+The ideal is contained in \(J_C\) by the free quadratic class
+quotient. In particular
+\[
+         J_A/J_C\simeq J_C/\mathfrak f,\qquad
+         \dim A=\dim C+\dim D_1 .
+\]
+Compare the prime-level index theorem of
+\cite[Theorem 1.1]{NTindex}. These formulas concern the image of
+the trace order after reduction and keep its module structure.
+
+\begin{proposition}[Inertia and the conductor]\label{prop:conductor}
+In the negative prime-discriminant setting of
+Theorem~\ref{th:oct}, without a class number restriction,
+\[
+  e(D_1)=h,\qquad
+  \delta=\dim_{\F_2}(\mathfrak f+\m_A^2)/\m_A^2 .
+\]
+At 13823, on the stored named block, put \(y=T_7+1,\ b=T_5\).
+Then
+\[
+  D_1=\F_2[y,b]/(y^2b,\ b^2+y^4),\qquad
+  1+W_N=yb+y^5,\qquad b^2=y^4\ne0 .
+\]
+The first-order reading dual to \(b\) is the unramified
+cubic class character.
+\end{proposition}
+
+\begin{proof}
+For each dyadic inertia element the entries of its difference
+from the identity belong to \(\mathfrak f\) by the ordered
+equation with Frobenius. Thus the good trace representation
+over \(D_1\) is unramified at 2. At prime level its cotangent
+dual injects by Section 5 into the unramified subspace of
+dimension \(h\) in Theorem~\ref{th:oct}. The full class character
+quotient there is free quadratic over its odd image. Hence its
+odd projection kills \(\mathfrak f\), giving the reverse bound.
+Since \(s=\Tr F\in\mathfrak n^2\), the displayed quadratic for
+\(A/\mathfrak f\) adds one tangent dimension. Subtract from
+\(e(A)=1+h+\delta\).
+
+At 13823, \texttt{check\_index\_two\_tables.py} checks that
+multiplying the eight elements
+\[
+                   1,y,y^2,y^3,y^4,y^5,b,yb
+\]
+by \(T_2\) gives independent vectors modulo \(C\), and that the
+stated relations map to zero there. They span since \(y^6=y^2b^2=0\).
+The class projection has kernel \((b)\) in \(D_1\) with basis
+\(b,yb,y^4,y^5\). This accounts for the four extra dimensions
+when extending \(J_C\) to \(J_A\). The length splits as \(44+8\).
+The Fricke shift has rank 22 on the full table, giving the
+independent count \(2\cdot4+2\cdot22\) by
+Theorem~\ref{th:frickequot}.
+
+To identify the character, remove the simple valuation bits
+of Section 5 by rational level primes. Modulo the discriminant
+the extra rational direction can be represented by 601, a
+square at 2. The remaining classes have even valuations everywhere.
+Vanishing of the inertia bits gives unramifiedness and positive
+norm as in Section 6. The cubic class group is \(C_2\).
+Thus the tangent dual has at most the two directions of 601
+and the class character, and both occur by the presentation.
+The degree-two prime at 5 represents the nonzero class by the
+field check in the same script. A rational unit at 5 reads zero
+in the quadratic residue extension. At 7 the degree-three
+prime is principal and 601 is a nonsquare modulo 7. These
+are precisely the two dual readings claimed.
+\end{proof}
+
+The equality at 13823 is in the conductor quotient. It does
+not assert the same equality before projection or a prediction
+of 52 from the field.
+
 \section{Odd order class characters}\label{sec:dihedral}
 
 The cubic field in Theorem~\ref{th:position} supplies one
@@ -7474,6 +7791,81 @@ quadratic relations kill \(h^2,j^2,Zh,Zj,Z^2\) and also
 and proves the distinction without computing either Hecke space.
 \end{proof}
 
+\subsection{Geometric classification and its limit}
+
+\begin{corollary}[Cyclic classification and a two-factor obstruction]\label{cor:geomclasses}
+In Theorem~\ref{th:oddorder} with \(P=\langle c\rangle\),
+the data \(m,\lambda,b\) determine the geometric algebra
+independently of the character order. For fixed \(m\ge8\)
+only the vanishing of \(\lambda\) matters. The two cases both
+occur at \(m=16\).
+
+For general \(P\), even \((P,c,\lambda,b)\) does not suffice.
+At 165783 and 67802599 these data agree, but over every extension
+of \(\F_2\) the respective values of
+\[
+      \min_{a\in\m_A,\ a^4\ne0}\operatorname{rank}(a^2:A\to A)
+\]
+are 28 and 24.
+\end{corollary}
+
+\begin{proof}
+The first statement follows from the cyclic presentation.
+Scale \(X\) by \(d\ne0\) and \(h,j\) both by \(v\ne0\).
+The new coefficients are \(d^2\lambda/v,d^{m/2}b/v\).
+Indeed \(W\) is a polynomial in \(X\) with leading term \(X^2\)
+after replacing \(j^2\) by \(X^m/b^2\) when \(m\ge8\).
+The transformed polynomial \(W'\) is \(UW\) for a polynomial
+unit with constant term \(d^2\), by division after removing
+\(X^2\). Replace \(Z\) by \(UZ\). Since \(X^2j^2=0\), this
+gives exactly the transformed ordinary equation. Normalise
+\(b\) to one and, when nonzero, \(\lambda\) to one over the
+algebraic closure, using \(d^{m/2-2}=\lambda/b\) in the latter
+case. The degree-two Hilbert coefficients distinguish the two
+possibilities by Corollary~\ref{cor:dihedral}, which also gives
+the examples.
+
+For the two fields at the end of Section 10 we have
+\(P=C_4^2\), with the first generator \(c\), and
+\(\lambda=0,\ b=1\) by the residues \(171\) and the sign at
+\(p\). Use \(X,Y,Z,h,j\) of Theorems~\ref{th:position}
+and~\ref{th:norm}. In both cases \(ZJ=0\),
+\(W=X^2+X^4\) and \(Z^2=WZ+X^4\). Thus \(Z^4=0\).
+Also \(X^4\) is a unit times \(j^2\), and \(Y^4\in J^2\).
+The difference is the action of \(X^2\) on \(J\), with
+image \(Y^2J^2\) and zero respectively by
+Theorem~\ref{th:markedD4} and the two readings following it.
+
+Write the linear part of \(a\) as
+\(dX+eY+fZ+gh+ij\). In
+\[
+ A/J=R[Z]/(Z^2+X^2Z),\qquad R=k[X,Y]/(X^4,Y^4),
+\]
+the square acts triangularly on \(R+RZ\) with both diagonal
+entries \(d^2X^2+e^2Y^2+\nu X^2Y^2\) for some \(\nu\).
+Indeed squares of multiples of \(Z\) are divisible by \(X^2Z\).
+If \(d,e\) are not both zero this diagonal has rank eight on
+\(R\), by taking a new linear coordinate and absorbing the
+last term by a unit. Thus the quotient contributes at least
+sixteen. At least one of \(d,e\) is nonzero since all fourth
+powers of radical products vanish.
+
+If \(e\ne0\), multiplication on each of \(J/J^2,J^2\) by
+\(a^2\) is multiplication by \(e^2Y^2\), of rank eight.
+This gives at least 32 in total. If \(e=0\), then
+\(a^4=d^4X^4\), so the image contains \(j^2L\) of dimension
+eight. On \(J\) the square acts as \(d^2X^2\), since even
+\(X^2Y^2J=0\). At the first level this adds a further four
+dimensions from \(Y^2Lhj\). Here \(L=k[X,Y]/(X^2,Y^4)\).
+All bounds in this second case are attained by \(a=X\).
+Indeed on the quotient the rank is sixteen and the kernel
+is generated there by \(X^2\). Thus
+\[
+               X^2 A\cap J=X^4 A+X^2J=j^2L+X^2J .
+\]
+This proves the two minima and rules out any isomorphism.
+\end{proof}
+
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -7550,6 +7942,10 @@ Invent. Math. 178 (2009), 485--504.
 C. Khare and J.-P. Wintenberger,
 \href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}},
 Invent. Math. 178 (2009), \href{https://doi.org/10.1007/s00222-009-0206-6}{doi:10.1007/s00222-009-0206-6}.
+\bibitem{Koeck}
+B. K\"ock, \emph{Galois structure of Zariski cohomology for weakly
+ramified covers of curves},
+\href{https://arxiv.org/abs/math/0207124v2}{arXiv:math/0207124v2}.
 \bibitem{KW}
 L. J. P. Kilford and G. Wiese, \emph{On the failure of the
 Gorenstein property for Hecke algebras of prime weight},
@@ -7593,6 +7989,9 @@ P. Stevenhagen, \emph{R\'edei reciprocity, governing fields and negative Pell},
 \bibitem{NT}
 N. Taylor, \emph{On seven conjectures of Kedlaya and Medvedovsky},
 \href{https://arxiv.org/pdf/2001.01814}{arXiv:2001.01814}.
+\bibitem{NTindex}
+N. Taylor, \emph{The index of \(\mathbb T^{\rm an}_2\) inside
+\(\mathbb T_2\)}, \href{https://arxiv.org/abs/2103.00649v1}{arXiv:2103.00649v1}.
 \bibitem{Tung}
 S.-N. Tung, \emph{On the modularity of 2-adic potentially semi-stable deformation rings},
 \href{https://arxiv.org/abs/1908.06174v3}{arXiv:1908.06174v3}.

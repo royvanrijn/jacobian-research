@@ -161,3 +161,104 @@ and a length bound of 128. For \(X^3+41X-106\) at 36191 it certifies
 for the degree-two primes at \(7,11,23\). Thus \(T_7,T_{11},T_2-1\)
 are independent in the cotangent space. These examples use no Hecke
 tables. The proof and computations have internal review only.
+
+## The Fricke quotient
+
+**Theorem (Fricke quotient).**
+In the negative squarefree cubic setting, let \(u=1+W_N\)
+in the mod 2 block. Over a splitting field the good odd traces
+on \(\ker u/uA\) act on two regular copies of the dihedral
+class algebra \(k[P]\), without a restriction on the cubic
+class number. Consequently
+\[
+                 \dim A=2|P|+2\dim uA .
+\]
+
+[Section 12.4](../../unpublished/hecke-blocks/main.tex) counts
+the fixed points by comparing the two possible lattices per
+complex ideal class with the double special-fibre fixed points.
+The ordinary fixed set is a class group torsor. Logarithmic
+differentials at that set are free over the involution by
+Hurwitz and Riemann–Roch. Compare [Köck, Corollary 4.8](sources/koeck-weak-ramification.pdf).
+The connecting map sends a sum-zero residue vector to the norm
+of a logarithmic lift modulo norms of regular differentials.
+A good Hecke correspondence can introduce poles outside this
+set. The proof removes them in pairs by pulling back a differential
+from the quotient, balancing the residues at a branch point.
+Only stable subgroups remain, giving the class translations.
+Localising selects the two inverse cubic characters. This
+argument uses the fixed-point geometry from the proof of
+Theorem 12.1 independently of its trace hypothesis.
+
+## A prime-level normal form
+
+**Theorem (One sign at prime level).**
+Suppose \(N\) is prime and the cubic class number is odd.
+Write \(C\) for the good odd trace image, \(u=1+U_N\),
+\(r=\dim C/uC\). Choose \(x\) completing \(u\) in the trace
+cotangent space. Then
+\[
+ C=\mathbb F_2[u,x]/(u^2,ux^{r-1},x^r-u f(x)),\qquad
+ A=C\oplus\mathbb F_2 z,\qquad z\mathfrak m_A=0 ,
+\]
+where \(f\) has zero constant term and degree less than \(r-1\)
+if nonzero. The full length is \(2r\) and type is three.
+
+The two inertia entries generate the trace radical by Theorem 6.3.
+The ordered identity makes it stable under \(T_2\), so scalar
+descent applies. This is the prime specialisation of the
+[odd-class-number conductor argument](HECKE_SLICE_PROFILES.md#the-kernel-of-the-dihedral-quotient).
+Both \(uC\) and \(C/uC\) are cyclic over \(\mathbb F_2[x]\).
+Their socle bound and the lower type bound force a socle lift of
+\(T_2-1\) modulo \(C\). Hence \(uA=uC\) and the Fricke quotient
+gives \(\dim uC=r-1\). See [§12.5](../../unpublished/hecke-blocks/main.tex).
+The auxiliary sign of Proposition 7.7 specialises back to the
+original sign and supplies no further power relation.
+
+The pattern \(135\) gives \(r=2\). The repeated patterns
+\(117,557\) give \(r\ge3\) without symbols. Indeed take
+\(P_\tau=\rho(\tau)+1\) for inertia corresponding to \(-1\).
+Choose \(F_*\) equal to Frobenius or its product with that
+inertia element so the first order is scalar. If
+\(\mathfrak n^2=0\) then \(F_*=dI+2Q\) in the integral full
+order for a trace-ring entry \(d\). The exact identities
+\(P_\tau F_*=\alpha P_\tau,\ \operatorname{tr}P_\tau=2\)
+give \(\alpha-d=\operatorname{tr}(P_\tau Q)\) by cancellation
+of 2 before reduction. This would put \(T_2\) in the trace
+image because \(\mathfrak n\) is a full ideal, a contradiction.
+
+The [two symbol checks](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
+give \(f=0\) with \(x=T_3-\bar T_3\) and \(r=3,4\) at
+2351 and 5791. Neither a field-only formula for \(r\) nor
+general vanishing of \(f\) follows.
+
+## Inertia and the conductor
+
+**Proposition (Inertia and the conductor).**
+Put \(\mathfrak f=\{a\in C:T_2a\in C\}\),
+\(D_1=C/\mathfrak f\). At prime level, allowing even cubic
+class number, \(e(D_1)=h\) and
+\[
+                \delta=\dim(\mathfrak f+\mathfrak m_A^2)/\mathfrak m_A^2 .
+\]
+Indeed \(A/\mathfrak f\) is free quadratic over \(D_1\) by the
+ordinary equation and comparison of the linear remainder.
+All dyadic inertia differences die in \(D_1\). The unramified
+row bound is attained by Theorem 6.3. The quadratic adds one
+cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
+This reduces the missing two directions to the image of the
+conductor. Its rank for arbitrary \(h>0\) is open.
+
+At the composite level 13823, on the stored named block,
+[§12.6](../../unpublished/hecke-blocks/main.tex) gives
+\[
+    D_1=\mathbb F_2[y,b]/(y^2b,b^2+y^4),
+    \qquad y=T_7+1,\quad b=T_5 .
+\]
+The tangent dual to \(b\) is the unramified cubic class character.
+The checker certifies that the prime of degree two above 5
+represents the nonzero class. The rational direction 601 has
+the other reading at 7. The [table calculation](HECKE_DYADIC_CLASS.md#comparison-of-the-three-tables)
+checks the full quotient and Fricke ranks. The identity
+\(b^2=y^4\ne0\) concerns this quotient. The proof does not
+reconstruct length 52 from arithmetic alone.

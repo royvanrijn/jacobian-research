@@ -2,7 +2,7 @@
 """Check the mixed class at 893751 and three small symbol tests.
 
 Python 3.12 and PARI/GP 2.15.4. No modular symbols at 893751.
-The two prime-level controls require only T2,T3 and at most T5. At 6527 also use T7.
+The two prime-level controls require T2,T3,W_N and at most T5. At 6527 also use T7.
 """
 import json
 import subprocess
@@ -44,13 +44,20 @@ PROGRAM = r"""
     forprime(p=2,if(i==1,5,3),
       b=if(p==2,1,#idealprimedec(K,p)==1);
       H=mshecke(M,p);if(denominator(H)!=1,error("lattice"));
-      T=Mod(H-b,2);if(p==3,T3=T);
+      T=Mod(H-b,2);if(p==3,T3=T);if(p==2,T2=T);
       W=B;j=1;while(j<=d,V=T*W;if(matrank(V)==matrank(W),break);W=V;j++);
       if(j>d,error("stabilisation"));
       B=B*matker(V);listput(dims,matsize(B)[2]));
     R=matinverseimage(B,T3*B);
     if(B*R!=T3*B,error("unstable"));
-    print([N,K.no,Q.no,bits,Vec(dims),vector(5,j,matrank(R^(j-1)))]));
+    H=msatkinlehner(M,N);if(denominator(H)!=1,error("Fricke lattice"));
+    U=Mod(H+1,2);u=matinverseimage(B,U*B);t=matinverseimage(B,T2*B);
+    if(B*u!=U*B||B*t!=T2*B||u^2!=0,error("local operators"));
+    n=matsize(B)[2]/2;
+    W=concat([vector(n,j,R^(j-1)),vector(n-1,j,u*R^(j-1)),[t]]);
+    if(matrank(Mat(apply(x->Col(concat(Vec(x))),W)))!=2*n,error("faithfulness"));
+    print([N,K.no,Q.no,bits,Vec(dims),vector(5,j,matrank(R^(j-1))),
+           vector(n,j,matrank(u*R^(j-1))),#W]));
   N=6527;Q=bnfinit(x^2-x+(1+N)/4,1);
   if(!bnfcertify(Q)||Q.disc!=-N||Q.cyc!=[80]||factor(N)[,1]~!=[61,107],error("D5"));
   if(gcd(bnfisprincipal(Q,idealprimedec(Q,2)[1],0)[1],80)!=5,error("dyadic"));
@@ -91,8 +98,8 @@ def main():
     print("PASS order-five symbols", dihedral)
     print("PASS field only", mixed)
     for result, expected in [
-        (large, [5791, 5, 33, [1, 1, 7], [17, 9, 8], [8, 6, 4, 2, 0]]),
-        (small, [2351, 1, 63, [5, 5, 7], [7, 6], [6, 4, 2, 0, 0]]),
+        (large, [5791, 5, 33, [1, 1, 7], [17, 9, 8], [8, 6, 4, 2, 0], [3, 2, 1, 0], 8]),
+        (small, [2351, 1, 63, [5, 5, 7], [7, 6], [6, 4, 2, 0, 0], [2, 1, 0], 6]),
     ]:
         if result != expected:
             raise ValueError(result)

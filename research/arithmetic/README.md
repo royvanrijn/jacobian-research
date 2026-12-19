@@ -2562,6 +2562,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two kernel actions for images of orders six, ten and fourteen | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | An automorphic connecting map at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Different multiplication for two characters of one order-17 extension | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Geometric cyclic types and a two-factor counterexample | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Independent symbol calculation of the product pencil at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Trivial dyadic group and two failed length predictions | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
@@ -2584,6 +2585,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Arbitrarily long single residual blocks at odd squarefree levels | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Unramified cubic class characters in the prime-level Hecke tangent space | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Two obstructions to the prime-level inertia strategy | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Cotangent image of the conductor and the mixed square at 13823 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Two copies of the class algebra in the Fricke quotient | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
