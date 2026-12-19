@@ -195,10 +195,12 @@ It ends by computing the action of the odd traces and of
 two-factor reconstruction theorem and explains why the zero
 action found there becomes a rank-eight map at 165783. At 231519
 reciprocity forces cancellation in degrees four and six.
-Theorem~\ref{th:rowspace} explains which linear constraints
-can be certified in this way. Section 11 treats arbitrary
-complements to the dyadic factor. Section 12 explains the
-length and slice deficit at 14351, where this splitting fails.
+Theorem~\ref{th:rowspace} describes all linear tests under a
+global injectivity hypothesis. Theorem~\ref{th:complement}
+gives the general reconstruction when the class above 2 generates
+a direct factor and the unit and sign conditions hold.
+Section 12 asks what survives when the splitting fails. At
+14351 we still obtain length 48 and maximum slice rank 40.
 
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
@@ -3930,17 +3932,10 @@ since the action is \(S\)-linear and the local conditions used
 here are homogeneous. Its readings are \(Qe,Qf\).
 
 \emph{One test element.}
-In \(E=K F_1\) define
-\[
- 133354944\,\omega=\sum_{j=0}^3\sum_{i=0}^2 c_{ji}\xi^i z^j,
- \qquad
- (c_{ji})=\begin{pmatrix}
- -3941501742&4788121383&-48901347\\
- -1135033266&-94273311&85603965\\
- 1265454&-2380455&96867\\
- 674738&54815&-54397
- \end{pmatrix}.
-\]
+Take \(\omega\in E=K F_1\) specified by the coefficient vector
+in \texttt{check\_reciprocity\_231519.py}. We give the local
+data used in the proof. The checker verifies them in the basis
+\(\xi^i z^j\) for \(0\le i<3,\ 0\le j<4\).
 Its characteristic polynomial is integral and its absolute norm
 is \(2^{38}3^{14}7^4\). The nonzero valuations above 3 are
 \(2,2,4,6\) and the only one above 7 is 4. Thus all valuations
@@ -3955,10 +3950,8 @@ and list the three readings in order \(\xi\equiv46,112,99\bmod256\).
  431&510&757
  \end{array}
 \]
-These arithmetic checks are given in
-\texttt{check\_reciprocity\_231519.py}. In particular \(\omega\)
-has odd valuations above 2. They allow us to test Frobenius
-bits, and exclude \(\omega\) itself as an even-valuation lift.
+The odd valuations above 2 allow us to test Frobenius bits.
+They also exclude \(\omega\) itself as an even-valuation lift.
 
 
 \emph{The two equations.}
@@ -3984,24 +3977,15 @@ Here \(e_{i,x}\) denotes the first coordinate at vertex \(i\).
 For the second equality expand \(e=\sum_{i=0}^3
 Q^i((a_i,b_i),0,0,0)\) and likewise for \(f\).
 
-For completeness the following table gives this expansion for
-every possible labelling. The last two vertices are the negatives
-of the first two. Each entry is a mask \(\sum_i 2^i m_i\) for the
-linear form \(\sum_i m_i a_i\), and similarly in the other columns.
-\[
- \begin{array}{cc|rrrr@{\qquad}cc|rrrr}
- z_0&z_1&a&b&l&g&z_0&z_1&a&b&l&g\\\hline
- 129&81 &4&2&10&4&383&81 &7&2&10&7\\
- 129&431&6&2&8&6 &383&431&5&2&8&5\\
- 81 &129&4&2&14&6&431&129&7&2&13&5\\
- 81 &383&6&2&14&4&431&383&5&2&13&7
- \end{array}
-\]
-Thus up to terms in \(a_0,l_0,l_1,g_0\) each row is
+For any labelling choose the first vertex and either adjacent
+vertex. The last two are their negatives. Substitution of these
+eight orders in the same expansion gives, up to terms in
+\(a_0,l_0,l_1,g_0\),
 \[
      r=a_2+b_1+l_3+g_2+A a_1+B g_1+C l_2,\qquad A+B+C=0 .
 \]
-The omitted terms vanish for both classes. First test the
+The checker records all eight expansions. The omitted terms
+vanish for both classes. First test the
 \(q\)-multiple. It gives
 \[
               0=r(Qe,Qf)=a_1+b_0+l_2+g_1=1+l_2 .
@@ -4049,8 +4033,9 @@ Consider the following groups in \(E^\times/E^{\times2}\).
 For \(x\in\mathcal H\) the dyadic unit classes give two sum-zero
 triples at each of the \(t\) places, one for each of
 \(\varepsilon,\gamma\). Write \(W\) for the space of all such
-formal readings, of dimension \(4t\), and \(C\subset W\) for
-the global image of \(\mathcal H\). Each test gives a binary row
+formal readings, of dimension \(4t\). Let
+\(\operatorname{loc}_2:\mathcal H\to W\) record these triples
+and put \(C=\operatorname{loc}_2(\mathcal H)\). Each test gives a binary row
 \[
  r_\omega(e,f)=\sum_{v\mid2}
  \bigl(\varepsilon(u_v)e_v+(m_v\bmod2)f_v\bigr),
@@ -4059,8 +4044,13 @@ the global image of \(\mathcal H\). Each test gives a binary row
 Here \(e_v,f_v\) are the individual entries of the triples.
 
 \begin{theorem}[Completeness of the reciprocity tests]\label{th:rowspace}
-Suppose a linear reading \(b:W\to\F_2^t\) depends only on
-inertia and is injective on \(\mathcal H\) after localisation. Then \(\dim C=t\) and
+Let \(b:W\to\F_2^t\) be linear and depend only on the inertia
+bits. Assume that the composite
+\[
+  \mathcal H \xrightarrow{\ \operatorname{loc}_2\ } W
+             \xrightarrow{\ b\ } \F_2^t
+\]
+is injective on global square classes. Then \(\dim C=t\) and
 \[
        \{r_\omega:\omega\in\mathcal T\}=C^\perp\subset W^\vee .
 \]
@@ -4093,10 +4083,15 @@ Then both coefficient triples at every place are constant, since
 they annihilate the sum-zero plane. Both have sum zero by the
 square norm, hence both vanish. In particular all valuations
 are even and all inertia bits vanish.
-Thus the element belongs to \(\mathcal H\) and has \(b=0\),
-so is square. The resulting \(3t\) independent rows fill
-\(C^\perp\). Finally \(U\cap C=0\), so any linear form on \(U\)
-extends to \(W\) by first declaring it zero on \(C\).
+Thus the test class \([\omega]\) belongs to \(\mathcal H\) and
+\(b(\operatorname{loc}_2[\omega])=0\). Injectivity of the
+composite gives \(\omega\in E^{\times2}\). Injectivity of
+\(b|_C\) alone would give only \(\operatorname{loc}_2[\omega]=0\),
+leaving the kernel of localisation undetected.
+
+The \(3t\) independent rows fill \(C^\perp\), since
+\(\dim W-\dim C=3t\). Finally \(U\cap C=0\), so any linear
+form on \(U\) extends to \(W\) by first declaring it zero on \(C\).
 \end{proof}
 
 Equivalently, on any affine set \(p_0+U\) of readings fixed by
@@ -4130,74 +4125,77 @@ Only the row on the unknown coordinates is prescribed. Its
 values on the known coordinates supply the answer. When
 \(2h<t\), the omitted quadratic term can survive.
 
-\paragraph{Finding a certificate at 231519.}
-Here the lower inertia reading is injective on \(\mathcal H\)
-by Section 10.3. Indeed Shapiro embeds these classes into the
-projected cocycle space, since the norm removes the scalar
-component and the finite valuations are even. Conversely the
-argument with fixed pairs in Section 10.4 puts the projected
-classes in \(\mathcal H\), also after multiplication by \(q\).
-Thus the hypotheses hold. We use only \(t=4,\ h=2\) and
-\(p_0=(q,1,0,q)\) for the calculation.
+\paragraph{The global hypothesis at 231519.}
+Take \(F=F_1\) and identify \(\F_2^4\) with \(S\) in the basis
+\(1,q,q^2,q^3\). Under Shapiro the square norm puts a class
+of \(\mathcal H\) in the sum-zero summand on the cubic letters.
+Even valuations give the local conditions of Section 10.3.
+This embeds \(\mathcal H\) into the projected cocycle classes
+\emph{before} localisation. Their lower left inertia reading is
+\(b\circ\operatorname{loc}_2\) on \(\mathcal H\), so the injection
+proved there applies. Conversely the fixed-pair argument of
+Section 10.4 puts the projected classes and their \(q\)-multiples
+in \(\mathcal H\). Hence \(qC\subset C\).
 
-Order the unknown coordinates as \(a_2,a_3,l_2,l_3,g_2,g_3\).
-The two rows sought are
+\medskip
+\begingroup
+\setlength{\fboxsep}{9pt}
+\noindent%
+\fcolorbox{ink}{ink!4}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}
+\textbf{\textcolor{ink}{Finding a certificate at 231519.}}
+The first norm gives \(p\equiv p_0=(q,1,0,q)\bmod q^2\),
+so \(D(p_0)=q^2\).
+
+\smallskip
+\textbf{1. Choose the targets.}
+On \((a_2,a_3,l_2,l_3,g_2,g_3)\) the corrections to the two
+coefficients of \(l+ag\) are
 \[
-  \lambda_2=(0,0,1,0,0,0),\qquad \lambda_3=(1,0,0,1,1,0).
+ \lambda_2=(0,0,1,0,0,0),\qquad \lambda_3=(1,0,0,1,1,0).
 \]
-The offsets of the determinant are \(1,0\). For each candidate
-use the two rows \(r_\omega,r_\omega Q\) restricted to these
-six columns. Solve for \(\lambda_2,\lambda_3\) in their binary span before
-minimising the number of test elements.
+\textbf{2. Solve for rows.}
+For each admissible test restrict \(r\) and \(r\circ Q\) to
+these six columns. Solve for both targets in their binary span,
+then minimise the number of test elements used.
 
-In the reduced integral basis used by
-\texttt{synthesize\_reciprocity\_231519.py}, take constant
-coefficient between \(-2\) and 2 and one to four other nonzero
-coefficients equal to \(\pm1\), the first positive.
-Of 17105 candidates, 12 have even valuations away from 2 and
-nonconstant valuation parity in some dyadic triple.
-The 24 restricted rows have rank six. In the displayed
-order of vertices, number the rows from zero in the order of the
-search, with each test followed by its shift. Elimination gives
+\smallskip
+\textbf{3. Evaluate on the known data.}
+In vertex order \(129,81,383,431\) one element gives
 \[
-  \lambda_2=r_2+r_3+r_8,\qquad
-  \lambda_3=r_0+r_1+r_2+r_{10}.
+ \begin{array}{c|cc}
+     &\text{restriction to }U&\text{value on }p_0\\\hline
+   r&\lambda_2+\lambda_3&1\\
+   r\circ Q&\lambda_2&1
+ \end{array}
 \]
-Searching the pairs of rows for a common source then leaves
-one element for both targets. In the fixed basis of Section 10.4 it is
-\[
- 266709888\,\omega'=\sum_{j=0}^3\sum_{i=0}^2 c'_{ji}\xi^i z^j,
- \qquad
- (c'_{ji})=\begin{pmatrix}
- -2640351222&-94581351&-66584727\\
- -406961790&-23170503&-5317791\\
- 2403126&72135&39159\\
- 205246&16679&2815
- \end{pmatrix}.
-\]
-It is integral of absolute norm \(2^{29}3^2\), with a single
-nonzero valuation 2 over 3. In the order of Section 10.4 the
-pairs of triples \((m,u\bmod4)\) are
-\[
-       (400,331),\quad (212,311),\quad (552,311),\quad (116,113).
-\]
-Its two rows on \(U\) are \(\lambda_2+\lambda_3,\lambda_2\), with values \(1,1\)
-on \(p_0\). Thus \(\lambda_2(u)=1\) and \(\lambda_3(u)=0\), cancelling both
-offsets. For orders starting at \(81\) or \(431\), the first row
-becomes \(\lambda_3\) with value zero on \(p_0\). The second restricted row and its value
-are unchanged. This search never solves for the six coefficients.
-The dimension count guarantees a test in the full group.
-It gives no bound on the height of a representative.
+Since both rows vanish on \(p_0+u\), the corrections are
+\((1,1+1)=(1,0)\). They cancel the coefficients of \(q^2,q^3\)
+in \(D(p_0)\). Thus \(X^2J=0\) without solving for any of the
+six unknowns.
+\end{minipage}}
+\endgroup
 
-\section{When the class above 2 generates a direct factor}
+\medskip
+The search and the exact witness are in
+\texttt{synthesize\_reciprocity\_231519.py}, which checks all
+eight orders. The theorem guarantees a test in the full group
+and gives no height bound for a representative.
 
-The proofs in Sections 7, 9 and 10 distinguish the cyclic direction
-of the dyadic Frobenius from the other class group directions.
-There is no need to limit the number of the latter. We also obtain
-the integral comparison in the two-factor case.
+\section{Reconstruction with a direct dyadic factor}
 
-Keep the negative discriminant hypotheses of Section 6. Assume
-that \(K\) has odd class number and a norm \(-1\) fundamental
+Suppose the class above 2 generates a direct factor of the
+2-primary quadratic class group. Along this factor the ordinary
+equations control the kernel. In the complementary directions
+the level involutions force the two kernel layers to be free.
+This gives a single reconstruction theorem for the settings of
+Sections 7 and 10, with no bound on the number or orders of
+the complementary factors.
+
+Let \(K\) be a cubic field of negative odd squarefree discriminant
+\(-N\) in which 2 splits completely. Let \(P\) be the 2-primary
+part of the class group of \(\Q(\sqrt{-N})\), and \(c\) the
+projection to \(P\) of the class of a prime above 2.
+Assume that \(K\) has odd class number and a norm \(-1\) fundamental
 unit \(\eta\) with dyadic residues \(1,7,1\) in the chosen order.
 Suppose
 \[
@@ -4219,7 +4217,7 @@ choose a good odd prime \(\ell_i\) inert in \(K\) with projected
 class \(d_i\) up to inversion. Use \(V,X,Z\) of Section 10, set
 \(Y_i=T_{\ell_i}+1\), and put \(Y_0=X\).
 
-\begin{theorem}[Arbitrary complementary factors]\label{th:complement}
+\begin{theorem}[Reconstruction with a direct dyadic factor]\label{th:complement}
 Under these hypotheses set
 \[
  L=\F_2[X,Y_1,\ldots,Y_{d-1}]/(X^2,Y_i^{n_i}:i>0).
@@ -4369,7 +4367,9 @@ The resulting presentations have the proved spanning bounds,
 hence are complete.
 \end{proof}
 
-This includes Theorem~\ref{th:twofactors} with \(I_0=\{p\}\).
+\paragraph{Specialisations.}
+This includes Theorem~\ref{th:twofactors} with \(I_0=\{p\}\),
+and gives the integral comparison throughout that family.
 In Theorem~\ref{prop:elim} the two complementary choices of
 \(I_0\) have independent rows in the plane of \(h_0,b_0\),
 by independence of the level rows. Hence one choice has the
@@ -4377,29 +4377,31 @@ required bit. The closed presentation of Section 7 and the
 named mixed identity of Section 9 give additional information
 in their respective cases.
 
-\section{A dyadic class of index two}
+The direct factor enters twice. The image of \(c\) in
+\(P/P^2\) supplies one of the independent genus directions,
+and \(c+c^{-1}\) vanishes to order two in the corresponding trace
+parameter. If \(c\in P^2\), the first direction disappears
+and the trace can vanish to higher order. The next section
+examines both effects.
 
-The order of \(P\) alone does not determine the contribution
-of the kernel. We compare three levels with two prime divisors.
-Here \(h_K\) is the cubic class number, \(m=|P|\) and \(P\)
-is cyclic. Residues refer to a norm \(-1\) fundamental unit.
-\[
- \begin{array}{r|l|rrrr}
- N&\text{polynomial}&h_K&m&|c|&\text{residues}\\\hline
- 7223 &x^3-x^2-2x-32&1&4&2&5,5,7\\
- 13823&x^3-x^2+22x+16&2&4&2&3,3,7\\
- 14351&x^3-x^2-20x-92&1&16&8&5,5,7
- \end{array}
-\]
-The field inputs and the two witnesses below are checked by
-\texttt{check\_index\_two\_14351.py}. In each row the hypotheses
-on \(c\) and on the unit in Theorem~\ref{prop:elim} fail.
-The middle cubic also has even class number. At 7223 the
-recorded length 24 agrees numerically with \(2(m+4)\).
-At 14351 that expression gives 40. We prove the corrected
-length and the extra slice deficit at this last level.
+\section{Beyond the direct factor at level 14351}
 
-\begin{theorem}[Level 14351]\label{th:indextwo}
+Take the cubic field defined by \(x^3-x^2-20x-92\), of
+discriminant \(-14351\). Here \(P=C_{16}\) and \(c\) has
+order eight. Its subgroup has index two and no complement.
+The cubic class number is one, but the dyadic residues of a
+norm \(-1\) fundamental unit are \(5,7,5\). Thus the cyclic
+length formula \(2(|P|+4)\) of Theorem~\ref{prop:elim} does
+not apply.
+
+We take a trace parameter at 3 and change the Frobenius
+lift at 2. The dyadic trace vanishes to order four. This gives
+a new upper bound. Two theta witnesses supply the
+lower bound needed to determine the length and maximum slice
+rank. The field inputs and witnesses are verified by
+\texttt{check\_index\_two\_14351.py}.
+
+\begin{theorem}[Length and slice rank at 14351]\label{th:indextwo}
 For \(N=113\cdot127=14351\) put \(Y=T_3+1\).
 The odd trace kernel \(J\) is also the full kernel, and
 \[
@@ -4653,8 +4655,25 @@ classes \(h,j\), which multiply to zero there. This gives
 dimension \(5>e(B)\).
 \end{proof}
 
-\paragraph{What the other two tables show.}
-The following separate computation uses the stored named tables.
+\paragraph{Where the kernel argument stops.}
+The proof at 14351 used two facts about the odd trace kernel.
+It is stable under \(T_2\), and its cube vanishes. The levels
+7223 and 13823 show why the index of the dyadic class alone
+cannot give these conclusions.
+
+For comparison, here are the field inputs from the same
+field checker. Write \(h_K\) for the cubic class number and
+\(m=|P|\). In all three rows \(P\) is cyclic. The last column
+gives the residues of a norm \(-1\) fundamental unit.
+\[
+ \begin{array}{r|l|rrrr}
+ N&\text{polynomial}&h_K&m&|c|&\text{residues}\\\hline
+ 7223 &x^3-x^2-2x-32&1&4&2&5,5,7\\
+ 13823&x^3-x^2+22x+16&2&4&2&3,3,7\\
+ 14351&x^3-x^2-20x-92&1&16&8&5,5,7
+ \end{array}
+\]
+The following calculation uses the stored named tables.
 Write \(J_C\) for the kernel in the odd trace algebra,
 \(J_A=AJ_C\), and take \(Y=T_\ell+1\) for the indicated \(\ell\).
 All entries after \(\ell\) are dimensions except the last,
@@ -4691,12 +4710,18 @@ In each table \(W^2=0\) and a binary functional attains
 has a common linear algebra explanation, even though the
 kernel products differ.
 
-At 7223 one cannot replace the step \(Y^{16}J\subset Y^8J\)
-by the corresponding argument for \(Y^4J\). The cube actually
-survives in the table. At 13823 even the inclusion
-\(T_2J_C\subset J_C\) fails. The cubic class group contributes
-an additional square class there. Deriving these two behaviours
-from the fields remains open.
+At 7223 the recorded length 24 agrees numerically with
+\(2(m+4)\), yet \(\dim J_A^3=4\). The sign square now gives
+\(Y^4\), and the estimate on \(Y^8J_A\) cannot kill
+\(Y^4J_A\). At 13823 the argument breaks earlier. Adjoining
+\(T_2\) enlarges the kernel from dimension 40 to 44, so
+\(T_2J_C\not\subset J_C\). The cubic class number is even
+there as well.
+
+This leaves a field question. When the class above 2 has
+index two, which arithmetic conditions force the odd kernel to
+be stable under \(T_2\), and when does its extension have
+cube zero?
 
 \clearpage
 \paragraph{AI assistance and review.}

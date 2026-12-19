@@ -452,8 +452,7 @@ vanishes by the zero sum. This handles the fixed pairs as well.
 Wild inertia is trivial. All these conditions also hold after
 multiplying the cocycle by \(q\).
 
-The [test element and local calculation](hecke-slice-profiles/replay/check_reciprocity_231519.py)
-are explicit in [Theorem 10.4](../../unpublished/hecke-blocks/main.tex).
+The [checker](hecke-slice-profiles/replay/check_reciprocity_231519.py) supplies the exact test element and verifies the local data used in [Theorem 10.4](../../unpublished/hecke-blocks/main.tex).
 The test element \(\omega\) was found by pairing short algebraic
 integers with matching valuation parities away from 2 and
 screening the resulting rows on the unknown coefficients.
@@ -484,7 +483,7 @@ gives, up to \(a_0,l_0,l_1,g_0\),
 \[
  r=a_2+b_1+l_3+g_2+A a_1+B g_1+C l_2,\qquad A+B+C=0 .
 \]
-The full table of masks is in the paper and the checker.
+The checker gives the full table of masks.
 The omitted terms vanish for both tests. First
 \(0=r(Qe,Qf)=1+l_2\). Then \(a_1=g_1=l_2=1\) gives
 \(0=r(e,f)=a_2+l_3+g_2\). The ordered equations now give
@@ -513,8 +512,13 @@ over each real place of \(F\). Use square classes throughout.
   inertia and Frobenius. Let \(C\) be the image of \(\mathcal H\)
   in this \(4t\)-dimensional space.
 
-Suppose \(b:W\to\mathbb F_2^t\) is linear, depends only on inertia,
-and its composite with localisation is injective on \(\mathcal H\).
+Let \(b:W\to\mathbb F_2^t\) be linear and read only inertia.
+Assume the composite
+\[
+  \mathcal H \xrightarrow{\operatorname{loc}_2} W
+             \xrightarrow{b} \mathbb F_2^t
+\]
+is injective on global square classes.
 Then \(\dim C=t\) and the rows of \(\mathcal T\) give exactly
 \(C^\perp\subset W^\vee\). Already the 2-units of \(E\) with
 square norm, modulo squares, map isomorphically to this annihilator.
@@ -539,9 +543,11 @@ injectivity gives \(\dim C=\dim\mathcal H=t\).
 If an element of the 2-unit kernel has zero row on \(W\), then
 each coefficient triple is constant by orthogonality to the
 sum-zero plane. Its sum is zero by the norm, so each entry
-vanishes. The class thus lies in \(\mathcal H\) with zero inertia,
-hence zero \(b\). Injectivity makes it trivial. We have produced
-\(3t\) independent global tests, the entire annihilator. ∎
+vanishes. Thus \([\omega]\) belongs to \(\mathcal H\) and
+\(b(\operatorname{loc}_2[\omega])=0\). Injectivity of the composite
+makes \(\omega\) a global square. Injectivity of \(b|_C\) alone
+would leave \(\ker(\operatorname{loc}_2)\) undetected. The \(3t\)
+independent test rows exhaust the annihilator of dimension \(4t-t\). ∎
 
 [Dummit and Voight, Theorem 6.1](https://arxiv.org/pdf/1702.00092)
 gives maximal isotropy for 2-Selmer signatures. Here we retain
@@ -603,8 +609,7 @@ system has rank six. In search order starting at zero, for vertices
 of elements, counting the shift as free. A single element works
 in all eight orders. Its PARI/GP 2.15.4 vector is
 \((2,0,0,1,0,0,0,1,1,0,-1,0)\).
-The [paper, §10.5](../../unpublished/hecke-blocks/main.tex) and script
-give its exact polynomial independent of the search basis.
+The [boxed example in §10.5](../../unpublished/hecke-blocks/main.tex) gives the two restricted rows for the first order of vertices. The checker supplies the exact polynomial in a fixed power basis.
 It is integral of absolute norm \(2^{29}3^2\), with valuation
 two at one prime over 3 and zero at all other odd primes.
 

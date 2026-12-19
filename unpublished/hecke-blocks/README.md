@@ -25,16 +25,21 @@ factor has order four. Theorem 10.3 computes the action of `X^2`
 at 231519 through degree seven. Theorem 10.4 proves the same
 cancellation by testing the projected class and its `q`-multiple
 against one explicit element using Hilbert reciprocity. Theorem 10.5
-determines which linear constraints admit such certificates and shows
-how to search for the two determinant rows directly.
+determines which linear constraints admit such certificates when
+the composite \(\mathcal H\to W\to\mathbb F_2^t\) of dyadic
+localisation and the inertia reading is injective on global classes.
+The boxed example works backwards from the two determinant rows.
+The two §10.4–10.5 checkers supply the exact test elements.
 
 Theorem 11.1 gives a presentation and the integral comparison for
 arbitrary complementary cyclic factors when the class above 2
 generates a direct factor of order at least four and the stated
-unit and sign conditions hold. Theorem 12.1 proves length 48,
-maximum slice rank 40 and the refined integral comparison at 14351.
-Here the class above 2 has index two. The last table separates
-the three ways in which the recorded kernel products differ.
+unit and sign conditions hold. At 14351 this subgroup has index
+two in a cyclic group of order 16 and no complement. Theorem 12.1
+still proves length 48, maximum slice rank 40 and the refined
+integral comparison. The stored tables show two limits of the
+argument. At 7223 the kernel cube survives. At 13823 adjoining
+the ordinary operator enlarges the kernel.
 
 ## Results and evidence
 
@@ -54,7 +59,7 @@ the three ways in which the recorded kernel products differ.
 | 10 | [Two cyclic factors](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). Theorem 10.1 computes the length and reduces reconstruction to a finite linear system. Theorem 10.2 gives the relative norm formula. At 165783 the map from the first layer to the second has binary rank eight. | [Field checks at 26855, 165783 and 231519](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). At 231519 the smaller calculation gives the two actions modulo the fourth power of the second parameter. |
 | 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. The remaining relations of the full block have not all been computed. |
 | 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and a Hilbert symbol test give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) verifies the test element at all relevant primes and the two equations for each of the eight vertex orders. |
-| 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). Under the stated injection, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
+| 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). If the composite is injective on global classes, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). Two theta witnesses give the lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
