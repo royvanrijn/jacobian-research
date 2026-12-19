@@ -2530,7 +2530,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lengths of quotients of bounded type under a free extension with complete intersection fibre | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Quadratic 4-rank counts the obstruction to square-zero coordinates detected by twists | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Complete ordinary Hecke blocks for elementary quadratic 2-class group and distinct cubic unit residues | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
-| Three possible Hecke presentations with one cyclic 2-class factor of order at least four | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
+| Local equations restrict the Hecke block to three candidate presentations with one long cyclic factor | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
+| Atkin–Lehner freeness and sign multiplicities inside a residual cubic block | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
+| The two real cubic multiplication laws at 4481 and 11321 from fields alone | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
+| The largest presentation is forced when the quadratic 2-class group has one long cyclic factor | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | The 72-dimensional Hecke block at 38519 from two norm-count witnesses | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
