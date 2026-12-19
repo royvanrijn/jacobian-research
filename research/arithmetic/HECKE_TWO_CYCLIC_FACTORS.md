@@ -513,7 +513,16 @@ over each real place of \(F\). Use square classes throughout.
   inertia and Frobenius. Let \(C\) be the image of \(\mathcal H\)
   in this \(4t\)-dimensional space.
 
-Let \(b:W\to\mathbb F_2^t\) be linear and read only inertia.
+In general let \(a\) be the difference of the ordinary class
+group 2-ranks of \(E,F\), and \(a_S\) the difference after
+inverting 2. Then
+\[
+  \dim C=t+a-a_S,\qquad
+  \{r_\omega:\omega\in\mathcal T\}=C^\perp .
+\]
+On \(U\subset W\) precisely the functionals killing \(U\cap C\)
+can be tested. For the stronger conclusion about 2-units let
+\(b:W\to\mathbb F_2^t\) be linear and read only inertia.
 Assume the composite
 \[
   \mathcal H \xrightarrow{\operatorname{loc}_2} W
@@ -530,6 +539,18 @@ square norm, modulo squares, map isomorphically to this annihilator.
 tested class forces positivity at every real place. Both classes
 have even valuations at odd places. Thus Hilbert reciprocity
 gives the inclusion, using the same local formula as above.
+
+For the general count restrict tests to the square-norm subgroup
+by adding the base norm, which leaves the row unchanged. The source
+and test dimensions are \(t+a,3t+a_S\) by halving divisors and the
+unit counts below. The zero-row kernel consists of everywhere
+unramified classes split at infinity in the norm kernel. Its
+dimension is \(a\) by the Hilbert class field theorem. Requiring
+splitting at the dyadic places gives the localisation kernel
+of dimension \(a_S\), by killing their ideal classes. Norm preserves
+these requirements and is split by inclusion. This gives
+\(3t+a_S-a\) independent rows, exactly the codimension of \(C\).
+Restriction to \(U\) follows by linear extension.
 
 For ordinary units and then for 2-units modulo squares the norm
 is split by inclusion, since the degree is odd. The ranks of the

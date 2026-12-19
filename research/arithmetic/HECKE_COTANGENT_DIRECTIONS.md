@@ -126,6 +126,26 @@ for \(\delta=2\). It follows when \(h=0\). For general \(h\) the
 next step is to realise the missing ramified classes or find a
 constraint on their local images.
 
+## The inertia obstruction at prime level
+
+**Proposition (Two limits on realisation).**
+For \(h>0\), every
+inertia-only reading in the relative test for \(K/\mathbb Q\)
+kills an \(h\)-dimensional space, and \(T_2J\not\subset C\) for the
+dihedral kernel in the odd trace algebra.
+
+**Proof.** Every unramified character split at infinity has square
+norm by valuation parity and positivity. Its inertia bits vanish.
+The [relative norm kernel](HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests)
+has dimension \(h+1\), so the inertia image has dimension one.
+The scalar class of −1 adds the other possible direction.
+Theorem 6.3 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
+with \(V^2=0,\ \dim V=h\). Here \(P=1\), so the trace radical
+\(J\) maps onto \(V\). For any preimage \(x\) of \(0\ne v\in V\),
+\(T_2x\) maps to \(v+tv\) outside the image \(k\oplus V\)
+of \(C\). Thus the hypothesis of Theorem 12.1 fails. These
+observations leave the actual rank of realised inertia open.
+
 ## Field checks
 
 The [checker](hecke-slice-profiles/replay/check_prime_directions.py)

@@ -2552,9 +2552,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Constructing both determinant rows at 231519 by a binary search | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | The complete trace and ordinary Hecke presentations at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Reconstruction and integral comparison for arbitrary complements to the dyadic class | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Reconstruction for every position of the dyadic class | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Transfer of presentations and operators from finite Galois data | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A length criterion for a dyadic class of index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A square in a cyclic direct factor with arbitrary complement | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Survival of the mixed product by Fricke cancellation | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Length forty for a dihedral image of order ten at 6527 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Trivial dyadic group and two failed length predictions | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Weight lowering on the doubled supersingular divisor at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Radical Hilbert series from the level powers and kernel chains | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
@@ -2573,6 +2577,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral comparison for the two cyclic directions at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Arbitrarily long single residual blocks at odd squarefree levels | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Unramified cubic class characters in the prime-level Hecke tangent space | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Two obstructions to the prime-level inertia strategy | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.

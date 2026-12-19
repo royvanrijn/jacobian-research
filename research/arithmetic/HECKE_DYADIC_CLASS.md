@@ -1,17 +1,98 @@
 # The position of the dyadic class in the quadratic class group
 
-[Paper, §§11–12](../../unpublished/hecke-blocks/main.tex) · [PDF](../../unpublished/hecke-blocks/hecke-blocks.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
+[Paper, §§10–12](../../unpublished/hecke-blocks/main.tex) · [PDF](../../unpublished/hecke-blocks/hecke-blocks.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
 
 Write \(P\) for the 2-primary part of the imaginary quadratic class
 group and \(c\) for the projection of the class of a prime above 2.
 In the weight-two cubic setting let \(C\) denote the algebra generated
 by good odd traces and \(A=C[T_2]\) the full ordinary block over
 \(k=\mathbb F_2\). The dihedral quotient contributes \(|P|\) to
-\(C\) and \(2|P|\) to \(A\). The position of \(c\) matters for
-everything beyond these contributions. For the strongest index-two
-result go directly to [Fricke cancellation and survival](#fricke-cancellation-and-survival).
-The earlier length bounds, integral trace and separate local checks below
-record which conclusions remain available before the weight-lowering step.
+\(C\) and \(2|P|\) to \(A\). The quotient on which the Frobenius trace
+at 2 vanishes controls both kernel layers. See also the
+[mixed class at 893751](#a-mixed-dyadic-class-at-893751),
+[trivial-group controls](#trivial-dyadic-group-at-5791-and-2351) and
+[order-five character](#an-order-five-class-character-at-6527).
+
+## Reconstruction in every position
+
+**Theorem (Reconstruction in every position).**
+In the split-at-2 cubic setting with negative odd squarefree
+discriminant, assume odd cubic class number, norm −1 unit pattern
+117 or 557 and \(m=|c|\ge4\). Require a subset of level primes
+whose classes multiply to \(c^{m/2}\) and whose ramified unit bits
+sum to one. Then the odd kernel \(J\) is stable under \(T_2\),
+its cube vanishes and
+\[
+  J/J^2=Lh\oplus Lj,\qquad J^2=Lhj\oplus Lj^2,\qquad
+  L=\mathcal D/(c+c^{-1})\simeq k[P/\langle c^2\rangle].
+\]
+Here \(\mathcal D=C/J\) has descent by coefficient conjugation
+and inversion. The binary group algebra identification uses a
+choice of cyclic trace parameters. The lengths are
+\[
+   \dim C=|P|+8|P|/m,\qquad \dim A=2|P|+8|P|/m .
+\]
+The type is three and the refined integral comparison is an
+isomorphism. The block is determined by a finite linear calculation.
+
+**Proof.** [Theorem 10.1](../../unpublished/hecke-blocks/main.tex)
+uses independent generators \(d_i\) of orders \(n_i\) for the
+trace shifts \(Y_i\), and separately the parameter
+\(X=1+1/\operatorname{tr}(F'R)\) of the cyclic subalgebra for \(c\).
+Use \(F'=F\) or \(F(I+H)\) for 117 or 557 respectively. The sign
+power for \(c^{m/2}\) gives the square \(X^m\) without making
+\(X\) a member of the generating tuple. The ordered equations
+bound \(X^2J\) by \(\mathfrak n J^2\), so \(m\ge4\) suffices for
+the cube to vanish. The quotient is free over the single sign
+by the cosets of this involution. Splitting gives freeness on \(J\)
+and the sign shift identifies the two layers.
+
+The [scalar descent proof](#fricke-cancellation-and-survival)
+uses \(T_2J\subset C\) and \(c^2=1\) on the quotient.
+It gives an \(L\)-linear map \(J/J^2\to L\) sending \(h,j\)
+to \(1,0\). Thus in \(ah+bj=0\) one has \(a=0\).
+Then \(b\) kills the generators of \(J^2\), hence the first
+layer too, so \(b=0\). This proves both bases and meets the
+deformation upper bound.
+
+For the presentation let \(\tilde x\) be the reduced polynomial
+in the trace parameters for the image of \(X\) in \(\mathcal D\).
+The sign powers give \(Y_i^{n_i}\in J^2\), so the trace parameters
+split \(C/J^2\to\mathcal D\). In this split extension \(X^2\)
+is exactly \(\tilde x^2\), killing the first layer. Thus the
+square-zero system works over \(L\oplus J/J^2\).
+Prescribe all the \(Y_i\), then read \(X-\tilde x\) on the first
+layer. In \(C\) itself use
+\(X^2=\tilde x^2+\mu(X-\tilde x,X-\tilde x)\) with layer
+multiplication \(\mu\). This restores the missing quadratic term.
+The determinant, ordered equations and dimension count are in
+the [full proof](../../unpublished/hecke-blocks/main.tex).
+
+## Transfer from marked finite quotients
+
+**Theorem (Transfer from marked finite quotients).**
+Within Theorem 10.1 the following two finite comparisons hold.
+
+* Adjoin all square roots with even valuations outside \(2N\) to
+  the field cut out by the truncated dihedral model. The marked
+  group of [Theorem 11.1](../../unpublished/hecke-blocks/main.tex)
+  determines the presentations with \(Y_i,h,j,Z\) named. Keep the
+  full dihedral trace orientations, the truncated representation,
+  the normalising elements, level inertia and Frobenius, chosen
+  signs, good traces, dyadic lifts and the unit-character subspace.
+  Matching these data identifies the two linear systems, hence the
+  presentations by uniqueness.
+* Start with the full dihedral model and take two successive such
+  Kummer steps. Keep the model, level inertia and the actual local
+  map at 2 up to conjugacy. The universal representation modulo 2
+  factors through this group, since \(1+M_2(J)\) has elementary
+  abelian successive quotients at \(J^2,J^3=0\). Transporting it
+  with its refinement preserves finite flatness and both ordered
+  equations. Universality gives inverse maps, preserving \(T_2\),
+  the odd trace algebra and operators for matched Frobenius elements.
+
+These are sufficient data for the mod-2 block. No integral transfer
+or recovery of the whole quotient is claimed.
 
 ## Arbitrary complementary factors
 
@@ -34,7 +115,7 @@ determines both presentations. The [refined finite-flat ordinary
 comparison](HECKE_DEFORMATION_COMPARISON.md) is an integral
 isomorphism for this family, including the two-factor case.
 
-The proof is in Theorem 11.1. In the notation of §10 the kernel
+This is a specialisation of Theorem 10.1. In the notation of §10 the kernel
 \(J\) in \(C\) is stable under \(T_2\). Its cube vanishes. Its two
 layers have bases \(h,j\) and \(hj,j^2\) over
 \(L=k[X,Y_i]/(X^2,Y_i^{n_i})\). Here \(X=1+1/\operatorname{tr}(FR)\),
@@ -42,7 +123,7 @@ and \(1+Y_i\) is the trace at an inert cubic prime giving the
 chosen generator of the corresponding cyclic factor of \(Q\).
 Thus the coefficient algebra for the layers has length \(2|Q|\).
 
-The proof uses the upper bound also on deep finite quotients of
+An alternative argument uses the upper bound also on deep finite quotients of
 the refined deformation ring modulo 2. Products of level involutions
 aligned with a basis of \(P[2]\) act freely on \(A\) and on the
 dihedral quotient separately. Splitting over their group algebra
@@ -73,7 +154,7 @@ Write \(r=\dim Y^3J^2\). Then
 \]
 For \(r=2\) the refined integral comparison is an isomorphism.
 
-The stronger conclusion and the local bound are in [Theorem 12.1](../../unpublished/hecke-blocks/main.tex).
+The stronger conclusion and the local bound are in [Theorem 10.1](../../unpublished/hecke-blocks/main.tex).
 Use \(F\) or \(F(I+H)\) to make the first-order Frobenius scalar.
 The dyadic trace has order four in \(Y\). The ordered equations
 bound \(Y^8J\) by \(\mathfrak m_C^2J^3\). The sign square is
@@ -367,7 +448,7 @@ The [norm count](hecke-slice-profiles/replay/theta_345991.cpp)
 then computes the four output expansions simultaneously.
 Against the residual eigenform \(f\) the pairs are \((f,0),(0,f)\)
 through the Sturm bound 59530. The same modularity and cusp arguments apply. This proves independence, and
-Theorem 12.1 gives the lengths and comparison.
+Theorem 10.1 gives the lengths and comparison.
 
 Run from the root with Python 3.12, PARI/GP 2.15.4 and g++ with OpenMP.
 
@@ -377,7 +458,7 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.p
 
 The search filtered sums of line labels using the residual eigenvalues
 at 3, 5 and 11. The checker retains both masks. The second alone
-suffices because \(Y^{11}\) is nonzero by Theorem 12.1. A change
+suffices because \(Y^{11}\) is nonzero by Theorem 10.1. A change
 of the left row from \((-2,1)\) to \((-4,1)\) separated the two
 images in the search. A rank drop for a particular choice of forms
 would give no upper bound on the layer. The certificate uses neither
@@ -417,7 +498,7 @@ Two sums of cuspidal projections of positive quaternary theta series
 give images \((f,0),(0,f)\) for the residual eigenform \(f\).
 The field and theta checker verifies the lattice conditions and
 Hecke substitutions and compares through coefficient 2432.
-The second column alone suffices since \(Y^{19}\ne0\) by Theorem 12.1.
+The second column alone suffices since \(Y^{19}\ne0\) by Theorem 10.1.
 See [the two theta controls](#the-two-theta-controls) for the modularity and cusp calculation.
 There is no modular-symbol input to this certificate.
 Independence gives dimension eight for \(J^2\), and the free
@@ -569,7 +650,7 @@ required vanishing for the actual test forms at both levels.
 
 Write \([a]=1+z+\cdots+z^{a-1}\). Under the direct-factor
 hypotheses above, let \(n_0=m\), let \(B_i^2=Y_i^{n_i}\) be the
-level power relations of Theorem 11.1, and take \(\mathfrak l\) the
+level power relations of Theorem 10.1, and take \(\mathfrak l\) the
 radical of the layer ring \(L\). With nonpositive powers meaning \(L\),
 put \(V_i=\mathfrak l^{i-2}J^2+\sum_b\mathfrak l^{i-n_b}B_b^2\).
 Then
@@ -583,7 +664,7 @@ respectively. Both power relations are in one summand generated
 by \(X^{16}\). Thus the series is
 \((1+z)[16][n]+(2z+z^2+z^{16})[2][n]\).
 
-In the cyclic index-two bound let \(a=2r\). Theorem 12.1 gives \(a=4\). Set \(\epsilon=1\)
+In the cyclic index-two bound let \(a=2r\). Theorem 10.1 gives \(a=4\). Set \(\epsilon=1\)
 if \(Y^a h\) or \(Y^4j\) survives modulo the \(Y^m\)-chain in \(J^2\)
 and zero otherwise. Then
 \[
@@ -727,7 +808,7 @@ has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 The refined integral comparison is an isomorphism. The proof uses
 no modular-form computation at the target level.
 
-The [proof of Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
+The [proof of scalar descent in Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
 uses the following reduction of the weight-four obstruction.
 
 1. Work modulo squares, precisely the forms with zero odd terms.
@@ -819,6 +900,27 @@ This tests the numerical extrapolation \(2|P|+8|P|/|c|\) at
 case \(k[P]/(c-1)^2=k\) has dimension one, whereas \(2|P|/|c|=2\).
 A result other than 10 at either level refutes this extrapolation.
 
+**Result.** Both extrapolations fail. They were [recorded](https://github.com/royvanrijn/jacobian-research/blob/88580f2fd8ff2b187e359ff5a1b640c5014243c5/research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
+before consulting the tables in this calculation. Both levels were
+already in the stored survey. They are retrospective controls.
+
+**Proposition (Trivial dyadic group).**
+The full lengths at 5791
+and 2351 are 8 and 6 respectively. The [checker](hecke-slice-profiles/replay/check_dyadic_position.py)
+verifies field isomorphisms to the survey cubics and independently
+calculates the following sign-plus modular symbol data.
+
+| Level | Residues at successive primes from 2 | Dimensions after restriction | Ranks of shifted \(T_3\) powers from exponent zero |
+|---|---|---|---|
+| 5791 | 1,0,1 | 17,9,8 | 8,6,4,2,0 |
+| 2351 | 1,1 | 7,6 | 6,4,2,0,0 |
+
+The evaluation basis is integral and saturated at 2. Intersect
+generalised eigenspaces until the indicated dimensions. There are
+two equal Jordan blocks. Any proper local summand would have one
+block and hence a monogenic algebra by multiplicity one in
+characteristic zero, contradicting Theorem 6.3. See [§12.3](../../unpublished/hecke-blocks/main.tex).
+
 ## A mixed dyadic class at 893751
 
 **Field-only prediction.** For \(x^3-x^2+94x+72\), discriminant
@@ -840,6 +942,17 @@ Here 59 reads the unit on the degree-two prime, and 67 is inert
 in the cubic with trivial projected class. This prediction uses
 no Hecke data at the level.
 
+**Corollary (A mixed class at 893751).**
+The [prediction](https://github.com/royvanrijn/jacobian-research/blob/7deb1e6243e1e15a49ebe91e22499a3bc215f217/research/arithmetic/HECKE_DYADIC_CLASS.md#a-mixed-dyadic-class-at-893751)
+follows from Theorem 10.1. In \(L=k[Y,Z]/(Y^4,Z^2)\),
+\(Y^3Z\) generates the socle. The two rows for \(T_{59}\)
+and \(T_{67}+1\) are \(j,h+j\). Since the sign at 10273
+gives \(Y^8=j^2\) modulo the radical times \(J^2\), the two
+products read precisely the two socle vectors in the free
+second layer. The [checker](hecke-slice-profiles/replay/check_dyadic_position.py)
+verifies only the field inputs at this level. No modular symbols
+or independent Hecke calculation enter this conclusion.
+
 ## An order-five class character at 6527
 
 **Prediction before inspecting modular symbols.** The quadratic
@@ -851,3 +964,28 @@ Test the numerical prediction of full length \(2\cdot16+8=40\)
 over this residue field. The two choices are conjugate over
 \(\mathbb F_2\). This extrapolates only the numerical formula.
 No analogue of the cubic unit or sign hypotheses is assumed.
+
+**Proposition (Order-five character at 6527).**
+The [predicted](https://github.com/royvanrijn/jacobian-research/blob/2b769a643d795abd7d65f0b792048082bafdd8c0/research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-five-class-character-at-6527)
+length is 40 over \(\mathbb F_4\). For the proof see
+[§12.3](../../unpublished/hecke-blocks/main.tex). The two copies
+of the dual class algebra over a splitting field give at least
+32 dimensions per conjugate system. Both level primes carry
+residual inertia, so there are no old contributions. On binary
+sign-plus symbols the successive generalised kernels of
+\(T_2+1,T_3^2+T_3+1\) have dimensions 118,80. Put
+\(D=T_7^2+T_7+1,\ U=T_5\). On the intersection,
+\(D^{18}=0,\ \operatorname{rank}D^{17}=4,\ \operatorname{rank}D^2=64\),
+\(U^2=D^{16}\) and \(\operatorname{im}U=\ker D^2\).
+A complement has dimension at most 16, so all four long chains
+are outside it and \(D^2\) kills it. Then \(U\) is surjective
+and nilpotent there, proving there is no complement. This is
+a length calculation. The operator identities on symbols do not
+establish multiplication identities in the reduced Hecke order.
+
+Run the three symbol checks and the field-only calculation at
+893751 from the root with PARI/GP 2.15.4 and Python 3.12.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
+~~~
