@@ -1,0 +1,32 @@
+{
+  "level": 8759,
+  "selection": "One unseen level chosen by field data. Among the candidates above 5447 with two primes, cyclic 2-part of order four generated at 2, scalar gamma and two independent level rows, 8759 fits the 5447 argument. No modular symbols or Hecke table at 8759 consulted.",
+  "polynomial": "x^3 - x^2 + 18*x + 16",
+  "discriminant": -8759,
+  "field_basis": ["-1", "1689519*x^2 - 429767*x - 1490841", "19", "461"],
+  "coefficient_field": "F_2",
+  "variables": ["w", "a", "b", "E"],
+  "operators": ["T_13 + 1", "T_23 + T_13^2", "T_7", "T_2 + T_13"],
+  "first_order": {
+    "basis_rows_w_a_b": [[0,0,1,1], [1,1,1,0], [0,1,0,0]],
+    "epsilon": ["a", "a+b", "a+b"],
+    "gamma": ["w", "w", "w"],
+    "U_19 + 1": "a",
+    "U_461 + 1": "b"
+  },
+  "class_group": {
+    "cyclic_order": 108,
+    "orders_in_2_part": {"2": 4, "13": 4, "19": 2, "23": 2, "461": 2},
+    "lift": "At 23 the dihedral trace is 1+x^2, equal to the square of the trace at 13. At 7 the quadratic field is inert. Thus a and b vanish in the quotient and 1+w has the same twist degrees as T_2."
+  },
+  "relations": ["aa+wwww", "bb+wwww", "wwa", "wwb", "Ea", "Eb", "EE+wwE+wwwE+wwww"],
+  "basis": ["1","w","ww","www","wwww","wwwww","a","aw","b","bw","ab","abw","E","Ew","Eww","Ewww"],
+  "dimension": 16,
+  "hilbert_function": [1,4,5,3,2,1],
+  "socle_dimension": 3,
+  "quadratic_kernel_basis": ["aa", "bb", "Ea", "Eb", "EE"],
+  "quadratic_relations_kill_degree_three": false,
+  "formal_cubics_surviving": ["www", "wwa", "wwb", "wwE", "wab"],
+  "scope": "Full filtered presentation via the exact ordinary, dihedral and twist argument of 5447. Quadrics alone only predict the truncation through degree two. The extra relations kill wwa and wwb. No measured dimension used.",
+  "test": "Identify the unique residual block using the field splitting through 37, ordinarity and the level primes. Test these exact lifts with no coordinate search. Require the predicted basis to have full rank, all seven relations and all 256 ordered basis products to agree, and the stated Hilbert function and socle dimension. Check the named first-order rows and twist degrees. Report any mismatch at this level without replacing the level or lifts."
+}
