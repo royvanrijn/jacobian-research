@@ -54,7 +54,7 @@ assume that freeness passes to arbitrary ideals.
 
 ## Index two in a cyclic group
 
-**Theorem (Three possible lengths).**
+**Theorem (A length criterion at index two).**
 Keep the negative odd squarefree discriminant, splitting of 2 and
 odd cubic class number. Suppose \(P=C_m,\ m\ge8,\ |c|=m/2\),
 and a norm \(-1\) fundamental unit has residues \(1,7,1\) or
@@ -78,8 +78,9 @@ bound \(Y^8J\) by \(\mathfrak m_C^2J^3\). The sign square is
 algebra makes \(J\) free over it. Its shift identifies the layers.
 The socle bound forces two Jordan blocks on \(J^2\). Interleaving
 the invariant chains for \(Y^2\) with their \(Y\)-multiples gives
-length two or four for each chain. This leaves exactly the stated
-three choices.
+length two or four for each chain. The number of length-four chains
+is \(r\). This restricts the length to three values without proving
+that each occurs. Both 14351 and 345991 have \(r=2\).
 
 ### Field-only prediction at 345991
 
@@ -87,10 +88,63 @@ For \(x^3-x^2+46x-208\), \(N=345991=31\cdot11161\),
 the [field checker](hecke-slice-profiles/replay/check_residue_patterns.py)
 certifies \(h_K=1\), residues \(5,5,7\), quadratic class group
 \(C_{312}\), \(m=8\), \(|c|=4\), the sign at 11161 and generator
-at 11. The theorem permits 24, 28 or 32. Before any Hecke
-computation for this example the prediction is **32**, equivalently
-that \(Y^3hj,Y^3j^2\) are independent. This is unverified.
-The independence proof at 14351 uses separate witnesses.
+at 11. The theorem permits 24, 28 or 32. The prediction
+**32** was recorded in this section in revision
+`d546ae437ea37b3b58f6a185c929d8ed2392c88f` before the Hecke
+calculation. This fixed the claim that \(Y^3hj,Y^3j^2\) are
+independent. The operators and witnesses below were chosen afterwards.
+
+## The top layer at 345991
+
+**Theorem (The top layer at 345991).**
+
+For this cubic, set \(Y=T_{11}+1\). Then \(Y^3hj,Y^3j^2\)
+are independent. Consequently \(\dim C=24,\ \dim A=32\)
+and the refined integral comparison is an isomorphism.
+
+**Proof.** By the index-two criterion \(J^2\) is generated over
+\(k[Y]/Y^4\) by \(hj,j^2\). To test its last layer take
+\[
+ D_1=Y^{11},\qquad D_2=Y^3T_3(T_{37}+T_{11}^5).
+\]
+The sign gives \(Y^8=(U_{11161}+1+Y^4)^2\in J^2\).
+The prime 3 is inert in the quadratic field, so \(T_3\in J\).
+The dihedral trace factors through the cubic character and the
+projection to \(C_8\). The prime classes above 11 and 37 have
+exponents \(\{13,11\}\) and \(\{1,23\}\) in the same \(C_{24}\)
+quotient. The move \(13\to1\) preserves the cubic character
+and multiplies the projected class \(d\) by the involution \(d^4\).
+Thus \(t=\theta(T_{11})=\zeta d+\zeta^2 d^{-1}\) satisfies
+\(t^4=d^4\) and \(\theta(T_{37})=d^4t=t^5\).
+Both operators therefore belong to \(Y^3J^2\).
+
+The [checker](hecke-slice-profiles/replay/check_index_two_345991.py)
+uses the two [masks](hecke-slice-profiles/replay/masks_345991.txt)
+in the theta construction of [§12.2](../../unpublished/hecke-blocks/main.tex).
+In order of triples \((1,2,0),(5,-6,0),(5,10,-4)\), take one
+bit per line of \(\mathbb P^1(\mathbb F_{11161})\), low bit first,
+slopes \(0,\ldots,11160,\infty\). Use row \((-4,1)\) and
+\((T_{11}-12)\Theta/2\). The [similarity checks](hecke-slice-profiles/replay/check_arithmetic_lower_bound.py)
+justify applying \(T_3,T_{11},T_{37}\) directly to the masks.
+The [norm count](hecke-slice-profiles/replay/theta_345991.cpp)
+then computes the four output expansions simultaneously.
+Against the residual eigenform \(f\) the pairs are \((f,0),(0,f)\)
+through the Sturm bound 59530. Section 12.1 gives the modularity,
+cusp and localisation arguments. This proves independence, and
+Theorem 12.1 gives the lengths and comparison.
+
+Run from the root with Python 3.12, PARI/GP 2.15.4 and g++ with OpenMP.
+
+```sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py
+```
+
+The search filtered sums of line labels using the residual eigenvalues
+at 3, 5 and 11. Only the two input masks enter the proof. A change
+of the left row from \((-2,1)\) to \((-4,1)\) separated the two
+images in the search. A rank drop for a particular choice of forms
+would give no upper bound on the layer. The certificate uses neither
+modular symbols nor a multiplication table. Its replay is internal.
 
 ## Level 14351
 

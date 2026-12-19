@@ -38,9 +38,12 @@ arbitrary complementary cyclic factors when the class above 2
 generates a direct factor of order at least four and the stated
 unit and sign conditions hold. At 14351 this subgroup has index
 two in a cyclic group of order 16 and no complement. Theorem 12.1
-reduces the length to three choices under the stated index-two
-hypotheses. Theorem 12.2 proves length 48, maximum slice rank 40 and the refined
-integral comparison. The stored tables show two limits of the
+gives a rank criterion under the stated index-two hypotheses.
+It leaves open whether every permitted length occurs. Theorem 12.2 proves length 48, maximum slice rank 40 and the refined
+integral comparison. Theorem 12.3 verifies the length-32 prediction
+at 345991 and the same comparison by testing two products.
+Both examples have two length-four Jordan blocks on the second layer.
+The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
 
@@ -65,7 +68,8 @@ the ordinary operator enlarges the kernel.
 | 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). If the composite is injective on global classes, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
 | 10.6 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519). The two powers follow from the coinvariant line. | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py). |
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
-| 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [Three lengths for index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). Length 32 at 345991 is an unverified prediction. |
+| 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
+| 12.2 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). Two theta witnesses give the lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
@@ -83,6 +87,7 @@ encoding and the modular origin of every table by independent replay remains ope
 ## Reproduction and review
 
 Run from the repository root with Python 3.12 and PARI/GP 2.15.4.
+The 345991 checker also uses g++ with C++17 and OpenMP.
 
 ```sh
 cd research/arithmetic/hecke-slice-profiles
@@ -101,6 +106,7 @@ python3 replay/check_powers_231519.py
 python3 replay/check_residue_patterns.py
 python3 replay/check_prime_directions.py
 python3 replay/check_index_two_14351.py
+python3 replay/check_index_two_345991.py
 python3 replay/check_index_two_tables.py
 ```
 
