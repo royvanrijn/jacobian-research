@@ -23,9 +23,10 @@ The local equations from the two cubic fields recover both multiplication
 laws in fixed Hecke coordinates. Their linear multiples kill all cubics, so
 the identification follows from the first-order check and dimension eight.
 A separate blind test at 5447 recovered the exact quadratic truncation.
-Five cubics survive in that model and three in the measured block. The
-section on [ordinary descent](#ordinary-descent-at-2) gives the conditional
-argument and distinguishes the prediction from the subsequent cubic proof.
+A subsequent [full presentation at 5447](#full-reconstruction-at-5447)
+recovers the algebra in named operators and yields all quadratic twist
+gradings there. The proof uses the measured dimension 16 and quoted
+arithmetic inputs. Only the quadratic truncation was predicted blind.
 
 Beyond the pair, slices give the following for the 153 database tables with
 residue field \(\mathbb F_2\).
@@ -79,7 +80,7 @@ residue field \(\mathbb F_2\).
   \(D<0\) these characters suffice: a factor at a composite level is free of
   rank \(2^{\omega(N)-1}\) over an even part, and it is deficient whenever it
   is not Gorenstein. The proofs were not reviewed. The conjecture on the
-  gradings remains open for the odd characters, and the conjecture on the
+  gradings remains open in general for odd characters, and the conjecture on the
   embedding dimension remains open.
 
 The slice calculations are checked by
@@ -2409,82 +2410,18 @@ read as exact equations on the named lifts. In this block
 
 #### What removes two cubics at 5447
 
-**Argument found after the test.** Put \(G_i=\mathfrak m^i/\mathfrak m^{i+1}\).
-The homogeneous model leaves \(t^3,t^2d,tab,t^2a,t^2b\) in degree three.
-The matrices give a basis of \(G_3\) from the first three. In fact
-\(t^2a=t^2b=0\) even on the named lifts. The following conditional
-argument explains the statement in \(G_3\). It uses the first-order
-identification, the ordinary and level identities, the quadratic
-calculation and two gradings. The survival argument also uses the
-dihedral quotient below. No cubic multiplication data enter the proof.
-
-On \((T_2,T_3,T_5,T_{11})\) assume gradings with the degrees prescribed
-by \(\chi_{-5447}\) and \(\chi_{13}\), respectively
-\((0,0,1,0)\) and \((1,0,1,1)\). The checker verifies each by spanning
-the even and odd words in these four operators and checking a direct sum
-of dimensions \(12+4\) and \(8+8\), respectively. The even-character
-theorem below applies to 13 under its hypotheses since \(419\equiv3\bmod4\).
-The odd-character grading is a finite input here and remains open in general.
-
-Write \(X=t^2a,\ Y=t^2b,\ Z=tab,\ W=t^2d\) in \(G_3\).
-The first grading preserves \(\mathfrak m\) since \(t,a,b,c\) are
-homogeneous of degrees \(0,0,1,0\). Thus \(X\) is even and \(Y,Z\) are odd.
-The second grading gives a derivation \(\partial\) with
-\(\partial t=1+t,\ \partial a=0,\ \partial b=b\). It lowers the filtration
-by at most one. From \(G_3\) to \(G_2\) it kills \(X,Y\) and sends \(Z\)
-to \(ab\ne0\). In particular no relation among \(X,Y,Z\) can involve \(Z\).
-
-From the local symbols and the exact trace identities,
-\[
- A_1=(a+b)I+bE_{21},\qquad C_1=(a+c)I,\qquad
- A_{11}=A_{22},\qquad C_{11}+C_{22}=s .
-\]
-Let \(F\) and \(K\) be the degree-two classes of \(C_{12}\) and \(A_{12}\).
-Use \(t^2,ta,tb,td,ab\) as basis of \(G_2\) and let \(f,k\) be the
-coefficients of \(t^2\) in \(F,K\).
-
-1. The upper left entry of \(AC+CA=sA\) gives \(bF=X+Y\).
-   Here \(A_{12}C_{21}\) has order at least four. Since
-   \(bF\in fY+\langle Z\rangle\), the two gradings give \(X=0\)
-   and \((1+f)Y=0\).
-2. The upper left entry of \(A^2=0\) gives \(bK=0\). Indeed
-   \(A_{11}^2\equiv a^2+b^2\equiv0\bmod\mathfrak m^4\) because
-   \(a,b\) agree modulo \(\mathfrak m^2\) with square-zero level
-   operators. Thus \(kY\in\langle Z\rangle\).
-3. If \(Y\ne0\) then \(f=1,\ k=0\). The upper right entry of
-   \(AC=tA\) gives \((a+b)F+(a+d)K=0\) in \(G_3\).
-   By the five quadrics the left side belongs to
-   \(f(X+Y)+kW+\langle Z\rangle=Y+\langle Z\rangle\), impossible.
-   This proves \(Y=0\).
-
-For survival, the quadratic field of discriminant \(-5447\) has cyclic
-class group of order 60 (`bnfcertify` in the checker). Apply the dihedral
-quotient below after extending to \(\mathbb F_4\). The class of a prime
-above 2 generates the cyclic 2-part of order four since its genus
-character at 13 is \(-1\). With \(1+x\) this generator and \(1+t\)
-the image of \(T_2\), the quotient has relations
-\[
-  x^4=0,\qquad t^2=(1+t)(x^2+x^3).
-\]
-Indeed the weight-one trace at 2 is \((1+x)+(1+x)^{-1}\).
-Its associated graded ring is
-\(\mathbb F_4[x,t]/(x^4,t^2+x^2)\) by the initial relations and equality
-of dimensions eight. The prime 5 is inert in the quadratic field, so
-\(b\) maps to zero. At 11 the genus character at 13 is \(-1\), and the
-residual trace is 1. Thus \(c\) maps to \(x\) in degree one, by expanding
-\(\zeta(1+x)^j+\zeta^{-1}(1+x)^{-j}-1\) for odd \(j\) and a primitive
-cube root \(\zeta\). The images of \(t^3,W\) are \(x^2t,x^2t+x^3\),
-independent, while \(Z\) maps to zero and \(\partial Z=ab\) in degree
-two. This proves \(\dim G_3=3\) with the stated basis.
-
-One further check on the lifts follows from the scalar \(C_1\).
-Modulo \(\mathfrak m^4\) one has \(C^2=(a+c)^2 I\), while the exact
-Frobenius identity gives \(C^2=sC+t(t+s)I\). Hence
-\(d^2\equiv t^2(a+d)\equiv t^2d\bmod\mathfrak m^4\), as observed.
-The argument leaves the higher layers and a general completeness
-criterion unresolved. For comparison, [Taylor, Theorem 1.1](https://arxiv.org/pdf/2001.01814#page=1)
-bounds dimensions at odd prime level. The argument here needs a quotient
-with specified operators at composite level.
+**After the test.** The [full reconstruction](#full-reconstruction-at-5447)
+below explains the higher layers and both twist gradings, conditional on
+the stated arithmetic inputs and the measured dimension. In its notation
+\(w=a+c+ac,\ E=t+w\), and \(w^2\) and \(E\) both annihilate \(a,b\).
+Since \(E^2=w^4+(w^2+w^3)E\), this gives \(t^2a=t^2b=0\) exactly.
+Of the five cubics left by the quadratic model, \(t^3,t^2d,tab\)
+are therefore a basis in degree three by the Hilbert function.
+In addition \(a^2=b^2=w^4=t^4\), and
+\(d^2\equiv t^2d\bmod\mathfrak m^4\) by the same presentation.
+This calculation uses a quotient with specified operators at composite
+level. For comparison, [Taylor, Theorem 1.1](https://arxiv.org/pdf/2001.01814#page=1)
+bounds dimensions at odd prime level.
 
 **Replay.** From `research/arithmetic/hecke-slice-profiles` run
 `python3 replay/check_reconstruction.py` with PARI/GP 2.15.4 and
@@ -2496,7 +2433,9 @@ primes. The run gave dimension 489, bound 980 and index valuation 22.
 Pass `--raw-5447 WORK/named_5447.json` to the checker to compare every
 column and the metadata with the retained record. The block extraction uses
 [named_tables.py](hecke-slice-profiles/replay/named_tables.py).
-The prediction and the subsequent cubic checks are separate in the code.
+Use `--model-only` to check just the quadratic field input and the full
+presentation without opening modular symbols or any retained matrices.
+The prediction and the subsequent checks are separate in the code.
 This is internal evidence. The modular-symbols runs have no independent
 replay here and the conditional arguments have no external review.
 
@@ -2673,11 +2612,359 @@ acts at level \(N\) in characteristic zero, while in weight two it acts at
 most modulo 4. The units of odd degree are the \(t_p\) with \(\psi(\mathfrak p)\ne1\)
 and \([\mathfrak p]\) outside the kernel of \(\gamma_d\), and \(\mathbb D\) is
 free of rank \(2^{\omega(N)-1}\) over its part of degree 0, the invariants of
-\(\iota\) in \(\mathbb F_4[P^2]\). What it does not explain: the kernel of
-\(\mathbb T\to\mathbb D_2\), of dimension \(n-2h_2\), the part of the cotangent
-space that comes from \(\operatorname{Sel}_2(K_3)\), and the case \(D>0\),
-where there are no theta series of weight one although \(n-\dim T'\) is 2 or
-6 at the three such levels computed.
+\(\iota\) in \(\mathbb F_4[P^2]\). The next argument identifies the kernel under
+an odd class number hypothesis. For \(D>0\) the analogue is open.
+There are no such imaginary quadratic theta series although \(n-\dim T'\)
+is 2 or 6 at the three such levels computed.
+
+#### The kernel of the dihedral quotient
+
+The ordinary identity identifies an ideal contained in the anemic
+subalgebra at squarefree level. For comparison,
+[Taylor, Theorem 1.1](https://arxiv.org/pdf/2103.00649#page=1) identifies
+the index of the anemic algebra in terms of Katz weight one at prime level.
+Here we work inside a single mod 2 factor, with \(T''\) the **image** of
+the anemic algebra.
+
+**Proposition (Inertia and the anemic subalgebra).**
+Assume \(D<0\), odd class number of \(K_3\) and the hypotheses of ordinary
+descent and of the dihedral quotient. Put \(B=T''\), and let \(I\) be
+the ideal in \(B\) generated by the entries of \(\rho(\tau)-1\) for
+all inertia elements at 2. Then
+\[
+ I=\ker(\mathbb T\longrightarrow\mathbb D_2)
+   =\{b\in B:b\mathbb T\subset B\},\qquad
+ B/I=\mathbb D,\qquad \dim_{\mathbb F_2}(\mathbb T/B)=h_2 .
+\]
+In particular the dimension of this largest ideal of \(\mathbb T\)
+inside \(B\) is \(\dim\mathbb T-2h_2\).
+
+*Proof.* Write \(L\) for the Galois closure of \(K_3\), with quadratic
+subfield \(k\). The representation has entries in \(B\) and
+\(\mathbb T=B[T_2]\). For each inertia element the ordinary identity
+\((\rho(\tau)-1)(\rho(\sigma)-1)=t(\rho(\tau)-1)\) shows \(tI\subset I\).
+Thus \(I\) is already a full ideal. Also
+\(T_2^2+sT_2+1=0\) with \(s=\operatorname{tr}\rho(\sigma)\in B\).
+
+We record how traces detect matrices here. Four residual group elements
+span \(M_2(\mathbb F_2)\), since the group contains the two elementary
+transvections, their product and the identity. Their lifts form a basis
+over any of our local coefficient rings. The pairing \((P,Q)\mapsto
+\operatorname{tr}(PQ)\) is perfect, including in characteristic 2.
+Consequently any group relation that holds in another representation with
+the same traces holds here. Multiply the difference by each lifted basis
+element and compare traces.
+
+Over \(\mathbb D_2\otimes\mathbb F_4\), the traces agree with those of
+the induction of the unramified class character
+\(\mathfrak a\mapsto\psi(\mathfrak a)[\mathfrak a]\) from \(k\).
+Indeed they agree at every good odd prime by the quotient formula,
+hence everywhere by Chebotarev. In particular inertia at 2 acts trivially
+and the image of \(G_k\) is abelian in this quotient. Thus \(B/I\)
+surjects onto \(\mathbb D\).
+
+Conversely, in the representation over \(B/I\) the restriction to \(G_k\)
+is unramified at every finite prime. At primes of \(N\) inertia factors
+through the residual order-two quotient. Indeed the tame pro-2
+generator has unipotent image, whose square is 1 in characteristic 2,
+and wild inertia is trivial by the unipotent inertia lemma. The subgroup
+of inertia over \(k\) is the kernel of this order-two quotient. At 2 this
+is the definition of \(I\). To see why the representation is dihedral
+we use the Frattini criterion of [Deo and Wiese, Theorem 1.1](https://arxiv.org/pdf/1805.05438#page=3).
+Here are the details of the criterion in this case.
+
+Let \(P_0\) be the image of \(G_L\), a finite 2-group in the congruence
+kernel. Its elementary abelian quotient \(P_0/\Phi(P_0)\) is a quotient
+of \(\operatorname{Cl}(L)/2\) by class field theory, equivariantly for
+\(S_3\). There is no infinite ramification to consider since \(L\) is
+totally imaginary. For a transposition \(r\) the norm to \(L^{\langle
+r\rangle}\), followed by extension of ideals, is \(1+r\) on the class
+group. The fixed field is conjugate to \(K_3\), so this composite kills
+the 2-part. Each transposition acts by inversion on that part, hence
+the subgroup of order three acts trivially. A lift of order three in
+the image of \(G_k\) therefore centralises \(P_0\). Indeed the automorphisms
+of a finite 2-group acting trivially on its Frattini quotient form a
+2-group. They act freely on lifts of an ordered basis, since such lifts
+generate, and the number of lifts is a power of two.
+
+After extending coefficients to \(\mathbb F_4\), the lift has distinct
+cube-root eigenvalues and two free eigenlines. The image of \(G_k\)
+is generated by it and \(P_0\), hence acts diagonally. An element outside
+\(G_k\) interchanges the lines, as it does residually. More explicitly
+it normalises the abelian image and inverts its unique subgroup of order
+three. The two diagonal characters are inverses since the determinant is
+1. Either character factors through \(\operatorname{Cl}(k)\), and on the
+odd part it is fixed by its residual value since the principal units are
+a 2-group. Thus all traces lie in the image of the group algebra
+\(\mathbb F_4[P]\) under evaluation at the character of the 2-part
+\(P\). They generate \((B/I)\otimes\mathbb F_4\), giving the upper
+bound \(h_2\). This proves \(B/I=\mathbb D\).
+
+The monic quadratic for \(T_2\) gives \(\dim(\mathbb T/I)\le 2h_2\).
+The dihedral quotient attains this bound. Its subalgebra \(\mathbb D\)
+contains no nonzero ideal of \(\mathbb D_2\), by the basis \(1,Y\).
+This gives both the conductor assertion and the dimensions. ∎
+
+This explains the codimension and conductor dimensions in item 7 of the
+theorem on recomputed twist gradings whenever
+the stated class number and sign hypotheses hold and the named generators
+give the anemic image. The argument does not apply to the even class
+number at 3431. Only the forward trace comparison, which needs no
+class-number hypothesis on \(K_3\), is needed in the next proof.
+
+#### Full reconstruction at 5447
+
+The idea is to impose the desired degrees on formal twists of the actual
+traces and bound the dimension of the resulting algebra. Augmentation
+maps it onto the Hecke factor. If the bound is sharp, this proves that
+the prescribed degrees descend. In particular this method can use a
+derivation on the larger algebra before any grading of the factor is known.
+
+**Theorem (Full reconstruction and quadratic twists at 5447).**
+Take the ordinary factor for the cubic field of discriminant \(-5447\).
+Assume the inputs of the cotangent bound, the flat-module lemma,
+ordinary descent and the dihedral quotient, including the association
+of the factor to the residual representation. Set
+\[
+ a=T_3-1,\qquad b=T_5,\qquad w=T_3T_{11}-1,\qquad E=T_2+T_3T_{11}.
+\]
+There is a surjection onto the factor from
+\[
+ \mathcal P=\mathbb F_2[w,a,b,E]\big/
+ \left(a^2+w^4,\ b^2+w^4,\ w^2a,\ w^2b,\ Ea,\ Eb,\
+ E^2+(w^2+w^3)E+w^4\right).
+\]
+The presentation gives an upper bound of 16. Given the modular-symbols
+dimension 16 of the factor, this is an isomorphism, and the factor has the twist
+gradings for **every** divisor of 5447. This includes the odd discriminants
+\(-419,-5447\). The degrees hold at every prime away from each character's
+conductor, including 2 and the other level prime when applicable.
+After identifying the ordinary factor, the dimension is the only input
+from its multiplication table in this proof.
+
+*Proof.* Write \(V=(\mathbb Z/2)^2\), with coordinates given by
+\(\chi_{13},\chi_{-5447}\), and \(\nu(g)\) for their two bits on a
+Galois element. In the group ring \(R=\mathbb T[V]\) put
+\[
+ \rho_*(g)=[\nu(g)]\rho(g),\qquad
+ y=[\nu(\sigma)]T_2,\qquad
+ B=\mathbb F_2[\operatorname{tr}\rho_*(g):g\in G_{\mathbb Q}],\qquad
+ H=B[y].
+\]
+The ring \(R\) is local with residue field \(\mathbb F_2\), because the
+augmentation ideal is nilpotent modulo the maximal ideal of \(\mathbb T\).
+The same holds for \(B,H\). By Chebotarev, \(B\) is generated by the
+twisted good odd operators. Both subalgebras are graded inside \(R\) and
+augmentation sends \(H\) onto \(\mathbb T\). Until we apply augmentation,
+use \(T_p\) for the twisted good operators and \(T_2=y\). The symbols
+\(a,b,w,E\) use the displayed formulas with these conventions.
+Projection to degree one in the first coordinate is a derivation
+\(\partial\). Since the signs of \(\chi_{13}\) at \(2,3,5,11\) are
+\(-,+,-,-\),
+\[
+ \partial w=1+w,\quad \partial a=0,\quad\partial b=b,\quad
+ \partial E=E .
+\]
+
+**Descent to the trace ring.** Choose four group elements whose residual
+matrices form a basis as above. Their matrices in \(R\) span a free
+rank-four \(B\)-algebra \(\mathcal M\) containing all group matrices.
+Indeed the trace pairing in that basis has invertible determinant in
+\(B\), and traces of products are in \(B\), so all coordinates of group
+matrices are in \(B\). Modulo the maximal ideal \(\mathfrak n\) of
+\(B\) this algebra is \(M_2(\mathbb F_2)\). Lift the first diagonal
+matrix unit to an idempotent \(q\) in \(\mathcal M\) by repeatedly
+squaring a lift, since its idempotence error is nilpotent.
+The direct summand \(\mathcal M q\) is free of rank two over \(B\).
+Its left action gives a representation over \(B\) which becomes the
+given representation over \(R\), since \(\mathcal M\otimes_B R=M_2(R)\)
+and the lifted idempotent has rank one. Choose the residual basis to
+agree with the cotangent calculation.
+
+The argument of the cotangent bound applies to this representation.
+Here are the checks for the extra twist and the smaller ring.
+
+- The determinant stays 1. Inertia at the level primes still has trace
+  zero and its residual action is nontrivial. Thus the unipotent inertia
+  lemma gives rank-one coinvariants and scalars \(1+u,1+v\) at 419 and
+  13 respectively, with \(u^2=v^2=0\). Under augmentation these are the
+  original \(U_\ell\) eigenvalues before subtracting 1.
+- At 2 the twist is unramified. The module \(\mathbb T^2\) of the
+  original representation is finite flat in the sense of the flat-module
+  lemma. It is a quotient of finitely many copies of the reduction of
+  the lattice in fact (a) of the upper bound, since the finite algebra is
+  generated as a module over its anemic image. The lattice argument
+  using (c) works for that reduction. On \(R^2\) the twist permutes
+  copies of this module by an unramified involution. This is still flat.
+  Over the unramified quadratic extension take the product of copies
+  of a flat model and descend with the same permutation by finite étale
+  descent. The module \(B^2\) is a stable submodule of \(R^2\) after
+  the change of basis above. Thus it and its tangent quotients are flat.
+- The ordinary line characters are both multiplied by the same
+  unramified order-two character with Frobenius value \([\nu(\sigma)]\).
+  The exact matrix identities hold over \(H\) with \(t=y-1\) and
+  \(s=y+y^{-1}\in B\), by the inclusion into \(R\).
+
+Consequently \(\mathfrak n/\mathfrak n^2\) is spanned by \(a,b,c=T_{11}-1\).
+Indeed the three odd rows form a basis of the dual of \(X/\langle D\rangle\)
+and the dual cotangent space injects into \(X/\langle D\rangle\) by the
+proof of the cotangent corollary. No equality in the bound is needed.
+In particular \(\mathfrak n=(a,b,w)\). Number the three primes above 2
+as in the field calculation, permuting the nilpotent basis by conjugation
+if necessary. The level and local rows give
+\(u\equiv a,\ v\equiv b\bmod\mathfrak n^2\), and
+\[
+ A=\rho_*(\tau)-1=\begin{pmatrix}h&\kappa\\j&h\end{pmatrix},\qquad
+ C=\rho_*(\sigma)-1=\begin{pmatrix}z&f\\g&z+s\end{pmatrix},
+ \qquad
+ A\equiv(a+b)I+bE_{21},\quad C\equiv wI\pmod{\mathfrak n^2}.
+\]
+The equalities on the diagonals use the exact traces. These congruences
+are in the trace ring filtration throughout.
+
+**The dihedral restriction.** Compose augmentation on \(B\) with the
+dihedral quotient to get \(\pi:B\twoheadrightarrow\mathbb D\).
+The class group of the quadratic field of discriminant \(-5447\) is
+cyclic of order 60. The projections of primes above \(2,3,11,13,419\)
+to its 2-part have orders \(4,1,4,2,2\), respectively. The prime 5
+is inert. These are field calculations in the checker. Over
+\(\mathbb F_4\) the target is \(\mathbb F_4[x]/x^4\) with \(1+x\) the
+class above 2. Thus
+\[
+ \pi(a)=\pi(b)=0,\quad\pi(u)=\pi(v)=x^2,\quad
+ \pi(w)\equiv x\bmod x^2,\quad \pi(s)=x^2+x^3 .
+\]
+For the linear term at 11 expand
+\(\zeta(1+x)^i+\zeta^{-1}(1+x)^{-i}\) with \(i\) odd and
+\(\zeta+\zeta^{-1}=1\). The trace at 3 is 1, and at 2 the weight-one
+trace is \((1+x)+(1+x)^{-1}\). In particular \(\pi(w)\) generates the
+four-dimensional target already over \(\mathbb F_2\).
+
+Let \(J=(a,b)\) in \(B\). For \(u+a\in\mathfrak n^2\) write
+\(u+a=w^2r+P\), \(P\in\mathfrak nJ\). Its image shows \(r\equiv1\bmod
+\mathfrak n\). Squaring gives \(w^4r^2=a^2+P^2\), so \(w^4\in J^2\).
+Consequently \(B/J\) has dimension at most four, proving \(J=\ker\pi\).
+Also \(\mathfrak n^2\cap J=\mathfrak nJ\). Indeed, for an element
+\(w^2r'+P'\) of the intersection, \(P'\in\mathfrak nJ\), the image
+of \(r'\) is divisible by \(\pi(w)^2\), and \(w^4\in J^2\).
+By the trace comparison for the dihedral quotient, \(\pi(A)=0\).
+The first-order formulas and Nakayama now give
+\[
+ J=(h,j),\qquad \kappa\in\mathfrak nJ .
+\]
+
+There is one more consequence of trace comparison. In the quotient
+\(1+\pi(C)\) commutes with the image \(M\) of an element of \(G_k\)
+of residual order three, since 2 splits in \(k\). Both off-diagonal
+entries of the residual \(M\) and its trace are 1. Comparing the
+off-diagonal entries in the commutation identity gives
+\[
+ \pi(f)\operatorname{tr}M=\pi(s)M_{12},\qquad
+ \pi(g)\operatorname{tr}M=\pi(s)M_{21}.
+\]
+Thus \(f,g\equiv w^2\bmod(\mathfrak nJ+\mathfrak n^3)\).
+For example, write \(f=w^2r'+P'\) as above and compare the coefficient
+of \(x^2\). This is where the quotient determines a second-order
+matrix entry without any assumption about the odd grading of the block.
+
+**Bounding the kernel.** Since \(\det(1+C)=1\),
+\((1+z)s=z^2+fg\), so \(s\equiv w^2\bmod\mathfrak n^3\).
+Put \(e=t+z\). The entries of \(AC=tA\) and \(AC+CA=sA\) give
+\[
+ eh=\kappa g,\qquad ej=hg,\qquad hf=(e+s)\kappa,\qquad jf+\kappa g=sh .
+\]
+It follows that \(eJ\subset\mathfrak n^2J\), and the same holds for
+\(EJ\) since \(E=e+z+w\). In particular \(hf\in\mathfrak n^3J\).
+Replacing \(f\) by \(w^2\) first in \(hf\) and then in \(jf\) gives
+\[
+ w^2J\subset\mathfrak nJ^2+\mathfrak n^3J
+       \subset\mathfrak nJ^2+\mathfrak n(w^2J).
+\]
+Nakayama applied modulo \(\mathfrak nJ^2\) yields
+\(w^2J\subset\mathfrak nJ^2\). Also
+\(EJ\subset\mathfrak n^2J=w^2J+\mathfrak nJ^2\).
+
+The ideal \(L_0=w^2J+EJ\) of \(B\) is stable under \(\partial\) since
+\(J\) is stable, \(\partial E=E\) and \(\partial(w^2)=0\). For
+\(r_0\in L_0\subset\mathfrak nJ^2\) write \(r_0=wq_0+q_1\) with
+\(q_0\in J^2,\ q_1\in J^3\). Then
+\(\partial r_0\equiv q_0\bmod\mathfrak nJ^2\), so
+\(q_0\in\mathfrak nJ^2\). Hence \(L_0\subset w^2J^2+J^3\subset
+JL_0+J^3\). A second application of Nakayama gives \(L_0\subset J^3\).
+
+Since \(u,v\) are square-zero lifts of the classes of \(a,b\),
+both \(a^2,b^2\) lie in \(w^4B+\mathfrak n^2J^2\). Thus
+\[
+ J^3=(a^2,b^2)J\subset w^4J+\mathfrak n^2J^3
+ \subset\mathfrak n^2J^3 .
+\]
+The last inclusion uses \(w^2J\subset J^3\). We conclude
+\(J^3=0,\ w^2J=EJ=0\). Now \(w^6=0\) since \(w^4\in J^2\).
+The square of \(u+a=w^2r+P\) gives \(a^2=w^4\), because
+\(\mathfrak n^2J^2=0\) and \(w^4\mathfrak n^2=0\).
+The same argument with \(v+b\) gives \(b^2=w^4\).
+
+**Closing the presentation.** We have
+\(\mathfrak n^5=\langle w^5\rangle\) and \(\mathfrak n^6=0\).
+In \((1+z)s=z^2+fg\) the product \(fg\equiv w^4\bmod\mathfrak n^5\)
+by the congruences for \(f,g\) and \(w^2J=0\). Therefore
+\[
+ s\equiv z^2+z^3\equiv w^2+w^3\pmod{\mathfrak n^5}.
+\]
+For the second congruence put \(P=z+w\equiv\lambda w^2\bmod
+(\mathfrak nJ+\mathfrak n^3)\). The two corrections \(P^2,w^2P\)
+both equal \(\lambda w^4\) modulo \(\mathfrak n^5\) and cancel.
+Both \(s=y+y^{-1}\) and \(w^2+w^3\) have derivative equal to themselves.
+Their difference must vanish, since \(\partial(w^5)=w^4+w^5\) and
+\(w^4=0\) would also kill \(w^5\). Finally \(t^2=s(1+t)\) gives
+\(E^2=(w^2+w^3)E+w^4\).
+
+These relations give a surjection \(\mathcal P\to H\) since
+\(B\) is generated by \(w,a,b\) and \(t=E+w\).
+The following 16 monomials span \(\mathcal P\),
+\[
+  1,w,\ldots,w^5,\quad a,aw,b,bw,ab,abw,\quad E,Ew,Ew^2,Ew^3 .
+\]
+Indeed \(w^6=Ew^4=0\) follows from the displayed relations in the
+presentation itself. The dimension 16 at the final target of
+\(\mathcal P\twoheadrightarrow H\twoheadrightarrow\mathbb T\)
+forces both maps to be isomorphisms.
+
+The grading of \(H\) now gives the asserted degrees of all good
+operators and of \(T_2\). For a level prime \(\ell\) and a character
+unramified there, project the group ring to the single bit of that
+character. On inertia coinvariants the scalar is the original
+\(U_\ell\) multiplied by the group element of Frobenius, since the
+specialised twist is unramified. Coinvariants commute with this base
+change and are free of rank one. Their scalar \(1+u\) or \(1+v\)
+in \(H\) is the unique lift of \(U_\ell\) under augmentation.
+The projection to the single bit sums the two sets of homogeneous
+components separately, and the original grading is a direct sum after
+identifying \(H\) with \(\mathbb T\). Hence \(U_\ell\) has the claimed
+degree for that character as well.
+There is no prescription for a character ramified at \(\ell\). ∎
+
+At 5447 the anemic image has the twelve basis words without \(E\).
+Its conductor in the full block is \((a,b)\) of dimension eight. Indeed
+the kernel of multiplication by \(E\) from this subalgebra into the
+quotient vector space by it is spanned by \(w^4,w^5,a,aw,b,bw,ab,abw\).
+The exact lifts matter. Replacing \(w=a+c+ac\) by \(a+c\) preserves the
+linear term but changes the product \(Ea\) from zero to \(a^2c=w^5\ne0\).
+
+The [checker](hecke-slice-profiles/replay/check_reconstruction.py) constructs
+the multiplication table from these monomials alone, verifies associativity,
+Hilbert function \((1,4,5,3,2,1)\) and socle dimension 3, then evaluates
+the monomials on the retained operators. Their rank is 16 and all 256
+ordered products agree. It verifies the conductor, the containment of all
+retained odd operators in the subalgebra and the three gradings
+on the retained primes away from the appropriate conductor. These finite
+checks are independent of the argument for the unrestricted prime set.
+The arithmetic argument is conditional and has not been independently
+reviewed. A remaining test of its predictive power would be to derive a
+sharp upper bound of this kind at an unseen factor before obtaining its
+dimension or any products.
+
+#### Remaining general questions
 
 *What a proof of the two conjectures still needs.* For the conditions away
 from 2, the proposition and the lemma show that the universal ring modulo 2 is
@@ -2721,8 +3008,8 @@ a theorem. Their standing:
   say that the twists \(f\otimes\chi_d\) can be lowered to level \(N\) modulo
   4. For the even characters the next subsection proves the grading by
   another route: the twist is an automorphism of the algebra of the forms
-  with character \(\chi_d\), which is the factor modulo 2. For the odd
-  characters no argument on the side of modular forms was found. In weight
+  with character \(\chi_d\), which is the factor modulo 2. The argument at 5447 uses
+  a sharp dimension bound. No general proof for odd characters is given. In weight
   one the corresponding statement is genus theory.
 - *Homogeneity of a kernel.* For a prime \(\ell\) of \(N\) the first
   proposition of the subsection on quadratic twists applies at level
@@ -3512,8 +3799,10 @@ Open questions:
   factor of this kind at a composite level deficient. Old forms do not enter:
   the representation has conductor \(N\). For the \(d\equiv1\bmod4\) it is
   proved from quoted facts when \(N\) has a prime \(\equiv3\bmod4\) or
-  \(d\equiv1\bmod8\), and this gives the deficiency for \(D<0\). Open are
-  the odd characters, among them \(\chi_D\) for \(D<0\); the pairs \((N,d)\)
+  \(d\equiv1\bmod8\), and this gives the deficiency for \(D<0\).
+  The full presentation gives the grading at 5447 for all characters under
+  its hypotheses. Open in general are the odd characters, among them
+  \(\chi_D\) for \(D<0\), and the pairs \((N,d)\)
   with all primes of \(N\) \(\equiv1\bmod4\) and \(\chi_d(2)=-1\); and with
   them half of the grading group when \(D>0\) and \(N\) has a prime
   \(\equiv3\bmod4\). For the open cases the subsection on twists of
@@ -3527,7 +3816,8 @@ Open questions:
   the classes of \(\operatorname{Sel}_2(K_3)\) always occur in the cotangent
   space, as they do at every factor computed;
 - an independent reading of the proofs of the upper bound, of the dihedral
-  quotient and of the theorem on even characters, and a comparison of the
+  quotient, the inertia ideal, the reconstruction at 5447 and the theorem on
+  even characters, and a comparison of the
   quoted facts with their sources;
 - which even parts \(A_0\) are deficient: nine prime levels and composite
   levels 7223, 13823 and 14351 are known, and eleven composite tests remain;

@@ -168,45 +168,95 @@ def grading(table, operators, degrees, dimensions):
             sum(dimensions) == rank(parts[0] + parts[1]) == len(table), "twist grading")
 
 
-def check_cubic_argument():
-    """Audit the implication in G_3 without looking at the measured cubic products."""
-    # Work in the homogeneous model on t,a,b,d over F_2[t]. The five
-    # degree-three bits are t^2 a, t^2 b, tab, t^2 d, t^3 in that order.
-    def multiply(linear, quad):
-        result = 0
-        for i, pair in enumerate(("tt", "ta", "tb", "td", "ab")):
-            if quad >> i & 1:
-                for letter in linear:
-                    word = "".join(sorted((pair + letter).replace("t", "")))
-                    result ^= {"a": 1, "b": 2, "ab": 4, "bd": 4, "d": 8, "": 16}.get(word, 0)
-        return result
-
-    # Try all possible second-order upper right entries of C and A.
-    possible = 0
-    for F, K in itertools.product(range(32), repeat=2):
-        rows = [multiply("b", F) ^ 3, multiply("b", K),
-                multiply("ab", F) ^ multiply("ad", K)]
-        # The degree-lowering derivation detects precisely the tab bit.
-        if any(row & 4 for row in rows):
-            continue
-        possible += 1
-        # The discriminant grading separates t^2 b, tab from the other three.
-        projections = [row & part for row in rows for part in (6, 25)]
-        require(rank(projections + [1, 2]) == rank(projections), "missing cubic consequence")
-    require(possible == 128, "admissible pairs for the three necessary equations")
+def field_input_5447():
+    """Class coordinates modulo four, independent of generator and choice of split prime."""
+    program = """
+    {
+      B=bnfinit(x^2-x+1362,1);
+      pp=[2,3,5,11,13,419];
+      vv=vector(#pp,i,my(P=idealprimedec(B,pp[i])[1]);
+        [P.e,P.f,gcd(4,bnfisprincipal(B,P,1)[1][1])]);
+      print([bnfcertify(B),B.disc,B.cyc,vv]);
+    }
+    """
+    result = json.loads(subprocess.check_output(["gp", "-q"], input=program, text=True))
+    require(result == [1, -5447, [60], [[1, 1, 1], [1, 1, 4], [1, 2, 4],
+                                        [1, 1, 1], [2, 1, 2], [2, 1, 2]]], "dihedral input")
 
 
-def after_test(table, invariant, lifts, nil):
-    """Observations and hypotheses for the subsequent cubic argument, outside the prediction."""
-    check_cubic_argument()
+def presentation_5447():
+    """Normal products from the post-test presentation, without loading a Hecke table."""
+    field_input_5447()
+    words = (["w" * i for i in range(6)] +
+             [u + tail for u in ("a", "b", "ab") for tail in ("", "w")] +
+             ["E" + "w" * i for i in range(4)])
+
+    def normal(word):
+        i, j, k, degree_e = (word.count(var) for var in "abwE")
+        if degree_e == 2:
+            # E^2 = w^4 + (w^2+w^3) E
+            return normal("w" * (k + 4)) ^ normal("E" + "w" * (k + 2)) ^ normal("E" + "w" * (k + 3))
+        if degree_e and (i or j):
+            return 0
+        k += 4 * (i // 2 + j // 2)
+        i, j = i % 2, j % 2
+        if k >= 6 or (degree_e and k >= 4) or ((i or j) and k >= 2):
+            return 0
+        return 1 << words.index("a" * i + "b" * j + "E" * degree_e + "w" * k)
+
+    model = [[normal(x + y) for y in words] for x in words]
+    inv = structure(model)
+    require(inv and inv["hilb"] == [1, 4, 5, 3, 2, 1] and inv["t"] == 3, "presentation")
+    # B is the span of the twelve words without E. Since the full ring is
+    # B[E], its conductor in B is the kernel of B -> P/B, x |-> E x.
+    require(all(model[i][j] < 1 << 12 for i in range(12) for j in range(12)), "odd subalgebra")
+    products = [x >> 12 for x in model[words.index("E")][:12]]
+    conductor = kernel_of([1 << i for i in range(12)], products)
+    ideal = model[words.index("a")] + model[words.index("b")]
+    require(rank(ideal) == rank(conductor) == rank(ideal + conductor) == 8, "conductor (a,b)")
+    print("PASS 5447 model: associative, dimension 16, Hilbert [1, 4, 5, 3, 2, 1], socle 3")
+    return words, model
+
+
+def compare_presentation(table, lifts, nil):
+    words, model = presentation_5447()
+    t, a, b, c = lifts
+    w = a ^ c ^ mul(table, a, c)  # T_3 T_11 - 1
+    generators = {"w": w, "a": a, "b": b, "E": t ^ w}
+    basis = []
+    for word in words:
+        x = 1
+        for letter in word:
+            x = mul(table, x, generators[letter])
+        basis.append(x)
+    require(rank(basis) == len(table) == len(words), "presentation basis")
+    coordinates = quotient_coordinates([], basis)
+    require([[coordinates(mul(table, x, y)) for y in basis] for x in basis] == model,
+            "presentation products")
+    require(all(coordinates(x) < 1 << 12 for p, x in nil.items() if p != 2), "odd operators in B")
+    print("PASS 5447 full presentation: all 256 ordered basis products in fixed coordinates")
+
+
+def check_twists(table, operators):
+    """Finite control for every retained prime away from each character's conductor."""
+    primes = list(operators)
+    program = f"pp={primes}; print(vector(3,i,vector(#pp,j,kronecker([-5447,13,-419][i],pp[j]))));\n"
+    signs = json.loads(subprocess.check_output(["gp", "-q"], input=program, text=True))
+    for row, dims in zip(signs, ([12, 4], [8, 8], [8, 8]), strict=True):
+        ops = [operators[p] for p, sign in zip(primes, row, strict=True) if sign]
+        grading(table, ops, [int(sign < 0) for sign in row if sign], dims)
+    print("PASS 5447 three gradings on all retained operators away from the respective conductors")
+
+
+def after_test(table, invariant, lifts, nil, eigen):
+    """Observations and presentation checks outside the original prediction."""
+    compare_presentation(table, lifts, nil)
     t, a, b, c = lifts
     d = t ^ c
     m2, m3, m4 = invariant["powers"][1:4]
     require(invariant["hilb"] == [1, 4, 5, 3, 2, 1] and invariant["t"] == 3, "observed block")
     require(all(mul(table, nil[p], nil[p]) == 0 for p in (13, 419)), "level involutions")
-    operators = [1 ^ t, 1 ^ a, b, 1 ^ c]
-    grading(table, operators, [0, 0, 1, 0], [12, 4])  # chi_{-5447}
-    grading(table, operators, [1, 0, 1, 1], [8, 8])  # chi_{13}
+    check_twists(table, {p: v ^ eigen[p] for p, v in nil.items()})
     tt, ab = mul(table, t, t), mul(table, a, b)
     require(rank(m3 + [ab]) == len(m3) + 1 and rank(m2 + [d]) == len(m2) + 1, "initial classes")
     require(mul(table, tt, a) == mul(table, tt, b) == 0, "observed cubic vanishings")
@@ -215,13 +265,7 @@ def after_test(table, invariant, lifts, nil):
     # The quadratic initial forms need not be exact on the named lifts.
     require(mul(table, a, a) == mul(table, b, b) == mul(table, tt, tt) != 0, "fourth-order correction")
     require(rank(m4 + [mul(table, d, d) ^ cubic[1]]) == len(m4), "Frobenius correction")
-    program = """
-    B=bnfinit(x^2-x+1362,1);
-    print([bnfcertify(B),B.disc,B.cyc,vector(2,i,vector(4,j,kronecker([-5447,13][i],[2,3,5,11][j])))]);
-    """
-    result = json.loads(subprocess.check_output(["gp", "-q"], input=program, text=True))
-    require(result == [1, -5447, [60], [[1, 1, -1, 1], [-1, 1, -1, -1]]], "dihedral input")
-    print("PASS 5447 after prediction: both gradings, t^2 a = t^2 b = 0, cubic basis t^3, t^2(t+c), tab")
+    print("PASS 5447 cubic basis and fourth-order corrections")
 
 
 def check(field, raw_path=None):
@@ -298,12 +342,17 @@ def check(field, raw_path=None):
           f"{len(kernel)} relations, cubic rank {cubic_rank(relations)}/20, "
           f"observed Hilbert function {invariant['hilb']}, dimension {len(table)}")
     if level == 5447:
-        after_test(table, invariant, lifts, nil)
+        after_test(table, invariant, lifts, nil, eigen)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--raw-5447", type=Path, help="also compare GP's uncompressed named_5447.json")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--model-only", action="store_true", help="build the 5447 presentation without matrices")
+    mode.add_argument("--raw-5447", type=Path, help="also compare GP's uncompressed named_5447.json")
     args = parser.parse_args()
-    for field in read_fields():
-        check(field, args.raw_5447)
+    if args.model_only:
+        presentation_5447()
+    else:
+        for field in read_fields():
+            check(field, args.raw_5447)
