@@ -13,6 +13,7 @@ for other levels.  A level of even_part_predictions.json that has been computed 
 reported; a refuted prediction is not a failure of the checker.
 """
 import collections
+import functools
 import itertools
 import json
 import pathlib
@@ -1014,6 +1015,267 @@ def check_split_primes():
     return results
 
 
+def local_relation_forms(f):
+    """The quadratic relations of data/pilot/local_relations_prediction.json for one field of cotangent_symbols.json,
+    from the field alone.  Coordinates: variable 0 is t = T_2 - 1 and variable i >= 1 is the class of the i-th prime of
+    'basis', a set of primes whose rows of symbols are a basis of the rows.  A linear form is a bit mask of variables
+    and a quadratic form a frozenset of pairs (i, j), i <= j.  Returns None if a functional is not a sum of rows."""
+    bits = lambda v: sum(b << i for i, b in enumerate(v))
+    rows = [(p, bits(v)) for p, t, v in f["rows"] if t != 1] + [(l, bits(v)) for l, v in f["level_rows"]]
+    basis = []
+    for p, v in rows:
+        if rank([w for _, w in basis] + [v]) > len(basis):
+            basis.append((p, v))
+
+    def form(v):
+        ker = kernel_of([1 << i for i in range(len(basis) + 1)], [w for _, w in basis] + [bits(v)])
+        hit = [c for c in ker if c >> len(basis) & 1]
+        return None if not hit else (hit[0] & ((1 << len(basis)) - 1)) << 1
+
+    def times(a, b):
+        out = set()
+        for i in range(len(basis) + 1):
+            for j in range(len(basis) + 1):
+                if a >> i & 1 and b >> j & 1:
+                    out ^= {(min(i, j), max(i, j))}
+        return frozenset(out)
+
+    e2 = lambda a: times(a[0], a[1]) ^ times(a[1], a[2]) ^ times(a[2], a[0])
+    eps = [form(e) for e, g in f["two_adic"]]
+    gam = [form(g) for e, g in f["two_adic"]]
+    level = [form(v) for l, v in f["level_rows"]]
+    signs = [form(s) for s in f["real_signs"]] if f["disc"] > 0 else []
+    if any(x is None for x in eps + gam + level + signs):
+        return None
+    t = 1
+    rel = {"inertia_at_2": e2(eps), "frobenius_at_2": e2(gam) ^ times(t, t)}
+    for i, j in ((0, 1), (0, 2), (1, 2)):
+        rel[f"mixed_at_2_{i + 1}{j + 1}"] = times(eps[i], gam[j]) ^ times(eps[j], gam[i]) ^ times(t, eps[i] ^ eps[j])
+    rel["mixed_at_2_last"] = times(eps[0], gam[1]) ^ times(eps[0], gam[2]) ^ times(eps[2], gam[1]) ^ times(t, eps[2])
+    for (l, _), u in zip(f["level_rows"], level):
+        rel[f"level_{l}"] = times(u, u)
+    if signs:
+        rel["infinity"] = e2(signs)
+    return {"basis": [p for p, _ in basis], "relations": rel, "eps": eps, "gam": gam, "signs": signs, "level": level}
+
+
+def form_rank(forms, nvars):
+    index = {(i, j): k for k, (i, j) in enumerate((i, j) for i in range(nvars) for j in range(i, nvars))}
+    return rank([sum(1 << index[m] for m in q) for q in forms])
+
+
+def check_local_relations():
+    """The relations of data/pilot/local_relations_prediction.json against the stored blocks, modulo the cube of the
+    maximal ideal.  The relations are formed from cotangent_symbols.json alone and then evaluated in the block."""
+    data = json.loads((DATA / "cotangent_symbols.json").read_text())
+    results = []
+    for f in data["fields"]:
+        N = f["level"]
+        rec = json.loads((DATA / "named" / f"named_{N}.json").read_text())
+        primes = rec["primes"]
+        block = find_block(rec, residual_eigenvalues(f["polynomial"], N, primes))
+        forms = local_relation_forms(f)
+        if block is None or forms is None:
+            results.append({"level": N, "disc": f["disc"], "computed": False})
+            continue
+        M, n = block["M"], len(block["M"])
+        nil = dict(zip(primes, block["named"]))
+        lifts = [nil[2]] + [nil[p] for p in forms["basis"]]
+        m = [1 << i for i in range(1, n)]
+        m2 = echelon([mul(M, a, b) for a in m for b in m])
+        m3 = echelon([mul(M, a, b) for a in m2 for b in m])
+        value = lambda q: functools.reduce(lambda x, y: x ^ y, (mul(M, lifts[i], lifts[j]) for i, j in q), 0)
+        nvars = len(lifts)
+        generate = rank(m2 + lifts) == n - 1
+        holds = {name: inside(m3, [value(q)]) for name, q in forms["relations"].items()}
+        nonzero = sorted(name for name, q in forms["relations"].items() if q)
+        results.append({"level": N, "disc": f["disc"], "computed": True, "variables": nvars, "generate": generate,
+                        "holds": holds, "nonzero_forms": nonzero, "span": form_rank(forms["relations"].values(), nvars),
+                        "relations_of_block": nvars * (nvars + 1) // 2 - (len(m2) - len(m3)),
+                        "m2_dim": len(m2) - len(m3), "cube_zero": not m3})
+    done = [r for r in results if r["computed"]]
+    report(len(done) == len(results) and all(r["generate"] for r in done),
+           f"local relations: at {len(done)} fields every functional at 2, at the level and at the real places is a sum of rows "
+           "of named primes, and T_2 - 1 with a basis of those rows generates the maximal ideal of the block")
+    bad = [(r["level"], name) for r in done for name, ok in r["holds"].items() if not ok]
+    report(not bad, f"local relations, as predicted: every relation at 2, at the primes of N and at infinity holds modulo the "
+           f"cube of the maximal ideal at the {len(done)} blocks; failures: {bad}")
+    print("     (level, span of the predicted relations, relations of the block in degree 2):",
+          [(r["level"], r["span"], r["relations_of_block"]) for r in done])
+    return results
+
+
+def solve_in(basis, v):
+    """Bit mask of a combination of the basis vectors equal to v, or None."""
+    ker = kernel_of([1 << i for i in range(len(basis) + 1)], list(basis) + [v])
+    hit = [c for c in ker if c >> len(basis) & 1]
+    return (hit[0] & ((1 << len(basis)) - 1)) if hit else None
+
+
+def gram_determinant_type(gram, k):
+    """gram[i][j] is a linear form (bit mask) in k variables.  The determinant over F_2 as a polynomial, classified:
+    'zero', 'fourth power of a line', 'squares of two lines', or 'other', with the lines."""
+    line = lambda a: {(i,): 1 for i in range(k) if a >> i & 1}
+
+    def times(p, q):
+        out = {}
+        for x in p:
+            for y in q:
+                key = tuple(sorted(x + y))
+                out[key] = out.get(key, 0) ^ 1
+        return {key: 1 for key, c in out.items() if c}
+
+    def add(p, q):
+        return {key: 1 for key in set(p) ^ set(q)}
+
+    n, det = len(gram), {}
+    for perm in itertools.permutations(range(n)):
+        term = {(): 1}
+        for i in range(n):
+            term = times(term, line(gram[i][perm[i]]))
+        det = add(det, term)
+    if not det:
+        return ["zero"]
+    lines = range(1, 1 << k)
+    for a in lines:
+        sq = times(line(a), line(a))
+        if times(sq, sq) == det:
+            return ["fourth power of a line", a]
+    for a, b in itertools.combinations(lines, 2):
+        prod = times(line(a), line(b))
+        if times(prod, prod) == det:
+            return ["squares of two lines", a, b]
+    return ["other"]
+
+
+def table_gram_type(M):
+    """Hilbert function and the type of the Gram determinant of a local algebra with residue field F_2 and m^3 = 0."""
+    n = len(M)
+    power = lambda x, r: functools.reduce(lambda y, _: mul(M, y, y), range(r), x)
+    unit = next(1 << i for i in range(n) if power(1 << i, n.bit_length()))
+    one = power(unit, n.bit_length())
+    m = echelon([(1 << i) ^ (one if power(1 << i, n.bit_length()) else 0) for i in range(n)])
+    m2 = echelon([mul(M, a, b) for a in m for b in m])
+    m3 = echelon([mul(M, a, b) for a in m2 for b in m])
+    gens = []
+    for a in m:
+        if rank(m2 + gens + [a]) > len(m2) + len(gens):
+            gens.append(a)
+    if m3 or len(m) != n - 1:
+        return {"hilbert": [1, len(gens), len(m2) - len(m3)], "cube_zero": not m3}
+    gram = [[solve_in(m2, mul(M, a, b)) for b in gens] for a in gens]
+    return {"hilbert": [1, len(gens), len(m2)], "cube_zero": True, "gram": gram_determinant_type(gram, len(m2)), "_gens": gens}
+
+
+def isomorphic_to_table(forms, M, gens):
+    """Whether some linear substitution of the generators sends every predicted relation to zero in the table.  With
+    equal dimensions and m^3 = 0 on both sides this is an isomorphism of the predicted algebra with the table."""
+    nvars = len(forms["basis"]) + 1
+    if nvars != len(gens):
+        return False
+    combos = [functools.reduce(lambda x, y: x ^ y, (g for i, g in enumerate(gens) if c >> i & 1), 0) for c in range(1 << nvars)]
+    rels = [q for q in forms["relations"].values() if q]
+    for choice in itertools.product(range(1, 1 << nvars), repeat=nvars):
+        if rank(list(choice)) < nvars:
+            continue
+        img = [combos[c] for c in choice]
+        if all(functools.reduce(lambda x, y: x ^ y, (mul(M, img[i], img[j]) for i, j in q), 0) == 0 for q in rels):
+            return True
+    return False
+
+
+def predicted_algebra(forms):
+    """The quotient of the polynomial ring by the predicted relations, in degrees 2 and 3, and its Gram determinant."""
+    nvars = len(forms["basis"]) + 1
+    mono = [(i, j) for i in range(nvars) for j in range(i, nvars)]
+    index = {mm: k for k, mm in enumerate(mono)}
+    vec = lambda q: sum(1 << index[mm] for mm in q)
+    rel = echelon([vec(q) for q in forms["relations"].values() if q])
+    lead = [r.bit_length() - 1 for r in rel]
+    free = [k for k in range(len(mono)) if k not in lead]
+
+    def normal(v):
+        changed = True
+        while changed:
+            changed = False
+            for r, l in zip(rel, lead):
+                if v >> l & 1:
+                    v ^= r
+                    changed = True
+        return sum(1 << a for a, k in enumerate(free) if v >> k & 1)
+
+    cubic = [tuple(sorted(c)) for c in itertools.combinations_with_replacement(range(nvars), 3)]
+    cindex = {c: k for k, c in enumerate(cubic)}
+    ideal3 = []
+    for q in forms["relations"].values():
+        for x in range(nvars):
+            v = 0
+            for i, j in q:
+                v ^= 1 << cindex[tuple(sorted((i, j, x)))]
+            ideal3.append(v)
+    gram = [[normal(1 << index[(min(i, j), max(i, j))]) for j in range(nvars)] for i in range(nvars)]
+    out = {"variables": ["T_2 - 1"] + [f"class of the prime {p}" for p in forms["basis"]],
+           "relation_span": len(rel), "degree_2_dim": len(free), "cubes_in_ideal": rank(ideal3), "cubes": len(cubic),
+           "products": {f"{i}*{j}": normal(1 << index[(i, j)]) for i, j in mono}}
+    if len(free) <= 4:
+        out["gram"] = gram_determinant_type(gram, len(free))
+    return out
+
+
+def check_pilot(tables):
+    """The pilot of the note: the factors at 4481 and 11321 from the two cubic fields.  The relations are formed from
+    the symbols alone; the tables enter only in the last comparison.  Also the outcome of the prediction for T_71."""
+    out = {}
+    # the prediction for T_53, T_71, T_131 at 4481
+    pred = json.loads((DATA / "pilot" / "split_prime_prediction_4481.json").read_text())["predictions"]
+    f = json.loads((DATA / "pilot" / "symbols_4481.json").read_text())["fields"][0]
+    rec = json.loads((DATA / "pilot" / "named_4481.json").read_text())
+    primes = rec["primes"]
+    block = find_block(rec, residual_eigenvalues(f["polynomial"], 4481, primes))
+    M, nil = block["M"], dict(zip(primes, block["named"]))
+    bits = lambda v: sum(b << i for i, b in enumerate(v))
+    old = [p for p in primes if p <= 37 or p == 4481]
+    rows = [(p, bits(v)) for p, t, v in f["rows"] if t != 1 and p in old] + [(l, bits(v)) for l, v in f["level_rows"]]
+    square = mul(M, nil[2], nil[2])
+    split = {}
+    for p, triples, _ in f["split_rows"]:
+        if p not in nil or p in old:
+            continue
+        cls = []
+        for v in triples:
+            c = solve_in([w for _, w in rows], bits(v))
+            cls.append(functools.reduce(lambda x, y: x ^ y, (nil[q] for i, (q, _) in enumerate(rows) if c >> i & 1), 0))
+        formula = mul(M, cls[0], cls[1]) ^ mul(M, cls[1], cls[2]) ^ mul(M, cls[2], cls[0])
+        recorded = square if pred[str(p)]["value"] == "(T_2 - 1)^2" else 0
+        split[p] = {"equals_formula": nil[p] == formula, "equals_recorded_value": nil[p] == recorded, "nonzero": bool(nil[p])}
+    out["split_primes_4481"] = split
+    report(sorted(split) == [53, 71, 131] and bool(square) and len(M) == 8,
+           "pilot: data/pilot/named_4481.json has T_53, T_71 and T_131 in the factor of dimension 8 at 4481")
+    print("     prediction for T_71 (with T_53 and T_131), written before the operators were computed:",
+          "confirmed" if all(s["equals_formula"] and s["equals_recorded_value"] for s in split.values()) else "REFUTED", split)
+    # the two algebras from the fields
+    fields = {4481: next(g for g in json.loads((DATA / "cotangent_symbols.json").read_text())["fields"] if g["level"] == 4481),
+              11321: json.loads((DATA / "pilot" / "symbols_11321.json").read_text())["fields"][0]}
+    for N, g in fields.items():
+        forms = local_relation_forms(g)
+        predicted = predicted_algebra(forms)
+        actual = [(table_gram_type(r["M"]), r["M"]) for r in tables if r["Level"] == N]
+        actual = [a for a in actual if a[0]["hilbert"] == [1, 4, 3]]
+        report(len(actual) == 1 and actual[0][0]["cube_zero"], f"pilot: the database has one factor with Hilbert function (1,4,3) at {N}")
+        table_M, actual = actual[0][1], [actual[0][0]]
+        gens = actual[0].pop("_gens")
+        complete = predicted["degree_2_dim"] == 3 and predicted["cubes_in_ideal"] == predicted["cubes"]
+        iso = complete and isomorphic_to_table(forms, table_M, gens)
+        out[str(N)] = {"polynomial": g["polynomial"], "predicted": predicted, "table": actual, "isomorphic": iso}
+        same = complete and predicted["gram"][0] == actual[0]["gram"][0] and iso
+        print(f"     level {N}: the predicted algebra is isomorphic to the table: {iso}")
+        print(f"     level {N}, from {g['polynomial']} alone: {predicted['relation_span']} relations among the 10 products of "
+              f"{len(predicted['variables'])} generators, degree 2 of dimension {predicted['degree_2_dim']}, "
+              f"{predicted['cubes_in_ideal']} of {predicted['cubes']} cubic monomials in the ideal, Gram determinant: "
+              f"{predicted.get('gram')}; table: {actual[0]['gram']};", "AGREE" if same else "DIFFER")
+    return out
+
+
 def check_dihedral_quotient(by_level, second_round):
     """The homomorphism from the factor onto D[Y]/(Y^2 + t_2 Y + 1) of the proposition on the dihedral quotient.
 
@@ -1298,6 +1560,8 @@ def main(argv):
     cotangent = check_cotangent_symbols(blocks)
     cotangent += check_cotangent_symbols([b for b in all_blocks if b["level"] in second_round], later=True)
     split = check_split_primes()
+    local = check_local_relations()
+    pilot = check_pilot(tables)
     dihedral = check_dihedral_quotient(by_level, second_round)
     check_level_operator_ideal(all_blocks, dihedral)
     socle_outcome = check_second_socle_prediction(all_blocks)
@@ -1311,7 +1575,7 @@ def main(argv):
     dataset = {"description": "Recomputed by check_arithmetic_fingerprints.py --write; see HECKE_SLICE_PROFILES.md for the meaning of the fields.",
                "records": records, "replayed_blocks": all_blocks, "fresh_level_outcomes": outcomes,
                "even_part_prediction_outcomes": even_outcomes, "stored_block_twists": stored, "cotangent_symbols": cotangent,
-               "dihedral_quotient": dihedral, "second_socle_prediction_outcome": socle_outcome, "split_primes": split,
+               "dihedral_quotient": dihedral, "second_socle_prediction_outcome": socle_outcome, "split_primes": split, "local_relations": local, "pilot": pilot,
                "composite_candidates_beyond_database": candidates}
     text = json.dumps(dataset, separators=(",", ":"), sort_keys=True).replace('},{"', '},\n{"') + "\n"
     if "--write" in argv:

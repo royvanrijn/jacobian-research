@@ -2326,6 +2326,198 @@ identity \(U_\ell^2=1\) as an input. For \(D>0\) also impose
 has residual image 1 and square 1. This argument proves necessity under the
 stated inputs. Completeness in degree two remains open in general.
 
+**Proposition (Local relations in the Hecke algebra).**
+In the setting of the proposition on the upper bound, assume its facts and
+the facts (d) and (e) below. Let \(\mathfrak m\) be the maximal ideal of the
+factor \(\mathbb T\) and \(t=T_2-1\). A linear functional \(\theta\) on
+\(X/\langle D\rangle\) defines, by the corollary on cotangent spaces, the
+class in \(\mathfrak m/\mathfrak m^2\) on which \(\lambda\) takes the value
+\(\theta(x_\lambda)\). Let \(\mathfrak p_1,\mathfrak p_2,\mathfrak p_3\) be
+the primes of \(K_3\) above 2, each with completion \(\mathbb Q_2\). For
+\(x\) in \(X\), divided by an even power of 2 at \(\mathfrak p_i\), let
+\(\varepsilon_i\) be the class of "\(x\equiv3\bmod4\) at \(\mathfrak p_i\)"
+and \(\gamma_i\) the class of "\(x\equiv3\) or \(5\bmod8\) at
+\(\mathfrak p_i\)". For \(D>0\) let \(s_i\) be the class of "\(x\) is
+negative at the \(i\)-th real place". Let \(u_\ell\) be the class of
+\(U_\ell-1\), and write \(e_2(a)=a_1a_2+a_2a_3+a_3a_1\). Then modulo
+\(\mathfrak m^3\):
+
+1. \(e_2(\varepsilon)=0\) and \(e_2(\gamma)=t^2\);
+2. \(\varepsilon_i\gamma_j+\varepsilon_j\gamma_i=t(\varepsilon_i+\varepsilon_j)\)
+   for \(i<j\), and
+   \(\varepsilon_1\gamma_2+\varepsilon_1\gamma_3+\varepsilon_3\gamma_2=t\varepsilon_3\);
+3. \(u_\ell^2=0\) for each prime \(\ell\) of \(N\); here
+   \((U_\ell-1)^2=0\) holds in \(\mathbb T\) itself;
+4. \(e_2(s)=0\) when \(D>0\).
+
+The span of the relations of items 1 and 2 does not depend on the numbering
+of the three primes.
+
+For (d) see the ordinary descent argument above. Fact (e) remains a quoted
+input.
+
+- (d) Every eigenform \(f\) of the factor has \(a_2(f)\) a 2-adic unit, and
+  the restriction of \(\rho_f\) to a decomposition group at 2 has an
+  unramified quotient of rank one on which Frobenius acts by the unit root
+  of \(X^2-a_2(f)X+2\) (Deligne; Wiles).
+- (e) \(U_\ell^2=1\) on the newforms of weight 2, level \(N\) and trivial
+  character, for a prime \(\ell\) of the squarefree \(N\) (Atkin and Lehner).
+
+*Proof.* Item 3 is (e) with fact (b): \((U_\ell-1)^2=U_\ell^2-1\) modulo 2.
+For the others let \(H\) be the kernel of \(\bar\rho\) and, for \(g\) in
+\(H\), \(Z(g)=\rho(g)-1\), a matrix with entries in \(\mathfrak m\). As in
+the proof of the proposition on primes that split completely, \(Z(g)\) is
+\(\sum_i\varphi_i(g)n_i\) modulo \(\mathfrak m^2\), where \(\varphi_i(g)\) is
+the class of the functional "the Kummer character of the \(i\)-th conjugate
+of \(x\) is nontrivial at \(g\)". The three matrices satisfy \(n_i^2=0\) and
+\(n_in_j+n_jn_i=1\) for \(i\ne j\). So for \(a=\sum a_in_i\) and
+\(b=\sum b_in_i\) with coefficients in \(\mathfrak m/\mathfrak m^2\),
+
+\[
+  a^2=e_2(a),\qquad ab+ba=\sum_{i\ne j}a_ib_j .
+\]
+
+*Infinity.* For \(D>0\) the Galois closure of \(K_3\) is totally real, so a
+complex conjugation \(c\) lies in \(H\). From \(\rho(c)^2=1\) and
+characteristic 2, \(Z(c)^2=0\), and \(\varphi_i(c)=s_i\) for a suitable
+numbering. This is item 4.
+
+*The prime 2.* Use the integral descent proved above and reduce the ordered
+product identity in the full block. Write \(G_v\) for the decomposition group.
+Let \(\tau\) in the inertia group and \(\sigma\) in \(G_v\) have images in
+the abelianisation that correspond to \(-1\) and to 2 under the reciprocity
+map of \(\mathbb Q_2\), and put \(A=Z(\tau)\), \(C=Z(\sigma)\). The Kummer
+character of a unit \(x\) of \(\mathbb Q_2\) is nontrivial at \(\tau\) when
+the Hilbert symbol \((x,-1)\) is \(-1\), that is \(x\equiv3\bmod4\), and at
+\(\sigma\) when \((x,2)=-1\), that is \(x\equiv\pm3\bmod8\). So
+\(A\equiv\sum\varepsilon_in_i\) and \(C\equiv\sum\gamma_in_i\) modulo
+\(\mathfrak m^2\). The identity with \((g,h)=(\tau,\tau)\) is \(A^2=0\); with
+\((\sigma,\sigma)\) it is \((C+t+t^2+\dots)(C+t)=0\), that is \(C^2=t^2\)
+modulo \(\mathfrak m^3\); with \((\tau,\sigma)\) and \((\sigma,\tau)\) it is
+\(AC=tA\) and \(CA=tA\) modulo \(\mathfrak m^3\). The first two are item 1.
+With \(n_1,n_2,n_3\) as in the earlier proof, the entries of \(AC+tA\) are
+
+\[
+  \varepsilon_1\gamma_2+\varepsilon_1\gamma_3+\varepsilon_3\gamma_2+t\varepsilon_3,\quad
+  \varepsilon_1\gamma_3+\varepsilon_3\gamma_1+t(\varepsilon_1+\varepsilon_3),\quad
+  \varepsilon_2\gamma_3+\varepsilon_3\gamma_2+t(\varepsilon_2+\varepsilon_3),\quad
+  \varepsilon_2\gamma_1+\varepsilon_3\gamma_1+\varepsilon_2\gamma_3+t\varepsilon_3,
+\]
+
+and \(CA+tA\) interchanges the diagonal entries. The diagonal sum is
+\(\sum_{i\ne j}\varepsilon_i\gamma_j\). As computed above the sum of all
+four entries gives \(R_{12}\). Thus the entries span item 2. Renumbering
+the three nilpotents is simultaneous conjugation by an element of
+\(\mathrm{GL}_2(\mathbb F_2)\), so the span is invariant. ∎
+
+A first-order deformation need not have an unramified quotient at 2: the
+class \(-1\) of \(X\) is the twist by the character of \(\mathbb Q(i)\). The
+identity of the proof is a product of two factors that vanish modulo
+\(\mathfrak m\), so it has no content at first order and it is the source of
+quadratic relations. It is also where \(T_2\), which is not a trace of
+\(\rho\), enters.
+
+**Theorem (Local relations at the recomputed levels).**
+[cotangent_symbols.json](hecke-slice-profiles/data/cotangent_symbols.json)
+holds, for the 23 fields at the levels with named operators, the residues
+modulo 8 of the generators of \(X\) at the three primes above 2 and their
+signs at the real places. Form the relations of the proposition from that
+file, in the variables \(t\) and the classes of a set of primes whose rows of
+residue symbols are a basis of the rows.
+
+1. At each of the 23 blocks every relation holds modulo \(\mathfrak m^3\).
+2. At each of the 23 blocks the relations span the whole kernel of
+   \(\operatorname{Sym}^2(\mathfrak m/\mathfrak m^2)\to\mathfrak m^2/\mathfrak m^3\).
+   That kernel has dimension 5 to 8.
+
+*Proof.* The checker forms the relations from the file and evaluates them in
+the stored blocks. ∎
+
+So at these 23 levels the algebra \(\mathbb T/\mathfrak m^3\) is the quotient
+of the polynomial ring in \(e\) variables by the relations of the proposition
+and the cubes, and its presentation is computed from the cubic field: the
+group \(X\), residue symbols that identify the generators, residues modulo 8
+at the primes above 2, and signs. Item 1 is what the proposition proves, given
+its facts. Item 2 is an observation, and it is the content of the
+reconstruction: no proof is known here that the local conditions at 2, at the
+primes of \(N\) and at infinity give every quadratic relation. The relations
+and the two tests were written in
+[local_relations_prediction.json](hecke-slice-profiles/data/pilot/local_relations_prediction.json)
+after the derivation and before the residues modulo 8 and the signs were
+computed for any field, and before any relation was evaluated in a table. The
+file was untracked when written, so no commit certifies the order.
+
+*The pilot: levels 4481 and 11321 from the two cubic fields.* The goal is to
+predict the multiplication of a factor from \(K_3\) and its local data,
+without computing modular forms. Both factors have Hilbert function
+\((1,4,3)\); over the algebraic closure the Gram determinant vanishes on two
+lines at 4481 and on one line at 11321. The task was to derive that
+difference from the fields \(x^3-17x-8\) and \(x^3-29x-44\) without using
+either table. The checker does the following for each of the two fields, from
+the symbols alone, and consults the database table only in the last step.
+
+- The relations of the proposition span a space of dimension 7 among the ten
+  products of the four generators. Neither the number 7 nor the dimension of
+  \(\mathfrak m^2\) is supplied.
+- The ideal they generate contains all 20 cubic monomials. So the quotient
+  of the polynomial ring by the relations alone is an algebra with Hilbert
+  function \((1,4,3)\).
+- Its Gram determinant is the product of the squares of two lines for
+  \(x^3-17x-8\) and the fourth power of a line for \(x^3-29x-44\).
+- The predicted algebra is isomorphic to the database table at both levels;
+  the checker finds a linear substitution of generators that carries the
+  relations into the table.
+
+For 4481 the predicted table, in the coordinates \(t=T_2-1\), \(a=T_7-1\),
+\(b=T_3\), \(c=T_{17}\) with \(P=t^2\), \(Q=tb\), \(R=ab\), is
+
+\[
+  ta=tc=b^2=0,\qquad a^2=c^2=bc=P,\qquad ac=R,
+\]
+
+and the stored block with named operators has exactly these products. Here
+\(U_N-1\equiv b\) modulo \(\mathfrak m^2\), and \(b^2=0\) is item 3. For 11321
+the prediction, in the coordinates \(t\), \(p=T_7-1\), \(q=T_{11}\),
+\(r=T_{23}\) with \(P=t^2\), \(Q=tq\), \(R=tr\), is
+
+\[
+  tp=qr=P,\qquad p^2=q^2=r^2=0,\qquad pq=pr=Q+R .
+\]
+
+The original comparison at 11321 used only the isomorphism class. The
+fixed-coordinate reconstruction below recovers the operator labels at
+11321 from retained matrices. It tests the first-order identification at
+both levels and explains why dimension eight suffices for completeness.
+The products at 4481 had been printed in arithmetic coordinates, and both Gram
+determinants were known, before the relations were derived; the derivation
+does not use them, and the 21 other tables were not consulted for it.
+The original field calculations used uncertified PARI/GP inputs. The
+three-field check below calls `bnfcertify` separately.
+
+A separate test of the operator formula in the pilot block. Among the primes
+\(p\le300\), seven split completely in \(x^3-17x-8\). For 71, the smallest
+above 37 with a nonzero predicted value, the formula of the proposition on
+primes that split completely gives \(T_{71}=(T_2-1)^2\); it gives
+\(T_{53}=0\) and \(T_{131}=(T_2-1)^2\).
+[split_prime_prediction_4481.json](hecke-slice-profiles/data/pilot/split_prime_prediction_4481.json)
+was written from
+[symbols_4481.json](hecke-slice-profiles/data/pilot/symbols_4481.json)
+before these operators were computed. A run of the modular symbols script
+with the three further primes, stored in
+[named_4481.json](hecke-slice-profiles/data/pilot/named_4481.json) beside
+the earlier run, confirms all three. This checks that the arithmetic
+coordinates and the multiplication table describe the same operators; it
+uses the products of the table and is not part of the reconstruction.
+
+**Open question (Completeness of the local relations).**
+Do the relations of the proposition on local relations span the kernel of
+\(\operatorname{Sym}^2(\mathfrak m/\mathfrak m^2)\to\mathfrak m^2/\mathfrak m^3\)
+for every pair \((N,K_3)\) of this section? One possible approach is to
+compare with a deformation ring at second order, including the flat
+condition at 2 and the operator \(T_2\). Identifying these obstructions
+with those of the Hecke algebra would itself need proof. The calculation
+at 5447 below illustrates the additional information needed in degree three.
+
 #### Reconstruction in fixed Hecke coordinates
 
 [check_reconstruction.py](hecke-slice-profiles/replay/check_reconstruction.py)
@@ -2370,18 +2562,6 @@ primes, in increasing order, have classes
 \]
 This check needs no \(U_{11321}\) matrix. All eleven odd coordinates at
 each level and all ten pair products agree without a change of basis.
-
-Explicitly, at 4481 use \(a=T_7-1,b=T_3,c=T_{17}\). With
-\(P=t^2,Q=tb,R=ab\) the field \(x^3-17x-8\) gives
-\[
- ta=tc=b^2=0,\qquad a^2=c^2=bc=P,\qquad ac=R .
-\]
-Here \(U_{4481}-1\equiv b\bmod\mathfrak m^2\) by the level symbol.
-At 11321 use the basis just given. With \(P=t^2,Q=tq,R=tr\) the
-field \(x^3-29x-44\) gives
-\[
- tp=qr=P,\qquad p^2=q^2=r^2=0,\qquad pq=pr=Q+R .
-\]
 
 At each level the field equations have rank seven in degree two and
 their linear multiples have rank twenty in degree three. The associated
@@ -4349,8 +4529,9 @@ So multiplication by \(u=U_\ell-1\) arranges the block in chains of length
 two: it is free over \(\mathbb F_2[u]/(u^2)\). This does not say that the
 block is \(C\otimes\mathbb F_2[u]/(u^2)\) for a subalgebra \(C\). That
 stronger statement fails at 7223, 13823 and 14351, where no derivation sends
-\(u\) to 1. The checker verifies both statements; neither is proved for a
-general level.
+\(u\) to 1. The checker verifies both statements. \((U_\ell-1)^2=0\) holds
+at every level, by item 3 of the proposition on local relations; the
+statement on the annihilator is not proved for a general level.
 
 **Open question (Deficit of the even part).**
 For which pairs \((N,K_3)\) does the part \(A_0\) of degree 0 fall short of its
@@ -4474,7 +4655,18 @@ output at levels 1727 and 2071 is byte for byte the stored one. Without them a
 run at level 13823 stopped with a stack overflow in a thread.
 `named_tables.py check`
 recomputes the blocks from the matrices and printed `ALL PASS`.
-`check_arithmetic_fingerprints.py` ran in about 46 seconds and printed 72
+For the pilot, a third optional variable `HECKE_EXTRA` names further primes
+to record, and `named_tables.py build FILE DIRECTORY` writes to another
+directory. The files of
+[data/pilot](hecke-slice-profiles/data/pilot) were produced as follows:
+`symbols_4481.json` and `symbols_11321.json` by `cotangent_symbols.gp` with
+`BLOCK_LEVELS="[4481]" SYMBOL_BOUND=300` and `BLOCK_LEVELS="[11321]"`, in
+seconds and without modular forms; `hecke_named_4481.json.gz` and
+`named_4481.json` by `hecke_squarefree.gp` with `HECKE_LEVEL=4481`,
+`HECKE_SEED=1`, `HECKE_PRECISION=256`, `HECKE_THREADS=1` and
+`HECKE_EXTRA="[53,71,131]"`, in 162 seconds. `symbols_4481.json` predates
+the fields `two_adic` and `real_signs` of the script.
+`check_arithmetic_fingerprints.py` ran in about 46 seconds and printed 79
 lines `PASS` and `ALL PASS`;
 with `--write` it rewrites `arithmetic_fingerprint.json`, and without it
 compares. Its searches have fixed seeds and supply witnesses only, with one

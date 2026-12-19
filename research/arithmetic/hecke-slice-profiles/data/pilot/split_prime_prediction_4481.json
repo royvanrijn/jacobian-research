@@ -1,0 +1,14 @@
+{
+  "purpose": "A prediction for the Hecke operator T_71 in the factor at level 4481, from the proposition on primes that split completely. Written on 19 December 2026 before T_p was computed at this level for any prime p > 37.",
+  "written_before_computation": true,
+  "level": 4481,
+  "polynomial": "x^3 - 17*x - 8",
+  "inputs": "symbols_4481.json (residue symbols of the generators of X for p <= 300) and the stored block of named_4481.json, which has T_p for p <= 37 and p = 4481. The classes are a = T_7 - 1, b = T_3, c = T_17, t = T_2 - 1; the rows of symbols of 7, 3, 17 are (1,1,0,0), (0,1,1,0), (0,0,1,0).",
+  "choice": "71 is the smallest prime above 37 that splits completely in the cubic field and whose predicted value is not zero. 53 is smaller and its predicted value is zero.",
+  "predictions": {
+    "71": {"symbols": [[1, 0, 0, 0], [1, 1, 1, 0], [1, 0, 1, 0]], "classes": ["a+b+c", "a+c", "a+b"], "value": "(T_2 - 1)^2", "nonzero": true},
+    "53": {"symbols": [[0, 1, 1, 0], [0, 1, 0, 0], [0, 0, 1, 0]], "classes": ["b", "b+c", "c"], "value": "0", "nonzero": false},
+    "131": {"symbols": [[1, 1, 0, 0], [1, 0, 1, 0], [1, 0, 1, 0]], "classes": ["a", "a+b", "a+b"], "value": "(T_2 - 1)^2", "nonzero": true}
+  },
+  "reading_of_outcomes": "The test is the prime 71; 53 and 131 cost nothing more and are reported with it. The cube of the maximal ideal is zero, so each prediction is an equality in the factor. Agreement checks that the arithmetic coordinates and the multiplication table describe the same operators. It says nothing about the seven quadratic relations of the factor, which are used here as known."
+}

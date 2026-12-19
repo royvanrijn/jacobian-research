@@ -50,6 +50,8 @@ jl(v) = Str("[", strjoin(apply(x -> Str(x), v), ","), "]");
   print("level ", N, ": symbols ", D, ", cusp forms ", g, ", bound ", B, ", ", getwalltime() - t0, " ms");
 
   named = vecsort(concat(primes(12), select(l -> l > 37, ell)));
+  \\ HECKE_EXTRA, optional: a vector of further primes not dividing 2N to record, such as "[71]"
+  if(getenv("HECKE_EXTRA"), named = vecsort(concat(named, eval(getenv("HECKE_EXTRA"))),, 8));
   todo = vecsort(concat(primes([2, B]), select(p -> p > B, named)));
   setrand(seed); u = vectorv(g, i, random(7) - 3);
   W = matrix(g, B); have = vector(B); W[,1] = u; have[1] = 1;

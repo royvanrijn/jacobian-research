@@ -1,0 +1,19 @@
+{
+  "purpose": "Quadratic relations in the factor T of the Hecke algebra modulo 2, derived from the local conditions on the Galois representation at 2, at the primes of N and at infinity. Written on 19 December 2026 after the derivation and before any of the relations was compared with a Hecke table, and before the symbols at the primes above 2 and at the real places were computed for any field.",
+  "written_before_computation": true,
+  "notation": "m is the maximal ideal of T, t = T_2 - 1. A linear functional on X/<D> defines a class in m/m^2 by the corollary on cotangent spaces. p_1, p_2, p_3 are the primes of K3 above 2, each with completion Q_2. eps_i is the class of the functional 'x is 3 modulo 4 at p_i', gam_i of 'x is 3 or 5 modulo 8 at p_i' (x divided by an even power of 2), and for D > 0, s_i of 'x is negative at the i-th real place'. u_l is the class of U_l - 1. e2(a_1,a_2,a_3) = a_1 a_2 + a_2 a_3 + a_3 a_1.",
+  "relations_modulo_m_cubed": {
+    "inertia_at_2": "e2(eps) = 0",
+    "frobenius_at_2": "e2(gam) = t^2",
+    "mixed_at_2": ["eps_i gam_j + eps_j gam_i = t (eps_i + eps_j) for i < j", "eps_1 gam_2 + eps_1 gam_3 + eps_3 gam_2 = t eps_3"],
+    "level": "u_l^2 = 0 for each prime l of N",
+    "infinity": "e2(s) = 0 when D > 0"
+  },
+  "source_of_each": "At 2 every eigenform of the factor is ordinary, so (rho(g) - psi(g)^-1)(rho(h) - psi(h)) = 0 for g, h in a decomposition group at 2, with psi unramified and psi(Frobenius) = T_2 modulo 2. With A = rho(tau) - 1 for the inertia element tau of the unit -1 and C = rho(sigma) - 1 for the Frobenius element sigma of 2 this gives A^2 = 0, C^2 = t^2 and AC = CA = tA modulo m^3; modulo m^2, A and C are the combinations of the three nilpotent matrices with coefficients eps_i and gam_i. At a prime l of N, U_l^2 = 1. At infinity, for D > 0 complex conjugation c lies in the kernel of the residual representation and rho(c)^2 = 1.",
+  "tests": {
+    "all_levels": "At each of the 23 levels with named operators every relation holds modulo m^3 of the stored block. A relation that fails at one level refutes the derivation or the identification of the classes.",
+    "pilot_4481": "The relations are written in the coordinates t and the classes of T_7 - 1, T_3, T_17, from the cubic field alone. The dimension of their span in the 10-dimensional space of quadratic forms is reported; the factor has 7 relations there. If the span has dimension 7 the quotient of the polynomial ring by the relations and the cubes is the predicted algebra, and its Gram determinant is compared with (x+y)^2 (x+z)^2 at the end. If the span is smaller the local conditions used here do not determine the algebra, and the missing relations are reported.",
+    "pilot_11321": "The same from the field x^3 - 29x - 44, in coordinates given by residue symbols, compared with the stored table only through invariants (Hilbert function, Gram determinant). No Hecke operator is named at 11321."
+  },
+  "not_supplied": "Neither the dimension of m^2 nor any product of the Hecke tables is used to form the relations."
+}

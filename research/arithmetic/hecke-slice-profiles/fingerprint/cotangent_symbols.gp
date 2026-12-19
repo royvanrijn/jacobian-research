@@ -18,6 +18,8 @@ default(colors, "no");
 \\ power of a uniformiser, is not a square at the ramified prime above l.
 \\ "split_rows" has one entry [p, [bits at P1, bits at P2, bits at P3], symbols of D] for each prime p of type 1, with
 \\ the same symbols at the three primes of degree 1 above p.
+\\ "two_adic" has, for each of the three primes above 2, the two vectors of twoadic below, and "real_signs" the signs of
+\\ the generators at the real places.
 \\ "disc_row" is the same for the element D at all these primes, in the order of rows and then level_rows; the note
 \\ proves that it is zero.  "even_at_2" is 1 when every generator has even valuation at the three primes above 2.
 selbasis(bnf) =
@@ -38,6 +40,25 @@ symbol(nf, a, P) =
   w = nfeltval(nf, a, P, &y);
   if(w % 2, error("odd valuation"));
   !issquare(nfmodpr(nf, y, nfmodprinit(nf, P)));
+}
+\\ for each of the three roots of pol in Q_2: [e, g] with e[i] = 1 when the i-th generator, divided by an even power
+\\ of 2, is 3 modulo 4 there, and g[i] = 1 when it is 3 or 5 modulo 8
+twoadic(pol, B) =
+{
+  my(R = polrootspadic(pol, 2, 60), z, w, u);
+  vector(3, j, my(e = vector(#B), g = vector(#B));
+    for(i = 1, #B,
+      z = subst(lift(B[i]), variable(pol), R[j]); w = valuation(z, 2);
+      if(w % 2, error("odd valuation at 2"));
+      u = truncate(z / 2^w) % 8;
+      e[i] = (u % 4 == 3); g[i] = (u == 3 || u == 5));
+    [e, g]);
+}
+\\ for each real root of pol: s[i] = 1 when the i-th generator is negative there
+realsigns(pol, B) =
+{
+  my(R = polrootsreal(pol));
+  vector(#R, j, vector(#B, i, subst(lift(B[i]), variable(pol), R[j]) < 0));
 }
 entry(pol, N, D, bound) =
 {
@@ -64,7 +85,7 @@ entry(pol, N, D, bound) =
     listput(drow, symbol(bnf, dd, P[1])));
   Str("{\"level\": ", N, ", \"disc\": ", D, ", \"polynomial\": \"", pol, "\", \"generators\": ", #B, ", \"selmer_dim\": ", ns,
       ", \"even_at_2\": ", even, ", \"rows\": ", Vec(rows), ", \"level_rows\": ", Vec(lrows), ", \"disc_row\": ", Vec(drow),
-      ", \"split_rows\": ", Vec(srows), "}");
+      ", \"split_rows\": ", Vec(srows), ", \"two_adic\": ", twoadic(pol, B), ", \"real_signs\": ", realsigns(pol, B), "}");
 }
 {
   lv = eval(getenv("BLOCK_LEVELS"));

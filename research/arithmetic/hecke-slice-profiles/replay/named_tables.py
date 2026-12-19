@@ -76,7 +76,7 @@ def summary(out):
               f"cyclic {b.get('cyclic')}, Hilbert {b.get('hilbert')}, socle {b.get('socle')}")
 
 
-def build(path):
+def build(path, OUT=OUT):
     with open(path, encoding="utf-8") as handle:
         raw = json.load(handle)
     record = {key: raw[key] for key in META}
@@ -114,6 +114,8 @@ def check():
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "build":
         build(sys.argv[2])
+    elif len(sys.argv) == 4 and sys.argv[1] == "build":
+        build(sys.argv[2], sys.argv[3])
     elif len(sys.argv) == 2 and sys.argv[1] == "check":
         check()
     else:
