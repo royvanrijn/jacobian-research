@@ -2544,6 +2544,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison for the two cyclic directions at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
+| Arbitrarily long single residual blocks at odd squarefree levels | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Unramified cubic class characters in the prime-level Hecke tangent space | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
@@ -2902,7 +2904,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](ERDOS_939_FIVE_FULL.md) — GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS
 - **mathematical / open:** [What structure describes the 87 tight ideals of the mod 2 Hecke table at level 3431 over every extension field, and what do the slice operators that are not induced by the Hecke action mean arithmetically?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES
 - **mathematical / open:** [Which even parts of mod 2 Hecke factors of S_3 cubic fields fall short of their type bound? Nine prime levels and the composite level 7223 are known; 13 further composite levels are listed as tests.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT
-- **mathematical / open:** [Is the embedding dimension of the mod 2 Hecke factor of an S_3 cubic field K3 of discriminant N or -N always omega(N) + dim Sel_2(K3)? It is for 153 database tables and four further levels.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER
+- **mathematical / open:** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER
 - **mathematical / open:** [Does the mod 2 Hecke factor at squarefree level N carry, for every d | N, a derivation acting on T_p as multiplication by [chi_d(p) = -1]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

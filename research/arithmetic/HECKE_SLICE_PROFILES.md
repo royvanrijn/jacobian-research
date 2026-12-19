@@ -4202,15 +4202,10 @@ under an unramified twist, and the unit root of Frobenius at 2, which is
 observed for \(T_2\). So the conjecture on twist gradings would follow if the
 kernel of the map from such a ring modulo 2 to the factor were homogeneous,
 for instance if the map were an isomorphism, and the conjecture on the
-embedding dimension asks that it be injective on cotangent spaces. Two things
-were not done. The local problem at 2 was not set up: \(\bar\rho\) is trivial
-on the decomposition group at 2, the unit root is not a function on the flat
-deformation ring, and the factor is not Gorenstein. And no theorem that
-identifies such a deformation ring with the Hecke algebra was found for
-residue characteristic 2, image \(S_3\) and trivial restriction at 2. One
-search was made; it pointed to work of Dickinson, of Allen and of Calegari and
-Emerton on \(p=2\) and dihedral image, none of which was read. Nothing is
-claimed about what is or is not known.
+embedding dimension asks that it be injective on cotangent spaces. The [refined comparison](HECKE_DEFORMATION_COMPARISON.md)
+now gives this identification for specified families, and at
+[26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-26855).
+A general comparison remains open.
 
 Three weaker statements would each give part of the conjectures without such
 a theorem. Their standing:
@@ -4220,15 +4215,11 @@ a theorem. Their standing:
   cotangent space of \(T''\) dual to \(X/\langle D\rangle\). For \(D<0\) the
   proposition on the dihedral quotient proves the part of it that concerns the
   \(\omega(N)-1\) classes \(\ell^*\) and the generator \(T_2-1\). For the two-prime family above, the
-  complete identification now follows from the field hypotheses. Open in
-  general is the part that comes from \(\operatorname{Sel}_2(K_3)\): for each class \(x\) of
-  \(\operatorname{Sel}_2(K_3)\), a system of eigenvalues of level \(N\) with
-  values in \(\mathbb F_2[\epsilon]\) whose first-order part is given by the
-  symbols \([x,p]\). A class \(x\) defines a quadratic extension of \(K_3\)
-  and so, for \(x\) not rational, an extension of \(\mathbb Q\) whose group
-  maps onto \(S_4\); whether forms of weight one with projective image
-  \(S_4\) supply these systems, as the theta series do for the \(\ell^*\), was
-  not examined.
+  complete identification follows from the field hypotheses. At negative
+  prime discriminant the [class group quotient](HECKE_COTANGENT_DIRECTIONS.md)
+  realises every unramified class and the ordinary parameter. The remaining
+  equality asks for rank two in the local inertia bits at 2. It holds for
+  odd cubic class number by the socle bound.
 - *The twist modulo 4.* On the Galois side the twist acts modulo 4 and not
   modulo 8, and conditions 4 and 5 of the proposition on the twist modulo 4
   say that the twists \(f\otimes\chi_d\) can be lowered to level \(N\) modulo
@@ -5056,7 +5047,9 @@ Open questions:
 - the conjecture on the embedding dimension. The upper bound is proved from
   quoted facts and, for \(D<0\), so is \(e\ge\omega(N)\). Open is whether
   the classes of \(\operatorname{Sel}_2(K_3)\) always occur in the cotangent
-  space, as they do at every factor computed;
+  space, as they do at every factor computed. At negative prime discriminant
+  the [unramified directions](HECKE_COTANGENT_DIRECTIONS.md) now occur
+  unconditionally, leaving the two possible dyadic inertia directions;
 - an independent reading of the proofs of the upper bound, of the dihedral
   quotient, the inertia ideal, the transfer argument at 5447 and 8759 and the
   theorem on even characters, and a comparison of the

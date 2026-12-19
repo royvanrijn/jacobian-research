@@ -8,6 +8,9 @@ bounds its length from below. Theorem 2.1 gives a residual criterion without an
 ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
 in the three reconstruction cases. The same proof extends to 26855 in §9.
+Corollary 6.2 constructs blocks of unbounded length at squarefree levels.
+At negative prime discriminant Theorem 6.3 gives a quotient realising
+the cubic class characters and an independent ordinary parameter.
 Proposition 9.2 uses Frobenius powers to test tensor decompositions.
 Two level signs and the quadratic character of conductor 41 show that
 `z^4 + w^16 = z^2 w^16 = 1 + T_3^4` is nonzero. The two powers are
@@ -23,6 +26,7 @@ indecomposable over an algebraic closure.
 | 5 | [Trace ring, flatness and local equations](../../research/arithmetic/HECKE_SLICE_PROFILES.md). Theorem 5.1 gives both real presentations in named generators. | [Field rows, signs and relation ranks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) at 4481 and 11321. Freeness supplies the lower bound. |
 | 5.4–5.6 | The two matrices are dual to the local quadratic quotients. The modular-symbol calculation checks the laws separately. | [Named operators and all products](../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py) from the PARI matrices at [4481](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_4481.json.gz) and [11321](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_11321.json.gz). |
 | 6 | [Twists, the dihedral quotient and the elementary case](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md). | [Field examples](../../research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py). |
+| 6.3–6.4 | [Squarefree levels and prime-level cotangent directions](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md). At prime level the embedding dimension lies between max(3,h+1) and h+3 for cubic class group 2-rank h and negative discriminant. | [Arithmetic examples](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_directions.py) with six level primes and two independent degree-two prime classes at 36191. |
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
@@ -52,9 +56,10 @@ python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
 python3 check_slice_profiles.py
 python3 replay/check_field_26855.py
+python3 replay/check_prime_directions.py
 ```
 
-The field checker passed at 26855. The other five checks passed
+The two examples in §§6.3–6.4 passed. The other six checks passed
 in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
