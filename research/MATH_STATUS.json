@@ -442574,32 +442574,32 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Slices and Gorenstein quotients"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Square-zero ideals"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Two algebras with Hilbert function (1,4,3)"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Tensor rank does not isolate congruences"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Levels 4481 and 11321"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Arithmetic of the slice deficit"
           }
         ]
@@ -442662,7 +442662,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "What was run, and what is open"
           }
         ]
@@ -442703,7 +442703,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "The database of Kilford and Wiese"
           }
         ],
@@ -442723,7 +442723,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "What was run, and what is open"
           },
           {
@@ -442763,7 +442763,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Families of tight ideals"
           },
           {
@@ -442788,12 +442788,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Arithmetic of the slice deficit, The deficit of the even part"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "The largest slice rank"
           },
           {
@@ -442855,7 +442855,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Levels 4481 and 11321"
           }
         ],
@@ -442944,12 +442944,12 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Levels 4481 and 11321"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "What was run, and what is open"
           }
         ]
@@ -442967,7 +442967,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Levels 4481 and 11321, proposition on cyclic Hecke lattices and the paragraph after it"
           }
         ]
@@ -443000,7 +443000,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Arithmetic of the slice deficit, The cubic fields"
           }
         ]
@@ -443263,7 +443263,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "What was run, and what is open"
           }
         ]
@@ -443341,7 +443341,7 @@
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
             "locator": "Arithmetic of the slice deficit"
           }
         ]
@@ -443349,7 +443349,7 @@
       {
         "id": "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
         "title": "Embedding dimension of the mod 2 Hecke factor of an S_3 cubic field",
-        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. Partial results, none of them an independently reviewed theorem: (1) e <= omega(N) + dim Sel_2(K3) is proved in the note from quoted standard facts (Carayol's representation over the anemic Hecke algebra, local-global compatibility at the primes of N, good reduction of J_0(N) at 2, Raynaud's schematic closure, Oort-Tate); the proof was reread inside the project, not by an independent reader, and the quoted facts were not compared with their sources. (2) The same proof identifies the dual of the cotangent space of the algebra generated by the T_p, p prime to 2N, with a subspace of X/<D>, X the classes of K3^*/K3^*2 with even valuation outside the unramified primes above N, and gives the classes of T_p - a_p and U_l - 1 as residue symbols; at the 21 recomputed levels the relations among these classes and among the symbols coincide exactly (checker), so that subspace is everything there. (3) For D < 0, theta series of weight one give a quotient of the factor of dimension twice the order of the 2-Sylow subgroup of Cl(Q(sqrt D)) and e >= omega(N); proved in the note from quoted facts and not reviewed; the homomorphism onto that quotient was found in the stored blocks, for the named operators, at the 18 recomputed levels with D < 0 and at 13823 and 14351 (checker); items (2) and (3) were also tested and held at 13823 and 14351. (4) One order further: for p split completely in K3, T_p = l_1 l_2 + l_2 l_3 + l_3 l_1 modulo m^3 with l_i the classes of the residue symbols at the three primes above p; proved in the note from fact (a), not reviewed, and found at all 11 pairs (N, p) with named operators (checker). In fixed coordinates at 4481 and 11321 the seven field quadrics kill every cubic and give the measured eight-dimensional algebras. The ordinary matrix identity descends integrally under the stated representation and newness hypotheses. A blind test at 5447 matched the full quadratic kernel and (1,4,5) truncation. Five formal cubics survive. A subsequent conditional proof presents the full 5447 algebra from the local data, the dihedral quotient and the measured dimension 16. The checker compares all 256 basis products. At 8759 the full presentation was committed blind. All seven relations and 256 ordered products agree in the frozen coordinates, with dimension 16, Hilbert function (1,4,5,3,2,1) and socle dimension 3. The four-operator check uses an integral symbol lattice. Under the transfer hypotheses, sharpness is equivalent to independence of w^5 and abw. At 5447 and 8759 explicit quaternary norm counts give two cusp forms separating those products. Their identities through the Sturm bounds and the class-group theta series prove dimension at least 16 independently of modular symbols and the conditional upper bound. This finite arithmetic proof uses the classical theta and Sturm theorems and has internal checks only. For negative discriminant and odd cubic class number, the inertia ideal at 2 is the kernel of the dihedral quotient and the conductor of the anemic image in the full block. Its codimension in the anemic image is the order of the 2-part of the quadratic class group, under the stated inputs. General completeness remains open. Open: that the classes of Sel_2(K3) always occur in the cotangent space.",
+        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. Partial results, none of them an independently reviewed theorem: (1) e <= omega(N) + dim Sel_2(K3) is proved in the note from quoted standard facts (Carayol's representation over the anemic Hecke algebra, local-global compatibility at the primes of N, good reduction of J_0(N) at 2, Raynaud's schematic closure, Oort-Tate); the proof was reread inside the project, not by an independent reader, and the quoted facts were not compared with their sources. (2) The same proof identifies the dual of the cotangent space of the algebra generated by the T_p, p prime to 2N, with a subspace of X/<D>, X the classes of K3^*/K3^*2 with even valuation outside the unramified primes above N, and gives the classes of T_p - a_p and U_l - 1 as residue symbols; at the 21 recomputed levels the relations among these classes and among the symbols coincide exactly (checker), so that subspace is everything there. (3) For D < 0, theta series of weight one give a quotient of the factor of dimension twice the order of the 2-Sylow subgroup of Cl(Q(sqrt D)) and e >= omega(N); proved in the note from quoted facts and not reviewed; the homomorphism onto that quotient was found in the stored blocks, for the named operators, at the 18 recomputed levels with D < 0 and at 13823 and 14351 (checker); items (2) and (3) were also tested and held at 13823 and 14351. (4) One order further: for p split completely in K3, T_p = l_1 l_2 + l_2 l_3 + l_3 l_1 modulo m^3 with l_i the classes of the residue symbols at the three primes above p; proved in the note from fact (a), not reviewed, and found at all 11 pairs (N, p) with named operators (checker). In fixed coordinates at 4481 and 11321 the seven field quadrics kill every cubic and give the measured eight-dimensional algebras. The ordinary matrix identity descends integrally under the stated representation and newness hypotheses. A blind test at 5447 matched the full quadratic kernel and (1,4,5) truncation. Five formal cubics survive. A subsequent conditional proof presents the full 5447 algebra from the local data, the dihedral quotient and the measured dimension 16. The checker compares all 256 basis products. At 8759 the full presentation was committed blind. All seven relations and 256 ordered products agree in the frozen coordinates, with dimension 16, Hilbert function (1,4,5,3,2,1) and socle dimension 3. The four-operator check uses an integral symbol lattice. Under the transfer hypotheses, sharpness is equivalent to independence of w^5 and abw. At 5447 and 8759 explicit quaternary norm counts give two cusp forms separating those products. Their identities through the Sturm bounds and the class-group theta series prove dimension at least 16 independently of modular symbols and the conditional upper bound. This finite arithmetic proof uses the classical theta and Sturm theorems and has internal checks only. For negative discriminant and odd cubic class number, the inertia ideal at 2 is the kernel of the dihedral quotient and the conductor of the anemic image in the full block. Its codimension in the anemic image is the order of the 2-part of the quadratic class group, under the stated inputs. For D = -r l with r = 3 and l = 1 modulo 4, r l = 7 modulo 8, (l/r) = -1, complete splitting at 2, odd cubic class number and three distinct fundamental unit residues modulo 8, the local equations give the full block F_2[u,x,b,h]/(u^2,(x,b,h)^2) under the stated arithmetic inputs. The even twist derivation and the multiplicity bound force the dimension and completeness without modular symbols. The blind test at 6167 confirms the seven relations, 64 products and maximum slice rank 4. This proof has internal review only. General completeness remains open. Open: that the classes of Sel_2(K3) always occur in the cotangent space.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -443360,8 +443360,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
-            "locator": "The cubic fields, Ordinary descent at 2, The kernel of the dihedral quotient and Full reconstruction at 5447, Transferring the presentation and Blind full reconstruction at 8759, An arithmetic lower bound from norm counts"
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
+            "locator": "The cubic fields, Ordinary descent at 2, The kernel of the dihedral quotient and Full reconstruction at 5447, Transferring the presentation and Blind full reconstruction at 8759, An arithmetic lower bound from norm counts, Completeness for a two-prime family and Blind comparison at 6167"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/check_arithmetic_fingerprints.py",
@@ -443442,14 +443442,24 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py",
             "sha256": "a34e5fbbe34bac40eec12680e5233746e92f4362ff327a09ee81c754eff898e1",
             "locator": "WITNESSES, check_classes, neighbours, eigenform and verify"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/pilot/prediction_6167.json",
+            "sha256": "7c64a03ec3bc281b8123b7ce385e76f5076f4c4987cfbcc7a9d7ac7cad0ed7ad",
+            "locator": "Entire prediction committed in 03aa32d129b2c340ce43cce57f1c84567041753a"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_complete_6167.py",
+            "sha256": "27e8d241d681f163da740df982427950c1954329121b08b8d71c44476f3afb58",
+            "locator": "field_input, model, check_invariants, symbols and compare"
           }
         ],
-        "next_action": "Have the proofs of the upper bound and of the dihedral quotient read independently and compare the quoted facts with their sources. For each class x of Sel_2(K3) look for a system of Hecke eigenvalues of level N over F_2[eps] with first-order part given by the residue symbols of x, for instance from forms of weight one with projective image S_4. The literature on these Hecke algebras was not searched for the formula. Review the conductor equality and the transfer criterion at 5447 and 8759. Review the arithmetic witnesses and determine whether the transfer conditions alone force their existence. Seek a general local completeness criterion."
+        "next_action": "Have the proofs of the upper bound and of the dihedral quotient read independently and compare the quoted facts with their sources. For each class x of Sel_2(K3) look for a system of Hecke eigenvalues of level N over F_2[eps] with first-order part given by the residue symbols of x, for instance from forms of weight one with projective image S_4. Review the conductor equality and the transfer criterion at 5447 and 8759. Review the arithmetic witnesses and determine whether the transfer conditions alone force their existence. Audit the inputs for the two-prime family and seek a completeness criterion when the unit residues coincide."
       },
       {
         "id": "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL",
         "title": "Grading by quadratic twists of the mod 2 Hecke factor at squarefree level",
-        "scope": "Conjecture: with (N, K3) as in GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER and d > 1 a divisor of N, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has a derivation D_d with D_d(T_p) = T_p if chi_d(p) = -1 and D_d(T_p) = 0 if chi_d(p) = 1 for every prime p not dividing d, with U_p for p | N and p = 2 included. Verified for the named operators at 21 levels. At level N d the grading is a theorem (ARITH-HECKE-DEPLETED-TWIST-GRADING); at level N it is equivalent, for the algebra generated by the T_p with p not dividing d, to stability of the q-expansions modulo 2 under the projection to chi_d(n) = -1 (ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION), and to the existence modulo 4 of the twist T_p -> chi_d(p) T_p as a ring automorphism. Proved in the note on the Galois side: quadratic twists grade a universal fixed-determinant deformation ring modulo 2 and the twist itself acts on any quotient modulo 4 whose ideal is homogeneous modulo 2; the condition of unipotent inertia at a prime of N is of this kind, also for the character ramified at that prime, while a condition of trivial inertia is not; on the factors the twist cannot exist modulo 8. On the 51 stored blocks at the 21 levels a derivation for chi_d exists exactly when d divides the odd part of the discriminant of the cubic field of the block (32 blocks with such a field), and none exists for the 240 characters ramified at 2 (checker). For D < 0 the gradings exist, by genus theory, on the quotient of the factor given by theta series of weight one. For d = 1 mod 4, when N has a prime = 3 mod 4 or d = 1 mod 8, the conjecture is proved in the note from quoted standard facts (smooth models and the q-expansion principle; Atkin-Lehner-Li theory of twists; Carayol's representation and local-global compatibility at the primes of N): the cusp forms of level N with character chi_d coincide modulo 2 with those without character at the factor, and the twist by chi_d is an automorphism of their Hecke algebra. For D < 0 this makes the factor at a composite level free of rank 2^(omega(N)-1) over an even part and deficient when it is not Gorenstein. These proofs were not reviewed and the quoted facts were not compared with their sources; a PARI comparison of characteristic polynomials at 24 pairs (N, d) with N <= 415 agrees with the hypothesis. At 5447 a separate conditional argument bounds the algebra generated by twisted traces and the twisted ordinary operator by 16. Equality with the measured block dimension gives all three gradings at every prime away from each conductor, including the two odd characters. This uses the representation, flatness, ordinary and theta-series inputs of the note. The finite checker tests the retained primes only. The same conditional argument gives the gradings at 8759 for discriminants 461, -19 and -8759 by a transfer criterion and the verified dimension 16. At both levels norm counts now prove the necessary lower bound independently of modular symbols. The upper bound and descent retain their stated hypotheses. Open in general are the characters chi_d with d* < 0, for which there are no forms of weight 2 with that character, among them chi_D for D < 0; and the pairs with all primes of N = 1 mod 4 and chi_d(2) = -1, where the cover of modular curves is ramified at elliptic points. For the open cases no identification of the factor with a deformation ring is available, and the local problem at 2 was not set up.",
+        "scope": "Conjecture: with (N, K3) as in GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER and d > 1 a divisor of N, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has a derivation D_d with D_d(T_p) = T_p if chi_d(p) = -1 and D_d(T_p) = 0 if chi_d(p) = 1 for every prime p not dividing d, with U_p for p | N and p = 2 included. Verified for the named operators at 21 levels. At level N d the grading is a theorem (ARITH-HECKE-DEPLETED-TWIST-GRADING); at level N it is equivalent, for the algebra generated by the T_p with p not dividing d, to stability of the q-expansions modulo 2 under the projection to chi_d(n) = -1 (ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION), and to the existence modulo 4 of the twist T_p -> chi_d(p) T_p as a ring automorphism. Proved in the note on the Galois side: quadratic twists grade a universal fixed-determinant deformation ring modulo 2 and the twist itself acts on any quotient modulo 4 whose ideal is homogeneous modulo 2; the condition of unipotent inertia at a prime of N is of this kind, also for the character ramified at that prime, while a condition of trivial inertia is not; on the factors the twist cannot exist modulo 8. On the 51 stored blocks at the 21 levels a derivation for chi_d exists exactly when d divides the odd part of the discriminant of the cubic field of the block (32 blocks with such a field), and none exists for the 240 characters ramified at 2 (checker). For D < 0 the gradings exist, by genus theory, on the quotient of the factor given by theta series of weight one. For d = 1 mod 4, when N has a prime = 3 mod 4 or d = 1 mod 8, the conjecture is proved in the note from quoted standard facts (smooth models and the q-expansion principle; Atkin-Lehner-Li theory of twists; Carayol's representation and local-global compatibility at the primes of N): the cusp forms of level N with character chi_d coincide modulo 2 with those without character at the factor, and the twist by chi_d is an automorphism of their Hecke algebra. For D < 0 this makes the factor at a composite level free of rank 2^(omega(N)-1) over an even part and deficient when it is not Gorenstein. These proofs were not reviewed and the quoted facts were not compared with their sources; a PARI comparison of characteristic polynomials at 24 pairs (N, d) with N <= 415 agrees with the hypothesis. At 5447 a separate conditional argument bounds the algebra generated by twisted traces and the twisted ordinary operator by 16. Equality with the measured block dimension gives all three gradings at every prime away from each conductor, including the two odd characters. This uses the representation, flatness, ordinary and theta-series inputs of the note. The finite checker tests the retained primes only. The same conditional argument gives the gradings at 8759 for discriminants 461, -19 and -8759 by a transfer criterion and the verified dimension 16. At both levels norm counts now prove the necessary lower bound independently of modular symbols. The upper bound and descent retain their stated hypotheses. In the two-prime family of the completeness theorem, the even character of conductor l gives a derivation sending U_r - 1 to a unit. The socle bound then forces equality with the eight-dimensional presentation and deficit 2. At 6167 the frozen presentation and slice profile agree with fresh modular symbols. The family theorem retains the arithmetic and grading hypotheses. Open in general are the characters chi_d with d* < 0, for which there are no forms of weight 2 with that character, among them chi_D for D < 0; and the pairs with all primes of N = 1 mod 4 and chi_d(2) = -1, where the cover of modular curves is ramified at elliptic points. For the open cases no identification of the factor with a deformation ring is available, and the local problem at 2 was not set up.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -443460,8 +443470,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-            "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
-            "locator": "Quadratic twists and Full reconstruction at 5447, Transferring the presentation and Blind full reconstruction at 8759, An arithmetic lower bound from norm counts"
+            "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
+            "locator": "Quadratic twists and Full reconstruction at 5447, Transferring the presentation and Blind full reconstruction at 8759, An arithmetic lower bound from norm counts, Completeness for a two-prime family and Blind comparison at 6167"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/check_arithmetic_fingerprints.py",
@@ -443532,6 +443542,16 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py",
             "sha256": "a34e5fbbe34bac40eec12680e5233746e92f4362ff327a09ee81c754eff898e1",
             "locator": "WITNESSES, check_classes, neighbours, eigenform and verify"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/pilot/prediction_6167.json",
+            "sha256": "7c64a03ec3bc281b8123b7ce385e76f5076f4c4987cfbcc7a9d7ac7cad0ed7ad",
+            "locator": "Entire prediction committed in 03aa32d129b2c340ce43cce57f1c84567041753a"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_complete_6167.py",
+            "sha256": "27e8d241d681f163da740df982427950c1954329121b08b8d71c44476f3afb58",
+            "locator": "field_input, model, check_invariants, symbols and compare"
           }
         ],
         "next_action": "Review the trace descent, flatness and transfer of the ideal bounds at 5447 and 8759. Determine when the graded enlargement admits sharp dimension bounds at other levels. Have the theorem on even characters read independently and compare its quoted facts with their sources. For the odd characters, try the same argument in weight 3 or weight 1, or one of three: prove that the twists f x chi_d of the newforms of level N in the factor can be lowered to level N modulo 4; or prove that the kernel from the graded Hecke algebra of the depleted forms of level N l to that of level N is homogeneous modulo 2, for instance generated at the factor by 2 and the traces of inertia at l minus 2, which can be tested at level 5275 for N = 1055 once the scripts handle a level that is not squarefree; or identify the factor with a deformation ring, which needs the local problem at 2. Explain why U_l is homogeneous for the character ramified only at l at eight levels."
@@ -693561,7 +693581,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Slices and Gorenstein quotients"
         }
       },
@@ -693575,7 +693595,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Square-zero ideals, first proposition"
         }
       },
@@ -693589,7 +693609,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Square-zero ideals, second proposition"
         }
       },
@@ -693604,7 +693624,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Two algebras with Hilbert function (1,4,3)"
         }
       },
@@ -693619,7 +693639,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Levels 4481 and 11321"
         }
       },
@@ -693634,7 +693654,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Levels 4481 and 11321, corollary, database support"
         }
       },
@@ -693650,7 +693670,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "The largest slice rank"
         }
       },
@@ -693667,7 +693687,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Families of tight ideals"
         }
       },
@@ -693681,7 +693701,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Tensor rank does not isolate congruences"
         }
       },
@@ -693696,7 +693716,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Levels 4481 and 11321, corollary, modular-symbols support"
         }
       },
@@ -693711,7 +693731,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Levels 4481 and 11321, proposition on cyclic Hecke lattices"
         }
       },
@@ -693728,7 +693748,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Levels 4481 and 11321, corollary"
         }
       },
@@ -693742,7 +693762,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Square-zero ideals, propositions on Lagrangians"
         }
       },
@@ -693757,7 +693777,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, The second socle"
         }
       },
@@ -693772,7 +693792,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, Free extensions and units of odd degree"
         }
       },
@@ -693787,7 +693807,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, Quadratic twists, first proposition"
         }
       },
@@ -693801,7 +693821,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, Quadratic twists, second proposition"
         }
       },
@@ -693818,7 +693838,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, The cubic fields"
         }
       },
@@ -693838,7 +693858,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "locator": "Arithmetic of the slice deficit, Quadratic twists, theorem"
         }
       },
@@ -799922,10 +799942,19 @@
               "nodes": [
                 "EXT-KILFORD-WIESE-NONGORENSTEIN-RECORDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "Completeness for a two-prime family, transfer to trivial character and the socle bound",
+              "role": "mathematical_input",
+              "nodes": [
+                "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+                "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Abstract, Definition 1.4 of the Gorenstein defect and the statement that all 384 examples have defect 2. The algorithms and tables were not audited.",
+          "verification_basis": "Abstract, Definition 1.4 of the Gorenstein defect and the statement that all 384 examples have defect 2. The algorithms and tables were not audited. Checked Propositions 2.2 and 2.4 and Corollary 2.5 for ordinary weight two at odd level. The proof uses the stated fixed-character formula. The note discusses the effective diamond group in the norm argument at 2.",
           "local_sources": []
         },
         {
@@ -800339,11 +800368,47 @@
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked equations (2.14) through (2.18) and the nonreal class character statement following (2.20) at odd squarefree discriminant. The modularity theorem is imported.",
+          "verification_basis": "Checked equations (2.14) through (2.18) and the nonreal class character statement following (2.20) at odd squarefree discriminant. The modularity theorem is imported. The same class character input constructs the weight-one form for the family.",
           "uses": [
             {
               "path": "arithmetic/HECKE_SLICE_PROFILES.md",
               "locator": "An arithmetic lower bound from norm counts, the target and the eight extra dimensions",
+              "role": "mathematical_input",
+              "nodes": [
+                "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+                "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "Completeness for a two-prime family, weight-one theta series",
+              "role": "mathematical_input",
+              "nodes": [
+                "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+                "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-WIESE-WEIGHT-ONE-MULTIPLICITIES",
+          "title": "Multiplicities of Galois representations of weight one (with an appendix by Niko Naumann)",
+          "citation": "Gabor Wiese, with an appendix by Niko Naumann, arXiv:math/0612318.",
+          "identifiers": {
+            "arxiv": "math/0612318"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0612318"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Checked Situation 1.1(II), the hypotheses and proof of Corollary 4.4, including the existence of a Katz weight-one form at 2. The multiplicity theorem at level Gamma_1(N) is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SLICE_PROFILES.md",
+              "locator": "Completeness for a two-prime family, scalar Frobenius and multiplicity",
               "role": "mathematical_input",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
@@ -1111850,7 +1111915,7 @@
         },
         {
           "path": "arithmetic/HECKE_SLICE_PROFILES.md",
-          "sha256": "e75eeb949591fb766fb90f5fc2c94dd90a7affa93ea8ece71e2f0f7bacb61763",
+          "sha256": "87c2fc4d60fbb3215fd20133c19f39c3e3ce26b1c798da3e037f902bba28a378",
           "role": "proof",
           "claims": [
             "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS",
@@ -1111894,7 +1111959,7 @@
             {
               "locator": "Theorem (Two nets of forms).",
               "kind": "theorem",
-              "line": 124,
+              "line": 132,
               "title": "Theorem (Two nets of forms).",
               "nodes": [
                 "ARITH-SLICE-TWO-NETS-1-4-3"
@@ -1111904,7 +1111969,7 @@
             {
               "locator": "Proposition (Cyclic Hecke lattices).",
               "kind": "proposition",
-              "line": 183,
+              "line": 191,
               "title": "Proposition (Cyclic Hecke lattices).",
               "nodes": [
                 "ARITH-HECKE-CYCLIC-LATTICE-REGULAR-REPRESENTATION"
@@ -1111914,7 +1111979,7 @@
             {
               "locator": "Theorem (Tables at levels 4481 and 11321).",
               "kind": "theorem",
-              "line": 256,
+              "line": 264,
               "title": "Theorem (Tables at levels 4481 and 11321).",
               "nodes": [
                 "ARITH-HECKE-SLICE-TABLES-4481-11321"
@@ -1111924,7 +1111989,7 @@
             {
               "locator": "Corollary (Hecke factors at levels 4481 and 11321).",
               "kind": "corollary",
-              "line": 276,
+              "line": 284,
               "title": "Corollary (Hecke factors at levels 4481 and 11321).",
               "nodes": [
                 "ARITH-HECKE-SLICE-FACTORS-4481-11321"
@@ -1111934,7 +1111999,7 @@
             {
               "locator": "Proposition (Slice rank and Gorenstein quotients).",
               "kind": "proposition",
-              "line": 373,
+              "line": 381,
               "title": "Proposition (Slice rank and Gorenstein quotients).",
               "nodes": [
                 "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS"
@@ -1111944,7 +1112009,7 @@
             {
               "locator": "Theorem (Reduction to the square of the maximal ideal).",
               "kind": "theorem",
-              "line": 402,
+              "line": 410,
               "title": "Theorem (Reduction to the square of the maximal ideal).",
               "nodes": [
                 "ARITH-SLICE-RANK-GORENSTEIN-QUOTIENTS"
@@ -1111954,7 +1112019,7 @@
             {
               "locator": "Proposition (Square-zero cap and forced elements).",
               "kind": "proposition",
-              "line": 436,
+              "line": 444,
               "title": "Proposition (Square-zero cap and forced elements).",
               "nodes": [
                 "ARITH-SLICE-SQUARE-ZERO-CAP"
@@ -1111964,7 +1112029,7 @@
             {
               "locator": "Proposition (Free modules of rank two).",
               "kind": "proposition",
-              "line": 486,
+              "line": 494,
               "title": "Proposition (Free modules of rank two).",
               "nodes": [
                 "ARITH-SLICE-FREE-RANK-TWO-SUBMODULES"
@@ -1111974,7 +1112039,7 @@
             {
               "locator": "Proposition (Lagrangians of a space of forms).",
               "kind": "proposition",
-              "line": 508,
+              "line": 516,
               "title": "Proposition (Lagrangians of a space of forms).",
               "nodes": [
                 "ARITH-SLICE-LAGRANGIANS-STABLE-UNDER-SLICE-OPERATORS"
@@ -1111984,7 +1112049,7 @@
             {
               "locator": "Proposition (Lagrangian submodules of a hyperbolic module).",
               "kind": "proposition",
-              "line": 524,
+              "line": 532,
               "title": "Proposition (Lagrangian submodules of a hyperbolic module).",
               "nodes": [
                 "ARITH-SLICE-LAGRANGIANS-STABLE-UNDER-SLICE-OPERATORS"
@@ -1111994,7 +1112059,7 @@
             {
               "locator": "Proposition (Lagrangians over a square-zero radical).",
               "kind": "proposition",
-              "line": 637,
+              "line": 645,
               "title": "Proposition (Lagrangians over a square-zero radical).",
               "nodes": [
                 "ARITH-SLICE-LAGRANGIANS-STABLE-UNDER-SLICE-OPERATORS"
@@ -1112004,7 +1112069,7 @@
             {
               "locator": "Proposition (Nets of alternating forms in five variables).",
               "kind": "proposition",
-              "line": 676,
+              "line": 684,
               "title": "Proposition (Nets of alternating forms in five variables).",
               "nodes": [
                 "ARITH-SLICE-LAGRANGIANS-STABLE-UNDER-SLICE-OPERATORS"
@@ -1112014,7 +1112079,7 @@
             {
               "locator": "Theorem (Top slice rank of the 153 tables).",
               "kind": "theorem",
-              "line": 721,
+              "line": 729,
               "title": "Theorem (Top slice rank of the 153 tables).",
               "nodes": [
                 "ARITH-HECKE-SLICE-TOP-RANK-153"
@@ -1112024,7 +1112089,7 @@
             {
               "locator": "Theorem (Families of tight ideals).",
               "kind": "theorem",
-              "line": 759,
+              "line": 767,
               "title": "Theorem (Families of tight ideals).",
               "nodes": [
                 "ARITH-HECKE-SLICE-TIGHT-IDEAL-FAMILIES"
@@ -1112034,7 +1112099,7 @@
             {
               "locator": "Theorem (Cubic fields of the database factors).",
               "kind": "theorem",
-              "line": 1053,
+              "line": 1061,
               "title": "Theorem (Cubic fields of the database factors).",
               "nodes": [
                 "ARITH-HECKE-SLICE-CUBIC-FIELDS-OF-DATABASE-FACTORS"
@@ -1112044,7 +1112109,7 @@
             {
               "locator": "Conjecture (Embedding dimension).",
               "kind": "conjecture",
-              "line": 1101,
+              "line": 1109,
               "title": "Conjecture (Embedding dimension).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112054,7 +1112119,7 @@
             {
               "locator": "Proposition (Second socle criterion).",
               "kind": "proposition",
-              "line": 1128,
+              "line": 1136,
               "title": "Proposition (Second socle criterion).",
               "nodes": [
                 "ARITH-SLICE-SECOND-SOCLE-CRITERION"
@@ -1112064,7 +1112129,7 @@
             {
               "locator": "Proposition (Free extensions and slice rank).",
               "kind": "proposition",
-              "line": 1173,
+              "line": 1181,
               "title": "Proposition (Free extensions and slice rank).",
               "nodes": [
                 "ARITH-SLICE-FREE-EXTENSION-RANK-BOUND"
@@ -1112074,7 +1112139,7 @@
             {
               "locator": "Proposition (Twist grading of a depleted Hecke algebra).",
               "kind": "proposition",
-              "line": 1241,
+              "line": 1249,
               "title": "Proposition (Twist grading of a depleted Hecke algebra).",
               "nodes": [
                 "ARITH-HECKE-DEPLETED-TWIST-GRADING"
@@ -1112084,7 +1112149,7 @@
             {
               "locator": "Proposition (Twist gradings and q-expansions).",
               "kind": "proposition",
-              "line": 1336,
+              "line": 1344,
               "title": "Proposition (Twist gradings and q-expansions).",
               "nodes": [
                 "ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION"
@@ -1112094,7 +1112159,7 @@
             {
               "locator": "Proposition (The twist modulo 4).",
               "kind": "proposition",
-              "line": 1385,
+              "line": 1393,
               "title": "Proposition (The twist modulo 4).",
               "nodes": [
                 "ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION"
@@ -1112104,7 +1112169,7 @@
             {
               "locator": "Conjecture (Twist grading at squarefree level).",
               "kind": "conjecture",
-              "line": 1470,
+              "line": 1478,
               "title": "Conjecture (Twist grading at squarefree level).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112114,7 +1112179,7 @@
             {
               "locator": "Theorem (Twist gradings of the recomputed factors).",
               "kind": "theorem",
-              "line": 1560,
+              "line": 1568,
               "title": "Theorem (Twist gradings of the recomputed factors).",
               "nodes": [
                 "ARITH-HECKE-SLICE-TWIST-GRADINGS-RECOMPUTED-FACTORS"
@@ -1112124,7 +1112189,7 @@
             {
               "locator": "Proposition (Quadratic twists grade a deformation ring).",
               "kind": "proposition",
-              "line": 1667,
+              "line": 1675,
               "title": "Proposition (Quadratic twists grade a deformation ring).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112134,7 +1112199,7 @@
             {
               "locator": "Lemma (Unipotent inertia at a prime of the level).",
               "kind": "lemma",
-              "line": 1724,
+              "line": 1732,
               "title": "Lemma (Unipotent inertia at a prime of the level).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112144,7 +1112209,7 @@
             {
               "locator": "Theorem (Conductor law on the stored blocks).",
               "kind": "theorem",
-              "line": 1857,
+              "line": 1865,
               "title": "Theorem (Conductor law on the stored blocks).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112154,7 +1112219,7 @@
             {
               "locator": "Lemma (Flat modules of order 4).",
               "kind": "lemma",
-              "line": 1902,
+              "line": 1910,
               "title": "Lemma (Flat modules of order 4).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112164,7 +1112229,7 @@
             {
               "locator": "Proposition (Upper bound for the embedding dimension).",
               "kind": "proposition",
-              "line": 1939,
+              "line": 1947,
               "title": "Proposition (Upper bound for the embedding dimension).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112174,7 +1112239,7 @@
             {
               "locator": "Corollary (Cotangent space and residue symbols).",
               "kind": "corollary",
-              "line": 2067,
+              "line": 2075,
               "title": "Corollary (Cotangent space and residue symbols).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112184,7 +1112249,7 @@
             {
               "locator": "Theorem (Residue symbols at the recomputed levels).",
               "kind": "theorem",
-              "line": 2117,
+              "line": 2125,
               "title": "Theorem (Residue symbols at the recomputed levels).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112194,7 +1112259,7 @@
             {
               "locator": "Proposition (Hecke operators at primes that split completely).",
               "kind": "proposition",
-              "line": 2169,
+              "line": 2177,
               "title": "Proposition (Hecke operators at primes that split completely).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112204,7 +1112269,7 @@
             {
               "locator": "Proposition (The dihedral quotient).",
               "kind": "proposition",
-              "line": 2474,
+              "line": 2482,
               "title": "Proposition (The dihedral quotient).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
@@ -1112215,7 +1112280,7 @@
             {
               "locator": "Proposition (Inertia and the anemic subalgebra).",
               "kind": "proposition",
-              "line": 2635,
+              "line": 2643,
               "title": "Proposition (Inertia and the anemic subalgebra).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
@@ -1112225,7 +1112290,7 @@
             {
               "locator": "Theorem (Full reconstruction and quadratic twists at 5447).",
               "kind": "theorem",
-              "line": 2729,
+              "line": 2737,
               "title": "Theorem (Full reconstruction and quadratic twists at 5447).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
@@ -1112236,7 +1112301,7 @@
             {
               "locator": "Proposition (Transfer of the 16-dimensional presentation).",
               "kind": "proposition",
-              "line": 2976,
+              "line": 2984,
               "title": "Proposition (Transfer of the 16-dimensional presentation).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
@@ -1112247,8 +1112312,19 @@
             {
               "locator": "Theorem (Arithmetic witnesses at 5447 and 8759).",
               "kind": "theorem",
-              "line": 3217,
+              "line": 3225,
               "title": "Theorem (Arithmetic witnesses at 5447 and 8759).",
+              "nodes": [
+                "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+                "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Completeness for a two-prime family).",
+              "kind": "theorem",
+              "line": 3481,
+              "title": "Theorem (Completeness for a two-prime family).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112258,7 +1112334,7 @@
             {
               "locator": "Theorem (Twist gradings for even characters).",
               "kind": "theorem",
-              "line": 3566,
+              "line": 3792,
               "title": "Theorem (Twist gradings for even characters).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
@@ -1112268,7 +1112344,7 @@
             {
               "locator": "Corollary (Negative discriminant and composite level).",
               "kind": "corollary",
-              "line": 3725,
+              "line": 3951,
               "title": "Corollary (Negative discriminant and composite level).",
               "nodes": [
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL",
@@ -1112279,7 +1112355,7 @@
             {
               "locator": "Lemma (The second socle and the dual module).",
               "kind": "lemma",
-              "line": 4032,
+              "line": 4258,
               "title": "Lemma (The second socle and the dual module).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
@@ -1112289,7 +1112365,7 @@
             {
               "locator": "Open question (Deficit of the even part).",
               "kind": "open question",
-              "line": 4115,
+              "line": 4341,
               "title": "Open question (Deficit of the even part).",
               "nodes": [
                 "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
@@ -1112299,7 +1112375,7 @@
             {
               "locator": "Proposition (Integral depth of a split order).",
               "kind": "proposition",
-              "line": 4128,
+              "line": 4354,
               "title": "Proposition (Integral depth of a split order).",
               "nodes": [
                 "ARITH-SPLIT-ORDER-INTEGRAL-DEPTH"
@@ -1114150,6 +1114226,32 @@
             "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
           ],
           "explanation": "Two explicit cusp forms per level at 5447 and 8759. Integer norm counts, quadratic class orders and verified Hecke substitutions through the Sturm bound. The lower bound uses no modular symbols or Hecke tables.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/pilot/prediction_6167.json",
+          "sha256": "7c64a03ec3bc281b8123b7ce385e76f5076f4c4987cfbcc7a9d7ac7cad0ed7ad",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+            "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+          ],
+          "explanation": "Pre-measurement field prediction for the level 6167 multiplication in fixed Hecke coordinates, Hilbert function, socle, cubic vanishing and slice ranks.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_complete_6167.py",
+          "sha256": "27e8d241d681f163da740df982427950c1954329121b08b8d71c44476f3afb58",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
+            "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
+          ],
+          "explanation": "Replay of the full presentation at 6167. Field symbols and formal relations followed by a fresh path lattice comparison of all 64 products and 256 slices. A finite check of the prediction only.",
           "statements": []
         }
       ]

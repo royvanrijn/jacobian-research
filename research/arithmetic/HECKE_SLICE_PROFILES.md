@@ -35,6 +35,14 @@ the common presentation and reduces sharpness to two odd-operator products.
 separate those products and prove the lower bound of 16 at both levels
 without modular symbols. The upper bound retains its arithmetic hypotheses.
 
+For a [two-prime family](#completeness-for-a-two-prime-family) the
+local equations give the **entire block** under the arithmetic inputs
+specified there. A twist derivation and a multiplicity theorem force
+the lower bound without a measured dimension. A [blind test at 6167](#blind-comparison-at-6167)
+predicted a third multiplication law with the same \((1,4,3)\) and
+socle dimension 3 as the opening pair. Its largest slice rank is 4.
+Fresh modular symbols confirm all 64 products and the full profile.
+
 Beyond the pair, slices give the following for the 153 database tables with
 residue field \(\mathbb F_2\).
 
@@ -3474,6 +3482,228 @@ The argument gives an arithmetic certificate at the two specified
 levels. It leaves open a uniform construction of the witness forms
 from the field conditions of the transfer proposition alone.
 
+#### Completeness for a two-prime family
+
+Here a socle bound and a single derivation suffice to prove that the local
+equations are complete. In particular there is no need to measure the
+cotangent space first.
+
+**Theorem (Completeness for a two-prime family).**
+Let \(N=r\ell\) for distinct odd primes with
+\[
+ r\equiv3\bmod4,\qquad \ell\equiv1\bmod4,\qquad
+ N\equiv7\bmod8,\qquad (\ell/r)=-1.
+\]
+Let \(K_3\) have discriminant \(D=-N\), odd class number and complete
+splitting at 2. Choose a fundamental unit \(\eta\) of norm \(-1\).
+Require its three values in \(\mathbb Z_2^\times\) to be pairwise distinct
+modulo 8. This condition is unchanged by inversion.
+
+Take the ordinary full weight-two factor \(\mathbb T\) of \(\Gamma_0(N)\)
+modulo 2 for the residual \(S_3\) representation of this field. Assume
+the arithmetic inputs of the cotangent bound, local relations and even
+character grading below, including the flatness inputs and facts (a)–(e),
+(g) and (h). Use also the theta, reduction and multiplicity results
+specified in the proof. Then, in the coordinates defined below,
+\[
+ \mathbb T=\mathbb T/\mathfrak m^3
+ \simeq P=\mathbb F_2[u,x,b,h]/\big(u^2,(x,b,h)^2\big).
+\]
+In particular the Hilbert function is \((1,4,3)\), the dimension is 8,
+the socle has dimension 3 and the maximum slice rank is 4. Neither the
+embedding dimension nor any Hecke dimension is a hypothesis.
+
+*Proof.* **The residual system and the lower bound on type.**
+The discriminant is fundamental. The normal closure has group \(S_3\)
+and is cyclic of degree three and unramified over \(k=\mathbb Q(\sqrt D)\).
+Indeed inertia at a prime of \(N\) is a transposition by squarefreeness,
+and \(k\) is imaginary. Take the cubic class character cutting out this
+extension. As in [the theta construction](#an-arithmetic-lower-bound-from-norm-counts),
+its integral weight-one theta eigenform \(g\) has character \(\chi_D\).
+Here one uses [Conrey and Iwaniec, §2](https://arxiv.org/pdf/math/0111012)
+and integral reduction to Katz forms on \(\Gamma_1(N)\) at the good prime 2
+by the \(q\)-expansion principle. Its reduction has the required representation.
+The two distinct order-three eigenlines are interchanged by a transposition,
+so the representation is absolutely irreducible. Complete splitting gives
+\(\bar\rho(\mathrm{Frob}_2)=I\). The formula above with the principal
+theta series gives \(F=\bar g(q)+\bar g(q^2)\) in weight two with trivial
+character, \(T_2=1\) and \(U_r=U_\ell=1\) on \(F\). This defines the
+factor over \(\mathbb F_2\).
+
+Let \(M\) be the multiplicity on \(J_1(N)\) at the corresponding full
+maximal ideal. [Wiese, Situation 1.1(II) and Corollary 4.4](https://arxiv.org/pdf/math/0612318)
+give \(M>1\). The Katz form supplies the extra hypothesis at 2, and it is
+scalar Frobenius that matters here. For the passage to trivial character use
+[Kilford and Wiese, Propositions 2.2, 2.4 and Corollary 2.5](https://arxiv.org/abs/math/0612317).
+Here \(p=2\), the weight is 2, \(N\ge5\) is odd, and the ideal is ordinary.
+A normalised eigenform lifting the ideal exists since the full integral
+local algebra is finite torsion-free with nonzero generic fibre, and the
+coefficient pairing gives its eigenforms. Induction from \(\mathbb Q(i)\)
+is excluded. An inducing subgroup fixes the two character lines individually
+and the other coset swaps them. Its index-two character thus factors through
+the projective \(S_3\), whose unique quadratic field is \(k\).
+The cited defect formula for the fixed-character algebra gives
+\[
+             \dim\operatorname{soc}\mathbb T=1+(2M-2)\ge3.
+\]
+
+**The upper bound in formal coordinates.** The group \(X\) of the cotangent
+corollary has basis \((-1,\eta,r,\ell)\) by the odd class number and the
+two independent valuation parities at the unramified level primes.
+The discriminant has vector \((1,0,1,1)\). Work first with formal rows
+in \(Y=(X/\langle D\rangle)^*\). Dualising the injection of the corollary
+maps \(Y\) onto the cotangent space of \(T''\). Its image in the full
+cotangent space together with \(t=T_2-1\) spans, since
+\(\mathbb T=T''[T_2]\). These maps may a priori lose directions.
+
+Take \(u\) to be the row of \(U_r-1\) and put
+\[
+ h=(1,0,1,0),\qquad b=(0,1,0,0),\qquad
+ z=(0,0,\kappa,\kappa),\qquad x=t+z ,
+\]
+where \(\kappa=0,1\) for \((r,\ell)\equiv(7,1),(3,5)\bmod8\)
+respectively. The last entry of \(u\) is 1 by the symbol at the ramified
+prime over \(r\), so \(u,h,b\) form a basis of \(Y\). The unit values
+are \(5,3,1\) in some order, since their product is \(-1\bmod8\).
+In this order \(\varepsilon=(h,h+b,h)\), \(\gamma=(z+b,z+b,z)\).
+The two first-order matrices of [ordinary descent](#ordinary-descent-at-2) are
+\[
+ A_1=\begin{pmatrix}h&0\\ b&h\end{pmatrix},\qquad
+ C_1=\begin{pmatrix}z&b\\ b&z\end{pmatrix}.
+\]
+The two determinant equations give \(h^2,x^2+b^2\). The entries of
+\(A_1(C_1+tI)\) give \(hx,hb,bx,hx+b^2\). Their span is the entire
+degree-two part of \((x,b,h)^2\). Add \(u^2\) by the level involution.
+The other level square is redundant since its row lies in \(Y\).
+
+Every cubic is divisible by one of these seven monomial relations.
+Thus \(\mathfrak m^3/\mathfrak m^4=0\) and nilpotence gives \(\mathfrak m^3=0\).
+The equations now hold exactly for any lifts. Take \(u=U_r-1\) and
+choose lifts of \(x,b,h\). They give a surjection \(P\to\mathbb T\).
+
+**Why no relations are missing.** The theorem on twist gradings for even
+characters applies to \(d=\ell\) because \(r\equiv3\bmod4\). It gives a
+derivation \(\partial\) with \(\partial u=U_r=1+u\), a unit. If \(uy=0\),
+then \((1+u)y=u\partial y\), so \(y\in u\mathbb T\). The reverse inclusion
+follows from \(u^2=0\). Thus multiplication by \(u\) identifies
+\(Q=\mathbb T/u\mathbb T\) with \(u\mathbb T\) as modules. In particular
+\[
+ \dim\mathbb T=2\dim Q,\qquad
+ \operatorname{soc}\mathbb T=u\,\operatorname{soc} Q
+\]
+where the second expression means multiplication of any lifts. Indeed
+every socle element is killed by \(u\). The radical of \(Q\) has square
+zero and dimension \(j\le3\). Its socle has dimension \(j\) for \(j>0\)
+and 1 for \(j=0\). The lower bound forces \(j=3\), so the surjection is
+an isomorphism and \(M=2\). This also proves the first-order identification.
+For comparison, \(P/(ux)\) still has four generators and socle basis
+\(x,ub,uh\). The derivation excludes precisely this kind of loss.
+
+**Slices.** Write \(W=\langle x,b,h\rangle\). A nonzero functional \(\mu\)
+on \(uW\) induces on \(\langle u\rangle\oplus W\) a matrix with zero
+diagonal blocks and off-diagonal row \(w\mapsto\mu(uw)\) and its transpose.
+Its rank is 2 over every extension. The unit and one vector in \(uW\)
+contribute two more ranks to the full slice. This gives \(7\cdot32=224\)
+slices of rank 4. When \(\mu=0\) the 30 functionals nonzero on the
+cotangent space give rank 2, and the remaining two give ranks 0 and 1.
+The deficit from the type bound \(8+1-3=6\) is 2. ∎
+
+**Audit of the character step.** The proof imports the fixed-character
+defect formula as stated. In reconstructing the norm argument of
+Proposition 2.4 at 2 one must use effective diamonds. In weight two
+\(-1\) acts trivially, so the sum over the full unit group is zero
+modulo 2. Here is a check of the transfer in this family, assuming the
+same modular-curve inputs as (g) for the corresponding diamond cover.
+
+Factor \((\mathbb Z/N)^\times/\{\pm1\}\) as its odd part times its
+2-primary part \(C\). Project to trivial odd character by averaging,
+which preserves the local factor since all residual diamonds are 1.
+The curve obtained by quotienting \(X_1(N)\) by the odd part is an
+étale \(C\)-cover of \(X_0(N)\) under these inputs. The proof for the
+double cover below applies verbatim at cusps by squarefreeness, and
+at elliptic points since the prime \(r\) excludes order two in the
+projective group and order three maps trivially to \(C\). Use generic
+étaleness on the special fibre and purity as there. One may extend
+unramified scalars to mark a cusp above infinity.
+
+For this cover the same Čech argument with differentials allowing simple
+poles at cusps gives freeness of the space of weight-two modular forms
+over the integral group ring of \(C\). Indeed the pushforward of the
+structure sheaf is locally free of rank one over the group ring sheaf
+and its coinvariants are the structure sheaf by trace. The group ring
+is local. The Eisenstein quotient disappears at our ideal since its
+characters have 2-power order and some good odd trace is 1. Thus the
+localised cusp space, a direct summand, is free too. Its invariants are
+the forms downstairs by étale descent. Invariants of this free module
+commute with reduction by the norm basis. By coefficient duality the
+mod 2 local Hecke ring upstairs is free over the residue group ring,
+with coinvariants \(\mathbb T\). Multiplication by \(\sum_{c\in C}c\)
+identifies its coinvariants with its invariants. Since the augmentation
+ideal lies in the maximal ideal, taking socles yields exactly the same
+socle dimension upstairs and downstairs. This check uses the additional
+cover input just specified. The main proof uses Corollary 2.5 directly.
+
+#### Blind comparison at 6167
+
+The [prediction](hecke-slice-profiles/data/pilot/prediction_6167.json)
+was committed as `03aa32d129b2c340ce43cce57f1c84567041753a` before
+opening modular symbols for this level. The choice was made from field
+data outside the earlier composite tables. The proof of completeness
+above was developed separately from the frozen numerical prediction.
+
+For \(N=7\cdot881\) the polynomial is \(X^3-X^2-14X-32\).
+The field has discriminant \(-6167\), class number one and unit
+\(-2490445X^2+6683763X+29553045\) with the required residues.
+Use the committed variables
+\[
+ t=T_2+1,\qquad a=T_3+1,\qquad b=T_5,\qquad c=T_{11}+1.
+\]
+The three odd rows are \(1101,0100,1110\) in the field basis.
+Thus \(u=a,\ h=b+c,\ x=t\) in degree one, and \(U_{881}+1\)
+has row \(a+b+c\). The algebra is determined by the following comparison.
+
+| Quantity | Field prediction | Fresh modular symbols |
+|---|---|---|
+| Quadratic kernel basis | \(t^2,a^2,b^2,c^2,tb,tc,bc\) | same seven in these coordinates |
+| Surviving basis | \(1,t,a,b,c,ta,ab,ac\) | rank 8, all 64 ordered products agree |
+| Degree three | linear multiples span 20 of 20 | \(\mathfrak m^3=0\) |
+| Dimension, Hilbert function, socle dimension | \(8,(1,4,3),3\) | \(8,(1,4,3),3\) |
+| Seven nonzero quadratic slices | all rank 2 | all rank 2 |
+| Counts at ranks 0 through 4 | \(1,1,30,0,224\) | \(1,1,30,0,224\) |
+| Maximum rank, deficit | \(4,2\) | \(4,2\) |
+
+The determinant vanishes identically by the three-dimensional square-zero
+subspace. At 4481 and 11321 the same dimension, Hilbert function and socle
+dimension allow nonzero determinants \(x^2z^2,y^4\) and maximum rank 6.
+The deficit at 6167 equals the baseline for two primes. Predicting a
+further loss inside a larger even part remains open.
+
+The [checker](hecke-slice-profiles/replay/check_complete_6167.py) verifies
+the frozen digest, certifies the cubic field and computes the local rows.
+From `research/arithmetic/hecke-slice-profiles` with Python 3.12 and
+PARI/GP 2.15.4 run
+
+```sh
+python3 replay/check_complete_6167.py --field-only
+python3 replay/check_complete_6167.py
+```
+
+The second command also rebuilds the twelve prime operators through 37.
+On the plus path lattice of dimension 590 the 1177 path evaluations
+have full column rank modulo 2. The kernel of \((T_3+1)^{1024}\)
+has dimension 8, and \(T_3\) acts by 4 on the three Eisenstein dimensions.
+The [rank argument at 8759](#blind-full-reconstruction-at-8759) therefore
+gives rank 8 for this cuspidal Hecke summand. The restricted operators
+commute, have the field's residual tuple and generate a local image
+of dimension 8. This proves faithfulness and identifies a single full
+block without assuming a cyclic path module. All eleven shifted odd
+operators through 37 match the first-order rows, including \(U_7\).
+The prediction for the row at 881 enters the field calculation only.
+The checker recomputes the kernel, products and slices on the image.
+This is an internal check of one example. The family proof uses neither
+this measurement nor a conjecture that the sampled levels are typical.
+The quoted arithmetic inputs and the proof still need independent review.
+
 #### Remaining general questions
 
 *What a proof of the two conjectures still needs.* For the conditions away
@@ -3504,8 +3734,8 @@ a theorem. Their standing:
   dimension. By the corollary it holds at every factor computed, with the
   cotangent space of \(T''\) dual to \(X/\langle D\rangle\). For \(D<0\) the
   proposition on the dihedral quotient proves the part of it that concerns the
-  \(\omega(N)-1\) classes \(\ell^*\) and the generator \(T_2-1\). Open is the
-  part that comes from \(\operatorname{Sel}_2(K_3)\): for each class \(x\) of
+  \(\omega(N)-1\) classes \(\ell^*\) and the generator \(T_2-1\). The two-prime family above also gives the full identification there.
+  Open in general is the part that comes from \(\operatorname{Sel}_2(K_3)\): for each class \(x\) of
   \(\operatorname{Sel}_2(K_3)\), a system of eigenvalues of level \(N\) with
   values in \(\mathbb F_2[\epsilon]\) whose first-order part is given by the
   symbols \([x,p]\). A class \(x\) defines a quadratic extension of \(K_3\)
