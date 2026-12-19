@@ -1,6 +1,6 @@
 # The position of the dyadic class in the quadratic class group
 
-[Paper, §§10–12](../../unpublished/hecke-blocks/main.tex) · [PDF](../../unpublished/hecke-blocks/hecke-blocks.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
+[Paper, §§10–13](../../unpublished/hecke-blocks/main.tex) · [PDF](../../unpublished/hecke-blocks/hecke-blocks.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
 
 Write \(P\) for the 2-primary part of the imaginary quadratic class
 group and \(c\) for the projection of the class of a prime above 2.
@@ -12,6 +12,8 @@ at 2 vanishes controls both kernel layers. See also the
 [mixed class at 893751](#a-mixed-dyadic-class-at-893751),
 [trivial-group controls](#trivial-dyadic-group-at-5791-and-2351) and
 [order-five character](#an-order-five-class-character-at-6527).
+
+See [the odd order theorem](#odd-order-class-characters) for the extension beyond cubic fields.
 
 ## Reconstruction in every position
 
@@ -967,9 +969,11 @@ No analogue of the cubic unit or sign hypotheses is assumed.
 
 **Proposition (Order-five character at 6527).**
 The [predicted](https://github.com/royvanrijn/jacobian-research/blob/2b769a643d795abd7d65f0b792048082bafdd8c0/research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-five-class-character-at-6527)
-length is 40 over \(\mathbb F_4\). For the proof see
-[§12.3](../../unpublished/hecke-blocks/main.tex). The two copies
-of the dual class algebra over a splitting field give at least
+length is 40 over \(\mathbb F_4\). The symbol proof is given here as a separate check on the
+field proof in [§13.2](../../unpublished/hecke-blocks/main.tex).
+The two copies
+of the dual class algebra over a splitting field, constructed in
+§13.1 using all coefficient conjugates, give at least
 32 dimensions per conjugate system. Both level primes carry
 residual inertia, so there are no old contributions. On binary
 sign-plus symbols the successive generalised kernels of
@@ -980,8 +984,9 @@ sign-plus symbols the successive generalised kernels of
 A complement has dimension at most 16, so all four long chains
 are outside it and \(D^2\) kills it. Then \(U\) is surjective
 and nilpotent there, proving there is no complement. This is
-a length calculation. The operator identities on symbols do not
-establish multiplication identities in the reduced Hecke order.
+a length calculation. Corollary 13.2 proves the square identity in the reduced order
+from field data. The symbol calculation alone would not justify
+that inference.
 
 Run the three symbol checks and the field-only calculation at
 893751 from the root with PARI/GP 2.15.4 and Python 3.12.
@@ -992,7 +997,7 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
 
 ## An order-seven prediction at 17831
 
-**Prediction from the fields alone.** At \(N=17831=11\cdot1621\)
+**[Prediction from the fields alone](https://github.com/royvanrijn/jacobian-research/blob/3b880b4101fa3e59ba3132cd56f9b3df7a8b8630/research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831).** At \(N=17831=11\cdot1621\)
 induce a primitive order-seven character of the cyclic class group
 of order 140 of \(\mathbb Q(\sqrt{-N})\). The projected class of 2
 generates \(P=C_4\), and the class of 2 is killed by the character.
@@ -1010,3 +1015,94 @@ Here \(J\) is the dihedral kernel of the odd trace algebra.
 The unit gives nonproportional dyadic matrices. Its upper right
 Frobenius coefficient differs from the sign coefficient at 1621.
 This prediction uses no Hecke data at this level.
+
+[Corollary 13.2](../../unpublished/hecke-blocks/main.tex)
+proves the prediction. The calculation below uses no symbol space
+at 17831.
+
+## Odd order class characters
+
+**Theorem (Dihedral reconstruction).**
+Let \(-N\equiv1\bmod8\) be a negative squarefree discriminant,
+\(N>4\), and \(\psi\) a class character of odd order \(n>1\)
+trivial above 2. Take its residual induction in characteristic
+two. Suppose the degree-\(n\) reflection field has odd class
+number. Use the matrices \(D,G\) obtained from the two dyadic
+bits of a unit by summing against the reflection matrices in
+[§13.1](../../unpublished/hecke-blocks/main.tex). Assume
+\(a^2=\det D\ne0\) and put \(\lambda=\operatorname{tr}(DG)/a^2\).
+Use a set of level primes representing \(c^{m/2}\), where
+\(m=|c|\). Its coefficient \(b\) is the sum of the weighted
+nonsquare readings divided by \(a\), corrected by the sum of
+the bits of the character of \(\mathbb Q(i)\). Require
+\(b\ne\lambda\) when \(m=4\), or \(b\ne0\) when \(m\ge8\).
+
+Theorem 13.1 gives the two free rank-two layers over the trace-zero
+class quotient, cube-zero odd kernel stable under \(T_2\), type
+three, lengths \(|P|+8|P|/m,\ 2|P|+8|P|/m\) and the refined
+integral comparison. Length is measured over the residue field
+of a single system. In general the finite linear system gives
+a presentation after scalar extension. If \(P=\langle c\rangle\),
+the two coefficients and \(m\) give the entire presentation.
+
+**Proof mechanism.** The plane of off-diagonal matrices is a
+summand of the reflection permutation module. On restriction
+to the dihedral field its unit contribution has dimension at
+most one by the rotation action on the logarithm lattice.
+The two ordered equations give, modulo the radical times \(J^2\),
+\[
+ X^2h=\lambda hj,\qquad X^2j=\lambda(hj+j^2).
+\]
+Thus \(X^4\) acts by \(\lambda^2j^2\) on the generators modulo
+the radical times \(J^3\). Compare this with the sign square
+\(X^m\) acting by \(b^2 j^2\). This explains the different
+condition at \(m=4\). The binary Fricke argument applies to
+the entire orbit of coefficient conjugates before separating
+the reciprocal eigenlines. In the cyclic case the genus grading
+turns the two congruences into equalities.
+
+The equality case \(m=4,\ b=\lambda\) is outside the proof.
+When the two coefficients agree, comparing the fourth powers
+gives no bound on \(j^2J\) modulo the radical times \(J^3\).
+
+## Multiplication for three dihedral images
+
+**Corollary (Four dihedral blocks).**
+For the four fields in [§13.2](../../unpublished/hecke-blocks/main.tex)
+put \(Y=T_v/\bar T_v+1\).
+
+| Level | Image order | \(v\) | \(m\) | Full length | \(Y^2J\) |
+|---|---:|---:|---:|---:|---|
+| 2631 | 6 | 5 | 16 | 40 | \(J^2\) |
+| 12599 | 6 | 3 | 16 | 40 | 0 |
+| 6527 | 10 | 7 | 16 | 40 | 0 |
+| 17831 | 14 | 17 | 4 | 16 | \(J^2\) |
+
+The two cubic patterns 135 and 117 give \(\lambda=1,0\)
+respectively, both with \(b=1\). Their radical Hilbert functions
+differ in degree two, with values 4 and 5. Over \(\mathbb F_{16}\)
+rescaling \(j\) in the cyclic presentation identifies 12599 and
+6527 as algebras. This does not identify their named operators.
+
+At 6527 the dyadic residues in polygon order are \(1,3,7,7,3\).
+Writing \(t=\bar T_7\) gives \(\lambda=0,\ b=t^2\) at 61.
+The nonsquare degree-two pair at 5 is adjacent to the fixed
+vertex, giving coefficient \(t\) for \(T_5\). Thus with
+\(D_7=T_7^2+T_7+1\) we have \(T_5^2=D_7^{16}\).
+The scalar bit at 107 separates \(D_7T_5(U_{107}+1)\)
+from \(D_7^{17}\).
+
+At 17831 the residues are \(1,3,7,7,3,3,3\) and the nonsquare
+bits at 1621 are \(0,1,1,0\) in order of distance. Hence
+\(\lambda=t_2+t_3\) and \(b=t_1+t_2\) are nonzero and distinct.
+The second layer reads the two predicted products as
+\(b^2Yj^2,\ b\lambda Y(hj+j^2)\).
+
+Run the [field checker](hecke-slice-profiles/replay/check_dihedral_fields.py)
+with PARI/GP 2.15.4 and Python 3.12. It certifies the class
+groups, local marks and residue orderings. The proof of the
+relations from those inputs is mathematical.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py
+~~~

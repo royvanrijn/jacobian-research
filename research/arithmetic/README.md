@@ -2558,6 +2558,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A square in a cyclic direct factor with arbitrary complement | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Survival of the mixed product by Fricke cancellation | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Length forty for a dihedral image of order ten at 6527 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Reconstruction for odd order class characters | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Two kernel actions for images of orders six, ten and fourteen | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Trivial dyadic group and two failed length predictions | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Weight lowering on the doubled supersingular divisor at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |

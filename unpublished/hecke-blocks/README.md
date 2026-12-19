@@ -94,8 +94,16 @@ transfer of actual operators using a larger marked quotient.
 At 893751 neither the dyadic class nor a square root generates a
 direct factor. The field calculation gives length 64 and two
 independent named products. The extrapolation to trivial \(P\)
-fails at 5791 and 2351. At 6527 the numerical prediction works
-for a dihedral image of order ten over the four-element field.
+fails at 5791 and 2351.
+Theorem 13.1 treats induced odd order class characters under the
+projected unit and ramified sign conditions. When the dyadic
+class generates the quadratic 2-class group, two coefficients
+from one unit give a closed presentation. Corollary 13.2 proves
+the identity \(T_5^2=(T_7^2+T_7+1)^{16}\) at 6527 from field
+inputs. The action of the squared trace parameter on the odd
+kernel is zero there. At 17831 the same action surjects onto the
+second layer. The two cubic examples 12599 and 2631 give the
+two behaviours at the same length and the same dyadic order.
 
 Theorem 10.5 counts the full reciprocity test space using ordinary
 and 2-inverted class groups. The injectivity condition is needed
@@ -139,7 +147,8 @@ the ordinary operator enlarges the kernel.
 | 10.6 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519). The two powers follow from the coinvariant line. | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py). |
 | 10.7 | [Recovering the dyadic restrictions](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions). | [Matched fields and products](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). |
 | 11 | [Transfer from marked finite quotients](../../research/arithmetic/HECKE_DYADIC_CLASS.md#transfer-from-marked-finite-quotients). | The larger quotient uses two elementary abelian steps and the local map at 2. |
-| 12.3 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) and [the noncubic test](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-five-class-character-at-6527). | [Field and sign-plus symbol checks](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py). |
+| 12.3 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351). | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py). |
+| 13 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) and [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831). | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py). |
 | 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). |
 | Control | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991). Odd and full lengths 24 and 32. | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py), [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) and [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp). Four Sturm comparisons through 59530. |
 | 12 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival). The mixed product survives at 433223 and 546431. | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py). The proof needs no Hecke computation at either new level. |
@@ -266,6 +275,12 @@ first two were already in the survey. Their predicted lengths
 of 10 failed. At 6527 the binary space has dimension 80.
 No Hecke calculation was made at 893751. The twist descent,
 reconstruction and transfer proofs are written arguments.
+
+The field checker for Section 13 passed with PARI/GP 2.15.4.
+It uses no Hecke data. The prediction at 17831 is recorded in
+revision 3b880b410. There is no independent block computation
+at 17831. The unit projection, coefficient descent and two
+multiplication laws are written arguments.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and
