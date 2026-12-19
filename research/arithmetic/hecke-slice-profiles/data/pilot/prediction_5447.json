@@ -1,0 +1,25 @@
+{
+  "level": 5447,
+  "selection": "Smallest composite level above 4415 in the class-field list without a named table. One field, one test. No modular symbols or Hecke table at this level used.",
+  "polynomial": "x^3 - x^2 - 14*x + 40",
+  "discriminant": -5447,
+  "field_basis": ["-1", "409585*x^2 + 835233*x - 4099317", "13", "419"],
+  "coefficient_field": "F_2",
+  "variables": ["t", "a", "b", "c"],
+  "operators": ["T_2 - 1", "T_3 - 1", "T_5", "T_11 - 1"],
+  "first_order": {
+    "basis_rows": [[1,0,0,1], [0,1,0,0], [1,0,1,0]],
+    "epsilon": ["a+b", "a", "a+b"],
+    "gamma": ["a+c", "a+c", "a+c"],
+    "U_13 - 1": "b",
+    "U_419 - 1": "a"
+  },
+  "quadratic_kernel_basis": ["aa", "bb", "tt+cc", "ta+ac", "tb+ab+bc"],
+  "quadratic_quotient_basis": ["tt", "ta", "tb", "tc", "ab"],
+  "hilbert_function_mod_m3": [1,4,5],
+  "quadratic_ideal_degree_three_rank": 15,
+  "cubic_monomials": 20,
+  "quadratic_relations_kill_degree_three": false,
+  "scope": "Only the quadratic truncation is predicted. Five cubics survive in the homogeneous model. The actual degree-three layer and all higher layers of the Hecke algebra are unpredicted.",
+  "test": "Match the unique residual block at the primes through 37 and the level primes. Require the four named classes to be a cotangent basis, the residue-symbol coordinates to agree for all named odd primes, and the entire quadratic kernel in these coordinates to equal the displayed span. Any discrepancy refutes the corresponding prediction. No change of coordinates or second level."
+}
