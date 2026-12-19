@@ -25,12 +25,15 @@ the identification follows from the first-order check and dimension eight.
 A separate blind test at 5447 recovered the exact quadratic truncation.
 A subsequent [full presentation at 5447](#full-reconstruction-at-5447)
 recovers the algebra in named operators and yields all quadratic twist
-gradings there. The proof uses the measured dimension 16 and quoted
-arithmetic inputs. At 5447 only the quadratic truncation was predicted
+gradings there under the stated arithmetic inputs. At 5447 only the
+quadratic truncation was predicted
 blind. At [8759](#blind-full-reconstruction-at-8759) the full presentation
 and dimension were fixed before modular symbols. All 256 basis products
 agree. A [transfer criterion](#transferring-the-presentation) explains
 the common presentation and reduces sharpness to two odd-operator products.
+[Explicit norm counts](#an-arithmetic-lower-bound-from-norm-counts) now
+separate those products and prove the lower bound of 16 at both levels
+without modular symbols. The upper bound retains its arithmetic hypotheses.
 
 Beyond the pair, slices give the following for the 153 database tables with
 residue field \(\mathbb F_2\).
@@ -2416,7 +2419,7 @@ read as exact equations on the named lifts. In this block
 
 **After the test.** The [full reconstruction](#full-reconstruction-at-5447)
 below explains the higher layers and both twist gradings, conditional on
-the stated arithmetic inputs and the measured dimension. In its notation
+the stated arithmetic inputs. In its notation
 \(w=a+c+ac,\ E=t+w\), and \(w^2\) and \(E\) both annihilate \(a,b\).
 Since \(E^2=w^4+(w^2+w^3)E\), this gives \(t^2a=t^2b=0\) exactly.
 Of the five cubics left by the quadratic model, \(t^3,t^2d,tab\)
@@ -2738,13 +2741,12 @@ There is a surjection onto the factor from
  \left(a^2+w^4,\ b^2+w^4,\ w^2a,\ w^2b,\ Ea,\ Eb,\
  E^2+(w^2+w^3)E+w^4\right).
 \]
-The presentation gives an upper bound of 16. Given the modular-symbols
-dimension 16 of the factor, this is an isomorphism, and the factor has the twist
+The presentation gives an upper bound of 16. The [arithmetic lower
+bound](#an-arithmetic-lower-bound-from-norm-counts) gives equality.
+Thus this is an isomorphism, and the factor has the twist
 gradings for **every** divisor of 5447. This includes the odd discriminants
 \(-419,-5447\). The degrees hold at every prime away from each character's
 conductor, including 2 and the other level prime when applicable.
-After identifying the ordinary factor, the dimension is the only input
-from its multiplication table in this proof.
 
 *Proof.* Write \(V=(\mathbb Z/2)^2\), with coordinates given by
 \(\chi_{13},\chi_{-5447}\), and \(\nu(g)\) for their two bits on a
@@ -2930,7 +2932,7 @@ The following 16 monomials span \(\mathcal P\),
   1,w,\ldots,w^5,\quad a,aw,b,bw,ab,abw,\quad E,Ew,Ew^2,Ew^3 .
 \]
 Indeed \(w^6=Ew^4=0\) follows from the displayed relations in the
-presentation itself. The dimension 16 at the final target of
+presentation itself. The arithmetic lower bound of 16 at the final target of
 \(\mathcal P\twoheadrightarrow H\twoheadrightarrow\mathbb T\)
 forces both maps to be isomorphisms.
 
@@ -3211,8 +3213,266 @@ presentation of the measured factor follows from the rank and product
 checks. Its identification with the field's ordinary factor and the
 argument giving twist degrees at **all** allowed primes retain the
 arithmetic hypotheses above. The field criterion proves an upper bound.
-Proving the required independence of \(w^5,abw\) from arithmetic alone
-remains open here.
+The matching lower bound follows independently below.
+
+#### An arithmetic lower bound from norm counts
+
+There is a direct way to reach both missing socle classes. Construct two
+weight-two cusp forms on which the two operators give the identity matrix
+times a single residual eigenform. Localising preserves that eigenform.
+The construction below uses only integral quadratic forms, congruences and
+the cubic fields. It neither isolates a space of modular symbols nor uses a
+measured Hecke dimension.
+
+**Theorem (Arithmetic witnesses at 5447 and 8759).**
+For either row of the table let \(F\) be the normalised mod 2 eigenform
+constructed below and \(\mathbb T\) its local factor in the full weight-two
+Hecke algebra of \(\Gamma_0(N)\) modulo 2. Use these exact operators.
+
+| \(N\) | Cubic polynomial | \(w\) | \(a\) | \(b\) |
+|---:|---|---|---|---|
+| 5447 | \(z^3-z^2-14z+40\) | \(T_3T_{11}+1\) | \(T_3+1\) | \(T_5\) |
+| 8759 | \(z^3-z^2+18z+16\) | \(T_{13}+1\) | \(T_{23}+T_{13}^2\) | \(T_7\) |
+
+There are two mod 2 cusp forms \(f_1,f_2\) at level \(N\) such that
+\[
+  \begin{pmatrix}w^5 f_1 & w^5 f_2\\ abw f_1 & abw f_2\end{pmatrix}
+  =\begin{pmatrix}F&0\\0&F\end{pmatrix}.
+\]
+In particular \(w^5,abw\) are independent in \(\mathbb T\).
+In fact \(\dim_{\mathbb F_2}\mathbb T\ge16\) at both levels. This is a
+finite arithmetic proof with the classical theta and Sturm inputs below.
+It does not require the hypotheses giving the upper bound. With those
+hypotheses, the transfer proposition now gives the full presentation and
+twist gradings at both levels without using modular symbols.
+
+*Proof.* We first specify the target, then give an exact certificate for
+the displayed identities. The last step gives the stronger dimension
+bound without using the presentation.
+
+**The target.** Put \(k=\mathbb Q(\sqrt{-N})\). Each cubic is irreducible
+modulo the prime \(s_0=3,23\) respectively and has discriminant \(-4N\).
+At 2 its simple odd root lifts and the discriminant is a square in
+\(\mathbb Q_2\), so all three roots lie there. Its splitting field is an
+\(S_3\)-extension with quadratic subfield \(k\). The cubic extension of
+\(k\) is unramified. Indeed at each odd ramified prime the discriminant
+has valuation one, so inertia is a transposition and already acts
+faithfully on \(k\). Thus by class field theory we have a cubic class
+character \(\psi\), unique up to inversion by the class calculation below.
+
+Write \(g=\sum_{\mathfrak a}\psi(\mathfrak a)q_{\rm exp}^{\mathrm N\mathfrak a}\)
+over integral nonzero ideals, with \(q_{\rm exp}\) the Fourier variable.
+This is the weight-one cusp eigenform of character \(\chi_{-N}\) attached
+to the nonreal character \(\psi\). See
+[Conrey and Iwaniec, §2, (2.14)–(2.18) and the nonreal case after (2.20)](https://arxiv.org/pdf/math/0111012).
+The coefficients are integral by pairing conjugate ideals. The full theta
+series \(\Theta_0\) of the principal binary norm form has the same
+weight and character and reduces to 1 by sign symmetry. Hence
+\[
+ F=\overline{g\Theta_0+g^2}
+   =\bar g(q_{\rm exp})+\bar g(q_{\rm exp}^2)
+\]
+is the reduction of an integral weight-two cusp form, with first
+coefficient 1. Its odd eigenvalues are the residual cubic traces,
+including 1 at each ramified prime. This follows from the Euler factors
+and the odd Hecke formula modulo 2. At 2 the weight-one coefficient
+is 2, so \(T_2\bar g(q_{\rm exp})=\bar g(q_{\rm exp}^2)\) in weight two
+and \(T_2 F=F\). Here the weight-two \(T_2\) acts
+on the indicated reductions. The checker therefore sets \(c_1=1\), \(c_r=1\) at
+primes dividing \(2N\) and, at every other prime, \(c_r=1\) exactly
+when the cubic has no root modulo \(r\). It uses
+\(c_{rn}=c_r c_n+[r\nmid 2N,\ r\mid n]c_{n/r}\) modulo 2.
+
+**The source forms.** The construction is related to
+[Kohel's quaternionic theta pairing, p. 9](https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf).
+Here we verify the required Hecke identities on lattices directly. We do
+not require a basis theorem or faithfulness of a quaternionic module.
+Write \(N=pq\). In the following table each four-tuple is a row of a
+basis \(A_h\), in the order shown.
+
+| \(N\) | \((p,q,m)\) | \(h\) | Rows of \(A_h\) |
+|---:|---|---:|---|
+| 5447 | \((13,419,2)\) | 1 | \((4,0,0,0),(0,4,0,0),(2,2,2,0),(2,1,0,1)\) |
+| 8759 | \((19,461,1)\) | 1 | \((4,0,0,0),(0,4,0,0),(2,0,2,0),(0,2,0,2)\) |
+| 8759 | \((19,461,1)\) | 3 | \((12,0,0,0),(0,12,0,0),(-2,-8,2,0),(-4,-2,0,2)\) |
+
+Take \(t\) the least nonnegative root of \(t^2=-m\bmod q\).
+For \(x=(a_0,b_0,c_0,d_0)\in\mathbb Z^4 A_h\) put
+\[
+ Q_h(x)=\frac{a_0^2+mb_0^2+pc_0^2+mpd_0^2}{16h},\qquad
+ M(x)=\begin{pmatrix}a_0+tb_0&-p(c_0+td_0)\\
+                    c_0-td_0&a_0-tb_0\end{pmatrix}\pmod q .
+\]
+For \(X\in\mathbb P^1(\mathbb F_q)\) impose \((-2,1)M(x)X=0\),
+writing \(X\) as a column. Let \(\Theta_{h,X}\) be the full theta
+series of this sublattice. The checker constructs an index-\(q\) kernel
+basis and verifies for each Gram matrix \(G\) that it is even integral,
+\(\det G=N^2\) and \(NG^{-1}\) is even integral. Hence the series are
+holomorphic of weight two, level dividing \(N\), with trivial character,
+by the even-lattice theta transformation theorem as stated in
+[Rouse, §2](https://arxiv.org/pdf/1802.03437v1).
+
+For each column take the cusp form
+\[
+                 H_{h,X}=\frac{(T_{s_0}-(s_0+1))\Theta_{h,X}}2 .
+\]
+Here is why the division is legitimate. In weight two at squarefree
+level every good \(T_s\) multiplies the constant term at **each** cusp
+by \(s+1\). Indeed the determinant-\(s\) representatives
+\(\mathrm{diag}(s,1)\) and \(\left(\begin{smallmatrix}1&j\\0&s\end{smallmatrix}\right)\)
+for \(0\le j<s\) preserve the gcd of the cusp denominator with \(N\),
+which determines the cusp at squarefree level. For the latter assertion,
+given two scaling matrices with lower rows \((c,d),(c',d')\), choose a
+translation by \(u\) between them with \(c'd-d'c-uc'c=0\bmod N\)
+prime by prime. Of the \(s+1\) images of a primitive cusp column, one
+has content \(s\) and the others have content 1. Upon completing the
+primitive image to a scaling matrix the upper triangular remainder
+has diagonal \(e,s/e\) for content \(e\). Its weight-two factor on the
+constant is \(e^2/s\), with sum \(s+1\). This proves cuspidality.
+All positive theta coefficients are even by \(x\leftrightarrow-x\).
+Thus the divided cusp form has integral Fourier coefficients.
+
+**Arithmetic implementation of a good operator.** For each required odd
+prime \(s\) and each \(h\), the checker constructs \(s+1\) substitutions.
+For each substitution take a source lattice from the table at the same
+level, indexed by \(k'\). Its coefficient vector \(u\) maps to \(uR\)
+in the \(h\)-basis. The following are checked over the integers or the
+specified finite fields.
+
+1. \(R\) is integral of determinant \(\pm s^2\) and
+   \(Q_h(uRA_h)=s Q_{k'}(u A_{k'})\).
+2. The images modulo \(s\) are planes meeting pairwise only at zero.
+   Their union is exactly the zero set of \(Q_h\) on the coefficient
+   space modulo \(s\), checked by enumerating all \(s^4\) vectors.
+3. For an explicit invertible two-by-two matrix \(D\) modulo \(q\),
+   \(M(uRA_h)\) is a fixed nonzero scalar times \(M(uA_{k'})D\).
+   This linear identity is checked on the four basis rows.
+
+To find substitutions, `neighbours` tries vectors \(v\) with
+\(Q_1(v)=shk'\). The matrix `W` in the checker is right multiplication
+by \(v\) in the basis \(1,i,j,ij\) with \(i^2=-m,\ j^2=-p,\ ij=-ji\).
+It solves \(4k'R A_h=A_{k'}W\) and takes \(D=M(v)\). Only the three
+checks above matter for the proof.
+
+Each image lattice is the full inverse image of its plane by the index
+check. Therefore a vector of norm \(sn\) enters exactly once unless
+its coefficient vector is divisible by \(s\), when it enters \(s+1\)
+times. In the latter case dividing by \(s\) preserves the line condition
+and gives norm \(n/s\). Thus the positive coefficients count
+\(r_{h,X}(sn)+s r_{h,X}(n/s)\), where \(r\) counts representations and
+the second term vanishes for \(s\nmid n\). The constants agree as well.
+This proves the exact identity
+\[
+           T_s\Theta_{h,X}=\sum_{\text{substitutions}}\Theta_{k',DX}.
+\]
+In particular arbitrarily long words can be evaluated by composing
+substitutions without increasing the Fourier cutoff.
+
+**The finite certificate.** Run
+`python3 replay/check_arithmetic_lower_bound.py` from
+`hecke-slice-profiles/` with Python 3.12. The
+[standalone checker](hecke-slice-profiles/replay/check_arithmetic_lower_bound.py)
+contains the two masks per level in `WITNESSES`. The low bit comes first,
+with increasing \(h\) and lines \((1,0),\ldots,(1,q-1),(0,1)\) within
+each lattice. Define \(f_i\) to be the reduction of the sum of the
+\(H_{h,X}\) selected by mask \(i\). To find such masks one can solve a
+binary linear system with a column for each \(H_{h,X}\), stacking the
+coefficients of the six operator images below. Verification just evaluates
+the specified sums.
+
+The checker enumerates one vector of each nonzero sign pair in a norm
+ball by the triangular basis, using integer square roots. The last nonzero
+coordinate is positive. Each vector satisfies either one line condition or
+all of them. These counts give half the positive theta coefficients.
+On them the cusp operation reduces to \(T_{s_0}\) since \(s_0+1\) is
+even. Each substitution sum is also compared with the direct Hecke rule
+through \(\lfloor B/s\rfloor\) where the input coefficients suffice.
+
+| \(N\) | Sublattices | Primes in substitutions | \(B\) | Odd coefficients of \(F\) through \(B\) |
+|---:|---:|---|---:|---:|
+| 5447 | 420 | \(3,5,11\) | 980 | 317 |
+| 8759 | 924 | \(7,13,23\) | 1540 | 485 |
+
+For \(w^5,abw\) the resulting columns through \(B\) are \((F,0)\)
+and \((0,F)\). In addition each of
+\[
+              w^2a,\quad w^2b,\quad a^2+w^4,\quad b^2+w^4
+\]
+kills **both witnesses** through \(B\). No relation in the full algebra
+was assumed. Since \(B=[\mathrm{SL}_2(\mathbb Z):\Gamma_0(N)]/6\),
+[Sturm's theorem, Stein Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
+at weight two and the prime 2 gives the identities in every degree.
+The constant coefficients vanish by cuspidality.
+
+**Localisation and eight kernel elements.** Apply the local idempotent
+of \(F\) to the witnesses. It fixes the nonzero \(F\) and commutes
+with the operators.
+The two displayed responses therefore prove independence in \(\mathbb T\).
+We claim that the following eight elements are independent in this factor.
+\[
+                 a,b,\quad aw,bw,\quad w^4,ab,\quad w^5,abw.
+\]
+To see this apply a putative relation to the two projected witnesses.
+Multiplying first by \(aw\) isolates the coefficients of \(a,b\) against
+the two responses \(w^5,abw\). All other terms vanish on the witnesses,
+since \(w^2a,w^2b\) kill them and \(w,a,b\) kill \(F\).
+After removing \(a,b\), multiplication by \(w\) isolates the coefficients
+of \(w^4,ab\). Multiplication by \(a\) then isolates those of \(aw,bw\).
+The final pair is already independent.
+
+**Eight more dimensions.** We spell out the part of the dihedral argument
+needed here. The class groups have orders \(H=60,108\), generated by
+primes over \(11,13\), respectively. The checker counts reduced positive
+binary forms of discriminant \(-N\) for the upper bound. Indeed each
+ideal class gives a primitive norm form up to proper equivalence,
+and reducing by translations and oriented swaps gives
+\(|b|\le a\le c\), with \(b\ge0\) on the boundary. For a split prime
+\(l\) the form of a prime power of exponent \(j\) has first coefficient
+\(l^j\) and middle coefficient a lift of a root of
+\(b^2=-N\bmod 4l^j\). This follows from the ideal
+\((l^j,(-b+\sqrt{-N})/2)\), whose quotient is cyclic. Thus the ideal
+is supported at only one prime above \(l\). Either choice of prime
+gives the same minimum. The reduced minimum is \(a\), as the form dominates
+\(a(x^2-|xy|+y^2)\), and equals 1
+precisely for a principal ideal. The generator test checks exponent
+\(H\) and excludes \(H/d\) for each prime \(d\mid H\).
+The same minimum test gives order four above 2 in the 2-part, order one above
+3 at 5447 and order two above 23 at 8759.
+
+Use \(R=\mathbb F_4[C_4]=\mathbb F_4[x]/(x^4)\) with \(1+x\) the
+class above 2 in the 2-part. Let \(G\) be the series of \(g\) with
+each coefficient contribution tagged by the 2-part of the ideal class
+in \(R\). It defines an \(R\)-valued reduced weight-two cusp form by
+multiplication by \(\Theta_0\) before reduction. In detail, in
+characteristic zero each component is a combination of the
+weight-one series of \(\psi\eta\) for characters \(\eta\) of the
+2-part by finite Fourier inversion. They are all cuspidal. The actual
+component sums have integral coefficients in \(\mathbb Z[\zeta_3]\),
+so the division in Fourier inversion occurs only in characteristic
+zero. Equivalently one can take the two integral coordinates in
+\(1,\zeta_3\) by using conjugation.
+
+The good odd operators on \(G\) act by the tagged traces and the level
+operators by the tagged ramified classes. At 2 let \(t_2\) be the tagged
+trace. The same coefficient calculation as for \(F\) gives
+\(T_2G=t_2G+G(q_{\rm exp}^2)\) and \(T_2G(q_{\rm exp}^2)=G\).
+The two series are independent over \(R\) by their first two coefficients.
+Their span belongs to the factor of \(F\), since all odd residues agree
+and \(T_2\) has only eigenvalue 1 modulo \(x\).
+
+On this span \(w\) acts by a uniformiser of \(R\) and \(a,b\) act by
+zero. Indeed a generator class at 11 or 13 with nontrivial cubic value
+gives a trace with constant and linear coefficients 1. The trace at 3
+at 5447 is 1. At 8759 the trace at 23 is \(1+x^2\), the square of
+the trace at 13. The primes 5 at 5447 and 7 at 8759 are inert in \(k\).
+This kills all eight independent elements just found. Meanwhile
+\(w^j,T_2w^j\) for \(0\le j<4\) have independent images already by
+applying them to \(G\), since \(G,T_2G\) are an \(R\)-basis.
+This proves the lower bound. ∎
+
+The argument gives an arithmetic certificate at the two specified
+levels. It leaves open a uniform construction of the witness forms
+from the field conditions of the transfer proposition alone.
 
 #### Remaining general questions
 
