@@ -28,6 +28,14 @@ against one explicit element using Hilbert reciprocity. Theorem 10.5
 determines which linear constraints admit such certificates and shows
 how to search for the two determinant rows directly.
 
+Theorem 11.1 gives a presentation and the integral comparison for
+arbitrary complementary cyclic factors when the class above 2
+generates a direct factor of order at least four and the stated
+unit and sign conditions hold. Theorem 12.1 proves length 48,
+maximum slice rank 40 and the refined integral comparison at 14351.
+Here the class above 2 has index two. The last table separates
+the three ways in which the recorded kernel products differ.
+
 ## Results and evidence
 
 | Sections | Result and proof | Reproducible part |
@@ -47,6 +55,8 @@ how to search for the two determinant rows directly.
 | 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. The remaining relations of the full block have not all been computed. |
 | 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and a Hilbert symbol test give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) verifies the test element at all relevant primes and the two equations for each of the eight vertex orders. |
 | 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). Under the stated injection, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
+| 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
+| 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). Two theta witnesses give the lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
 
@@ -78,7 +88,15 @@ python3 replay/check_reciprocity_231519.py
 python3 replay/synthesize_reciprocity_231519.py
 python3 replay/check_lift_231519.py
 python3 replay/check_prime_directions.py
+python3 replay/check_index_two_14351.py
+python3 replay/check_index_two_tables.py
 ```
+
+Both §12 checks passed. The first uses PARI/GP 2.15.4 and verifies
+1254 lattices and two pairs of images through coefficient 2432.
+The choice of operators used the stored table. The verification of
+the two pairs is independent of it. The comparison at the end of
+§12 uses the three stored tables.
 
 The two-factor field and reciprocity checks passed. These two scripts
 suffice for §10.4. The search in §10.5 also passed with PARI/GP 2.15.4.
