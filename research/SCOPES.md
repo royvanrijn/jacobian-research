@@ -98039,6 +98039,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The general argument including the integral trace in a fixed-sign quotient is written. The checker verifies the field inputs at 345991. The separate theta certificates now only need a column separating the second product.
 
+### ARITH-HECKE-INDEX-TWO-SEPARATOR
+
+[A scalar twist detecting the mixed product at index two](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** Under the index-two hypotheses of Theorem 12.1 let Phi be the dihedral trace truncated at z^4 and twisted by 1+delta times the additive character of Q(i), with delta^2=0. The image of the good odd trace relations is the ideal (delta z^(2r)), where r=dim Y^3J^2. The delta z^2 coefficient tests descent. On descent the delta z^3 coefficient transported through multiplication by j kills Y^3j^2 and reads one on Y^3hj. The prescribed odd coefficients always occur in weight four. Occurrence in the weight-two residual block is equivalent to r=2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof of the obstruction ideal and divided Rankin–Cohen formula. The two degree-two residue tests passed with PARI/GP 2.15.4. No field-only proof of descent to weight two is claimed. The stored 14351 calculation is a separate check.
+
 ### ARITH-HECKE-KERNEL-HILBERT-SERIES
 
 [Radical Hilbert series from the level powers and kernel chains](arithmetic/HECKE_DYADIC_CLASS.md)
@@ -98085,7 +98099,7 @@ Tracked obligations from the catalogue:
 
 [Odd and full dihedral kernels in the three stored index-two tables](arithmetic/HECKE_DYADIC_CLASS.md)
 
-**Exact scope:** On the stored tables at 7223, 13823 and 14351 the odd dihedral kernels have dimensions 16,40,16. Their extensions to the full tables have dimensions 16,44,16 and cubes of dimensions 4,24,0. For the characters of conductors 233,601,113 the even parts have maximum slice ranks 8,22,20, each two below its type bound. This is a finite comparison on the named inputs.
+**Exact scope:** On the stored tables at 7223, 13823 and 14351 the odd dihedral kernels have dimensions 16,40,16. Their extensions to the full tables have dimensions 16,44,16 and cubes of dimensions 4,24,0. For the characters of conductors 233,601,113 the even parts have maximum slice ranks 8,22,20, each two below its type bound. This is a finite comparison on the named inputs. At 14351 the graph of the scalar twist on the stored odd generators has dimension 32 with image of dimension 8. The induced functional has values 0,1 on D1,D1+D2, of radical orders 19,5.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -98093,7 +98107,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open.
+**Verification limits:** Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open. The optional 14351 comparison verifies the scalar twist without modifying the odd algebra by T2.
 
 ### ARITH-HECKE-GALOIS-SIGN-CRITERION
 
@@ -100862,6 +100876,7 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-CORRELATED-53-POLE-FRACTIONS | claim | proved / partial | After tests at2,3,5,11,17, the exact53 pole probabilities in classes1,2,5q0,10q0 are1/(615*533),0,0,1/15. In class1 the new3 condition is the old17 branch event and the new5 condition the old11 pole event; conditioning gives factors1/615 and1/533. There are no finite F-zero residues and the new soluble pole fraction is1/2863. | [arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_53_SIEVE.md](arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_53_SIEVE.md): J532 |
 | ARITH-ELLIPTIC-FIXED-CHARACTER-FACTORING-DENSITY | claim | proved / partial | Outside a fixed finite auxiliary set Sigma, each exact-order-n coefficient character factors through the actual rational reduction image at a natural prime density delta_chi independent of the chosen character and at most1/J2(n). A finite-Chebotarev approximation controls the determinant-zero boundary. The same bounds hold conditional on any fixed finite Frobenius condition after a condition-dependent enlargement of Sigma. | [arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md](arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md): EFC1 |
 | ARITH-ELLIPTIC-CLASS-MULTIPLICITY-RECOVERS-SHA | claim | proved / partial | For all sufficiently large p, c_p=dim Hom_G(Cl(Q(E[p]))/p,E[p]) is the maximum number of actual quotient copies E[p]^m. It recovers dim Sha[p]=2 floor((c_p-1)/2). Exactly one copy means e_p=1 and Sha[p]=0; exactly two means e_p>1 and Sha[p]=0; at least three is equivalent to nonzero Sha[p]. Even c_p forces deep image. No density, finite Sha or vanishing localization obstruction is inferred. | [arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md](arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md): ESM3 |
+| ARITH-HECKE-MS-INDEX-TWO-SEPARATOR | claim | proved / complete | Under the index-two hypotheses of Theorem 12.1 let Phi be the dihedral trace truncated at z^4 and twisted by 1+delta times the additive character of Q(i), with delta^2=0. The image of the good odd trace relations is the ideal (delta z^(2r)), where r=dim Y^3J^2. The delta z^2 coefficient tests descent. On descent the delta z^3 coefficient transported through multiplication by j kills Y^3j^2 and reads one on Y^3hj. The prescribed odd coefficients always occur in weight four. Occurrence in the weight-two residual block is equivalent to r=2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:separator |
 | ARITH-INDEX-TWO-FULLY-MARKED-CONNECTIVITY | claim | proved / partial | For all k>=1,m>=0 and every fixed ordered type pattern, PB_r is transitive on literal fixed-full-cycle tuples. At a canonical tuple all Ts share anchor0 and Q^5 loops generate S_k; odd-order DT loops in W_m generate S_m. The literal stabilizer surjects S_k x S_m, cancelling the strand permutation of a full connecting braid. | [arithmetic/INDEX_TWO_HURWITZ_MIXTURES.md](arithmetic/INDEX_TWO_HURWITZ_MIXTURES.md): Theorem A6. Fully marked connectivity |
 | ARITH-INDEX-TWO-MONODROMY-AND-LIFTING | claim | proved / partial | Positive-T mixtures have A3 at N3 and An at every odd N>=5. Fixed-product inner and absolute quotients agree; ranging over both An classes of the long cycle with only even relabeling retains two product-class components. Standard DT lift signs are not canonical. In the pure-T corner canonical odd-order lifts have the single spin (-1)^(r choose 2), including infinity P^-1; no extra original-domain lifting split. Independently specified lifted branch elements are outside this classification. | [arithmetic/INDEX_TWO_HURWITZ_MIXTURES.md](arithmetic/INDEX_TWO_HURWITZ_MIXTURES.md): Proposition A8. Monodromy, inner classes and spin |
 | ARITH-ABC-UNIFORM-STRICT-BUDGET-COUNT | claim | proved / partial | For any fixed 0<u<1, N_lambda(X)=O_u(1) uniformly in X and 0<lambda<=u. Includes all subcounts with additional restrictions. No endpoint claim. | [arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md): Uniform counts and a moving radical budget |

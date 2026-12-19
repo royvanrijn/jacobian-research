@@ -140653,6 +140653,23 @@
           "canonical_source": "arithmetic/HECKE_DYADIC_CLASS.md",
           "state": "proved",
           "evidence": [],
+          "id": "ARITH-HECKE-INDEX-TWO-SEPARATOR",
+          "title": "A scalar twist detecting the mixed product at index two",
+          "scope": "Under the index-two hypotheses of Theorem 12.1 let Phi be the dihedral trace truncated at z^4 and twisted by 1+delta times the additive character of Q(i), with delta^2=0. The image of the good odd trace relations is the ideal (delta z^(2r)), where r=dim Y^3J^2. The delta z^2 coefficient tests descent. On descent the delta z^3 coefficient transported through multiplication by j kills Y^3j^2 and reads one on Y^3hj. The prescribed odd coefficients always occur in weight four. Occurrence in the weight-two residual block is equivalent to r=2.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof of the obstruction ideal and divided Rankin–Cohen formula. The two degree-two residue tests passed with PARI/GP 2.15.4. No field-only proof of descent to weight two is claimed. The stored 14351 calculation is a separate check."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CLASS.md",
+          "state": "proved",
+          "evidence": [],
           "id": "ARITH-HECKE-KERNEL-HILBERT-SERIES",
           "title": "Radical Hilbert series from the level powers and kernel chains",
           "scope": "Under the direct dyadic factor hypotheses of Theorem 11.1 the filtration on J^2 is the sum of its shifted layer filtration and the shifts from each level power. At 26855 and 231519 this gives (1+z)[16][n]+(2z+z^2+z^16)[2][n], where [a] denotes 1+...+z^(a-1) and n is 4 or 8 respectively. Under the index-two hypotheses of Theorem 12.1 the Hilbert series follows from the rank and one further bit measuring whether the last two places on the hj chain shift by a degree.",
@@ -140704,7 +140721,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py",
-          "artifact_hash": "sha256:dd2279216452388d28ec4005784639cfe1cfb3744bc28bb77c0a1390c2289de6",
+          "artifact_hash": "sha256:6eda061ab69af03b0236aafcc5223ec128f6028f0fa4a6541806d0854fa767ee",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -140723,9 +140740,9 @@
           ],
           "id": "ARITH-HECKE-INDEX-TWO-TABLES",
           "title": "Odd and full dihedral kernels in the three stored index-two tables",
-          "scope": "On the stored tables at 7223, 13823 and 14351 the odd dihedral kernels have dimensions 16,40,16. Their extensions to the full tables have dimensions 16,44,16 and cubes of dimensions 4,24,0. For the characters of conductors 233,601,113 the even parts have maximum slice ranks 8,22,20, each two below its type bound. This is a finite comparison on the named inputs.",
+          "scope": "On the stored tables at 7223, 13823 and 14351 the odd dihedral kernels have dimensions 16,40,16. Their extensions to the full tables have dimensions 16,44,16 and cubes of dimensions 4,24,0. For the characters of conductors 233,601,113 the even parts have maximum slice ranks 8,22,20, each two below its type bound. This is a finite comparison on the named inputs. At 14351 the graph of the scalar twist on the stored odd generators has dimension 32 with image of dimension 8. The induced functional has values 0,1 on D1,D1+D2, of radical orders 19,5.",
           "proof_type": "exact_certificate",
-          "verification_note": "Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open."
+          "verification_note": "Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open. The optional 14351 comparison verifies the scalar twist without modifying the odd algebra by T2."
         },
         {
           "checker": null,
@@ -443579,27 +443596,27 @@
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Level 14351"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Comparison of the three tables"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py",
-            "sha256": "dd2279216452388d28ec4005784639cfe1cfb3744bc28bb77c0a1390c2289de6",
+            "sha256": "6eda061ab69af03b0236aafcc5223ec128f6028f0fa4a6541806d0854fa767ee",
             "locator": "audit"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Index two in a cyclic group"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "The top layer at 345991"
           }
         ],
@@ -445429,7 +445446,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:transport"
           }
         ]
@@ -445628,7 +445645,7 @@
       {
         "id": "EXT-HECKE-THETA-TRANSFORMATION-STURM",
         "title": "Quaternary lattice theta transformation and the Sturm bound",
-        "scope": "Even positive definite lattices of rank four with square determinant give weight-two forms with trivial character. At levels 14351, 26855, 38519 and 345991, integral weight-two forms agreeing modulo 2 through the index divided by six agree in all degrees. The lattice, level and coefficient hypotheses are checked in the source proof and certificate.",
+        "scope": "Even positive definite lattices of rank four with square determinant give weight-two forms with trivial character. At levels 14351, 26855, 38519 and 345991, integral weight-two forms agreeing modulo 2 through the index divided by six agree in all degrees. The lattice, level and coefficient hypotheses are checked in the source proof and certificate. In Section 12.4 the weight-eight comparison at level N uses the bound eight times the index divided by twelve for integral forms with trivial character.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -445648,13 +445665,18 @@
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Level 14351"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "The top layer at 345991"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_CLASS.md",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
+            "locator": "Separating the two products"
           }
         ]
       },
@@ -445853,7 +445875,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "lem:middle"
           }
         ]
@@ -445870,7 +445892,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "lem:ret"
           }
         ]
@@ -445887,7 +445909,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "prop:split"
           }
         ]
@@ -445904,7 +445926,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:free"
           }
         ]
@@ -445921,7 +445943,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:sign"
           }
         ]
@@ -445938,7 +445960,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "prop:elim"
           }
         ]
@@ -445955,7 +445977,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:real"
           }
         ]
@@ -445972,7 +445994,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:elementary"
           }
         ]
@@ -445989,7 +446011,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:mixed"
           }
         ]
@@ -446006,7 +446028,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:criterion"
           }
         ]
@@ -446041,7 +446063,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:67"
           }
         ]
@@ -446081,7 +446103,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "prop:frob"
           }
         ]
@@ -446116,7 +446138,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indecomp"
           }
         ]
@@ -446152,7 +446174,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "Representability."
           },
           {
@@ -446200,7 +446222,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "The same laws from modular symbols"
           },
           {
@@ -446222,7 +446244,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:galois"
           }
         ]
@@ -446257,7 +446279,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:weights"
           }
         ]
@@ -446292,7 +446314,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:comparison"
           }
         ]
@@ -446361,7 +446383,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "The integral comparison at 26855."
           }
         ]
@@ -446379,7 +446401,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "The trace retained modulo 2."
           },
           {
@@ -446401,7 +446423,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:growth"
           }
         ]
@@ -446436,7 +446458,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:oct"
           }
         ]
@@ -446494,7 +446516,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:kernel"
           }
         ]
@@ -446517,7 +446539,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:kernel"
           }
         ]
@@ -446557,7 +446579,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:twofactors"
           }
         ]
@@ -446580,7 +446602,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:twofactors"
           }
         ]
@@ -446597,7 +446619,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:norm"
           }
         ]
@@ -446620,7 +446642,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:norm"
           }
         ]
@@ -446660,7 +446682,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:lift231519"
           }
         ]
@@ -446683,7 +446705,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:lift231519"
           }
         ]
@@ -446729,7 +446751,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "bibitem Stevenhagen"
           }
         ]
@@ -446746,7 +446768,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -446769,22 +446791,22 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "The order-four quotient."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "Projecting the finite system."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "Why four columns suffice."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -446824,7 +446846,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:rowspace"
           }
         ]
@@ -446847,7 +446869,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:rowspace"
           },
           {
@@ -446875,7 +446897,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "bibitem MilneANT"
           }
         ]
@@ -446903,7 +446925,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "Finding a certificate at 231519."
           }
         ]
@@ -446921,12 +446943,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:complement"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Arbitrary complementary factors"
           }
         ]
@@ -446944,12 +446966,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indextwo"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Level 14351"
           }
         ]
@@ -446977,7 +446999,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indextwo"
           }
         ]
@@ -446985,7 +447007,7 @@
       {
         "id": "SRC-HECKE-INDEX-TWO-TABLES",
         "title": "Kernels and rank certificates on three named operator tables",
-        "scope": "Exact calculations on the three named tables with recorded class-field data. Check both quotient bases, odd and ordinary images, products, second socles, zero-product ideals and attaining functionals. No regeneration of modular-symbol data.",
+        "scope": "Exact calculations on the three named tables with recorded class-field data. Check both quotient bases, odd and ordinary images, products, second socles, zero-product ideals and attaining functionals. No regeneration of modular-symbol data. At 14351 check closure of the twist graph in the product algebra, the functional on the top layer and the radical orders.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -446995,12 +447017,12 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py",
-            "sha256": "dd2279216452388d28ec4005784639cfe1cfb3744bc28bb77c0a1390c2289de6",
+            "sha256": "6eda061ab69af03b0236aafcc5223ec128f6028f0fa4a6541806d0854fa767ee",
             "locator": "audit"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Comparison of the three tables"
           },
           {
@@ -447032,6 +447054,11 @@
             "path": "arithmetic/hecke-slice-profiles/data/named/named_14351.json",
             "sha256": "a7be368e67cae3e670367482d91954b6fc4ac92093213f693f2338e928ec8f61",
             "locator": "Input for the three index-two tables"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py",
+            "sha256": "6eda061ab69af03b0236aafcc5223ec128f6028f0fa4a6541806d0854fa767ee",
+            "locator": "check_separator"
           }
         ]
       },
@@ -447047,7 +447074,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:complement"
           }
         ]
@@ -447064,7 +447091,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indextwo"
           }
         ]
@@ -447092,7 +447119,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:powers231519"
           },
           {
@@ -447125,12 +447152,12 @@
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Field-only prediction at 345991"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "Does the dyadic class determine the unit pattern?"
           }
         ]
@@ -447148,17 +447175,17 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indexrange"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Index two in a cyclic group"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Why the first product survives"
           }
         ]
@@ -447176,7 +447203,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "prop:tensorslice"
           },
           {
@@ -447203,7 +447230,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "prop:tensorslice"
           }
         ]
@@ -447220,7 +447247,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:powers231519"
           }
         ]
@@ -447237,7 +447264,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indexrange"
           }
         ]
@@ -447254,7 +447281,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:top345991"
           }
         ]
@@ -447297,17 +447324,17 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:top345991"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:indextwo"
           },
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "The top layer at 345991"
           }
         ]
@@ -447325,7 +447352,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:transport"
           },
           {
@@ -447376,7 +447403,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:change67"
           }
         ]
@@ -447399,7 +447426,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:change67"
           }
         ]
@@ -447422,7 +447449,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:change67"
           }
         ]
@@ -447439,7 +447466,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "th:transport"
           }
         ]
@@ -447456,7 +447483,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:change4481"
           }
         ]
@@ -447473,7 +447500,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:change67"
           }
         ]
@@ -447513,7 +447540,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "cor:square67"
           }
         ]
@@ -447531,18 +447558,63 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-            "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
             "locator": "Hilbert series and the kernel filtration"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "eq:dirhilb"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
             "locator": "eq:indhilb"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-INDEX-TWO-SEPARATOR",
+        "title": "A scalar twist detecting the mixed product at index two",
+        "scope": "Under the index-two hypotheses of Theorem 12.1 let Phi be the dihedral trace truncated at z^4 and twisted by 1+delta times the additive character of Q(i), with delta^2=0. The image of the good odd trace relations is the ideal (delta z^(2r)), where r=dim Y^3J^2. The delta z^2 coefficient tests descent. On descent the delta z^3 coefficient transported through multiplication by j kills Y^3j^2 and reads one on Y^3hj. The prescribed odd coefficients always occur in weight four. Occurrence in the weight-two residual block is equivalent to r=2.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
+            "locator": "prop:separator"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-INDEX-TWO-SEPARATOR",
+        "title": "Kummer twist, its descent ideal and the divided bracket",
+        "scope": "Construct a finite flat scalar twist and compare it with the Hecke order in rank two. In rank one lift the relation Y^2h in J^2 to get delta z^2. Use the genus grading for descent modulo z^2. The odd coefficient test follows by duality and the weight-four realisation by dividing the bracket correction by two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_CLASS.md",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
+            "locator": "Separating the two products"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_CLASS.md",
+            "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
+            "locator": "The two separating columns"
+          },
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
+            "locator": "prop:separator"
           }
         ]
       }
@@ -698266,7 +698338,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "lem:middle"
         }
       },
@@ -698280,7 +698352,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "lem:ret"
         }
       },
@@ -698297,7 +698369,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "prop:split"
         }
       },
@@ -698316,7 +698388,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:free"
         }
       },
@@ -698332,7 +698404,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:sign"
         }
       },
@@ -698351,7 +698423,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "prop:elim"
         }
       },
@@ -698368,7 +698440,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:real"
         }
       },
@@ -698386,7 +698458,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:elementary"
         }
       },
@@ -698406,7 +698478,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:mixed"
         }
       },
@@ -698443,7 +698515,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:criterion"
         }
       },
@@ -698476,7 +698548,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:67"
         }
       },
@@ -698505,7 +698577,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "prop:frob"
         }
       },
@@ -698544,7 +698616,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:indecomp"
         }
       },
@@ -698577,7 +698649,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:galois"
         }
       },
@@ -698618,7 +698690,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:weights"
         }
       },
@@ -698665,7 +698737,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:comparison"
         }
       },
@@ -698720,7 +698792,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:growth"
         }
       },
@@ -698759,7 +698831,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:oct"
         }
       },
@@ -698802,7 +698874,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:kernel"
         }
       },
@@ -698845,7 +698917,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:twofactors"
         }
       },
@@ -698886,7 +698958,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:norm"
         }
       },
@@ -698955,7 +699027,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:lift231519"
         }
       },
@@ -699007,7 +699079,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:reciprocity231519"
         }
       },
@@ -699023,7 +699095,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:rowspace"
         }
       },
@@ -699089,7 +699161,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:complement"
         }
       },
@@ -699113,7 +699185,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "Arbitrary complementary factors"
         }
       },
@@ -699137,7 +699209,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:indextwo"
         }
       },
@@ -699162,7 +699234,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "Level 14351"
         }
       },
@@ -699179,7 +699251,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "Comparison of the three tables"
         }
       },
@@ -699195,7 +699267,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "prop:tensorslice"
         }
       },
@@ -699218,7 +699290,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:powers231519"
         }
       },
@@ -699240,7 +699312,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:indexrange"
         }
       },
@@ -699302,7 +699374,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "Index two in a cyclic group"
         }
       },
@@ -699323,7 +699395,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "The top layer at 345991"
         }
       },
@@ -699343,7 +699415,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:top345991"
         }
       },
@@ -699359,7 +699431,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "th:transport"
         }
       },
@@ -699393,7 +699465,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:change4481"
         }
       },
@@ -699434,7 +699506,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:change67"
         }
       },
@@ -699476,7 +699548,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "locator": "cor:square67"
         }
       },
@@ -699513,8 +699585,46 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "locator": "Hilbert series and the kernel filtration"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-INDEX-TWO-SEPARATOR",
+        "premises": [
+          "SRC-HECKE-INDEX-TWO-SEPARATOR",
+          "ARITH-HECKE-MS-INDEX-TWO-RANGE",
+          "ARITH-HECKE-MS-REFINED-DEFORMATION-COMPARISON",
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "ARITH-HECKE-MS-TWO-FACTOR-RECONSTRUCTION",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+          "ARITH-HECKE-KERNEL-HILBERT-SERIES"
+        ],
+        "conclusion": "ARITH-HECKE-MS-INDEX-TWO-SEPARATOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
+          "locator": "prop:separator"
+        }
+      },
+      {
+        "id": "RULE-HECKE-INDEX-TWO-SEPARATOR",
+        "premises": [
+          "ARITH-HECKE-MS-INDEX-TWO-SEPARATOR",
+          "SRC-HECKE-INDEX-TWO-SEPARATOR"
+        ],
+        "conclusion": "ARITH-HECKE-INDEX-TWO-SEPARATOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CLASS.md",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
+          "locator": "Separating the two products"
         }
       }
     ],
@@ -1120329,7 +1120439,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/README.md",
-          "sha256": "16fbc13907c6188050939c186e6ac8470cbeb3ce9f8f0f75e88afa6212121e9a",
+          "sha256": "87d8bff23e429e0ed6a9d3ccf4c75bea865cdfe91290cf47f9c10d2d9679176a",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1120374,7 +1120484,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/metadata.json",
-          "sha256": "09dbbdf083c6290979ba424612730c87036df6c9b4f517eecc4e26a9d59481ea",
+          "sha256": "5ec81391ea6e8bb7c1799d976a1e5d50c46215fe48420c2e40d97b4e9d1e9419",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1120419,7 +1120529,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/hecke-blocks.pdf",
-          "sha256": "dfc4747d5a9b8006ee70081225c5405128bc07c3afc5147dea632436cb9db3fe",
+          "sha256": "6c3bc2a4f3fc075e3a74ba4b1741d0425470f16818f585becc53c6d163bab88e",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1120459,12 +1120569,12 @@
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Typeset manuscript with the sign criterion, squarefree growth, prime-level class group quotient, deformation comparison and tensor obstruction. The sextic field calculation gives both presentations at 26855. Section 10 reconstructs two cyclic factors and gives the relative norm formula. The projected system and a second norm determine the exact X^2 action at 231519. The first norm and one Hilbert reciprocity test independently force cancellation at 231519 without evaluating a second norm solution. A norm-kernel dimension count gives completeness for linear tests under injectivity of dyadic localisation followed by the inertia reading on global classes. A separate binary search constructs the two determinant rows at 231519. The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The paper gives the elementary tensor slice bound and 3471, the five unit patterns, the complete 231519 presentation using the level primes, and two possible lengths under explicit index-two hypotheses. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient.",
+          "explanation": "Typeset manuscript with the sign criterion, squarefree growth, prime-level class group quotient, deformation comparison and tensor obstruction. The sextic field calculation gives both presentations at 26855. Section 10 reconstructs two cyclic factors and gives the relative norm formula. The projected system and a second norm determine the exact X^2 action at 231519. The first norm and one Hilbert reciprocity test independently force cancellation at 231519 without evaluating a second norm solution. A norm-kernel dimension count gives completeness for linear tests under injectivity of dyadic localisation followed by the inertia reading on global classes. A separate binary search constructs the two determinant rows at 231519. The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The paper gives the elementary tensor slice bound and 3471, the five unit patterns, the complete 231519 presentation using the level primes, and two possible lengths under explicit index-two hypotheses. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Section 12.4 identifies the scalar twist obstruction ideal and constructs a weight-four form with the required odd coefficients.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "9bfd6208cd238f9e2c0686223dc73bf4d2e84f1c368dab88a9a6c59faca0bd43",
+          "sha256": "6441f6ebfa9e63f565a1d22130cd058509e7a25935fd055d6974f81fb57549ce",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1120614,7 +1120724,7 @@
             "EXT-HECKE-SAITO-COMPATIBILITY"
           ],
           "gaps": [],
-          "explanation": "Single article including the squarefree construction, prime-level octahedral cotangent quotient, refined integral comparison, explicit reconstructions and geometric tensor obstruction. The sextic field calculation gives both presentations at 26855. Section 10 reconstructs two cyclic factors and gives the relative norm formula. The projected system and a second norm determine the exact X^2 action at 231519. The first norm and one Hilbert reciprocity test independently force cancellation at 231519 without evaluating a second norm solution. A norm-kernel dimension count gives completeness for linear tests under injectivity of dyadic localisation followed by the inertia reading on global classes. A separate binary search constructs the two determinant rows at 231519. The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The paper gives the elementary tensor slice bound and 3471, the five unit patterns, the complete 231519 presentation using the level primes, and two possible lengths under explicit index-two hypotheses. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient.",
+          "explanation": "Single article including the squarefree construction, prime-level octahedral cotangent quotient, refined integral comparison, explicit reconstructions and geometric tensor obstruction. The sextic field calculation gives both presentations at 26855. Section 10 reconstructs two cyclic factors and gives the relative norm formula. The projected system and a second norm determine the exact X^2 action at 231519. The first norm and one Hilbert reciprocity test independently force cancellation at 231519 without evaluating a second norm solution. A norm-kernel dimension count gives completeness for linear tests under injectivity of dyadic localisation followed by the inertia reading on global classes. A separate binary search constructs the two determinant rows at 231519. The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The paper gives the elementary tensor slice bound and 3471, the five unit patterns, the complete 231519 presentation using the level primes, and two possible lengths under explicit index-two hypotheses. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Section 12.4 identifies the scalar twist obstruction ideal and constructs a weight-four form with the required odd coefficients.",
           "statements": [
             {
               "locator": "th:free",
@@ -1120953,6 +1121063,16 @@
               "title": "The top layer at 345991",
               "nodes": [
                 "ARITH-HECKE-MS-INDEX-TWO-345991"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:separator",
+              "kind": "proposition",
+              "line": 6040,
+              "title": "A scalar twist detecting the mixed product",
+              "nodes": [
+                "ARITH-HECKE-MS-INDEX-TWO-SEPARATOR"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1121329,7 +1121449,7 @@
         },
         {
           "path": "arithmetic/HECKE_DYADIC_CLASS.md",
-          "sha256": "72422b8bd688c0969dd777547ab6cb91246d48b3918385ff1b1a8088f2de25de",
+          "sha256": "07c4e8ff5ce973cb526aed301662ac74a7a3fbafa7e6af0407e931128e04019e",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ARBITRARY-COMPLEMENT",
@@ -1121365,7 +1121485,7 @@
           "gaps": [
             "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
           ],
-          "explanation": "The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The index-two theorem restricts the length to two values. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer.",
+          "explanation": "The direct-factor theorem allows an arbitrary complement and gives the refined integral comparison. Field and theta calculations at 14351 give length 48 and rank 40. Two other index-two cases enter as stored tables. The index-two theorem restricts the length to two values. An integral trace forces one top class. A separating theta column completes length 32 and the refined integral comparison at 345991. The Hilbert series use the induced filtration on the second kernel layer. Section 12.4 identifies the scalar twist obstruction ideal and constructs a weight-four form with the required odd coefficients.",
           "statements": [
             {
               "locator": "Theorem (Arbitrary complementary factors).",
@@ -1121388,9 +1121508,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Proposition (A scalar twist detecting the mixed product).",
+              "kind": "proposition",
+              "line": 129,
+              "title": "Proposition (A scalar twist detecting the mixed product).",
+              "nodes": [
+                "ARITH-HECKE-INDEX-TWO-SEPARATOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (The top layer at 345991).",
               "kind": "theorem",
-              "line": 147,
+              "line": 238,
               "title": "Theorem (The top layer at 345991).",
               "nodes": [
                 "ARITH-HECKE-INDEX-TWO-345991"
@@ -1121400,7 +1121530,7 @@
             {
               "locator": "Theorem (Level 14351).",
               "kind": "theorem",
-              "line": 197,
+              "line": 288,
               "title": "Theorem (Level 14351).",
               "nodes": [
                 "ARITH-HECKE-INDEX-TWO-14351"
@@ -1121410,7 +1121540,7 @@
             {
               "locator": "Corollary (Hilbert series of the two reconstructions).",
               "kind": "corollary",
-              "line": 244,
+              "line": 335,
               "title": "Corollary (Hilbert series of the two reconstructions).",
               "nodes": [
                 "ARITH-HECKE-KERNEL-HILBERT-SERIES"
@@ -1121433,14 +1121563,14 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py",
-          "sha256": "dd2279216452388d28ec4005784639cfe1cfb3744bc28bb77c0a1390c2289de6",
+          "sha256": "6eda061ab69af03b0236aafcc5223ec128f6028f0fa4a6541806d0854fa767ee",
           "role": "evidence",
           "claims": [],
           "dependencies": [
             "SRC-HECKE-INDEX-TWO-TABLES"
           ],
           "gaps": [],
-          "explanation": "Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open.",
+          "explanation": "Internal Python replay on named tables and recorded class coordinates. The kernels and rank bounds are verified on the supplied data. Field explanations of the other two deficits remain open. The optional 14351 comparison verifies the scalar twist without modifying the odd algebra by T2.",
           "statements": []
         },
         {
@@ -1133973,6 +1134103,20 @@
           "proof_locator": "proof of th:indexrange beginning at ../unpublished/hecke-blocks/main.tex:5436",
           "routes": [
             "RULE-HECKE-MS-INDEX-TWO-RANGE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of prop:separator; reference th:indexrange at line 6081",
+          "conclusion": "ARITH-HECKE-MS-INDEX-TWO-SEPARATOR",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-MS-INDEX-TWO-RANGE",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:indexrange",
+          "proof_locator": "proof of prop:separator beginning at ../unpublished/hecke-blocks/main.tex:6055",
+          "routes": [
+            "RULE-HECKE-MS-INDEX-TWO-SEPARATOR"
           ]
         },
         {

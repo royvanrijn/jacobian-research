@@ -10,6 +10,63 @@ from check_arithmetic_fingerprints import (annihilator, closure, echelon, find_b
 from check_slice_profiles import slice_rank
 
 
+def check_separator(M, T, C, J, powers, reduce_C):
+    """Check Proposition 12.4 on the named 14351 table, in the odd trace ring."""
+    shift = len(M)
+    mask = (1 << shift) - 1
+
+    def times_E(x, y):
+        # Bits 0,...,3 encode z^i, bits 4,...,7 encode delta z^i.
+        out = 0
+        for i in range(8):
+            for j in range(8):
+                if i + j < 8 and i % 4 + j % 4 < 4:
+                    out ^= (((x >> i) & (y >> j)) & 1) << (i + j)
+        return out
+
+    def multiply(x, y):
+        return (mul(M, x & mask, y & mask)
+                | (times_E(x >> shift, y >> shift) << shift))
+
+    # Form the graph of the proposed homomorphism in C x E. Include the
+    # level operators with the unramified twist and omit T_2 entirely.
+    graph = [1 | (1 << shift)]
+    for v, op in T.items():
+        if v != 2:
+            a = reduce_C(op) & 15
+            image = a | ((a << 4) if v % 4 == 3 else 0)
+            graph.append(op | (image << shift))
+    graph = echelon(graph)
+    while True:
+        enlarged = echelon(graph + [multiply(x, y) for x in graph for y in graph])
+        assert len(enlarged) <= len(C)
+        if len(enlarged) == len(graph):
+            break
+        graph = enlarged
+    assert len(graph) == len(C) == len(echelon([v & mask for v in graph]))
+    assert len(echelon([v >> shift for v in graph])) == 8
+
+    coords = quotient_coordinates([], [v & mask for v in graph])
+
+    def top(x):
+        return combine([v >> shift for v in graph], coords(x)) >> 7
+
+    # T_7 agrees with j to first order. Its error dies against Y^3 J.
+    preimages = [mul(M, powers[3], x) for x in J]
+    pairs = echelon([mul(M, T[7], x) | (top(x) << shift) for x in preimages])
+    pure = mul(M, powers[16], powers[3])
+    mixed = pure ^ mul(M, powers[3], mul(M, T[7], T[11] ^ mul(M, T[3], T[3])))
+    assert len(echelon([pure, mixed])) == len(pairs) == 2
+    assert inside(pairs, [pure, mixed | (1 << shift)])
+    radical = [1 << i for i in range(1, shift)]
+    layer = radical
+    for degree in range(1, 21):
+        assert inside(layer, [pure]) == (degree <= 19)
+        assert inside(layer, [mixed]) == (degree <= 5)
+        layer = echelon([mul(M, x, y) for x in layer for y in radical])
+    print("PASS 14351: twist image 8, separator 0 1, radical orders 19 5")
+
+
 def audit(field, ell, mask):
     if not __debug__:
         raise RuntimeError("Run with Python assertions enabled")
@@ -107,6 +164,8 @@ def audit(field, ell, mask):
     JJ = product(J, J)
     stats = (len(C), len(M), len(I), len(J), len(product(I, I)), len(JJ),
              len(product(J, JJ)), len(product([powers[4]], J)), len(B), len(W), top)
+    if N == 14351:
+        check_separator(M, T, C, I, powers, reduce_C)
     print(N, *stats)
     return stats
 

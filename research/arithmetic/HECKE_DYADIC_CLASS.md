@@ -125,11 +125,102 @@ generators of \(J^2\), contradicting the sign isomorphism
 \(Y^3(j^2+hj)\) in some order. This proves the equivalence above.
 Squaring the sign row identifies the first product with \(Y^{m+3}\).
 
-The open question is whether the field determines survival of
-\(Y^3hj\). Theorem 10.5 certifies linear constraints on readings
-inside an established layer. In the rank-one case \(Y^2h=0\) in
-\(M\) by the grading. Evaluating a coefficient on a formal free
-lift would still require proving it survives in \(M\).
+## Separating the two products
+
+**Proposition (A scalar twist detecting the mixed product).**
+Under the index-two hypotheses above put \(k=\mathbb F_2\),
+\(L=Y^3j^2,\ W=Y^3hj\). The target is \(W\bmod kL\) in
+\(Y^3J^2/kL\). Both products are in the same kernel layer.
+The genus grading also gives each the same parity pattern,
+since \(hj,j^2\) are invariant and \(Y^3=Y^2+(1+Y)Y^2\).
+In the radical filtration \(L\) has order \(m+3\), whereas
+a nonzero \(W\) has order \(5+\epsilon\) by the Hilbert
+calculation below. Thus \(W\ne0\) suffices.
+
+Put \(S=k[z]/z^4,\ E=S[\delta]/\delta^2\) and truncate the
+dihedral trace model to \(S\) using \(Y\mapsto z\). Write
+\(a_n(z)\) for its ideal sums. On the polynomial ring in the good
+odd prime operators let \(\mathcal I\) be the ideal of relations
+in \(C\). For the additive character \(\xi\) of \(\mathbb Q(i)\)
+set
+\[
+  \Phi(X_v)=(1+\delta\xi(v))a_v(z),\qquad
+  \xi(v)=(v-1)/2\bmod 2 .
+\]
+Then \(\Phi(\mathcal I)=(\delta z^{2r})\). Thus the coefficient
+\([\delta z^2]\) alone tests descent. If it vanishes on the
+relations, the descended map gives
+\[
+  \lambda(jx)=[\delta z^3]\Phi(x)\quad(x\in J),\qquad
+  (\lambda(L),\lambda(W))=(0,1).
+\]
+
+**Proof.** The detailed proof is in [§12.4](../../unpublished/hecke-blocks/main.tex).
+Modulo \(\delta\) the trace is dihedral. Modulo \(z^2\) the
+cotangent class of \(-1\) and the genus grading give the map
+on \(C\). For \(r=1\) a relation expressing \(Y^2h\) in
+\(J^2\) maps to \(\delta z^2\), since the scalar twist reads
+\(h=\delta,j=0\). The simultaneous trace lifts of \(Y,h,j\)
+generate \(E\) on the twisted side. For \(r=2\) use the refined
+integral comparison. The scalar twist of the truncated induction
+has scalar unramified part of square one at 2. Its ramified part
+has a finite flat model with components \(x^2=(-1)^i\),
+\(i=0,1\), and product \((i,x)(j,y)=(i+j,(-1)^{ij}xy)\)
+using binary addition. The ordinary equations hold since
+\(\delta^2=0\). Thus the twist descends. Multiplication by
+\(j\) identifies \(J/J^2\) with \(J^2\) by the generators and
+equal lengths. This gives the stated functional.
+
+Equivalently, one asks for a weight-two cusp form in the block
+with odd coefficients \(\xi(n)[z^2]a_n(z)\). The good indices
+suffice by the Hecke recursions and the perfect pairing. When
+\(r=2\) the unramified twist on level coinvariants gives the
+other odd indices as well. This prescription does not involve
+\(T_2\). Weight four always realises it. With \(a=\Theta_0\)
+the principal norm theta series, \(f\) the integral weight-one
+lift from the class order, and \(\partial=q\,d/dq\), use
+\[
+ B=(a\partial f-f\partial a-a^3 f+f^4)/2 .
+\]
+The even part of \(\bar f\) is \(\bar f^4\) by the vanishing
+weight-one trace at 2, giving integrality. At odd indices the
+numerator agrees with \(\partial f-f\) modulo 4. Section 12.4
+proves both assertions and reduces verification of a proposed
+weight-two lift to [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
+in weight eight. Deciding descent to weight two from the field
+remains open. In particular a finite-flat deformation in the
+larger ring by itself does not prove that the prescription is
+modular in weight two.
+
+### The two separating columns
+
+In both examples \(D_1=L,\ D_2=L+W\) for the ordered operators
+listed below. The row of \(T_b\), for \(b=7,3\) respectively,
+is \(j\). It kills rational classes and reads a nonsquare on
+the unit at the degree-two prime by norm \(-1\) and the simple
+residue. The other factor has row \(h+j\) from the degree-three
+norm and its trivial genus bit. Its possible dihedral error
+in \((Y^4)\) dies since \(Y^7J=0\). Thus the column
+\((0,f)\) reads \(0,1\) on \(L,W\), respectively.
+Here is the extra residue check with PARI/GP 2.15.4, using the
+same norm normalisation as the field checkers.
+
+~~~gp
+{
+for(i=1,2,
+  P=[x^3-x^2-20*x-92,x^3-x^2+46*x-208][i]; b=[7,3][i];
+  K=bnfinit(P,1); u=lift(-norm(K.fu[1])*K.fu[1]);
+  if(!bnfcertify(K)||nfeltnorm(K,u)!=-1,error("unit"));
+  if(polrootsmod(P,b)!=[Mod(1,b)]~||Mod(subst(u,x,1),b)!=1,error("simple"));
+  w=select(t->t.f==2,idealprimedec(K,b))[1];
+  if(nfmodpr(K,u,w)^((b^2-1)/2)!=-1,error("degree two"));
+  print([-K.disc,b,1,-1]))
+}
+~~~
+
+The outputs are \([14351,7,1,-1]\) and \([345991,3,1,-1]\).
+This identifies the rows without measuring either product.
+Existence of the separating theta column is a separate input.
 
 ### Field-only prediction at 345991
 

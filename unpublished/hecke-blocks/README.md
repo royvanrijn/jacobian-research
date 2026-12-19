@@ -80,6 +80,15 @@ at 345991 and the same comparison by testing two products.
 Both examples have two length-four Jordan blocks on the second layer.
 One separating theta witness now suffices at each level. The checkers
 retain both columns of the original certificates.
+
+[Proposition 12.4](../../research/arithmetic/HECKE_DYADIC_CLASS.md#separating-the-two-products)
+identifies the exact obstruction to descending a scalar twist of the
+truncated dihedral representation. Multiplication by j transports the
+coefficient functional to the second kernel layer. It kills Y³j²
+and reads one on Y³hj when descent holds. The prescribed odd
+coefficients always occur in weight four. A field criterion for
+their occurrence in weight two is open.
+
 The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
@@ -192,6 +201,12 @@ Build with TeX Live (including TikZ) and latexmk from this paper directory.
 ```sh
 SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex
 ```
+
+The extra simple and degree-two residues at 7 and 3 passed with
+PARI/GP 2.15.4. The table replay checks the scalar twist on the
+32-dimensional odd algebra at 14351, the values 0 and 1 on the two
+products and their radical orders 19 and 5. The proof of the general
+criterion and weight-four construction is internal. It uses no table.
 
 The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and

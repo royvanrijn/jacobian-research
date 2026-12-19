@@ -2552,6 +2552,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The complete trace and ordinary Hecke presentations at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Reconstruction and integral comparison for arbitrary complements to the dyadic class | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | A length criterion for a dyadic class of index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| A scalar twist detecting the mixed product at index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Radical Hilbert series from the level powers and kernel chains | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Length 48, maximum slice rank 40 and integral comparison at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Length 32 and the refined integral comparison at 345991 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |

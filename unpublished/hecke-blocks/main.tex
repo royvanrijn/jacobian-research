@@ -236,7 +236,7 @@ a direct dyadic factor with arbitrary complement under unit
 and level-sign conditions. Theorem~\ref{th:indexrange} handles
 an index-two subgroup of a cyclic group. Dividing a trace
 identity by 2 in a fixed-sign quotient forces \(Y^3j^2\ne0\).
-Only \(Y^3hj\) remains to decide between the two lengths.
+Proposition~\ref{prop:separator} tests \(Y^3hj\) by a scalar twist.
 
 \paragraph{Reciprocity and local algebra.}
 Theorem~\ref{th:rowspace} concerns the relative 2-Selmer group
@@ -5967,18 +5967,208 @@ Adjoining \(T_2\) enlarges the kernel from dimension 40 to 44,
 so \(T_2J_C\not\subset J_C\).
 
 For \(m\ge8\) under the hypotheses of Theorem~\ref{th:indexrange}
-both steps hold. The integral trace forces \(Y^3j^2\ne0\).
-Can the field decide whether \(Y^3hj\ne0\)?
+both steps hold. Section 10.5 determined coefficients on layers
+already known to be free. Here \(Y^2h,Y^3h\) could both vanish in
+\(J/J^2\). We need to detect a class on the actual layer.
 
-There is a specific obstruction to repeating Section 10.5.
-There the two free layers have already been proved to exist.
-Reciprocity determines coefficients of multiplication on them.
-Here a length-two \(h\)-chain is still possible. In \(J/J^2\)
-the coefficients on \(Y^2h,Y^3h\) would then have no meaning.
-A test applied to a formal free lift must also show that this
-part of the lift survives in the Hecke algebra. Precisely this
-survival would select length \(2m+16\) without the remaining
-theta witness.
+\subsection{Separating the two products}
+
+Write \(L=Y^3j^2=Y^{m+3}\) and \(W=Y^3hj\).
+The target is the image of \(W\) in
+\[
+                  Y^3J^2/\F_2 L .
+\]
+Both products belong to the same kernel layer. The genus grading
+does not separate them either. The elements \(hj,j^2\) are
+invariant, and \(Y^3=Y^2+(1+Y)Y^2\) has both parities.
+The radical filtration does separate their initial forms when
+\(W\ne0\). By the chain calculation for \eqref{eq:indhilb},
+\[
+      \operatorname{ord}_{\m_A} L=m+3,\qquad
+      \operatorname{ord}_{\m_A} W=5+\epsilon\quad(W\ne0).
+\]
+Here \(\epsilon\) is the degree shift in that calculation.
+Thus nonvanishing suffices. Theorem~\ref{th:indexrange} also
+proved \(W\ne L\) without the Hilbert series.
+
+\paragraph{What the second column reads.}
+In each example write \(D_1=L,\ D_2=Y^3T_b(T_s+T_\ell^d)\), with
+\[
+\begin{array}{c|rrrr}
+ N&\ell&b&s&d\\\hline
+ 14351&3&7&11&2\\
+ 345991&11&3&37&5
+\end{array}
+\qquad\qquad \boxed{D_2=L+W.}
+\]
+Indeed the rows of \(T_b,T_s+T_\ell^d\) are \(j,h+j\),
+respectively. To check the first row, the degree-two prime
+kills rational classes. At the simple root \(1\bmod b\)
+the norm \(-1\) unit has square residue in both fields.
+Thus its degree-two residue is nonsquare, since \(-1\) is
+nonsquare modulo \(b\). For the second row, at a degree-three
+prime the bit on the unit is that on \(-1\), by the norm.
+The combination at \(s,\ell\) gives one on both and zero on
+the positive genus character by its dihedral image modulo \(Y^2\).
+These three tests suffice by Section 5, since the residues are
+\(5,7,5\) and the quadratic 2-class group is cyclic.
+
+The dihedral calculations in Sections 12.1--12.2 put
+\(T_b\) in \(J\) and \(T_s+T_\ell^d\) in \(J+(Y^4)\).
+After removing a multiple of \(Y^4\), the row errors lie in
+\(J\cap\mathfrak n^2=\mathfrak nJ\), where \(\mathfrak n=\m_C\).
+Now \(Y^7J=Y^3\mathfrak nJ^2=0\), giving the boxed identity.
+For the second test form \(g_2\), the functional
+\(x\mapsto a_1(xg_2)\) therefore has values \(0,1\) on \(L,W\).
+This identifies the required functional before asking how to
+construct it from the field.
+
+\paragraph{A scalar twist.}
+Put \(k=\F_2,\ S=k[z]/z^4,\ E=S[\delta]/\delta^2\).
+Reduce the dihedral representation of Section 6 to \(S\) by
+\(Y\mapsto z\), and call it \(\rho_z\).
+Let \(\xi\) be the additive character of \(\Q(i)\), so
+\(\xi(n)=(n-1)/2\bmod 2\) for positive odd \(n\).
+Write \(\mathcal P=k[X_v:v\text{ prime},\ v\nmid2N]\)
+and \(\mathcal I=\ker(\mathcal P\to C,\ X_v\mapsto T_v)\).
+Consider the following map, defined before taking any Hecke quotient,
+\[
+ \Phi:\mathcal P\longrightarrow E,\qquad
+ X_v\longmapsto (1+\delta\xi(v))\Tr\rho_z(\operatorname{Frob}_v).
+\]
+
+\begin{proposition}[A scalar twist detecting the mixed product]\label{prop:separator}
+Under the hypotheses of Theorem~\ref{th:indexrange},
+\[
+             \Phi(\mathcal I)=(\delta z^{2r})\quad\text{in }E.
+\]
+Thus \(W\) survives modulo \(kL\) if and only if
+\([\delta z^2]\Phi\) vanishes on all odd trace relations.
+When this holds, \(\Phi\) descends to \(C\), and a separating
+functional on \(J^2\) is given by
+\[
+         \lambda(jx)=[\delta z^3]\Phi(x)\qquad(x\in J).
+\]
+In particular \(\lambda(L)=0,\ \lambda(W)=1\).
+\end{proposition}
+
+\begin{proof}
+\emph{The deformation.}
+The representation \((1+\delta\xi)\rho_z\) is a point of the
+refined problem of Section~\ref{sec:deform}. Its determinant
+is unchanged and its twist is unramified at the level primes.
+At 2 the untwisted representation is unramified and scalar.
+Indeed in the class group algebra a generator \(d\) has
+\((d-1)^4=0\) after truncation, since \(Y\) is a parameter.
+The two Frobenius values \(c,c^{-1}\) both become \(d^2\)
+as \(c\) generates \(P^2\). Call this scalar \(v_0\in S\).
+Take \(\alpha=v_0\). The trace equation holds since \(v_0^2=1\),
+and both factors in the ordered equation are divisible by \(\delta\).
+
+For flatness first ignore the unramified scalar. A model for
+one copy of \(k[\delta]/\delta^2\) with action \(1+\delta\xi\)
+has components \(x^2=(-1)^i\), \(i=0,1\), over \(\Z_2\), with law
+\[
+       (i,x)(j,y)=(i+j\bmod2,\,(-1)^{ij}xy).
+\]
+This is a finite flat group killed by 2. A lift of the nonidentity
+component uses a square root of \(-1\), giving exactly the stated
+action. Take copies indexed by a binary basis of \(S^2\) and
+descend over the unramified quadratic extension by the matrix
+of multiplication by \(v_0\). This restores the scalar, since
+binary matrices act on products of a group killed by 2.
+Consequently if \(r=2\), the integral comparison in
+Theorem~\ref{th:indexrange} gives \(\Phi(\mathcal I)=0\).
+
+\emph{The common quotient.}
+Modulo \(\delta\) the map always factors through \(C\).
+It also factors modulo \(z^2\). Indeed \(Y,h,j\) are a cotangent
+basis of \(C\), by the two chains in \(M=J/J^2\) and the dihedral
+quotient. The row space in Section 5 has dimension three by
+genus theory and the odd cubic class number. Hence the class
+\(-1\) gives an actual map \(C\to k[\delta]/\delta^2\) with
+\(T_v\mapsto(1+\delta\xi(v))\Tr\bar\rho(\operatorname{Frob}_v)\).
+First multiply each homogeneous element of genus degree \(i\)
+by \((1+z)^i\) modulo \(z^2\), then apply this map to the
+coefficients. The result is \(\Phi\bmod z^2\), since modulo
+\(z^2\) the dihedral trace of degree \(i\) is its residue
+times \((1+z)^i\). Thus \(\Phi(\mathcal I)\subseteq(\delta z^2)\).
+
+\emph{The first possible obstruction.}
+We can lift \(h,j,Y\) to \(\mathcal P\) with simultaneous
+images in \(E\) equal to
+\[
+         \delta,\quad 0,\quad z+\delta\xi(\ell)(1+z).
+\]
+Indeed in the actual and twisted representations simultaneously,
+Chebotarev gives all word traces from good primes, since the two
+images are finite. The normalised matrix coordinates of Section 10
+are obtained from these traces by the trace pairing and inversion
+of units. Such inverses are polynomials in the joint image since
+the residues agree and the radicals are nilpotent. On the twisted
+side \(\tau\) acts by \(1+\delta\), independently of the basis.
+These three images generate \(E\). In particular \(\Phi(\mathcal I)\)
+is an ideal, and every lift of an element of \(J\) maps into
+\((\delta)\).
+
+If \(r=1\), then \(Y^2h\in J^2\). Express it as a sum of products
+of elements of \(J\) and lift the equality to \(\mathcal P\).
+The products map to zero and the left side to \(\delta z^2\).
+This proves the formula for the ideal and the coefficient test.
+
+Finally multiplication by \(j\) gives an isomorphism
+\(M\to J^2\). Indeed \(hj,j^2\) generate and the lengths agree.
+When \(r=2\), the descended map kills \(J^2\), so the formula
+for \(\lambda\) is well defined. Apply it to \(j(Y^3j)\) and
+\(j(Y^3h)\) to obtain the asserted values.
+\end{proof}
+
+\paragraph{One prescribed list of coefficients.}
+Let \(a_n(z)\) be the dihedral ideal sum of Section 6 in \(S\).
+Equivalently, \(r=2\) if and only if a mod 2 weight-two cusp form
+\(G\) in the residual block satisfies
+\[
+           a_n(G)=\xi(n)[z^2]a_n(z)\qquad(n\text{ odd}).
+\]
+Indeed the good \(T_n\) span \(C\), and a functional on \(C\)
+extends to \(A\). By the perfect pairing of Section 4 the good
+indices alone test descent of \([\delta z^2]\Phi\). The Hecke
+recursions preserve the twist since its square is one. When
+\(r=2\) the formula extends to all odd indices since the twist
+is unramified at each \(p\mid N\) and multiplies \(U_p\) on
+inertia coinvariants by \(1+\delta\xi(p)\).
+
+\paragraph{A weight-four realisation.}
+Lift \([z^2]\) integrally on the class order of Section 6,
+giving a weight-one form \(f\) reducing to
+\(\sum_n [z^2]a_n(z)q^n\). With \(a=\Theta_0\) the principal
+norm theta series and \(\partial=q\,d/dq\), put
+\[
+ B=\tfrac12\bigl(a\partial f-f\partial a-a^3 f+f^4\bigr).
+\]
+The first two terms form a Rankin--Cohen bracket. Differentiating
+the slash laws cancels the extra terms at every cusp. Thus \(B\)
+is cuspidal of weight four, level \(N\) and trivial character.
+
+Since \(c=c^{-1}\) in \(S\), the weight-one trace at 2 vanishes.
+The ideal recursion gives \(\bar f_{2n}=\bar f_{n/2}\), with
+nonintegral subscripts read as zero. The even part of \(\bar f\)
+is \(\bar f(q^4)=\bar f^4\). As \(a\equiv1\bmod2\), the numerator
+is even. At odd \(n\) the fourth power contributes zero modulo 4
+by cyclic permutation of the four indices. Write \(a=1+2b\).
+For \(i+j=n\) the correction to \(\partial f-f\) in the other
+terms is \(2(i-j-3)f_i b_j\bmod4\), again zero. Thus
+\(\bar B\) has exactly the prescribed odd coefficients.
+
+For a proposed lift \(G_0\) of \(G\), put
+\(D_k u=a\partial u-ku\partial a\). Compare \(aD_4 B\) and
+\(a^3D_2G_0\) modulo 2 through the weight-eight Sturm bound
+\cite[Theorem 9.18]{Stein}. Both have trivial character and
+their reductions retain exactly the odd terms.
+
+The theta column still proves \(r=2\) in our examples. Can one
+decide from the field when the odd part of \(\bar B\) occurs
+in weight two?
 
 \clearpage
 \paragraph{AI assistance and review.}
