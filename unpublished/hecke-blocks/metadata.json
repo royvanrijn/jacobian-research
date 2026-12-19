@@ -1,0 +1,26 @@
+{
+  "title": "Multiplication in mod 2 Hecke blocks attached to cubic fields",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "A proposed unified treatment of reconstruction of mod 2 Hecke blocks. The current text proves the sign theorem inside a residual congruence class, gives a retraction through an auxiliary level, and states conditional presentation tests. The full arithmetic identifications and evidence chapters remain in the research sources.",
+  "status": "partial-draft",
+  "published": false,
+  "catalogued_on": "2026-12-19",
+  "source": "main.tex",
+  "pdf": "hecke-blocks.pdf",
+  "build": "SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex",
+  "abstract": "Local equations for Hecke operators give upper bounds on congruence algebras. We give a lower bound using groups of Atkin--Lehner involutions. For the residual representation of a cubic field of odd squarefree discriminant in which 2 splits completely, we prove freeness of the ordinary weight-two block over the group algebra of every subgroup avoiding the Fricke involution. For positive discriminant the full group is allowed. This gives equal sign multiplicities inside one residual congruence class on restriction to any such subgroup. The proof exhibits a retraction through logarithmic differentials at an auxiliary level. We show how the result distinguishes candidate presentations with identical type and how a mixed power can obstruct separation of two specified Hecke directions.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Internal proof review and inspection of all rendered pages. Research checkers for field rows, sign auxiliaries and the mixed-power witness were run separately.",
+    "limits": "Partial manuscript. No independent review, formal verification or blind reader review."
+  },
+  "next_steps": [
+    "Review the order of the single article and integrate the field-to-operator proofs into the text.",
+    "Check the integral retraction, the oldspace exclusion and the character transfer with an independent reader.",
+    "Integrate the quotient-length results and the two-factor witness. Audit all references and replay paths against the resulting manuscript."
+  ]
+}

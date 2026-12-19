@@ -520,8 +520,8 @@ identification of the relations uses the written proof. No modular
 symbols enter the reconstruction. This is an internal calculation,
 with no independent replay, formal verification or priority claim.
 
-The next case has two cyclic factors of order at least four.
-The same freeness theorem still computes the length ratio after
-killing all but one level shift. The single-variable argument here
-uses a cyclic dihedral quotient after removing the elementary
-directions. A bound on the new kernel for two variables is still needed.
+The [mixed-product theorem at 26855](HECKE_MIXED_PRODUCT.md)
+handles the first mixed power for two cyclic factors of order at
+least four. The same freeness theorem still computes the length
+ratio after killing all but one level shift. A complete presentation
+in this case remains open.

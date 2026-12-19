@@ -44,13 +44,27 @@ occurs \(\dim A/|H|\) times. For negative discriminant this leaves
 only a possible dependence on the Fricke sign in the multiplicities
 of the full sign patterns.
 
-For context, [Martin, Proposition 1.4 and Theorem 3.3](https://arxiv.org/pdf/1609.05386)
-treat Atkin–Lehner traces on squarefree newspaces and dimensions
-for sign patterns, with simplifying hypotheses at 2 and 3 in the
-latter theorem. Those characteristic-zero counts allow biases. Here
-we work within a single residual system and need freeness after
-reduction. Equal characteristic-zero counts by themselves would
-allow a direct sum of sign lattices reducing to a trivial action.
+The sign statement can be written on the full group. If
+\(S_{\bar\rho}\) denotes the characteristic-zero space in this
+ordinary residual class, count dimensions after scalar extension,
+including the field embeddings. Fourier inversion gives
+\[
+ \dim S_{\bar\rho}[\varepsilon]=\frac{1}{2^{\omega(N)}}
+ \begin{cases}
+  \dim A & D>0,\\
+  \dim A+\varepsilon(N)\operatorname{tr}(W_N\mid S_{\bar\rho}) & D<0 .
+ \end{cases}
+\]
+In particular the multiplicities in the negative case are constant
+within each Fricke sign. The totals for the two signs may differ.
+
+[Martin, Proposition 1.4 and Theorem 3.3](https://arxiv.org/pdf/1609.05386)
+give exact traces and dimensions for sign subspaces of the full
+squarefree newspace, with supplementary hypotheses at 2 and 3
+in Theorem 3.3. Here the dimensions are inside **one residual
+congruence class**. The modular freeness is additional information.
+For instance an integral direct sum of the two sign characters of
+an involution has equal sign counts but reduces to a trivial action.
 
 *Proof.* We detail the auxiliary curve, integral maps and the passage
 to the local factor. We may enlarge the 2-adic coefficient field
@@ -256,13 +270,35 @@ residual trace 1 by the same cyclotomic intersection argument.
 Postcompose the trace with \(T_s-(s+1)\). This sends the lower
 logarithmic lattice to the cusp lattice at either level structure,
 by the [cusp residue calculation](HECKE_SLICE_PROFILES.md#completeness-for-a-two-prime-family)
-for representatives identity modulo \(N\). On cusp forms with the
-specified residual good eigenvalues the composite is invertible
-after reduction. Indeed \(s+1=0\) in \(k\) and both good eigenvalues
-are 1. Thus on any equivariant direct summand of that system the
-inclusion into the upper logarithmic space splits, using the
-projection after the trace and cusp operation followed by the
-inverse composite. This is the step that transfers freeness.
+for representatives identity modulo \(N\).
+
+Here is the retraction explicitly. Let \(S\) be the reduced lower
+cusp lattice, \(U\) the upper logarithmic space, and \(G\) the group
+whose freeness is required. The two applications use these choices.
+
+| Lower group | \(U\) | \(G\) | Projector \(e\) on \(S\) |
+|---|---|---|---|
+| \(\Gamma_1(N)\) | \(\mathcal L_L^1\otimes k\) | \(C_N\) | Full ordinary residual projector |
+| \(\Gamma_0(N)\) | \(\mathcal L_L^0\otimes k\) | \(H\) | Projector for the good ordinary system |
+
+Write \(i(f)=f|w_l\) and \(b=(T_s-(s+1))\operatorname{Tr}\).
+The preceding calculations define equivariant maps
+\(S\xrightarrow{i}U\xrightarrow{b}S\) after reduction.
+For either projector, once equivariance is established below,
+\[
+   D_e=e b i|_{eS}
+    =\big((T_s-(s+1))\langle l\rangle^{-1}T_l\big)|_{eS}
+\]
+is an automorphism. Both good eigenvalues are 1, the diamond is
+invertible, and \(s+1=0\) in \(k\). Nilpotent parts do not affect
+invertibility. Consequently \(D_e^{-1} e b\) is a left inverse
+to \(i|_{eS}\). This gives \(U=i(eS)\oplus\ker(e b)\).
+The earlier free action proved \(U\) free. Its summand is projective
+and therefore free over the local ring \(k[G]\). A quotient argument
+alone would not suffice, since for instance the augmentation
+quotient of \(k[C_2]\) is not free. The argument does not divide
+by the even covering degree \(l+1\), and needs no local projector
+at the upper level.
 
 ### Existence, localisation and the two actions
 

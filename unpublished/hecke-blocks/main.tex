@@ -1,0 +1,779 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=28mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,booktabs,xcolor}
+\definecolor{ink}{HTML}{164E61}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
+pdftitle={Multiplication in mod 2 Hecke blocks attached to cubic fields},
+pdfauthor={Roy van Rijn}]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cL}{\mathcal L}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\soc}{\operatorname{soc}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\title{\textcolor{ink}{Multiplication in mod 2 Hecke blocks\\attached to cubic fields}}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Local equations for Hecke operators give upper bounds on congruence
+algebras. We give a lower bound using groups of Atkin--Lehner
+involutions. For the residual representation of a cubic field of odd
+squarefree discriminant in which 2 splits completely, we prove
+freeness of the ordinary weight-two block over the group algebra
+of every subgroup avoiding the Fricke involution. For positive
+discriminant the full group is allowed. This gives equal sign
+multiplicities inside one residual congruence class on restriction
+to any such subgroup. The proof exhibits a retraction through
+logarithmic differentials at an auxiliary level. We show how the
+result distinguishes candidate presentations with identical type
+and how a mixed power can obstruct separation of two specified
+Hecke directions.
+\end{abstract}
+
+\section{What distinguishes two multiplication laws?}
+
+Consider a local algebra over \(\F_2\) of length eight with radical
+\(\m\), Hilbert function \((1,4,3)\) and socle of dimension three.
+Its multiplication is determined by the symmetric map
+\[
+  \mu\colon V\times V\longrightarrow B,\qquad
+  V=\m/\m^2,\quad B=\m^2 .
+\]
+Indeed \(\m^3=0\), so the choice of lifts is immaterial.
+Here are two multiplication laws in coordinates suggested by
+weight-two Hecke operators. For \(\lambda=(x,y,z)\in B^\vee\),
+the two matrices represent \(\lambda\mu\).
+\[
+ \begin{pmatrix}
+ x&0&y&0\\0&x&z&z\\y&z&0&x\\0&z&x&x
+ \end{pmatrix}
+ \qquad\qquad
+ \begin{pmatrix}
+ x&x&y&z\\ x&0&y+z&y+z\\y&y+z&0&x\\z&y+z&x&0
+ \end{pmatrix}.
+\]
+Each gives an algebra on \(\F_2\oplus V\oplus B\) by setting
+\(B\m=0\). The three coefficient matrices in each case are
+independent. Direct expansion gives the respective determinants
+\[
+              (x+y)^2(x+z)^2,\qquad (x+y+z)^4.
+\]
+Both determinants are nonzero polynomials, so no additional
+socle vector comes from \(V\). But the reduced degeneracy loci in
+\(\mathbb P(B^\vee)\) consist of two lines and one line. An algebra
+isomorphism would identify these loci by a projective linear map.
+Thus the algebras remain distinct even over an algebraic closure.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cubic polynomial & Level & Ordered coordinates of \(V\)\\
+\midrule
+\(X^3-17X-8\) & \(4481\) & \(T_2-1,T_7-1,T_3,T_{17}\)\\
+\(X^3-29X-44\) & \(11321\) & \(T_2-1,T_7-1,T_{11},T_{23}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The table specifies the reconstruction question. Given the field,
+how can one prove that its Hecke block has the indicated law?
+Checking that the operators satisfy relations only gives a quotient
+of the proposed algebra. Even when the relations force every cubic
+to vanish, a further quadratic relation could change the answer.
+For these two levels a single involution will force length at least
+eight. The argument below proves this lower bound independently of
+the calculation of the relations.
+
+\subsection{The local sign theorem}
+
+Let \(K\) be a cubic field of odd squarefree discriminant \(D=\pm N\)
+in which 2 splits completely. Its normal closure has group \(S_3\).
+Write \(\bar\rho\) for the natural representation over
+\(\F_2\) via \(S_3\simeq\mathrm{GL}_2(\F_2)\). We use the full
+weight-two Hecke algebra acting on \(S_2(\Gamma_0(N))\), formed
+integrally before reduction at 2. Denote by \(A\) the ordinary
+local factor of its reduction given by \(\bar\rho\).
+Thus the eigenvalues away from \(2N\) are the Frobenius traces
+of \(\bar\rho\) and \(T_2\) is a unit. We justify existence and the
+choice of full ideal in Section~\ref{sec:local}.
+
+Let \(\cW\) be the group of divisors of \(N\) under multiplication
+modulo squares. We write \(W_d\) for the corresponding involutions,
+with \(W_1=1\) and \(W_N\) the Fricke involution.
+For a local algebra \(R\) write \(t(R)=\dim\soc(R)\), over its
+residue field.
+
+\begin{theorem}\label{th:free}
+Let \(H\le\cW\). If \(D<0\), assume \(N\notin H\).
+For \(D>0\) impose no restriction on \(H\).
+Then \(A\) is free over \(\F_2[H]\) for the multiplication action
+of the level involutions. In particular, with
+\(A_H=A/(W_d-1:d\in H)\),
+\[
+ \dim A=|H|\dim A_H,\qquad t(A_H)=t(A)=2M-1\ge3,\qquad
+ \dim A\ge 2M|H|,
+\]
+where \(M\) is the multiplicity at the corresponding full ideal
+on \(J_1(N)\).
+\end{theorem}
+
+A single repeated eigenvalue modulo 2 gives no information about
+how the involution acts on generalised eigenvectors. For instance
+two characteristic-zero lines of opposite signs may reduce to the
+trivial two-dimensional representation on a split lattice. Freeness
+for a single involution \(W\) means that \(\ker(W-1)=\operatorname{im}(W-1)\).
+The simultaneous statement for a group is stronger.
+
+\begin{corollary}\label{cor:sign}
+Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
+the ordinary residual projector, after extending scalars to a
+splitting field. Count eigenspaces with their field embeddings.
+For each sign character of an allowed \(H\) the corresponding
+subspace has dimension \(\dim A/|H|\). More precisely, for a
+character \(\varepsilon\) of the full group the dimension is
+\[
+ \frac{1}{2^{\omega(N)}}\begin{cases}
+ \dim A, &D>0,\\
+ \dim A+\varepsilon(N)\Tr(W_N\mid S_{\bar\rho}), &D<0 .
+ \end{cases}
+\]
+In the second case the two Fricke signs may have different totals.
+\end{corollary}
+
+\paragraph{Relation to sign formulas.}
+Martin gives exact trace and dimension formulas on the full squarefree
+newspace \cite[Proposition 1.4 and Theorem 3.3]{Martin}, with additional
+conditions at 2 and 3 in the sign formula. Our projector fixes one
+residual congruence class before the signs are counted. The sign
+multiplicities in the corollary are dimensions inside that class.
+Martin also studies congruences with prescribed signs using quaternionic
+ideal classes \cite[Theorems 1.1 and 1.3]{MartinC}.
+Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe signs in level
+raising for elliptic curves under their Assumption 2.1(1--4).
+At odd conductor their condition (4) requires nontrivial restriction
+of the residual representation at 2. Complete splitting here makes
+that restriction trivial.
+
+\paragraph{How the lower bound is obtained.}
+The key maps go up to an auxiliary level and back down. At that
+level a suitable group acts without fixed points on a fine curve.
+Logarithmic differentials on the curve are free over a group ring.
+The composite of the two maps on the chosen summand at the original
+level is invertible. This last assertion provides a retraction.
+It is essential since a quotient of a free group module can lose
+freeness even for a group of order two.
+
+
+
+\section{A free action at an auxiliary level}
+Work over the integers \(\mathcal O\) of a sufficiently large
+finite extension of \(\mathbb Q_2\), with residue field \(k\).
+All scalar extensions used below are harmless for testing freeness.
+For a finite 2-group \(G\) in characteristic two the augmentation
+ideal is the radical of \(k[G]\). A module \(V\) is free precisely
+when \(\dim V=|G|\dim V_G\), by a minimal free cover. Both dimensions
+commute with extension of the residue field.
+
+\subsection{The choice of prime}
+Choose a linear functional \(\lambda:\mathcal W\to\mathbb F_2\).
+For \(D>0\) take zero. For \(D<0\) take it zero on \(H\) and
+1 on \(N\). Choose a prime \(l>3\), \(l\nmid N\), with
+\[
+ l\equiv3\bmod4,\qquad (p/l)=(-1)^{\lambda(p)}
+       \quad(p\mid N),\qquad
+ \operatorname{Frob}_l\text{ of order three in }S_3 .
+\]
+Indeed reciprocity and the Chinese remainder theorem first specify
+a unit class modulo \(4N\). It has \((D/l)=1\) for either sign of
+\(D\). The intersection of the normal closure with the cyclotomic
+field is exactly the quadratic subfield, by abelianisation and the
+fundamental discriminant. Thus the automorphisms agree on the
+intersection and Chebotarev gives such primes. Consequently
+\[
+              (-d/l)=-1\quad(1\ne d\in H),\qquad
+              \operatorname{tr}\bar\rho(\operatorname{Frob}_l)=1 .
+\]
+For \(D<0\) the same test at \(d=N\) would contradict splitting
+in the quadratic field. This explains the restriction on \(H\).
+
+\subsection{The action on a fine curve}
+
+Put \(L=Nl\), \(\Delta_R=(\mathbb Z/R)^\times/\{\pm1\}\) for
+\(R=N,L\). We use \(X_1(L)\), so no smoothness assertion about
+formation of a coarse quotient in characteristic two is needed.
+For \(d\mid L\) use matrices
+\[
+       w_d=\begin{pmatrix}d a& b\\ L c& d e\end{pmatrix},
+       \qquad d a e-(L/d)b c=1 .
+\]
+They act on weight-two forms by the determinant-normalised right
+slash action, equivalently by pullback of differentials. We record
+some matrix details. Conjugation of a matrix of \(\Gamma_0(L)\)
+preserves integrality and the lower-left divisibility by \(L\),
+and takes its lower-right entry modulo \(L\) to the same entry
+modulo \(L/d\) and its inverse modulo \(d\), by the adjugate formula.
+Thus both \(\Gamma_0(L)\) and \(\Gamma_1(L)\) are normalised.
+Two choices for \(d\) differ on the left by \(\Gamma_0(L)\).
+For \(d,d'\mid L\) the product divided by \(\gcd(d,d')\) is
+another such matrix for \(dd'/\gcd(d,d')^2\), as is seen entrywise
+at each prime of \(L\). The cosets modulo \(\Gamma_0(L)\) and scalar
+matrices are distinct by determinant square classes. The resulting
+group acting on \(X_1(L)\) above \(H\) therefore fits in
+\[
+             1\longrightarrow\Delta_L\longrightarrow
+             \widetilde H\longrightarrow H\longrightarrow1 .
+\]
+Here a matrix acting trivially on the quotient of the upper half
+plane is projectively in the defining group, by comparing at a
+point outside the fixed sets of the other countably many matrices.
+
+No \(w_d\) for \(1\ne d\in H\) fixes a complex point on \(X_0(L)\).
+A fixed point in the upper half plane would give a matrix of the
+displayed shape after left multiplication by \(\Gamma_0(L)\)
+with trace \(s\) divisible by \(d\) and \(s^2<4d\). Thus \(s=0\),
+except that \(d=3\) permits \(s=\pm3\). In the first case the
+discriminant is \(-4d\), in the second \(-3\). Each is a nonsquare
+modulo \(l\), impossible for a triangular matrix modulo \(l\).
+At a cusp a primitive column has its lower entry divisible by a
+prime \(p\mid d\) exactly when the transformed primitive column
+does not. Indeed \(b,c\) are units at \(p\). If the lower entry
+is divisible by \(p\), the new lower entry has valuation exactly one
+before removing the common factor \(p\). In the other case the new
+upper entry is a unit. The cusp cannot be fixed.
+
+No involution of \(\Delta_L\) fixes a complex point on \(X_1(L)\)
+either. A nontrivial elliptic stabiliser in \(\Gamma_0(L)\) of even
+projective order would require a trace-zero matrix of determinant
+one, impossible modulo \(l\equiv3\bmod4\). A cusp stabiliser has
+trace \(\pm2\) after choosing an integral representative of
+determinant one fixing a primitive line. Its diagonal entries are
+both the same sign modulo every prime of \(L\), hence give the
+identity diamond by squarefreeness. A Sylow 2-subgroup \(P\) of
+\(\widetilde H\) therefore acts freely on \(X_1(L)\) in characteristic
+zero, since a nontrivial stabiliser would contain an involution.
+
+Here are details on reduction of this action. We use the smooth proper
+model and Tate cusps of \cite[Theorems 3.2.7, 4.2.1, 4.3.6 and 4.3.7]{Conrad}.
+Our levels are odd and at least 5 (a nonsquare odd fundamental
+discriminant \(1\bmod8\) here has absolute value at least 7).
+We can choose \(l\) arbitrarily large, so \(X_1(L)\) has genus
+at least two. For instance the map to \(X_1(l)\) is nonconstant
+and the latter has genus \((l-5)(l-7)/24\) for prime \(l\ge5\).
+This follows from the projective index \((l^2-1)/2\), no elliptic
+points and \(l-1\) cusps. The cusps are primitive columns modulo
+\(l\) up to upper unipotents and sign, with \((l-1)/2\) orbits
+each for zero and nonzero lower entry.
+
+The complex automorphisms are algebraic and defined over a finite
+extension of the field of definition of the curve. Indeed the
+tricanonical embedding realises its automorphisms as the stabiliser
+in a projective linear group. This group is of finite type with
+zero tangent space by negative degree of the tangent bundle.
+Enlarge \(\mathcal O\) accordingly. By uniqueness of the stable model \cite[Tag 0E97]{Stacks}
+the actions extend, preserving the reduced cusp divisor.
+No nonidentity automorphism becomes the identity on the special
+fibre. Otherwise successive differences from the identity on the
+infinitesimal thickenings would be global vector fields on that fibre,
+all zero. Agreement on every thickening implies agreement on the
+model, for instance by the intersection theorem in the local rings
+at the special fibre and separatedness. Finally the fixed locus
+is locally given by one equation from the relative diagonal. If
+nonempty only in the special fibre it would contain that entire
+irreducible fibre by the principal ideal theorem. Thus \(P\)
+acts freely also after reduction, including at the cusps.
+
+\subsection{Logarithmic differentials and two intermediate groups}
+
+Let \(\mathcal L_R\) be the lattice of differentials on \(X_1(R)\)
+with at most simple poles along the cusps, for \(R=L,N\).
+These are the weight-two forms integral at infinity. Here and below the cusp lattice consists of regular differentials.
+Indeed a weight-two form is written \(f(q)\,dq/q\) at infinity.
+This is the classical differential description \cite[Theorem 1.15
+and \S1.3]{DDT}, with \(q\) the Tate parameter on the fine curve.
+The model is smooth with geometrically connected fibres and the
+reduced cusp divisor is relatively étale. A rational section integral
+at infinity extends, since its only possible vertical pole is on the
+single special fibre. Clearing a pole of positive order would give
+a nonzero reduction with zero expansion. Reduction gives the full
+space by base change, using \(H^1(\Omega^1(\mathrm{cusps}))=0\)
+in the logarithmic case and duality and connectedness for regular
+differentials. For intermediate groups take invariants of the integral lattice.
+This is exactly the lattice of forms for the intermediate level
+with integral expansions, since in characteristic zero the diamond
+invariants give those forms. In particular
+\(\mathcal L_R^0=\mathcal L_R^{\Delta_R}\) corresponds to
+\(\Gamma_0(R)\). Invariants are saturated, giving an injection on
+reduction. Surjectivity onto modular invariants will be justified
+where it is needed.
+
+On the special fibre the quotient by \(P\) is an étale torsor
+by \cite[Tag 07S7]{Stacks}.
+Let \(Y\) denote the quotient and \(B_Y\)
+its reduced cusp divisor. For \(V=\mathcal L_L\otimes k\), étale
+descent gives \(V^P=H^0(Y,\Omega_Y^1(B_Y))\). Riemann--Roch and the
+degree formula for an étale cover give
+\[
+  \dim V=|P|\bigl(g(Y)-1+\deg B_Y\bigr)=|P|\dim V^P .
+\]
+This is why we allow poles at the nonempty cusp divisor. The dual
+\(V^\vee\) has coinvariant dimension \(\dim V^P\), so is free by
+the dimension test. Its dual is free by self-duality of the regular
+representation. Lifting a free basis gives freeness
+of \(\mathcal L_L\) over \(\mathcal O[P]\).
+
+\begin{lemma}\label{lem:middle}
+The reductions of the upper lattices of logarithmic differentials
+for \(\Gamma_0(L)\) and for \(\Gamma_1(N)\cap\Gamma_0(l)\) are free over
+\(k[H]\) and the group ring of the 2-primary effective diamonds at
+level \(N\), respectively.
+\end{lemma}
+\begin{proof}
+Write \(C_R\) for the 2-part of \(\Delta_R\). Then \(C_L\subset P\)
+and \(P/C_L=H\). Taking \(C_L\)-invariants of the regular lattice
+gives a regular lattice of the quotient by the orbit sums.
+Averaging over the odd part of \(\Delta_L\) is an equivariant
+projection since that subgroup is characteristic. Hence
+\(\mathcal L_L^0\otimes k\) is free over \(k[H]\).
+We also need the intermediate lattice
+\(\mathcal L_L^1=\mathcal L_L^{\ker(\Delta_L\to\Delta_N)}\),
+for \(\Gamma_1(N)\cap\Gamma_0(l)\).
+The same argument starting with the restriction to \(C_L\) gives
+freeness of \(\mathcal L_L^1\otimes k\) over \(k[C_N]\).
+In particular these arguments work when every prime of \(N\)
+is \(1\bmod4\). The auxiliary prime has removed the possible
+elliptic stabilisers at 2.
+\end{proof}
+
+
+\section{Returning to the original level}\label{sec:down}
+
+The passage down is a direct summand argument. We first specify
+the algebraic statement, then construct both maps on integral
+lattices and finally identify the projectors to which it applies.
+
+\begin{lemma}[Retraction criterion]\label{lem:ret}
+Let \(G\) be a finite 2-group, \(S,U\) finite \(k[G]\)-modules
+and \(e\) an equivariant idempotent on \(S\). Suppose
+\[
+             S\xrightarrow{\ i\ }U\xrightarrow{\ b\ } S
+\]
+are equivariant, \(U\) is free and \(D=e b i|_{eS}\) is invertible
+on \(eS\). Then \(eS\) is free, even if neither map splits on all
+of \(S\).
+\end{lemma}
+\begin{proof}
+The left inverse of \(i|_{eS}\) is \(D^{-1}e b\). In particular
+\(U=i(eS)\oplus\ker(e b)\). Every finite projective module over
+the local ring \(k[G]\) is free.
+\end{proof}
+
+We will use two instances of the lemma. The lower space \(S\)
+is the reduced integral cusp lattice, the upper space \(U\) the
+reduction of a logarithmic lattice. The group in the second row
+is \(C_N=\Delta_N[2^\infty]\).
+\[
+\begin{array}{c|c|c|c}
+\text{lower level}& U &G&\text{projector}\\ \hline
+ \Gamma_0(N)&\mathcal L_L^0\otimes k&H&
+     \text{good ordinary system}\\
+ \Gamma_1(N)&\mathcal L_L^1\otimes k&C_N&
+     \text{full ordinary system}
+\end{array}
+\]
+The second row will give the passage to trivial character and
+the socle bound. The first is responsible for sign balance.
+
+\subsection{Up by a degeneracy map, down by trace}
+
+
+Use either base group \(\Gamma=\Gamma_0(N),\Gamma_1(N)\), with
+\(\Gamma'=\Gamma\cap\Gamma_0(l)\). The corresponding upper
+lattices are respectively \(\mathcal L_L^0,\mathcal L_L^1\).
+Choose \(w_l\) at level \(L\) with diagonal entries congruent to
+\(l,1\) modulo \(N\), by taking \(a=c=1,\ le-Nb=1\).
+Then \(w_l=\gamma\,\mathrm{diag}(l,1)\) with
+\(\gamma\in\Gamma_1(N)\). On lower cusp forms the map \(i\) given by
+\(f\mapsto f|w_l\) has expansion \(l f(q_{\rm exp}^l)\).
+For the trace back down, coset representatives for
+\(\Gamma'\backslash\Gamma\) are the identity and
+\[
+           l^{-1} w_l\begin{pmatrix}1&j\\0&l\end{pmatrix},
+                      \qquad 0\le j<l .
+\]
+They lie in \(\Gamma_1(N)\) for the nonidentity list, and their
+lower rows give the other \(l\) projective classes modulo \(l\).
+For the weight-two slash action one has
+\[
+ \sum_{j=0}^{l-1}h\Big|\begin{pmatrix}1&j\\0&l\end{pmatrix}
+       =\frac1l\sum_{j=0}^{l-1}h\big((\tau+j)/l\big)=U_l h .
+\]
+Consequently
+\[
+  \operatorname{Tr}(g)=g+U_l(g|w_l),\qquad
+  \operatorname{Tr}(f|w_l)=\langle l\rangle^{-1}T_l f .
+\]
+Indeed \(U_l\) here selects coefficients at multiples of \(l\),
+\(w_l^2/l\) has lower-right entry \(l^{-1}\bmod N\), and the
+weight-two formula adds \(l(\langle l\rangle f)(q_{\rm exp}^l)\)
+to \(U_l f\) for the good operator at the lower level. This proves
+integrality since \(w_l\) extends on \(X_1(L)\) and normalises both
+upper groups. The diamond is trivial at \(\Gamma_0\).
+
+For \(\Gamma_0\) these maps commute with \(H\). Representatives
+\(w_d\) at level \(L\) also represent the operators at level \(N\)
+and normalise both groups, so conjugate the trace representatives
+into another set. Upstairs \(w_l,w_d\) commute modulo the level
+group and scalars. At \(\Gamma_1\) the same reasoning works for
+diamonds of level \(N\) lifted to \(\Gamma_0(L)\), since conjugating
+by \(w_l\) leaves their lower-right entry unchanged modulo \(N\).
+In particular at \(\Gamma_0\) the lower involutions preserve the
+integral expansion lattice by pulling the lower form up unchanged
+to level \(L\). The same double-coset argument with any good prime
+in place of \(l\) shows that the lower involutions commute with
+the good Hecke operators, including \(T_2\), in characteristic zero.
+
+
+\subsection{Removing residues before projection}
+
+The trace of a logarithmic differential can have nonzero residues.
+Choose a second prime \(s\equiv1\bmod N\), with residual Frobenius
+of order three, by the cyclotomic intersection argument. At either
+lower level put
+\[
+                b=\bigl(T_s-(s+1)\bigr)\circ\Tr .
+\]
+This is an integral map from the upper logarithmic lattice into
+the lower cusp lattice. To see the assertion at the boundary, take
+the determinant-\(s\) representatives
+\(\mathrm{diag}(s,1)\) and
+\(\left(\begin{smallmatrix}1&j\\0&s\end{smallmatrix}\right)\)
+using multiples of \(N\) for the upper right entries, one in each
+residue class modulo \(s\). They are identity modulo \(N\).
+At a cusp represented by a primitive column, exactly one image
+has content \(s\), since the kernels of the representatives modulo
+\(s\) are the distinct projective lines. All others have content
+one. Dividing by the content leaves the same column modulo \(N\),
+and hence the same cusp even at \(\Gamma_1(N)\). Indeed one can
+complete the two primitive columns to congruent unimodular matrices
+by adjusting their second columns. In cusp coordinates the resulting
+upper triangular matrix has diagonal \(a,s/a\) for content \(a\).
+It multiplies the constant coefficient by \(a^2/s\).
+The sum of these multipliers is \(s+s/s=s+1\).
+Thus the displayed difference kills all residues, and integrality
+follows from the Fourier formula at infinity. The cusp lattice is
+saturated, so we can reduce this map modulo the maximal ideal.
+
+\begin{proposition}[Splitting at an ordinary residual system]\label{prop:split}
+For either row of the table, let \(e\) be a \(G\)-equivariant
+Hecke projector on the lower cusp lattice whose residual eigenvalues
+at \(l,s\) are both 1. Assume the image is stable under diamonds.
+Then its reduction \(eS\) is free over \(k[G]\).
+\end{proposition}
+\begin{proof}
+The maps on reductions fit into the following diagram, where the
+arrow into \(S\) is the inclusion and \(U\) is free by
+Lemma~\ref{lem:middle}.
+\[
+ eS\lhook\joinrel\longrightarrow S
+ \xrightarrow{\ i\ } U
+ \xrightarrow{\ (T_s-(s+1))\Tr\ } S
+ \xrightarrow{\ e\ } eS.
+\]
+The composite on \(eS\) is the restriction of
+\((T_s-(s+1))\langle l\rangle^{-1}T_l\).
+The two Hecke operators are units on the chosen summand by their
+residues, \(s+1\) vanishes in \(k\), and the diamond is invertible.
+No semisimplicity is being assumed for the reduction. Apply
+Lemma~\ref{lem:ret}. In particular we need neither an inverse to the
+degree \(l+1\) of the forgetful map nor an idempotent cutting out the
+original residual system on the upper curve.
+\end{proof}
+
+\section{Localisation and the Hecke algebra}\label{sec:local}
+
+\subsection{The system upstairs}
+The representation \(\bar\rho\) is absolutely irreducible. Over
+\(\F_4\) the two eigenlines for a 3-cycle are exchanged by a
+transposition. It is induced from a cubic character over
+\(\mathbb Q(\sqrt D)\). At a prime of \(N\) the discriminant
+exponent one gives tame transposition inertia, of Artin conductor
+exponent one. Thus its conductor is \(N\). The restriction at
+2 is trivial. Oddness in the determinant convention holds in
+characteristic two, including when complex conjugation is trivial.
+
+By \cite[Theorem 1]{Wdi} there is a normalised Katz cusp eigenform
+of weight one, level \(N\) and trivial character giving this
+representation. Under the weight-two doubling map its Hasse and
+Fourier Frobenius images span a two-dimensional space with the same
+odd eigenvalues and diamonds. The operator at 2 has determinant
+one by \cite[(2.3)--(2.4)]{Wone}. This use of doubling allows scalar
+Frobenius. By \cite[Proposition 2.2]{Wone} this weight-two space
+lies in the reduced classical cusp lattice. Choose any full ordinary
+local system there arising in this way, enlarging the residue field
+if necessary.
+
+Full local projectors at \(\Gamma_1(N)\) commute with the diamonds.
+They can be taken integrally by lifting idempotents of the finite
+algebra over the complete coefficient ring. Proposition~\ref{prop:split}
+applied to the second row shows that the corresponding reduced
+summand \(V_1\) is free over \(k[C_N]\).
+
+\subsection{Fixed character and type}
+The odd part of \(\Delta_N\) acts trivially on \(V_1\) since the
+residual diamonds are trivial and the odd part is semisimple.
+The reduction of the lattice of trivial-character cusp forms in
+this summand is exactly \(V_1^{C_N}\). One inclusion is immediate.
+For the other use the norm \(n_C=\sum_{g\in C_N}g\). On a regular
+module its image is the invariant space, so the same holds by
+freeness. Lift a preimage of a given invariant vector to the
+integral cusp lattice, average over the odd part and apply \(n_C\).
+This gives an integral invariant form reducing to the desired
+vector. In particular the lower system occurs and is ordinary.
+Only the effective diamond group is used in this argument.
+
+We explain the duality that passes from forms to algebras.
+Integrally the pairing \((T,f)\mapsto a_1(Tf)\) is perfect. In
+characteristic zero the operators \(T_j\) detect every coefficient,
+and an operator pairing to zero against every form acts as zero
+by commutativity with all \(T_j\). The dual lattice is exactly
+the lattice of integral expansions, since the \(T_j\) span the
+Hecke algebra by the Hecke relations. The pairing therefore
+remains perfect on reduction and on each summand.
+
+Let \(R\) be the reduced local algebra upstairs. Dualising the
+invariant description identifies the corresponding trivial-character
+algebra with \(R_{C_N}\). The full system at fixed character
+specifies the upstairs system uniquely, since all diamonds are
+specified. As the dual of a free regular module \(R\) is free
+over \(k[C_N]\). The norm identifies \(R_{C_N}\) with \(R^{C_N}\)
+as \(R\)-modules, and \(\soc(R)\) lies in the invariants since
+the augmentation ideal is in the maximal ideal. Hence the two
+algebras have the same type. Apply \cite[Situation 1.1(II),
+Corollaries 4.2 and 4.4]{Wmult}: the level is odd, the system is
+ordinary and absolutely irreducible, the weight-one form exists
+and Frobenius at 2 is scalar. Thus this type is \(2M-1\ge3\).
+
+\subsection{Why the projector commutes with the signs}
+
+At \(\Gamma_0(N)\) use the integral algebra generated by all good
+operators including \(T_2\). Its projector for the indicated ordinary
+residual system commutes with \(H\) by the double-coset calculation.
+We show it is also the full local projector. This point matters
+because an old space can carry noncommuting bad operators and
+involutions.
+
+Every full maximal ideal above the good ideal has a characteristic-zero
+lift. Indeed the algebras are finite torsion-free over a complete
+discrete valuation ring, so the local factor has nonzero generic
+fibre. Every such lift is new at every prime of \(N\). By the
+newform decomposition and the Galois representation theorem
+\cite[Theorems 1.22 and 3.1]{DDT}, a form from a proper divisor
+would give a representation unramified at a missing prime.
+Its residual semisimplification is \(\bar\rho\) by Chebotarev and
+Brauer--Nesbitt, contradicting the nontrivial inertia there.
+
+On the new subspace \(U_p=-W_p\) for \(p\mid N\). In fact tracing
+\(f|w_p\) to \(N/p\) gives \(f|w_p+U_pf\) by the same coset formula.
+It is zero by newness, since trace is adjoint to inclusion up to
+normalisation and \(w_p\) interchanges the two old maps. Thus
+each \(U_p\) reduces to 1. To check the residue at 2, the ordinary
+representation has an unramified quotient with Frobenius the
+unit root \(\alpha\) of \(X^2-a_2X+2\). One way to see the
+normalisation is to apply \cite[Theorem 2.1(a)]{Wmult} on the
+ordinary part of \(J_1(N)\) and pass to the rational newform
+quotient \cite[(3.1.1)]{DDT}. Inertia acts cyclotomically on the
+multiplicative part and trivially on the étale quotient. The
+cyclotomic determinant forces one dimension of each. On the étale
+quotient Eichler--Shimura \cite[Theorem 1.29]{DDT} gives
+\(a_2=\alpha+2/\alpha\). Trivial residual restriction at 2 forces
+\(\alpha\equiv1\), hence \(a_2\equiv1\).
+All residues are now fixed and belong to \(\F_2\). The full
+algebra is finite over the good algebra, and there is a single
+maximal ideal above this good ideal. Their local projectors agree.
+
+\begin{proof}[Conclusion of Theorem~\ref{th:free}]
+Apply Proposition~\ref{prop:split} to the first row. The reduced
+cusp summand is free over \(k[H]\). Under coefficient duality the
+action transfers to multiplication on the algebra since on this
+summand \(W_p=-U_p\). Dualising and descending scalars prove
+freeness of \(A\). The norm argument identifies \(A_H\) with
+\(A^H\) as \(A\)-modules and gives the type identity. A local
+algebra of type at least three has length at least its type plus
+one. This proves the bound.
+
+\end{proof}
+\begin{proof}[Proof of Corollary~\ref{cor:sign}]
+By Theorem~\ref{th:free} and its proof, the reduced cusp summand is
+free. Lift a free basis of the reduced cusp summand to the
+integral summand. Nakayama gives a surjection from a free
+\(\mathcal O[H]\)-module and equal \(\mathcal O\)-ranks give
+injectivity. In characteristic zero each copy of the regular
+representation contains each sign once. For \(D<0\) each
+nonidentity element except \(N\) belongs to an allowed subgroup.
+Fourier inversion on \(\cW\) thus retains only the identity and
+possibly the Fricke trace. This gives both formulas.
+\end{proof}
+
+
+\section{How a lower bound decides a presentation}
+
+For \(D>0\) the theorem gives \(\dim A\ge 4\cdot 2^{\omega(N)}\).
+In particular both real fields in the opening table have the
+required lower bound eight. Their discriminants are \(4481\) and
+\(11321\) respectively: each polynomial discriminant is four times
+the indicated prime, and the simple odd root modulo 2 lifts. The
+discriminant is a square in \(\Q_2\), so the remaining two roots
+also lie there. The polynomials are irreducible modulo 7.
+Consequently 2 is unramified and the indicated odd discriminants
+are the field discriminants.
+
+Here is a precise way to use the bound. If a spanning set of
+four cotangent classes has the quadratic relations given by the
+kernel of either of the two matrices of Section 1, the corresponding
+block is the indicated algebra. To check cubic vanishing in the
+first matrix write the variables as \(t,a,b,c\). The basis products
+are \(t^2,tb,ab\) and the other relations are
+\[
+  ta=tc=b^2=0,\qquad a^2=c^2=bc=t^2,\qquad ac=ab .
+\]
+Each of the three basis products is killed by all four generators
+in the homogeneous quotient, using \(t^3=ta^2=0\) and \(t^2 b=bc b=0\).
+For the second matrix write the variables as \(t,p,q,r\).
+The basis products are \(t^2,tq,tr\), with
+\[
+  tp=qr=t^2,\qquad p^2=q^2=r^2=0,\qquad pq=pr=t(q+r).
+\]
+Here \(t^3=t^2p=0\), \(t^2q=t^2r=0\), and the other cubic
+products vanish as well. In either case \(\m^3=\m^4\), hence
+\(\m^3=0\). The length is at most \(1+4+3=8\), giving equality.
+The hypotheses on the rows and relations in this test are separate
+from the lower bound.
+
+\subsection{Elimination when cubics survive}
+
+The following criterion illustrates a different use of the theorem.
+One measures the length after imposing the level signs. The part
+of the algebra lost in the quotient has a known proportion even
+when the individual shifts have zero image under the twist
+derivatives.
+
+\begin{proposition}\label{prop:elim}
+Suppose \(D<0\), \(d=\omega(N)-1\ge1\). Kill the shifts \(U_p-1\)
+at \(d-1\) distinct primes to obtain \(A'\), and let \(u\) be
+a further level shift there. Put \(m=2^f\ge4,\ n=m/2\).
+Suppose the candidates for \(A'\) are
+\[
+ \F_2[W,Z,a,b,X]\big/
+ \left(\begin{array}{c}
+ W^{n+1},\,W^nZ,\,Z^2+WZ+W^2,\,X^2+W+W^2,\\
+ Wa,\,Wb,\,Za,\,Zb,\,a^2+W^n,\,b^2+W^n
+ \end{array}\right)
+\]
+with respectively \(W^n=ab=0\), \(ab=W^n\), or no further
+relations. Suppose also that \(u\) has the expression
+\[
+     u=a(1+F)+bG+X^n R,\qquad
+     F,G\in(X,a,b),\quad F,G,R\in\F_2[X,a,b].
+\]
+Then only the third candidate occurs, and \(\dim A=2^d(m+4)\).
+\end{proposition}
+
+\begin{proof}
+The selected \(d\) primes generate an order-\(2^d\) subgroup
+missing \(N\). By Theorem~\ref{th:free}, \(\dim A'=2\dim A'/(u)\) and
+\(\dim A=2^d\dim A'/(u)\). In the three candidates the subalgebra
+on \(W,Z,a,b\) is spanned by
+\[
+ W^j,W^j Z\quad(0\le j<n),\qquad a,b,W^n,ab .
+\]
+The two smaller candidates lose at least one of the last two words.
+Adjoining \(X\) at most doubles the dimension.
+
+On the other hand \(A'/(u)\) still has length at least \(m+4\).
+To see this also impose \(X^{n+2}=X^nZ=ab=0\). In the resulting
+local algebra \(W=X^2+X^4+\cdots\) by successive squaring, and
+\(W^n=0\). Hence \((a,b)^2=X^2(a,b)=Z(a,b)=0\).
+The equation \(u=0\) now reads
+\[
+             a(1+\alpha X)=\beta Xb+X^nR(X,0,0)
+             \quad(\alpha,\beta\in\F_2).
+\]
+Eliminating \(a\) adds no other relation, since its prescribed value
+squares to zero and is killed by \(X^2,Z,b\).
+The remaining algebra has basis
+\[
+       1,X,\ldots,X^{n+1},\qquad Z,XZ,\ldots,X^{n-1}Z,
+       \qquad b,Xb .
+\]
+Indeed start with the monic \(Z\)-equation over
+\(\F_2[X]/X^{n+2}\). The ideal of \(X^nZ\) is spanned by
+\(X^nZ,X^{n+1}Z\) since \(X^nZ^2=0\). Adjoin the square-zero
+module \(\F_2[X]b/(X^2b)\) on which \(Z\) acts by zero.
+This realises all the displayed basis vectors and satisfies every
+relation. Counting gives \(2n+4=m+4\), forcing equality at the
+upper bound of the third candidate.
+\end{proof}
+
+\subsection{What a test in two directions must detect}
+
+If \(w,z\) are radical elements, a product \(w^{16}z^2\) is
+invisible in either of the quotients by \(w\) and by \(z\).
+Nonvanishing alone would be consistent with two independent tensor
+factors. An equality \(w^{16}z^2=z^6\ne0\) would be stronger:
+if \(w,z\) belonged to separate factors, applying the residue
+map on the first factor to \(w^{16}\otimes z^2=1\otimes z^6\)
+would give a contradiction. This test singles out specified
+operators. It places no restriction on decompositions after an
+arbitrary change of the operators.
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+
+\begin{thebibliography}{99}
+\bibitem{Conrad}
+B. Conrad, \emph{Arithmetic moduli of generalized elliptic curves},
+J. Inst. Math. Jussieu 6 (2007), 209--278.
+\href{https://math.stanford.edu/~conrad/papers/kmpaper.pdf}{Author's text}.
+\bibitem{DDT}
+H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
+in Elliptic Curves, Modular Forms and Fermat's Last Theorem,
+International Press, 1997, 2--140.
+\bibitem{LHL}
+B. V. Le Hung and C. Li, \emph{Level raising mod 2 and arbitrary
+2-Selmer ranks}, \href{https://arxiv.org/abs/1501.01344}{arXiv:1501.01344}.
+\bibitem{Martin}
+K. Martin, \emph{Refined dimensions of cusp forms, and equidistribution
+and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.
+\bibitem{MartinC}
+K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
+\(S\)-ideal classes}, \href{https://arxiv.org/abs/1701.07864}{arXiv:1701.07864}.
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/07S7}{Tag 07S7}
+and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
+\bibitem{Wdi}
+G. Wiese, \emph{Dihedral Galois representations and Katz modular
+forms}, \href{https://arxiv.org/abs/math/0402163}{arXiv:math/0402163}.
+\bibitem{Wmult}
+G. Wiese, \emph{Multiplicities of Galois representations of weight
+one}, with an appendix by N. Naumann,
+\href{https://arxiv.org/abs/math/0612318}{arXiv:math/0612318}.
+\bibitem{Wone}
+G. Wiese, \emph{On Galois representations of weight one},
+\href{https://arxiv.org/abs/1102.2302}{arXiv:1102.2302}.
+\end{thebibliography}
+\end{document}
