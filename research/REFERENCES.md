@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2389 cited resources; 697 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2389 cited resources; 699 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6806 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6809 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -879,7 +879,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Differential reduction of generalized hypergeometric functions from Feynman diagrams: One-variable case](https://doi.org/10.1016/j.nuclphysb.2010.03.025) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-CUBIC-ADJOINT-STABILITY-SFC-COR-SFC, FACT-HIGHER-GAP-ADJOINT-RANK-THM-INITIAL, FACT-HIGHER-GAP-ADJOINT-RANK-THM-RANK |
 | [Differentielles non commutatives et theorie de Galois differentielle ou aux differences](https://www.numdam.org/item/ASENS_2001_4_34_5_685_0/) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-QFC1-S3, DIX-QFC1-S5, DIXMIER-CENTRALIZER-COMPLETION |
 | [Dihedral Galois representations and Katz modular forms](https://arxiv.org/pdf/math/0402163) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-HECKE-KATZ-AND-STABLE-MODELS |
-| [Dihedral Universal Deformations](https://arxiv.org/pdf/1805.05438#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER |
+| [Dihedral Universal Deformations](https://arxiv.org/pdf/1805.05438#page=3) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER |
 | [Dimensionally-regulated pentagon integrals](https://arxiv.org/pdf/hep-ph/9306240) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-HOMOGENEOUS-QUADRATIC-UNIFORM-WINDOW-ALL-DIMENSIONS |
 | [Diophantine Approximation and Nevanlinna Theory](https://math.berkeley.edu/~vojta/cime/cime.pdf) | paper | source_read | [arithmetic/sources/vojta-diophantine-approximation-nevanlinna-cime.pdf](arithmetic/sources/vojta-diophantine-approximation-nevanlinna-cime.pdf) :: Sections 23–24, normalized field discriminant and Conjecture 24.1(b) | 2 uses; ARITH-ABC-MOVED-MARK-DETERMINANT, ARITH-ABC-SPLIT-QUARTIC-CYCLIC-FIELD-DISCRIMINANT-IDENTITY, ARITH-SQUAREFULL-CROSSED-FORM-EXCLUSION, GAP-ARITH-ABC-CYCLIC-FIBRE-FIELD-DISCRIMINANT |
 | [Diophantine Approximation on Linear Algebraic Groups](https://webusers.imj-prg.fr/~michel.waldschmidt/articles/pdf/dalag.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-CYCLE-LAPS, ARITH-COLLATZ-RESIDUAL-CENTRES, EXT-ARITH-COLLATZ-FELDMAN |
@@ -1668,7 +1668,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On sequences of integers with small prime factors](https://doi.org/10.4064/aa230804-2-9) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; FACTORIAL-MULTIVARIATE-CENTRAL-AFFINE-MULTISCALE-MARKS, FACTORIAL-MULTIVARIATE-FIRST-BLOCK-PRIME-INTERACTIONS, FACTORIAL-MULTIVARIATE-UNPAIRED-ENVELOPE-MULTISCALE-MARKS |
 | [On Sets of Integers Which Contain No Three Terms in Arithmetical Progression](https://pmc.ncbi.nlm.nih.gov/articles/instance/1078964/pdf/pnas01693-0039.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-PRIMITIVE-ADDITIVE-GRAPHS-TERNARY-SHIFT-OBSTRUCTION, ARITH-ABC-TRIANGLE-UNIQUE-GRAPH-EXPONENT-OBSTRUCTION, EXT-ABC-BEHREND-NEAR-LINEAR-PROGRESSION-FREE-SETS |
 | [On Sets of Integers Which Contain No Three Terms in Arithmetical Progression](https://pmc.ncbi.nlm.nih.gov/articles/PMC1078964/) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ABC-ADDITIVE-INDUCED-MATCHING-COLOUR-OVERLAP-OBSTRUCTION, ARITH-ABC-CRITICAL-MIXED-BIN-THREE-CAP-FALSE-INDUCED-MATCHINGS, ARITH-ABC-OCCURRENCE-PRIME-TEST-INDUCED-MATCHING-EXTRACTION, EXT-ABC-BEHREND-NEAR-LINEAR-PROGRESSION-FREE-SETS |
-| [On Seven Conjectures of Kedlaya and Medvedovsky](https://arxiv.org/pdf/2001.01814#page=1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER |
+| [On Seven Conjectures of Kedlaya and Medvedovsky](https://arxiv.org/pdf/2001.01814#page=1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER |
 | [On shifted convolution sums of GL(3)-Fourier coefficients with an average over shifts](https://arxiv.org/abs/2510.15799v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HYP-HECKE-LARGE-DIVISOR-PAIR-REMAINDER |
 | [On Shusterman's Goldbach-type problem for sign patterns of the Liouville function](https://arxiv.org/abs/2412.17199) | preprint | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [On Siegel's lemma](https://link.springer.com/article/10.1007/BF01393823) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-ARITHMETIC-DERIVATIVE-SIMULTANEOUS-FAMILY-LATTICE, EXT-ABC-BOMBIERI-VAALER-PRODUCT-SIEGEL |

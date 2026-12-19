@@ -2541,6 +2541,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A cotangent obstruction to tensor decomposition from Frobenius ideals | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Geometric tensor indecomposability of the full ordinary block at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Multiplication on the dihedral kernel and the two presentations at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
+| Reconstruction with two cyclic factors in the quadratic class group | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| A relative norm over a cubic field determines the first kernel products | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| Different kernel products at 165783 and 26855 and the first coefficient at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Sign groups for absolutely irreducible residual representations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
