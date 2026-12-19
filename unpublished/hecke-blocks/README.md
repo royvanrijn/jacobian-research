@@ -14,8 +14,12 @@ of eligible primes. Restoring unramifiedness sets the corresponding
 variables to zero in any order. The diagram on page 2 shows how
 the two branches for one prime agree modulo 2 in the lower block
 B. For two primes the alternating sum around the square must also
-belong to 4B. Corollary 7.6 proves this for the twists at 7 and 23
-over level 67 and isolates the mixed coefficient using T₅.
+belong to 4B. Corollary 7.4 applies this to the twists at 7 and 23 over
+level 67. The table on page 34 separates the alternating sum of
+branch values in B from the difference ΔT₅ of the four transported
+operators. All four entries of ΔT₅ vanish modulo 2B, yet ΔT₅
+retains a mixed quadratic term and its cubic correction in the
+upper special fibre.
 
 | Residual image | Levels | New nonzero product modulo 2 | Deformation comparison |
 |---|---|---|---|

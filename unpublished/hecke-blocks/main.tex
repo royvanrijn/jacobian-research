@@ -136,9 +136,9 @@ Image & Levels & Lengths & Nonzero product modulo 2\\
 \end{center}
 In the first row the product survives modulo the radical cube.
 In the second it spans the radical square. The cubic comparison
-uses a refined universal deformation ring. For \(A_5\) we use
-the characteristic-zero point quotient, formed before reduction
-(Corollaries~\ref{cor:change4481} and~\ref{cor:change67}).
+uses a refined universal deformation ring (Corollary~\ref{cor:change4481}).
+For \(A_5\) we use the characteristic-zero point quotient, formed
+before reduction (Corollary~\ref{cor:change67}).
 
 Let \(B\) be the lower integral Hecke block and \(A_0=B/2B\).
 The two ways to lift each eigenform are to remove the coefficients
@@ -182,9 +182,10 @@ quadratic products.
 Now also allow ramification at 23 for the \(A_5\) system.
 Pairwise congruences modulo 2 miss one condition. The alternating
 sum around the square of twists must belong to \(4B\).
-For \(T_5\) this sum is \(4T_5^0\), with \(T_5^0\) a unit.
-The same coefficient gives a nonzero product of the two new
-directions modulo 2 (Corollary~\ref{cor:square67}).
+For \(T_5\) the branch sum is \(4T_5^0\) in \(B\).
+The four level operators give a difference \(\Delta T_5\) in
+the upper order. It retains a quadratic term and a cubic
+correction modulo 2 (Corollary~\ref{cor:square67}).
 
 \subsection{The local sign theorem}
 
@@ -2631,82 +2632,130 @@ remains zero. Thus both the projections and the coordinate
 sections compose independently of the order of the changes.
 \end{proof}
 
-\paragraph{What the new directions multiply.}
-Removing one prime \(q\) gives a kernel \(I=v_q C_{Q\setminus\{q\}}(B)\),
-free of rank one over the remaining ring with \(I^2=2I\).
-For a subset \(P\), the kernel is the sum of the \(Bv_D\)
-with \(D\not\subseteq P\). For any of our lower local rings
-let \(A_0=B/2B\)
-and write \(\m_0,\m_Q\) for the radicals of \(A_0,C_Q(A_0)\).
-Since each \(v_q^2=0\) in this fibre,
+\subsection{Four branches over level 67}
+
+Fix \(k=\F_4\) and a class of Corollary~\ref{cor:67} with
+\(T_7=\alpha\) residually. Let \(B=\mathcal T_0\) be its integral
+block at 67. For \(Q=\{7,23\}\) the four levels, in the order
+\(\emptyset,\{7\},\{23\},Q\), are \(67,3283,35443,1736707\).
+We use this order for the branches as well.
+
+For \(P\subseteq Q\) let \(B_P\) be the quotient detected by
+integral characteristic-zero lifts with cyclotomic determinant,
+ramification allowed only at \(2,67,\infty\) and the primes of
+\(P\), and inertia trace 2 at 67. Require crystallinity at 2
+with Hodge--Tate weights \(0,1\), giving the cyclotomic
+character weight one.
+
+The same four subsets index two different operations.
+For a level indexed by \(P\), the coordinate section
+\(\iota_P\colon\mathcal T_P\hookrightarrow\mathcal T_Q\)
+of Theorem~\ref{th:transport} puts the operator \(T_5^P\)
+in the common upper order. For a branch indexed by \(S\),
+evaluation sends an element \(t\) of that order to
+\(x_S(t)\in B\). We compare the four level operators by
+inclusion--exclusion in \(\mathcal T_Q\). Put
 \[
-       \m_Q^j=\bigoplus_{D\subseteq Q}v_D\,\m_0^{j-|D|},
-       \qquad \m_0^i=A_0\quad(i\le0).
+ \Delta T_5 :=
+ T_5^Q-\iota_{\{7\}}(T_5^{\{7\}})
+      -\iota_{\{23\}}(T_5^{\{23\}})
+      +\iota_\emptyset(T_5^\emptyset).
 \]
-The Hilbert series is multiplied by \((1+X)^{|Q|}\).
-In degree two we get one copy of the old cotangent space for
-each prime, and the independent products \(v_qv_l\) for
-unordered pairs of distinct primes.
+What survives if we reduce this element modulo 2 in the upper
+order instead of reducing its four branch values separately?
 
-\emph{A different local condition.}
-For a single prime write \(v=v_q\). Requiring trace 2 on
-inertia imposes just \(2v=0\), since every inertia element
-acts by 1 or \(1+v\). The resulting
-ring is \(R_0[v]/(v^2,2v)\). Its kernel over \(R_0\) is a
-square-zero copy of \(R_0/2\). This condition gives the same
-characteristic-zero points as unramifiedness and the same
-special fibre as unrestricted ramification. It explains why a
-comparison on points alone cannot identify general deformation
-rings.
-
-There is a related auxiliary-level freeness and coinvariant
-statement in \cite[Corollary 7.5]{KhWII}. Here the scalar
-inertia calculation determines the multiplication. Its range
-has a local boundary. If \(q\equiv1\bmod4\), the determinant-one
-matrix
-\(\operatorname{diag}(1+x,(1+x)^{-1})\) over \(k[x]/x^3\)
-commutes with diagonal Frobenius and satisfies \(S^q=S\).
-After splitting the eigenvalues it gives a local example scalar
-modulo \(x^2\) but nonscalar modulo \(x^3\). Whether a given
-global problem realises that second-order term is a separate
-question.
-
-For one added prime we use the subscript \(+\) for the upper
-ring and write \(v\) for the single parameter.
-
-\begin{corollary}[Changing the condition at 7 for the cubic at 4481]
-\label{cor:change4481}
-Keeping the conditions of Section 7.1 away from 7, the
-unramified and unrestricted problems at 7 give the integral full blocks at \(4481\) and \(219569\),
-respectively, in the latter case with residual \(U_7=0\).
-The upper special fibre has length 16 and Hilbert function
-\((1,5,7,3)\). In the splitting of Theorem~\ref{th:transport}
-the new quadratic products are \(vt,va,vb,vc\). In particular
+\begin{corollary}[A square over level 67]\label{cor:square67}
+For this \(A_5\) system the characteristic-zero point quotient
+\(B_Q\) and the full integral Hecke block \(\mathcal T_Q\) at
+\(1736707\) with residual \(U_7=U_{23}=0\) are the same order
+in \(B^4\). It consists exactly of tuples whose neighbours
+agree modulo \(2B\) and whose branch values satisfy
 \[
-           T_3^{+}+T_3^{0}=vb\ne0 \pmod{\m_+^3}.
+       \Delta_Q x=x_{7,23}-x_7-x_{23}+x_\emptyset\in4B .
+\]
+With \(u=U_{67}^0-1\) in the diagonal
+copy of \(B\), \(v=v_7\) and \(w=v_{23}\), the special fibre is
+\(k[u,v,w]/(u^2,v^2,w^2)\).
+
+For \(a=T_5^\emptyset\) in the diagonal copy of \(B\), we have
+\[
+ \Delta T_5=avw,\qquad
+ \Delta T_5\equiv vw+\alpha uvw\pmod{2\mathcal T_Q}.
 \]
 \end{corollary}
+
 \begin{proof}
-The cubic is irreducible modulo 7, so the trace there is 1.
-Apply Theorems~\ref{th:comparison} and~\ref{th:transport}.
-The lower generators \(t,a,b,c\) of Theorem~\ref{th:real}
-are read in the diagonal copy. In particular \(a=T_7^0-1\)
-uses the recovered Frobenius trace, while \(U_7=0\).
-The formula for the radical powers gives the Hilbert function
-and the four products. Finally \((3/7)=-1\) and \(T_3^0=b\).
+\emph{The two inputs at level 67.}
+Corollary~\ref{cor:change67} below establishes the residual image
+and the comparison at 67 independently of the twist at 23.
+Use the same five cusp forms \(f_i\) and matrices \(R,S\)
+as in Corollary~\ref{cor:67}. Put \(A=SR^{-1}\) and write
+\(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
+already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
+are columns of \(R\). Direct multiplication gives
+\[
+ \begin{aligned}
+ 171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
+ 171h_5&=(-28A^4-63A^3+220A^2+332A+70I)h_1 .
+ \end{aligned}
+\]
+Indeed \(A\) carries the column of forms to their \(T_7\)
+images. Taking the linear combination for each normalised
+eigenform gives the corresponding identities for \(171T_{23}\)
+and \(171T_5\) as polynomials in \(T_7\). We can now reduce
+since 171 is odd. In particular \(T_{23}\equiv1\bmod 2B\),
+so 23 satisfies the trace hypothesis.
+
+Order the lines by the factors \(X^2-X-1,X^2+X-11\) of the
+\(T_7\) polynomial. Then
+the polynomial for \(T_5\) gives \(a=T_5^\emptyset=(1+2r,-3)\),
+where \(r^2-r-1=0\) and \(r\equiv\alpha\bmod2\). The two
+\(U_{67}^0\) signs are opposite, so \(u\) is represented by
+either \((-2,0)\) or \((0,-2)\), equal modulo \(2B\).
+Subtracting the diagonal \((-3,-3)\) from \(a\) gives
+\((2(r+2),0)\). Hence \(a\equiv1+\alpha u\bmod 2B\).
+
+\emph{The integral square.}
+Apply Theorem~\ref{th:transport} to \(B\). The two edge
+congruences at \(\emptyset\) and the condition modulo \(4B\)
+imply the other two edge congruences. Since \((7/23)=-1\)
+and \((23/7)=1\), the traces used to recover the signs are
+\(L_7=T_7^0(1+w)\) and \(L_{23}=T_{23}^0\).
+Also \(U_{67}^Q=U_{67}^0(1+w)\), which explains
+the diagonal convention for \(u\).
+
+\emph{Two alternating sums.}
+Both characters negate \(T_5\), since \((5/7)=(5/23)=-1\).
+In \(\mathcal T_Q\) the four level operators give
+\[
+ \Delta T_5=a\big((1+v)(1+w)-(1+v)-(1+w)+1\big)=avw .
+\]
+The last row takes this difference down each column.
+The last column takes the alternating sum across each row in \(B\).
+\[
+\renewcommand{\arraystretch}{1.15}
+\begin{array}{l|rrrr|r}
+ t & x_\emptyset & x_7 & x_{23} & x_{7,23} & \Delta_Q x(t)\\ \hline
+ \iota_\emptyset(T_5^\emptyset) & a&a&a&a&0\\
+ \iota_{\{7\}}(T_5^{\{7\}}) & a&-a&a&-a&0\\
+ \iota_{\{23\}}(T_5^{\{23\}}) & a&a&-a&-a&0\\
+ T_5^Q & a&-a&-a&a&4a\\ \hline
+ \Delta T_5 & 0&0&0&4a&4a
+\end{array}
+\]
+The tuple \(x(\Delta T_5)\) vanishes modulo \(2B\) in every entry.
+Its only possible half, \((0,0,0,2a)\), passes every
+edge test and fails the condition modulo \(4B\) since \(a\)
+is a unit. Thus \(\Delta T_5\) survives modulo \(2\mathcal T_Q\).
+The squarefree basis gives Hilbert function \((1,3,3,1)\).
+Substituting \(a\equiv1+\alpha u\bmod 2B\) gives the nonzero
+quadratic \(vw\) modulo the radical cube and its cubic correction
+\(\alpha uvw\), both from the original theta series.
 \end{proof}
 
-\subsection{The same change for a nondihedral system}
-
-Use \(k=\F_4\), and fix one of the classes of
-Corollary~\ref{cor:67} with \(T_7=\alpha\) residually.
-On the deformation side use cyclotomic determinant, ramification
-allowed at \(2,67,\infty\), and inertia trace 2 at 67.
-Take the quotient detected by integral characteristic-zero lifts
-crystalline at 2 with Hodge--Tate weights \(0,1\), in the convention
-giving the cyclotomic character weight one. In the second problem
-allow ramification also at 7. Denote these two point quotients
-by \(B_0,B_+\).
+\paragraph{The lower comparison.}
+We now justify the input at 67. Write \(B_0=B_\emptyset\),
+\(B_+=B_{\{7\}}\) and \(v=v_7\) for the one-prime problem.
 
 \begin{corollary}[An \(A_5\) system at 67]\label{cor:change67}
 The residual image is \(A_5\). The characteristic-zero point
@@ -2818,8 +2867,8 @@ block lies inside that order, since both lines have the same
 residual system. Hence \(B_0=\mathcal T_0\). Applying
 Theorem~\ref{th:transport} gives \(B_+=\mathcal T_+\).
 Finally \((67/7)=1\), so the lower sign is unchanged.
-Corollary~\ref{cor:67} and the kernel formula give the stated
-product.
+By Corollary~\ref{cor:67} the lower fibre is \(k[u]/u^2\).
+The basis \(1,v\) over this fibre gives the stated product.
 \end{proof}
 
 The comparison at 67 concerns the image on characteristic-zero
@@ -2828,89 +2877,69 @@ or nilpotents in an unrestricted deformation ring. The change
 of condition itself holds over Artinian rings and uses no
 dihedral coordinates.
 
-\subsection{Four branches over level 67}
+\subsection{Kernels and the cubic at 4481}
+Removing one prime \(q\) gives a kernel \(I=v_q C_{Q\setminus\{q\}}(B)\),
+free of rank one over the remaining ring with \(I^2=2I\).
+For a subset \(P\), the kernel is the sum of the \(Bv_D\)
+with \(D\not\subseteq P\). For any of our lower local rings
+let \(A_0=B/2B\)
+and write \(\m_0,\m_Q\) for the radicals of \(A_0,C_Q(A_0)\).
+Since each \(v_q^2=0\) in this fibre,
+\[
+       \m_Q^j=\bigoplus_{D\subseteq Q}v_D\,\m_0^{j-|D|},
+       \qquad \m_0^i=A_0\quad(i\le0).
+\]
+The Hilbert series is multiplied by \((1+X)^{|Q|}\).
+In degree two we get one copy of the old cotangent space for
+each prime, and the independent products \(v_qv_l\) for
+unordered pairs of distinct primes.
 
-Take the same residual class and point conditions as in
-Corollary~\ref{cor:change67}, now allowing ramification at any
-subset of \(\{7,23\}\). Write \(B=\mathcal T_0\) for the integral
-block at 67. The levels for the empty set, the two singletons
-and the pair are \(67,3283,35443,1736707\), in that order.
+\emph{A different local condition.}
+For a single prime write \(v=v_q\). Requiring trace 2 on
+inertia imposes just \(2v=0\), since every inertia element
+acts by 1 or \(1+v\). The resulting
+ring is \(R_0[v]/(v^2,2v)\). Its kernel over \(R_0\) is a
+square-zero copy of \(R_0/2\). This condition gives the same
+characteristic-zero points as unramifiedness and the same
+special fibre as unrestricted ramification. It explains why a
+comparison on points alone cannot identify general deformation
+rings.
 
-\begin{corollary}[A square over level 67]\label{cor:square67}
-At level \(1736707\) with residual \(U_7=U_{23}=0\), the integral
-full Hecke block and the characteristic-zero point quotient
-are both the following order in \(B^4\). Neighbouring entries
-agree modulo \(2B\), and
+There is a related auxiliary-level freeness and coinvariant
+statement in \cite[Corollary 7.5]{KhWII}. Here the scalar
+inertia calculation determines the multiplication. Its range
+has a local boundary. If \(q\equiv1\bmod4\), the determinant-one
+matrix
+\(\operatorname{diag}(1+x,(1+x)^{-1})\) over \(k[x]/x^3\)
+commutes with diagonal Frobenius and satisfies \(S^q=S\).
+After splitting the eigenvalues it gives a local example scalar
+modulo \(x^2\) but nonscalar modulo \(x^3\). Whether a given
+global problem realises that second-order term is a separate
+question.
+
+For one added prime we use the subscript \(+\) for the upper
+ring and write \(v\) for the single parameter.
+
+\begin{corollary}[Changing the condition at 7 for the cubic at 4481]
+\label{cor:change4481}
+Keeping the conditions of Section 7.1 away from 7, the
+unramified and unrestricted problems at 7 give the integral full blocks at \(4481\) and \(219569\),
+respectively, in the latter case with residual \(U_7=0\).
+The upper special fibre has length 16 and Hilbert function
+\((1,5,7,3)\). In the splitting of Theorem~\ref{th:transport}
+the new quadratic products are \(vt,va,vb,vc\). In particular
 \[
-             x_{7,23}-x_7-x_{23}+x_\emptyset\in4B .
+           T_3^{+}+T_3^{0}=vb\ne0 \pmod{\m_+^3}.
 \]
-With \(u=U_{67}^0-1\) in the diagonal copy, \(v=v_7\) and
-\(w=v_{23}\), the special fibre is
-\[
-           k[u,v,w]/(u^2,v^2,w^2),\qquad k=\F_4 .
-\]
-View operators from the three lower levels in the top ring
-by the sections of Theorem~\ref{th:transport}. Then integrally
-\[
- T_5^{\{7,23\}}-T_5^{\{7\}}-T_5^{\{23\}}+T_5^\emptyset
-                 = T_5^\emptyset vw .
-\]
-Modulo 2 the right side is \(vw+\alpha uvw\). Its quadratic
-term survives modulo the radical cube.
 \end{corollary}
-
 \begin{proof}
-\emph{The two inputs at level 67.}
-Use the same five cusp forms \(f_i\) and matrices \(R,S\)
-as in Corollary~\ref{cor:67}. Put \(A=SR^{-1}\) and write
-\(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
-already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
-are columns of \(R\). Direct multiplication gives
-\[
- \begin{aligned}
- 171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
- 171h_5&=(-28A^4-63A^3+220A^2+332A+70I)h_1 .
- \end{aligned}
-\]
-Indeed \(A\) carries the column of forms to their \(T_7\)
-images. Taking the linear combination for each normalised
-eigenform gives the corresponding identities for \(171T_{23}\)
-and \(171T_5\) as polynomials in \(T_7\). We can now reduce
-since 171 is odd. In particular \(T_{23}\equiv1\bmod 2B\),
-so 23 satisfies the trace hypothesis.
-
-On the two lines ordered as in Corollary~\ref{cor:change67}
-the polynomial for \(T_5\) gives \(a=T_5^\emptyset=(1+2r,-3)\),
-where \(r^2-r-1=0\) and \(r\equiv\alpha\bmod2\). The two
-\(U_{67}^0\) signs are opposite, so \(u\) is represented by
-either \((-2,0)\) or \((0,-2)\), equal modulo \(2B\).
-Subtracting the diagonal \((-3,-3)\) from \(a\) gives
-\((2(r+2),0)\). Hence \(a\equiv1+\alpha u\bmod 2B\).
-
-\emph{The integral square.}
-Apply Theorem~\ref{th:transport} to \(B\) using
-Corollary~\ref{cor:change67}. For instance \((7/23)=-1\)
-and \((23/7)=1\), so the two traces in the proof are
-\(L_7=T_7^0(1+w)\) and \(L_{23}=T_{23}^0\).
-Also \(U_{67}^{\{7,23\}}=U_{67}^0(1+w)\), which explains
-the diagonal convention for \(u\).
-
-The two singleton congruences at \(\emptyset\) and the displayed
-condition modulo \(4B\) imply the other two edge congruences.
-The tuple \((0,0,0,2)\) passes every edge test but fails the
-condition modulo \(4B\). Thus \(vw=(0,0,0,4)\) has no half in
-the order. The squarefree basis gives Hilbert function
-\((1,3,3,1)\) and puts \(vw\) in degree two.
-
-Finally \((5/7)=(5/23)=-1\). The four entries of the top
-\(T_5\) are \((a,-a,-a,a)\), with alternating sum \(4a\).
-Inside the order the same coefficient is isolated by subtracting
-the two single-prime operators and adding the original one. We obtain
-\[
- a\big((1+v)(1+w)-(1+v)-(1+w)+1\big)=avw .
-\]
-This gives the claimed product and its cubic correction without
-computing cusp forms at any of the three higher levels.
+The cubic is irreducible modulo 7, so the trace there is 1.
+Apply Theorems~\ref{th:comparison} and~\ref{th:transport}.
+The lower generators \(t,a,b,c\) of Theorem~\ref{th:real}
+are read in the diagonal copy. In particular \(a=T_7^0-1\)
+uses the recovered Frobenius trace, while \(U_7=0\).
+The formula for the radical powers gives the Hilbert function
+and the four products. Finally \((3/7)=-1\) and \(T_3^0=b\).
 \end{proof}
 
 \section{What slice ranks detect}

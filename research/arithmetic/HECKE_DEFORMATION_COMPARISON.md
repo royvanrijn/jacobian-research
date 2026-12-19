@@ -271,7 +271,7 @@ no half in this order, although its half passes every edge test.
 Modulo 2 the ring is \(k[u,v,w]/(u^2,v^2,w^2)\), with \(u\)
 the **diagonal** \(U_{67}^0-1\), and Hilbert function \((1,3,3,1)\).
 
-In [§7.4](../../unpublished/hecke-blocks/main.tex) the five theta
+In [§7.3](../../unpublished/hecke-blocks/main.tex) the five theta
 series of Corollary 3.3 through 70 give polynomial identities for
 \(171T_{23}\) and \(171T_5\) in \(T_7\). The first gives
 \(T_{23}\equiv1\bmod2B\). The second gives
@@ -279,14 +279,22 @@ series of Corollary 3.3 through 70 give polynomial identities for
 \(r^2-r-1=0,\ r\bmod2=\alpha\), hence \(a\bmod2B=1+\alpha u\).
 The cross signs give \(L_7=T_7^0(1+w)\), \(L_{23}=T_{23}^0\)
 and \(U_{67}^{\{7,23\}}=U_{67}^0(1+w)\).
-Both characters negate \(T_5\), giving the branch tuple
-\((a,-a,-a,a)\) with alternating sum \(4a\).
-Using the coordinate sections to compare four operators in the top ring gives
+For each level \(P\subseteq Q\) let \(\iota_P\) denote the
+coordinate section into \(\mathcal T_Q\), with \(\iota_Q\) the identity.
+Both characters negate \(T_5\). Inclusion–exclusion of the four
+transported level operators gives
 \[
- T_5^{\{7,23\}}-T_5^{\{7\}}-T_5^{\{23\}}+T_5^\emptyset
- =avw\equiv vw+\alpha uvw\pmod2 .
+ \Delta T_5:=T_5^Q-\iota_{\{7\}}(T_5^{\{7\}})
+ -\iota_{\{23\}}(T_5^{\{23\}})+\iota_\emptyset(T_5^\emptyset)
+ =avw\equiv vw+\alpha uvw\pmod{2\mathcal T_Q}.
 \]
-The higher levels enter only through the simultaneous comparison.
+The alternating sum \(\Delta_Q x\) of branch values belongs to \(4B\).
+It equals \(4a\) both for \(x(T_5^Q)=(a,-a,-a,a)\) and for
+\(x(\Delta T_5)=(0,0,0,4a)\). The latter tuple vanishes entrywise
+modulo \(2B\), but \((0,0,0,2a)\) fails the condition modulo \(4B\)
+because \(a\) is a unit. Thus \(\Delta T_5\) survives in the upper
+special fibre. The higher levels enter only through the simultaneous
+comparison.
 
 ### Proof inputs and replay
 
