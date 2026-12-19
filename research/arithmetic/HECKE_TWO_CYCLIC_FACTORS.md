@@ -414,6 +414,88 @@ the four-column solve. Cyclic shifts commute with \(Q\) and
 reversal replaces it by \(Q+Q^2+Q^3\), preserving the dependence.
 This proves the claimed vanishing. ∎
 
+## Reciprocity at 231519
+
+**Theorem (Reciprocity at 231519).**
+For the projected \(j\) class with readings
+\(e=(a,1)=(K_1,1)\) and \(f=(l,g)=(L_1,G_1)\), the first
+norm and one Hilbert reciprocity test imply
+\[
+  l_2=1,\qquad l_3=a_2+g_2,\qquad L_1=K_1G_1\quad\text{in } S.
+\]
+Subscripts on \(a,l,g\) read coefficients of \(q\). In particular
+\(X^2J=0\) without solving the norm equation in \(E/K'\).
+
+*Proof.* Use the [four-vertex identification](#solving-the-relevant-part-of-the-finite-system)
+and injectivity through the definition of the readings, stopping
+before the unit table. The existence of the projected class comes
+from the actual representation in Theorem 10.1. The proof of the
+relative norm formula with the sextic bits \((1,0,1)\) gives
+\((a,l,g)\equiv(q,0,q)\bmod q^2\). Thus
+\[
+ l+ag=(l_2+1)q^2+(l_3+a_2+g_2)q^3 .
+\]
+Both unknown bits are now affine linear in the readings.
+
+Embed the plane into the three letters by \((x,y)\mapsto(y,x,x+y)\).
+Shapiro on the twelve embeddings gives a square class \(\Lambda\)
+in \(E\). Its norm to \(F_1\) is square by the zero sum in the
+letters. Hence it is positive at the real places, since the
+cubic algebra there is \(\mathbb R\times\mathbb C\). Valuations
+are even at 2 by the unit condition and away from \(2N\) by
+unramifiedness. At each level prime let \(s\) generate tame
+inertia. On length-two orbits the character reads the cocycle
+on \(s^2\), which is zero. At a fixed vertex the value on \(s\)
+is fixed by the cubic transposition since the value on \(s^2\)
+is zero. Its exchanged entries agree, so the fixed entry
+vanishes by the zero sum. This handles the fixed pairs as well.
+Wild inertia is trivial. All these conditions also hold after
+multiplying the cocycle by \(q\).
+
+The [test element and local calculation](hecke-slice-profiles/replay/check_reciprocity_231519.py)
+are explicit in [Theorem 10.4](../../unpublished/hecke-blocks/main.tex).
+The test element \(\omega\) was found by pairing short algebraic
+integers with matching valuation parities away from 2 and
+screening the resulting rows on the unknown coefficients.
+Its integral characteristic polynomial, absolute norm
+\(2^{38}3^{14}7^4\), valuations \(2,2,4,6\) above 3 and \(4\)
+above 7 (omitting zeroes) certify even valuations away from 2.
+Over 2 the four triples of valuations and odd parts modulo 8
+in the order \(129,81,383,431\) are
+\[
+ (246,515),\quad (640,115),\quad (253,171),\quad (510,757).
+\]
+In particular \(\omega\) cannot serve as the even-valuation
+second norm solution.
+
+By [Hilbert reciprocity](https://www.jmilne.org/math/CourseNotes/CFT.pdf)
+(Milne, III §4 and V Example 5.4) the dyadic exponents for
+\((\Lambda,\omega)\) sum to zero. At \(\omega=2^m u\) the exponent
+is \(\varepsilon(\Lambda)\varepsilon(u)+m\gamma(\Lambda)\)
+on a local unit representative. In the displayed order this gives
+\[
+ 0=r(e,f)=e_{2,x}+e_{3,x}+f_{2,y}+f_{3,x}+f_{3,y}
+          =a_2+b_1+l_1+l_3+g_2,
+\]
+numbering vertices from zero and writing \(b=1\). For the
+last equality expand \(e=\sum_i Q^i((a_i,b_i),0,0,0)\), and
+similarly for \(f\). For all eight orders the same expansion
+gives, up to \(a_0,l_0,l_1,g_0\),
+\[
+ r=a_2+b_1+l_3+g_2+A a_1+B g_1+C l_2,\qquad A+B+C=0 .
+\]
+The full table of masks is in the paper and the checker.
+The omitted terms vanish for both tests. First
+\(0=r(Qe,Qf)=1+l_2\). Then \(a_1=g_1=l_2=1\) gives
+\(0=r(e,f)=a_2+l_3+g_2\). The ordered equations now give
+\(X^2J=0\) since \(1+a+a^2\) is a unit. ∎
+
+Of the 64 formal readings allowed by the first norm, 16 pass
+both tests. This is a count of local possibilities only.
+The new input is the global product formula with the displayed
+test, verifiable by field arithmetic and local data. The argument
+does not determine the individual higher readings.
+
 ## Reproduction and limits
 
 The two-factor result assumes that the projected class above 2
@@ -426,8 +508,12 @@ Run from the root with Python 3.12 and PARI/GP 2.15.4.
 
 ```sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py
+python3 research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py
 ```
+
+The first two commands suffice for the reciprocity proof. The third
+checks the separate unit and second norm calculation.
 
 The arithmetic calculations and proof review are internal.
 The field checks use no Hecke matrices. No independent replay,

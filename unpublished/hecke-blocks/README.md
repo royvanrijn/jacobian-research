@@ -22,7 +22,9 @@ Section 10 gives a finite reconstruction under field hypotheses
 for two cyclic factors. A relative norm gives the first two
 multiplication matrices and a full presentation when the second
 factor has order four. Theorem 10.3 computes the action of `X^2`
-at 231519 through degree seven.
+at 231519 through degree seven. Theorem 10.4 proves the same
+cancellation by testing the projected class and its `q`-multiple
+against one explicit element using Hilbert reciprocity.
 
 ## Results and evidence
 
@@ -41,6 +43,7 @@ at 231519 through degree seven.
 | 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
 | 10 | [Two cyclic factors](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). Theorem 10.1 computes the length and reduces reconstruction to a finite linear system. Theorem 10.2 gives the relative norm formula. At 165783 the map from the first layer to the second has binary rank eight. | [Field checks at 26855, 165783 and 231519](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). At 231519 the smaller calculation gives the two actions modulo the fourth power of the second parameter. |
 | 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. The remaining relations of the full block have not all been computed. |
+| 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and a Hilbert symbol test give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) verifies the test element at all relevant primes and the two equations for each of the eight vertex orders. |
 
 ## Companion data for Section 8
 
@@ -68,13 +71,14 @@ python3 check_slice_profiles.py
 python3 replay/check_field_26855.py
 python3 replay/check_kernel_26855.py
 python3 replay/check_two_factors.py
+python3 replay/check_reciprocity_231519.py
 python3 replay/check_lift_231519.py
 python3 replay/check_prime_directions.py
 ```
 
-The two-factor field checks and both calculations at 231519 passed.
-The other eight checks
-passed in earlier drafts. The default survey run checks the top
+The two-factor field and reciprocity checks passed. These two scripts
+suffice for §10.4. The projected system and one-unit calculation
+in §10.3 and the other eight checks passed in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
 distributions. The [two theta calculations](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py)

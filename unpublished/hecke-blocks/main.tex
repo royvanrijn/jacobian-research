@@ -40,8 +40,8 @@ indecomposability at 26855. For two cyclic factors under explicit
 field hypotheses a finite linear system gives a presentation.
 One relative norm in a sextic field determines the first kernel
 products and, when the second factor has order four, the entire
-algebra. At level 231519 a second norm determines the action
-of \(X^2\) on the kernel through degree seven.
+algebra. At 231519 Hilbert reciprocity forces \(X^2\) to
+annihilate the kernel without solving a second norm equation.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -193,8 +193,8 @@ generators and gives a general test in Proposition~\ref{prop:frob}.
 It ends by computing the action of the odd traces and of
 \(T_2\) on the dihedral kernel at 26855. Section 10 gives a
 two-factor reconstruction theorem and explains why the zero
-action found there becomes a rank-eight map at 165783. A second
-norm at 231519 explains a cancellation in degrees four and six.
+action found there becomes a rank-eight map at 165783. At 231519
+reciprocity forces cancellation in degrees four and six.
 
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
@@ -3726,6 +3726,9 @@ readings of a projected class in \(S^2\) are
 \]
 Scalar removal leaves these differences unchanged.
 
+For the cancellation alone one can proceed directly to
+Section 10.4 from here.
+
 Here is the finite calculation. Use vertex labels
 \(z\equiv129,81,383,431\bmod512\) in that order. Opposite
 vertices have opposite roots. There are eight possible orders
@@ -3856,6 +3859,168 @@ This proves the exact vanishing by the norm route.
 \end{proof}
 
 
+\subsection{Reciprocity at 231519}
+
+The two terms of the determinant can be compared without
+evaluating either of them. We use the four vertices of Section 10.3
+and stop there before the unit calculation.
+
+\begin{theorem}[Reciprocity at 231519]\label{th:reciprocity231519}
+Put \(q=Y^2\) and \(S=\F_2[q]/q^4\) as above. Write the normalised
+inertia and Frobenius readings of the projected \(j\) class as
+\[
+ e=(a,1)=(K_1,1),\qquad f=(l,g)=(L_1,G_1).
+\]
+Use subscripts on \(a,l,g\) for coefficients of \(q\).
+The first norm, together with Hilbert reciprocity against one
+explicit test element, forces
+\[
+               l_2=1,\qquad l_3=a_2+g_2 .
+\]
+Thus \(L_1=K_1G_1\) in \(S\) and \(X^2J=0\). This test uses
+no solution of the norm equation over \(K'\).
+\end{theorem}
+
+\begin{proof}
+\emph{The known and unknown coefficients.}
+Use the existence of the cocycle in Theorem~\ref{th:twofactors}
+and the projection and injectivity argument of Section 10.3.
+The class on \(h\) vanishes. The class on \(j\) has lower
+inertia reading \(b=1\). In the proof of Theorem~\ref{th:norm}
+the bits \((\kappa,\alpha,\beta)=(1,0,1)\) of Section 10.2 give
+\[
+              (a,l,g)\equiv(q,0,q)\pmod{q^2}.
+\]
+Consequently the unknown determinant is
+\[
+          l+ag=(l_2+1)q^2+(l_3+a_2+g_2)q^3 .
+\]
+Our aim is to obtain its two coefficients as linear functionals
+on local readings of global classes.
+
+\emph{Which classes can be tested.}
+Embed the plane into the cubic permutation module by
+\((x,y)\mapsto(y,x,x+y)\). This inverts the difference map on
+the sum-zero plane. Tensor with the four vertices and apply
+Shapiro and Kummer theory to the projected class on \(j\).
+Call the resulting abstract square class of \(E\) \(\Lambda\).
+Its norm to \(F_1\) is square, since summation in the cubic letters
+induces corestriction. At a real place of \(F_1\) the cubic
+algebra is \(\mathbb R\times\mathbb C\), so \(\Lambda\) is
+positive at every real place.
+
+All finite valuations of \(\Lambda\) are even. This follows at
+2 from the unit condition and away from \(2N\) from being
+unramified. At a level prime \(v\) let \(s_v\) generate tame
+inertia. On each orbit of length two the Shapiro character on
+inertia is read on \(s_v^2\), where the cocycle is zero. On
+a fixed pair of letter and vertex, the vertex is fixed and
+the cubic letter is the one fixed by the transposition.
+Since the cocycle vanishes on \(s_v^2\), its value on \(s_v\)
+is invariant under \(s_v\). At this vertex the two exchanged
+entries agree, so the fixed entry is zero by the sum-zero
+condition. Wild inertia is trivial. This proves the assertion
+also at the fixed pairs. The argument applies unchanged to the
+class obtained by multiplying the projected cocycle by \(q\),
+since the action is \(S\)-linear and the local conditions used
+here are homogeneous. Its readings are \(Qe,Qf\).
+
+\emph{One test element.}
+In \(E=K F_1\) define
+\[
+ 133354944\,\omega=\sum_{j=0}^3\sum_{i=0}^2 c_{ji}\xi^i z^j,
+ \qquad
+ (c_{ji})=\begin{pmatrix}
+ -3941501742&4788121383&-48901347\\
+ -1135033266&-94273311&85603965\\
+ 1265454&-2380455&96867\\
+ 674738&54815&-54397
+ \end{pmatrix}.
+\]
+Its characteristic polynomial is integral and its absolute norm
+is \(2^{38}3^{14}7^4\). The nonzero valuations above 3 are
+\(2,2,4,6\) and the only one above 7 is 4. Thus all valuations
+away from 2 are even. At 2 write \(\omega=2^m u\) locally,
+and list the three readings in order \(\xi\equiv46,112,99\bmod256\).
+\[
+ \begin{array}{c|cc}
+ z\bmod512 &m&u\bmod8\\\hline
+ 129&246&515\\
+ 81 &640&115\\
+ 383&253&171\\
+ 431&510&757
+ \end{array}
+\]
+These arithmetic checks are given in
+\texttt{check\_reciprocity\_231519.py}. In particular \(\omega\)
+has odd valuations above 2. They allow us to test Frobenius
+bits, and exclude \(\omega\) itself as an even-valuation lift.
+
+
+\emph{The two equations.}
+Apply the Hilbert product formula over \(E\) to \((\Lambda,\omega)\)
+\cite[III, Theorem 4.4 and V, Example 5.4]{MilneCFT}. Only
+dyadic places contribute. For a local unit representative \(t\)
+of \(\Lambda\) the exponent of the sign is
+\[
+             \varepsilon(t)\varepsilon(u)+m\gamma(t)\pmod 2 .
+\]
+Indeed \(-1,5\) generate the unit square classes, 5 gives the
+unramified extension, and the symbols against \(-1,2\) read
+the two bits of Section 5.
+
+Write \(r(e,f)\) for the sum of these exponents. For example
+with vertices \(129,81,383,431\) numbered from zero the triples
+above and the embedding of the plane give
+\[
+ r(e,f)=e_{2,x}+e_{3,x}+f_{2,y}+f_{3,x}+f_{3,y}
+       =a_2+b_1+l_1+l_3+g_2 .
+\]
+Here \(e_{i,x}\) denotes the first coordinate at vertex \(i\).
+For the second equality expand \(e=\sum_{i=0}^3
+Q^i((a_i,b_i),0,0,0)\) and likewise for \(f\).
+
+For completeness the following table gives this expansion for
+every possible labelling. The last two vertices are the negatives
+of the first two. Each entry is a mask \(\sum_i 2^i m_i\) for the
+linear form \(\sum_i m_i a_i\), and similarly in the other columns.
+\[
+ \begin{array}{cc|rrrr@{\qquad}cc|rrrr}
+ z_0&z_1&a&b&l&g&z_0&z_1&a&b&l&g\\\hline
+ 129&81 &4&2&10&4&383&81 &7&2&10&7\\
+ 129&431&6&2&8&6 &383&431&5&2&8&5\\
+ 81 &129&4&2&14&6&431&129&7&2&13&5\\
+ 81 &383&6&2&14&4&431&383&5&2&13&7
+ \end{array}
+\]
+Thus up to terms in \(a_0,l_0,l_1,g_0\) each row is
+\[
+     r=a_2+b_1+l_3+g_2+A a_1+B g_1+C l_2,\qquad A+B+C=0 .
+\]
+The omitted terms vanish for both classes. First test the
+\(q\)-multiple. It gives
+\[
+              0=r(Qe,Qf)=a_1+b_0+l_2+g_1=1+l_2 .
+\]
+Now test the original class. Since \(a_1=g_1=l_2=1\) and \(b_1=0\),
+\[
+              0=r(e,f)=a_2+l_3+g_2 .
+\]
+This proves the two identities for every labelling. Substituting
+\(k=aj,\ l_*=lj,\ g_*=gj\) in the ordered equations of
+Theorem~\ref{th:twofactors} gives a system for \(P_0(h),P_0(j)\)
+with right hand side \((l+ag)(hj,j^2)^t\) and determinant
+\(1+a+a^2\), a unit. Thus \(P_0=0\).
+\end{proof}
+
+The first norm alone leaves 64 formal triples \((a,l,g)\).
+The two tests leave 16, all with the same zero determinant.
+This count makes no assertion of global realisability.
+The extra input is a global reciprocity test with locally
+verified data. It recovers the action without determining
+the individual higher readings.
+
+
 \clearpage
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -3927,6 +4092,9 @@ and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
 \bibitem{Stein}
 W. Stein, \emph{Modular Forms, a Computational Approach}, AMS, 2007.
 \href{https://wstein.org/books/modform/modform/newforms.html}{Online edition}.
+\bibitem{MilneCFT}
+J. S. Milne, \emph{Class Field Theory}, version 4.03,
+\href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{course notes}.
 \bibitem{Stevenhagen}
 P. Stevenhagen, \emph{R\'edei reciprocity, governing fields and negative Pell},
 \href{https://arxiv.org/pdf/1806.06250}{arXiv:1806.06250}.
