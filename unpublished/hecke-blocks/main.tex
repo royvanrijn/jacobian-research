@@ -28,18 +28,19 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \begin{document}
 \maketitle
 \begin{abstract}
-We recover multiplication in ordinary weight-two Hecke blocks
-modulo 2 from cubic fields of odd squarefree discriminant in which
-2 splits completely. Local Galois equations give a candidate
-algebra. Freeness over groups of Atkin--Lehner involutions bounds
-its length from below and gives exact sign multiplicities within
-one residual class, subject to a Fricke restriction. This determines
-two nonisomorphic blocks of length eight and gives presentations
-for families with at most one cyclic factor of order greater than
-two in the quadratic 2-class group. We compare multiplication by
-slice ranks in 153 tables. At level 26855 two specified directions
-satisfy \(w^{16}z^2=z^6\ne0\). The equality follows from the
-ordinary equations and the nonvanishing from a theta series.
+Local Galois equations give candidates for ordinary weight-two
+Hecke blocks modulo 2. To prove completeness we give a residual
+criterion for freeness over groups of Atkin--Lehner involutions.
+It gives exact sign balance within a congruence class and applies
+also to systems with traces outside \(\F_2\) at level 67. For
+cubic fields split at 2 we recover two nonisomorphic blocks of
+length eight and give presentations under explicit class group,
+unit and residue conditions. We compare slice ranks in 153 tables.
+To test whether arithmetic directions interact, we use the
+cotangent space of a quotient defined by Frobenius powers. At
+level 26855 the identity \(w^{16}z^2=z^6\ne0\) and a second
+theta certificate imply that the full block stays tensor
+indecomposable over an algebraic closure.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -96,6 +97,12 @@ still reduce it. A single level involution will force eight
 dimensions. For a family with surviving cubics we will instead
 measure what must remain after setting several signs equal to one
 (Theorem~\ref{prop:elim}).
+
+Two tests will be useful beyond these examples. Theorem~\ref{th:criterion}
+uses one good trace and quadratic residue conditions to force
+sign balance in a residual system. Proposition~\ref{prop:frob}
+tests tensor decompositions without choosing generators. Together with two theta certificates it turns a relation between two particular operators into a structural
+statement about the whole block (Theorem~\ref{th:indecomp}).
 
 \subsection{The local sign theorem}
 
@@ -157,6 +164,7 @@ retracts \(U\) onto \(eS\). A second version with diamonds controls
 the type. A quotient of a free module alone would give no such
 conclusion.
 
+\newpage
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
 the ordinary residual projector, after extending scalars to a
@@ -197,27 +205,72 @@ ideal is the radical of \(k[G]\). A module \(V\) is free precisely
 when \(\dim V=|G|\dim V_G\), by a minimal free cover. Both dimensions
 commute with extension of the residue field.
 
-\subsection{The choice of prime}
-Choose a linear functional \(\lambda:\mathcal W\to\mathbb F_2\).
-For \(D>0\) take zero. For \(D<0\) take it zero on \(H\) and
-1 on \(N\). Choose a prime \(l>3\), \(l\nmid N\), with
+\subsection{A criterion at the level of Hecke systems}
+
+For this section and the next, take any odd squarefree \(N\ge5\).
+Fix a residual system \(\lambda\) in the weight-two cusp lattice
+at \(\Gamma_0(N)\) for the good operators \(T_r\), \(r\nmid N\),
+including \(T_2\). Enlarge the coefficient ring so the residue
+systems split. Write \(e\) for the corresponding integral good
+projector and \(S\) for the reduced cusp lattice. There is no
+ordinarity hypothesis.
+
+\begin{theorem}[Residual sign criterion]\label{th:criterion}
+Let \(H\le\cW\). Suppose there is a prime \(l>3\), \(l\nmid N\),
+such that \(X_1(Nl)\) has genus at least two and
 \[
- l\equiv3\bmod4,\qquad (p/l)=(-1)^{\lambda(p)}
-       \quad(p\mid N),\qquad
- \operatorname{Frob}_l\text{ of order three in }S_3 .
+ l\equiv3\bmod4,\qquad
+ \left(\frac{-d}{l}\right)=-1\ (1\ne d\in H),\qquad
+ \lambda(T_l)\ne0 .
 \]
-Indeed reciprocity and the Chinese remainder theorem first specify
-a unit class modulo \(4N\). It has \((D/l)=1\) for either sign of
-\(D\). The intersection of the normal closure with the cyclotomic
-field is exactly the quadratic subfield, by abelianisation and the
-fundamental discriminant. Thus the automorphisms agree on the
-intersection and Chebotarev gives such primes. Consequently
+The last test is nonzero Frobenius trace when a residual
+representation is given. Then \(eS\) is free over \(k[H]\).
+The signs of \(H\) occur with equal multiplicity in the
+characteristic-zero summand of \(e\).
+
+If every characteristic-zero eigensystem over \(\lambda\) is new
+at all primes of \(N\), then \(e\) is the projector of a single
+full residual system. Its reduced full algebra \(A_\lambda\) is
+free for multiplication by the involutions. In particular
 \[
-              (-d/l)=-1\quad(1\ne d\in H),\qquad
-              \operatorname{tr}\bar\rho(\operatorname{Frob}_l)=1 .
+ \dim A_\lambda=|H|\dim (A_\lambda)_H,\qquad
+ t(A_\lambda)=t((A_\lambda)_H).
 \]
-For \(D<0\) the same test at \(d=N\) would contradict splitting
-in the quadratic field. This explains the restriction on \(H\).
+Newness holds if the good odd traces come from an absolutely
+irreducible residual representation ramified at every \(p\mid N\).
+\end{theorem}
+
+Here is the test on the composite. Trace down from \(Nl\), remove
+the cusp residues at level \(N\) by \(T_s-(s+1)\), and project.
+For the up map \(i(f)=f|w_l\) the resulting endomorphism is
+\[
+ e(T_s-(s+1))\Tr i|_{eS}
+       =(T_s-(s+1))T_l|_{eS}.
+\]
+It is invertible precisely when \(\lambda(T_s)\lambda(T_l)\ne0\)
+for odd \(s\nmid N\). At squarefree trivial-character level we can
+use \(s=l\). The diamond version below uses a second prime
+\(s\equiv1\bmod N\) so that it works at the finer cusps too.
+The full-projector condition matters only in passing from the
+good summand to multiplication in one local algebra.
+
+For instance, if a residual representation ramified at each
+\(p\mid N\) remains absolutely irreducible on
+\(G_{\Q(\zeta_{4N})}\), the criterion gives all signs, including
+Fricke. Prescribe \(l\equiv3\bmod4\) and \((p/l)=1\) for every
+\(p\mid N\) by reciprocity. In this cyclotomic coset some element
+has nonzero trace. Indeed over the algebraic closure the image of
+the kernel spans \(M_2\). To see this, a nonscalar element with
+repeated eigenvalue gives a rank-one nilpotent in the span after
+subtracting a scalar. Multiplication by a group element moving its
+kernel line gives a rank-one matrix with nonzero trace. Thus in
+either eigenvalue case the span contains two complementary
+eigenprojectors. Irreducibility then supplies both off-diagonal
+matrix units by multiplication with the projectors. Translating
+the span by a coset representative still gives \(M_2\).
+Chebotarev in the joint extension now supplies arbitrarily large
+primes. This argument also explains where a quadratic intersection
+can constrain the signs in the cubic case.
 
 \subsection{The action on a fine curve}
 
@@ -277,10 +330,8 @@ zero, since a nontrivial stabiliser would contain an involution.
 
 Here are details on reduction of this action. We use the smooth proper
 model and Tate cusps of \cite[Theorems 3.2.7, 4.2.1, 4.3.6 and 4.3.7]{Conrad}.
-Our levels are odd and at least 5 (a nonsquare odd fundamental
-discriminant \(1\bmod8\) here has absolute value at least 7).
-We can choose \(l\) arbitrarily large, so \(X_1(L)\) has genus
-at least two. For instance the map to \(X_1(l)\) is nonconstant
+Our levels are odd and at least 5. The genus condition holds,
+for example, for \(l\ge13\), since the map to \(X_1(l)\) is nonconstant
 and the latter has genus \((l-5)(l-7)/24\) for prime \(l\ge5\).
 This follows from the projective index \((l^2-1)/2\), no elliptic
 points and \(l-1\) cusps. The cusps are primitive columns modulo
@@ -398,9 +449,9 @@ is \(C_N=\Delta_N[2^\infty]\).
 \begin{array}{c|c|c|c}
 \text{lower level}& U &G&\text{projector}\\ \hline
  \Gamma_0(N)&\mathcal L_L^0\otimes k&H&
-     \text{good ordinary system}\\
+     \text{good system}\\
  \Gamma_1(N)&\mathcal L_L^1\otimes k&C_N&
-     \text{full ordinary system}
+     \text{full system}
 \end{array}
 \]
 The second row will give the passage to trivial character and
@@ -459,9 +510,8 @@ the good Hecke operators, including \(T_2\), in characteristic zero.
 \subsection{Removing residues before projection}
 
 The trace of a logarithmic differential can have nonzero residues.
-Choose a second prime \(s\equiv1\bmod N\), with residual Frobenius
-of order three, by the cyclotomic intersection argument. At either
-lower level put
+Use an odd prime \(s\nmid N\), requiring \(s\equiv1\bmod N\)
+in the diamond row. At either lower level put
 \[
                 b=\bigl(T_s-(s+1)\bigr)\circ\Tr .
 \]
@@ -471,14 +521,21 @@ the determinant-\(s\) representatives
 \(\mathrm{diag}(s,1)\) and
 \(\left(\begin{smallmatrix}1&j\\0&s\end{smallmatrix}\right)\)
 using multiples of \(N\) for the upper right entries, one in each
-residue class modulo \(s\). They are identity modulo \(N\).
+residue class modulo \(s\). In the diamond row they are identity
+modulo \(N\).
 At a cusp represented by a primitive column, exactly one image
 has content \(s\), since the kernels of the representatives modulo
 \(s\) are the distinct projective lines. All others have content
-one. Dividing by the content leaves the same column modulo \(N\),
+one. In the diamond row dividing by the content leaves the same column modulo \(N\),
 and hence the same cusp even at \(\Gamma_1(N)\). Indeed one can
 complete the two primitive columns to congruent unimodular matrices
-by adjusting their second columns. In cusp coordinates the resulting
+by adjusting their second columns. At \(\Gamma_0(N)\) any good
+prime \(s\) suffices since the gcd of the cusp denominator with
+\(N\) is preserved. This gcd determines the cusp at squarefree
+level. For lower rows \((c,d),(c',d')\) of scaling matrices
+with equal gcds, choose a translation \(u\) between them solving
+\(c'd-d'c-uc'c=0\bmod N\) prime by prime.
+In cusp coordinates the resulting
 upper triangular matrix has diagonal \(a,s/a\) for content \(a\).
 It multiplies the constant coefficient by \(a^2/s\).
 The sum of these multipliers is \(s+s/s=s+1\).
@@ -486,10 +543,10 @@ Thus the displayed difference kills all residues, and integrality
 follows from the Fourier formula at infinity. The cusp lattice is
 saturated, so we can reduce this map modulo the maximal ideal.
 
-\begin{proposition}[Splitting at an ordinary residual system]\label{prop:split}
+\begin{proposition}[Splitting on the lower cusp lattice]\label{prop:split}
 For either row of the table, let \(e\) be a \(G\)-equivariant
 Hecke projector on the lower cusp lattice whose residual eigenvalues
-at \(l,s\) are both 1. Assume the image is stable under diamonds.
+at \(l,s\) are nonzero on every constituent. Assume the image is stable under diamonds.
 Then its reduction \(eS\) is free over \(k[G]\).
 \end{proposition}
 \begin{proof}
@@ -512,7 +569,139 @@ degree \(l+1\) of the forgetful map nor an idempotent cutting out the
 original residual system on the upper curve.
 \end{proof}
 
-\section{Localisation and the Hecke algebra}\label{sec:local}
+\begin{proof}[Proof of Theorem~\ref{th:criterion}]
+The good projector commutes with the involutions by the good
+double-coset formulas. Apply Proposition~\ref{prop:split} to
+the first row with \(s=l\). The composite is \(T_l^2\) after
+reduction. Lift a free basis to the integral summand. Nakayama
+gives a surjection from a free \(\cO[H]\)-module and equal
+\(\cO\)-ranks give injectivity. Each copy of the regular
+representation contains each sign once in characteristic zero.
+
+Every full maximal ideal over the good system has a characteristic-zero
+lift, since each factor is finite torsion-free with nonzero generic
+fibre. A lift from a proper divisor would be unramified at a missing
+prime by \cite[Theorems 1.22 and 3.1]{DDT}. When the stated residual
+ramification test holds, Chebotarev and Brauer--Nesbitt identify its
+residual semisimplification with the given irreducible representation,
+a contradiction.
+
+Under the newness hypothesis \(U_p=-W_p\) for each \(p\mid N\).
+Indeed tracing \(f|w_p\) to \(N/p\) gives \(f|w_p+U_pf\) by the
+coset calculation above. The trace vanishes by newness, since it is
+adjoint to inclusion up to normalisation and \(w_p\) exchanges the
+old maps. Thus every missing eigenvalue reduces to 1. There is only
+one full maximal ideal above the good ideal and their projectors agree.
+
+We explain the duality that passes from forms to algebras.
+Integrally the pairing \((T,f)\mapsto a_1(Tf)\) is perfect. In
+characteristic zero the operators \(T_j\) detect every coefficient,
+and an operator pairing to zero against every form acts as zero
+by commutativity with all \(T_j\). The dual lattice is exactly
+the lattice of integral expansions, since the \(T_j\) span the
+Hecke algebra by the Hecke relations. The pairing therefore
+remains perfect on reduction and on each summand.
+
+On this summand multiplication by \(U_p\) is dual to the action
+of \(U_p\) on forms, which equals that of \(W_p\) modulo 2.
+The dual regular module is regular, proving freeness of the algebra.
+The norm identifies coinvariants with invariants as algebra
+modules. The socle lies in the invariants since the augmentation
+ideal acts through the radical. This gives both identities.
+\end{proof}
+
+\subsection{An application at prime level 67}
+
+\begin{corollary}[Level 67]\label{cor:67}
+For each root \(\alpha\) of \(x^2+x+1\) in a splitting residue
+field \(k\), there is precisely one full residual system at
+\(\Gamma_0(67)\) with \(T_7=\alpha\). Its algebra is
+\(k[u]/(u^2)\), \(u=U_{67}-1\). There is one characteristic-zero
+line of each Fricke sign in that class.
+\end{corollary}
+\begin{proof}
+The space has dimension five by the genus formula (index 68,
+two cusps, no elliptic points of order two and two of order three).
+It is entirely new. The only finite input needed is
+\[
+ \det(x-T_7)=x^5+2x^4-13x^3-16x^2+31x+22
+             \equiv x(x^2+x+1)^2\pmod2 .
+\]
+Each indicated generalised eigenspace therefore has dimension two.
+Take \(l=7\), since \((-67/7)=-1\) and \(X_1(469)\) maps
+nontrivially to \(X_1(67)\), of genus greater than one.
+By Theorem~\ref{th:criterion} each residual system in this space
+uses at least two dimensions. Hence there is just one. Its algebra
+is free of rank one over the group ring of the involution, so the
+map from the group ring is faithful and an isomorphism by dimension.
+The traces exclude all the natural cubic representations of Section 1.
+
+\emph{Verification of the polynomial.}
+Here is a short coefficient calculation independent of any
+residual decomposition. Put \(q(x,y)=x^2+xy+17y^2\), let
+\(Q=q\oplus q\) on \(\Lambda=\Z^4\) and write \(B_Q\) for its
+polar form. Take \(\Lambda\) and the four lattices
+\[
+ \{x\in\Lambda:B_Q(x,v)\equiv0\bmod p\}+\Z v/p,
+ \quad
+ \begin{array}{c|c}
+ p&v\\\hline
+ 2&(0,1,2,1)\\
+ 2&(0,1,1,2)\\
+ 3&(0,1,1,0)\\
+ 5&(0,1,2,11)
+ \end{array}
+\]
+in this order. The Gram matrix of \(\Lambda\) consists of two
+blocks \(\left(\begin{smallmatrix}2&1\\1&34\end{smallmatrix}\right)\).
+The displayed \(v\) are primitive modulo \(p\) with \(p^2\mid Q(v)\).
+The index-\(p\) restriction and index-\(p\) enlargement preserve
+determinant \(67^2\) and give integral \(Q\). Locally at 67
+nothing changes. At every other prime the new lattice is unimodular,
+so its dual also has integral norm there. Hence the scaled inverse
+Gram matrix at level 67 is even integral. The five theta series
+have weight two and trivial character by \cite[\S2]{Rouse}.
+
+Apply \(T_2-3\) to each series to obtain cusp forms by the cusp
+calculation above, valid also for the good prime 2 in characteristic
+zero. Let \(R,S\) have rows the coefficients 1 through 5 of
+these forms and of their \(T_7\) images respectively. Counting
+through \(2\cdot7\cdot5=70\) and using
+\(a_n(T_r f)=a_{rn}(f)+r a_{n/r}(f)\), with nonintegral indices
+zero, gives \(\det R=155648\) and the polynomial above as
+\(\det(xR-S)/\det R\). Thus the forms are a basis over \(\Q\).
+The calculation in \texttt{check\_sign\_freeness.py} takes the
+quotient of determinants before reducing the polynomial.
+\end{proof}
+
+\section{Localisation for cubic fields}\label{sec:local}
+
+\subsection{The auxiliary primes for a cubic system}
+Return to the hypotheses of Theorem~\ref{th:free}.
+Choose a linear functional \(\lambda:\mathcal W\to\mathbb F_2\).
+For \(D>0\) take zero. For \(D<0\) take it zero on \(H\) and
+1 on \(N\). Choose a prime \(l>13\), \(l\nmid N\), with
+\[
+ l\equiv3\bmod4,\qquad (p/l)=(-1)^{\lambda(p)}
+       \quad(p\mid N),\qquad
+ \operatorname{Frob}_l\text{ of order three in }S_3 .
+\]
+Indeed reciprocity and the Chinese remainder theorem first specify
+a unit class modulo \(4N\). It has \((D/l)=1\) for either sign of
+\(D\). The intersection of the normal closure with the cyclotomic
+field is exactly the quadratic subfield, by abelianisation and the
+fundamental discriminant. Thus the automorphisms agree on the
+intersection and Chebotarev gives such primes. Consequently
+\[
+              (-d/l)=-1\quad(1\ne d\in H),\qquad
+              \operatorname{tr}\bar\rho(\operatorname{Frob}_l)=1 .
+\]
+For \(D<0\) the same test at \(d=N\) would contradict splitting
+in the quadratic field. This explains the restriction on \(H\).
+
+For the diamond calculation choose a second prime
+\(s\equiv1\bmod N\) with Frobenius of order three by the same
+intersection argument. Its residual trace is also 1.
 
 \subsection{The system upstairs}
 The representation \(\bar\rho\) is absolutely irreducible. Over
@@ -554,15 +743,6 @@ This gives an integral invariant form reducing to the desired
 vector. In particular the lower system occurs and is ordinary.
 Only the effective diamond group is used in this argument.
 
-We explain the duality that passes from forms to algebras.
-Integrally the pairing \((T,f)\mapsto a_1(Tf)\) is perfect. In
-characteristic zero the operators \(T_j\) detect every coefficient,
-and an operator pairing to zero against every form acts as zero
-by commutativity with all \(T_j\). The dual lattice is exactly
-the lattice of integral expansions, since the \(T_j\) span the
-Hecke algebra by the Hecke relations. The pairing therefore
-remains perfect on reduction and on each summand.
-
 Let \(R\) be the reduced local algebra upstairs. Dualising the
 invariant description identifies the corresponding trivial-character
 algebra with \(R_{C_N}\). The full system at fixed character
@@ -576,31 +756,12 @@ Corollaries 4.2 and 4.4]{Wmult}: the level is odd, the system is
 ordinary and absolutely irreducible, the weight-one form exists
 and Frobenius at 2 is scalar. Thus this type is \(2M-1\ge3\).
 
-\subsection{Why the projector commutes with the signs}
+\subsection{The good and full projectors}
 
-At \(\Gamma_0(N)\) use the integral algebra generated by all good
-operators including \(T_2\). Its projector for the indicated ordinary
-residual system commutes with \(H\) by the double-coset calculation.
-We show it is also the full local projector. This point matters
-because an old space can carry noncommuting bad operators and
-involutions.
-
-Every full maximal ideal above the good ideal has a characteristic-zero
-lift. Indeed the algebras are finite torsion-free over a complete
-discrete valuation ring, so the local factor has nonzero generic
-fibre. Every such lift is new at every prime of \(N\). By the
-newform decomposition and the Galois representation theorem
-\cite[Theorems 1.22 and 3.1]{DDT}, a form from a proper divisor
-would give a representation unramified at a missing prime.
-Its residual semisimplification is \(\bar\rho\) by Chebotarev and
-Brauer--Nesbitt, contradicting the nontrivial inertia there.
-
-On the new subspace \(U_p=-W_p\) for \(p\mid N\). In fact tracing
-\(f|w_p\) to \(N/p\) gives \(f|w_p+U_pf\) by the same coset formula.
-It is zero by newness, since trace is adjoint to inclusion up to
-normalisation and \(w_p\) interchanges the two old maps. Thus
-each \(U_p\) reduces to 1. To check the residue at 2, the ordinary
-representation has an unramified quotient with Frobenius the
+The conductor test of Theorem~\ref{th:criterion} holds since
+the representation is absolutely irreducible and ramified at
+every level prime. It remains to identify the ordinary residue
+at 2. The ordinary representation has an unramified quotient with Frobenius the
 unit root \(\alpha\) of \(X^2-a_2X+2\). One way to see the
 normalisation is to apply \cite[Theorem 2.1(a)]{Wmult} on the
 ordinary part of \(J_1(N)\) and pass to the rational newform
@@ -615,23 +776,17 @@ algebra is finite over the good algebra, and there is a single
 maximal ideal above this good ideal. Their local projectors agree.
 
 \begin{proof}[Conclusion of Theorem~\ref{th:free}]
-Apply Proposition~\ref{prop:split} to the first row. The reduced
-cusp summand is free over \(k[H]\). Under coefficient duality the
-action transfers to multiplication on the algebra since on this
-summand \(W_p=-U_p\). Dualising and descending scalars prove
-freeness of \(A\). The norm argument identifies \(A_H\) with
-\(A^H\) as \(A\)-modules and gives the type identity. A local
-algebra of type at least three has length at least its type plus
+Theorem~\ref{th:criterion} now applies to the full cubic
+projector, giving freeness and the coinvariant type identity.
+Both descend from the splitting field by the dimension test.
+The diamond calculation gives \(t(A)=2M-1\).
+A local algebra of type at least three has length at least its type plus
 one. This proves the bound.
 
 \end{proof}
 \begin{proof}[Proof of Corollary~\ref{cor:sign}]
-By Theorem~\ref{th:free} and its proof, the reduced cusp summand is
-free. Lift a free basis of the reduced cusp summand to the
-integral summand. Nakayama gives a surjection from a free
-\(\mathcal O[H]\)-module and equal \(\mathcal O\)-ranks give
-injectivity. In characteristic zero each copy of the regular
-representation contains each sign once. For \(D<0\) each
+Theorem~\ref{th:criterion} gives equal multiplicities on
+the allowed subgroups in Theorem~\ref{th:free}. For \(D<0\) each
 nonidentity element except \(N\) belongs to an allowed subgroup.
 Fourier inversion on \(\cW\) thus retains only the identity and
 possibly the Fricke trace. This gives both formulas.
@@ -1592,14 +1747,9 @@ indices 41 and 131, verifies that the Gram matrix \(G_X\) and
 Thus the full theta series \(\Theta_X\) has weight two, level
 dividing \(N\) and trivial character \cite[\S2]{Rouse}.
 
-Use \(f_X=(T_3-4)\Theta_X/2\). At squarefree level a cusp of
-\(\Gamma_0(N)\) is determined by the gcd of its denominator
-with \(N\). Indeed for lower rows \((c,d),(c',d')\) of scaling
-matrices, a translation \(u\) between them can be chosen to solve
-\(c'd-d'c-uc'c=0\bmod N\) prime by prime when the gcds agree.
-The determinant-three representatives preserve this gcd.
-The cusp content calculation of Section 3 gives total
-constant multiplier four, so \(f_X\) is cuspidal. Positive theta
+Use \(f_X=(T_3-4)\Theta_X/2\). By the cusp calculation of
+Section 3 the constant multiplier of \(T_3\) is four at every cusp,
+so \(f_X\) is cuspidal. Positive theta
 coefficients are even by sign symmetry, proving integrality.
 
 \emph{The operator calculation.}
@@ -1634,7 +1784,7 @@ of the hexadecimal integer \texttt{MASK} in
 \texttt{check\_mixed\_26855.py}, least significant bit first,
 for the two indices \(i,j\). Call the reduction \(f\).
 The mask can be found by solving the binary linear system with
-columns \(w^{16}z^2 f_X\). Verification evaluates just this one sum.
+columns \(w^{16}z^2 f_X\). Verification uses the given sum.
 Counting one sign per nonzero vector accounts for division by two.
 The checker obtains
 \[
@@ -1647,24 +1797,177 @@ degree. Projecting \(f\) to the block preserves the image \(F_0\),
 which proves nonvanishing.
 \end{proof}
 
-\paragraph{What remains after changing generators?}
-The mixed product vanishes on setting either coordinate to zero.
-Survival in the full algebra alone would be compatible with a
-tensor product. The obstruction is the equality to a pure power.
-If \(w,z\) belonged to separate factors it would give
-\(w^{16}\otimes z^2=1\otimes z^6\). Applying the residue map to
-the first factor gives \(z^6=0\), a contradiction over every
-field extension. The argument singles out these lifts. At 26855
-we have proved
+\paragraph{A second, separate certificate.}
+A further calculation uses the same cusp forms and the same
+column numbering with the integer \texttt{FOURTH\_MASK}.
+Call this sum \(f'\). The checker verifies
+\[
+                   (T_3^4+1)f'=F_0
+\]
+through the same bound of 5544 with the same 1691 odd coefficients.
+Sturm and projection give \(T_3^4+1\ne0\) in \(A\). This test
+was added after the original prediction. Its purpose is to tell
+two fourth-power contributions apart.
+
+\subsection{A test that survives a change of generators}
+
+If the named \(w,z\) lay in distinct tensor factors, the equality
+would give \(w^{16}\otimes z^2=1\otimes z^6\). Applying the residue
+map to the first factor contradicts nonvanishing. To go further
+we need to control all possible lifts, including those involving
+\(T_2\).
+
+Let \(R\) be a finite commutative local algebra over a field \(k\)
+of characteristic two, with residue field \(k\). Write
+\[
+ I_r(R)=(y^{2^r}:y\in\m_R),\qquad
+ K_r(R)=\{y\in\m_R:y^{2^r}=0\}.
+\]
+In a tensor product \(R=B\otimes_k D\) of such algebras,
+\[
+ I_r(R)=I_r(B)\otimes D+B\otimes I_r(D),\qquad
+ R/I_r(R)=(B/I_r(B))\otimes(D/I_r(D)).
+\]
+Indeed the radical is the sum of the two extended radicals and
+Frobenius is additive. Thus the quotient lengths must factor
+at every \(r\), as must the Hilbert series by the tensor product
+filtration. Indeed the degree-\(n\) graded piece is the direct sum
+of the tensor products of graded pieces of degrees \(i,j\) with
+\(i+j=n\), by choosing bases adapted to both filtrations. A sharper test retains the map on degree one.
+
+\begin{proposition}[Frobenius obstruction]\label{prop:frob}
+Suppose \(s\ge r\), \(I_s(R)\ne0\) and \(I_r(R)I_s(R)=0\).
+Put \(R_*=R/\operatorname{Ann}_R(I_s(R))\).
+If the image of \(K_r(R)\) in \(\m_{R_*}/\m_{R_*}^2\) is
+zero, every tensor decomposition of \(R\) has a factor \(k\).
+\end{proposition}
+\begin{proof}
+Suppose \(R=B\otimes D\). The factors embed as subalgebras, so
+are finite local with residue field \(k\). A nontrivial idempotent
+would persist, and the residue map restricts to each factor.
+After interchanging them \(I_s(B)\ne0\). A product of nonzero
+elements from separate factors is a nonzero pure tensor, so
+\(I_r(D)=0\), hence \(I_s(D)=0\). It follows that
+\[
+ R_*=(B/\operatorname{Ann}_B I_s(B))\otimes D .
+\]
+Indeed one can test annihilation of \(I_s(B)\otimes1\) coefficient
+by coefficient in a basis of \(D\). The map \(D\to R_*\)
+has a retraction by the residue map of the first factor. It is
+therefore injective on cotangent spaces. But \(\m_D\subset K_r(R)\)
+inside \(R\), so its image there is zero. Nakayama gives \(D=k\).
+\end{proof}
+
+\subsection{The full block is tensor indecomposable}
+
+\begin{theorem}[Level 26855]\label{th:indecomp}
+Over \(k=\overline{\F}_2\) the entire ordinary block \(A\) at
+26855 is tensor indecomposable. In fact
+\[
+ I_4(A)=(w^{16}),\qquad I_2(A)I_4(A)=0,\qquad
+ A/\operatorname{Ann} I_4(A)\simeq k[w,z]/(w^2,z^4).
+\]
+Every fourth-power-zero element is in \(JA+\m_A^2\).
+In particular \(\dim I_4(A)=8\), and \(I_5(A)=0\).
+\end{theorem}
+\begin{proof}
+Extend all rings and ideals to \(k\). Theorem~\ref{th:mixed}
+gives \(w^{16}z^2=z^6\ne0\). The second theta calculation gives
+\[
+ z^4+w^{16}=(1+w^{16})(1+T_3^4)\ne0 .
+\]
+Thus \(z^4,w^{16}\) are linearly independent. Indeed any
+proportionality constant would have to be 1 upon multiplication
+by \(z^2\). This is where the second witness is needed.
+
+\emph{The Frobenius ideals.}
+Write \(T=T_2\), \(s=\operatorname{tr}F=T+T^{-1}\) and
+\(\mathfrak n=\m_C\). The earlier calculation gave
+\[
+ \mathfrak n=(w,z,J),\quad J^3=0,\quad
+ w^2J^2=0,\quad w^{16},z^4\in J^2,\qquad
+ C/J=k[w,z]/(w^{16},z^4).
+\]
+In this quotient \(s=c+c^{-1}\) has initial degree two in the
+parameter \(w\) on the cyclic group algebra of \(\langle c\rangle\).
+Hence \(s=w^2 u(w)+j\) in \(C\), with \(u(0)\ne0,\ j\in J\).
+In particular \(sJ^2=0\). Since \((T+1)^2=sT\), we have
+\[
+ (T+1)^{16}=s^8T^8=w^{16}u(w)^8T^8,\qquad
+ (T+1)^4=s^2T^2 .
+\]
+Together with \(w^{18}=z^8=0\) these identities give
+\(I_4=(w^{16})\), \(I_2I_4=0\), and \(I_5=0\).
+Also \(JA\) annihilates \(I_4\).
+
+\emph{The last nonzero ideal.}
+Put \(A_*=A/\operatorname{Ann} I_4\). From the ordinary equations
+above, \(e=T+1+v\) satisfies \(eJ\subset w^2J+\mathfrak nJ^2\).
+Thus \(eJ^2=0\), so \(T=1+v\) in \(A_*\), with \(v\in C\).
+Consequently \(A_*\) is a quotient of \(k[w,z]/(w^2,z^4)\).
+For the opposite bound use the genus grading of Section 6.
+The units \(1+w,1+z\) have independent degrees since the classes
+of 23 and 3 form a basis modulo squares. The ideal \(I_4\)
+is generated by the homogeneous element \(w^{16}\) of degree zero.
+Its degree-zero part contains the two independent elements
+\(w^{16},z^2w^{16}\), since \(z^2\) is nilpotent and the latter
+product is nonzero. Multiplication by homogeneous units gives
+at least two dimensions in each of four degrees. As \(A_*\)
+maps bijectively to \(I_4\) by multiplication by \(w^{16}\),
+both have dimension eight. The Hilbert series of \(A_*\) is
+\((1+x)(1+x+x^2+x^3)\).
+
+\newpage
+\emph{Fourth powers in the full block.}
+We must exclude a cancellation using the additional generator
+\(T\). Write \(y=P+QT\), with \(P,Q\in C\), using
+\(T^2=1+sT\). If \(y^4=0\), then
+\begin{equation}\label{eq:fourth}
+ 0=(P+Q)^4+Q^4s^2+Q^4s^3T .
+\end{equation}
+In the dihedral quotient \(1,Y\) are free over \(C/J\). The
+\(Y\)-coefficient therefore forces
+\(\bar Q^{\,4}w^6=0\) there. In the truncated polynomial basis
+this says \(Q\in(w^3,z)+J\), since the pure powers
+\(1,w,w^2\) contribute the distinct surviving terms
+\(w^6,w^{10},w^{14}\). Write \(Q=w^3 R+zS+j'\), \(j'\in J\).
+Then
+\[
+ Q^4s^2=(w^{12}R^4+z^4 S^4)(w^4u(w)^2+j^2)
+        =w^{16}R^4u(w)^2\in k w^{16}.
+\]
+Indeed \(w^2J^2=J^3=0\), \(w^{18}=0\) and \(I_2I_4=0\).
+Multiplication by \(s\) kills this expression, so the last
+term of \eqref{eq:fourth} is zero.
+
+It follows that \((P+Q)^4\in k w^{16}\). In \(C/J\) this
+forces \(P+Q\in(w^4,z)+J\). Write
+\(P+Q=w^4R'+zS'+j''\) with \(j''\in J\). Its fourth power is
+\[
+ R'(0)^4 w^{16}+S'(0)^4z^4,
+\]
+where \((0)\) denotes the residue. Indeed \(w^4,z^4,J^4\)
+annihilate both displayed powers. Independence now gives
+\(S'(0)=0\). Thus \(P+Q\in\mathfrak n^2+J\). Since \(Q\in\mathfrak n\), we get
+\(y=(P+Q)+Q(T+1)\in\m_A^2+JA\).
+Since \(JA\) dies in \(A_*\), Proposition~\ref{prop:frob}
+applies with \(r=2\) and index \(4\) for the nonzero ideal.
+\end{proof}
+
+In particular the obstruction uses only the last nonzero Frobenius
+ideal and the image of the fourth-power kernel on its annihilator
+quotient. No dimension of the ambient block entered the proof.
+The relation that led to the test is
 \[
  \boxed{\quad (T_{23}+1)^{16}(T_3T_{23}^4+1)^2
                   =(T_3T_{23}^4+1)^6\ne0 .\quad}
 \]
-Can one choose other radical elements whose images give the
-\(c-1\) and \(d-1\) cotangent directions of the dihedral quotient,
-and place those elements in separate tensor factors of the block
-over \(\overline{\F}_2\)?
+The two directions cannot be separated by any change of generators.
+The remaining arithmetic question is whether one can detect the
+independence of \(z^4\) and \(w^{16}\) directly from the field
+and the level conditions, without the two theta witnesses.
 
+\clearpage
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.

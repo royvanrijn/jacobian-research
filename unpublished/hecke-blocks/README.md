@@ -4,20 +4,22 @@
 
 A single unpublished draft by Roy van Rijn. The local equations bound
 the multiplication table from above. Freeness for level involutions
-bounds its length from below. At 26855 an equality of operators and a
-separate nonvanishing calculation give an obstruction for two particular
-lifts of the class group directions.
+bounds its length from below. Theorem 2.1 gives a residual criterion that requires no ordinarity.
+Proposition 9.2 uses Frobenius powers to test tensor decompositions.
+Together with two theta certificates the test proves that the full
+ordinary block at 26855 stays tensor indecomposable over an algebraic
+closure.
 
 ## Results and evidence
 
 | Sections | Result and proof | Reproducible part |
 |---|---|---|
-| 1–4 | [Freeness and residual sign counts](../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md). Proposition 3.2 constructs the left inverse after killing cusp residues. | [Auxiliary prime checks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) illustrate the choices. The proof uses Chebotarev. |
+| 1–4 | [Residual sign criterion and its cubic specialisation](../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md). Proposition 3.2 gives the retraction. Corollary 3.3 proves sign balance in two classes at 67 with traces outside the binary field. | [Five theta series at 67 and auxiliary prime checks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py). The general prime choices use Chebotarev. |
 | 5 | [Trace ring, flatness and local equations](../../research/arithmetic/HECKE_SLICE_PROFILES.md). Theorem 5.1 gives both real presentations in named generators. | [Field rows, signs and relation ranks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) at 4481 and 11321. Freeness supplies the lower bound. |
 | 6 | [Twists, the dihedral quotient and the elementary case](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md). | [Field examples](../../research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py). |
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
-| 9 | [Mixed product at 26855](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). The equality is an ideal calculation. | [Prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b`. [Field checks and theta witness](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py) use the [integer substitution routines](../../research/arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py). |
+| 9 | [Mixed power and geometric tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the mixed power. The [checker](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py) uses `MASK` for that product and the later `FOURTH_MASK` for the fourth power of the shift at 3. Both use the [integer substitutions](../../research/arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py). |
 
 ## Companion data for Section 8
 
@@ -44,12 +46,14 @@ python3 check_slice_profiles.py
 python3 replay/check_mixed_26855.py
 ```
 
-All five checks passed locally. The default survey run checks the top
+The two revised checkers for signs and the mixed product passed locally.
+The other three checks passed in the preceding draft. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
-distributions. The mixed calculation checks the image of the supplied
-mask through degree 5544. It does not compute a full presentation
-at 26855 or exclude other choices of generators.
+distributions. The mixed calculation checks both images through degree 5544. The
+proof excludes arbitrary tensor factors. Computing the complete
+presentation at 26855 and replacing the two nonvanishing certificates
+by a field-only argument remain open.
 
 Build with TeX Live and latexmk from this paper directory.
 

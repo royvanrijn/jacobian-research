@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""The first two-factor field and a theta witness for w^16 z^2 at 26855.
+"""The first two-factor field and two theta witnesses at 26855.
 
 Python 3.12 and PARI/GP 2.15.4. No modular symbols or saved Hecke matrices.
-The equality with z^6 is a written argument in HECKE_MIXED_PRODUCT.md.
+The mixed equality and the tensor obstruction are written proofs.
 """
 import json
 from math import isqrt
@@ -29,6 +29,20 @@ MASK = (
     "00000000000000000000000054501080d622b2742d04023f0c0a6fb444ce8c1eff97cd13a98f"
     "ee19e0656cdfe7df54b615f1e39cb84fe36cd45179ec03bdbb2c449628142999523e0a0c4739"
     "50a9"
+)
+
+# Separate test, found after the original mixed-power prediction.
+FOURTH_MASK = (
+    "3000000000000000000000000000000000670896a9326aab6035cb51fdedb361115000000000"
+    "0000000000000000000000000000000000000000000000000000000000000000000000000000"
+    "000000000000000000000000000000000000000000000003008622726b15fc7cc94e82143364"
+    "6bf20000000000000000000000000000000000a2a6067b8bf3bddd687c82c5c796225d000000"
+    "0000000000000000000000000000000000000000000000000000000000000000000000000000"
+    "0000000000000000055be0f0a9461665f8ee7dd8318b77109900000000000000000000000000"
+    "00000002efa562bdb3c14e80976f1eab3e4d4a95291dc759262b17d911822b6415bd8558e380"
+    "c57f3dd6d62a807b7ac183cabac18103ff849eac8d63b99f7986bd7fa4ab7a60000000000000"
+    "000000000000000000003cf44b8abfe647d3ddb0a7370a73a3de74ffed9a730c358037c316cc"
+    "c1872d365cf1ae9710c5911229410eed53ad25bf65c8d006e9f622042eb2acf9924710ec68fe"
 )
 
 
@@ -183,6 +197,16 @@ def certificate():
         y ^= apply(S, y)
     F = target()
     require(F & 2 and F.bit_count() == 1691 and apply(rows, y) == F, "nonvanishing")
+    # a^2 = (U_131 + T_3^2)^2 = 1 + T_3^4.
+    # This second mask is applied to the same integral cusp forms.
+    mask = int(FOURTH_MASK, 16)
+    require(mask.bit_length() <= len(rows), "fourth-power mask range")
+    g = apply(T, mask)
+    fourth = g
+    for _ in range(4):
+        fourth = apply(T, fourth)
+    require(apply(rows, fourth ^ g) == F, "nonzero T_3^4 + 1")
+    print("PASS (T_3^4 + 1) sends the second witness to F through 5544 (1691 odd coefficients)")
     print("PASS w^16 z^2 sends the witness to F through 5544 (1691 odd coefficients)")
 
 

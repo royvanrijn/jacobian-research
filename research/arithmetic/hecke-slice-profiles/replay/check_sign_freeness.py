@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Auxiliary primes and two real cubic presentations. Python 3.12 and PARI/GP.
-No Hecke tables, dimensions, modular symbols or precomputed field rows.
+"""Sign freeness at 67 and two real cubic presentations. Python 3.12 and PARI/GP.
+Level 67 uses a theta calculation. The real cubics use only field data.
 """
 from itertools import combinations, combinations_with_replacement
 from math import isqrt, prod
@@ -123,7 +123,73 @@ def presentation(level, rows, units, signs):
     print("  quadratic rank 7, cubic rank 20, multiplication table verified")
 
 
+def level_67():
+    """Five neighbour theta series certify the characteristic polynomial of T_7."""
+    from itertools import permutations
+
+    def binary(x, y):
+        return x*x+x*y+17*y*y
+
+    def norm(v):
+        return binary(*v[:2])+binary(*v[2:])
+
+    def dot(v, u):
+        return norm([a+b for a, b in zip(v, u)])-norm(v)-norm(u)
+
+    def theta(p, v):
+        require(not norm(v) % (p*p), "isotropic lift")
+        if p > 1:
+            require(v[1] == 1 and 67 % p, "primitive and good")
+        # In (1/p)Z^4, write the vector as x/p. We need x = i*v+p*u
+        # and (v,u)=0 mod p. The second coordinate determines i.
+        bound = 70*p*p
+        b = isqrt(4*bound//67)
+        a = isqrt(bound)+b+1
+        pairs = [(x, y, binary(x, y)) for y in range(-b, b+1)
+                 for x in range(-a, a+1) if binary(x, y) <= bound]
+        coeff = [0]*71
+        for x, y, left in pairs:
+            i = y % p
+            if (x-i*v[0]) % p:
+                continue
+            for z, t, right in pairs:
+                if left+right > bound or (z-i*v[2]) % p or (t-i*v[3]) % p:
+                    continue
+                u = [(s-i*r)//p for s, r in zip((x, y, z, t), v)]
+                if dot(v, u) % p == 0:
+                    require((left+right) % (p*p) == 0, "integral neighbour")
+                    coeff[(left+right)//(p*p)] += 1
+        require(coeff[0] == 1, "theta constant")
+        return coeff
+
+    def hecke(f, p, n):
+        return f[n*p]+(p*f[n//p] if n % p == 0 else 0)
+
+    def det(M):
+        result = 0
+        for perm in permutations(range(5)):
+            inversions = sum(i > j for i, j in combinations(perm, 2))
+            result += (-1)**inversions * prod(row[i] for row, i in zip(M, perm))
+        return result
+
+    R, S = [], []
+    for p, v in [(1, (0, 0, 0, 0)), (2, (0, 1, 2, 1)), (2, (0, 1, 1, 2)),
+                 (3, (0, 1, 1, 0)), (5, (0, 1, 2, 11))]:
+        a = theta(p, v)
+        f = [hecke(a, 2, i)-3*a[i] for i in range(36)]
+        R.append(f[1:6])
+        S.append([hecke(f, 7, i) for i in range(1, 6)])
+    require(det(R) == 155648, "five independent forms")
+    # Equality at six points suffices for two polynomials of degree at most five.
+    for x in range(6):
+        lhs = det([[x*a-b for a, b in zip(r, s)] for r, s in zip(R, S)])
+        require(lhs == det(R)*(x**5+2*x**4-13*x**3-16*x**2+31*x+22), "T_7 polynomial")
+    require(pow(-67, 3, 7) == 6, "auxiliary sign")
+    print("PASS 67  det R = 155648, T_7 polynomial reduces to x*(x^2+x+1)^2")
+
+
 if __name__ == "__main__":
+    level_67()
     auxiliaries()
     for data in field_rows():
         presentation(*data)

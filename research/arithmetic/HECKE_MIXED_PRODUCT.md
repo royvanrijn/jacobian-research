@@ -5,7 +5,9 @@ two nilpotent directions interact? A test is to take a power that
 vanishes on the class group algebra, then multiply by a power in
 the other direction. The result below gives a nonzero product
 that is zero on both coordinate restrictions. Moreover that product
-is equal to a pure power.
+is equal to a pure power. A second theta certificate and the
+[Frobenius test](#the-frobenius-test-for-tensor-factors) exclude any
+nontrivial tensor product over the algebraic closure.
 
 ## The first level and the prediction
 
@@ -28,7 +30,7 @@ Use the following operators in \(C\).
 The [prediction](hecke-slice-profiles/data/pilot/prediction_26855.json)
 at `a85871f3b` specified the operators, the equality and the nonvanishing
 before computing any Hecke action at this level. The check below
-computes just the needed action on a theta witness. It does not
+checks two actions on theta witnesses. It does not
 require the whole block.
 
 **Theorem (A mixed power at 26855).**
@@ -40,8 +42,7 @@ For these operators
 In particular the common class dies in \(A/(w)\) and \(A/(z)\).
 Over any field extension there is no tensor product decomposition
 placing \(w\) in one factor and \(z\) in the other. The assertion
-concerns these specific lifts. It leaves the possibility of other
-coordinates open.
+concerns these specific lifts. The stronger conclusion below uses a second test.
 
 *Proof.* The [checker](hecke-slice-profiles/replay/check_mixed_26855.py)
 verifies minimality as follows. By genus theory the 4-rank condition
@@ -233,14 +234,92 @@ equality would read \(w^{16}\otimes z^2=1\otimes z^6\).
 The residue map on the first factor would give \(z^6=0\).
 The same contradiction holds after scalar extension. ∎
 
+## The Frobenius test for tensor factors
+
+For a finite local algebra \(R\) with residue field \(k\) of
+characteristic two, put \(I_r=(y^{2^r}:y\in\mathfrak m_R)\).
+In \(R=B\otimes_k D\) these ideals are sums of the extended ideals
+of the factors, by additivity of Frobenius. The lengths of \(R/I_r\)
+factor for all \(r\), as do Hilbert series by the tensor filtration.
+One can also keep the cotangent map.
+
+**Proposition (Frobenius obstruction).**
+Let \(s\ge r\), \(I_s\ne0\), \(I_r I_s=0\). If every element of
+\(\mathfrak m_R\) with zero \(2^r\)-th power maps into the square
+of the radical of \(R_*=R/\operatorname{Ann}(I_s)\), then \(R\)
+has no nontrivial tensor decomposition over \(k\).
+
+*Proof.* The factors of a tensor decomposition are finite local
+with residue \(k\), by their embeddings and the residue map.
+Say \(I_s(B)\ne0\). Then \(I_r(D)=0\), since a nonzero pure tensor
+cannot vanish. Thus \(I_s(R)=I_s(B)\otimes D\). Taking annihilators
+in a basis of \(D\) gives
+\(R_*=(B/\operatorname{Ann} I_s(B))\otimes D\).
+The inclusion of \(D\) there splits by augmentation of the first
+factor. It is injective on cotangent spaces, while every radical
+element of \(D\) has zero \(2^r\)-th power and hence zero image in
+the cotangent space of \(R_*\). Nakayama gives \(D=k\). ∎
+
+## Tensor indecomposability at 26855
+
+**Theorem (Geometric tensor indecomposability at 26855).**
+After extending to \(k=\overline{\mathbb F}_2\), the entire ordinary
+block \(A\) is tensor indecomposable. Its last nonzero Frobenius ideal
+\(I_4=(w^{16})\) has length eight. Its annihilator quotient is
+\(k[w,z]/(w^2,z^4)\). Every fourth-power-zero element is in
+\(JA+\mathfrak m_A^2\).
+
+*Proof.* Use the same line pairs as above and the second mask
+`FOURTH_MASK` in the [checker](hecke-slice-profiles/replay/check_mixed_26855.py).
+For this sum \(f'\) the calculation gives
+\((T_3^4+1)f'=F_0\) through degree 5544 with 1691 odd coefficients.
+Sturm and projection give \(T_3^4+1\ne0\). This is a separate
+certificate obtained after the original prediction. Therefore
+\[
+ z^4+w^{16}=(1+w^{16})(1+T_3^4)\ne0.
+\]
+The two powers are independent since their products with \(z^2\)
+are equal and nonzero.
+
+Write \(T=T_2\), \(s=T+T^{-1}\). The dihedral quotient of \(C\)
+is \(k[w,z]/(w^{16},z^4)\). Since \(c+c^{-1}\) has initial
+degree two in \(w\) alone, \(s=w^2u(w)+j\) with \(u(0)\ne0\)
+and \(j\in J\). We proved \(J^3=w^2J^2=0\), \(w^{16},z^4\in J^2\)
+and \(w^{18}=z^8=0\). From \((T+1)^2=sT\) and
+\(\mathfrak m_A=(w,z,J,T+1)\) we get \(I_4=(w^{16})\),
+\(I_2I_4=0\), \(I_5=0\) and \(JA I_4=0\).
+The equation \(eJ\subset w^2J+\mathfrak n J^2\) above gives
+\(eJ^2=0\), so \(T=1+v\) in \(A_*=A/\operatorname{Ann}(I_4)\).
+Thus \(A_*\) is a quotient of \(k[w,z]/(w^2,z^4)\).
+By the [genus grading](HECKE_GENUS_AND_SLICES.md#the-arithmetic-calculation),
+\(w^{16}\) and \(z^2w^{16}\) have degree zero and are independent
+by nilpotence and nonvanishing. The units \(1+w,1+z\) have
+independent degrees, so \(I_4\) has dimension at least eight.
+It is isomorphic as module to \(A_*\), proving equality and
+Hilbert series \((1+x)(1+x+x^2+x^3)\) for \(A_*\).
+
+For \(y=P+QT\), \(P,Q\in C\), the equation \(y^4=0\) reads
+\[
+ (P+Q)^4+Q^4s^2+Q^4s^3T=0.
+\]
+In the full dihedral quotient the basis \(1,Y\) is free over
+\(C/J\), so \(\bar Q^4 w^6=0\). This forces \(Q=w^3R+zS+j'\)
+with \(j'\in J\) since the powers \(w^6,w^{10},w^{14}\) survive.
+Then \(Q^4s^2=w^{16}R^4u(w)^2\in k w^{16}\) by the annihilations
+above, and \(Q^4s^3=0\). Reducing modulo \(J\) gives
+\(P+Q=w^4R'+zS'+j''\) with \(j''\in J\). Its fourth power is
+\(R'(0)^4w^{16}+S'(0)^4z^4\), where evaluation denotes residue.
+Independence gives \(S'(0)=0\). Hence \(y=(P+Q)+Q(T+1)\)
+lies in \(JA+\mathfrak m_A^2\), and the proposition applies
+with indices 2 and 4. ∎
+
 Run from the root with Python 3.12 and PARI/GP 2.15.4.
 
 ```sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py
 ```
 
-This is an internal calculation. The checker verifies minimality,
-the field inputs and one nonzero operator action. The equality comes
-from the written ideal argument. A full two-factor presentation,
-and an obstruction valid under arbitrary changes of generators,
-remain open.
+This is an internal calculation. The checker verifies minimality, field
+data and both operator images. The mixed equality and the tensor
+obstruction use the written proofs. A presentation for the whole block
+and a proof of independence using only field data remain open.

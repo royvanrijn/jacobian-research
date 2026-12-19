@@ -140271,7 +140271,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-          "artifact_hash": "sha256:985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+          "artifact_hash": "sha256:c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -140328,7 +140328,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
-          "artifact_hash": "sha256:1ab470c92603f24d5a5160c604f014a9c147d5ef5e680f06b451f60d437ee734",
+          "artifact_hash": "sha256:6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -140343,9 +140343,82 @@
           ],
           "id": "ARITH-HECKE-MIXED-POWER-26855",
           "title": "A nonzero mixed power in the dihedral kernel at level 26855",
-          "scope": "The least level of an odd squarefree negative discriminant cubic field split completely at 2 with quadratic 4-rank two is 26855. For x^3-x^2-30x-80 put w=T23+1 and z=T3 T23^4+1 in the full ordinary mod 2 weight-two block. Then w^16 z^2=z^6 is nonzero in the square of the dihedral kernel, while w^18=z^8=0. The mixed class vanishes in both coordinate restrictions. This rules out a tensor product separating these specified operators over any field extension. A presentation for the whole algebra and arbitrary changes of generators remain open.",
+          "scope": "The least level of an odd squarefree negative discriminant cubic field split completely at 2 with quadratic 4-rank two is 26855. For x^3-x^2-30x-80 put w=T23+1 and z=T3 T23^4+1 in the full ordinary mod 2 weight-two block. Then w^16 z^2=z^6 is nonzero in the square of the dihedral kernel, while w^18=z^8=0. The mixed class vanishes in both coordinate restrictions. This rules out a tensor product separating these specified operators over any field extension. A separate Frobenius argument excludes arbitrary nontrivial tensor factors.",
           "proof_type": "written+exact_certificate",
           "verification_note": "The prediction at a85871f3b preceded the Hecke computation. A written ordinary-matrix argument proves the equality. The internal Python 3.12 and PARI/GP 2.15.4 replay checked minimality, field data and the nonzero image through 5544 with 1691 odd coefficients. No independent replay, formal verification or external review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+          "title": "Residual Atkin–Lehner sign criterion without ordinarity",
+          "scope": "At odd squarefree N>=5 in weight two with split residual coefficients, suppose l>3 is a good prime congruent to 3 mod 4, X_1(Nl) has genus at least two, (-d/l)=-1 for every nonidentity d in H and the residual T_l is nonzero. The good summand is free over k[H] and all H-signs are balanced. If all lifts are new at N the full projector is unique and the local algebra is free with type preserved by coinvariants. Ramification at every level prime for an absolutely irreducible residual representation suffices.",
+          "proof_type": "written",
+          "verification_note": "The good composite at trivial character reduces to T_l squared. The newness argument and coefficient duality are separate from the geometry. Internal proof only."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
+          "artifact_hash": "sha256:c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py"
+          ],
+          "id": "ARITH-HECKE-SIGN-BALANCE-67",
+          "title": "Two residual sign pairs with traces outside the binary field at level 67",
+          "scope": "For each root of X^2+X+1 in a splitting residue field at level 67 there is a unique weight-two residual system with that T_7 value. Each class has one characteristic-zero line per Fricke sign and algebra k[u]/u^2 on u=U_67-1.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The internal checker constructs five theta series of even rank-four lattices and computes det R=155648 and the degree-five T_7 polynomial over the rationals using coefficients through 70 before reducing."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_MIXED_PRODUCT.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+          "title": "A cotangent obstruction to tensor decomposition from Frobenius ideals",
+          "scope": "Let R be finite local with residue field k of characteristic two. Let I_r be generated by radical 2^r-th powers. If s>=r, I_s is nonzero, I_r I_s=0 and the radical elements killed by the 2^r-th power have zero image in the cotangent space of R/Ann(I_s), then every k-algebra tensor decomposition has a factor k.",
+          "proof_type": "written",
+          "verification_note": "Written proof by splitting off a factor after taking the annihilator of the last ideal. Internal only."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
+          "artifact_hash": "sha256:6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_MIXED_PRODUCT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
+            "arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py"
+          ],
+          "id": "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855",
+          "title": "Geometric tensor indecomposability of the full ordinary block at 26855",
+          "scope": "For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. The full presentation remains open.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The mixed witness and a later independent choice of mask for T_3^4+1 both send a theta sum to the residual eigenform through 5544. The proof uses the free two-term dihedral target to control the coefficient of T_2. The calculation and review are internal."
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/check_slice_profiles.py",
@@ -443013,12 +443086,12 @@
           },
           {
             "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-            "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
             "locator": "Freeness and sign multiplicities and Two real cubics"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-            "sha256": "985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+            "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
             "locator": "Auxiliary primes and real cubic relations"
           }
         ],
@@ -443720,22 +443793,22 @@
           },
           {
             "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-            "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
             "locator": "Freeness and sign multiplicities and Two real cubics"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-            "sha256": "985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+            "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
             "locator": "Auxiliary primes and real cubic relations"
           },
           {
             "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-            "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
             "locator": "The equality from the ordinary equations"
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
-            "sha256": "1ab470c92603f24d5a5160c604f014a9c147d5ef5e680f06b451f60d437ee734",
+            "sha256": "6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
             "locator": "fields and certificate"
           }
         ],
@@ -445052,7 +445125,7 @@
           },
           {
             "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-            "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
             "locator": "Nonvanishing by two line conditions"
           }
         ]
@@ -445060,7 +445133,7 @@
       {
         "id": "SRC-HECKE-ATKIN-LEHNER-FREENESS",
         "title": "Auxiliary curve, logarithmic lattices and the equivariant trace splitting",
-        "scope": "Written proof via an auxiliary prime, a free group action on the fine curve, the trace correspondence and localisation. No new modular symbols. Internal only, without independent review or formal verification.",
+        "scope": "The auxiliary fine curve and logarithmic lattices give a retraction for nonzero good residues. In the trivial-character row the return prime can be the auxiliary prime itself. The diamond row uses a second prime congruent to 1 modulo N.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -445070,13 +445143,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-            "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
             "locator": "Freeness and sign multiplicities"
           },
           {
             "path": "arithmetic/HECKE_SLICE_PROFILES.md",
             "sha256": "b9380685354b753a1d94808910d09360524c7c98a62e0ac46b443d5f5add8cd4",
             "locator": "Completeness for a two-prime family, the curve, Galois representations, ordinary filtration, cusp residues and duality"
+          },
+          {
+            "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
+            "locator": "A residual criterion without ordinarity"
           }
         ]
       },
@@ -445093,7 +445171,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-            "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
             "locator": "Two real cubics"
           },
           {
@@ -445103,7 +445181,7 @@
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-            "sha256": "985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+            "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
             "locator": "field_rows, presentation and auxiliaries"
           }
         ]
@@ -445131,7 +445209,7 @@
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-            "sha256": "985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+            "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
             "locator": "auxiliaries"
           }
         ]
@@ -445149,7 +445227,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-            "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
             "locator": "The action on a fine curve and Existence, localisation and the two actions"
           }
         ]
@@ -445167,7 +445245,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-            "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
             "locator": "Which directions the operators lift and The equality from the ordinary equations"
           },
           {
@@ -445184,8 +445262,8 @@
       },
       {
         "id": "SRC-HECKE-MIXED-WITNESS-26855",
-        "title": "Quadratic class group sieve and a theta witness with simultaneous line conditions",
-        "scope": "The prediction at a85871f3b preceded the Hecke computation. A written ordinary-matrix argument proves the equality. The internal Python 3.12 and PARI/GP 2.15.4 replay checked minimality, field data and the nonzero image through 5544 with 1691 odd coefficients. No independent replay, formal verification or external review.",
+        "title": "Quadratic class group sieve and two theta witnesses with simultaneous line conditions",
+        "scope": "The prediction at a85871f3b preceded the mixed-power computation. The second mask is a later certificate. The exact internal replay checks the field inputs and both images through 5544 with 1691 odd coefficients.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -445195,7 +445273,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-            "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
             "locator": "The first level and the prediction and Nonvanishing by two line conditions"
           },
           {
@@ -445205,7 +445283,7 @@
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
-            "sha256": "1ab470c92603f24d5a5160c604f014a9c147d5ef5e680f06b451f60d437ee734",
+            "sha256": "6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
             "locator": "fields, counts, operator and certificate"
           },
           {
@@ -445232,7 +445310,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "lem:middle"
           }
         ]
@@ -445249,7 +445327,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "lem:ret"
           }
         ]
@@ -445257,7 +445335,7 @@
       {
         "id": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
         "title": "Descent by the trace and cusp operation",
-        "scope": "At a projector stable under the indicated actions with both good residues one, the upper free space splits off the lower cusp summand.",
+        "scope": "At either equivariant lower projector with both good residues nonzero, the trace and cusp composite gives a retraction of the upper free space onto the lower summand. At squarefree trivial-character level the two primes may coincide.",
         "kind": "claim",
         "topic": "arithmetic",
         "status": "proved",
@@ -445266,7 +445344,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "prop:split"
           }
         ]
@@ -445283,7 +445361,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "th:free"
           }
         ]
@@ -445300,7 +445378,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "cor:sign"
           }
         ]
@@ -445317,7 +445395,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "prop:elim"
           }
         ]
@@ -445334,7 +445412,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "th:real"
           }
         ]
@@ -445351,7 +445429,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "th:elementary"
           }
         ]
@@ -445368,8 +445446,163 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
             "locator": "th:mixed"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+        "title": "Residual Atkin–Lehner sign criterion without ordinarity",
+        "scope": "At odd squarefree N>=5 in weight two with split residual coefficients, suppose l>3 is a good prime congruent to 3 mod 4, X_1(Nl) has genus at least two, (-d/l)=-1 for every nonidentity d in H and the residual T_l is nonzero. The good summand is free over k[H] and all H-signs are balanced. If all lifts are new at N the full projector is unique and the local algebra is free with type preserved by coinvariants. Ramification at every level prime for an absolutely irreducible residual representation suffices.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+            "locator": "th:criterion"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-RESIDUAL-SIGN-CRITERION",
+        "title": "Proof of residual Atkin–Lehner sign criterion without ordinarity",
+        "scope": "The good composite at trivial character reduces to T_l squared. The newness argument and coefficient duality are separate from the geometry. Internal proof only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
+            "locator": "A residual criterion without ordinarity"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-SIGN-BALANCE-67",
+        "title": "Two residual sign pairs with traces outside the binary field at level 67",
+        "scope": "For each root of X^2+X+1 in a splitting residue field at level 67 there is a unique weight-two residual system with that T_7 value. Each class has one characteristic-zero line per Fricke sign and algebra k[u]/u^2 on u=U_67-1.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+            "locator": "cor:67"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-SIGN-BALANCE-67",
+        "title": "Proof of two residual sign pairs with traces outside the binary field at level 67",
+        "scope": "The internal checker constructs five theta series of even rank-four lattices and computes det R=155648 and the degree-five T_7 polynomial over the rationals using coefficients through 70 before reducing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+            "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
+            "locator": "A nonbinary residual system at level 67"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
+            "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
+            "locator": "level_67"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+        "title": "A cotangent obstruction to tensor decomposition from Frobenius ideals",
+        "scope": "Let R be finite local with residue field k of characteristic two. Let I_r be generated by radical 2^r-th powers. If s>=r, I_s is nonzero, I_r I_s=0 and the radical elements killed by the 2^r-th power have zero image in the cotangent space of R/Ann(I_s), then every k-algebra tensor decomposition has a factor k.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+            "locator": "prop:frob"
+          }
+        ]
+      },
+      {
+        "id": "SRC-FROBENIUS-TENSOR-OBSTRUCTION",
+        "title": "Proof of a cotangent obstruction to tensor decomposition from Frobenius ideals",
+        "scope": "Written proof by splitting off a factor after taking the annihilator of the last ideal. Internal only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
+            "locator": "The Frobenius test for tensor factors"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+        "title": "Geometric tensor indecomposability of the full ordinary block at 26855",
+        "scope": "For the cubic x^3-x^2-30x-80 at level 26855 the full ordinary mod 2 block stays tensor indecomposable over an algebraic closure. I_4=(w^16) has length eight, I_5=I_2 I_4=0 and A/Ann(I_4) has presentation k[w,z]/(w^2,z^4). All fourth-power-zero elements lie in JA plus the square of the maximal ideal. The full presentation remains open.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+            "locator": "th:indecomp"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-TENSOR-INDECOMPOSABLE-26855",
+        "title": "Proof of geometric tensor indecomposability of the full ordinary block at 26855",
+        "scope": "The mixed witness and a later independent choice of mask for T_3^4+1 both send a theta sum to the residual eigenform through 5544. The proof uses the free two-term dihedral target to control the coefficient of T_2. The calculation and review are internal.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
+            "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
+            "locator": "Tensor indecomposability at 26855"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
+            "sha256": "6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
+            "locator": "FOURTH_MASK and certificate"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py",
+            "sha256": "a34e5fbbe34bac40eec12680e5233746e92f4362ff327a09ee81c754eff898e1",
+            "locator": "Integer norm substitutions and coefficient checks"
           }
         ]
       }
@@ -696020,7 +696253,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-          "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+          "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
           "locator": "Freeness and sign multiplicities"
         }
       },
@@ -696038,7 +696271,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-          "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+          "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
           "locator": "Two real cubics"
         }
       },
@@ -696076,7 +696309,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-          "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+          "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
           "locator": "The first level and the prediction"
         }
       },
@@ -696092,7 +696325,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "lem:middle"
         }
       },
@@ -696106,7 +696339,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "lem:ret"
         }
       },
@@ -696123,7 +696356,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "prop:split"
         }
       },
@@ -696134,14 +696367,15 @@
           "SRC-HECKE-ATKIN-LEHNER-FREENESS",
           "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
           "EXT-HECKE-KATZ-AND-STABLE-MODELS",
-          "SRC-HECKE-TWO-PRIME-COMPLETENESS"
+          "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+          "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION"
         ],
         "conclusion": "ARITH-HECKE-THM-LOCAL-FREENESS",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "th:free"
         }
       },
@@ -696149,14 +696383,15 @@
         "id": "RULE-HECKE-COR-SIGN-MULTIPLICITIES",
         "premises": [
           "ARITH-HECKE-THM-LOCAL-FREENESS",
-          "SRC-HECKE-ATKIN-LEHNER-FREENESS"
+          "SRC-HECKE-ATKIN-LEHNER-FREENESS",
+          "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION"
         ],
         "conclusion": "ARITH-HECKE-COR-SIGN-MULTIPLICITIES",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "cor:sign"
         }
       },
@@ -696175,7 +696410,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "prop:elim"
         }
       },
@@ -696192,7 +696427,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "th:real"
         }
       },
@@ -696210,7 +696445,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "th:elementary"
         }
       },
@@ -696230,8 +696465,150 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "locator": "th:mixed"
+        }
+      },
+      {
+        "id": "RULE-HECKE-RESIDUAL-SIGN-CRITERION",
+        "premises": [
+          "SRC-HECKE-RESIDUAL-SIGN-CRITERION",
+          "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+          "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "SRC-HECKE-ATKIN-LEHNER-FREENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-KATZ-AND-STABLE-MODELS"
+        ],
+        "conclusion": "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+          "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
+          "locator": "A residual criterion without ordinarity"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+        "premises": [
+          "SRC-HECKE-RESIDUAL-SIGN-CRITERION",
+          "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "SRC-HECKE-ATKIN-LEHNER-FREENESS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-KATZ-AND-STABLE-MODELS"
+        ],
+        "conclusion": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+          "locator": "th:criterion"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SIGN-BALANCE-67",
+        "premises": [
+          "SRC-HECKE-SIGN-BALANCE-67",
+          "ARITH-HECKE-MS-SIGN-BALANCE-67",
+          "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+        ],
+        "conclusion": "ARITH-HECKE-SIGN-BALANCE-67",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+          "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
+          "locator": "A nonbinary residual system at level 67"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-SIGN-BALANCE-67",
+        "premises": [
+          "SRC-HECKE-SIGN-BALANCE-67",
+          "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+        ],
+        "conclusion": "ARITH-HECKE-MS-SIGN-BALANCE-67",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+          "locator": "cor:67"
+        }
+      },
+      {
+        "id": "RULE-FROBENIUS-TENSOR-OBSTRUCTION",
+        "premises": [
+          "SRC-FROBENIUS-TENSOR-OBSTRUCTION",
+          "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION"
+        ],
+        "conclusion": "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
+          "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
+          "locator": "The Frobenius test for tensor factors"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+        "premises": [
+          "SRC-FROBENIUS-TENSOR-OBSTRUCTION"
+        ],
+        "conclusion": "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+          "locator": "prop:frob"
+        }
+      },
+      {
+        "id": "RULE-HECKE-TENSOR-INDECOMPOSABLE-26855",
+        "premises": [
+          "SRC-HECKE-TENSOR-INDECOMPOSABLE-26855",
+          "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+          "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+          "ARITH-HECKE-MIXED-POWER-26855",
+          "ARITH-HECKE-THM-MIXED-POWER",
+          "SRC-HECKE-MIXED-WITNESS-26855",
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+        ],
+        "conclusion": "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
+          "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
+          "locator": "Tensor indecomposability at 26855"
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+        "premises": [
+          "SRC-HECKE-TENSOR-INDECOMPOSABLE-26855",
+          "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+          "ARITH-HECKE-MIXED-POWER-26855",
+          "ARITH-HECKE-THM-MIXED-POWER",
+          "SRC-HECKE-MIXED-WITNESS-26855",
+          "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+        ],
+        "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
+          "locator": "th:indecomp"
         }
       }
     ],
@@ -733512,6 +733889,14 @@
             {
               "path": "../unpublished/hecke-blocks/main.tex",
               "locator": "bibitem Rouse",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-THETA-TRANSFORMATION-STURM"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
+              "locator": "A nonbinary residual system at level 67",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-THETA-TRANSFORMATION-STURM"
@@ -1116249,29 +1116634,55 @@
         },
         {
           "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
-          "sha256": "c1b06fc2c8b59b4bceb7839b8c8c67eb7c3d7b5dcafd2d51b4bf620f625a1b17",
+          "sha256": "da2133d02d69b1929ad5294c37fdcaf254bcef3019c7d46ddf49416856886dd9",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
-            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS"
+            "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SIGN-BALANCE-67"
           ],
           "dependencies": [
             "SRC-HECKE-ATKIN-LEHNER-FREENESS",
             "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
             "EXT-HECKE-KATZ-AND-STABLE-MODELS",
             "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
-            "SRC-HECKE-TWO-PRIME-COMPLETENESS"
+            "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+            "SRC-HECKE-RESIDUAL-SIGN-CRITERION",
+            "SRC-HECKE-SIGN-BALANCE-67",
+            "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+            "ARITH-HECKE-PROP-RESIDUAL-SPLITTING"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
             "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
           ],
-          "explanation": "Atkin–Lehner and diamond freeness via the auxiliary level, full field reconstructions at 4481 and 11321.",
+          "explanation": "The residual freeness criterion, a nonbinary example at level 67, the cubic specialisation and the two real presentations.",
           "statements": [
+            {
+              "locator": "Theorem (Residual sign criterion).",
+              "kind": "theorem",
+              "line": 16,
+              "title": "Theorem (Residual sign criterion).",
+              "nodes": [
+                "ARITH-HECKE-RESIDUAL-SIGN-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A nonbinary residual system at level 67).",
+              "kind": "corollary",
+              "line": 62,
+              "title": "Corollary (A nonbinary residual system at level 67).",
+              "nodes": [
+                "ARITH-HECKE-SIGN-BALANCE-67"
+              ],
+              "mapping_kind": "exact-statement"
+            },
             {
               "locator": "Theorem (Freeness for groups of level involutions).",
               "kind": "theorem",
-              "line": 26,
+              "line": 111,
               "title": "Theorem (Freeness for groups of level involutions).",
               "nodes": [
                 "ARITH-HECKE-ATKIN-LEHNER-FREENESS"
@@ -1116281,7 +1116692,7 @@
             {
               "locator": "Theorem (Real cubic reconstructions at 4481 and 11321).",
               "kind": "theorem",
-              "line": 388,
+              "line": 473,
               "title": "Theorem (Real cubic reconstructions at 4481 and 11321).",
               "nodes": [
                 "ARITH-HECKE-REAL-CUBIC-RECONSTRUCTIONS"
@@ -1116292,7 +1116703,7 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py",
-          "sha256": "985f9d3e61b83a36402d900f6340dd4f42587da3034b91b0bca3a6f9bedcd6af",
+          "sha256": "c9637362d042fb3dfb264b0cd784cb170c439ff7881ce4c1de6cd46a098ced8c",
           "role": "evidence",
           "claims": [],
           "dependencies": [],
@@ -1116300,15 +1116711,17 @@
             "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
             "GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT"
           ],
-          "explanation": "Auxiliary prime tests for five fields and field-only computations of both real cubic multiplication laws.",
+          "explanation": "Five theta lattices and exact Hecke characteristic polynomial at 67, auxiliary prime tests and both positive cubic field calculations.",
           "statements": []
         },
         {
           "path": "arithmetic/HECKE_MIXED_PRODUCT.md",
-          "sha256": "2ed3e4b612bdccfe8031f5aab3fb518deb2f0ff87960faa493b42a0be35191ee",
+          "sha256": "c5758b6a8f8ff2fe4468df25fc34094c30949d630da366e0b065dc6daa603ac1",
           "role": "proof",
           "claims": [
-            "ARITH-HECKE-MIXED-POWER-26855"
+            "ARITH-HECKE-MIXED-POWER-26855",
+            "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855"
           ],
           "dependencies": [
             "SRC-HECKE-MIXED-POWER-26855",
@@ -1116316,20 +1116729,43 @@
             "EXT-HECKE-THETA-TRANSFORMATION-STURM",
             "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
             "SRC-HECKE-TWO-PRIME-COMPLETENESS",
-            "EXT-HECKE-REDEI-RANK"
+            "EXT-HECKE-REDEI-RANK",
+            "SRC-FROBENIUS-TENSOR-OBSTRUCTION",
+            "SRC-HECKE-TENSOR-INDECOMPOSABLE-26855",
+            "ARITH-HECKE-GENUS-TWIST-DIRECTIONS"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
           ],
-          "explanation": "First negative discriminant with two long class factors, a mixed relation and a nonvanishing certificate.",
+          "explanation": "Mixed power equality, two theta images, a general Frobenius criterion and tensor indecomposability of the full block.",
           "statements": [
             {
               "locator": "Theorem (A mixed power at 26855).",
               "kind": "theorem",
-              "line": 33,
+              "line": 35,
               "title": "Theorem (A mixed power at 26855).",
               "nodes": [
                 "ARITH-HECKE-MIXED-POWER-26855"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Frobenius obstruction).",
+              "kind": "proposition",
+              "line": 245,
+              "title": "Proposition (Frobenius obstruction).",
+              "nodes": [
+                "ARITH-FROBENIUS-TENSOR-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Geometric tensor indecomposability at 26855).",
+              "kind": "theorem",
+              "line": 264,
+              "title": "Theorem (Geometric tensor indecomposability at 26855).",
+              "nodes": [
+                "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1116337,14 +1116773,14 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py",
-          "sha256": "1ab470c92603f24d5a5160c604f014a9c147d5ef5e680f06b451f60d437ee734",
+          "sha256": "6c3bff4037c67677e4a6e0dfefcbbcb7b246e34688939fa8dcc62cf6a17858e9",
           "role": "evidence",
           "claims": [],
           "dependencies": [],
           "gaps": [
             "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
           ],
-          "explanation": "Certified sieve and projected classes, simultaneous line conditions at 41 and 131, Hecke substitutions and a Sturm witness at 26855.",
+          "explanation": "Certified field data and simultaneous line conditions for the two Sturm witnesses for w^16 z^2 and T_3^4+1.",
           "statements": []
         },
         {
@@ -1116361,7 +1116797,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/README.md",
-          "sha256": "1052e594be98fddc3d5f60a13854df34b4e995f621fda411d892c18f485a4ef7",
+          "sha256": "2632c36a5c535fe7dfaf36650da298b004bc368e78c7bca610b76f5cc7eacba0",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1116369,7 +1116805,11 @@
             "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
             "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
             "ARITH-HECKE-SLICE-TOP-RANK-153",
-            "ARITH-HECKE-MIXED-POWER-26855"
+            "ARITH-HECKE-MIXED-POWER-26855",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SIGN-BALANCE-67",
+            "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1116378,7 +1116818,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/metadata.json",
-          "sha256": "213a0718bf251e7a43501ee9d5a890d7ce35421f7148e45805e3a817d7758701",
+          "sha256": "db565c5b4aa51c48ad47b984a8320122f57a6a405a67f37537048186acbcae90",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1116386,7 +1116826,11 @@
             "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
             "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
             "ARITH-HECKE-SLICE-TOP-RANK-153",
-            "ARITH-HECKE-MIXED-POWER-26855"
+            "ARITH-HECKE-MIXED-POWER-26855",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SIGN-BALANCE-67",
+            "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1116395,7 +1116839,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/hecke-blocks.pdf",
-          "sha256": "135e1cc59fae654d2076d989d5fbbd2e617ced6298564f677b2b1fcb481081d5",
+          "sha256": "d970439eff095a3de0afd7be2ae40b1e7bd06e7c93d083f1f3c120f1c8926338",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1116403,16 +1116847,20 @@
             "ARITH-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
             "ARITH-HECKE-ONE-CYCLIC-COMPLETENESS",
             "ARITH-HECKE-SLICE-TOP-RANK-153",
-            "ARITH-HECKE-MIXED-POWER-26855"
+            "ARITH-HECKE-MIXED-POWER-26855",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SIGN-BALANCE-67",
+            "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855"
           ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Typeset draft with the complete reconstructions and the named-operator obstruction at 26855.",
+          "explanation": "Typeset draft with the general sign and tensor criteria, the level-67 example and the full-block indecomposability theorem.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "afada1397b50ab768fd3d9e862a8eed88094d9e23819cbb7d6b03ad415c9adf1",
+          "sha256": "50d9b12d94aea96870064f10564a20cfd3df4b03eb2dce984144b679ed513f7d",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1116429,7 +1116877,15 @@
             "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
             "ARITH-HECKE-THM-REAL-PRESENTATIONS",
             "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
-            "ARITH-HECKE-THM-MIXED-POWER"
+            "ARITH-HECKE-THM-MIXED-POWER",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-SIGN-BALANCE-67",
+            "ARITH-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855",
+            "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+            "ARITH-HECKE-MS-SIGN-BALANCE-67",
+            "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+            "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
           ],
           "dependencies": [
             "SRC-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1116445,15 +1116901,19 @@
             "SRC-HECKE-ELEMENTARY-GENUS-COMPLETENESS",
             "SRC-HECKE-MIXED-POWER-26855",
             "SRC-HECKE-MIXED-WITNESS-26855",
-            "SRC-HECKE-SLICE-TABLE-CHECKS"
+            "SRC-HECKE-SLICE-TABLE-CHECKS",
+            "SRC-HECKE-RESIDUAL-SIGN-CRITERION",
+            "SRC-HECKE-SIGN-BALANCE-67",
+            "SRC-FROBENIUS-TENSOR-OBSTRUCTION",
+            "SRC-HECKE-TENSOR-INDECOMPOSABLE-26855"
           ],
           "gaps": [],
-          "explanation": "Single manuscript with the retraction, sign counts, field-to-operator proof, elementary and higher cyclic presentations, decoded-table survey and mixed-power equality and witness at 26855.",
+          "explanation": "Single article with residual freeness, sign pairs at level 67, cubic presentations, a decoded-table comparison and the Frobenius obstruction proving geometric indecomposability at 26855.",
           "statements": [
             {
               "locator": "th:free",
               "kind": "theorem",
-              "line": 119,
+              "line": 126,
               "title": "th:free",
               "nodes": [
                 "ARITH-HECKE-THM-LOCAL-FREENESS"
@@ -1116463,7 +1116923,7 @@
             {
               "locator": "cor:sign",
               "kind": "corollary",
-              "line": 160,
+              "line": 168,
               "title": "cor:sign",
               "nodes": [
                 "ARITH-HECKE-COR-SIGN-MULTIPLICITIES"
@@ -1116471,9 +1116931,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "th:criterion",
+              "kind": "theorem",
+              "line": 218,
+              "title": "Residual sign criterion",
+              "nodes": [
+                "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "lem:middle",
               "kind": "lemma",
-              "line": 347,
+              "line": 398,
               "title": "lem:middle",
               "nodes": [
                 "ARITH-HECKE-LEM-LOGARITHMIC-COVER"
@@ -1116483,7 +1116953,7 @@
             {
               "locator": "lem:ret",
               "kind": "lemma",
-              "line": 377,
+              "line": 428,
               "title": "Retraction criterion",
               "nodes": [
                 "ARITH-HECKE-LEM-RETRACTION"
@@ -1116493,17 +1116963,27 @@
             {
               "locator": "prop:split",
               "kind": "proposition",
-              "line": 489,
-              "title": "Splitting at an ordinary residual system",
+              "line": 546,
+              "title": "Splitting on the lower cusp lattice",
               "nodes": [
                 "ARITH-HECKE-PROP-RESIDUAL-SPLITTING"
               ],
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "cor:67",
+              "kind": "corollary",
+              "line": 615,
+              "title": "Level 67",
+              "nodes": [
+                "ARITH-HECKE-MS-SIGN-BALANCE-67"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "th:real",
               "kind": "theorem",
-              "line": 822,
+              "line": 977,
               "title": "The two real cubics",
               "nodes": [
                 "ARITH-HECKE-THM-REAL-PRESENTATIONS"
@@ -1116513,7 +1116993,7 @@
             {
               "locator": "th:elementary",
               "kind": "theorem",
-              "line": 1040,
+              "line": 1195,
               "title": "Elementary case",
               "nodes": [
                 "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION"
@@ -1116523,7 +1117003,7 @@
             {
               "locator": "prop:elim",
               "kind": "theorem",
-              "line": 1073,
+              "line": 1228,
               "title": "One higher cyclic factor",
               "nodes": [
                 "ARITH-HECKE-PROP-ELIMINATION-CRITERION"
@@ -1116533,10 +1117013,30 @@
             {
               "locator": "th:mixed",
               "kind": "theorem",
-              "line": 1420,
+              "line": 1575,
               "title": "A mixed power",
               "nodes": [
                 "ARITH-HECKE-THM-MIXED-POWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:frob",
+              "kind": "proposition",
+              "line": 1838,
+              "title": "Frobenius obstruction",
+              "nodes": [
+                "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:indecomp",
+              "kind": "theorem",
+              "line": 1863,
+              "title": "Level 26855",
+              "nodes": [
+                "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1128680,13 +1129180,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of cor:sign; reference th:free at line 629",
+          "locator": "proof of cor:sign; reference th:criterion at line 788",
           "conclusion": "ARITH-HECKE-COR-SIGN-MULTIPLICITIES",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
-          "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "dependency": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
-          "reference": "th:free",
-          "proof_locator": "proof of cor:sign beginning at ../unpublished/hecke-blocks/main.tex:628",
+          "reference": "th:criterion",
+          "proof_locator": "proof of cor:sign beginning at ../unpublished/hecke-blocks/main.tex:787",
           "routes": [
             "RULE-HECKE-COR-SIGN-MULTIPLICITIES"
           ]
@@ -1128694,13 +1129194,83 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:elim; reference th:free at line 1253",
+          "locator": "proof of cor:sign; reference th:free at line 789",
+          "conclusion": "ARITH-HECKE-COR-SIGN-MULTIPLICITIES",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:free",
+          "proof_locator": "proof of cor:sign beginning at ../unpublished/hecke-blocks/main.tex:787",
+          "routes": [
+            "RULE-HECKE-COR-SIGN-MULTIPLICITIES"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:criterion; reference prop:split at line 574",
+          "conclusion": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "prop:split",
+          "proof_locator": "proof of th:criterion beginning at ../unpublished/hecke-blocks/main.tex:572",
+          "routes": [
+            "RULE-HECKE-MS-RESIDUAL-SIGN-CRITERION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of cor:67; reference th:criterion at line 633",
+          "conclusion": "ARITH-HECKE-MS-SIGN-BALANCE-67",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:criterion",
+          "proof_locator": "proof of cor:67 beginning at ../unpublished/hecke-blocks/main.tex:622",
+          "routes": [
+            "RULE-HECKE-MS-SIGN-BALANCE-67"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:indecomp; reference prop:frob at line 1953",
+          "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "prop:frob",
+          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:1873",
+          "routes": [
+            "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of th:indecomp; reference th:mixed at line 1874",
+          "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-THM-MIXED-POWER",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:mixed",
+          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:1873",
+          "routes": [
+            "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of prop:elim; reference th:free at line 1408",
           "conclusion": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1100",
+          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1255",
           "routes": [
             "RULE-HECKE-PROP-ELIMINATION-CRITERION"
           ]
@@ -1128708,13 +1129278,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:elim; reference th:free at line 1288",
+          "locator": "proof of prop:elim; reference th:free at line 1443",
           "conclusion": "ARITH-HECKE-PROP-ELIMINATION-CRITERION",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1100",
+          "proof_locator": "proof of prop:elim beginning at ../unpublished/hecke-blocks/main.tex:1255",
           "routes": [
             "RULE-HECKE-PROP-ELIMINATION-CRITERION"
           ]
@@ -1128722,13 +1129292,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:split; reference lem:middle at line 498",
+          "locator": "proof of prop:split; reference lem:middle at line 555",
           "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-LEM-LOGARITHMIC-COVER",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "lem:middle",
-          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:495",
+          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:552",
           "routes": [
             "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
           ]
@@ -1128736,13 +1129306,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of prop:split; reference lem:ret at line 510",
+          "locator": "proof of prop:split; reference lem:ret at line 567",
           "conclusion": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-LEM-RETRACTION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "lem:ret",
-          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:495",
+          "proof_locator": "proof of prop:split beginning at ../unpublished/hecke-blocks/main.tex:552",
           "routes": [
             "RULE-HECKE-PROP-RESIDUAL-SPLITTING"
           ]
@@ -1128750,13 +1129320,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:elementary; reference th:free at line 1065",
+          "locator": "proof of th:elementary; reference th:free at line 1220",
           "conclusion": "ARITH-HECKE-THM-ELEMENTARY-PRESENTATION",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of th:elementary beginning at ../unpublished/hecke-blocks/main.tex:1052",
+          "proof_locator": "proof of th:elementary beginning at ../unpublished/hecke-blocks/main.tex:1207",
           "routes": [
             "RULE-HECKE-THM-ELEMENTARY-PRESENTATION"
           ]
@@ -1128764,13 +1129334,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:free; reference prop:split at line 618",
+          "locator": "proof of th:free; reference th:criterion at line 779",
           "conclusion": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
-          "dependency": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
+          "dependency": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
-          "reference": "prop:split",
-          "proof_locator": "proof of th:free beginning at ../unpublished/hecke-blocks/main.tex:617",
+          "reference": "th:criterion",
+          "proof_locator": "proof of th:free beginning at ../unpublished/hecke-blocks/main.tex:778",
           "routes": [
             "RULE-HECKE-THM-LOCAL-FREENESS"
           ]
@@ -1128778,13 +1129348,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:real; reference th:free at line 886",
+          "locator": "proof of th:real; reference th:free at line 1041",
           "conclusion": "ARITH-HECKE-THM-REAL-PRESENTATIONS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of th:real beginning at ../unpublished/hecke-blocks/main.tex:837",
+          "proof_locator": "proof of th:real beginning at ../unpublished/hecke-blocks/main.tex:992",
           "routes": [
             "RULE-HECKE-THM-REAL-PRESENTATIONS"
           ]

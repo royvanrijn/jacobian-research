@@ -2536,6 +2536,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The largest presentation is forced when the quadratic 2-class group has one long cyclic factor | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | The 72-dimensional Hecke block at 38519 from two norm-count witnesses | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | A nonzero mixed power in the dihedral kernel at level 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
+| Residual Atkin–Lehner sign criterion without ordinarity | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
+| Two residual sign pairs with traces outside the binary field at level 67 | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
+| A cotangent obstruction to tensor decomposition from Frobenius ideals | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
+| Geometric tensor indecomposability of the full ordinary block at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.

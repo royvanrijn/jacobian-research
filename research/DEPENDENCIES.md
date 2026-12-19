@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 19416 claim/source nodes, 16035 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 707; proved: 18492.
+The graph contains 19428 claim/source nodes, 16043 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 707; proved: 18504.
 
 The complete endpoint inventory contains 870 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11401,6 +11401,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-ONE-CYCLIC-COMPLETENESS](arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-RECONSTRUCTION-38519](arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-MIXED-POWER-26855](arithmetic/HECKE_MIXED_PRODUCT.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-RESIDUAL-SIGN-CRITERION](arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SIGN-BALANCE-67](arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) | proved | complete | none in declared routes |
+| [ARITH-FROBENIUS-TENSOR-OBSTRUCTION](arithmetic/HECKE_MIXED_PRODUCT.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-TENSOR-INDECOMPOSABLE-26855](arithmetic/HECKE_MIXED_PRODUCT.md) | proved | complete | none in declared routes |
 | [ARITH-SPLIT-ORDER-INTEGRAL-DEPTH](arithmetic/HECKE_SLICE_PROFILES.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
@@ -12254,7 +12258,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6009 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6021 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

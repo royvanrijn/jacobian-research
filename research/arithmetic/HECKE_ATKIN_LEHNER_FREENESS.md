@@ -1,4 +1,4 @@
-# Atkin–Lehner freeness at a residual cubic representation
+# Atkin–Lehner freeness in a residual Hecke system
 
 A good Hecke operator can test a whole group of involutions at once.
 Choose a prime \(l\) where \(T_l\) is invertible on the block and the
@@ -11,6 +11,91 @@ The consequence for [one cyclic factor](HECKE_ONE_CYCLIC_FACTOR.md#which-present
 is that only the largest presentation occurs. For positive discriminants
 the argument applies to the full group, including the Fricke involution.
 It gives the lower bound in the [two original examples](#two-real-cubics).
+
+## A residual criterion without ordinarity
+
+**Theorem (Residual sign criterion).**
+Let \(N\ge5\) be odd squarefree and work in weight two at
+\(\Gamma_0(N)\) over a splitting residue field of characteristic
+two. Fix the residual system of the good algebra including \(T_2\).
+Suppose \(H\) is a subgroup of the level involutions and \(l>3\)
+is prime to \(N\), with
+
+\[
+ g(X_1(Nl))\ge2,\quad l\equiv3\bmod4,\quad
+ (-d/l)=-1\ (1\ne d\in H),\quad \bar a_l\ne0 .
+\]
+
+Then the reduced good cusp summand is free over \(k[H]\) and its
+characteristic-zero signs on \(H\) have equal dimension. If all
+lifts are new at every prime of \(N\), the good and full projectors
+coincide and the reduced local algebra is free by multiplication.
+Taking coinvariants divides the length by \(|H|\) and preserves type.
+
+*Proof.* The [fine curve argument](#the-action-on-a-fine-curve)
+requires only the three geometric conditions. The [trace
+construction](#an-equivariant-factorisation-of-a-good-operator)
+has a simplification at trivial character. At squarefree level
+any good prime \(s\) works in the boundary calculation. The
+determinant-\(s\) representatives preserve the gcd of the cusp
+denominator with \(N\), hence its cusp. For lower rows
+\((c,d),(c',d')\) with the same gcd condition, choose a translation
+\(u\) with \(c'd-d'c-uc'c=0\bmod N\) prime by prime. The sum of
+the constant multipliers is \(s+1\) as below. Use \(s=l\) after
+tracing to level \(N\). The projected composite modulo 2 is
+\(T_l^2\), invertible since \(\bar a_l\ne0\). Composing the projected return map with this inverse gives
+the left inverse \((T_l^2|_{eS})^{-1}e(T_l-(l+1))\operatorname{Tr}\).
+The good projector commutes with the signs. The free summand lifts
+integrally by Nakayama and equal ranks, giving sign balance.
+
+Every full ideal above the good ideal has a characteristic-zero lift
+by torsion freeness. By newness all \(U_p=-W_p\) reduce to eigenvalue
+1 and there is only one full ideal. Coefficient duality and the norm
+argument below give algebra freeness and the two identities. An
+absolutely irreducible residual representation ramified at all level
+primes ensures newness by the conductor argument. The
+[paper, Theorem 2.1](../../unpublished/hecke-blocks/main.tex) also
+gives a sufficient test for the full group if restriction to the
+cyclotomic kernel modulo \(4N\) remains absolutely irreducible.
+The cubic application uses the separate diamond calculation with
+\(s\equiv1\bmod N\). ∎
+
+**Corollary (A nonbinary residual system at level 67).**
+For either root \(\alpha\) of \(X^2+X+1\) in the splitting field
+there is one residual system with \(T_7=\alpha\), its reduced
+algebra is \(k[u]/(u^2)\) with \(u=U_{67}-1\), and each Fricke
+sign occurs once in this class.
+
+*Proof.* The space has dimension five by the index 68, two
+cusps and elliptic counts \(0,2\). Level one has no cusp forms of
+weight two. The [coefficient checker](hecke-slice-profiles/replay/check_sign_freeness.py)
+certifies
+\[
+ \det(X-T_7)=X^5+2X^4-13X^3-16X^2+31X+22
+ \equiv X(X^2+X+1)^2\pmod2 .
+\]
+For the exact input take \(Q=(x^2+xy+17y^2)^{\oplus2}\) on
+\(\Lambda=\mathbb Z^4\). Use \(\Lambda\) and its four neighbours
+\(\{x:B_Q(x,v)\equiv0\bmod p\}+\mathbb Z v/p\) for the following pairs.
+\[
+ (2,(0,1,2,1)),\quad(2,(0,1,1,2)),\quad
+ (3,(0,1,1,0)),\quad(5,(0,1,2,11)).
+\]
+Each restriction and enlargement has index \(p\) by primitivity
+and unimodularity at \(p\), and \(p^2\mid Q(v)\). The lattices
+retain determinant \(67^2\) and level 67 by local equality at 67
+and unimodularity elsewhere. Apply the even-lattice transformation
+law in [Rouse, §2](https://arxiv.org/pdf/1802.03437v1). Applying
+\(T_2-3\) to their weight-two theta series gives cusp forms by
+the boundary calculation. Their first five coefficient rows form
+\(R\), and the corresponding rows after \(T_7\) form \(S\).
+Counting to 70 gives \(\det R=155648\) and the displayed
+polynomial as \(\det(XR-S)/\det R\), computed before reduction.
+Since \((-67/7)=-1\) and \(X_1(469)\) covers \(X_1(67)\) of genus
+greater than one, each residual summand uses at least two dimensions
+by the criterion. Each root has multiplicity two, proving uniqueness
+and regular rank one. The faithful group ring map is an isomorphism
+by dimension. Neither trace occurs in a natural cubic system. ∎
 
 ## Freeness and sign multiplicities
 
