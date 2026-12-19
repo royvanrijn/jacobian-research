@@ -36,8 +36,8 @@ separate those products and prove the lower bound of 16 at both levels
 without modular symbols. The upper bound retains its arithmetic hypotheses.
 
 For a [two-prime family](#completeness-for-a-two-prime-family) the
-local equations give the **entire block** under the arithmetic inputs
-specified there. A twist derivation and a multiplicity theorem force
+local equations give the **entire block** from field hypotheses alone.
+A derivation from diamond operators and a multiplicity theorem force
 the lower bound without a measured dimension. A [blind test at 6167](#blind-comparison-at-6167)
 predicted a third multiplication law with the same \((1,4,3)\) and
 socle dimension 3 as the opening pair. Its largest slice rank is 4.
@@ -3674,17 +3674,13 @@ Let \(N=r\ell\) for distinct odd primes with
  r\equiv3\bmod4,\qquad \ell\equiv1\bmod4,\qquad
  N\equiv7\bmod8,\qquad (\ell/r)=-1.
 \]
-Let \(K_3\) have discriminant \(D=-N\), odd class number and complete
+Let the cubic field \(K_3\) have discriminant \(D=-N\), odd class number and complete
 splitting at 2. Choose a fundamental unit \(\eta\) of norm \(-1\).
 Require its three values in \(\mathbb Z_2^\times\) to be pairwise distinct
 modulo 8. This condition is unchanged by inversion.
 
-Take the ordinary full weight-two factor \(\mathbb T\) of \(\Gamma_0(N)\)
-modulo 2 for the residual \(S_3\) representation of this field. Assume
-the arithmetic inputs of the cotangent bound, local relations and even
-character grading below, including the flatness inputs and facts (a)–(e),
-(g) and (h). Use also the theta, reduction and multiplicity results
-specified in the proof. Then, in the coordinates defined below,
+The natural residual \(S_3\) representation defines an ordinary full
+weight-two factor \(\mathbb T\) of \(\Gamma_0(N)\) modulo 2. Then, in the coordinates defined below,
 \[
  \mathbb T=\mathbb T/\mathfrak m^3
  \simeq P=\mathbb F_2[u,x,b,h]/\big(u^2,(x,b,h)^2\big).
@@ -3693,39 +3689,369 @@ In particular the Hilbert function is \((1,4,3)\), the dimension is 8,
 the socle has dimension 3 and the maximum slice rank is 4. Neither the
 embedding dimension nor any Hecke dimension is a hypothesis.
 
-*Proof.* **The residual system and the lower bound on type.**
+*Proof.* We first justify the arithmetic steps used in this family.
+We work with the full integral algebra at tame level before reducing
+modulo 2. Two changes from the general arguments simplify the proof.
+A lattice in a rational **subquotient** of copies of the Tate module
+suffices for flatness. A single calculation on \(X_1(N)\) gives both
+the socle bound and the derivation. It avoids twisting newforms at a
+prime of their conductor.
+
+**The curve and the residual system.** We can extend scalars to the
+integers \(\mathcal O\) of an unramified extension of \(\mathbb Q_2\)
+containing the \(N\)-th roots of unity. Write \(E\) for the residue
+field. Dimensions, kernels and the claimed isomorphism in specified
+coordinates can be checked after this faithfully flat extension.
+The relevant maximal ideals have residue field \(\mathbb F_2\)
+before extension.
+
+Use [Conrad, Arithmetic moduli of generalized elliptic curves](https://math.stanford.edu/~conrad/papers/kmpaper.pdf),
+Theorems 3.2.7, 4.2.1, 4.3.6 and 4.3.7, with auxiliary level 1,
+\(N\ge5\) and \(2\nmid N\). The compactified \(X_1(N)\) over
+\(\mathcal O\) is a smooth proper curve with geometrically connected
+fibres, a scheme with a relatively ample cusp divisor. At this good
+prime the reduced cusps are relatively étale (the Tate charts have
+width dividing \(N\)). At infinity use the Tate curve with a primitive
+\(N\)-th root as point and parameter \(q\). In the one-gon chart of
+Theorem 4.3.7 one can rescale the parameter by a root of unity.
+
+We use the usual complex uniformisation of this moduli problem.
+Weight-two cusp forms are regular differentials \(f(q)\,dq/q\),
+and allowing simple poles at the cusps gives all weight-two forms.
+See [Darmon, Diamond and Taylor](https://wstein.org/edu/Fall2003/252/references/darmon-diamond-taylor/Darmon-Diamond-Taylor-Fermats_Last_Theorem.pdf)
+(hereafter DDT), Theorem 1.15 and §1.3. This identification also
+specifies the lattice. For either differential bundle, or the Hodge
+bundle in weight one with cuspidal vanishing, a section in characteristic
+zero with integral expansion at infinity extends. Indeed the only possible
+vertical pole is along the single special fibre. Multiplying by the least
+power of 2 clearing a positive pole would give a nonzero reduction with
+zero expansion, impossible on the geometrically integral fibre. The same
+expansion argument gives descent of a characteristic-zero section with
+coefficients in the ground field, by taking finitely many coefficients
+that separate a basis. For weight one use the invariant differential
+of the Tate curve to trivialise the Hodge bundle. In particular reduction
+of such a section gives a Katz form. For regular and logarithmic
+differentials reduction gives the whole corresponding space by base
+change (duality and connectedness for the former, vanishing of \(H^1\)
+for the latter).
+
 The discriminant is fundamental. The normal closure has group \(S_3\)
 and is cyclic of degree three and unramified over \(k=\mathbb Q(\sqrt D)\).
 Indeed inertia at a prime of \(N\) is a transposition by squarefreeness,
 and \(k\) is imaginary. Take the cubic class character cutting out this
 extension. As in [the theta construction](#an-arithmetic-lower-bound-from-norm-counts),
-its integral weight-one theta eigenform \(g\) has character \(\chi_D\).
-Here one uses [Conrey and Iwaniec, §2](https://arxiv.org/pdf/math/0111012)
-and integral reduction to Katz forms on \(\Gamma_1(N)\) at the good prime 2
-by the \(q\)-expansion principle. Its reduction has the required representation.
-The two distinct order-three eigenlines are interchanged by a transposition,
-so the representation is absolutely irreducible. Complete splitting gives
-\(\bar\rho(\mathrm{Frob}_2)=I\). The formula above with the principal
-theta series gives \(F=\bar g(q)+\bar g(q^2)\) in weight two with trivial
-character, \(T_2=1\) and \(U_r=U_\ell=1\) on \(F\). This defines the
-factor over \(\mathbb F_2\).
+[Conrey and Iwaniec, §2, (2.14)–(2.18) and the nonreal case after (2.20)](https://arxiv.org/pdf/math/0111012)
+give an integral weight-one theta eigenform \(g\) of character \(\chi_D\)
+and the principal theta series \(\Theta_0=2\theta_{[1]}\equiv1\bmod2\).
+Here \(N\) is odd squarefree and \(D<-4\). Conjugate ideals pair the
+nonrational coefficients. The induced representation reduces to the
+natural \(S_3=\mathrm{GL}_2(\mathbb F_2)\) representation \(\bar\rho\),
+as seen from the good Euler factors. Its two order-three eigenlines are
+exchanged by a transposition, so it is absolutely irreducible. Complete
+splitting gives \(\bar\rho(\mathrm{Frob}_2)=I\). The theta calculation
+above gives the normalised eigenform
+\(F=\overline{g\Theta_0+g^2}=\bar g(q)+\bar g(q^2)\) of weight two
+with trivial character, \(T_2=1\) and \(U_r=U_\ell=1\) on \(F\).
+This gives the required full maximal ideal at both levels of structure.
 
-Let \(M\) be the multiplicity on \(J_1(N)\) at the corresponding full
-maximal ideal. [Wiese, Situation 1.1(II) and Corollary 4.4](https://arxiv.org/pdf/math/0612318)
-give \(M>1\). The Katz form supplies the extra hypothesis at 2, and it is
-scalar Frobenius that matters here. For the passage to trivial character use
-[Kilford and Wiese, Propositions 2.2, 2.4 and Corollary 2.5](https://arxiv.org/abs/math/0612317).
-Here \(p=2\), the weight is 2, \(N\ge5\) is odd, and the ideal is ordinary.
-A normalised eigenform lifting the ideal exists since the full integral
-local algebra is finite torsion-free with nonzero generic fibre, and the
-coefficient pairing gives its eigenforms. Induction from \(\mathbb Q(i)\)
-is excluded. An inducing subgroup fixes the two character lines individually
-and the other coset swaps them. Its index-two character thus factors through
-the projective \(S_3\), whose unique quadratic field is \(k\).
-The cited defect formula for the fixed-character algebra gives
+**Galois representations and the bad operators.** Write \(H\) for
+the local integral \(\Gamma_0(N)\) algebra at this system. We use DDT,
+Theorem 1.22, Lemma 1.48, (3.1.1) and Theorem 3.1(a)–(e). These state
+the newform decomposition and the weight-two representation results
+in the arithmetic Frobenius convention. For the local compatibility
+underlying (d) and (e) see [Carayol, §0.3–0.7, Théorème (A)](https://numdam.org/item/10.24033/asens.1512.pdf).
+Here the base field has degree one, so the extra even-degree hypothesis
+does not apply. Both level primes differ from the coefficient prime.
+Carayol uses geometric reciprocity. We use the explicit Tate-module
+normalisation of DDT throughout.
+
+Every characteristic-zero eigensystem in this summand is new at both
+level primes. Indeed its residual characteristic polynomials agree at
+good primes with those of \(\bar\rho\), hence everywhere by Chebotarev
+and continuity. Brauer–Nesbitt and absolute irreducibility identify
+the reduction of any stable lattice. A form from a proper divisor of
+\(N\) would give an unramified representation at a missing prime,
+contrary to the residual inertia there. Consequently \(H\) embeds
+in a product of coefficient integer rings. It is torsion-free by its
+action on a lattice, and the full characteristic-zero action here
+diagonalises. At \(s=r,\ell\), DDT 3.1(e) gives the upper triangular
+characters \(\nu_s\chi_{\rm cyc},\nu_s\) with \(\nu_s\) unramified
+and \(\nu_s(\mathrm{Frob}_s)=a_s\). Comparing determinants gives
+\(a_s^2=1\), hence \(U_s^2=1\) integrally.
+
+Here are details of descent to the ring of traces, to avoid assuming
+a representation over a possibly nonnormal order. Put
+\(A=\mathbb Z_2[T_p:p\nmid2N]\subset H\). This is finite, closed and
+local with residue \(\mathbb F_2\) since \(H\) is
+integral over \(A\) and local. In each coefficient field choose a
+stable lattice with residual matrices \(\bar\rho\) in the same basis over their respective residue fields.
+A finite coefficient extension is harmless. For the tuple of representations
+\(R\), all traces belong to \(A\) by Chebotarev. Choose four group elements
+whose residual matrices form a basis, for example the identity, the two
+elementary transvections and their product. The trace pairing on matrices
+is perfect, so their Gram matrix is invertible over \(A\). Taking traces
+against these four matrices expresses every \(R(g)\) uniquely in their
+\(A\)-span, by checking in each coefficient field. This span is therefore
+an algebra free of rank four reducing to \(M_2(\mathbb F_2)\).
+
+Lift the first diagonal matrix unit to an idempotent \(e\) by Hensel
+lifting in the commutative subalgebra generated by a lift. The left
+ideal generated by \(e\) is a direct summand of rank two. Left action
+on it gives an isomorphism with its endomorphism ring by reduction
+and Nakayama. Over each coefficient field this is the usual column
+representation. Thus we have \(\rho\) over \(A\) with the required traces,
+determinant and specialisations. At either level prime the tame
+inertia generator has trace 2 and nontrivial residual image. For
+\(n=\rho(\tau)-1\), \(n^2=0\) and some entry is a unit. The basis
+\(nw,w\) of the unipotent inertia lemma gives free rank-one
+coinvariants and a Frobenius scalar in \(A\). In every specialisation
+this scalar is \(a_s\), so \(U_s\in A\). Consequently \(H=A[T_2]\).
+
+**Flatness for the cotangent calculation.** By the construction in
+DDT (3.1.1), each rational representation just used occurs in the
+rational Tate module of a quotient of \(J_1(N)\), allowing finite
+direct sums for extension of coefficients. The rational module of
+\(A^2\) embeds in their direct sum by the coefficient projections.
+It is thus a subquotient of a finite sum of \(V_2J_1(N)\). Good reduction
+of \(J_1(N)\) follows from the smooth proper model above.
+
+For clarity, let \(V'\) be the subspace of that sum surjecting
+onto this rational module and \(L_0\) the ambient Tate lattice. The
+image of \(V'\cap L_0\) is a stable full lattice \(L\). For any
+finite quotient \(A^2/L'\) in the cotangent argument, choose \(m\)
+with \(2^m L\subset L'\subset A^2\subset2^{-m}L\). Then \(A^2/L'\)
+is a subquotient of \(L/2^{2m}L\), itself a quotient of a submodule
+of \(L_0/2^{2m}L_0\) by saturation. This last module comes from
+finite flat torsion over \(\mathbb Z_2\). This proves exactly the
+lattice assertion needed there without an integral splitting.
+
+We justify both inputs of the flat modules lemma. The schematic
+closure of a generic subgroup is finite flat since its coordinate
+ring is a finite torsion-free quotient obtained by contraction.
+Flatness of products extends the group laws. For the quotient apply
+[Stacks, Tag 07S7](https://stacks.math.columbia.edu/tag/07S7) to the
+free translation action on an affine scheme. The resulting torsor is
+finite faithfully flat. Its base is flat over the DVR by descent and
+finite since it is of finite type, universally closed with finite
+fibres and separated (the equivalence relation is closed, checked
+after the torsor cover). For a model of order two the generic group
+is split. The coordinate order in \(\mathbb Z_2^2\) is generated by
+\(1\) and \(v=(0,2^i)\) for some \(i\ge0\), by the two evaluations.
+The coproduct of \(v\) is
+\(v\otimes1+1\otimes v-2^{1-i}v\otimes v\). Thus \(i=0,1\),
+giving the constant group and \(\mu_2\). In the last case of the
+lemma's proof, with subgroup constant and quotient \(\mu_2\), the
+identity component over the henselian base has rank two. Indeed the
+special fibre over \(\mu_2\) is an étale double cover split over its
+unique reduced point. The component maps isomorphically to \(\mu_2\)
+by reduction and Nakayama. This also proves the splitting used there.
+
+We can now apply the proof of the cotangent bound and its residue-symbol
+corollary with \(A\) in place of \(T'\) and \(T''\) its image in
+\(\mathbb T\). Only the subquotient argument above is needed in place
+of (c). For (d) at 2 use [Calegari and Specter, Lemma 2.6 and Fact 2.7(2)](https://arxiv.org/pdf/1906.10473#page=5)
+on the ordinary old stabilisation in [ordinary descent](#ordinary-descent-at-2).
+Here the weight is 2, the tame character is trivial and the root lifting
+1 is a unit. DDT 3.1(f) requires an odd coefficient prime and cannot be
+used at 2.
+
+There is also a direct check of this local input. Take the ordinary
+maximal ideal on \(\Gamma_1(N)\) specified by \(F\). By
+[Wiese, Situation 1.1(II) and Theorem 2.1(a)](https://arxiv.org/pdf/math/0612318)
+the corresponding 2-divisible group of \(J_1(N)\) has a Hecke-stable
+multiplicative part with étale quotient. Pass to rational Tate modules
+and project onto the two-dimensional \(f\)-quotient in (3.1.1). Inertia
+acts cyclotomically on the multiplicative part and trivially on the
+étale quotient. The image of the former has dimension
+one, since the determinant is cyclotomic and its restriction to inertia
+has infinite order. On the resulting unramified line quotient arithmetic
+Frobenius acts by a unit \(\alpha_f\). On the étale Tate module one
+can compute this action on the special fibre. The Eichler–Shimura
+relation (DDT Theorem 1.29) there gives
+\(a_2(f)=\alpha_f+2/\alpha_f\), since diamonds act trivially on this
+quotient and Verschiebung times Frobenius is 2. This recovers exactly
+the two characters used in ordinary descent. The ordered matrix product
+descends by the injection of \(H\) before reduction, as proved there.
+This supplies all six equations at 2.
+
+**Effective diamonds and the lower bound.** Work now at \(\Gamma_1(N)\).
+The diamond group in weight two is
+\(\Delta=(\mathbb Z/N)^\times/\{\pm1\}=C\times C'\) with \(C\)
+its 2-primary part. Since \(r\equiv3\bmod4\), the 2-part of the
+\(r\)-factor has order two. Dividing by the diagonal sign leaves \(C\)
+cyclic of order \(2^{v_2(\ell-1)}\). Its unique nontrivial quadratic
+character is induced by \(\chi_\ell\).
+
+This is the point at which the group matters in comparing with
+[Kilford and Wiese, Proposition 2.4](https://arxiv.org/abs/math/0612317).
+Summing over the unreduced unit group in weight two would give zero
+modulo 2. Also [Wiese, Lemma 7.3 and Remark 7.5](https://arxiv.org/pdf/math/0511115)
+discuss freeness with weight two treated separately. We give the
+argument needed here on the effective cover.
+
+The group \(C\) acts freely on \(X_1(N)\). At a noncuspidal geometric
+point fixed by a nontrivial subgroup we could take a stabilising
+involution. For a representative \(d\) it gives an automorphism
+\(\alpha\) of the elliptic curve with \(\alpha(P)=dP\) on the marked
+point of order \(N\). Then \(d^2=\pm1\bmod N\), with the minus sign
+impossible modulo \(r\). Thus \(\alpha^2=1\) by the fine moduli
+property, so \(\alpha=\pm1\) since the endomorphism ring has no zero
+divisors. This contradicts the choice of involution. At cusps in
+characteristic zero a stabiliser in \(\Gamma_0(N)\) has, up to sign,
+trace 2 and lower right entry \(d\) satisfying \((d-1)^2=0\bmod N\).
+Squarefreeness gives \(d=1\bmod N\). There can be no isolated new
+fixed points on the special fibre. A fixed locus on the smooth
+relative curve is cut out locally by one equation, pulled back from
+the diagonal. A nonempty vertical locus would contain the entire
+irreducible special fibre by the principal ideal theorem.
+
+Over \(E\) the quotient by \(C\) is therefore an étale torsor by
+[Tag 07S7](https://stacks.math.columbia.edu/tag/07S7) applied to a
+projective curve and a constant group. Write \(Z\) for the quotient
+and \(B\) for its reduced cusp divisor. Let \(L\) be the space of
+differentials on the upper curve with at most simple poles at the
+cusps. Étale descent gives \(L^C=H^0(Z,\Omega^1(B))\). By
+Riemann–Roch and the étale degree formula,
 \[
-             \dim\operatorname{soc}\mathbb T=1+(2M-2)\ge3.
+ \dim L=|C|(g(Z)-1+\deg B)=|C|\dim L^C .
 \]
+The cusp divisor is nonempty. For a generator \(c\) of \(C\) each
+Jordan block of \(c-1\) has size at most \(|C|\) and contributes one
+invariant. Thus \(L\) is free over \(E[C]\).
+
+We need the same conclusion for cusp forms at our maximal ideal.
+Choose a prime \(p\equiv1\bmod N\) with Frobenius of order three in
+the normal closure. This is possible by Chebotarev since the intersection
+with the cyclotomic field is at most the quadratic subfield. Then
+\(T_p\) has residue 1 at our ideal. On the quotient by cusp forms
+it acts by \(p+1\). To see this in characteristic zero, use the
+\(p+1\) pullbacks of DDT §1.3, taking the upper right entries of
+the triangular representatives divisible by \(N\) (use translations).
+All representatives are then identity modulo \(N\). At a cusp given
+by a primitive column, the image column has content \(a=p\) for one
+representative and \(a=1\) for the other \(p\), by their distinct
+kernels modulo \(p\). Dividing by \(a\) gives the same cusp, since
+the primitive columns agree modulo \(N\) and can be completed to
+congruent unimodular matrices. In cusp coordinates the upper
+triangular change has diagonal \(a,p/a\). Thus the residue is
+multiplied in total by \(p+p(1/p)=p+1\). The sum preserves integral
+expansions by the Fourier formula. Cusp differentials form a saturated
+sublattice by residues, so the scalar assertion reduces modulo 2.
+Consequently the generalised 1-space of \(T_p\) on \(L\) lies in the
+cusp space and is a direct summand over \(E[C]\). Localising that
+space at the full maximal ideal takes a further direct summand, free
+since \(E[C]\) is local.
+
+Write \(R\) for the corresponding full mod 2 Hecke factor upstairs
+over \(E\). Coefficient duality makes \(R\) free over \(E[C]\) too.
+Indeed the pairing \((T,f)\mapsto a_1(Tf)\) is perfect in characteristic
+zero since the \(T_n\) detect every coefficient and commute. The full
+dual integral lattice corresponds exactly to integral expansions.
+Indeed the \(T_n\) test integrality of all coefficients in one
+direction. In the other direction an integral expansion gives a
+regular integral differential as shown above. Every diamond preserves
+this lattice by its action on the moduli scheme. Hence so do all the
+prime operators by the Fourier formulas of DDT §1.3, including the
+operators at 2 and the level primes. This proves perfectness after
+reduction as well.
+Dualising a free regular module preserves freeness.
+
+On our summand \(C'\) acts trivially by odd-order averaging. The
+invariants of the reduced cusp space here are precisely the reduction
+of the trivial-character cusp space at the corresponding ideal.
+Indeed invariants of a free \(E[C]\)-module are the image of
+\(\sum_{a\in C} a\). Lift a preimage to the integral cusp lattice,
+average over \(C'\), and apply this same sum to obtain an invariant
+integral lift. Conversely trivial-character forms upstairs are exactly
+the forms of \(\Gamma_0(N)\) by their transformation law, with the
+same expansion lattice. This argument commutes with localisation
+since all operators commute and the full system specifies the ideal.
+Duality now gives
+\[
+ R/(c-1)R=\mathbb T\otimes E,\qquad
+ R/(c-1)R\xrightarrow[\ \sim\ ]{\ \sum_{a\in C}a\ }R^C .
+\]
+Since \(c-1\) belongs to the maximal ideal, taking socles shows that
+the two Hecke factors have equal type.
+
+Apply [Wiese, Situation 1.1(II), Corollaries 4.2 and 4.4](https://arxiv.org/pdf/math/0612318)
+upstairs at \(p=2\), odd \(N\), weight two and the ordinary absolutely
+irreducible system above. The representation is unramified at 2,
+the reduced theta eigenform supplies the required Katz weight-one
+form, and Frobenius at 2 is scalar. Thus its multiplicity \(M\) on
+\(J_1(N)\) is greater than one and
+\[
+          \dim_{\mathbb F_2}\operatorname{soc}\mathbb T
+             =\dim_E\operatorname{soc} R=2M-1\ge3.
+\]
+We have proved the character transfer directly. The fixed-character
+defect formula of Kilford and Wiese is consistent with this argument.
+
+**The derivation from adjoints.** Put \(\delta=c-1\) in \(R\). Since
+\(R/\delta R\) is generated by the \(T_p\) for \(p\nmid N\), including 2,
+the \(E[C]\)-algebra they generate in \(R\) is all of \(R\) by
+Nakayama. Here we used the bad-operator descent in \(H\).
+The Petersson adjoint preserves the algebra generated by these good
+operators and diamonds, sending
+\[
+ T_p\longmapsto\langle p\rangle^{-1}T_p,\qquad
+ \langle d\rangle\longmapsto\langle d\rangle^{-1}
+\]
+by DDT Proposition 1.19. These substitutions give an integral ring
+involution on that algebra before localisation. Indeed they preserve
+every integer relation by adjunction and commutativity, and then
+extend linearly to \(\mathcal O\). The good-operator and diamond
+system at hand is fixed modulo the maximal ideal.
+
+We spell out why this involution descends to \(R\). Localise the
+integral good-operator algebra at this residual system. Its full
+integral Hecke algebra above it has only one residual maximal ideal.
+In fact all residual diamonds are 1, so at any such ideal reduction
+kills \(c-1\) and is trivial on \(C'\). The preceding freeness and
+norm proof applies to the whole generalised 1-space at the auxiliary
+prime and then to any of these summands. Hence each system comes from
+trivial character. There it is unique by newness and \(U_s^2=1\)
+at both level primes. Therefore the local good-operator algebra maps
+injectively to the single integral full factor (take the same direct
+summand of the original inclusion). It surjects modulo 2 by the
+generation just proved, hence integrally by Nakayama. This justifies
+reduction of the involution \(\iota\) on the full factor.
+
+Now \(\iota\) is the identity modulo \(\delta\), with
+\(\iota(\delta)=\delta\bmod \delta^2\). Multiplication by \(\delta\) identifies
+\(R/\delta R\) with \(\delta R/\delta^2R\) by freeness over \(E[C]\) and \(|C|\ge2\).
+Consequently
+\[
+       \partial(\bar y)=(\iota(y)-y)/\delta \pmod \delta
+\]
+is well-defined and is a derivation by the product rule. On good
+\(T_p\) it is \(T_p\) if \(\chi_\ell(p)=-1\), and zero otherwise,
+by the unique quadratic character of \(C\). In particular it descends
+to \(\mathbb F_2\) by the good generators.
+
+We only need \(\partial(U_r-1)\) to be a unit. Reduce \(\partial\)
+modulo the maximal ideal and restrict to the cotangent space of
+\(T''\). On \(T_p-a_p\) for \(p\nmid2N\) this functional equals
+\([\ell,p]\). For degree three, by quadratic reciprocity since \(\ell\equiv1\bmod4\),
+the symbol of the rational unit
+\(\ell\) is the Legendre bit and \(a_p=1\). For degree two a rational
+unit is a square in the residue field and \(a_p=0\). For complete
+splitting both sides vanish. These good classes span. More explicitly,
+evaluation on \(\ell\) in the formal row space agrees with the functional
+on every good row, and those rows span that formal space. To see the
+latter, a square class annihilated by all good rows gives by Shapiro
+the trace-zero first variation at every good Frobenius, hence everywhere
+by continuity and Chebotarev. Such a lift is conjugate to the constant
+one. Indeed the four residual basis matrices used above lift to a
+basis over the dual numbers with unchanged trace Gram matrix and
+unchanged traces of all triple products. Thus multiplication constants
+are unchanged and all group matrices correspond under a matrix algebra
+automorphism. It is inner by choosing bases for the images of the two
+diagonal units matched by the off-diagonal units. The cotangent proof
+identifies this kernel with \(\langle D\rangle\). Therefore the value
+on \(U_r-1\) is \([\ell,r]=1\) by the assumed nonsquare at \(r\).
+This replaces the appeal to the even-character grading theorem and
+uses neither (g) nor (h).
 
 **The upper bound in formal coordinates.** The group \(X\) of the cotangent
 corollary has basis \((-1,\eta,r,\ell)\) by the odd class number and the
@@ -3761,11 +4087,9 @@ Thus \(\mathfrak m^3/\mathfrak m^4=0\) and nilpotence gives \(\mathfrak m^3=0\).
 The equations now hold exactly for any lifts. Take \(u=U_r-1\) and
 choose lifts of \(x,b,h\). They give a surjection \(P\to\mathbb T\).
 
-**Why no relations are missing.** The theorem on twist gradings for even
-characters applies to \(d=\ell\) because \(r\equiv3\bmod4\). It gives a
-derivation \(\partial\) with \(\partial u=U_r=1+u\), a unit. If \(uy=0\),
-then \((1+u)y=u\partial y\), so \(y\in u\mathbb T\). The reverse inclusion
-follows from \(u^2=0\). Thus multiplication by \(u\) identifies
+**Why no relations are missing.** We proved that \(\partial u\) is a unit.
+If \(uy=0\), then \((\partial u)y=u\partial y\), so \(y\in u\mathbb T\).
+The reverse inclusion follows from \(u^2=0\). Thus multiplication by \(u\) identifies
 \(Q=\mathbb T/u\mathbb T\) with \(u\mathbb T\) as modules. In particular
 \[
  \dim\mathbb T=2\dim Q,\qquad
@@ -3788,40 +4112,13 @@ slices of rank 4. When \(\mu=0\) the 30 functionals nonzero on the
 cotangent space give rank 2, and the remaining two give ranks 0 and 1.
 The deficit from the type bound \(8+1-3=6\) is 2. ∎
 
-**Audit of the character step.** The proof imports the fixed-character
-defect formula as stated. In reconstructing the norm argument of
-Proposition 2.4 at 2 one must use effective diamonds. In weight two
-\(-1\) acts trivially, so the sum over the full unit group is zero
-modulo 2. Here is a check of the transfer in this family, assuming the
-same modular-curve inputs as (g) for the corresponding diamond cover.
-
-Factor \((\mathbb Z/N)^\times/\{\pm1\}\) as its odd part times its
-2-primary part \(C\). Project to trivial odd character by averaging,
-which preserves the local factor since all residual diamonds are 1.
-The curve obtained by quotienting \(X_1(N)\) by the odd part is an
-étale \(C\)-cover of \(X_0(N)\) under these inputs. The proof for the
-double cover below applies verbatim at cusps by squarefreeness, and
-at elliptic points since the prime \(r\) excludes order two in the
-projective group and order three maps trivially to \(C\). Use generic
-étaleness on the special fibre and purity as there. One may extend
-unramified scalars to mark a cusp above infinity.
-
-For this cover the same Čech argument with differentials allowing simple
-poles at cusps gives freeness of the space of weight-two modular forms
-over the integral group ring of \(C\). Indeed the pushforward of the
-structure sheaf is locally free of rank one over the group ring sheaf
-and its coinvariants are the structure sheaf by trace. The group ring
-is local. The Eisenstein quotient disappears at our ideal since its
-characters have 2-power order and some good odd trace is 1. Thus the
-localised cusp space, a direct summand, is free too. Its invariants are
-the forms downstairs by étale descent. Invariants of this free module
-commute with reduction by the norm basis. By coefficient duality the
-mod 2 local Hecke ring upstairs is free over the residue group ring,
-with coinvariants \(\mathbb T\). Multiplication by \(\sum_{c\in C}c\)
-identifies its coinvariants with its invariants. Since the augmentation
-ideal lies in the maximal ideal, taking socles yields exactly the same
-socle dimension upstairs and downstairs. This check uses the additional
-cover input just specified. The main proof uses Corollary 2.5 directly.
+**Scope of the proof.** For these fields the argument supplies the
+representation, flatness, ordinary and bad-prime inputs of the earlier
+conditional propositions. The free diamond action and the adjoint
+calculation replace the separate even-character theorem. The proof
+uses the cited theorems with their stated hypotheses and requires no
+extra conjecture or computed Hecke dimension. It does not settle the
+general cotangent or twist questions. This source audit is internal.
 
 #### Blind comparison at 6167
 
@@ -3882,7 +4179,7 @@ The prediction for the row at 881 enters the field calculation only.
 The checker recomputes the kernel, products and slices on the image.
 This is an internal check of one example. The family proof uses neither
 this measurement nor a conjecture that the sampled levels are typical.
-The quoted arithmetic inputs and the proof still need independent review.
+The written proof has not had independent review.
 
 #### Remaining general questions
 
@@ -3914,8 +4211,9 @@ a theorem. Their standing:
   dimension. By the corollary it holds at every factor computed, with the
   cotangent space of \(T''\) dual to \(X/\langle D\rangle\). For \(D<0\) the
   proposition on the dihedral quotient proves the part of it that concerns the
-  \(\omega(N)-1\) classes \(\ell^*\) and the generator \(T_2-1\). The two-prime family above also gives the full identification there.
-  Open in general is the part that comes from \(\operatorname{Sel}_2(K_3)\): for each class \(x\) of
+  \(\omega(N)-1\) classes \(\ell^*\) and the generator \(T_2-1\). For the two-prime family above, the
+  complete identification now follows from the field hypotheses. Open in
+  general is the part that comes from \(\operatorname{Sel}_2(K_3)\): for each class \(x\) of
   \(\operatorname{Sel}_2(K_3)\), a system of eigenvalues of level \(N\) with
   values in \(\mathbb F_2[\epsilon]\) whose first-order part is given by the
   symbols \([x,p]\). A class \(x\) defines a quadratic extension of \(K_3\)

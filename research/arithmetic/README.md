@@ -2526,6 +2526,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Grading by a quadratic twist of a Hecke ring acting on forms supported prime to the conductor | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 | Twist gradings at squarefree level and stability of q-expansions modulo 2 | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 | Twist gradings, units of odd degree and even parts of 21 recomputed mod 2 Hecke factors | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Complete Hecke presentation for a two-prime family of cubic fields split at 2 | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
