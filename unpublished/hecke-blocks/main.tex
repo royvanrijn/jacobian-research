@@ -36,11 +36,12 @@ the length of a local Hecke algebra. For cubic fields split at 2
 we combine this bound with local Galois equations to recover
 multiplication and identify an integral finite-flat deformation
 ring with a chosen ordinary parameter. For twist-stable conditions
-and cyclotomic determinant, allowing ramification at a new prime
-congruent to 7 modulo 8 with nonzero residual trace adjoins a
-quadratic twist parameter. At 7 we compute its mixed products
-for an \(S_3\) system at 4481 and an \(A_5\) system at 67.
-The latter comparison uses the characteristic-zero point quotient. We realise cubic class
+and cyclotomic determinant we determine the integral order
+when ramification is allowed at several primes congruent to
+7 modulo 8 with nonzero residual trace. We compute products
+for \(S_3\) at 4481 and \(A_5\) at 67. In the latter case the
+characteristic-zero point quotient exhibits a congruence modulo
+4 across four branches. We realise cubic class
 characters as tangent directions at negative prime discriminant,
 compare slice ranks in 153 tables and prove geometric tensor
 indecomposability at 26855. Under explicit hypotheses a direct factor
@@ -178,6 +179,13 @@ but its half \((0,-1)\) fails the congruence. More generally
 a basis of the lower cotangent space by \(v\) gives independent
 quadratic products.
 
+Now also allow ramification at 23 for the \(A_5\) system.
+Pairwise congruences modulo 2 miss one condition. The alternating
+sum around the square of twists must belong to \(4B\).
+For \(T_5\) this sum is \(4T_5^0\), with \(T_5^0\) a unit.
+The same coefficient gives a nonzero product of the two new
+directions modulo 2 (Corollary~\ref{cor:square67}).
+
 \subsection{The local sign theorem}
 
 Let \(K\) be a cubic field of odd squarefree discriminant \(D=\pm N\)
@@ -262,8 +270,8 @@ Section 4 supplies the cubic hypotheses. Section 5 derives the
 matrices from local obstructions and gives a modular-symbol check.
 Section 6 gives unbounded lengths at squarefree levels and
 a class group quotient at prime level (Theorem~\ref{th:oct}).
-Section 7 proves the integral comparison and identifies the
-order in the two branches by recovering a sign from two traces.
+Section 7 proves the integral comparison and recovers the
+order for simultaneous twists by taking ratios of traces.
 Section 8 tests slice ranks. Section 9 asks whether
 two arithmetic directions can be separated after changing
 generators and gives a general test in Proposition~\ref{prop:frob}.
@@ -2392,73 +2400,89 @@ It uses modular occurrence, the ordinary representation and
 freeness for its lower bound. It gives no general modularity
 lifting assertion for arbitrary local types.
 
-\subsection{Changing the ramification at one prime}\label{sec:change}
+\subsection{Changing ramification at several primes}\label{sec:change}
 
-Can a change of level be read directly on a deformation ring?
-We give a case in which the kernel and its multiplication are
-determined even before the original ring is known. The same
-calculation applies to the cubic at 4481 and an \(A_5\) system at 67.
+Suppose we allow ramification at two new primes. Do we get
+the same integral algebra in either order? Even if we know the
+congruence for each pair of neighbouring branches, how can we
+tell which quadruples occur? We answer both questions without
+requiring a presentation of the original ring.
 
 Let \(k\) be finite of characteristic two and put \(\cO=W(k)\).
 Fix an absolutely irreducible residual representation of \(G_\Q\)
-over \(k\) and cyclotomic determinant for the lifts. At an odd prime
-\(q\) require
+over \(k\) and cyclotomic determinant for the lifts. Let \(Q\)
+be a finite set of primes such that for every \(q\in Q\)
 \[
  q\equiv7\pmod8,\qquad
- \bar\rho\text{ unramified at }q,\qquad
+ \bar\rho\text{ is unramified at }q,\qquad
  \Tr\bar\rho(\operatorname{Frob}_q)\ne0.
 \]
-Let \(R_0\) represent a problem unramified at \(q\), with strict
-equivalence as above. Write \(R_+\) for the problem obtained by
-allowing arbitrary ramification there. Assume the other conditions
-are unchanged by the following twists, including at infinity.
-Write \(\epsilon\colon G_\Q\to\Z/2\) for the character of
-\(\Q(\sqrt{-q})\) in additive notation. For any Artinian local coefficient ring
-and any unit \(z\equiv1\) with \(z^2=1\), the twist is by
-\(z^\epsilon\). This assumption holds in Section 7.1. The character
-is trivial at 2, is unramified at every other finite prime except
-\(q\), and the determinant is unchanged. No sign of a chosen vector
-at infinity is fixed.
+Write \(\epsilon_q\colon G_\Q\to\Z/2\) for the additive character
+of \(\Q(\sqrt{-q})\). Thus \((-1)^{\epsilon_q(l)}=(l/q)\)
+at primes \(l\ne q\). It is trivial at 2 and ramified at no
+other finite prime than \(q\).
 
-\begin{theorem}[One additional prime]\label{th:transport}
-There is a split quotient
-\[
- R_+\simeq R_0[v]/(v^2+2v)\longrightarrow R_0,\qquad v\mapsto0.
-\]
-The same description holds for the quotients detected by all
-characteristic-zero points satisfying twist-stable local conditions.
-Here and below such a quotient means the image in the product of
-the rings of integers of finite coefficient extensions, over all
-the indicated points, when there are such points.
+Let \(R_0\) represent a problem unramified at every \(q\in Q\),
+with strict equivalence as above. For \(P\subseteq Q\) allow
+arbitrary ramification at the primes in \(P\), giving the
+problem denoted by \(R_P\), with \(R_\emptyset=R_0\).
+Assume all remaining conditions, including any refinements
+and the condition at infinity, are stable under the twists
+\(z^{\epsilon_q}\) for every \(q\in Q\) and every \(z\equiv1\)
+with \(z^2=1\) over Artinian local coefficient rings. This
+holds in Section 7.1. The twist preserves the determinant,
+is trivial at 2 and is unramified at the primes dividing \(N\).
+No sign of a chosen vector at infinity is fixed.
 
-There is also a Hecke version. Take weight two, trivial character,
-odd prime level \(N\ne q\), and a full residual block with the above
-representation. At level \(Nq^2\) retain the same residual values
-away from \(q\), including at 2 and \(N\), and impose residual
-\(U_q=0\). For the integral full blocks, put \(A_0=\mathcal T_0/2\mathcal T_0\).
-Then
+\begin{theorem}[Simultaneous changes of ramification]\label{th:transport}
+For a coefficient algebra \(B\) put
 \[
- \mathcal T_+\simeq \mathcal T_0\times_{A_0}\mathcal T_0
-   \simeq\mathcal T_0[v]/(v^2+2v),\qquad v=(0,-2).
+ C_P(B)=B[v_q:q\in P]/(v_q^2+2v_q:q\in P),\qquad \delta_q=1+v_q.
 \]
-The two projections are evaluation at \(v=0,-2\) respectively.
-The first restricts to the old forms with \(U_q=0\).
-For \(l\ne q\) a prime, the upper operator is the lower operator
-times \((1+v)^{\epsilon(l)}\), where
-\((-1)^{\epsilon(l)}=(l/q)\). This includes \(U_N\).
-Under a lower comparison matching the representations and
-the local data, the two upper rings are identified by extending
-that comparison and sending \(v\) to the trace ratio
+Then \(R_P\simeq C_P(R_0)\) for every \(P\subseteq Q\).
+Restoring unramifiedness at \(Q\setminus P\) gives the split map
+\(R_Q\to R_P\) setting \(v_q=0\) for \(q\notin P\).
+The same formulas hold for the quotients detected by
+characteristic-zero points, provided the lower points are
+nonempty and the conditions away from \(Q\) are twist-stable.
+Such a quotient means the image in the product of the rings
+of integers of finite coefficient extensions over all the
+indicated points.
+
+For the Hecke assertion take weight two, trivial character and
+odd prime level \(N\notin Q\). Let \(\mathcal T_0\) be a full
+integral block with this residual representation. At
+\(M_P=N\prod_{q\in P}q^2\) retain the residual system away
+from \(P\), including at 2 and \(N\), with residual \(U_q=0\)
+for \(q\in P\). The resulting full integral block satisfies
 \[
- v=\frac{\Tr\rho(\tau g)}{\Tr\rho(g)}-1,
- \qquad g\text{ lifting Frobenius at }q,\quad
- \tau\text{ a tame generator}.
+ \mathcal T_P\simeq C_P(\mathcal T_0),\qquad
+ H_l^P=H_l^0\prod_{q\in P}\delta_q^{\epsilon_q(l)}
+           \quad(l\notin P),\qquad U_q=0\quad(q\in P),
+\]
+where \(H_N=U_N\) and \(H_l=T_l\) at good primes.
+Restriction to the lines unramified at \(Q\setminus P\)
+gives the same split map from the top level. A lower
+comparison matching representations and local data extends
+compatibly to every \(P\). On both sides, for a tame generator
+\(\tau_q\) and a Frobenius lift \(g_q\) at \(q\in P\),
+\[
+             \delta_q=\frac{\Tr\rho(\tau_q g_q)}{\Tr\rho(g_q)}.
+\]
+
+For \(B\) without 2-torsion the branches of \(C_Q(B)\) are
+indexed by \(S\subseteq Q\), with \(v_q=-2\) on \(S\) and
+zero off \(S\). Evaluation embeds the order in \(\prod_S B\).
+Its image consists exactly of the tuples satisfying
+\[
+ \Delta_D x:=\sum_{S\subseteq D}(-1)^{|D|-|S|}x_S
+                  \ \in\ 2^{|D|}B\qquad(D\subseteq Q).
 \]
 \end{theorem}
 
 \begin{proof}
 \emph{The local restriction.}
-Over an Artinian coefficient ring the image of inertia is a
+Fix \(q\in Q\). Over an Artinian coefficient ring the image of inertia is a
 2-group since it reduces to 1. Wild inertia dies. Write \(D,S\)
 for arithmetic Frobenius and a generator of the 2-part of tame
 inertia. Then \(DSD^{-1}=S^q\). Residual Frobenius has distinct
@@ -2472,144 +2496,162 @@ of two. Since \(v_2(q-1)=1\) and \(\det S=1\), the two entries
 agree. Scalarity descends, giving \(S=zI,\ z^2=1\).
 
 \emph{Removing the ramification.}
-The character \(\epsilon\) takes value 1 on this generator.
-Twisting by \(z^\epsilon\) kills inertia. This operation and the
-reverse twist are inverse on strict classes, naturally in the
-coefficient ring. Thus the new datum is precisely \(z=1+v\).
-In characteristic zero \(z=\pm1\). If the lower point quotient
-is \(B\), evaluation at both signs embeds \(B[v]/(v^2+2v)\)
-in \(B\times B\) by \(a+bv\mapsto(a,a-2b)\), since \(B\)
-is 2-torsion-free. This proves the assertion about points.
+Apply this calculation at each \(q\in P\), writing the scalar
+as \(z_q\). The character \(\epsilon_q\) is 1 on \(\tau_q\)
+and zero on every \(\tau_l\) for \(l\ne q\) in \(P\).
+Twisting by \(\prod_{q\in P}z_q^{\epsilon_q}\) therefore kills
+all the inertia actions. This gives a lower lift and the list
+of scalars. The same twist reconstructs the original lift.
+These operations are inverse on strict classes, naturally in
+the coefficient ring. Setting \(z_q=1+v_q\) proves
+representability and the formula for \(R_P\). The sections
+include the remaining variables. The twists commute and the
+trace ratio reads the scalar independently of both choices,
+since the denominator is a unit.
+
+\emph{Recovering coefficients from branches.}
+Write \(v_D=\prod_{q\in D}v_q\). The monic equations make
+these squarefree monomials a \(B\)-basis. Evaluation of
+\(\sum_D b_Dv_D\) and inclusion--exclusion give
+\[
+ x_S=\sum_{D\subseteq S}(-2)^{|D|}b_D,\qquad
+                   \Delta_D x=(-2)^{|D|}b_D .
+\]
+When 2 is a nonzerodivisor the divisibilities give unique
+coefficients and hence suffice. The same divisibilities hold
+on every face, since setting the fixed coordinates to 0 or
+\(-2\) gives the same algebra in the remaining variables.
+For one prime the order is
+\(B\times_{B/2B}B\). For the point assertion take \(B\) to be
+the lower point quotient, which has no 2-torsion. Every sign
+choice \(z_q=\pm1\) occurs above every lower point, and these
+exhaust the lifts by untwisting. The injection just proved
+therefore identifies the image on points before reduction.
 
 \emph{Which lines survive?}
-Work first in characteristic zero over a common splitting field.
-The primitive system of each upper eigenform has residual
-representation \(\bar\rho\) by the good traces, Chebotarev and
-absolute irreducibility. Thus the reduction of a stable lattice
-is already irreducible. Applying the tame calculation to its
-finite reductions shows that inertia at \(q\) acts either
-trivially or by the ramified quadratic scalar. The Artin conductor
-exponents are respectively zero and two. In the second case
-there are no inertia invariants and the Swan conductor is zero.
-Since \(q\ne2\), use Carayol's compatibility
-\cite[\S0.7, Theorem A]{Carayol} in the conductor form of
-\cite[Theorem 3.1(d)]{DDT}. These are exactly the exponents
-of \(q\) in the primitive level. In particular exponent one
-cannot occur.
+Work in characteristic zero over a common splitting field
+at level \(M_Q\). The primitive system of each upper eigenform
+has residual representation \(\bar\rho\) by the good traces,
+Chebotarev and absolute irreducibility. The reduction of a stable
+lattice is thus already irreducible. Applying the tame calculation
+to its finite reductions gives trivial or ramified quadratic
+scalar inertia at each \(q\in Q\). The conductor exponents are
+zero and two respectively, since in the latter case there are
+no invariants and the Swan conductor is zero. At these primes
+away from 2, Carayol's compatibility \cite[\S0.7, Theorem A]{Carayol}
+in the form of \cite[Theorem 3.1(d)]{DDT} identifies these
+exponents with those in the primitive level.
 
-For exponent zero the primitive level must be \(N\), since
-\(N\) is prime and weight two has no cusp forms at level one.
-The residual \(T_q\) is fixed by \(\bar\rho\). For each lower
-eigenform \(f\) the old space has basis \(f(z), f(qz), f(q^2z)\)
-by \cite[Theorem 1.22]{DDT}. On this space \(U_q\) has
-characteristic polynomial \(X(X^2-a_q(f)X+q)\).
-The quadratic factor has unit constant term. Hence only the
-simple zero root survives localisation at residual \(U_q=0\),
-on the line generated by
+For a primitive form \(f\) of level \(m\mid M_Q\) use the
+basis \(f(dz)\), \(d\mid M_Q/m\), of its old space
+\cite[Theorem 1.22]{DDT}. Each \(U_q\) acts on its own
+divisor index, fixing all the others. At exponent two it
+is zero by \cite[Theorem 1.27(d)]{DDT}. At exponent zero
+the three indices \(1,q,q^2\) give characteristic polynomial
+\(X(X^2-a_q(f)X+q)\). Only the simple zero survives since
+the quadratic has unit constant term. With \(V_q f(z)=f(qz)\)
+the surviving vector in this factor is
 \[
-             f(z)-a_q(f)f(qz)+q f(q^2z).
+                     (1-a_q(f)V_q+qV_q^2)f .
 \]
-For exponent two the primitive eigenvalue at \(q\) is zero
-by \cite[Theorem 1.27(d)]{DDT}. This remains true on translates
-at \(N\). Thus the localised space lies in the actual kernel
-of \(U_q\).
+Thus the simultaneous localisation lies in the actual kernel
+of every \(U_q\). For forms of level \(N\) the product of these
+depletions gives one line per eigenform.
 
-Write \(\xi(n)=(n/q)\). We pair the two types by twisting
-coefficients by \(\xi\). Set
-\(M=Nq^2\) and \(P_a=\left(\begin{smallmatrix}1&a/q\\0&1\end{smallmatrix}\right)\).
-The sum of the translates by \(P_a\), weighted by \(\xi(a)\)
-and divided by the Gauss sum, multiplies coefficient \(n\)
-by \(\xi(n)\). It preserves the cusp space of level \(M\).
-Indeed, for \(\gamma=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)
-\in\Gamma_0(M)\) one has
-\(P_a\gamma P_{a'}^{-1}\in\Gamma_0(M)\) if
-\(a'\equiv D^2a\bmod q\), since \(q^2\mid C\) and \(AD\equiv1\bmod q\).
-This permutation preserves the weights, and each rational
-translate vanishes at the cusps. On the kernel of \(U_q\)
-this operation squares to the identity. At primes \(l\ne q\)
-it multiplies the eigenvalue by \(\xi(l)\), including at \(2,N\),
-by the coefficient formulas. Thus it preserves the residual
-system and twists the Galois representation by the character
-of \(\Q(\sqrt{-q})\), by quadratic reciprocity and the good traces.
+Write \(\xi_q(n)=(n/q)\). Multiplication of coefficients by
+\(\xi_q\) preserves the cusp space of level \(M_Q\).
+Indeed, put \(P_a=\left(\begin{smallmatrix}1&a/q\\0&1\end{smallmatrix}\right)\).
+The sum of translates by \(P_a\) weighted by \(\xi_q(a)\)
+and divided by the Gauss sum gives this operation. For
+\(\gamma=\left(\begin{smallmatrix}A&B\\C&D\end{smallmatrix}\right)
+\in\Gamma_0(M_Q)\) one has \(P_a\gamma P_{a'}^{-1}\in\Gamma_0(M_Q)\)
+if \(a'\equiv D^2a\bmod q\), since \(q^2\mid C\) and
+\(AD\equiv1\bmod q\). This permutation preserves the weights
+and every rational translate vanishes at the cusps.
 
-The twist interchanges the two inertia actions at \(q\) and
-preserves the other prime-to-2 conductor exponents.
-Consequently every ramified system untwists to one of the
-lower systems just described. Conversely the twist of each
-displayed old line has primitive level \(Nq^2\) and hence
-multiplicity one there. This gives exactly one untwisted and
-one twisted line per lower eigenform.
+On the simultaneous kernel these twists are commuting
+involutions, since the coefficients at multiples of every
+\(q\in Q\) vanish. At \(l\ne q\) the twist multiplies the
+eigenvalue by \(\xi_q(l)\), including at \(2,N\), by the
+coefficient formulas. It preserves the residual system and
+twists the Galois representation by the character of
+\(\Q(\sqrt{-q})\), by quadratic reciprocity and the good traces.
+It changes just the inertia choice at \(q\) among the primes
+in \(Q\) and preserves the conductor at \(N\).
 
-\emph{Which pairs occur integrally?}
-Put \(B=\mathcal T_0\) and \(A_0=B/2B\).
-All operators act diagonally on the lines just found.
-The integral Hecke algebra acts faithfully there, since the
-cusp lattice is torsion-free. List the untwisted lines first,
-then their twists in the same order. For each prime \(l\ne q\)
-the upper operator gives the pair
+Untwisting at the whole ramified subset gives primitive level
+\(N\), since \(N\) is prime and weight two has no cusp forms
+at level one. The omitted residual \(T_q\)'s there are fixed
+by \(\bar\rho\). Conversely twisting the depleted lower lines
+by all subsets gives one line for every such choice, distinct
+by inertia and invertibility of the twists. This accounts for
+the entire localised space.
+
+\emph{Recovering the integral order.}
+Put \(B=\mathcal T_0\). The action on these lines is faithful
+because the cusp lattice is torsion-free. Group the lines by
+the twisting subset \(S\). The upper generators at \(l\notin Q\)
+have entries \(H_l^0\prod_{q\in S}\xi_q(l)\), and \(U_q=0\)
+for \(q\in Q\). This gives
 \[
-          (H_l,\xi(l)H_l),\qquad H_N=U_N,\quad
-          H_l=T_l\ \ (l\ne N,q).
+             \mathcal T_Q\subseteq C_Q(B)\subseteq\prod_S B .
 \]
-These generators and \(U_q=0\) give the first inclusion
+To reverse the inclusion we must recover every sign and also
+the missing lower operators \(T_q^0\). Choose \(g_q\) with
+\(\epsilon_q(g_q)=0\), adjusting by \(\tau_q\) if necessary.
+In the product of branches the upper traces are
 \[
-          \mathcal T_+\ \subseteq\
-          B\times_{A_0} B
-          =\{(x,y)\in B^2:x-y\in2B\}.
+ L_q=\Tr\rho(g_q)=T_q^0\prod_{l\in Q\setminus\{q\}}
+                   \delta_l^{\epsilon_l(q)},\qquad
+ \Tr\rho(\tau_qg_q)=\delta_q L_q .
 \]
-The congruence thus includes the nilpotent layers of \(A_0\).
+In particular \(L_q\) need not be diagonal. Both traces belong
+to \(\mathcal T_Q\). For each power of 2 reduce the finitely
+many representations simultaneously on stable lattices.
+Chebotarev gives a good prime whose Frobenius has the prescribed
+conjugacy class in this finite image. Its operator approximates
+the entire tuple of traces to that precision. The Hecke order
+is a finite \(\cO\)-module, hence closed in the product of
+coefficient rings.
 
-For the reverse inclusion choose a Frobenius lift \(g\) at \(q\)
-with \(\epsilon(g)=0\), adjusting by a tame generator \(\tau\)
-if necessary. The lower trace at \(g\) is \(t=T_q\). The upper
-traces at \(g,\tau g\) are
-\[
-                     (t,t),\qquad (t,-t).
-\]
-Both belong to \(\mathcal T_+\). For each power of 2 reduce
-the finitely many representations simultaneously on stable
-lattices. Chebotarev supplies a good prime whose Frobenius
-has the prescribed conjugacy class in this finite image.
-Its upper Hecke operator approximates the entire tuple of traces
-to that precision. The integral Hecke order is a finite
-\(\cO\)-module, hence closed in the product of coefficient rings.
-Since the residual trace is nonzero, \((t,t)\) is a unit of
-this local order. Division gives \(\delta=(1,-1)\).
-Multiplying the pairs above by \(\delta\) when \(\xi(l)=-1\)
-recovers the diagonal copy of every lower generator away from
-\(q\). The first trace already recovers the missing \(T_q\).
+Each \(L_q\) is a unit of the local order by the residual trace
+hypothesis. Division gives all the \(\delta_q\) before we
+need any diagonal \(T_q^0\). Now remove the signs from the
+\(L_q\) and from the upper operators away from \(Q\).
+This recovers every diagonal generator of \(B\), proving equality.
+The trace ratios agree with the deformation parameters and
+twisting the lower representation gives the stated operators.
 
-Thus the diagonal copy of \(B\) and \(v=\delta-1=(0,-2)\)
-belong to \(\mathcal T_+\). For any congruent pair,
-\[
-           (x,y)=(x,x)+v(b,b),\qquad x-y=2b,\quad b\in B .
-\]
-This proves the reverse inclusion. Since \(B\) is
-2-torsion-free, the expression is unique. It identifies the
-order with \(B[v]/(v^2+2v)\), and restriction to the old
-lines is evaluation at \(v=0\). The trace ratio is independent
-of both choices since inertia acts by scalars and the denominator
-is a unit. Twisting the lower representation gives exactly these
-traces and the prescribed local data.
+For \(P\subseteq Q\) restriction to \(S\subseteq P\) sets
+the other variables to zero. The corresponding lines are the
+depletions of the level \(M_P\) lines at \(Q\setminus P\).
+At a removed prime \(q\) it is the restriction of \(L_q\)
+that gives the good operator at \(M_P\). The upper \(U_q\)
+remains zero. Thus both the projections and the coordinate
+sections compose independently of the order of the changes.
 \end{proof}
 
-\paragraph{What the new direction multiplies.}
-For either split quotient the kernel \(I=vR_0\) (respectively
-\(v\mathcal T_0\)) is free of rank one over the lower ring,
-with \(I^2=2I\). Modulo 2 write \(A_0,A_+\) for the rings and
-\(\m_0,\m_+\) for their radicals. For \(j\ge1\),
+\paragraph{What the new directions multiply.}
+Removing one prime \(q\) gives a kernel \(I=v_q C_{Q\setminus\{q\}}(B)\),
+free of rank one over the remaining ring with \(I^2=2I\).
+For a subset \(P\), the kernel is the sum of the \(Bv_D\)
+with \(D\not\subseteq P\). For any of our lower local rings
+let \(A_0=B/2B\)
+and write \(\m_0,\m_Q\) for the radicals of \(A_0,C_Q(A_0)\).
+Since each \(v_q^2=0\) in this fibre,
 \[
- \m_+^j=\m_0^j\oplus v\m_0^{j-1},\qquad
- \frac{(v)\cap\m_+^j}{(v)\cap\m_+^{j+1}}
-       =v\frac{\m_0^{j-1}}{\m_0^j}.
+       \m_Q^j=\bigoplus_{D\subseteq Q}v_D\,\m_0^{j-|D|},
+       \qquad \m_0^i=A_0\quad(i\le0).
 \]
-Thus every independent old tangent direction gives an independent
-quadratic product with \(v\), although \(v^2=0\).
-The Hilbert series is multiplied by \(1+X\).
+The Hilbert series is multiplied by \((1+X)^{|Q|}\).
+In degree two we get one copy of the old cotangent space for
+each prime, and the independent products \(v_qv_l\) for
+unordered pairs of distinct primes.
 
 \emph{A different local condition.}
-Requiring trace 2 on inertia imposes just \(2v=0\), since
-every inertia element acts by 1 or \(1+v\). The resulting
+For a single prime write \(v=v_q\). Requiring trace 2 on
+inertia imposes just \(2v=0\), since every inertia element
+acts by 1 or \(1+v\). The resulting
 ring is \(R_0[v]/(v^2,2v)\). Its kernel over \(R_0\) is a
 square-zero copy of \(R_0/2\). This condition gives the same
 characteristic-zero points as unramifiedness and the same
@@ -2628,6 +2670,9 @@ After splitting the eigenvalues it gives a local example scalar
 modulo \(x^2\) but nonscalar modulo \(x^3\). Whether a given
 global problem realises that second-order term is a separate
 question.
+
+For one added prime we use the subscript \(+\) for the upper
+ring and write \(v\) for the single parameter.
 
 \begin{corollary}[Changing the condition at 7 for the cubic at 4481]
 \label{cor:change4481}
@@ -2782,6 +2827,91 @@ points before reduction. It does not exclude additional torsion
 or nilpotents in an unrestricted deformation ring. The change
 of condition itself holds over Artinian rings and uses no
 dihedral coordinates.
+
+\subsection{Four branches over level 67}
+
+Take the same residual class and point conditions as in
+Corollary~\ref{cor:change67}, now allowing ramification at any
+subset of \(\{7,23\}\). Write \(B=\mathcal T_0\) for the integral
+block at 67. The levels for the empty set, the two singletons
+and the pair are \(67,3283,35443,1736707\), in that order.
+
+\begin{corollary}[A square over level 67]\label{cor:square67}
+At level \(1736707\) with residual \(U_7=U_{23}=0\), the integral
+full Hecke block and the characteristic-zero point quotient
+are both the following order in \(B^4\). Neighbouring entries
+agree modulo \(2B\), and
+\[
+             x_{7,23}-x_7-x_{23}+x_\emptyset\in4B .
+\]
+With \(u=U_{67}^0-1\) in the diagonal copy, \(v=v_7\) and
+\(w=v_{23}\), the special fibre is
+\[
+           k[u,v,w]/(u^2,v^2,w^2),\qquad k=\F_4 .
+\]
+View operators from the three lower levels in the top ring
+by the sections of Theorem~\ref{th:transport}. Then integrally
+\[
+ T_5^{\{7,23\}}-T_5^{\{7\}}-T_5^{\{23\}}+T_5^\emptyset
+                 = T_5^\emptyset vw .
+\]
+Modulo 2 the right side is \(vw+\alpha uvw\). Its quadratic
+term survives modulo the radical cube.
+\end{corollary}
+
+\begin{proof}
+\emph{The two inputs at level 67.}
+Use the same five cusp forms \(f_i\) and matrices \(R,S\)
+as in Corollary~\ref{cor:67}. Put \(A=SR^{-1}\) and write
+\(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
+already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
+are columns of \(R\). Direct multiplication gives
+\[
+ \begin{aligned}
+ 171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
+ 171h_5&=(-28A^4-63A^3+220A^2+332A+70I)h_1 .
+ \end{aligned}
+\]
+Indeed \(A\) carries the column of forms to their \(T_7\)
+images. Taking the linear combination for each normalised
+eigenform gives the corresponding identities for \(171T_{23}\)
+and \(171T_5\) as polynomials in \(T_7\). We can now reduce
+since 171 is odd. In particular \(T_{23}\equiv1\bmod 2B\),
+so 23 satisfies the trace hypothesis.
+
+On the two lines ordered as in Corollary~\ref{cor:change67}
+the polynomial for \(T_5\) gives \(a=T_5^\emptyset=(1+2r,-3)\),
+where \(r^2-r-1=0\) and \(r\equiv\alpha\bmod2\). The two
+\(U_{67}^0\) signs are opposite, so \(u\) is represented by
+either \((-2,0)\) or \((0,-2)\), equal modulo \(2B\).
+Subtracting the diagonal \((-3,-3)\) from \(a\) gives
+\((2(r+2),0)\). Hence \(a\equiv1+\alpha u\bmod 2B\).
+
+\emph{The integral square.}
+Apply Theorem~\ref{th:transport} to \(B\) using
+Corollary~\ref{cor:change67}. For instance \((7/23)=-1\)
+and \((23/7)=1\), so the two traces in the proof are
+\(L_7=T_7^0(1+w)\) and \(L_{23}=T_{23}^0\).
+Also \(U_{67}^{\{7,23\}}=U_{67}^0(1+w)\), which explains
+the diagonal convention for \(u\).
+
+The two singleton congruences at \(\emptyset\) and the displayed
+condition modulo \(4B\) imply the other two edge congruences.
+The tuple \((0,0,0,2)\) passes every edge test but fails the
+condition modulo \(4B\). Thus \(vw=(0,0,0,4)\) has no half in
+the order. The squarefree basis gives Hilbert function
+\((1,3,3,1)\) and puts \(vw\) in degree two.
+
+Finally \((5/7)=(5/23)=-1\). The four entries of the top
+\(T_5\) are \((a,-a,-a,a)\), with alternating sum \(4a\).
+Inside the order the same coefficient is isolated by subtracting
+the two single-prime operators and adding the original one. We obtain
+\[
+ a\big((1+v)(1+w)-(1+v)-(1+w)+1\big)=avw .
+\]
+This gives the claimed product and its cubic correction without
+computing cusp forms at any of the three higher levels.
+\end{proof}
 
 \section{What slice ranks detect}
 

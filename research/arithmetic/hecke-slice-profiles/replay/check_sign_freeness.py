@@ -124,7 +124,7 @@ def presentation(level, rows, units, signs):
 
 
 def level_67():
-    """Five neighbour theta series certify the characteristic polynomial of T_7."""
+    """Five neighbour theta series certify T_7 and the lower inputs to the square at 67."""
     from itertools import permutations
 
     def binary(x, y):
@@ -172,12 +172,13 @@ def level_67():
             result += (-1)**inversions * prod(row[i] for row, i in zip(M, perm))
         return result
 
-    R, S = [], []
+    R, S, h23 = [], [], []
     for p, v in [(1, (0, 0, 0, 0)), (2, (0, 1, 2, 1)), (2, (0, 1, 1, 2)),
                  (3, (0, 1, 1, 0)), (5, (0, 1, 2, 11))]:
         a = theta(p, v)
         f = [hecke(a, 2, i)-3*a[i] for i in range(36)]
         R.append(f[1:6])
+        h23.append(f[23])
         S.append([hecke(f, 7, i) for i in range(1, 6)])
     require(det(R) == 155648, "five independent forms")
     # Equality at six points suffices for two polynomials of degree at most five.
@@ -186,6 +187,61 @@ def level_67():
         require(lhs == det(R)*(x**5+2*x**4-13*x**3-16*x**2+31*x+22), "T_7 polynomial")
     require(pow(-67, 3, 7) == 6, "auxiliary sign")
     print("PASS 67  det R = 155648, T_7 polynomial reduces to x*(x^2+x+1)^2")
+    square_67(R, S, h23, det)
+
+
+def square_67(R, S, h23, det):
+    """Reuse the five forms through 70. No operators at raised levels."""
+    from fractions import Fraction
+
+    # A = S R^{-1} acts on columns of coefficients. Keep denominators
+    # until both relations have been checked on a characteristic-zero basis.
+    def apply(col):
+        coords = [Fraction(det([row[:j]+[x]+row[j+1:] for row, x in zip(R, col)]),
+                           det(R)) for j in range(5)]
+        return [sum(x*y for x, y in zip(row, coords)) for row in S]
+
+    powers = [[row[0] for row in R]]
+    for _ in range(4):
+        powers.append(apply(powers[-1]))
+    p5 = [70, 332, 220, -63, -28]
+    p23 = [47, -878, 50, 66, 4]
+    require(h23 == [-8, -28, 26, 24, -6], "theta coefficients at 23")
+    for p, h in [(p5, [row[4] for row in R]), (p23, h23)]:
+        image = [sum(x*y for x, y in zip(p, col)) for col in zip(*powers)]
+        require(image == [171*x for x in h], "operator polynomial")
+    require([a % 2 for a in p23] == [1, 0, 0, 0, 0], "T_23 reduces to one")
+
+    # Remainder of p5/171 at a root r with r^2 = b*r + c.
+    def at_root(b, c):
+        x, y = 0, 0
+        for a in reversed(p5):
+            x, y = a+c*y, x+b*y
+        return Fraction(x, 171), Fraction(y, 171)
+
+    require(at_root(1, 1) == (1, 2) and at_root(-1, 11) == (-3, 0), "T_5 on both lines")
+    require(all(prime(q) and q % 8 == 7 for q in (7, 23)), "twist primes")
+    require([67*d*d for d in (1, 7, 23, 7*23)] == [67, 3283, 35443, 1736707], "levels")
+
+    def sign(a, q):
+        require(a % q, "sign at an unramified prime")
+        return 1 if pow(a, q//2, q) == 1 else -1
+
+    require((sign(7, 23), sign(23, 7)) == (-1, 1), "cross signs")
+    require((sign(67, 7), sign(67, 23)) == (1, -1), "U_67 signs")
+    # Recover the four integral coefficients in the basis 1, v, w, vw.
+    # Work in units of the diagonal T_5 for the actual operator tuple.
+    a, b = sign(5, 7), sign(5, 23)
+    values = (1, a, b, a*b)
+    require(values == (1, -1, -1, 1), "T_5 twists")
+    columns = [(1, 1, 1, 1), (0, -2, 0, -2), (0, 0, -2, -2), (0, 0, 0, 4)]
+    for x, expected in [(values, (1, 1, 1, 1)), ((0, 0, 0, 2), (0, 0, 0, Fraction(1, 2)))]:
+        c, d, e, f = x
+        coeff = c, Fraction(c-d, 2), Fraction(c-e, 2), Fraction(f-e-d+c, 4)
+        require(coeff == expected, "face differences")
+        require(tuple(sum(a*b for a, b in zip(coeff, row)) for row in zip(*columns)) == x,
+                "evaluation on branches")
+    print("PASS 67 x 7^2 x 23^2  T_23 = 1 mod 2, T_5 signs +--+, mixed coefficient T_5")
 
 
 if __name__ == "__main__":

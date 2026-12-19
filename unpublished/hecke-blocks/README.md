@@ -9,18 +9,23 @@ ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
 in the three reconstruction cases. The same proof extends to 26855 in §9.
 
-The introduction compares the two products created by allowing
-ramification at 7. The diagram on page 2 shows how the untwisted
-and twisted branches meet modulo 2. For the lower integral block
-`B`, Theorem 7.3 identifies the upper order with all pairs in
-`B × B` agreeing modulo 2. Sections 7.2–7.3 give the two examples.
+Theorem 7.3 allows simultaneous ramification at any finite set
+of eligible primes. Restoring unramifiedness sets the corresponding
+variables to zero in any order. The diagram on page 2 shows how
+the two branches for one prime agree modulo 2 in the lower block
+B. For two primes the alternating sum around the square must also
+belong to 4B. Corollary 7.6 proves this for the twists at 7 and 23
+over level 67 and isolates the mixed coefficient using T₅.
 
 | Residual image | Levels | New nonzero product modulo 2 | Deformation comparison |
 |---|---|---|---|
 | S₃ | 4481 → 219569 | vT₃, the change in T₃ | Refined universal ring |
 | A₅ | 67 → 3283 | v(U₆₇ − 1), spanning the radical square | Characteristic-zero point quotient |
+| A₅ | 67 → 1736707 | (1 + αu)vw, the four-level difference of T₅ | Characteristic-zero point quotient |
 
-Both upper blocks have residual U₇ = 0. The comparison at 67
+All three upper blocks have residual U₇ = 0, and the last also
+has residual U₂₃ = 0. Here u is the lower U₆₇ − 1 and α is the
+residual value of T₇ at 67. The comparison at 67
 takes the image on crystalline lifts before reducing modulo 2.
 
 Corollary 6.2 constructs blocks of unbounded length at squarefree levels.
@@ -74,8 +79,7 @@ the ordinary operator enlarges the kernel.
 | 6.3–6.4 | [Squarefree levels and prime-level cotangent directions](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md). At prime level the embedding dimension lies between max(3,h+1) and h+3 for cubic class group 2-rank h and negative discriminant. | [Arithmetic examples](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_directions.py) with six level primes and two independent degree-two prime classes at 36191. |
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
-| 7.2–7.3 | [Changing one ramification condition](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#changing-one-ramification-condition). The kernel filtration shifts by one. The new quadratic products are independent at 4481 and 67. | [Arithmetic checks](../../research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py). The proof identifies the orders inside the two sets of eigenlines. |
-| 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
+| 7.2–7.4 | [Changing ramification at several primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#changing-ramification-at-several-primes). The order is determined by the alternating sums on the faces. Each squarefree monomial shifts the lower filtration by its degree. | [One-prime inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py) and [the level-67 coefficients for the square](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py). The raised Hecke orders follow from the written proof. |
 | 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in the companion data concerns only the original mixed power. |
 | 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
 | 10 | [Two cyclic factors](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). Theorem 10.1 computes the length and reduces reconstruction to a finite linear system. Theorem 10.2 gives the relative norm formula. At 165783 the map from the first layer to the second has binary rank eight. | [Field checks at 26855, 165783 and 231519](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). At 231519 the smaller calculation gives the two actions modulo the fourth power of the second parameter. |
@@ -172,7 +176,7 @@ Build with TeX Live (including TikZ) and latexmk from this paper directory.
 SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex
 ```
 
-The PDF was rebuilt locally and the pages inspected. The LaTeX log
+The PDF was rebuilt locally and the revised pages inspected. The LaTeX log
 had no overfull boxes or unresolved references. Proof review and
 computations are internal. No independent replay, external or blind
 reader review, formal verification, submission or release is claimed.

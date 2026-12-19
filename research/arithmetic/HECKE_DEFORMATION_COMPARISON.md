@@ -120,79 +120,89 @@ The [two-factor case at 26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-268
 also satisfies the refined comparison. Its length is 160. The lower
 bound uses two signs acting on the dihedral kernel.
 
-## Changing one ramification condition
+## Changing ramification at several primes
 
-**Theorem (One additional prime).**
+**Theorem (Simultaneous changes of ramification).**
 
 Fix an absolutely irreducible two-dimensional representation of
 \(G_{\mathbb Q}\) over a finite field \(k\) of characteristic two,
-cyclotomic determinant for the lifts, and \(q\equiv7\bmod8\) prime
-with unramified residual representation and nonzero Frobenius trace.
-Take a representable strict deformation problem unramified at \(q\).
-Keep all other conditions, including any refinement, invariant under
-the order-dividing-two twists through \(\mathbb Q(\sqrt{-q})\) over
-every Artinian coefficient ring. Allow arbitrary ramification at \(q\).
-Then the quotient on imposing unramifiedness is
+cyclotomic determinant for the lifts and a finite set \(Q\) of
+unramified primes \(q\equiv7\bmod8\) with nonzero residual trace.
+Take a representable strict deformation problem unramified at \(Q\).
+Keep all remaining conditions, including any refinement and the
+condition at infinity, stable under twists through
+\(\mathbb Q(\sqrt{-q})\) by scalars \(z\equiv1,\ z^2=1\)
+over every Artinian coefficient algebra. For \(P\subseteq Q\)
+relax ramification at precisely \(P\). Then
 \[
- R_+=R_0[v]/(v^2+2v)\longrightarrow R_0,\qquad v\longmapsto0 .
+ R_P=C_P(R_0),\qquad C_P(B)=B[v_q:q\in P]/(v_q^2+2v_q:q\in P).
 \]
-This holds also after taking images on all integral characteristic-zero
-points with the stated twist stability and nonempty point set.
+The same result holds on the images over integral characteristic-zero
+points for nonempty twist-stable point conditions. The map from the
+top ring restoring unramifiedness outside \(P\) sets the corresponding
+variables to zero. The sections include the remaining variables.
 
-In weight two with trivial character at odd prime level \(N\ne q\),
-fix a full residual block with this representation. Take the block
-at \(Nq^2\) agreeing away from \(q\), including at 2 and \(N\),
-with residual \(U_q=0\). The integral full Hecke orders have
-\(\mathcal T_+=\mathcal T_0[v]/(v^2+2v)\), compatibly with the
-quotient onto the \(U_q=0\) old part and the Galois comparison.
-For every prime \(l\ne q\) the upper operator is the lower one
-times \(1+v\) if \((l/q)=-1\), and unchanged otherwise.
-
-The proof is in [§7.2](../../unpublished/hecke-blocks/main.tex).
-In a Frobenius eigenbasis the tame relation kills both off-diagonals
-of inertia over Artinian rings. Its eigenvalues have order dividing
-the 2-part of \(q-1\), hence are equal by the determinant condition.
-If \(g\) lifts Frobenius and \(\tau\) is a tame generator, then
-\(1+v=\operatorname{tr}(\tau g)/\operatorname{tr}(g)\).
-Global quadratic reciprocity supplies a twist removing this inertia
-and trivial at 2.
-
-The diagram in the introduction describes the integral order.
-Write \(B=\mathcal T_0\) and \(A_0=B/2B\). The precise claim is
+In weight two with trivial character at odd prime level \(N\notin Q\)
+fix a full residual block with this representation. At
+\(M_P=N\prod_{q\in P}q^2\) take the same residual system away
+from \(P\), including at 2 and \(N\), with residual \(U_q=0\) for
+all \(q\in P\). The full integral Hecke order is \(C_P(\mathcal T_0)\),
+compatibly with all these maps and any lower comparison respecting
+representations and local data. Write \(\delta_q=1+v_q\) and
+\((-1)^{\epsilon_q(l)}=(l/q)\). Then
 \[
- \mathcal T_+=B\times_{A_0} B,\qquad
- a+bv\longmapsto(a,a-2b).
+ H_l^P=H_l^0\prod_{q\in P}\delta_q^{\epsilon_q(l)}\quad(l\notin P),
+ \qquad U_q=0\quad(q\in P),
 \]
-Here are the two steps that identify this order.
+with \(H_N=U_N\) and \(H_l=T_l\) at good primes.
 
-1. For the primitive system the prime-to-2 conductor exponent at
-   \(q\) is zero or two. In the first case only the simple zero
-   root of \(X(X^2-a_q X+q)\) contributes to the localisation.
-   In the second case the eigenvalue at \(q\) is zero. Twisting
-   by the quadratic character modulo \(q\) interchanges the types
-   and squares to the identity on the kernel of \(U_q\).
-   This gives one depleted old line and one twisted new line per
-   lower eigenform.
-2. On those lines the operators away from \(q\) have pairs
-   \((H_l,(l/q)H_l)\), hence agree in \(A_0\). Conversely choose
-   \(g\) with trivial quadratic character. Chebotarev gives both
-   \((T_q,T_q)\) and \((T_q,-T_q)\) in the upper order. The first
-   is a unit. Division recovers \((1,-1)\), which removes the
-   twist signs and recovers the diagonal \(B\). Every congruent
-   pair is \((x,x)+(0,-2)(b,b)\) for \(x,b\in B\).
+The [proof in §7.2](../../unpublished/hecke-blocks/main.tex) treats
+all primes together, retaining the hypothesis that the original level
+is prime. It uses three facts.
 
-The branches after inverting 2 have \(v=0,-2\). The class of
-\(v=(0,-2)\) survives reduction of the order because its half
-\((0,-1)\) fails the congruence. The same calculation gives
-\(vx\ne0\) modulo 2 for every \(x\notin 2B\).
+1. In a Frobenius eigenbasis the tame relation kills the off-diagonals
+   of inertia over Artinian rings. The diagonal entries have order
+   dividing the 2-part of \(q-1\) and coincide by the determinant.
+   On the chosen generators \(\tau_l\), the additive characters
+   \(\epsilon_q\) have matrix the identity. Untwisting therefore
+   commutes on strict classes and is trivial at 2.
+2. The prime-to-2 conductor exponent at each \(q\) is zero or two.
+   In the first case only the simple zero of \(X(X^2-a_qX+q)\)
+   contributes. In the second case the eigenvalue at \(q\) is zero.
+   On the divisor translates of each primitive form the operators
+   act in separate indices, so the localisation is in the actual
+   simultaneous kernel. The coefficient twists there are commuting
+   involutions. Untwisting the ramified subset gives primitive level
+   \(N\). Conversely depleting each lower form and twisting by all
+   subsets gives exactly the lines of the upper block.
+3. For each Frobenius lift \(g_q\) chosen with \(\epsilon_q(g_q)=0\),
+   Chebotarev and closedness give both traces
+   \[
+    L_q=T_q^0\prod_{l\in Q\setminus\{q\}}\delta_l^{\epsilon_l(q)},
+    \qquad \operatorname{tr}(\tau_qg_q)=\delta_q L_q
+   \]
+   in the top order. The unit \(L_q\) can vary across branches.
+   Divide first to recover every \(\delta_q\), then remove the signs
+   to recover the diagonal \(\mathcal T_0\), including the missing
+   \(T_q^0\). Restricting \(L_q\) to \(S\subseteq P\) gives the good
+   operator for a removed prime \(q\), while \(U_q\) remains zero.
 
-The integral kernel is free of rank one over the old algebra with
-\(I^2=2I\). Modulo 2, the degree \(j\ge1\) part for the induced
-radical filtration is \(v(\mathfrak m_0^{j-1}/\mathfrak m_0^j)\).
-Thus each old cotangent direction produces an independent mixed
-quadratic. Requiring only inertia trace two instead gives
-\(R_0[v]/(v^2,2v)\). Its characteristic-zero points lose the
-additional direction while its special fibre retains it.
+For \(B\) without 2-torsion, evaluation at \(v_q=-2\) for \(q\in S\)
+and zero otherwise embeds \(C_Q(B)\) into \(\prod_{S\subseteq Q} B\).
+If \(b_D\) is the coefficient of \(v_D=\prod_{q\in D}v_q\), then
+\[
+ \sum_{S\subseteq D}(-1)^{|D|-|S|}x_S=(-2)^{|D|}b_D .
+\]
+Thus divisibility by \(2^{|D|}\) in \(B\) for each \(D\) is necessary
+and sufficient by inclusion–exclusion. For one prime the order is
+\(B\times_{B/2B}B\). For any subset the projection kernel has basis
+\(v_D\) for \(D\not\subseteq P\). Modulo 2 each such summand shifts
+the lower radical filtration by \(|D|\). The full Hilbert series is
+multiplied by \((1+X)^{|Q|}\).
+
+For a single prime the kernel satisfies \(I^2=2I\). Requiring only
+inertia trace two gives \(R_0[v]/(v^2,2v)\). Its characteristic-zero
+points lose the additional direction while its special fibre retains it.
 
 This mechanism uses quadratic reciprocity and the known lower
 blocks. It does not use higher norm or Hilbert-symbol certificates.
@@ -242,6 +252,42 @@ by exactly twice a unit. Thus the good traces already generate the
 full integral order of congruent pairs. This comparison leaves open
 the kernel of passage to the point quotient at 67.
 
+### Four branches over level 67
+
+**Corollary (A square over level 67).**
+
+Keep the preceding \(A_5\) system with \(T_7\) reducing to
+\(\alpha\in\mathbb F_4\), and take \(Q=\{7,23\}\). The levels in
+subset order are 67, 3283, 35443 and 1736707. With \(B\) the
+integral block at 67, the full top block at residual
+\(U_7=U_{23}=0\) and the characteristic-zero point quotient both
+consist of the tuples in \(B^4\) satisfying the edge congruences
+modulo \(2B\) and
+\[
+ x_{7,23}-x_7-x_{23}+x_\emptyset\in4B .
+\]
+For \(v=v_7,\ w=v_{23}\), the element \(vw=(0,0,0,4)\) has
+no half in this order, although its half passes every edge test.
+Modulo 2 the ring is \(k[u,v,w]/(u^2,v^2,w^2)\), with \(u\)
+the **diagonal** \(U_{67}^0-1\), and Hilbert function \((1,3,3,1)\).
+
+In [§7.4](../../unpublished/hecke-blocks/main.tex) the five theta
+series of Corollary 3.3 through 70 give polynomial identities for
+\(171T_{23}\) and \(171T_5\) in \(T_7\). The first gives
+\(T_{23}\equiv1\bmod2B\). The second gives
+\(a=T_5^\emptyset=(1+2r,-3)\) on the two lines, with
+\(r^2-r-1=0,\ r\bmod2=\alpha\), hence \(a\bmod2B=1+\alpha u\).
+The cross signs give \(L_7=T_7^0(1+w)\), \(L_{23}=T_{23}^0\)
+and \(U_{67}^{\{7,23\}}=U_{67}^0(1+w)\).
+Both characters negate \(T_5\), giving the branch tuple
+\((a,-a,-a,a)\) with alternating sum \(4a\).
+Using the coordinate sections to compare four operators in the top ring gives
+\[
+ T_5^{\{7,23\}}-T_5^{\{7\}}-T_5^{\{23\}}+T_5^\emptyset
+ =avw\equiv vw+\alpha uvw\pmod2 .
+\]
+The higher levels enter only through the simultaneous comparison.
+
 ### Proof inputs and replay
 
 - [Khare and Wintenberger II](sources/khare-wintenberger-serre-ii.pdf),
@@ -270,7 +316,13 @@ the kernel of passage to the point quotient at 67.
   factorisation of the polynomial in Corollary 3.3 and the predicted
   layer counts. The lower inputs are from the
   [existing sign and cubic proofs](HECKE_ATKIN_LEHNER_FREENESS.md).
-  No modular forms or multiplication tables are computed or read.
+  This script uses no modular forms or multiplication tables.
+- The [theta checker](hecke-slice-profiles/replay/check_sign_freeness.py)
+  reuses the level-67 enumeration to verify the two polynomial
+  identities over the rationals, the two values of the lower operator
+  at 5, the quadratic signs and the alternating differences.
+  Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py`.
+  The identification of the raised orders uses the written proof.
 
 ## Separate regular-action calculation
 
