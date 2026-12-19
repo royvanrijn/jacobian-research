@@ -28,19 +28,18 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \begin{document}
 \maketitle
 \begin{abstract}
-Local Galois equations give candidates for ordinary weight-two
-Hecke blocks modulo 2. To prove completeness we give a residual
-criterion for freeness over groups of Atkin--Lehner involutions.
-It gives exact sign balance within a congruence class and applies
-also to systems with traces outside \(\F_2\) at level 67. For
-cubic fields split at 2 we recover two nonisomorphic blocks of
-length eight and give presentations under explicit class group,
-unit and residue conditions. We compare slice ranks in 153 tables.
-To test whether arithmetic directions interact, we use the
-cotangent space of a quotient defined by Frobenius powers. At
-level 26855 the identity \(w^{16}z^2=z^6\ne0\) and a second
-theta certificate imply that the full block stays tensor
-indecomposable over an algebraic closure.
+We give a criterion for the signs of level involutions to occur
+equally often inside a residual Hecke system. In characteristic
+two it gives a lower bound for the length of a local Hecke algebra.
+For cubic fields split at 2 we combine this bound with local Galois
+equations to recover multiplication and identify an integral
+finite-flat deformation ring with a chosen ordinary Frobenius value.
+The comparison covers two nonisomorphic blocks of length eight and
+two families specified by class groups, units and residue symbols.
+We give extensions of the sign criterion to higher weights and
+exact divisors. We compare slice ranks in 153 tables and use a
+Frobenius obstruction and two theta certificates to prove geometric
+tensor indecomposability at level 26855.
 \end{abstract}
 
 \section{What distinguishes two multiplication laws?}
@@ -98,11 +97,8 @@ dimensions. For a family with surviving cubics we will instead
 measure what must remain after setting several signs equal to one
 (Theorem~\ref{prop:elim}).
 
-Two tests will be useful beyond these examples. Theorem~\ref{th:criterion}
-uses one good trace and quadratic residue conditions to force
-sign balance in a residual system. Proposition~\ref{prop:frob}
-tests tensor decompositions without choosing generators. Together with two theta certificates it turns a relation between two particular operators into a structural
-statement about the whole block (Theorem~\ref{th:indecomp}).
+The same comparison identifies a deformation ring integrally (Theorem~\ref{th:comparison}). The choice of ordinary
+parameter in this assertion is essential.
 
 \subsection{The local sign theorem}
 
@@ -144,17 +140,20 @@ trivial two-dimensional representation on a split lattice. Freeness
 for a single involution \(W\) means that \(\ker(W-1)=\operatorname{im}(W-1)\).
 The simultaneous statement for a group is stronger.
 
-\paragraph{The maps behind freeness.}
+\subsection{Overview of the proof}
 Let \(S\) be the reduced cusp lattice at level \(N\) and \(e\) its
 ordinary residual projector. For auxiliary primes \(l,s\) with
 residual trace one the maps in Sections 2--3 have the form
 \[
- eS\xrightarrow{\ i\ } U
-   \xrightarrow{\ \Tr\ } \cL_N^{\,0}\otimes k
-   \xrightarrow{\ T_s-(s+1)\ } S
-   \xrightarrow{\ e\ } eS,\qquad i(f)=f|w_l .
+ \begin{array}{ccccccccccc}
+ eS&\lhook\joinrel\longrightarrow&S&\xrightarrow{\ i\ }&U&
+     \xrightarrow{\ \Tr\ }&\cL_N^{\,0}\otimes k&
+     \xrightarrow{\ T_s-(s+1)\ }&S&\xrightarrow{\ e\ }& eS\\
+ {\scriptstyle D_e}\downarrow&&&&&&&&&&\downarrow{\scriptstyle 1}\\
+ eS&\multicolumn{9}{c}{\xrightarrow{\hspace{51mm}1\hspace{51mm}}}&eS .
+ \end{array}
 \]
-Here \(U\) consists of logarithmic differentials at level \(Nl\)
+Here \(i(f)=f|w_l\) and \(U\) consists of logarithmic differentials at level \(Nl\)
 with trivial character. The choice of \(l\) removes fixed points
 on the fine cover and makes \(U\) free. Trace can retain poles.
 Taking \(s\equiv1\bmod N\) kills their residues in the next arrow,
@@ -164,7 +163,30 @@ retracts \(U\) onto \(eS\). A second version with diamonds controls
 the type. A quotient of a free module alone would give no such
 conclusion.
 
-\newpage
+\paragraph{A worked example at 4481.}
+Take \(l=7\). The cubic is irreducible modulo 7 and
+\((-4481/7)=-1\). On the trivial-character row we can use
+\(s=l\), so the return composite is \(T_7^2\) modulo 2.
+In the notation \(t=T_2-1,\ a=T_7-1,\ b=T_3,\ c=T_{17}\),
+the field calculation of Section 5 gives \(U_{4481}-1=b\)
+in first order and leaves only \(t^2,tb,ab\) in degree two.
+The relations kill all cubics. This puts a ceiling of eight on
+length. Quotienting by the level shift leaves type at least three,
+hence length at least four. Freeness doubles that length. Therefore
+\(M=2\), the type is three, the length is eight, and both Fricke
+signs have multiplicity four. In particular none of the three
+remaining products can be discarded.
+
+\paragraph{Reading the paper.}
+Theorem~\ref{th:criterion} separates the auxiliary geometry from the
+residual system. Section 3 applies it at 67 and treats higher weights.
+Section 4 supplies the cubic hypotheses. Section 5 derives the
+matrices from local obstructions and gives a modular-symbol check.
+Sections 6--7 handle negative discriminants and the integral
+comparison. Section 8 tests slice ranks. Section 9 asks whether
+two arithmetic directions can be separated after changing
+generators and gives a general test in Proposition~\ref{prop:frob}.
+
 \begin{corollary}\label{cor:sign}
 Let \(S_{\bar\rho}\) be the characteristic-zero space cut out by
 the ordinary residual projector, after extending scalars to a
@@ -194,6 +216,36 @@ raising for elliptic curves under their Assumption 2.1(1--4).
 At odd conductor their condition (4) requires nontrivial restriction
 of the residual representation at 2. Complete splitting here makes
 that restriction trivial.
+
+\paragraph{Multiplicity and modularity lifting.}
+Wiese's scalar-Frobenius result
+\cite[Corollaries 4.2 and 4.4]{Wmult} explains why multiplicity one
+fails here. The residual system comes from weight one, including
+the Katz form required at 2, and Frobenius at 2 acts as the
+identity. The resulting type \(2M-1\) excludes a perfect
+multiplication pairing with values in the residue field. Freeness
+over a sign group gives a different constraint. Taking coinvariants
+preserves that entire socle dimension while dividing length by
+the group order.
+
+Calegari and Geraghty \cite[Theorem 1.4]{CG} identify a minimal
+deformation ring unramified at \(p\) with a weight-one Hecke
+algebra for \(p\ge3\). Their discussion of scalar Frobenius
+in \cite[Theorem 4.3 and Remark 4.13]{CG} is especially close.
+The proposed adaptation at 2 there excludes dihedral image.
+The 2-adic lifting theorem of Khare and Wintenberger
+\cite[Theorem 4.1(1)]{KhW} assumes nonsolvable residual image.
+Here the image is solvable and dihedral. We start with an existing
+modular system and use a length argument in place of patching
+for the specific comparison in Section 7. We make no general
+claim about when patching is possible.
+
+Wake and Wang-Erickson \cite[Theorem 14.0.1]{WWE} relate higher
+Eisenstein deformations to vanishing of Massey powers. Our residual
+representation is absolutely irreducible. We use the second-order
+cochain equation together with local constraints on an ordinary
+parameter. This distinction is visible even in the two matrices
+on the first page.
 
 
 \section{A free action at an auxiliary level}
@@ -254,23 +306,54 @@ use \(s=l\). The diamond version below uses a second prime
 The full-projector condition matters only in passing from the
 good summand to multiplication in one local algebra.
 
-For instance, if a residual representation ramified at each
-\(p\mid N\) remains absolutely irreducible on
-\(G_{\Q(\zeta_{4N})}\), the criterion gives all signs, including
-Fricke. Prescribe \(l\equiv3\bmod4\) and \((p/l)=1\) for every
-\(p\mid N\) by reciprocity. In this cyclotomic coset some element
-has nonzero trace. Indeed over the algebraic closure the image of
-the kernel spans \(M_2\). To see this, a nonscalar element with
+\begin{corollary}[Residual representations]\label{cor:galois}
+Suppose the good system occurs in weight two and its odd traces
+come from an absolutely irreducible
+\(\bar\rho:G_\Q\to{\rm GL}_2(\F_{2^r})\) of determinant one,
+unramified at 2, of odd squarefree conductor \(N\). Scalar
+Frobenius at 2 is allowed. All the conclusions of
+Theorem~\ref{th:criterion} hold for the full group if the
+restriction to \(G_{\Q(\zeta_{4N})}\) is absolutely irreducible.
+Otherwise the image permutes two lines. Let \(D_0\) be the
+discriminant of the quadratic field cutting out that permutation.
+For \(D_0>0\) again take the full group. For \(D_0<0\) take
+any \(H\) avoiding \(|D_0|\).
+\end{corollary}
+\begin{proof}
+Work over an algebraic closure and write \(K_0\) for the image
+of the cyclotomic kernel modulo \(4N\). Prescribe \(l\equiv3\bmod4\)
+and \((p/l)=(-1)^{\lambda_0(p)}\) for \(p\mid N\) by reciprocity,
+where \(\lambda_0\) is a linear functional vanishing on \(H\).
+In the irreducible case take \(\lambda_0=0\). The span of \(K_0\)
+is then the full matrix algebra. Indeed a nonscalar element with
 repeated eigenvalue gives a rank-one nilpotent in the span after
 subtracting a scalar. Multiplication by a group element moving its
 kernel line gives a rank-one matrix with nonzero trace. Thus in
 either eigenvalue case the span contains two complementary
-eigenprojectors. Irreducibility then supplies both off-diagonal
-matrix units by multiplication with the projectors. Translating
-the span by a coset representative still gives \(M_2\).
-Chebotarev in the joint extension now supplies arbitrarily large
-primes. This argument also explains where a quadratic intersection
-can constrain the signs in the cubic case.
+eigenprojectors. Irreducibility supplies both off-diagonal matrix
+units by multiplication with the projectors. Translating this
+span by a coset representative still gives the full algebra,
+so some trace in the prescribed coset is nonzero.
+
+If \(K_0\) acts reducibly, it cannot have a unique invariant line,
+by normality and global irreducibility. It cannot act by scalars,
+since these would be trivial by determinant one and the global
+image would be abelian. Hence it fixes precisely two lines and
+the global group exchanges them. The resulting quadratic field
+is unramified outside \(N\), so \(|D_0|\mid N\). For positive
+\(D_0\) take \(\lambda_0=0\), and for negative \(D_0\) prescribe
+\(\lambda_0(|D_0|)=1\). This gives \((D_0/l)=1\). The coset
+acts diagonally, and contains a nonscalar since \(K_0\) does.
+Such a diagonal matrix has nonzero trace in characteristic two.
+For negative \(D_0\) and \(|D_0|\in H\), the sign test instead
+forces interchange and trace zero.
+
+Chebotarev in the joint extension gives arbitrarily large
+suitable primes in both cases. Apply Theorem~\ref{th:criterion}
+using ramification at each level prime. Occurrence of the
+weight-two system is a hypothesis here. Section 4 supplies it
+for the cubic systems.
+\end{proof}
 
 \subsection{The action on a fine curve}
 
@@ -674,6 +757,117 @@ The calculation in \texttt{check\_sign\_freeness.py} takes the
 quotient of determinants before reducing the polynomial.
 \end{proof}
 
+\subsection{Higher weight and prime powers}
+
+The argument simplifies in higher weight. Cusp forms themselves
+give a sheaf with vanishing first cohomology. At prime powers one
+must distinguish the action on the space of forms from multiplication
+by elements of the Hecke ring.
+
+\begin{theorem}[Even weights and exact divisors]\label{th:weights}
+Let \(N\ge5\) be odd and \(k_0=2h\ge2\) an even weight with trivial
+character. Take a residual system of the good Hecke operators
+on the cusp lattice at \(\Gamma_0(N)\) in characteristic two.
+Let \(H\) be a subgroup of the group of exact divisors
+\(d\parallel N\), meaning \(\gcd(d,N/d)=1\), with no nonidentity
+square. Suppose \(l>3\) is prime to \(N\), \(X_1(Nl)\) has
+genus at least two, \(l\equiv3\bmod4\), \((-d/l)=-1\) for
+\(1\ne d\in H\), and the residual \(T_l\) is nonzero.
+For weight two and nonsquarefree \(N\), also suppose a good
+odd \(s\equiv1\bmod N\) has nonzero residual \(T_s\).
+Then the good cusp summand is free over the residue group ring
+of \(H\), with equal multiplicities for all signs of \(H\).
+
+If every lift is new at every level prime and every element of
+\(H\) is supported on primes occurring to the first power in
+\(N\), the full projector is unique and the reduced local Hecke
+algebra is free for multiplication by the involutions.
+\end{theorem}
+\begin{proof}
+For exact divisors the matrix calculation of Section 2 still
+applies, using the full prime powers in the congruences. Multiplication
+of cosets uses \(dd'/\gcd(d,d')^2\). The nonsquare condition
+separates their determinant square classes on \(H\).
+The trace obstruction at an interior fixed point is unchanged.
+At a cusp, if \(p^a\parallel d\), the truncated valuation \(v\)
+of its primitive denominator at \(p\) becomes \(a-v\).
+Indeed the off-diagonal parameters \(b,c\) in \(w_d\) are
+units at \(p\). For \(0<v<a\) the image entries have valuations
+\(v,a\) before dividing by content, with the endpoint cases
+following from the same matrix. Some \(a\) is odd, so there is
+no fixed cusp. For a diamond fixing a cusp the diagonal entries
+of a stabilising matrix are the same sign modulo every prime
+of \(Nl\). The kernel of reduction from units modulo \(Nl\)
+to units modulo its radical has odd order. Thus an involutory
+effective diamond cannot fix a cusp. The elliptic and reduction
+arguments of Section 2 now give the same free action of \(P\).
+
+Let \(X=X_1(Nl)\) and let \(B_X\) be its reduced cusp divisor.
+On this fine curve weight \(2h\) cusp forms correspond to sections
+of
+\[
+             \mathcal D_h=(\Omega_X^1)^{\otimes h}((h-1)B_X).
+\]
+Equivalently this is the cusp bundle
+\(\omega^{\otimes 2h}(-B_X)\) via the weight-two differential
+identification. In characteristic zero this is \(f(\tau)(d\tau)^h\), with the
+normalised slash action. The expression at infinity is
+\(f(q)(dq/q)^h\) in the Tate normalisation. This also identifies
+the integral lattice by the single-fibre argument of Section 2.
+For \(h>1\) the degree exceeds \(2g(X)-2\), so reduction is
+surjective. On the special fibre this bundle is pulled back from
+the analogous bundle on \(X/P\), since the torsor is étale.
+The quotient also has genus at least two. Riemann--Roch on both
+curves gives \(\dim V=|P|\dim V^P\) on the space \(V\) of
+sections. The dual dimension test and orbit sums as in
+Lemma~\ref{lem:middle} give freeness of the upper
+trivial-character cusp lattice on reduction.
+
+Use the determinant-normalised slash action of weight \(2h\).
+The same coset sum gives
+\[
+ \operatorname{Tr}(g)=g+l^{1-h}U_l(g|w_l),\qquad
+ \operatorname{Tr}(f|w_l)=l^{1-h}T_l f.
+\]
+Indeed \(f|w_l=l^h f(q^l)\), giving exactly the second term
+of the good Hecke formula after scaling. All factors of \(l\)
+are units. For \(h>1\) trace already lands in cusp forms, so
+Lemma~\ref{lem:ret} applies directly. For \(h=1\) use the
+logarithmic lattice as before. If \(N\) has repeated factors
+the chosen \(s\) fixes cusp labels by the primitive-column proof
+at \(\Gamma_1(N)\), so Proposition~\ref{prop:split} applies.
+Lifting a free basis gives sign balance.
+
+On the all-new summand \(U_p=-p^{h-1}W_p\) when \(p\parallel N\)
+by the trace computation at \(p\). When \(p^2\mid N\) we have
+\(U_p=0\). Indeed for \(M=N/p\), \(\delta=\mathrm{diag}(1,p)\),
+\(\delta^{-1}\Gamma_0(N)\delta\) is the subgroup of
+\(\Gamma_0(M)\) with upper right entry divisible by \(p\).
+Tracing \(f|\delta\) with the \(p\) translations gives
+\(p^{1-h}U_p f\). Its pairing with every lower form vanishes by
+adjunction, since pullback by \(\delta^{-1}\) gives the other
+old map. Thus all bad residues are fixed. The same coefficient
+duality as in Theorem~\ref{th:criterion} gives the assertion
+on the algebra for the stated \(H\).
+\end{proof}
+
+At a repeated prime the equation \(U_p=0\) loses the local sign.
+We make no identification of \(W_{p^a}\) with a bad Hecke scalar
+there. For a square exact divisor even the cusp argument can
+fail at \(v=a/2\). There is also a sharp distinction in odd
+residue characteristic. The sign idempotents already exist since
+\(|H|\) is a unit. A summand of a regular representation may be
+a single character, so the retraction alone gives no sign balance.
+In particular at a prime occurring once, distinct signs of
+\(-p^{h-1}W_p\) remain distinct away from 2 and \(p\).
+
+There is a concrete failure at the same level 67.
+For the polynomial \(P\) of Corollary~\ref{cor:67} one has
+\(P(0)=22\) and \(P(2)=-20\). Thus in residue characteristic
+three both \(T_7\) and \(T_7-8\) are units on the whole space.
+The trace composite is invertible, yet the total dimension five
+precludes sign balance on every good residual summand.
+
 \section{Localisation for cubic fields}\label{sec:local}
 
 \subsection{The auxiliary primes for a cubic system}
@@ -972,6 +1166,61 @@ the sign bit at a real place, since complex conjugation reduces to
 the identity and squares to one. These are necessary relations.
 Using rows as generators requires only the surjection above.
 
+\subsection{Which obstruction is measured by multiplication?}
+
+A second-order lift makes the role of cohomology explicit.
+Let \(V=\m/\m^2\), \(W=\m^2/\m^3\), and
+\(\mu:\operatorname{Sym}^2 V\to W\) be multiplication.
+Choose a vector-space splitting of the radical modulo \(\m^3\)
+and write a determinant-one lift modulo 2 in the form
+\[
+ \rho(g)=(1+c(g)+b(g))\bar\rho(g),
+ \quad c(g)\in M_2(\F_2)\otimes V,\quad b(g)\in M_2(\F_2)\otimes W .
+\]
+Here \(g\) acts on matrices by conjugation by \(\bar\rho(g)\).
+Multiplication and determinant give
+\[
+ dc=0,\quad \Tr c=0,\qquad
+ db(g,h)=\mu\big(c(g)\,g c(h)\big),\qquad
+ \Tr b(g)=\mu(\det c(g)).
+\]
+In the product of cochains we multiply matrices in the indicated
+order and project the coefficient tensor to the symmetric square.
+There is no division by two. Thus the usual cup obstruction
+is the class of \(c\smile c\) in
+\(H^2(G_{\Q,2N},\operatorname{End}(\bar\rho))\) with the
+coefficient variables carried along. Its image under \(\mu\)
+must vanish. Here ramification at infinity is allowed. The trace condition
+records the fixed determinant. In characteristic two one must
+allow coboundaries from all matrices when taking strict
+equivalence, even though first-order values have trace zero.
+This accounts for the discriminant quotient in the row calculation.
+
+There is more information in the local lifting problem. At 2
+the residual representation is trivial. The two factors of the
+ordered ordinary identity have zero constant part, so their
+degree-two product uses only the first-order cochains and the
+unramified parameter \(t\). No choice of \(b\) changes that
+product. For example its value for \((\tau,\sigma)\) is
+\[
+           L(\varepsilon)\bigl(L(\gamma)+tI\bigr).
+\]
+The two square equations and this matrix give \eqref{eq:quad}.
+Likewise the real involution and the level line supply the other
+squares. The unramified parameter may deform even with constant
+first-order representation. Hence ordinary global cup classes
+alone would omit a variable.
+
+Let \(Q\) be the span of these local quadrics in the symmetric
+square of the formal row generators together with \(t\).
+When the generators are independent and the relations complete
+in degree two, the matrices of the opening question form exactly
+the annihilator \(Q^\perp\). Indeed the dual of the multiplication
+quotient embeds as that space of symmetric forms, including
+their diagonal entries. The next theorem proves both requirements
+by length. No identification of all local equations with classes
+in unrestricted global \(H^2\) is needed.
+
 \subsection{The opening pair}
 
 \begin{theorem}[The two real cubics]\label{th:real}
@@ -1043,6 +1292,59 @@ The coinvariants have length at least four, forcing length eight
 and \(M=2\). This proves independence in both degrees. Reading
 the products in the indicated spanning sets gives the two matrices.
 \end{proof}
+
+\subsection{The same laws from modular symbols}
+
+There is a separate numerical way to read six named
+operators, including those outside the chosen generators.
+The following table gives their elements in the two presentations.
+Together with the products in Theorem~\ref{th:real} it specifies
+their matrices by regular multiplication.
+\[
+ \begin{array}{c|cccccc}
+ N&T_2&T_3&T_7&T_{11}&T_{17}&T_{23}\\ \hline
+ 4481&1+t&b&1+a&1+a&c&0\\
+ 11321&1+t&0&1+p&q&1+t^2&r
+ \end{array}
+\]
+For example, the shift at 17 in the second row has zero cotangent
+class but is nonzero in the square of the radical.
+
+\paragraph{Finite calculation.}
+We used PARI/GP 2.15.4 modular symbols of sign \(+1\)
+(\texttt{msinit}, \texttt{mshecke}). Over characteristic zero
+the cuspidal part has the faithful action of the cusp Hecke
+algebra by the integration pairing \cite[Chs.~8--9]{Stein}.
+A lattice choice is essential for reduction. From a seeded
+integral vector \(u\) take \(v=(T_3-4)u\), killing the Eisenstein
+quotient. Form the \(\Z_2\)-span \(L\) of \(T_jv\) through
+\(\lfloor(N+1)/6\rfloor+1\), which suffices for the integral
+Hecke algebra by \cite[Theorem 9.23]{Stein}.
+The two cuspidal dimensions are 373 and 943. In integral
+coordinates obtained by dropping a coordinate on which the
+Eisenstein functional is odd, the Hermite computations modulo
+\(2^{256}\) give index valuations 27 and 71 respectively.
+If the index valuation of \(L+2^{256}\Z_2^g\) is \(e<256\),
+then \(2^e\Z_2^g\subset L+2^{e+1}\Z_2^g\), hence
+\(2^e\Z_2^g\subset L\) by Nakayama. Thus \(L\) has full rank.
+The map \(T\mapsto Tv\) onto \(L\) is injective since an operator
+killing \(v\) kills its spanning orbit. This gives the regular
+action after reduction.
+
+The program \texttt{check\_opening\_operators.py} takes the
+twelve commuting matrices for primes through 37. It selects the
+joint primary space by \(T_2=1\) residually and by testing the
+cubic for a root modulo each odd prime. Both primary spaces
+have dimension eight. On the first use the ordered words
+\(1,t,a,b,c,t^2,tb,ab\), and on the second use
+\(1,t,p,q,r,t^2,tq,tr\). Their restricted matrices are independent
+in each case. Thus the regular summand is a single local factor,
+since the generated algebra has a unique residual character and
+already fills its dimension. Expressing the six matrices in
+these bases gives the table. The program checks all 49 products
+of nonconstant basis elements in each case. The modular-symbol
+calculation relies on the PARI implementation. The arithmetic
+proof of Theorem~\ref{th:real} uses none of these matrices.
 
 \section{Negative discriminant and the elementary directions}
 
@@ -1491,6 +1793,221 @@ For \(m=4\) the two independent classes above are \(X^5,Xab\).
 The proof uses no modular-symbol dimension or theta witness for
 this independence.
 
+\subsection{An integral comparison with a deformation ring}\label{sec:deform}
+
+The upper bounds above have a Galois interpretation. We specify
+the deformation problem because at scalar Frobenius even the
+choice of an ordinary parameter affects the tangent space.
+
+Use the cubic hypotheses of Section 1. Let
+\(G\) be the Galois group of the maximal extension of \(\Q\)
+unramified outside \(2N\) and infinity, and put \(\chi=\chi_{\rm cyc}\).
+On Artinian local \(\Z_2\)-algebras \(B\) with residue field
+\(\F_2\), take lifts \(\rho_B\) of \(\bar\rho\) up to conjugation
+by matrices congruent to 1, with determinant \(\chi\).
+Include a unit \(\alpha\equiv1\) and let \(\psi\) be the
+unramified character at 2 taking arithmetic Frobenius to
+\(\alpha\). Impose the following conditions.
+\begin{enumerate}
+\item Every inertia element at \(p\mid N\) has trace 2.
+\item At 2 the underlying finite Galois module \(B^2\) is the
+generic fibre of a finite flat commutative group scheme over
+\(\Z_2\).
+\item For all \(g,h\) at 2 impose
+\[
+ \begin{gathered}
+ \Tr\rho_B(g)=\chi(g)\psi(g)^{-1}+\psi(g),\\
+ (\rho_B(g)-\chi(g)\psi(g)^{-1}I)
+ (\rho_B(h)-\psi(h)I)=0 .
+ \end{gathered}
+\]
+\end{enumerate}
+Call the representing ring \(R\). The refinement consists of the
+unit and the equations. We do not choose a line over \(B\).
+The ordered condition is related to
+\cite[Definition 2.5 and Lemma 2.6]{CS}, which tests an ordered
+product against global traces. Our problem uses matrix identities
+and also requires finite flatness.
+
+\paragraph{Representability.}
+Absolute irreducibility gives an unrestricted universal ring by
+\cite[Theorem 2.3]{DL}. The tangent space is finite by
+inflation--restriction to the finite splitting field, where the
+coefficient action is trivial and the quadratic characters
+unramified outside a finite set form a finite group by Kummer
+theory. Thus the ring is Noetherian. Adjoin the parameter
+\(\alpha-1\) and impose the determinant, inertia and ordinary
+equations by a closed ideal.
+
+For the flat condition use the subquotient argument of
+\cite[Lemma 2.1 and the following discussion]{Ram}. We give details since the residual
+local representation is reducible. Flat finite modules are
+closed under direct sums, submodules and quotients as in
+Section 5. Take the intersection of the open ideals for which
+the universal representation has flat reduction at 2. Intersections
+of finitely many such ideals work by embedding the module into
+the direct sum. Every open ideal containing their total intersection
+contains a finite intersection by compactness, so its quotient
+also works. For a map to \(B\), flatness over its image is
+equivalent to flatness after extension to \(B\). One direction
+uses the inclusion of the image module, the other a surjection
+from finitely many copies onto \(B^2\). This proves the assertion
+without a local irreducibility assumption.
+
+\begin{theorem}[Integral comparison]\label{th:comparison}
+For every cubic system of Section 1 there is a surjection
+\[
+ R\twoheadrightarrow\mathcal T,\qquad
+ \Tr\rho(\operatorname{Frob}_r)\mapsto T_r\ (r\nmid2N),\qquad
+ \alpha\mapsto\text{the unit root of }X^2-T_2X+2 .
+\]
+For \(H\) as in Theorem~\ref{th:free},
+\(\dim_{\F_2} R/2R\ge2M|H|\).
+For the unrestricted fixed-determinant ring without the parameter
+the corresponding lower bound is \(M|H|\).
+These are vector-space bounds, allowing infinite dimension.
+
+The displayed map is an isomorphism for the two real examples of
+Theorem~\ref{th:real} and under the respective hypotheses of
+Theorems~\ref{th:elementary} and~\ref{prop:elim}.
+Consequently their presentations also describe \(R/2R\).
+\end{theorem}
+
+\begin{proof}
+\emph{Constructing the map.}
+Use the representation of Section 5 extended from the trace ring
+to \(\mathcal T\). Its specialisations give the required inertia
+and ordered identities by the integral injection. For flatness
+apply the same lattice argument to \(\mathcal T^2\). Its rational
+representation is a subquotient of a finite sum of rational Tate
+modules, so each Artinian quotient is a subquotient of finite
+torsion at a good reduction prime. The unit root exists by
+Hensel lifting. The image contains the odd traces and
+\(T_2=\alpha+2/\alpha\) in the target, hence is the whole algebra.
+The length estimate follows from Theorem~\ref{th:free}.
+Without the refinement the image still contains \(C_0\).
+Modulo 2 its image contains \(C\), and \(A=C[T_2]\) is spanned
+over \(C\) by \(1,T_2\) since
+\(T_2^2+sT_2+1=0\) with \(s=\Tr F\in C\).
+This gives the second bound. The unrestricted framed ring
+also maps onto this trace image after choosing the lifted basis.
+
+\emph{Transporting the upper bounds.}
+It suffices to bound the lengths of finite quotients \(S\) of
+\(R/2R\) mapping onto \(A\). These include all sufficiently
+deep radical quotients. In \(S\) write \(C_S\) for the ring of
+traces and \(T=\alpha\). The four-matrix argument of Section 5
+works over \(C_S\). Indeed the four matrices form an \(S\)-basis
+of \(M_2(S)\) by reduction. Their products have coordinates
+over \(C_S\) by the trace pairing. Lifting a matrix idempotent
+as before gives the representation over \(C_S\), equivalent after
+extension to the given one by using the resulting matrix units.
+The basis can be aligned with the residual basis. The submodule
+\(C_S^2\subset S^2\) is flat at 2.
+
+We have \(S=C_S[T]\). Otherwise a nonzero functional on the
+cotangent space killing the indicated subalgebra gives a
+nonconstant specialisation to the dual numbers with constant
+traces and constant parameter. The matrix-unit argument over
+the constant trace ring makes this lift strictly equivalent to
+the constant pair, contradicting representability.
+At a level prime, wild inertia and the prime-to-2 part of tame
+inertia act trivially since they do so residually and the
+congruence kernel is a 2-group. For a tame generator
+\(\rho(\tau_p)=1+L\) with \(L^2=0\) the basis \(Ly,y\) gives
+a free coinvariant line. If Frobenius acts there by \(U_p\),
+the tame relation gives action \(pU_p\) on the first line.
+The determinant gives \(U_p^2=1\). These scalars lie in \(C_S\)
+and specialise to the level operators.
+
+Thus the row surjection, the exact ordinary identities with
+\(T\) in place of \(T_2\), and all local quadrics hold in \(S\).
+For Theorem~\ref{th:real} the seven quadrics give length at most
+eight. For Theorem~\ref{th:elementary} kill the \(d\) chosen level
+shifts. The same six products force length at most four in the
+quotient. Restoring each square-zero element at most doubles
+length, by the surjection from the quotient onto its principal
+ideal. The upper bound is \(4\cdot2^d\). Neither argument requires
+a twist grading on the deformation ring.
+
+\emph{One higher cyclic factor.}
+Assume the hypotheses of Theorem~\ref{prop:elim}. Kill the
+\(d-1\) selected level shifts in \(S\), obtaining \(S'\) with
+trace subalgebra \(C'\) and radical \(\mathfrak n=\m_{C'}\).
+There is still a map through the actual sign quotient of \(A\)
+to the cyclic dihedral target of Section 7. We explain why the
+upper bound survives even without extending the grading to \(S'\).
+
+Use the same inertia and Frobenius matrices \(H,F\) over \(C'\),
+and an order-three lift \(R_3\) in the finite image. Put
+\(v=\Tr(FR_3)\), \(w=1+v\), \(E=T+v\). In the cyclic target
+\(w\) has linear term \(c-1\), and the last two level shifts map
+to \((c-1)^n\), \(n=m/2\). The powers of \(w\) through degree
+\(m-1\) form a basis of the descended target, as can be checked
+after extension to \(\F_4\). Subtract \(w^n r_i(w)\) from the
+two shifts to put them in the kernel, where the \(r_i\) have
+constant term one. Denote the resulting elements by \(a,b\)
+and set \(J=(a,b)\) in \(C'\). The row bound gives
+\(\mathfrak n=(w,a,b)\). We have
+\[
+ a^2=w^m r_1^2,\qquad b^2=w^m r_2^2 .
+\]
+Thus \(C'/J\) has length at most \(m\), attained in the target.
+This identifies the kernel and gives
+\(J\cap\mathfrak n^2=\mathfrak nJ\), by eliminating pure
+polynomials in \(w\) as before.
+
+In particular the inertia entries \(h,j\) used in Section 7
+generate \(J\), with \(k\in\mathfrak nJ\). Commutation of
+\(F,R_3\) modulo \(J\) and the determinant of \(F\) give the
+same leading terms \(l,g\equiv w^2\bmod(\mathfrak nJ+\mathfrak n^3)\)
+and \(s\equiv w^2\bmod\mathfrak n^3\). To make the dependence on the local equations explicit, put
+\(e=T+1+z\) in the matrix notation of Section 7. The identities
+\(eh=kg,\ ej=hg\) give \(eJ\subset\mathfrak n^2J\).
+Then \(hl=(e+s)k\in\mathfrak n^3J\) and \(jl+kg=sh\)
+give, successively for \(h\) and \(j\),
+\[
+ w^2J\subset\mathfrak nJ^2+\mathfrak n^3J
+      \subset\mathfrak nJ^2+\mathfrak n(w^2J).
+\]
+Since \(E+e\in\mathfrak n^2\), Nakayama yields
+\[
+ w^2J,\ EJ\ \subset\ \mathfrak nJ^2 .
+\]
+Here we can stop before differentiating. Indeed
+\[
+ w^4J\subset\mathfrak n^2J^3,\qquad
+ J^3=(a^2,b^2)J=w^mJ\subset\mathfrak n^2J^3 .
+\]
+Thus \(J^3=0\) and \(w^2J^2=0\). Since \(EJ\subset J\), the
+ideal \(J\) is stable under \(T\) and is an ideal of \(S'\).
+The quotient \(J/J^2\) is spanned by \(a,b,wa,wb\), and \(J^2\)
+is generated over \(C'\) by \(w^m,ab\), both killed by \(w^2,J\).
+So \(J\) has length at most eight. Modulo \(J\) the monic
+quadratic equation for \(T\) gives length at most \(2m\).
+Restoring the shifts gives
+\[
+           \dim S\le 2^{d-1}(2m+8)=\dim A .
+\]
+
+\emph{Returning to the integral rings.}
+In all three cases every sufficiently deep radical quotient of
+\(R/2R\) has the length of \(A\). Completeness gives
+\(R/2R\simeq A\). Let \(I\) be the kernel of \(R\to\mathcal T\).
+Then \(I\subset 2R\). Since \(\mathcal T\) is 2-torsion-free,
+\(I\cap2R=2I\). Nakayama in the Noetherian ring \(R\) gives
+\(I=0\).
+\end{proof}
+
+\paragraph{Scope of the comparison.}
+These special fibres in the comparison cases are nontrivial local Artin rings with
+nilpotents, so the refined functor is obstructed. Formal smoothness
+would give a power series special fibre. The argument says nothing
+of this kind about smoothness of the unrestricted framed ring.
+It uses modular occurrence, the ordinary representation and
+freeness for its lower bound. It gives no general modularity
+lifting assertion for arbitrary local types.
+
 \section{What slice ranks detect}
 
 For a finite local algebra \(R\) with residue field \(k\), a
@@ -1917,7 +2434,6 @@ maps bijectively to \(I_4\) by multiplication by \(w^{16}\),
 both have dimension eight. The Hilbert series of \(A_*\) is
 \((1+x)(1+x+x^2+x^3)\).
 
-\newpage
 \emph{Fourth powers in the full block.}
 We must exclude a cancellation using the additional generator
 \(T\). Write \(y=P+QT\), with \(P,Q\in C\), using
@@ -1973,6 +2489,14 @@ ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
 
 \begin{thebibliography}{99}
+\bibitem{CG}
+F. Calegari and D. Geraghty, \emph{Modularity lifting beyond
+the Taylor--Wiles method},
+\href{https://arxiv.org/abs/1207.4224}{arXiv:1207.4224}.
+\bibitem{CS}
+F. Calegari and J. Specter, \emph{Pseudo-representations of
+weight one are unramified},
+\href{https://arxiv.org/pdf/1906.10473}{arXiv:1906.10473}.
 \bibitem{CI}
 J. B. Conrey and H. Iwaniec, \emph{Spacing of zeros of Hecke
 \(L\)-functions and the class number problem},
@@ -1985,6 +2509,14 @@ J. Inst. Math. Jussieu 6 (2007), 209--278.
 H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
 in Elliptic Curves, Modular Forms and Fermat's Last Theorem,
 International Press, 1997, 2--140.
+\bibitem{DL}
+B. de Smit and H. W. Lenstra, Jr.,
+\emph{Explicit construction of universal deformation rings},
+in Modular Forms and Fermat's Last Theorem, 1997, 313--326.
+\href{https://pub.math.leidenuniv.nl/~smitbde/papers/bu-fermat-1995-desmit-lenstra.pdf}{Author's text}.
+\bibitem{KhW}
+C. Khare and J.-P. Wintenberger, \emph{Serre's modularity
+conjecture (I)}, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{Author's text}.
 \bibitem{KW}
 L. J. P. Kilford and G. Wiese, \emph{On the failure of the
 Gorenstein property for Hecke algebras of prime weight},
@@ -1998,6 +2530,10 @@ and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.
 \bibitem{MartinC}
 K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
 \(S\)-ideal classes}, \href{https://arxiv.org/abs/1701.07864}{arXiv:1701.07864}.
+\bibitem{Ram}
+R. Ramakrishna, \emph{On a variation of Mazur's deformation functor},
+Compositio Math. 87 (1993), 269--286.
+\href{https://www.numdam.org/article/CM_1993__87_3_269_0.pdf}{Journal text}.
 \bibitem{Rouse}
 J. Rouse, \emph{Integers represented by positive-definite quadratic
 forms and Petersson inner products},
@@ -2022,5 +2558,8 @@ one}, with an appendix by N. Naumann,
 \bibitem{Wone}
 G. Wiese, \emph{On Galois representations of weight one},
 \href{https://arxiv.org/abs/1102.2302}{arXiv:1102.2302}.
+\bibitem{WWE}
+P. Wake and C. Wang-Erickson, \emph{The rank of Mazur's
+Eisenstein ideal}, \href{https://arxiv.org/abs/1707.01894}{arXiv:1707.01894}.
 \end{thebibliography}
 \end{document}

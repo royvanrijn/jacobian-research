@@ -2540,6 +2540,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two residual sign pairs with traces outside the binary field at level 67 | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
 | A cotangent obstruction to tensor decomposition from Frobenius ideals | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Geometric tensor indecomposability of the full ordinary block at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
+| Sign groups for absolutely irreducible residual representations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.

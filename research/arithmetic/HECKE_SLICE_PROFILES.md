@@ -2661,9 +2661,9 @@ The deformation problem here has absolutely irreducible residual image
 \(S_3\) and different local conditions. Calegari and Geraghty's Theorem 1.4
 identifies an unramified minimal weight-one deformation ring with a Hecke
 algebra for \(p\ge3\), whereas the present problem has \(p=2\) and uses the
-flat weight-two condition at 2. These theorems suggest proof methods for
-the comparison, with the characteristic-2 local deformation problem and
-its integral Hecke quotient still to be identified.
+flat weight-two condition at 2. The [integral comparison](HECKE_DEFORMATION_COMPARISON.md)
+uses an ordinary parameter and ordered matrix equations. It applies to
+the opening pair and the elementary and one higher cyclic factor cases.
 
 For \(D<0\) the classes \(\ell^*\) and the generator \(T_2-1\) can be
 accounted for without any computation, by forms of weight one.

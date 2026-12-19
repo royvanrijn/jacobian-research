@@ -4,7 +4,10 @@
 
 A single unpublished draft by Roy van Rijn. The local equations bound
 the multiplication table from above. Freeness for level involutions
-bounds its length from below. Theorem 2.1 gives a residual criterion that requires no ordinarity.
+bounds its length from below. Theorem 2.1 gives a residual criterion without an
+ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
+with a finite-flat deformation ring carrying an ordinary parameter
+in the three reconstruction cases.
 Proposition 9.2 uses Frobenius powers to test tensor decompositions.
 Together with two theta certificates the test proves that the full
 ordinary block at 26855 stays tensor indecomposable over an algebraic
@@ -15,9 +18,12 @@ closure.
 | Sections | Result and proof | Reproducible part |
 |---|---|---|
 | 1–4 | [Residual sign criterion and its cubic specialisation](../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md). Proposition 3.2 gives the retraction. Corollary 3.3 proves sign balance in two classes at 67 with traces outside the binary field. | [Five theta series at 67 and auxiliary prime checks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py). The general prime choices use Chebotarev. |
+| 2.1, 3.4 | [Residual representations, higher weights and exact divisors](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Corollary 2.2 assumes occurrence. Theorem 3.4 distinguishes sign balance on forms from freeness by multiplication at repeated primes. | The failure of the implication in characteristic three uses the same polynomial at 67. |
 | 5 | [Trace ring, flatness and local equations](../../research/arithmetic/HECKE_SLICE_PROFILES.md). Theorem 5.1 gives both real presentations in named generators. | [Field rows, signs and relation ranks](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) at 4481 and 11321. Freeness supplies the lower bound. |
+| 5.4–5.6 | The two matrices are dual to the local quadratic quotients. The modular-symbol calculation checks the laws separately. | [Named operators and all products](../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py) from the PARI matrices at [4481](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_4481.json.gz) and [11321](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_11321.json.gz). |
 | 6 | [Twists, the dihedral quotient and the elementary case](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md). | [Field examples](../../research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py). |
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
+| 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
 | 9 | [Mixed power and geometric tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the mixed power. The [checker](../../research/arithmetic/hecke-slice-profiles/replay/check_mixed_26855.py) uses `MASK` for that product and the later `FOURTH_MASK` for the fourth power of the shift at 3. Both use the [integer substitutions](../../research/arithmetic/hecke-slice-profiles/replay/check_arithmetic_lower_bound.py). |
 
@@ -40,20 +46,44 @@ Run from the repository root with Python 3.12 and PARI/GP 2.15.4.
 ```sh
 cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
+python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
 python3 check_slice_profiles.py
 python3 replay/check_mixed_26855.py
 ```
 
-The two revised checkers for signs and the mixed product passed locally.
-The other three checks passed in the preceding draft. The default survey run checks the top
+The named-operator checker passed on both levels. The other five
+checks passed in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.
 Use `python3 check_slice_profiles.py --full` for the other eight
 distributions. The mixed calculation checks both images through degree 5544. The
 proof excludes arbitrary tensor factors. Computing the complete
 presentation at 26855 and replacing the two nonvanishing certificates
 by a field-only argument remain open.
+
+To regenerate the two regular actions from modular symbols in a fresh
+directory, run the following in the same profile directory in Bash.
+The second command for PARI uses 12 processes. A smaller positive
+process count works as well.
+
+```sh
+work=$(mktemp -d)
+mkdir -p "$work/replay"
+cp replay/{hecke_vectors.gp,hecke_lattice.gp,ms_tables.py,run_replay.sh} "$work/replay/"
+cp check_slice_profiles.py "$work/"
+for spec in "4481 3" "11321 12"; do
+  read -r level parts <<< "$spec"
+  bash "$work/replay/run_replay.sh" "$level" "$parts" "$work/stage_$level" 1
+  for file in "hecke_mod2_$level.json.gz" "ms_replay_$level.json"; do
+    cmp "$work/data/replay/$file" "data/replay/$file"
+  done
+done
+```
+
+Local regeneration with seed 1 gave byte-identical matrices and block
+summaries for both levels. This repeats the same implementation.
+The Galois proof and the freeness bound use no modular symbols.
 
 Build with TeX Live and latexmk from this paper directory.
 

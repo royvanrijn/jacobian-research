@@ -4,22 +4,22 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "summary": "A residual Hecke criterion for Atkin–Lehner freeness gives exact sign balance, including at level 67, and proves completeness for explicit cubic-field families. The paper compares 153 decoded tables. A Frobenius obstruction and two theta certificates prove geometric tensor indecomposability of the ordinary block at level 26855.",
+  "summary": "A residual sign criterion extends to even weights and exact divisors. Local equations and freeness determine multiplication and give an integral comparison with a finite-flat deformation ring carrying an ordinary parameter for two real examples and two negative-discriminant families. A Frobenius test proves geometric tensor indecomposability at 26855.",
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-19",
   "source": "main.tex",
   "pdf": "hecke-blocks.pdf",
   "build": "SOURCE_DATE_EPOCH=1797638400 FORCE_SOURCE_DATE=1 latexmk -pdf -interaction=nonstopmode -halt-on-error -jobname=hecke-blocks main.tex",
-  "abstract": "Local Galois equations give candidates for ordinary weight-two Hecke blocks modulo 2. To prove completeness we give a residual criterion for freeness over groups of Atkin--Lehner involutions. It gives exact sign balance within a congruence class and applies also to systems with traces outside \\(\\F_2\\) at level 67. For cubic fields split at 2 we recover two nonisomorphic blocks of length eight and give presentations under explicit class group, unit and residue conditions. We compare slice ranks in 153 tables. To test whether arithmetic directions interact, we use the cotangent space of a quotient defined by Frobenius powers. At level 26855 the identity \\(w^{16}z^2=z^6\\ne0\\) and a second theta certificate imply that the full block stays tensor indecomposable over an algebraic closure.",
+  "abstract": "We give a criterion for the signs of level involutions to occur equally often inside a residual Hecke system. In characteristic two it gives a lower bound for the length of a local Hecke algebra. For cubic fields split at 2 we combine this bound with local Galois equations to recover multiplication and identify an integral finite-flat deformation ring with a chosen ordinary Frobenius value. The comparison covers two nonisomorphic blocks of length eight and two families specified by class groups, units and residue symbols. We give extensions of the sign criterion to higher weights and exact divisors. We compare slice ranks in 153 tables and use a Frobenius obstruction and two theta certificates to prove geometric tensor indecomposability at level 26855.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Internal review of the proofs, local PDF build and visual page checks. The sign checker verifies the level-67 polynomial and the real cubic inputs. The mixed checker verifies both theta images through degree 5544. The genus, one-factor and default survey replays passed in the preceding draft.",
-    "limits": "No independent replay, external or blind review or formal verification. The survey is for decoded inputs. The full presentation at 26855 remains open."
+    "scope": "Internal mathematical review, PDF build and visual page inspection. Fresh PARI/GP 2.15.4 runs at 4481 and 11321 reproduced both matrix files and summaries byte-for-byte. The operator checker passed all 49 radical products per block. The sign, mixed, genus, one-factor and default survey checks passed in earlier drafts.",
+    "limits": "Internal only. No independent replay, external or blind review or formal verification. The integral comparison uses the specified ordinary parameter and finite-flat condition. The survey is for decoded inputs. The full presentation at 26855 remains open."
   },
   "next_steps": [
-    "Obtain an independent reading of the integral descent, the ordinary matrix identities and the level-shift elimination and the fourth-power argument on the full block.",
+    "Obtain an independent reading of the higher-weight retraction, the finite-flat deformation problem, the cyclic kernel estimate and the fourth-power argument on the full block.",
     "Independently replay the field and theta certificates and audit the survey archive encoding before submission."
   ]
 }
