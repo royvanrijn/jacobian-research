@@ -33,7 +33,11 @@ inside a residual Hecke system. In characteristic two it bounds
 the length of a local Hecke algebra. For cubic fields split at 2
 we combine this bound with local Galois equations to recover
 multiplication and identify an integral finite-flat deformation
-ring with a chosen ordinary parameter. We realise cubic class
+ring with a chosen ordinary parameter. For twist-stable conditions
+and cyclotomic determinant, allowing ramification at a new prime
+congruent to 7 modulo 8 with nonzero residual trace adjoins a
+quadratic twist parameter. We compute its products
+both for a cubic system and for an \(A_5\) system. We realise cubic class
 characters as tangent directions at negative prime discriminant,
 compare slice ranks in 153 tables and prove geometric tensor
 indecomposability at 26855. Under explicit hypotheses a direct factor
@@ -190,7 +194,12 @@ Section 4 supplies the cubic hypotheses. Section 5 derives the
 matrices from local obstructions and gives a modular-symbol check.
 Section 6 gives unbounded lengths at squarefree levels and
 a class group quotient at prime level (Theorem~\ref{th:oct}).
-Section 7 proves the integral comparison. Section 8 tests slice ranks. Section 9 asks whether
+Section 7 proves the integral comparison. It then asks how
+multiplication changes if ramification is allowed at one more
+prime. At 7 we compute the kernel for the cubic at 4481 and
+for a system of image \(A_5\) at 67. The latter comparison uses
+the quotient detected by characteristic-zero lifts.
+Section 8 tests slice ranks. Section 9 asks whether
 two arithmetic directions can be separated after changing
 generators and gives a general test in Proposition~\ref{prop:frob}.
 It ends by computing the action of the odd traces and of
@@ -2317,6 +2326,328 @@ of this kind about smoothness of the unrestricted framed ring.
 It uses modular occurrence, the ordinary representation and
 freeness for its lower bound. It gives no general modularity
 lifting assertion for arbitrary local types.
+
+\subsection{Changing the ramification at one prime}\label{sec:change}
+
+Can a change of level be read directly on a deformation ring?
+We give a case in which the kernel and its multiplication are
+determined even before the original ring is known. The same
+calculation applies to the cubic at 4481 and an \(A_5\) system at 67.
+
+Let \(k\) be finite of characteristic two and put \(\cO=W(k)\).
+Fix an absolutely irreducible residual representation of \(G_\Q\)
+over \(k\) and cyclotomic determinant for the lifts. At an odd prime
+\(q\) require
+\[
+ q\equiv7\pmod8,\qquad
+ \bar\rho\text{ unramified at }q,\qquad
+ \Tr\bar\rho(\operatorname{Frob}_q)\ne0.
+\]
+Let \(R_0\) represent a problem unramified at \(q\), with strict
+equivalence as above. Write \(R_+\) for the problem obtained by
+allowing arbitrary ramification there. Assume the other conditions
+are unchanged by the following twists, including at infinity.
+Write \(\epsilon\colon G_\Q\to\Z/2\) for the character of
+\(\Q(\sqrt{-q})\) in additive notation. For any Artinian local coefficient ring
+and any unit \(z\equiv1\) with \(z^2=1\), the twist is by
+\(z^\epsilon\). This assumption holds in Section 7.1. The character
+is trivial at 2, is unramified at every other finite prime except
+\(q\), and the determinant is unchanged. No sign of a chosen vector
+at infinity is fixed.
+
+\begin{theorem}[One additional prime]\label{th:transport}
+There is a split quotient
+\[
+ R_+\simeq R_0[v]/(v^2+2v)\longrightarrow R_0,\qquad v\mapsto0.
+\]
+The same description holds for the quotients detected by all
+characteristic-zero points satisfying twist-stable local conditions.
+Here and below such a quotient means the image in the product of
+the rings of integers of finite coefficient extensions, over all
+the indicated points, when there are such points.
+
+There is also a Hecke version. Take weight two, trivial character,
+odd prime level \(N\ne q\), and a full residual block with the above
+representation. At level \(Nq^2\) retain the same residual values
+away from \(q\), including at 2 and \(N\), and impose residual
+\(U_q=0\). For the integral full blocks
+\[
+ \mathcal T_+\simeq\mathcal T_0[v]/(v^2+2v)
+       \longrightarrow\mathcal T_0
+\]
+is restriction to the old forms with \(U_q=0\).
+For \(l\ne q\) a prime, the upper operator is the lower operator
+times \((1+v)^{\epsilon(l)}\), where
+\((-1)^{\epsilon(l)}=(l/q)\). This includes \(U_N\).
+Under a lower comparison matching the representations and
+the local data, the two upper rings are identified by extending
+that comparison and sending \(v\) to the trace ratio
+\[
+ v=\frac{\Tr\rho(\tau g)}{\Tr\rho(g)}-1,
+ \qquad g\text{ lifting Frobenius at }q,\quad
+ \tau\text{ a tame generator}.
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{The local restriction.}
+Over an Artinian coefficient ring the image of inertia is a
+2-group since it reduces to 1. Wild inertia dies. Write \(D,S\)
+for arithmetic Frobenius and a generator of the 2-part of tame
+inertia. Then \(DSD^{-1}=S^q\). Residual Frobenius has distinct
+eigenvalues, so after a faithfully flat unramified extension we may
+diagonalise \(D\) with eigenvalues \(a,b\). By Cayley--Hamilton
+write \(S^q=cS+dI\) with \(c\equiv q\equiv1\) in the residue field,
+by reducing the polynomial remainder modulo \((X-1)^2\).
+Both \(a/b-c\) and \(b/a-c\) are units. Thus \(S\) is diagonal,
+each entry has order dividing \(q-1\), and its order is a power
+of two. Since \(v_2(q-1)=1\) and \(\det S=1\), the two entries
+agree. Scalarity descends, giving \(S=zI,\ z^2=1\).
+
+\emph{Removing the ramification.}
+The character \(\epsilon\) takes value 1 on this generator.
+Twisting by \(z^\epsilon\) kills inertia. This operation and the
+reverse twist are inverse on strict classes, naturally in the
+coefficient ring. Thus the new datum is precisely \(z=1+v\).
+In characteristic zero \(z=\pm1\). If the lower point quotient
+is \(B\), evaluation at both signs embeds \(B[v]/(v^2+2v)\)
+in \(B\times B\) by \(a+bv\mapsto(a,a-2b)\), since \(B\)
+is 2-torsion-free. This proves the assertion about points.
+
+\emph{The two sets of eigenlines.}
+Use newforms, the bad-prime coefficient rule and conductor
+compatibility \cite[Theorems 1.22, 1.27 and 3.1]{DDT}.
+Each characteristic-zero eigensystem in the upper block has the
+specified residual representation by Chebotarev and absolute
+irreducibility. In particular the reduction of a stable lattice is already
+irreducible. The local calculation applied to all its finite
+reductions gives either trivial inertia at \(q\) or scalar
+quadratic inertia. In the latter case the quadratic twist is
+unramified at \(q\). The respective conductor exponents are
+zero and two, since the nontrivial scalar is tame with no
+invariants. Untwisting changes no other finite conductor.
+Twisting a newform here means taking the primitive system of
+the twist by the Dirichlet character \((\,\cdot\,/q)\).
+Indeed the character-weighted sum of translations by \(a/q\),
+divided by the Gauss sum, multiplies coefficients by that
+character and is cuspidal at some level. Newform decomposition
+and the good traces identify its Galois representation with the
+twist. The lower primitive level must be \(N\), since there is
+no weight-two cusp form of level one.
+
+On the three old translates of \(f\) the polynomial of \(U_q\)
+is \(X(X^2-a_qX+q)\). Only the simple zero root contributes.
+Its line is generated by
+\(f(z)-a_q f(qz)+q f(q^2z)\). The primitive twist of level
+\(Nq^2\) has \(U_q=0\) as well. This accounts for every line,
+with one of each kind per lower eigenform. Quadratic reciprocity
+gives the claimed multipliers, including the value 1 at 2.
+
+\emph{The integral order.}
+In \(\mathcal T_0\times\mathcal T_0\), ordered by these two
+sets of lines, put \(\delta=(1,-1)\). The image of \(\mathcal T_+\)
+lies in the algebra generated by the diagonal copy of
+\(\mathcal T_0\) and \(\delta\). To recover \(\delta\) integrally,
+choose \(g\) at \(q\) lifting Frobenius with \(\epsilon(g)=0\)
+and a tame generator \(\tau\) with \(\epsilon(\tau)=1\).
+Let \(t\) be the lower trace at \(g\), namely \(T_q\).
+The upper traces at \(g,\tau g\) are \((t,t),(t,-t)\).
+Both belong to the upper algebra by Chebotarev applied to the
+finite reductions of the simultaneous representations. Indeed
+the integral Hecke order is closed in the product of the
+coefficient rings. The first trace is a unit. Division gives
+\(\delta\), and removing its powers gives every diagonal generator,
+including \(T_q\) by the first trace itself. This proves equality
+of orders. The calculation on points now applies with
+\(1+v=\delta\). The trace ratio is independent
+of both choices since inertia acts by scalars and the denominator
+is a unit. Twisting the lower representation gives exactly these
+traces and the prescribed local data.
+\end{proof}
+
+\paragraph{What the new direction multiplies.}
+For either split quotient the kernel \(I=vR_0\) (respectively
+\(v\mathcal T_0\)) is free of rank one over the lower ring,
+with \(I^2=2I\). Modulo 2 write \(A_0,A_+\) for the rings and
+\(\m_0,\m_+\) for their radicals. For \(j\ge1\),
+\[
+ \m_+^j=\m_0^j\oplus v\m_0^{j-1},\qquad
+ \frac{(v)\cap\m_+^j}{(v)\cap\m_+^{j+1}}
+       =v\frac{\m_0^{j-1}}{\m_0^j}.
+\]
+Thus every independent old tangent direction gives an independent
+quadratic product with \(v\), although \(v^2=0\).
+The Hilbert series is multiplied by \(1+X\).
+
+\emph{A different local condition.}
+Requiring trace 2 on inertia imposes just \(2v=0\), since
+every inertia element acts by 1 or \(1+v\). The resulting
+ring is \(R_0[v]/(v^2,2v)\). Its kernel over \(R_0\) is a
+square-zero copy of \(R_0/2\). This condition gives the same
+characteristic-zero points as unramifiedness and the same
+special fibre as unrestricted ramification. It explains why a
+comparison on points alone cannot identify general deformation
+rings.
+
+There is a related auxiliary-level freeness and coinvariant
+statement in \cite[Corollary 7.5]{KhWII}. Here the scalar
+inertia calculation determines the multiplication. Its range
+has a local boundary. If \(q\equiv1\bmod4\), the determinant-one
+matrix
+\(\operatorname{diag}(1+x,(1+x)^{-1})\) over \(k[x]/x^3\)
+commutes with diagonal Frobenius and satisfies \(S^q=S\).
+After splitting the eigenvalues it gives a local example scalar
+modulo \(x^2\) but nonscalar modulo \(x^3\). Whether a given
+global problem realises that second-order term is a separate
+question.
+
+\begin{corollary}[Changing the condition at 7 for the cubic at 4481]
+\label{cor:change4481}
+Keeping the conditions of Section 7.1 away from 7, the
+unramified and unrestricted problems at 7 give the integral full blocks at \(4481\) and \(219569\),
+respectively, in the latter case with residual \(U_7=0\).
+The upper special fibre has length 16 and Hilbert function
+\((1,5,7,3)\). In the splitting of Theorem~\ref{th:transport}
+the new quadratic products are \(vt,va,vb,vc\). In particular
+\[
+           T_3^{+}+T_3^{0}=vb\ne0 \pmod{\m_+^3}.
+\]
+\end{corollary}
+\begin{proof}
+The cubic is irreducible modulo 7, so the trace there is 1.
+Apply Theorems~\ref{th:comparison} and~\ref{th:transport}.
+The lower generators \(t,a,b,c\) of Theorem~\ref{th:real}
+are read in the diagonal copy. In particular \(a=T_7^0-1\)
+uses the recovered Frobenius trace, while \(U_7=0\).
+The formula for the radical powers gives the Hilbert function
+and the four products. Finally \((3/7)=-1\) and \(T_3^0=b\).
+\end{proof}
+
+\subsection{The same change for a nondihedral system}
+
+Use \(k=\F_4\), and fix one of the classes of
+Corollary~\ref{cor:67} with \(T_7=\alpha\) residually.
+On the deformation side use cyclotomic determinant, ramification
+allowed at \(2,67,\infty\), and inertia trace 2 at 67.
+Take the quotient detected by integral characteristic-zero lifts
+crystalline at 2 with Hodge--Tate weights \(0,1\), in the convention
+giving the cyclotomic character weight one. In the second problem
+allow ramification also at 7. Denote these two point quotients
+by \(B_0,B_+\).
+
+\begin{corollary}[An \(A_5\) system at 67]\label{cor:change67}
+The residual image is \(A_5\). The rings \(B_0,B_+\) are the
+integral full Hecke blocks at 67 and 3283 of
+Theorem~\ref{th:transport}. Modulo 2 the comparison of the
+two problems is
+\[
+ k[u,v]/(u^2,v^2)\longrightarrow k[u]/u^2,\qquad
+      u=U_{67}-1,\qquad v\longmapsto0 .
+\]
+In particular \(uv\ne0\) spans the square of the upper radical.
+\end{corollary}
+
+\begin{proof}
+\emph{The residual image.}
+A reducible semisimplification would have characters of odd
+order unramified at 67 by the unipotent inertia there. Such
+characters unramified outside 2 are trivial by class field
+theory. This contradicts the trace at 7. Absolute irreducibility
+and the traces in \(k\) give a model over \(k\) by finite-field
+descent. Its determinant is 1. Thus the image lies in
+\(\mathrm{SL}_2(\F_4)\simeq A_5\). Frobenius at 7 has order
+five, since its characteristic polynomial \(X^2+\alpha X+1\)
+divides the fifth cyclotomic polynomial. A proper subgroup
+containing it lies in the dihedral normaliser of order ten.
+Indeed six Sylow 5-subgroups would force order 30 or 60,
+and \(A_5\) has no index-two subgroup. The cyclic case is
+reducible.
+
+A dihedral image would give a quadratic field split at 7
+and unramified outside \(2,67,\infty\). The possible radicands
+are \(2,67,134\), since \((-1/7)=-1\) and 2 and 67 are
+squares modulo 7. The cyclic extension of degree five over this
+field would be everywhere unramified. At 67 inertia has order
+at most two. If inertia at 2 contained order five, its normal wild
+2-subgroup would be trivial in this dihedral group. Thus
+inertia would be tame cyclic of order five. Frobenius would
+act by squaring, whereas the group permits only identity and
+inversion. Real places cannot ramify in odd degree.
+
+All three fields have class number one. The Minkowski bounds
+are \(\sqrt{8}/2,\sqrt{268}/2,\sqrt{536}/2\)
+\cite[Theorem 4.3]{MilneANT}. For the first field the bound
+is below two. For the other two, the table lists every split
+or ramified prime up to the bound and a pair \((a,b)\) with
+\(a^2-db^2=-p\).
+\[
+ \begin{array}{c|c|c}
+ d&p&(a,b)\text{ in the same order}\\\hline
+ 67&2,3,7&(221,27),(8,1),(90,11)\\
+ 134&2,5,7&(382,33),(81,7),(23,2)
+ \end{array}
+\]
+Conjugation supplies both primes in the split case. The
+Hilbert class field theorem \cite[Theorems 0.4 and 0.8]{MilneCFT}
+excludes the cyclic extension.
+
+\emph{Which deformation quotient?}
+We use modularity only for points. Each lower lift is irreducible
+by its reduction and odd by its determinant. Its residual image
+is nonsolvable and modular. Hence \cite[Theorem A]{Tung} applies.
+The possible twist in that theorem is a character. It is
+de Rham at 2, as a subrepresentation of the Hom between
+the two de Rham representations. The weight difference forces
+the form to have weight two. Comparing determinants now shows
+that the square of the character has finite order, so the twist
+can be absorbed in a newform with trivial character.
+
+By \cite[Theorems 0 and 1]{Saito}, crystallinity gives level
+prime to 2. Here the base field has degree one, so the additional
+hypothesis in even degree is vacuous. At 67 the inertia matrices
+are unipotent, as they have trace 2 and determinant one.
+The conductor exponent is at most one by tame unipotence.
+Thus the primitive level is 67 by \cite[Theorem 3.1]{DDT}.
+Conversely both lower eigenlines meet these conditions. Restricting
+to the chosen residual representation picks out exactly the class
+of Corollary~\ref{cor:67}, by the trace at 7.
+
+It remains to identify the integral order inside these two
+lines. Traces generate the unrefined universal ring in this
+absolutely irreducible case by the trace pairing argument of
+Section 7.1. Here one chooses four group elements spanning the
+residual matrix algebra by absolute irreducibility. The same
+matrix units lift over the trace ring, leaving no extra cotangent
+direction. Thus \(B_0\) is the order generated by good traces,
+by Chebotarev. One can take all the points over coefficient
+extensions. A stable lattice reduces to the specified representation
+after extending the residue field, and a basis lifting a residual
+identification gives matrices over the inverse image of \(k\)
+in the larger ring of integers. In particular both eigenlines
+give points.
+
+The characteristic polynomial already used at 67 factors as
+\[
+      (X+2)(X^2-X-1)(X^2+X-11).
+\]
+Each quadratic has one root reducing to \(\alpha\) in \(\cO\).
+Those roots differ by twice a unit. Indeed at the first root
+\(r\) the second polynomial has value \(2(r-5)\), and its
+other root has distinct reduction. Thus \(\cO[T_7]\) consists
+of all pairs in \(\cO^2\) agreeing modulo 2. The full integral
+block lies inside that order, since both lines have the same
+residual system. Hence \(B_0=\mathcal T_0\). Applying
+Theorem~\ref{th:transport} gives \(B_+=\mathcal T_+\).
+Finally \((67/7)=1\), so the lower sign is unchanged.
+Corollary~\ref{cor:67} and the kernel formula give the stated
+product.
+\end{proof}
+
+The comparison at 67 concerns the image on characteristic-zero
+points before reduction. It does not exclude additional torsion
+or nilpotents in an unrestricted deformation ring. The change
+of condition itself holds over Artinian rings and uses no
+dihedral coordinates.
 
 \section{What slice ranks detect}
 
@@ -5096,6 +5427,10 @@ of units}, appendix with R. Foote,
 C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
 conjecture (I)}},
 Invent. Math. 178 (2009), 485--504.
+\bibitem{KhWII}
+C. Khare and J.-P. Wintenberger,
+\href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}},
+Invent. Math. 178 (2009), \href{https://doi.org/10.1007/s00222-009-0206-6}{doi:10.1007/s00222-009-0206-6}.
 \bibitem{KW}
 L. J. P. Kilford and G. Wiese, \emph{On the failure of the
 Gorenstein property for Hecke algebras of prime weight},
@@ -5116,6 +5451,9 @@ Compositio Math. 87 (1993), 269--286.
 J. Rouse, \emph{Integers represented by positive-definite quadratic
 forms and Petersson inner products},
 \href{https://arxiv.org/pdf/1802.03437v1}{arXiv:1802.03437v1}.
+\bibitem{Saito}
+T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
+\href{https://arxiv.org/abs/math/0612077v2}{arXiv:math/0612077v2}.
 \bibitem{Stacks}
 The Stacks Project Authors, \emph{The Stacks Project},
 \href{https://stacks.math.columbia.edu/tag/07S7}{Tag 07S7}
@@ -5135,6 +5473,9 @@ P. Stevenhagen, \emph{R\'edei reciprocity, governing fields and negative Pell},
 \bibitem{NT}
 N. Taylor, \emph{On seven conjectures of Kedlaya and Medvedovsky},
 \href{https://arxiv.org/pdf/2001.01814}{arXiv:2001.01814}.
+\bibitem{Tung}
+S.-N. Tung, \emph{On the modularity of 2-adic potentially semi-stable deformation rings},
+\href{https://arxiv.org/abs/1908.06174v3}{arXiv:1908.06174v3}.
 \bibitem{Wdi}
 G. Wiese, \emph{Dihedral Galois representations and Katz modular
 forms}, \href{https://arxiv.org/abs/math/0402163}{arXiv:math/0402163}.

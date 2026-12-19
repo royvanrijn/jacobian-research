@@ -2558,6 +2558,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Sign groups for absolutely irreducible residual representations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Freeness for even weights and exact divisors at odd level | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison with an ordinary finite-flat deformation ring at scalar Frobenius | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Changing the ramification condition at one prime | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Four new quadratic products from allowing ramification at 7 for the cubic at 4481 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A mixed quadratic in the A5 example from level 67 to 3283 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral comparison for the two cyclic directions at 26855 | Internal result | proved | [Source](HECKE_MIXED_PRODUCT.md) |
 | Arbitrarily long single residual blocks at odd squarefree levels | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Unramified cubic class characters in the prime-level Hecke tangent space | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |

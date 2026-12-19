@@ -8,6 +8,16 @@ bounds its length from below. Theorem 2.1 gives a residual criterion without an
 ordinarity hypothesis. Theorem 7.2 identifies the integral Hecke ring
 with a finite-flat deformation ring carrying an ordinary parameter
 in the three reconstruction cases. The same proof extends to 26855 in §9.
+
+Theorem 7.3 compares unramified and unrestricted lifts at one prime.
+For the stated twist-stable problems, allowing ramification at 7
+adjoins `v` with `v^2 = -2v`. The two examples give full Hecke
+blocks with residual `U_7 = 0` at levels 219569 and 3283. The cubic
+case uses the refined universal comparison. For the system at 67
+with image A5, the comparison uses the image on characteristic-zero
+crystalline lifts before reduction. Requiring only inertia trace two
+leaves additional 2-torsion invisible on those points.
+
 Corollary 6.2 constructs blocks of unbounded length at squarefree levels.
 At negative prime discriminant Theorem 6.3 gives a quotient realising
 the cubic class characters and an independent ordinary parameter.
@@ -59,6 +69,7 @@ the ordinary operator enlarges the kernel.
 | 6.3–6.4 | [Squarefree levels and prime-level cotangent directions](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md). At prime level the embedding dimension lies between max(3,h+1) and h+3 for cubic class group 2-rank h and negative discriminant. | [Arithmetic examples](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_directions.py) with six level primes and two independent degree-two prime classes at 36191. |
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
+| 7.2–7.3 | [Changing one ramification condition](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#changing-one-ramification-condition). The kernel filtration shifts by one. The new quadratic products are independent at 4481 and 67. | [Arithmetic checks](../../research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py). The proof identifies the orders inside the two sets of eigenlines. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
 | 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in the companion data concerns only the original mixed power. |
 | 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
@@ -95,6 +106,7 @@ python3 replay/check_sign_freeness.py
 python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py
+python3 replay/check_ramification_7.py
 python3 check_slice_profiles.py
 python3 replay/check_field_26855.py
 python3 replay/check_kernel_26855.py
