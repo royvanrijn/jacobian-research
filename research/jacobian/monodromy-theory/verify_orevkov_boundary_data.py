@@ -246,6 +246,33 @@ def check_overlap(rows, good, retained, removed, remaining, hits):
     old, = [v for v in stages[0] if v.N == 21 and v not in at21]
     require(degrees(old) == (72, 108) and max(partial(old)) == 24 and not small(old),
             "strict cap at 84")
+    # Compare complete labels before subtracting G and H from any list.
+    gh = {
+        Data(21, 2, 1, 1, 1, 21, 1, 5, 7, 10, 4, 65, 1, 3, 2, 5, 16, 1, 1, 2,
+             1, 10, 4, 13, 1, 215),
+        Data(21, 2, 1, 1, 1, 21, 1, 8, 7, 4, 7, 72, 1, 3, 5, 8, 13, 1, 1, 2,
+             1, 4, 7, 9, 1, 124),
+    }
+    j = Data(21, 4, 1, 3, 1, 21, 2, 4, 3, 20, 3, 68, 1, 7, 1, 8, 13, 1, 1, 2,
+             1, 20, 3, 17, 2, 112)
+    first = Data(22, 6, 1, 5, 1, 22, 3, 6, 2, 3, 5, 24, 1, 11, 7, 18, 4, 1, 1, 2,
+                 1, 3, 5, 4, 3, 6)
+    require({v for v in tail(good) if 21 <= v.N <= 23} == gh | {old, j, first},
+            "complete rows at 21 through 23 before minimum and degree filters")
+    require(all(gh <= data - failures for data in stages), "both labels in all eight lists")
+    after = [data - gh for data in stages]
+    require(list(map(len, after)) == [389, 352, 350, 349], "G and H overlap")
+    require([len(data - failures) for data in after] == [386, 349, 347, 346],
+            "G and H with partial degrees")
+    low = {v for v in after[0] if max(degrees(v)) < 125}
+    require(low == {e, sixteen, old} and not low & failures, "total degree losses")
+    require(after[1] - low == after[3] and low <= after[1], "local tests redundant here")
+    require([len(data - low - failures) for data in after[:2]] == [383, 346],
+            "degree and partial tests without local tests")
+    require({v for v in possible - gh if v.N <= 23} == {j, first}
+            and first in after[3] - failures and j not in after[1], "next frontiers")
+    require(degrees(first) == (240, 160) and partial(first) == (75, 50), "22 degrees")
+    require(min(v.N for v in after[3] - failures - {first}) == 24, "no 23")
 
 
 def check():
@@ -293,8 +320,9 @@ def check():
     check_fans()
     check_overlap(rows, good, retained, removed, remaining, hits)
     print("PASS 857 rows through 120 and fans C, D, F and both markings at eighteen. "
-          "The ruling leaves 391, 354, 352, 351 under successive filters. "
-          "With the partial-degree test the counts are 388, 351, 349, 348.")
+          "Excluding G and H leaves 389, 352, 350, 349. "
+          "With partial degrees: 386, 349, 347, 346. "
+          "Both degree tests without III: 383, or 346 with the minimum.")
 
 
 if __name__ == "__main__":

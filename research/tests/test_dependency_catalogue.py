@@ -772,6 +772,70 @@ class RetainedDependencyTests(unittest.TestCase):
             self.assertEqual(route[key]["state"], "conditional")
         self.assertEqual(route[gap + "THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"]["state"], "open")
 
+    def test_gaussian_quartic_orbits_and_unbounded_supports(self):
+        orbits = "GAP-GMC3-QUARTIC-ORBITS"
+        four = "GAP-GMC3-FOUR-TERM-ALL-DEGREES"
+        boundary = "GMC3-SHARP-DEGREE-FOUR-SPARSE-BOUNDARY"
+        state = self.graph.evaluate()
+        self.assertEqual(state[orbits]["state"], "proved")
+        self.assertEqual(state[boundary]["state"], "proved")
+        self.assertEqual(state[four]["state"], "open")
+        state = self.graph.evaluate({"MOMENTS-TERNARY-CUBIC": "open"})
+        self.assertEqual(state[boundary]["state"], "open")
+        self.assertEqual(state[orbits]["state"], "proved")
+        state = self.graph.evaluate({"EVIDENCE-GMC3-QUARTIC-SUPPORTS-AND-LOCAL-RANKS": "open"})
+        self.assertEqual(state[orbits]["state"], "open")
+        self.assertEqual(state["GMC3-RANKONE-TEMPLATE"]["state"], "proved")
+        state = self.graph.evaluate({
+            "GAP-GMC3-NEUTRAL-SPARSE-DEGREE-TIES": "proved",
+            "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA": "proved",
+        })
+        self.assertEqual(state[four]["state"], "conditional")
+
+    def test_orevkov_rulings_counts_and_assumption_boundaries(self):
+        floor = "JAC-OREVKOV-TWENTY-ONE-SHEETS"
+        higher = "JAC-OREVKOV-TWENTY-TWO-SHEETS"
+        target = "JAC-OREVKOV-TWENTY-FOUR-SHEETS"
+        gh = "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES"
+        pencil = "EXT-ADACHI-OREVKOV-PENCIL-MINIMUM"
+        local = "EXT-ADACHI-OREVKOV-THREE-LOCAL-TESTS"
+        count = "JAC-OREVKOV-BOTH-DEGREES-WITHOUT-LOCAL-COUNT-120-"
+        state = self.graph.evaluate()
+        self.assertEqual(state[higher]["assumptions"], sorted(set(
+            state[floor]["assumptions"] + state[pencil]["assumptions"])))
+        self.assertEqual(state[target]["state"], "open")
+        for source in ("SRC-OREVKOV-TWENTY-ONE-RULINGS",
+                       "SRC-OREVKOV-TWENTY-ONE-POLYNOMIAL-SYSTEMS"):
+            missing = self.graph.evaluate({source: "open"})
+            self.assertEqual(missing[gh]["state"], "open")
+            self.assertEqual(missing["JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION"]["state"],
+                             "proved" if source.endswith("RULINGS") else "open")
+            self.assertEqual(missing[higher]["state"], "open")
+            self.assertEqual(missing[floor]["state"], "conditional")
+            for family, bounds in (("RULING", (389, 352, 350, 349)),
+                                   ("PARTIAL-DEGREE", (386, 349, 347, 346))):
+                for n in bounds:
+                    key = f"JAC-OREVKOV-AFTER-GH-{family}-COUNT-120-{n}"
+                    self.assertEqual(state[key]["state"], "conditional")
+                    self.assertEqual(missing[key]["state"], "open")
+            self.assertEqual(missing[count + "383"]["state"], "open")
+            self.assertEqual(missing[count + "346"]["state"], "open")
+        plain = self.graph.evaluate({pencil: "open", local: "open"})
+        self.assertEqual(plain[gh]["state"], "proved")
+        self.assertEqual(plain[floor]["state"], "conditional")
+        self.assertEqual(plain[higher]["state"], "open")
+        self.assertEqual(plain[count + "383"]["assumptions"], state[floor]["assumptions"])
+        self.assertEqual(plain[count + "346"]["state"], "open")
+        simple = self.graph.evaluate({local: "open"})
+        self.assertEqual(simple[count + "346"]["assumptions"], state[higher]["assumptions"])
+        self.assertEqual(simple["JAC-OREVKOV-AFTER-GH-PARTIAL-DEGREE-COUNT-120-346"]["state"],
+                         "open")
+        alternate = self.graph.evaluate({
+            pencil: "open", "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILE-J-WITHOUT-MINIMUM": "proved",
+            "GAP-JAC-OREVKOV-TWENTY-TWO-PROFILE": "proved",
+        })
+        self.assertEqual(alternate[target]["state"], "conditional")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])
@@ -947,8 +1011,8 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[twenty_one]["assumptions"], state[eighteen]["assumptions"])
         next_profile = "GAP-JAC-OREVKOV-TWENTY-ONE-PROFILES"
         next_bound = "JAC-OREVKOV-TWENTY-TWO-SHEETS"
-        self.assertEqual(state[next_profile]["state"], "open")
-        self.assertEqual(state[next_bound]["state"], "open")
+        self.assertEqual(state[next_profile]["state"], "proved")
+        self.assertEqual(state[next_bound]["state"], "conditional")
         self.assertEqual(state["JAC-OREVKOV-AFTER-RULING-COUNT-120-351"]["state"], "conditional")
         filtered = "JAC-OREVKOV-AFTER-PARTIAL-DEGREE-COUNT-120-348"
         self.assertEqual(state[filtered]["state"], "conditional")

@@ -154,9 +154,15 @@ def surface(name):
     gain, multiplicities = 0, []
     order = {"G": ["V", "U3", "U2", "U1", "C3", "C2", "C1"],
              "H": ["V", "C2", "U3", "U2", "U1", "C1"]}[name]
+    centres = []
     for p in order:
         j = names.index(p)
         require(m[j, j] == -1, "exceptional " + p)
+        # Neighbours at contraction are the components through the inverse
+        # blow-up centre. In H two double points are satellite points.
+        if B[j] > 1:
+            neighbours = {names[k] for k in range(len(names)) if k != j and m[k, j]}
+            centres.append((p, neighbours))
         multiplicities.append(B[j])
         gain += B[j]**2
         B = [B[k] + B[j]*m[k, j] for k in range(len(names))]
@@ -170,6 +176,12 @@ def surface(name):
     # Multiplicities of the branch of B at T, from the last contraction back.
     expected = {"G": [4, 4, 4, 1, 1, 1, 1], "H": [7, 2, 2, 2, 1, 1]}[name]
     require(multiplicities[::-1] == expected, "multiplicity sequence")
+    expected_centres = {
+        "G": [("C1", {"T"}), ("C2", {"C1"}), ("C3", {"C2"})],
+        "H": [("C1", {"T"}), ("U1", {"C1"}), ("U2", {"C1", "U1"}),
+              ("U3", {"C1", "U2"})],
+    }
+    require(centres[::-1] == expected_centres[name], "multiple blow-up centres")
     seq, a, e = [], mult, expo                    # Euclid on (mult, expo)
     while a:
         seq += [a]*(e//a)
@@ -413,6 +425,8 @@ def main():
         names = surface(name)
         known, F = leading(name)
         source, count, unknowns = singular_source(name, known, F)
+        require((Poly(F, th).degree(), count, unknowns) ==
+                {"G": (2, 30, 29), "H": (7, 32, 31)}[name], "field and system sizes")
         run_singular(source, timeout=600, required_markers=(f"UNIT_{name}",))
         control, _, _ = singular_source(name, known, F, rabinowitsch=False)
         run_singular(control, timeout=600, required_markers=(f"PROPER_{name}",))

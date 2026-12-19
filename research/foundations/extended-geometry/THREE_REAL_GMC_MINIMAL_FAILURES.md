@@ -21,13 +21,13 @@ Long's witness is
  P=W+WZ-T^2-\frac32ZT^2-\frac12Z^2T^2.
 \]
 
-This note proves a rank-one classification and a bounded sparse exclusion in
-circular Gaussian coordinates. The current
+In circular coordinates the unique five-term quartic failure up to complex
+orthogonal equivalence and scaling is the displayed witness. The current
 [dimension-degree manuscript](../../../results/gaussian-boundary/manuscript.tex)
 separately proves that every pure ternary cubic is safe, giving global
 degree-four minimality for a failure. That manuscript is unpublished and
-awaits independent mathematical review. The classification here does not
-establish global five-term minimality or classify all quartic failures.
+awaits independent mathematical review. Sections 7–8 classify every five-term quartic failure in a circular
+frame. Four terms in arbitrary degree and denser quartics remain open.
 
 Consider the rank-one quadratic ansatz
 
@@ -179,7 +179,7 @@ search.
 
 ## 4. All-order certificate
 
-For arbitrary polynomials \(h,v,A\), expansion according to the number of
+For polynomials \(h,v,A\) with \(h(0)\ne0\), expansion according to the number of
 \(v(Z)T^2\) factors gives
 
 \[
@@ -280,77 +280,184 @@ are essential.  Long's support has charge multiset
 its two zero-charge atoms cancel at the first moment, while the positive and
 negative circuits propagate that cancellation through all orders via (12).
 
-## 7. What an exhaustive minimality certificate must do
+## 7. Exact classification at five terms and degree four
 
-Fix a degree \(D\), a term bound \(r\), and the circular-coordinate monomial
-set
+**Theorem SQ1.** Suppose \(P\) has **exact** total degree four and
+exactly five nonzero monomials in \(W,Z,T\). Over \(\mathbb C\), the
+first 24 positive pure moments vanish if and only if either
 
+* every charge has the same strict sign, or
+* up to interchange of \(Z,W\), \(P=cP_a\), where \(c,a\ne0\) and
+  \[
+    P_a=W+aWZ-aT^2-\tfrac32a^2ZT^2-\tfrac12a^3Z^2T^2.
+  \]
+
+Both alternatives have all positive pure moments zero. Only the second
+gives a failure. The number 24 is a sufficient cutoff. No optimality of
+this cutoff is asserted.
+
+**Proof.** The conclusion on the second support follows from Theorem 1
+by dividing by the coefficient of \(W\). In particular
+\(\mathbb E(Z(cP_a)^m)=c^m m!a^{m-1}\).
+This agrees with [Long, Theorem 5.1](https://arxiv.org/abs/2607.18186)
+at \(a=c=1\). On a strict sign support, charge alone proves vanishing
+and safety. We give the exclusion of every other support, including
+the justification for using a finite residue field.
+
+### Enumeration and rational test
+
+The [exact checker](../scripts/verify_three_real_gmc_quartic_orbits.py)
+runs from the repository root with CPython 3.12.3 and Singular 4.3.2.
+
+    python3 research/foundations/scripts/verify_three_real_gmc_quartic_orbits.py
+
+For \(s=(i_s,j_s,k_s)\), put \(q_s=i_s-j_s\). In order \(m\) sum over
+all count vectors \(n\ge0\) of sum \(m\), charge zero and even
+\(K=\sum k_s n_s\). The coefficient of \(\prod c_s^{n_s}\) is
 \[
- \mathcal M_D=\{W^iZ^jT^k:i+j+k\le D\}.             \tag{17}
+           \binom m{(n_s)}\left(\sum i_s n_s\right)!(K-1)!!,       \tag{19}
 \]
+with \((-1)!!=1\). With two distinct charges, two chosen counts are
+determined by the sum and charge after enumerating the others.
+For charge zero throughout, use all compositions. The code checks
+both methods against direct compositions on small controls.
 
-For each support \(S\subset\mathcal M_D\) with \(|S|\le r\), write
-\(P_S=\sum_{s\in S}c_s s\) and form
+Normalize coefficients of two different charges to one by overall
+scaling and \(W\mapsto uW,\ Z\mapsto u^{-1}Z\). This only requires
+extracting a root of a nonzero coefficient ratio over an algebraically
+closed field. With only charge zero normalize one coefficient. Remove
+the common monomial and integer content from each nonempty equation.
+All variables originally represent nonzero coefficients. At any test
+we reject a support only when the standard basis of the resulting
+ideal contains a nonzero monomial, including the case of a constant.
+Such an element of the ideal cannot vanish on that torus. Completeness
+of this rejection test is unnecessary. The checker requires one
+decision per support and rejects unexpected output.
 
+There are \(\binom{35}5-\binom{20}5=309128\) supports.
+Interchanging \(W,Z\) leaves 155388 representatives.
+
+* For 24927 representatives the nonzero charges form one nonempty
+  sign class. Only terms of charge zero can contribute. If present,
+  these form a nonempty subset of size at most four of the nine
+  neutral monomials. All 255 such subsets are excluded over
+  \(\mathbb Q\) through order eight. Otherwise the sign is strict.
+* For 91353 more representatives some order through ten has just one
+  count vector, so (19) cannot cancel.
+* Of the remaining 39108, including supports entirely of charge zero,
+  the rational ideal test through order eight leaves 688. One is
+  Long's support after reflection. All other 687 have both signs
+  and no zero charges.
+
+### Reduction including loss of support
+
+Fix one of these 687 supports. If a complex solution through order
+24 exists on its coefficient torus, the same finite equations,
+including inverses, have a solution over \(\overline{\mathbb Q}\)
+by the weak Nullstellensatz. Embed its number field into
+\(\overline{\mathbb Q}_p\) for \(p=32003\).
+
+For each rational \(\lambda\), the smallest of
+\(v_p(c_s)+q_s\lambda\) on the positive charges and the corresponding
+minimum on the negative charges vary continuously and strictly in
+opposite directions on the real line. Their graphs cross at a rational
+point. Use the torus action with \(v_p(u)=\lambda\) there and subtract
+the common minimum by scalar multiplication. Every coefficient is
+now integral and the unit coefficients include both signs.
+Reduction therefore gives a solution on **some subset with both signs**
+of the original support. A unit ideal on the full support modulo
+one prime alone would leave this step unjustified.
+
+Enumerate all such subsets, deduplicating equal subsets, and apply
+(19) and the monomial test on their own coefficient tori over
+\(\mathbb F_p\). These equations are formed anew after reduction.
+Since \(4m\le96<p\), their nonzero Wick coefficients are units at \(p\).
+A monomial obstruction works over the algebraic closure as well.
+
+| Orders used up to | Size 2 | Size 3 | Size 4 | Size 5 |
+|---|---:|---:|---:|---:|
+| Before testing | 98 | 387 | 686 | 687 |
+| 12 | 0 | 11 | 39 | 125 |
+| 16 | 0 | 1 | 4 | 21 |
+| 20 | 0 | 1 | 2 | 0 |
+| 24 | 0 | 1 | 0 | 0 |
+
+The remaining subset is \(\{Z,WT,W^3\}\). Normalize the unit
+coefficients of \(Z,WT\) to one, still over the valued field.
+The normalizing factors are units since both coefficients are units.
+For \(Z+WT+bW^3\) the fourth moment is \(12+24b\), hence the
+remaining unit reduces to \(-1/2\).
+
+### Lifting at the three-term shear
+
+Exactly 13 of the original 687 supports contain this triple. For
+each write the normalized phase as
 \[
- I_{S,M}=
- \left\langle
- \mathbb E(P_S),\ldots,\mathbb E(P_S^M)
- \right\rangle:
- \left(\prod_{s\in S}c_s\right)^\infty.             \tag{18}
+        Z+WT+(-1/2+x)W^3+yM+zN ,
 \]
+where \(x,y,z\) have positive valuation (allowing \(x=0\)), and
+\(y,z\ne0\). Use the equations through order 16 on the original
+five-term support, removing monomial factors **before** translating
+the \(W^3\)-coefficient. This division is valid at the hypothetical
+lift, even when the removed factors are nonunits. The resulting
+polynomials \(F_j\) in \(x,y,z\) are integral at \(p\).
 
-An exact search has four stages.
+Form a row for every \(x^a y^b z^c F_j\), \(a+b+c\le3\), truncated
+to total degree three, using the 20 monomials in increasing degree.
+Let \(r_3\) denote the rank and \(r_2\) the rank on the first ten
+columns. The checker computes the following by rational and modular
+row reduction.
 
-1. Quotient supports by \(W\leftrightarrow Z\), \(T\mapsto-T\), and monomial
-   permutations induced by the chosen equivalence group.  Use (16) to remove
-   supports with no relevant circuit collisions.
-2. Compute (18) over several finite fields as a fast rejection filter.
-   Recompute every claimed exclusion over \(\mathbb Q\); a modular unit ideal
-   is discovery evidence, not the final characteristic-zero certificate.
-3. For every surviving component, derive an all-order recurrence, diagonal
-   identity, or Gaussian integration-by-parts certificate.  A finite cutoff
-   alone never proves that all pure moments vanish.
-4. Test mixed moments on each genuine null component.  Components with only
-   one-sided torus support satisfy GMC and are not failures; a failure needs
-   an explicit \(Q\) and infinitely many certified nonzero mixed moments.
+| Number of supports | \(r_3\) over \(\mathbb Q\) | \(r_3\) modulo \(p\) | \(r_2\) over \(\mathbb Q\) |
+|---:|---:|---:|---:|
+| 4 | 20 | 20 | 10 |
+| 4 | 19 | 19 | 9 |
+| 4 | 18 | 18 | 8 |
+| 1 | 17 | 17 | 7 |
 
-The resulting scopes are:
+Since \(r_3-r_2=10\), the rational row span contains every pure
+degree-three monomial vector. The rank equality modulo \(p\) gives
+an \(r_3\)-minor invertible over \(\mathbb Z_{(p)}\). Its rows
+are a rational basis, and restriction to the pivot columns followed
+by inversion expresses each such monomial vector using coefficients
+integral at \(p\). Hence each of \(x^3,y^3,z^3\) agrees with a
+polynomial combination of the \(F_j\) up to terms of degree at least
+four integral at \(p\). At the proposed solution put
+\(v=\min(v_p(x),v_p(y),v_p(z))\), finite and positive. The cube of a
+coordinate attaining it would have valuation at least \(4v\) and
+exactly \(3v\), a contradiction. This finishes the exclusion in
+characteristic zero. The checker compares count vectors with direct enumeration and tests
+a corrupted shear coefficient and a matrix whose rank drops modulo the
+chosen prime. The internal run gave all tables as displayed. Replacing
+32003 by 65521 in the same code gave the same decisions by count.
+Neither run is independent review or formal verification.
 
-\[
-\begin{array}{c|c|c}
-\text{claim} & D & r\\ \hline
-\text{degree minimality: separate cubic manuscript} & 3 & \text{all supports}\\
-\text{term minimality at Long's degree: Theorem 2} & 4 & r\le4\\
-\text{remaining minimal-template classification} & 4 & r=5.
-\end{array}
-\]
+## 8. Orthogonal equivalence and scope
 
-There are \(20\) monomials in \(\mathcal M_3\) and \(35\) in
-\(\mathcal M_4\), so the raw fixed-frame support counts are finite and small
-enough for enumeration.  The hard part is not listing supports; it is
-certifying the all-order behavior of the surviving coefficient components
-and then passing from fixed circular coordinates to \(O(3,\mathbb C)\)
-orbits.
+**Corollary SQ2.** Up to nonzero overall scaling and \(O(3,\mathbb C)\)
+there is exactly one five-term quartic failure orbit meeting the
+specified circular support condition. With \(O(3,\mathbb R)\) and
+scaling the orbits are indexed by \(|a|>0\). Without overall scaling
+the complex invariant is \(ca\), and the real invariants are \(ca\)
+and \(|c|\).
 
-## 8. Current conclusion
+**Proof.** Reflect first if necessary. The linear part of \(cP_a\)
+forces any equivalence between normalized orientations to preserve
+the line of \(W\), say \(W\mapsto uW\). The top part is a nonzero
+multiple of \(Z^2T^2\). Its two linear factors cannot be interchanged
+since only \(Z\) is isotropic. Preservation of the contraction form
+now forces \(Z\mapsto u^{-1}Z,\ T\mapsto\pm T\). This acts by
+\((c,a)\mapsto(cu,a/u)\). The real subgroup allows exactly the
+unit-modulus \(u\). This proves necessity and sufficiency, including
+the variants with scaling. Orthogonal images need not have sparse
+support in the original coordinates.
 
-The five-term quartic is not an isolated lucky coefficient vector in its
-natural rank-one envelope: it is the unique nontrivial template, its first
-three moments already cut it out, and its all-order survival is explained by
-one forced square identity.  This makes the rank-one chart a model for the
-global search:
-
-\[
-\boxed{\text{support enumeration}
-\ \longrightarrow\ \text{saturated moment ideals}
-\ \longrightarrow\ \text{all-order identities}
-\ \longrightarrow\ \text{orthogonal orbit classification}.}
-\]
-
-The bounded sparse rectangle is closed: there is no failure of degree at
-most four with at most four circular-coordinate monomials. The current
-dimension-degree manuscript supplies the separate all-support ternary-cubic
-exclusion, with independent mathematical review pending. Global four-term
-exclusion without a degree bound and classification of all five-term
-quartic failures remain open.
+**Corollary SQ3.** Among failures of degree at most four with at
+most five terms, the same classification holds. Indeed Theorem 2
+removes smaller supports and the separate all-cubic theorem removes
+lower degrees. SQ1 and SQ2 themselves do not use that cubic theorem.
+In particular Long's pair (degree four, five terms) is minimal
+for the product order. The question of at most four terms with
+unbounded degree remains open. See the
+[balanced support restrictions](GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md)
+for the remaining cases. No classification of denser quartics follows.

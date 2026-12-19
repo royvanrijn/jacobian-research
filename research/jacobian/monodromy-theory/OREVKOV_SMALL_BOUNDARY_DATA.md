@@ -1,9 +1,9 @@
-# Small Orevkov data and a conditional fifteen-sheet bound
+# Small Orevkov data and conditional bounds through twenty-two sheets
 
 For the complex plane Orevkov maps of [Adachi I, Definition 1.1](sources/adachi-2612.00809v3.pdf),
 the boundary theorem and numerical relations of I imply \(N\ge15\).
 With the extra coordinate and inversion hypotheses
-[below](#the-next-two-profiles) one gets \(N\ge21\), using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md).
+[below](#the-next-two-profiles) one gets \(N\ge21\), using the [common partial degrees](OREVKOV_PARTIAL_DEGREES.md). Adding the pencil minimum gives [\(N\ge22\)](#at-twenty-one-sheets).
 The key steps are a strict determinant bound on the contracted affine
 chain and [two pencil arguments](OREVKOV_TWO_SMALL_PENCILS.md).
 We separate the integer calculation, the exclusions of marked
@@ -338,13 +338,62 @@ The fourth row after the chain and gcd tests has total degrees
 partial degree is 24 with complementary exponent exactly 84,
 so the strict partial-degree test alone would miss it. Row J fails
 the minimum test of IV since \(t_1=1,\ x=7<t_D=20,\ L=2\) and
-\(k_D=1<\min(3,2)\). The other two survive all listed tests.
+\(k_D=1<\min(3,2)\). G and H pass these numerical tests.
 
-**Open question (twenty-one sheets).** Can one exclude G and H
-using the common leading factor on the partial-degree axis?
-The two primitive corners are \((4,12)\) and \((7,21)\) in the
-order small exponent, large exponent. The reduced exponent pairs
-are \((10,7)\) and \((4,7)\), so a calculation confined to
-\((3,2)\) would not suffice. Excluding both would imply \(N\ge22\)
-with the additional pencil minimum. Without it, J also needs an
-exclusion.
+**Corollary (conditional twenty-two sheets).** Under the hypotheses
+of the twenty-one-sheet corollary and the pencil minimum of IV,
+\(N\ge22\). The [two rulings](OREVKOV_TWENTY_ONE_RULINGS.md)
+exclude G and H as actual profiles. The minimum excludes J as above.
+The three local tests of III are unnecessary. Without the minimum,
+J is the sole remaining possibility at 21 under these hypotheses.
+
+### Profile counts through 120
+
+The two labels G and H lie in every list below. The checker verifies
+their full tuples, including the marked indices, before deleting
+either. The columns count possible labels, with no assertion of
+realizability. Each pair of columns uses the same hypotheses as the
+corresponding earlier count.
+
+| Filters after the eighteen-sheet exclusions | Before G,H | After G,H | Before G,H with partial test | After G,H with partial test |
+|---|---:|---:|---:|---:|
+| Basic chain, coprimality, series and small profile exclusions | 391 | 389 | 388 | 386 |
+| Also the minimum of IV | 354 | 352 | 351 | 349 |
+| Also the local tests of III | 352 | 350 | 349 | 347 |
+| Also the total degree cutoff at 124 | 351 | 349 | 348 | 346 |
+
+There is a shorter route to the last row. In each of the first two
+rows the total degree cutoff removes exactly E, the row at sixteen
+and the fourth row at twenty-one. All three are disjoint from the
+partial-degree failures at twenty and thirty-six. Hence applying
+both degree tests gives at most \(389-3-3=383\) with the hypotheses
+of the twenty-one-sheet corollary, and \(352-3-3=346\) with the
+minimum added. In the latter case the two extra rows removed by
+III have already gone by total degree. Thus 346 requires no local
+test of III. These are set differences in the enumeration, not
+subtractions from abstract upper bounds.
+
+### The remaining profiles below twenty-four
+
+Already after the chain and coprimality tests, there is exactly
+one row at 22 and none at 23. The row at 22 passes all the numerical
+tests above. In the notation of the finite calculation it is
+\[
+\begin{aligned}
+ &(n,m,d_H,n_1,m_1,n_2,m_2)=(6,1,5,1,22,3,6),\\
+ &(d_R,d_D,d_2,d_Q,p_2)=(2,3,5,24,6),\\
+ &(i_D,k_R,k_D,i_Q,k_Q,i_2,k_2,i_\Lambda)=(1,11,7,18,4,1,1,2),\\
+ &(t_1,t_D,t_2,t_Q,L)=(1,3,5,4,3).
+\end{aligned}
+\]
+Its partial degrees are \(75,50\), its total degrees \(240,160\).
+The pencil hypothesis \(n+d_H<t_D\) fails since \(11>3\).
+The genus-zero calculation for G and H does not apply here.
+
+**Open question (independent exclusion of J).** Can one exclude
+the actual J profile above without the minimum of IV? This would
+give 22 sheets under the hypotheses for 21 alone.
+
+**Open question (the row at twenty-two).** Can one exclude the
+actual row displayed here? Under the hypotheses for 22, that would
+give \(N\ge24\) in one step.

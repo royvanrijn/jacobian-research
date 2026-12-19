@@ -2150,8 +2150,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | Joint .892 endpoint prices in residual root 249 | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_RESIDUAL_ROOT249_JOINT_LEFT_0892.md) |
 | Two-probe relative noise chords throughout [.892,.920] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_TWO_PROBE_RELATIVE_CHORD_0920.md) |
 | Inner D900 comparison over [.899,.9005] | Internal result | proved | [Source](../plurality-stability/THREE_CELL_D900_BAND_09005.md) |
+| Classification of five-term Gaussian quartics by 24 moments | Internal result | proved | [Source](../foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md) |
+| Complex and real orthogonal equivalence of the quartic failures | Internal result | proved | [Source](../foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md) |
+| The complete sparse failure boundary through degree four and five terms | Internal result | proved | [Source](../foundations/extended-geometry/THREE_REAL_GMC_MINIMAL_FAILURES.md) |
+| A simultaneous radial minimum forces prime-index nonvanishing | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
+| A unique opposite pair of maximal balanced degree prevents purity | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
+| Neutral projection and the necessary highest-degree tie | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
 
-**Computed obligations:** 61 unresolved; 34 resolved within their exact scope.
+**Computed obligations:** 60 unresolved; 35 resolved within their exact scope.
 
 
 Scope limits:

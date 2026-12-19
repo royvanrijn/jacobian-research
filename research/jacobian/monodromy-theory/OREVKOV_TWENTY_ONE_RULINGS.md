@@ -4,15 +4,12 @@
 has G or H of the [table at twenty-one sheets](OREVKOV_SMALL_BOUNDARY_DATA.md#at-twenty-one-sheets)
 as its actual boundary data.
 
-The attempt was to build the map from either profile. The compactified
-surface and the source plane can be built, and the candidate fails one
-step later. After contracting the boundary, the lift of \(L_1\) is a
-fibre of a ruling. In its coordinates \(P,Q\) are polynomials of small
-degree and the Jacobian is the equation of the dicritical curve. The
-shape of that curve at the fibre at infinity is prescribed by the
-profile. Every pair \(P,Q\) with the prescribed terms below the Newton
-segment has a Jacobian with zero constant term, so the curve does not
-have the prescribed branch.
+Suppose such a map exists. After contracting the boundary, the lift
+of \(L_1\) is a fibre of a ruling. In its coordinates \(P,Q\) are
+polynomials of small degree. Their Jacobian cuts out the dicritical
+curve. The branch at infinity prescribes a Newton segment with a
+nonzero endpoint coefficient. For coprime leading polynomials the
+equations below this segment force that coefficient to vanish.
 
 The geometric reduction is a written argument. The polynomial lemma
 is an exact computer calculation. This is an internal result, with no
@@ -119,11 +116,25 @@ of that branch at \(r\) and its infinitely near points are
 \[
  4,4,4,1,1,1,1\quad\text{in G},\qquad 7,2,2,2,1,1\quad\text{in H}.
 \]
-Each multiple point after the first is a free point of the last
-exceptional curve. For instance in G the curves \(C_2\) and \(T\)
-meet \(C_1\) at different points. The branch therefore has one
-characteristic pair \((\mu,\nu)\), namely \((4,13)\) or \((7,9)\), and
-its intersection number with \(T\) is \(\mu\).
+The centres in H include satellite points. In reverse order the
+first blow-up produces \(C_1\). The next produces \(U_1\) on \(C_1\),
+then \(U_2\) is inserted between \(C_1\) and \(U_1\), and \(U_3\)
+between \(C_1\) and \(U_2\). Thus the last two centres of multiplicity
+two lie on two exceptional curves. In G the centres producing
+\(C_2,C_3\) are free.
+
+Here is a direct way to read the characteristic pair without a
+freeness assumption. Take \(s=0\) defining \(T\). Since the intersection
+number equals the multiplicity, write \(s=t^\mu\) in a primitive
+parametrization. Subtract the integral powers of \(s\) in the other
+coordinate up to the first exponent \(h\) in \(t\) not divisible by
+\(\mu\). Then \(h>\mu\). Each blow-up while the other order exceeds
+\(\mu\) subtracts \(\mu\) from that order, by dividing the other
+coordinate by \(s\). Thus the number of initial multiplicities
+\(\mu\) is \(\lfloor h/\mu\rfloor\) and the next is the remainder.
+This gives \(h=3\cdot4+1=13\) in G and \(h=7+2=9\) in H.
+In each case \(\gcd(\mu,h)=1\), so there is just one characteristic
+pair \((\mu,\nu)=(4,13)\) or \((7,9)\), respectively.
 
 The boundary classes freely generate \(\operatorname{Pic}Z\), by
 localization at the affine plane and its constant units. So the rank
@@ -143,19 +154,6 @@ an independent check of the whole bookkeeping. The arithmetic genus of
 \(B\) on \(Z\) is \(18\) and \(24\), the delta invariant of the branch
 at \(r\). So \(B\) is rational and smooth away from \(r\).
 
-### The plane test
-
-In G the boundary with normal crossings has \(B^2=1\), attached to
-\(V\). Blow up \(B\cap V\). The rest of the tree, starting with \(V\)
-of square \(-2\), contracts to a smooth point in the order
-\(T,C_1,C_2,A_1,A_2,A_3,C_3,V,U_3,U_2,U_1\). What remains is a fibre
-and a section of a Hirzebruch surface. In H two blow-ups on \(B\) do
-the same. So each weighted tree is that of a plane, in agreement with
-[I, Theorem 8.1](sources/adachi-2612.00809v3.pdf), and this test
-does not decide either profile. A surface with such a boundary is
-the plane. The obstruction is the existence of the curve \(B\) with
-its prescribed branch.
-
 ## The ruling
 
 Since \(T\) is a smooth rational curve of square zero on a rational
@@ -166,10 +164,15 @@ general fibre a smooth rational curve, by the restriction sequence and
 \(A_2\), so \(A_2\) has multiplicity one in it. The curve \(B\) is
 horizontal. This is the pencil of [Adachi IV, Theorems 1.2 and 4.9](sources/adachi-2612.01169v1.pdf)
 in its case of genus zero, where \(\tilde d_1'=1\) and \(d_\Lambda=1\).
+Indeed \(d_H+n=3<\tilde d_D\) in both rows.
 The pole orders \((k_R,k_D)\) of \(P,Q\) on the section and the
 \(\tilde d_2\) points of a fibre on \(B\) agree with that theorem.
 
-The Picard rank is two plus the number of extra fibre components.
+Contracting vertical exceptional curves to a relatively minimal
+rational ruling expresses each reducible fibre as the result of point
+blow-ups of a smooth fibre. Its reduced components form a transverse
+tree of smooth rational curves, and the Picard rank is two plus the
+number of extra fibre components.
 All fibres other than \(T\) have their components off the boundary,
 except for \(A_2,A_3\). So \(F_0\) has at most four components. Two
 \((-2)\)-curves are not a fibre. With one more curve \(E\) the fibre
@@ -277,7 +280,7 @@ forms \(x^{10}p(Y),x^7q(Y)\), respectively \(x^4p(Y),x^7q(Y)\), have
 coprime \(p,q\). If the coefficients of \(J(P,Q)\) below the Newton
 segment vanish as in (1), then \(\beta_0=0\).
 
-The top forms are coprime for an actual map. On \(T\) the function
+The leading polynomials \(p,q\) in \(Y\) are coprime for an actual map. On \(T\) the function
 \(P^{d_R}/Q^{d_D}\) is \(p^{d_R}/q^{d_D}\) in the coordinate \(Y\),
 and it is the degree 21 map from \(T\) to \(L_1\). A common root
 would lower the degree, as \(3d_R=21\).
@@ -303,7 +306,7 @@ coefficients. Adjoining \(1-z\beta_0\) gives the unit ideal in both
 cases. Without that generator the ideal is proper. This proves the
 lemma. \(\square\)
 
-For G the solutions are, in the scaling \(p_2=11\) and with
+For G a family of solutions with zero constant term is, in the scaling \(p_2=11\) and with
 \(\epsilon=\pm\sqrt3\), the family
 \[
  \begin{aligned}
@@ -315,8 +318,9 @@ For G the solutions are, in the scaling \(p_2=11\) and with
  J(P,Q)=-y^3\Bigl(xy+\tfrac{8-2\epsilon}{13}t\Bigr).
  \end{aligned}
 \]
-The Jacobian curve is not reduced. For H the only solution is
-weighted homogeneous, with \(J=-x^2y^7\).
+This Jacobian curve is nonreduced. In H the weighted homogeneous
+solution has \(J=-x^2y^7\). No classification of the solutions
+with zero constant term is needed for either exclusion.
 
 *Proof of the theorem.* An actual map with either profile gives
 \(P,Q\) as in the lemma satisfying (1) with \(\beta_0\ne0\). \(\square\)
@@ -327,26 +331,51 @@ Profile G is the member \(j=3\) of the family with
 \(N=6j+3,\ (d_R,d_D)=(2j+1,3j+1),\ d_2=4\) of
 [Adachi IV, Section 6.4](sources/adachi-2612.01169v1.pdf). Its
 degrees \(16(3j+1),16(2j+1)\) are those of a possible counterexample
-with \(\gcd(\deg P,\deg Q)=16\). [Guccione, Guccione and Valqui,
-Theorem 8.12](https://arxiv.org/abs/1401.1784) reduce such a minimal
-counterexample, by operations in rings of Laurent polynomials, to a
-pair \(P_6,Q_6\in K[x,y]\) with leading forms \(x^3y,\ x^2y\), one
-direction \((j,1)\) ending at \((0,3j+1)\) and \((0,2j+1)\), and
-\([P_6,Q_6]=x^4y+\mu_0+\mu_1x+\mu_2x^2+\mu_3x^3\) with \(\mu_0\ne0\).
-After exchanging the two variables this is the shape and condition
-(1) found above for G, with \(j=3\). Adachi IV, Table 3 and Section 7
-compare the numbers of the pencil with that theorem and leave open
-whether the pencil is its variable. The reduction here reaches the
-same normal form from the boundary data, by the ruling.
+with \(\gcd(\deg P,\deg Q)=16\).
+[Guccione, Guccione and Valqui,
+Theorem 8.12](https://arxiv.org/abs/1401.1784v3) assume that the
+least gcd over all counterexamples is 16. For a pair as in their
+Corollary 7.13 they get \(m=3j+1,\ n=2j+1\) and a polynomial
+pair \(P_6,Q_6\) by operations in rings of Laurent polynomials.
+In their coordinates \(X,Y\), the Jacobian is
+\(X^4Y+\mu_0+\mu_1X+\mu_2X^2+\mu_3X^3\) with \(\mu_0\ne0\).
+The leading forms for weight \((1,-1)\) are
+\(X^3Y+\mu_3 X^2,\ X^2Y+\mu_3 X\). The \((j,1)\)-faces run
+from \((3,1),(2,1)\) to \((0,3j+1),(0,2j+1)\), respectively.
 
-The same authors report in [arXiv:1310.8249, Section 3.5](https://arxiv.org/abs/1310.8249)
-that they solved the equivalent differential equation for
-\(\deg q_1=2,3,4\), which are \(j=1,2,3\), finding only solutions with
-\(\mu_0=\mu_1=\mu_2=0\), and that the case of degree five was not
-solved by their computer. They conjecture \(\mu_1=\mu_2=0\) in
-general. Their report for degree four agrees with the family
-displayed above. Their explicit pair for degree three is a control in
-the checker. The paper gives no certificate, and we do not rely on it.
+**Corollary (the normal form at \(j=3\)).** Over the complex numbers
+no pair has these prescribed faces, leading forms and Jacobian at
+\(j=3\). This polynomial implication uses no Orevkov geometry.
+
+*Proof.* Set \(x=Y,\ y=X\). The face bounds give weighted degrees
+10 and 7 for weights \((1,3)\), hence degrees in \(y\) at most 3
+and 2. The \((1,-1)\)-forms in the original coordinates forbid the
+pure terms \(y^3\) and \(y^2\) in the respective polynomials and
+force the normalized leading terms \(xy^3,xy^2\). The endpoints
+give \(p(0)q(0)\ne0\). The Jacobian changes sign on exchange and
+satisfies the G segment conditions. Its top piece is
+\[
+  10p\,q'-7p'\,q=-Y_0^4,\qquad Y_0=y/x^3,
+\]
+where the derivative is in \(Y_0\). Thus a common root would be
+zero, which the endpoints exclude. The polynomial lemma now forces
+\(\mu_0=0\). \(\square\)
+
+The comparison runs in one direction. The ruling alone does not
+impose the two extra coefficient equalities in the \((1,-1)\)-forms.
+For example the displayed G control with \(t\ne0\) has coefficients
+\((21-2\epsilon)t/26\) and \(t\) in those two positions, which are
+different. Thus its zero constant term is consistent with the earlier
+low-degree report, but the control is outside that normalization.
+The comparison neither identifies the pencil variable in general nor
+excludes other \(j\) or all Keller pairs with gcd 16.
+
+[Valqui, Guccione and Guccione, Section 3.5](https://arxiv.org/abs/1310.8249)
+report solving (3.8) with (3.9) for monic \(q_1\) of degrees 2, 3
+and 4. Their solutions have \(\mu_0=\mu_1=\mu_2=0\).
+They state the conjecture \(\mu_1=\mu_2=0\) in general.
+The checker uses their degree-three example as a control.
+The exclusion above does not depend on their computer search.
 
 We found no earlier treatment of H. Its degrees \(112,196\) have
 greatest common divisor 28. A search that finds nothing does not
@@ -354,9 +383,9 @@ establish novelty.
 
 ## Consequence for the floor
 
-The rows at twenty-one sheets were G, H and J. Row J fails the
+After the degree test the rows at twenty-one sheets were G, H and J. Row J fails the
 minimum test of Adachi IV. So, under the hypotheses of the
-[conditional bound at twenty-one sheets](OREVKOV_SMALL_BOUNDARY_DATA.md#the-next-two-profiles)
+[conditional bound at twenty-one sheets](OREVKOV_SMALL_BOUNDARY_DATA.md#the-partial-degree-filter)
 together with that pencil minimum, every complex plane Orevkov map has
 \(N\ge22\). The theorem above uses none of the conditional inputs.
 It concerns actual data of a map of the class of I.
@@ -369,7 +398,7 @@ It concerns actual data of a map of the class of I.
 
 The [checker](verify_orevkov_twenty_one_rulings.py) recomputes the
 subdivisions and squares in the table, the squares of \(T,V\), the
-two determinants of I, the contractions with the multiplicities of
+two determinants of I, the contractions, the centres of multiplicity greater than one on
 \(B\), adjunction, \(B^2=-d_A\), unimodularity of the boundary of
 \(Z\), the three fibre types, the class of \(B\) and the exponents
 \((k,l)\). It derives the equations from the weighted parts, solves
@@ -384,11 +413,11 @@ parameters and the same radical. It is not part of the checker.
 
 ## Open
 
-* The same reduction applies to other profiles with \(n_1=n_2=1\),
-  \(d_\Lambda=1\) and \(\tilde d_1'=1\), the genus zero case of the
-  pencil. The polynomial lemma has to be recomputed for each.
-* For the family of G with general \(j\), the lemma is the statement
-  \(\mu_0=0\) of Guccione, Guccione and Valqui. Only \(j\le3\) is
-  covered here.
+* Which further genus-zero profiles admit such a contraction and
+  polynomial test? One must verify the fibre types and the orders
+  at the dicritical branch for each profile.
+* For the family of G, can the obstruction to \(\mu_0\ne0\) be
+  proved uniformly in \(j\)? This checker treats \(j=3\) and uses
+  a single published example at \(j=2\) as a control.
 * Row J at twenty-one sheets is excluded only through the pencil
   minimum of IV.
