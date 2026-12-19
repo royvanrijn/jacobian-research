@@ -1,0 +1,23 @@
+{
+  "purpose": "Two predictions on the second socle of the even part of the mod-2 Hecke factor, for one level that was not computed. Written on 19 December 2026, after the outcomes at levels 7223, 13823 and 14351 were known and after the ideal I + Sigma_2 was read off from those three levels. No level of this file was computed when it was written.",
+  "written_before_computation": true,
+  "notation": "N = l l' is the level, A the local factor of the weight-two level-N Hecke algebra modulo 2 at the S_3 representation of the cubic field K3 of class_field_fingerprint.json. For each of the two characters chi of prime conductor l or l', A_chi is the part of A of degree 0 for the twist grading by chi, m its maximal ideal, Sigma its socle, Sigma_2 = {x in m : x m in Sigma}, e its embedding dimension. For a prime q of N with u = U_q - 1 in A_chi, I_q = m^2 ^ Ann(m u), the kernel of x -> u x modulo Sigma on m^2.",
+  "known_before": {
+    "measured": "at 7223, 13823 and 14351, in both even parts: dim Sigma_2/Sigma = 5, 7, 5 against e = 4, 5, 4; I_q + Sigma_2 has all products zero and dimension dim A_chi/2 + 2; the largest slice rank is dim A_chi - 4, two below the type bound",
+    "controls": "in the 30 even parts at the 15 other computed levels with two primes, dim Sigma_2/Sigma = e and the type bound is attained; at 5497 I_q + Sigma_2 has all products zero and gives exactly the type bound",
+    "status": "a certificate that fits the measured cases; it was found from them and is not an arithmetic criterion"
+  },
+  "level": 19847,
+  "choice_of_level": "the smallest of the eleven levels of even_part_predictions.json that were not computed; its predictions there are embedding dimension 4 for the factor and for the even part, and socle dimension 3",
+  "predictions": {
+    "second_socle_exceeds_e": "in both even parts, dim Sigma_2/Sigma > e",
+    "exact_certificate": "in both even parts and for every prime q of N with U_q - 1 in the even part, I_q + Sigma_2 has all products zero and dimension dim A_chi/2 + 2, and the largest slice rank of the even part is dim A_chi - 4"
+  },
+  "reading_of_outcomes": {
+    "count": "one holdout. The two even parts of the level are two views of one factor and are not independent tests. Each prediction is confirmed only if it holds in both, and is refuted if it fails in either.",
+    "second_socle_exceeds_e fails": "the deficit of the even part, if there is one, is not explained by the second socle criterion; the description by Sigma_2 is refuted as a rule",
+    "second_socle_exceeds_e holds, exact_certificate fails": "the second socle is larger, as predicted, but I_q + Sigma_2 is not the right ideal, or the deficit is not 2",
+    "both hold": "one predicted confirmation; it does not explain why the second socle is larger"
+  },
+  "not_run": "The level was not computed. The run takes several hours on one thread and was not started."
+}

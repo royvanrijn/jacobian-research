@@ -1,0 +1,26 @@
+{"pari_version": "[2, 15, 4]", "prime_bound": 23, "pairs": [
+{"level": 21, "d": 21, "etale": 1, "dim_trivial": 1, "dim_character": 0, "agree": 1}
+,{"level": 55, "d": 5, "etale": 1, "dim_trivial": 5, "dim_character": 4, "agree": 1}
+,{"level": 65, "d": 5, "etale": 0, "dim_trivial": 5, "dim_character": 6, "agree": 0}
+,{"level": 65, "d": 13, "etale": 0, "dim_trivial": 5, "dim_character": 6, "agree": 0}
+,{"level": 65, "d": 65, "etale": 1, "dim_trivial": 5, "dim_character": 4, "agree": 1}
+,{"level": 77, "d": 77, "etale": 1, "dim_trivial": 7, "dim_character": 6, "agree": 1}
+,{"level": 85, "d": 5, "etale": 0, "dim_trivial": 7, "dim_character": 8, "agree": 0}
+,{"level": 85, "d": 17, "etale": 1, "dim_trivial": 7, "dim_character": 6, "agree": 1}
+,{"level": 85, "d": 85, "etale": 0, "dim_trivial": 7, "dim_character": 8, "agree": 0}
+,{"level": 91, "d": 13, "etale": 1, "dim_trivial": 7, "dim_character": 6, "agree": 1}
+,{"level": 145, "d": 5, "etale": 0, "dim_trivial": 13, "dim_character": 14, "agree": 0}
+,{"level": 145, "d": 29, "etale": 0, "dim_trivial": 13, "dim_character": 14, "agree": 0}
+,{"level": 145, "d": 145, "etale": 1, "dim_trivial": 13, "dim_character": 12, "agree": 1}
+,{"level": 221, "d": 13, "etale": 0, "dim_trivial": 19, "dim_character": 20, "agree": 0}
+,{"level": 221, "d": 17, "etale": 1, "dim_trivial": 19, "dim_character": 18, "agree": 1}
+,{"level": 221, "d": 221, "etale": 0, "dim_trivial": 19, "dim_character": 20, "agree": 0}
+,{"level": 231, "d": 21, "etale": 1, "dim_trivial": 29, "dim_character": 28, "agree": 1}
+,{"level": 231, "d": 33, "etale": 1, "dim_trivial": 29, "dim_character": 28, "agree": 1}
+,{"level": 231, "d": 77, "etale": 1, "dim_trivial": 29, "dim_character": 28, "agree": 1}
+,{"level": 287, "d": 41, "etale": 1, "dim_trivial": 27, "dim_character": 26, "agree": 1}
+,{"level": 295, "d": 5, "etale": 1, "dim_trivial": 29, "dim_character": 28, "agree": 1}
+,{"level": 391, "d": 17, "etale": 1, "dim_trivial": 35, "dim_character": 34, "agree": 1}
+,{"level": 407, "d": 37, "etale": 1, "dim_trivial": 37, "dim_character": 36, "agree": 1}
+,{"level": 415, "d": 5, "etale": 1, "dim_trivial": 41, "dim_character": 40, "agree": 1}
+]}
