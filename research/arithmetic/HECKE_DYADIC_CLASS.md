@@ -801,3 +801,20 @@ descent on good coefficients by duality. The boundary vanishes here.
 The [two-factor calculation](HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions)
 has nonzero boundaries by the same construction. This comparison does
 not establish a derived Hecke action.
+
+## Trivial dyadic group at 5791 and 2351
+
+**Prediction before inspecting Hecke data.** For the weight-two
+trivial-character local block over \(\mathbb F_2\) singled out by
+the cubic splitting traces, predict the following full lengths,
+including \(T_2\). The inputs are from the fields alone.
+
+| \(N\) | polynomial | cubic class number | quadratic class number | sorted norm −1 unit residues | predicted length |
+|---|---|---|---|---|---|
+| 5791 | \(x^3-11x+118\) | 5 | 33 | 117 | 10 |
+| 2351 | \(x^3-28x+304\) | 1 | 63 | 557 | 10 |
+
+This tests the numerical extrapolation \(2|P|+8|P|/|c|\) at
+\(P=1\). There is no prediction of two free layers here. In this
+case \(k[P]/(c-1)^2=k\) has dimension one, whereas \(2|P|/|c|=2\).
+A result other than 10 at either level refutes this extrapolation.
