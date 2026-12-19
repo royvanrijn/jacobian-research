@@ -2530,6 +2530,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lengths of quotients of bounded type under a free extension with complete intersection fibre | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Quadratic 4-rank counts the obstruction to square-zero coordinates detected by twists | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Complete ordinary Hecke blocks for elementary quadratic 2-class group and distinct cubic unit residues | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
+| The position of the dyadic class does not determine the fundamental unit residues | Internal result | proved | [Source](HECKE_GENUS_AND_SLICES.md) |
 | Local equations restrict the Hecke block to three candidate presentations with one long cyclic factor | Internal result | proved | [Source](HECKE_ONE_CYCLIC_FACTOR.md) |
 | Atkin–Lehner freeness and sign multiplicities inside a residual cubic block | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
 | The two real cubic multiplication laws at 4481 and 11321 from fields alone | Internal result | proved | [Source](HECKE_ATKIN_LEHNER_FREENESS.md) |
@@ -2548,7 +2549,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Hilbert reciprocity forces the cancellation at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Completeness of reciprocity tests for linear constraints on dyadic readings | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Constructing both determinant rows at 231519 by a binary search | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
+| The complete trace and ordinary Hecke presentations at 231519 | Internal result | proved | [Source](HECKE_TWO_CYCLIC_FACTORS.md) |
 | Reconstruction and integral comparison for arbitrary complements to the dyadic class | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| Three possible lengths for a dyadic class of index two | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Length 48, maximum slice rank 40 and integral comparison at 14351 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Odd and full dihedral kernels in the three stored index-two tables | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | Sign groups for absolutely irreducible residual representations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

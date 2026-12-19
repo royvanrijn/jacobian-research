@@ -52,6 +52,46 @@ freeness one variable at a time. The type bound forces rank two.
 This proves equality in the deformation bound. The proof does not
 assume that freeness passes to arbitrary ideals.
 
+## Index two in a cyclic group
+
+**Theorem (Three possible lengths).**
+Keep the negative odd squarefree discriminant, splitting of 2 and
+odd cubic class number. Suppose \(P=C_m,\ m\ge8,\ |c|=m/2\),
+and a norm \(-1\) fundamental unit has residues \(1,7,1\) or
+\(5,7,5\). Require a level prime with nontrivial ramified class
+and nonsquare residue of this unit at the ramified cubic place.
+For a good odd prime \(\ell\) inert in the cubic field whose
+projected class generates \(P\), set \(Y=T_\ell+1\).
+The odd kernel \(J\) is stable under \(T_2\), with cube zero.
+Write \(r=\dim Y^3J^2\). Then
+\[
+ r\in\{0,1,2\},\quad
+ \dim C=m+8+4r,\quad \dim A=2m+8+4r,\quad t(A)=3 .
+\]
+For \(r=2\) the refined integral comparison is an isomorphism.
+
+The proof is in [Theorem 12.1](../../unpublished/hecke-blocks/main.tex).
+Use \(F\) or \(F(I+H)\) to make the first-order Frobenius scalar.
+The dyadic trace has order four in \(Y\). The ordered equations
+bound \(Y^8J\) by \(\mathfrak m_C^2J^3\). The sign square is
+\(Y^m\) and \(m\ge8\) now forces \(J^3=0\). Splitting over the sign
+algebra makes \(J\) free over it. Its shift identifies the layers.
+The socle bound forces two Jordan blocks on \(J^2\). Interleaving
+the invariant chains for \(Y^2\) with their \(Y\)-multiples gives
+length two or four for each chain. This leaves exactly the stated
+three choices.
+
+### Field-only prediction at 345991
+
+For \(x^3-x^2+46x-208\), \(N=345991=31\cdot11161\),
+the [field checker](hecke-slice-profiles/replay/check_residue_patterns.py)
+certifies \(h_K=1\), residues \(5,5,7\), quadratic class group
+\(C_{312}\), \(m=8\), \(|c|=4\), the sign at 11161 and generator
+at 11. The theorem permits 24, 28 or 32. Before any Hecke
+computation for this example the prediction is **32**, equivalently
+that \(Y^3hj,Y^3j^2\) are independent. This is unverified.
+The independence proof at 14351 uses separate witnesses.
+
 ## Level 14351
 
 **Theorem (Level 14351).**
@@ -86,7 +126,7 @@ Two sums of cuspidal projections of positive quaternary theta series
 give images \((f,0),(0,f)\) for the residual eigenform \(f\).
 The field and theta checker verifies the lattice conditions and
 Hecke substitutions and compares through coefficient 2432.
-Theorem 12.1 gives the cusp calculation and applies Rouse §2 and
+Theorem 12.2 gives the cusp calculation and applies Rouse §2 and
 Stein Theorem 9.18 for theta transformation and Sturm comparison.
 There is no modular-symbol input to this certificate.
 Independence gives dimension eight for \(J^2\), and the free

@@ -459,6 +459,37 @@ From the repository root run
 python3 research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py
 ```
 
+## The unit patterns and the tensor bound
+
+**Proposition (Unit patterns at fixed dyadic class).**
+The pair \((P,c)\) does not determine the sorted residues of a norm
+\(-1\) fundamental unit modulo 8, even with odd cubic class number
+and \(c\) generating \(C_{16}\). In this last case all three patterns
+compatible with odd cubic class number occur.
+
+The product is seven. If two residues agree the remaining one
+is seven. For three distinct residues the only possibility is
+\(1,3,5\). In the cases \(3,3,7\) and \(7,7,7\), \(-\eta\) is a
+positive nonsquare at the level of global units and is \(1\bmod4\)
+at every dyadic place. Its quadratic extension is unramified at
+all finite places and split at the real place. Class field theory
+forces even cubic class number. The [exact field examples](hecke-slice-profiles/replay/check_residue_patterns.py)
+and §6.2 of the [paper](../../unpublished/hecke-blocks/main.tex)
+give all five patterns with trivial \(P\). The three examples
+2631, 3095, 12599 have cubic class number one and a generator
+in \(C_{16}\), with residues \(135,557,117\) respectively.
+
+For the type-three tensor product \(E_j\otimes B\) the short
+proof of Proposition 8.1 needs only the space
+\(E_j\otimes\operatorname{soc}B\). It has dimension \(3\cdot 2^j\)
+and a slice imposes at most \(2^j\) equations there. This gives
+rank at most \(\dim A-2^{j+1}\) after every field extension.
+In the elementary case the quotient onto \(E_{d+1}\) attains it.
+Thus 3471 has length 16, maximum eight and deficit six by the
+[genus checker](hecke-slice-profiles/replay/check_genus_splitting.py)
+and the arithmetic presentation. The decoded survey is a separate
+comparison.
+
 ## Questions the reduction isolates
 
 1. **Multiplicity.** [Kilford and Wiese, Question 1.9](https://arxiv.org/pdf/math/0612317)

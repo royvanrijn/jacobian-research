@@ -29,14 +29,17 @@ determines which linear constraints admit such certificates when
 the composite \(\mathcal H\to W\to\mathbb F_2^t\) of dyadic
 localisation and the inertia reading is injective on global classes.
 The boxed example works backwards from the two determinant rows.
-The two §10.4–10.5 checkers supply the exact test elements.
+Theorem 10.4 uses the element found in §10.5. Theorem 10.6
+fixes the orientation using Frobenius at 11 and reads the two
+powers at 337 and 3, completing the length-320 presentation.
 
 Theorem 11.1 gives a presentation and the integral comparison for
 arbitrary complementary cyclic factors when the class above 2
 generates a direct factor of order at least four and the stated
 unit and sign conditions hold. At 14351 this subgroup has index
 two in a cyclic group of order 16 and no complement. Theorem 12.1
-still proves length 48, maximum slice rank 40 and the refined
+reduces the length to three choices under the stated index-two
+hypotheses. Theorem 12.2 proves length 48, maximum slice rank 40 and the refined
 integral comparison. The stored tables show two limits of the
 argument. At 7223 the kernel cube survives. At 13823 adjoining
 the ordinary operator enlarges the kernel.
@@ -54,13 +57,15 @@ the ordinary operator enlarges the kernel.
 | 7 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md). Theorem 7.1 derives the possibilities and the last sign quotient from three field hypotheses. | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py). The family theorem does not depend on that witness. |
 | 7.1 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md). Theorem 7.2 specifies determinant, level inertia, finite flatness and the ordered ordinary equations with a chosen unit. | Written proof. The unrestricted fixed-determinant ring gets a lower bound only. |
 | 8 | [Rank bounds and the decoding convention](../../research/arithmetic/HECKE_SLICE_PROFILES.md). | [Survey checker](../../research/arithmetic/hecke-slice-profiles/check_slice_profiles.py) and the companion data below. |
-| 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in commit `a85871f3b` concerns only the original mixed power. |
+| 9 | [Mixed power, integral comparison and tensor indecomposability](../../research/arithmetic/HECKE_MIXED_PRODUCT.md). Theorem 9.1 gives the stronger equality, length and type. Theorem 9.3 determines the last Frobenius ideal and its annihilator quotient. | The [field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_field_26855.py) checks the class groups, the unit, the ramified and simple rows and the signs. The [prediction](../../research/arithmetic/hecke-slice-profiles/data/pilot/prediction_26855.json) in the companion data concerns only the original mixed power. |
 | 9.3 | [Multiplication on the dihedral kernel](../../research/arithmetic/HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel). Theorem 9.4 uses restriction to the real quadratic field of discriminant 41 to compute the two kernel products and then the extra ordinary products. | [Sextic field and abstract algebra checks](../../research/arithmetic/hecke-slice-profiles/replay/check_kernel_26855.py). The Hecke identification uses the written proof. |
 | 10 | [Two cyclic factors](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). Theorem 10.1 computes the length and reduces reconstruction to a finite linear system. Theorem 10.2 gives the relative norm formula. At 165783 the map from the first layer to the second has binary rank eight. | [Field checks at 26855, 165783 and 231519](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py). At 231519 the smaller calculation gives the two actions modulo the fourth power of the second parameter. |
-| 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. The remaining relations of the full block have not all been computed. |
-| 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and a Hilbert symbol test give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) verifies the test element at all relevant primes and the two equations for each of the eight vertex orders. |
+| 10.3 | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519). Two nonzero contributions to the kernel action cancel. The first norm gave zero only modulo `Y^4`. A second norm gives exact vanishing of `X^2 J`. | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) with exact units and all eight orders of the four vertices. Section 10.6 fixes the orientation for the individual coefficients. |
+| 10.4 | [Reciprocity at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#reciprocity-at-231519). The first norm and the element from §10.5 give `L1 = K1 G1` without solving the second norm equation. | [Reciprocity checker](../../research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py) gives a separate test of the same two equations in all eight vertex orders. |
 | 10.5 | [Completeness of the reciprocity tests](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests). If the composite is injective on global classes, square-norm 2-units give the full annihilator. | [Binary search for the two rows](../../research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py) at 231519. One element suffices in every order. |
+| 10.6 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519). The two powers follow from the coinvariant line. | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py). |
 | 11 | [Arbitrary complementary factors](../../research/arithmetic/HECKE_DYADIC_CLASS.md#arbitrary-complementary-factors). The sign action forces both layers to be free over the indicated truncated ring. | Written proof, including the integral comparison for the two-factor family. |
+| 6, 8, 12 | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound). Proposition 8.1 explains the deficit at 3471. [Three lengths for index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group). | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py). Length 32 at 345991 is an unverified prediction. |
 | 12 | [Level 14351 and the three index-two tables](../../research/arithmetic/HECKE_DYADIC_CLASS.md#level-14351). Two theta witnesses give the lower bound. The proof computes the second socle and the maximum slice rank. | [Field and theta certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_14351.py) and [separate comparison on stored tables](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py). |
 
 ## Companion data for Section 8
@@ -92,6 +97,8 @@ python3 replay/check_two_factors.py
 python3 replay/check_reciprocity_231519.py
 python3 replay/synthesize_reciprocity_231519.py
 python3 replay/check_lift_231519.py
+python3 replay/check_powers_231519.py
+python3 replay/check_residue_patterns.py
 python3 replay/check_prime_directions.py
 python3 replay/check_index_two_14351.py
 python3 replay/check_index_two_tables.py
@@ -103,8 +110,7 @@ The choice of operators used the stored table. The verification of
 the two pairs is independent of it. The comparison at the end of
 §12 uses the three stored tables.
 
-The two-factor field and reciprocity checks passed. These two scripts
-suffice for §10.4. The search in §10.5 also passed with PARI/GP 2.15.4.
+The two-factor field check and the search in §10.5 suffice for §10.4. Both passed with PARI/GP 2.15.4. The power and residue checks also passed.
 The projected system and one-unit calculation
 in §10.3 and the other eight checks passed in earlier drafts. The default survey run checks the top
 rank of every table and recomputes 134 of the 142 stored distributions.

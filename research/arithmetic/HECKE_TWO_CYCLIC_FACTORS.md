@@ -356,7 +356,7 @@ modulo 8.
 
 The four lower readings are independent. The unique solution
 for the \(j\) class is \(uv\), without a class-number assumption
-on \(E\). In the displayed order this gives
+on \(E\). In the displayed auxiliary order this gives
 \[
  k=K_1j,\quad l_*=L_1j,\quad g_*=G_1j,\qquad
  (K_1,L_1,G_1)=(q+q^2,q^2+q^3,q+q^3).
@@ -452,7 +452,7 @@ vanishes by the zero sum. This handles the fixed pairs as well.
 Wild inertia is trivial. All these conditions also hold after
 multiplying the cocycle by \(q\).
 
-The [checker](hecke-slice-profiles/replay/check_reciprocity_231519.py) supplies the exact test element and verifies the local data used in [Theorem 10.4](../../unpublished/hecke-blocks/main.tex).
+The [paper, §10.4](../../unpublished/hecke-blocks/main.tex) uses the single element constructed in [the search below](#solving-for-the-two-rows-at-231519). The following [separate certificate](hecke-slice-profiles/replay/check_reciprocity_231519.py) gives an alternative test of the same two constraints.
 The test element \(\omega\) was found by pairing short algebraic
 integers with matching valuation parities away from 2 and
 screening the resulting rows on the unknown coefficients.
@@ -622,13 +622,55 @@ Thus the corrections are \(1,0\), cancelling both coefficients.
 Only the two selected rows need to be evaluated on the known data.
 The search never solves for any of the six higher readings.
 
+## The presentation at 231519
+
+**Theorem (Complete presentation at 231519).**
+Take the coordinates of [§10.6](../../unpublished/hecke-blocks/main.tex),
+with \(Y=T_{11}+1,\ q=Y^2\) and vertex zero at 129. Put
+\(K_1=q+q^3,\ L_1=q^2+q^3,\ G_1=q+q^2\).
+Use \(J=(h,j)\). The trace algebra of length 192 on \(X,Y,h,j\)
+has defining relations
+\[
+ J^3=X^2J=Y^8J=0,\qquad h^2=Y^8=K_1j^2,\qquad
+ X^{16}=(1+q+q^2+q^3)j^2 .
+\]
+For the length-320 ordinary block put
+\(W=X^2+X^4+X^8+X^{16}+L_1j^2\) and adjoin \(Z\) with
+\[
+ ZJ^2=0,\quad Zh=K_1hj+L_1j^2,\quad Zj=G_1hj+K_1j^2,\quad
+ Z^2=WZ+W+X^2 .
+\]
+
+The [power checker](hecke-slice-profiles/replay/check_powers_231519.py)
+reuses the two units of the lift checker. The four-vertex calculation
+above allowed either orientation to test vanishing. To read individual
+coefficients for the named \(Y\), orient by Frobenius at 11 in the
+degree-24 splitting field. In the initial lists of cubic letters and
+vertices, it cycles both lists forward or both backward. The forward
+cubic cycle acts by \(R_*^{-1}\), so the shift in \(Q\) must run
+through \(129,431,383,81\). This replaces the earlier auxiliary
+variable by \(q+q^2+q^3\). The normalised unit is still \(uv\).
+
+For residual-trivial Frobenius at a level prime \(v\) the scalar
+component of the cocycle is \([v\equiv3\bmod4](h+(1+K_1)j)\).
+The proof in Theorem 10.6 uses the vanishing of the positive genus
+characters on the ramified classes. On the projected plane take
+the two differences of the three nonsquare bits of \(uv\)
+at each vertex. The determinant \(x^2+xy+y^2\) of the resulting
+matrix gives the square of its coinvariant value by the transvection
+centraliser. The determinants at 337 and 3 are respectively
+\(1+q+q^2+q^3\) and \(1+q^2\) at all twelve choices of prime above
+each. At 3 the scalar square adds \(K_1+(1+K_1)^2\) to the second
+coefficient. The ordered equations and the length calculation give
+the remaining relations and completeness. The reciprocity argument
+alone proves the vanishing of the kernel action. The full presentation
+also uses the global unit calculation.
+
 ## Reproduction and limits
 
 The two-factor result assumes that the projected class above 2
 generates a direct factor and the indicated unit tests. It gives
-no assertion for all class groups of 4-rank two. At 231519 the
-projected system suffices for this action. The remaining relations
-of the length-320 block have not all been computed.
+no assertion for all class groups of 4-rank two. At 231519 the projected system and the level-prime calculation give both presentations.
 
 Run from the root with Python 3.12 and PARI/GP 2.15.4.
 
@@ -637,11 +679,13 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_reciprocity_231519.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py
 python3 research/arithmetic/hecke-slice-profiles/replay/synthesize_reciprocity_231519.py
+python3 research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py
 ```
 
-The first two commands suffice for the reciprocity proof. The third
-checks the separate unit and second norm calculation. The first
-and fourth suffice for the new calculation in §10.5.
+The first and fourth commands verify the field inputs and systematic
+test used in §§10.4–10.5. The second gives the separate certificate
+above. The third and fifth use the first command's field inputs to
+check the projected calculation and the two powers respectively.
 
 The arithmetic calculations and proof review are internal.
 The field checks use no Hecke matrices. No independent replay,
